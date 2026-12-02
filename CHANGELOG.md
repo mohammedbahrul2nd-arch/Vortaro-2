@@ -1,3 +1,25 @@
+## 7.114.3
+- Ramah ponsel: bar menu menyingkir saat keyboard layar muncul (kembali setelah selesai mengetik); lembar Pencarian cepat naik di atas keyboard (visualViewport, penting di iOS) dan bisa ditutup dengan usap ke bawah pada pegangannya; menu tidak memicu menu tekan-lama/seleksi teks bawaan browser; overscroll vertikal dimatikan. Diuji pada lebar 320, 360, 412 px.
+
+## 7.114.2
+- Pencarian cepat (palet perintah): Ctrl/⌘+K, tekan lama bar menu, ikon cari di bilah judul (HP) atau tombol «Cari» di bar atas (desktop). Mencari menu, bahasa Grammar/Daftar, atau langsung kata di Daftar; ↑↓ + Enter, Esc menutup; lembar bawah di HP, kotak tengah di desktop.
+- Tiap tab punya warna sendiri pada penanda aktif (Games merah, Kartu indigo, Grammar teal, Daftar biru, Pustaka amber, Statistik hijau, Atur abu).
+
+## 7.114.1
+- Bilah judul ringkas (HP): setelah judul halaman tergulir keluar, muncul bilah tipis berisi judul + garis progres gulir; ketuk = ke atas. Elemen sticky (.pills/.sbar) menyesuaikan lewat --navh.
+- Pindah tab kini bergeser sesuai arah urutan tab (kanan/kiri); Alt+1…7 pindah tab (tidak aktif saat mengetik).
+- Teks diringkas lagi: Kelas AI, penyimpanan, Grammar (bentuk kata), Kartu bandel.
+
+## 7.114.0
+- Navigasi mobile dirombak: tab aktif melebar menampilkan ikon + label (tab lain ikon saja, label tetap untuk pembaca layar), indikator mengikuti animasi lebar, lencana jumlah kartu menempel di ikon, bar tersembunyi saat gulir turun dan muncul lagi saat gulir naik / di ujung halaman / lewat pegangan kecil di dasar, geser jari melintasi bar untuk pindah tab. Desktop tetap bar atas. Logika tab tidak berubah.
+- Teks tampilan dipersingkat: hero Games, petunjuk «Ketuk untuk melihat jawaban» (tombol sudah jelas), «Alat analisis», keadaan kosong Pustaka, Kartu bandel, Perkiraan tuntas, Pengingat, Pasang aplikasi, deskripsi game maksimal 2 baris. Tidak ada fitur/logika yang dihapus.
+
+## 7.113.0
+- Navigasi: bar dibuat sekali lalu hanya diperbarui (tidak lagi dibangun ulang tiap render) sehingga penanda tab aktif bergeser mulus; ketuk tab yang sedang aktif = gulir halus ke atas; umpan balik tekan (skala + getar bila diaktifkan); panah kiri/kanan/Home/End berpindah fokus tab; fokus keyboard terlihat; menghormati prefers-reduced-motion.
+
+## 7.112.2
+- Kelas AI: «Tempel output» kini memakai KOTAK TEKS (seperti ＋ Tambah di 7.105.1) dengan pratinjau langsung; tombol Tempel mengisi kotak itu, dan bila akses clipboard ditolak fokus pindah ke kotak. Sebelumnya fallback memakai prompt() yang membuang baris baru di Chrome HP sehingga format [1] / Romaji: / Arti: rusak dan tidak bisa masuk Pustaka.
+
 ## 7.112.1
 - Grafik Aktivitas belajar dibuat ulang mengikuti Proyeksi beban (SVG, sumbu Y, garis rata-rata, KPI, rincian per bahasa) tetapi melihat ke belakang: «Jumlah kartu» dan «Kartu unik», batang bertumpuk warna per bahasa, rentang 7/14/30/60/90 hari. Hanya memakai kelas CSS lama agar tidak rusak saat cache lama & baru bercampur.
 - «Hanya review» kini memakai gaya chip bawaan (menyala jelas saat aktif, tanpa transisi yang memicu kedip).

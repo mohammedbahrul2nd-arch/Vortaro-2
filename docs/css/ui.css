@@ -54,7 +54,7 @@ nav button.on svg{transform:translateY(-1px) scale(1.12)}
 @keyframes flip{from{opacity:0;transform:rotateX(-14deg) translateY(10px) scale(.97)}to{opacity:1;transform:none}}
 .fcard .hd{text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
 .fcard .w{font-size:2rem;font-weight:800;letter-spacing:-.02em}
-.fcard[data-a=fcshow]::after{content:"Ketuk untuk melihat jawaban";position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:.78rem;font-weight:600;color:var(--m);animation:pulse 1.8s ease-in-out infinite}
+.fcard[data-a=fcshow]::after{content:"";position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:.78rem;font-weight:600;color:var(--m);animation:pulse 1.8s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
 .dock{padding:12px 4px 6px}
 .dock .btns{gap:10px}.dock .btns button{min-height:56px;border-radius:20px;box-shadow:var(--sh);font-size:.95rem}
@@ -277,3 +277,124 @@ nav{background:color-mix(in srgb,var(--c) 94%,transparent)}
 .frot{flex:0 0 40px;height:24px;border-radius:99px;background:var(--b);position:relative;transition:background .2s}
 .frot i{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s}
 .fro.on{background:var(--a2)}.fro.on .frot{background:var(--a)}.fro.on .frot i{transform:translateX(16px)}
+
+/* ===== v7.113: navigasi — penanda aktif bergeser mulus, umpan balik tekan, fokus keyboard ===== */
+.navi{position:relative}
+.navind{border-radius:22px;background:var(--a2);z-index:0;transition:transform .38s cubic-bezier(.3,1.25,.4,1),width .38s cubic-bezier(.3,1.25,.4,1),height .2s}
+.navx nav button.on{background:none}
+nav button{position:relative;z-index:1;-webkit-tap-highlight-color:transparent;transition:color .2s,transform .15s}
+nav button:active{transform:scale(.92)}
+nav button span{transition:opacity .2s}
+nav button:not(.on) svg{opacity:.8}
+nav button.on span{letter-spacing:0}
+nav button:focus-visible{outline:2px solid var(--a);outline-offset:-3px}
+@media(min-width:960px){.navind{border-radius:14px}}
+@media(prefers-reduced-motion:reduce){.navind,nav button{transition:none!important}}
+
+/* ===== v7.114: navigasi lanjutan — tab aktif melebar + label, sembunyi saat gulir turun, geser untuk pindah ===== */
+nav button em{font-style:normal;white-space:nowrap}
+.ni{position:relative;display:inline-flex;flex:none}
+.ni .nb{position:absolute;top:-8px;right:-14px;left:auto;margin:0;box-shadow:0 0 0 2px var(--c);font-size:.56rem;min-width:15px;line-height:15px;padding:0 3px}
+nav .rp{display:none}
+.navind{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--a) 22%,transparent),0 4px 14px color-mix(in srgb,var(--a) 22%,transparent);background:linear-gradient(135deg,color-mix(in srgb,var(--a) 22%,transparent),color-mix(in srgb,var(--g2,#e855c8) 14%,transparent))}
+.navind{transition:background-color .4s,box-shadow .4s!important}
+nav button.pk{color:var(--a)}
+nav.scrub .navi{touch-action:none}
+.navpeek{display:none}
+@media(max-width:959.98px){
+ nav{transition:transform .42s cubic-bezier(.3,1,.4,1),opacity .3s}
+ .navi{padding:6px;gap:2px;touch-action:pan-y}
+ nav button{flex:1 1 0;flex-direction:row;gap:0;padding:0;min-height:52px;font-size:.78rem;font-weight:750;letter-spacing:0;border-radius:22px;overflow:visible;transition:flex-grow .45s cubic-bezier(.3,1.1,.4,1),color .2s,transform .15s}
+ nav button.on{flex-grow:3}
+ nav button em{max-width:0;opacity:0;margin-left:0;overflow:hidden;transition:max-width .45s cubic-bezier(.3,1.1,.4,1),opacity .25s,margin-left .45s}
+ nav button.on em{max-width:84px;opacity:1;margin-left:9px}
+ nav button svg{width:23px;height:23px}
+ nav button:not(.on) svg{opacity:.72}
+ nav button.on svg{transform:none}
+ .dock{transition:bottom .4s cubic-bezier(.3,1,.4,1)}
+ body.navhide nav{transform:translateY(calc(100% + 28px + env(safe-area-inset-bottom)));opacity:0;pointer-events:none}
+ body.navhide .dock{bottom:calc(14px + env(safe-area-inset-bottom))}
+ .navpeek{display:block;position:fixed;left:50%;bottom:calc(6px + env(safe-area-inset-bottom));width:84px;height:22px;margin-left:-42px;padding:0;border:0;background:none;z-index:49;opacity:0;pointer-events:none;transition:opacity .3s .15s;box-shadow:none}
+ .navpeek::after{content:"";position:absolute;left:18px;right:18px;top:9px;height:5px;border-radius:9px;background:color-mix(in srgb,var(--m) 55%,transparent)}
+ body.navhide .navpeek{opacity:1;pointer-events:auto}
+}
+@media(max-width:340px){nav button{font-size:.72rem}nav button.on em{max-width:70px;margin-left:5px}}
+@media(min-width:960px){nav button em{max-width:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){nav,nav button,nav button em,.dock,.navpeek{transition:none!important}}
+/* v7.114: deskripsi game maksimal 2 baris (teks lengkap tetap ada di dalam game) */
+.gxtx small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ===== v7.114.1: arah geser antar tab, bilah judul ringkas, progres gulir ===== */
+@keyframes finF{from{opacity:0;transform:translateX(22px)}to{opacity:1;transform:none}}
+@keyframes finB{from{opacity:0;transform:translateX(-22px)}to{opacity:1;transform:none}}
+main.fade.vdf>*{animation-name:finF}main.fade.vdb>*{animation-name:finB}
+.ctb{display:none}
+@media(max-width:959.98px){
+ .ctb{display:block;position:fixed;top:0;left:0;right:0;z-index:48;padding-top:env(safe-area-inset-top);background:color-mix(in srgb,var(--c) 82%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);transform:translateY(-110%);opacity:0;transition:transform .35s cubic-bezier(.3,1,.4,1),opacity .25s;pointer-events:none;box-shadow:0 1px 0 var(--b)}
+ body.ctbon .ctb{transform:none;opacity:1;pointer-events:auto}
+ .ctt{display:block;width:100%;height:42px;border:0;background:none;box-shadow:none;font:inherit;font-weight:800;font-size:.98rem;color:var(--t);letter-spacing:-.01em;padding:0 16px}
+ .ctp{position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,var(--a),var(--g2,#e855c8));transform-origin:left;transform:scaleX(0)}
+ body.ctbon{--navh:calc(44px + env(safe-area-inset-top))}
+}
+@media(prefers-reduced-motion:reduce){.ctb,main.fade.vdf>*,main.fade.vdb>*{transition:none!important;animation:none!important}}
+
+/* ===== v7.114.2: warna per tab + pencarian cepat ===== */
+nav button[data-v=gm]{--tc:#e11d48}nav button[data-v=fc]{--tc:#4f46e5}nav button[data-v=gr]{--tc:#0d9488}nav button[data-v=list]{--tc:#0284c7}nav button[data-v=lib]{--tc:#d97706}nav button[data-v=stats]{--tc:#16a34a}nav button[data-v=set]{--tc:#64748b}
+.navind{--tc:var(--a);background:color-mix(in srgb,var(--tc) 16%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tc) 28%,transparent),0 6px 18px color-mix(in srgb,var(--tc) 24%,transparent)}
+.navx nav .navi>button.on{color:var(--tc,var(--a))}
+.navx nav .navi>button.on svg{stroke:var(--tc,var(--a))}
+.navk{display:none}
+.cts{display:none}
+@media(max-width:959.98px){
+ .cts{display:block;position:absolute;right:4px;top:0;height:42px;width:44px;border:0;background:none;box-shadow:none;padding:0;color:var(--m)}
+ .cts svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+ .ctt{padding-right:48px;padding-left:48px}
+}
+@media(min-width:960px){
+ .navk{display:flex;align-items:center;gap:8px;position:absolute;right:24px;top:50%;transform:translateY(-50%);height:40px;padding:0 10px 0 12px;border:1px solid var(--b);border-radius:12px;background:var(--c2);color:var(--m);font:inherit;font-size:.86rem;font-weight:600;min-height:0;box-shadow:none}
+ .navk svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+ .navk:hover{color:var(--t);border-color:var(--a)}
+ .navk:active{transform:translateY(-50%) scale(.96)}
+}
+.cp kbd,.navk kbd{font:600 .68rem/1 ui-monospace,monospace;padding:4px 6px;border-radius:6px;border:1px solid var(--b);background:var(--c2);color:var(--m)}
+.cp{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-end;justify-content:center}
+.cpb{position:absolute;inset:0;background:rgba(15,18,35,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .22s}
+.cpm{position:relative;width:100%;max-width:560px;max-height:82vh;display:flex;flex-direction:column;background:var(--c);border-radius:26px 26px 0 0;box-shadow:0 -12px 50px rgba(15,18,60,.28);padding:6px 12px calc(12px + env(safe-area-inset-bottom));transform:translateY(40px);opacity:0;transition:transform .34s cubic-bezier(.2,1,.3,1),opacity .2s}
+.cp.in .cpb{opacity:1}.cp.in .cpm{transform:none;opacity:1}
+.cph{width:38px;height:5px;border-radius:9px;background:var(--b);margin:4px auto 8px}
+.cpq{display:flex;align-items:center;gap:10px;padding:0 12px;height:50px;border-radius:16px;background:var(--c2);border:1px solid var(--b);color:var(--m)}
+.cpq:focus-within{border-color:var(--a);box-shadow:0 0 0 3px color-mix(in srgb,var(--a) 18%,transparent)}
+.cpq svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;flex:none}
+.cpq input{flex:1;min-width:0;border:0;background:none;outline:0;box-shadow:none;font:inherit;font-size:1rem;color:var(--t);padding:0;height:100%}
+.cpl{overflow:auto;margin:8px 0 2px;display:flex;flex-direction:column;gap:2px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.cpi{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:6px 10px;border:0;border-radius:16px;background:none;color:var(--t);text-align:left;font:inherit;box-shadow:none;cursor:pointer}
+.cpi.on{background:color-mix(in srgb,var(--a) 11%,transparent)}
+.cpe{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--c2);color:var(--a)}
+.cpi.on .cpe{background:var(--a);color:#fff}
+.cpe svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cpt{flex:1;min-width:0;display:flex;flex-direction:column}
+.cpt b{font-weight:700;font-size:.95rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cpt small{color:var(--m);font-size:.78rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cpt mark{background:none;color:var(--a);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.cpn{text-align:center;color:var(--m);padding:24px 0;margin:0}
+.cpf{display:none;margin:6px 4px 0;gap:14px;color:var(--m);font-size:.74rem}
+@media(min-width:700px){
+ .cp{align-items:flex-start;padding-top:12vh}
+ .cpm{border-radius:22px;max-height:70vh;transform:translateY(-14px) scale(.98);padding:12px}
+ .cph{display:none}.cpf{display:flex}
+}
+body.cpon{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.cpb,.cpm{transition:none!important}}
+.cpq input,.cpq input:focus{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0!important}
+
+/* ===== v7.114.3: ramah ponsel — bar menu menyingkir saat keyboard muncul, jarak aman ===== */
+@media(max-width:959.98px){
+ body.kbd nav{transform:translateY(calc(100% + 28px + env(safe-area-inset-bottom)));opacity:0;pointer-events:none}
+ body.kbd .dock{bottom:calc(14px + env(safe-area-inset-bottom))}
+ .cph{height:22px;margin:0 auto;position:relative;touch-action:none}
+ .cph::after{content:"";position:absolute;left:50%;top:9px;width:38px;height:5px;margin-left:-19px;border-radius:9px;background:var(--b)}
+ .cpm{touch-action:pan-y}
+ .cpl{padding-bottom:4px}
+ nav button,.ctt,.cts,.cpi{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+}
+html{-webkit-text-size-adjust:100%;overscroll-behavior-y:none}

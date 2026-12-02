@@ -10,7 +10,7 @@ function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(
       trennbar, zu-Infinitiv, Nebensatz, …) memakai bentuk kata kerja dari kartu verbmu
    6. 5 contoh dari Pustaka saat kartu dibuka
    ============================================================================================= */
-const GM_VER='7.112.1',GM_AT='2026-12-02T08:40:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
+const GM_VER='7.113.0',GM_AT='2026-12-02T18:30:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
 const gmB={n:0};
 const gmNorm=s=>String(s||'').toLowerCase().normalize('NFC').replace(/[〜～~\s()（）「」『』\[\]【】\/／・…*+,，、.。:：;；!！?？"'’`\-–—]/g,'');
 const gmHan=ch=>/[\u3400-\u9fff]/.test(ch);
@@ -410,7 +410,7 @@ function gmVerbForms(it){const L=it.L,G=new Map(),seen=new Set();
     else if(K.p3.has(t)&&!K.inf.has(t))add(gmWordKey(K.p3.get(t),L),K.p3.get(t),lab.p3,t,ref)}}}));
  return[...G.values()].sort((a,b)=>b.total-a.total)}
 function gmVerbView(it){if(it.L!='ja'&&it.L!='de'&&it.L!='nl'&&it.L!='en')return'';const V=gmVerbForms(it);if(!V.length)return'';
- return`<div class=gsec style="margin-top:12px">Kata kerja yang berubah bentuk <small>(${V.length} kata kerja · dikelompokkan per kartu)</small></div><p class=gsub style="margin:2px 0 6px">${it.L=='ja'?'Bentuk て・た・ない・意向・使役・受身… dikenali dari kosakata kartumu (+ tag dari AI).':'Bentuk dikenali dari daftar bentuk di kartu verbmu (+ tag dari AI).'} Ketuk satu untuk mencari teks lain.</p>`+
+ return`<div class=gsec style="margin-top:12px">Kata kerja yang berubah bentuk <small>(${V.length} kata kerja · dikelompokkan per kartu)</small></div><p class=gsub style="margin:2px 0 6px">${it.L=='ja'?'Bentuk て・た・ない・意向… dikenali dari kosakata kartumu.':'Bentuk dikenali dari kartu verbmu.'} Ketuk untuk mencari teks lain.</p>`+
   V.slice(0,12).map(g=>{const l=g.k?libLbl(g.k):{w:g.lem,r:'',m:''};
    return`<div class=row><div ${g.k?`data-a=libpick data-k="${esc(g.k)}"`:''}><b>${esc(l.w||g.lem)}</b> ${l.r?`<small>${esc(l.r)}</small>`:''}${l.m?` <small>${esc(l.m)}</small>`:''}<br>`+
    [...g.forms].map(([f,v])=>`<span class="gmf">${esc(f)}${it.L=='ja'&&GMJFI[f.split(' + ')[0]]?'':''} <i>${[...v.s].slice(0,3).map(esc).join('・')}</i>${v.n>1?' ×'+v.n:''}</span>`).join(' ')+`</div><span class=bdg>${g.total}×</span></div>`}).join('')}

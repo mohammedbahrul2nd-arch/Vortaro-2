@@ -88,7 +88,7 @@ function vrBanner(){
 function vrPromo(){
  const c=vrCfg();
  if(c.on||S.o.remNo)return '';
- return`<div class=card><b>🔔 Pengingat hafalan</b><p class=gsub style="margin:4px 0 8px">Ingin diingatkan setiap hari agar kartu tidak menumpuk? Kamu bisa mengatur jamnya sendiri.</p><div class=btns><button class=pri data-r=promo-on style="flex:2">Aktifkan pengingat</button><button data-r=promo-no>Nanti</button></div></div>`;
+ return`<div class=card><b>🔔 Pengingat hafalan</b><p class=gsub style="margin:4px 0 8px">Pengingat harian agar kartu tidak menumpuk. Jamnya bisa kamu atur.</p><div class=btns><button class=pri data-r=promo-on style="flex:2">Aktifkan pengingat</button><button data-r=promo-no>Nanti</button></div></div>`;
 }
 function vrCard(){
  const c=vrCfg(),perm=vrSup()?Notification.permission:'unsupported',sn=vrSnapNow();
@@ -106,7 +106,7 @@ function vrCard(){
 }
 function vrAppCard(){
  const sa=vrStand();
- return`<div class=card><b>📲 Aplikasi Vortaro</b><p class=gsub style="margin:4px 0 8px">${sa?'Terpasang sebagai aplikasi ✅ — berjalan offline.':'Pasang ke layar utama agar terbuka seperti aplikasi biasa dan bisa dipakai offline.'}</p>`+
+ return`<div class=card><b>📲 Aplikasi Vortaro</b><p class=gsub style="margin:4px 0 8px">${sa?'Terpasang sebagai aplikasi ✅ — berjalan offline.':'Pasang ke layar utama: terbuka layar penuh dan jalan offline.'}</p>`+
  (!sa&&vrInst?`<button class=pri data-r=install style="width:100%;margin-bottom:8px">Pasang Vortaro</button>`:'')+
  (!sa&&!vrInst?`<small>${vrIOS()?'iPhone/iPad (Safari): ketuk Bagikan → “Tambah ke Layar Utama”.':'Chrome Android: menu ⋮ → “Instal aplikasi” / “Tambahkan ke layar utama”.'}</small>`:'')+
  `<div class=btns><button data-r=upd>Cek pembaruan aplikasi</button></div><small style="display:block;margin-top:6px">Vortaro 3.0 · data tersimpan di perangkat ini. Cadangkan progres secara berkala.</small></div>`;

@@ -22,7 +22,7 @@ function view(){
    return h+sbar(0)+'<small>'+r.length+' kartu · <button class=lnk data-a=lreset>reset pencarian</button></small>'+r.slice(0,lim).map(function(x){return row(x[0],x[1])}).join('')+more(r.length)}
   var cn=counts();
   return h+sbar(0)+'<div class=card><b>Pilih bahasa daftar kata</b><div class=gpg>'+D.L.map(function(l){var n=cn[l[0]].all,d=learned(l[0]);return bt('lg',l[0],esc(l[1]),n+' kata · '+d+' dikuasai',n?Math.round(d/n*100):0)}).join('')+
-   bt('lg','mix','🔀 Campur','Semua bahasa disatukan per arti Indonesia',0)+'</div></div>'}
+   bt('lg','mix','🔀 Campur','Gabungan semua bahasa',0)+'</div></div>'}
  var mix=P.lg==='mix',L=mix?null:D.L.find(function(x){return x[0]===P.lg});
  if(!mix&&!L){P.lg='';P.lv='';return view()}
  var nm=mix?'🔀 Campur':esc(L[1]);

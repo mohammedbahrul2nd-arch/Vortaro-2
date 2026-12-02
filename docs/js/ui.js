@@ -97,7 +97,7 @@ else if(a==='fcans'){try{var g=GK[fcCur],l=g?g[1]:lang(fcCur);if(l){u.l[l]=(u.l[
 function shortcuts(v,h){var u=U();if(!u||v.querySelector(':scope>.vrsc'))return;
 var top=Object.keys(u.t).filter(function(k){return k!=='fc'&&k!=='set'&&u.t[k]>=2}).sort(function(a,b){return u.t[b]-u.t[a]}).slice(0,2);if(!top.length)return;
 var nav=document.querySelector('nav'),d=document.createElement('div');d.className='vrsc';d.setAttribute('aria-label','Jalan pintas');
-top.forEach(function(k){var nb=nav&&nav.querySelector('[data-a=tab][data-v='+k+'] span');if(!nb)return;var x=document.createElement('button');x.type='button';x.className='vrscb';x.setAttribute('data-vsc',k);x.textContent=nb.textContent;d.appendChild(x)});
+top.forEach(function(k){var nb=nav&&nav.querySelector('[data-a=tab][data-v='+k+'] em');if(!nb)return;var x=document.createElement('button');x.type='button';x.className='vrscb';x.setAttribute('data-vsc',k);x.textContent=nb.textContent;d.appendChild(x)});
 if(!d.children.length)return;var after=v.querySelector(':scope>.vrgr')||h;after.insertAdjacentElement('afterend',d)}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-vsc]');if(!b)return;var n=document.querySelector('nav [data-a=tab][data-v='+b.getAttribute('data-vsc')+']');if(n)n.click()});
 /* v7.105.2: jalan pintas kuning (Pustaka/Games) di layar Kartu dihapus; pelacakan u_use tetap */
@@ -145,7 +145,7 @@ var on=h.querySelectorAll('button:not(.hz0)').length,p=document.createElement('p
 p.textContent=on?'Ketuk sebuah kotak untuk melihat rincian hari itu.':'Belum ada aktivitas. Selesaikan satu ulasan kartu, lalu kotak hari ini mulai berwarna.';
 w.insertAdjacentElement('afterend',p)}
 function feat(v){var g=v.querySelector('.stf');if(!g||g.dataset.vd)return;g.dataset.vd='1';
-if(!g.previousElementSibling||!g.previousElementSibling.classList.contains('vrcap')){var c=document.createElement('p');c.className='vrcap';c.textContent='Alat analisis \u00b7 ketuk untuk membuka';g.insertAdjacentElement('beforebegin',c)}
+if(!g.previousElementSibling||!g.previousElementSibling.classList.contains('vrcap')){var c=document.createElement('p');c.className='vrcap';c.textContent='Alat analisis';g.insertAdjacentElement('beforebegin',c)}
 [].forEach.call(g.querySelectorAll('.stfb'),function(b){var k=b.getAttribute('data-v'),t=b.querySelector('b'),ic=b.querySelector(':scope>span');if(!t||!DESC[k]||b.querySelector('.vrstt'))return;
 var w=document.createElement('span');w.className='vrstt';var s=document.createElement('small');s.textContent=DESC[k];t.parentNode.insertBefore(w,t);w.appendChild(t);w.appendChild(s);if(ic)ic.classList.add('vrsti')})}
 function SG(){return vrSess().sg}
