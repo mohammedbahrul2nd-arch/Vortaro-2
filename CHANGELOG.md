@@ -1,3 +1,7 @@
+## 7.112.1
+- Grafik Aktivitas belajar dibuat ulang mengikuti Proyeksi beban (SVG, sumbu Y, garis rata-rata, KPI, rincian per bahasa) tetapi melihat ke belakang: «Jumlah kartu» dan «Kartu unik», batang bertumpuk warna per bahasa, rentang 7/14/30/60/90 hari. Hanya memakai kelas CSS lama agar tidak rusak saat cache lama & baru bercampur.
+- «Hanya review» kini memakai gaya chip bawaan (menyala jelas saat aktif, tanpa transisi yang memicu kedip).
+
 ## 7.112.0
 - Kelas AI Pustaka: level bahasa yang dipilih di panel kini MASUK ke prompt (sebelumnya aiMaxLv hanya membaca filter flashcard, mengabaikan pilihan panel). Bila beberapa level dipilih, prompt menyebut daftar levelnya.
 - Kuota Kelas AI Pustaka ×3: kosakata prioritas 45, grammar prioritas 15, kosakata mahir 45, grammar mahir 30, kosakata baru 60, grammar baru 15.

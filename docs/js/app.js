@@ -1181,22 +1181,31 @@ function actData(){fcRoll();const td=fcDay(Date.now()),X=S.lgl||{},cols=[],seen=
   for(const l in dx){cnt[l]=dx[l][0]|0;uni[l]=(dx[l][1]||[]).length;sum+=cnt[l];seen.add(l)}
   cols.push({d,tot,cnt,uni,old:Math.max(0,tot-sum),ut:Object.values(uni).reduce((a,b)=>a+b,0)})}
  return{td,cols,langs:[...seen].sort((a,b)=>lgNm(a).localeCompare(lgNm(b)))}}
-function actChart(A,mode){const off=new Date().getTimezoneOffset(),H=96,isU=mode=='u',cols=A.cols,
- val=c=>isU?c.ut:c.tot,mv=Math.max(1,...cols.map(val)),sel=cols.some(c=>c.d==actSel)?actSel:A.td;
- const bars=cols.map(c=>{const segs=A.langs.filter(l=>(isU?c.uni[l]:c.cnt[l])>0).map(l=>[l,isU?c.uni[l]:c.cnt[l],lgCol(l)]);
-  if(!isU&&c.old>0)segs.push(['',c.old,'var(--b)']);
-  const h=Math.round(val(c)/mv*H),day=new Date(c.d*864e5+144e5+off*6e4+216e5).getDate();
-  return`<button class="actb${c.d==sel?' on':''}" data-a=actday data-v=${c.d} aria-label="${esc(dLbl(c.d))}: ${val(c)} ${isU?'kartu unik':'kartu'}"><small class=actn>${val(c)||''}</small><span class=actc style="height:${H}px"><span class=acts style="height:${h}px">${segs.map(([l,n,col])=>`<i style="flex:${n};background:${col}"></i>`).join('')}</span></span><small>${day}</small></button>`}).join('');
- const c=cols.find(x=>x.d==sel)||cols[cols.length-1],rows=A.langs.filter(l=>(isU?c.uni[l]:c.cnt[l])>0).map(l=>`<span class=actl><i style="background:${lgCol(l)}"></i>${esc(lgNm(l))} <b>${isU?c.uni[l]:c.cnt[l]}</b></span>`);
- if(!isU&&c.old>0)rows.push(`<span class=actl><i style="background:var(--b)"></i>Tanpa rincian <b>${c.old}</b></span>`);
- const leg=A.langs.map(l=>`<span class=actl><i style="background:${lgCol(l)}"></i>${esc(lgNm(l))}</span>`).join('');
- const sum=cols.reduce((a,x)=>a+val(x),0),avg=Math.round(sum/cols.length*10)/10;
- return`<div class=actwrap><div class=actbars style="--n:${cols.length}">${bars}</div><div class=actdet><b>${dLbl(c.d)}</b> · ${val(c)} ${isU?'kartu unik':'kartu'}<div class=actls>${rows.join('')||'<small>Belum ada aktivitas.</small>'}</div></div><small class=actsum>Total ${actRg} hari: <b>${sum}</b> · rata-rata <b>${avg}</b>/hari</small>${leg?`<div class=actls style="margin-top:6px">${leg}</div>`:''}${isU&&!A.langs.length?'<small>Kartu unik mulai dicatat sejak v7.112; riwayat sebelumnya tidak punya rincian per kartu.</small>':''}</div>`}
+function actChart(A,mode){const isU=mode=='u',cols=A.cols,n=cols.length,td=A.td,val=c=>isU?c.ut:c.tot,
+ mx=Math.max(1,...cols.map(val)),sel=cols.some(c=>c.d==actSel)?actSel:td,
+ steps=[1,2,5,10,20,25,50,100,200,250,500,1000,2000],step=steps.find(s=>mx/s<=4)||5000,ym=Math.ceil(mx/step)*step,
+ W=340,H=178,pl=30,pr=4,pt=10,pb=22,cw=(W-pl-pr)/n,chh=H-pt-pb,Y=v=>pt+chh-v/ym*chh,key=isU?'u':'n';
+ let g='';for(let v=0;v<=ym;v+=step)g+=`<line x1=${pl} x2=${W-pr} y1=${Y(v)} y2=${Y(v)} stroke="var(--b)" stroke-width=${v?.6:1}></line><text x=${pl-5} y=${Y(v)+3} text-anchor=end>${v}</text>`;
+ let bars='',lab='';
+ cols.forEach((c,i)=>{const x0=pl+i*cw,bw=Math.max(2.5,cw*.66),bx=x0+(cw-bw)/2,dd=dDate(c.d),wk=dd.getDay()==0||dd.getDay()==6;
+  if(c.d==sel)bars+=`<rect x=${x0.toFixed(1)} y=${pt-4} width=${cw.toFixed(1)} height=${chh+4} rx=4 style="fill:var(--a);opacity:.13"></rect>`;
+  let yb=Y(0);const segs=A.langs.map(l=>[(isU?c.uni[l]:c.cnt[l])|0,lgCol(l)]);if(!isU)segs.push([c.old,'var(--m)']);
+  for(const[v,col]of segs){const hh=v/ym*chh;if(hh>0){yb-=hh;bars+=`<rect x=${bx.toFixed(1)} y=${yb.toFixed(1)} width=${bw.toFixed(1)} height=${hh.toFixed(1)} rx=1.5 style="fill:${col}${col=='var(--m)'?';opacity:.4':''}"></rect>`}}
+  bars+=`<rect data-a=actday data-v=${c.d} x=${x0.toFixed(1)} y=0 width=${cw.toFixed(1)} height=${H-pb+2} style="fill:transparent;cursor:pointer"><title>${dLbl(c.d)}: ${val(c)} kartu</title></rect>`;
+  if(n<=14||i%(n>=30?5:2)==(n-1)%(n>=30?5:2)||c.d==sel)lab+=`<text x=${(x0+cw/2).toFixed(1)} y=${H-7} text-anchor=middle class="${c.d==td?'td':wk?'wk':''}${c.d==sel?' sl':''}">${c.d==td?'Hari ini':dd.getDate()}</text>`});
+ const sum=cols.reduce((a,x)=>a+val(x),0),avg=sum/n,act=cols.filter(x=>val(x)>0).length,best=cols.reduce((b,x)=>val(x)>val(b)?x:b,cols[0]);
+ const ln=`<line x1=${pl} x2=${W-pr} y1=${Y(avg).toFixed(1)} y2=${Y(avg).toFixed(1)} stroke="var(--a)" stroke-width=1.3 stroke-dasharray="4 3"></line>`;
+ const svg=`<svg class=fcsvg viewBox="0 0 ${W} ${H}" role=img aria-label="Grafik ${isU?'kartu unik':'jumlah kartu'} ${n} hari terakhir">${g}${bars}${ln}${lab}</svg>`;
+ const c=cols.find(x=>x.d==sel)||cols[n-1],rows=A.langs.map(l=>[l,isU?c.uni[l]:c.cnt[l]]).filter(x=>x[1]>0),lm=Math.max(1,...rows.map(z=>z[1]),isU?0:c.old);
+ const det=`<div class=fdet><div class=fdh><b>${dLbl(c.d)}${c.d==td?' · hari ini':''}</b><span>${val(c)} ${isU?'kartu unik':'kartu'}</span></div>`+
+  (val(c)?rows.map(([l,v])=>`<div class=lgb style="--lc:${lgCol(l)}"><em>${esc(lgNm(l))}</em><span class=tr><i style="width:${v/lm*100}%"></i></span><b>${v}</b></div>`).join('')+(!isU&&c.old?`<div class=lgb style="--lc:var(--m)"><em>Tanpa rincian</em><span class=tr><i style="width:${c.old/lm*100}%;opacity:.4"></i></span><b>${c.old}</b></div>`:''):'<small>Tidak ada aktivitas pada hari ini.</small>')+'</div>';
+ const leg='<div class=leg>'+A.langs.map(l=>`<span><i style="background:${lgCol(l)}"></i>${esc(lgNm(l))}</span>`).join('')+(!isU&&cols.some(x=>x.old>0)?'<span><i style="background:var(--m);opacity:.4"></i>Tanpa rincian</span>':'')+'<span><i class=ln style="border-color:var(--a)"></i>Rata-rata</span></div>';
+ return`<div class=kpis><div><b>${sum}</b><small>Total</small></div><div><b>${avg>=10?Math.round(avg):avg.toFixed(1)}</b><small>Rata-rata/hari</small></div><div><b>${val(best)}</b><small>Tersibuk · ${dDate(best.d).getDate()} ${BL[dDate(best.d).getMonth()]}</small></div><div><b>${act}/${n}</b><small>Hari aktif</small></div></div>`+svg+leg+det+(isU&&!A.langs.length?'<p class=gsub style="margin:8px 0 0">Kartu unik mulai dicatat sejak v7.112; riwayat sebelumnya tidak punya rincian per kartu.</p>':'')}
 function actCard(){const A=actData(),td=A.td;
  let run=0;for(let d=td;;d--){if(((S.lg[d]||[0])[0]|0)>0)run++;else if(d<td)break}
- const seg=`<div class=seg2 style="margin:8px 0">${[7,14,30].map(n=>`<button class="${actRg==n?'on':''}" data-a=actrg data-v=${n}>${n} hari</button>`).join('')}</div>`;
- return`<div class=card><b>Aktivitas belajar</b> — ${run} hari beruntun${seg}<div class=acth>Jumlah kartu <small>(semua ulasan, termasuk pengulangan)</small></div>${actChart(A,'n')}</div>`+
- `<div class=card><div class=acth>Kartu unik <small>(tiap kartu dihitung sekali per hari)</small></div>${actChart(A,'u')}</div>`}
+ const seg=`<div class=seg2>${[7,14,30,60,90].map(n=>`<button class="${actRg==n?'on':''}" data-a=actrg data-v=${n}>${n} hari</button>`).join('')}</div>`;
+ return`<div class=card><b>Jumlah kartu</b> — ${actRg} hari terakhir · ${run} hari beruntun<p class=gsub style="margin:2px 0 0">Semua ulasan per hari, termasuk pengulangan.</p>${seg}${actChart(A,'n')}</div>`+
+ `<div class=card><b>Kartu unik</b> — ${actRg} hari terakhir<p class=gsub style="margin:2px 0 0">Tiap kartu dihitung sekali per hari.</p>${actChart(A,'u')}</div>`}
 document.addEventListener('toggle',e=>{const d=e.target.dataset&&e.target.dataset.d;if(d){e.target.open?DO.add(d):DO.delete(d)}},true);
 sMig();
 document.addEventListener('click',e=>{let m=e.target.closest&&e.target.closest('.rvl:not(.rv),.mnh:not(.rv),.cz:not(.rv)');if(m){m.classList.add('rv');if(m.dataset.rv)shown.add(m.dataset.rv);e.stopPropagation();e.preventDefault();return}const r=e.target.closest&&e.target.closest('.rom');if(r&&document.body.classList.contains('romh')&&!r.classList.contains('rv')){r.classList.add('rv');e.stopPropagation();e.preventDefault()}},true);
@@ -1419,7 +1428,7 @@ function fcMixNew(N){const o=S.o;N=gmVerFirst(N);if(o.deck!='all')return N;
 function fcDeckBar(){const o=S.o,nv=fcPoolV().length,ng=fcGP().length,n={v:nv,g:ng,all:nv+ng},f=x=>x.toLocaleString('id-ID');
  return`<div class=deckbar role=tablist aria-label="Deck flashcard">${DK.map(([v,t])=>`<button role=tab aria-selected="${o.deck==v}" class="${o.deck==v?'on':''}" data-a=fcdeck data-v=${v}><span>${t}</span><small>${f(n[v])} kartu</small></button>`).join('')}</div>`}
 function fcFilt(){const o=S.o,ff=o.ff,gf=o.gff,dk=o.deck,sv=dk!='g',sg=dk!='v',act=(sv?ff.length:0)+(sg?gf.length:0)+Object.keys(o.ro||{}).filter(l=>o.ro[l]).length;
- const chips=(L,lvIdx,cur,aAll,aLg,aOne)=>`<div class=chips><button class="chip${cur.length?'':' on'}" data-a=${aAll}>Semua bahasa</button></div>`+L.map(l=>{const lv=l[lvIdx],all=cur.length&&lv.every(v=>cur.includes(l[0]+':'+v));return`<div><small>${l[1]}</small><div class=chips><button class="chip${all?' on':''}" data-a=${aLg} data-v=${l[0]}>Semua level</button>`+lv.map(v=>{const x=l[0]+':'+v;return`<button class="chip${cur.includes(x)?' on':''}" data-a=${aOne} data-v="${x}">${v}</button>`}).join('')+'</div>'+`<button class="fro${fcRoOn(l[0])?' on':''}" data-a=fcro data-v=${l[0]} aria-pressed=${fcRoOn(l[0])}><span class=frot><i></i></span><span><b>Hanya review</b><small>Tanpa kartu baru untuk ${esc(l[1])}; hanya kartu yang sedang dipelajari</small></span></button></div>`}).join('');
+ const chips=(L,lvIdx,cur,aAll,aLg,aOne)=>`<div class=chips><button class="chip${cur.length?'':' on'}" data-a=${aAll}>Semua bahasa</button></div>`+L.map(l=>{const lv=l[lvIdx],all=cur.length&&lv.every(v=>cur.includes(l[0]+':'+v));return`<div><small>${l[1]}</small><div class=chips><button class="chip${all?' on':''}" data-a=${aLg} data-v=${l[0]}>Semua level</button>`+lv.map(v=>{const x=l[0]+':'+v;return`<button class="chip${cur.includes(x)?' on':''}" data-a=${aOne} data-v="${x}">${v}</button>`}).join('')+'</div>'+`<div class=chips style="margin-top:6px"><button class="chip fro${fcRoOn(l[0])?' on':''}" data-a=fcro data-v=${l[0]} aria-pressed=${fcRoOn(l[0])}>${fcRoOn(l[0])?'✓ ':''}🔁 Hanya review</button>${fcRoOn(l[0])?'<small> Kartu baru dimatikan untuk bahasa ini</small>':''}</div></div>`}).join('');
  let h=dtag('ff')+`<summary><span>Filter flashcard</span>${act?`<em class=cnt>${act} aktif</em>`:''}</summary><div class=card>`;
  if(sv)h+=`<div class=fsec><b>Kosakata</b>`+chips(D.L,4,ff,'fcfall','fclg','fcfl')+
   fcS('fm','Cara menyaring',[['or','Salah satu (OR)'],['and','Semua bahasa aktif (AND)']])+fcN('fmin','Minimal bahasa per kartu (mode OR)',1,4)+
