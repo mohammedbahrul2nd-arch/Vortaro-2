@@ -13,8 +13,8 @@ window.addEventListener('appinstalled',()=>{vrInst=null;try{render()}catch(_){}}
 /* ---------- snapshot beban belajar (dibaca juga oleh service worker) ---------- */
 function vrSnapNow(){
  const q=fcQ(),td=fcDay(Date.now());
- let run=0;for(let d=td;;d--){const a=((S.lg[d]||[0])[0]|0)+((S.lt.d[d]||[0])[0]|0);if(a>0)run++;else if(d<td)break}
- const act=((S.lg[td]||[0])[0]|0)+((S.lt.d[td]||[0])[0]|0),L=q.L.length;
+ let run=0;for(let d=td;;d--){const a=(S.lg[d]||[0])[0]|0;if(a>0)run++;else if(d<td)break}
+ const act=(S.lg[td]||[0])[0]|0,L=q.L.length;
  return{ts:Date.now(),td,L,R:q.R.length,Nw:q.Nw.length,tm:q.tm,nl:S.o.nl,rl:S.o.rl,
   a:L+Math.min(q.R.length,q.rL),b:Math.min(q.Nw.length,q.nL),streak:run,studied:act>0};
 }

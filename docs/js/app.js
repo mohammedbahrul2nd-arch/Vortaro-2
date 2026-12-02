@@ -1,5 +1,5 @@
 function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(s).replace(/\(\?<[=!][^)]*\)/g,''),f)}}
-let S={rd:{},p:{},s:{},ses:{},gs:0,f:[],gf:[],srs:{},sd:{d:-1,n:0,r:0,x:0,y:0},lg:{},nw:{},lib:[],sl:[],lt:{h:[],g:{},d:{}},o:{}},ok=true,tab='fc',q='',fs='',lim=50,shown=new Set;
+let S={rd:{},p:{},s:{},ses:{},gs:0,f:[],gf:[],srs:{},sd:{d:-1,n:0,r:0,x:0,y:0},lg:{},lgl:{},nw:{},lib:[],sl:[],lt:{h:[],g:{},d:{}},o:{}},ok=true,tab='fc',q='',fs='',lim=50,shown=new Set;
 /* v7.9: data dimuat dari IndexedDB lewat VRS.boot() (dijalankan sebelum berkas ini; migrasi otomatis dari localStorage) */
 try{Object.assign(S,VRS.initial)}catch(e){ok=false}VRS.onError=()=>{ok=false;try{typeof toast=='function'&&toast('Gagal menyimpan ke penyimpanan browser. Buat cadangan (Ekspor) sekarang.')}catch(e){}};
 const FCD={gz:'cloze',nl:20,rl:200,fd:'id',ff:[],fm:'or',fmin:1,deck:'v',ord:'seq',no:'after',ls:'1 10',rs:'10',gi:1,ei:4,se:250,eb:130,hi:120,ni:0,im:100,mx:36500,lk:1,mig:0,sp:[],lch:4,xn:10,xr:50};const LTD={lm:1,pl:'zh',plv:[],pn:1,pa:1,pv:1,po:1,ps:'full',pw:'all',pg:'all',pe:1,lx:1};S.o={hide:0,rom:0,minL:1,mode:'mix',...FCD,...LTD,...S.o};if(!S.o.cv)S.o.cv=S.o.hide?'fo':'none';S.o={cgL:'blur',cgK:'show',cgF:'show',cpl:'blur',cvb:'blur',ckp:'blur',rdt:'blur',...S.o};
@@ -874,12 +874,14 @@ function fcPool(){const o=S.o;let a=[];
  if(o.deck!='g')a=fcPoolV();
  if(o.deck!='v')a=a.concat(fcGP().map(g=>g[0]));
  return a.filter(k=>!(S.srs[k]&&S.srs[k].z))}
+/* v7.112: mode "Hanya review" per bahasa — bahasa yang aktif tidak memunculkan kartu baru (hanya kartu belajar/ulasan) */
+const fcRoOn=l=>!!(S.o.ro&&S.o.ro[l]),fcRoNew=N=>S.o.ro&&Object.keys(S.o.ro).some(l=>S.o.ro[l])?N.filter(k=>!fcRoOn(GK[k]?GK[k][1]:lang(k))):N;
 let fcQC=null;
 function fcQ(){fcRoll();const now=Date.now(),td=fcDay(now),o=S.o,sd=S.sd;
  if(!fcQC||fcQC.v!==fcQV||fcQC.td!==td){const R=[],Nw=[],lrn=[];let tm=0;
   const P0=fcPool();for(const k of P0){const c=S.srs[k];if(!c||!c.t){Nw.push(k);continue}
    if(c.t==2){if(c.d<=td)R.push(k);else if(c.d==td+1)tm++}else lrn.push(k)}
-  fcQC={v:fcQV,td,R,Nw:fcMixNew(Nw),tm,lrn,ps:new Set(P0)}}
+  fcQC={v:fcQV,td,R,Nw:fcMixNew(fcRoNew(Nw)),tm,lrn,ps:new Set(P0)}}
  const L=[],ah=[];let next=0;
  for(const k of fcQC.lrn){const d=S.srs[k].d;if(d<=now)L.push(k);else if(d<=now+12e5)ah.push(k);else if(!next||d<next)next=d}
  return{L,R:fcQC.R.slice(),Nw:fcQC.Nw.slice(),ah,next,tm:fcQC.tm,nL:Math.max(0,o.nl+(sd.x|0)-sd.n),rL:Math.max(0,o.rl+(sd.y|0)-sd.r)}}
@@ -908,14 +910,16 @@ function fcSyncAll(){let a=0,b=0;
  return[a,b]}
 function fcTag(k){const c=S.srs[k];if(!c||!c.t)return'';if(c.t!=2)return' · belajar';const d=c.d-fcDay(Date.now());return' · ulas '+(d<=0?'hari ini':d==1?'besok':d+' hr')}
 function fcAns(r){const k=fcCur;if(!k||!fcRevd)return;fcQV++;fcRoll();const now=Date.now(),td=fcDay(now),c=S.srs[k],had=c&&c.t;
- fcUn.push({k,c:c?{...c}:undefined,sd:{...S.sd},p:S.p[k],td,lg:S.lg[td]?[...S.lg[td]]:undefined});if(fcUn.length>30)fcUn.shift();
+ fcUn.push({k,c:c?{...c}:undefined,sd:{...S.sd},p:S.p[k],td,lg:S.lg[td]?[...S.lg[td]]:undefined,lx:S.lgl&&S.lgl[td]?JSON.stringify(S.lgl[td]):undefined});if(fcUn.length>30)fcUn.shift();
  const n=fcCalc(c,r,now,true);if(GK[k])gCap(k,n);S.srs[k]=n;buzz(r==1?[16,40,16]:10);if(r==1&&(n.l|0)==lchN())setTimeout(()=>toast('🪨 Kartu bandel: sudah lupa '+n.l+'×. Tekan “🧠 Mnemonik” untuk prompt khusus kartu ini.'),60);
  if(!had){S.sd.n++;const lg=GK[k]?GK[k][1]:lang(k),w=S.nw[td]||(S.nw[td]={});w[lg]=(w[lg]|0)+1;for(const d in S.nw)if(+d<td-200)delete S.nw[d]}else if(c.t==2)S.sd.r++;
  const L=S.lg[td]||(S.lg[td]=[0,0]);L[0]++;if(r==1)L[1]++;
+ /* v7.112: rincian per bahasa + kartu unik per hari (untuk grafik Aktivitas belajar) */
+ {const l2=GK[k]?GK[k][1]:lang(k),X=S.lgl||(S.lgl={}),dx=X[td]||(X[td]={}),e=dx[l2]||(dx[l2]=[0,[]]);e[0]++;if(!e[1].includes(k))e[1].push(k);for(const d in X)if(+d<td-60)delete X[d]}
  for(const d in S.lg)if(+d<td-400)delete S.lg[d];
  fcHdMark(k,n);fcSync(k,n);fcCur=null;fcRevd=false}
 function fcUndo(){const u=fcUn.pop();if(!u)return;fcQV++;fcHdMark(u.k,null);if(u.c)S.srs[u.k]=u.c;else{delete S.srs[u.k];const lg=GK[u.k]?GK[u.k][1]:lang(u.k),w=S.nw[u.td];if(w&&w[lg]>0)w[lg]--}S.sd=u.sd;
- if(u.p===undefined)delete S.p[u.k];else S.p[u.k]=u.p;if(u.lg)S.lg[u.td]=u.lg;else delete S.lg[u.td];fcCur=u.k;fcRevd=false;fcFrK=null}
+ if(u.p===undefined)delete S.p[u.k];else S.p[u.k]=u.p;if(u.lg)S.lg[u.td]=u.lg;else delete S.lg[u.td];if(S.lgl){if(u.lx)S.lgl[u.td]=JSON.parse(u.lx);else delete S.lgl[u.td]}fcCur=u.k;fcRevd=false;fcFrK=null}
 function fcAct(a,x,k){fcQV++;
  if(a=='fcshow'){fcRevd=true;fcAuto()}
  else if(a=='fclkh'){const o=S.o,h=(o.lkH==null?1:o.lkH)+ +x;o.lkH=Math.max(0,Math.min(12,h))}
@@ -935,16 +939,17 @@ function fcAct(a,x,k){fcQV++;
  else if(a=='fcunsusp'){for(const j in S.srs){delete S.srs[j].z;if(!S.srs[j].t)delete S.srs[j]}fcCur=null}
  else if(a=='fcpos'){const sp=S.o.sp.slice();if(x=='all')S.o.sp=[];else{const i=sp.indexOf(x);i<0?sp.push(x):sp.splice(i,1);S.o.sp=sp}fcCur=null}
  else if(a=='fcfl'){const f=S.o.ff.slice(),i=f.indexOf(x);i<0?f.push(x):f.splice(i,1);S.o.ff=f;fcCur=null}
+ else if(a=='fcro'){const r=Object.assign({},S.o.ro||{});if(r[x])delete r[x];else r[x]=1;S.o.ro=r;fcCur=null}
  else if(a=='fcfall'){S.o.ff=[];fcCur=null}
  else if(a=='fcdeck'){S.o.deck=x;fcCur=null}
  else if(a=='fcgall'){S.o.gff=[];fcCur=null}
  else if(a=='fcgl'){const f=S.o.gff.slice(),i=f.indexOf(x);i<0?f.push(x):f.splice(i,1);S.o.gff=f;fcCur=null}
  else if(a=='fcglg'){const xs=D.GL.find(l=>l[0]==x)[3].map(v=>x+':'+v);let f=S.o.gff.slice();f=xs.every(y=>f.includes(y))?f.filter(y=>!xs.includes(y)):f.concat(xs.filter(y=>!f.includes(y)));S.o.gff=f;fcCur=null}
- else if(a=='fcrstf'){S.o.ff=[];S.o.gff=[];S.o.sp=[];S.o.fm='or';S.o.fmin=1;fcCur=null}
+ else if(a=='fcrstf'){S.o.ff=[];S.o.gff=[];S.o.sp=[];S.o.fm='or';S.o.fmin=1;S.o.ro={};fcCur=null}
  else if(a=='fclg'){const xs=D.L.find(l=>l[0]==x)[4].map(v=>x+':'+v);let f=S.o.ff.slice();f=xs.every(y=>f.includes(y))?f.filter(y=>!xs.includes(y)):f.concat(xs.filter(y=>!f.includes(y)));S.o.ff=f;fcCur=null}
  else if(a=='fcmore')S.sd.x=(S.sd.x|0)+(S.o.xn|0||10);
  else if(a=='fcmoreR')S.sd.y=(S.sd.y|0)+(S.o.xr|0||50);
- else if(a=='fcrst'){if(confirm('Hapus semua jadwal flashcard? (Status Belum/Sedang/Selesai tidak berubah)')){VRS.backup(S,'pre');VRS.force();S.srs={};S.lg={};S.sd={d:-1,n:0,r:0,x:0,y:0};fcUn=[];fcCur=null}}}
+ else if(a=='fcrst'){if(confirm('Hapus semua jadwal flashcard? (Status Belum/Sedang/Selesai tidak berubah)')){VRS.backup(S,'pre');VRS.force();S.srs={};S.lg={};S.lgl={};S.sd={d:-1,n:0,r:0,x:0,y:0};fcUn=[];fcCur=null}}}
 function fcSet(i,el){const f=i.slice(3),o=S.o;
  if(FCNUM[f]){const x=parseFloat(el.value);if(isFinite(x))o[f]=Math.min(FCNUM[f][1],Math.max(FCNUM[f][0],x))}
  else if(f=='ls')o.ls=fcSt(el.value,[1,10]).join(' ');
@@ -1169,11 +1174,29 @@ let SI={w:{},g:{}},xo=new Set,foc='',fk='',ltMsg='',goTop=0,hop=false,goSec='',g
 function wkey(w,l){for(const c of WI[w[3]+'|'+w[2]]||[])for(const L of l?[l]:Object.keys(c[3]))if((c[3][L]||[]).some(e=>e[0]==w[0]))return c[0];return''}
 function sMig(){let ch=0;for(const h of S.lt.h)if(!h.k){h.l=h.l||(GK[h.g]?GK[h.g][1]:'');h.k=h.w.map(w=>wkey(w,h.l)||wkey(w));ch=1}if(ch)save()}
 function sBuild(){const w={},g={};for(const h of S.lt.h){(h.k||[]).forEach(k=>{if(k&&!(w[k]&&w[k].includes(h)))(w[k]||(w[k]=[])).push(h)});(g[h.g]||(g[h.g]=[])).push(h)}SI={w,g}}
-function actCard(){fcRoll();const td=fcDay(Date.now()),off=new Date().getTimezoneOffset(),cols=[];let sf=0,sl=0;
- for(let i=13;i>=0;i--){const d=td-i,f=(S.lg[d]||[0])[0]|0,l=(S.lt.d[d]||[0])[0]|0;sf+=f;sl+=l;cols.push([d,f,l])}
- let run=0;for(let d=td;;d--){const a=((S.lg[d]||[0])[0]|0)+((S.lt.d[d]||[0])[0]|0);if(a>0)run++;else if(d<td)break}
- const mv=Math.max(1,...cols.map(x=>x[1]+x[2])),px=x=>Math.round(x/mv*54);
- return`<div class=card><b>Aktivitas belajar</b> — ${run} hari beruntun<p><small>14 hari terakhir: ${sf} ulasan kartu · ${sl} soal latihan kalimat</small></p><div class=fcg>${cols.map(([d,f,l])=>`<div><small>${f+l||''}</small>${l?`<i style="height:${px(l)}px;background:#1a8a4a"></i>`:''}${f?`<i style="height:${px(f)}px;background:var(--a);border-radius:${l?'0':'3px 3px 0 0'}"></i>`:''}<small>${new Date(d*864e5+144e5+off*6e4+216e5).getDate()}</small></div>`).join('')}</div><small><span style="color:var(--a)">■</span> Flashcard &nbsp; <span style="color:#1a8a4a">■</span> Latihan kalimat</small></div>`}
+let actRg=14,actSel=0;
+const lgCol=l=>{const x=D.L.find(y=>y[0]==l);return x?x[2]:'#8a8fa3'},lgNm=l=>{const x=D.L.find(y=>y[0]==l);return x?x[1]:l};
+function actData(){fcRoll();const td=fcDay(Date.now()),X=S.lgl||{},cols=[],seen=new Set;
+ for(let i=actRg-1;i>=0;i--){const d=td-i,tot=(S.lg[d]||[0])[0]|0,dx=X[d]||{},cnt={},uni={};let sum=0;
+  for(const l in dx){cnt[l]=dx[l][0]|0;uni[l]=(dx[l][1]||[]).length;sum+=cnt[l];seen.add(l)}
+  cols.push({d,tot,cnt,uni,old:Math.max(0,tot-sum),ut:Object.values(uni).reduce((a,b)=>a+b,0)})}
+ return{td,cols,langs:[...seen].sort((a,b)=>lgNm(a).localeCompare(lgNm(b)))}}
+function actChart(A,mode){const off=new Date().getTimezoneOffset(),H=96,isU=mode=='u',cols=A.cols,
+ val=c=>isU?c.ut:c.tot,mv=Math.max(1,...cols.map(val)),sel=cols.some(c=>c.d==actSel)?actSel:A.td;
+ const bars=cols.map(c=>{const segs=A.langs.filter(l=>(isU?c.uni[l]:c.cnt[l])>0).map(l=>[l,isU?c.uni[l]:c.cnt[l],lgCol(l)]);
+  if(!isU&&c.old>0)segs.push(['',c.old,'var(--b)']);
+  const h=Math.round(val(c)/mv*H),day=new Date(c.d*864e5+144e5+off*6e4+216e5).getDate();
+  return`<button class="actb${c.d==sel?' on':''}" data-a=actday data-v=${c.d} aria-label="${esc(dLbl(c.d))}: ${val(c)} ${isU?'kartu unik':'kartu'}"><small class=actn>${val(c)||''}</small><span class=actc style="height:${H}px"><span class=acts style="height:${h}px">${segs.map(([l,n,col])=>`<i style="flex:${n};background:${col}"></i>`).join('')}</span></span><small>${day}</small></button>`}).join('');
+ const c=cols.find(x=>x.d==sel)||cols[cols.length-1],rows=A.langs.filter(l=>(isU?c.uni[l]:c.cnt[l])>0).map(l=>`<span class=actl><i style="background:${lgCol(l)}"></i>${esc(lgNm(l))} <b>${isU?c.uni[l]:c.cnt[l]}</b></span>`);
+ if(!isU&&c.old>0)rows.push(`<span class=actl><i style="background:var(--b)"></i>Tanpa rincian <b>${c.old}</b></span>`);
+ const leg=A.langs.map(l=>`<span class=actl><i style="background:${lgCol(l)}"></i>${esc(lgNm(l))}</span>`).join('');
+ const sum=cols.reduce((a,x)=>a+val(x),0),avg=Math.round(sum/cols.length*10)/10;
+ return`<div class=actwrap><div class=actbars style="--n:${cols.length}">${bars}</div><div class=actdet><b>${dLbl(c.d)}</b> · ${val(c)} ${isU?'kartu unik':'kartu'}<div class=actls>${rows.join('')||'<small>Belum ada aktivitas.</small>'}</div></div><small class=actsum>Total ${actRg} hari: <b>${sum}</b> · rata-rata <b>${avg}</b>/hari</small>${leg?`<div class=actls style="margin-top:6px">${leg}</div>`:''}${isU&&!A.langs.length?'<small>Kartu unik mulai dicatat sejak v7.112; riwayat sebelumnya tidak punya rincian per kartu.</small>':''}</div>`}
+function actCard(){const A=actData(),td=A.td;
+ let run=0;for(let d=td;;d--){if(((S.lg[d]||[0])[0]|0)>0)run++;else if(d<td)break}
+ const seg=`<div class=seg2 style="margin:8px 0">${[7,14,30].map(n=>`<button class="${actRg==n?'on':''}" data-a=actrg data-v=${n}>${n} hari</button>`).join('')}</div>`;
+ return`<div class=card><b>Aktivitas belajar</b> — ${run} hari beruntun${seg}<div class=acth>Jumlah kartu <small>(semua ulasan, termasuk pengulangan)</small></div>${actChart(A,'n')}</div>`+
+ `<div class=card><div class=acth>Kartu unik <small>(tiap kartu dihitung sekali per hari)</small></div>${actChart(A,'u')}</div>`}
 document.addEventListener('toggle',e=>{const d=e.target.dataset&&e.target.dataset.d;if(d){e.target.open?DO.add(d):DO.delete(d)}},true);
 sMig();
 document.addEventListener('click',e=>{let m=e.target.closest&&e.target.closest('.rvl:not(.rv),.mnh:not(.rv),.cz:not(.rv)');if(m){m.classList.add('rv');if(m.dataset.rv)shown.add(m.dataset.rv);e.stopPropagation();e.preventDefault();return}const r=e.target.closest&&e.target.closest('.rom');if(r&&document.body.classList.contains('romh')&&!r.classList.contains('rv')){r.classList.add('rv');e.stopPropagation();e.preventDefault()}},true);
@@ -1191,10 +1214,10 @@ else if(a=='fl'){const i=S.f.indexOf(x);i<0?S.f.push(x):S.f.splice(i,1)}else if(
 else if(a=='gnext'||a=='gprev'){const P=gp(),n=P.length;if(n){const i=P.findIndex(g=>g[0]==S.gs),d=a=='gnext'?1:-1,j=i<0?(d>0?0:n-1):((i+d)%n+n)%n;S.gs=P[j][0];S.s[S.gs]=1;gFoc=1;goTop=1}}
 else if(a=='gopen'){gFresh=0;S.gs=k;tab='gr';gFoc=1;const g0=GK[k];if(g0){const f=g0[1]+':'+g0[2];if(!S.gf.includes(f)){S.gf=[f];S.o.gpri='';S.o.gfn=''}gLg=g0[1];gLv=1}save();render();scrollTo(0,0);return}
 else if(a=='stf'){stFeat=stFeat==x?'':x}else if(a=='lreset'){q='';fs='';fk='';lim=50}else if(a=='wopen'){tab='list';q='';fs='';fk='';foc=k;lim=50;goTop=1}else if(a=='wtog'){xo.has(k)?xo.delete(k):xo.add(k)}else if(a=='wclose'){foc=''}
-else if(a=='say'){say(k,x);return}else if(a=='edit'){edOpen(x,k);return}else if(a=='edall'){if(!confirm('Kembalikan semua grammar & kosakata yang diedit ke versi asli?'))return;for(const t of['g','v'])for(const id in S.ed[t])edRestore(t,id);S.ed={g:{},v:{}};toast('Semua edit dikembalikan.')}else if(a=='ui'){S.o[k]=x;applyTheme()}else if(a=='sday'){fcSel=+x}else if(a=='srng'){fcRg=+x;fcSel=0}else if(a=='slg'){fcLgF=x;fcSel=0}else if(a=='hday'){heatSel=+x}
+else if(a=='say'){say(k,x);return}else if(a=='edit'){edOpen(x,k);return}else if(a=='edall'){if(!confirm('Kembalikan semua grammar & kosakata yang diedit ke versi asli?'))return;for(const t of['g','v'])for(const id in S.ed[t])edRestore(t,id);S.ed={g:{},v:{}};toast('Semua edit dikembalikan.')}else if(a=='ui'){S.o[k]=x;applyTheme()}else if(a=='sday'){fcSel=+x}else if(a=='srng'){fcRg=+x;fcSel=0}else if(a=='slg'){fcLgF=x;fcSel=0}else if(a=='hday'){heatSel=+x}else if(a=='actday'){actSel=+x}else if(a=='actrg'){actRg=+x;actSel=0}
 else if(a=='more')lim+=50;else if(a=='miglg'){const L=[...new Set(S.f.map(x=>String(x).split(':')[0]))],n=migLegacy(L);toast(n+' item bahasa diperbarui dari progres lama.')}
 else if(a=='exp'){gmExpProgress();setTimeout(gmExpLibrary,600);return}else if(a=='expp'){gmExpProgress();return}else if(a=='expl'){gmExpLibrary();return}
-else if(a=='rst'){if(!confirm('Hapus semua progres?'))return;VRS.backup(S,'pre');VRS.force();S.p={};S.s={};S.srs={};S.lg={};S.nw={};S.rd={};S.gg={};S.ggd={d:-1,n:0,r:0,x:0};S.gxd=null;ggCur=null;ggRes=null;S.lib.forEach(t=>{t.h=0;t.r=0});S.sl.forEach(t=>{t.d=0});S.lt={h:[],g:{},d:{},a:{},x:{},q:{},pt:{}};xo=new Set;foc='';S.sd={d:-1,n:0,r:0,x:0,y:0};fcUn=[];fcCur=null}
+else if(a=='rst'){if(!confirm('Hapus semua progres?'))return;VRS.backup(S,'pre');VRS.force();S.p={};S.s={};S.srs={};S.lg={};S.lgl={};S.nw={};S.rd={};S.gg={};S.ggd={d:-1,n:0,r:0,x:0};S.gxd=null;ggCur=null;ggRes=null;S.lib.forEach(t=>{t.h=0;t.r=0});S.sl.forEach(t=>{t.d=0});S.lt={h:[],g:{},d:{},a:{},x:{},q:{},pt:{}};xo=new Set;foc='';S.sd={d:-1,n:0,r:0,x:0,y:0};fcUn=[];fcCur=null}
 save();render();
 if(goSec){const el=document.getElementById(goSec),sm=goSm,id=goSec;goSec='';goSm=0;if(el){el.scrollIntoView({block:'start',behavior:sm?'smooth':'auto'})}else scrollTo(0,goTop?0:y)}else scrollTo(0,goTop?0:y);goTop=0});
 document.addEventListener('change',e=>{const i=e.target.dataset.i;if(!i)return;
@@ -1236,7 +1259,7 @@ function fcAuto(){if(!S.o.ttsa||!fcCur||GK[fcCur])return;const L=lang(fcCur),c=K
 /* ---------- rentetan & ringkasan ---------- */
 function fcStreak(){const td=fcDay(Date.now()),set=new Set();
  for(const d in S.lg)if((S.lg[d][0]|0)>0)set.add(+d);
- for(const d in S.lt.d)if((S.lt.d[d][0]|0)>0)set.add(+d);
+ /* v7.112: latihan kalimat tidak lagi dihitung di rentetan */
  let run=0;for(let d=td;;d--){if(set.has(d))run++;else if(d<td)break}
  const a=[...set].sort((x,y)=>x-y);let best=0,c=0,p=null;
  for(const d of a){c=p!==null&&d==p+1?c+1:1;p=d;if(c>best)best=c}
@@ -1367,13 +1390,13 @@ function etaCard(){const o=S.o,E=etaData(),N=E.N,tot=E.P.length,sn=o.fsn||'avg',
 function etaAct(a,x){if(a=='etasc'){S.o.fsc=x}else if(a=='etasn'){S.o.fsn=x}else if(a=='etawi'){S.o.fwi=+x}}
 function heatCard(){fcRoll();const td=fcDay(Date.now()),W=14,w0=dDate(td).getDay(),start=td-(W-1)*7-w0,sk=fcStreak();
  /* v7.107: warna terang penuh (level 4) = 200 kartu (baru + ulasan) dalam sehari; latihan soal saja = level 1 */
- const lv=(f,l)=>f>=200?4:f>=100?3:f>=50?2:f>0||l>0?1:0;let cells='',act=0,tot=0,span=0;
+ const lv=(f,l)=>f>=200?4:f>=100?3:f>=50?2:f>0?1:0;let cells='',act=0,tot=0,span=0;
  const sd=heatSel<0||heatSel>td?td:heatSel;
  for(let i=0;i<W*7;i++){const d=start+i;if(d>td){cells+='<i class=hn></i>';continue}span++;
-  const f=(S.lg[d]||[0])[0]|0,l=(S.lt.d[d]||[0])[0]|0,n=f+l;if(n){act++;tot+=n}
-  cells+=`<button class="hz${lv(f,l)}${d==sd?' sel':''}" data-a=hday data-v=${d} title="${esc(dLbl(d))}: ${f} kartu, ${l} soal" aria-label="${esc(dLbl(d))}: ${n} aktivitas"></button>`}
- const f=(S.lg[sd]||[0])[0]|0,l=(S.lt.d[sd]||[0])[0]|0;
- return`<div class=card><b>Konsistensi belajar</b> — ${W} minggu<div class=heat>${cells}</div><div class=hcap><b>${dLbl(sd)}</b> · ${f} ulasan kartu · ${l} soal latihan</div><div class=kpis style="margin:10px 0 0"><div><b>${sk.run}</b><small>Rentetan kini</small></div><div><b>${sk.best}</b><small>Terbaik</small></div><div><b>${act}/${span}</b><small>Hari aktif</small></div><div><b>${tot}</b><small>Total aktivitas</small></div></div><div class=leg style="margin-top:10px"><span>Sedikit</span>${[0,1,2,3,4].map(n=>`<i class="hz${n}" style="width:12px;height:12px;display:inline-block;border-radius:3px;border:1px solid var(--b)"></i>`).join('')}<span>≥ 200 kartu</span></div></div>`}
+  const f=(S.lg[d]||[0])[0]|0,l=0,n=f;if(n){act++;tot+=n}
+  cells+=`<button class="hz${lv(f,l)}${d==sd?' sel':''}" data-a=hday data-v=${d} title="${esc(dLbl(d))}: ${f} kartu" aria-label="${esc(dLbl(d))}: ${n} kartu"></button>`}
+ const f=(S.lg[sd]||[0])[0]|0;
+ return`<div class=card><b>Konsistensi belajar</b> — ${W} minggu<div class=heat>${cells}</div><div class=hcap><b>${dLbl(sd)}</b> · ${f} ulasan kartu</div><div class=kpis style="margin:10px 0 0"><div><b>${sk.run}</b><small>Rentetan kini</small></div><div><b>${sk.best}</b><small>Terbaik</small></div><div><b>${act}/${span}</b><small>Hari aktif</small></div><div><b>${tot}</b><small>Total ulasan</small></div></div><div class=leg style="margin-top:10px"><span>Sedikit</span>${[0,1,2,3,4].map(n=>`<i class="hz${n}" style="width:12px;height:12px;display:inline-block;border-radius:3px;border:1px solid var(--b)"></i>`).join('')}<span>≥ 200 kartu</span></div></div>`}
 
 /* ---------- kartu pengaturan tampilan ---------- */
 function uiCard(){const o=S.o,seg=(k,op)=>`<div class=seg2>${op.map(([v,t])=>`<button class="${o[k]==v?'on':''}" data-a=ui data-k=${k} data-v=${v}>${t}</button>`).join('')}</div>`,ck=(k,t)=>`<label class=fcl><span><input type=checkbox data-i="ui_${k}"${o[k]?' checked':''}> ${t}</span></label>`;
@@ -1395,8 +1418,8 @@ function fcMixNew(N){const o=S.o;N=gmVerFirst(N);if(o.deck!='all')return N;
  return out}
 function fcDeckBar(){const o=S.o,nv=fcPoolV().length,ng=fcGP().length,n={v:nv,g:ng,all:nv+ng},f=x=>x.toLocaleString('id-ID');
  return`<div class=deckbar role=tablist aria-label="Deck flashcard">${DK.map(([v,t])=>`<button role=tab aria-selected="${o.deck==v}" class="${o.deck==v?'on':''}" data-a=fcdeck data-v=${v}><span>${t}</span><small>${f(n[v])} kartu</small></button>`).join('')}</div>`}
-function fcFilt(){const o=S.o,ff=o.ff,gf=o.gff,dk=o.deck,sv=dk!='g',sg=dk!='v',act=(sv?ff.length:0)+(sg?gf.length:0);
- const chips=(L,lvIdx,cur,aAll,aLg,aOne)=>`<div class=chips><button class="chip${cur.length?'':' on'}" data-a=${aAll}>Semua bahasa</button></div>`+L.map(l=>{const lv=l[lvIdx],all=cur.length&&lv.every(v=>cur.includes(l[0]+':'+v));return`<div><small>${l[1]}</small><div class=chips><button class="chip${all?' on':''}" data-a=${aLg} data-v=${l[0]}>Semua level</button>`+lv.map(v=>{const x=l[0]+':'+v;return`<button class="chip${cur.includes(x)?' on':''}" data-a=${aOne} data-v="${x}">${v}</button>`}).join('')+'</div></div>'}).join('');
+function fcFilt(){const o=S.o,ff=o.ff,gf=o.gff,dk=o.deck,sv=dk!='g',sg=dk!='v',act=(sv?ff.length:0)+(sg?gf.length:0)+Object.keys(o.ro||{}).filter(l=>o.ro[l]).length;
+ const chips=(L,lvIdx,cur,aAll,aLg,aOne)=>`<div class=chips><button class="chip${cur.length?'':' on'}" data-a=${aAll}>Semua bahasa</button></div>`+L.map(l=>{const lv=l[lvIdx],all=cur.length&&lv.every(v=>cur.includes(l[0]+':'+v));return`<div><small>${l[1]}</small><div class=chips><button class="chip${all?' on':''}" data-a=${aLg} data-v=${l[0]}>Semua level</button>`+lv.map(v=>{const x=l[0]+':'+v;return`<button class="chip${cur.includes(x)?' on':''}" data-a=${aOne} data-v="${x}">${v}</button>`}).join('')+'</div>'+`<button class="fro${fcRoOn(l[0])?' on':''}" data-a=fcro data-v=${l[0]} aria-pressed=${fcRoOn(l[0])}><span class=frot><i></i></span><span><b>Hanya review</b><small>Tanpa kartu baru untuk ${esc(l[1])}; hanya kartu yang sedang dipelajari</small></span></button></div>`}).join('');
  let h=dtag('ff')+`<summary><span>Filter flashcard</span>${act?`<em class=cnt>${act} aktif</em>`:''}</summary><div class=card>`;
  if(sv)h+=`<div class=fsec><b>Kosakata</b>`+chips(D.L,4,ff,'fcfall','fclg','fcfl')+
   fcS('fm','Cara menyaring',[['or','Salah satu (OR)'],['and','Semua bahasa aktif (AND)']])+fcN('fmin','Minimal bahasa per kartu (mode OR)',1,4)+
@@ -1505,6 +1528,7 @@ VRS.merge=function(o,m){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}/* v7.111: sal
  for(const k in(o.p||{})){const v=o.p[k];m.p[k]=k in m.p?Math.max(m.p[k]|0,v|0):v}
  for(const k in(o.s||{}))if(o.s[k])m.s[k]=1;
  for(const d in(o.lg||{})){const a=o.lg[d],b=m.lg[d];if(!b||(a&&a[0]>b[0]))m.lg[d]=a}
+ for(const d in(o.lgl||{})){const X=m.lgl||(m.lgl={}),w=X[d]||(X[d]={});for(const l in o.lgl[d]){const a=o.lgl[d][l],b=w[l];if(!b)w[l]=a;else{b[0]=Math.max(b[0]|0,a[0]|0);for(const k of a[1])if(!b[1].includes(k))b[1].push(k)}}}
  for(const d in(o.nw||{})){const w=m.nw[d]||(m.nw[d]={});for(const l in o.nw[d])w[l]=Math.max(w[l]|0,o.nw[d][l]|0)}
  if(o.sd&&o.sd.d===m.sd.d)for(const x of['n','r','x','y'])m.sd[x]=Math.max(m.sd[x]|0,o.sd[x]|0);
  for(const key of['lib','sl']){const ids=new Set((m[key]||[]).map(t=>t.id));for(const t of(o[key]||[]))if(t&&t.id&&!ids.has(t.id))m[key].push(t)}

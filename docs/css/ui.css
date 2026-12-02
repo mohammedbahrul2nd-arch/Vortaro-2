@@ -247,3 +247,33 @@ nav{background:color-mix(in srgb,var(--c) 94%,transparent)}
 /* v7.110.1: tombol hapus kalimat soal rumpang, tepat di bawah kalimat */
 .fcqb{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
 .fcqb button{flex:1;min-width:120px;font-size:.78rem;padding:6px 8px;color:var(--bad)}
+
+/* ===== v7.112: Kelas AI (langkah Salin → Tempel), grafik Aktivitas belajar, "Hanya review" ===== */
+.aiact{display:flex;flex-direction:column;gap:10px;padding:12px;border-radius:20px;background:var(--c2)}
+.aistep{display:flex;gap:10px;align-items:flex-start}
+.aisn{flex:0 0 26px;height:26px;border-radius:50%;background:var(--a2);color:var(--a);display:grid;place-items:center;font-weight:800;font-size:.85rem;margin-top:10px}
+.aisb{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.aisb button{width:100%;min-height:48px;font-weight:700}
+.aisb .aicopyb i{font-style:normal;font-weight:500;opacity:.85;font-size:.78rem;margin-left:6px}
+.aisb .aipasteb{background:var(--c);border:1.5px dashed color-mix(in srgb,var(--a) 55%,transparent);color:var(--a)}
+.aisb small{margin:0;color:var(--m)}
+.aiaddb{width:100%}
+.aipu .aifcopy{display:none}
+.acth{font-weight:750;margin:10px 0 2px}.acth small{font-weight:500;color:var(--m)}
+.actbars{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px;align-items:end;margin-top:8px}
+.actb{display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0 2px;background:transparent;border:0;border-radius:10px;min-width:0}
+.actb small{font-size:.6rem;line-height:1.2;color:var(--m)}
+.actb .actn{min-height:.8em;color:var(--t);font-weight:700}
+.actc{display:flex;align-items:flex-end;width:100%;justify-content:center}
+.acts{display:flex;flex-direction:column-reverse;width:min(70%,22px);border-radius:6px 6px 3px 3px;overflow:hidden;min-height:0;transition:height .35s cubic-bezier(.2,.8,.2,1)}
+.acts i{display:block;min-height:2px}
+.actb.on{background:var(--a2)}.actb.on small{color:var(--a)}
+.actdet{margin-top:8px;padding:10px 12px;border-radius:14px;background:var(--c2)}
+.actls{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:4px}
+.actl{display:inline-flex;align-items:center;gap:5px;font-size:.8rem}.actl i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.actsum{display:block;margin-top:8px;color:var(--m)}
+.fro{display:flex;align-items:center;gap:10px;width:100%;margin-top:8px;padding:10px 12px;border-radius:16px;background:var(--c2);text-align:left}
+.fro b{display:block}.fro small{display:block;color:var(--m);font-weight:500;line-height:1.3}
+.frot{flex:0 0 40px;height:24px;border-radius:99px;background:var(--b);position:relative;transition:background .2s}
+.frot i{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s}
+.fro.on{background:var(--a2)}.fro.on .frot{background:var(--a)}.fro.on .frot i{transform:translateX(16px)}

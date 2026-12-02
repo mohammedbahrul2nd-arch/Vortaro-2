@@ -1,3 +1,10 @@
+## 7.112.0
+- Kelas AI Pustaka: level bahasa yang dipilih di panel kini MASUK ke prompt (sebelumnya aiMaxLv hanya membaca filter flashcard, mengabaikan pilihan panel). Bila beberapa level dipilih, prompt menyebut daftar levelnya.
+- Kuota Kelas AI Pustaka ×3: kosakata prioritas 45, grammar prioritas 15, kosakata mahir 45, grammar mahir 30, kosakata baru 60, grammar baru 15.
+- Kelas AI: tombol «Salin prompt» dipindah ke atas «Tempel output» (langkah 1 → 2). Kelas AI Kartu tab Akurat kini punya «Tempel output Kalimat» + «Salin prompt».
+- Statistik › Aktivitas belajar: bagian latihan kalimat dihapus (juga dari Konsistensi belajar, rentetan, pengingat). Grafik jadi dua: Jumlah kartu dan Kartu unik, batang bertumpuk warna per bahasa, rentang 7/14/30 hari, ketuk batang untuk rincian. Data baru S.lgl (per hari › bahasa › [jumlah, kunci kartu unik]); ikut ekspor/impor/gabung tab. Riwayat lama tanpa rincian ditampilkan abu-abu pada grafik jumlah.
+- Filter flashcard: tiap bahasa punya saklar «Hanya review» (S.o.ro) — tanpa kartu baru, hanya kartu yang sedang dipelajari/diulas.
+
 ## 7.111.0
 - Duplikasi kosakata N3 yang sudah ada di N4/N5 dihapus (tools/dedup_n3.py): 843 entri ja level N3 yang teks Jepangnya sama persis dengan entri N4/N5 (NFKC, tanpa spasi; boleh beda konsep) dihapus — yang berkurang selalu N3. Entri ja kini N5 663, N4 626, N3 3.785 (dulu 4.628), N2 1.710. 256 konsep yang jadi kosong ikut dibuang; indeks entri ja yang bergeser (66 kunci kartu) dipetakan.
 - Progres kartu N3 yang dihapus DISALURKAN ke kartu N4/N5 yang sama (js/dedup-n3.js, fungsi ddMig, sekali jalan, penanda S.o.dd3): jadwal dengan INTERVAL TERJAUH menang (mis. N3 2 bulan vs N5 15 hari -> 2 bulan); seri -> ulasan terbanyak -> jadwal berikutnya terjauh -> kartu tujuan. Status Belum/Sedang/Selesai = tertinggi (diselaraskan ke jadwal pemenang), tanda «sudah dilihat» digabung. Bila teks sama ada di N4 dan N5 sekaligus (8 kasus), kedua kartu mendapat progres N3 dan masing-masing dibandingkan sendiri. Tangguhkan (z) tetap milik kartu tujuan, tidak ikut dari N3.
