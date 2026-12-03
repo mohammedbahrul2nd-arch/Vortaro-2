@@ -18,19 +18,13 @@ python3 -m http.server 8000
 ## Struktur
 
 ```
-docs/
-  index.html            halaman utama
-  manifest.webmanifest  data "aplikasi" (nama, ikon, warna)
-  sw.js                 service worker: offline + pengingat latar belakang
-  css/app.css           tampilan
-  js/data.js            seluruh kosakata, grammar, taksonomi & teks bacaan (±4,5 MB)
-  js/app.js             logika aplikasi (flashcard, SRS, latihan, statistik)
-  js/pustaka.js         Pustaka teks, pencocok bentuk kata, pemutar listening, kartu bandel
-  js/ai-class.js        Kelas AI: penyusun prompt belajar untuk AI (grammar & kosakata)
-  js/vr-store.js        penyimpanan IndexedDB + migrasi otomatis dari localStorage
-  js/vr-core.js         inti pengingat (dipakai halaman & service worker)
-  js/reminder.js        UI pengingat + tombol pasang aplikasi
-  icons/                ikon aplikasi
-.github/workflows/
-  reminder-ntfy.yml     (opsional) pengingat harian andal lewat ntfy.sh
+docs/                 aplikasi (HTML + CSS + JS biasa, tanpa build; 25 berkas JS)
+  index.html · sw.js · manifest.webmanifest · css/ · icons/
+  js/app.js pustaka.js gram.js ai-class.js ...  inti, Pustaka, grammar, Kelas AI
+  js/gamedata-a.js gamedata-b.js                data game (edit langsung)
+  js/gamedata-gcl.js gsb-all.js                 DIBANGUN otomatis dari tools/gcl_src & tools/gsb_src
+tests/                semua_tes.txt (50 tes) + jalankan.js (penjalan) + load.js
+tools/                rakit.py (satu perintah penutup), gsb_*, gcl_*, gsk_apply.py, prompt_tpl.md
+PANDUAN_UPDATE.md     cara menambah game, kartu, soal, fitur
+.github/workflows/    reminder-ntfy.yml (opsional)
 ```

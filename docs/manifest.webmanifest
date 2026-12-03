@@ -50,6 +50,28 @@
       ]
     },
     {
+      "name": "Games",
+      "short_name": "Games",
+      "url": "./?tab=gm",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Pustaka (Reading, Listening, Dialog)",
+      "short_name": "Pustaka",
+      "url": "./?tab=lib",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
       "name": "Statistik & jadwal ulasan",
       "short_name": "Statistik",
       "url": "./?tab=stats",

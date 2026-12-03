@@ -14,6 +14,7 @@ skl=re.search(r'<main id="v">.*?</main>',idx,re.S).group(0)
 h=[head,rd('css/app.css'),rd('css/ui.css'),'</style></head><body>'+skl+'<nav id="n"></nav>\n']
 for f in order: h.append('<script>'+esc(rd('js/'+f))+'\n</script>\n')
 h.append('<script>'+esc(rd('js/ui.js'))+'\n</script>\n')
+for f in ('back.js','nav2.js'):h.append('<script>'+esc(rd('js/'+f))+'\n</script>\n')  # 7.116: sebelumnya back.js tidak ikut HTML tunggal
 h.append('<script type="text/plain" id="vr-app">'+esc(rd('js/app.js'))+'\n</script>\n')
 h.append("<script>/* 7.29.2: vr-app kini SEBELUM skrip ini + tunggu DOM selesai (sebelumnya balapan: boot selesai sebelum #vr-app terurai -> null.textContent) */\nconst vrGo=()=>VRS.boot(typeof SK!='undefined'?SK:undefined).then(()=>{const e=document.getElementById('vr-app');if(!e)throw new Error('vr-app tidak ada (HTML terpotong?)');const s=document.createElement('script');s.textContent=e.textContent;document.body.appendChild(s)}).catch(vrFatal);\nif(document.readyState==='loading')document.addEventListener('DOMContentLoaded',vrGo);else vrGo()</script></body></html>\n")
 open(out,'w',encoding='utf8').write(''.join(h));print(out,sum(map(len,h))//1024,'KB; skrip:',order)

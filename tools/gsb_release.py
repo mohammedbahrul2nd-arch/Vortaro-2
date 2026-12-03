@@ -31,11 +31,8 @@ gj=open('docs/js/gram.js',encoding='utf8').read()
 gj=re.sub(r"GM_VER='[\d.]+',GM_AT='[^']*'","GM_VER='"+new+"',GM_AT='"+datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime('%Y-%m-%dT%H:%M:00+07:00')+"'",gj,1);open('docs/js/gram.js','w',encoding='utf8').write(gj)
 ch=open('CHANGELOG.md',encoding='utf8').read()
 open('CHANGELOG.md','w',encoding='utf8').write('## %s\n- %s\n- Progres: %s\n- Kartu <15 kalimat (natural, memakai Pustaka sebagai pelengkap): %s\n\n'%(new,summ,' | '.join(prog),' | '.join(short))+ch)
-bad=[]
-for t in sorted(glob.glob('tests/test_*.js')):
-    r=subprocess.run(['node',t],capture_output=True,text=True)
-    if 'GAGAL' in r.stdout+r.stderr or r.returncode: bad.append(t)
-if bad: print('TES GAGAL:',bad);sys.exit(1)
+r=subprocess.run(['node','tests/jalankan.js'],capture_output=True,text=True)  # v7.118: semua tes ada di tests/semua_tes.txt
+if r.returncode: print('TES GAGAL:\n'+r.stdout[-1500:]);sys.exit(1)
 tpl=open('tools/prompt_tpl.md',encoding='utf8').read();les=open('tools/gsb_lessons.md',encoding='utf8').read()
 for f in glob.glob('PROMPT_LANJUTAN_*.md'): os.remove(f)
 pf='PROMPT_LANJUTAN_%s.md'%new

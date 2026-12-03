@@ -10,7 +10,7 @@ function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(
       trennbar, zu-Infinitiv, Nebensatz, …) memakai bentuk kata kerja dari kartu verbmu
    6. 5 contoh dari Pustaka saat kartu dibuka
    ============================================================================================= */
-const GM_VER='7.113.0',GM_AT='2026-12-02T18:30:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
+const GM_VER='7.118.0',GM_AT='2026-12-03T07:13:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
 const gmB={n:0};
 const gmNorm=s=>String(s||'').toLowerCase().normalize('NFC').replace(/[〜～~\s()（）「」『』\[\]【】\/／・…*+,，、.。:：;；!！?？"'’`\-–—]/g,'');
 const gmHan=ch=>/[\u3400-\u9fff]/.test(ch);
@@ -103,7 +103,7 @@ function gmApplyTags(r,tag,L){if(!tag||!tag.trim())return;let res;
 
 /* ---------- v7.33: laporan kartu/grammar di prompt yang belum masuk (tanpa tag) ---------- */
 /* ambil daftar kartu dari prompt Kelas AI Pustaka (bagian KARTU PRIORITAS / KARTU BARU): {k,kind:'V'|'G',name,gloss,lv} */
-function gmPromptCards(prompt,L){const out=[],seen=new Set(),lines=String(prompt||'').split(/\r?\n/);let on=0,kind='';
+function gmPromptCards(prompt,L){const out=[],seen=new Set(),lines=String(prompt||'').replace(/\u27E6\/?K\u27E7/g,'').split(/\r?\n/);let on=0,kind='';
  const gk=Object.values(GK).filter(g=>g[1]==L);let vc=null;
  const vcards=()=>vc||(vc=D.C.filter(c=>c[3][L]&&c[3][L].length));
  for(const raw of lines){const ln=raw.trim();

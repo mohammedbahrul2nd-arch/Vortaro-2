@@ -8,7 +8,7 @@ Sumber: tools/gsb_src/<lang>_<level>.txt  (mis. zh_HSK1.txt)
   - kunci: potongan terpendek yang utuh dari kalimat (SATU jawaban wajar); pola terpisah: 'A … B'. Harus muncul TEPAT SEKALI.
   - sorotan: potongan di kolom arti (salin persis, huruf besar/kecil bebas); pola terpisah 'A … B'; '-' bila tak ada padanan.
   Maks 15 kalimat per kartu (GSBN). >=15 -> kartu tidak memakai Pustaka lagi.
-Keluaran: docs/js/gsb-<lang>-<level>.js  + sinkron daftar <script> di docs/index.html dan SHELL di docs/sw.js.
+Keluaran: docs/js/gsb-all.js (gabungan semua bahasa/level)  + sinkron daftar <script> di docs/index.html dan SHELL di docs/sw.js.
 """
 import sys,os,re,json,glob
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -89,7 +89,7 @@ def sync(names):
     s=re.sub(r"'js/gsb-[^']+',","",s);a="'js/ai-cloze.js',";assert a in s
     s=s.replace(a,''.join("'js/%s',"%n for n in names)+a,1);open(p,'w',encoding='utf8').write(s)
 def main():
-    dmp=G.dump();langs=sys.argv[1:] or list(G.OUT);bad=0;names=[]
+    dmp=G.dump();langs=list(G.OUT);bad=0;names=[];chunks=[]  # v7.118: selalu bangun SEMUA bahasa -> satu berkas docs/js/gsb-all.js
     for lang in langs:
         for f in sorted(glob.glob(os.path.join(ROOT,'tools','gsb_src',lang+'_*.txt'))):
             lv=re.match(r'^%s_(.+)\.txt$'%lang,os.path.basename(f)).group(1)
@@ -100,9 +100,11 @@ def main():
             full=sum(1 for v in bank.values() if len(v)>=N)
             body=',\n'.join(json.dumps(k,ensure_ascii=False)+':'+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in bank.items() if v)
             fn='gsb-%s-%s.js'%(lang,lv)
-            open(os.path.join(ROOT,'docs','js',fn),'w',encoding='utf8').write('/* Kalimat bawaan kartu grammar (%s %s) — DIBUAT oleh tools/gsb_build.py dari tools/gsb_src/%s_%s.txt; jangan edit manual. Baris: [kalimat, romanisasi, arti, kunci, sorotan Indonesia] */\nObject.assign(GSB,{\n%s\n});\n'%(lang,lv,lang,lv,body))
+            chunks.append('/* Kalimat bawaan kartu grammar (%s %s) — DIBUAT oleh tools/gsb_build.py dari tools/gsb_src/%s_%s.txt; jangan edit manual. Baris: [kalimat, romanisasi, arti, kunci, sorotan Indonesia] */\nObject.assign(GSB,{\n%s\n});\n'%(lang,lv,lang,lv,body))
             print(fn,len([v for v in bank.values() if v]),'kartu (%d penuh=%d kalimat)'%(full,N),tot,'kalimat',len(errs),'galat')
-    for fn in sorted(os.listdir(os.path.join(ROOT,'docs','js'))):
-        if fn.startswith('gsb-'): names.append(fn)
-    sync(names);sys.exit(1 if bad else 0)
+    hdr='/* Kalimat bawaan kartu grammar — gabungan semua bahasa/level, DIBUAT oleh tools/gsb_build.py (v7.118); jangan edit manual. */\n'
+    open(os.path.join(ROOT,'docs','js','gsb-all.js'),'w',encoding='utf8').write(hdr+''.join(chunks))
+    for fn in os.listdir(os.path.join(ROOT,'docs','js')):
+        if fn.startswith('gsb-') and fn!='gsb-all.js': os.remove(os.path.join(ROOT,'docs','js',fn))
+    sync(['gsb-all.js']);sys.exit(1 if bad else 0)
 if __name__=='__main__': main()

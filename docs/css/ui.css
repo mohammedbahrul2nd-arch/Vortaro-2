@@ -398,3 +398,32 @@ body.cpon{overflow:hidden}
  nav button,.ctt,.cts,.cpi{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 }
 html{-webkit-text-size-adjust:100%;overscroll-behavior-y:none}
+
+/* ===== v7.116 nav2: tombol ke atas, lembar pintasan, penanda offline ===== */
+.n2top{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:calc(88px + env(safe-area-inset-bottom));z-index:47;width:46px;height:46px;padding:0;border:0;border-radius:50%;background:color-mix(in srgb,var(--c) 88%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:var(--sh),0 6px 18px rgba(20,24,36,.16);color:var(--a);display:grid;place-items:center;opacity:0;transform:translateY(14px) scale(.86);pointer-events:none;transition:opacity .22s,transform .28s cubic-bezier(.2,.9,.3,1.3),bottom .25s}
+body.n2on .n2top{opacity:1;transform:none;pointer-events:auto}
+body.navhide .n2top{bottom:calc(26px + env(safe-area-inset-bottom))}
+body.kbd .n2top{display:none}
+.n2top svg{grid-area:1/1;width:46px;height:46px;transform:rotate(-90deg)}
+.n2top .n2bg,.n2top .n2rg{fill:none;stroke-width:2.6}
+.n2top .n2bg{stroke:color-mix(in srgb,var(--m) 22%,transparent)}
+.n2top .n2rg{stroke:var(--a);stroke-linecap:round;transition:stroke-dashoffset .12s linear}
+.n2top svg.n2ar{width:20px;height:20px;transform:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:960px){.n2top{bottom:28px;right:28px}body.navhide .n2top{bottom:28px}}
+.n2h{position:fixed;inset:0;z-index:99998;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(8,10,20,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:n2f .18s ease-out}
+.n2hc{width:100%;max-width:460px;max-height:86vh;overflow:auto;background:var(--c);color:var(--t);border:1px solid var(--b);border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:16px 18px 18px;animation:n2u .24s cubic-bezier(.2,.9,.3,1.2)}
+.n2ht{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;font-size:1.05rem}
+.n2hc dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:0;font-size:.88rem}
+.n2hc dt{font-weight:700;white-space:nowrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;background:var(--c2);border:1px solid var(--b);border-radius:8px;padding:3px 8px;align-self:start}
+.n2hc dd{margin:0;color:var(--m);align-self:center}
+.n2tn{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding-top:12px;border-top:1px solid var(--b)}
+.n2tn span{font-size:.78rem;padding:4px 9px;border-radius:999px;background:var(--a2);color:var(--a)}
+.n2tn b{opacity:.7;margin-right:2px}
+@keyframes n2f{from{opacity:0}to{opacity:1}}
+@keyframes n2u{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+body.n2off .navk::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s1);margin-left:6px;box-shadow:0 0 0 3px color-mix(in srgb,var(--s1) 30%,transparent)}
+@media(prefers-reduced-motion:reduce){.n2top,.n2h,.n2hc{transition:none!important;animation:none!important}}
+@media(max-width:520px){.n2hc dl{grid-template-columns:1fr;gap:3px}.n2hc dt{justify-self:start}.n2hc dd{margin:0 0 9px 2px}}
+
+/* v7.117: dua tombol salin berdampingan di footer Kelas AI (hemat layar ponsel) */
+.aif .pri.aifc1,.aif .pri.aifc2{flex:1 1 calc(50% - 4px);min-height:48px;padding-left:8px;padding-right:8px;font-size:.95rem;white-space:nowrap}

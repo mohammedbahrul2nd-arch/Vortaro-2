@@ -1,3 +1,21 @@
+## 7.118.0
+- Gabung berkas: JS 65→25, tes 50 berkas→1 (semua_tes.txt + jalankan.js), generator gcl/gsb menulis satu bundel; tools/rakit.py (satu perintah penutup, sinkron sw.js otomatis); PANDUAN_UPDATE.md
+
+## 7.117.0
+- Ponsel: dua tombol salin di Kelas AI kini berdampingan (footer lebih pendek, layar tidak tertutup).
+- Layar tetap menyala saat belajar di tab Kartu/Games (Screen Wake Lock); bisa dimatikan di Pengaturan → Tampilan & kenyamanan («Izinkan layar mati sendiri»).
+
+## 7.116.0
+- Navigasi (docs/js/nav2.js, modul baru): ingatan gulir per tab (kembali ke tab = kembali ke posisi terakhir, maks 20 menit); tombol «ke atas» dengan cincin progres gulir; lembar pintasan (?); / membuka pencarian cepat; Alt+←/→ dan «g lalu 1…7» pindah tab; penanda + toast saat offline/online.
+- Pintasan ikon aplikasi (PWA): Kartu, Games, Pustaka, Statistik (sebelumnya 2).
+- HTML tunggal (build_single.py) kini menyertakan back.js (tombol back) dan nav2.js; sebelumnya back.js tidak ikut.
+- Tes: tests/test_gsk_cloze.js diperbaiki (bug tes rotasi: rotasi sudah maju satu langkah sebelum diuji) — kini lulus.
+
+## 7.115.0
+- Kelas AI (dari flashcard) dan Kelas AI Pustaka: tombol salin dibagi dua. ① Salin instruksi (dikirim dulu; AI membalas «Instruksi diterima») lalu ② Salin daftar kartu pembentuk (KARTU PRIORITAS / KARTU BARU / PEMBENTUK / profil belajar). Format keluaran tidak berubah sehingga hasil tetap bisa ditempel ke Pustaka. Mode Akurat tidak punya daftar kartu, jadi tetap satu pesan. Pratinjau menampilkan dua kotak teks.
+- Laporan kartu Pustaka tetap memakai prompt utuh (aiLastPrompt = instruksi + kartu); gmPromptCards mengabaikan penanda internal.
+- Tes baru tests/test_aisplit.js: pemisahan prompt, isi tombol ①/②, dan simulasi jawaban AI (Kalimat, Reading, Dialog, Listening) masuk ke Pustaka.
+
 ## 7.114.3
 - Ramah ponsel: bar menu menyingkir saat keyboard layar muncul (kembali setelah selesai mengetik); lembar Pencarian cepat naik di atas keyboard (visualViewport, penting di iOS) dan bisa ditutup dengan usap ke bawah pada pegangannya; menu tidak memicu menu tekan-lama/seleksi teks bawaan browser; overscroll vertikal dimatikan. Diuji pada lebar 320, 360, 412 px.
 

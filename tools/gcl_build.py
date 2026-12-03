@@ -6,7 +6,7 @@ Sumber ringkas: tools/gcl_src/<lang>_<level>.txt  (mis. zh_HSK1.txt, de_A1.txt)
   jawaban: alternatif dipisah ~ (yang pertama = utama); beberapa celah dipisah ;  (mis. 不但~不仅;而且~也)
   zh: kalimat dipisah spasi per kata (gaya data); pinyin dibuat otomatis dari kamus data; override: 咱们{zánmen}
   ja: romaji/kana tulis manual di kolom 5 sebagai  romaji   (kolom ke-5), pengecoh di kolom 6
-Keluaran: docs/js/gamedata15.js (zh), 16 (ja), 17 (de), 18 (en), 19 (nl), 20 (eo) -> Object.assign(GCX,{...})
+Keluaran: docs/js/gamedata-gcl.js (zh ja de en nl eo digabung) -> Object.assign(GCX,{...})
 """
 import sys,os,re,json,subprocess,glob
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -93,8 +93,8 @@ def build(lang,dmp,files):
         if len(v)<2: errs.append('kartu %s hanya %d soal'%(k,len(v)))
     return bank,errs,nq
 def main():
-    dmp=dump();langs=sys.argv[1:] or list(OUT)
-    bad=0
+    dmp=dump();langs=list(OUT)  # v7.118: selalu bangun semua bahasa -> satu berkas docs/js/gamedata-gcl.js
+    bad=0;chunks=[]
     for lang in langs:
         files=sorted(glob.glob(os.path.join(ROOT,'tools','gcl_src',lang+'_*.txt')),key=lambda f:LVSORT[lang].index(re.match(r'^%s_(.+)\.txt$'%lang,os.path.basename(f)).group(1)) if re.match(r'^%s_(.+)\.txt$'%lang,os.path.basename(f)).group(1) in LVSORT[lang] else 99)
         if not files: continue
@@ -102,9 +102,10 @@ def main():
         for e in errs[:60]: print('  !',e)
         if errs: bad+=len(errs);print(lang,'GALAT',len(errs))
         body=',\n'.join(json.dumps(k,ensure_ascii=False)+':'+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in bank.items())
-        hdr='/* Bank soal Grammar Cloze (%s) — DIBUAT oleh tools/gcl_build.py dari tools/gcl_src/%s_*.txt; jangan edit manual. Format: lihat gamedata14.js */\n'%(lang,lang)
-        open(os.path.join(ROOT,'docs','js',OUT[lang]),'w',encoding='utf8').write(hdr+'Object.assign(GCX,{\n'+body+'\n});\n')
-        print(lang,len(bank),'kartu',nq,'soal ->',OUT[lang])
+        hdr='/* Bank soal Grammar Cloze (%s) — DIBUAT oleh tools/gcl_build.py dari tools/gcl_src/%s_*.txt; jangan edit manual. Format: lihat gamedata-b.js */\n'%(lang,lang)
+        chunks.append(hdr+'Object.assign(GCX,{\n'+body+'\n});\n')
+        print(lang,len(bank),'kartu',nq,'soal -> gamedata-gcl.js')
+    open(os.path.join(ROOT,'docs','js','gamedata-gcl.js'),'w',encoding='utf8').write('/* Bank soal Grammar Cloze — gabungan semua bahasa, DIBUAT oleh tools/gcl_build.py (v7.118); jangan edit manual. */\n'+''.join(chunks))
     sys.exit(1 if bad else 0)
 
 if __name__=='__main__': main()
