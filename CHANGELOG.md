@@ -1,3 +1,9 @@
+## 7.124.0
+- Flashcard: dock 4 tombol utama + 4 kondisi «Ingat, tapi…» bisa dilipat (legenda ?, badge pintasan, kartu auto-gulir agar tidak tertutup dock, catatan kartu berwarna, toast konfirmasi); Statistik: kartu Kondisi hafalan (pemakaian 8 tombol, grafik harian), Kartu dalam pengawasan, ringkasan 7 hari di Ringkasan; catatan S.bx ikut cadangan/impor
+
+## 7.123.0
+- Tombol Pasif dilebur ke Hanya arah ini / Sulit arah lain (uji ucapan, eja, atau tulis bila arah produksi); tombol baru Salah artikel untuk nomina Jerman & Belanda
+
 ## 7.122.0
 - Tombol Searah dipecah dua: «Hanya arah ini» (uji arah lain 10 menit) dan «Sulit arah lain» (uji besok, interval ×0,7); total 8 tombol (pintasan 1–8)
 - 7.121.0: tombol jawaban flashcard 4 → 7 kondisi (srsx.js): Pasif (uji ucapan 2×), Tertukar (maks 7 hari + konteks dipaksa), opsi Klasik 4 tombol
