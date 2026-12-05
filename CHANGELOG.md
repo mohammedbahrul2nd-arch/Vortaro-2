@@ -1,3 +1,6 @@
+## 7.119.0
+- Statistik: grafik pertumbuhan kosakata baru per hari (bar bertumpuk per bahasa, akumulasi/harian; kartu unik pertama kali dibuka & dinilai di flashcard, dihitung sekali seumur hidup; riwayat lama dimigrasi dari catatan lama) + statistik visual baru: 7 hari vs sebelumnya, Retensi, Komposisi kartu, Sebaran interval, Pola mingguan, Progres level, Pencapaian (modul statx.js)
+
 ## 7.118.0
 - Gabung berkas: JS 65→25, tes 50 berkas→1 (semua_tes.txt + jalankan.js), generator gcl/gsb menulis satu bundel; tools/rakit.py (satu perintah penutup, sinkron sw.js otomatis); PANDUAN_UPDATE.md
 
