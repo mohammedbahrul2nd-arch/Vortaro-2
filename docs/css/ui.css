@@ -446,3 +446,45 @@ body.n2off .navk::after{content:"";display:inline-block;width:8px;height:8px;bor
 .sxbg{display:flex;flex-wrap:wrap;gap:4px}
 .sxb{font-size:.7rem;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--c2);color:var(--m);border:1px solid var(--b);opacity:.7}
 .sxb.on{opacity:1;color:var(--t);background:var(--a2);border-color:var(--a)}
+
+/* v7.120: Statistik bertab + grafik baru */
+.sxtabs{position:sticky;top:var(--navh,0px);z-index:15;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px;margin:0 0 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--b);border-radius:18px;box-shadow:var(--sh)}
+.sxtabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:50px;padding:4px 2px;border:0;border-radius:13px;background:transparent;color:var(--m);box-shadow:none;transition:background .2s,color .2s}
+.sxtabs button span{font-size:1.05rem;line-height:1}.sxtabs button b{font-size:.72rem;font-weight:700;letter-spacing:0}
+.sxtabs button.on{background:var(--a);color:var(--oa);box-shadow:0 3px 10px color-mix(in srgb,var(--a) 35%,transparent)}
+.sxtabs button:active{transform:scale(.96)}
+.sxh{margin:14px 0 6px;font-size:.76rem;font-weight:700;color:var(--m);text-transform:uppercase;letter-spacing:.04em}
+.sxdw{display:flex;align-items:center;gap:14px;margin:10px 0 4px}
+.sxdn{width:132px;height:132px;flex:none}.sxdn .dnb{font-size:21px;font-weight:800;fill:var(--t)}.sxdn .dns{font-size:8.5px;fill:var(--m)}
+.sxlr{flex:1;display:flex;flex-direction:column;gap:7px;min-width:0}
+.sxlr>div{display:flex;align-items:center;gap:8px;font-size:.86rem}.sxlr i{width:10px;height:10px;border-radius:3px;flex:none}.sxlr span{flex:1;color:var(--m)}.sxlr b{font-variant-numeric:tabular-nums}
+.sxdue{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.sxdue>div{display:flex;flex-direction:column;align-items:center;gap:4px}.sxdue b{font-size:.8rem;font-variant-numeric:tabular-nums}
+.sxdue .cl{display:flex;align-items:flex-end;width:100%;height:58px;border-radius:8px;background:var(--c2);overflow:hidden}
+.sxdue .cl i{display:block;width:100%;border-radius:8px 8px 0 0;background:var(--a)}
+.sxdue>div:first-child .cl i{background:var(--s1)}.sxdue small{font-size:.64rem;color:var(--m)}
+.sxmx{display:flex;flex-direction:column;gap:6px}
+.sxmr{display:grid;grid-template-columns:4.6rem repeat(6,1fr);gap:4px;align-items:stretch}
+.sxmr em{font-style:normal;font-size:.78rem;font-weight:700;display:flex;align-items:center;gap:5px}.sxmr em:before{content:"";width:8px;height:8px;border-radius:3px;background:var(--lc);flex:none}
+.sxmr span{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:42px;border-radius:9px;background:color-mix(in srgb,var(--s2) calc(var(--p)*.78),var(--c2));border:1px solid var(--b)}
+.sxmr span small{font-size:.58rem;color:var(--m);line-height:1}.sxmr span b{font-size:.78rem;line-height:1.3}.sxmr span.e{background:transparent;border-style:dashed;opacity:.35}
+@media(max-width:360px){.sxdw{flex-direction:column;align-items:stretch}.sxdn{align-self:center}.sxtabs button b{font-size:.66rem}}
+@media(prefers-reduced-motion:reduce){.sxtabs button{transition:none}}
+
+/* v7.120: Pustaka — bilah jenis menempel, cari selalu terlihat, filter satu baris geser */
+.lbbar{position:sticky;top:var(--navh,0px);z-index:15;display:flex;gap:6px;align-items:stretch;margin:0 0 10px;padding:6px;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--b);border-radius:18px;box-shadow:var(--sh)}
+.lbseg{flex:1;min-width:0;display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+.lbseg button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:50px;padding:3px 1px;border:0;border-radius:13px;background:transparent;color:var(--m);box-shadow:none;min-width:0}
+.lbseg button span{font-size:1.05rem;line-height:1}.lbseg button b{font-size:.68rem;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.lbseg button em{position:absolute;top:2px;right:4px;font-style:normal;font-size:.58rem;font-weight:800;min-width:15px;padding:0 4px;border-radius:99px;background:var(--c2);color:var(--m);line-height:15px;text-align:center}
+.lbseg button.on{background:var(--a);color:var(--oa);box-shadow:0 3px 10px color-mix(in srgb,var(--a) 35%,transparent)}.lbseg button.on em{background:rgba(255,255,255,.25);color:inherit}
+.lbai{flex:none;width:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;border-radius:13px;padding:3px;min-height:50px;font-size:1.05rem}.lbai b{font-size:.66rem}
+.lbpr{display:flex;align-items:center;gap:10px;margin:0 2px 8px;font-size:.8rem;color:var(--m)}.lbpr b{color:var(--t)}.lbpr .tr{flex:1;height:6px;border-radius:99px;background:var(--c2);overflow:hidden}.lbpr .tr i{display:block;height:100%;border-radius:99px;background:var(--s2)}
+.lbsr{margin:0 0 8px}.lbsr .lbq{width:100%;min-height:46px;border-radius:14px;padding:0 14px;font-size:1rem}
+.chips.lbrow{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:0 -16px 6px;padding:2px 16px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scroll-padding-left:16px}
+.chips.lbrow::-webkit-scrollbar{display:none}.chips.lbrow .chip{flex:none;white-space:nowrap;min-height:36px;scroll-snap-align:start}
+.lbdv{flex:none;width:1px;align-self:stretch;margin:6px 4px;background:var(--b)}
+.lbnote{margin:2px 2px 8px;font-size:.82rem;color:var(--m)}
+.lbi{padding:14px}
+.lbi .fct{margin:10px 0 0}
+@media(max-width:340px){.lbseg button b{font-size:.62rem}}

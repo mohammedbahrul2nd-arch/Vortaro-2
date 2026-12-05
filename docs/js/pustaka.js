@@ -769,7 +769,7 @@ document.addEventListener('keydown',e=>{if(!document.getElementById('lbm'))retur
    --------------------------------------------------------------------------------------------- */
 const libSecV=()=>['r','l','d','s'].includes(S.o.libSec)?S.o.libSec:'r';
 const libSecItems=()=>libSecV()=='s'?S.sl:S.lib.filter(t=>libKind(t)==libSecV());
-let libLg='',libStt='',libSort='new',libLim=30,libOpenId='',libQ='',libCard='',libAnaF='all',libAnaLim=40;
+let libTq='',libLg='',libStt='',libSort='new',libLim=30,libOpenId='',libQ='',libCard='',libAnaF='all',libAnaLim=40;
 let libMinOv=0;
 const libMinV=()=>libMinOv||Math.max(1,+S.o.libMin||4);
 let libIdx=null;
@@ -794,8 +794,11 @@ function libFinder(noMin){const l=libCard?libLbl(libCard):null,mn=libMinV();
  `<input class=lbq data-l=fq placeholder="Cari kartu…" value="${esc(libQ)}" autocomplete=off><div id=libfr style="margin-top:6px">${libFindRes()}</div>`+
  (libCard?`<div class=lbsel><div><small>${l.g?'Grammar':'Kartu'} dipilih · ${esc(libNm(l.L))}</small><br><b>${esc(l.w)}</b> ${l.r?`<small>${esc(l.r)}</small>`:''} <small>${esc(l.m)}</small></div><button class=mini data-a=libclr>✕ Lepas</button></div>`:'')+
  (noMin?'':`<small class=lbl>Minimal muncul</small><div class=chips>${[1,2,3,4,5,6,8,10].map(n=>`<button class="chip${mn==n?' on':''}" data-a=libmin data-v=${n}>${n}×</button>`).join('')}</div>`)+`</div></details>`}
+const libHayC=new WeakMap();
+function libHay(t){const c=libHayC.get(t);if(c&&c[0]===t.ps&&c[1]===t.t)return c[2];const h=(t.t+' '+t.ps.map(p=>[...(p.f||[]),...(p.i||[]),...(p.r||[])].join(' ')).join(' ')).toLowerCase();libHayC.set(t,[t.ps,t.t,h]);return h}
 function libFilter(){let a=libSecItems();const mc={},ws={};
  if(libLg)a=a.filter(t=>t.L==libLg);
+ {const q=libTq.trim().toLowerCase();if(q)a=a.filter(t=>libHay(t).includes(q))}
  if(libStt=='nh')a=a.filter(t=>!t.h);else if(libStt=='nr')a=a.filter(t=>!t.r);else if(libStt=='h')a=a.filter(t=>t.h);else if(libStt=='r')a=a.filter(t=>t.r);
  if(libCard){const L=libOfKey(libCard),mn=libMinV();a=a.filter(t=>t.L==L);a.forEach(t=>mc[t.id]=libCountKey(libDoc(t),libCard));a=a.filter(t=>mc[t.id]>=mn).sort((x,y)=>mc[y.id]-mc[x.id])}
  else if(libSort=='weak'){const W={};a.forEach(t=>{if(!W[t.L])W[t.L]=aiSort(aiPoolV(t.L),0).slice(0,25)});
@@ -855,22 +858,30 @@ const LIBDESC={r:'simpan teks bacaan dari AI (Kelas AI → tab <b>Reading</b>), 
  l:'simpan teks audio dari AI (Kelas AI → tab <b>Listening</b>), dengarkan dengan suara perangkat, tandai sudah didengar, dan cari teks yang memuat kartumu.',
  d:'simpan dialog dua penutur dari AI (Kelas AI → tab <b>Dialog</b>); baca per penutur atau putar dengan suara, tandai selesai.',
  s:'kumpulan kalimat tunggal dalam jumlah banyak (Kelas AI → tab <b>Kalimat</b>, atau tempel sendiri sekaligus): cari, saring per kartu, dengarkan, tandai hafal.'};
+function libListHtml(){const {a,mc,ws}=libFilter();let h='';
+ const q=libTq.trim();
+ if(libCard){const l=libLbl(libCard);h+=`<div class=lbnote>Teks ${esc(libNm(l.L))} dengan <b>${esc(l.w)}</b> ≥ ${libMinV()}× · ${a.length} teks · <button class=lnk data-a=libclr>lepas filter</button></div>`}
+ else if(q||libLg||libStt)h+=`<div class=lbnote>${a.length} teks${q?` cocok dengan “${esc(q)}”`:''}</div>`;
+ if(!a.length)return h+`<div class="card empty"><b>Tidak ada teks</b>${libCard?'Belum ada teks yang memuat kartu ini sebanyak itu. Turunkan angka “Minimal muncul”.':q?'Coba kata kunci lain atau hapus filter.':'Tidak ada teks dengan filter ini.'}</div>`;
+ return h+a.slice(0,libLim).map(t=>libRow(t,libCard?mc[t.id]:null,libCard?null:libSort=='weak'?ws[t.id]:null)).join('')+(a.length>libLim?`<button data-a=libmore style="width:100%;margin-top:8px">Tampilkan lebih banyak (${a.length-libLim})</button>`:'')}
+const libTqGo=libDeb(()=>{libLim=30;const l=document.getElementById('lbl');if(l)l.innerHTML=libListHtml()},140);
+document.addEventListener('input',e=>{if(e.target.dataset&&e.target.dataset.l=='tq'){libTq=e.target.value;if(!e.isComposing)libTqGo()}});
+document.addEventListener('compositionend',e=>{if(e.target.dataset&&e.target.dataset.l=='tq'){libTq=e.target.value;libTqGo()}});
 function libView(){libRepairAll();const sec=libSecV(),all=S.lib,lib=libSecItems(),cnt={},N={r:0,l:0,d:0,s:S.sl.length};all.forEach(t=>N[libKind(t)]++);lib.forEach(t=>cnt[t.L]=(cnt[t.L]|0)+1);
- const prog=sec=='s'?lib.filter(t=>t.d).length+' hafal':sec=='r'?lib.filter(t=>t.r).length+' dibaca':lib.filter(t=>t.h).length+(sec=='d'?' selesai':' didengar');
- let h=`<div class=card><div class=hd><span>📚 Pustaka</span><span>${all.length+N.s} item</span></div>`+
-  `<div class=aitabs role=tablist style="grid-template-columns:1fr 1fr">${[['r','Baca + terjemahan'],['l','Pemutar suara'],['d','Dua penutur'],['s','Kalimat tunggal']].map(([v,d])=>`<button class="${sec==v?'on':''}" data-a=libsec data-v=${v} role=tab><b>${LIBKI[v]} ${LIBKN[v]} · ${N[v]}</b><small>${d}</small></button>`).join('')}</div>`+
-  `<p class=gsub style="margin:2px 0 10px"><b>${LIBKN[sec]}</b>: ${LIBDESC[sec]} ${lib.length?`${lib.length} ${sec=='s'?'kalimat':'teks'} · ${prog}. `:''}Ikut dalam cadangan pustaka.</p><div class=btns style="margin-top:0"><button data-a=libai title="Prompt AI untuk kartu yang belum punya contoh kalimat">🎓 Kelas AI</button></div></div>`;
- if(!lib.length){const oth=Object.keys(N).filter(x=>x!=sec&&N[x]);return h+`<div class="card empty"><b>${LIBKN[sec]} masih kosong</b>Buka 🎓 di kartu mana pun → tab <b>${LIBKN[sec]}</b>, lalu tempel hasil AI di Kelas AI.${sec=='l'&&N.l==0&&0?'':''}${oth.length?`<br><small>Bagian lain berisi: ${oth.map(x=>LIBKN[x]+' '+N[x]).join(', ')}.${sec=='r'&&N.l?' Teks lama dari versi sebelumnya ada di Listening; buka Rincian → “Pindah ke…”.':''}</small>`:''}</div>`}
+ const done=sec=='s'?lib.filter(t=>t.d).length:sec=='r'?lib.filter(t=>t.r).length:lib.filter(t=>t.h).length,tot=sec=='s'?S.sl.length:lib.length,
+  verb=sec=='s'?'hafal':sec=='r'?'dibaca':sec=='d'?'selesai':'didengar';
+ let h=`<div class=lbbar><div class=lbseg role=tablist aria-label="Jenis isi Pustaka">${['r','l','d','s'].map(v=>`<button class="${sec==v?'on':''}" data-a=libsec data-v=${v} role=tab aria-selected=${sec==v} title="${esc(LIBKN[v])}"><span>${LIBKI[v]}</span><b>${LIBKN[v]}</b><em>${N[v]}</em></button>`).join('')}</div><button class=lbai data-a=libai aria-label="Kelas AI" title="Kelas AI: prompt untuk kartu yang belum punya contoh">🎓<b>AI</b></button></div>`;
+ if(!lib.length){const oth=Object.keys(N).filter(x=>x!=sec&&N[x]);return h+`<div class="card empty"><b>${LIBKN[sec]} masih kosong</b>${LIBDESC[sec].replace(/\.$/,'')}.<br>Buka 🎓 di kartu mana pun → tab <b>${LIBKN[sec]}</b>, lalu tempel hasil AI lewat tombol 🎓 AI di atas.${oth.length?`<br><small>Bagian lain berisi: ${oth.map(x=>LIBKN[x]+' '+N[x]).join(', ')}.${sec=='r'&&N.l?' Teks lama dari versi sebelumnya ada di Listening; buka Rincian → “Pindah ke…”.':''}</small>`:''}</div>`}
+ h+=`<div class=lbpr><span><b>${done}</b> dari ${tot} ${verb}</span><span class=tr><i style="width:${tot?(done/tot*100).toFixed(1):0}%"></i></span></div>`;
+ if(sec!='s')h+=`<div class=lbsr><input type=search class=lbq data-l=tq placeholder="Cari judul atau isi teks…" value="${esc(libTq)}" autocomplete=off enterkeyhint=search aria-label="Cari teks"></div>`;
  h+=libFinder(sec=='s');
  const langs=LIBL.filter(l=>cnt[l]);
- h+=`<div class=chips><button class="chip${libLg?'':' on'}" data-a=liblg data-v="">Semua <small>${lib.length}</small></button>${langs.map(l=>`<button class="chip${libLg==l?' on':''}" data-a=liblg data-v=${l}>${libNm(l)} <small>${cnt[l]}</small></button>`).join('')}</div>`;
+ h+=`<div class="chips lbrow"><button class="chip${libLg?'':' on'}" data-a=liblg data-v="">Semua <small>${lib.length}</small></button>${langs.map(l=>`<button class="chip${libLg==l?' on':''}" data-a=liblg data-v=${l}>${libNm(l)} <small>${cnt[l]}</small></button>`).join('')}</div>`;
  if(sec=='s')return h+slView();
- h+=`<div class=chips>${(sec=='r'?[['','Semua status'],['nr','Belum dibaca'],['r','Sudah dibaca']]:[['','Semua status'],['nh','Belum '+(sec=='d'?'selesai':'didengar')],['h','Sudah '+(sec=='d'?'selesai':'didengar')]]).map(([v,t])=>`<button class="chip${libStt==v?' on':''}" data-a=libst data-v="${v}">${t}</button>`).join('')}</div>`+
-  (libCard?'':`<div class=chips>${[['new','Terbaru'],['title','Judul'],['weak','Cocok untuk kartu lemahku']].map(([v,t])=>`<button class="chip${libSort==v?' on':''}" data-a=libsrt data-v=${v}>${t}</button>`).join('')}</div>`);
- const {a,mc,ws}=libFilter();
- if(libCard){const l=libLbl(libCard);h+=`<div class=gsub style="margin:0 0 8px">Teks ${esc(libNm(l.L))} dengan <b>${esc(l.w)}</b> ≥ ${libMinV()}× · ${a.length} teks · <button class=lnk data-a=libclr>lepas filter</button></div>`}
- if(!a.length)return h+`<div class="card empty"><b>Tidak ada teks</b>${libCard?'Belum ada teks yang memuat kartu ini sebanyak itu. Turunkan angka “Minimal muncul”.':'Tidak ada teks dengan filter ini.'}</div>`;
- return h+a.slice(0,libLim).map(t=>libRow(t,libCard?mc[t.id]:null,libCard?null:libSort=='weak'?ws[t.id]:null)).join('')+(a.length>libLim?`<button data-a=libmore style="width:100%;margin-top:8px">Tampilkan lebih banyak (${a.length-libLim})</button>`:'')}
+ const stt=sec=='r'?[['','Semua'],['nr','Belum'],['r','Sudah']]:[['','Semua'],['nh','Belum'],['h','Sudah']];
+ h+=`<div class="chips lbrow lbfs">${stt.map(([v,t])=>`<button class="chip${libStt==v?' on':''}" data-a=libst data-v="${v}" aria-label="${v?(v[0]=='n'?'Belum '+verb:'Sudah '+verb):'Semua status'}">${t}</button>`).join('')}`+
+  (libCard?'':`<i class=lbdv aria-hidden=true></i>${[['new','Terbaru'],['title','A–Z'],['weak','Kartu lemah']].map(([v,t])=>`<button class="chip${libSort==v?' on':''}" data-a=libsrt data-v=${v}>${t}</button>`).join('')}`)+`</div>`;
+ return h+'<div id=lbl>'+libListHtml()+'</div>'}
 
 /* ---------- Pustaka → Kalimat: bank kalimat tunggal ---------- */
 let slQ='',slLim=40;
@@ -895,10 +906,9 @@ function slRow(x){const m=S.o.rdt=='off'?0:S.o.rdt=='blur'?1:2,rom=x.L=='ja'||x.
 function slList(){const a=slFiltered();if(!a.length)return`<div class="card empty"><b>Tidak ada kalimat</b>Tidak ada kalimat dengan filter ini.</div>`;
  return`<div class=gsub style="margin:0 0 8px">${a.length} kalimat${libCard?` memuat <b>${esc(libLbl(libCard).w)}</b> · <button class=lnk data-a=libclr>lepas filter</button>`:''}</div>`+a.slice(0,slLim).map(slRow).join('')+(a.length>slLim?`<button data-a=slmore style="width:100%;margin-top:8px">Tampilkan lebih banyak (${a.length-slLim})</button>`:'')}
 function slView(){const langs=[...new Set(S.sl.map(x=>x.L))],L=libLg||(langs.length==1?langs[0]:'');
- return`<div class=chips>${[['','Semua status'],['n','Belum hafal'],['d','Sudah hafal']].map(([v,t])=>`<button class="chip${libStt==v?' on':''}" data-a=libst data-v="${v}">${t}</button>`).join('')}</div>`+
-  `<div class=chips>${[['new','Terbaru'],['old','Terlama'],['weak','Cocok untuk kartu lemahku']].map(([v,t])=>`<button class="chip${(libSort==v||(v=='new'&&libSort=='title'))?' on':''}" data-a=libsrt data-v=${v}>${t}</button>`).join('')}</div>`+
-  `<input class=lbq data-l=slq placeholder="Cari di kalimat / arti…" value="${esc(slQ)}" autocomplete=off style="margin:2px 0 8px">`+
-  (L?`<button data-a=slplay data-k=${L} style="width:100%;margin-bottom:8px">▶ Putar semua kalimat ${esc(libNm(L))} yang tampil</button>`:'<small>Pilih satu bahasa untuk memutar semua kalimatnya.</small>')+
+ return`<div class=lbsr><input type=search class=lbq data-l=slq placeholder="Cari di kalimat atau arti…" value="${esc(slQ)}" autocomplete=off enterkeyhint=search aria-label="Cari kalimat"></div>`+
+  `<div class="chips lbrow lbfs">${[['','Semua'],['n','Belum'],['d','Hafal']].map(([v,t])=>`<button class="chip${libStt==v?' on':''}" data-a=libst data-v="${v}">${t}</button>`).join('')}<i class=lbdv aria-hidden=true></i>${[['new','Terbaru'],['old','Terlama'],['weak','Kartu lemah']].map(([v,t])=>`<button class="chip${(libSort==v||(v=='new'&&libSort=='title'))?' on':''}" data-a=libsrt data-v=${v}>${t}</button>`).join('')}</div>`+
+  (L?`<button data-a=slplay data-k=${L} style="width:100%;margin-bottom:8px">▶ Putar semua kalimat ${esc(libNm(L))} yang tampil</button>`:'<small class=lbnote>Pilih satu bahasa untuk memutar semua kalimatnya.</small>')+
   `<div id=slist>${slList()}</div>`}
 const slGo=libDeb(()=>{slLim=40;const l=document.getElementById('slist');if(l)l.innerHTML=slList()},140);
 document.addEventListener('input',e=>{if(e.target.dataset&&e.target.dataset.l=='slq'){slQ=e.target.value;if(!e.isComposing)slGo()}});
@@ -906,7 +916,7 @@ document.addEventListener('compositionend',e=>{if(e.target.dataset&&e.target.dat
 function libAct(a,x,k,b){const it=k&&S.lib.find(t=>t.id==k);
   if(a=='libai'){aiLibOpen();return 1}
   else if(a=='libgm'){S.o.gmMin=S.o.gmMin==1?2:1;libAna.clear();libAnaG.clear();GMEXC.clear();save()}
- else if(a=='libsec'){S.o.libSec=['r','l','d','s'].includes(x)?x:'r';slQ='';slLim=40;libStt='';libLg='';libLim=30;libOpenId='';libCard='';libQ='';save()}
+ else if(a=='libsec'){S.o.libSec=['r','l','d','s'].includes(x)?x:'r';slQ='';slLim=40;libStt='';libLg='';libLim=30;libOpenId='';libCard='';libQ='';libTq='';save()}
  else if(a=='libmv'&&it){it.k=libKind(it)=='r'?'l':libKind(it)=='l'?'d':'r';S.o.libSec=it.k;libOpenId=it.id;libStt='';libLg='';save();toast('Dipindah ke '+LIBKN[it.k]+' ✓')}
  else if(a=='libplay'){if(it)lpOpen(it);return 1}
  else if(a=='libgo'){if(it)lpOpen(it,+x);return 1}

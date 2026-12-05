@@ -159,7 +159,7 @@ cs.forEach(function(c){var t=bt(c);if(t.indexOf('Kosakata per bahasa')===0)kv.pu
 if(kv.length)fold(v,kv,'st_lang','Kosakata per bahasa','\uD83C\uDF10',1);
 if(pos.length)fold(v,pos,'st_pos','Kosakata per jenis kata','\uD83D\uDDC2\uFE0F',0);
 if(gr.length)fold(v,gr,'st_gram','Ringkasan grammar','\uD83D\uDCD6',0)}
-function run(){var v=document.getElementById('v');if(!v)return;var h=v.querySelector(':scope>h1');if(!h||h.textContent.trim()!=='Statistik')return;heat(v);feat(v);group(v)}
+function run(){var v=document.getElementById('v');if(!v)return;var h=v.querySelector(':scope>h1');if(!h||h.textContent.trim()!=='Statistik')return;heat(v);feat(v)}
 function boot(){var v=document.getElementById('v');if(!v)return setTimeout(boot,200);new MutationObserver(run).observe(v,{childList:true});run()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()})();
 /* Tahap D1b: kartu "Versi & pembaruan" — daftar catatan diringkas (Lihat semua) */
@@ -193,6 +193,6 @@ var k=c.querySelector('[data-a=libai]');if(k)k.setAttribute('aria-label','Kelas 
 var p=c.querySelector('p.gsub');if(p&&!p.classList.contains('vrld')){var m=/(\d+ (?:teks|kalimat) · [^.]*)\./.exec(p.textContent);var d=document.createElement('details');d.className='vrdd';var s=document.createElement('summary');s.textContent=m?m[1]:'Tentang bagian ini';d.appendChild(s);p.classList.add('vrld');p.parentNode.insertBefore(d,p);d.appendChild(p)}}
 function det(v){[].forEach.call(v.querySelectorAll('.lbd .rdh button:not([data-vd])'),function(b){b.setAttribute('data-vd','1');var t=b.textContent.trim();b.title=t;b.setAttribute('aria-label',t.replace(/^\S+\s/,''));
 if(b.dataset.a==='libren')b.textContent='✎ Judul';else if(b.dataset.a==='libmv')b.textContent='⇄ Pindah';else if(b.dataset.a==='libdel')b.textContent='🗑 Hapus'})}
-function run(){var v=document.getElementById('v');if(!v)return;var h=v.querySelector(':scope>h1');if(!h||h.textContent.trim()!=='Pustaka')return;head(v);chips(v);det(v)}
+function run(){var v=document.getElementById('v');if(!v)return;var h=v.querySelector(':scope>h1');if(!h||h.textContent.trim()!=='Pustaka')return;chips(v);det(v)}
 function boot(){var v=document.getElementById('v');if(!v)return setTimeout(boot,200);new MutationObserver(run).observe(v,{childList:true,subtree:true});run()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()})();

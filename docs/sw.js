@@ -1,5 +1,5 @@
 /* Vortaro service worker — offline + pengingat latar belakang */
-const VERSION='7.119.0',CACHE='vortaro-'+VERSION;
+const VERSION='7.120.0',CACHE='vortaro-'+VERSION;
 importScripts('js/vr-core.js');
 const SHELL=['./','index.html','css/app.css','css/ui.css','js/data.js','js/dedup-n3.js','js/ai-class.js','js/pustaka.js','js/gram.js','js/vr-core.js','js/reminder.js','js/speech.js','js/games.js','js/gamedata-a.js','js/games2.js','js/games3.js','js/gamedata-b.js','js/gamedata-gcl.js','js/gsk-ja-N3.js','js/gsb-all.js','js/ai-cloze.js','js/ai-gameq.js','js/campur.js','js/daftar.js','js/statx.js','js/vr-store.js','js/ui.js','js/back.js','js/nav2.js','js/app.js','manifest.webmanifest','icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
