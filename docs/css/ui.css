@@ -427,3 +427,22 @@ body.n2off .navk::after{content:"";display:inline-block;width:8px;height:8px;bor
 
 /* v7.117: dua tombol salin berdampingan di footer Kelas AI (hemat layar ponsel) */
 .aif .pri.aifc1,.aif .pri.aifc2{flex:1 1 calc(50% - 4px);min-height:48px;padding-left:8px;padding-right:8px;font-size:.95rem;white-space:nowrap}
+
+/* v7.119: statistik tambahan (statx.js) */
+.kpis .sxd,.sxd{display:inline-block;margin-top:3px;padding:1px 7px;border-radius:99px;font-size:.7rem;font-weight:700;white-space:nowrap;line-height:1.4;color:var(--m);background:var(--c);border:1px solid var(--b)}
+.sxd.up{color:var(--s2);border-color:color-mix(in srgb,var(--s2) 45%,var(--b))}
+.sxd.dn{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 45%,var(--b))}
+.kpis .sxd+small{margin-top:2px}
+.kpis b.sxv{font-size:1.05rem}.kpis b.sxv.up{color:var(--s2)}.kpis b.sxv.dn{color:var(--bad)}
+.sxup{color:var(--s2);font-weight:700;font-size:.72rem}
+.sxrow{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.88rem}
+.sxrow span{color:var(--m);font-size:.76rem;text-align:right}
+.sxlg{margin:10px 0 0}.sxlg b i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px;background:var(--lc)}
+.sxlg small{color:var(--m);font-size:.72rem}
+.sxlg .bar{margin:4px 0 4px}
+.sxwn{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:8px 0 2px;text-align:center}
+.sxwn span{background:var(--c2);border-radius:10px;padding:5px 0}.sxwn em{display:block;font-style:normal;font-size:.66rem;color:var(--m)}.sxwn b{font-size:.84rem}
+.sxac{margin:14px 0 0}.sxac .bar{margin:5px 0 6px}
+.sxbg{display:flex;flex-wrap:wrap;gap:4px}
+.sxb{font-size:.7rem;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--c2);color:var(--m);border:1px solid var(--b);opacity:.7}
+.sxb.on{opacity:1;color:var(--t);background:var(--a2);border-color:var(--a)}

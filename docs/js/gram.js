@@ -10,7 +10,7 @@ function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(
       trennbar, zu-Infinitiv, Nebensatz, …) memakai bentuk kata kerja dari kartu verbmu
    6. 5 contoh dari Pustaka saat kartu dibuka
    ============================================================================================= */
-const GM_VER='7.118.0',GM_AT='2026-12-03T07:13:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
+const GM_VER='7.119.0',GM_AT='2026-12-05T11:29:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
 const gmB={n:0};
 const gmNorm=s=>String(s||'').toLowerCase().normalize('NFC').replace(/[〜～~\s()（）「」『』\[\]【】\/／・…*+,，、.。:：;；!！?？"'’`\-–—]/g,'');
 const gmHan=ch=>/[\u3400-\u9fff]/.test(ch);
@@ -738,7 +738,7 @@ const gmP2=n=>String(n).padStart(2,'0');
 const gmStamp=()=>{const d=new Date();return d.getFullYear()+'-'+gmP2(d.getMonth()+1)+'-'+gmP2(d.getDate())+'_'+gmP2(d.getHours())+gmP2(d.getMinutes())};
 function gmDownload(name,obj){const u=URL.createObjectURL(new Blob([JSON.stringify(obj)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download=name;document.body.appendChild(l);l.click();setTimeout(()=>{l.remove();URL.revokeObjectURL(u)},1500)}
 const gmMeta=type=>({type,v:3,app:GM_VER,at:new Date().toISOString()});
-function gmExpProgress(){const o={...gmMeta('vortaro-progress'),p:S.p,s:S.s,srs:S.srs,lg:S.lg,lgl:S.lgl||{},nw:S.nw,lt:S.lt,ed:S.ed,rd:S.rd,gg:S.gg||{},ggd:S.ggd||null,gmMin:S.o.gmMin==1?1:2,sch:S.v||1,o:S.o,f:S.f,gf:S.gf,sd:S.sd,ses:S.ses,gs:S.gs};gmDownload('progres-kosakata_'+gmStamp()+'.json',o);return o}
+function gmExpProgress(){const o={...gmMeta('vortaro-progress'),p:S.p,s:S.s,srs:S.srs,lg:S.lg,lgl:S.lgl||{},nw:S.nw,nvk:S.nvk||{},lt:S.lt,ed:S.ed,rd:S.rd,gg:S.gg||{},ggd:S.ggd||null,gmMin:S.o.gmMin==1?1:2,sch:S.v||1,o:S.o,f:S.f,gf:S.gf,sd:S.sd,ses:S.ses,gs:S.gs};gmDownload('progres-kosakata_'+gmStamp()+'.json',o);return o}
 function gmExpLibrary(){const o={...gmMeta('vortaro-library'),lib:S.lib,sl:S.sl};gmDownload('pustaka-kosakata_'+gmStamp()+'.json',o);return o}
 function gmMergeLib(d){let a=0,b=0;
  if(Array.isArray(d.lib)){const m=new Map(S.lib.map(t=>[t.id,t]));d.lib.forEach(t=>{if(!t||!t.id||!Array.isArray(t.ps))return;const o=m.get(t.id);
@@ -749,7 +749,7 @@ function gmMergeLib(d){let a=0,b=0;
  return[a,b]}
 function gmImpData(d){const out=[];if(!(d.o&&d.o.dd3)){try{d=JSON.parse(JSON.stringify(d));ddMig(d,false)}catch(e){}}/* v7.111: berkas dari versi lama: kunci kartu N3 yang duplikat dipetakan ke N4/N5 dulu (tanpa menandai berkas) */
  const hasProg=['p','s','srs','lg','nw','rd','lt','ed'].some(k=>d[k]&&typeof d[k]=='object');
- if(hasProg){{const nw=(o,n)=>!o||!o.t||((n.r|0)>(o.r|0));for(const k in(d.srs||{})){const n=d.srs[k],o=S.srs[k];if(nw(o,n)&&!(o&&o.z))S.srs[k]=n;else if(o&&o.z&&!o.t)S.srs[k]=Object.assign({},n,{z:1})}for(const k in(d.p||{}))if(!(S.srs[k]&&S.srs[k].t)||S.p[k]===undefined)S.p[k]=Math.max(S.p[k]|0,d.p[k]|0);for(const k in(d.s||{}))S.s[k]=d.s[k]}Object.assign(S.lg,d.lg||{});for(const x in(d.lgl||{})){const X=S.lgl||(S.lgl={});X[x]=Object.assign(X[x]||{},d.lgl[x])}for(const x in(d.nw||{}))S.nw[x]=Object.assign(S.nw[x]||{},d.nw[x]);Object.assign(S.rd,d.rd||{});S.gg=Object.assign(S.gg||{},d.gg||{});
+ if(hasProg){{const nw=(o,n)=>!o||!o.t||((n.r|0)>(o.r|0));for(const k in(d.srs||{})){const n=d.srs[k],o=S.srs[k];if(nw(o,n)&&!(o&&o.z))S.srs[k]=n;else if(o&&o.z&&!o.t)S.srs[k]=Object.assign({},n,{z:1})}for(const k in(d.p||{}))if(!(S.srs[k]&&S.srs[k].t)||S.p[k]===undefined)S.p[k]=Math.max(S.p[k]|0,d.p[k]|0);for(const k in(d.s||{}))S.s[k]=d.s[k]}Object.assign(S.lg,d.lg||{});for(const x in(d.lgl||{})){const X=S.lgl||(S.lgl={});X[x]=Object.assign(X[x]||{},d.lgl[x])}for(const x in(d.nw||{}))S.nw[x]=Object.assign(S.nw[x]||{},d.nw[x]);stx.merge(S,d.nvk);Object.assign(S.rd,d.rd||{});S.gg=Object.assign(S.gg||{},d.gg||{});
   if(d.ed){for(const t of['g','v'])Object.assign(S.ed[t],d.ed[t]||{});edApplyAll()}
   migKeys([...new Set(S.f.map(x=>String(x).split(':')[0]))]);
   {let unk=0;S.legacy2=S.legacy2||{};for(const bag of['p','s','srs'])for(const k of Object.keys(S[bag])){if(GK[k]||K[base(k)])continue;S.legacy2[bag+'|'+k]=S[bag][k];delete S[bag][k];unk++}if(unk)out.push('⚠ '+unk+' entri lama tidak dikenali (grammar yang sudah diganti, dilewati)')}
