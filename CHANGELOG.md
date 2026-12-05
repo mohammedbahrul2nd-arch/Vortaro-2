@@ -1,3 +1,13 @@
+## 7.122.0
+- Tombol Searah dipecah dua: «Hanya arah ini» (uji arah lain 10 menit) dan «Sulit arah lain» (uji besok, interval ×0,7); total 8 tombol (pintasan 1–8)
+- 7.121.0: tombol jawaban flashcard 4 → 7 kondisi (srsx.js): Pasif (uji ucapan 2×), Tertukar (maks 7 hari + konteks dipaksa), opsi Klasik 4 tombol
+
+## 7.121.0
+- Tombol jawaban flashcard 4→7 kondisi (Searah, Pasif, Tertukar) + algoritma SRS pengembangan, opsi Klasik 4 tombol
+
+## 7.120.0
+- Statistik 4 tab + grafik grammar/jenis kata/status donut, hapus 3 dropdown, gabung grafik aktivitas; Pustaka: bilah jenis menempel, cari judul/isi, filter satu baris
+
 ## 7.119.0
 - Statistik: grafik pertumbuhan kosakata baru per hari (bar bertumpuk per bahasa, akumulasi/harian; kartu unik pertama kali dibuka & dinilai di flashcard, dihitung sekali seumur hidup; riwayat lama dimigrasi dari catatan lama) + statistik visual baru: 7 hari vs sebelumnya, Retensi, Komposisi kartu, Sebaran interval, Pola mingguan, Progres level, Pencapaian (modul statx.js)
 
