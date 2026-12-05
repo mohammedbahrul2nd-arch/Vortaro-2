@@ -1952,6 +1952,53 @@ T('juri jam strict',X.srJudgeTime(['drei Uhr'],{h:15,m:0,amb:false},'de',true).o
 T('juri tgl',X.srJudgeDate(['der fünfte März'],{d:5,m:3},'de').ok,true);
 console.log(`${ok} lolos, ${bad} gagal`);process.exit(bad?1:0);
 
+//#### test_srsx.js
+/* 7.121: tombol jawaban 7 kondisi (srsx.js). Memuat fcCalc asli dari app.js + srsx.js dalam vm. */
+const fs=require('fs'),vm=require('vm'),path=require('path');
+const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');
+const app=J('app.js'),a=app.indexOf('const fcSt='),b=app.indexOf('function fcAL');
+const fcSrc=app.slice(a,app.indexOf('\n',a))+'\n'+app.slice(app.indexOf('const fresh='),app.indexOf('\n',app.indexOf('const fresh=')))+'\n'+app.slice(app.indexOf('const fcFz='),app.indexOf('\n',app.indexOf('const fcFz=')))+'\n'+app.slice(app.indexOf('function fcCalc('),b);
+const FCD={ls:'1 10',rs:'10',gi:1,ei:4,se:250,eb:130,hi:120,ni:0,im:100,mx:36500};
+const ctx={Math,Date,JSON,Object,String,Number,GK:{},S:{o:{...FCD}},fcFr:'id',fcDay:t=>Math.floor(t/864e5)};
+vm.createContext(ctx);
+vm.runInContext(fcSrc+'\n'+J('srsx.js')+'\nthis.X={fcCalc,fcCalcX,sxKeep,sxOk,sxCap};',ctx);
+const X=ctx.X;let bad=0;const T=(n,c)=>{if(!c){bad++;console.log('GAGAL',n)}};
+const DAY=864e5,now=1000*DAY+5*36e5,td=ctx.fcDay(now);
+const sig=o=>JSON.stringify(o);
+// 1) tombol 1–4 TIDAK berubah untuk kartu lama (tanpa w/pa/cf) pada semua keadaan
+const states=[undefined,{t:0,s:0,e:250,i:0,d:0,l:0,r:0},{t:1,s:0,e:250,i:0,d:now,l:0,r:1},{t:1,s:1,e:250,i:0,d:now,l:0,r:2},{t:3,s:0,e:230,i:5,d:now,l:1,r:9},{t:2,s:0,e:250,i:10,d:td+10,l:0,r:5},{t:2,s:0,e:180,i:90,d:td+80,l:3,r:30}];
+for(const c of states)for(let r=1;r<=4;r++)T('lama r'+r+' '+sig(c),sig(X.fcCalc(c,r,now,false))===sig(X.fcCalcX(c,r,now,false)));
+// 2) Searah pada kartu ulas: relearn 10 mnt, bukan lupa, interval 50%, arah sebaliknya
+ctx.fcFr='id';let c=states[5],n=X.fcCalcX(c,5,now,false);
+T('searah t=3',n.t==3&&n.i==5&&n.l==0&&n.w=='f'&&Math.abs(n.d-now-6e5)<1);
+ctx.fcFr='fo';T('searah arah balik',X.fcCalcX(c,5,now,false).w=='i');
+// 3) lulus uji arah lemah -> w hilang; gagal (Lagi) -> w tetap
+ctx.fcFr='fo';let n2=X.fcCalcX(n,3,now,false);T('w lulus',n2.t==2&&n2.w==undefined&&n2.i==5);
+T('w gagal',X.fcCalcX(n,1,now,false).w=='f');
+// 4) Pasif: 2 uji produksi, interval dipotong 60%, tidak menambah lupa; sukses pertama dibatasi ≤2 hari
+ctx.fcFr='id';let p=X.fcCalcX(states[6],6,now,false);T('pasif',p.t==3&&p.pa==2&&p.w=='i'&&p.i==36&&p.l==3);
+let p1=X.fcCalcX(p,3,now,false);T('pasif uji1',p1.t==2&&p1.pa==1&&p1.w=='i'&&p1.i<=2);
+let p2=X.fcCalcX(p1,3,now+DAY,false);T('pasif uji2 selesai',p2.pa==undefined&&p2.w==undefined&&p2.i>2);
+T('pasif lagi reset',X.fcCalcX(p1,1,now,false).pa==2);
+// 5) Tertukar: tetap ulas, maks 7 hari, cf=2 lalu turun
+let q=X.fcCalcX(states[6],7,now,false);T('tertukar',q.t==2&&q.i==7&&q.cf==2&&q.d==td+7&&q.l==3);
+let q1=X.fcCalcX(q,3,now,false);T('tertukar uji1',q1.cf==1&&q1.i<=4);
+let q2=X.fcCalcX(q1,3,now,false);T('tertukar selesai',q2.cf==undefined);
+// 6) kartu baru: tetap di langkah belajar, langkah ke-2 (10 mnt)
+for(const r of[5,6,7]){const z=X.fcCalcX(undefined,r,now,false);T('baru r'+r,z.t==1&&z.s==1&&Math.abs(z.d-now-6e5)<1&&z.l==0&&z.r==1)}
+// 7) grammar: hanya Tertukar; mode klasik: tombol 5–7 ditolak
+ctx.GK={};
+ctx.GK={};ctx.S.o.fbm='c';T('klasik',!X.sxOk(5,'v1')&&X.sxOk(3,'v1'));ctx.S.o.fbm='x';T('lengkap',X.sxOk(5,'v1'));
+ctx.GK={g1:1};T('gram ok',!X.sxOk(5,'g1')&&!X.sxOk(6,'g1')&&X.sxOk(7,'g1'));
+// 7b) Sulit arah lain (tombol 8): tetap ulas, uji besok, interval 70%, arah sebaliknya, bukan lupa
+ctx.fcFr='id';let m=X.fcCalcX(states[5],8,now,false);T('sulit arah lain',m.t==2&&m.i==7&&m.d==td+1&&m.w=='f'&&m.l==0);
+ctx.fcFr='fo';T('sulit arah lain lulus',X.fcCalcX(m,3,now+DAY,false).w==undefined);
+ctx.fcFr='id';const z8=X.fcCalcX(undefined,8,now,false);T('baru r8',z8.t==1&&z8.s==1&&z8.w=='f');
+ctx.GK={g1:1};T('gram r8',!X.sxOk(8,'g1'));ctx.GK={};
+// 8) field ekstra aman: JSON bolak-balik & jadwal lama tetap valid
+T('json',sig(JSON.parse(sig(p)))===sig(p));
+console.log(bad?'ADA GAGAL ('+bad+')':'test_srsx OK');process.exit(bad?1:0);
+
 //#### test_statx.js
 /* v7.119: statx — pencatatan kosakata baru unik, migrasi, deret akumulatif, undo, gabung */
 const fs=require('fs'),vm=require('vm'),path=require('path');
@@ -1986,6 +2033,30 @@ function mk(){const S={o:{},srs:{},nw:{},lg:{},p:{}},TD=20000;
 {const{S,stx,TD}=mk();S.lg[TD]=[10,2];S.lg[TD-1]=[20,2];const p=stx.periodStats(TD-1,TD,{});ck(p.rv==30&&p.act==2&&Math.round(p.acc)==87,'periodStats '+JSON.stringify(p));
  const a=stx.accSeries(3,TD);ck(a.length==3&&a[2].acc==80&&a[1].acc==90,'accSeries');}
 console.log(bad?'GAGAL: '+bad:'statx ok');process.exit(bad?1:0);
+
+//#### test_statx_tab.js
+/* v7.120: Statistik bertab — tab, donut status, grafik grammar, jenis kata, interval per cakupan */
+const fs=require('fs'),vm=require('vm'),path=require('path');
+let bad=0;const ck=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
+const src=fs.readFileSync(path.join(__dirname,'..','docs','js','statx.js'),'utf8');
+const TD=20000,S={o:{},srs:{},nw:{},lg:{},p:{'g1':2,'g2':1,'g3':0}};
+S.srs={'g1':{t:2,i:30},'g2':{t:1,i:0},'v@zh':{t:2,i:5},'w@zh':{t:2,i:100}};
+const ctx={S,GK:{g1:1,g2:1,g3:1,g4:1},lang:k=>k.split('@')[1]||'',fcDay:()=>TD,Date,Math,Object,Array,JSON,console,
+ D:{L:[['zh','Mandarin','#e11d48']],GL:[['zh','Mandarin','',['HSK 1','HSK 2']],['ja','Jepang','',['N5','N4']]],
+  G:[['g1','zh','HSK 1'],['g2','zh','HSK 1'],['g3','zh','HSK 2'],['g4','ja','N5']],C:[['v',"N",'x',{zh:[['a','b','','HSK 1']]}],['w','V','y',{zh:[['a','b','','HSK 1']]}]]},
+ PN:{N:'Kata Benda',V:'Kata Kerja'},lgCol:l=>'#000',lgNm:l=>l,dDate:d=>new Date(d*864e5),dLbl:d=>'d'+d,BL:[],HF:[],ik:(a,b)=>a+'@'+b,window:{},esc:s=>s};
+ctx.window=ctx;vm.createContext(ctx);vm.runInContext(src,ctx);const stx=ctx.stx;
+ck(stx.tab()=='ring','tab awal Ringkasan');
+for(const t of['kosa','gram','anal','ring']){stx.act('sxtab',t);ck(stx.tab()==t,'pindah tab '+t);ck(/aria-selected=true/.test(stx.tabs()),'tab aktif ditandai')}
+ck((stx.tabs().match(/data-a=sxtab/g)||[]).length==4,'4 tab');
+const g=stx.card('gram');ck(!/Gagal memuat/.test(g),'kartu grammar tidak gagal');ck(/Ringkasan grammar/.test(g)&&/Peta level/.test(g)&&/Kematangan/.test(g),'bagian grammar lengkap');
+ck(/50%|75%|25%/.test(g),'persen dikenal ada');
+const pos=stx.card('pos');ck(!/Gagal memuat/.test(pos)&&/Kata Benda/.test(pos)&&/Kata Kerja/.test(pos),'jenis kata');
+const ig=stx.card('ivg'),iv=stx.card('ivl');ck(/interval grammar/.test(ig)&&/interval kosakata/.test(iv),'judul interval per cakupan');
+ck(!/Gagal memuat/.test(ig+iv),'interval tidak gagal');
+const st=stx.status({n:5,l:2,y:3,m:4,sz:0,fc:[1,2,3,0,0,0,9],t30:10,a30:2,total:14});ck(/Status kartu/.test(st)&&(st.match(/class=cl/g)||[]).length==7,'status: donut + 7 hari');
+const e=stx.status({n:0,l:0,y:0,m:0,sz:0,fc:[0,0,0,0,0,0,0],t30:0,a30:0,total:0});ck(/0%/.test(e),'status kosong aman');
+console.log(bad?'GAGAL: '+bad:'statx_tab ok');process.exit(bad?1:0);
 
 //#### test_tagfail.js
 /* B5: uji daftar tag Kelas AI yang gagal masuk (r.fail). Jalankan: node tests/test_tagfail.js */
@@ -2286,27 +2357,3 @@ o.ov={};
 for(const m of['b','l','a']){o.acc=m;for(let i=0;i<1000;i++){const it=all[i%all.length];q=zcMake(it);const b=q.blanks[0];T(b.ok.length>0,'ok kosong '+it.k);for(const c of q.A.all.map(a=>a.c))T(b.opts.includes(c),'opsi hilang');T(new Set(b.opts).size==b.opts.length,'opsi ganda');
  q.sel=[new Set(b.ok)];T(gxScore(q)==3,'skor sempurna');const h=zcRes(q);T(!/undefined|NaN/.test(h),'undefined di hasil '+it.k)}}
 console.log('test_zcl OK',n,'asersi');
-
-//#### test_statx_tab.js
-/* v7.120: Statistik bertab — tab, donut status, grafik grammar, jenis kata, interval per cakupan */
-const fs=require('fs'),vm=require('vm'),path=require('path');
-let bad=0;const ck=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
-const src=fs.readFileSync(path.join(__dirname,'..','docs','js','statx.js'),'utf8');
-const TD=20000,S={o:{},srs:{},nw:{},lg:{},p:{'g1':2,'g2':1,'g3':0}};
-S.srs={'g1':{t:2,i:30},'g2':{t:1,i:0},'v@zh':{t:2,i:5},'w@zh':{t:2,i:100}};
-const ctx={S,GK:{g1:1,g2:1,g3:1,g4:1},lang:k=>k.split('@')[1]||'',fcDay:()=>TD,Date,Math,Object,Array,JSON,console,
- D:{L:[['zh','Mandarin','#e11d48']],GL:[['zh','Mandarin','',['HSK 1','HSK 2']],['ja','Jepang','',['N5','N4']]],
-  G:[['g1','zh','HSK 1'],['g2','zh','HSK 1'],['g3','zh','HSK 2'],['g4','ja','N5']],C:[['v',"N",'x',{zh:[['a','b','','HSK 1']]}],['w','V','y',{zh:[['a','b','','HSK 1']]}]]},
- PN:{N:'Kata Benda',V:'Kata Kerja'},lgCol:l=>'#000',lgNm:l=>l,dDate:d=>new Date(d*864e5),dLbl:d=>'d'+d,BL:[],HF:[],ik:(a,b)=>a+'@'+b,window:{},esc:s=>s};
-ctx.window=ctx;vm.createContext(ctx);vm.runInContext(src,ctx);const stx=ctx.stx;
-ck(stx.tab()=='ring','tab awal Ringkasan');
-for(const t of['kosa','gram','anal','ring']){stx.act('sxtab',t);ck(stx.tab()==t,'pindah tab '+t);ck(/aria-selected=true/.test(stx.tabs()),'tab aktif ditandai')}
-ck((stx.tabs().match(/data-a=sxtab/g)||[]).length==4,'4 tab');
-const g=stx.card('gram');ck(!/Gagal memuat/.test(g),'kartu grammar tidak gagal');ck(/Ringkasan grammar/.test(g)&&/Peta level/.test(g)&&/Kematangan/.test(g),'bagian grammar lengkap');
-ck(/50%|75%|25%/.test(g),'persen dikenal ada');
-const pos=stx.card('pos');ck(!/Gagal memuat/.test(pos)&&/Kata Benda/.test(pos)&&/Kata Kerja/.test(pos),'jenis kata');
-const ig=stx.card('ivg'),iv=stx.card('ivl');ck(/interval grammar/.test(ig)&&/interval kosakata/.test(iv),'judul interval per cakupan');
-ck(!/Gagal memuat/.test(ig+iv),'interval tidak gagal');
-const st=stx.status({n:5,l:2,y:3,m:4,sz:0,fc:[1,2,3,0,0,0,9],t30:10,a30:2,total:14});ck(/Status kartu/.test(st)&&(st.match(/class=cl/g)||[]).length==7,'status: donut + 7 hari');
-const e=stx.status({n:0,l:0,y:0,m:0,sz:0,fc:[0,0,0,0,0,0,0],t30:0,a30:0,total:0});ck(/0%/.test(e),'status kosong aman');
-console.log(bad?'GAGAL: '+bad:'statx_tab ok');process.exit(bad?1:0);

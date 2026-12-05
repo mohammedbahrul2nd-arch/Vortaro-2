@@ -863,11 +863,11 @@ function fcxMask(t,L,ens){t=String(t);const cj=L=='zh'||L=='ja',sp=new Set(),ste
   if(m[1])o+=cj?bl(m[1].length):esc(m[1]);
   else{const w=m[2].toLowerCase(),h=cj?(sp.has(w)||/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(w)):(sp.has(w)||stems.some(s=>w.startsWith(s)));o+=h?bl(w.length):esc(m[2])}}
  return o+esc(t.slice(l))}
-function fcxFront(c,L,es){const m=S.o.fcx||'auto';if(m=='off'||!es)return'';const xs=es.filter(e=>e[4]);if(!xs.length)return'';
+function fcxFront(c,L,es){let m=S.o.fcx||'auto';try{const cs=fcCur&&S.srs[fcCur];if(cs&&cs.cf>0&&m=='auto')m='on'}catch(e){}if(m=='off'||!es)return'';const xs=es.filter(e=>e[4]);if(!xs.length)return'';
  if(m=='auto'&&es.length<2&&!fcxDup(c,L))return'';
  return`<div class=fcx><small>💡 Konteks${xs.length>1?' tiap kata':''}</small>${xs.map(e=>`<div>${xs.length>1?'• ':''}${fcxMask(e[4],L,es)}</div>`).join('')}</div>`}
 const cxRow=v=>{const xs=Object.entries(v).flatMap(([id,es])=>es.filter(e=>e[4]).map(e=>e));return xs.length?`<div class=cxl>${xs.slice(0,2).map(e=>`<span>${esc(e[0])}: ${esc(e[4])}</span>`).join('')}${xs.length>2?'<span>…</span>':''}</div>`:''};
-function fcFront(k){const o=S.o;if(GK[k]||o.fd=='id')return'id';const L=lang(k),v=K[base(k)]&&fcVisE(K[base(k)],k);if(!v||!v[L])return'id';return o.fd=='fo'||Math.random()<.5?L:'id'}
+function fcFront(k){const o=S.o;if(typeof sxFront=='function'){const xw=sxFront(k);if(xw)return xw}if(GK[k]||o.fd=='id')return'id';const L=lang(k),v=K[base(k)]&&fcVisE(K[base(k)],k);if(!v||!v[L])return'id';return o.fd=='fo'||Math.random()<.5?L:'id'}
 function fcOk(k){const c=S.srs[k];if(c&&c.z)return 0;const o=S.o;
  if(GK[k])return o.deck!='v'&&fcGOk(GK[k]);
  const b=K[base(k)],L=lang(k),v=b&&fcVisE(b,k);return!!v&&!!v[L]&&o.deck!='g'&&(!o.sp.length||o.sp.includes(b[1]))}
@@ -910,9 +910,9 @@ function fcSyncAll(){let a=0,b=0;
  for(const k in S.srs){const c=S.srs[k];if(c.t){const v=c.t==2&&c.i>=FC_DONE?2:1;if(S.p[k]!==v){S.p[k]=v;b++}}}
  return[a,b]}
 function fcTag(k){const c=S.srs[k];if(!c||!c.t)return'';if(c.t!=2)return' · belajar';const d=c.d-fcDay(Date.now());return' · ulas '+(d<=0?'hari ini':d==1?'besok':d+' hr')}
-function fcAns(r){const k=fcCur;if(!k||!fcRevd)return;fcQV++;fcRoll();const now=Date.now(),td=fcDay(now),c=S.srs[k],had=c&&c.t;
+function fcAns(r){const k=fcCur;if(!k||!fcRevd)return;if(r>4&&!(typeof sxOk=='function'&&sxOk(r,k)))return;fcQV++;fcRoll();const now=Date.now(),td=fcDay(now),c=S.srs[k],had=c&&c.t;
  fcUn.push({k,c:c?{...c}:undefined,sd:{...S.sd},p:S.p[k],td,lg:S.lg[td]?[...S.lg[td]]:undefined,lx:S.lgl&&S.lgl[td]?JSON.stringify(S.lgl[td]):undefined});if(fcUn.length>30)fcUn.shift();
- const n=fcCalc(c,r,now,true);if(GK[k])gCap(k,n);S.srs[k]=n;buzz(r==1?[16,40,16]:10);if(r==1&&(n.l|0)==lchN())setTimeout(()=>toast('🪨 Kartu bandel: sudah lupa '+n.l+'×. Tekan “🧠 Mnemonik” untuk prompt khusus kartu ini.'),60);
+ const n=typeof fcCalcX=='function'?fcCalcX(c,r,now,true):fcCalc(c,r,now,true);if(GK[k])gCap(k,n);S.srs[k]=n;buzz(r==1?[16,40,16]:10);if(r==1&&(n.l|0)==lchN())setTimeout(()=>toast('🪨 Kartu bandel: sudah lupa '+n.l+'×. Tekan “🧠 Mnemonik” untuk prompt khusus kartu ini.'),60);
  if(!had){S.sd.n++;const lg=GK[k]?GK[k][1]:lang(k),w=S.nw[td]||(S.nw[td]={});w[lg]=(w[lg]|0)+1;for(const d in S.nw)if(+d<td-200)delete S.nw[d];if(!GK[k]&&stx.rec(k,td))fcUn[fcUn.length-1].nv=1}else if(c.t==2)S.sd.r++;
  const L=S.lg[td]||(S.lg[td]=[0,0]);L[0]++;if(r==1)L[1]++;
  /* v7.112: rincian per bahasa + kartu unik per hari (untuk grafik Aktivitas belajar) */
@@ -958,7 +958,7 @@ function fcSet(i,el){const f=i.slice(3),o=S.o;
  else if(f=='lk')o.lk=+el.checked;
  else o[f]=el.value;
  fcCur=null;fcRevd=false}
-function fcInfo(c){const b=fcInfo0(c);return b+(c&&!c.z&&(c.l|0)>=lchN()?' · 🪨 bandel':'')}
+function fcInfo(c){const b=fcInfo0(c)+(typeof sxTag=='function'?sxTag(c):'');return b+(c&&!c.z&&(c.l|0)>=lchN()?' · 🪨 bandel':'')}
 function fcInfo0(c){if(!c||!c.t)return'Baru';if(c.t==1)return'Belajar';if(c.t==3)return'Belajar ulang';return`Ulas · ${c.i} hr · ease ${c.e}%`+(c.l?` · ${c.l}× lupa`:'')}
 /* 7.67: highlight terjemahan Indonesia pada kartu grammar (sama seperti kartu kosakata).
    Arti pola (g[5], mis. "Berpusat pada") dicari di terjemahan dengan pencocok kata Indonesia yang sama (gzvIdSpan, toleran imbuhan). Hanya arti singkat yang dipakai
@@ -1009,7 +1009,7 @@ const fcS=(f,l,op)=>`<label class=fcl><span>${l}</span><select data-i="fc_${f}" 
 function fcSett(){const o=S.o,sz=Object.values(S.srs).filter(c=>c.z).length;
  return dtag('fs')+'<summary>Pengaturan flashcard</summary><div class=card>'+
  fcS('fct','Jenis flashcard (kosakata &amp; grammar)',[['rumpang','Flashcard kalimat rumpang (bila ada kalimat)'],['biasa','Flashcard biasa'],['campur','Campur (acak per kartu)']])+
- fcS('fd','Sisi depan kartu (kosakata)',[['id','Bahasa Indonesia'],['fo','Bahasa asing (acak)'],['mix','Campur Indonesia & asing']])+
+ fcS('fbm','Tombol jawaban',[['x','Lengkap — 8 tombol (+ Hanya arah ini, Sulit arah lain, Pasif, Tertukar)'],['c','Klasik — 4 tombol']])+fcS('fd','Sisi depan kartu (kosakata)',[['id','Bahasa Indonesia'],['fo','Bahasa asing (acak)'],['mix','Campur Indonesia & asing']])+
  fcN('nl','Kartu baru per hari',0,9999)+fcN('rl','Maks. ulasan per hari',0,9999)+fcN('xn','Tambahan kartu baru saat target selesai (per ketukan)',1,200)+fcN('xr','Tambahan ulasan saat target selesai (per ketukan)',1,500)+
  fcS('ord','Urutan kartu baru',[['seq','Berurutan'],['rand','Acak']])+
  fcS('no','Kartu baru vs ulasan',[['after','Baru setelah ulasan'],['before','Baru sebelum ulasan'],['mix','Campur']])+
@@ -1051,8 +1051,8 @@ function fcView(){const q=fcQ(),o=S.o,now=Date.now();
  let h=fcHero(q,nn,rr)+`<div class=fcc><span class=k1><b>${nn}</b><small>Baru</small></span><span class=k2><b>${ln}</b><small>Belajar</small></span><span class=k3><b>${rr}</b><small>Ulas</small></span></div>`;
  if(fcCur){const k=fcCur,c=S.srs[k],g=GK[k],rev=fcRevd;
   const hd=g?`${LN[g[1]]||'Jerman'} ${g[2]} · Grammar`:PN[K[base(k)][1]]+' · '+(LN[lang(k)]||'')+(()=>{try{const v=fcVisE(K[base(k)],k),e=v&&v[lang(k)]&&v[lang(k)][0];return e&&e[3]?' '+e[3]:''}catch(x){return''}})();
-  h+=`<div class="card fcard"${rev?'':' data-a=fcshow'}><div class=hd><span>${esc(hd)}</span><span class=${c&&c.t?(c.t==2?'k3':'k2'):'k1'}>${fcInfo(c)}</span></div><div class=fcf>${fcBody(k,rev)}</div>${rev&&typeof aiMarkHtml=='function'?aiMarkHtml(k):''}</div>`;
-  h+=rev?`<div class=dock><div class=fcb>${[1,2,3,4].map(r=>{const n=fcCalc(c,r,now,false);return`<button class="fb fb${r}" data-a=fcans data-v=${r}>${['Lagi','Sulit','Baik','Mudah'][r-1]}<small>${n.t==2?fcFmtD(n.i):fcFmt(n.d-now)}</small></button>`}).join('')}</div></div>`:'<div class=dock><button class=pri data-a=fcshow>Tampilkan jawaban</button></div>';
+  h+=`<div class="card fcard"${rev?'':' data-a=fcshow'}><div class=hd><span>${esc(hd)}</span><span class=${c&&c.t?(c.t==2?'k3':'k2'):'k1'}>${fcInfo(c)}</span></div>${typeof sxNote=='function'?sxNote(k):''}<div class=fcf>${fcBody(k,rev)}</div>${rev&&typeof aiMarkHtml=='function'?aiMarkHtml(k):''}</div>`;
+  h+=rev?(typeof sxBtns=='function'?sxBtns(c,k,g,now):`<div class=dock><div class=fcb>${[1,2,3,4].map(r=>{const n=fcCalc(c,r,now,false);return`<button class="fb fb${r}" data-a=fcans data-v=${r}>${['Lagi','Sulit','Baik','Mudah'][r-1]}<small>${n.t==2?fcFmtD(n.i):fcFmt(n.d-now)}</small></button>`}).join('')}</div></div>`):'<div class=dock><button class=pri data-a=fcshow>Tampilkan jawaban</button></div>';
   h+=`<div class=fct><button data-a=fcundo${fcUn.length?'':' disabled'}>Urungkan</button><button data-a=fcsusp data-k="${esc(k)}">Tangguhkan</button>${aiBtn(k,'Kelas AI')}${isLch(k)?`<button class=on data-ai=leech data-k="${esc(k)}">🧠 Mnemonik</button>`:''}${S.lib.some(t=>t.L==(g?g[1]:lang(k)))?`<button data-a=libfind data-k="${esc(k)}">📚 Teks</button>`:''}<button class="${S.ed[g?'g':'v'][g?k:base(k)]?'on':''}" data-a=edit data-k="${esc(g?k:base(k))}" data-v=${g?'g':'v'}>✎ ${S.ed[g?'g':'v'][g?k:base(k)]?'Diedit':'Edit'}</button>${c&&c.t?`<button data-a=fcforget data-k="${esc(k)}">Reset kartu</button>`:''}${(()=>{try{const n=(S.lib.length||S.sl.length)?gmExamples(k,10).n:0;return n?`<button data-a=fcxuntagall data-k="${esc(k)}" title="Lepas semua tag kalimat yang berkaitan dengan kartu ini (kalimat tetap di Pustaka)">🏷✕ Lepas tag kalimat (${n})</button>`:''}catch(e){return''}})()}</div>`}
  else{h+=fcDone(q,nn,rr);fcCelebrate(q,nn,rr)}
  return lkBar()+fcDeckBar()+fcFilt()+h}
@@ -1068,7 +1068,7 @@ document.addEventListener('keydown',e=>{if(tab!='fc'||document.getElementById('e
  if(k=='z'||k=='Z'){fcUndo();go=1}
  else if(fcCur&&!fcRevd&&(k==' '||k=='Enter')){fcRevd=true;fcAuto();go=1}
  else if(fcCur&&fcRevd&&(k==' '||k=='Enter')){fcAns(3);go=1}
- else if(fcCur&&fcRevd&&/^[1-4]$/.test(k)){fcAns(+k);go=1}
+ else if(fcCur&&fcRevd&&/^[1-8]$/.test(k)){fcAns(+k);go=1}
  if(go){e.preventDefault();save();render()}});
 setInterval(()=>{if(tab=='fc'&&!fcCur&&fcWait&&fcWait<=Date.now()+12e5&&!document.hidden)render()},15000);
 

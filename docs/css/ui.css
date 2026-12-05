@@ -488,3 +488,9 @@ body.n2off .navk::after{content:"";display:inline-block;width:8px;height:8px;bor
 .lbi{padding:14px}
 .lbi .fct{margin:10px 0 0}
 @media(max-width:340px){.lbseg button b{font-size:.62rem}}
+/* 7.121 — tombol jawaban 7 kondisi (srsx.js) */
+.fsxc{font-size:.72rem;opacity:.75;text-align:center;margin:8px 0 4px;font-weight:600}
+.fcb.fsx{grid-template-columns:repeat(var(--n,3),1fr);gap:8px}
+.fcb.fsx button{min-height:54px;font-size:.78rem;line-height:1.1;padding:6px 2px}
+.fb5{background:linear-gradient(135deg,#14b8a6,#0d9488)}.fb8{background:linear-gradient(135deg,#38bdf8,#0369a1)}.fb6{background:linear-gradient(135deg,#a855f7,#7e22ce)}.fb7{background:linear-gradient(135deg,#ec4899,#be185d)}
+.fsxn{margin:6px 0 0;padding:6px 10px;border-radius:12px;font-size:.8rem;line-height:1.35;background:rgba(99,102,241,.13)}

@@ -24,6 +24,7 @@
 <script src="js/campur.js"></script>
 <script src="js/daftar.js"></script>
 <script src="js/statx.js"></script>
+<script src="js/srsx.js"></script>
 <script src="js/vr-store.js"></script>
 <script>/* muat data dari IndexedDB dulu (migrasi otomatis dari localStorage), baru jalankan aplikasi */
 VRS.boot(typeof SK!='undefined'?SK:undefined).then(()=>{const s=document.createElement('script');s.src='js/app.js';s.onerror=()=>vrFatal(new Error('app.js gagal dimuat (jaringan/cache)'));document.body.appendChild(s)}).catch(vrFatal)</script>
