@@ -1,0 +1,753 @@
+﻿bahasa,kosakata,level_dihapus,id_kartu_dihapus,bacaan_dihapus,level_dipertahankan,id_kartu_dipertahankan
+de,allein,A2,O:sendiri,,A1,A:sendiri
+de,ander-,A2,O:lain,,A1,A:lain
+de,ausgehen,B1,V:pergi,,A2,V:pergi jalan-jalan
+de,aussehen,A2,V:tampak,,A1,V:kelihatan
+de,ausziehen,B1,V:melepas pakaian,,A1,V:melepas
+de,beginnen,B1,V:mulai,,A1,V:dimulai
+de,bei,A2,O:di,,A1,O:di dekat
+de,beide,A2,A:kedua,,A1,O:kedua
+de,beraten,B1,V:memberi nasihat,,A2,V:menasehati
+de,berichten,B1,V:melapor,,A2,V:melaporkan
+de,beschreiben,B1,V:mendeskripsikan,,A2,V:menggambarkan
+de,besonders,B1,O:khususnya,,A2,O:khusus
+de,bestehen,B1,V:terdiri dari,,A2,V:lulus
+de,bestätigen,B1,V:mengkonfirmasi,,A2,V:mengonfirmasi
+de,bleiben,A2,V:tetap,,A1,V:tinggal
+de,brauchen,A2,V:butuh,,A1,V:membutuhkan
+de,braun,B1,A:cokelat,,A2,A:coklat
+de,böse,A2,A:jahat,,A1,A:marah
+de,da,A2,O:ada,,A1,O:di sana
+de,das Fach,B1,N:rak,,A2,N:raket
+de,das Flugzeug,B1,N:pesawat,,A1,N:pesawat terbang
+de,das Gericht,B1,N:pengadilan,,A2,N:makanan
+de,das Gewicht,B1,N:berat,,A1,N:berat badan
+de,das Heft,B1,N:buku tulis,,A2,N:buku catatan
+de,das Mittel,B1,N:obat,,A2,N:alat
+de,das Mädchen,A2,N:gadis,,A1,N:anak perempuan
+de,das Reis,A2,N:nasi,,A1,N:beras
+de,das Taschengeld,B1,N:uang saku,,A2,N:uang jajan
+de,das Verkehrsmittel,B1,N:alat angkut,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:angkutan,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:bus,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:kendaraan,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:kenderaan,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:mobilitas,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:moda transportasi,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:penerbangan,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:sarana angkut,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:sarana transportasi,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:transport,,A2,N:alat transportasi
+de,das Verkehrsmittel,B1,N:transportasi umum,,A2,N:alat transportasi
+de,der Anruf,A2,N:panggilan,,A1,N:panggilan telepon
+de,der Anrufbeantworter,A2,N:mesin penjawab,,A1,N:penjawab telepon
+de,der Ausweis,A2,N:kartu identitas,,A1,N:identitas
+de,der Blick,B1,N:pandangan,,A1,N:pemandangan
+de,der Chef,A2,N:bos,,A1,N:atasan
+de,der Direktor,B1,N:direktur,,A2,N:kepala sekolah
+de,der Eintritt,A2,N:tiket masuk,,A1,N:masuk
+de,der Fernseher,B1,N:televisi,,A2,N:tv
+de,der Mitarbeiter,B1,N:rekan kerja,,A2,N:karyawan
+de,der Punkt,B1,N:titik,,A2,N:poin
+de,der Schalter,B1,N:sakelar,,A1,N:loket
+de,der Schinken,B1,N:ham,,A1,N:daging asap
+de,der Schüler,B1,N:murid,,A1,N:siswa
+de,der Service,B1,N:pelayanan,,A2,N:layanan
+de,der Sport,A2,O:olahraga,,A1,N:olahraga
+de,der Stiefel,B1,N:sepatu boot,,A2,N:sepatu boots
+de,der Tipp,B1,N:tip,,A2,N:tips
+de,der Titel,B1,N:gelar,,A2,N:judul
+de,der Tourist,B1,N:turis,,A2,N:wisatawan
+de,der Verein,B1,N:asosiasi,,A1,N:klub
+de,der Verein,B1,N:himpunan,,A1,N:klub
+de,der Verein,B1,N:kelompok,,A1,N:klub
+de,der Verein,B1,N:klub olahraga,,A1,N:klub
+de,der Verein,B1,N:organisasi,,A1,N:klub
+de,der Verein,B1,N:paguyuban,,A1,N:klub
+de,der Verein,B1,N:perkumpulan,,A1,N:klub
+de,der Verein,B1,N:serikat,,A1,N:klub
+de,der Verein,B1,N:tim,,A1,N:klub
+de,der Verkehr,B1,N:aktivitas,,A2,N:lalu lintas
+de,der Verkehr,B1,N:angkutan,,A2,N:lalu lintas
+de,der Verkehr,B1,N:kemacetan,,A2,N:lalu lintas
+de,der Verkehr,B1,N:kendaraan,,A2,N:lalu lintas
+de,der Verkehr,B1,N:kesibukan,,A2,N:lalu lintas
+de,der Verkehr,B1,N:lalu orang,,A2,N:lalu lintas
+de,der Verkehr,B1,N:perjalanan,,A2,N:lalu lintas
+de,der Verkehr,B1,N:transportasi,,A2,N:lalu lintas
+de,der Verkehr,B1,N:volume,,A2,N:lalu lintas
+de,der Verkäufer,B1,N:juru jual,,A1,N:penjual
+de,der Verkäufer,B1,N:marketing,,A1,N:penjual
+de,der Verkäufer,B1,N:pedagang,,A1,N:penjual
+de,der Verkäufer,B1,N:pelayan toko,,A1,N:penjual
+de,der Verkäufer,B1,N:penjaga toko,,A1,N:penjual
+de,der Verkäufer,B1,N:penjual keliling,,A1,N:penjual
+de,der Verkäufer,B1,N:sales,,A1,N:penjual
+de,der Verkäufer,B1,N:tukang jual,,A1,N:penjual
+de,der Wunsch,B1,N:harapan,,A2,N:keinginan
+de,die Ausbildung,B1,N:pendidikan,,A2,N:pelatihan
+de,die Bank,B1,N:bangku,,A1,N:bank
+de,die Dusche,A2,N:pancuran,,A1,N:pancuran mandi
+de,die Geschichte,B1,N:sejarah,,A2,N:cerita;O:sejarah
+de,die Hausaufgabe,A2,N:pr,,A1,N:pekerjaan rumah
+de,die Kunst,B1,N:seni,,A2,O:seni
+de,die Lösung,A2,N:solusi,,A1,N:jalan keluar
+de,die Nudel,B1,N:mi,,A2,N:mie
+de,die Ordnung,A2,N:ketertiban,,A1,N:aturan
+de,die Praxis,B1,N:praktek,,A1,N:praktik dokter
+de,die Reinigung,B1,N:pembersihan,,A2,N:pencucian kering
+de,die Religion,B1,N:agama,,A2,O:agama
+de,die Sache,B1,N:hal,,A2,N:barang
+de,die Speisekarte,B1,N:menu,,A1,N:menu makanan
+de,die Tablette,B1,N:tablet,,A2,N:pil
+de,die Tante,B1,N:tante,,A2,N:bibi
+de,die Tasche,B1,N:kantong,,A1,N:tas
+de,die Uhr,B1,N:jam tangan,,A1,N:jam
+de,die Unterkunft,B1,N:tempat tinggal sementara,,A2,N:tempat menginap
+de,dort,B1,O:di sana,,A1,O:sana
+de,erzählen,B1,V:bercerita,,A1,V:menceritakan
+de,fehlen,B1,V:kurang,,A1,V:absen
+de,ganz,B1,O:seluruh,,A2,A:seluruhnya
+de,geboren,A2,A:lahir,,A1,A:dilahirkan
+de,gefallen,B1,V:suka,,A1,V:menyenangkan
+de,gegen,A2,O:melawan,,A1,O:terhadap
+de,gerade,A2,O:tepat,,A1,A:tegak lurus
+de,gerade,B1,O:lurus,,A1,A:tegak lurus
+de,geschieden,B1,A:bercerai,,A2,A:cerai
+de,grillen,B1,V:membakar,,A1,V:memanggang
+de,gut,B1,O:baik,,A1,A:baik
+de,haben,B1,V:memiliki,,A1,V:mempunyai
+de,kennen,B1,V:mengenal,,A1,V:kenal
+de,klug,B1,A:pandai,,A2,A:pintar
+de,kontrollieren,B1,V:mengontrol,,A2,V:memeriksa
+de,kosten,B1,V:memakan biaya,,A1,V:berharga
+de,kosten,B1,V:mencicipi,,A1,V:berharga
+de,leider,B1,O:sayang sekali,,A1,O:sayangnya
+de,man,A2,O:orang-orang,,A1,O:orang
+de,merken,B1,V:menyadari,,A2,V:mengingat
+de,mindestens,B1,O:setidaknya,,A2,O:minimal
+de,natürlich,B1,A:alami,,A2,O:tentu saja
+de,nebenan,B1,O:di sebelah sana,,A2,O:di sebelah rumah
+de,nett,B1,A:baik,,A2,A:baik hati
+de,niemand,B1,O:tidak seorang pun,,A2,O:tidak ada seorangpun
+de,nirgends,B1,O:tidak di mana pun,,A2,O:tidak di mana-mana
+de,plötzlich,B1,A:tiba-tiba,,A2,O:tiba-tiba
+de,raten,B1,V:menasehati,,A2,V:menebak
+de,rechnen,B1,V:berhitung,,A2,V:menghitung
+de,reiten,B1,V:menunggang kuda,,A2,V:naik kuda
+de,reservieren,B1,V:memesan,,A2,V:memesan tempat
+de,riechen,A2,V:mencium bau,,A1,V:mencium
+de,schade,B1,A:sayang,,A2,O:sayang
+de,schimpfen,B1,V:marah,,A2,V:memarahi
+de,sein,B1,V:adalah,,A1,V:ada
+de,sich kümmern,B1,V:mengurus,,A1,V:merawat
+de,sich umziehen,B1,V:berganti pakaian,,A2,V:berganti baju
+de,sich verletzen,B1,V:melukai,,A2,V:melukai diri
+de,sich vorstellen,B1,V:memperkenalkan,,A1,V:memperkenalkan diri
+de,sicher,B1,A:aman,,A2,A:pasti
+de,sonst,B1,O:selain itu,,A2,O:jika tidak
+de,spazieren gehen,B1,V:berjalan-jalan,,A2,V:jalan-jalan
+de,speichern,B1,V:menyimpan,,A2,V:menyimpan data
+de,sportlich,B1,A:sportif,,A2,A:sporty
+de,stellen,A2,V:meletakkan,,A1,V:menaruh
+de,stellen,B1,V:menempatkan,,A1,V:menaruh
+de,streng,B1,A:ketat,,A2,A:tegas
+de,studieren,B1,V:belajar,,A1,V:kuliah
+de,telefonieren,A2,V:menelpon,,A1,V:menelepon
+de,total,B1,A:total,,A2,A:sangat
+de,umsteigen,B1,V:pindah,,A2,V:pindah kendaraan
+de,unten,B1,O:bawah,,A1,O:di bawah
+de,unternehmen,B1,V:melakukan,,A2,V:melakukan kegiatan
+de,verdienen,B1,V:berpenghasilan,,A1,V:menghasilkan
+de,verdienen,B1,V:dapat,,A1,V:menghasilkan
+de,verdienen,B1,V:gaji,,A1,V:menghasilkan
+de,verdienen,B1,V:jerih payah,,A1,V:menghasilkan
+de,verdienen,B1,V:layak,,A1,V:menghasilkan
+de,verdienen,B1,V:layak mendapat,,A1,V:menghasilkan
+de,verdienen,B1,V:memperoleh,,A1,V:menghasilkan
+de,verdienen,B1,V:mendapat penghasilan,,A1,V:menghasilkan
+de,verdienen,B1,V:mendapatkan gaji,,A1,V:menghasilkan
+de,verdienen,B1,V:mendapatkan penghasilan,,A1,V:menghasilkan
+de,verdienen,B1,V:menghasilkan uang,,A1,V:menghasilkan
+de,verdienen,B1,V:profit,,A1,V:menghasilkan
+de,verdienen,B1,V:upah,,A1,V:menghasilkan
+de,verdienen,B1,V:upah kerja,,A1,V:menghasilkan
+de,vereinbaren,B1,V:berjanji,,A2,V:menyepakati
+de,vereinbaren,B1,V:bersepakat,,A2,V:menyepakati
+de,vereinbaren,B1,V:kesepakatan,,A2,V:menyepakati
+de,vereinbaren,B1,V:kompak,,A2,V:menyepakati
+de,vereinbaren,B1,V:konsensus,,A2,V:menyepakati
+de,vereinbaren,B1,V:kontrak,,A2,V:menyepakati
+de,vereinbaren,B1,V:menentukan bersama,,A2,V:menyepakati
+de,vereinbaren,B1,V:mengadakan perjanjian,,A2,V:menyepakati
+de,vereinbaren,B1,V:mengatur,,A2,V:menyepakati
+de,vereinbaren,B1,V:mengesahkan,,A2,V:menyepakati
+de,vereinbaren,B1,V:menyetujui,,A2,V:menyepakati
+de,vereinbaren,B1,V:rencanakan,,A2,V:menyepakati
+de,vereinbaren,B1,V:sepakat,,A2,V:menyepakati
+de,vereinbaren,B1,V:setuju,,A2,V:menyepakati
+de,vergessen,B1,V:alpa,,A2,V:lupa
+de,vergessen,B1,V:ingat,,A2,V:lupa
+de,vergessen,B1,V:lupa diri,,A2,V:lupa
+de,vergessen,B1,V:luput,,A2,V:lupa
+de,vergessen,B1,V:melupakan,,A2,V:lupa
+de,vergessen,B1,V:sia-sia,,A2,V:lupa
+de,vergessen,B1,V:terlupa,,A2,V:lupa
+de,vergessen,B1,V:tertinggal,,A2,V:lupa
+de,vergessen,B1,V:tidak ingat,,A2,V:lupa
+de,vergleichen,B1,V:bandingkan,,A2,V:membandingkan
+de,vergleichen,B1,V:bedakan,,A2,V:membandingkan
+de,vergleichen,B1,V:contoh,,A2,V:membandingkan
+de,vergleichen,B1,V:imbangi,,A2,V:membandingkan
+de,vergleichen,B1,V:memperbandingkan,,A2,V:membandingkan
+de,vergleichen,B1,V:menyamakan,,A2,V:membandingkan
+de,vergleichen,B1,V:mirip,,A2,V:membandingkan
+de,vergleichen,B1,V:persaingan,,A2,V:membandingkan
+de,vergleichen,B1,V:persandingan,,A2,V:membandingkan
+de,vergleichen,B1,V:setara,,A2,V:membandingkan
+de,verheiratet,B1,A:beristri,,A1,A:menikah
+de,verheiratet,B1,A:berkeluarga,,A1,A:menikah
+de,verheiratet,B1,A:bersuami,,A1,A:menikah
+de,verheiratet,B1,A:berumah tangga,,A1,A:menikah
+de,verheiratet,B1,A:hidup bersama,,A1,A:menikah
+de,verheiratet,B1,A:kawin,,A1,A:menikah
+de,verheiratet,B1,A:nikah,,A1,A:menikah
+de,verheiratet,B1,A:pasangan,,A1,A:menikah
+de,verkaufen,B1,V:belanja,,A1,V:menjual
+de,verkaufen,B1,V:beli,,A1,V:menjual
+de,verkaufen,B1,V:bisnis,,A1,V:menjual
+de,verkaufen,B1,V:jual,,A1,V:menjual
+de,verkaufen,B1,V:jual beli,,A1,V:menjual
+de,verkaufen,B1,V:jualan,,A1,V:menjual
+de,verkaufen,B1,V:lelang,,A1,V:menjual
+de,verkaufen,B1,V:melepas,,A1,V:menjual
+de,verkaufen,B1,V:perdagangan,,A1,V:menjual
+de,verpassen,B1,V:terlewatkan,,A2,V:ketinggalan
+de,verschieden,B1,A:berbeda-beda,,A2,A:berbeda
+de,vorgestern,B1,O:kemarin dulu,,A2,O:kemarin lusa
+de,wandern,B1,V:mendaki gunung,,A1,V:mendaki
+de,weiblich,B1,A:wanita,,A1,A:perempuan
+de,weiter,B1,O:lebih lanjut,,A1,O:terus
+de,wirklich,B1,O:benar-benar,,A2,O:sungguh
+de,wunderbar,B1,A:indah,,A1,A:luar biasa
+de,zusammen,B1,O:bersama,,A1,O:bersama-sama
+de,überweisen,B1,V:mentransfer,,A1,V:transfer
+ja,あらゆる,N2,O:segenap~ segala,arayuru,N3,O:segala~ semua
+ja,ある,N2,O:suatu~ sesuatu,aru,N5,V:ada
+ja,いよいよ,N2,O:sudah saatnya~ tidak lama lagi~ semakin,iyo-iyo,N3,O:akhirnya~ semakin
+ja,うろうろ,N2,O:mondar-mandir,uro-uro,N3,O:jalan mondar-mandir
+ja,きっかけ,N2,N:alasan semula~ motivasi asal,kikkake,N3,N:kesempatan~ pemicu
+ja,きつい,N2,A:ketat~ sempit~ keras,kitsui,N3,A:kencang~ kuat~ melelahkan
+ja,ぎっしり,N2,O:penuh sesak~ padat,gisshiri,N3,O:penuh sesak
+ja,くたびれる,N2,V:letih~ lelah~ penat,kutabireru,N3,V:kelelahan
+ja,くだらない,N2,A:tidak bermutu~ sepele,kudaranai,N3,A:tidak berguna~ bodoh
+ja,くどい,N2,A:bertele-tele~ panjang lebar,kudoi,N3,A:bertele-tele~ menjengkelkan
+ja,こっそり,N2,O:secara diam-diam~ perlahan-lahan,kossori,N3,O:diam-diam
+ja,この間,N2,N:tempo hari,kono aida,N3,O:kemarin lusa~ beberapa hari lalu
+ja,これから,N2,O:selanjutnya~ mulai sekarang,korekara,N4,O:mulai sekarang
+ja,さっさと,N2,O:dengan cepat,sassa to,N3,O:dengan cepat~ lekas
+ja,ざっと,N2,O:sambil lalu~ kira-kira~ cepat,zatto,N3,O:kira-kira~ sekilas
+ja,しかし,N2,O:tapi,shikashi,N5,O:namun
+ja,しっぽ,N2,N:ekor~ buntut,shippo,N3,N:ekor
+ja,しつこい,N2,A:membandel~ bersikeras~ ngotot,shitsukoi,N3,A:bandel~ persisten
+ja,しまう,N2,V:tuntas~ kejadian yg tak dikehendaki,shimau,N3,V:menyimpan~ salah laku
+ja,しゃがむ,N2,V:berjongkok,shagamu,N3,V:jongkok
+ja,すっと,N2,O:lega~ ringan dan cepat~ tegak lurus,sutto,N4,O:lurus
+ja,ずらす,N2,V:menggeser~ mengalihkan~ memindahkan,zurasu,N3,V:menggeser
+ja,ずるい,N2,A:licik~ curang~ tidak jujur,zurui,N3,A:curang
+ja,ずれる,N2,V:bergeser~ beralih~ pindah,zureru,N3,V:bergeser
+ja,せっせと,N2,O:dengan tekun,sesse to,N3,O:rajin
+ja,ぜひ,N2,O:biar bagaimanapun~ benar-benar,zehi,N4,O:tolong
+ja,そそっかしい,N2,A:ceroboh~ lengah,sosokkashii,N3,A:ceroboh
+ja,そそっかしい,N2,A:ceroboh~ lengah~ gegabah,sosokkashii,N3,A:ceroboh
+ja,それに,N2,O:lalu~ lantas~ segera saja,soreni,N4,O:selain itu
+ja,たっぷり,N2,O:banyak sekali,tappuri,N3,O:banyak~ penuh
+ja,たまに,N2,O:kadang-kadang~ sekali-sekali,tama ni,N4,O:kadang-kadang
+ja,だが,N2,O:tapi~ hanya saja,daga,N3,O:tetapi~ namun
+ja,だって,N2,O:karena~ habisnya,datte,N3,O:tapi~ karena
+ja,だらしない,N2,A:ceroboh~ berantakan,darashinai,N3,A:tidak rapi~ ceroboh
+ja,だらしない,N2,A:ceroboh~ tidak teratur,darashinai,N3,A:tidak rapi~ ceroboh
+ja,ちゃんと,N2,O:teratur~ rapi~ selayaknya,chanto,N3,O:dengan benar~ rapi
+ja,できるだけ,N2,O:sebisa mungkin,dekiru dake,N4,O:sebisanya
+ja,とっくに,N2,O:sudah sejak tadi~ jauh sebelumnya,tokku ni,N3,O:sudah lama
+ja,とんでもない,N2,A:tidak masuk akal,tondemonai,N3,A:tidak mungkin~ tidak masuk akal
+ja,どうせ,N2,O:toh~ bagaimanapun juga~ memang,douse,N3,O:bagaimanapun juga
+ja,どきどき,N2,O:berdebar-debar~ deg-degan,doki-doki,N3,O:degupan jantung
+ja,どっと,N2,O:bersama-sama sekaligus,dotto,N3,O:berbondong-bondong
+ja,のろのろ,N2,O:lamban~ berat,noro-noro,N3,O:lamban~ pelan-pelan
+ja,ふざける,N2,V:bergurau~ berkelakar,fuzakeru,N3,V:bercanda~ main-main
+ja,ふと,N2,O:kebetulan~ tidak disangka-sangka,futo,N3,O:tanpa sengaja~ tiba-tiba
+ja,ぶつかる,N2,V:membentur~ menabrak,butsukaru,N3,V:menabrak
+ja,やがて,N2,O:tidak lama lagi,yagate,N3,O:tak lama lagi~ akhirnya
+ja,アイスクリーム,N2,N:es krim,aisukurimu,N3,N:es krim
+ja,アクセント,N2,N:aksen,akusento,N3,N:aksen~ tekanan kata
+ja,エレベーター,N2,N:lift~ elevator,erebētā,N5,N:elevator
+ja,オーバー,N2,N:baju dingin~ berlebihan,ōbā,N3,N:berlebihan~ mantel
+ja,カバー,N2,N:sampul~ sarung,kabā,N3,N:sampul~ menutupi
+ja,カロリー,N2,N:kalori,karorī,N3,N:kalori
+ja,カーブ,N2,N:garis lengkung~ tikungan,kābu,N3,N:belokan~ kurva
+ja,ケーキ,N2,N:kue keik,kēki,N4,N:kue
+ja,ケース,N2,N:kasus~ kotak,kēsu,N3,N:kasus~ kotak
+ja,コンクリート,N2,N:beton,konkurīto,N3,N:beton
+ja,コース,N2,N:jalur~ kursus,kōsu,N3,N:jalur~ kursus
+ja,コーチ,N2,N:pelatih,kōchi,N3,N:pelatih
+ja,コード,N2,N:kode,kōdo,N3,N:kode~ kabel
+ja,ゴール,N2,N:gawang~ tujuan,gōru,N3,N:garis finish~ gawang
+ja,サイン,N2,N:tanda~ tanda tangan,sain,N3,N:tanda tangan~ tanda
+ja,サンプル,N2,N:contoh~ sampel,sanpuru,N3,N:sampel
+ja,サークル,N2,N:perkumpulan~ kelompok,sakuru,N3,N:lingkaran~ klub kegiatan
+ja,サービス,N2,N:pelayanan~ servis,sābisu,N3,N:layanan~ pelayanan
+ja,シリーズ,N2,N:rangkaian~ seri,shirīzu,N3,N:seri
+ja,スキー,N2,N:ski,suki,N3,N:ski
+ja,スタイル,N2,N:gaya~ model,sutairu,N3,N:gaya~ postur
+ja,ストップ,N2,N:berhenti~ stop,sutoppu,N3,N:berhenti
+ja,センター,N2,N:pusat~ sentra,sentā,N3,N:pusat
+ja,ダイヤ,N2,N:bagan~ skema,daiya,N3,N:berlian~ jadwal
+ja,ダイヤグラム,N2,N:bagan~ skema,daiyaguramu,N3,N:diagram
+ja,デモ,N2,N:demo,demo,N3,N:demonstrasi
+ja,トップ,N2,N:teratas~ tertinggi,toppu,N3,N:puncak~ atas
+ja,ノート,N2,N:buku catatan~ notes,nōto,N5,N:buku tulis
+ja,パス,N2,N:tiket~ lulus~ lewat,pasu,N3,N:pas~ jalur
+ja,パターン,N2,N:pola~ bentuk,patān,N3,N:pola
+ja,フリー,N2,A:bebas,furī,N3,N:gratis~ bebas
+ja,プログラム,N2,N:acara~ program,puroguramu,N3,N:program
+ja,ベテラン,N2,N:kawakan~ berpengalaman,beteran,N3,N:veteran~ berpengalaman
+ja,ボーナス,N2,N:bonus~ tambahan upah,bōnasu,N3,N:bonus
+ja,ボールペン,N2,N:bolpen,bōrupen,N5,N:pulpen
+ja,マスター,N2,N:majikan~ jenjang s2,masutā,N3,N:pemilik~ menguasai
+ja,メモ,N2,N:memo,memo,N3,N:catatan
+ja,モデル,N2,N:peragawati~ contoh,moderu,N3,N:model
+ja,リズム,N2,N:irama~ ritme,rizumu,N3,N:irama
+ja,レクリエーション,N2,N:rekreasi,rekuriēshon,N3,N:rekreasi
+ja,レジャー,N2,N:waktu luang~ rekreasi,rejyā,N3,N:hiburan~ leisure
+ja,一定,N2,N:pasti~ tetap~ tentu,ittei,N3,N:tetap~ pasti
+ja,一層,N2,O:lebih banyak lagi,issou,N3,O:lebih lagi
+ja,一度に,N2,O:sekaligus,ichido ni,N3,O:sekaligus
+ja,一方,N2,N:satu sisi,ippou,N3,N:satu pihak~ sementara itu
+ja,一昨年,N2,N:2 tahun yang lalu,ototoshi,N5,N:tahun kemarin
+ja,一昨日,N2,N:2 hari yang lalu,ototoi,N5,N:kemarin lusa
+ja,一段と,N2,O:jauh melebihi,ichidan to,N3,O:lebih~ bertambah
+ja,一致,N2,N:sama~ sepakat~ serasi,icchi,N3,N:cocok~ sepakat
+ja,一般,N2,N:umum~ biasa,ippan,N3,N:umum
+ja,上がる,N2,V:naik~ ke atas~ mulai,agaru,N3,V:naik~ selesai
+ja,上げる,N2,V:naik~ ke atas,ageru,N5,V:memberi
+ja,下げる,N2,V:menurunkan,sageru,N4,V:menurunkan
+ja,不自由,N2,A:tidak bebas~ tidak praktis,fujiyuu,N3,A:tidak bebas~ susah
+ja,中間,N2,N:pertengahan~ antara,chuukan,N3,N:tengah~ perantara
+ja,丸,N2,N:tanda bulatan~ tanda betul o,maru,N3,N:lingkaran~ bulat
+ja,主人,N2,N:suami~ tuan rumah~ kepala keluarga,shujin,N3,N:suami~ tuan
+ja,主張,N2,N:desakan~ tuntutan~ pernyataan~ usulan,shuchou,N3,N:pendapat~ argumen
+ja,主義,N2,N:azas~ prinsip~ faham,shugi,N3,N:prinsip~ isme
+ja,予備,N2,N:persiapan~ cadangan,yobi,N3,N:cadangan
+ja,予測,N2,N:perkiraan~ dugaan~ prediksi,yosoku,N3,N:prediksi
+ja,事情,N2,N:urusan~ keadaan~ situasi,jijyou,N3,N:keadaan~ situasi
+ja,交差点,N2,N:persimpangan jalan,kousaten,N5,N:persimpangan
+ja,交替,N2,N:pergantian~ pertukaran~ giliran,koutai,N3,N:penggantian~ shift
+ja,人事,N2,N:urusan kepegawaian,jinji,N3,N:urusan kepegawaian~ urusan manusia
+ja,人間,N2,N:manusia~ insan,ningen,N3,N:manusia
+ja,今度,N2,O:nanti~ lain kali,kondo,N4,N:kali ini
+ja,今後,N2,O:selanjutnya~ mulai sekarang,kon'go,N3,N:dari sekarang~ masa depan
+ja,付属,N2,N:afiliasi~ bagian dari,fuzoku,N3,N:terlampir~ aksesori
+ja,代理,N2,N:wakil~ wali~ pengganti,dairi,N3,N:perwakilan~ wakil
+ja,企業,N2,N:korporasi,KIGYOU,N3,N:perusahaan
+ja,低下,N2,N:penurunan~ kemerosotan,teika,N3,N:penurunan
+ja,何とか,N2,O:mohon kiranya~ dengan segala upaya,nanto ka,N3,O:entah bagaimana~ sesuatu
+ja,何となく,N2,O:samar-samar~ tidak jelas,nanto naku,N3,O:entah mengapa~ samar-samar
+ja,余所,N2,N:orang lain~ lainnya~ pengabaian,yoso,N3,N:tempat lain
+ja,余裕,N2,N:kelebihan~ luang~ longgar,yoyuu,N3,N:kelonggaran~ sisa waktu
+ja,作業,N2,N:pekerjaan~ pengoperasian,sagyou,N3,N:pekerjaan~ tugas
+ja,供給,N2,N:suplai~ penyaluran persediaan,kyoukyuu,N3,N:pasokan~ penyediaan
+ja,便,N2,N:kemudahan~ fasilitas,ben,N3,N:penerbangan~ surat
+ja,保証,N2,N:jaminan~ garansi,hoshou,N3,N:jaminan
+ja,信号,N2,N:lampu lalu-lintas,shin'gou,N3,N:lampu lalu lintas
+ja,信用,N2,N:kepercayaan~ keyakinan,shin'you,N3,N:kepercayaan
+ja,修正,N2,N:pembetulan~ koreksi~ revisi,shuusei,N3,N:koreksi~ revisi
+ja,候補,N2,N:calon~ kandidat,kouho,N3,N:kandidat
+ja,停止,N2,N:pemberhentian~ penyetopan,teishi,N3,N:berhenti
+ja,偶々,N2,O:kebetulan~ tidak sengaja,tama-tama,N3,O:kebetulan
+ja,傾く,N2,V:miring~ condong~ cenderung,katamuku,N3,V:miring~ condong
+ja,傾向,N2,N:kecenderungan~ tendensi,keikou,N3,N:kecenderungan
+ja,優しい,N2,A:ramah~ lemah-lembut,yasashii,N4,A:baik hati
+ja,儲かる,N2,V:menguntungkan,moukaru,N3,V:untung
+ja,元,N2,N:asal~ sumber~ awal,moto,N3,N:asal~ sumber
+ja,元日,N2,N:tanggal 1 januari,ganjitsu,N3,N:tahun baru
+ja,先日,N2,N:tempo hari,senjitsu,N3,O:beberapa hari lalu
+ja,全て,N2,O:semuanya~ seluruhnya,subete,N3,N:semua
+ja,全力,N2,N:sekuat tenaga,zenryoku,N3,N:kekuatan penuh
+ja,全身,N2,N:seluruh tubuh,zenshin,N3,N:seluruh badan
+ja,公害,N2,N:polusi~ gangguan lingkungan,kougai,N3,N:polusi
+ja,典型,N2,N:ciri khas yang mewakili,tenkei,N3,N:tipe~ contoh khas
+ja,冷たい,N2,A:dingin~ tidak berperasaan,tsumetai,N5,A:dingin
+ja,処理,N2,N:pengaturan~ pengelolaan~ penanganan,shori,N3,N:pengolahan~ penyelesaian
+ja,出す,N2,V:keluar,dasu,N5,V:mengeluarkan
+ja,分,N2,N:bagian~ porsi~ tugas,bun,N3,N:menit~ bagian
+ja,分析,N2,N:penganalisaan,bunseki,N3,N:analisis
+ja,分野,N2,N:bidang~ area,bun'ya,N3,N:bidang~ lapangan
+ja,判断,N2,N:pertimbangan~ keputusan~ ketetapan,handan,N3,N:penilaian~ keputusan
+ja,利益,N2,N:keuntungan~ laba,rieki,N3,N:keuntungan
+ja,制作,N2,N:buatan~ produksi~ hasil karya,seisaku,N3,N:penciptaan
+ja,制度,N2,N:sistem~ struktur organisasi,seido,N3,N:sistem
+ja,制限,N2,N:pembatasan,seigen,N3,N:batasan
+ja,剥がす,N2,V:mengelupaskan,hagasu,N3,V:mengupas~ melepas
+ja,割と,N2,O:termasuk~ terhitung,wari to,N3,O:lumayan~ agak
+ja,割引,N2,N:potongan harga~ diskon,waribiki,N3,N:diskon
+ja,加える,N2,V:menambahkan~ menggabung,kuwaeru,N3,V:menambahkan
+ja,加速,N2,N:peningkatan kecepatan~ akselerasi,kasoku,N3,N:akselerasi~ percepatan
+ja,努める,N2,V:berusaha~ berikhtiar,tsutomeru,N3,V:berusaha keras
+ja,務める,N2,V:berdinas~ bertugas~ bekerja,tsutomeru,N3,V:menjabat~ melayani
+ja,勝負,N2,N:menang-kalah~ pertandingan,shoubu,N3,N:pertandingan
+ja,募集,N2,N:perekrutan~ penerimaan,boshuu,N3,N:penerimaan~ pengumpulan
+ja,勢い,N2,N:daya~ kekuatan~ tenaga,ikioi,N3,N:semangat~ momentum
+ja,勤める,N2,V:bekerja~ bertugas,tsutomeru,N5,V:bekerja
+ja,勤める,N2,V:menjabat~ berperan,tsutomeru,N5,V:bekerja
+ja,匂う,N2,V:beraroma~ berbau,niou,N3,V:berbau wangi
+ja,化学,N2,N:ilmu kimia,kagaku,N3,N:kimia
+ja,半ば,N2,N:pertengahan,nakaba,N3,N:setengah~ tengah
+ja,単に,N2,O:semata-mata hanya,tan ni,N3,O:hanya~ semata-mata
+ja,占める,N2,V:mencakup~ menempati,shimeru,N3,V:menguasai~ menempati
+ja,去年,N2,N:tahun lalu,kyonen,N5,N:tahun lalu
+ja,収入,N2,N:penghasilan~ pendapatan~ pemasukan,shuunyuu,N3,N:penghasilan
+ja,収穫,N2,N:panen,shuukaku,N3,N:hasil panen
+ja,取り入れる,N2,V:menerapkan~ memanen,tori'ireru,N3,V:mengadopsi
+ja,取る,N2,V:mengambil~ memilih,toru,N5,V:mengambil
+ja,台風,N2,N:taifun,taifuu,N4,N:badai
+ja,台風,N2,N:taifun~ angin topan,taifuu,N4,N:badai
+ja,合う,N2,V:saling bergantian,au,N4,V:cocok
+ja,合わせる,N2,V:menyatukan~ memastikan,awaseru,N3,V:menyesuaikan~ menggabungkan
+ja,同様,N2,O:serupa~ sama,douyou,N3,A:sama~ serupa
+ja,吸収,N2,N:penyerapan~ absorpsi,kyuushuu,N3,N:penyerapan
+ja,呆れる,N2,V:tercengang~ heran,akireru,N3,V:terkejut~ tercengang
+ja,周辺,N2,N:sekitar~ sekeliling~ lingkungan,shuuhen,N3,N:sekitar~ sekitarnya
+ja,咲く,N2,V:mekar~ berkembang,saku,N5,V:mekar
+ja,品,N2,N:martabat~ barang~ benda,hin,N3,N:barang~ kualitas
+ja,噴火,N2,N:letusan~ ledakan,funka,N3,N:letusan
+ja,四つ角,N2,N:perempatan jalan,yotsukado,N3,N:persimpangan
+ja,回る,N2,V:berputar~ berkeliling~ sampai giliran,mawaru,N4,V:berputar
+ja,回答,N2,N:jawaban pertanyaan,kaitou,N3,N:jawaban~ tanggapan
+ja,土地,N2,N:tanah~ daerah,tochi,N3,N:tanah
+ja,地位,N2,N:kedudukan~ posisi~ status~ jabatan,chii,N3,N:kedudukan~ status
+ja,基準,N2,N:patokan~ ukuran~ standar,kijyun,N3,N:standar
+ja,基礎,N2,N:dasar~ fondasi~ landasan,kiso,N3,N:dasar~ fondasi
+ja,場,N2,N:tempat~ ruang,ba,N3,N:tempat~ kesempatan
+ja,塞がる,N2,V:tersumbat~ terisi penuh,fusagaru,N3,V:tersumbat~ penuh
+ja,塞ぐ,N2,V:menyumbat~ tertekan,fusagu,N3,V:menyumbat
+ja,増大,N2,N:penambahan~ peningkatan~ pembesaran,zoudai,N3,N:pembesaran
+ja,墨,N2,N:tinta hitam~ tinta china,sumi,N3,N:tinta
+ja,売り切れる,N2,V:habis terjual,urikireru,N3,V:terjual habis
+ja,売れる,N2,V:laku~ laris~ bisa dijual,ureru,N3,V:laku terjual
+ja,夏休み,N2,N:liburan musim panas,natsu yasumi,N5,N:liburan musim panas
+ja,外科,N2,N:ilmu kedokteran bedah,geka,N3,N:bedah
+ja,多少,N2,O:sedikit banyak,tashou,N3,N:lebih kurang~ sedikit
+ja,大した,N2,O:sangat luar biasa,taishita,N3,O:sangat~ luar biasa
+ja,夫婦,N2,N:pasangan suami istri,fuufu,N3,N:suami istri
+ja,奪う,N2,V:merampas~ merebut,ubau,N3,V:merampas
+ja,姿,N2,N:sosok~ figur~ bentuk perawakan,sugata,N3,N:penampilan~ sosok
+ja,姿勢,N2,N:sikap~ perawakan~ postur tubuh,shisei,N3,N:sikap~ postur
+ja,存在,N2,N:keberadaan~ eksistensi,sonzai,N3,N:keberadaan
+ja,安定,N2,N:kestabilan~ kemantapan,antei,N3,N:stabil
+ja,定価,N2,N:harga pas,teika,N3,N:harga tetap
+ja,実に,N2,O:sungguh-sungguh,jitsu ni,N3,O:sungguh~ sangat
+ja,害,N2,N:kerusakan~ kerugian,gai,N3,N:kerugian~ bahaya
+ja,家事,N2,N:pekerjaan rumah tangga,kaji,N3,N:pekerjaan rumah
+ja,寝る,N2,V:tidur,neru,N5,V:tidur
+ja,対立,N2,N:pertentangan~ perlawanan~ konfrontasi,tairitsu,N3,N:oposisi~ konflik
+ja,対策,N2,N:tindakan~ langkah,taisaku,N3,N:langkah~ strategi
+ja,寿命,N2,N:batas usia kehidupan,jumyou,N3,N:umur harapan hidup
+ja,専攻,N2,N:fakultas~ jurusan~ spesialisasi,senkou,N3,N:jurusan
+ja,将来,N2,N:masa depan~ kelak,shourai,N4,N:masa depan
+ja,尊敬,N2,N:hormat~ respek,sonkei,N3,N:hormat
+ja,尊重,N2,N:hormat~ respek,sonchou,N3,N:menghargai
+ja,少々,N2,O:agak~ sedikit,shoushou,N3,O:sedikit~ sebentar
+ja,尖る,N2,V:runcing~ tajam,togaru,N3,V:meruncing
+ja,届く,N2,V:mencapai~ sampai,todoku,N3,V:sampai
+ja,屋上,N2,N:atap bagian atas~ rooftop,okujyou,N4,N:atap gedung
+ja,崩れる,N2,V:runtuh~ berantakan,kuzureru,N3,V:runtuh~ hancur
+ja,工夫,N2,N:upaya~ usaha~ akal~ cara,kufuu,N3,N:akal~ usaha
+ja,差別,N2,N:perbedaan~ diskriminasi,sabetsu,N3,N:diskriminasi
+ja,常に,N2,O:selalu~ biasanya,tsune ni,N3,O:selalu
+ja,常識,N2,N:akal,joushiki,N3,N:akal sehat
+ja,平日,N2,N:hari kerja~ hari biasa,heijitsu,N3,N:hari kerja
+ja,年代,N2,N:orde~ zaman~ generasi~ masa,nendai,N3,N:era~ dekade~ usia
+ja,延期,N2,N:penundaan~ penangguhan,enki,N3,N:penundaan
+ja,延長,N2,N:perpanjangan waktu~ sambungan,enchou,N3,N:perpanjangan
+ja,建築,N2,N:bangunan~ arsitektur,kenchiku,N3,N:arsitektur
+ja,当てはまる,N2,V:berlaku~ sesuai,atehamaru,N3,V:cocok~ berlaku
+ja,当日,N2,O:hari tersebut,toujitsu,N3,N:hari itu
+ja,当時,N2,O:masa itu~ saat itu,touji,N3,N:waktu itu
+ja,形式,N2,N:bentuk~ tampilan~ formalitas,keishiki,N3,N:format~ bentuk
+ja,役割,N2,N:pembagian peran,yakuwari,N3,N:tugas~ peran
+ja,徐々に,N2,O:sedikit demi sedikit~ perlahan-lahan,jyojyo ni,N3,O:perlahan-lahan
+ja,徹底,N2,N:tuntas~ tandas,tettei,N3,N:menyeluruh
+ja,必ずしも,N2,O:tidak selalu~ tidak pasti harus,kanarazushimo,N3,O:belum tentu
+ja,応じる,N2,V:menjawab~ memenuhi~ menyesuaikan,oujiru,N3,V:merespons
+ja,応用,N2,N:penggunaan~ aplikasi,ouyou,N3,N:aplikasi
+ja,怠ける,N2,V:bermalas-malasan,namakeru,N3,V:malas
+ja,性能,N2,N:daya guna~ efisiensi~ kemampuan,seinou,N3,N:performa
+ja,意思,N2,N:kemauan~ tekad,ishi,N3,N:niat~ kehendak
+ja,意義,N2,N:arti~ makna~ nilai,igi,N3,N:arti~ makna
+ja,意識,N2,N:kesadaran~ kewaspadaan,ishiki,N3,N:kesadaran
+ja,感情,N2,N:perasaan~ emosi,kanjou,N3,N:emosi~ perasaan
+ja,憎らしい,N2,A:menjengkelkan~ menyebalkan,nikurashii,N3,A:membenci~ menjengkelkan
+ja,成立,N2,N:pembentukan~ realisasi~ pengesahan,seiritsu,N3,N:terbentuk
+ja,戻る,N2,V:kembali~ balik,modoru,N4,V:kembali
+ja,手続き,N2,N:prosedur~ tata cara,tetsuzuki,N3,N:prosedur
+ja,才能,N2,N:bakat~ kemampuan,sainou,N3,N:bakat
+ja,批評,N2,N:penilaian~ komentar~ kritik,hihyou,N3,N:kritik
+ja,承知,N2,N:pengertian~ persetujuan~ pengakuan,shouchi,N4,N:mengerti
+ja,投票,N2,N:pemberian suara,touhyou,N3,N:pemungutan suara
+ja,抱える,N2,V:mencapai~ sampai,kakaeru,N3,V:memeluk~ memikul
+ja,抵抗,N2,N:perlawanan~ pertahanan,teikou,N3,N:perlawanan
+ja,担当,N2,N:tanggung-jawab~ tugas,tantou,N3,N:penanggung jawab
+ja,招く,N2,V:mengundang~ mengajak,maneku,N3,V:mengundang
+ja,拡大,N2,N:perbesaran~ perluasan~ pertambahan,kakudai,N3,N:pembesaran~ perluasan
+ja,括弧,N2,N:tanda kurung [] { },kakko,N3,N:tanda kurung
+ja,指す,N2,V:menunjuk~ bermain ~ melapor,sasu,N5,V:menunjuk
+ja,挟む,N2,V:menjepit~ menggunting,hasamu,N3,V:menjepit
+ja,振り向く,N2,V:menengok~ berpaling,furimuku,N3,V:menengok
+ja,推薦,N2,N:rekomendasi~ pencalonan,suisen,N3,N:rekomendasi
+ja,描く,N2,V:melukis~ menggambar,egaku,N3,V:menggambar~ melukis
+ja,提出,N2,N:pengajuan~ penyerahan,teishutsu,N3,N:penyerahan
+ja,援助,N2,N:bantuan~ pertolongan,enjyo,N3,N:bantuan
+ja,摩擦,N2,N:pergesekan~ konflik~ friksi,masatsu,N3,N:gesekan
+ja,操作,N2,N:pengoperasian~ cara menjalankan,sousa,N3,N:pengoperasian
+ja,支える,N2,V:menyangga~ menopang,sasaeru,N3,V:menopang~ mendukung
+ja,支出,N2,N:pengeluaran~ pembelanjaan,shishutsu,N3,N:pengeluaran
+ja,支度,N2,N:beriap-siap~ berpakaian,shitaku,N4,N:persiapan
+ja,改善,N2,N:perbaikan untuk kemajuan,kaizen,N3,N:perbaikan
+ja,改正,N2,N:revisi~ perbaikan~ amandemen,kaisei,N3,N:revisi~ perbaikan
+ja,改造,N2,N:perubahan bentuk,kaizou,N3,N:modifikasi~ renovasi
+ja,攻める,N2,V:menyerang~ menyerbu,semeru,N3,V:menyerang
+ja,救う,N2,V:menolong~ menyelamatkan,sukuu,N3,V:menyelamatkan
+ja,散らかす,N2,V:memberantaki,chirakasu,N3,V:membuat berantakan
+ja,敬う,N2,V:menghormati~ memuja~ memuliakan,uyamau,N3,V:menghormati
+ja,数学,N2,N:ilmu pasti~ matematika,suugaku,N4,N:matematika
+ja,敵,N2,N:musuh~ lawan,teki,N3,N:musuh
+ja,敷く,N2,V:membentang~ menggelar,shiku,N3,V:memasang~ menghamparkan
+ja,文学,N2,N:kesusasteraan,bun'gaku,N4,N:sastra
+ja,斜め,N2,N:kemiringan~ kecenderungan~ condong,naname,N3,A:miring~ serong
+ja,方向,N2,N:arah~ jurusan,houkou,N3,N:arah
+ja,方針,N2,N:kebijaksanaan~ haluan,houshin,N3,N:kebijakan~ pedoman
+ja,日中,N2,N:siang hari,nicchuu,N3,N:siang hari~ siang bolong
+ja,日付,N2,N:tanggal,hizuke,N3,N:tanggal
+ja,日常,N2,N:kesehari-harian,nichijyou,N3,N:kehidupan sehari-hari
+ja,明るい,N2,A:cerah,akarui,N5,A:terang
+ja,明日,N4,N:besok,Asu,N5,N:besok
+ja,時期,N2,N:masa~ waktu~ kesempatan,jiki,N3,N:periode~ musim
+ja,普及,N2,N:kelaziman~ kepopuleran~ penyebar-luasan,fukyuu,N3,N:penyebaran
+ja,普段,N2,O:biasanya~ umumnya,fudan,N3,O:biasanya~ sehari-hari
+ja,景気,N2,N:keadaan pasar~ aktivitas bisnis,keiki,N3,N:perekonomian~ kondisi usaha
+ja,晴れ,N2,N:cuaca cerah,hare,N5,N:cuaca cerah
+ja,暗い,N2,A:murung~ sendu~ gelap,kurai,N5,A:gelap
+ja,暮らし,N2,N:kehidupan,kurashi,N3,N:kehidupan~ mata pencaharian
+ja,暮れる,N2,V:berakhir~ berlalu,kureru,N4,V:menjadi gelap
+ja,曇り,N2,N:berawan,kumori,N5,N:mendung
+ja,期待,N2,N:harapan~ dambaan,kitai,N3,N:harapan
+ja,期限,N2,N:batas waktu~ masa berlaku,kigen,N3,N:batas waktu
+ja,本来,N2,O:sebenarnya~ semestinya~ sepantasnya,honrai,N3,O:asalnya~ sebenarnya
+ja,材料,N2,N:bahan~ material,zairyou,N3,N:bahan~ materi
+ja,果たして,N2,O:sudah diduga~ memang sesungguhnya,hatashite,N3,O:benarkah~ sungguh
+ja,果実,N2,N:buah buahan,kajitsu,N3,N:buah-buahan
+ja,果物,N2,N:buah buahan,kudamono,N5,N:buah-buahan
+ja,枝,N2,N:dahan~ ranting~ cabang,eda,N4,N:cabang
+ja,栓,N2,N:sumbat~ tutup botol,sen,N3,N:gabus~ keran
+ja,案,N2,N:usulan~ saran,an,N3,N:rencana~ ide
+ja,桜,N2,N:sakura,sakura,N3,N:bunga sakura
+ja,梅雨,N2,N:musim hujan di awal musim panas,bai'u,N3,N:musim hujan
+ja,検討,N2,N:pertimbangan~ peninjauan,kentou,N3,N:pertimbangan~ pembahasan
+ja,構成,N2,N:struktur~ kerangka~ susunan~ komposisi,kousei,N3,N:konstitusi~ komposisi
+ja,様子,N2,N:keadaan~ kelihatannya,yousu,N3,N:keadaan~ situasi
+ja,標準,N2,N:patokan~ norma~ standar,hyoujyun,N3,N:standar
+ja,欠ける,N2,V:kurang~ hilang~ somplak,kakeru,N3,V:pecah~ kurang
+ja,欠陥,N2,N:cacat~ kekurangan~ kelemahan,kekkan,N3,N:cacat~ kekurangan
+ja,歓迎,N2,N:penyambutan~ selamat datang,kan'gei,N3,N:penyambutan~ sambutan
+ja,止す,N2,V:menghentikan langkah or 止める 止す is old form or とす let's assume 止める was intended or 止す i will use menghentikan for 止す if that matches the list sequence ),tosu,N3,V:menghentikan
+ja,気分,N2,N:perasaan~ keadaan kesehatan,kibun,N4,N:perasaan
+ja,気配,N2,N:tanda~ indikasi,kehai,N3,N:tanda-tanda~ suasana
+ja,求める,N2,V:memohon~ membutuhkan~ mencari,motomeru,N3,V:mencari~ meminta
+ja,汚染,N2,N:polusi~ pencemaran,osen,N3,N:pencemaran
+ja,決める,N2,V:menetapkan~ memutuskan,kimeru,N4,V:memutuskan
+ja,注ぐ,N2,V:menuangkan~ mencurahkan,sosogu,N3,V:menuangkan
+ja,浮く,N2,V:mengapung~ terapung,uku,N3,V:mengapung
+ja,浸ける,N2,V:merendamkan~ mencocolkan,tsukeru,N3,V:merendam
+ja,消しゴム,N2,N:penghapus,keshigomu,N4,N:penghapus
+ja,混乱,N2,N:kekacauan~ kesemerawutan~ kekalutan,konran,N3,N:kekacauan~ bingung
+ja,湧く,N2,V:memancarkan~ menyemburkan,waku,N3,V:muncul
+ja,溜まる,N2,V:menimbun~ menabung~ menyimpan,tamaru,N3,V:menumpuk
+ja,滞在,N2,N:tinggal~ menetap,taizai,N3,N:tinggal
+ja,漁業,N2,N:industri perikanan,gyogyou,N3,N:perikanan
+ja,潜る,N2,V:menyusup~ menyelam,moguru,N3,V:menyelam~ menyusup
+ja,潰す,N2,V:menghancurkan~ melumat~ merusak,tsubusu,N3,V:menghancurkan
+ja,潰れる,N2,V:hancur~ lumat~ rusak~ bangkrut,tsubureru,N3,V:hancur~ rugi
+ja,火事,N2,N:bencana kebakaran,kaji,N4,N:kebakaran
+ja,火災,N2,N:bencana kebakaran,kasai,N3,N:kebakaran
+ja,点,N2,N:titik,ten,N4,N:titik
+ja,無料,N2,N:gratis~ cuma-cuma,muryou,N3,N:gratis
+ja,無視,N2,N:pengabaian~ tidak peduli,mushi,N3,N:mengabaikan
+ja,煙い,N2,A:berasap~ menyesakkan,kemui,N3,A:asap~ pengap
+ja,煩い,N2,A:bising~ ribut~ bawel,urusai,N5,A:berisik
+ja,爆発,N2,N:ledakan~ letusan,bakuhatsu,N3,N:ledakan
+ja,爪,N2,N:cakar~ kuku,tsume,N3,N:kuku
+ja,状況,N2,N:keadaan~ situasi~ kondisi,jyoukyou,N3,N:situasi
+ja,独立,N2,N:kemerdekaan~ kemandirian,dokuritsu,N3,N:kemerdekaan
+ja,現場,N2,N:lokasi kejadian~ lapangan,genba,N3,N:lokasi~ tempat kejadian
+ja,現実,N2,N:kenyataan~ realitas,genjitsu,N3,N:kenyataan
+ja,理想,N2,N:idaman~ ideal~ muluk,risou,N3,N:ideal~ cita-cita
+ja,生える,N2,V:tumbuh~ hidup,haeru,N3,V:tumbuh
+ja,生活,N2,N:kehidupan,seikatsu,N4,N:hidup
+ja,産地,N2,N:daerah penghasil,sanchi,N3,N:daerah produksi
+ja,用途,N2,N:kegunaan~ cara penggunaan,youto,N3,N:kegunaan
+ja,略す,N2,V:menyingkat~ mempersingkat,ryakusu,N3,V:menyingkat~ menghilangkan
+ja,疑問,N2,N:pertanyaan~ teka-teki~ keragu-raguan,gimon,N3,N:keraguan~ pertanyaan
+ja,発展,N2,N:pengembangan~ perluasan,hatten,N3,N:perkembangan~ kemajuan
+ja,登場,N2,N:kemunculan~ penampilan,toujyou,N3,N:kemunculan
+ja,監督,N2,N:pengawas~ sutradara,kantoku,N3,N:sutradara~ pelatih~ supervisor
+ja,直す,N2,V:memperbaiki,naosu,N4,V:memperbaiki
+ja,直ちに,N2,O:secepatnya~ langsung,tadachi ni,N3,O:langsung~ segera
+ja,直に,N2,O:secara langsung tanpa perantara,jika ni,N3,O:langsung~ tatap muka
+ja,相当,N2,O:cukup~ lumayan,soutou,N3,O:cukup~ setara
+ja,省く,N2,V:meniadakan~ menghemat,habuku,N3,V:mengurangi~ menghemat
+ja,着く,N2,V:sampai~ tiba,tsuku,N5,V:tiba
+ja,睨む,N2,V:membelalak~ melotot~ menatap tajam,niramu,N3,V:melotot~ menatap tajam
+ja,矛盾,N2,N:tidak selaras~ kontradiksi,mujyun,N3,N:kontradiksi
+ja,砕ける,N2,V:pecah~ hancur,kudakeru,N3,V:hancur
+ja,示す,N2,V:menunjukkan~ mempertunjukkan,shimesu,N3,V:menunjukkan
+ja,礼,N2,N:pemberian hormat~ ucapan terima kasih,rei,N3,N:ucapan terima kasih~ busana
+ja,科学,N2,N:ilmu sains,kagaku,N4,N:sains
+ja,移動,N2,N:perpindahan~ pergeseran,idou,N3,N:perpindahan
+ja,程度,N2,N:derajat~ tingkatan,teido,N3,N:tingkat~ derajat
+ja,空,N2,N:kosong~ pura-pura~ palsu,kara,N5,N:langit
+ja,突く,N2,V:menusuk~ menikam~ menyerang,tsuku,N3,V:menusuk~ mendorong
+ja,立場,N2,N:posisi~ kedudukan~ sudut pandang,tachiba,N3,N:sudut pandang~ posisi
+ja,端,N2,N:ujung~ sisi~ tepi~ pinggir,hashi,N3,N:tepi~ ujung
+ja,筆,N2,N:kuas untuk menulis,fude,N3,N:kuas tulis
+ja,筋,N2,N:otot~ urat~ alur~ jalur~ logika,suji,N3,N:otot~ urat~ garis
+ja,算盤,N2,N:simpoa~ abaku,soroban,N3,N:sempoa
+ja,管理,N2,N:pengelolaan~ pengaturan~ pengawasan,kanri,N3,N:manajemen~ pengelolaan
+ja,精神,N2,N:kejiwaan~ rohani~ mental~ spiritual,seishin,N3,N:semangat~ jiwa
+ja,納得,N2,N:perasaan bisa mengerti,nattoku,N3,N:mengerti~ setuju
+ja,終える,N2,V:menyelesaikan,oeru,N3,V:mengakhiri
+ja,組む,N2,V:menggabungkan~ membentuk,kumu,N3,V:menyusun~ merangkai
+ja,組織,N2,N:organisasi~ struktur~ susunan,soshiki,N3,N:organisasi
+ja,組織,N2,N:struktur organisasi,SOSHIKI,N3,N:organisasi
+ja,給料,N2,N:gaji~ upah,kyuuryou,N3,N:gaji
+ja,統一,N2,N:penyeragaman~ penyatuan,tou'itsu,N3,N:persatuan
+ja,絵,N2,N:lukisan~ gambar,e,N5,N:gambar
+ja,絵画,N2,N:lukisan~ gambar,kaiga,N3,N:lukisan
+ja,絶えず,N2,O:tidak putus-putusnya~ tanpa henti,taezu,N3,O:terus-menerus
+ja,維持,N2,N:pertahanan~ pemeliharaan,iji,N3,N:pemeliharaan
+ja,編む,N2,V:merajut~ menganyam,amu,N3,V:merajut
+ja,縮める,N2,V:menyusutkan~ menciutkan,chijimeru,N3,V:memendekkan
+ja,縮小,N2,N:pengecilan~ penyusutan~ pengurangan,shukushou,N3,N:penyusutan
+ja,義務,N2,N:tugas~ kewajiban,gimu,N3,N:kewajiban
+ja,育児,N2,N:merawat anak,ikuji,N3,N:pengasuhan anak
+ja,能力,N2,N:kemampuan~ kapasitas,nouryoku,N3,N:kemampuan
+ja,脅かす,N2,V:mengancam~ menakut-nakuti,odokasu,N3,V:mengancam~ menakuti
+ja,臨時,N2,N:sementara~ temporer~ tambahan khusus,rinji,N3,A:sementara~ luar biasa
+ja,至急,N2,O:sangat mendesak~ darurat,shikyuu,N3,N:segera~ mendesak
+ja,苦労,N2,N:jerih-payah~ kerja keras,kurou,N3,N:kesusahan~ kerja keras
+ja,苦情,N2,N:keluhan~ pengaduan,kujyou,N3,N:keluhan
+ja,萎む,N2,V:layu~ menciut,shibomu,N3,V:layu
+ja,行事,N2,N:upacara~ perayaan,gyouji,N3,N:acara~ kegiatan
+ja,行儀,N2,N:tata krama~ tata cara~ perilaku,gyougi,N3,N:perilaku~ etika
+ja,行動,N2,N:tindakan~ perbuatan~ tingkah laku,koudou,N3,N:tindakan
+ja,行方,N2,N:arah,yukue,N3,N:keberadaan~ arah
+ja,衝突,N2,N:tabrakan~ benturan,shoutotsu,N3,N:tabrakan~ konflik
+ja,表,N2,N:daftar~ jadwal,hyou,N4,N:depan
+ja,製造,N2,N:produksi~ pembuatan,seizou,N3,N:manufaktur
+ja,見当,N2,N:perkiraan~ dugaan~ maksud~ tujuan,kentou,N3,N:perkiraan~ arah
+ja,観測,N2,N:pengamatan~ observasi,kansoku,N3,N:observasi~ pengamatan
+ja,触る,N2,V:menyentuh~ meraba,sawaru,N4,V:menyentuh
+ja,触れる,N2,V:menyentuh~ mengusap,fureru,N3,V:menyentuh
+ja,記憶,N2,N:daya ingat~ memori,kioku,N3,N:ingatan~ memori
+ja,設備,N2,N:perlengkapan~ fasilitas,setsubi,N3,N:fasilitas
+ja,設計,N2,N:desain~ perancangan,sekkei,N3,N:desain~ rancangan
+ja,許可,N2,N:izin~ persetujuan,kyoka,N3,N:izin
+ja,評価,N2,N:penilaian~ evaluasi~ taksiran,hyouka,N3,N:penilaian
+ja,評判,N2,N:reputasi~ nama baik,hyouban,N3,N:reputasi~ rumor
+ja,認める,N2,V:mengakui~ meyakini,mitomeru,N3,V:mengakui~ mengakui
+ja,語る,N2,V:bercerita,kataru,N3,V:menceritakan
+ja,説,N2,N:pendapat~ teori~ kabar angin,setsu,N3,N:teori~ pendapat
+ja,読書,N2,N:baca buku,dokusho,N3,N:membaca buku
+ja,調整,N2,N:penyesuaian~ penyetelan,chousei,N3,N:penyesuaian
+ja,請求,N2,N:permintaan~ permohonan,seikyuu,N3,N:tagihan~ klaim
+ja,諺,N2,N:pepatah~ peri bahasa,kotowaza,N3,N:pepatah
+ja,謙遜,N2,N:kerendahan hati,kenson,N3,N:rendah hati
+ja,費用,N2,N:biaya~ pengeluaran~ ongkos,hiyou,N3,N:biaya
+ja,起きる,N2,V:bangun tidur,okiru,N5,V:bangun
+ja,超過,N2,N:kelebihan~ ekstra~ melampaui,chouka,N3,N:kelebihan
+ja,足す,N2,V:menghentikan langkah,tasu,N4,V:menambah
+ja,跡,N2,N:bekas~ tanda~ noda~ jejak,ato,N3,N:jejak~ bekas
+ja,辛い,N2,A:menyiksa~ menyakitkan~ menderita,tsurai,N5,A:pedas
+ja,農業,N2,N:industri pertanian~ agraria,nougyou,N3,N:pertanian
+ja,込む,N2,V:masuk~ ke dalam,komu,N4,V:ramai
+ja,迎える,N2,V:menjemput~ menyambut,mukaeru,N4,V:menjemput
+ja,迫る,N2,V:mendesak~ mendekat,semaru,N3,V:mendekat~ mendesak
+ja,述べる,N2,V:menguraikan~ mengutarakan,noberu,N3,V:menyatakan~ menjelaskan
+ja,追う,N2,V:mengejar~ mengikuti,ou,N3,V:mengejar
+ja,退く,N2,V:menyingkir~ ke pinggir,doku,N3,V:menyingkir
+ja,退ける,N2,V:menyingkirkan~ meminggirkan,dokeru,N3,V:menyingkirkan
+ja,逃げる,N2,V:melarikan diri,nigeru,N4,V:lari
+ja,通り,N2,N:jalanan,toori,N3,N:jalan~ cara
+ja,通過,N2,N:lewat~ lintas,tsuuka,N3,N:melewati
+ja,連続,N2,N:beruntun~ bersambung,renzoku,N3,N:kesinambungan~ berturut-turut
+ja,逸れる,N2,V:menyimpang~ meleset,soreru,N3,V:menyimpang~ tersesat
+ja,運,N2,N:pasib~ peruntungan,un,N3,N:keberuntungan
+ja,選択,N2,N:pemilihan~ seleksi,sentaku,N3,N:pilihan
+ja,避ける,N2,V:menghindar~ mengelak,sakeru,N3,V:menghindari
+ja,避ける,N2,V:menghindar~ mengelak~ menjauhkan duri,yokeru,N3,V:menghindari
+ja,部長,N2,N:general manager,buchou,N4,N:kepala departemen
+ja,重体,N2,N:sakit berat~ keadaan kritis,jyuutai,N3,N:kondisi kritis
+ja,鉛筆,N2,N:pensil,enpitsu,N5,N:pensil
+ja,長所,N2,N:keunggulan~ kelebihan~ kebolehan,chousho,N3,N:kelebihan
+ja,長男,N2,N:putra sulung,chounan,N3,N:anak laki-laki sulung
+ja,門,N2,N:pintu gerbang,mon,N5,N:pintu gerbang
+ja,開く,N2,V:terbuka~ mekar,hiraku,N5,V:terbuka
+ja,開く,N4,V:membuka,Hiraku,N5,V:terbuka
+ja,開放,N2,N:keterbukaan,kaihou,N3,N:membuka
+ja,間,N2,N:saat~ ruang~ jarak~ waktu,ma,N4,N:ruang
+ja,関わる,N2,V:berhubungan dengan,kakawaru,N3,V:berkaitan~ terlibat
+ja,関心,N2,N:kepedulian~ ketertarikan~ perhatian,kanshin,N3,N:ketertarikan
+ja,関連,N2,N:kaitan~ hubungan~ sangkut paut,kanren,N3,N:hubungan~ keterkaitan
+ja,降り出す,N2,V:mulai turun,ori dasu,N4,V:mulai turun
+ja,限度,N2,N:batasan~ limit,gendo,N3,N:batas kemampuan
+ja,限界,N2,N:batas akhir,genkai,N3,N:batas
+ja,除く,N2,V:kecuali~ mengabaikan~ meniadakan,nozoku,N3,V:menghapus~ mengecualikan
+ja,障害,N2,N:kendala~ cacat~ hambatan~ rintangan,shougai,N3,N:hambatan~ cacat
+ja,集中,N2,N:konsentrasi~ pemusatan perhatian,shuuchuu,N3,N:konsentrasi
+ja,雰囲気,N2,N:suasana~ atmosfir,fun'iki,N3,N:suasana
+ja,震える,N2,V:gemetar~ menggigil,furueru,N3,V:gemetar
+ja,面,N2,N:muka~ sisi~ segi~ aspek~ topeng,men,N3,N:muka~ permukaan
+ja,頂点,N2,N:titik puncak~ klimaks,chouten,N3,N:puncak~ titik tertinggi
+ja,食料,N2,N:bahan makanan,shokuryou,N3,N:bahan pangan
+ja,騒音,N2,N:suara bising,sou'on,N3,N:kebisingan
+ja,魅力,N2,N:daya tarik~ pesona,miryoku,N3,N:daya tarik
+ja,鳴く,N2,V:berkicau~ berbunyi,naku,N5,V:bersuara
+zh,一会儿,HSK 2,O:sebentar,yí huìr,HSK 1,N:sebentar
+zh,下,HSK 2,N:kali,xià,HSK 1,N:bawah
+zh,两,HSK 2,N:tael,liǎng,HSK 1,O:dua
+zh,了,HSK 3,O:partikel aspek,le,HSK 1,O:partikel aspek selesai
+zh,会,HSK 2,N:pertemuan,huì,HSK 1,V:bisa
+zh,出口,HSK 4,N:pintu keluar,chūkǒu,HSK 2,N:ekspor
+zh,分,HSK 2,V:membagi,fēn,HSK 1,N:menit
+zh,只,HSK 3,A:tunggal,zhī,HSK 2,O:hanya
+zh,哪,HSK 4,O:yang mana,nǎ,HSK 1,O:yang mana?
+zh,啊,HSK 4,O:ah,a,HSK 2,O:partikel auxiliari
+zh,回,HSK 2,N:kali,huí,HSK 1,V:kembali
+zh,多,HSK 2,O:lebih,duō,HSK 1,A:banyak
+zh,好,HSK 2,O:dengan mudah,hǎo,HSK 1,A:baik
+zh,家,HSK 2,N:ahli,jiā,HSK 1,N:rumah
+zh,对,HSK 2,O:terhadap,duì,HSK 1,A:benar
+zh,小,HSK 2,N:kecil,xiǎo,HSK 1,A:kecil
+zh,得,HSK 4,V:harus,děi,HSK 2,V:mendapat;O:partikel struktur
+zh,散,HSK 5,A:cerai berai,sǎn,HSK 4,V:menyebar
+zh,看,HSK 6,V:lihat,kàn,HSK 1,V:melihat
+zh,着,HSK 4,O:sedang,zhe,HSK 1,O:partikel aspek fiksasi
+zh,站,HSK 2,V:berdiri,zhàn,HSK 1,N:stasiun
+zh,等,HSK 2,O:dan lain-lain,děng,HSK 1,V:menunggu
+zh,老,HSK 2,N:kepanjangan dari 'tua',lǎo,HSK 1,A:tua
+zh,老,HSK 2,O:selalu,lǎo,HSK 1,A:tua
+zh,背,HSK 3,N:punggung,bèi,HSK 2,V:membawa di punggung
+zh,花,HSK 2,V:menghabiskan,huā,HSK 1,N:bunga
+zh,落,HSK 5,V:tertinggal,là,HSK 4,V:jatuh
+zh,转动,HSK 6,V:memutar,zhuàn dòng,HSK 4,V:berputar
+zh,那,HSK 2,O:maka kalau begitu,nà,HSK 1,O:itu
