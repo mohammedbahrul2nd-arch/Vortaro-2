@@ -50,6 +50,6 @@ ok(A.filter(x=>x.t=='U').every(x=>{for(let i=0;i<30;i++){const o=V.dtMake({k:'k'
 const q=V.gxNext('dtv');q.sel[0].add(q.blanks[0].ok[0]);ok(V.gxScore(q)==3,'benar = 3');q.sel[0].clear();q.sel[0].add(q.blanks[0].opts.find(o=>o!=q.blanks[0].ok[0]));ok(V.gxScore(q)==1,'salah = 1');
 const src=f=>fs.readFileSync(path.join(__dirname,'..','docs',f),'utf8'),g2=src('js/games2.js');
 ok(/id:'dtv'[^}]*lg:'de'/.test(g2),'GXL dtv lg de');ok(/dtv:\['dv\|'\]/.test(g2),'prefix reset ggxrst');ok(/g=='dtv'\)h\+=gxChips/.test(g2),'gxSettings dtv');
-ok(src('index.html').includes('js/gamedata3.js')&&src('sw.js').includes("'js/gamedata3.js'"),'index & sw memuat gamedata3.js');
-ok(src('index.html').indexOf('gamedata3.js')<src('index.html').indexOf('games2.js'),'gamedata3 sebelum games2');
+ok(src('index.html').includes('js/gamedata-a.js')&&src('sw.js').includes("'js/gamedata-a.js'"),'index & sw memuat gamedata-a.js');
+ok(src('index.html').indexOf('gamedata-a.js')<src('index.html').indexOf('games2.js'),'gamedata-a sebelum games2');
 console.log('test_dtv OK',n);

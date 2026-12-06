@@ -6,7 +6,7 @@ const ctx={console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,pars
  esc:s=>String(s),ik:(a,b)=>a+'@'+b,fcCalc:()=>({t:2,d:0,i:1}),fcDay:t=>Math.floor(t/864e5),fcFmt:x=>''+x,fcFmtD:x=>''+x,fcInfo0:()=>'',
  dtag:()=>'',spk:()=>'',say:()=>{},buzz:()=>{},document:{},window:{},navigator:{},scrollTo:()=>{},confirm:()=>true};
 vm.createContext(ctx);
-vm.runInContext(J('data.js')+'\n'+J('games.js')+'\n'+J('gamedata.js')+'\n'+J('gamedata2.js')+'\n'+J('gamedata3.js')+'\n'+J('games2.js')+'\n;this.X={GXL,gxOrdered,gxMove,gxHub,ggView,ggAct,ggO,ggSd,ggQ,ggAll,S,get gxCur(){return gxCur}};',ctx,{filename:'b.js'});
+vm.runInContext(J('data.js')+'\n'+J('games.js')+'\n'+J('gamedata-a.js')+'\n'+J('games2.js')+'\n;this.X={GXL,gxOrdered,gxMove,gxHub,ggView,ggAct,ggO,ggSd,ggQ,ggAll,S,get gxCur(){return gxCur}};',ctx,{filename:'b.js'});
 const X=ctx.X;let n=0;const ok=(c,m)=>{if(!c){console.error('GAGAL:',m);process.exit(1)}n++};
 const ids=()=>X.gxOrdered().map(m=>m.id);
 ok(X.GXL.some(m=>m.id=='gen')&&X.GXL.some(m=>m.id=='gnl'),'gen & gnl terdaftar');

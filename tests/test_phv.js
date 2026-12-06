@@ -32,6 +32,6 @@ const q=V.gxNext('phv');q.sel[0].add(q.blanks[0].ok[0]);ok(V.gxScore(q)==3,'bena
 const src=f=>fs.readFileSync(path.join(__dirname,'..','docs',f),'utf8');
 ok(/id:'phv'[^}]*lg:'en'/.test(src('js/games2.js')),'GXL phv lg en');
 ok(/phv:\['ph\|'\]/.test(src('js/games2.js')),'prefix reset ggxrst');ok(/g=='phv'\)h\+=gxChips/.test(src('js/games2.js')),'gxSettings phv');
-ok(src('index.html').includes('js/gamedata2.js'),'index.html memuat gamedata2.js');ok(src('sw.js').includes("'js/gamedata2.js'"),'sw.js SHELL memuat gamedata2.js');
-ok(src('index.html').indexOf('gamedata2.js')<src('index.html').indexOf('games2.js'),'gamedata2 dimuat sebelum games2');
+ok(src('index.html').includes('js/gamedata-a.js'),'index.html memuat gamedata-a.js');ok(src('sw.js').includes("'js/gamedata-a.js'"),'sw.js SHELL memuat gamedata-a.js');
+ok(src('index.html').indexOf('gamedata-a.js')<src('index.html').indexOf('games2.js'),'gamedata-a dimuat sebelum games2');
 console.log('test_phv OK',n);

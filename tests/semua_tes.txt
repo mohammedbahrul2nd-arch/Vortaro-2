@@ -1200,6 +1200,48 @@ X.gsrReset();if(X.gsrInfo('b').n!==0)F('reset semua');
 S.o.gsr={z:'bukan array'};if(!X.gsrPick('z',c))F('state rusak');
 console.log('rotasi kalimat bawaan'+(bad?`, ${bad} GAGAL`:' — lulus'));process.exit(bad?1:0);
 
+//#### test_hafalan_ui.js
+/* v7.124: pencatatan S.bx, kartu statistik hafalan (hfl/hflm/wtc), tombol dock (sxBtns/sxNote) */
+const fs=require('fs'),vm=require('vm'),path=require('path');
+let bad=0;const ck=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
+const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');
+const TD=20000,NOW=TD*864e5+5*36e5;
+const S={o:{},srs:{},nw:{},lg:{},p:{},bx:{}};
+const K={'a':['a','N',0,{de:[['Hund','',0,'A1']]}],'b':['b','V',0,{ja:[['食べる','たべる',0,'N5']]}]};
+const ctx={S,GK:{g1:[0,'de','A1',0,'Dativ']},K,lang:k=>{const i=String(k).indexOf('@');return i<0?'':k.slice(i+1)},base:k=>String(k).split('@')[0],ent:()=>0,fcDay:()=>TD,Date,Math,Object,Array,JSON,console,
+ D:{L:[['de','Jerman'],['ja','Jepang']],C:[]},lgCol:l=>'#000',lgNm:l=>l,LN:{de:'Jerman',ja:'Jepang'},dDate:d=>new Date(d*864e5),dLbl:d=>'d'+d,BL:[],HF:[],ik:(a,b)=>a+'@'+b,
+ fcFr:'id',fcSt:(v,d)=>d,fcDay:t=>TD,fresh:()=>({t:0,s:0,e:250,i:0,d:0,l:0,r:0}),fcCalc:(c,r)=>({t:2,i:3,d:TD+3,e:250}),fcFmt:ms=>Math.round(ms/6e4)+' menit',fcFmtD:d=>d+' hari',esc:s=>String(s),window:{}};
+ctx.window=ctx;vm.createContext(ctx);
+vm.runInContext(J('statx.js')+'\n'+J('srsx.js')+'\nthis.X={sxLog,sxUnlog,sxMsg,sxBtns,sxNote,sxTag,sxToggle,sxOpen,sxOk};',ctx);
+const X=ctx.X,stx=ctx.stx;
+// 1) log & undo
+X.sxLog(5,TD);X.sxLog(5,TD);X.sxLog(3,TD);ck(S.bx[TD][4]==2&&S.bx[TD][2]==1,'log menambah indeks r-1');
+X.sxUnlog(5,TD);ck(S.bx[TD][4]==1,'undo mengurangi');X.sxUnlog(5,TD);X.sxUnlog(3,TD);ck(!S.bx[TD],'hari kosong dihapus');
+X.sxLog(9,TD);X.sxLog(0,TD);ck(!S.bx[TD],'r di luar 1–8 diabaikan');
+X.sxLog(1,TD-500);X.sxLog(1,TD);ck(!S.bx[TD-500],'data > 400 hari dipangkas');
+// 2) kartu statistik: kosong -> pesan; berisi -> bagian utama
+S.bx={};let h=stx.card('hfl');ck(/Belum ada data tombol/.test(h),'hfl kosong');ck(stx.card('hflm')==='','hflm kosong tanpa data');ck(/Tidak ada kartu dalam pengawasan/.test(stx.card('wtc')),'wtc kosong');
+S.bx[TD]=[3,2,10,4,5,2,3,1];S.bx[TD-1]=[1,0,2,0,0,0,0,0];
+S.srs['a@de']={t:2,i:4,d:TD+1,w:'f',cf:2};S.srs['b@ja']={t:2,i:2,d:TD+3,w:'i',pa:1};S.srs['g1']={t:2,i:3,d:TD,cf:1};S.srs['a@zz']={t:2,i:3,d:TD,w:'i',z:1};
+h=stx.card('hfl');ck(/Kondisi hafalan/.test(h)&&/Sulit di arah ini/.test(h)&&/Salah artikel/.test(h)&&/<svg/.test(h)&&!/NaN|undefined/.test(h),'hfl isi');
+ck(h.indexOf('data-a=sxbsel')>0,'hari bisa diketuk');
+stx.act('sxbr',7);stx.act('sxbsel',TD);h=stx.card('hfl');ck(/d20000/.test(h),'rincian hari terpilih');
+let w=stx.card('wtc');ck(/3<\/b><small>Kartu/.test(w)&&/Hund/.test(w)&&/食べる/.test(w)&&/Dativ/.test(w)&&!/NaN|undefined/.test(w),'wtc isi 3 kartu (ditangguhkan tidak dihitung)');
+ck(/ucap/.test(w),'wtc menandai uji ucap');
+let m=stx.card('hflm');ck(/7 hari/.test(m)&&/kartu dalam pengawasan/.test(m)&&m.indexOf('data-a=sxtab')>0,'hflm ringkas');
+// 3) dock
+S.o.fbm="x";S.o.fbo=1;let c={t:2,i:5,d:TD+5,r:3};
+let d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==8,'8 tombol (nomina de)');ck(/aria-expanded=true/.test(d)&&/fsxq/.test(d),'terbuka default + tombol ?');
+d=X.sxBtns(c,'b@ja',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==7,'7 tombol (bukan nomina)');
+X.sxToggle('fcsxt');d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==4&&/aria-expanded=false/.test(d)&&/pilihan/.test(d),'terlipat: 4 tombol');
+X.sxToggle('fcsxt');X.sxToggle('fcsxq');d=X.sxBtns(c,'a@de',null,NOW);ck(/class=fsxl/.test(d)&&/fcsxst/.test(d),'legenda tampil');
+S.o.fbm='c';d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==4&&!/fsxh/.test(d),'klasik: 4 tombol saja');S.o.fbm='x';
+// 4) catatan & pesan
+ctx.fcFr='id';S.srs['x']={t:2,w:'i',pa:2,cf:1,ar:1};let nt=X.sxNote('x');ck((nt.match(/class="fsxi/g)||[]).length==3&&/sisa 2×/.test(nt),'catatan 3 item');
+ctx.fcFr='fo';nt=X.sxNote('x');ck((nt.match(/class="fsxi/g)||[]).length==1,'arah asing: hanya Tertukar');
+ck(/Tertukar/.test(X.sxMsg(7,{i:7},NOW))&&X.sxMsg(3,{},NOW)==='','pesan tombol');ck(/🗣/.test(X.sxTag({t:2,w:'i',pa:1})),'tag');
+console.log(bad?'ADA GAGAL ('+bad+')':'test_hafalan_ui OK');process.exit(bad?1:0);
+
 //#### test_idhl.js
 /* v7.105.0: sorotan terjemahan Indonesia di tag grammar («Gn: asing >> Indonesia»). Jalankan: node tests/test_idhl.js */
 const fs=require('fs'),vm=require('vm'),path=require('path');
@@ -1952,6 +1994,37 @@ T('juri jam strict',X.srJudgeTime(['drei Uhr'],{h:15,m:0,amb:false},'de',true).o
 T('juri tgl',X.srJudgeDate(['der fünfte März'],{d:5,m:3},'de').ok,true);
 console.log(`${ok} lolos, ${bad} gagal`);process.exit(bad?1:0);
 
+//#### test_split_en.js
+/* Uji pecah kartu grammar Inggris: node tests/test_split_en.js */
+const fs=require('fs'),path=require('path');
+const V=require('./load.js');const D=V.D;
+let n=0;const T=(c,m)=>{n++;if(!c){console.log('GAGAL',m);process.exitCode=1}};
+const dir=path.join(__dirname,'..','tools','split_en');
+const base=JSON.parse(fs.readFileSync(path.join(dir,'baseline_en.json'),'utf8'));
+const keys=D.G.map(g=>g[0]);
+T(new Set(keys).size==keys.length,'tidak ada kunci kartu ganda');
+/* kartu lama tidak hilang & urutan indeks lama tidak bergeser */
+for(const lv in base){const L=D.G.filter(g=>g[1]=='en'&&g[2]==lv).map(g=>g[0]);
+ T(L.length>=base[lv].length,'jumlah kartu en '+lv+' tidak berkurang');
+ T(base[lv].every((k,i)=>L[i]===k),'urutan indeks lama en '+lv+' tetap');}
+const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+for(const f of fs.readdirSync(dir).filter(x=>/^en_.+\.txt$/.test(x))){
+ const lv=f.replace(/^en_|\.txt$/g,'');const L=D.G.filter(g=>g[1]=='en'&&g[2]==lv);
+ let cur=null;const items=[];
+ fs.readFileSync(path.join(dir,f),'utf8').split('\n').forEach(l=>{let m=l.match(/^#(\d+)\s/);if(m){cur={i:+m[1],t:[]};items.push(cur);return}
+  if(l.startsWith('== '))cur.t.push(l.slice(3).split('|')[0].trim())});
+ for(const b of items){const old=L[b.i];
+  T(old&&old[4]==b.t[0],'kartu lama '+lv+' #'+b.i+' jadi item pertama');
+  b.t.forEach((t,k)=>{const g=k==0?old:L.find(x=>x[0]=='g|en|'+lv+'|'+t);
+   T(!!g,'kartu ada: '+lv+' '+t);if(!g)return;
+   T(g[4]==t,'judul '+t);
+   T(g[7].length>=3&&g[7].length<=5,lv+' '+t+': 3–5 contoh ('+g[7].length+')');
+   const re=new RegExp('(^|[^A-Za-z])'+esc(t)+'([^A-Za-z]|$)','i');
+   T(g[7].every(x=>re.test(x.split('\n')[0])),lv+' '+t+': semua contoh memuat item');
+   T(k==0||L.indexOf(g)>=base[lv].length,lv+' '+t+': kartu baru di akhir daftar level');
+   T(k==0||!!V.D&&true,'ok')})}}
+console.log(n+' cek pecah kartu');
+
 //#### test_srsx.js
 /* 7.121: tombol jawaban 7 kondisi (srsx.js). Memuat fcCalc asli dari app.js + srsx.js dalam vm. */
 const fs=require('fs'),vm=require('vm'),path=require('path');
@@ -1968,19 +2041,19 @@ const sig=o=>JSON.stringify(o);
 // 1) tombol 1–4 TIDAK berubah untuk kartu lama (tanpa w/pa/cf) pada semua keadaan
 const states=[undefined,{t:0,s:0,e:250,i:0,d:0,l:0,r:0},{t:1,s:0,e:250,i:0,d:now,l:0,r:1},{t:1,s:1,e:250,i:0,d:now,l:0,r:2},{t:3,s:0,e:230,i:5,d:now,l:1,r:9},{t:2,s:0,e:250,i:10,d:td+10,l:0,r:5},{t:2,s:0,e:180,i:90,d:td+80,l:3,r:30}];
 for(const c of states)for(let r=1;r<=4;r++)T('lama r'+r+' '+sig(c),sig(X.fcCalc(c,r,now,false))===sig(X.fcCalcX(c,r,now,false)));
-// 2) Searah pada kartu ulas: relearn 10 mnt, bukan lupa, interval 50%, arah sebaliknya
-ctx.fcFr='id';let c=states[5],n=X.fcCalcX(c,5,now,false);
-T('searah t=3',n.t==3&&n.i==5&&n.l==0&&n.w=='f'&&Math.abs(n.d-now-6e5)<1);
-ctx.fcFr='fo';T('searah arah balik',X.fcCalcX(c,5,now,false).w=='i');
-// 3) lulus uji arah lemah -> w hilang; gagal (Lagi) -> w tetap
-ctx.fcFr='fo';let n2=X.fcCalcX(n,3,now,false);T('w lulus',n2.t==2&&n2.w==undefined&&n2.i==5);
+// 2) Sulit di arah ini (5): tetap ulas, uji BESOK, interval 60%, arah SAMA dipaksa, bukan lupa
+ctx.fcFr='fo';let c=states[5],n=X.fcCalcX(c,5,now,false);
+T('sulit ini (asing)',n.t==2&&n.i==6&&n.d==td+1&&n.w=='f'&&n.pa==undefined&&n.l==0);
+ctx.fcFr='id';let n1=X.fcCalcX(c,5,now,false);T('sulit ini (Indonesia) = produksi',n1.w=='i'&&n1.pa==2&&n1.t==2&&n1.i==6&&n1.l==0);
+// 3) lulus uji arah -> w hilang; gagal (Lagi) -> w tetap
+ctx.fcFr='fo';let n2=X.fcCalcX(n,3,now,false);T('w lulus',n2.t==2&&n2.w==undefined);
 T('w gagal',X.fcCalcX(n,1,now,false).w=='f');
-// 4) arah produksi (w='i') membawa uji ucapan/eja/tulis 2× (menggantikan tombol Pasif)
-ctx.fcFr='fo';let p=X.fcCalcX(states[6],5,now,false);T('hanya arah -> produksi',p.t==3&&p.pa==2&&p.w=='i'&&p.i==45&&p.l==3);
-ctx.fcFr='id';let p1=X.fcCalcX(p,3,now,false);T('produksi uji1',p1.t==2&&p1.pa==1&&p1.w=='i'&&p1.i<=2);
+// 4) arah produksi (w='i') membawa uji ucapan/eja/tulis 2×
+ctx.fcFr='id';let p=n1;let p1=X.fcCalcX(p,3,now,false);T('produksi uji1',p1.t==2&&p1.pa==1&&p1.w=='i'&&p1.i<=2);
 let p2=X.fcCalcX(p1,3,now+DAY,false);T('produksi uji2 selesai',p2.pa==undefined&&p2.w==undefined&&p2.i>2);
 T('produksi lagi reset',X.fcCalcX(p1,1,now,false).pa==2);
-ctx.fcFr='id';T('arah balik = pengenalan tanpa pa',X.fcCalcX(states[5],5,now,false).pa==undefined);
+// 4a) arah mengikuti sisi depan: sama-sama tombol 5, arah dipaksa berbeda
+ctx.fcFr='fo';T('5 asing->w f',X.fcCalcX(states[6],5,now,false).w=='f');ctx.fcFr='id';T('5 Indonesia->w i',X.fcCalcX(states[6],5,now,false).w=='i');
 // 4b) Salah artikel (6): tetap ulas, maks 4 hari, ar=2, bukan lupa
 let ar0=X.fcCalcX(states[6],6,now,false);T('artikel',ar0.t==2&&ar0.i==4&&ar0.ar==2&&ar0.d==td+4&&ar0.l==3);
 let a1=X.fcCalcX(ar0,3,now,false);T('artikel uji1',a1.ar==1&&a1.i<=3);T('artikel selesai',X.fcCalcX(a1,3,now,false).ar==undefined);
@@ -1996,7 +2069,7 @@ for(const r of[5,6,7]){const z=X.fcCalcX(undefined,r,now,false);T('baru r'+r,z.t
 ctx.GK={};
 ctx.GK={};ctx.S.o.fbm='c';T('klasik',!X.sxOk(5,'v1')&&X.sxOk(3,'v1'));ctx.S.o.fbm='x';T('lengkap',X.sxOk(5,'v1'));
 ctx.GK={g1:1};T('gram ok',!X.sxOk(5,'g1')&&!X.sxOk(6,'g1')&&X.sxOk(7,'g1'));
-// 7b) Sulit arah lain (tombol 8): tetap ulas, uji besok, interval 70%, arah sebaliknya, bukan lupa
+// 7b) Sulit di arah lain (tombol 8): tetap ulas, uji besok, interval 70%, arah sebaliknya, bukan lupa
 ctx.fcFr='id';let m=X.fcCalcX(states[5],8,now,false);T('sulit arah lain',m.t==2&&m.i==7&&m.d==td+1&&m.w=='f'&&m.l==0);
 ctx.fcFr='fo';T('sulit arah lain lulus',X.fcCalcX(m,3,now+DAY,false).w==undefined);
 ctx.fcFr='id';const z8=X.fcCalcX(undefined,8,now,false);T('baru r8',z8.t==1&&z8.s==1&&z8.w=='f');
@@ -2363,45 +2436,3 @@ o.ov={};
 for(const m of['b','l','a']){o.acc=m;for(let i=0;i<1000;i++){const it=all[i%all.length];q=zcMake(it);const b=q.blanks[0];T(b.ok.length>0,'ok kosong '+it.k);for(const c of q.A.all.map(a=>a.c))T(b.opts.includes(c),'opsi hilang');T(new Set(b.opts).size==b.opts.length,'opsi ganda');
  q.sel=[new Set(b.ok)];T(gxScore(q)==3,'skor sempurna');const h=zcRes(q);T(!/undefined|NaN/.test(h),'undefined di hasil '+it.k)}}
 console.log('test_zcl OK',n,'asersi');
-
-//#### test_hafalan_ui.js
-/* v7.124: pencatatan S.bx, kartu statistik hafalan (hfl/hflm/wtc), tombol dock (sxBtns/sxNote) */
-const fs=require('fs'),vm=require('vm'),path=require('path');
-let bad=0;const ck=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
-const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');
-const TD=20000,NOW=TD*864e5+5*36e5;
-const S={o:{},srs:{},nw:{},lg:{},p:{},bx:{}};
-const K={'a':['a','N',0,{de:[['Hund','',0,'A1']]}],'b':['b','V',0,{ja:[['食べる','たべる',0,'N5']]}]};
-const ctx={S,GK:{g1:[0,'de','A1',0,'Dativ']},K,lang:k=>{const i=String(k).indexOf('@');return i<0?'':k.slice(i+1)},base:k=>String(k).split('@')[0],ent:()=>0,fcDay:()=>TD,Date,Math,Object,Array,JSON,console,
- D:{L:[['de','Jerman'],['ja','Jepang']],C:[]},lgCol:l=>'#000',lgNm:l=>l,LN:{de:'Jerman',ja:'Jepang'},dDate:d=>new Date(d*864e5),dLbl:d=>'d'+d,BL:[],HF:[],ik:(a,b)=>a+'@'+b,
- fcFr:'id',fcSt:(v,d)=>d,fcDay:t=>TD,fresh:()=>({t:0,s:0,e:250,i:0,d:0,l:0,r:0}),fcCalc:(c,r)=>({t:2,i:3,d:TD+3,e:250}),fcFmt:ms=>Math.round(ms/6e4)+' menit',fcFmtD:d=>d+' hari',esc:s=>String(s),window:{}};
-ctx.window=ctx;vm.createContext(ctx);
-vm.runInContext(J('statx.js')+'\n'+J('srsx.js')+'\nthis.X={sxLog,sxUnlog,sxMsg,sxBtns,sxNote,sxTag,sxToggle,sxOpen,sxOk};',ctx);
-const X=ctx.X,stx=ctx.stx;
-// 1) log & undo
-X.sxLog(5,TD);X.sxLog(5,TD);X.sxLog(3,TD);ck(S.bx[TD][4]==2&&S.bx[TD][2]==1,'log menambah indeks r-1');
-X.sxUnlog(5,TD);ck(S.bx[TD][4]==1,'undo mengurangi');X.sxUnlog(5,TD);X.sxUnlog(3,TD);ck(!S.bx[TD],'hari kosong dihapus');
-X.sxLog(9,TD);X.sxLog(0,TD);ck(!S.bx[TD],'r di luar 1–8 diabaikan');
-X.sxLog(1,TD-500);X.sxLog(1,TD);ck(!S.bx[TD-500],'data > 400 hari dipangkas');
-// 2) kartu statistik: kosong -> pesan; berisi -> bagian utama
-S.bx={};let h=stx.card('hfl');ck(/Belum ada data tombol/.test(h),'hfl kosong');ck(stx.card('hflm')==='','hflm kosong tanpa data');ck(/Tidak ada kartu dalam pengawasan/.test(stx.card('wtc')),'wtc kosong');
-S.bx[TD]=[3,2,10,4,5,2,3,1];S.bx[TD-1]=[1,0,2,0,0,0,0,0];
-S.srs['a@de']={t:2,i:4,d:TD+1,w:'f',cf:2};S.srs['b@ja']={t:2,i:2,d:TD+3,w:'i',pa:1};S.srs['g1']={t:2,i:3,d:TD,cf:1};S.srs['a@zz']={t:2,i:3,d:TD,w:'i',z:1};
-h=stx.card('hfl');ck(/Kondisi hafalan/.test(h)&&/Hanya arah ini/.test(h)&&/Salah artikel/.test(h)&&/<svg/.test(h)&&!/NaN|undefined/.test(h),'hfl isi');
-ck(h.indexOf('data-a=sxbsel')>0,'hari bisa diketuk');
-stx.act('sxbr',7);stx.act('sxbsel',TD);h=stx.card('hfl');ck(/d20000/.test(h),'rincian hari terpilih');
-let w=stx.card('wtc');ck(/3<\/b><small>Kartu/.test(w)&&/Hund/.test(w)&&/食べる/.test(w)&&/Dativ/.test(w)&&!/NaN|undefined/.test(w),'wtc isi 3 kartu (ditangguhkan tidak dihitung)');
-ck(/ucap/.test(w),'wtc menandai uji ucap');
-let m=stx.card('hflm');ck(/7 hari/.test(m)&&/kartu dalam pengawasan/.test(m)&&m.indexOf('data-a=sxtab')>0,'hflm ringkas');
-// 3) dock
-S.o.fbm="x";S.o.fbo=1;let c={t:2,i:5,d:TD+5,r:3};
-let d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==8,'8 tombol (nomina de)');ck(/aria-expanded=true/.test(d)&&/fsxq/.test(d),'terbuka default + tombol ?');
-d=X.sxBtns(c,'b@ja',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==7,'7 tombol (bukan nomina)');
-X.sxToggle('fcsxt');d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==4&&/aria-expanded=false/.test(d)&&/pilihan/.test(d),'terlipat: 4 tombol');
-X.sxToggle('fcsxt');X.sxToggle('fcsxq');d=X.sxBtns(c,'a@de',null,NOW);ck(/class=fsxl/.test(d)&&/fcsxst/.test(d),'legenda tampil');
-S.o.fbm='c';d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==4&&!/fsxh/.test(d),'klasik: 4 tombol saja');S.o.fbm='x';
-// 4) catatan & pesan
-ctx.fcFr='id';S.srs['x']={t:2,w:'i',pa:2,cf:1,ar:1};let nt=X.sxNote('x');ck((nt.match(/class="fsxi/g)||[]).length==3&&/sisa 2×/.test(nt),'catatan 3 item');
-ctx.fcFr='fo';nt=X.sxNote('x');ck((nt.match(/class="fsxi/g)||[]).length==1,'arah asing: hanya Tertukar');
-ck(/Tertukar/.test(X.sxMsg(7,{i:7},NOW))&&X.sxMsg(3,{},NOW)==='','pesan tombol');ck(/🗣/.test(X.sxTag({t:2,w:'i',pa:1})),'tag');
-console.log(bad?'ADA GAGAL ('+bad+')':'test_hafalan_ui OK');process.exit(bad?1:0);
