@@ -10,59 +10,108 @@ function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(
       trennbar, zu-Infinitiv, Nebensatz, …) memakai bentuk kata kerja dari kartu verbmu
    6. 5 contoh dari Pustaka saat kartu dibuka
    ============================================================================================= */
-const GM_VER='7.124.17',GM_AT='2026-12-06T07:57:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
+const GM_VER='7.127.1',GM_AT='2026-12-06T15:10:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
 const gmB={n:0};
 const gmNorm=s=>String(s||'').toLowerCase().normalize('NFC').replace(/[〜～~\s()（）「」『』\[\]【】\/／・…*+,，、.。:：;；!！?？"'’`\-–—]/g,'');
 const gmHan=ch=>/[\u3400-\u9fff]/.test(ch);
 
 /* ---------- 1. TAG dari AI ---------- */
 const GM_TAGHEAD=/^\s*(?:={2,}\s*)?(?:TAG|TAGS)(?:\s+(?:GRAMMAR|TATA\s*BAHASA))?(?:\s*(?:&|DAN|\+|\/)\s*(?:KATA\s*KERJA|VERB|BENTUK(?:\s+KATA)?))?\s*(?:={2,})?\s*:?\s*$/i;
+/* 7.126: baris yang tampak seperti baris tag («1. V: …», «[1] V: …», «Kalimat 1: V: …») tidak boleh dianggap awal kalimat baru yang menutup blok TAG */
+const GM_TAGLIKE=/^\s*(?:[-*•>#]+\s*)*(?:kalimat\s+|no\.?\s*|nomor\s+)?[\[(]?\d+(?:\.\d+)?[\])]?\s*[.):：]?\s*\*{0,2}\s*(?:V|K|G\d*)\s*\*{0,2}\s*[:：=]/i;
 function gmSplitTag(t){const lines=String(t).split('\n');const i=lines.findIndex(l=>GM_TAGHEAD.test(l.trim()));if(i<0)return{body:t,tag:''};
- let j=lines.length;for(let k=i+1;k<lines.length;k++){const l=lines[k];if(libHead(l)||/^\s*(?:daftar\s+)?(?:kartu\s+)?pembentuk\b[^\n]{0,45}$/i.test(l)){j=k;break}}
+ let j=lines.length;for(let k=i+1;k<lines.length;k++){const l=lines[k];if((libHead(l)&&!GM_TAGLIKE.test(l))||/^\s*(?:daftar\s+)?(?:kartu\s+)?pembentuk\b[^\n]{0,45}$/i.test(l)){j=k;break}}
  return{body:lines.slice(0,i).concat(lines.slice(j)).join('\n'),tag:lines.slice(i+1,j).join('\n')}}
 const GM_IDRES=[LIBID,LIBIDP,LIBID1,LIBID1P];
-function gmItems(ln){const r=[];r.bad=[];for(const it of ln.split(/\s*[;；|｜]\s*/)){const t=it.trim();if(!t)continue;const m=t.match(/^(G\d*|V|K)\s*[:：=]\s*(.+)$/i);if(m)r.push({c:m[1].toUpperCase(),v:m[2].trim()});else r.bad.push(t)}return r}
-function gmTagLines(tag){const out=[],leg={};
- for(let ln of String(tag).split('\n')){ln=ln.trim();if(!ln)continue;
+/* 7.126: pemisah «lemma > bentuk di kalimat»: > → -> => ⇒ ➜ ➔ ⟶ » dan tanda hubung/en-dash/em-dash BERSPASI */
+const GM_ARR=/\s*(?:>|→|->|=>|＞|⇒|➜|➔|➡|⟶|»)\s*|\s+[–—-]\s+/;
+function gmItems(ln){const r=[];r.bad=[];/* 7.126: «V: a > a, V: b > b» (dipisah koma) dipisah seperti «;» */ln=String(ln).replace(/[,，、]\s*(?=\*{0,2}(?:V|K|G\d*)\*{0,2}\s*[:：=])/gi,' ; ');for(const it of ln.split(/\s*[;；|｜]\s*/)){const t=it.trim();if(!t)continue;const m=t.match(/^(G\d*|V|K)(?:\s*#\d+)?\s*[:：=]\s*(.+)$/i);if(m)r.push({c:m[1].toUpperCase(),v:m[2].trim()});else r.bad.push(t)}return r}
+/* 7.126: toleransi format nomor di blok TAG: «1. V: …», «1) V: …», «1: V: …», «Kalimat 1: V: …», «- 1. V: …» → «[1] V: …». Hanya bila setelah nomor langsung ada V:/K:/G…: (tidak menyentuh baris biasa). */
+const gmTagLineNorm=ln=>String(ln).replace(/^\s*(?:[-*•>#]+\s*)*(?:kalimat\s+|no\.?\s*|nomor\s+)?(\d+(?:\.\d+)?)\s*[.):：]\s*(?=\*{0,2}\s*(?:V|K|G\d*)\s*\*{0,2}\s*[:：=])/i,'[$1] ');
+/* 7.127.1 (P6a): lepas grup kurung AKHIR dengan pencocokan kurung seimbang (bacaan boleh memuat kurung, mis. «(お)湯を沸かす ((o)yu o wakasu)»); grup yang membuka di awal teks tidak dilepas */
+function gmTailParen(s){s=String(s).replace(/\s+$/,'');const c=s.slice(-1);if(c!==')'&&c!=='）')return null;let d=0;
+ for(let i=s.length-1;i>=0;i--){const ch=s[i];if(ch===')'||ch==='）')d++;else if(ch==='('||ch==='（'){d--;if(d==0)return i>0?{rest:s.slice(0,i).trimEnd(),inner:s.slice(i+1,-1).trim()}:null}}return null}
+const gmStripTail=x=>{const t=gmTailParen(x);return t?t.rest:String(x)};
+/* 7.127.1 (P5): tabel markdown «| 1 | V | lemma | bentuk |» → «[1] V: lemma > bentuk»; «| 1 | G1 | potongan |» → «[1] G1: potongan». Hasil: {ln} baris biasa, {skip:1} pemisah/judul tabel, {bad:1} baris tabel tak terbaca, null bukan tabel */
+function gmTagTable(ln){const t=String(ln).replace(/^\s*(?:[-*•>]+\s*)*/,'');if(!/^\|/.test(t))return null;
+ if(/^[\s|:\-–—=]+$/.test(t))return{skip:1};
+ const c=t.replace(/^\||\|\s*$/g,'').split('|').map(x=>x.replace(/\*\*|`/g,'').trim());
+ const num=x=>{const m=String(x).match(/^[\[(]?(\d{1,4}(?:\.\d{1,3})?)[\])]?\.?$/);return m?m[1]:''};
+ if(c.length==2&&/^G\d+$/i.test(c[0])&&c[1])return{ln:c[0].toUpperCase()+' = '+c[1]};
+ const n=num(c[0]),kd=(c[1]||'').match(/^(V|K|G\d*)$/i);
+ if(n&&kd&&c[2]){const k=kd[1].toUpperCase();if(k[0]=='G')return{ln:'['+n+'] '+k+': '+c.slice(2).filter(Boolean).join(' ; ')};
+  return{ln:'['+n+'] '+k+': '+c[2]+(c[3]?' > '+c[3]:'')+(c[4]?' ('+c[4]+')':'')}}
+ return{bad:1,raw:t}}
+function gmTagLines(tag){const out=[],leg={},badRows=[],RW=String(tag).split('\n');
+ for(let ri=0;ri<RW.length;ri++){let ln=RW[ri].trim();if(!ln)continue;
+  {const tb=gmTagTable(ln);if(tb){if(tb.skip)continue;if(tb.bad){const nx=(RW[ri+1]||'').trim(),h=gmTagTable(nx);if(!(h&&h.skip&&/^[\s|:\-–—=]+$/.test(nx.replace(/^\s*(?:[-*•>]+\s*)*/,''))))badRows.push(tb.raw);continue}ln=tb.ln}}
+  ln=gmTagLineNorm(ln);
   const m=ln.match(/^(G\d+)\s*[=：:]\s*(.+)$/i);if(m&&!/^[\[【(（]/.test(ln)){leg[m[1].toUpperCase()]=m[2].trim();continue}
   let key='';for(const re of GM_IDRES){const mm=ln.match(re);if(mm){key=(re===LIBID||re===LIBIDP)?mm[1]+'.'+mm[2]:mm[1];ln=ln.slice(mm[0].length);break}}
   if(key)out.push({key,items:gmItems(ln),raw:ln.trim()})}
- return{leg,lines:out}}
+ return{leg,lines:out,badRows}}
 /* judul kartu grammar -> kunci kartu */
 const GMTK={};
 const gmLvN=s=>String(s||'').replace(/\s+/g,'').toUpperCase();
 function gmTitleMap(L){if(GMTK[L])return GMTK[L];const m=new Map(),add=(t,k)=>{t=gmNorm(t);if(!t)return;if(!m.has(t))m.set(t,[]);if(!m.get(t).includes(k))m.get(t).push(k)};
  for(const g of D.G){if(g[1]!=L)continue;const t=String(g[4]||'');add(t,g[0]);add(t.replace(/[（(][^)）]*[)）]/g,''),g[0]);for(const a of t.split(/\s*[\/／]\s*/))add(a.replace(/[（(][^)）]*[)）]/g,''),g[0])}
  return GMTK[L]=m}
-function gmTitleKeys(title,L,lv){let t=String(title||'').trim(),lvm=t.match(/\s*[(\[（·]\s*(N[1-5]|HSK\s*\d|[ABC][12])\s*[)\]）]?\s*$/i);
+/* 7.127: urutan level naik (untuk memilih kartu bila level tidak diketahui) */
+const gmLvRank=l=>{l=gmLvN(l);let m=l.match(/^N([1-5])$/);if(m)return 10-m[1];m=l.match(/^HSK(\d)/);if(m)return+m[1];m=l.match(/^([ABC])([12])$/);return m?'ABC'.indexOf(m[1])*2+ +m[2]:99};
+/* 7.127: judul boleh berakhiran «#N» (kartu berjudul kembar: kunci kartu berakhiran #N; kartu pertama tanpa suffix). Level diketahui + judul sama >1 kartu → semua (maks 8); level tak diketahui → maks 3, urut level naik. */
+function gmTitleKeys(title,L,lv){let t=String(title||'').trim(),num=0;const nm=t.match(/\s*#(\d+)\s*$/);if(nm){num=+nm[1];t=t.slice(0,nm.index)}
+ const lvm=t.match(/\s*[(\[（·]\s*(N[1-5]|HSK\s*\d|[ABC][12])\s*[)\]）]?\s*$/i);
  if(lvm){lv=lv||lvm[1];t=t.slice(0,lvm.index)}
  const m=gmTitleMap(L),n=gmNorm(t);if(!n)return[];let c=m.get(n)||[];
  if(!c.length){const alt=gmNorm(t.replace(/[（(][^)）]*[)）]/g,''));c=m.get(alt)||[]}
  if(!c.length&&n.length>=3){for(const [k,v] of m)if(k.startsWith(n)||(k.length>=4&&n.startsWith(k))){c=v;break}}
- if(lv&&c.length>1){const f=c.filter(k=>gmLvN(GK[k][2])==gmLvN(lv));if(f.length)c=f}
+ let lvOk=false;
+ if(lv&&c.length>1){const f=c.filter(k=>gmLvN(GK[k][2])==gmLvN(lv));if(f.length){c=f;lvOk=true}}
+ if(num>1){const f=c.filter(k=>k.endsWith('#'+num));if(f.length)return f}
+ if(lvOk)return c.slice(0,8);
+ if(c.length>1)c=c.map((k,i)=>[k,i]).sort((a,b)=>gmLvRank(GK[a[0]][2])-gmLvRank(GK[b[0]][2])||a[1]-b[1]).map(x=>x[0]);
  return c.slice(0,3)}
 /* lemma -> kunci kartu kosakata */
 const GMWM={};
 function gmWordMap(L){if(GMWM[L])return GMWM[L];const m=new Map();
  for(const c of D.C){const es=c[3][L];if(!es)continue;for(const e of es){let w=libLow(libC1(e[0])).replace(/^(?:der|die|das|de|het|sich|zich)\s+/,'');if(L=='ja'||L=='zh')w=w.replace(/\s+/g,'');if(!w)continue;const k=ik(c[0],L);if(!m.has(w))m.set(w,[]);if(!m.get(w).includes(k))m.get(w).push(k)}}
  return GMWM[L]=m}
-const gmWordKeys=(w,L)=>{w=libLow(libC1(w)).replace(/^(?:der|die|das|de|het|sich|zich)\s+/,'');if(L=='ja'||L=='zh')w=w.replace(/\s+/g,'');return gmWordMap(L).get(w)||[]};
+const gmWordKeys0=(w,L)=>{w=libLow(libC1(w)).replace(/^(?:der|die|das|de|het|sich|zich)\s+/,'');if(L=='ja'||L=='zh')w=w.replace(/\s+/g,'');return gmWordMap(L).get(w)||[]};
+const gmWordKeys=(w,L)=>{let r=gmWordKeys0(w,L);if(r.length)return r;for(const c of gmLemCands(w)){r=gmWordKeys0(c,L);if(r.length)return r}
+ /* 7.127.1 (P4): NFC + tanpa pembungkus kutip/tanda baca akhir */
+ const w2=gmSurfClean(String(w).normalize('NFC'));if(w2&&w2!==w){r=gmWordKeys0(w2,L);if(r.length)return r;for(const c of gmLemCands(w2)){r=gmWordKeys0(c,L);if(r.length)return r}}return[]};
 const gmWordKey=(w,L)=>gmWordKeys(w,L)[0]||'';
 /* potongan teks harus muncul di kalimat */
-function gmSurfOk(f,s,L){s=String(s||'').trim();if(!s)return true;
+function gmSurfOk0(f,s,L){s=String(s||'').trim();if(!s)return true;
  const parts=s.split(/\s*(?:…|\.{3}|⋯)\s*/).filter(Boolean);
  if(L=='ja'||L=='zh'){const t=String(f).replace(/\s+/g,'');let p=0;for(const x of parts){const q=x.replace(/\s+/g,'');const i=t.indexOf(q,p);if(i<0)return false;p=i+q.length}return true}
  const t=' '+libTok(f,L).join(' ')+' ';let p=0;for(const x of parts){const q=' '+libTok(x,L).join(' ')+' ';const i=t.indexOf(q,p);if(i<0)return false;p=i+q.length-1}return true}
+/* 7.127.1 (P4): potongan dicari apa adanya DULU (singkatan «etc.» tak rusak); bila gagal: NFC pada kalimat & potongan, lalu tanpa pembungkus kutip dan tanda baca akhir */
+const GM_WRAPQ='“”"\'‘’「」『』«»',gmWrapRe=new RegExp('^['+GM_WRAPQ+'\\s]+|['+GM_WRAPQ+'\\s]+$','g'),gmTailPunc=/[.,;!?。、，！？]+$/;
+const gmSurfClean=s=>String(s).split(/\s*(?:…|\.{3}|⋯)\s*/).map(x=>{let y=x.replace(gmWrapRe,'');y=y.replace(gmTailPunc,'').replace(gmWrapRe,'');return y}).filter(Boolean).join(' … ');
+function gmSurfUse(f,s,L){s=String(s||'').trim();if(!s)return s;if(gmSurfOk0(f,s,L))return s;
+ const f2=String(f).normalize('NFC'),s2=s.normalize('NFC');if(s2!==s&&gmSurfOk0(f2,s2,L))return s2;
+ const s3=gmSurfClean(s2);if(s3&&s3!==s2&&gmSurfOk0(f2,s3,L))return s3;
+ return gmSurfOk0(f2,s2,L)?s2:null}
+const gmSurfOk=(f,s,L)=>gmSurfUse(f,s,L)!==null;
 /* keluarkan tag per kalimat: kembalikan {map:{key:[tag]},drop,unres} */
 /* v7.105.0: tag grammar boleh memuat sorotan terjemahan Indonesia: «Gn: potongan asing >> potongan Indonesia» (potongan Indonesia harus ada di baris Arti) */
 const gmIdSplit=v=>{const m=String(v).split(/\s*(?:>>|»|⇒|＞＞)\s*/);return[m[0].trim(),(m[1]||'').trim()]};
 const gmIdTrOk=(tr,s)=>{const t=String(tr).toLowerCase().replace(/\s+/g,' '),ps=String(s).split(/\s*(?:…|\.{3})\s*/).map(x=>x.trim().toLowerCase().replace(/\s+/g,' ')).filter(Boolean);return ps.length>0&&ps.every(p=>t.includes(p))};
+
+/* 7.126: kata entri kartu (e[0]) yang cocok dengan lemma tag (atau bentuk di kalimat); '' bila tak ada yang cocok */
+function gmCanonEntry(wks,lem,surf,L){const cl=gmEnV(lem),sf=gmEnV(surf);let hit='';
+ for(const wk of wks){const c=K[base(wk)],es=c&&c[3][lang(wk)];if(!es)continue;
+  for(const e of es){const w=gmEnV(e[0]);if(w&&w==cl)return e[0]}
+  if(!hit)for(const e of es){const w=gmEnV(e[0]);if(w&&sf&&w==sf){hit=e[0];break}}}
+ return hit}
 function gmResolveTags(tag,L,sentOf,iOf){const P=gmTagLines(tag),map={};let drop=0,unres=0,n=0,idDrop=0;
  /* v7.29.0 (B5): daftar tag yang gagal masuk beserta alasannya */
- const fail=[],F=(key,kind,name,surface,reason)=>fail.push({key,kind,name:String(name||''),surface:String(surface||''),reason});
- const dsc=it=>{if(it.c=='V'||it.c=='K'){const sp=it.v.split(/\s*(?:>|→|->|=>|＞)\s*/);return{kind:it.c,name:sp[0].trim(),surface:(sp[1]||sp[0]).trim().replace(/\s*[（(][^()（）]+[)）]\s*$/,'')}}
-  if(/^G\d+$/.test(it.c))return{kind:'G',name:P.leg[it.c]||it.c,surface:gmIdSplit(it.v)[0].replace(/\s*[（(][^()（）]*[)）]\s*$/,'').trim()};
-  const mm=gmIdSplit(it.v)[0].match(/^(.*?)\s*(?:＝|=)\s*(.+)$/);return{kind:'G',name:mm?mm[1].trim():gmIdSplit(it.v)[0],surface:mm?mm[2].trim().replace(/\s*[（(][^()（）]*[)）]\s*$/,''):''}};
+ const fail=[],F=(key,kind,name,surface,reason)=>fail.push({key,kind,name:String(name||''),surface:String(surface||''),reason}),many={},twin={};
+ const dsc=it=>{if(it.c=='V'||it.c=='K'){const sp=it.v.split(GM_ARR);return{kind:it.c,name:sp[0].trim(),surface:gmStripTail((sp[1]||sp[0]).trim())}}
+  if(/^G\d+$/.test(it.c))return{kind:'G',name:P.leg[it.c]||it.c,surface:gmStripTail(gmIdSplit(it.v)[0]).trim()};
+  const mm=gmIdSplit(it.v)[0].match(/^(.*?)\s*(?:＝|=)\s*(.+)$/);return{kind:'G',name:mm?mm[1].trim():gmIdSplit(it.v)[0],surface:mm?gmStripTail(mm[2].trim()):''}};
+ (P.badRows||[]).forEach(b=>F('','?',b,'','baris tabel tidak terbaca (pakai kolom: nomor | V | lemma | bentuk  atau  nomor | G1 | potongan)'));
  for(const ln of P.lines){const f=sentOf(ln.key),bad=ln.items.bad||[];
   if(f==null){for(const it of ln.items){const d=dsc(it);F(ln.key,d.kind,d.name,d.surface,'nomor kalimat tidak ada di teks yang ditempel')}
    bad.forEach(b=>F(ln.key,'?',b,'','nomor kalimat tidak ada di teks yang ditempel; format tag juga tidak dikenali'));
@@ -70,34 +119,46 @@ function gmResolveTags(tag,L,sentOf,iOf){const P=gmTagLines(tag),map={};let drop
   bad.forEach(b=>F(ln.key,'?',b,'','format tag tidak dikenali (pakai V:lemma > potongan, atau G1:potongan)'));
   if(!ln.items.length&&!bad.length)F(ln.key,'?',ln.raw,'','baris tidak berisi tag yang dikenali');
   for(const it of ln.items){
-   if(it.c=='V'||it.c=='K'){const sp=it.v.split(/\s*(?:>|→|->|=>|＞)\s*/);let lem=sp[0].trim(),s=(sp[1]||sp[0]).trim(),fm='';
-    const fmm=s.match(/\s*[（(]([^()（）]+)[)）]\s*$/);if(fmm){fm=fmm[1].trim();s=s.slice(0,fmm.index).trim()}
+   if(it.c=='V'||it.c=='K'){const sp=it.v.split(GM_ARR);let lem=sp[0].trim(),s=(sp[1]||sp[0]).trim(),fm='';lem=lem.replace(gmWrapRe,'')||lem;
+    const fmm=gmTailParen(s);if(fmm){fm=fmm.inner;s=fmm.rest.trim()}
     if(!fm&&sp[2])fm=sp[2].trim();
-    if(!gmSurfOk(f,s,L)){drop++;F(ln.key,it.c,lem,s,'potongan teks tidak ada di kalimat');continue}
-    let wks=gmWordKeys(lem,L);if(!wks.length)wks=gmWordKeys(s,L);const wk=wks[0]||'';if(!wk)F(ln.key,it.c,lem,s,'kartu kosakata tidak ditemukan (tag disimpan sebagai catatan tanpa tautan)');
-    (map[ln.key]=map[ln.key]||[]).push({t:'v',k:wk,ks:wks.slice(0,8),n:lem,s,f:fm});n++;continue}
+    {const su=gmSurfUse(f,s,L);if(su===null){drop++;F(ln.key,it.c,lem,s,'potongan teks tidak ada di kalimat');continue}s=su}
+    let wks=gmWordKeys(lem,L);if(!wks.length)wks=gmWordKeys(s,L);
+    /* 7.127: lemma dengan >8 kartu: kartu yang glosnya ada di arti Indonesia kalimat didahulukan, lalu dipotong 8 (ukuran penyimpanan) */
+    if(wks.length>8){const I=iOf?iOf(ln.key):'';let a=[],b=[];for(const k of wks)(I&&gmIdOk(I,k)?a:b).push(k);many[lem]=wks.length;wks=a.concat(b)}
+    const wk=wks[0]||'';if(!wk)F(ln.key,it.c,lem,s,'kartu kosakata tidak ditemukan (tag disimpan sebagai catatan tanpa tautan)');
+    /* 7.126: n = kata entri di database bila lemma (tanpa bacaan/kurung) cocok dengan salah satu entri kartu; supaya cocok per entri */
+    const nn=wk?gmCanonEntry(wks,lem,s,L):lem;
+    (map[ln.key]=map[ln.key]||[]).push({t:'v',k:wk,ks:wks.slice(0,8),n:nn||lem,s,f:fm});n++;continue}
    let title='',s='',keys=[];const sp2=gmIdSplit(it.v),vv=sp2[0],idp=sp2[1];
    if(/^G\d+$/.test(it.c)){title=P.leg[it.c]||'';s=vv;keys=title?gmTitleKeys(title,L):[]}
    else{const mm=vv.match(/^(.*?)\s*(?:＝|=)\s*(.+)$/);if(mm){title=mm[1].trim();s=mm[2].trim()}else{title=vv;s=''}keys=gmTitleKeys(title,L)}
-   s=s.replace(/\s*[（(][^()（）]*[)）]\s*$/,'').trim();
-   if(!gmSurfOk(f,s,L)){drop++;F(ln.key,'G',title||it.v,s,'potongan teks tidak ada di kalimat');continue}
+   s=gmStripTail(s).trim();
+   {const su=gmSurfUse(f,s,L);if(su===null){drop++;F(ln.key,'G',title||it.v,s,'potongan teks tidak ada di kalimat');continue}s=su}
    const trI=iOf?iOf(ln.key):'';let idv='';if(idp&&idp!='-'&&idp!='–'){if(trI&&gmIdTrOk(trI,idp))idv=idp;else idDrop++}
    const idO=idv?{id:idv}:{};
    if(!keys.length){unres++;F(ln.key,'G',title||it.c,s,/^G\d+$/.test(it.c)&&!title?'legenda '+it.c+' tidak ditemukan (baris "'+it.c+' = judul grammar")':'judul grammar tidak cocok dengan kartu mana pun');(map[ln.key]=map[ln.key]||[]).push({t:'g',k:'',n:title||it.v,s,...idO});continue}
+   if(keys.length>1){const l0=GK[keys[0]][2],nm0=GK[keys[0]][4]+' ('+(keys.every(k=>GK[k][2]==l0)?l0:'beberapa level')+')';twin[nm0]=keys.length}
    keys.forEach(k=>{(map[ln.key]=map[ln.key]||[]).push({t:'g',k,n:GK[k][4],s,...idO});n++})}}
- return{map,drop,unres,n,fail,idDrop}}
+ return{map,drop,unres,n,fail,idDrop,many,twin}}
 /* pasang ke hasil parser (ps atau sents) */
-function gmApplyTags(r,tag,L){if(!tag||!tag.trim())return;let res;
+function gmApplyTags(r,tag,L){if(!tag||!tag.trim())return;let res,ordWarn=0;
  if(r.sents){const idx=new Map();r.sents.forEach((s,i)=>{if(s.n)idx.set(String(s.n),i)});
+  /* 7.127 (P3): bila SEMUA kalimat tanpa nomor tetapi blok TAG bernomor, petakan menurut urutan (1 = kalimat pertama); sebagian kosong: tidak menebak */
+  if(!idx.size&&r.sents.length&&r.sents.every(s=>!s.n)&&gmTagLines(tag).lines.length){r.sents.forEach((s,i)=>idx.set(String(i+1),i));ordWarn=1}
   res=gmResolveTags(tag,L,key=>idx.has(key)?r.sents[idx.get(key)].f:null,key=>idx.has(key)?r.sents[idx.get(key)].i||'':'');
   for(const k in res.map)r.sents[idx.get(k)].tg=res.map[k]}
  else if(r.ps){const idx=new Map();r.ps.forEach((p,pi)=>(p.ks||[]).forEach((k,si)=>{if(k&&!idx.has(k))idx.set(k,[pi,si])}));
   res=gmResolveTags(tag,L,key=>idx.has(key)?r.ps[idx.get(key)[0]].f[idx.get(key)[1]]:null,key=>{if(!idx.has(key))return'';const q=r.ps[idx.get(key)[0]];return q.a!==0&&q.i?q.i[idx.get(key)[1]]||'':''});
   for(const k in res.map){const [pi,si]=idx.get(k),p=r.ps[pi];if(!p.tg)p.tg=p.f.map(()=>0);p.tg[si]=res.map[k]}}
  r.warn=r.warn||[];r.fail=res.fail||[];
+ if(ordWarn)r.warn.push('nomor kalimat di badan teks tidak terbaca; tag dipetakan menurut urutan.');
  if(res.n)r.tagN=res.n;
  if(res.drop)r.warn.push(res.drop+' tag dibuang karena potongan teksnya tidak ada di kalimat (kemungkinan salah ketik/halusinasi AI).');
  if(res.idDrop)r.warn.push(res.idDrop+' sorotan terjemahan Indonesia (setelah >>) dibuang karena potongannya tidak ada di baris Arti.');
+ /* 7.127 (P0): kegagalan diam-diam dibuat terlihat (peringatan, bukan galat; hitungan «tag gagal masuk» tak berubah) */
+ {const mk=Object.keys(res.many||{});if(mk.length)r.warn.push('lemma "'+mk[0]+'" dipakai '+res.many[mk[0]]+' kartu; tag ditautkan ke 8 kartu'+(mk.length>1?' (dan '+(mk.length-1)+' lemma lain yang dipakai >8 kartu)':'')+' — kartu yang glosnya ada di arti kalimat didahulukan.');
+  const tk=Object.keys(res.twin||{});if(tk.length)r.warn.push('judul "'+tk[0]+'" cocok '+res.twin[tk[0]]+' kartu kembar; tag ditautkan ke semuanya (tulis "#N" di legenda/judul untuk memilih satu kartu)'+(tk.length>1?' (dan '+(tk.length-1)+' judul lain)':'')+'.')}
  if(res.unres)r.warn.push(res.unres+' tag grammar tidak cocok dengan kartu mana pun (tetap disimpan sebagai catatan).');
  if(!res.n&&!res.unres&&!res.drop)r.warn.push('Blok TAG ditemukan tetapi tidak ada baris bernomor yang cocok.')}
 
@@ -127,7 +188,7 @@ function gmTagReport(r,prompt,raw,L){const cards=gmPromptCards(prompt,L);if(!car
  const fl=r.fail||[],txt=sents.join('\n').toLowerCase(),res={n:cards.length,nS:sents.length,ok:0,unv:[],miss:[]};
  for(const c of cards){const a=tagged.get(c.k);
   if(a&&(c.kind=='G'||a.v>0)){res.ok++;continue}
-  if(a){res.unv.push({...c,why:'ada tag V:, tetapi terjemahan Indonesia kalimat tidak memuat arti kartu ('+(c.gloss||'')+'), jadi belum terverifikasi'});continue}
+  if(a){res.unv.push({...c,att:1,why:'ada tag V:, tetapi terjemahan Indonesia kalimat tidak memuat arti kartu ('+(c.gloss||'')+'), jadi belum terverifikasi'});continue}
   const key=x=>c.kind=='G'?gmTitleKeys(x.name,L).includes(c.k)||x.name==c.name:(x.kind=='V'||x.kind=='K')&&(gmWordKeys(x.name,L).includes(c.k)||gmWordKeys(x.surface,L).includes(c.k));
   const f=fl.find(x=>key(x)),nm=String(c.name).toLowerCase(),sk=skip.find(x=>x.toLowerCase().includes(nm));
   let why;
@@ -136,7 +197,7 @@ function gmTagReport(r,prompt,raw,L){const cards=gmPromptCards(prompt,L);if(!car
   else if(c.kind=='V'&&txt.includes(nm))why='kata tampak di kalimat tetapi tidak ada tag V: yang menunjuk kartu ini';
   else if(c.kind=='G')why='tidak ada tag grammar (G…) yang menunjuk grammar ini';
   else why='tidak ada kalimat dan tidak ada tag yang memuat kartu ini';
-  res.miss.push({...c,why})}
+  res.miss.push({...c,why,att:(f||sk)?1:0})}
  return res}
 /* ---------- 2. Jepang: konjugator berlabel dari kosakata kartu ---------- */
 const GMJR={'う':['わ','い','う','え','お'],'く':['か','き','く','け','こ'],'ぐ':['が','ぎ','ぐ','げ','ご'],'す':['さ','し','す','せ','そ'],'つ':['た','ち','つ','て','と'],'ぬ':['な','に','ぬ','ね','の'],'ぶ':['ば','び','ぶ','べ','ぼ'],'む':['ま','み','む','め','も'],'る':['ら','り','る','れ','ろ']};
@@ -446,10 +507,13 @@ function gmVerMap(){const sig=gmSig();if(GMVER.sig==sig)return GMVER.m;const m=n
 const gmVerN=k=>GK[k]||!aiVk(k)?0:(gmVerMap().get(ik(base(k),lang(k)))|0);
 /* v7.60: contoh terverifikasi PER ENTRI (kunci kartu~N). Tag {k:kartu,n:kata}: dihitung untuk entri yang kata-nya = n. Kartu satu-entri = hitungan level kartu. */
 function gmVerMapE(){const sig=gmSig();if(GMVER.sigE==sig)return GMVER.mE;const m=new Map();
- const add=(tg,i)=>{if(!tg)return;const s=new Set();for(const t of tg)for(const k of gmTagKeys(t))if(gmIdOk(i,k)){const n=gmEnN(t.n);if(n)s.add(k+'|'+n)}for(const x of s)m.set(x,(m.get(x)|0)+1)};
+ /* 7.126: n tag dicocokkan LONGGAR (tanpa bacaan/kurung/artikel) ke entri kartu; bila tak cocok dengan entri mana pun, tag berlaku untuk semua entri kartu itu (sama seperti pemanggilan di flashcard: gmTagEnt = 0) */
+ const add=(tg,i)=>{if(!tg)return;const s=new Set();for(const t of tg)for(const k of gmTagKeys(t))if(gmIdOk(i,k)){const n=gmEnV(t.n),c=K[base(k)],es=c&&c[3][lang(k)]||[];let hit=0;
+   if(n)for(const e of es){const w=gmEnV(e[0]);if(w&&w==n){s.add(k+'|'+w);hit=1}}
+   if(!hit)for(const e of es){const w=gmEnV(e[0]);if(w)s.add(k+'|'+w)}}for(const x of s)m.set(x,(m.get(x)|0)+1)};
  for(const x of S.sl)add(x.tg,x.i);for(const it of S.lib)for(const p of it.ps)if(p.tg)p.tg.forEach((tg,si)=>add(tg,p.a!==0&&p.i?p.i[si]||'':''));
  GMVER.sigE=sig;GMVER.mE=m;return m}
-function gmVerNE(k){if(GK[k]||!aiVk(k))return 0;const c=K[base(k)],es=c&&c[3][lang(k)];if(!es||es.length<2)return gmVerN(k);const e=es[ent(k)];if(!e)return 0;return gmVerMapE().get(ik(base(k),lang(k))+'|'+gmEnN(e[0]))|0}
+function gmVerNE(k){if(GK[k]||!aiVk(k))return 0;const c=K[base(k)],es=c&&c[3][lang(k)];if(!es||es.length<2)return gmVerN(k);const e=es[ent(k)];if(!e)return 0;return gmVerMapE().get(ik(base(k),lang(k))+'|'+gmEnV(e[0]))|0}
 const aiVk=k=>String(k).indexOf('@')>=0;
 /* v7.101.0: kartu BARU yang sudah punya contoh kalimat di Pustaka diutamakan di flashcard.
    Kosakata = contoh terverifikasi PER ENTRI (gmVerNE); grammar = kalimat Pustaka bertag grammar (blok TAG) untuk kartu itu. */
@@ -462,6 +526,19 @@ const gmHasEx=k=>GK[k]?(gmGramMap().get(k)|0)>0:gmVerNE(k)>0;
 function gmVerFirst(a){if(!S.lib.length&&!S.sl.length&&!Object.keys(GSB).length)return a;if(!gmVerMap().size&&!gmGramMap().size)return a;const v=[],o=[];a.forEach(k=>(gmHasEx(k)?v:o).push(k));return v.concat(o)}
 /* v7.40: kecocokan tag AI dengan ENTRI kartu. Tag {k:kartu,n:kata}. 1 = n sama dgn entri ini; -1 = n sama dgn entri LAIN di kartu yang sama; 0 = tak ada tag kartu / n tak dikenal. */
 const gmEnN=s=>String(s||'').toLowerCase().normalize('NFC').replace(/^(?:der|die|das|de|het|een|ein|eine|to|sich|zich)\s+/,'').replace(/[\s~〜・･\-]/g,'');
+
+/* 7.126: pembersih kata kartu yang ditulis AI di tag V:. Prompt menampilkan «一昨日 (Ototoi)», «打 (dǎ)», «uncle (/ˈʌŋkəl/)»; AI sering menyalin
+   bacaan/lafalnya ke tag. Bagian dalam kurung, garis miring lafal, dan keterangan «jamak:» dibuang; artikel/penentu di depan dibuang. */
+const GM_DET=/^(?:der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines|de|het|een|to|sich|zich|the|a|an)\s+/i;
+function gmLemClean(s){let t=String(s==null?'':s).replace(/[*`_]+/g,'').replace(/\s+/g,' ').trim();
+ t=t.replace(/\s*[（(\[【][^)）\]】]*[)）\]】]/g,'').replace(/\s*\/[^\/\s][^\/]{0,38}[^\/\s]\/\s*/g,' ').replace(/\s*·\s*(?:jamak|plural|hij\/zij|er\/sie|3sg)[^]*$/i,'').replace(/^[「『"“'‘]+|[」』"”'’.,;:!?。、]+$/g,'').trim();
+ return t}
+function gmLemCands(s){const raw=String(s==null?'':s).trim(),out=[],add=x=>{x=String(x||'').trim();if(x&&!out.includes(x))out.push(x)};
+ add(raw);const c=gmLemClean(raw);add(c);add(c.replace(GM_DET,''));
+ for(const p of c.split(/\s+\/\s+|\s*[、・]\s*/))if(p){add(p);add(p.replace(GM_DET,''))}
+ return out}
+/* normalisasi LONGGAR (hanya untuk menghitung kosakata terverifikasi per entri; pemanggilan kalimat ke flashcard tetap memakai gmEnN yang lama) */
+const gmEnV=s=>gmLemClean(s).toLowerCase().normalize('NFC').replace(GM_DET,'').replace(GM_DET,'').replace(/[\s~〜・･\-]/g,'');
 function gmTagEnt(tg,key){if(!tg)return 0;const c=K[base(key)],es=c&&c[3][lang(key)];if(!es||es.length<2)return 1;const vk=ik(base(key),lang(key)),mine=gmEnN((es[ent(key)]||[])[0]),oth=new Set();es.forEach((e,j)=>{if(j!=ent(key))oth.add(gmEnN(e[0]))});let r=0;
  for(const t of tg){if(!gmTagKeys(t).includes(vk))continue;const n=gmEnN(t.n);if(n&&n==mine)return 1;if(n&&oth.has(n))r=-1}return r}
 /* v7.40: entri zh/ja yang merupakan potongan entri saudara (听 ⊂ 听见/听到, 吊る ⊂ 吊るす): kemunculan di dalam entri saudara dibuang dulu sebelum dihitung. */
@@ -659,7 +736,9 @@ const idTok=t=>{const o=[],re=/\p{L}+(?:-\p{L}+)*/gu;let m;while((m=re.exec(t)))
 function idSame(x,y,strict){if(x==y)return true;if(strict)return false;
  const px=x.split('-'),py=y.split('-');let cx=new Set(),cy=new Set();px.forEach(w=>idCands(w).forEach(c=>cx.add(c)));py.forEach(w=>idCands(w).forEach(c=>cy.add(c)));
  for(const c of cx)if(c.length>=4&&cy.has(c))return true;return false}
-function idAlts(gl){return String(gl||'').replace(/\([^)]*\)|\[[^\]]*\]/g,' ').split(/[\/~,;]|\batau\b/i).map(x=>x.trim().toLowerCase()).filter(x=>/\p{L}{2,}/u.test(x)).map(x=>(x.match(/\p{L}+(?:-\p{L}+)*/gu)||[])).filter(a=>a.length).sort((a,b)=>b.length-a.length)}
+function idAlts(gl){const r=String(gl||'').replace(/\([^)]*\)|\[[^\]]*\]/g,' ').split(/[\/~,;]|\batau\b/i).map(x=>x.trim().toLowerCase()).filter(x=>/\p{L}{2,}/u.test(x)).map(x=>(x.match(/\p{L}+(?:-\p{L}+)*/gu)||[])).filter(a=>a.length).sort((a,b)=>b.length-a.length);
+ /* 7.127.1 (P6b): glos «Atau» (kata hubung) = kata «atau» itu sendiri; hanya padanan persis, kelas lain tak dilonggarkan */
+ return!r.length&&/^\s*atau\s*$/i.test(String(gl||'').replace(/\([^)]*\)|\[[^\]]*\]/g,' '))?[['atau']]:r}
 /* -> [[a,b]] posisi kata Indonesia yang cocok dengan arti kartu, atau null */
 const IDGEN=new Set('menggunakan memakai melakukan membuat menjadi pergi datang mengambil memberi punya memiliki berada orang barang sesuatu hal tempat waktu arah cara titik bagian posisi lokasi keadaan kondisi hubungan'.split(' '));
 const IDQUAL=new Set('umum sopan santai formal resmi lisan informal kasar halus tegas langsung biasa lembut keras tulisan percakapan netral populer klasik kuno baru lama'.split(' '));
@@ -748,6 +827,7 @@ function gmMergeLib(d){let a=0,b=0;
   d.sl.forEach(t=>{if(!t||!t.id||!t.f)return;const o=m.get(t.id)||seen.get(t.L+'|'+t.f);if(o){o.d=Math.max(o.d|0,t.d|0);if(!o.tg&&t.tg)o.tg=t.tg}else{S.sl.push(t);m.set(t.id,t);seen.set(t.L+'|'+t.f,t);b++}});S.sl.sort((x,y)=>y.c-x.c)}
  return[a,b]}
 function gmImpData(d){const out=[];if(!(d.o&&d.o.dd3)){try{d=JSON.parse(JSON.stringify(d));ddMig(d,false)}catch(e){}}/* v7.111: berkas dari versi lama: kunci kartu N3 yang duplikat dipetakan ke N4/N5 dulu (tanpa menandai berkas) */
+ if(!(d.o&&d.o.dd4)){try{d=JSON.parse(JSON.stringify(d));ddlMig(d,false)}catch(e){}}/* v7.125: sama, untuk duplikat lintas level semua bahasa */
  const hasProg=['p','s','srs','lg','nw','rd','lt','ed'].some(k=>d[k]&&typeof d[k]=='object');
  if(hasProg){{const nw=(o,n)=>!o||!o.t||((n.r|0)>(o.r|0));for(const k in(d.srs||{})){const n=d.srs[k],o=S.srs[k];if(nw(o,n)&&!(o&&o.z))S.srs[k]=n;else if(o&&o.z&&!o.t)S.srs[k]=Object.assign({},n,{z:1})}for(const k in(d.p||{}))if(!(S.srs[k]&&S.srs[k].t)||S.p[k]===undefined)S.p[k]=Math.max(S.p[k]|0,d.p[k]|0);for(const k in(d.s||{}))S.s[k]=d.s[k]}Object.assign(S.lg,d.lg||{});for(const x in(d.bx||{})){const X=S.bx||(S.bx={}),a=d.bx[x],b=X[x]||(X[x]=[0,0,0,0,0,0,0,0]);for(let i=0;i<8;i++)b[i]=Math.max(b[i]|0,a[i]|0)}for(const x in(d.lgl||{})){const X=S.lgl||(S.lgl={});X[x]=Object.assign(X[x]||{},d.lgl[x])}for(const x in(d.nw||{}))S.nw[x]=Object.assign(S.nw[x]||{},d.nw[x]);stx.merge(S,d.nvk);Object.assign(S.rd,d.rd||{});S.gg=Object.assign(S.gg||{},d.gg||{});
   if(d.ed){for(const t of['g','v'])Object.assign(S.ed[t],d.ed[t]||{});edApplyAll()}
@@ -770,7 +850,7 @@ function gmImpFiles(files){const fs=[...files];if(!fs.length)return;let done=[],
   save();render();toast(done.length?'Dipulihkan: '+done.join(' · ')+(bad?' · '+bad+' file tidak valid':''):'File tidak valid.')})}
 
 /* ---------- 8. Info versi ---------- */
-const GM_NEWS=["Statistik dibagi 4 tab (Ringkasan, Kosakata, Grammar, Analisis) dengan grafik baru: donut status kartu, jatuh tempo 7 hari, grafik grammar (ringkasan, per bahasa, peta level, kematangan, interval), dan jenis kata. Pustaka: bilah jenis menempel, pencarian judul/isi selalu terlihat, filter satu baris geser, bilah progres.","Pengaturan lebih ringkas: kartu Cadangan data + Penyimpanan digabung, dan nomor versi tampil hanya satu. Status Selesai di Daftar kini berarti interval ulasan ≥ 90 hari (diperbarui saat kartu diulas). Kartu: tombol Hapus kalimat / Hapus tag untuk soal rumpang dari Pustaka. Perbaikan grafik Aktivitas belajar dan pengetikan di pencarian Pustaka.","Perbaikan soal & contoh dari Pustaka: kalimat kini cocok dengan ENTRI kartu (mis. kartu 吊るす tidak lagi memanggil kalimat 掛ける, 听见 tidak memanggil 听); kartu grammar preposisi Jerman memeriksa Akkusativ/Dativ dari artikelnya.","Trennbare Verben Jerman: 30 verba untrennbar baru (kini 79) dan soal Pilih prefiks kini mencampur verba trennbar + untrennbar (prefiks terlepas di akhir klausa vs menempel pada verba). Pengecoh disaring agar tak pernah jadi jawaban benar kedua (mis. tidak ada \"um-\", \"er-\"+stellen).","Trennbare Verben Jerman bertambah 30 verba trennbar baru (abbiegen, aufessen, auffallen, einfallen, kennenlernen, weiterempfehlen, zusammenfassen, dst.): kini 150 verba trennbar + 49 untrennbar, total 946 kalimat contoh.","Trennbare Verben Jerman kini punya 5 kalimat contoh per verba trennbar dan 4 per verba untrennbar (total 796 kalimat): subjek, pertanyaan, dan perintah yang bervariasi.","Phrasal Verbs Inggris kini punya 5 kalimat contoh per phrasal verb (total 890 kalimat): bentuk lampau, pertanyaan, perintah, kalimat negatif, dan subjek yang bervariasi.","Game baru Trennbare Verben Jerman: 120 verba trennbar + 49 untrennbar, tiap verba punya 2–3 kalimat contoh. Soal: pilih prefiks, bentuk Perfekt, zu-Infinitiv, trennbar vs untrennbar.","Phrasal Verbs Inggris kini punya 3 kalimat contoh per phrasal verb (dipilih acak tiap soal, total 534 kalimat).","Game baru Phrasal Verbs Inggris (grup Inggris di hub Games): 178 phrasal verb dengan kalimat contoh + terjemahan Indonesia, dua jenis soal (pilih partikel, pilih arti), jadwal ulasan sendiri.","Game Tebak Gender dipecah jadi dua: Tebak Gender Jerman (der/die/das) dan Tebak Gender Belanda (de/het), masing-masing dengan hitungan harian sendiri.","Hub Games: urutan default per bahasa (Mandarin, Inggris, Jerman, Belanda) dan tombol “Atur urutan” (▲▼) yang tersimpan.","Kelas AI Pustaka menampilkan jumlah kosakata di level terpilih beserta yang sudah punya contoh terverifikasi.","Tempel banyak kalimat: ada kotak “Prompt yang dipakai” + laporan kartu/grammar yang belum masuk beserta alasannya.","Saat menempel output Kelas AI, tag yang gagal masuk kini ditampilkan sebagai daftar (nomor kalimat, kartu, potongan teks, dan alasannya), bukan hanya jumlahnya.","Kosakata di kalimat Pustaka kini dibedakan: ✓ terverifikasi (bertag AI) diprioritaskan; terdeteksi otomatis tetap dihitung dan dipakai. Hitungan tampil sebagai dua angka. Kartu baru yang terverifikasi muncul lebih dulu, dan kalimat terverifikasi lebih sering jadi soal rumpang.","Perbaikan Kelas AI: kartu yang baru muncul di flashcard (termasuk entri ke-2 dan yang belum diungkap) kini selalu masuk daftar kandidat.","Contoh kalimat Pustaka di flashcard kini punya tombol 🗑 per kalimat (dengan konfirmasi). Kalimat dihapus dari Pustaka dan tidak muncul lagi, termasuk sebagai soal rumpang.","Kartu kosakata kini punya soal kalimat rumpang dari Pustaka. Jerman/Belanda: bagian kosong dimulai dari artikel (der/die/das, de/het) lalu kata bendanya. Tanpa kalimat cocok, kartu tampil seperti biasa. Bisa dimatikan di Pengaturan flashcard.","Game Artikel & Akhiran Jerman/Belanda kini punya jauh lebih banyak kalimat soal (Jerman ≥33 per kasus, Belanda 53 bingkai), tidak berulang berturut-turut, dan penjelasan hasil menyebut alasan kasusnya (mis. mit + Dativ).","Uji headless semua game di hub Games (Tebak Gender, Penggolong, Artikel & Akhiran DE/NL) lolos tanpa error; tidak ada perubahan fitur.","Game Penggolong Mandarin: tiap jawaban kini punya tingkat (baku, lisan lazim, diperdebatkan). Pengaturan baru \"Penerimaan jawaban\" (Baku saja / Baku + lisan lazim / Semua); jawaban di luar tingkat tidak dihitung salah, hanya diberi label. Tombol 🚩 untuk menolak atau menambah jawaban pribadi.","Game Artikel & Akhiran Jerman: soal Genitiv kini memakai daftar kata terkurasi (n-Deklination seperti Junge→Jungen, Name→Namens; -es/-s yang pasti). Kata yang bentuknya tidak pasti dilewati, tidak ditebak.","Games Jerman & Belanda: soal bentuk jamak baru (artikel jamak, akhiran adjektiva jamak, bentuk jamak kata benda, Dativ jamak +n) dari daftar jamak terkurasi (460 kata Jerman, 444 Belanda); aktifkan lewat Pengaturan game → Jenis soal.","Penyimpanan lebih aman: dua tab Vortaro yang terbuka bersamaan kini saling menggabungkan progres (tidak lagi saling menimpa), ada cadangan harian otomatis (kemarin & dua hari lalu) plus cadangan sebelum Hapus/Impor, dan tombol Pulihkan dari cadangan di Atur → Penyimpanan. Ekspor progres kini ikut membawa pengaturan, filter, dan batas harian; impor berkas lama tetap aman.","Kosakata kini punya penjelasan konteks singkat (dari kolom baru di database): tampil di kartu saat jawaban dibuka dan di Daftar kosakata. Di sisi depan kartu, petunjuknya muncul (kata bahasa target disamarkan) bila beberapa kartu berarti sama atau satu kartu punya beberapa kata. Atur di Pengaturan flashcard → Petunjuk konteks.","Soal rumpang kartu grammar kini bisa diambil dari Pustaka: tiap kali kartu muncul, kalimat dipilih acak dari kalimat Pustakamu yang bertag grammar kartu itu (bagian kuncinya dikosongkan, arti Indonesia jadi petunjuk). Kalimat lama tanpa tag ikut dipakai bila pencocok otomatis yakin. Atur → Pengaturan flashcard → Sumber soal rumpang grammar.","Prompt Kelas AI isi Pustaka kini meminta kalimat yang pas untuk soal rumpang: potongan kunci per grammar, jawaban tunggal, minimal 3 kalimat per grammar prioritas.","Perbaikan: tombol Salin di Kelas AI berfungsi lagi; tab Reading/Listening/Dialog/Kalimat di Kelas AI dari flashcard kini memakai prompt yang sama dengan Kelas AI di Pustaka.","Kartu grammar Belanda (A1–C2, 380 kartu) kini memakai soal rumpang seperti Mandarin, Inggris, Jepang dan Jerman. Preposisi, kata kerja + preposisi (hanya preposisinya yang dikosongkan), konjungsi, partikel, kala, pasif dan posisi kata kerja: fungsi + kalimat contoh dengan kata kunci dikosongkan + arti. Kata kerja kuat, konjugasi, pronomen, komparatif, jamak dan daftar kata: soal sel tabel (mis. Imperfectum ik / hij ___).","Terjemahan Indonesia ditambahkan untuk 105 kalimat contoh Belanda yang dipakai sebagai soal.","Kartu grammar Jerman (A1–C1, 386 kartu) kini memakai soal rumpang seperti Mandarin, Inggris dan Jepang. Preposisi: fungsi + kalimat contoh dengan preposisinya dikosongkan + arti. Tabel konjugasi/deklinasi: soal sel tabel (mis. du ___).","Sisi jawaban: judul kecil → rumus/tabel (jawaban ditandai) → fungsi lengkap → kalimat contoh dengan kata kunci ditandai + tombol 🔊 + arti. Kontraksi (im = in dem) dikenali.","Atur → Pengaturan flashcard → Sisi depan kartu grammar: berlaku untuk Mandarin, Inggris, Jepang, Jerman dan Belanda."];
+const GM_NEWS=["Kelas AI Pustaka: pembacaan tag lebih tahan gagal. Kata kartu yang ditulis AI beserta bacaan/lafal (mis. 一昨日 (Ototoi)) kini tetap terverifikasi di kartu multi-entri (sebelumnya gagal sehingga kartu terus diminta ulang); format nomor «1.», «1)», «Kalimat 1:», pemisah koma, tanda hubung/panah lain, dan artikel di depan kata juga terbaca. Daftar pembentuk (prioritas, mahir, baru) dikali 2 dan prompt memerintahkan AI membangun kalimat dari daftar (sebagian/seluruh) dengan kalimat natural sebagai prioritas utama. Kartu yang sudah dicoba AI 2× tetapi tetap tak terverifikasi diurutkan belakang. Kalimat lama di Pustaka dan pemanggilannya ke flashcard tidak berubah.","Kosakata duplikat antar level dirapikan di semua bahasa: kata asing yang sama di level berbeda kini hanya ada di level TERENDAH (752 entri dihapus: Jepang 490, Jerman 233, Mandarin 29). Progres kartu yang dihapus tidak hilang: bila interval kartu level tinggi lebih jauh, progresnya dipindah ke kartu level rendah (status, jadwal Tebak Gender, dan hari pertama dinilai ikut). Daftar lengkap: tools/dedup_lv_laporan.csv.","Statistik dibagi 4 tab (Ringkasan, Kosakata, Grammar, Analisis) dengan grafik baru: donut status kartu, jatuh tempo 7 hari, grafik grammar (ringkasan, per bahasa, peta level, kematangan, interval), dan jenis kata. Pustaka: bilah jenis menempel, pencarian judul/isi selalu terlihat, filter satu baris geser, bilah progres.","Pengaturan lebih ringkas: kartu Cadangan data + Penyimpanan digabung, dan nomor versi tampil hanya satu. Status Selesai di Daftar kini berarti interval ulasan ≥ 90 hari (diperbarui saat kartu diulas). Kartu: tombol Hapus kalimat / Hapus tag untuk soal rumpang dari Pustaka. Perbaikan grafik Aktivitas belajar dan pengetikan di pencarian Pustaka.","Perbaikan soal & contoh dari Pustaka: kalimat kini cocok dengan ENTRI kartu (mis. kartu 吊るす tidak lagi memanggil kalimat 掛ける, 听见 tidak memanggil 听); kartu grammar preposisi Jerman memeriksa Akkusativ/Dativ dari artikelnya.","Trennbare Verben Jerman: 30 verba untrennbar baru (kini 79) dan soal Pilih prefiks kini mencampur verba trennbar + untrennbar (prefiks terlepas di akhir klausa vs menempel pada verba). Pengecoh disaring agar tak pernah jadi jawaban benar kedua (mis. tidak ada \"um-\", \"er-\"+stellen).","Trennbare Verben Jerman bertambah 30 verba trennbar baru (abbiegen, aufessen, auffallen, einfallen, kennenlernen, weiterempfehlen, zusammenfassen, dst.): kini 150 verba trennbar + 49 untrennbar, total 946 kalimat contoh.","Trennbare Verben Jerman kini punya 5 kalimat contoh per verba trennbar dan 4 per verba untrennbar (total 796 kalimat): subjek, pertanyaan, dan perintah yang bervariasi.","Phrasal Verbs Inggris kini punya 5 kalimat contoh per phrasal verb (total 890 kalimat): bentuk lampau, pertanyaan, perintah, kalimat negatif, dan subjek yang bervariasi.","Game baru Trennbare Verben Jerman: 120 verba trennbar + 49 untrennbar, tiap verba punya 2–3 kalimat contoh. Soal: pilih prefiks, bentuk Perfekt, zu-Infinitiv, trennbar vs untrennbar.","Phrasal Verbs Inggris kini punya 3 kalimat contoh per phrasal verb (dipilih acak tiap soal, total 534 kalimat).","Game baru Phrasal Verbs Inggris (grup Inggris di hub Games): 178 phrasal verb dengan kalimat contoh + terjemahan Indonesia, dua jenis soal (pilih partikel, pilih arti), jadwal ulasan sendiri.","Game Tebak Gender dipecah jadi dua: Tebak Gender Jerman (der/die/das) dan Tebak Gender Belanda (de/het), masing-masing dengan hitungan harian sendiri.","Hub Games: urutan default per bahasa (Mandarin, Inggris, Jerman, Belanda) dan tombol “Atur urutan” (▲▼) yang tersimpan.","Kelas AI Pustaka menampilkan jumlah kosakata di level terpilih beserta yang sudah punya contoh terverifikasi.","Tempel banyak kalimat: ada kotak “Prompt yang dipakai” + laporan kartu/grammar yang belum masuk beserta alasannya.","Saat menempel output Kelas AI, tag yang gagal masuk kini ditampilkan sebagai daftar (nomor kalimat, kartu, potongan teks, dan alasannya), bukan hanya jumlahnya.","Kosakata di kalimat Pustaka kini dibedakan: ✓ terverifikasi (bertag AI) diprioritaskan; terdeteksi otomatis tetap dihitung dan dipakai. Hitungan tampil sebagai dua angka. Kartu baru yang terverifikasi muncul lebih dulu, dan kalimat terverifikasi lebih sering jadi soal rumpang.","Perbaikan Kelas AI: kartu yang baru muncul di flashcard (termasuk entri ke-2 dan yang belum diungkap) kini selalu masuk daftar kandidat.","Contoh kalimat Pustaka di flashcard kini punya tombol 🗑 per kalimat (dengan konfirmasi). Kalimat dihapus dari Pustaka dan tidak muncul lagi, termasuk sebagai soal rumpang.","Kartu kosakata kini punya soal kalimat rumpang dari Pustaka. Jerman/Belanda: bagian kosong dimulai dari artikel (der/die/das, de/het) lalu kata bendanya. Tanpa kalimat cocok, kartu tampil seperti biasa. Bisa dimatikan di Pengaturan flashcard.","Game Artikel & Akhiran Jerman/Belanda kini punya jauh lebih banyak kalimat soal (Jerman ≥33 per kasus, Belanda 53 bingkai), tidak berulang berturut-turut, dan penjelasan hasil menyebut alasan kasusnya (mis. mit + Dativ).","Uji headless semua game di hub Games (Tebak Gender, Penggolong, Artikel & Akhiran DE/NL) lolos tanpa error; tidak ada perubahan fitur.","Game Penggolong Mandarin: tiap jawaban kini punya tingkat (baku, lisan lazim, diperdebatkan). Pengaturan baru \"Penerimaan jawaban\" (Baku saja / Baku + lisan lazim / Semua); jawaban di luar tingkat tidak dihitung salah, hanya diberi label. Tombol 🚩 untuk menolak atau menambah jawaban pribadi.","Game Artikel & Akhiran Jerman: soal Genitiv kini memakai daftar kata terkurasi (n-Deklination seperti Junge→Jungen, Name→Namens; -es/-s yang pasti). Kata yang bentuknya tidak pasti dilewati, tidak ditebak.","Games Jerman & Belanda: soal bentuk jamak baru (artikel jamak, akhiran adjektiva jamak, bentuk jamak kata benda, Dativ jamak +n) dari daftar jamak terkurasi (460 kata Jerman, 444 Belanda); aktifkan lewat Pengaturan game → Jenis soal.","Penyimpanan lebih aman: dua tab Vortaro yang terbuka bersamaan kini saling menggabungkan progres (tidak lagi saling menimpa), ada cadangan harian otomatis (kemarin & dua hari lalu) plus cadangan sebelum Hapus/Impor, dan tombol Pulihkan dari cadangan di Atur → Penyimpanan. Ekspor progres kini ikut membawa pengaturan, filter, dan batas harian; impor berkas lama tetap aman.","Kosakata kini punya penjelasan konteks singkat (dari kolom baru di database): tampil di kartu saat jawaban dibuka dan di Daftar kosakata. Di sisi depan kartu, petunjuknya muncul (kata bahasa target disamarkan) bila beberapa kartu berarti sama atau satu kartu punya beberapa kata. Atur di Pengaturan flashcard → Petunjuk konteks.","Soal rumpang kartu grammar kini bisa diambil dari Pustaka: tiap kali kartu muncul, kalimat dipilih acak dari kalimat Pustakamu yang bertag grammar kartu itu (bagian kuncinya dikosongkan, arti Indonesia jadi petunjuk). Kalimat lama tanpa tag ikut dipakai bila pencocok otomatis yakin. Atur → Pengaturan flashcard → Sumber soal rumpang grammar.","Prompt Kelas AI isi Pustaka kini meminta kalimat yang pas untuk soal rumpang: potongan kunci per grammar, jawaban tunggal, minimal 3 kalimat per grammar prioritas.","Perbaikan: tombol Salin di Kelas AI berfungsi lagi; tab Reading/Listening/Dialog/Kalimat di Kelas AI dari flashcard kini memakai prompt yang sama dengan Kelas AI di Pustaka.","Kartu grammar Belanda (A1–C2, 380 kartu) kini memakai soal rumpang seperti Mandarin, Inggris, Jepang dan Jerman. Preposisi, kata kerja + preposisi (hanya preposisinya yang dikosongkan), konjungsi, partikel, kala, pasif dan posisi kata kerja: fungsi + kalimat contoh dengan kata kunci dikosongkan + arti. Kata kerja kuat, konjugasi, pronomen, komparatif, jamak dan daftar kata: soal sel tabel (mis. Imperfectum ik / hij ___).","Terjemahan Indonesia ditambahkan untuk 105 kalimat contoh Belanda yang dipakai sebagai soal.","Kartu grammar Jerman (A1–C1, 386 kartu) kini memakai soal rumpang seperti Mandarin, Inggris dan Jepang. Preposisi: fungsi + kalimat contoh dengan preposisinya dikosongkan + arti. Tabel konjugasi/deklinasi: soal sel tabel (mis. du ___).","Sisi jawaban: judul kecil → rumus/tabel (jawaban ditandai) → fungsi lengkap → kalimat contoh dengan kata kunci ditandai + tombol 🔊 + arti. Kontraksi (im = in dem) dikenali.","Atur → Pengaturan flashcard → Sisi depan kartu grammar: berlaku untuk Mandarin, Inggris, Jepang, Jerman dan Belanda."];
 function gmWhen(){const m=GM_AT.match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/);if(!m)return GM_AT;const hr=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],bl=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'],dt=new Date(Date.UTC(+m[1],+m[2]-1,+m[3]));
  return hr[dt.getUTCDay()]+', '+(+m[3])+' '+bl[+m[2]-1]+' '+m[1]+' · pukul '+m[4]+'.'+m[5]+' WIB'}
 function verCard(){return`<div class=card><div class=hd><span><b>Vortaro v${GM_VER}</b></span><span class=bdg>terbaru</span></div><small>Diperbarui ${gmWhen()}</small><ul style="margin:8px 0 0;padding-left:18px;font-size:.85rem;line-height:1.5">${GM_NEWS.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`}

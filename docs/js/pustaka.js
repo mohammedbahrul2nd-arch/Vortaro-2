@@ -23,7 +23,7 @@ function libDetectL(t){const kana=(t.match(/[぀-ヿ]/g)||[]).length,han=(t.matc
  const s=libScore(t);let b='',bv=1;for(const l of['de','nl','en','eo'])if(s[l]>bv){b=l;bv=s[l]}return b}
 function libClean(s){return String(s||'').replace(/\r\n?/g,'\n').replace(/^[ \t]*```[^\n`]*$/gm,'').replace(/\\[ \t]*$/gm,'').replace(/\\([!-\/:-@\[-`{-~’‘“”])/g,'$1').replace(/<\/?(?:underline|u|b|i|em|strong|mark|span|ins|del|br)\b[^>]*>/gi,'').replace(/[\u00a0\u200b\u2028\u2029]/g,' ')
  .replace(/(\*\*|__|`)/g,'').replace(/(^|[\s(「『“"])[*_]([^*_\n]+?)[*_](?=[\s.,!?;:)」』”"。、！？]|$)/g,'$1$2')
- .split('\n').map(l=>l.replace(/^\s*(?:#{1,6}\s+|>\s+|[-•]\s+|\d{1,2}[.)]\s+)/,'').replace(/[ \t]+$/,'')).join('\n')}
+ .split('\n').map(l=>l.replace(/^(\s*(?:[-•]\s+)?)(\d{1,2})[.)]\s+(?=(?:V|K|G\d*)\s*[:：=])/i,'$1[$2] ').replace(/^\s*(?:#{1,6}\s+|>\s+|[-•]\s+|\d{1,2}[.)]\s+)/,'').replace(/[ \t]+$/,'')).join('\n')}
 const LIBAB=/(?:\bz\.\s?B|\bd\.\s?h|\bu\.\s?a|\bo\.\s?a|\bbzw|\busw|\bca|\bDr|\bHr|\bFr|\bNr|\bSt|\bvgl|\bbijv|\benz|\bmevr|\bdhr|\bmr|\bmrs|\bms|\bprof|\bjr|\bsr|\binc|\bltd|\be\.\s?g|\bi\.\s?e|\bvs)\.$/i;
 function libSplit(t,L){t=String(t||'').replace(/\s+/g,' ').trim();if(!t)return[];
  const m=t.match(/[^.!?…。！？]+(?:[.!?…。！？]+["”’»)」』）]*|$)\s*/g)||[t],out=[],cj=L=='ja'||L=='zh';
@@ -356,10 +356,17 @@ function libParseU(t,opt){let note='',L=opt.L||'';const mi=t.search(LIBNOTE);let
  if(dlg&&!ps.some(p=>p.sp)){const p0=ps[0];p0.sp=p0.f.map((_,k)=>k%2?'B':'A');warn.push('Penutur A:/B: tidak ditemukan; penutur diselang A/B otomatis.')}
  if(!hasTr)warn.push('Tidak ada baris terjemahan yang dikenali.');
  return{L,title,ps,note:note.slice(0,800),warn,fmt:'stk'}}
+/* 7.127 (P3): penomoran badan «1.» «1)» «Kalimat 1:» «**1.**» «1:» «#1» → «[1]», HANYA bila ada blok TAG, tidak ada baris yang sudah [n]/(n), dan nomornya berurutan 1..n (boleh berulang di baris berdekatan: asing/romaji/arti) */
+const LIBBN=[/^(?:[-*•>]\s+)?(?:kalimat|no\.?|nomor)\s*(\d{1,3})\s*[.):：]?\s+(?=\S)/i,/^(?:[-*•>]\s+)?\*\*\s*(\d{1,3})\s*[.):：]?\s*\*\*\s*[.):：]?\s*(?=\S)/,/^(?:[-*•>]\s+)?#\s*(\d{1,3})\s*[.):：-]?\s+(?=\S)/,/^(?:[-*•>]\s+)?(\d{1,3})\s*[.):：]\s+(?=\S)/];
+function libBodyNum(lines){if(lines.some(l=>LIBID1.test(l)||LIBID1P.test(l)))return lines;
+ const hit=lines.map(l=>{for(const re of LIBBN){const m=l.match(re);if(m)return{n:+m[1],rest:l.slice(m[0].length)}}return null});
+ const hs=hit.filter(Boolean);if(!hs.length||hs[0].n!=1)return lines;let prev=1;for(const h of hs){if(h.n!=prev&&h.n!=prev+1)return lines;prev=h.n}
+ return lines.map((l,i)=>hit[i]?'['+hit[i].n+'] '+hit[i].rest:l)}
 /* bank kalimat: banyak kalimat tunggal sekaligus */
 function libParseSents(raw,opt){opt=opt||{};let t=libClean(raw).trim();if(!t)return{err:'Teks kosong.'};const sp0=gmSplitTag(t);t=sp0.body.trim();const tagTxt=sp0.tag;
  let note='';const mi=t.search(LIBNOTE);if(mi>=0){note=t.slice(mi);t=t.slice(0,mi)}
- const lines=t.split('\n').map(x=>x.trim()).filter(x=>!/^(?:judul|title)\s*[:：]/i.test(x)&&!libHead(x));
+ let lines=t.split('\n').map(x=>x.trim()).filter(x=>!/^(?:judul|title)\s*[:：]/i.test(x)&&!libHead(x));
+ if(tagTxt)lines=libBodyNum(lines);
  let L=opt.L||'';if(!L)L=libDetectL(lines.join('\n'));if(!L)return{err:'Bahasa tidak terdeteksi. Pilih bahasa secara manual.'};
  const rom=L=='ja'||L=='zh',warn=[],g0=libGroups(lines,L,{sent:true}),out=[];let missR=0,missI=0,dr=0;
  for(const g of g0.G){const e=libAsm(g.lines,L,false);if(!e.f)continue;dr+=e.dropped;if(rom&&!e.r)missR++;if(!e.i)missI++;out.push({f:e.f,r:e.r,i:e.i,n:g.key||''})}

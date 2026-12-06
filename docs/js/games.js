@@ -7,6 +7,8 @@ const ggO=()=>{const o=S.o;if(!S.gg)S.gg={};if(!S.ggd)S.ggd={d:-1,n:0,r:0,x:0,nl
 let ggC={},ggCur=null,ggRes=null,ggUn=0;
 function ggAll(L){if(ggC[L])return ggC[L];const g=GGL[L],out=[];
  for(const c of D.C){if(c[1]!='N')continue;const e=(c[3][L]||[])[0];if(!e)continue;const m=String(e[0]).trim().match(g.re);if(!m||m[1].includes('/'))continue;out.push({k:ik(c[0],L),b:c[0],c,e,art:m[1].toLowerCase(),w:m[3],lv:e[3]||''})}
+ /* v7.125: kata yang entri pertamanya dihapus (duplikat lintas level) tetapi entri yang dipertahankan bukan entri pertama / bukan kata benda: kuncinya ada di DDL.gk (js/dedup-lv.js) */
+ for(const k of(typeof DDL!='undefined'&&DDL.gk||[])){const m=/^(.*)@(\w+?)(?:~(\d+))?$/.exec(k);if(!m||m[2]!=L)continue;const c=D.C.find(z=>z[0]==m[1]),j=m[3]?+m[3]:0,e=c&&(c[3][L]||[])[j];if(!e)continue;const mm=String(e[0]).trim().match(g.re);if(!mm||mm[1].includes('/')||out.some(x=>x.art==mm[1].toLowerCase()&&x.w==mm[3]))continue;out.push({k:ik(c[0],L)+(j>0?'~'+j:''),b:c[0],c,e,art:mm[1].toLowerCase(),w:mm[3],lv:e[3]||''})}
  return ggC[L]=out}
 const ggLv=L=>{const l=D.L.find(x=>x[0]==L);return l?l[4]:[]};
 function ggPool(L){const o=ggO(),v=o.ggvs[L]||[];return ggAll(L).filter(x=>(!v.length||v.includes(x.lv))&&!(S.gg[x.k]&&S.gg[x.k].z))}
