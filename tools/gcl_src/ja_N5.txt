@@ -15,7 +15,7 @@
 田中さんは学生です。私___学生です。|も|Tanaka-san pelajar. Saya juga pelajar.|"juga"|Tanaka-san wa gakusei desu. Watashi mo gakusei desu.|は~が
 私は肉を食べます。魚___食べます。|も|Saya makan daging. Ikan pun saya makan.|"juga"|Watashi wa niku o tabemasu. Sakana mo tabemasu.|は~を~が
 #5 と
-私は友達___映画を見ました。|と|Saya menonton film bersama teman.|"bersama / dan"|Watashi wa tomodachi to eiga o mimashita.
+机の上に本___ペンがあります。|と|Di atas meja ada buku dan pena.|menghubungkan dua benda "dan"|Tsukue no ue ni hon to pen ga arimasu.|や
 私の家には猫___犬がいます。|と|Di rumah saya ada kucing dan anjing.|menghubungkan dua benda secara lengkap|Watashi no ie ni wa neko to inu ga imasu.|や
 #6 を
 毎朝、パン___食べます。|を|Setiap pagi saya makan roti.|penanda objek langsung|Maiasa, pan o tabemasu.|は~も~が
@@ -25,12 +25,12 @@
 私は毎朝、学校___行きます。|へ~に|Setiap pagi saya pergi ke sekolah.|arah / tujuan|Watashi wa maiasa, gakkō e ikimasu.|で~を
 #8 に
 私は七時___起きます。|に|Saya bangun jam tujuh.|penanda titik waktu|Watashi wa shichiji ni okimasu.|で~を
-友達___本をあげます。|に|Saya memberikan buku kepada teman.|penerima|Tomodachi ni hon o agemasu.|を~で
+日曜日___友達と会います。|に|Saya bertemu teman pada hari Minggu.|penanda titik waktu|Nichiyōbi ni tomodachi to aimasu.|で~を
 #9 で
 図書館___本を読みます。|で|Saya membaca buku di perpustakaan.|tempat berlangsungnya kegiatan|Toshokan de hon o yomimasu.|に~を~の
-バス___学校へ行きます。|で|Saya pergi ke sekolah naik bus.|alat / cara|Basu de gakkō e ikimasu.|に~を
+駅の前___友達を待ちます。|で|Saya menunggu teman di depan stasiun.|tempat berlangsungnya kegiatan|Eki no mae de tomodachi o machimasu.|に~を~の
 #10 が
-私は犬___好きです。|が|Saya suka anjing.|objek rasa suka (好き)|Watashi wa inu ga suki desu.|を~も
+誰___このペンを使いましたか。|が|Siapa yang memakai pena ini?|subjek (kata tanya)|Dare ga kono pen o tsukaimashita ka.|は~を~も
 朝から雨___降っています。|が|Sejak pagi hujan turun.|subjek peristiwa|Asa kara ame ga futte imasu.|は~も~を
 #11 い-adjectives
 とても広___部屋です。|い|Kamar yang sangat luas.|akhiran い sebelum kata benda|Totemo hiroi heya desu.
@@ -160,7 +160,7 @@ ___家族は何人ですか。|ご|Keluargamu ada berapa orang? (sopan)|awalan h
 家から学校___歩いて十分です。|まで|Dari rumah sampai sekolah jalan kaki sepuluh menit.|batas akhir "sampai"|Ie kara gakkō made aruite juppun desu.
 #53 から
 明日は仕事が忙しい___、行けません。|から~ので|Besok pekerjaan sibuk, jadi saya tidak bisa pergi.|alasan "karena / jadi"|Ashita wa shigoto ga isogashii kara, ikemasen.
-九時___五時まで働きます。|から|Saya bekerja dari jam sembilan sampai jam lima.|titik awal "dari"|Kuji kara goji made hatarakimasu.|に
+今日は寒い___、コートを着ます。|から|Karena hari ini dingin, saya memakai mantel.|alasan "karena / jadi"|Kyō wa samui kara, kōto o kimasu.
 #54 だけ
 今日は水___飲みます。|だけ|Hari ini saya hanya minum air.|"hanya"|Kyō wa mizu dake nomimasu.|しか~ばかり
 この店は月曜日___休みです。|だけ|Toko ini hanya libur hari Senin.|"hanya"|Kono mise wa getsuyōbi dake yasumi desu.|しか~ばかり
@@ -251,3 +251,48 @@ ___家族は何人ですか。|ご|Keluargamu ada berapa orang? (sopan)|awalan h
 #83 か～か
 コーヒー___紅茶を飲みます。|か|Saya minum kopi atau teh.|pilihan "atau"|Kōhī ka kōcha o nomimasu.|と~や~も
 土曜日___日曜日に行きます。|か|Saya pergi hari Sabtu atau Minggu.|pilihan "atau"|Doyōbi ka nichiyōbi ni ikimasu.|と~や~も
+#84 と（bersama）
+私は友達___映画を見ました。|と|Saya menonton film bersama teman.|"bersama / dengan"|Watashi wa tomodachi to eiga o mimashita.|や
+私は母___買い物に行きます。|と|Saya pergi berbelanja dengan ibu.|"bersama / dengan"|Watashi wa haha to kaimono ni ikimasu.|や~に
+#85 に（tempat）
+机の上___本があります。|に|Ada buku di atas meja.|tempat keberadaan (ある・いる)|Tsukue no ue ni hon ga arimasu.|で~を
+私は東京___住んでいます。|に|Saya tinggal di Tokyo.|tempat tinggal / tiba / masuk|Watashi wa Tōkyō ni sunde imasu.|で~を
+#86 に（sasaran orang）
+友達___本をあげます。|に|Saya memberikan buku kepada teman.|penerima|Tomodachi ni hon o agemasu.|を~で
+母___電話をかけます。|に|Saya menelepon ibu.|orang yang dituju|Haha ni denwa o kakemasu.|で~を
+#87 で（alat / sarana）
+バス___学校へ行きます。|で|Saya pergi ke sekolah naik bus.|alat / cara|Basu de gakkō e ikimasu.|に~を
+ペン___名前を書きます。|で|Saya menulis nama dengan pena.|alat / cara|Pen de namae o kakimasu.|に~を
+#88 から（dari / sejak）
+九時___五時まで働きます。|から|Saya bekerja dari jam sembilan sampai jam lima.|titik awal "dari"|Kuji kara goji made hatarakimasu.|に
+友達___手紙をもらいました。|から|Saya menerima surat dari teman.|titik awal / asal "dari"|Tomodachi kara tegami o moraimashita.|に
+#89 が（objek rasa / kemampuan）
+私は犬___好きです。|が|Saya suka anjing.|objek rasa suka (好き)|Watashi wa inu ga suki desu.|を~も
+妹は歌___上手です。|が|Adik perempuan pandai bernyanyi.|objek rasa / kemampuan (上手)|Imōto wa uta ga jōzu desu.|を~も
+#90 ている（kebiasaan）
+私は毎朝、牛乳を飲ん___。|でいる~でいます|Setiap pagi saya minum susu.|kebiasaan berulang: V-te + いる|Watashi wa maiasa, gyūnyū o nonde iru.
+兄は毎日、プールで泳い___。|でいる~でいます|Kakak laki-laki berenang di kolam setiap hari.|kebiasaan berulang: V-te + いる|Ani wa mainichi, pūru de oyoide iru.
+#91 ている（keadaan）
+私は結婚し___。|ている~ています|Saya sudah menikah.|keadaan / status: V-te + いる|Watashi wa kekkon shite iru.
+窓が開い___。|ている~ています|Jendela terbuka.|keadaan / status: V-te + いる|Mado ga aite iru.
+#92 を（tempat lewat / keluar）
+毎朝、七時に家___出ます。|を|Setiap pagi saya keluar rumah jam tujuh.|tempat yang ditinggalkan / dilalui|Maiasa, shichiji ni ie o demasu.|に~で~へ
+橋___渡ります。|を|Saya menyeberangi jembatan.|tempat yang dilalui|Hashi o watarimasu.|に~で~へ
+#93 は（kontras）
+肉___食べますが、魚は食べません。|は|Daging saya makan, tetapi ikan tidak.|kontras "kalau ..."|Niku wa tabemasu ga, sakana wa tabemasen.|が~も
+夏___好きですが、冬は好きではありません。|は|Saya suka musim panas, tetapi musim dingin tidak.|kontras "kalau ..."|Natsu wa suki desu ga, fuyu wa suki dewa arimasen.|が~も
+#94 もう（lagi）
+コーヒーを___一杯ください。|もう|Tolong secangkir kopi lagi.|"lagi / tambah"|Kōhī o mō ippai kudasai.|まだ
+___少し待ってください。|もう|Tolong tunggu sebentar lagi.|"sedikit lagi"|Mō sukoshi matte kudasai.|まだ
+#95 まだ（belum）
+田中さんは___来ません。|まだ|Pak Tanaka belum datang.|"belum" (dengan bentuk negatif)|Tanaka-san wa mada kimasen.|もう
+荷物が___届きません。|まだ|Paketnya belum sampai.|"belum" (dengan bentuk negatif)|Nimotsu ga mada todokimasen.|もう
+#96 にする（membuat jadi）
+音を小さく___ください。|して|Tolong kecilkan suaranya.|"membuat jadi": Adj-い くして|Oto o chiisaku shite kudasai.|なって~なく
+部屋をきれい___します。|に|Saya membuat kamar menjadi bersih.|"membuat jadi": Adj-な + にする|Heya o kirei ni shimasu.|で~く
+#97 のですか（bertanya alasan）
+どうして泣いている___ですか。|のです~んです|Sebenarnya, kenapa kamu menangis?|meminta penjelasan: のですか|Dōshite naite iru no desu ka.|ます
+元気がありませんね。どうした___ですか。|のです~んです|Kamu tampak lesu. Ada apa sebenarnya?|meminta penjelasan: のですか|Genki ga arimasen ne. Dō shita no desu ka.|ます
+#98 んですか（bertanya alasan）
+どうしたん___か。|です|Ada apa sebenarnya?|meminta penjelasan: んですか|Dō shita n desu ka.|ます
+何を探しているん___か。|です|Sebenarnya, kamu sedang mencari apa?|meminta penjelasan: んですか|Nani o sagashite iru n desu ka.|ます

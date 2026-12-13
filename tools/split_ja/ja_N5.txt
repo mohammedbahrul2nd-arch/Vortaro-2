@@ -1,0 +1,375 @@
+// Spesifikasi pecah-makna kartu grammar ja N5 (format: lihat tools/split_ja.py). Tambahkan blok baru DI AKHIR berkas ini (urutan = indeks kartu baru, mulai #84).
+#5 と
+== と（dan） | Dan (menghubungkan benda) | Benda A + と + Benda B
+catatan: Menghubungkan dua benda atau orang yang sederajat: «A dan B».
+catatan: と hanya dipakai untuk benda (bukan kata kerja atau sifat); untuk menyebut beberapa hal lain pakai や.
+catatan: Bedakan dari と（bersama）: di sini A dan B sama-sama bagian dari kalimat, bukan teman melakukan tindakan.
+@ 1 2 4 6 7 9 10 12
+水とお茶があります。 | Ada air dan teh. | と | dan
+猫と犬が好きです。 | Saya suka kucing dan anjing. | と | dan
+りんごとバナナを買いました。 | Saya membeli apel dan pisang. | と | dan
+弟と妹は、小学生です。 | Adik laki-laki dan adik perempuan saya murid SD. | と | dan
+私は、ペンとノートを持っています。 | Saya punya pena dan buku catatan. | と | dan
+日曜日と月曜日は、会社が休みです。 | Hari Minggu dan Senin, kantor libur. | と | dan
+駅の前に、銀行と郵便局があります。 | Di depan stasiun ada bank dan kantor pos. | と | dan
+== と（bersama） | Dengan / Bersama (teman melakukan) | Orang + と + Kata kerja
+catatan: Menyebut teman atau lawan yang melakukan tindakan bersama pembicara: «dengan A».
+catatan: Dapat ditambah 一緒に «bersama-sama»: 友達と一緒に行きます.
+catatan: Bedakan dari と（dan）yang hanya menghubungkan dua benda.
+@ 3 5 8 11 13 14 15
+兄とテニスをします。 | Saya bermain tenis dengan kakak laki-laki. | と | dengan
+友達と歩きます。 | Saya berjalan dengan teman. | と | dengan
+姉と買い物に行きました。 | Saya pergi berbelanja dengan kakak perempuan. | と | dengan
+犬と散歩に行きます。 | Saya pergi jalan-jalan dengan anjing. | と | dengan
+先生と日本語で話します。 | Saya berbicara dengan guru dalam bahasa Jepang. | と | dengan
+父と車で海へ行きました。 | Saya pergi ke laut dengan ayah naik mobil. | と | dengan
+夜は、家族と一緒にテレビを見ます。 | Malam hari saya menonton TV bersama keluarga. | と | bersama
+昨日、田中さんとレストランでご飯を食べました。 | Kemarin saya makan di restoran dengan Pak Tanaka. | と | dengan
+#8 に
+== に（waktu） | Pada (waktu) | Waktu + に
+catatan: Menyebut saat tertentu (jam, hari, bulan, tahun) terjadinya sesuatu: «pada».
+catatan: Dengan angka atau hari yang pasti: 七時に, 日曜日に, 五月に. Tanpa に untuk 今日, 明日, 毎日, 今.
+catatan: Bedakan dari に（tempat）dan に（sasaran orang）.
+@ 1 4 8 9 10 14 15
+十二時に昼ご飯を食べます。 | Saya makan siang pada jam dua belas. | に | pada jam dua belas
+五月に日本へ行きます。 | Saya pergi ke Jepang pada bulan Mei. | に | pada bulan Mei
+土曜日に友達と会います。 | Saya bertemu teman pada hari Sabtu. | に | pada hari Sabtu
+私は三月に生まれました。 | Saya lahir pada bulan Maret. | に | pada bulan Maret
+午後三時にお茶を飲みます。 | Saya minum teh pada jam tiga sore. | に | pada jam tiga sore
+毎朝、六時半に犬と散歩します。 | Setiap pagi pada jam setengah tujuh saya berjalan-jalan dengan anjing. | に | pada jam setengah tujuh
+日曜日の十時に、映画を見に行きます。 | Pada hari Minggu jam sepuluh, saya pergi menonton film. | 十時に | jam sepuluh
+夜は、いつも十時に、お風呂に入ります。 | Pada malam hari, saya selalu mandi berendam jam sepuluh. | 十時に | jam sepuluh
+== に（tempat） | Di / Ke (tempat ada atau tujuan) | Tempat + に + ある・いる・行く・入る
+catatan: Menyebut tempat keberadaan benda atau makhluk hidup (ある・いる) dan tempat tiba, masuk, naik, duduk: «di / ke».
+catatan: Dengan kata kerja yang menuju titik: 着く, 入る, 乗る, 座る, 住む.
+catatan: Beda dengan で（tempat tindakan）yang menyatakan tempat berlangsungnya kegiatan.
+@ 2 3 11
+家に帰ります。 | Saya pulang ke rumah. | に | ke rumah
+庭に花があります。 | Ada bunga di halaman. | に | di halaman
+教室に学生がいます。 | Ada murid di kelas. | に | di kelas
+公園に子どもがいます。 | Ada anak-anak di taman. | に | di taman
+椅子に座ってください。 | Silakan duduk di kursi. | に | di kursi
+部屋に入ってください。 | Silakan masuk ke kamar. | に | ke kamar
+東京に住んでいます。 | Saya tinggal di Tokyo. | に | di Tokyo
+壁に絵があります。 | Ada lukisan di dinding. | に | di dinding
+電車に乗って、学校へ行きます。 | Saya naik kereta, lalu pergi ke sekolah. | に | naik kereta
+冷蔵庫に、りんごが三つ入っています。 | Ada tiga apel di dalam kulkas. | に | di dalam kulkas
+私の家の近くに、小さい図書館があります。 | Ada perpustakaan kecil dekat rumah saya. | に | dekat rumah saya
+机の上に、赤いペンが三本あります。 | Ada tiga pena merah di atas meja. | に | di atas meja
+== に（sasaran orang） | Kepada / Dari (orang) | Orang + に + Kata kerja
+catatan: Menyebut orang yang dituju oleh tindakan (memberi, menelepon, bertanya, menulis) atau sumber (belajar, menerima): «kepada / dari».
+catatan: Dengan あげる, 電話する, 聞く, 習う, もらう, 会う.
+catatan: Bedakan dari と（bersama）yang berarti melakukan tindakan bersama.
+@ 5 6 7 12 13
+母に電話します。 | Saya menelepon ibu. | に | -
+友達に本を貸します。 | Saya meminjamkan buku kepada teman. | に | kepada teman
+妹にお菓子をあげます。 | Saya memberi kue kepada adik perempuan. | に | kepada adik perempuan
+田中さんに会います。 | Saya bertemu dengan Pak Tanaka. | に | dengan Pak Tanaka
+姉にメールを送りました。 | Saya mengirim email kepada kakak perempuan. | に | kepada kakak perempuan
+店の人に、道を聞きました。 | Saya bertanya jalan kepada pegawai toko. | に | kepada pegawai toko
+子どもに本を読んであげます。 | Saya membacakan buku untuk anak. | に | untuk anak
+先生に日本語を習っています。 | Saya belajar bahasa Jepang dari guru. | に | dari guru
+父に新しい時計をもらいました。 | Saya menerima jam baru dari ayah. | に | dari ayah
+日曜日は、おじいさんに会いに行きます。 | Pada hari Minggu saya pergi menemui kakek. | おじいさんに | menemui kakek
+#9 で
+== で（tempat tindakan） | Di (tempat kegiatan) | Tempat + で + Kata kerja
+catatan: Menyebut tempat berlangsungnya suatu kegiatan: «melakukan ... di (tempat)».
+catatan: Dengan kata kerja tindakan (勉強する, 食べる, 買う); untuk keberadaan pakai に + ある/いる.
+catatan: Bedakan dari で（alat / sarana）.
+@ 1 3 6 7 8 11 14
+公園で走ります。 | Saya berlari di taman. | で | di taman
+学校でサッカーをします。 | Saya bermain sepak bola di sekolah. | で | di sekolah
+店で水を買います。 | Saya membeli air di toko. | で | di toko
+駅で友達に会いました。 | Saya bertemu teman di stasiun. | で | di stasiun
+病院で薬をもらいました。 | Saya menerima obat di rumah sakit. | で | di rumah sakit
+毎日、図書館で日本語を勉強しています。 | Setiap hari saya belajar bahasa Jepang di perpustakaan. | で | di perpustakaan
+日曜日は、駅の近くのカフェでコーヒーを飲みます。 | Hari Minggu saya minum kopi di kafe dekat stasiun. | で | di kafe
+土曜日の夜は、友達の家でゲームをして遊びます。 | Sabtu malam saya bermain game di rumah teman. | で | di rumah teman
+== で（alat / sarana） | Dengan / Naik / Dalam (alat, kendaraan, bahasa) | Alat / Kendaraan / Bahasa + で
+catatan: Menyebut alat, cara, kendaraan, bahasa, atau jumlah orang yang dipakai melakukan tindakan: «dengan / naik / dalam».
+catatan: バスで行く «pergi naik bus», 日本語で話す «bicara dalam bahasa Jepang», みんなで «bersama-sama».
+catatan: Bedakan dari で（tempat tindakan）yang menyatakan tempat.
+@ 2 4 5 9 10 12 13 15
+ペンで書きます。 | Saya menulis dengan pena. | で | dengan pena
+手で食べます。 | Saya makan dengan tangan. | で | dengan tangan
+地下鉄で行きます。 | Saya pergi naik kereta bawah tanah. | で | naik kereta bawah tanah
+車で会社へ行きます。 | Saya pergi ke kantor naik mobil. | で | naik mobil
+英語で話してください。 | Tolong bicara dalam bahasa Inggris. | で | dalam bahasa Inggris
+はさみで紙を切ります。 | Saya memotong kertas dengan gunting. | で | dengan gunting
+友達と一緒にタクシーで空港へ行きます。 | Saya pergi ke bandara naik taksi bersama teman. | で | naik taksi
+#53 から
+== から（sebab） | Karena (sebab) | Kalimat biasa + から
+catatan: Menyatakan alasan; bagian sebab ditempatkan sebelum から: «karena A, maka B».
+catatan: Memakai bentuk biasa atau sopan: 暑いから / 暑いですから; ungkapan akibat bisa berupa ajakan atau perintah.
+catatan: Bedakan dari から（dari / sejak）yang mengikuti benda atau waktu.
+@ 1 2 3 4 5 6 7 11 12 13 15
+明日はテストだから、今日は勉強します。 | Karena besok ada ujian, hari ini saya belajar. | から | Karena
+この店は安いから、いつも人がたくさんいます。 | Karena toko ini murah, selalu banyak orang. | から | Karena
+天気がいいから、公園へ行きましょう。 | Karena cuaca bagus, mari pergi ke taman. | から | Karena
+日本語が好きだから、毎日勉強します。 | Karena suka bahasa Jepang, saya belajar setiap hari. | から | Karena
+== から（dari / sejak） | Dari / Sejak / Mulai (titik awal) | Tempat・Waktu・Orang + から
+catatan: Menyatakan titik awal ruang, waktu, atau asal orang: «dari / sejak / mulai».
+catatan: Sering berpasangan dengan まで: 九時から五時まで «dari jam sembilan sampai jam lima».
+catatan: Bedakan dari から（sebab）yang mengikuti kalimat.
+@ 8 9 10 14
+一時から会議があります。 | Ada rapat mulai jam satu. | から | mulai jam satu
+母から電話がありました。 | Ada telepon dari ibu. | から | dari ibu
+私は中国から来ました。 | Saya datang dari Tiongkok. | から | dari Tiongkok
+窓から山が見えます。 | Gunung terlihat dari jendela. | から | dari jendela
+朝から雨が降っています。 | Hujan turun sejak pagi. | から | sejak pagi
+先生から本をもらいました。 | Saya menerima buku dari guru. | から | dari guru
+来週から、新しい仕事を始めます。 | Mulai minggu depan saya memulai pekerjaan baru. | から | Mulai minggu depan
+家から駅まで、歩いて十分です。 | Dari rumah ke stasiun, jalan kaki sepuluh menit. | から | Dari rumah
+父は、毎日六時に会社から帰ります。 | Ayah pulang dari kantor jam enam setiap hari. | から | dari kantor
+月曜日から金曜日まで、会社へ行きます。 | Dari Senin sampai Jumat, saya pergi ke kantor. | から | Dari Senin
+銀行は、九時から三時まで開いています。 | Bank buka dari jam sembilan sampai jam tiga. | から | dari jam sembilan
+#10 が
+== が（subjek） | (Penanda subjek) | Subjek + が + Predikat
+catatan: Menandai pelaku atau hal yang diceritakan dalam kalimat; sering untuk informasi baru atau kejadian yang terlihat: 雨が降っています.
+catatan: Dipakai dengan kata tanya sebagai subjek: 誰が, 何が, どれが.
+catatan: Bedakan dari が（objek rasa / kemampuan）, yaitu が pada 好き, 上手, ほしい, 分かる.
+@ 2 3 4 5 10 11 12 13 14
+風が吹いています。 | Angin sedang bertiup. | が | -
+電車が来ました。 | Kereta sudah datang. | が | -
+鳥が鳴いています。 | Burung sedang berkicau. | が | -
+子どもが公園で遊んでいます。 | Anak-anak sedang bermain di taman. | が | -
+誰がこの絵をかきましたか。 | Siapa yang melukis gambar ini? | が | Siapa yang
+昨日、友達が私の家に来ました。 | Kemarin teman datang ke rumah saya. | が | -
+== が（objek rasa / kemampuan） | (Objek: suka, pandai, ingin) | Benda + が + 好き / 上手 / ほしい / 分かる
+catatan: Pada 好き, 嫌い, 上手, 下手, ほしい, 分かる, Vたい, objek ditandai が (bukan を).
+catatan: 私は犬が好きです «Saya suka anjing»: が menandai hal yang disukai atau dikuasai.
+catatan: Bedakan dari が（subjek）yang menandai pelaku.
+@ 1 6 7 8 9 15
+魚が好きです。 | Saya suka ikan. | が | suka
+母は、花が大好きです。 | Ibu sangat suka bunga. | が | sangat suka
+私は、スポーツが好きです。 | Saya suka olahraga. | が | suka
+兄は、料理が上手です。 | Kakak laki-laki pandai memasak. | が | pandai
+妹は、絵が上手です。 | Adik perempuan pandai menggambar. | が | pandai
+弟は、勉強が嫌いです。 | Adik laki-laki tidak suka belajar. | が | tidak suka
+私は、日本語が少し分かります。 | Saya agak mengerti bahasa Jepang. | が | mengerti
+私は、新しいかばんがほしいです。 | Saya ingin tas baru. | が | ingin
+私は、冷たいジュースが飲みたいです。 | Saya ingin minum jus dingin. | が | ingin
+#37 ている
+== ている（sedang） | Sedang (berlangsung) | V-て + いる
+catatan: Menyatakan tindakan yang sedang berlangsung saat ini: «sedang ...».
+catatan: Biasanya dengan kata kerja tindakan (食べる, 読む, 歩く) dan kata seperti 今.
+catatan: Bedakan dari ている（kebiasaan）dan ている（keadaan）.
+@ 1 2 3 4 5 6 7 11 12 13
+猫が歩いている。 | Kucing sedang berjalan. | ている | sedang
+私は今、ご飯を食べている。 | Sekarang saya sedang makan. | ている | sedang
+外で子どもたちが走っている。 | Di luar anak-anak sedang berlari. | ている | sedang
+姉は台所でお茶を入れている。 | Kakak perempuan sedang menyeduh teh di dapur. | ている | sedang
+山田さんは、あそこで写真をとっている。 | Yamada sedang mengambil foto di sana. | ている | sedang
+== ている（kebiasaan） | Biasa / Rutin (kebiasaan berulang) | V-て + いる
+catatan: Menyatakan tindakan yang dilakukan berulang atau rutin, sering dengan 毎日, 毎朝, 毎週.
+catatan: Terjemahan Indonesia umumnya kata kerja biasa («Saya minum susu setiap pagi»).
+catatan: Bedakan dari ている（sedang）yang berlangsung saat ini.
+@ 8 14 15
+私は毎朝、牛乳を飲んでいる。 | Setiap pagi saya minum susu. | でいる | Setiap pagi
+兄は毎日、プールで泳いでいる。 | Kakak laki-laki berenang di kolam setiap hari. | でいる | setiap hari
+母は毎晩、日記を書いている。 | Ibu menulis buku harian setiap malam. | ている | setiap malam
+私は毎週、日曜日にテニスをしている。 | Setiap minggu pada hari Minggu saya bermain tenis. | ている | Setiap minggu
+祖父は毎朝、犬と散歩している。 | Kakek berjalan-jalan dengan anjing setiap pagi. | ている | setiap pagi
+私は毎日、電車で本を読んでいる。 | Setiap hari saya membaca buku di kereta. | でいる | Setiap hari
+姉は毎晩、寝る前にヨガをしている。 | Kakak perempuan melakukan yoga setiap malam sebelum tidur. | ている | setiap malam
+妹は毎日、学校で友達と昼ご飯を食べている。 | Adik perempuan makan siang dengan teman di sekolah setiap hari. | ている | setiap hari
+私は毎晩、日本語のニュースを聞いている。 | Setiap malam saya mendengarkan berita bahasa Jepang. | ている | Setiap malam
+田中さんは毎朝、駅の前でパンを買っている。 | Pak Tanaka membeli roti di depan stasiun setiap pagi. | ている | setiap pagi
+弟は、毎週土曜日にサッカーの練習に行っている。 | Adik laki-laki pergi berlatih sepak bola setiap hari Sabtu. | ている | setiap hari Sabtu
+私は毎月、母に手紙を書いている。 | Setiap bulan saya menulis surat kepada ibu. | ている | Setiap bulan
+== ている（keadaan） | Sudah / Dalam keadaan (status atau hasil) | V-て + いる
+catatan: Menyatakan keadaan hasil suatu tindakan atau status yang berlanjut: 結婚している «sudah menikah», 知っている «kenal / tahu», 着ている «memakai».
+catatan: Dengan kata kerja perubahan (開く, つく, 住む, 働く, 持つ); bukan tindakan yang sedang berlangsung.
+catatan: Bedakan dari ている（sedang）.
+@ 9 10
+私は結婚している。 | Saya sudah menikah. | ている | sudah menikah
+彼は、青いシャツを着ている。 | Dia memakai kemeja biru. | ている | memakai
+私は田中さんを知っている。 | Saya kenal Pak Tanaka. | ている | kenal
+窓が開いている。 | Jendela terbuka. | ている | terbuka
+電気がついている。 | Lampu menyala. | ている | menyala
+父は、大きい車を持っている。 | Ayah punya mobil besar. | ている | punya
+私は、メガネをかけている。 | Saya memakai kacamata. | ている | memakai
+母は、小さい店をしている。 | Ibu mengelola sebuah toko kecil. | ている | mengelola
+木の下に、ネコが座っている。 | Ada kucing duduk di bawah pohon. | ている | duduk
+この道は、とても込んでいる。 | Jalan ini sangat macet. | でいる | macet
+田中さんは、とても疲れている。 | Pak Tanaka sangat lelah. | ている | lelah
+このバスは、今、とても空いている。 | Bus ini sekarang sangat lengang. | ている | lengang
+先生は、とても怒っている。 | Guru sangat marah. | ている | marah
+#6 を
+== を（objek） | (Penanda objek) | Objek + を + Kata kerja
+catatan: Menandai objek langsung dari kata kerja transitif: 水を飲む «minum air», 本を読む «membaca buku».
+catatan: Dalam bahasa Indonesia tidak ada padanan khusus; objek langsung mengikuti kata kerja.
+catatan: Bedakan dari を（tempat lewat / keluar）.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== を（tempat lewat / keluar） | Melalui / Dari (tempat gerak) | Tempat + を + 歩く・渡る・出る・降りる
+catatan: Menandai tempat yang dilalui, diseberangi, atau ditinggalkan oleh gerakan: 道を歩く «berjalan di jalan», 橋を渡る «menyeberangi jembatan», 家を出る «keluar dari rumah».
+catatan: Dengan kata kerja gerak: 歩く, 渡る, 曲がる, 散歩する, 出る, 降りる, 卒業する.
+catatan: Bedakan dari を（objek）yang menandai benda yang dikenai tindakan.
+道を歩きます。 | Saya berjalan di jalan. | を | di jalan
+橋を渡ります。 | Saya menyeberangi jembatan. | を | menyeberangi jembatan
+家を出ます。 | Saya keluar dari rumah. | を | keluar dari rumah
+バスを降ります。 | Saya turun dari bus. | を | turun dari bus
+公園を散歩します。 | Saya berjalan-jalan di taman. | を | di taman
+空を鳥が飛んでいます。 | Burung sedang terbang di langit. | を | di langit
+角を右に曲がります。 | Saya belok kanan di sudut jalan. | を | belok kanan di sudut jalan
+信号を左に曲がってください。 | Silakan belok kiri di lampu lalu lintas. | を | belok kiri di lampu lalu lintas
+毎朝、七時に家を出ます。 | Setiap pagi saya keluar rumah jam tujuh. | を | keluar rumah
+この道をまっすぐ行ってください。 | Silakan lurus terus melalui jalan ini. | を | melalui jalan ini
+駅の前の大きい道を渡ります。 | Saya menyeberangi jalan besar di depan stasiun. | を | menyeberangi jalan besar
+電車を降りて、会社まで歩きます。 | Saya turun dari kereta, lalu berjalan ke kantor. | を | turun dari kereta
+私は毎日、川の近くの道を走っています。 | Setiap hari saya berlari di jalan dekat sungai. | を | di jalan
+来年、大学を卒業して、会社で働きます。 | Tahun depan saya lulus dari universitas, lalu bekerja di perusahaan. | を | lulus dari universitas
+日曜日に、友達と海の近くの町を歩きました。 | Hari Minggu saya berjalan di kota dekat laut bersama teman. | を | di kota
+#1 は
+== は（topik） | (Penanda topik) | Topik + は + keterangan
+catatan: Menandai topik kalimat, yaitu hal yang sedang dibicarakan: 私は田中です «Saya Tanaka».
+catatan: は dibaca «wa». Padanannya dalam bahasa Indonesia biasanya tidak ada atau «adapun».
+catatan: Bedakan dari は（kontras）yang membandingkan dua hal.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== は（kontras） | Kalau ... (membandingkan dua hal) | A は … が、B は …
+catatan: Membandingkan dua hal dalam satu kalimat: «kalau A begini, tetapi B begitu».
+catatan: Sering dipakai dengan が «tetapi» dan bentuk negatif di salah satu sisi.
+catatan: A dan B sama-sama diberi は, sehingga perbedaannya jelas.
+肉は食べますが、魚は食べません。 | Daging saya makan, tetapi ikan tidak. | 肉は … 魚は | tetapi
+朝は忙しいですが、夜は暇です。 | Pagi sibuk, tetapi malam senggang. | 朝は … 夜は | tetapi
+私は行きますが、弟は行きません。 | Saya pergi, tetapi adik laki-laki tidak. | 私は … 弟は | tetapi
+昨日は寒かったですが、今日はあたたかいです。 | Kemarin dingin, tetapi hari ini hangat. | 昨日は … 今日は | tetapi
+漢字は難しいですが、ひらがなはやさしいです。 | Kanji sulit, tetapi hiragana mudah. | 漢字は … ひらがなは | tetapi
+夏は好きですが、冬は好きではありません。 | Saya suka musim panas, tetapi musim dingin tidak. | 夏は … 冬は | tetapi
+兄は背が高いですが、私は背が低いです。 | Kakak tinggi badannya, tetapi saya pendek. | 兄は … 私は | tetapi
+日本語は話せますが、英語は話せません。 | Bahasa Jepang bisa saya bicarakan, tetapi bahasa Inggris tidak. | 日本語は … 英語は | tetapi
+果物は高いですが、野菜は安いので、毎日野菜を食べます。 | Buah mahal, tetapi sayur murah, jadi saya makan sayur setiap hari. | 果物は … 野菜は | tetapi
+田中さんは犬が好きですが、山田さんは猫が好きです。 | Pak Tanaka suka anjing, tetapi Pak Yamada suka kucing. | 田中さんは … 山田さんは | tetapi
+雨の日は家にいますが、晴れの日は公園へ行きます。 | Pada hari hujan saya di rumah, tetapi pada hari cerah saya pergi ke taman. | 雨の日は … 晴れの日は | tetapi
+学校では日本語で話しますが、家では母の国の言葉で話します。 | Di sekolah saya berbicara bahasa Jepang, tetapi di rumah saya berbicara bahasa negara ibu saya. | 学校では … 家では | tetapi
+英語の本はたくさん読みましたが、日本語の本はまだ読んだことがありません。 | Buku bahasa Inggris sudah banyak saya baca, tetapi buku bahasa Jepang belum pernah. | 英語の本は … 日本語の本は | tetapi
+会社の日は六時に起きますが、休みの日は十時まで寝ています。 | Pada hari kerja saya bangun jam enam, tetapi pada hari libur saya tidur sampai jam sepuluh. | 会社の日は … 休みの日は | tetapi
+この店のラーメンは安いですが、あの店のラーメンは高いです。 | Ramen di toko ini murah, tetapi ramen di toko itu mahal. | この店のラーメンは … あの店のラーメンは | tetapi
+#43 もう
+== もう（sudah） | Sudah | もう + V-ました
+catatan: Menyatakan sesuatu sudah selesai atau sudah terjadi: もう食べました «sudah makan».
+catatan: Dalam pertanyaan: もう～ましたか «apakah sudah ~?». Jawaban belum: まだです / いいえ、まだです.
+catatan: Bedakan dari もう（lagi）yang berarti tambahan.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== もう（lagi） | ...lagi / Tambah | もう + angka / 少し
+catatan: Menyatakan tambahan: もう一つ «satu lagi», もう一度 «sekali lagi», もう少し «sedikit lagi / sedikit lebih».
+catatan: Sering diikuti jumlah (一つ, 二つ, 五分, 一杯) atau 少し.
+catatan: Bedakan dari もう（sudah）yang dipakai dengan kata kerja lampau.
+もう一つください。 | Tolong satu lagi. | もう | satu lagi
+もう一度、ゆっくり読んでみましょう。 | Mari kita coba membacanya pelan-pelan sekali lagi. | もう | sekali lagi
+もう少し待ってください。 | Tolong tunggu sebentar lagi. | もう | sebentar lagi
+コーヒーをもう一杯飲みます。 | Saya minum secangkir kopi lagi. | もう | lagi
+もう五分、ここで休みましょう。 | Mari kita istirahat di sini lima menit lagi. | もう | lagi
+もう一回、この本を読みましょう。 | Mari kita baca buku ini sekali lagi. | もう | sekali lagi
+日本語は、もう少し勉強したいです。 | Saya ingin belajar bahasa Jepang sedikit lagi. | もう | sedikit lagi
+ご飯をもう一杯ください。 | Tolong semangkuk nasi lagi. | もう | lagi
+明日、もう一度ここに来てください。 | Besok, tolong datang ke sini sekali lagi. | もう | sekali lagi
+もう少し大きい声で話してください。 | Tolong bicara dengan suara sedikit lebih keras. | もう | sedikit lebih
+もう一枚、写真を撮ってもいいですか。 | Bolehkah saya mengambil satu foto lagi? | もう | satu foto lagi
+もう少し安いかばんは、ありませんか。 | Tidak adakah tas yang sedikit lebih murah? | もう | sedikit lebih
+りんごをもう二つ買って、家へ帰りました。 | Saya membeli dua apel lagi, lalu pulang ke rumah. | もう | dua apel lagi
+この料理は、もう少し塩を入れたほうがいいです。 | Masakan ini sebaiknya diberi sedikit garam lagi. | もう | sedikit garam lagi
+日曜日に、もう一度田中さんに会うつもりです。 | Pada hari Minggu saya berencana bertemu Pak Tanaka sekali lagi. | もう | sekali lagi
+#44 まだ
+== まだ（masih） | Masih | まだ + keadaan / V-ています
+catatan: Menyatakan keadaan yang masih berlangsung dan belum berubah: まだ寝ています «masih tidur».
+catatan: Dengan です atau V-ています: まだ早いです «masih awal».
+catatan: Bedakan dari まだ（belum）yang dipakai dengan bentuk negatif.
+@ 1 2 3 4 5 6 7 8 9 12 14 15
+祖父は八十歳ですが、まだ元気です。 | Kakek saya berumur delapan puluh tahun, tetapi masih sehat. | まだ | masih
+昨日のカレーが、まだ冷蔵庫にあります。 | Kari kemarin masih ada di kulkas. | まだ | masih
+十二時ですが、父はまだ仕事をしています。 | Sudah jam dua belas, tetapi ayah masih bekerja. | まだ | masih
+== まだ（belum） | Belum | まだ + V-ません
+catatan: Dengan bentuk negatif, まだ berarti «belum»: まだ来ません «belum datang».
+catatan: Menyatakan sesuatu yang diharapkan terjadi tetapi sampai sekarang belum terjadi.
+catatan: Untuk «belum pernah melakukan» pakai まだ～ていません; bedakan dari まだ（masih）.
+@ 10 11 13
+まだ分かりません。 | Saya belum mengerti. | まだ | belum
+弟はまだ起きません。 | Adik laki-laki belum bangun. | まだ | belum
+漢字は、まだ読めません。 | Saya belum bisa membaca kanji. | まだ | belum
+荷物がまだ届きません。 | Paketnya belum sampai. | まだ | belum
+返事が、まだ来ません。 | Balasannya belum datang. | まだ | belum
+先生は、まだ教室に来ません。 | Guru belum datang ke kelas. | まだ | belum
+子どもは、まだ家に帰りません。 | Anak itu belum pulang ke rumah. | まだ | belum
+友達は、まだ約束の場所に来ません。 | Teman saya belum datang ke tempat janji. | まだ | belum
+薬を飲みましたが、熱がまだ下がりません。 | Saya sudah minum obat, tetapi demamnya belum turun. | まだ | belum
+駅で三十分待っていますが、電車がまだ来ません。 | Saya sudah menunggu tiga puluh menit di stasiun, tetapi keretanya belum datang. | まだ | belum
+九時になりましたが、山田さんは、まだ会社に来ません。 | Sudah jam sembilan, tetapi Pak Yamada belum datang ke kantor. | まだ | belum
+日本に来て一か月ですが、日本語がまだよく分かりません。 | Sudah sebulan di Jepang, tetapi saya belum begitu mengerti bahasa Jepang. | まだ | belum
+#59 にする
+== にする（memilih） | Memilih / Memutuskan | Benda + にする
+catatan: Menyatakan pilihan atau keputusan: コーヒーにします «saya pilih kopi».
+catatan: Sering dipakai saat memesan: 私は紅茶にします.
+catatan: Bedakan dari にする（membuat jadi）yang mengubah keadaan sesuatu.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== にする（membuat jadi） | Membuat jadi / Mengubah jadi | Adj-い くする / Adj-な・Benda にする
+catatan: Mengubah keadaan sesuatu: 小さくする «mengecilkan», きれいにする «membuat bersih».
+catatan: Adj-い: buang い lalu tambah くする (大きくする). Adj-な dan benda: にする (静かにする).
+catatan: Bedakan dari にする（memilih）yang memilih satu dari beberapa pilihan.
+音を小さくしてください。 | Tolong kecilkan suaranya. | くして | kecilkan
+静かにしてください。 | Tolong tenang. | にして | tenang
+部屋をきれいにします。 | Saya membuat kamar menjadi bersih. | にします | membuat
+電気を暗くしてください。 | Tolong buat lampunya lebih redup. | くして | buat
+この写真を大きくしたいです。 | Saya ingin membuat foto ini lebih besar. | くした | membuat
+料理を辛くしないでください。 | Tolong jangan buat masakannya pedas. | くしない | buat
+テレビの音を大きくしてもいいですか。 | Bolehkah saya membuat suara TV lebih keras? | くして | membuat
+窓を開けて、部屋を明るくします。 | Saya membuka jendela dan membuat kamar lebih terang. | くします | membuat
+机をきれいにして、勉強を始めましょう。 | Setelah membuat meja bersih, mari mulai belajar. | にして | membuat
+暑いので、エアコンをつけて、部屋を涼しくします。 | Karena panas, saya menyalakan AC dan membuat kamar sejuk. | くします | membuat
+子どもが寝ているので、テレビの音を小さくしています。 | Karena anak sedang tidur, saya mengecilkan suara TV. | くして | mengecilkan
+寒いので、エアコンの温度を高くしました。 | Karena dingin, saya membuat suhu AC lebih tinggi. | くしま | membuat
+友達が来るので、玄関を明るくして、スリッパを出しました。 | Karena teman akan datang, saya membuat pintu masuk lebih terang dan mengeluarkan sandal rumah. | くして | membuat
+パーティーの前に、みんなで部屋をきれいにして、テーブルを並べました。 | Sebelum pesta, kami semua membuat kamar bersih dan menata meja. | にして | membuat
+先生は、問題を簡単にして、もう一度説明してくれました。 | Guru membuat soalnya jadi mudah, lalu menjelaskan sekali lagi. | にして | membuat
+#64 のです
+== のです（penjelasan） | Soalnya (menjelaskan alasan / latar) | Kalimat biasa + のです
+catatan: Menjelaskan alasan atau latar belakang suatu keadaan: 頭が痛いのです «soalnya kepala saya sakit».
+catatan: Bentuk lisan: んです. Benda dan な-adj memakai なのです.
+catatan: Bedakan dari のですか（bertanya alasan）yang meminta penjelasan dari lawan bicara.
+@ 1 2 3 4 7 8 10 11 12 13 14 15
+おなかが痛いのです。 | Soalnya perut saya sakit. | のです | Soalnya
+私は、犬が怖いのです。 | Soalnya saya takut anjing. | のです | Soalnya
+明日は、大切な試験があるのです。 | Soalnya besok ada ujian penting. | のです | Soalnya
+== のですか（bertanya alasan） | Sebenarnya ...? (meminta penjelasan) | Kalimat biasa + のですか
+catatan: Meminta lawan bicara menjelaskan alasan atau keadaan: どうしたのですか «ada apa sebenarnya?».
+catatan: Sering dengan kata tanya (どうして, 何, どこ, だれ). Bentuk lisan: んですか.
+catatan: Bedakan dari のです（penjelasan）yang dipakai untuk menjawab.
+@ 5 6 9
+何をしているのですか。 | Sebenarnya, kamu sedang apa? | のですか | Sebenarnya
+どこへ行くのですか。 | Sebenarnya, kamu mau pergi ke mana? | のですか | Sebenarnya
+どうして泣いているのですか。 | Mengapa kamu menangis? | のですか | Mengapa
+だれを待っているのですか。 | Sebenarnya, kamu menunggu siapa? | のですか | Sebenarnya
+元気がありませんね。どうしたのですか。 | Kamu tampak lesu, ya. Ada apa sebenarnya? | のですか | Ada apa
+日曜日も、会社へ行くのですか。 | Apakah pada hari Minggu pun kamu pergi ke kantor? | のですか | Apakah
+今日は、早く帰るのですか。 | Apakah hari ini kamu pulang lebih awal? | のですか | Apakah
+顔が赤いですね。熱があるのですか。 | Wajahmu merah, ya. Apakah kamu demam? | のですか | Apakah
+その大きい荷物は、何が入っているのですか。 | Barang besar itu, sebenarnya isinya apa? | のですか | sebenarnya
+昨日の夜は、どこで晩ご飯を食べたのですか。 | Tadi malam, sebenarnya kamu makan malam di mana? | のですか | sebenarnya
+朝ご飯を食べないで、学校へ行くのですか。 | Apakah kamu pergi ke sekolah tanpa sarapan? | のですか | Apakah
+毎日、何時間ぐらい日本語を勉強するのですか。 | Sebenarnya, setiap hari kamu belajar bahasa Jepang kira-kira berapa jam? | のですか | Sebenarnya
+#65 んです
+== んです（penjelasan） | Soalnya (menjelaskan alasan, lisan) | Kalimat biasa + んです
+catatan: Bentuk lisan のです untuk menjelaskan alasan atau latar belakang: 頭が痛いんです «soalnya kepala saya sakit».
+catatan: Benda dan な-adj memakai なんです. Sering dipakai setelah すみません untuk meminta maaf atau izin.
+catatan: Bedakan dari んですか（bertanya alasan）yang meminta penjelasan dari lawan bicara.
+@ 1 2 3 4 6 7 8 10 12 13 14 15
+今日は、少し寒いんです。 | Soalnya hari ini agak dingin. | んです | Soalnya
+今日は、病院に行くんです。 | Soalnya hari ini saya mau pergi ke rumah sakit. | んです | Soalnya
+日本語が、まだ上手じゃないんです。 | Soalnya saya belum pandai berbahasa Jepang. | んです | Soalnya
+== んですか（bertanya alasan） | Sebenarnya ...? (meminta penjelasan, lisan) | Kalimat biasa + んですか
+catatan: Bentuk lisan のですか untuk meminta penjelasan atau alasan dari lawan bicara: どうしたんですか «ada apa?».
+catatan: Sering dengan kata tanya (どうして, 何, どこ, だれ).
+catatan: Bedakan dari んです（penjelasan）yang dipakai untuk menjawab.
+@ 5 9 11
+何を飲むんですか。 | Sebenarnya, kamu mau minum apa? | んですか | Sebenarnya
+どこにいるんですか。 | Sebenarnya, kamu ada di mana? | んですか | Sebenarnya
+だれと行くんですか。 | Sebenarnya, kamu pergi dengan siapa? | んですか | Sebenarnya
+何時に寝るんですか。 | Kamu tidur jam berapa? | んですか | jam berapa
+もう帰るんですか。 | Apakah kamu sudah mau pulang? | んですか | Apakah
+どうして電気を消すんですか。 | Mengapa kamu mematikan lampu? | んですか | Mengapa
+これは何に使うんですか。 | Sebenarnya, ini dipakai untuk apa? | んですか | Sebenarnya
+顔色が悪いですね。どこか痛いんですか。 | Wajahmu pucat, ya. Apakah ada yang sakit? | んですか | Apakah
+傘を持っているんですか。雨ですよ。 | Apakah kamu membawa payung? Hujan, lho. | んですか | Apakah
+このお店には、よく来るんですか。 | Apakah kamu sering datang ke toko ini? | んですか | Apakah
+日曜日は、何をしているんですか。 | Sebenarnya, kamu melakukan apa pada hari Minggu? | んですか | Sebenarnya
+毎朝、何を食べているんですか。 | Sebenarnya, kamu makan apa setiap pagi? | んですか | Sebenarnya

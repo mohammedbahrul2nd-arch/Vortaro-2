@@ -1,0 +1,748 @@
+// Spesifikasi pecah-makna kartu grammar ja N4 (format: lihat tools/split_ja.py). Tambahkan blok baru DI AKHIR berkas ini.
+#86 にする
+== にする（memilih） | Memilih / Memutuskan | K. Benda + にする
+catatan: Memilih atau memutuskan satu dari beberapa pilihan (menu, hadiah, tempat, hari).
+catatan: Sering dipakai saat memesan: コーヒーにします «Saya pilih kopi»; ajakan: ～にしませんか / ～にしましょう.
+catatan: Bedakan dari にする（membuat jadi） dan にする（memperlakukan）.
+@ 1 2 3 6 9 15
+お茶にしましょう。 | Mari kita pilih teh saja. | にしましょう | pilih | ocha ni shimashō.
+私は青いシャツにします。 | Saya pilih kemeja biru. | にします | pilih | watashi wa aoi shatsu ni shimasu.
+飲み物は、冷たい水にしてください。 | Untuk minuman, tolong pilihkan air dingin. | にして | pilih | nomimono wa, tsumetai mizu ni shite kudasai.
+誕生日のプレゼントは、本にしました。 | Untuk hadiah ulang tahun, saya pilih buku. | にしました | pilih | tanjōbi no purezento wa, hon ni shimashita.
+新しい車は、小さくて安いのにしたいです。 | Untuk mobil baru, saya ingin pilih yang kecil dan murah. | にしたい | pilih | atarashii kuruma wa, chiisakute yasui no ni shitai desu.
+今日の夕飯は、カレーにしようと思います。 | Untuk makan malam hari ini, saya berpikir mau pilih kari. | にしよう | pilih | kyō no yūhan wa, karē ni shiyō to omoimasu.
+旅行の日は、天気のいい土曜日にしませんか。 | Bagaimana kalau kita pilih hari Sabtu yang cerah untuk perjalanan? | にしません | pilih | ryokō no hi wa, tenki no ii doyōbi ni shimasen ka.
+来週のパーティーの場所は、駅の近くのレストランにしました。 | Tempat pesta minggu depan, kami pilih restoran dekat stasiun. | にしました | pilih | raishū no pātī no basho wa, eki no chikaku no resutoran ni shimashita.
+迷いましたが、結局、一番安いホテルにすることにしました。 | Saya bimbang, tetapi akhirnya memutuskan memilih hotel termurah. | にする | memilih | mayoimashita ga, kekkyoku, ichiban yasui hoteru ni suru koto ni shimashita.
+== にする（membuat jadi） | Membuat jadi / Mengubah jadi | K. Benda / Sifat-na + にする
+catatan: Mengubah keadaan atau fungsi sesuatu menjadi N / sifat-na; pelaku sengaja membuat objek menjadi begitu.
+catatan: Pola: O を N / Adj-na に する (きれいにする «membuat bersih», 有名にする «membuat terkenal»). Sifat-i memakai くする (kartu lain).
+catatan: Bedakan dari にする（memilih）; di sini objeknya diberi を dan berubah keadaannya.
+@ 4 5 7 8 10 14
+部屋をきれいにします。 | Saya membuat kamar jadi bersih. | きれいにします | membuat | heya o kirei ni shimasu.
+説明を簡単にしてください。 | Tolong buat penjelasannya jadi sederhana. | 簡単にして | buat | setsumei o kantan ni shite kudasai.
+彼は、この店を有名にしました。 | Dia membuat toko ini menjadi terkenal. | 有名にしました | membuat | kare wa, kono mise o yūmei ni shimashita.
+町をもっと便利にしたいです。 | Saya ingin membuat kota ini lebih praktis. | 便利にしたい | membuat | machi o motto benri ni shitai desu.
+この薬は、体を楽にしてくれます。 | Obat ini membuat tubuh terasa lebih ringan. | 楽にして | membuat | kono kusuri wa, karada o raku ni shite kuremasu.
+雪が、町を真っ白にしました。 | Salju membuat kota menjadi putih bersih. | 真っ白にしました | membuat | yuki ga, machi o masshiro ni shimashita.
+物置を、子供の部屋にしました。 | Kami mengubah gudang menjadi kamar anak. | 部屋にしました | mengubah | monooki o, kodomo no heya ni shimashita.
+この古い箱を、小さな本棚にしました。 | Saya menjadikan kotak tua ini rak buku kecil. | 本棚にしました | menjadikan | kono furui hako o, chiisana hondana ni shimashita.
+ここをもっと静かにしたいので、窓を閉めます。 | Karena ingin membuat tempat ini lebih tenang, saya menutup jendela. | 静かにしたい | membuat | koko o motto shizuka ni shitai no de, mado o shimemasu.
+== にする（memperlakukan） | Menghargai / Memperlakukan dengan... | K. Benda + を + 大切／親切 + にする
+catatan: Dalam ungkapan tetap: 大切にする «menghargai / menjaga baik-baik», 大事にする «menyayangi», 親切にする «bersikap baik», 一番にする «mengutamakan».
+catatan: Menyatakan cara pelaku memperlakukan orang atau benda; bukan perubahan wujud.
+catatan: Perintah halus: お体を大切にしてください «Jagalah kesehatan Anda».
+@ 11 12 13
+友達を大切にします。 | Saya menghargai teman-teman saya. | 大切にします | menghargai | tomodachi o taisetsu ni shimasu.
+体を大切にしてください。 | Tolong jaga kesehatan Anda baik-baik. | 大切にして | jaga | karada o taisetsu ni shite kudasai.
+物を大切にしましょう。 | Mari kita sayangi barang-barang kita. | 大切にしましょう | sayangi | mono o taisetsu ni shimashō.
+約束を大切にする人が好きです。 | Saya suka orang yang menghargai janji. | 大切にする | menghargai | yakusoku o taisetsu ni suru hito ga suki desu.
+お年寄りには、親切にしましょう。 | Mari bersikap baik kepada orang lanjut usia. | 親切にしましょう | bersikap baik | otoshiyori ni wa, shinsetsu ni shimashō.
+新しい学生には、親切にしてあげてください。 | Tolong bersikap baik kepada murid baru. | 親切にして | bersikap baik | atarashii gakusei ni wa, shinsetsu ni shite agete kudasai.
+祖母は、古い着物をとても大事にしている。 | Nenek sangat menyayangi kimono lamanya. | 大事にして | menyayangi | sobo wa, furui kimono o totemo daiji ni shite iru.
+犬を、家族のように大切にしている人が多い。 | Banyak orang yang menyayangi anjing seperti keluarga. | 大切にして | menyayangi | inu o, kazoku no yō ni taisetsu ni shite iru hito ga ōi.
+彼は、いつも自分より、家族を一番にしている。 | Dia selalu mengutamakan keluarga di atas dirinya sendiri. | 一番にして | mengutamakan | kare wa, itsumo jibun yori, kazoku o ichiban ni shite iru.
+家族の時間を大切にしたいので、早く帰ります。 | Karena ingin menghargai waktu bersama keluarga, saya pulang cepat. | 大切にしたい | menghargai | kazoku no jikan o taisetsu ni shitai node, hayaku kaerimasu.
+日本では、お客さんを大切にするのが仕事の基本です。 | Di Jepang, menghargai pelanggan adalah dasar pekerjaan. | 大切にする | menghargai | Nihon de wa, okyaku-san o taisetsu ni suru no ga shigoto no kihon desu.
+子どもには、小さいときから人を大切にすることを教えたいです。 | Saya ingin mengajari anak sejak kecil untuk menghargai orang lain. | 大切にする | menghargai | kodomo ni wa, chiisai toki kara hito o taisetsu ni suru koto o oshietai desu.
+#99 でも
+== でも（atau apa） | ...atau apa (usul) | K. Benda + でも + V (ajakan/usul)
+catatan: Memberi contoh ringan dari sekian pilihan, untuk mengajak atau mengusulkan; nuansa «misalnya», «atau apa».
+catatan: Biasanya dengan bentuk ajakan/tawaran: ～でも飲みませんか / ～でもしましょう / ～でもどうですか.
+catatan: Bedakan dari でも（bahkan） dan でも（kata tanya + pun）.
+@ 1 2 3 4 5
+コーヒーでも飲みましょうか。 | Bagaimana kalau kita minum kopi atau apa? | でも | atau apa | kōhī demo nomimashō ka.
+少し散歩でもしませんか。 | Mau jalan-jalan sebentar atau apa? | でも | atau apa | sukoshi sanpo demo shimasen ka.
+先生にでも聞いてみたらどうですか。 | Bagaimana kalau tanya guru atau apa? | でも | atau apa | sensei ni demo kiite mitara dō desu ka.
+お腹がすいたなら、パンでも食べますか。 | Kalau lapar, mau makan roti atau apa? | パンでも | atau apa | onaka ga suita nara, pan demo tabemasu ka.
+暇なので、友達にでも電話してみようかな。 | Karena senggang, mungkin saya telepon teman atau apa. | でも | atau apa | hima na no de, tomodachi ni demo denwa shite miyō kana.
+のどが渇いたなら、ジュースでも買ってきますよ。 | Kalau haus, saya belikan jus atau apa. | ジュースでも | atau apa | nodo ga kawaita nara, jūsu demo katte kimasu yo.
+天気がいいので、公園でも歩きませんか。 | Cuacanya bagus, bagaimana kalau jalan di taman atau apa? | 公園でも | atau apa | tenki ga ii no de, kōen demo arukimasen ka.
+時間があるから、みんなでゲームでもして遊ぼうよ。 | Karena ada waktu, ayo kita main game atau apa bersama-sama. | ゲームでも | atau apa | jikan ga aru kara, minna de gēmu demo shite asobō yo.
+お昼ご飯は、駅の近くでラーメンでも食べましょうか。 | Untuk makan siang, bagaimana kalau kita makan ramen atau apa dekat stasiun? | ラーメンでも | atau apa | ohiru gohan wa, eki no chikaku de rāmen demo tabemashō ka.
+雨の日は、家でゆっくり本でも読もうと思っています。 | Pada hari hujan, saya berpikir mau membaca buku atau apa dengan santai di rumah. | 本でも | atau apa | ame no hi wa, ie de yukkuri hon demo yomō to omotte imasu.
+== でも（bahkan） | Bahkan ... pun | K. Benda + でも + (kalimat yang tak terduga)
+catatan: Menyebut contoh ekstrem; yang lain pasti begitu juga: «bahkan N pun…».
+catatan: Memberi nuansa kejutan atau pengecualian: 先生でも間違える «guru pun bisa salah».
+catatan: Bedakan dari ても (meskipun); で + も di sini mengikuti benda atau waktu.
+@ 6 7 8 9 10 15
+病気でも、彼は会社を休みません。 | Bahkan ketika sakit, dia tidak libur kerja. | 病気でも | bahkan | byōki demo, kare wa kaisha o yasumimasen.
+雨でも、明日の試合はあります。 | Bahkan jika hujan, pertandingan besok tetap ada. | 雨でも | bahkan | ame demo, ashita no shiai wa arimasu.
+夏でも、朝は少し寒いことがあります。 | Bahkan di musim panas, kadang pagi hari agak dingin. | 夏でも | bahkan | natsu demo, asa wa sukoshi samui koto ga arimasu.
+夜中でも、この町は明るいです。 | Bahkan tengah malam pun, kota ini terang. | 夜中でも | bahkan | yonaka demo, kono machi wa akarui desu.
+お正月でも、開いている店があります。 | Bahkan saat Tahun Baru pun ada toko yang buka. | お正月でも | bahkan | oshōgatsu demo, aite iru mise ga arimasu.
+寒い国でも、夏は暑くなります。 | Bahkan di negara dingin pun, musim panas menjadi panas. | 国でも | bahkan | samui kuni demo, natsu wa atsuku narimasu.
+プロの選手でも、失敗することがあります。 | Bahkan pemain profesional pun kadang gagal. | 選手でも | bahkan | puro no senshu demo, shippai suru koto ga arimasu.
+お金持ちでも、幸せではない人がいます。 | Bahkan orang kaya pun ada yang tidak bahagia. | お金持ちでも | bahkan | okanemochi demo, shiawase de wa nai hito ga imasu.
+一番上手な人でも、毎日練習しています。 | Bahkan orang yang paling pandai pun berlatih setiap hari. | 人でも | bahkan | ichiban jōzu na hito demo, mainichi renshū shite imasu.
+== でも（kata tanya + pun） | Apa pun / Siapa pun / Kapan pun | Kata tanya + でも
+catatan: Kata tanya + でも = semua tanpa terkecuali: 何でも «apa pun», 誰でも «siapa pun», いつでも «kapan pun», どこでも «di mana pun».
+catatan: Dipakai dengan kalimat positif untuk menyatakan «boleh yang mana saja» atau «tidak ada batasan».
+catatan: Dengan partikel: 誰とでも «dengan siapa pun»; berbeda dari でも（bahkan） yang mengikuti benda biasa.
+@ 11 12 13 14
+どちらでもいいですよ。 | Yang mana pun boleh. | どちらでも | mana pun | dochira demo ii desu yo.
+どれでも、好きなのを選んでください。 | Silakan pilih mana pun yang kamu suka. | どれでも | mana pun | dore demo, suki na no o erande kudasai.
+いくらでも、食べていいですよ。 | Silakan makan sebanyak apa pun. | いくらでも | apa pun | ikura demo, tabete ii desu yo.
+日本語の辞書は、どこでも買えます。 | Kamus bahasa Jepang bisa dibeli di mana pun. | どこでも | mana pun | nihongo no jisho wa, doko demo kaemasu.
+分からないことは、いつでも聞いてください。 | Kalau ada yang tidak dimengerti, tanyakan kapan pun. | いつでも | kapan pun | wakaranai koto wa, itsu demo kiite kudasai.
+彼は、誰とでも、すぐに友達になります。 | Dia cepat berteman dengan siapa pun. | 誰とでも | siapa pun | kare wa, dare to demo, sugu ni tomodachi ni narimasu.
+私は、食べ物なら何でも好きです。 | Soal makanan, saya suka apa pun. | 何でも | apa pun | watashi wa, tabemono nara nan demo suki desu.
+電話をくれれば、何時でも迎えに行きます。 | Kalau kamu menelepon, saya akan menjemput jam berapa pun. | 何時でも | berapa pun | denwa o kurereba, nanji demo mukae ni ikimasu.
+この本は、誰でも読めるやさしい日本語で書いてあります。 | Buku ini ditulis dalam bahasa Jepang mudah yang bisa dibaca siapa pun. | 誰でも | siapa pun | kono hon wa, dare demo yomeru yasashii nihongo de kaite arimasu.
+子どもたちは、どんな所でも元気に遊びます。 | Anak-anak bermain dengan riang di tempat apa pun. | 所でも | apa pun | kodomotachi wa, donna tokoro demo genki ni asobimasu.
+この店では、どの料理でも半分の量で注文できます。 | Di toko ini, hidangan mana pun bisa dipesan setengah porsi. | 料理でも | mana pun | kono mise de wa, dono ryōri demo hanbun no ryō de chūmon dekimasu.
+#14 て / で
+== て / で（sebab） | Karena (sebab) | Adj-い くて / Adj-な・Benda で + akibat
+catatan: Menyatakan sebab atau alasan yang diikuti akibat: «karena A, maka B»; akibatnya biasanya keadaan, bukan perintah atau ajakan.
+catatan: Sifat-い → くて; sifat-な dan benda → で; kata kerja → bentuk て (忘れて «karena lupa»).
+catatan: Bedakan dari て（urutan） dan て（penghubung sifat）.
+@ 1 2 3 4 5 8 9 11 12 15
+足が痛くて、歩けません。 | Karena kaki sakit, saya tidak bisa berjalan. | 痛くて | Karena
+地震で、電車が止まりました。 | Karena gempa bumi, kereta berhenti. | 地震で | Karena
+試験が心配で、よく眠れませんでした。 | Karena khawatir akan ujian, saya tidak bisa tidur nyenyak. | 心配で | Karena
+道が込んでいて、約束の時間に遅れました。 | Karena jalanan macet, saya terlambat dari waktu janji. | 込んでいて | Karena
+財布を忘れて、買い物ができませんでした。 | Karena lupa membawa dompet, saya tidak bisa berbelanja. | 忘れて | Karena
+== て / で（urutan） | Lalu / Kemudian (urutan) | Vて + V (tindakan berurutan)
+catatan: Menyambung dua atau lebih tindakan yang terjadi berurutan: Vて、Vて、V «melakukan A, lalu B, lalu C».
+catatan: Hanya tindakan terakhir yang menentukan kala (…ます / …ました); bentuk て sendiri tidak berkala.
+catatan: Bedakan dari て（sebab）: di sini tidak ada hubungan sebab-akibat, hanya urutan waktu.
+@ 6 7 10
+顔を洗って、歯をみがきます。 | Saya mencuci muka, lalu menyikat gigi. | 洗って | lalu
+着替えて、会社へ行きます。 | Saya berganti pakaian, lalu pergi ke kantor. | 着替えて | lalu
+本を読んで、寝ます。 | Saya membaca buku, lalu tidur. | 読んで | lalu
+朝ご飯を食べて、薬を飲みます。 | Saya sarapan, lalu minum obat. | 食べて | lalu
+銀行へ行って、お金をおろしました。 | Saya pergi ke bank, lalu mengambil uang. | 行って | lalu
+友達と会って、一緒に映画を見ました。 | Saya bertemu teman, lalu menonton film bersama. | 会って | lalu
+靴をぬいで、部屋に入ってください。 | Tolong lepas sepatu, lalu masuk ke kamar. | ぬいで | lalu
+電車に乗って、二つ目の駅で降ります。 | Saya naik kereta, lalu turun di stasiun kedua. | 乗って | lalu
+皿を洗って、台所を掃除しました。 | Saya mencuci piring, lalu membersihkan dapur. | 洗って | lalu
+買い物をして、家に帰って、晩ご飯を作りました。 | Saya berbelanja, pulang ke rumah, lalu memasak makan malam. | 買い物をして | lalu
+先生に名前を呼ばれて、立って、前に出ました。 | Dipanggil namanya oleh guru, saya berdiri, lalu maju ke depan. | 立って | lalu
+毎晩、お風呂に入って、少しテレビを見て、寝ます。 | Setiap malam saya mandi berendam, menonton TV sebentar, lalu tidur. | 入って | lalu
+== て / で（penghubung sifat） | Dan (menyambung sifat) | Adj-い くて / Adj-な・Benda で + sifat lain
+catatan: Menyambung dua sifat atau keterangan tentang hal yang sama: «A dan B».
+catatan: Sifat-い → くて (安くて、おいしい «murah dan enak»); sifat-な dan benda → で (静かで、便利 «tenang dan praktis»; 医者で «seorang dokter dan…»).
+catatan: Bedakan dari て（sebab）: di sini dua sifat sejajar, bukan sebab–akibat.
+@ 13 14
+この部屋は広くて、明るいです。 | Kamar ini luas dan terang. | 広くて | dan
+このカレーは安くて、おいしいです。 | Kari ini murah dan enak. | 安くて | dan
+母は元気で、いつも笑っています。 | Ibu saya sehat dan selalu tertawa. | 元気で | dan
+弟は背が高くて、足が速いです。 | Adik laki-laki saya tinggi dan larinya cepat. | 高くて | dan
+私の町はにぎやかで、人が多いです。 | Kota saya ramai dan banyak orangnya. | にぎやかで | dan
+田中さんはまじめで、親切な人です。 | Pak Tanaka adalah orang yang rajin dan baik hati. | まじめで | dan
+山田さんは大学生で、二十歳です。 | Yamada adalah mahasiswa dan berusia dua puluh tahun. | 大学生で | dan
+新しい先生は若くて、とても元気です。 | Guru baru itu muda dan sangat bersemangat. | 若くて | dan
+私のアパートは駅から近くて、静かです。 | Apartemen saya dekat dari stasiun dan tenang. | 近くて | dan
+この公園は大きくて、きれいで、子どもがたくさん遊んでいます。 | Taman ini luas, bersih, dan banyak anak bermain di sana. | 大きくて | dan
+彼女は歌が上手で、ダンスも得意な学生です。 | Dia mahasiswa yang pandai bernyanyi dan juga mahir menari. | 上手で | dan
+兄は医者で、毎日夜遅くまで病院で働いています。 | Kakak laki-laki saya seorang dokter dan bekerja di rumah sakit sampai larut malam setiap hari. | 医者で | dan
+この店のパンは柔らかくて、少し甘くて、子どもに人気があります。 | Roti toko ini lembut, sedikit manis, dan populer di kalangan anak-anak. | 柔らかくて | dan
+#37 と
+== と（hasil alami） | Kalau ... (hasil otomatis) | V (bentuk kamus) + と + hasil
+catatan: Menyatakan hasil yang pasti terjadi, hukum alam, kebiasaan, atau petunjuk jalan: «kalau A, (pasti) B».
+catatan: Bagian belakang tidak boleh berupa ajakan, perintah, atau kehendak; B berupa kenyataan.
+catatan: Bedakan dari と（begitu / penemuan）yang dipakai pada kalimat lampau.
+@ 1 2 3 4 5 6 10 11 12 13 14
+二に三を足すと、五になります。 | Kalau dua ditambah tiga, hasilnya lima. | 足すと | Kalau
+暗くなると、この道は人が少なくなります。 | Kalau hari gelap, jalan ini jadi sepi. | 暗くなると | Kalau
+このスイッチを入れると、部屋が明るくなります。 | Kalau sakelar ini dinyalakan, kamar menjadi terang. | 入れると | Kalau
+肉は、焼くと、おいしくなります。 | Daging kalau dipanggang jadi enak. | 焼くと | kalau
+== と（begitu / penemuan） | Begitu ... / ternyata ... | V (lampau) + と + kejadian / penemuan
+catatan: Dalam kalimat lampau: «begitu A, terjadilah B» atau «ketika A, ternyata B»; B adalah hal yang ditemukan atau muncul tanpa kehendak pembicara.
+catatan: B biasanya berbentuk lampau atau …ていた / …ていました; tidak dipakai untuk perintah atau ajakan.
+catatan: Beda dengan と（hasil alami）yang menyatakan kebiasaan atau hukum umum.
+@ 7 8 9
+目が覚めると、もう昼でした。 | Begitu terbangun, ternyata sudah siang. | 覚めると | Begitu
+駅に着くと、友達が待っていました。 | Begitu tiba di stasiun, ternyata teman sudah menunggu. | 着くと | Begitu
+外に出ると、雪が降っていました。 | Begitu keluar, ternyata salju sedang turun. | 出ると | Begitu
+教室に入ると、みんなが私を見ました。 | Begitu masuk kelas, semua orang menoleh ke arah saya. | 入ると | Begitu
+外を見ると、空が赤くなっていました。 | Begitu melihat ke luar, ternyata langit telah memerah. | 見ると | Begitu
+病院へ行くと、ただの風邪だと言われました。 | Begitu pergi ke rumah sakit, saya dibilang hanya masuk angin. | 行くと | Begitu
+電話を切ると、すぐにまた電話が鳴りました。 | Begitu telepon ditutup, telepon langsung berbunyi lagi. | 切ると | Begitu
+顔を上げると、先生が私の前に立っていました。 | Begitu mengangkat wajah, ternyata guru berdiri di depan saya. | 上げると | Begitu
+朝、カーテンを開けると、山がきれいに見えました。 | Pagi hari begitu tirai dibuka, gunung terlihat indah. | 開けると | begitu
+部屋の電気をつけると、弟が寝ていました。 | Begitu lampu kamar dinyalakan, ternyata adik laki-laki sedang tidur. | つけると | Begitu
+箱を開けると、中には何も入っていませんでした。 | Begitu kotak dibuka, ternyata tidak ada apa pun di dalamnya. | 開けると | Begitu
+家に着いてかばんの中を探すと、鍵がありませんでした。 | Begitu mencari di dalam tas setelah tiba di rumah, ternyata kuncinya tidak ada. | 探すと | Begitu
+#38 たら
+== たら（andaian） | Kalau (andaian / syarat) | V-た / Adj-かった / N-だった + ら
+catatan: Menyatakan andaian atau syarat: «kalau A terjadi, maka B»; B boleh berupa kehendak, ajakan, atau permintaan.
+catatan: Bentuk: V-た + ら, Adj-い かったら, Adj-な・N だったら; bentuk negatif: なかったら. もし «seandainya» sering menyertai.
+catatan: Bedakan dari たら（setelah）yang menekankan urutan waktu: «setelah A selesai».
+@ 1 2 3 4 6 7 8 10 14
+風邪をひいたら、会社を休みます。 | Kalau masuk angin, saya libur kerja. | ひいたら | Kalau
+雨だったら、家で映画を見ましょう。 | Kalau hujan, mari menonton film di rumah. | だったら | Kalau
+もし道に迷ったら、私に電話してください。 | Kalau seandainya tersesat, tolong telepon saya. | 迷ったら | Kalau
+高くなかったら、このかばんを買います。 | Kalau tidak mahal, saya beli tas ini. | 高くなかったら | Kalau
+もし私が鳥だったら、海の上を飛んでみたいです。 | Kalau saya burung, saya ingin mencoba terbang di atas laut. | だったら | Kalau
+明日、天気が悪かったら、旅行は来月にしましょう。 | Kalau cuaca besok buruk, mari kita undur perjalanan ke bulan depan. | 悪かったら | Kalau
+== たら（setelah） | Setelah / Begitu sudah ... | V-た + ら (urutan waktu)
+catatan: Menyatakan «setelah A selesai / sesudah A terjadi, maka B» untuk hal yang pasti akan terjadi; A dianggap pasti.
+catatan: Sering dengan なる, 着く, 終わる, 帰る; B boleh berupa kehendak, permintaan, atau ajakan.
+catatan: Dalam kalimat lampau, ～たら juga dapat berarti «ketika ... ternyata»: 帰ったら、ドアが開いていた.
+@ 5 9 11 12 13 15
+十時になったら、店が開きます。 | Kalau sudah jam sepuluh, toko buka. | なったら | Kalau sudah
+ご飯を食べたら、薬を飲んでください。 | Setelah makan, tolong minum obat. | 食べたら | Setelah
+日本に着いたら、すぐ連絡します。 | Setelah sampai di Jepang, saya langsung memberi kabar. | 着いたら | Setelah
+宿題が終わったら、遊びに行ってもいいですよ。 | Setelah PR selesai, kamu boleh pergi bermain. | 終わったら | Setelah
+会社に着いたら、まずメールを見ます。 | Setelah tiba di kantor, pertama-tama saya mengecek email. | 着いたら | Setelah
+仕事が終わったら、一緒に飲みに行きませんか。 | Setelah pekerjaan selesai, mau pergi minum bersama? | 終わったら | Setelah
+大学を出たら、貿易の会社で働きたいです。 | Setelah lulus kuliah, saya ingin bekerja di perusahaan dagang. | 出たら | Setelah
+昨日、家に帰ったら、部屋のドアが開いていました。 | Ketika pulang ke rumah kemarin, ternyata pintu kamar terbuka. | 帰ったら | Ketika
+今度の冬休みが始まったら、すぐに北海道へスキーに行きます。 | Begitu libur musim dingin mulai, saya langsung pergi bermain ski ke Hokkaido. | 始まったら | Begitu
+#39 なら
+== なら（kalau soal） | Kalau soal / Kalau (topik) | Benda + なら
+catatan: Menyebut topik atau lingkup tertentu: «kalau soal N / kalau N, maka...»; sering untuk menunjukkan satu-satunya yang cocok.
+catatan: Menempel langsung pada benda, waktu, atau tempat: 日本語なら, 日曜日なら, ここなら.
+catatan: Bedakan dari なら（menanggapi lawan bicara）yang mengikuti kata kerja atau sifat.
+@ 1 4 6 10 12
+漢字なら、田中さんが上手です。 | Kalau soal kanji, Pak Tanaka pandai. | なら | Kalau soal
+数学なら、私に聞いてください。 | Kalau soal matematika, tanyakan saja pada saya. | なら | Kalau soal
+魚なら、この店がおいしいですよ。 | Kalau soal ikan, toko ini enak lho. | なら | Kalau soal
+日曜日なら、私は暇です。 | Kalau hari Minggu, saya senggang. | なら | Kalau
+週末なら、いつでも会えます。 | Kalau akhir pekan, kita bisa bertemu kapan saja. | なら | Kalau
+ここなら、静かに勉強できます。 | Kalau di sini, bisa belajar dengan tenang. | なら | Kalau
+日本の歌なら、少し歌えます。 | Kalau soal lagu Jepang, saya bisa menyanyikan sedikit. | なら | Kalau soal
+自転車なら、駅まで十分で行けます。 | Kalau pakai sepeda, bisa sampai stasiun dalam sepuluh menit. | なら | Kalau
+来月なら、仕事が少なくなるので、旅行に行けます。 | Kalau bulan depan, pekerjaan berkurang, jadi saya bisa bepergian. | なら | Kalau
+彼の電話番号なら、私のスマホに入っていますから、あとで送ります。 | Kalau soal nomor telepon dia, ada di ponsel saya, jadi nanti saya kirim. | なら | Kalau soal
+== なら（menanggapi lawan bicara） | Kalau memang ... (menanggapi) | V / Adj + なら
+catatan: Menanggapi informasi dari lawan bicara atau situasi yang sudah diketahui: «kalau memang begitu / kalau kamu mau…».
+catatan: Bagian belakang berupa saran, ajakan, permintaan, atau penilaian pembicara.
+catatan: Bentuk: V kamus / V-た / Adj + なら; Adj-な dan benda tanpa だ.
+@ 2 3 5 7 8 9 11 13 14 15
+暑いなら、エアコンをつけましょうか。 | Kalau memang panas, saya nyalakan AC ya? | なら | Kalau memang
+頭が痛いなら、今日は帰ってもいいですよ。 | Kalau kepalamu sakit, hari ini boleh pulang. | なら | Kalau
+その本を読むなら、私のを貸しますよ。 | Kalau kamu mau membaca buku itu, saya pinjamkan punya saya. | なら | Kalau
+山田さんに会うなら、この手紙を渡してください。 | Kalau kamu bertemu Yamada, tolong berikan surat ini. | なら | Kalau
+日本語を勉強したいなら、毎日少しずつ練習するのがいいですよ。 | Kalau kamu ingin belajar bahasa Jepang, sebaiknya berlatih sedikit demi sedikit tiap hari. | なら | Kalau
+#3 頃 / ごろ
+== 頃 / ごろ（sekitar jam） | Sekitar (perkiraan waktu) | Waktu / Tanggal + ごろ
+catatan: ごろ dipasang pada jam, tanggal, bulan, atau tahun untuk menyatakan perkiraan «sekitar».
+catatan: Tidak dipakai pada lama waktu (三時間ごろ salah; pakai ぐらい); boleh memakai 頃 dengan arti yang sama.
+catatan: Bedakan dari 頃（masa）: ごろ menunjuk satu titik waktu.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== 頃 / ごろ（masa） | Masa / Waktu (kecil, muda...) | Benda + の + 頃
+catatan: 頃（ころ）menunjuk masa atau periode: 子供の頃 «waktu kecil», 若い頃 «waktu muda», あの頃 «waktu itu», この頃 «belakangan ini».
+catatan: Dipakai setelah の, bentuk kata kerja lampau, atau kata penunjuk; ditulis 頃 atau ごろ.
+catatan: Bedakan dari ごろ «sekitar» yang dipasang pada jam atau tanggal (三時ごろ).
+子供の頃、よく川で遊びました。 | Waktu kecil, saya sering bermain di sungai. | 頃 | Waktu kecil
+中学生の頃、サッカーが好きでした。 | Waktu SMP, saya suka sepak bola. | 頃 | Waktu SMP
+若い頃、よくスポーツをしました。 | Waktu muda, saya sering berolahraga. | 頃 | Waktu muda
+この頃、よく眠れません。 | Belakangan ini, saya tidak bisa tidur nyenyak. | 頃 | Belakangan ini
+あの頃は、毎日が楽しかったです。 | Waktu itu, setiap hari menyenangkan. | 頃 | Waktu itu
+小さい頃、犬を飼っていました。 | Waktu kecil, saya memelihara anjing. | 頃 | Waktu kecil
+桜が咲く頃、また日本に来たいです。 | Saat sakura mekar, saya ingin datang ke Jepang lagi. | 頃 | Saat
+高校生の頃の友達と、今でも会っています。 | Saya masih bertemu dengan teman dari masa SMA. | 頃 | masa SMA
+夏休みの頃は、いつも海の近くに住んでいました。 | Pada masa liburan musim panas, saya selalu tinggal di dekat laut. | 頃 | Pada masa
+この頃は、毎朝、早く起きて散歩をしています。 | Belakangan ini, saya bangun pagi dan berjalan-jalan setiap hari. | 頃 | Belakangan ini
+学生の頃に読んだ本を、先週、また読みました。 | Minggu lalu saya membaca lagi buku yang dulu saya baca waktu masih pelajar. | 頃 | waktu masih pelajar
+私が日本に来た頃は、まだ日本語が話せませんでした。 | Ketika saya baru datang ke Jepang, saya belum bisa berbahasa Jepang. | 頃 | Ketika
+祖父が元気だった頃は、毎年、家族みんなで旅行に行きました。 | Waktu kakek masih sehat, kami sekeluarga pergi bertamasya setiap tahun. | 頃 | Waktu kakek masih sehat
+母が若かった頃は、この町にまだ高いビルがなかったそうです。 | Konon ketika ibu masih muda, di kota ini belum ada gedung tinggi. | 頃 | ketika ibu masih muda
+日本に来たばかりの頃は、言葉が分からなくて、買い物も大変でした。 | Pada masa baru datang ke Jepang, saya tak paham bahasa sehingga berbelanja pun susah. | 頃 | Pada masa
+#19 ていく
+== ていく（pergi / menjauh） | Pergi sambil ... / Menjauh | V-て + いく
+catatan: Menyatakan gerakan menjauh dari pembicara: «pergi sambil membawa / dengan cara ...».
+catatan: 持っていく «pergi membawa», 歩いていく «pergi berjalan kaki», 出ていく «keluar pergi».
+catatan: Bedakan dari ていく（terus berubah）yang menyatakan perubahan ke masa depan.
+@ 1 2 3 4 5 6 9 10 11 12 14 15
+友達は、「また来るね」と言って帰っていきました。 | Teman berkata «aku datang lagi ya», lalu pergi pulang. | ていきました | pergi pulang
+この荷物は、私が車で運んでいきます。 | Barang ini akan saya bawa ke sana dengan mobil. | でいきます | bawa
+宿題を忘れないで持っていってください。 | Jangan lupa membawa PR ke sana. | ていって | membawa
+== ていく（terus berubah） | Terus / semakin (perubahan ke depan) | V-て + いく
+catatan: Menyatakan perubahan yang berlanjut dari sekarang ke masa depan: «terus menjadi / semakin».
+catatan: Sering dengan なる, 増える, 減る, 変わる: 少なくなっていく «terus menjadi sedikit».
+catatan: Bedakan dari ていく（pergi / menjauh）yang menyatakan gerakan fisik menjauh.
+@ 7 8 13
+これから、ますます忙しくなっていきます。 | Mulai sekarang, akan semakin sibuk. | ていきます | semakin
+子どもは、毎年大きくなっていきます。 | Anak-anak terus bertambah besar setiap tahun. | ていきます | terus
+町は、だんだん変わっていきます。 | Kota terus berubah sedikit demi sedikit. | ていきます | terus berubah
+夏が終わると、夜はだんだん長くなっていきます。 | Kalau musim panas berakhir, malam akan terus menjadi lebih panjang. | ていきます | terus
+年を取ると、体の力は弱くなっていきます。 | Kalau bertambah usia, tenaga tubuh akan terus melemah. | ていきます | terus
+日本語を勉強して、いろいろなことが分かっていくと思います。 | Kurasa dengan belajar bahasa Jepang, saya akan terus memahami banyak hal. | ていく | terus
+この仕事を続けて、少しずつ上手になっていきたいです。 | Saya ingin terus menjadi mahir sedikit demi sedikit dengan melanjutkan pekerjaan ini. | ていきたい | terus
+会社が大きくなっていくと、働く人も増えていきます。 | Kalau perusahaan terus menjadi besar, pekerjanya pun akan terus bertambah. | なっていく | terus
+古い店は、時代とともに少しずつ消えていきます。 | Toko-toko lama lenyap sedikit demi sedikit seiring zaman. | ていきます | sedikit demi sedikit
+世界の天気は、これからもっと暖かくなっていくそうです。 | Konon cuaca dunia akan terus menjadi lebih hangat. | ていく | terus
+毎日少しずつ練習すれば、漢字も覚えていけるでしょう。 | Kalau berlatih sedikit demi sedikit setiap hari, kanji pun akan terus bisa dihafal. | ていける | terus
+日本語がうまくなれば、友達も増えていくだろうと思って、毎日勉強しています。 | Saya belajar tiap hari karena kupikir kalau bahasa Jepang mahir, teman pun akan terus bertambah. | ていく | terus
+#20 てくる
+== てくる（mulai berubah） | Mulai / menjadi (perubahan sampai sekarang) | V-て + くる
+catatan: Menyatakan perubahan atau keadaan yang mulai muncul dan berlanjut sampai sekarang: «mulai menjadi».
+catatan: Sering dengan なる, 増える, 慣れる, 分かる; juga untuk gejala yang mulai terjadi: 雨が降ってきた «mulai hujan».
+catatan: Bedakan dari てくる（datang / pergi lalu kembali）yang menyatakan gerakan fisik.
+@ 1 2 3 4 9 12 13
+お腹がすいてきました。 | Perut saya mulai lapar. | てきました | mulai
+だんだん、体が温かくなってきました。 | Perlahan tubuh saya mulai terasa hangat. | てきました | mulai
+日本語の勉強が、楽しくなってきました。 | Belajar bahasa Jepang mulai terasa menyenangkan. | てきました | mulai
+最近、友達も増えてきました。 | Akhir-akhir ini teman-teman saya mulai bertambah. | てきました | mulai
+空が明るくなってきたので、そろそろ起きます。 | Karena langit mulai terang, saya akan segera bangun. | てきた | mulai
+風が強くなってきたので、窓を閉めましょう。 | Karena angin mulai kencang, mari kita tutup jendela. | てきた | mulai
+毎日走っているので、足が強くなってきたと思います。 | Karena berlari tiap hari, kurasa kaki saya mulai menjadi kuat. | てきた | mulai
+日本の食べ物にも慣れてきて、今は何でも食べられます。 | Saya mulai terbiasa dengan makanan Jepang, dan sekarang bisa makan apa saja. | てきて | mulai
+== てくる（datang / pergi lalu kembali） | Datang / Pergi lalu kembali | V-て + くる
+catatan: Menyatakan gerakan mendekat ke pembicara (datang) atau pergi melakukan sesuatu lalu kembali: 買ってくる «membeli lalu kembali».
+catatan: Ungkapan sehari-hari: 行ってきます «saya berangkat (dan kembali)»; 持ってくる «membawa kemari».
+catatan: Bedakan dari てくる（mulai berubah）yang menyatakan perubahan keadaan.
+@ 5 6 7 8 10 11 14 15
+ちょっと、トイレに行ってきます。 | Saya ke toilet sebentar dan segera kembali. | てきます | kembali
+先生が、教室に入ってきました。 | Guru datang masuk ke dalam kelas. | てきました | datang
+外が寒いので、上着を取ってきます。 | Karena di luar dingin, saya ambil jaket dulu lalu kembali. | てきます | kembali
+兄が、友達を家に連れてきました。 | Kakak laki-laki membawa temannya datang ke rumah. | てきました | datang
+新しい本を買ってきたので、一緒に読みましょう。 | Saya sudah membeli buku baru dan membawanya kemari, mari baca bersama. | てきた | kemari
+母が、田舎から野菜を送ってきました。 | Ibu mengirimkan sayur dari kampung kepada saya. | てきました | kepada saya
+駅の近くで、ケーキを買ってきてくれませんか。 | Maukah kamu membelikan kue di dekat stasiun lalu membawanya kemari? | てきて | kemari
+#62 やすい
+== やすい（mudah dilakukan） | Mudah (dilakukan) | V-ます (batang) + やすい
+catatan: Menyatakan hal yang mudah dilakukan karena sifat bendanya: 読みやすい «mudah dibaca», 使いやすい «mudah dipakai».
+catatan: Bentuk: batang V-ます + やすい; berubah seperti sifat-い (やすかった, やすくない).
+catatan: Bedakan dari やすい（mudah terjadi）yang menyatakan kecenderungan.
+@ 1 2 3 4 5 6 7 8 9 10 13 14
+この鉛筆は、持ちやすいです。 | Pensil ini mudah dipegang. | やすい | mudah
+この部屋は、掃除しやすいです。 | Kamar ini mudah dibersihkan. | やすい | mudah
+田中さんは、話しやすい人です。 | Pak Tanaka adalah orang yang mudah diajak bicara. | やすい | mudah
+== やすい（mudah terjadi） | Mudah / Cenderung (terjadi) | V-ます (batang) + やすい
+catatan: Menyatakan hal yang mudah atau cenderung terjadi, biasanya tidak diinginkan: 風邪をひきやすい «mudah masuk angin», 忘れやすい «mudah lupa».
+catatan: Subjek adalah orang atau benda yang cenderung mengalaminya, bukan hal yang «mudah dilakukan».
+catatan: Bedakan dari やすい（mudah dilakukan）.
+@ 11 12 15
+私は忘れやすいので、メモをとります。 | Karena saya mudah lupa, saya membuat catatan. | やすい | mudah lupa
+このコップは割れやすいです。 | Gelas ini mudah pecah. | やすい | mudah pecah
+弟は、おこりやすいです。 | Adik laki-laki saya mudah marah. | やすい | mudah marah
+冬は、火事が起きやすいです。 | Pada musim dingin, kebakaran mudah terjadi. | やすい | mudah terjadi
+疲れていると、ミスをしやすいです。 | Kalau lelah, mudah membuat kesalahan. | やすい | mudah
+夏は、食べ物が悪くなりやすいです。 | Pada musim panas, makanan mudah basi. | やすい | mudah basi
+この服は、汚れやすいので、白は買いません。 | Baju ini mudah kotor, jadi saya tidak membeli yang putih. | やすい | mudah kotor
+この紙は、水にぬれると、やぶれやすいです。 | Kertas ini mudah sobek kalau basah. | やすい | mudah sobek
+このスマホは、落とすと、こわれやすいです。 | Ponsel ini mudah rusak kalau dijatuhkan. | やすい | mudah rusak
+子どもは、病気になりやすいので、気をつけてください。 | Anak kecil mudah sakit, jadi hati-hatilah. | やすい | mudah sakit
+天気が変わりやすいので、傘を持って行ったほうがいいです。 | Karena cuaca mudah berubah, sebaiknya bawa payung. | やすい | mudah berubah
+若い人は、新しいことに慣れやすいと思います。 | Menurut saya orang muda mudah terbiasa dengan hal baru. | やすい | mudah terbiasa
+#63 にくい
+== にくい（sulit dilakukan） | Sulit (dilakukan) | V-ます (batang) + にくい
+catatan: Menyatakan hal yang sulit dilakukan karena sifat bendanya: 食べにくい «sulit dimakan», 読みにくい «sulit dibaca».
+catatan: Bentuk: batang V-ます + にくい; berubah seperti sifat-い (にくかった, にくくない).
+catatan: Bedakan dari にくい（tidak mudah terjadi）yang berarti hal itu jarang terjadi.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== にくい（tidak mudah terjadi） | Tidak mudah / Jarang (terjadi) | V-ます (batang) + にくい
+catatan: Menyatakan hal yang tidak mudah terjadi, biasanya sifat baik suatu benda: 割れにくい «tidak mudah pecah», 汚れにくい «tidak mudah kotor».
+catatan: Lawan dari やすい（mudah terjadi）; sering untuk menjelaskan barang yang awet.
+catatan: Bedakan dari にくい（sulit dilakukan）.
+このコップは、割れにくいです。 | Gelas ini tidak mudah pecah. | にくい | tidak mudah pecah
+この靴は、すべりにくいです。 | Sepatu ini tidak mudah tergelincir. | にくい | tidak mudah tergelincir
+この服は、汚れにくいです。 | Baju ini tidak mudah kotor. | にくい | tidak mudah kotor
+この紙は、やぶれにくいです。 | Kertas ini tidak mudah sobek. | にくい | tidak mudah sobek
+このスマホは、こわれにくいです。 | Ponsel ini tidak mudah rusak. | にくい | tidak mudah rusak
+彼は、おこりにくい人です。 | Dia orang yang tidak mudah marah. | にくい | tidak mudah marah
+このパンは、かたくなりにくいです。 | Roti ini tidak mudah mengeras. | にくい | tidak mudah mengeras
+この傘は、風で曲がりにくいです。 | Payung ini tidak mudah bengkok oleh angin. | にくい | tidak mudah bengkok
+この皿は、熱くなりにくいので、安心して持てます。 | Piring ini tidak mudah panas, jadi bisa dipegang dengan tenang. | にくい | tidak mudah panas
+このノートは、水にぬれても、字が消えにくいです。 | Buku catatan ini tulisannya tidak mudah hilang walau basah. | にくい | tidak mudah hilang
+この机は、かたいので、傷がつきにくいです。 | Meja ini keras, jadi tidak mudah tergores. | にくい | tidak mudah tergores
+疲れにくい体になりたいので、毎日走っています。 | Karena ingin punya tubuh yang tidak mudah lelah, saya berlari setiap hari. | にくい | tidak mudah lelah
+この洗濯機は、音が小さくて、近所に聞こえにくいです。 | Mesin cuci ini bunyinya kecil, jadi tidak mudah terdengar oleh tetangga. | にくい | tidak mudah terdengar
+熱があるときは、薬を飲んでも、治りにくいことがあります。 | Saat demam, kadang walau sudah minum obat tidak mudah sembuh. | にくい | tidak mudah sembuh
+毎朝運動しているので、風邪をひきにくくなりました。 | Karena berolahraga setiap pagi, saya jadi tidak mudah masuk angin. | にくく | tidak mudah masuk angin
+#83 ようになる
+== ようになる（jadi bisa） | Jadi bisa / Jadi mampu | V potensial + ようになる
+catatan: Menyatakan kemampuan baru yang didapat setelah berlatih atau berubah keadaan: «jadi bisa ...».
+catatan: Biasanya dengan bentuk potensial (話せる, 泳げる, 読める) atau 分かる.
+catatan: Bedakan dari ようになる（jadi / mulai）yang menyatakan kebiasaan baru.
+@ 1 2 3 5 7 8 13 14
+毎日走って、速く走れるようになりました。 | Berlari setiap hari, dan saya jadi bisa berlari cepat. | ようになりました | jadi bisa
+日本の歌が歌えるようになりたいです。 | Saya ingin jadi bisa menyanyikan lagu Jepang. | ようになりたい | jadi bisa
+先月から、車が運転できるようになりました。 | Sejak bulan lalu saya jadi bisa mengemudi. | ようになりました | jadi bisa
+練習して、ピアノが弾けるようになった。 | Berlatih, dan saya jadi bisa bermain piano. | ようになった | jadi bisa
+日本に住んで、日本語で電話ができるようになりました。 | Setelah tinggal di Jepang, saya jadi bisa menelepon dalam bahasa Jepang. | ようになりました | jadi bisa
+子どもは、三歳になって、自分で靴がはけるようになった。 | Anak itu berumur tiga tahun dan jadi bisa memakai sepatu sendiri. | ようになった | jadi bisa
+漢字を毎日勉強して、新聞が読めるようになりました。 | Belajar kanji setiap hari, dan saya jadi bisa membaca koran. | ようになりました | jadi bisa
+== ようになる（jadi / mulai kebiasaan） | Jadi / Mulai (kebiasaan atau keadaan baru) | V kamus・V-ない + ようになる
+catatan: Menyatakan perubahan kebiasaan atau keadaan: «jadi / mulai melakukan», «jadi tidak lagi (…ないようになる)».
+catatan: Dipakai dengan kata kerja biasa (食べる, 笑う, 帰る), bukan hanya potensial; sering dengan 最近 atau ～てから.
+catatan: Bedakan dari ようになる（jadi bisa）yang menyatakan kemampuan baru.
+@ 4 6 9 10 11 12 15
+最近、毎朝、新聞を読むようになりました。 | Belakangan ini saya jadi membaca koran setiap pagi. | ようになりました | jadi
+子どもが生まれて、早く家に帰るようになりました。 | Setelah anak lahir, saya jadi pulang lebih awal. | ようになりました | jadi
+日本に来て、毎日お茶を飲むようになりました。 | Setelah datang ke Jepang, saya jadi minum teh setiap hari. | ようになりました | jadi
+暑くなって、冷たいものをよく飲むようになった。 | Cuaca menjadi panas, dan saya jadi sering minum yang dingin. | ようになった | jadi
+犬を飼ってから、毎日散歩するようになりました。 | Sejak memelihara anjing, saya jadi berjalan-jalan setiap hari. | ようになりました | jadi
+彼は、会社に入ってから、遅刻しないようになりました。 | Sejak masuk perusahaan, dia jadi tidak terlambat. | ようになりました | jadi
+大学生になって、一人で旅行に行くようになりました。 | Setelah menjadi mahasiswa, saya jadi pergi bepergian sendiri. | ようになりました | jadi
+町に新しい店ができて、駅の近くに人が集まるようになりました。 | Setelah toko baru dibuka, orang jadi berkumpul di dekat stasiun. | ようになりました | jadi
+#110 させる
+== させる（menyuruh） | Menyuruh / Menyuruh melakukan | Orang に + V-させる (+ を)
+catatan: Pelaku yang berwenang menyuruh orang lain melakukan sesuatu: «menyuruh».
+catatan: Kata kerja golongan 1: -aせる (書かせる); golongan 2: -させる (食べさせる); する → させる; 来る → 来させる.
+catatan: Bedakan dari させる（membiarkan）dan させる（membuat perasaan / keadaan）.
+@ 1 2 4 5 7 8 15
+母は、弟に部屋を掃除させました。 | Ibu menyuruh adik laki-laki membersihkan kamar. | させました | menyuruh
+父は、私に毎朝新聞を取りに行かせます。 | Ayah menyuruh saya mengambil koran setiap pagi. | 行かせます | menyuruh
+店長は、新しい店員に皿を洗わせました。 | Manajer menyuruh pegawai baru mencuci piring. | 洗わせました | menyuruh
+先生は、学生に名前を言わせた。 | Guru menyuruh murid menyebutkan nama. | 言わせた | menyuruh
+母は、子どもに早く寝させました。 | Ibu menyuruh anak tidur lebih awal. | 寝させました | menyuruh
+兄は、私に荷物を持たせた。 | Kakak menyuruh saya membawa barang. | 持たせた | menyuruh
+医者は、患者に毎日歩かせています。 | Dokter menyuruh pasien berjalan setiap hari. | 歩かせて | menyuruh
+部長は、私に会議で説明させました。 | Kepala bagian menyuruh saya menjelaskan di rapat. | 説明させました | menyuruh
+== させる（membiarkan） | Membiarkan / Mengizinkan | Orang に + V-させて + くれる・ください
+catatan: Membiarkan atau mengizinkan orang lain melakukan sesuai keinginannya: ～させてくれる «membiarkan ...».
+catatan: ～させてください «biarkan saya ... / izinkan saya ...» adalah permintaan izin yang sopan.
+catatan: Bedakan dari させる（menyuruh）dan させる（membuat perasaan / keadaan）.
+@ 9 10 12 13
+母は、私に好きな服を買わせてくれました。 | Ibu membiarkan saya membeli baju yang saya suka. | 買わせて | membiarkan
+先生は、学生に自由に意見を言わせてくれます。 | Guru membiarkan murid menyampaikan pendapat dengan bebas. | 言わせて | membiarkan
+どうぞ、私に払わせてください。 | Silakan, biarkan saya yang membayar. | 払わせて | biarkan
+私にも、少し考えさせてください。 | Tolong biarkan saya berpikir sebentar juga. | 考えさせて | biarkan
+休みの日は、子どもを好きなだけ寝させてあげます。 | Pada hari libur saya membiarkan anak tidur sepuasnya. | 寝させて | membiarkan
+父は、私を一人で旅行に行かせてくれました。 | Ayah membiarkan saya pergi bepergian sendirian. | 行かせて | membiarkan
+会社は、社員に自由に休ませてくれます。 | Perusahaan membiarkan karyawan beristirahat dengan bebas. | 休ませて | membiarkan
+この店は、犬も店の中に入らせてくれます。 | Toko ini membolehkan anjing juga masuk ke dalam toko. | 入らせて | membolehkan
+友達は、私に自分のパソコンを使わせてくれました。 | Teman membiarkan saya memakai komputernya. | 使わせて | membiarkan
+子どもに、好きな本を自分で選ばせるようにしています。 | Saya berusaha membiarkan anak memilih sendiri buku yang dia suka. | 選ばせる | membiarkan
+学生に、わからないことを自由に質問させる先生が、いい先生だと思います。 | Menurut saya guru yang membiarkan murid bertanya hal yang tidak dimengerti dengan bebas itu guru yang baik. | 質問させる | membiarkan
+== させる（membuat perasaan / keadaan） | Membuat (orang jadi ...) | Orang を + V-させる
+catatan: Menyatakan pelaku menyebabkan orang lain mengalami perasaan atau keadaan: 泣かせる «membuat menangis», 喜ばせる «membuat senang».
+catatan: Sering dengan kata kerja perasaan: 驚く, 怒る, 困る, 笑う, 心配する, 待つ.
+catatan: Bedakan dari させる（menyuruh）yang menyuruh melakukan tindakan.
+@ 3 6 11 14
+彼女を怒らせてしまいました。 | Saya sampai membuat dia marah. | 怒らせて | membuat
+先生を困らせないでください。 | Tolong jangan membuat guru kesulitan. | 困らせないで | membuat
+その話は、母を喜ばせました。 | Cerita itu membuat ibu senang. | 喜ばせました | membuat
+大きな音で、赤ちゃんを驚かせてしまった。 | Dengan suara keras, saya sampai membuat bayi terkejut. | 驚かせて | membuat
+親を心配させるようなことは、したくありません。 | Saya tidak mau melakukan hal yang membuat orang tua khawatir. | 心配させる | membuat
+彼の冗談は、いつも私を笑わせます。 | Lelucon dia selalu membuat saya tertawa. | 笑わせます | membuat
+試合に勝って、ファンを喜ばせたいです。 | Saya ingin menang pertandingan dan membuat para penggemar senang. | 喜ばせたい | membuat
+長い時間、友達を待たせて、すみませんでした。 | Maaf telah membuat teman menunggu lama. | 待たせて | membuat
+あの先生の話は、学生を考えさせます。 | Cerita guru itu membuat murid berpikir. | 考えさせます | membuat
+友達を悲しませたくないので、本当のことを言えませんでした。 | Karena tidak ingin membuat teman sedih, saya tidak bisa mengatakan yang sebenarnya. | 悲しませたく | membuat
+兄が、いたずらをして、妹を泣かせました。 | Kakak berbuat usil dan membuat adik perempuan menangis. | 泣かせました | membuat
+#94 たところ
+== たところ（baru saja） | Baru saja (selesai) | V-た + ところだ
+catatan: Menyatakan tindakan yang baru saja selesai beberapa saat lalu: 今、着いたところです «saya baru saja sampai».
+catatan: Sering dengan 今 / ちょうど / さっき. Lebih «hidup» dan langsung daripada たばかり.
+catatan: Bedakan dari たところ（setelah … ternyata）yang diikuti penemuan.
+@ 1 2 3 4 5 6 7 8
+今、ご飯を食べたところです。 | Saya baru saja makan. | たところ | baru saja
+友達は、今、家を出たところです。 | Teman saya baru saja keluar dari rumah. | たところ | baru saja
+母は、今、洗濯をしたところです。 | Ibu baru saja mencuci. | たところ | baru saja
+先生は、ちょうど教室に入ったところです。 | Guru baru saja masuk ke kelas. | たところ | baru saja
+今、起きたところなので、まだ顔を洗っていません。 | Saya baru saja bangun, jadi belum mencuci muka. | たところ | baru saja
+試合は、今、始まったところだから、まだ結果は分かりません。 | Pertandingan baru saja dimulai, jadi hasilnya belum diketahui. | たところ | baru saja
+今、駅に着いたところですから、少し待ってください。 | Saya baru saja sampai di stasiun, jadi tolong tunggu sebentar. | たところ | baru saja
+== たところ（setelah … ternyata） | Setelah / Ketika ... ternyata ... | V-た + ところ、hasil / penemuan
+catatan: Menyatakan bahwa setelah melakukan sesuatu, ditemukan hasil atau keadaan yang tak diduga: 行ったところ、閉まっていた «pergi, ternyata sudah tutup».
+catatan: Bagian belakang berupa fakta (lampau atau keadaan), bukan perintah atau keinginan.
+catatan: Bedakan dari たところ（baru saja）yang diikuti だ / です.
+@ 9 10 11 12 13 14 15
+家に帰ったところ、母が料理を作っていた。 | Ketika saya pulang ke rumah, ternyata ibu sedang memasak. | たところ | ternyata
+部屋に入ったところ、誰もいませんでした。 | Ketika masuk ke kamar, ternyata tidak ada siapa-siapa. | たところ | ternyata
+店に行ったところ、もう閉まっていた。 | Saya pergi ke toko, ternyata sudah tutup. | たところ | ternyata
+友達の家に行ったところ、留守だった。 | Ketika pergi ke rumah teman, ternyata dia tidak ada di rumah. | たところ | ternyata
+試験の結果を見たところ、合格していました。 | Ketika saya melihat hasil ujian, ternyata saya lulus. | たところ | ternyata
+医者に見てもらったところ、ただの風邪だと言われた。 | Ketika saya periksakan ke dokter, ternyata hanya masuk angin. | たところ | ternyata
+駅で田中さんに会ったところ、これから一緒に食事に行くことになった。 | Ketika bertemu Pak Tanaka di stasiun, ternyata kami jadi pergi makan bersama. | たところ | ternyata
+新しい辞書で調べたところ、意味がすぐに分かって、とても便利だった。 | Ketika saya cari di kamus baru, ternyata artinya langsung ketahuan dan sangat praktis. | たところ | ternyata
+#70 みたいだ
+== みたいだ（dugaan） | Sepertinya (dugaan) | V / Adj / Benda (bentuk biasa) + みたいだ
+catatan: Menyatakan dugaan berdasarkan apa yang dilihat atau didengar: 雨が降ったみたいだ «sepertinya tadi hujan».
+catatan: Bentuk sopan みたいです; bentuk sambung みたいで. Benda dan na-adj tanpa だ.
+catatan: Bedakan dari みたいだ（perumpamaan）yang berarti «seperti ...».
+@ 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+窓が割れているから、誰かが入ったみたいです。 | Jendelanya pecah, jadi sepertinya ada yang masuk. | みたいです | sepertinya
+== みたいだ（perumpamaan） | Seperti ... (perumpamaan) | Benda + みたいだ
+catatan: Membandingkan sesuatu dengan hal lain yang mirip: 夢みたいだ «seperti mimpi».
+catatan: Sering dengan まるで «seolah-olah». Bentuk sopan みたいです.
+catatan: Bedakan dari みたいだ（dugaan）yang berupa perkiraan «sepertinya».
+@ 1
+ここは天国みたいです。 | Di sini seperti surga. | みたいです | seperti
+彼は、まるで子どもみたいです。 | Dia benar-benar seperti anak kecil. | みたいです | seperti
+今日は、まるで夏みたいだ。 | Hari ini seperti musim panas. | みたいだ | seperti
+この犬は、人間みたいです。 | Anjing ini seperti manusia. | みたいです | seperti
+彼女の手は、氷みたいだった。 | Tangannya seperti es. | みたいだ | seperti
+空が青くて、海みたいだ。 | Langit biru, seperti laut. | みたいだ | seperti
+あの雲は、大きな犬みたいですね。 | Awan itu seperti anjing besar, ya. | みたいです | seperti
+この部屋は、まるで冷蔵庫の中みたいです。 | Ruangan ini seperti di dalam kulkas. | みたいです | seperti
+山田さんの部屋は、本が多くて、図書館みたいです。 | Kamar Yamada banyak bukunya, seperti perpustakaan. | みたいです | seperti
+この靴は、軽くて、はいていないみたいだ。 | Sepatu ini ringan, seperti tidak dipakai. | みたいだ | seperti
+彼の話は、まるで本当みたいだったが、うそだった。 | Ceritanya seperti kenyataan sungguhan, tetapi itu bohong. | みたいだ | seperti
+昨日の夜は、冬みたいで、手が冷たくなりました。 | Tadi malam seperti musim dingin, tangan saya jadi dingin. | みたいで | seperti
+彼はまだ子どもみたいで、一人では何もできません。 | Dia masih seperti anak kecil, tidak bisa apa-apa sendirian. | みたいで | seperti
+私の祖母は八十歳ですが、いつも元気で、若い人みたいです。 | Nenek saya berumur delapan puluh tahun, tetapi selalu sehat, seperti orang muda. | みたいです | seperti
+#98 ても
+== ても（meskipun） | Meskipun / Biarpun | V-て / Adj-くて / Benda で + も
+catatan: Menyatakan bahwa hasil yang diharapkan tidak terjadi atau tindakan tetap dilakukan walau ada kondisi tertentu: 雨が降っても行く «meskipun hujan, tetap pergi».
+catatan: Dapat diperkuat dengan たとえ «sekalipun».
+catatan: Bedakan dari ても（kata tanya）yang berarti «seberapa pun / siapa pun / apa pun».
+@ 1 3 4 5 7 8 9 10 11 12 13 14 15
+風が強くても、私は毎朝走ります。 | Meskipun angin kencang, saya berlari setiap pagi. | 強くても | Meskipun
+友達に反対されても、自分の夢をあきらめません。 | Meskipun ditentang teman, saya tidak menyerah pada impian saya. | 反対されても | Meskipun
+== ても（kata tanya） | Apa pun / Siapa pun / Seberapa pun | Kata tanya + V-ても
+catatan: Kata tanya (誰・何・どこ・いつ・どんなに・いくら) + ても berarti «siapa pun / apa pun / di mana pun / seberapa pun».
+catatan: Menyatakan bahwa hasil sama saja, tidak peduli pilihannya apa.
+catatan: Bedakan dari ても（meskipun）yang tidak memakai kata tanya.
+@ 2 6
+誰が来ても、ドアを開けません。 | Siapa pun yang datang, saya tidak akan membuka pintu. | 来ても | Siapa pun
+何を食べても、おいしいです。 | Apa pun yang saya makan, enak. | 食べても | Apa pun
+どこへ行っても、人が多いです。 | Ke mana pun pergi, banyak orang. | 行っても | Ke mana pun
+いつ電話しても、彼は留守です。 | Kapan pun saya telepon, dia tidak ada di rumah. | 電話しても | Kapan pun
+何を言っても、彼は聞きません。 | Apa pun yang saya katakan, dia tidak mau mendengar. | 言っても | Apa pun
+どれを選んでも、値段は同じです。 | Mana pun yang dipilih, harganya sama. | 選んでも | Mana pun
+だれに聞いても、答えは同じでした。 | Siapa pun yang ditanya, jawabannya sama. | 聞いても | Siapa pun
+どんなに忙しくても、毎日日記を書きます。 | Sesibuk apa pun, saya menulis buku harian setiap hari. | 忙しくても | Sesibuk apa pun
+いくら探しても、鍵が見つかりません。 | Sebanyak apa pun dicari, kuncinya tidak ketemu. | 探しても | Sebanyak apa pun
+どんなに練習しても、なかなか上手になりません。 | Sebanyak apa pun berlatih, saya tidak kunjung mahir. | 練習しても | Sebanyak apa pun
+どこで買っても、この本の値段は変わりません。 | Di mana pun dibeli, harga buku ini tidak berubah. | 買っても | Di mana pun
+どんなに高くても、必要なものは買わなければならない。 | Semahal apa pun, barang yang perlu harus dibeli. | 高くても | Semahal apa pun
+何時に起きても、母はもう朝ご飯を作っています。 | Jam berapa pun saya bangun, ibu sudah membuat sarapan. | 起きても | Jam berapa pun
+#68 そうだ [2]
+== そうだ（tampaknya） | Tampaknya / Kelihatannya (penampilan) | Adj-い・Adj-な (tanpa い・な) + そうだ
+catatan: Menyatakan kesan dari penampilan luar sesuatu atau seseorang: おいしそうだ «tampaknya enak».
+catatan: Adj-い buang い (高→高そう); いい→よさそう; ない→なさそう. Bisa juga V-ている + そう.
+catatan: Bedakan dari そうだ（hampir / akan）yang dipakai dengan kata kerja bentuk ます.
+@ 1 3 4 5 6 8 10 13 14 15
+この魚は、新鮮そうですね。 | Ikan ini tampaknya segar, ya. | 新鮮そうです | tampaknya
+あのかばんは、高そうです。 | Tas itu tampaknya mahal. | 高そうです | tampaknya
+山田さんは、今日はとても眠そうです。 | Yamada tampak sangat mengantuk hari ini. | 眠そうです | tampak
+田舎の生活は、静かで楽しそうだ。 | Kehidupan di desa tampaknya tenang dan menyenangkan. | 楽しそうだ | tampaknya
+先生は、今日は少し疲れていそうです。 | Guru tampaknya agak lelah hari ini. | 疲れていそうです | tampaknya
+== そうだ（hampir / akan） | Hampir ... / Sepertinya akan ... | V-ます (tanpa ます) + そうだ
+catatan: Menyatakan bahwa sesuatu hampir terjadi atau tampaknya akan segera terjadi: 雨が降りそうだ «sepertinya akan hujan».
+catatan: Sering dengan 今にも «sebentar lagi» atau もうすぐ «tak lama lagi».
+catatan: Bedakan dari そうだ（tampaknya）yang dipakai dengan kata sifat.
+@ 2 7 9 11 12
+今にも雨が降りそうです。 | Hujan sepertinya akan turun sebentar lagi. | 降りそうです | akan
+コップが倒れそうだ。 | Gelasnya hampir terjatuh. | 倒れそうだ | hampir
+荷物が落ちそうです。気をつけてください。 | Barangnya hampir jatuh. Hati-hati. | 落ちそうです | hampir
+このボタンは、取れそうです。 | Kancing ini hampir lepas. | 取れそうです | hampir
+疲れて、今にも寝てしまいそうです。 | Saya begitu lelah, hampir saja tertidur. | 寝てしまいそうです | hampir
+風が強くて、帽子が飛びそうでした。 | Angin kencang, topi saya hampir terbang. | 飛びそうでした | hampir
+重い荷物を持って、腕が折れそうです。 | Membawa barang berat, lengan saya rasanya mau patah. | 折れそうです | mau
+明日までに、この仕事は終わりそうです。 | Pekerjaan ini sepertinya akan selesai sebelum besok. | 終わりそうです | akan
+ホームに人が集まってきて、もうすぐ電車が来そうです。 | Orang berkumpul di peron, sepertinya kereta akan segera datang. | 来そうです | akan
+道が混んでいるから、約束の時間に遅れそうです。 | Jalan macet, jadi sepertinya saya akan terlambat dari waktu janji. | 遅れそうです | akan
+#77 って
+== って（topik） | Itu (penanda topik lisan) | Benda + って
+catatan: Dalam percakapan, って menandai topik yang dibicarakan, mirip は atau とは: 田中さんって誰？ «Tanaka itu siapa?».
+catatan: Sering dipakai untuk menanyakan atau memberi komentar tentang sesuatu.
+catatan: Bedakan dari って（kutipan）yang mengutip ucapan orang.
+@ 1 2 3 7 9 13 15
+犬って、かわいいですね。 | Anjing itu lucu, ya. | 犬って | itu
+京都って、どんなところですか。 | Kyoto itu tempat seperti apa? | 京都って | itu
+日本の夏って、本当に暑いですね。 | Musim panas Jepang itu benar-benar panas, ya. | 夏って | itu
+納豆って、食べたことがありますか。 | Natto itu, pernahkah kamu makan? | 納豆って | itu
+映画って、見るのも作るのも楽しいですよね。 | Film itu, menonton maupun membuatnya sama-sama menyenangkan, ya. | 映画って | itu
+母って、いつも忙しそうだよね。 | Ibu itu selalu tampak sibuk, ya. | 母って | itu
+新しい仕事って、大変ですか。 | Pekerjaan baru itu berat? | 仕事って | itu
+朝のラッシュって、本当にひどいよね。 | Jam sibuk pagi itu parah sekali, ya. | ラッシュって | itu
+== って（kutipan） | Katanya / Bilang (mengutip) | Kalimat biasa + って (言う・聞く)
+catatan: Mengutip ucapan atau kabar orang lain dalam percakapan, mirip と atau そうだ: 明日は雨だって «katanya besok hujan».
+catatan: Bisa di akhir kalimat «katanya», atau sebelum 言う・聞く «bilang / dengar».
+catatan: Bedakan dari って（topik）yang menandai hal yang dibicarakan.
+@ 4 5 6 8 10 11 12 14
+山田さんは、すぐ来るって。 | Katanya Yamada segera datang. | 来るって | Katanya
+先生が、明日は試験があるって言っていました。 | Guru bilang besok ada ujian. | あるって | bilang
+母が「早く帰ってきて」って言っていたよ。 | Ibu bilang, "Cepat pulang." | 」って | bilang
+天気予報で、午後から雨が降るって言っていましたよ。 | Di ramalan cuaca katanya mulai siang hujan turun. | 降るって | katanya
+彼女は、もう行かないって、怒って出て行きました。 | Dia marah dan pergi sambil bilang tidak mau pergi lagi. | 行かないって | bilang
+隣の人が、「ここは禁煙です」って教えてくれました。 | Tetangga memberi tahu saya, "Di sini dilarang merokok." | 」って | memberi tahu
+友達に、「ありがとう」って言われて、とてもうれしかったです。 | Saya senang sekali dibilang "terima kasih" oleh teman. | 」って | dibilang
+#118 ではないか
+== ではないか（bukankah） | Bukankah ...? (menegaskan) | Kalimat biasa + ではないか
+catatan: Mengajak lawan bicara menyadari sesuatu yang jelas: 君の傘ではないか «bukankah ini payungmu?».
+catatan: Nada agak kaku atau menegur; lisan: じゃないか. Benda dan na-adj tanpa だ.
+catatan: Bedakan dari のではないか（jangan-jangan）yang menyatakan dugaan.
+@ 1 2 3 4 5 6 13
+それは、僕のペンではないか。 | Bukankah itu penaku? | ではないか | Bukankah
+君は、さっき「行かない」と言ったではないか。 | Bukankah tadi kamu bilang "tidak pergi"? | ではないか | Bukankah
+今日は、日曜日ではないか。会社は休みだよ。 | Bukankah hari ini hari Minggu? Kantornya libur, lho. | ではないか | Bukankah
+あそこにいるのは、先生ではないか。 | Bukankah yang di sana itu guru? | ではないか | Bukankah
+約束の場所は、ここではないか。 | Bukankah tempat janjian itu di sini? | ではないか | Bukankah
+見ろ、あんなに高い山が見えるではないか。 | Lihat, bukankah gunung setinggi itu terlihat? | ではないか | Bukankah
+外は、こんなに雪が降っているではないか。 | Bukankah di luar salju turun sebanyak ini? | ではないか | Bukankah
+私があれほど注意したではないか。 | Bukankah sudah sebegitu saya peringatkan? | ではないか | Bukankah
+== のではないか（jangan-jangan） | Jangan-jangan ... / Saya kira mungkin ... | Kalimat biasa + のではないか
+catatan: Menyatakan dugaan atau kecemasan pembicara: 病気なのではないか «jangan-jangan dia sakit».
+catatan: Sering diikuti と思う / と心配だ. Bentuk sopan: のではないでしょうか.
+catatan: Bedakan dari ではないか（bukankah）yang menegaskan hal yang jelas.
+@ 7 8 9 10 11 12
+先生は、怒っているのではないか。 | Jangan-jangan guru marah. | のではないか | Jangan-jangan
+道を間違えたのではないかと、不安になった。 | Saya cemas jangan-jangan salah jalan. | のではないか | jangan-jangan
+彼は、病気なのではないかと思います。 | Saya kira jangan-jangan dia sakit. | のではないか | jangan-jangan
+この料理は、辛すぎるのではないか。 | Jangan-jangan masakan ini terlalu pedas? | のではないか | Jangan-jangan
+彼女は、もう日本へ行ってしまったのではないか。 | Jangan-jangan dia sudah pergi ke Jepang. | のではないか | Jangan-jangan
+電車が遅れているのではないかと心配しました。 | Saya khawatir jangan-jangan kereta terlambat. | のではないか | jangan-jangan
+母は、私の話を聞いていないのではないかと思った。 | Saya merasa jangan-jangan ibu tidak mendengarkan cerita saya. | のではないか | jangan-jangan
+この計画は、うまくいかないのではないかと、みんなが言っています。 | Semua orang bilang jangan-jangan rencana ini tidak berjalan lancar. | のではないか | jangan-jangan
+道が混んでいて、約束の時間に間に合わないのではないかと、心配になってきました。 | Jalan macet, jadi saya mulai cemas jangan-jangan tidak sempat tiba pada waktu janji. | のではないか | jangan-jangan
+#53 ことになる
+== ことになる（diputuskan） | Sudah diputuskan bahwa ... | V + ことになった
+catatan: Menyatakan keputusan atau keadaan yang terjadi bukan atas kehendak sendiri: 結婚することになった «sudah diputuskan saya akan menikah».
+catatan: Bentuk lampau ことになった / ことになりました yang umum.
+catatan: Bedakan dari ことになっている（ketetapan）yang menyatakan aturan atau jadwal.
+@ 1 2 3 4 5 6 7 11 13 14 15
+来月から、私は新しい部署で働くことになりました。 | Sudah diputuskan bahwa mulai bulan depan saya bekerja di departemen baru. | ことになりました | Sudah diputuskan
+夏休みに、家族で沖縄へ行くことになった。 | Sudah diputuskan bahwa saat liburan musim panas kami sekeluarga pergi ke Okinawa. | ことになった | Sudah diputuskan
+来週のパーティーは、私の家でやることになりました。 | Sudah diputuskan bahwa pesta minggu depan diadakan di rumah saya. | ことになりました | Sudah diputuskan
+友達と相談して、一緒に旅行することになった。 | Setelah berunding dengan teman, sudah diputuskan kami bepergian bersama. | ことになった | Sudah diputuskan
+== ことになっている（ketetapan） | Sudah ditetapkan / Menurut aturan ... | V + ことになっている
+catatan: Menyatakan aturan, kebiasaan, atau jadwal yang sudah ditetapkan: 靴を脱ぐことになっている «sudah ketentuan melepas sepatu».
+catatan: Bentuk ことになっています sopan; sering untuk aturan umum atau janji yang sudah diatur.
+catatan: Bedakan dari ことになる（diputuskan）yang menyatakan keputusan yang baru terjadi.
+@ 8 9 10 12
+ここでは、靴を脱ぐことになっています。 | Di sini sudah ketentuan bahwa kita melepas sepatu. | ことになっています | ketentuan
+図書館では、静かにすることになっています。 | Di perpustakaan sudah ditetapkan untuk tetap tenang. | ことになっています | ditetapkan
+試験は、来週の月曜日に行うことになっています。 | Ujian sudah dijadwalkan diadakan hari Senin minggu depan. | ことになっています | dijadwalkan
+私たちは、毎週金曜日に会議をすることになっています。 | Sudah ditetapkan bahwa kami rapat setiap hari Jumat. | ことになっています | ditetapkan
+夜十時以降は、大きい音を出さないことになっています。 | Sudah ditetapkan untuk tidak membuat suara keras setelah jam sepuluh malam. | ことになっています | ditetapkan
+この仕事は、明日までに終わらせることになっています。 | Pekerjaan ini sudah ditetapkan harus selesai sebelum besok. | ことになっています | ditetapkan
+日本では、車は道の左側を走ることになっています。 | Di Jepang, ditetapkan bahwa mobil berjalan di sisi kiri jalan. | ことになっています | ditetapkan
+私は、今夜、田中さんと食事に行くことになっています。 | Malam ini saya sudah ada janji pergi makan dengan Pak Tanaka. | ことになっています | janji
+学校のきまりで、生徒は制服を着ることになっています。 | Menurut peraturan sekolah, murid wajib memakai seragam. | ことになっています | wajib
+病院では、携帯電話の電源を切ることになっています。 | Di rumah sakit, ditetapkan untuk mematikan ponsel. | ことになっています | ditetapkan
+この会社では、新入社員は最初の一年、先輩と一緒に働くことになっています。 | Di perusahaan ini, karyawan baru ditetapkan bekerja bersama senior selama tahun pertama. | ことになっています | ditetapkan
+#28 ことがある
+== ことがある（pernah） | Pernah ... | V-た + ことがある
+catatan: Menyatakan pengalaman yang pernah dialami: 富士山に登ったことがある «pernah mendaki Gunung Fuji».
+catatan: Negatif: ことがない «belum pernah». Tanya: ことがありますか «apakah pernah?».
+catatan: Bedakan dari ことがある（kadang-kadang）yang memakai bentuk kamus.
+@ 1 2 3 4 6 7 11 13 14
+馬に乗ったことがあります。 | Saya pernah naik kuda. | たことがあります | pernah
+京都のお寺を見たことがある。 | Aku pernah melihat kuil di Kyoto. | たことがある | pernah
+すしを自分で作ったことがありますか。 | Apakah kamu pernah membuat sushi sendiri? | たことがあります | pernah
+日本人の友達と話したことがない。 | Saya belum pernah berbicara dengan teman orang Jepang. | たことがない | belum pernah
+学生のころ、アルバイトで外国人に道を教えたことがあります。 | Waktu mahasiswa, saya pernah menunjukkan jalan kepada orang asing saat kerja paruh waktu. | たことがあります | pernah
+雪が降る町に住んだことがないので、冬の北海道に行ってみたいです。 | Karena belum pernah tinggal di kota bersalju, saya ingin mencoba pergi ke Hokkaido saat musim dingin. | んだことがない | belum pernah
+== ことがある（kadang-kadang） | Kadang-kadang ... | V (kamus・ない) + ことがある
+catatan: Menyatakan hal yang kadang terjadi, bukan selalu: 遅刻することがある «kadang-kadang terlambat».
+catatan: Memakai bentuk kamus atau ない; bentuk lampau ことがあった bermakna «pernah terjadi».
+catatan: Bedakan dari ことがある（pernah）yang memakai bentuk た.
+@ 5 8 9 10 12
+雨の日は、バスが来ないことがあります。 | Pada hari hujan, busnya kadang-kadang tidak datang. | ことがあります | kadang-kadang
+朝ご飯を食べないことがあります。 | Saya kadang-kadang tidak sarapan. | ことがあります | kadang-kadang
+日曜日も、会社へ行くことがあります。 | Kadang-kadang saya pergi ke kantor juga pada hari Minggu. | ことがあります | Kadang-kadang
+彼は、約束の時間に遅れることがある。 | Dia kadang-kadang terlambat dari waktu janji. | ことがある | kadang-kadang
+冬でも、この町は雨が降ることがあります。 | Bahkan di musim dingin, kota ini kadang-kadang hujan. | ことがあります | kadang-kadang
+母は、料理を失敗することがある。 | Ibu kadang-kadang gagal memasak. | ことがある | kadang-kadang
+疲れていると、道を間違えることがあります。 | Kalau lelah, saya kadang-kadang salah jalan. | ことがあります | kadang-kadang
+夏は、夜中に暑くて目が覚めることがあります。 | Di musim panas, saya kadang-kadang terbangun tengah malam karena panas. | ことがあります | kadang-kadang
+このバスは、雪の日は、止まってしまうことがあります。 | Bus ini kadang-kadang berhenti saat hari bersalju. | ことがあります | kadang-kadang
+仕事が忙しいときは、家に帰れないことがあるので、家族に心配をかけてしまいます。 | Saat pekerjaan sibuk, saya kadang-kadang tidak bisa pulang, sehingga membuat keluarga khawatir. | ことがある | kadang-kadang
+#128 いらっしゃる
+== いらっしゃる（berada） | Berada / Ada (hormat untuk いる) | Orang + に + いらっしゃる
+catatan: Bentuk hormat (sonkeigo) untuk いる «ada / berada» dan V-ている «sedang»: 社長は会議室にいらっしゃいます.
+catatan: Bentuk sopan: いらっしゃいます (bukan いらっしゃります).
+catatan: Bedakan dari いらっしゃる（datang / pergi）dan でいらっしゃる（keadaan）.
+@ 1 2 4 11 13 14
+先生は、今、教室にいらっしゃいます。 | Guru sekarang ada di kelas. | いらっしゃいます | ada
+社長は、お昼には会社にいらっしゃいますか。 | Apakah direktur ada di kantor saat makan siang? | いらっしゃいます | ada
+お母様は、今、お台所にいらっしゃいます。 | Ibu Anda sekarang ada di dapur. | いらっしゃいます | ada
+山田先生は、来週は京都にいらっしゃいます。 | Bapak Yamada minggu depan berada di Kyoto. | いらっしゃいます | berada
+お客様は、あちらの部屋にいらっしゃいます。 | Tamu ada di ruangan sebelah sana. | いらっしゃいます | ada
+部長は、まだ会社にいらっしゃいますよ。 | Kepala bagian masih ada di kantor, lho. | いらっしゃいます | ada
+先生は、図書館で本を読んでいらっしゃいます。 | Guru sedang membaca buku di perpustakaan. | いらっしゃいます | sedang
+おじいさんは、毎朝、庭で花に水をやっていらっしゃいます。 | Kakek menyiram bunga di halaman setiap pagi. | いらっしゃいます | -
+社長はお忙しいので、夜遅くまで会社にいらっしゃることが多いです。 | Karena direktur sibuk, beliau sering berada di kantor sampai larut malam. | いらっしゃる | berada
+== いらっしゃる（datang / pergi） | Datang / Pergi (hormat untuk 来る・行く) | Orang + が／は + いらっしゃる
+catatan: Bentuk hormat untuk 来る «datang» dan 行く «pergi»: 先生がいらっしゃいました «guru telah datang».
+catatan: Dengan ください: いらっしゃってください «silakan datang». Dengan ませ: いらっしゃいませ «selamat datang».
+catatan: Bedakan dari いらっしゃる（berada）yang menyatakan keberadaan.
+@ 3 5 6 10 12
+先生がいらっしゃいました。 | Guru telah datang. | いらっしゃいました | datang
+明日、何時にいらっしゃいますか。 | Besok Anda akan datang jam berapa? | いらっしゃいます | datang
+お客様は、車でいらっしゃいます。 | Tamu akan datang naik mobil. | いらっしゃいます | datang
+どうぞ、こちらへいらっしゃってください。 | Silakan datang ke sini. | いらっしゃって | datang
+社長は、来週、日本へいらっしゃいます。 | Direktur minggu depan akan pergi ke Jepang. | いらっしゃいます | pergi
+駅から歩いていらっしゃいましたか。 | Apakah Anda datang berjalan kaki dari stasiun? | いらっしゃいました | datang
+先生は、毎朝、自転車で学校にいらっしゃいます。 | Guru datang ke sekolah naik sepeda setiap pagi. | いらっしゃいます | datang
+来週の会議には、山田様もいらっしゃる予定です。 | Yamada juga dijadwalkan hadir pada rapat minggu depan. | いらっしゃる | hadir
+お時間があれば、うちにもぜひいらっしゃってください。 | Kalau ada waktu, silakan datang juga ke rumah kami. | いらっしゃって | datang
+先日は、遠いところから、ようこそいらっしゃいました。 | Beberapa hari lalu, selamat datang dari tempat yang jauh. | いらっしゃいました | datang
+== でいらっしゃる（keadaan） | Adalah / Dalam keadaan (hormat untuk です・である) | Benda・Adj-な + でいらっしゃる
+catatan: Bentuk hormat untuk です / である: お医者様でいらっしゃいます «beliau adalah dokter».
+catatan: Dipakai dengan benda dan Adj-な untuk menggambarkan orang yang dihormati.
+catatan: Bedakan dari いらっしゃる（berada / datang）yang menyatakan keberadaan atau gerakan.
+@ 7 8 9
+田中先生は、お医者様でいらっしゃいます。 | Pak Tanaka adalah seorang dokter. | でいらっしゃいます | adalah
+社長は、いつもお元気でいらっしゃいます。 | Direktur selalu sehat. | でいらっしゃいます | selalu
+あの方は、有名な作家でいらっしゃいます。 | Beliau adalah penulis terkenal. | でいらっしゃいます | adalah
+おばあ様は、お料理がご上手でいらっしゃいます。 | Nenek Anda pandai memasak. | でいらっしゃいます | -
+先生は、いつも穏やかでいらっしゃいます。 | Guru selalu bersikap tenang. | でいらっしゃいます | selalu
+こちらの方は、私たちの新しい部長でいらっしゃいます。 | Beliau ini adalah kepala bagian baru kami. | でいらっしゃいます | adalah
+お父様は、本当に立派な方でいらっしゃいますね。 | Ayah Anda benar-benar orang yang terhormat, ya. | でいらっしゃいます | -
+社長は、お寿司がお好きでいらっしゃいます。 | Direktur suka sushi. | でいらっしゃいます | -
+先生は、今日は少しお疲れでいらっしゃいます。 | Guru hari ini tampak agak lelah. | でいらっしゃいます | -
+田中様の奥様は、中国の方でいらっしゃいます。 | Istri Tanaka adalah orang Tiongkok. | でいらっしゃいます | adalah
+山田先生は、学生にとても人気があって、いつも笑顔でいらっしゃいます。 | Pak Yamada sangat populer di kalangan murid dan selalu tersenyum. | でいらっしゃいます | selalu
+お客様は、日本語がお上手で、いつも丁寧でいらっしゃいます。 | Tamu kita pandai berbahasa Jepang dan selalu sopan. | でいらっしゃいます | selalu
+#23 てしまう / ちゃう
+== てしまう（terlanjur / sayangnya） | Terlanjur / Sayangnya ... (penyesalan) | V-て + しまう (ちゃう)
+catatan: Menyatakan penyesalan atas hal yang tidak diinginkan: 忘れてしまった «sayang sekali, saya lupa».
+catatan: Bentuk lisan: てしまう → ちゃう, でしまう → じゃう.
+catatan: Bedakan dari てしまう（selesai tuntas）yang berarti «sampai habis / tuntas».
+@ 1 2 4 5 6 8 9 11 12 13 14 15
+大切な約束を忘れてしまいました。 | Sayang sekali, saya lupa janji penting. | てしまいました | Sayang sekali
+電車の中で、携帯電話を落としてしまった。 | Saya terlanjur menjatuhkan ponsel di dalam kereta. | てしまった | terlanjur
+間違えて、違うバスに乗ってしまいました。 | Saya salah dan terlanjur naik bus yang berbeda. | てしまいました | terlanjur
+== てしまう（selesai tuntas） | Sampai selesai / habis | V-て + しまう (ちゃう)
+catatan: Menyatakan tindakan yang diselesaikan sampai tuntas atau habis: 全部食べてしまった «saya makan semuanya sampai habis».
+catatan: Sering dengan 全部 / すっかり / 一日で. Dalam bentuk keinginan: 読んでしまいたい «ingin menamatkan».
+catatan: Bedakan dari てしまう（terlanjur）yang menyatakan penyesalan.
+@ 3 7 10
+宿題を全部してしまいました。 | Saya sudah menyelesaikan semua PR sampai tuntas. | てしまいました | sampai tuntas
+ケーキを一人で食べてしまった。 | Saya menghabiskan kue itu sendirian. | てしまった | menghabiskan
+今日中に、この仕事を終わらせてしまいます。 | Pekerjaan ini akan saya selesaikan sampai tuntas hari ini. | てしまいます | sampai tuntas
+先に、お風呂に入ってしまいましょう。 | Ayo kita selesaikan mandi dulu. | てしまいましょう | selesaikan
+冷蔵庫の野菜は、今日全部使ってしまいます。 | Sayur di kulkas akan saya habiskan hari ini. | てしまいます | habiskan
+夜までに、この小説を読んでしまいたいです。 | Saya ingin menamatkan novel ini sebelum malam. | んでしまいたい | menamatkan
+飲み物は、パーティーでみんな飲んでしまいました。 | Minuman habis diminum semua orang di pesta. | んでしまいました | habis
+難しい問題だったが、三十分で解いてしまった。 | Soalnya sulit, tetapi saya menyelesaikannya dalam tiga puluh menit. | てしまった | menyelesaikan
+夕食を作ってしまってから、友達に電話します。 | Setelah selesai menyiapkan makan malam, saya menelepon teman. | てしまって | selesai
+引っ越しの荷物は、一日で全部運んでしまいました。 | Barang pindahan semuanya selesai diangkut dalam sehari. | んでしまいました | selesai
+手紙を書いてしまったら、一緒に散歩に行きましょう。 | Kalau suratnya sudah selesai ditulis, ayo kita jalan-jalan bersama. | てしまったら | selesai
+電車の中で一冊の本を読んでしまったので、少しも退屈しませんでした。 | Saya menamatkan satu buku di kereta, jadi sama sekali tidak bosan. | んでしまった | menamatkan
+#107 受身形
+== 受身形（pasif langsung） | Di-... (oleh orang lain) | Orang A は + Orang B に + V-られる
+catatan: Menyatakan subjek yang dikenai tindakan orang lain: 先生にほめられた «dipuji guru».
+catatan: Pelaku ditandai に. Kelompok -u: -aれる (言う→言われる); kelompok -ru: -られる; する→される; 来る→来られる.
+catatan: Bedakan dari pasif merugikan dan pasif tanpa pelaku.
+@ 1 2 4 8 11
+友達に写真を撮られました。 | Saya difoto oleh teman. | 撮られました | difoto
+友達に誘われて、映画を見に行きました。 | Saya diajak teman lalu pergi menonton film. | 誘われて | diajak
+先生に質問されて、うまく答えられませんでした。 | Saya ditanya guru dan tidak bisa menjawab dengan baik. | 質問されて | ditanya
+先輩に食事に連れて行かれました。 | Saya dibawa senior pergi makan. | 連れて行かれました | dibawa
+課長に、この資料を作るように言われた。 | Saya disuruh kepala seksi membuat dokumen ini. | 言われた | disuruh
+子どものころ、よく父に叱られました。 | Waktu kecil, saya sering dimarahi ayah. | 叱られました | dimarahi
+電車で、知らない人に道を聞かれました。 | Di kereta, saya ditanya jalan oleh orang yang tidak dikenal. | 聞かれました | ditanya
+会社の人に、結婚を祝われて、うれしかったです。 | Pernikahan saya dirayakan orang kantor, dan saya senang. | 祝われて | dirayakan
+山田さんに、駅まで車で送られました。 | Saya diantar Yamada sampai stasiun naik mobil. | 送られました | diantar
+先生に名前を呼ばれたので、すぐに立ち上がりました。 | Karena namaku dipanggil guru, saya langsung berdiri. | 呼ばれた | dipanggil
+== 受身形（pasif merugikan） | Di-... (merugikan / menyusahkan) | Orang A は + Orang B に + V-られる
+catatan: Pasif penderitaan: pembicara merasa dirugikan atau terganggu oleh tindakan orang lain atau keadaan: 雨に降られた «kehujanan».
+catatan: Bisa berupa benda milik yang terkena (足を踏まれた) atau kejadian yang mengganggu (赤ちゃんに泣かれた).
+catatan: Bedakan dari pasif langsung yang netral.
+@ 3 5 7 12
+雨に降られて、びしょぬれになりました。 | Saya kehujanan sampai basah kuyup. | 降られて | kehujanan
+隣の人にタバコを吸われて、いやでした。 | Orang di sebelah merokok, dan saya jadi tidak nyaman. | 吸われて | merokok
+友達に先に帰られて、一人になりました。 | Teman pulang duluan, dan saya jadi sendirian. | 帰られて | pulang duluan
+夜中に赤ちゃんに泣かれて、寝られませんでした。 | Bayi menangis tengah malam, jadi saya tidak bisa tidur. | 泣かれて | menangis
+バスの中で、財布を取られました。 | Dompet saya diambil di dalam bus. | 取られました | diambil
+子どもに、大切な花瓶を割られてしまいました。 | Vas penting saya dipecahkan anak. | 割られて | dipecahkan
+犬に、パンを食べられました。 | Roti saya dimakan anjing. | 食べられました | dimakan
+夏休みの日記を、弟に読まれて、恥ずかしかったです。 | Buku harian liburan saya dibaca adik, memalukan. | 読まれて | dibaca
+急に友達に来られて、部屋の掃除ができませんでした。 | Teman datang mendadak, jadi saya tidak sempat membersihkan kamar. | 来られて | datang mendadak
+帰り道で、自転車を盗まれたことに気づきました。 | Dalam perjalanan pulang, saya sadar sepeda saya dicuri. | 盗まれた | dicuri
+先生に、みんなの前で間違いを直されて、恥ずかしかった。 | Kesalahan saya dikoreksi guru di depan semua orang, memalukan. | 直されて | dikoreksi
+== 受身形（tanpa pelaku） | Di-... (umum, pelaku tak disebut) | Benda は + V-られる
+catatan: Pasif yang menjelaskan fakta atau kejadian umum tanpa menyebut pelaku: この橋は百年前に作られた «jembatan ini dibuat seratus tahun lalu».
+catatan: Benda atau kejadian sebagai subjek; sering untuk sejarah, kebiasaan, atau berita.
+catatan: Bedakan dari pasif langsung yang menyebut pelaku dengan に.
+@ 6 9 10 13 14 15
+来年、新しい駅が建てられます。 | Tahun depan akan dibangun stasiun baru. | 建てられます | dibangun
+日本では、お正月に餅が食べられます。 | Di Jepang, mochi dimakan pada Tahun Baru. | 食べられます | dimakan
+この橋は、百年前に作られました。 | Jembatan ini dibuat seratus tahun lalu. | 作られました | dibuat
+毎年、夏に花火大会が開かれます。 | Setiap tahun, festival kembang api diadakan pada musim panas. | 開かれます | diadakan
+この言葉は、若い人によく使われています。 | Kata ini sering dipakai anak muda. | 使われて | dipakai
+日本のアニメは、世界中で見られています。 | Anime Jepang ditonton di seluruh dunia. | 見られて | ditonton
+このお酒は、米から作られています。 | Minuman ini dibuat dari beras. | 作られて | dibuat
+会議は、毎週月曜日に行われます。 | Rapat diadakan setiap hari Senin. | 行われます | diadakan
+京都は、多くの観光客に愛されている町です。 | Kyoto adalah kota yang dicintai banyak wisatawan. | 愛されて | dicintai

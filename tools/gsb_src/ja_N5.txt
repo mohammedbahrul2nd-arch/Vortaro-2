@@ -14,21 +14,21 @@
 父の仕事は高校の先生だ。 | Pekerjaan ayah saya adalah guru SMA. | だ | adalah | chichi no shigoto wa kōkō no sensei da.
 彼女はアメリカから来た留学生です。 | Dia adalah mahasiswa pertukaran yang datang dari Amerika. | です | adalah | kanojo wa Amerika kara kita ryūgakusei desu.
 私の国の首都はジャカルタです。 | Ibu kota negara saya adalah Jakarta. | です | adalah | watashi no kuni no shuto wa Jakaruta desu.
-#1 は
+#1 は（topik）
 私は田中です。 | Saya Tanaka. | は | - | watashi wa Tanaka desu.
-これはペンです。 | Ini pena. | は | - | kore wa pen desu.
 彼は医者です。 | Dia dokter. | は | - | kare wa isha desu.
 夏は暑いです。 | Musim panas itu panas. | は | - | natsu wa atsui desu.
+これはペンです。 | Ini pena. | は | - | kore wa pen desu.
 犬は庭にいます。 | Anjingnya ada di halaman. | は | - | inu wa niwa ni imasu.
 母は料理が上手です。 | Ibu pandai memasak. | は | - | haha wa ryōri ga jōzu desu.
 駅は学校の隣にあります。 | Stasiun ada di sebelah sekolah. | は | - | eki wa gakkō no tonari ni arimasu.
 日本語は難しくないです。 | Bahasa Jepang tidak sulit. | は | - | nihongo wa muzukashikunai desu.
-田中さんは朝ご飯を食べません。 | Pak Tanaka tidak makan sarapan. | は | - | Tanaka-san wa asagohan o tabemasen.
 私の父は毎朝六時に起きます。 | Ayah saya bangun setiap pagi pukul enam. | は | - | watashi no chichi wa maiasa rokuji ni okimasu.
+田中さんは朝ご飯を食べません。 | Pak Tanaka tidak makan sarapan. | は | - | Tanaka-san wa asagohan o tabemasen.
 ここは私が毎日勉強する図書館です。 | Ini adalah perpustakaan tempat saya belajar setiap hari. | は | - | koko wa watashi ga mainichi benkyō suru toshokan desu.
-私の部屋は小さいですが、とても静かです。 | Kamar saya kecil, tetapi sangat tenang. | は | - | watashi no heya wa chiisai desu ga, totemo shizuka desu.
 この町の図書館は日曜日も開いています。 | Perpustakaan kota ini buka juga pada hari Minggu. | は | - | kono machi no toshokan wa nichiyōbi mo aite imasu.
 夏の北海道は涼しくて気持ちがいいです。 | Hokkaido pada musim panas sejuk dan nyaman. | は | - | natsu no Hokkaidō wa suzushikute kimochi ga ii desu.
+私の部屋は小さいですが、とても静かです。 | Kamar saya kecil, tetapi sangat tenang. | は | - | watashi no heya wa chiisai desu ga, totemo shizuka desu.
 私の友達のマリアさんはブラジルから来ました。 | Teman saya Maria berasal dari Brasil. | は | - | watashi no tomodachi no Maria-san wa Burajiru kara kimashita.
 #2 か
 学生ですか。 | Apakah Anda seorang pelajar? | か | Apakah | gakusei desu ka.
@@ -78,33 +78,33 @@
 日曜日も会社で仕事をします。 | Saya juga bekerja di kantor pada hari Minggu. | も | juga | nichiyōbi mo kaisha de shigoto o shimasu.
 駅の近くに銀行もあります。 | Di dekat stasiun juga ada bank. | も | juga | eki no chikaku ni ginkō mo arimasu.
 兄も毎朝六時に起きて、公園を走ります。 | Kakak laki-laki saya juga bangun pukul enam setiap pagi dan berlari di taman. | も | juga | ani mo maiasa rokuji ni okite, kōen o hashirimasu.
-#5 と
+#5 と（dan）
 犬と猫がいます。 | Ada anjing dan kucing. | と | dan | inu to neko ga imasu.
-パンと牛乳をください。 | Tolong beri saya roti dan susu. | と | dan | pan to gyūnyū o kudasai.
-友達と話します。 | Saya berbicara dengan teman. | と | dengan | tomodachi to hanashimasu.
+猫と犬が好きです。 | Saya suka kucing dan anjing. | と | dan | neko to inu ga suki desu.
 私と兄は大学生です。 | Saya dan kakak laki-laki adalah mahasiswa. | と | dan | watashi to ani wa daigakusei desu.
-母と買い物に行きます。 | Saya pergi berbelanja dengan ibu. | と | dengan | haha to kaimono ni ikimasu.
-机の上に本とペンがあります。 | Di atas meja ada buku dan pena. | と | dan | tsukue no ue ni hon to pen ga arimasu.
+水とお茶があります。 | Ada air dan teh. | と | dan | mizu to ocha ga arimasu.
+パンと牛乳をください。 | Tolong beri saya roti dan susu. | と | dan | pan to gyūnyū o kudasai.
+弟と妹は、小学生です。 | Adik laki-laki dan adik perempuan saya murid SD. | と | dan | otōto to imōto wa, shōgakusei desu.
 毎朝、パンと卵を食べます。 | Setiap pagi saya makan roti dan telur. | と | dan | maiasa, pan to tamago o tabemasu.
-日曜日は家族と公園へ行きます。 | Pada hari Minggu saya pergi ke taman dengan keluarga. | と | dengan | nichiyōbi wa kazoku to kōen e ikimasu.
+机の上に本とペンがあります。 | Di atas meja ada buku dan pena. | と | dan | tsukue no ue ni hon to pen ga arimasu.
 冷蔵庫に肉と野菜があります。 | Ada daging dan sayur di kulkas. | と | dan | reizōko ni niku to yasai ga arimasu.
+りんごとバナナを買いました。 | Saya membeli apel dan pisang. | と | dan | ringo to banana o kaimashita.
 私の姉は日本語と英語を話します。 | Kakak perempuan saya berbicara bahasa Jepang dan Inggris. | と | dan | watashi no ane wa nihongo to eigo o hanashimasu.
-私は弟と一緒に晩ご飯を作りました。 | Saya memasak makan malam bersama adik laki-laki. | と | bersama | watashi wa otōto to issho ni bangohan o tsukurimashita.
+私は、ペンとノートを持っています。 | Saya punya pena dan buku catatan. | と | dan | watashi wa, pen to nōto o motte imasu.
+日曜日と月曜日は、会社が休みです。 | Hari Minggu dan Senin, kantor libur. | と | dan | nichiyō hi to getsuyō hi wa, kaisha ga yasumi desu.
+駅の前に、銀行と郵便局があります。 | Di depan stasiun ada bank dan kantor pos. | と | dan | eki no mae ni, ginkō to yūbin kyoku ga arimasu.
 田中さんと山田さんは同じ会社で働いています。 | Pak Tanaka dan Pak Yamada bekerja di perusahaan yang sama. | と | dan | Tanaka-san to Yamada-san wa onaji kaisha de hataraite imasu.
-昨日、先生と駅の近くのレストランで昼ご飯を食べました。 | Kemarin saya makan siang bersama guru di restoran dekat stasiun. | と | bersama | kinō, sensei to eki no chikaku no resutoran de hirugohan o tabemashita.
-来月、友達と京都へ旅行に行く予定です。 | Bulan depan saya berencana pergi bertamasya ke Kyoto bersama teman. | と | bersama | raigetsu, tomodachi to Kyōto e ryokō ni iku yotei desu.
-土曜日の夜は、いつも彼女と電話で話します。 | Pada Sabtu malam saya selalu berbicara lewat telepon dengan pacar saya. | と | dengan | doyōbi no yoru wa, itsumo kanojo to denwa de hanashimasu.
-#6 を
+#6 を（objek）
 水を飲みます。 | Saya minum air. | を | - | mizu o nomimasu.
 本を読みます。 | Saya membaca buku. | を | - | hon o yomimasu.
 音楽を聞きます。 | Saya mendengarkan musik. | を | - | ongaku o kikimasu.
 朝ご飯を食べます。 | Saya makan sarapan. | を | - | asagohan o tabemasu.
 昨日、映画を見ました。 | Kemarin saya menonton film. | を | - | kinō, eiga o mimashita.
+友達に手紙を書きました。 | Saya menulis surat kepada teman. | を | - | tomodachi ni tegami o kakimashita.
+窓を開けてもいいですか。 | Bolehkah saya membuka jendela? | を | - | mado o akete mo ii desu ka.
 毎日、日本語を勉強します。 | Setiap hari saya belajar bahasa Jepang. | を | - | mainichi, nihongo o benkyō shimasu.
 日曜日に部屋を掃除します。 | Pada hari Minggu saya membersihkan kamar. | を | - | nichiyōbi ni heya o sōji shimasu.
 田中さんはテレビを見ています。 | Pak Tanaka sedang menonton televisi. | を | - | Tanaka-san wa terebi o mite imasu.
-友達に手紙を書きました。 | Saya menulis surat kepada teman. | を | - | tomodachi ni tegami o kakimashita.
-窓を開けてもいいですか。 | Bolehkah saya membuka jendela? | を | - | mado o akete mo ii desu ka.
 母は台所で晩ご飯を作っています。 | Ibu sedang memasak makan malam di dapur. | を | - | haha wa daidokoro de bangohan o tsukutte imasu.
 先週、新しいかばんを買いました。 | Minggu lalu saya membeli tas baru. | を | - | senshū, atarashii kaban o kaimashita.
 駅で友達を待っていますが、まだ来ません。 | Saya menunggu teman di stasiun, tetapi dia belum datang. | を | - | eki de tomodachi o matte imasu ga, mada kimasen.
@@ -126,54 +126,54 @@
 すみません、東京駅へはどう行きますか。 | Maaf, bagaimana cara pergi ke Stasiun Tokyo? | へ | ke | sumimasen, Tōkyō-eki e wa dō ikimasu ka.
 週末は京都に行って、お寺を見る予定です。 | Akhir pekan saya berencana pergi ke Kyoto dan melihat kuil. | に | ke | shūmatsu wa Kyōto ni itte, otera o miru yotei desu.
 先月、仕事で初めてドイツに行きました。 | Bulan lalu saya pertama kali pergi ke Jerman untuk bekerja. | に | ke | sengetsu, shigoto de hajimete Doitsu ni ikimashita.
-#8 に
+#8 に（waktu）
 七時に起きます。 | Saya bangun pada jam tujuh. | に | pada | shichiji ni okimasu.
-駅に着きました。 | Saya tiba di stasiun. | に | di | eki ni tsukimashita.
-部屋に猫がいます。 | Ada kucing di kamar. | に | di | heya ni neko ga imasu.
 日曜日に会いましょう。 | Mari bertemu pada hari Minggu. | に | pada | nichiyōbi ni aimashō.
-友達に電話をかけました。 | Saya menelepon teman. | に | - | tomodachi ni denwa o kakemashita.
-先生に質問をします。 | Saya mengajukan pertanyaan kepada guru. | に | kepada | sensei ni shitsumon o shimasu.
-弟にプレゼントをあげました。 | Saya memberi hadiah kepada adik laki-laki. | に | kepada | otōto ni purezento o agemashita.
-朝六時半にご飯を食べます。 | Saya makan nasi pada pukul enam tiga puluh pagi. | に | pada | asa rokuji han ni gohan o tabemasu.
+五月に日本へ行きます。 | Saya pergi ke Jepang pada bulan Mei. | に | pada bulan Mei | go gatsu ni Nihon e ikimasu.
 私は毎晩十一時に寝ます。 | Saya tidur pada pukul sebelas setiap malam. | に | pada | watashi wa maiban jūichiji ni nemasu.
+土曜日に友達と会います。 | Saya bertemu teman pada hari Sabtu. | に | pada hari Sabtu | doyō hi ni tomodachi to aimasu.
+私は三月に生まれました。 | Saya lahir pada bulan Maret. | に | pada bulan Maret | watashi wa san gatsu ni umaremashita.
+朝六時半にご飯を食べます。 | Saya makan nasi pada pukul enam tiga puluh pagi. | に | pada | asa rokuji han ni gohan o tabemasu.
+十二時に昼ご飯を食べます。 | Saya makan siang pada jam dua belas. | に | pada jam dua belas | jū ni ji ni hirugohan o tabemasu.
+午後三時にお茶を飲みます。 | Saya minum teh pada jam tiga sore. | に | pada jam tiga sore | gogo san ji ni ocha o nomimasu.
 毎日、八時に会社へ行きます。 | Setiap hari saya pergi ke kantor pada pukul delapan. | に | pada | mainichi, hachiji ni kaisha e ikimasu.
-机の上に、新しい辞書があります。 | Ada kamus baru di atas meja. | に | di | tsukue no ue ni, atarashii jisho ga arimasu.
-日曜日の朝、公園で友達に会います。 | Pada Minggu pagi saya bertemu teman di taman. | に | - | nichiyōbi no asa, kōen de tomodachi ni aimasu.
-母は毎週、おばあさんに手紙を書きます。 | Setiap minggu ibu menulis surat kepada nenek. | に | kepada | haha wa maishū, obāsan ni tegami o kakimasu.
 去年の夏に、日本へ来ました。 | Pada musim panas tahun lalu saya datang ke Jepang. | に | pada | kyonen no natsu ni, Nihon e kimashita.
+毎朝、六時半に犬と散歩します。 | Setiap pagi pada jam setengah tujuh saya berjalan-jalan dengan anjing. | に | pada jam setengah tujuh | maiasa, roku ji han ni inu to sanpo shimasu.
 来月の五日に、大阪の友達が来ます。 | Pada tanggal lima bulan depan, teman dari Osaka akan datang. | に | pada | raigetsu no itsuka ni, Ōsaka no tomodachi ga kimasu.
-#9 で
+日曜日の十時に、映画を見に行きます。 | Pada hari Minggu jam sepuluh, saya pergi menonton film. | 十時に | jam sepuluh | nichiyō hi no jū ji ni, eiga o mi ni ikimasu.
+夜は、いつも十時に、お風呂に入ります。 | Pada malam hari, saya selalu mandi berendam jam sepuluh. | 十時に | jam sepuluh | yoru wa, itsu mo jū ji ni, ofuro ni hairimasu.
+#9 で（tempat tindakan）
 家で勉強します。 | Saya belajar di rumah. | で | di | ie de benkyō shimasu.
-電車で行きます。 | Saya pergi dengan kereta. | で | dengan | densha de ikimasu.
+公園で走ります。 | Saya berlari di taman. | で | di taman | kōen de hashirimasu.
+店で水を買います。 | Saya membeli air di toko. | で | di toko | mise de mizu o kaimasu.
 図書館で本を読みます。 | Saya membaca buku di perpustakaan. | で | di | toshokan de hon o yomimasu.
-バスで学校へ行きます。 | Saya pergi ke sekolah naik bus. | で | naik | basu de gakkō e ikimasu.
-箸でご飯を食べます。 | Saya makan nasi dengan sumpit. | で | dengan | hashi de gohan o tabemasu.
+駅で友達に会いました。 | Saya bertemu teman di stasiun. | で | di stasiun | eki de tomodachi ni aimashita.
 駅の前で友達を待ちます。 | Saya menunggu teman di depan stasiun. | で | di | eki no mae de tomodachi o machimasu.
+学校でサッカーをします。 | Saya bermain sepak bola di sekolah. | で | di sekolah | gakkō de sakkā o shimasu.
+病院で薬をもらいました。 | Saya menerima obat di rumah sakit. | で | di rumah sakit | byōin de kusuri o moraimashita.
 日曜日に公園で友達と遊びます。 | Pada hari Minggu saya bermain dengan teman di taman. | で | di | nichiyōbi ni kōen de tomodachi to asobimasu.
 レストランで晩ご飯を食べました。 | Saya makan malam di restoran. | で | di | resutoran de bangohan o tabemashita.
-日本語で手紙を書きました。 | Saya menulis surat dalam bahasa Jepang. | で | dalam | nihongo de tegami o kakimashita.
-私は毎日、自転車で会社へ行きます。 | Setiap hari saya pergi ke kantor naik sepeda. | で | naik | watashi wa mainichi, jitensha de kaisha e ikimasu.
+毎日、図書館で日本語を勉強しています。 | Setiap hari saya belajar bahasa Jepang di perpustakaan. | で | di perpustakaan | mainichi, toshokan de nihongo o benkyō shite imasu.
 田中さんは大きいスーパーで働いています。 | Pak Tanaka bekerja di supermarket besar. | で | di | Tanaka-san wa ōkii sūpā de hataraite imasu.
-鉛筆でノートに名前を書いてください。 | Tolong tulis nama di buku catatan dengan pensil. | で | dengan | enpitsu de nōto ni namae o kaite kudasai.
-この漢字は日本語でどう言いますか。 | Bagaimana mengatakan kanji ini dalam bahasa Jepang? | で | dalam | kono kanji wa nihongo de dō iimasu ka.
 毎朝、台所でお茶を入れて、新聞を読みます。 | Setiap pagi saya menyeduh teh di dapur, lalu membaca koran. | で | di | maiasa, daidokoro de ocha o irete, shinbun o yomimasu.
-夏休みに、家族みんなで海へ行きました。 | Pada liburan musim panas, kami pergi ke laut bersama-sama sekeluarga. | で | bersama-sama | natsuyasumi ni, kazoku minna de umi e ikimashita.
-#10 が
-犬が好きです。 | Saya suka anjing. | が | - | inu ga suki desu.
-雨が降っています。 | Hujan sedang turun. | が | - | ame ga futte imasu.
+土曜日の夜は、友達の家でゲームをして遊びます。 | Sabtu malam saya bermain game di rumah teman. | で | di rumah teman | doyō hi no yoru wa, tomodachi no ie de gēmu o shite asobimasu.
+日曜日は、駅の近くのカフェでコーヒーを飲みます。 | Hari Minggu saya minum kopi di kafe dekat stasiun. | で | di kafe | nichiyō hi wa, eki no chikaku no kafe de kōhii o nomimasu.
+#10 が（subjek）
 頭が痛いです。 | Kepala saya sakit. | が | - | atama ga itai desu.
 庭に鳥がいます。 | Ada burung di halaman. | が | - | niwa ni tori ga imasu.
-先生が教室に入りました。 | Guru masuk ke kelas. | が | - | sensei ga kyōshitsu ni hairimashita.
-弟は日本語が上手です。 | Adik laki-laki saya pandai bahasa Jepang. | が | - | otōto wa nihongo ga jōzu desu.
-田中さんは野菜が好きです。 | Pak Tanaka suka sayur. | が | - | Tanaka-san wa yasai ga suki desu.
-私は水が飲みたいです。 | Saya ingin minum air. | が | - | watashi wa mizu ga nomitai desu.
-母は歌が上手です。 | Ibu pandai bernyanyi. | が | - | haha wa uta ga jōzu desu.
+電車が来ました。 | Kereta sudah datang. | が | - | densha ga kimashita.
+雨が降っています。 | Hujan sedang turun. | が | - | ame ga futte imasu.
+風が吹いています。 | Angin sedang bertiup. | が | - | kaze ga fuite imasu.
+鳥が鳴いています。 | Burung sedang berkicau. | が | - | tori ga naite imasu.
 あの青い鞄が私のです。 | Tas biru itu punya saya. | が | - | ano aoi kaban ga watashi no desu.
+先生が教室に入りました。 | Guru masuk ke kelas. | が | - | sensei ga kyōshitsu ni hairimashita.
+誰がこの絵をかきましたか。 | Siapa yang melukis gambar ini? | が | Siapa yang | dare ga kono e o kakimashita ka.
 誰が私のペンを使いましたか。 | Siapa yang memakai pena saya? | が | yang | dare ga watashi no pen o tsukaimashita ka.
+子どもが公園で遊んでいます。 | Anak-anak sedang bermain di taman. | が | - | kodomo ga kōen de asonde imasu.
+昨日、友達が私の家に来ました。 | Kemarin teman datang ke rumah saya. | が | - | kinō, tomodachi ga watashi no ie ni kimashita.
 田中さんが作ったケーキはおいしかったです。 | Kue yang dibuat Pak Tanaka enak. | が | yang | Tanaka-san ga tsukutta kēki wa oishikatta desu.
 駅の近くに大きい公園があって、毎朝散歩をします。 | Ada taman besar dekat stasiun, dan saya berjalan-jalan setiap pagi. | が | - | eki no chikaku ni ōkii kōen ga atte, maiasa sanpo o shimasu.
 来週の日曜日に、駅の前で大きいお祭りがあります。 | Minggu depan hari Minggu akan ada festival besar di depan stasiun. | が | - | raishū no nichiyōbi ni, eki no mae de ōkii omatsuri ga arimasu.
-私は日本の料理の中で、天ぷらが一番好きです。 | Di antara masakan Jepang, saya paling suka tempura. | が | - | watashi wa Nihon no ryōri no naka de, tenpura ga ichiban suki desu.
 #11 い-adjectives
 山は高いです。 | Gunung itu tinggi. | 高い | tinggi | yama wa takai desu.
 このケーキは甘いです。 | Kue ini manis. | 甘い | manis | kono kēki wa amai desu.
@@ -590,22 +590,22 @@
 すみません、もう少し大きい声で話してください。 | Maaf, tolong bicara dengan suara yang sedikit lebih besar. | てください | Tolong | sumimasen, mō sukoshi ōkii koe de hanashite kudasai.
 日本語で名前と住所を書いてください。 | Tolong tulis nama dan alamat dalam bahasa Jepang. | てください | Tolong | nihongo de namae to jūsho o kaite kudasai.
 電車に乗る前に、切符を買ってください。 | Tolong beli tiket sebelum naik kereta. | てください | Tolong | densha ni noru mae ni, kippu o katte kudasai.
-#37 ている
-雨が降っている。 | Hujan sedang turun. | ている | sedang | ame ga futte iru.
+#37 ている（sedang）
 犬が寝ている。 | Anjing sedang tidur. | ている | sedang | inu ga nete iru.
+雨が降っている。 | Hujan sedang turun. | ている | sedang | ame ga futte iru.
+猫が歩いている。 | Kucing sedang berjalan. | ている | sedang | neko ga aruite iru.
 弟は本を読んでいる。 | Adik laki-laki saya sedang membaca buku. | でいる | sedang | otōto wa hon o yonde iru.
 母は料理を作っている。 | Ibu sedang memasak. | ている | sedang | haha wa ryōri o tsukutte iru.
 子供が公園で遊んでいる。 | Anak-anak sedang bermain di taman. | でいる | sedang | kodomo ga kōen de asonde iru.
 私は今、テレビを見ている。 | Sekarang saya sedang menonton televisi. | ている | sedang | watashi wa ima, terebi o mite iru.
+私は今、ご飯を食べている。 | Sekarang saya sedang makan. | ている | sedang | watashi wa ima, gohan o tabete iru.
+外で子どもたちが走っている。 | Di luar anak-anak sedang berlari. | ている | sedang | soto de kodomotachi ga hashitte iru.
+姉は台所でお茶を入れている。 | Kakak perempuan sedang menyeduh teh di dapur. | ている | sedang | ane wa daidokoro de ocha o irete iru.
 田中さんは今、電話で話している。 | Pak Tanaka sekarang sedang berbicara di telepon. | ている | sedang | Tanaka-san wa ima, denwa de hanashite iru.
-彼は毎朝、公園を走っている。 | Dia berlari di taman setiap pagi. | ている | - | kare wa maiasa, kōen o hashitte iru.
-私の姉は、銀行で働いている。 | Kakak perempuan saya bekerja di bank. | ている | - | watashi no ane wa, ginkō de hataraite iru.
-兄は東京に住んでいる。 | Kakak laki-laki saya tinggal di Tokyo. | でいる | - | ani wa Tōkyō ni sunde iru.
 友達は、駅の前で私を待っている。 | Teman saya sedang menunggu saya di depan stasiun. | ている | sedang | tomodachi wa, eki no mae de watashi o matte iru.
 向こうで、白い犬が子供と遊んでいる。 | Di sana, anjing putih sedang bermain dengan anak-anak. | でいる | sedang | mukō de, shiroi inu ga kodomo to asonde iru.
+山田さんは、あそこで写真をとっている。 | Yamada sedang mengambil foto di sana. | ている | sedang | yamada-san wa, asoko de shashin o totte iru.
 今、先生は教室で学生に日本語を教えている。 | Sekarang guru sedang mengajar bahasa Jepang kepada murid di kelas. | ている | sedang | ima, sensei wa kyōshitsu de gakusei ni nihongo o oshiete iru.
-私は毎晩、寝る前に日本の音楽を聞いている。 | Setiap malam saya mendengarkan musik Jepang sebelum tidur. | ている | - | watashi wa maiban, neru mae ni Nihon no ongaku o kiite iru.
-彼は日本語の学校で、毎日一生懸命勉強している。 | Dia belajar dengan sungguh-sungguh setiap hari di sekolah bahasa Jepang. | ている | - | kare wa nihongo no gakkō de, mainichi isshōkenmei benkyō shite iru.
 #38 てもいいです
 食べてもいいです。 | Boleh makan. | てもいい | Boleh | tabete mo ii desu.
 入ってもいいです。 | Boleh masuk. | てもいい | Boleh | haitte mo ii desu.
@@ -686,37 +686,37 @@
 この部屋でたばこを吸わないでください。 | Tolong jangan merokok di ruangan ini. | ないでください | Tolong jangan | kono heya de tabako o suwanaide kudasai.
 教室で食べ物を食べないでください。 | Tolong jangan makan makanan di dalam kelas. | ないでください | Tolong jangan | kyōshitsu de tabemono o tabenaide kudasai.
 この写真を他の人に見せないでください。 | Tolong jangan perlihatkan foto ini kepada orang lain. | ないでください | Tolong jangan | kono shashin o hoka no hito ni misenaide kudasai.
-#43 もう
-もう食べました。 | Saya sudah makan. | もう | sudah | mō tabemashita.
+#43 もう（sudah）
 もう寝ました。 | Saya sudah tidur. | もう | sudah | mō nemashita.
-もう終わりました。 | Sudah selesai. | もう | Sudah | mō owarimashita.
+もう食べました。 | Saya sudah makan. | もう | sudah | mō tabemashita.
 もう行きました。 | Dia sudah pergi. | もう | sudah | mō ikimashita.
+もう終わりました。 | Sudah selesai. | もう | Sudah | mō owarimashita.
 宿題はもうしました。 | Saya sudah mengerjakan PR. | もう | sudah | shukudai wa mō shimashita.
-田中さんはもう帰りました。 | Pak Tanaka sudah pulang. | もう | sudah | Tanaka-san wa mō kaerimashita.
-お金はもう払いました。 | Saya sudah membayar uangnya. | もう | sudah | okane wa mō haraimashita.
 電車はもう出ました。 | Keretanya sudah berangkat. | もう | sudah | densha wa mō demashita.
+お金はもう払いました。 | Saya sudah membayar uangnya. | もう | sudah | okane wa mō haraimashita.
+田中さんはもう帰りました。 | Pak Tanaka sudah pulang. | もう | sudah | Tanaka-san wa mō kaerimashita.
 もう朝ご飯を食べましたか。 | Apakah kamu sudah makan sarapan? | もう | sudah | mō asagohan o tabemashita ka.
 この本はもう読みましたか。 | Apakah kamu sudah membaca buku ini? | もう | sudah | kono hon wa mō yomimashita ka.
 先生にはもう電話しました。 | Saya sudah menelepon guru. | もう | sudah | sensei ni wa mō denwa shimashita.
 母はもう晩ご飯を作りました。 | Ibu sudah membuat makan malam. | もう | sudah | haha wa mō bangohan o tsukurimashita.
-もう十二時ですから、寝ましょう。 | Sudah pukul dua belas, jadi mari tidur. | もう | Sudah | mō jūniji desu kara, nemashō.
 もう明日の準備はしましたか。 | Apakah kamu sudah menyiapkan keperluan untuk besok? | もう | sudah | mō ashita no junbi wa shimashita ka.
+もう十二時ですから、寝ましょう。 | Sudah pukul dua belas, jadi mari tidur. | もう | Sudah | mō jūniji desu kara, nemashō.
 友達は、もう駅に着いたと言っています。 | Teman saya bilang dia sudah sampai di stasiun. | もう | sudah | tomodachi wa, mō eki ni tsuita to itte imasu.
-#44 まだ
-まだ早いです。 | Masih terlalu awal. | まだ | Masih | mada hayai desu.
+#44 まだ（masih）
 まだ雨です。 | Masih hujan. | まだ | Masih | mada ame desu.
+まだ早いです。 | Masih terlalu awal. | まだ | Masih | mada hayai desu.
 まだ寝ています。 | Dia masih tidur. | まだ | masih | mada nete imasu.
 まだ食べています。 | Dia masih makan. | まだ | masih | mada tabete imasu.
 彼はまだ学生です。 | Dia masih pelajar. | まだ | masih | kare wa mada gakusei desu.
-店はまだ開いています。 | Tokonya masih buka. | まだ | masih | mise wa mada aite imasu.
-まだ時間があります。 | Masih ada waktu. | まだ | Masih | mada jikan ga arimasu.
 外はまだ暗いです。 | Di luar masih gelap. | まだ | masih | soto wa mada kurai desu.
+まだ時間があります。 | Masih ada waktu. | まだ | Masih | mada jikan ga arimasu.
+店はまだ開いています。 | Tokonya masih buka. | まだ | masih | mise wa mada aite imasu.
 母はまだ会社にいます。 | Ibu masih di kantor. | まだ | masih | haha wa mada kaisha ni imasu.
-田中さんはまだ来ません。 | Pak Tanaka belum datang. | まだ | belum | Tanaka-san wa mada kimasen.
-バスはまだ来ません。 | Busnya belum datang. | まだ | belum | basu wa mada kimasen.
 私の妹は、まだ小学生です。 | Adik perempuan saya masih anak SD. | まだ | masih | watashi no imōto wa, mada shōgakusei desu.
-日本語は、まだ上手に話せません。 | Saya belum bisa berbicara bahasa Jepang dengan lancar. | まだ | belum | nihongo wa, mada jōzu ni hanasemasen.
+祖父は八十歳ですが、まだ元気です。 | Kakek saya berumur delapan puluh tahun, tetapi masih sehat. | まだ | masih | sofu wa hachijūsai desu ga, mada genki desu.
 雨がまだ降っているので、出かけません。 | Karena hujan masih turun, saya tidak keluar. | まだ | masih | ame ga mada futte iru node, dekakemasen.
+昨日のカレーが、まだ冷蔵庫にあります。 | Kari kemarin masih ada di kulkas. | まだ | masih | kinō no karē ga, mada reizōko ni arimasu.
+十二時ですが、父はまだ仕事をしています。 | Sudah jam dua belas, tetapi ayah masih bekerja. | まだ | masih | jū ni ji desu ga, chichi wa mada shigoto o shite imasu.
 この料理は、まだ少し熱いですから、気をつけてください。 | Masakan ini masih agak panas, jadi hati-hati. | まだ | masih | kono ryōri wa, mada sukoshi atsui desu kara, ki o tsukete kudasai.
 #45 まだ～ていません
 まだ食べていません。 | Saya belum makan. | まだ … ていません | belum | mada tabete imasen.
@@ -846,21 +846,21 @@
 夏休みは、八月の終わりまでです。 | Liburan musim panas berlangsung sampai akhir Agustus. | まで | sampai | natsuyasumi wa, hachigatsu no owari made desu.
 先生が来るまで、教室で静かに待ってください。 | Tolong tunggu dengan tenang di kelas sampai guru datang. | まで | sampai | sensei ga kuru made, kyōshitsu de shizuka ni matte kudasai.
 田中さんは、毎晩、十一時まで日本語を勉強しています。 | Pak Tanaka belajar bahasa Jepang setiap malam sampai pukul sebelas. | まで | sampai | Tanaka-san wa, maiban, jūichiji made nihongo o benkyō shite imasu.
-#53 から
-暑いから、窓を開けます。 | Karena panas, saya membuka jendela. | から | Karena | atsui kara, mado o akemasu.
+#53 から（sebab）
 眠いから、寝ます。 | Karena mengantuk, saya tidur. | から | Karena | nemui kara, nemasu.
 雨だから、行きません。 | Karena hujan, saya tidak pergi. | から | Karena | ame da kara, ikimasen.
 疲れたから、休みます。 | Karena lelah, saya istirahat. | から | Karena | tsukareta kara, yasumimasu.
+暑いから、窓を開けます。 | Karena panas, saya membuka jendela. | から | Karena | atsui kara, mado o akemasu.
 忙しいから、行けません。 | Karena sibuk, saya tidak bisa pergi. | から | Karena | isogashii kara, ikemasen.
 おいしいから、よく食べます。 | Karena enak, saya sering memakannya. | から | Karena | oishii kara, yoku tabemasu.
 日曜日だから、会社は休みです。 | Karena hari Minggu, kantor libur. | から | Karena | nichiyōbi da kara, kaisha wa yasumi desu.
-友達から手紙をもらいました。 | Saya menerima surat dari teman. | から | dari | tomodachi kara tegami o moraimashita.
-駅から学校まで歩きます。 | Saya berjalan dari stasiun ke sekolah. | から | dari | eki kara gakkō made arukimasu.
-九時から授業が始まります。 | Pelajaran dimulai dari jam sembilan. | から | dari | kuji kara jugyō ga hajimarimasu.
+天気がいいから、公園へ行きましょう。 | Karena cuaca bagus, mari pergi ke taman. | から | Karena | tenki ga iikara, kōen e ikimashō.
+日本語が好きだから、毎日勉強します。 | Karena suka bahasa Jepang, saya belajar setiap hari. | から | Karena | nihongo ga suki dakara, mainichi benkyō shimasu.
 今日は寒いから、コートを着て行きます。 | Karena hari ini dingin, saya pergi dengan memakai mantel. | から | Karena | kyō wa samui kara, kōto o kite ikimasu.
 お金がないから、新しい車は買いません。 | Karena tidak punya uang, saya tidak membeli mobil baru. | から | Karena | okane ga nai kara, atarashii kuruma wa kaimasen.
+明日はテストだから、今日は勉強します。 | Karena besok ada ujian, hari ini saya belajar. | から | Karena | asu wa tesuto dakara, kyō wa benkyō shimasu.
 明日は休みだから、遅くまで起きています。 | Karena besok libur, saya begadang. | から | Karena | ashita wa yasumi da kara, osoku made okite imasu.
-この薬は、お医者さんからもらいました。 | Obat ini saya terima dari dokter. | から | dari | kono kusuri wa, oishasan kara moraimashita.
+この店は安いから、いつも人がたくさんいます。 | Karena toko ini murah, selalu banyak orang. | から | Karena | kono mise wa yasuikara, itsu mo hito ga takusan imasu.
 日本語がもっと上手になりたいから、毎日練習しています。 | Karena ingin lebih mahir berbahasa Jepang, saya berlatih setiap hari. | から | Karena | nihongo ga motto jōzu ni naritai kara, mainichi renshū shite imasu.
 #54 だけ
 水だけ飲みます。 | Saya hanya minum air. | だけ | hanya | mizu dake nomimasu.
@@ -942,21 +942,21 @@
 この町は、前よりずっと静かできれいになりました。 | Kota ini menjadi jauh lebih tenang dan bersih daripada dulu. | になりました | menjadi | kono machi wa, mae yori zutto shizuka de kirei ni narimashita.
 十月になって、朝と夜が寒くなりました。 | Sejak bulan Oktober tiba, pagi dan malam menjadi dingin. | くなりました | menjadi | jūgatsu ni natte, asa to yoru ga samuku narimashita.
 十年後、私は日本で働く医者になりたいです。 | Sepuluh tahun lagi saya ingin menjadi dokter yang bekerja di Jepang. | になりたい | menjadi | jūnengo, watashi wa Nihon de hataraku isha ni naritai desu.
-#59 にする
+#59 にする（memilih）
 コーヒーにします。 | Saya pilih kopi. | にします | pilih | kōhī ni shimasu.
 私は紅茶にします。 | Saya pilih teh. | にします | pilih | watashi wa kōcha ni shimasu.
-昼ご飯は、ラーメンにします。 | Untuk makan siang, saya pilih ramen. | にします | pilih | hirugohan wa, rāmen ni shimasu.
+旅行は、京都にしました。 | Untuk liburan, saya pilih Kyoto. | にしました | pilih | ryokō wa, Kyōto ni shimashita.
 飲み物は、お茶にしますか。 | Untuk minumannya, apakah kamu pilih teh? | にしますか | pilih | nomimono wa, ocha ni shimasu ka.
 私は、この赤いのにします。 | Saya pilih yang merah ini. | にします | pilih | watashi wa, kono akai no ni shimasu.
-今日の晩ご飯は、カレーにしましょう。 | Untuk makan malam hari ini, mari kita pilih kari. | にしましょう | pilih | kyō no bangohan wa, karē ni shimashō.
-私は、冷たいジュースにします。 | Saya pilih jus dingin. | にします | pilih | watashi wa, tsumetai jūsu ni shimasu.
-デザートは、アイスクリームにしました。 | Untuk pencuci mulut, saya pilih es krim. | にしました | pilih | dezāto wa, aisukurīmu ni shimashita.
-日曜日のお昼は、そばにしませんか。 | Bagaimana kalau kita pilih soba untuk makan siang hari Minggu? | にしませんか | pilih | nichiyōbi no ohiru wa, soba ni shimasen ka.
-誕生日のプレゼントは、白いシャツにしました。 | Untuk hadiah ulang tahun, saya pilih kemeja putih. | にしました | pilih | tanjōbi no purezento wa, shiroi shatsu ni shimashita.
-旅行は、京都にしました。 | Untuk liburan, saya pilih Kyoto. | にしました | pilih | ryokō wa, Kyōto ni shimashita.
+昼ご飯は、ラーメンにします。 | Untuk makan siang, saya pilih ramen. | にします | pilih | hirugohan wa, rāmen ni shimasu.
 魚と肉と、どちらにしますか。 | Antara ikan dan daging, kamu pilih yang mana? | にしますか | pilih | sakana to niku to, dochira ni shimasu ka.
-メニューを見て、私は魚の料理にしました。 | Setelah melihat menu, saya pilih hidangan ikan. | にしました | pilih | menyū o mite, watashi wa sakana no ryōri ni shimashita.
+私は、冷たいジュースにします。 | Saya pilih jus dingin. | にします | pilih | watashi wa, tsumetai jūsu ni shimasu.
+日曜日のお昼は、そばにしませんか。 | Bagaimana kalau kita pilih soba untuk makan siang hari Minggu? | にしませんか | pilih | nichiyōbi no ohiru wa, soba ni shimasen ka.
+今日の晩ご飯は、カレーにしましょう。 | Untuk makan malam hari ini, mari kita pilih kari. | にしましょう | pilih | kyō no bangohan wa, karē ni shimashō.
 母の誕生日には、きれいな花にします。 | Untuk ulang tahun ibu, saya pilih bunga yang cantik. | にします | pilih | haha no tanjōbi ni wa, kirei na hana ni shimasu.
+デザートは、アイスクリームにしました。 | Untuk pencuci mulut, saya pilih es krim. | にしました | pilih | dezāto wa, aisukurīmu ni shimashita.
+メニューを見て、私は魚の料理にしました。 | Setelah melihat menu, saya pilih hidangan ikan. | にしました | pilih | menyū o mite, watashi wa sakana no ryōri ni shimashita.
+誕生日のプレゼントは、白いシャツにしました。 | Untuk hadiah ulang tahun, saya pilih kemeja putih. | にしました | pilih | tanjōbi no purezento wa, shiroi shatsu ni shimashita.
 暑いから、今日は冷たいそばにして、早く食べましょう。 | Karena panas, hari ini kita pilih soba dingin lalu segera makan. | にして | pilih | atsui kara, kyō wa tsumetai soba ni shite, hayaku tabemashō.
 #60 たり～たり
 休みの日は、歌ったり踊ったりします。 | Pada hari libur saya bernyanyi dan menari. | 歌ったり … 踊ったり | dan | yasumi no hi wa, utattari odottari shimasu.
@@ -1022,35 +1022,34 @@
 天気がいいから、公園には子どもがたくさんいるでしょう。 | Karena cuacanya cerah, di taman mungkin ada banyak anak-anak. | でしょう | mungkin | tenki ga ii kara, kōen ni wa kodomo ga takusan iru deshō.
 この電車に乗ると、十分で駅に着くでしょう。 | Kalau naik kereta ini, mungkin akan tiba di stasiun dalam sepuluh menit. | でしょう | mungkin | kono densha ni noru to, juppun de eki ni tsuku deshō.
 明日は、朝から雨が降って、午後は晴れるでしょう。 | Besok hujan dari pagi, tetapi siangnya mungkin akan cerah. | でしょう | mungkin | ashita wa, asa kara ame ga futte, gogo wa hareru deshō.
-#64 のです
+#64 のです（penjelasan）
 頭が痛いのです。 | Soalnya kepala saya sakit. | のです | Soalnya | atama ga itai no desu.
+おなかが痛いのです。 | Soalnya perut saya sakit. | のです | Soalnya | onaka ga itai no desu.
+私は、犬が怖いのです。 | Soalnya saya takut anjing. | のです | Soalnya | watashi wa, inu ga kowai no desu.
 私は、お金がないのです。 | Soalnya saya tidak punya uang. | のです | Soalnya | watashi wa, okane ga nai no desu.
 昨日は、寝ていないのです。 | Soalnya kemarin saya tidak tidur. | のです | Soalnya | kinō wa, nete inai no desu.
 今日は、少し疲れているのです。 | Soalnya hari ini saya agak lelah. | のです | Soalnya | kyō wa, sukoshi tsukarete iru no desu.
-どうして遅れたのですか。 | Sebenarnya, mengapa kamu terlambat? | のですか | Sebenarnya | dōshite okureta no desu ka.
-何を食べたいのですか。 | Sebenarnya, kamu ingin makan apa? | のですか | Sebenarnya | nani o tabetai no desu ka.
-今日は、友達と約束があるのです。 | Soalnya hari ini saya ada janji dengan teman. | のです | Soalnya | kyō wa, tomodachi to yakusoku ga aru no desu.
 風邪をひいて、熱があるのです。 | Soalnya saya masuk angin dan demam. | のです | Soalnya | kaze o hiite, netsu ga aru no desu.
-だれと日本へ行くのですか。 | Sebenarnya, kamu pergi ke Jepang dengan siapa? | のですか | Sebenarnya | dare to Nihon e iku no desu ka.
 母が病気で、病院へ行くのです。 | Soalnya ibu sakit, jadi saya pergi ke rumah sakit. | のです | Soalnya | haha ga byōki de, byōin e iku no desu.
-明日は朝早い仕事があって、今晩は早く寝るのです。 | Soalnya besok ada pekerjaan pagi-pagi, jadi malam ini saya tidur lebih awal. | のです | Soalnya | ashita wa asa hayai shigoto ga atte, konban wa hayaku neru no desu.
+今日は、友達と約束があるのです。 | Soalnya hari ini saya ada janji dengan teman. | のです | Soalnya | kyō wa, tomodachi to yakusoku ga aru no desu.
+明日は、大切な試験があるのです。 | Soalnya besok ada ujian penting. | のです | Soalnya | asu wa, taisetsu na shiken ga aru no desu.
 あの店に行かないのは、料理が高いのです。 | Saya tidak pergi ke toko itu soalnya makanannya mahal. | のです | soalnya | ano mise ni ikanai no wa, ryōri ga takai no desu.
-今日は妹の誕生日で、家族みんなで晩ご飯を食べるのです。 | Soalnya hari ini ulang tahun adik, jadi seluruh keluarga makan malam bersama. | のです | Soalnya | kyō wa imōto no tanjōbi de, kazoku minna de bangohan o taberu no desu.
 駅まで歩いて行くのは、バスがないからなのです。 | Saya berjalan kaki ke stasiun soalnya tidak ada bus. | のです | soalnya | eki made aruite iku no wa, basu ga nai kara na no desu.
+明日は朝早い仕事があって、今晩は早く寝るのです。 | Soalnya besok ada pekerjaan pagi-pagi, jadi malam ini saya tidur lebih awal. | のです | Soalnya | ashita wa asa hayai shigoto ga atte, konban wa hayaku neru no desu.
+今日は妹の誕生日で、家族みんなで晩ご飯を食べるのです。 | Soalnya hari ini ulang tahun adik, jadi seluruh keluarga makan malam bersama. | のです | Soalnya | kyō wa imōto no tanjōbi de, kazoku minna de bangohan o taberu no desu.
 雨の日でも、毎朝公園を走るのは、体のためにいいのです。 | Meskipun hari hujan, saya berlari di taman setiap pagi soalnya baik untuk tubuh. | のです | soalnya | ame no hi demo, maiasa kōen o hashiru no wa, karada no tame ni ii no desu.
-
-#65 んです
+#65 んです（penjelasan）
 頭が痛いんです。 | Soalnya kepala saya sakit. | んです | Soalnya | atama ga itai n desu.
+今日は、少し寒いんです。 | Soalnya hari ini agak dingin. | んです | Soalnya | kyō wa, sukoshi samui n desu.
 ちょっと疲れているんです。 | Soalnya saya agak lelah. | んです | Soalnya | chotto tsukarete iru n desu.
 今日は、お金がないんです。 | Soalnya hari ini saya tidak punya uang. | んです | Soalnya | kyō wa, okane ga nai n desu.
-すみません、急いでいるんです。 | Maaf, soalnya saya sedang terburu-buru. | んです | soalnya | sumimasen, isoide iru n desu.
-どうしたんですか。 | Sebenarnya, ada apa? | んですか | Sebenarnya | dōshita n desu ka.
 明日、テストがあるんです。 | Soalnya besok ada ujian. | んです | soalnya | ashita, tesuto ga aru n desu.
+今日は、病院に行くんです。 | Soalnya hari ini saya mau pergi ke rumah sakit. | んです | Soalnya | kyō wa, byōin ni iku n desu.
 今日は、早く帰りたいんです。 | Soalnya hari ini saya ingin pulang lebih awal. | んです | soalnya | kyō wa, hayaku kaeritai n desu.
-ちょっと、聞きたいことがあるんです。 | Soalnya ada hal yang ingin saya tanyakan sedikit. | んです | soalnya | chotto, kikitai koto ga aru n desu.
-何を探しているんですか。 | Sebenarnya, kamu sedang mencari apa? | んですか | Sebenarnya | nani o sagashite iru n desu ka.
+すみません、急いでいるんです。 | Maaf, soalnya saya sedang terburu-buru. | んです | soalnya | sumimasen, isoide iru n desu.
 昨日からずっと熱があるんです。 | Soalnya sejak kemarin saya terus demam. | んです | soalnya | kinō kara zutto netsu ga aru n desu.
-どうして日本語を勉強しているんですか。 | Sebenarnya, mengapa kamu belajar bahasa Jepang? | んですか | Sebenarnya | dōshite nihongo o benkyō shite iru n desu ka.
+日本語が、まだ上手じゃないんです。 | Soalnya saya belum pandai berbahasa Jepang. | んです | Soalnya | nihongo ga, mada jōzu ja nai n desu.
+ちょっと、聞きたいことがあるんです。 | Soalnya ada hal yang ingin saya tanyakan sedikit. | んです | soalnya | chotto, kikitai koto ga aru n desu.
 友達が来るので、部屋を掃除しているんです。 | Soalnya teman akan datang, jadi saya sedang membersihkan kamar. | んです | soalnya | tomodachi ga kuru node, heya o sōji shite iru n desu.
 先週から、体のために毎朝公園を走っているんです。 | Soalnya sejak minggu lalu saya berlari di taman setiap pagi demi kesehatan. | んです | soalnya | senshū kara, karada no tame ni maiasa kōen o hashitte iru n desu.
 今日は、母の誕生日なので、ケーキを買って帰るんです。 | Soalnya hari ini ulang tahun ibu, jadi saya pulang sambil membeli kue. | んです | soalnya | kyō wa, haha no tanjōbi na node, kēki o katte kaeru n desu.
@@ -1336,10 +1335,250 @@
 赤か青か、好きな色を選んでください。 | Merah atau biru, silakan pilih warna yang kamu suka. | 赤か … 青か | atau | aka ka ao ka, suki na iro o erande kudasai.
 朝か夜か、勉強する時間を決めています。 | Pagi atau malam, saya sedang menentukan waktu belajar. | 朝か … 夜か | atau | asa ka yoru ka, benkyō suru jikan o kimete imasu.
 土曜日か日曜日か、あなたの休みの日を教えてください。 | Sabtu atau Minggu, tolong beri tahu hari libur kamu. | 土曜日か … 日曜日か | atau | doyōbi ka nichiyōbi ka, anata no yasumi no hi o oshiete kudasai.
-京都か奈良か、旅行はどちらにするか考えています。 | Kyoto atau Nara, saya sedang memikirkan mana yang dipilih untuk liburan. | 京都か … 奈良か | atau | Kyōto ka Nara ka, ryokō wa dochira ni suru ka kangaete imasu. 
+京都か奈良か、旅行はどちらにするか考えています。 | Kyoto atau Nara, saya sedang memikirkan mana yang dipilih untuk liburan. | 京都か … 奈良か | atau | Kyōto ka Nara ka, ryokō wa dochira ni suru ka kangaete imasu.
 パンかご飯か、朝ご飯はいつもどちらを食べますか。 | Roti atau nasi, untuk sarapan kamu biasanya makan yang mana? | パンか … ご飯か | atau | pan ka gohan ka, asagohan wa itsumo dochira o tabemasu ka.
 日本語か中国語か、一つだけ勉強するなら、どちらにしますか。 | Bahasa Jepang atau Mandarin, kalau hanya boleh belajar satu, kamu pilih yang mana? | 日本語か … 中国語か | atau | nihongo ka Chūgokugo ka, hitotsu dake benkyō suru nara, dochira ni shimasu ka.
 夏休みは、海か山か、家族と行く場所を考えています。 | Liburan musim panas, pantai atau gunung, saya sedang memikirkan tempat untuk pergi bersama keluarga. | 海か … 山か | atau | natsuyasumi wa, umi ka yama ka, kazoku to iku basho o kangaete imasu.
 駅か空港か、友達を迎えに行く場所を母に聞いてください。 | Stasiun atau bandara, tolong tanyakan kepada ibu tempat untuk menjemput teman. | 駅か … 空港か | atau | eki ka kūkō ka, tomodachi o mukae ni iku basho o haha ni kiite kudasai.
 先生か友達か、だれかに聞いてから、日本語の宿題を出します。 | Guru atau teman, saya bertanya kepada salah satu dulu, lalu mengumpulkan PR bahasa Jepang. | 先生か … 友達か | atau | sensei ka tomodachi ka, dareka ni kiite kara, nihongo no shukudai o dashimasu.
 行くか行かないか、まだ決めていません。 | Pergi atau tidak, saya belum memutuskan. | 行くか … 行かないか | atau | iku ka ikanai ka, mada kimete imasen.
+#84 と（bersama）
+友達と話します。 | Saya berbicara dengan teman. | と | dengan | tomodachi to hanashimasu.
+友達と歩きます。 | Saya berjalan dengan teman. | と | dengan | tomodachi to arukimasu.
+兄とテニスをします。 | Saya bermain tenis dengan kakak laki-laki. | と | dengan | ani to tenisu o shimasu.
+犬と散歩に行きます。 | Saya pergi jalan-jalan dengan anjing. | と | dengan | inu to sanpo ni ikimasu.
+母と買い物に行きます。 | Saya pergi berbelanja dengan ibu. | と | dengan | haha to kaimono ni ikimasu.
+姉と買い物に行きました。 | Saya pergi berbelanja dengan kakak perempuan. | と | dengan | ane to kaimono ni ikimashita.
+先生と日本語で話します。 | Saya berbicara dengan guru dalam bahasa Jepang. | と | dengan | sensei to nihongo de hanashimasu.
+父と車で海へ行きました。 | Saya pergi ke laut dengan ayah naik mobil. | と | dengan | chichi to kuruma de umi e ikimashita.
+日曜日は家族と公園へ行きます。 | Pada hari Minggu saya pergi ke taman dengan keluarga. | と | dengan | nichiyōbi wa kazoku to kōen e ikimasu.
+私は弟と一緒に晩ご飯を作りました。 | Saya memasak makan malam bersama adik laki-laki. | と | bersama | watashi wa otōto to issho ni bangohan o tsukurimashita.
+夜は、家族と一緒にテレビを見ます。 | Malam hari saya menonton TV bersama keluarga. | と | bersama | yoru wa, kazoku to issho ni terebi o mimasu.
+来月、友達と京都へ旅行に行く予定です。 | Bulan depan saya berencana pergi bertamasya ke Kyoto bersama teman. | と | bersama | raigetsu, tomodachi to Kyōto e ryokō ni iku yotei desu.
+土曜日の夜は、いつも彼女と電話で話します。 | Pada Sabtu malam saya selalu berbicara lewat telepon dengan pacar saya. | と | dengan | doyōbi no yoru wa, itsumo kanojo to denwa de hanashimasu.
+昨日、田中さんとレストランでご飯を食べました。 | Kemarin saya makan di restoran dengan Pak Tanaka. | と | dengan | kinō, Tanaka-san to resutoran de gohan o tabemashita.
+昨日、先生と駅の近くのレストランで昼ご飯を食べました。 | Kemarin saya makan siang bersama guru di restoran dekat stasiun. | と | bersama | kinō, sensei to eki no chikaku no resutoran de hirugohan o tabemashita.
+#85 に（tempat）
+家に帰ります。 | Saya pulang ke rumah. | に | ke rumah | ie ni kaerimasu.
+駅に着きました。 | Saya tiba di stasiun. | に | di | eki ni tsukimashita.
+部屋に猫がいます。 | Ada kucing di kamar. | に | di | heya ni neko ga imasu.
+庭に花があります。 | Ada bunga di halaman. | に | di halaman | niwa ni hana ga arimasu.
+壁に絵があります。 | Ada lukisan di dinding. | に | di dinding | kabe ni e ga arimasu.
+教室に学生がいます。 | Ada murid di kelas. | に | di kelas | kyōshitsu ni gakusei ga imasu.
+東京に住んでいます。 | Saya tinggal di Tokyo. | に | di Tokyo | tokyo ni sunde imasu.
+公園に子どもがいます。 | Ada anak-anak di taman. | に | di taman | kōen ni kodomo ga imasu.
+椅子に座ってください。 | Silakan duduk di kursi. | に | di kursi | isu ni suwatte kudasai.
+部屋に入ってください。 | Silakan masuk ke kamar. | に | ke kamar | heya ni haitte kudasai.
+電車に乗って、学校へ行きます。 | Saya naik kereta, lalu pergi ke sekolah. | に | naik kereta | densha ni notte, gakkō e ikimasu.
+机の上に、新しい辞書があります。 | Ada kamus baru di atas meja. | に | di | tsukue no ue ni, atarashii jisho ga arimasu.
+机の上に、赤いペンが三本あります。 | Ada tiga pena merah di atas meja. | に | di atas meja | tsukue no ue ni, akai pen ga sanpon arimasu.
+冷蔵庫に、りんごが三つ入っています。 | Ada tiga apel di dalam kulkas. | に | di dalam kulkas | reizōko ni, ringo ga mittsu haitte imasu.
+私の家の近くに、小さい図書館があります。 | Ada perpustakaan kecil dekat rumah saya. | に | dekat rumah saya | watashi no ie no chikaku ni, chiisai toshokan ga arimasu.
+#86 に（sasaran orang）
+母に電話します。 | Saya menelepon ibu. | に | - | haha ni denwa shimasu.
+先生に質問をします。 | Saya mengajukan pertanyaan kepada guru. | に | kepada | sensei ni shitsumon o shimasu.
+友達に本を貸します。 | Saya meminjamkan buku kepada teman. | に | kepada teman | tomodachi ni hon o kashimasu.
+田中さんに会います。 | Saya bertemu dengan Pak Tanaka. | に | dengan Pak Tanaka | tanaka-san ni aimasu.
+妹にお菓子をあげます。 | Saya memberi kue kepada adik perempuan. | に | kepada adik perempuan | imōto ni okashi o agemasu.
+友達に電話をかけました。 | Saya menelepon teman. | に | - | tomodachi ni denwa o kakemashita.
+姉にメールを送りました。 | Saya mengirim email kepada kakak perempuan. | に | kepada kakak perempuan | ane ni mēru o okurimashita.
+店の人に、道を聞きました。 | Saya bertanya jalan kepada pegawai toko. | に | kepada pegawai toko | mise no hito ni, michi o kikimashita.
+弟にプレゼントをあげました。 | Saya memberi hadiah kepada adik laki-laki. | に | kepada | otōto ni purezento o agemashita.
+子どもに本を読んであげます。 | Saya membacakan buku untuk anak. | に | untuk anak | kodomo ni hon o yonde agemasu.
+先生に日本語を習っています。 | Saya belajar bahasa Jepang dari guru. | に | dari guru | sensei ni nihongo o naratte imasu.
+父に新しい時計をもらいました。 | Saya menerima jam baru dari ayah. | に | dari ayah | chichi ni atarashii tokei o moraimashita.
+日曜日の朝、公園で友達に会います。 | Pada Minggu pagi saya bertemu teman di taman. | に | - | nichiyōbi no asa, kōen de tomodachi ni aimasu.
+母は毎週、おばあさんに手紙を書きます。 | Setiap minggu ibu menulis surat kepada nenek. | に | kepada | haha wa maishū, obāsan ni tegami o kakimasu.
+日曜日は、おじいさんに会いに行きます。 | Pada hari Minggu saya pergi menemui kakek. | おじいさんに | menemui kakek | nichiyō hi wa, ojiisan ni ai ni ikimasu.
+#87 で（alat / sarana）
+手で食べます。 | Saya makan dengan tangan. | で | dengan tangan | te de tabemasu.
+電車で行きます。 | Saya pergi dengan kereta. | で | dengan | densha de ikimasu.
+ペンで書きます。 | Saya menulis dengan pena. | で | dengan pena | pen de kakimasu.
+地下鉄で行きます。 | Saya pergi naik kereta bawah tanah. | で | naik kereta bawah tanah | chikatetsu de ikimasu.
+箸でご飯を食べます。 | Saya makan nasi dengan sumpit. | で | dengan | hashi de gohan o tabemasu.
+車で会社へ行きます。 | Saya pergi ke kantor naik mobil. | で | naik mobil | kuruma de kaisha e ikimasu.
+バスで学校へ行きます。 | Saya pergi ke sekolah naik bus. | で | naik | basu de gakkō e ikimasu.
+英語で話してください。 | Tolong bicara dalam bahasa Inggris. | で | dalam bahasa Inggris | eigo de hanashite kudasai.
+はさみで紙を切ります。 | Saya memotong kertas dengan gunting. | で | dengan gunting | hasami de kami o kirimasu.
+日本語で手紙を書きました。 | Saya menulis surat dalam bahasa Jepang. | で | dalam | nihongo de tegami o kakimashita.
+私は毎日、自転車で会社へ行きます。 | Setiap hari saya pergi ke kantor naik sepeda. | で | naik | watashi wa mainichi, jitensha de kaisha e ikimasu.
+この漢字は日本語でどう言いますか。 | Bagaimana mengatakan kanji ini dalam bahasa Jepang? | で | dalam | kono kanji wa nihongo de dō iimasu ka.
+鉛筆でノートに名前を書いてください。 | Tolong tulis nama di buku catatan dengan pensil. | で | dengan | enpitsu de nōto ni namae o kaite kudasai.
+夏休みに、家族みんなで海へ行きました。 | Pada liburan musim panas, kami pergi ke laut bersama-sama sekeluarga. | で | bersama-sama | natsuyasumi ni, kazoku minna de umi e ikimashita.
+友達と一緒にタクシーで空港へ行きます。 | Saya pergi ke bandara naik taksi bersama teman. | で | naik taksi | tomodachi to issho ni takushii de kūkō e ikimasu.
+#88 から（dari / sejak）
+窓から山が見えます。 | Gunung terlihat dari jendela. | から | dari jendela | mado kara yama ga miemasu.
+私は中国から来ました。 | Saya datang dari Tiongkok. | から | dari Tiongkok | watashi wa Chūgoku kara kimashita.
+駅から学校まで歩きます。 | Saya berjalan dari stasiun ke sekolah. | から | dari | eki kara gakkō made arukimasu.
+一時から会議があります。 | Ada rapat mulai jam satu. | から | mulai jam satu | ichiji kara kaigi ga arimasu.
+母から電話がありました。 | Ada telepon dari ibu. | から | dari ibu | haha kara denwa ga arimashita.
+朝から雨が降っています。 | Hujan turun sejak pagi. | から | sejak pagi | asa kara ame ga futte imasu.
+九時から授業が始まります。 | Pelajaran dimulai dari jam sembilan. | から | dari | kuji kara jugyō ga hajimarimasu.
+先生から本をもらいました。 | Saya menerima buku dari guru. | から | dari guru | sensei kara hon o moraimashita.
+友達から手紙をもらいました。 | Saya menerima surat dari teman. | から | dari | tomodachi kara tegami o moraimashita.
+家から駅まで、歩いて十分です。 | Dari rumah ke stasiun, jalan kaki sepuluh menit. | から | Dari rumah | ie kara eki made, aruite jūbun desu.
+来週から、新しい仕事を始めます。 | Mulai minggu depan saya memulai pekerjaan baru. | から | Mulai minggu depan | raishū kara, atarashii shigoto o hajimemasu.
+父は、毎日六時に会社から帰ります。 | Ayah pulang dari kantor jam enam setiap hari. | から | dari kantor | chichi wa, mainichi roku ji ni kaisha kara kaerimasu.
+この薬は、お医者さんからもらいました。 | Obat ini saya terima dari dokter. | から | dari | kono kusuri wa, oishasan kara moraimashita.
+月曜日から金曜日まで、会社へ行きます。 | Dari Senin sampai Jumat, saya pergi ke kantor. | から | Dari Senin | getsuyō hi kara kin'yō hi made, kaisha e ikimasu.
+銀行は、九時から三時まで開いています。 | Bank buka dari jam sembilan sampai jam tiga. | から | dari jam sembilan | ginkō wa, kyū ji kara san ji made hiraite imasu.
+#89 が（objek rasa / kemampuan）
+犬が好きです。 | Saya suka anjing. | が | - | inu ga suki desu.
+魚が好きです。 | Saya suka ikan. | が | suka | sakana ga suki desu.
+母は歌が上手です。 | Ibu pandai bernyanyi. | が | - | haha wa uta ga jōzu desu.
+妹は、絵が上手です。 | Adik perempuan pandai menggambar. | が | pandai | imōto wa, e ga jōzu desu.
+弟は日本語が上手です。 | Adik laki-laki saya pandai bahasa Jepang. | が | - | otōto wa nihongo ga jōzu desu.
+私は水が飲みたいです。 | Saya ingin minum air. | が | - | watashi wa mizu ga nomitai desu.
+母は、花が大好きです。 | Ibu sangat suka bunga. | が | sangat suka | haha wa, hana ga daisuki desu.
+兄は、料理が上手です。 | Kakak laki-laki pandai memasak. | が | pandai | ani wa, ryōri ga jōzu desu.
+弟は、勉強が嫌いです。 | Adik laki-laki tidak suka belajar. | が | tidak suka | otōto wa, benkyō ga kirai desu.
+田中さんは野菜が好きです。 | Pak Tanaka suka sayur. | が | - | Tanaka-san wa yasai ga suki desu.
+私は、スポーツが好きです。 | Saya suka olahraga. | が | suka | watashi wa, supōtsu ga suki desu.
+私は、日本語が少し分かります。 | Saya agak mengerti bahasa Jepang. | が | mengerti | watashi wa, nihongo ga sukoshi wakarimasu.
+私は、新しいかばんがほしいです。 | Saya ingin tas baru. | が | ingin | watashi wa, atarashii kaban ga hoshii desu.
+私は、冷たいジュースが飲みたいです。 | Saya ingin minum jus dingin. | が | ingin | watashi wa, tsumetai jūsu ga nomitai desu.
+私は日本の料理の中で、天ぷらが一番好きです。 | Di antara masakan Jepang, saya paling suka tempura. | が | - | watashi wa Nihon no ryōri no naka de, tenpura ga ichiban suki desu.
+#90 ている（kebiasaan）
+彼は毎朝、公園を走っている。 | Dia berlari di taman setiap pagi. | ている | - | kare wa maiasa, kōen o hashitte iru.
+私は毎朝、牛乳を飲んでいる。 | Setiap pagi saya minum susu. | でいる | Setiap pagi | watashi wa maiasa, gyūnyū o nonde iru.
+母は毎晩、日記を書いている。 | Ibu menulis buku harian setiap malam. | ている | setiap malam | haha wa maiban, nikki o kaite iru.
+兄は毎日、プールで泳いでいる。 | Kakak laki-laki berenang di kolam setiap hari. | でいる | setiap hari | ani wa mainichi, pūru de oyoide iru.
+祖父は毎朝、犬と散歩している。 | Kakek berjalan-jalan dengan anjing setiap pagi. | ている | setiap pagi | sofu wa maiasa, inu to sanpo shite iru.
+私は毎日、電車で本を読んでいる。 | Setiap hari saya membaca buku di kereta. | でいる | Setiap hari | watashi wa mainichi, densha de hon o yonde iru.
+私は毎月、母に手紙を書いている。 | Setiap bulan saya menulis surat kepada ibu. | ている | Setiap bulan | watashi wa maitsuki, haha ni tegami o kaite iru.
+姉は毎晩、寝る前にヨガをしている。 | Kakak perempuan melakukan yoga setiap malam sebelum tidur. | ている | setiap malam | ane wa maiban, neru mae ni yoga o shite iru.
+私は毎週、日曜日にテニスをしている。 | Setiap minggu pada hari Minggu saya bermain tenis. | ている | Setiap minggu | watashi wa maishū, nichiyō hi ni tenisu o shite iru.
+私は毎晩、日本語のニュースを聞いている。 | Setiap malam saya mendengarkan berita bahasa Jepang. | ている | Setiap malam | watashi wa maiban, nihongo no nyūsu o kiite iru.
+私は毎晩、寝る前に日本の音楽を聞いている。 | Setiap malam saya mendengarkan musik Jepang sebelum tidur. | ている | - | watashi wa maiban, neru mae ni Nihon no ongaku o kiite iru.
+妹は毎日、学校で友達と昼ご飯を食べている。 | Adik perempuan makan siang dengan teman di sekolah setiap hari. | ている | setiap hari | imōto wa mainichi, gakkō de tomodachi to hirugohan o tabete iru.
+田中さんは毎朝、駅の前でパンを買っている。 | Pak Tanaka membeli roti di depan stasiun setiap pagi. | ている | setiap pagi | tanaka-san wa maiasa, eki no mae de pan o katte iru.
+彼は日本語の学校で、毎日一生懸命勉強している。 | Dia belajar dengan sungguh-sungguh setiap hari di sekolah bahasa Jepang. | ている | - | kare wa nihongo no gakkō de, mainichi isshōkenmei benkyō shite iru.
+弟は、毎週土曜日にサッカーの練習に行っている。 | Adik laki-laki pergi berlatih sepak bola setiap hari Sabtu. | ている | setiap hari Sabtu | otōto wa, maishū doyō hi ni sakkā no renshū ni itte iru.
+#91 ている（keadaan）
+窓が開いている。 | Jendela terbuka. | ている | terbuka | mado ga hiraite iru.
+私は結婚している。 | Saya sudah menikah. | ている | sudah menikah | watashi wa kekkon shite iru.
+電気がついている。 | Lampu menyala. | ている | menyala | denki ga tsuite iru.
+兄は東京に住んでいる。 | Kakak laki-laki saya tinggal di Tokyo. | でいる | - | ani wa Tōkyō ni sunde iru.
+私は田中さんを知っている。 | Saya kenal Pak Tanaka. | ている | kenal | watashi wa Tanaka-san o shitte iru.
+私は、メガネをかけている。 | Saya memakai kacamata. | ている | memakai | watashi wa, megane o kakete iru.
+母は、小さい店をしている。 | Ibu mengelola sebuah toko kecil. | ている | mengelola | haha wa, chiisai mise o shite iru.
+先生は、とても怒っている。 | Guru sangat marah. | ている | marah | sensei wa, totemo okotte iru.
+私の姉は、銀行で働いている。 | Kakak perempuan saya bekerja di bank. | ている | - | watashi no ane wa, ginkō de hataraite iru.
+彼は、青いシャツを着ている。 | Dia memakai kemeja biru. | ている | memakai | kare wa, aoi shatsu o kite iru.
+父は、大きい車を持っている。 | Ayah punya mobil besar. | ている | punya | chichi wa, ōkii kuruma o motte iru.
+木の下に、ネコが座っている。 | Ada kucing duduk di bawah pohon. | ている | duduk | ki no shita ni, neko ga suwatte iru.
+この道は、とても込んでいる。 | Jalan ini sangat macet. | でいる | macet | kono michi wa, totemo konde iru.
+田中さんは、とても疲れている。 | Pak Tanaka sangat lelah. | ている | lelah | tanaka-san wa, totemo tsukarete iru.
+このバスは、今、とても空いている。 | Bus ini sekarang sangat lengang. | ている | lengang | kono basu wa, ima, totemo aite iru.
+#92 を（tempat lewat / keluar）
+家を出ます。 | Saya keluar dari rumah. | を | keluar dari rumah | ie o demasu.
+道を歩きます。 | Saya berjalan di jalan. | を | di jalan | michi o arukimasu.
+橋を渡ります。 | Saya menyeberangi jembatan. | を | menyeberangi jembatan | hashi o watarimasu.
+バスを降ります。 | Saya turun dari bus. | を | turun dari bus | basu o orimasu.
+公園を散歩します。 | Saya berjalan-jalan di taman. | を | di taman | kōen o sanpo shimasu.
+角を右に曲がります。 | Saya belok kanan di sudut jalan. | を | belok kanan di sudut jalan | kado o migi ni magarimasu.
+空を鳥が飛んでいます。 | Burung sedang terbang di langit. | を | di langit | sora o tori ga tonde imasu.
+毎朝、七時に家を出ます。 | Setiap pagi saya keluar rumah jam tujuh. | を | keluar rumah | maiasa, nana ji ni ie o demasu.
+信号を左に曲がってください。 | Silakan belok kiri di lampu lalu lintas. | を | belok kiri di lampu lalu lintas | shingō o hidari ni magatte kudasai.
+駅の前の大きい道を渡ります。 | Saya menyeberangi jalan besar di depan stasiun. | を | menyeberangi jalan besar | eki no mae no ōkii michi o watarimasu.
+この道をまっすぐ行ってください。 | Silakan lurus terus melalui jalan ini. | を | melalui jalan ini | kono michi o massugu itte kudasai.
+電車を降りて、会社まで歩きます。 | Saya turun dari kereta, lalu berjalan ke kantor. | を | turun dari kereta | densha o orite, kaisha made arukimasu.
+私は毎日、川の近くの道を走っています。 | Setiap hari saya berlari di jalan dekat sungai. | を | di jalan | watashi wa mainichi, kawa no chikaku no michi o hashitte imasu.
+来年、大学を卒業して、会社で働きます。 | Tahun depan saya lulus dari universitas, lalu bekerja di perusahaan. | を | lulus dari universitas | rainen, daigaku o sotsugyō shite, kaisha de hatarakimasu.
+日曜日に、友達と海の近くの町を歩きました。 | Hari Minggu saya berjalan di kota dekat laut bersama teman. | を | di kota | nichiyō hi ni, tomodachi to umi no chikaku no machi o arukimashita.
+#93 は（kontras）
+朝は忙しいですが、夜は暇です。 | Pagi sibuk, tetapi malam senggang. | 朝は … 夜は | tetapi | asa wa isogashii desu ga, yoru wa hima desu.
+肉は食べますが、魚は食べません。 | Daging saya makan, tetapi ikan tidak. | 肉は … 魚は | tetapi | niku wa tabemasu ga, sakana wa tabemasen.
+私は行きますが、弟は行きません。 | Saya pergi, tetapi adik laki-laki tidak. | 私は … 弟は | tetapi | watashi wa ikimasu ga, otōto wa ikimasen.
+兄は背が高いですが、私は背が低いです。 | Kakak tinggi badannya, tetapi saya pendek. | 兄は … 私は | tetapi | ani wa se ga takai desu ga, watashi wa se ga hikui desu.
+日本語は話せますが、英語は話せません。 | Bahasa Jepang bisa saya bicarakan, tetapi bahasa Inggris tidak. | 日本語は … 英語は | tetapi | nihongo wa hanasemasu ga, eigo wa hanasemasen.
+夏は好きですが、冬は好きではありません。 | Saya suka musim panas, tetapi musim dingin tidak. | 夏は … 冬は | tetapi | natsu wa suki desu ga, fuyu wa suki de wa arimasen.
+昨日は寒かったですが、今日はあたたかいです。 | Kemarin dingin, tetapi hari ini hangat. | 昨日は … 今日は | tetapi | kinō wa samukatta desu ga, kyō wa atatakai desu.
+漢字は難しいですが、ひらがなはやさしいです。 | Kanji sulit, tetapi hiragana mudah. | 漢字は … ひらがなは | tetapi | kanji wa muzukashii desu ga, hiragana wa yasashii desu.
+雨の日は家にいますが、晴れの日は公園へ行きます。 | Pada hari hujan saya di rumah, tetapi pada hari cerah saya pergi ke taman. | 雨の日は … 晴れの日は | tetapi | ame no hi wa ie ni imasu ga, hare no hi wa kōen e ikimasu.
+田中さんは犬が好きですが、山田さんは猫が好きです。 | Pak Tanaka suka anjing, tetapi Pak Yamada suka kucing. | 田中さんは … 山田さんは | tetapi | tanaka-san wa inu ga suki desu ga, Yamada-san wa neko ga suki desu.
+果物は高いですが、野菜は安いので、毎日野菜を食べます。 | Buah mahal, tetapi sayur murah, jadi saya makan sayur setiap hari. | 果物は … 野菜は | tetapi | kudamono wa takai desu ga, yasai wa yasui no de, mainichi yasai o tabemasu.
+学校では日本語で話しますが、家では母の国の言葉で話します。 | Di sekolah saya berbicara bahasa Jepang, tetapi di rumah saya berbicara bahasa negara ibu saya. | 学校では … 家では | tetapi | gakkō de wa nihongo de hanashimasu ga, ie de wa haha no kuni no kotoba de hanashimasu.
+会社の日は六時に起きますが、休みの日は十時まで寝ています。 | Pada hari kerja saya bangun jam enam, tetapi pada hari libur saya tidur sampai jam sepuluh. | 会社の日は … 休みの日は | tetapi | kaisha no hi wa roku ji ni okimasu ga, yasumi no hi wa jū ji made nete imasu.
+この店のラーメンは安いですが、あの店のラーメンは高いです。 | Ramen di toko ini murah, tetapi ramen di toko itu mahal. | この店のラーメンは … あの店のラーメンは | tetapi | kono mise no rāmen wa yasui desu ga, ano mise no rāmen wa takai desu.
+英語の本はたくさん読みましたが、日本語の本はまだ読んだことがありません。 | Buku bahasa Inggris sudah banyak saya baca, tetapi buku bahasa Jepang belum pernah. | 英語の本は … 日本語の本は | tetapi | eigo no hon wa takusan yomimashita ga, nihongo no hon wa mada yonda koto ga arimasen.
+#94 もう（lagi）
+もう一つください。 | Tolong satu lagi. | もう | satu lagi | mō hitotsu kudasai.
+もう少し待ってください。 | Tolong tunggu sebentar lagi. | もう | sebentar lagi | mō sukoshi matte kudasai.
+ご飯をもう一杯ください。 | Tolong semangkuk nasi lagi. | もう | lagi | gohan o mō ippai kudasai.
+コーヒーをもう一杯飲みます。 | Saya minum secangkir kopi lagi. | もう | lagi | kōhii o mō ippai nomimasu.
+もう五分、ここで休みましょう。 | Mari kita istirahat di sini lima menit lagi. | もう | lagi | mō go fun, koko de yasumimashō.
+もう一回、この本を読みましょう。 | Mari kita baca buku ini sekali lagi. | もう | sekali lagi | mō ichi kai, kono hon o yomimashō.
+日本語は、もう少し勉強したいです。 | Saya ingin belajar bahasa Jepang sedikit lagi. | もう | sedikit lagi | nihongo wa, mō sukoshi benkyō shitai desu.
+明日、もう一度ここに来てください。 | Besok, tolong datang ke sini sekali lagi. | もう | sekali lagi | asu, mō ichido koko ni kite kudasai.
+もう少し大きい声で話してください。 | Tolong bicara dengan suara sedikit lebih keras. | もう | sedikit lebih | mō sukoshi ōkii koe de hanashite kudasai.
+もう一度、ゆっくり読んでみましょう。 | Mari kita coba membacanya pelan-pelan sekali lagi. | もう | sekali lagi | mō ichido, yukkuri yonde mimashō.
+もう一枚、写真を撮ってもいいですか。 | Bolehkah saya mengambil satu foto lagi? | もう | satu foto lagi | mō ichimai, shashin o totte mo ii desu ka.
+もう少し安いかばんは、ありませんか。 | Tidak adakah tas yang sedikit lebih murah? | もう | sedikit lebih | mō sukoshi yasui kaban wa, arimasen ka.
+りんごをもう二つ買って、家へ帰りました。 | Saya membeli dua apel lagi, lalu pulang ke rumah. | もう | dua apel lagi | ringo o mō futatsu katte, ie e kaerimashita.
+日曜日に、もう一度田中さんに会うつもりです。 | Pada hari Minggu saya berencana bertemu Pak Tanaka sekali lagi. | もう | sekali lagi | nichiyō hi ni, mō ichido Tanaka-san ni au tsumori desu.
+この料理は、もう少し塩を入れたほうがいいです。 | Masakan ini sebaiknya diberi sedikit garam lagi. | もう | sedikit garam lagi | kono ryōri wa, mō sukoshi shio o ireta hō ga ii desu.
+#95 まだ（belum）
+まだ分かりません。 | Saya belum mengerti. | まだ | belum | mada wakarimasen.
+バスはまだ来ません。 | Busnya belum datang. | まだ | belum | basu wa mada kimasen.
+弟はまだ起きません。 | Adik laki-laki belum bangun. | まだ | belum | otōto wa mada okimasen.
+荷物がまだ届きません。 | Paketnya belum sampai. | まだ | belum | nimotsu ga mada todokimasen.
+返事が、まだ来ません。 | Balasannya belum datang. | まだ | belum | henji ga, mada kimasen.
+田中さんはまだ来ません。 | Pak Tanaka belum datang. | まだ | belum | Tanaka-san wa mada kimasen.
+漢字は、まだ読めません。 | Saya belum bisa membaca kanji. | まだ | belum | kanji wa, mada yomemasen.
+先生は、まだ教室に来ません。 | Guru belum datang ke kelas. | まだ | belum | sensei wa, mada kyōshitsu ni kimasen.
+子どもは、まだ家に帰りません。 | Anak itu belum pulang ke rumah. | まだ | belum | kodomo wa, mada ie ni kaerimasen.
+日本語は、まだ上手に話せません。 | Saya belum bisa berbicara bahasa Jepang dengan lancar. | まだ | belum | nihongo wa, mada jōzu ni hanasemasen.
+友達は、まだ約束の場所に来ません。 | Teman saya belum datang ke tempat janji. | まだ | belum | tomodachi wa, mada yakusoku no basho ni kimasen.
+薬を飲みましたが、熱がまだ下がりません。 | Saya sudah minum obat, tetapi demamnya belum turun. | まだ | belum | kusuri o nomimashita ga, netsu ga mada sagarimasen.
+駅で三十分待っていますが、電車がまだ来ません。 | Saya sudah menunggu tiga puluh menit di stasiun, tetapi keretanya belum datang. | まだ | belum | eki de sanjū fun matte imasu ga, densha ga mada kimasen.
+九時になりましたが、山田さんは、まだ会社に来ません。 | Sudah jam sembilan, tetapi Pak Yamada belum datang ke kantor. | まだ | belum | kyū ji ni narimashita ga, Yamada-san wa, mada kaisha ni kimasen.
+日本に来て一か月ですが、日本語がまだよく分かりません。 | Sudah sebulan di Jepang, tetapi saya belum begitu mengerti bahasa Jepang. | まだ | belum | nihon ni kite ichi kagetsu desu ga, nihongo ga mada yoku wakarimasen.
+#96 にする（membuat jadi）
+静かにしてください。 | Tolong tenang. | にして | tenang | shizuka ni shite kudasai.
+部屋をきれいにします。 | Saya membuat kamar menjadi bersih. | にします | membuat | heya o kirei ni shimasu.
+音を小さくしてください。 | Tolong kecilkan suaranya. | くして | kecilkan | oto o chiisaku shite kudasai.
+電気を暗くしてください。 | Tolong buat lampunya lebih redup. | くして | buat | denki o kuraku shite kudasai.
+この写真を大きくしたいです。 | Saya ingin membuat foto ini lebih besar. | くした | membuat | kono shashin o ōkiku shitai desu.
+料理を辛くしないでください。 | Tolong jangan buat masakannya pedas. | くしない | buat | ryōri o tsuraku shinaide kudasai.
+窓を開けて、部屋を明るくします。 | Saya membuka jendela dan membuat kamar lebih terang. | くします | membuat | mado o akete, heya o akaruku shimasu.
+テレビの音を大きくしてもいいですか。 | Bolehkah saya membuat suara TV lebih keras? | くして | membuat | terebi no oto o ōkiku shite mo ii desu ka.
+机をきれいにして、勉強を始めましょう。 | Setelah membuat meja bersih, mari mulai belajar. | にして | membuat | tsukue o kirei ni shite, benkyō o hajimemashō.
+寒いので、エアコンの温度を高くしました。 | Karena dingin, saya membuat suhu AC lebih tinggi. | くしま | membuat | samui no de, eakon no ondo o takaku shimashita.
+暑いので、エアコンをつけて、部屋を涼しくします。 | Karena panas, saya menyalakan AC dan membuat kamar sejuk. | くします | membuat | atsui no de, eakon o tsukete, heya o suzushiku shimasu.
+子どもが寝ているので、テレビの音を小さくしています。 | Karena anak sedang tidur, saya mengecilkan suara TV. | くして | mengecilkan | kodomo ga nete iru no de, terebi no oto o chiisaku shite imasu.
+先生は、問題を簡単にして、もう一度説明してくれました。 | Guru membuat soalnya jadi mudah, lalu menjelaskan sekali lagi. | にして | membuat | sensei wa, mondai o kantan ni shite, mō ichido setsumei shite kuremashita.
+友達が来るので、玄関を明るくして、スリッパを出しました。 | Karena teman akan datang, saya membuat pintu masuk lebih terang dan mengeluarkan sandal rumah. | くして | membuat | tomodachi ga kuru no de, genkan o akaruku shite, surippa o dashimashita.
+パーティーの前に、みんなで部屋をきれいにして、テーブルを並べました。 | Sebelum pesta, kami semua membuat kamar bersih dan menata meja. | にして | membuat | pātii no mae ni, minna de heya o kirei ni shite, tēburu o narabemashita.
+#97 のですか（bertanya alasan）
+どこへ行くのですか。 | Sebenarnya, kamu mau pergi ke mana? | のですか | Sebenarnya | doko e iku no desu ka.
+何を食べたいのですか。 | Sebenarnya, kamu ingin makan apa? | のですか | Sebenarnya | nani o tabetai no desu ka.
+何をしているのですか。 | Sebenarnya, kamu sedang apa? | のですか | Sebenarnya | nan o shite iru no desu ka.
+どうして遅れたのですか。 | Sebenarnya, mengapa kamu terlambat? | のですか | Sebenarnya | dōshite okureta no desu ka.
+だれと日本へ行くのですか。 | Sebenarnya, kamu pergi ke Jepang dengan siapa? | のですか | Sebenarnya | dare to Nihon e iku no desu ka.
+だれを待っているのですか。 | Sebenarnya, kamu menunggu siapa? | のですか | Sebenarnya | dare o matte iru no desu ka.
+今日は、早く帰るのですか。 | Apakah hari ini kamu pulang lebih awal? | のですか | Apakah | kyō wa, hayaku kaeru no desu ka.
+どうして泣いているのですか。 | Mengapa kamu menangis? | のですか | Mengapa | dō shite naite iru no desu ka.
+日曜日も、会社へ行くのですか。 | Apakah pada hari Minggu pun kamu pergi ke kantor? | のですか | Apakah | nichiyō hi mo, kaisha e iku no desu ka.
+顔が赤いですね。熱があるのですか。 | Wajahmu merah, ya. Apakah kamu demam? | のですか | Apakah | kao ga akai desu ne. netsu ga aru no desu ka.
+元気がありませんね。どうしたのですか。 | Kamu tampak lesu, ya. Ada apa sebenarnya? | のですか | Ada apa | genki ga arimasen ne. dō shita no desu ka.
+朝ご飯を食べないで、学校へ行くのですか。 | Apakah kamu pergi ke sekolah tanpa sarapan? | のですか | Apakah | asagohan o tabenaide, gakkō e iku no desu ka.
+その大きい荷物は、何が入っているのですか。 | Barang besar itu, sebenarnya isinya apa? | のですか | sebenarnya | sono ōkii nimotsu wa, nan ga haitte iru no desu ka.
+昨日の夜は、どこで晩ご飯を食べたのですか。 | Tadi malam, sebenarnya kamu makan malam di mana? | のですか | sebenarnya | kinō no yoru wa, doko de bangohan o tabeta no desu ka.
+毎日、何時間ぐらい日本語を勉強するのですか。 | Sebenarnya, setiap hari kamu belajar bahasa Jepang kira-kira berapa jam? | のですか | Sebenarnya | mainichi, nan jikan gurai nihongo o benkyō suru no desu ka.
+#98 んですか（bertanya alasan）
+どうしたんですか。 | Sebenarnya, ada apa? | んですか | Sebenarnya | dōshita n desu ka.
+何を飲むんですか。 | Sebenarnya, kamu mau minum apa? | んですか | Sebenarnya | nan o nomu n desu ka.
+もう帰るんですか。 | Apakah kamu sudah mau pulang? | んですか | Apakah | mō kaeru n desu ka.
+どこにいるんですか。 | Sebenarnya, kamu ada di mana? | んですか | Sebenarnya | doko ni iru n desu ka.
+だれと行くんですか。 | Sebenarnya, kamu pergi dengan siapa? | んですか | Sebenarnya | dare to iku n desu ka.
+何時に寝るんですか。 | Kamu tidur jam berapa? | んですか | jam berapa | nan ji ni neru n desu ka.
+何を探しているんですか。 | Sebenarnya, kamu sedang mencari apa? | んですか | Sebenarnya | nani o sagashite iru n desu ka.
+これは何に使うんですか。 | Sebenarnya, ini dipakai untuk apa? | んですか | Sebenarnya | kore wa nan ni tsukau n desu ka.
+どうして電気を消すんですか。 | Mengapa kamu mematikan lampu? | んですか | Mengapa | dō shite denki o kesu n desu ka.
+毎朝、何を食べているんですか。 | Sebenarnya, kamu makan apa setiap pagi? | んですか | Sebenarnya | maiasa, nan o tabete iru n desu ka.
+このお店には、よく来るんですか。 | Apakah kamu sering datang ke toko ini? | んですか | Apakah | kono omise ni wa, yoku kuru n desu ka.
+日曜日は、何をしているんですか。 | Sebenarnya, kamu melakukan apa pada hari Minggu? | んですか | Sebenarnya | nichiyō hi wa, nan o shite iru n desu ka.
+傘を持っているんですか。雨ですよ。 | Apakah kamu membawa payung? Hujan, lho. | んですか | Apakah | kasa o motte iru n desu ka. ame desu yo.
+どうして日本語を勉強しているんですか。 | Sebenarnya, mengapa kamu belajar bahasa Jepang? | んですか | Sebenarnya | dōshite nihongo o benkyō shite iru n desu ka.
+顔色が悪いですね。どこか痛いんですか。 | Wajahmu pucat, ya. Apakah ada yang sakit? | んですか | Apakah | kaoiro ga warui desu ne. doko ka itai n desu ka.

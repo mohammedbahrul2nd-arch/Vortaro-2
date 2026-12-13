@@ -61,7 +61,7 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 彼は怒って、部屋を出___。|ていった~ていきました~ていく|Dia marah dan keluar dari kamar.|bergerak menjauh dari pembicara|Kare wa okotte, heya o dete itta.|てきた~てくる
 #20 てくる
 傘を持っていなくて、急に雨が降っ___。|てきた~てきました|Tak bawa payung, tiba-tiba hujan mulai turun.|perubahan yang mendekat|Kasa o motte inakute, kyū ni ame ga futte kita.|ていった~ていく
-コンビニでお茶を買っ___。|てくる~てきます|Saya belikan teh dulu di minimarket (lalu kembali).|pergi melakukan lalu kembali|Konbini de ocha o katte kuru.|ていく~ていきます
+だんだん寒くなっ___。|てきた~てきました|Cuaca mulai menjadi dingin.|perubahan yang mulai terjadi|Dandan samuku natte kita.|ていった~ていく
 #21 てみる
 その美味しそうなケーキ、食べ___。|てみます~てみる|Kue yang kelihatan enak itu, saya coba makan.|mencoba|Sono oishisō na kēki, tabete mimasu.|ておきます~てしまいます
 この靴を履い___ください。|てみて|Silakan coba pakai sepatu ini.|mencoba|Kono kutsu o haite mite kudasai.|ておいて~てしまって
@@ -84,8 +84,8 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 私は少し日本語を話す___ができる。|こと|Saya bisa sedikit berbahasa Jepang.|kemampuan "bisa"|Watashi wa sukoshi Nihongo o hanasu koto ga dekiru.|の~もの
 ここでは自由に写真を撮る___ができます。|こと|Di sini kita bebas memotret.|kemampuan "bisa"|Koko de wa jiyū ni shashin o toru koto ga dekimasu.|の~もの
 #28 ことがある
-時間がない時、朝ご飯を食べない___がある。|こと|Kalau tidak ada waktu, kadang saya tidak sarapan.|"kadang-kadang"|Jikan ga nai toki, asagohan o tabenai koto ga aru.|の~もの
-夜、眠れない___があります。|こと|Pada malam hari, kadang saya tidak bisa tidur.|"kadang-kadang"|Yoru, nemurenai koto ga arimasu.|の~もの
+富士山に登った___があります。|こと|Saya pernah mendaki Gunung Fuji.|pengalaman "pernah": V-た + ことがある|Fujisan ni nobotta koto ga arimasu.|の~もの
+納豆を食べた___がありますか。|こと|Apakah kamu pernah makan natto?|pengalaman "pernah"|Nattō o tabeta koto ga arimasu ka.|の~もの
 #29 後で
 毎日仕事の___、同僚と飲みに行く。|後で~あとで|Setiap hari setelah kerja, saya minum bersama rekan.|"setelah"|Mainichi shigoto no ato de, dōryō to nomi ni iku.|前に~まえに
 ご飯を食べた___、散歩します。|後で~あとで|Setelah makan, saya jalan-jalan.|"setelah"|Gohan o tabeta ato de, sanpo shimasu.|前に~まえに
@@ -115,10 +115,10 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 このボタンを押す___、ドアが開きます。|と|Kalau tombol ini ditekan, pintu terbuka.|syarat alami / otomatis|Kono botan o osu to, doa ga akimasu.|たら~ば~なら
 #38 たら
 もし明日雨が降っ___、行きません。|たら|Kalau besok hujan, saya tidak pergi.|"kalau" (syarat umum)|Moshi ashita ame ga futtara, ikimasen.|と~なら
-駅に着い___、電話してください。|たら|Kalau sudah sampai stasiun, tolong telepon.|"kalau / setelah"|Eki ni tsuitara, denwa shite kudasai.|と~ば~なら
+もし宝くじが当たっ___、世界旅行をしたい。|たら|Kalau seandainya menang lotre, saya ingin keliling dunia.|"kalau" (andaian)|Moshi takarakuji ga atattara, sekai ryokō o shitai.|と~ば~なら
 #39 なら
 英語はわかりませんが、日本語___わかります。|なら|Bahasa Inggris tidak paham, tapi kalau bahasa Jepang paham.|"kalau soal / kalau memang"|Eigo wa wakarimasen ga, Nihongo nara wakarimasu.|は~も
-京都へ行く___、春がいいですよ。|なら|Kalau mau ke Kyoto, musim semi bagus lho.|"kalau memang mau"|Kyōto e iku nara, haru ga ii desu yo.|と~たら~ば
+数学___、私に聞いてください。|なら|Kalau soal matematika, tanyakan saja pada saya.|"kalau soal" + benda|Sūgaku nara, watashi ni kiite kudasai.|と~たら~ば
 #40 ば
 もっと安けれ___買いますが、今は高いから無理だ。|ば|Kalau lebih murah saya beli, tapi sekarang mahal jadi tidak bisa.|bentuk syarat ば|Motto yasukereba kaimasu ga, ima wa takai kara muri da.
 時間があれ___、手伝います。|ば|Kalau ada waktu, saya bantu.|bentuk syarat ば|Jikan ga areba, tetsudaimasu.
@@ -204,14 +204,14 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 彼女は恥ずかし___屋なので、人前で話せない。|がり|Dia pemalu, jadi tidak bisa bicara di depan orang.|akhiran "-がり屋" (mudah merasa ...)|Kanojo wa hazukashigariya na node, hitomae de hanasenai.|たがり~さ
 弟は寂し___屋で、一人で寝られない。|がり|Adik gampang kesepian, tidak bisa tidur sendirian.|akhiran "-がり屋" (mudah merasa ...)|Otōto wa sabishigariya de, hitori de nerarenai.|たがり~さ
 #68 そうだ [2]
-空が暗くなってきて、雨が降り___。|そうだ~そうです|Langit mulai gelap, kelihatannya akan hujan.|dugaan dari penampilan "kelihatannya"|Sora ga kuraku natte kite, ame ga furisō da.|らしい~ようだ~みたいだ
 このケーキはおいし___。|そうだ~そうです|Kue ini kelihatannya enak.|dugaan dari penampilan "kelihatannya"|Kono kēki wa oishisō da.|らしい~ようだ~みたいだ
+山田さんは、今日はとても眠___です。|そう|Yamada tampak sangat mengantuk hari ini.|dugaan dari penampilan "tampaknya"|Yamada-san wa, kyō wa totemo nemusō desu.|らしい~ようだ~みたい
 #69 そうに / そうな
 彼女は幸せ___笑っている。|そうに|Dia tertawa dengan tampak bahagia.|adverbial "tampak ..."|Kanojo wa shiawase sō ni waratte iru.|ように~みたいに
 彼は眠___顔をしている。|そうな|Wajahnya tampak mengantuk.|"tampak ..." + kata benda|Kare wa nemusō na kao o shite iru.|ような~みたいな
 #70 みたいだ
-こんなに綺麗な景色、まるで夢___。|みたいだ~みたいです|Pemandangan seindah ini, bagaikan mimpi.|perumpamaan / dugaan|Konna ni kirei na keshiki, marude yume mitai da.|らしい~そうだ
 熱がある___。|みたいだ~みたいです~ようだ~ようです~らしい~らしいです|Sepertinya saya demam.|dugaan "sepertinya"|Netsu ga aru mitai da.
+電気がついているから、誰かいる___。|みたいだ~みたいです~ようだ~ようです~らしい~らしいです|Lampunya menyala, jadi sepertinya ada orang.|dugaan "sepertinya"|Denki ga tsuite iru kara, dareka iru mitai da.|
 #71 みたいな
 私は将来、彼___立派な人になりたい。|みたいな|Di masa depan saya ingin jadi orang hebat seperti dia.|"seperti ..." + kata benda|Watashi wa shōrai, kare mitai na rippa na hito ni naritai.|みたいに~ような
 東京___大きい町に住みたいです。|みたいな|Saya ingin tinggal di kota besar seperti Tokyo.|"seperti ..." + kata benda|Tōkyō mitai na ōkii machi ni sumitai desu.|みたいに~ような
@@ -232,7 +232,7 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 友達から、田中さんが引っ越した___。|と聞いた~と聞きました|Saya dengar dari teman bahwa Tanaka-san pindah rumah.|"saya dengar bahwa"|Tomodachi kara, Tanaka-san ga hikkoshita to kiita.|と思った
 #77 って
 田中さん___誰のこと？|って~は|Tanaka-san itu siapa sih?|"yang namanya ... itu" (lisan)|Tanaka-san tte dare no koto?
-明日は雨だ___聞いたよ。|って~と|Saya dengar katanya besok hujan.|mengutip (lisan)|Ashita wa ame da tte kiita yo.|は
+京都___、どんなところですか。|って~は|Kyoto itu tempat seperti apa?|"yang namanya ... itu" (lisan)|Kyōto tte, donna tokoro desu ka.|が
 #78 はずだ
 彼は時間を守る人だから、今日も来る___。|はずだ~はずです|Dia orang yang tepat waktu, jadi hari ini pasti datang.|dugaan kuat berdasar alasan|Kare wa jikan o mamoru hito dakara, kyō mo kuru hazu da.|かもしれない~つもり
 この道を行けば、駅に着く___。|はずだ~はずです|Kalau lewat jalan ini, seharusnya sampai stasiun.|dugaan kuat berdasar alasan|Kono michi o ikeba, eki ni tsuku hazu da.|かもしれない~つもり
@@ -258,8 +258,8 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 おばあさんが聞き取れるように、テレビの音を大き___する。|く|Supaya nenek bisa mendengar, suara TV dibesarkan.|sifat-い → く + する|Obāsan ga kikitoreru yō ni, terebi no oto o ōkiku suru.|に~で
 部屋が暑いので、エアコンを強___しました。|く|Karena ruangan panas, saya menguatkan AC.|sifat-い → く + する|Heya ga atsui node, eakon o tsuyoku shimashita.|に~で
 #86 にする
-掃除をして、部屋を綺麗___する。|に|Saya bersih-bersih agar kamar jadi rapi.|sifat-な / benda → に + する|Sōji o shite, heya o kirei ni suru.|く~で
-先生は教室を静か___しました。|に|Guru membuat kelas jadi tenang.|sifat-な / benda → に + する|Sensei wa kyōshitsu o shizuka ni shimashita.|く~で
+私はコーヒー___します。|に|Saya pilih kopi.|memilih: benda + にする|Watashi wa kōhī ni shimasu.|を~で
+昼ご飯はラーメン___しよう。|に|Makan siang kita pilih ramen saja.|memilih: benda + にする|Hirugohan wa rāmen ni shiyō.|を~で
 #87 間
 夏休みの___、ずっと北海道を旅行していました。|間~あいだ|Selama liburan musim panas, saya terus bepergian di Hokkaido.|"selama"|Natsuyasumi no aida, zutto Hokkaidō o ryokō shite imashita.|間に~うちに
 母が料理をしている___、私は宿題をしました。|間~あいだ|Selama ibu memasak, saya mengerjakan PR.|"selama"|Haha ga ryōri o shite iru aida, watashi wa shukudai o shimashita.|間に~うちに
@@ -283,7 +283,7 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 これから昼ご飯を食べる___です。|ところ|Saya akan segera makan siang.|"tepat akan ..."|Korekara hirugohan o taberu tokoro desu.|ばかり~まま
 #94 たところ
 今、家に帰った___です。|ところ~ばかり|Saya baru saja sampai di rumah.|"baru saja / begitu ..."|Ima, ie ni kaetta tokoro desu.|まま
-電話をかけた___、田中さんは出かけていた。|ところ|Begitu saya menelepon, ternyata Tanaka-san sedang pergi.|"begitu ... ternyata ..."|Denwa o kaketa tokoro, Tanaka-san wa dekakete ita.|ばかり~まま
+バスは今、出た___です。|ところ|Busnya baru saja berangkat.|"baru saja / begitu ..."|Basu wa ima, deta tokoro desu.|まま
 #95 ているところ
 今、宿題をし___ところです。|ている|Sekarang saya sedang mengerjakan PR.|"tepat sedang ..."|Ima, shukudai o shite iru tokoro desu.|た~る
 いま、ご飯を食べている___です。|ところ|Sekarang saya sedang makan.|"tepat sedang ..."|Ima, gohan o tabete iru tokoro desu.|ばかり~まま
@@ -295,7 +295,7 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 このナイフはパンを切る___便利です。|のに|Pisau ini praktis untuk memotong roti.|"untuk / dalam hal ..." (kata kerja kamus)|Kono naifu wa pan o kiru noni benri desu.|ために~ので
 #98 ても
 明日は雨が降っ___行きます。|ても|Besok meski hujan, saya tetap pergi.|"meskipun"|Ashita wa ame ga futte mo ikimasu.|たら~ば~と
-いくら食べ___、太りません。|ても|Seberapa pun makan, saya tidak gemuk.|"meskipun"|Ikura tabete mo, futorimasen.|たら~ば~と
+風が強く___、毎朝走ります。|ても|Meskipun angin kencang, setiap pagi saya berlari.|"meskipun"|Kaze ga tsuyokute mo, maiasa hashirimasu.|たら~ば~と
 #99 でも
 暇ですね、コーヒー___飲みませんか。|でも|Menganggur ya, mau minum kopi atau semacamnya?|contoh "atau semacamnya"|Hima desu ne, kōhī demo nomimasen ka.|を~も~は~が
 疲れたなら、お茶___飲んで休みましょう。|でも|Kalau lelah, mari minum teh atau semacamnya dan istirahat.|contoh "atau semacamnya"|Tsukareta nara, ocha demo nonde yasumimashō.|を~も~は~が
@@ -322,7 +322,7 @@ ___また会いましょう。|ぜひ|Mari bertemu lagi, ya.|harapan kuat "sungg
 家を出てから、財布を忘れたこと___気がついた。|に|Setelah keluar rumah, baru sadar dompet tertinggal.|"menyadari ..."|Ie o dete kara, saifu o wasureta koto ni ki ga tsuita.|を~が~は
 #107 受身形
 私は先生に褒め___。|られた~られました|Saya dipuji oleh guru.|pasif "dipuji / di-"|Watashi wa sensei ni homerareta.|させた~てもらった
-電車の中で足を踏ま___。|れた~れました|Di dalam kereta kaki saya terinjak.|pasif "di-"|Densha no naka de ashi o fumareta.|せた~られた
+友達に誘わ___、映画を見に行きました。|れて|Saya diajak teman lalu pergi menonton film.|pasif "di-"|Tomodachi ni sasowarete, eiga o mi ni ikimashita.|せて~られて
 #108 られる
 私は少し日本語が話___。|せる|Saya bisa sedikit berbicara bahasa Jepang.|bentuk potensial "bisa"|Watashi wa sukoshi Nihongo ga hanaseru.|される~せられる
 朝は六時に起き___。|られる|Pagi hari saya bisa bangun jam enam.|bentuk potensial "bisa"|Asa wa rokuji ni okirareru.|される~せる
@@ -395,3 +395,93 @@ ___先生、説明がとても分かりやすい。|さすが|Memang guru ya, pe
 #131 お～ください
 どうぞ、こちらにお座り___。|ください|Silakan duduk di sini.|permintaan sopan: お + V-masu + ください|Dōzo, kochira ni osuwari kudasai.|ませ~なさい~になる
 こちらでしばらくお待ち___。|ください|Silakan menunggu sebentar di sini.|permintaan sopan: お + V-masu + ください|Kochira de shibaraku omachi kudasai.|ませ~なさい~になる
+#132 にする（membuat jadi）
+掃除をして、部屋を綺麗___する。|に|Saya bersih-bersih agar kamar jadi rapi.|sifat-な / benda → に + する|Sōji o shite, heya o kirei ni suru.|く~で
+先生は教室を静か___しました。|に|Guru membuat kelas jadi tenang.|sifat-な / benda → に + する|Sensei wa kyōshitsu o shizuka ni shimashita.|く~で
+#133 にする（memperlakukan）
+友達を大切___します。|に|Saya menghargai teman-teman saya.|menghargai: 大切／親切 + にする|Tomodachi o taisetsu ni shimasu.|を~で
+新しい学生には親切___してあげてください。|に|Tolong bersikap baik kepada murid baru.|menghargai: 大切／親切 + にする|Atarashii gakusei ni wa shinsetsu ni shite agete kudasai.|を~で
+#134 でも（bahkan）
+子供___、この問題は分かります。|でも|Anak kecil pun bisa memahami soal ini.|"bahkan ... pun"|Kodomo demo, kono mondai wa wakarimasu.|ても~まで
+冬___、北海道の人は冷たいビールを飲む。|でも|Bahkan di musim dingin, orang Hokkaido minum bir dingin.|"bahkan ... pun"|Fuyu demo, Hokkaidō no hito wa tsumetai bīru o nomu.|ても~まで
+#135 でも（kata tanya + pun）
+この仕事は、誰___できます。|でも|Siapa pun bisa melakukan pekerjaan ini.|kata tanya + でも = "... pun"|Kono shigoto wa, dare demo dekimasu.|ても~まで
+いつ___、遊びに来てください。|でも|Silakan datang main kapan pun.|kata tanya + でも = "... pun"|Itsu demo, asobi ni kite kudasai.|ても~まで
+#136 て / で（urutan）
+朝起き___、顔を洗います。|て|Saya bangun pagi, lalu mencuci muka.|urutan: V-て + tindakan berikutnya|Asa okite, kao o araimasu.|たら~と~で
+駅へ行っ___、友達に会いました。|て|Saya pergi ke stasiun, lalu bertemu teman.|urutan: V-て + tindakan berikutnya|Eki e itte, tomodachi ni aimashita.|たら~と~で
+#137 て / で（penghubung sifat）
+この部屋は広___、明るいです。|くて|Kamar ini luas dan terang.|dua sifat: sifat-い → くて|Kono heya wa hirokute, akarui desu.|で
+町は静か___、とても便利です。|で|Kota ini tenang dan sangat praktis.|dua sifat: sifat-な → で|Machi wa shizuka de, totemo benri desu.|くて~に
+#138 と（begitu / penemuan）
+ドアを開ける___、猫が入ってきた。|と|Begitu pintu dibuka, kucing masuk.|"begitu ... ternyata" (lampau)|Doa o akeru to, neko ga haitte kita.|たら~ば~なら
+家に着く___、雨が降り出しました。|と|Begitu tiba di rumah, hujan mulai turun.|"begitu ... ternyata" (lampau)|Ie ni tsuku to, ame ga furidashimashita.|たら~ば~なら
+#139 たら（setelah）
+駅に着い___、電話してください。|たら|Setelah sampai di stasiun, tolong telepon.|"setelah / begitu sudah"|Eki ni tsuitara, denwa shite kudasai.|と~ば~なら
+宿題が終わっ___、遊びに行きます。|たら|Setelah PR selesai, saya pergi bermain.|"setelah / begitu sudah"|Shukudai ga owattara, asobi ni ikimasu.|と~ば~なら
+#140 なら（menanggapi lawan bicara）
+京都へ行く___、春がいいですよ。|なら|Kalau mau ke Kyoto, musim semi bagus lho.|"kalau memang mau" (menanggapi)|Kyōto e iku nara, haru ga ii desu yo.|と~たら~ば
+眠い___、早く寝たほうがいいですよ。|なら|Kalau kamu memang mengantuk, sebaiknya tidur lebih awal.|"kalau memang" (menanggapi)|Nemui nara, hayaku neta hō ga ii desu yo.|と~たら~ば
+#141 頃 / ごろ（masa）
+子供の___、よく川で遊びました。|頃~ころ|Waktu kecil, saya sering bermain di sungai.|masa "waktu kecil / muda"|Kodomo no koro, yoku kawa de asobimashita.|ごろ~くらい
+学生の___は、毎日バスで学校へ行きました。|頃~ころ|Waktu masih pelajar, saya naik bus ke sekolah setiap hari.|masa "waktu kecil / muda"|Gakusei no koro wa, mainichi basu de gakkō e ikimashita.|ごろ~くらい
+#142 ていく（terus berubah）
+これからもっと寒くなっ___。|ていく~ていきます|Mulai sekarang akan semakin dingin.|perubahan yang berlanjut ke depan|Korekara motto samuku natte iku.|てきた~てくる
+町はだんだん変わっ___。|ていく~ていきます|Kota terus berubah sedikit demi sedikit.|perubahan yang berlanjut ke depan|Machi wa dandan kawatte iku.|てきた~てくる
+#143 てくる（datang / pergi lalu kembali）
+コンビニでお茶を買っ___。|てくる~てきます|Saya belikan teh dulu di minimarket (lalu kembali).|pergi melakukan lalu kembali|Konbini de ocha o katte kuru.|ていく~ていきます
+先生が教室に入っ___。|てきた~てきました|Guru datang masuk ke kelas.|bergerak mendekat ke pembicara|Sensei ga kyōshitsu ni haitte kita.|ていった~ていく
+#144 やすい（mudah terjadi）
+このコップは割れ___です。|やすい|Gelas ini mudah pecah.|"mudah (terjadi)"|Kono koppu wa wareyasui desu.|にくい~づらい
+私は風邪をひき___ので、気をつけています。|やすい|Karena saya mudah masuk angin, saya berhati-hati.|"mudah (terjadi)"|Watashi wa kaze o hikiyasui no de, ki o tsukete imasu.|にくい~づらい
+#145 にくい（tidak mudah terjadi）
+この服は汚れ___ので、白でも安心です。|にくい|Baju ini tidak mudah kotor, jadi walau putih tetap tenang.|"tidak mudah (terjadi)"|Kono fuku wa yogorenikui no de, shiro demo anshin desu.|やすい~づらい
+このスマホは落としても、こわれ___です。|にくい|Ponsel ini tidak mudah rusak walau jatuh.|"tidak mudah (terjadi)"|Kono sumaho wa otoshite mo, kowarenikui desu.|やすい~づらい
+#146 ようになる（jadi / mulai kebiasaan）
+最近、毎朝、新聞を読む___なりました。|ように|Belakangan ini saya jadi membaca koran tiap pagi.|perubahan kebiasaan "jadi / mulai"|Saikin, maiasa, shinbun o yomu yō ni narimashita.|ことに
+犬を飼ってから、毎日散歩する___なった。|ように|Sejak memelihara anjing, saya jadi berjalan-jalan tiap hari.|perubahan kebiasaan "jadi / mulai"|Inu o katte kara, mainichi sanpo suru yō ni natta.|ことに
+#147 させる（membiarkan）
+どうぞ、私に払わ___ください。|せて|Silakan, biarkan saya yang membayar.|"biarkan / izinkan"|Dōzo, watashi ni harawasete kudasai.|させて~られて
+母は私に好きな服を買わ___くれました。|せて|Ibu membiarkan saya membeli baju yang saya suka.|"membiarkan"|Haha wa watashi ni suki na fuku o kawasete kuremashita.|させて~られて
+#148 させる（membuat perasaan / keadaan）
+長い時間、友達を待た___、すみませんでした。|せて|Maaf telah membuat teman menunggu lama.|"membuat (perasaan / keadaan)"|Nagai jikan, tomodachi o matasete, sumimasen deshita.|させて~られて
+その話は、母を喜ば___ました。|せ|Cerita itu membuat ibu senang.|"membuat (perasaan / keadaan)"|Sono hanashi wa, haha o yorokobasemashita.|させ~られ
+#149 たところ（setelah … ternyata）
+電話をかけた___、田中さんは出かけていた。|ところ|Begitu saya menelepon, ternyata Tanaka-san sedang pergi.|"begitu ... ternyata ..."|Denwa o kaketa tokoro, Tanaka-san wa dekakete ita.|ばかり~まま
+店に行った___、もう閉まっていた。|ところ|Ketika saya pergi ke toko, ternyata sudah tutup.|"begitu ... ternyata ..."|Mise ni itta tokoro, mō shimatte ita.|ばかり~まま
+#150 みたいだ（perumpamaan）
+こんなに綺麗な景色、まるで夢___。|みたいだ~みたいです|Pemandangan seindah ini, bagaikan mimpi.|perumpamaan / dugaan|Konna ni kirei na keshiki, marude yume mitai da.|らしい~そうだ
+この犬は、まるで人間___。|みたいだ~みたいです|Anjing ini bagaikan manusia.|perumpamaan "seperti"|Kono inu wa, marude ningen mitai da.|らしい~そうだ
+#151 ても（kata tanya）
+いくら食べ___、太りません。|ても|Seberapa pun makan, saya tidak gemuk.|"meskipun"|Ikura tabete mo, futorimasen.|たら~ば~と
+何を言っ___、彼は聞きません。|ても|Apa pun yang saya katakan, dia tidak mau mendengar.|kata tanya + ても "apa pun"|Nani o itte mo, kare wa kikimasen.|たら~ば~と
+#152 そうだ（hampir / akan）
+空が暗くなってきて、雨が降り___。|そうだ~そうです|Langit mulai gelap, kelihatannya akan hujan.|dugaan dari penampilan "kelihatannya"|Sora ga kuraku natte kite, ame ga furisō da.|らしい~ようだ~みたいだ
+コップが倒れ___だ。|そう|Gelasnya hampir terjatuh.|hampir terjadi: V-ます + そうだ|Koppu ga taoresō da.|らしい~ようだ~みたいだ
+#153 って（kutipan）
+明日は雨だ___聞いたよ。|って~と|Saya dengar katanya besok hujan.|mengutip (lisan)|Ashita wa ame da tte kiita yo.|は
+先生が、明日は試験があるっ___言っていました。|て|Guru bilang besok ada ujian.|mengutip (lisan)|Sensei ga, ashita wa shiken ga aru tte itte imashita.|と~は
+#154 のではないか（jangan-jangan）
+彼は、病気な___ではないかと思います。|の|Saya kira jangan-jangan dia sakit.|dugaan "jangan-jangan"|Kare wa, byōki na no de wa nai ka to omoimasu.|こと~ん
+道を間違えた___ではないかと、不安になった。|の|Saya cemas jangan-jangan salah jalan.|dugaan "jangan-jangan"|Michi o machigaeta no de wa nai ka to, fuan ni natta.|こと~ん
+#155 ことになっている（ketetapan）
+この部屋では、たばこを吸わない___になっています。|こと|Di ruangan ini sudah ditetapkan tidak boleh merokok.|aturan / ketetapan: ことになっている|Kono heya de wa, tabako o suwanai koto ni natte imasu.|の~もの
+学校では、生徒は制服を着る___になっています。|こと|Di sekolah, murid wajib memakai seragam.|aturan / ketetapan: ことになっている|Gakkō de wa, seito wa seifuku o kiru koto ni natte imasu.|の~もの
+#156 ことがある（kadang-kadang）
+時間がない時、朝ご飯を食べない___がある。|こと|Kalau tidak ada waktu, kadang saya tidak sarapan.|"kadang-kadang"|Jikan ga nai toki, asagohan o tabenai koto ga aru.|の~もの
+夜、眠れない___があります。|こと|Pada malam hari, kadang saya tidak bisa tidur.|"kadang-kadang"|Yoru, nemurenai koto ga arimasu.|の~もの
+#157 いらっしゃる（datang / pergi）
+先生がこちらへ___ました。|いらっしゃい|Guru telah datang ke sini.|hormat untuk 来る / 行く|Sensei ga kochira e irasshaimashita.|来~行き~まいり
+どうぞ、こちらへ___ください。|いらっしゃって|Silakan datang ke sini.|hormat untuk 来る / 行く|Dōzo, kochira e irasshatte kudasai.|来て~いたして
+#158 でいらっしゃる（keadaan）
+田中先生は、お医者様___いらっしゃいます。|で|Pak Tanaka adalah seorang dokter.|hormat untuk です: Benda + でいらっしゃる|Tanaka-sensei wa, oishasama de irasshaimasu.|に~を
+社長は、いつもお元気___いらっしゃいます。|で|Direktur selalu sehat.|hormat untuk です: Adj-な + でいらっしゃる|Shachō wa, itsumo ogenki de irasshaimasu.|に~を
+#159 てしまう（selesai tuntas）
+宿題を全部し___。|てしまった~てしまいました~ちゃった|Saya sudah menyelesaikan semua PR sampai tuntas.|tuntas / habis|Shukudai o zenbu shite shimatta.|てみた~ておいた
+この本は、一日で全部読ん___。|でしまった~でしまいました~じゃった|Buku ini saya baca sampai habis dalam sehari.|tuntas / habis|Kono hon wa, ichinichi de zenbu yonde shimatta.|てみた~ておいた
+#160 受身形（pasif merugikan）
+電車の中で足を踏ま___。|れた~れました|Di dalam kereta kaki saya terinjak.|pasif "di-"|Densha no naka de ashi o fumareta.|せた~られた
+雨に降ら___、びしょぬれになりました。|れて|Saya kehujanan sampai basah kuyup.|pasif merugikan|Ame ni furarete, bishonure ni narimashita.|せて~られて
+#161 受身形（tanpa pelaku）
+この橋は、百年前に作ら___。|れた~れました|Jembatan ini dibuat seratus tahun lalu.|pasif tanpa pelaku|Kono hashi wa, hyakunen mae ni tsukurareta.|せた~られた
+毎年、夏に花火大会が開か___。|れます|Setiap tahun, festival kembang api diadakan pada musim panas.|pasif tanpa pelaku|Maitoshi, natsu ni hanabi taikai ga hirakaremasu.|せます~られます

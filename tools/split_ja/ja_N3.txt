@@ -1,0 +1,1091 @@
+// Spesifikasi pecah-makna kartu grammar ja N3 (format: lihat tools/split_ja.py). Tambahkan blok baru DI AKHIR berkas ini.
+#64 によって
+== によって（tergantung） | Tergantung / Berbeda menurut | K. Benda + によって + (berbeda / berubah)
+catatan: Menunjukkan bahwa keadaan atau hasil berbeda atau berubah menurut N (人によって, 場合によって).
+catatan: Biasanya diikuti 違う / 変わる / さまざまだ.
+catatan: Bedakan dari によって (pelaku pasif), (penyebab), dan (sarana).
+@ 1 2 3 4 5 6 9 10 12 14 15
+日によって、帰る時間が違います。 | Jam pulang saya berbeda tergantung harinya. | によって | tergantung
+学校によって、ルールが少しずつ違う。 | Aturannya sedikit berbeda tergantung sekolahnya. | によって | tergantung
+使う材料によって、料理の味が変わります。 | Rasa masakan berubah tergantung bahan yang dipakai. | によって | tergantung
+選ぶ方法によって、結果が変わってくることもある。 | Hasilnya bisa saja berubah tergantung cara memilihnya. | によって | tergantung
+== によって（pelaku pasif） | Oleh (pelaku) | K. Benda (pelaku) + によって + V-pasif
+catatan: Menandai pelaku dalam kalimat pasif, terutama untuk karya, penemuan, pembangunan, atau keputusan.
+catatan: Pelaku pasif biasa memakai に, tetapi untuk hal yang diciptakan atau ditemukan dipakai によって.
+catatan: Pola: N によって V-れる／V-られる.
+@ 7 8 11
+この歌は、彼によって作られた。 | Lagu ini diciptakan olehnya. | によって | oleh
+新しい星が、学生によって発見された。 | Bintang baru ditemukan oleh seorang mahasiswa. | によって | oleh
+その法律は、国会によって決められた。 | Undang-undang itu ditetapkan oleh parlemen. | によって | oleh
+この寺は、約千年前に僧によって建てられた。 | Kuil ini dibangun oleh seorang biksu sekitar seribu tahun lalu. | によって | oleh
+新しい薬が、日本の研究者によって開発された。 | Obat baru dikembangkan oleh para peneliti Jepang. | によって | oleh
+「坊っちゃん」は、夏目漱石によって書かれた小説です。 | "Botchan" adalah novel yang ditulis oleh Natsume Soseki. | によって | oleh
+この問題は、委員会によって慎重に検討された。 | Masalah ini dikaji dengan hati-hati oleh komite. | によって | oleh
+大阪城は、豊臣秀吉によって建てられました。 | Kastil Osaka dibangun oleh Toyotomi Hideyoshi. | によって | oleh
+会議の資料は、すべて秘書によって準備されました。 | Semua materi rapat disiapkan oleh sekretaris. | によって | oleh
+この映画は、世界中の多くの人々によって愛されている。 | Film ini dicintai oleh banyak orang di seluruh dunia. | によって | oleh
+この公園は、ボランティアの人たちによってきれいに掃除されている。 | Taman ini dibersihkan dengan rapi oleh para relawan. | によって | oleh
+事故の原因は、専門家によって詳しく調べられている。 | Penyebab kecelakaan sedang diselidiki secara rinci oleh para ahli. | によって | oleh
+== によって（penyebab） | Karena / Akibat | K. Benda (kejadian) + によって + akibat
+catatan: Menyatakan sebab atau akibat dari kejadian (bencana, kecelakaan, perubahan), biasanya tentang hal objektif.
+catatan: Nuansa formal dan netral, sering dipakai di berita; akibatnya tidak berupa kehendak pembicara.
+catatan: Padanan: «akibat», «karena», «disebabkan oleh».
+地震によって、電車が止まった。 | Kereta berhenti akibat gempa. | によって | akibat
+大雨によって、川があふれた。 | Sungai meluap akibat hujan deras. | によって | akibat
+事故によって、道が通れなくなった。 | Jalan tidak bisa dilewati akibat kecelakaan. | によって | akibat
+雪によって、飛行機の出発が遅れた。 | Keberangkatan pesawat tertunda akibat salju. | によって | akibat
+台風によって、多くの家が被害を受けた。 | Banyak rumah mengalami kerusakan akibat topan. | によって | akibat
+病気によって、仕事を続けられなくなった。 | Dia tidak bisa melanjutkan pekerjaan karena sakit. | によって | karena
+不注意によって、大きなミスが起きた。 | Kesalahan besar terjadi akibat kecerobohan. | によって | akibat
+火事によって、古い建物が焼けてしまった。 | Bangunan tua terbakar habis akibat kebakaran. | によって | akibat
+長い雨によって、野菜の値段が上がった。 | Harga sayur naik akibat hujan yang berkepanjangan. | によって | akibat
+不景気によって、仕事を失う人が増えている。 | Semakin banyak orang kehilangan pekerjaan akibat resesi. | によって | akibat
+機械の故障によって、工場の生産が止まった。 | Produksi pabrik berhenti akibat mesin rusak. | によって | akibat
+ウイルスによって、世界中の人々の生活が変わった。 | Kehidupan orang di seluruh dunia berubah akibat virus. | によって | akibat
+強い風によって、看板が落ちて、けが人が出た。 | Papan reklame jatuh akibat angin kencang dan ada korban luka. | によって | akibat
+インターネットの発達によって、生活はとても便利になった。 | Kehidupan menjadi sangat nyaman karena perkembangan internet. | によって | karena
+彼の不用意な発言によって、会議の雰囲気が悪くなった。 | Suasana rapat memburuk akibat ucapannya yang ceroboh. | によって | akibat
+== によって（sarana） | Dengan / Melalui (cara) | K. Benda (cara / sarana) + によって
+catatan: Menyatakan cara, sarana, atau metode untuk mencapai sesuatu.
+catatan: Lebih formal daripada で; cocok untuk tulisan, pidato, dan berita.
+catatan: Padanan: «melalui», «dengan cara», «lewat».
+@ 13
+話し合いによって、問題を解決した。 | Kami menyelesaikan masalah melalui diskusi. | によって | melalui
+投票によって、代表を決める。 | Perwakilan ditentukan melalui pemungutan suara. | によって | melalui
+練習によって、技術は上達する。 | Keterampilan meningkat melalui latihan. | によって | melalui
+試験によって、クラスが決められる。 | Kelas ditentukan melalui ujian. | によって | melalui
+手術によって、病気が治った。 | Penyakitnya sembuh melalui operasi. | によって | melalui
+読書によって、知識を広げることができる。 | Kita bisa memperluas pengetahuan melalui membaca. | によって | melalui
+アンケートによって、お客さんの意見を集めた。 | Kami mengumpulkan pendapat pelanggan melalui angket. | によって | melalui
+実験によって、その説が正しいことがわかった。 | Melalui eksperimen, diketahui bahwa teori itu benar. | によって | Melalui
+毎日の運動によって、体力をつけることができた。 | Saya berhasil membangun stamina melalui olahraga setiap hari. | によって | melalui
+国際交流によって、お互いの文化を理解し合える。 | Kita bisa saling memahami budaya melalui pertukaran internasional. | によって | melalui
+地道な調査によって、ようやく犯人が見つかった。 | Pelakunya akhirnya ditemukan melalui penyelidikan yang tekun. | によって | melalui
+新しい技術によって、少ない時間で作業ができるようになった。 | Dengan teknologi baru, pekerjaan menjadi bisa dikerjakan dalam waktu singkat. | によって | Dengan
+話し方の工夫によって、相手に気持ちがよく伝わる。 | Dengan memperhatikan cara bicara, perasaan tersampaikan dengan baik kepada lawan bicara. | によって | Dengan memperhatikan
+長い年月をかけた研究によって、新しい治療法が生まれた。 | Metode pengobatan baru lahir melalui penelitian bertahun-tahun. | によって | melalui
+#100 ために
+== ために（tujuan） | Demi / Untuk (tujuan) | V-Kamus / K. Benda の + ために
+catatan: Menyatakan tujuan: bagian depan adalah hal yang ingin dicapai atau penerima manfaat.
+catatan: Kata kerja di depan berupa bentuk kehendak (V-Kamus) dan subjek kedua klausa sama.
+catatan: Bedakan dari ために (sebab) yang memakai V-ta atau N の untuk menyatakan sebab.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== ために（sebab） | Karena (akibat) | V-ta / K. Benda の / Sifat + ために
+catatan: Menyatakan sebab objektif yang menghasilkan akibat; akibat berupa kenyataan, bukan kehendak.
+catatan: Lebih tertulis dan formal daripada ので / から.
+catatan: Di depannya bentuk lampau atau N の; bentuk kehendak (V-Kamus) berarti tujuan.
+大雨のために、試合は中止になった。 | Karena hujan deras, pertandingan dibatalkan. | ために | Karena
+事故のために、電車が遅れた。 | Kereta terlambat karena kecelakaan. | ために | karena
+雪のために、バスが止まっています。 | Bus berhenti beroperasi karena salju. | ために | karena
+風邪のために、会社を休みました。 | Saya tidak masuk kantor karena flu. | ために | karena
+台風のために、飛行機が飛ばなかった。 | Pesawat tidak terbang karena topan. | ために | karena
+工事のために、この道は通れません。 | Jalan ini tidak bisa dilewati karena ada pekerjaan konstruksi. | ために | karena
+病気のために、旅行をあきらめました。 | Saya melepas rencana bepergian karena sakit. | ために | karena
+寝坊したために、授業に遅れてしまった。 | Saya terlambat ke kelas karena bangun kesiangan. | ために | karena
+雨が降ったために、運動会は延期された。 | Pesta olahraga ditunda karena hujan turun. | ために | karena
+彼は足をけがしたために、試合に出られなかった。 | Dia tidak bisa ikut pertandingan karena kakinya cedera. | ために | karena
+道が混んでいたために、約束の時間に間に合わなかった。 | Saya tidak sempat tiba pada waktu janji karena jalanan macet. | ために | karena
+電車が止まったために、会議の開始が三十分遅れた。 | Rapat dimulai terlambat tiga puluh menit karena kereta berhenti. | ために | karena
+去年は雨が少なかったために、お米の値段が上がった。 | Harga beras naik karena tahun lalu hujan sedikit. | ために | karena
+急に熱が出たために、予定していた旅行に行けなくなってしまった。 | Karena tiba-tiba demam, saya tidak jadi pergi bepergian sesuai rencana. | ために | Karena
+駅の前で大きな事故があったために、バスが一時間も動かなかった。 | Karena ada kecelakaan besar di depan stasiun, bus tidak bergerak selama satu jam. | ために | Karena
+#177 ように
+== ように（tujuan） | Supaya / Agar | V-Kamus / V-Nai / V-Potensial + ように
+catatan: Menyatakan tujuan atau keadaan yang ingin dicapai; subjek kedua klausa boleh berbeda.
+catatan: Sering dengan kata kerja potensial atau bentuk negatif (聞こえるように, 忘れないように).
+catatan: Kata kerja kehendak langsung biasanya memakai ために.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== ように（permintaan・perintah tak langsung） | Agar (menyuruh / meminta) | V-Kamus / V-Nai + ように + 言う / 頼む / 注意する
+catatan: Menyampaikan isi suruhan, permintaan, atau peringatan secara tidak langsung (dikutip).
+catatan: Kata kerja penutup: 言う, 頼む, 注意する, 伝える, 命じる, お願いする.
+catatan: Dalam pidato langsung berupa perintah V-te kudasai / V-nai de kudasai.
+早く寝るように、母に言われた。 | Ibu menyuruh saya agar tidur lebih awal. | ように | agar
+毎日薬を飲むように、医者に言われた。 | Dokter menyuruh saya agar minum obat setiap hari. | ように | agar
+静かにするように、先生が注意した。 | Guru menegur agar kami tenang. | ように | agar
+部屋を片づけるように、母に言われた。 | Ibu menyuruh saya agar merapikan kamar. | ように | agar
+田中さんに、あとで電話するように伝えてください。 | Tolong sampaikan kepada Tanaka agar menelepon nanti. | ように | agar
+先生は、宿題を忘れないように言いました。 | Guru berkata agar kami tidak lupa PR. | ように | agar
+遅れないように、部長に注意された。 | Saya diperingatkan oleh kepala bagian agar tidak terlambat. | ように | agar
+医者に、お酒を飲みすぎないように言われています。 | Saya dipesan dokter agar tidak minum alkohol berlebihan. | ように | agar
+彼に、明日の会議に出席するようにお願いした。 | Saya meminta dia agar menghadiri rapat besok. | ように | agar
+部下には、毎朝あいさつをするように教えている。 | Saya mengajari bawahan agar menyapa setiap pagi. | ように | agar
+運転中は、携帯電話を使わないように注意されました。 | Saya diperingatkan agar tidak memakai ponsel saat menyetir. | ように | agar
+親は子どもに、知らない人についていかないように言っている。 | Orang tua berpesan kepada anak agar tidak ikut orang tak dikenal. | ように | agar
+明日は九時までに来るように、課長から連絡があった。 | Ada kabar dari kepala seksi agar datang paling lambat jam sembilan besok. | ように | agar
+授業中は、ほかの人の迷惑にならないようにと、先生によく言われる。 | Saya sering diingatkan guru agar tidak mengganggu orang lain saat pelajaran. | ように | agar
+患者さんには、薬の時間を守るように、看護師がていねいに説明した。 | Perawat menjelaskan dengan teliti kepada pasien agar menaati jam minum obat. | ように | agar
+== ように（harapan・doa） | Semoga / Mudah-mudahan | V-Potensial / V-Nai + ように + 祈る / 願う
+catatan: Mengungkapkan harapan atau doa; sebagai kalimat berdiri sendiri berarti «semoga».
+catatan: Bentuk lengkap: 〜ようにと祈る／願う (berdoa/berharap agar...).
+catatan: Harapan dinyatakan dengan bentuk potensial atau V-masu + ますように.
+合格しますように。 | Semoga lulus. | ように | Semoga
+明日は晴れますように。 | Semoga besok cerah. | ように | Semoga
+早くよくなりますように。 | Semoga cepat sembuh. | ように | Semoga
+幸せになれますように。 | Semoga bisa berbahagia. | ように | Semoga
+彼女の夢がかないますように。 | Semoga mimpinya terwujud. | ように | Semoga
+お母さんの手術がうまくいきますように。 | Semoga operasi ibu berjalan lancar. | ように | Semoga
+無事に着きますように、と祈っています。 | Saya berdoa semoga kalian tiba dengan selamat. | ように | semoga
+試験に受かりますようにと、神社でお祈りした。 | Saya berdoa di kuil semoga lulus ujian. | ように | semoga
+家族がみんな元気でいられますように。 | Semoga seluruh keluarga selalu sehat. | ように | Semoga
+来年こそ、日本語がもっと上手になりますように。 | Semoga tahun depan bahasa Jepangku jadi lebih mahir. | ように | Semoga
+来年もいい年でありますようにと願っています。 | Saya berharap semoga tahun depan juga jadi tahun yang baik. | ように | semoga
+星に、病気の母が早くよくなるように願った。 | Aku berharap pada bintang agar ibuku yang sakit cepat sembuh. | ように | agar
+世界中に平和が訪れるように、みんなで祈った。 | Kami semua berdoa agar kedamaian datang ke seluruh dunia. | ように | agar
+新しい生活がうまくいくように、心から願っています。 | Saya sungguh berharap agar kehidupan barumu berjalan lancar. | ように | agar
+事故にあいませんようにと、毎日祈りながら家族を待っている。 | Sambil berdoa setiap hari semoga tidak terjadi kecelakaan, saya menunggu keluarga. | ように | semoga
+== ように（seperti） | Seperti / Sebagaimana | K. Benda の / V-Kamus / V-ta + ように
+catatan: Menyatakan perumpamaan atau cara yang sama: «seperti», «sebagaimana».
+catatan: Pola: N のように, V-ta ように, 言ったように, 知っているように.
+catatan: Bila diikuti ない atau kata benda dipakai bentuk ような + N.
+前にも言ったように、これは大切なことです。 | Seperti yang pernah saya katakan, ini hal penting. | ように | Seperti
+先生のように、日本語を上手に話したい。 | Saya ingin bisa bicara bahasa Jepang dengan fasih seperti guru. | ように | seperti
+鳥のように、空を飛んでみたい。 | Saya ingin mencoba terbang di langit seperti burung. | ように | seperti
+今日は夏のように暑い。 | Hari ini panas seperti musim panas. | ように | seperti
+次のように、名前と住所を書いてください。 | Tolong tulis nama dan alamat seperti berikut. | ように | seperti
+ご存じのように、来月から料金が変わります。 | Seperti yang Anda ketahui, mulai bulan depan tarif berubah. | ように | Seperti
+雪のように白い肌がうらやましい。 | Aku iri pada kulit yang seputih salju. | ように | seputih
+私のように、毎朝走ってみてはどうですか。 | Bagaimana kalau mencoba berlari tiap pagi seperti saya? | ように | seperti
+以前と同じように、これからもよろしくお願いします。 | Seperti sebelumnya, mohon kerja samanya juga ke depannya. | ように | Seperti
+例年のように、今年も桜がきれいに咲いた。 | Seperti tahun-tahun sebelumnya, tahun ini bunga sakura juga mekar indah. | ように | Seperti
+みんなが知っているように、彼女は料理の名人だ。 | Seperti yang diketahui semua orang, dia ahli memasak. | ように | Seperti
+彼は何もなかったように、笑って話しかけてきた。 | Dia menyapa sambil tertawa seolah tidak terjadi apa-apa. | ように | seolah
+説明書に書いてあるように、スイッチを順番に押してください。 | Tekan tombolnya berurutan seperti yang tertulis di buku petunjuk. | ように | seperti
+母が毎日そうしていたように、私も朝一番に窓を開けて空気を入れ替える。 | Seperti yang dilakukan ibu setiap hari, saya juga membuka jendela pertama-tama setiap pagi untuk mengganti udara. | ように | Seperti
+彼女は自分の子どものように、近所の子どもたちをかわいがっている。 | Dia menyayangi anak-anak tetangga seperti anaknya sendiri. | ように | seperti
+#123 ところで
+== ところで（ganti topik） | Ngomong-ngomong | ところで + Kalimat
+catatan: Kata sambung untuk mengalihkan pembicaraan ke topik baru.
+catatan: Sering diikuti pertanyaan; tidak dipakai untuk melanjutkan topik yang sama.
+catatan: Bedakan dari V-ta ところで (sekalipun) yang berada di tengah kalimat.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== ところで（sekalipun） | Sekalipun / Meski (percuma) | V-ta + ところで + ～ない / ～だろう
+catatan: V-ta + ところで: «sekalipun dilakukan, hasilnya tetap sia-sia atau tidak berarti».
+catatan: Klausa akhir berisi penilaian negatif: 無駄だ, 意味がない, 変わらない, 間に合わない.
+catatan: Bukan «ngomong-ngomong»; bentuk V-ta dan posisinya di tengah kalimat menjadi petunjuknya.
+今から走ったところで、間に合わない。 | Sekalipun lari sekarang, tidak akan sempat. | ところで | Sekalipun
+謝ったところで、彼は許してくれないだろう。 | Sekalipun minta maaf, dia mungkin tidak akan memaafkan. | ところで | Sekalipun
+今さら後悔したところで、もう遅い。 | Menyesal sekarang pun sudah terlambat. | ところで | Menyesal sekarang pun
+急いだところで、電車には乗れない。 | Sekalipun terburu-buru, kita tidak bisa naik kereta itu. | ところで | Sekalipun
+彼に聞いたところで、何も分からないよ。 | Sekalipun bertanya padanya, kamu tidak akan tahu apa-apa. | ところで | Sekalipun
+泣いたところで、問題は解決しない。 | Sekalipun menangis, masalah tidak akan selesai. | ところで | Sekalipun
+今からお願いしたところで、断られるだけだ。 | Sekalipun meminta sekarang, paling-paling hanya ditolak. | ところで | Sekalipun
+何度説明したところで、彼は理解しないだろう。 | Sekalipun dijelaskan berkali-kali, dia mungkin tidak akan mengerti. | ところで | Sekalipun
+悩んだところで、答えは出ないと思う。 | Sekalipun digalaukan, menurut saya jawabannya tidak akan ketemu. | ところで | Sekalipun
+今さら文句を言ったところで、何も変わらない。 | Sekalipun mengeluh sekarang, tidak ada yang berubah. | ところで | Sekalipun
+彼女を説得したところで、気持ちは変わらないでしょう。 | Sekalipun dibujuk, perasaannya mungkin tidak akan berubah. | ところで | Sekalipun
+今から勉強を始めたところで、試験には間に合わないよ。 | Sekalipun mulai belajar sekarang, tidak akan keburu untuk ujian. | ところで | Sekalipun
+高いお金を払ったところで、いい結果が出るとは限らない。 | Sekalipun membayar mahal, belum tentu hasilnya bagus. | ところで | Sekalipun
+先生にいくら頼んだところで、規則は変えてもらえない。 | Sekalipun memohon berapa kali pun kepada guru, aturan tidak akan diubah. | ところで | Sekalipun
+今ごろ駅に着いたところで、最終電車はもう出てしまっているだろう。 | Sekalipun tiba di stasiun jam segini, kereta terakhir pasti sudah berangkat. | ところで | Sekalipun
+#170 つい
+== つい（tanpa sengaja） | Tanpa sengaja / Terlanjur | つい + V (～てしまう)
+catatan: Melakukan sesuatu tanpa niat atau tak tertahan, biasanya diikuti ～てしまう.
+catatan: Nuansa sedikit menyesal; kebiasaan, godaan, atau kelalaian sesaat.
+catatan: Bedakan dari つい + kata waktu (baru saja: ついさっき, つい先日).
+@ 1 2 3 4 5 6 7 9 10 11 12 13 14 15
+だめだと分かっていながら、つい夜中にお菓子を食べてしまった。 | Padahal tahu tidak boleh, aku tanpa sadar makan camilan tengah malam. | つい | tanpa sadar
+== つい（baru saja） | Baru saja / Baru-baru ini | つい + kata waktu (さっき / 先日 / 最近 / 昨日)
+catatan: つい + kata waktu: «baru saja», «belum lama»; menekankan bahwa waktunya dekat sekali.
+catatan: Bentuk yang sering muncul: ついさっき, ついこの間, つい先日, つい最近, つい昨日.
+catatan: Sering memakai ～たばかり / ～たところ; berbeda dari つい (tanpa sengaja) yang diikuti ～てしまう.
+@ 8
+ついさっき、田中さんが来ました。 | Baru saja tadi Tanaka datang. | つい | Baru saja
+彼とは、ついこの間会ったばかりだ。 | Aku baru saja bertemu dengannya beberapa hari lalu. | つい | baru saja
+ついさっきまで、ここにいたのに。 | Padahal sampai baru saja tadi dia masih di sini. | つい | baru saja
+その話は、つい先日、聞いたところです。 | Aku baru saja mendengar cerita itu beberapa hari lalu. | つい | baru saja
+つい昨日のことのように思い出される。 | Teringat seolah baru kemarin kejadiannya. | つい | baru kemarin
+つい今しがた、社長から電話がありました。 | Baru saja tadi ada telepon dari direktur. | つい | Baru saja
+彼女が結婚したのは、つい最近のことです。 | Dia menikah baru-baru ini saja. | つい | baru-baru ini
+ついこの間まで、あの子は赤ちゃんだったのに。 | Baru beberapa hari lalu anak itu masih bayi. | つい | Baru beberapa hari lalu
+駅前の店は、つい先月オープンしたばかりです。 | Toko di depan stasiun baru saja buka bulan lalu. | つい | baru saja
+つい三日前に、新しい携帯電話を買ったところだ。 | Aku baru saja membeli ponsel baru tiga hari lalu. | つい | baru saja
+その事件は、つい先週のニュースで見たばかりだ。 | Aku baru saja melihat kejadian itu di berita minggu lalu. | つい | baru saja
+田中さんなら、つい五分前にここを出ましたよ。 | Kalau Tanaka, dia baru saja keluar dari sini lima menit lalu. | つい | baru saja
+つい昨日まで元気だった祖父が、急に入院してしまった。 | Kakek yang sampai kemarin masih sehat tiba-tiba dirawat di rumah sakit. | つい | sampai kemarin
+日本に来たのは、つい去年のことなのに、もうずいぶん慣れた。 | Padahal baru tahun lalu aku datang ke Jepang, tapi sudah cukup terbiasa. | つい | baru tahun lalu
+#149 なかなか
+== なかなか（～ない） | Tak kunjung / Sulit sekali | なかなか + V-nai / bentuk negatif
+catatan: なかなか + bentuk negatif: sesuatu tidak mudah terjadi atau lama sekali tidak terjadi.
+catatan: Pembicara merasa kesal, cemas, atau tidak sabar; padanan: «tak kunjung», «susah sekali».
+catatan: Bedakan dari なかなか + kata positif (cukup, lumayan).
+@ 2 3 7 8 10 11 12 14 15
+雨がなかなかやまない。 | Hujan tak kunjung reda. | なかなか | tak kunjung
+春なのに、なかなか暖かくならない。 | Padahal musim semi, cuaca tak kunjung hangat. | なかなか | tak kunjung
+この問題は難しくて、なかなか解けない。 | Soal ini sulit, tak kunjung bisa kupecahkan. | なかなか | tak kunjung
+忙しくて、なかなか休みが取れません。 | Karena sibuk, sulit sekali mengambil cuti. | なかなか | sulit sekali
+彼は忙しいので、なかなか連絡がつかない。 | Karena dia sibuk, sulit sekali dihubungi. | なかなか | sulit sekali
+英語は、なかなか上達しなくて悩んでいる。 | Bahasa Inggrisku tak kunjung maju dan aku pusing. | なかなか | tak kunjung
+== なかなか（cukup・lumayan） | Cukup / Lumayan | なかなか + Sifat / V (positif)
+catatan: なかなか + kata positif: lebih baik dari yang diduga; «cukup bagus», «lumayan».
+catatan: Dipakai untuk menilai orang atau benda dari sudut pandang pembicara yang agak di atas.
+catatan: Tidak dipakai bersama bentuk negatif (itu arti «tak kunjung»).
+@ 1 4 5 6 9 13
+この店のラーメンは、なかなかおいしい。 | Ramen di toko ini lumayan enak. | なかなか | lumayan
+彼の日本語は、なかなか上手です。 | Bahasa Jepangnya cukup bagus. | なかなか | cukup
+このホテルは、なかなか感じがいいですね。 | Hotel ini cukup berkesan ya. | なかなか | cukup
+あの映画は、なかなかの人気だそうだ。 | Katanya film itu lumayan populer. | なかなか | lumayan
+新しい先生は、なかなか話がうまい人だ。 | Guru baru itu orang yang cukup pandai bercerita. | なかなか | cukup
+初めて作ったにしては、なかなかいい出来だ。 | Untuk buatan pertama kali, hasilnya cukup bagus. | なかなか | cukup
+この絵は、なかなか味のある作品だと思います。 | Menurut saya lukisan ini karya yang cukup berkesan. | なかなか | cukup
+山の上から見る景色は、なかなかのながめだった。 | Pemandangan dari puncak gunung itu lumayan indah. | なかなか | lumayan
+一人で作ったとは思えないほど、なかなか立派な家具だ。 | Furnitur ini cukup bagus sampai sulit dipercaya dibuat seorang diri. | なかなか | cukup
+#150 なんか/なんて/など
+== なんか・なんて（meremehkan） | …pun / …itu (meremehkan, menolak) | K. Benda + なんか / なんて + (negatif / tak suka)
+catatan: Menyebut sesuatu dengan nada meremehkan, menolak, atau merendahkan diri.
+catatan: なんか lebih lisan; なんて juga bisa terdengar sinis.
+catatan: Bukan daftar contoh; bandingkan に など (dan sebagainya) dan なんて (tak disangka).
+@ 1 2 3 4 5 6 7 11 12 13 15
+うそつきなんか、信じない。 | Pembohong seperti itu tidak akan kupercaya. | なんか | seperti itu
+あなたなんかに、私の気持ちが分かるわけない。 | Kamu itu mana mungkin mengerti perasaanku. | なんか | Kamu itu
+掃除なんて、面倒くさくてやりたくないよ。 | Bersih-bersih itu merepotkan, aku tidak mau melakukannya. | なんて | Bersih-bersih itu
+私なんて、どうせ誰にも必要とされていない。 | Aku ini toh tidak dibutuhkan siapa pun. | なんて | Aku ini
+== など・なんか（contoh） | Seperti / Dan sebagainya | K. Benda + など / なんか (contoh)
+catatan: Menyebut satu atau beberapa contoh dari suatu kelompok: «seperti», «dan sebagainya».
+catatan: など lebih formal; なんか lebih lisan. Bentuk umum: AやBなど.
+catatan: Tidak bernada meremehkan; berbeda dari なんか (meremehkan).
+@ 8 9 10
+駅やコンビニなどで、買えます。 | Bisa dibeli di stasiun, minimarket, dan sebagainya. | など | dan sebagainya
+犬や猫などの動物が好きだ。 | Saya suka hewan seperti anjing dan kucing. | など | seperti
+京都や奈良などを旅行した。 | Saya bepergian ke Kyoto, Nara, dan sebagainya. | など | dan sebagainya
+肉や魚などは、冷蔵庫に入れてください。 | Daging, ikan, dan sejenisnya, tolong masukkan ke kulkas. | など | dan sejenisnya
+日本語やフランス語などを勉強している。 | Saya belajar bahasa Jepang, bahasa Prancis, dan lainnya. | など | dan lainnya
+トマトやキュウリなどの野菜を育てています。 | Saya menanam sayuran seperti tomat dan mentimun. | など | seperti
+サッカーや野球などのスポーツが好きです。 | Saya suka olahraga seperti sepak bola dan bisbol. | など | seperti
+会議の資料やメモなどを、机の上に置いておいた。 | Materi rapat, catatan, dan sebagainya sudah kuletakkan di atas meja. | など | dan sebagainya
+地震や台風などの災害に備えて、水を買っておく。 | Untuk bersiap menghadapi bencana seperti gempa dan topan, saya menyimpan air. | など | seperti
+ここでは、パスポートや保険証などの身分証明書が必要です。 | Di sini diperlukan tanda pengenal seperti paspor dan kartu asuransi. | など | seperti
+この学校では、英語や中国語などの授業を選ぶことができます。 | Di sekolah ini kita bisa memilih kelas seperti bahasa Inggris dan Mandarin. | など | seperti
+風邪のときは、お粥やうどんなど、消化のいいものを食べる。 | Saat flu, saya makan makanan yang mudah dicerna seperti bubur dan udon. | など | seperti
+== なんて（tak disangka） | Tak kusangka / Sungguh (terkejut) | Kalimat + なんて + 驚き / 感想
+catatan: Mengungkapkan keterkejutan, ketidakpercayaan, atau perasaan kuat terhadap suatu hal.
+catatan: Bentuk umum: [kalimat biasa] + なんて + (驚いた / ひどい / すごい / 思わなかった).
+catatan: Bedakan dari なんて yang meremehkan benda atau orang (N なんて + negatif).
+@ 14
+彼が来るなんて、思わなかった。 | Tak kusangka dia datang. | なんて | Tak kusangka
+こんなに安いなんて、信じられない。 | Tak bisa dipercaya semurah ini. | なんて | Tak bisa dipercaya
+彼が嘘をつくなんて、ひどい。 | Sungguh keterlaluan dia berbohong. | なんて | Sungguh keterlaluan
+あの店が閉まるなんて、残念だ。 | Sayang sekali toko itu tutup. | なんて | Sayang sekali
+一人で全部やったなんて、すごいね。 | Tak kusangka kamu mengerjakan semuanya sendiri, hebat ya. | なんて | Tak kusangka
+試験に落ちるなんて、思ってもみなかった。 | Tak pernah terpikir olehku akan gagal ujian. | なんて | Tak pernah terpikir
+こんなところで会うなんて、偶然ですね。 | Bertemu di tempat seperti ini, kebetulan sekali ya. | なんて | kebetulan sekali
+彼がそんなことを言うなんて、びっくりした。 | Aku kaget dia bisa mengatakan hal seperti itu. | なんて | Aku kaget
+約束を忘れるなんて、ひどいじゃないか。 | Melupakan janji, keterlaluan, bukan? | なんて | keterlaluan
+山田さんが結婚するなんて、全然知らなかった。 | Aku sama sekali tidak tahu Yamada akan menikah. | なんて | sama sekali tidak tahu
+毎日お弁当を作ってくれるなんて、本当にありがたい。 | Kamu membuatkan bekal setiap hari, sungguh aku bersyukur. | なんて | sungguh
+十年ぶりに日本へ来るなんて、夢のようだ。 | Datang ke Jepang setelah sepuluh tahun, rasanya seperti mimpi. | なんて | seperti mimpi
+こんな小さな子が日本語を話すなんて、すごいなあ。 | Anak sekecil ini sudah bisa bicara bahasa Jepang, hebat sekali. | なんて | hebat sekali
+あんなに優しかった彼が怒るなんて、よほどのことがあったに違いない。 | Dia yang dulu begitu lembut sampai marah, pasti terjadi sesuatu yang serius. | なんて | pasti
+#97 つもりだった
+== つもりだった（tadinya berniat） | Tadinya berniat | V-Kamus / V-Nai + つもりだった
+catatan: Niat di masa lalu yang akhirnya tidak terlaksana; sering disusul が / のに.
+catatan: Subjek biasanya orang pertama; menyatakan rencana yang batal.
+catatan: Bedakan dari V-ta + つもりだった (mengira sudah melakukan).
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== つもりだった（mengira sudah） | Mengira (sudah) / Merasa sudah | V-ta / V-te iru / Sifat + つもりだった
+catatan: V-ta つもりだった: «kukira sudah...» padahal kenyataannya tidak (atau tidak berhasil).
+catatan: Menyatakan kesalahan anggapan atau perbedaan antara perasaan dan kenyataan.
+catatan: Pola khas: ～たつもりだったのに / ～つもりだったが.
+言ったつもりだったが、伝わっていなかった。 | Kukira sudah kukatakan, tetapi ternyata tidak tersampaikan. | つもりだった | Kukira
+鍵をかけたつもりだった。 | Kukira aku sudah mengunci pintu. | つもりだった | Kukira
+彼女はもう知っているつもりだった。 | Kukira dia sudah tahu. | つもりだった | Kukira
+先生に送ったつもりだったのに、届いていなかった。 | Kukira sudah kukirim ke guru, padahal belum sampai. | つもりだった | Kukira
+掃除したつもりだったのに、まだ汚れていた。 | Kukira sudah kubersihkan, ternyata masih kotor. | つもりだった | Kukira
+ちゃんと謝ったつもりだったが、彼は怒ったままだった。 | Kukira aku sudah minta maaf dengan benar, tetapi dia tetap marah. | つもりだった | Kukira
+十分に勉強したつもりだったのに、試験は難しかった。 | Kukira aku sudah belajar cukup, tetapi ujiannya sulit. | つもりだった | Kukira
+ドアを閉めたつもりだったが、風で開いてしまったようだ。 | Kukira pintunya sudah kututup, tapi sepertinya terbuka karena angin. | つもりだった | Kukira
+財布を持ってきたつもりだったのに、カバンの中にありませんでした。 | Kukira aku sudah membawa dompet, ternyata tidak ada di dalam tas. | つもりだった | Kukira
+若いつもりだったけど、階段を上るだけで息が切れてしまった。 | Kukira aku masih muda, tapi naik tangga saja napasku sudah habis. | つもりだった | Kukira
+部屋の電気を消したつもりだったのに、朝まで点いていた。 | Kukira lampu kamar sudah kumatikan, ternyata menyala sampai pagi. | つもりだった | Kukira
+彼とはもう仲直りしたつもりだったのに、まだ怒っていた。 | Kukira aku sudah berbaikan dengan dia, ternyata dia masih marah. | つもりだった | Kukira
+自分ではうまく説明できているつもりだったが、誰も分かってくれなかった。 | Kukira aku bisa menjelaskan dengan baik, tapi tak seorang pun mengerti. | つもりだった | Kukira
+毎日ちゃんと薬を飲んでいるつもりだったが、数えてみたら何日も忘れていた。 | Kukira aku minum obat dengan benar tiap hari, tapi setelah kuhitung ternyata beberapa hari terlewat. | つもりだった | Kukira
+全部メールで連絡したつもりだったのに、一人だけ連絡が届いていなかったことが分かった。 | Kukira aku sudah mengabari semua orang lewat surel, tapi ternyata ada satu orang yang kabarnya tidak sampai. | つもりだった | Kukira
+#98 つもりで
+== つもりで（anggaplah） | Seolah-olah / Anggaplah | V-ta / K. Benda の + つもりで
+catatan: Membayangkan atau menganggap suatu keadaan «seolah-olah» sebagai cara bertindak.
+catatan: Bentuk khas: 死んだつもりで, 初心者のつもりで, ～たつもりで貯金する.
+catatan: Bedakan dari V-Kamus + つもりで (dengan niat).
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== つもりで（dengan niat） | Dengan niat / Bermaksud | V-Kamus / V-Nai / K. Benda の + つもりで
+catatan: Menyatakan niat atau maksud yang mendasari suatu tindakan: «dengan niat...».
+catatan: Pola: V-Kamus + つもりで + tindakan; kerap disusul のに atau が bila hasilnya berbeda.
+catatan: Bedakan dari V-ta + つもりで (seolah-olah).
+毎日走るつもりで、新しい靴を買った。 | Saya membeli sepatu baru dengan niat berlari setiap hari. | つもりで | dengan niat
+長く住むつもりで、この家を買いました。 | Saya membeli rumah ini dengan niat tinggal lama. | つもりで | dengan niat
+泊まるつもりで、着替えを持ってきた。 | Saya membawa baju ganti dengan niat menginap. | つもりで | dengan niat
+一生働くつもりで、この会社に入った。 | Saya masuk perusahaan ini dengan niat bekerja seumur hidup. | つもりで | dengan niat
+彼は医者になるつもりで、大学に入った。 | Dia masuk universitas dengan niat menjadi dokter. | つもりで | dengan niat
+彼女は結婚するつもりで、彼と付き合っている。 | Dia berpacaran dengannya dengan niat menikah. | つもりで | dengan niat
+日本に留学するつもりで、日本語を勉強している。 | Saya belajar bahasa Jepang dengan niat studi ke Jepang. | つもりで | dengan niat
+すぐ帰るつもりで、コートを着たまま話していた。 | Dengan niat cepat pulang, saya mengobrol tetap memakai mantel. | つもりで | Dengan niat
+友達を驚かせるつもりで、こっそり準備をしていた。 | Saya diam-diam bersiap dengan niat mengejutkan teman. | つもりで | dengan niat
+家族を安心させるつもりで、毎日電話をかけている。 | Saya menelepon setiap hari dengan niat menenangkan keluarga. | つもりで | dengan niat
+軽く食べるつもりで入ったのに、つい食べ過ぎてしまった。 | Saya masuk dengan niat makan sedikit, tapi malah makan berlebihan. | つもりで | dengan niat
+冗談を言うつもりで言ったのに、彼を傷つけてしまった。 | Saya mengatakannya dengan niat bercanda, tapi malah melukai dia. | つもりで | dengan niat
+親切のつもりで言ったことが、かえって相手を怒らせてしまった。 | Apa yang kukatakan dengan niat baik malah membuat lawan bicara marah. | つもりで | dengan niat
+一度だけのつもりで始めたゲームなのに、気がついたら朝になっていた。 | Dengan niat hanya sekali, saya mulai main gim, tapi tahu-tahu sudah pagi. | つもりで | Dengan niat
+将来は自分の店を持つつもりで、今のうちから料理を習っている。 | Dengan niat punya toko sendiri kelak, sejak sekarang saya belajar memasak. | つもりで | Dengan niat
+#113 ということだ
+== ということだ（katanya） | Katanya / Konon | Kalimat Biasa + ということだ
+catatan: Menyampaikan kabar yang didengar dari orang lain atau sumber (berita, ramalan, pengumuman).
+catatan: Sering bersama によると / の話では; nuansa lebih tegas daripada そうだ.
+catatan: Bedakan dari ということだ (berarti) yang menarik kesimpulan.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== ということだ（berarti） | Berarti / Jadi artinya (kesimpulan) | Alasan / Fakta + ということだ
+catatan: Menarik kesimpulan atau menjelaskan arti dari suatu fakta: «itu berarti...».
+catatan: Pola khas: AのはBということだ / A、つまりBということだ.
+catatan: Pembicara menafsirkan, bukan mengutip kata orang.
+返事がないのは、断るということだ。 | Tidak ada balasan berarti dia menolak. | ということだ | berarti
+電気が消えているのは、もう帰ったということだ。 | Lampu padam berarti dia sudah pulang. | ということだ | berarti
+彼が黙っているのは、反対だということだ。 | Dia diam berarti dia tidak setuju. | ということだ | berarti
+点数が低いのは、勉強が足りないということだ。 | Nilai yang rendah berarti belajarnya kurang. | ということだ | berarti
+靴がないのは、まだ誰も帰っていないということだ。 | Tidak ada sepatu berarti belum ada yang pulang. | ということだ | berarti
+犬が吠えないのは、知っている人だということだ。 | Anjing tidak menggonggong berarti orangnya dikenal. | ということだ | berarti
+彼の車がここにあるのは、会社にいるということだ。 | Mobilnya ada di sini berarti dia ada di kantor. | ということだ | berarti
+彼が笑っているのは、問題が解決したということだ。 | Dia tersenyum berarti masalahnya sudah selesai. | ということだ | berarti
+値段が高いのは、それだけ品質がいいということだ。 | Harganya mahal berarti kualitasnya setinggi itu. | ということだ | berarti
+この数字は、去年より売り上げが二倍になったということだ。 | Angka ini berarti penjualan naik dua kali lipat dibanding tahun lalu. | ということだ | berarti
+毎日行列ができているのは、それだけ人気があるということだ。 | Antrean tiap hari berarti sepopuler itu. | ということだ | berarti
+遅刻が三回になったから、もう休めないということだ。 | Keterlambatan sudah tiga kali, jadi artinya tidak boleh libur lagi. | ということだ | jadi artinya
+彼女が何も言わなかったのは、この計画に賛成だということだ。 | Dia tidak mengatakan apa-apa berarti dia setuju dengan rencana ini. | ということだ | berarti
+会議に誰も来ないのは、この問題に関心がないということだ。 | Tidak seorang pun datang ke rapat berarti tidak ada yang peduli pada masalah ini. | ということだ | berarti
+彼が三年も連絡してこないのは、私たちと縁を切りたいということだと思う。 | Dia tidak menghubungi selama tiga tahun; saya kira itu berarti dia ingin memutus hubungan dengan kami. | ということだ | berarti
+#105 わけだ
+== わけだ（pantas saja） | Pantas saja / Ternyata | Kalimat Biasa + わけだ
+catatan: Menyatakan paham: setelah tahu penyebabnya, keadaan itu terasa wajar («pantas saja...»).
+catatan: Biasanya setelah menemukan alasan (～のか／～んだ, ～なら).
+catatan: Bedakan dari わけだ (berarti/jadi) yang menyimpulkan dari alasan di depan.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== わけだ（berarti・jadi） | Berarti / Jadi (kesimpulan) | Alasan / Perhitungan + (だから) + ～わけだ
+catatan: Menarik kesimpulan logis dari fakta atau perhitungan di depan: «jadi... berarti».
+catatan: Sering bersama だから / ので / ～ば ... わけだ; isi kalimat berupa hasil perhitungan atau akibat wajar.
+catatan: Tidak berisi rasa «pantas saja»; berisi kesimpulan yang diturunkan.
+毎日三時間練習すれば、一年で千時間以上になるわけだ。 | Kalau berlatih tiga jam tiap hari, setahun berarti lebih dari seribu jam. | わけだ | berarti
+家賃が十万円だから、一年で百二十万円払うわけだ。 | Sewa rumah 100 ribu yen, jadi setahun kita membayar 1,2 juta yen. | わけだ | jadi
+彼は私の兄の友達だから、私にとっても先輩にあたるわけだ。 | Dia teman kakakku, jadi bagiku pun dia senior. | わけだ | jadi
+来月から値上げになるわけだから、今のうちに買っておこう。 | Karena berarti harga naik mulai bulan depan, ayo beli selagi sempat. | わけだ | berarti
+この道を通らないと、遠回りになるわけだ。 | Kalau tidak lewat jalan ini, berarti jadi memutar. | わけだ | berarti
+来週の月曜が祝日だから、三連休になるわけだ。 | Senin depan libur nasional, jadi berarti liburnya tiga hari berturut-turut. | わけだ | berarti
+ここで降りれば、乗り換えなしで空港に着くわけだ。 | Kalau turun di sini, berarti tiba di bandara tanpa transit. | わけだ | berarti
+この薬を飲めば、数日で熱が下がるわけだ。 | Kalau minum obat ini, berarti demam akan turun dalam beberapa hari. | わけだ | berarti
+試験は一か月後だから、今から毎日少しずつやればいいわけだ。 | Ujian sebulan lagi, jadi kita cukup belajar sedikit demi sedikit tiap hari mulai sekarang. | わけだ | jadi
+一年に二回ボーナスが出るから、年収はかなり多くなるわけだ。 | Bonus keluar dua kali setahun, jadi penghasilan tahunan berarti cukup besar. | わけだ | berarti
+彼は私より半年あとに入社したから、半年後輩にあたるわけだ。 | Dia masuk perusahaan setengah tahun setelah saya, jadi dia junior setengah tahun. | わけだ | jadi
+今年で結婚二十五年になるから、銀婚式を迎えるわけだ。 | Tahun ini pernikahan kami 25 tahun, jadi berarti kami merayakan pernikahan perak. | わけだ | berarti
+駅から歩いて十五分で、バスなら五分だから、バスのほうが十分も早いわけだ。 | Dari stasiun jalan kaki 15 menit, naik bus 5 menit, jadi naik bus berarti 10 menit lebih cepat. | わけだ | berarti
+日本の人口は約一億二千万人で、世界の約一・五パーセントにあたるわけだ。 | Penduduk Jepang sekitar 120 juta, jadi berarti sekitar 1,5 persen dari dunia. | わけだ | berarti
+一日八時間働いて、週に五日出勤するから、一週間で四十時間働くわけだ。 | Bekerja delapan jam sehari, lima hari seminggu, jadi dalam seminggu berarti bekerja 40 jam. | わけだ | berarti
+
+#101 そのために
+== そのために（sebab・akibat） | Karena itu (akibat) | Kejadian A。+ そのために + akibat B
+catatan: Menghubungkan dua kalimat: kejadian pertama menjadi penyebab akibat di kalimat kedua.
+catatan: Isi kalimat kedua biasanya hasil nyata (berhasil, terlambat, sakit), bukan keinginan.
+catatan: Bedakan dari そのために (tujuan) yang didahului keinginan dan diikuti usaha.
+@ 1 2 3 5 6 7 8 9 10 11 12 13 14 15
+昨夜は強い風が吹いた。そのために木が何本も倒れた。 | Semalam angin kencang bertiup. Karena itu, beberapa pohon tumbang. | そのために | karena itu
+== そのために（tujuan） | Untuk itu (tujuan) | Keinginan/tujuan。+ そのために + usaha
+catatan: Kalimat pertama menyatakan keinginan atau tujuan; そのために memperkenalkan usaha yang dilakukan demi itu.
+catatan: Kalimat kedua biasanya berisi tindakan sadar (menabung, belajar, berlatih).
+catatan: Bedakan dari そのために (sebab) yang berisi akibat dari suatu kejadian.
+日本へ行きたい。そのために貯金している。 | Saya ingin pergi ke Jepang. Untuk itu, saya menabung. | そのために | untuk itu
+家を買いたい。そのために節約している。 | Saya ingin membeli rumah. Untuk itu, saya berhemat. | そのために | untuk itu
+健康でいたい。そのために毎朝走っている。 | Saya ingin tetap sehat. Untuk itu, saya berlari setiap pagi. | そのために | untuk itu
+医者になりたい。そのために毎日勉強している。 | Saya ingin menjadi dokter. Untuk itu, saya belajar setiap hari. | そのために | untuk itu
+海外で働きたい。そのために英語の勉強を始めた。 | Saya ingin bekerja di luar negeri. Untuk itu, saya mulai belajar bahasa Inggris. | そのために | untuk itu
+試験に合格したい。そのために友達と一緒に勉強している。 | Saya ingin lulus ujian. Untuk itu, saya belajar bersama teman. | そのために | untuk itu
+彼に勝ちたい。そのために、毎日夜遅くまで練習している。 | Saya ingin mengalahkan dia. Untuk itu, saya berlatih sampai larut malam setiap hari. | そのために | untuk itu
+速く走れるようになりたい。そのために、毎日足の運動をしている。 | Saya ingin bisa berlari cepat. Untuk itu, saya melatih kaki setiap hari. | そのために | untuk itu
+来月、旅行に行く予定だ。そのために、仕事を早く終わらせておいた。 | Bulan depan saya berencana bepergian. Untuk itu, saya menyelesaikan pekerjaan lebih awal. | そのために | untuk itu
+日本語が上手になりたい。そのために毎日会話の練習をしている。 | Saya ingin pandai bahasa Jepang. Untuk itu, saya berlatih percakapan setiap hari. | そのために | untuk itu
+ごみを減らしたい。そのために、買い物のときはいつもバッグを持って行く。 | Saya ingin mengurangi sampah. Untuk itu, saya selalu membawa tas saat berbelanja. | そのために | untuk itu
+母を安心させたい。そのために、早く安定した仕事を見つけるつもりだ。 | Saya ingin menenangkan ibu. Untuk itu, saya berniat segera mencari pekerjaan yang stabil. | そのために | untuk itu
+自分の店を持ちたい。そのために、今はレストランで働いて経験を積んでいる。 | Saya ingin punya toko sendiri. Untuk itu, sekarang saya bekerja di restoran untuk menimba pengalaman. | そのために | untuk itu
+新しい会社を作りたい。そのために、まず資金を集めなければならない。 | Saya ingin mendirikan perusahaan baru. Untuk itu, pertama-tama saya harus mengumpulkan dana. | そのために | untuk itu
+町をもっときれいにしたい。そのために、町の人たちが集まって毎週ごみを拾っている。 | Kami ingin kota lebih bersih. Untuk itu, warga berkumpul dan memungut sampah tiap minggu. | そのために | untuk itu
+#127 代わりに
+== 代わりに（pengganti） | Sebagai ganti (menggantikan) | N1 の代わりに + N2 / V-る代わりに
+catatan: Menyatakan sesuatu atau seseorang menggantikan yang lain (N の代わりに N2).
+catatan: Yang diganti ada di depan, pengganti di belakang; 〜の代わりに bisa berupa orang, benda, atau tindakan.
+catatan: Bedakan dari 代わりに (imbalan) dan (sebaliknya).
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13
+私が行けないので、代わりに弟が出席します。 | Karena saya tidak bisa pergi, adik saya yang hadir sebagai gantinya. | 代わりに | sebagai ganti
+鉛筆がないので、代わりにボールペンを貸してください。 | Karena tidak ada pensil, tolong pinjamkan saya pulpen sebagai ganti. | 代わりに | sebagai ganti
+== 代わりに（imbalan） | Sebagai imbalan / balasan | V-る/V-た 代わりに、(imbalan)
+catatan: Menyatakan sesuatu dilakukan sebagai balasan atau tukar-menukar atas hal lain.
+catatan: Sering dengan 〜てもらう／〜てあげる; ada hubungan timbal balik antara dua pihak.
+catatan: Bedakan dari 代わりに (sebaliknya) yang berisi sisi baik dan buruk dari satu hal.
+@ 14 15
+宿題を手伝う代わりに、昼ご飯をおごってもらった。 | Sebagai imbalan membantu PR, saya ditraktir makan siang. | 代わりに | sebagai imbalan
+日本語を教える代わりに、英語を教えてもらっている。 | Sebagai imbalan mengajar bahasa Jepang, saya diajari bahasa Inggris. | 代わりに | sebagai imbalan
+車を貸す代わりに、ガソリン代を払ってもらった。 | Sebagai imbalan meminjamkan mobil, saya dibayari uang bensin. | 代わりに | sebagai imbalan
+犬の世話をする代わりに、お小遣いをもらっている。 | Sebagai imbalan merawat anjing, saya mendapat uang saku. | 代わりに | sebagai imbalan
+今日は私が料理を作る代わりに、あなたは皿を洗ってね。 | Hari ini saya yang masak, sebagai imbalannya kamu yang mencuci piring ya. | 代わりに | sebagai imbalan
+友達に通訳をしてもらう代わりに、私は彼女の買い物に付き合った。 | Sebagai imbalan diterjemahkan teman, saya menemani dia berbelanja. | 代わりに | sebagai imbalan
+土曜日に働く代わりに、平日に休みをもらうことになった。 | Sebagai imbalan bekerja hari Sabtu, saya diberi libur di hari biasa. | 代わりに | sebagai imbalan
+写真を撮ってもらった代わりに、友達にコーヒーをごちそうした。 | Sebagai imbalan difotokan, saya mentraktir teman kopi. | 代わりに | sebagai imbalan
+部屋を安く貸してもらう代わりに、毎朝庭の掃除をしている。 | Sebagai imbalan sewa kamar murah, saya membersihkan halaman setiap pagi. | 代わりに | sebagai imbalan
+子どもを見てもらった代わりに、今度は隣の人の買い物を手伝うことにした。 | Sebagai imbalan anak saya dijagakan, kali ini saya memutuskan membantu tetangga berbelanja. | 代わりに | sebagai imbalan
+彼に数学を教えてもらう代わりに、私は彼の日本語を直してあげている。 | Sebagai imbalan diajari matematika, saya mengoreksi bahasa Jepangnya. | 代わりに | sebagai imbalan
+明日の仕事を手伝う代わりに、今日は早く帰らせてもらった。 | Sebagai imbalan membantu pekerjaan besok, hari ini saya diizinkan pulang lebih awal. | 代わりに | sebagai imbalan
+荷物を預かってあげる代わりに、あとで飲み物を買ってきてもらった。 | Sebagai imbalan menitipkan barang bawaan, nanti saya dibelikan minuman. | 代わりに | sebagai imbalan
+== 代わりに（sebaliknya） | Tetapi sebaliknya (sisi lain) | A（kelebihan）代わりに B（kekurangan）
+catatan: Menyatakan satu hal punya kelebihan, tetapi sebaliknya punya kekurangan (atau sebaliknya).
+catatan: Biasanya di belakang kata sifat atau kata kerja bentuk biasa: 安い代わりに、〜.
+catatan: Bedakan dari 代わりに (pengganti) dan (imbalan).
+この店は安い代わりに、味はふつうだ。 | Toko ini murah, tetapi sebaliknya rasanya biasa saja. | 代わりに | sebaliknya
+この仕事は大変な代わりに、給料がいい。 | Pekerjaan ini berat, tetapi sebaliknya gajinya bagus. | 代わりに | sebaliknya
+この車は小さい代わりに、燃費がとてもいい。 | Mobil ini kecil, tetapi sebaliknya sangat irit bensin. | 代わりに | sebaliknya
+この部屋は駅から遠い代わりに、家賃が安い。 | Kamar ini jauh dari stasiun, tetapi sebaliknya sewanya murah. | 代わりに | sebaliknya
+弟は勉強が苦手な代わりに、スポーツが得意だ。 | Adik saya lemah dalam belajar, tetapi sebaliknya jago olahraga. | 代わりに | sebaliknya
+この靴は軽い代わりに、雨の日は少しすべりやすい。 | Sepatu ini ringan, tetapi sebaliknya agak licin di hari hujan. | 代わりに | sebaliknya
+田舎は不便な代わりに、空気がきれいで静かだ。 | Pedesaan tidak praktis, tetapi sebaliknya udaranya bersih dan tenang. | 代わりに | sebaliknya
+彼は無口な代わりに、行動で気持ちを示す人だ。 | Dia pendiam, tetapi sebaliknya menunjukkan perasaannya lewat tindakan. | 代わりに | sebaliknya
+この辞書は厚くて重い代わりに、例文がとても多い。 | Kamus ini tebal dan berat, tetapi sebaliknya contoh kalimatnya sangat banyak. | 代わりに | sebaliknya
+都会は便利な代わりに、物価が高くて人も多い。 | Kota besar praktis, tetapi sebaliknya harga mahal dan banyak orang. | 代わりに | sebaliknya
+夏は海で泳げる代わりに、日差しが強くて日焼けがひどくなる。 | Musim panas bisa berenang di laut, tetapi sebaliknya sinar mataharinya kuat dan kulit mudah terbakar. | 代わりに | sebaliknya
+このスマホは画面が大きい代わりに、ポケットに入れると少し重い。 | Ponsel ini layarnya besar, tetapi sebaliknya agak berat di saku. | 代わりに | sebaliknya
+新しい仕事は給料が少ない代わりに、休みが多くて自由な時間がある。 | Pekerjaan baru gajinya kecil, tetapi sebaliknya liburnya banyak dan ada waktu bebas. | 代わりに | sebaliknya
+この料理は作るのに時間がかかる代わりに、とてもおいしくて体にもいい。 | Masakan ini lama dibuat, tetapi sebaliknya sangat enak dan baik untuk tubuh. | 代わりに | sebaliknya
+一人暮らしは自由な代わりに、病気のときに頼る人がいなくて心細い。 | Hidup sendiri bebas, tetapi sebaliknya saat sakit tak ada yang diandalkan dan terasa sepi. | 代わりに | sebaliknya
+#131 どうしても
+== どうしても（tak bisa） | Bagaimanapun juga tidak bisa | どうしても + V-ない (kemampuan)
+catatan: Dipakai dengan bentuk negatif (potensial) untuk menyatakan sudah dicoba sekuat tenaga tetapi tetap tidak bisa.
+catatan: Sering dengan 〜られない／〜れない／分からない／思い出せない.
+catatan: Bedakan dari どうしても (harus・ingin sekali) yang berisi keinginan atau keharusan kuat.
+@ 2 4 6 7 8 9 11 12 15
+どうしても眠れなくて、夜中に起きてしまった。 | Saya bagaimanapun juga tidak bisa tidur, jadi malah bangun tengah malam. | どうしても | bagaimanapun juga
+彼の話は、どうしても信じられない。 | Cerita dia bagaimanapun juga tidak bisa saya percaya. | どうしても | bagaimanapun juga
+何度やっても、どうしても上手にできない。 | Berapa kali pun mencoba, bagaimanapun juga saya tidak bisa melakukannya dengan baik. | どうしても | bagaimanapun juga
+どうしても彼女の電話番号が思い出せなくて、友達に聞いた。 | Saya bagaimanapun juga tidak bisa mengingat nomor telepon dia, jadi bertanya pada teman. | どうしても | bagaimanapun juga
+どうしても車のエンジンがかからなくて、遅刻してしまった。 | Mesin mobil bagaimanapun juga tidak mau menyala, jadi saya terlambat. | どうしても | bagaimanapun juga
+どうしても開かない箱を、父が簡単に開けてくれた。 | Kotak yang bagaimanapun juga tidak bisa dibuka, dibukakan ayah dengan mudah. | どうしても | bagaimanapun juga
+== どうしても（harus・ingin sekali） | Bagaimanapun juga harus / ingin sekali | どうしても + V-たい／V-なければならない
+catatan: Dipakai dengan keinginan (〜たい) atau keharusan (〜なければならない) untuk menyatakan tekad kuat yang tak bisa ditawar.
+catatan: Biasanya muncul bersama 行きたい／欲しい／会いたい／必要だ.
+catatan: Bedakan dari どうしても (tak bisa) yang dipakai dengan bentuk negatif.
+@ 1 3 5 10 13 14
+どうしても食べたいものがある。 | Ada makanan yang bagaimanapun juga ingin saya makan. | どうしても | bagaimanapun juga
+どうしてもこの町に住みたい。 | Saya bagaimanapun juga ingin tinggal di kota ini. | どうしても | bagaimanapun juga
+どうしてもお金が必要で、友達に借りた。 | Karena bagaimanapun juga butuh uang, saya meminjam dari teman. | どうしても | bagaimanapun juga
+どうしてもこの映画が見たくて、一人で映画館へ行った。 | Saya bagaimanapun juga ingin menonton film ini, jadi pergi sendiri ke bioskop. | どうしても | bagaimanapun juga
+どうしても留学したいと、両親に頼んだ。 | Saya meminta orang tua, bagaimanapun juga saya ingin belajar di luar negeri. | どうしても | bagaimanapun juga
+この仕事は、どうしても私がやらなければならない。 | Pekerjaan ini bagaimanapun juga harus saya yang mengerjakan. | どうしても | bagaimanapun juga
+どうしても今日中に返事をしなければならない手紙がある。 | Ada surat yang bagaimanapun juga harus dibalas hari ini. | どうしても | bagaimanapun juga
+どうしても彼女にあやまりたくて、家まで会いに行った。 | Saya bagaimanapun juga ingin minta maaf padanya, jadi saya mendatangi rumahnya. | どうしても | bagaimanapun juga
+子どものころから、どうしてもパイロットになりたいと思っていた。 | Sejak kecil saya bagaimanapun juga ingin menjadi pilot. | どうしても | bagaimanapun juga
+#180 ようとする
+== ようとする（hendak） | Hendak / baru mau (V) | V-よう（意向形）+ とする／とした時
+catatan: Menyatakan baru hendak melakukan sesuatu ketika terjadi hal lain (V-ようとした時／ら).
+catatan: Biasanya bentuk lampau ようとした; hal kedua terjadi tiba-tiba, di luar rencana.
+catatan: Bedakan dari ようとする (berusaha) yang berarti mencoba sungguh-sungguh.
+@ 1 2 3 6 7 8 10 13 14
+話そうとした時、先生が入ってきた。 | Saat hendak berbicara, guru masuk. | そうとした | hendak
+帰ろうとした時に、友達が訪ねてきた。 | Saat hendak pulang, teman datang berkunjung. | ろうとした | hendak
+風呂に入ろうとしたら、電話が鳴った。 | Begitu hendak mandi, telepon berdering. | ろうとした | hendak
+電気を消そうとしたら、停電になってしまった。 | Begitu hendak mematikan lampu, malah listrik padam. | そうとした | hendak
+バスを降りようとした時、財布がないことに気づいた。 | Saat hendak turun dari bus, saya sadar dompet tidak ada. | ようとした | hendak
+彼に本当のことを言おうとしたが、勇気が出なかった。 | Saya hendak mengatakan yang sebenarnya padanya, tetapi tidak berani. | おうとした | hendak
+== ようとする（berusaha） | Berusaha / mencoba (V) | V-よう（意向形）+ として／としている
+catatan: Menyatakan usaha atau upaya sungguh-sungguh untuk melakukan sesuatu, sering dalam bentuk ようとして／ようとしている.
+catatan: Bisa menunjukkan usaha yang berlangsung (〜ようとしている) atau tujuan (〜ようとして、〜).
+catatan: Bedakan dari ようとする (hendak) yang menunjukkan saat baru akan melakukan.
+@ 4 5 9 11 12 15
+私は野菜をたくさん食べようとしている。 | Saya berusaha makan banyak sayur. | ようとして | berusaha
+彼は毎朝、早く起きようとしている。 | Dia berusaha bangun pagi setiap hari. | ようとして | berusaha
+犬が逃げようとして、ひもを強く引っぱった。 | Anjing itu berusaha kabur dan menarik talinya kuat-kuat. | ようとして | berusaha
+子どもたちは、お母さんを喜ばせようとして、絵をかいた。 | Anak-anak berusaha menyenangkan ibu, lalu menggambar. | ようとして | berusaha
+祖父は、新しいことを覚えようとして、毎日スマホを使っている。 | Kakek berusaha mempelajari hal baru, jadi memakai ponsel tiap hari. | ようとして | berusaha
+小さな子が、大人の話を聞こうとして、じっと静かに座っていた。 | Anak kecil itu berusaha menyimak pembicaraan orang dewasa, duduk diam tenang. | こうとして | berusaha
+彼は、いい成績を取ろうとして、夜遅くまで勉強している。 | Dia berusaha mendapat nilai bagus, belajar sampai larut malam. | ろうとして | berusaha
+彼女は、日本人と同じように話そうとして、発音をよく練習している。 | Dia berusaha berbicara seperti orang Jepang, jadi banyak berlatih pelafalan. | そうとして | berusaha
+彼は、この問題を一人で解決しようとして、かえって困ってしまった。 | Dia berusaha menyelesaikan masalah ini sendirian, malah makin kesulitan. | しようとして | berusaha
+
+#45 中（ちゅう）
+== 中（ちゅう・sedang） | Sedang (berlangsung) | Kata benda + 中（ちゅう）
+catatan: Menunjukkan sebuah tindakan atau keadaan sedang berlangsung (会議中, 工事中).
+catatan: Dibaca ちゅう; menempel pada kata benda tindakan.
+catatan: Bedakan dari 中（じゅう）yang berarti «seluruh/sepanjang».
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== 中（じゅう・seluruh／sepanjang） | Seluruh / Sepanjang | Waktu／tempat + 中（じゅう）
+catatan: Dibaca じゅう; berarti seluruh tempat atau sepanjang waktu (一日中, 世界中, 家中).
+catatan: Dipakai dengan satuan waktu atau tempat; sering diikuti を／に／で／の.
+catatan: Bedakan dari 中（ちゅう）yang berarti «sedang».
+一日中、雨が降っていた。 | Hujan turun sepanjang hari. | 中 | sepanjang hari
+世界中に友達がいる。 | Saya punya teman di seluruh dunia. | 中 | seluruh dunia
+一年中、暖かい国に住みたい。 | Saya ingin tinggal di negara yang hangat sepanjang tahun. | 中 | sepanjang tahun
+一晩中、赤ちゃんが泣いていた。 | Bayi menangis sepanjang malam. | 中 | sepanjang malam
+家中を探したが、鍵はなかった。 | Saya mencari ke seluruh rumah, tetapi kuncinya tidak ada. | 中 | seluruh rumah
+体中が痛くて、動けない。 | Seluruh tubuh saya sakit, tidak bisa bergerak. | 中 | seluruh tubuh
+彼は日本中を旅行したそうだ。 | Katanya dia berkeliling seluruh Jepang. | 中 | seluruh Jepang
+クラス中が、そのニュースで驚いた。 | Seluruh kelas terkejut oleh berita itu. | 中 | seluruh kelas
+町中がお祭りの準備で忙しい。 | Seluruh kota sibuk menyiapkan festival. | 中 | seluruh kota
+今日は一日中、部屋で本を読んでいた。 | Hari ini saya membaca buku di kamar sepanjang hari. | 中 | sepanjang hari
+部屋中にコーヒーのいい香りが広がった。 | Aroma kopi yang harum menyebar ke seluruh ruangan. | 中 | seluruh ruangan
+この歌は、今、国中の若者に人気がある。 | Lagu ini sekarang populer di kalangan anak muda seluruh negeri. | 中 | seluruh negeri
+彼は、一年中、仕事のことばかり考えている。 | Dia memikirkan pekerjaan saja sepanjang tahun. | 中 | sepanjang tahun
+学校中の先生が、その事件のことを知っている。 | Seluruh guru di sekolah tahu tentang kejadian itu. | 中 | seluruh guru
+昨日は頭が痛くて、一日中何も食べられなかった。 | Kemarin kepala saya sakit, jadi sepanjang hari tidak bisa makan apa pun. | 中 | sepanjang hari
+
+#48 うちに
+== うちに（selagi） | Selagi (masih) | V-る／V-ない／い-adj／N の + うちに
+catatan: Menyatakan melakukan sesuatu selagi keadaan itu masih berlangsung, sebelum berubah.
+catatan: Biasanya diikuti tindakan yang disengaja: ～ておく, ～ほうがいい.
+catatan: Bedakan dari うちに (tanpa terasa) yang berisi perubahan yang terjadi sendiri.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== うちに（tanpa terasa） | Lama-lama / Tanpa terasa | V-ている + うちに、(perubahan)
+catatan: Selama melakukan suatu tindakan terus-menerus, sebuah perubahan terjadi dengan sendirinya.
+catatan: Kalimat kedua biasanya berisi perubahan tak terduga (～てきた, ～ようになった, ～ていた).
+catatan: Bedakan dari うちに (selagi) yang berisi tindakan disengaja sebelum keadaan berubah.
+聞いているうちに、眠くなった。 | Sambil mendengarkan, lama-lama saya mengantuk. | うちに | lama-lama
+歩いているうちに、気分がよくなってきた。 | Sambil berjalan, lama-lama perasaan saya membaik. | うちに | lama-lama
+話しているうちに、夜になっていた。 | Tanpa terasa sambil mengobrol, hari sudah malam. | うちに | tanpa terasa
+食べているうちに、お腹がいっぱいになった。 | Sambil makan, lama-lama perut saya kenyang. | うちに | lama-lama
+読んでいるうちに、この本が好きになった。 | Lama-lama membaca, saya jadi suka buku ini. | うちに | lama-lama
+やっているうちに、だんだんコツが分かってきた。 | Lama-lama sambil mencoba, saya mulai menangkap triknya. | うちに | lama-lama
+考えているうちに、いい方法を思いついた。 | Lama-lama berpikir, saya mendapat ide cara yang bagus. | うちに | lama-lama
+何度も会っているうちに、彼と仲良くなった。 | Lama-lama sering bertemu, saya jadi akrab dengannya. | うちに | lama-lama
+テレビを見ているうちに、いつの間にか寝てしまった。 | Tanpa terasa sambil menonton TV, saya tertidur. | うちに | tanpa terasa
+毎日走っているうちに、体がだんだん軽くなってきた。 | Lama-lama berlari tiap hari, badan terasa makin ringan. | うちに | lama-lama
+一人で暮らしているうちに、料理が上手になった。 | Lama-lama hidup sendiri, saya jadi pandai memasak. | うちに | lama-lama
+日本語を勉強しているうちに、日本の文化にも興味が出てきた。 | Lama-lama belajar bahasa Jepang, saya juga tertarik pada budayanya. | うちに | lama-lama
+友達と話しているうちに、悩んでいたことが小さく思えてきた。 | Lama-lama mengobrol dengan teman, masalah yang membuat gelisah terasa kecil. | うちに | lama-lama
+写真を整理しているうちに、昔のことを思い出して、時間を忘れてしまった。 | Tanpa terasa merapikan foto, teringat masa lalu dan lupa waktu. | うちに | tanpa terasa
+同じ道を毎日通っているうちに、道ばたの花の変化にも気づくようになった。 | Lama-lama lewat jalan yang sama tiap hari, saya mulai menyadari perubahan bunga di pinggir jalan. | うちに | lama-lama
+
+#2 くらい / ぐらい
+== くらい／ぐらい（perkiraan） | Sekitar (perkiraan) | Angka／jumlah + くらい／ぐらい
+catatan: Dipasang setelah angka atau jumlah untuk menyatakan perkiraan «sekitar».
+catatan: くらい dan ぐらい bermakna sama; ぐらい sedikit lebih lisan.
+catatan: Bedakan dari くらい (remeh), (tingkat), dan くらいなら.
+@ 1 2 3 4
+ここから十分ぐらいで着きます。 | Dari sini sekitar sepuluh menit sampai. | ぐらい | sekitar
+昨日は五時間ぐらい寝ました。 | Kemarin saya tidur sekitar lima jam. | ぐらい | sekitar
+この荷物は十キロぐらいあります。 | Barang ini beratnya sekitar sepuluh kilo. | ぐらい | sekitar
+このクラスには、二十人ぐらい学生がいます。 | Di kelas ini ada sekitar dua puluh siswa. | ぐらい | sekitar
+私は、一か月に二回ぐらい映画を見に行きます。 | Saya pergi menonton film sekitar dua kali sebulan. | ぐらい | sekitar
+彼は、三年ぐらい日本に住んでいたそうです。 | Katanya dia tinggal di Jepang sekitar tiga tahun. | ぐらい | sekitar
+この本は、三千円ぐらいで買えると思います。 | Kurasa buku ini bisa dibeli sekitar tiga ribu yen. | ぐらい | sekitar
+毎朝、六時半ぐらいに起きて、散歩をしています。 | Tiap pagi saya bangun sekitar pukul setengah tujuh lalu berjalan-jalan. | ぐらい | sekitar
+家から会社まで、電車で四十分ぐらいかかります。 | Dari rumah ke kantor naik kereta sekitar empat puluh menit. | ぐらい | sekitar
+パーティーには、百人くらいの人が来る予定です。 | Sekitar seratus orang dijadwalkan datang ke pesta. | くらい | sekitar
+来週の木曜日の夕方、五時くらいにお会いできますか。 | Bisakah kita bertemu Kamis depan sore sekitar jam lima? | くらい | sekitar
+== くらい／ぐらい（remeh・setidaknya） | Kalau cuma / Setidaknya | N／V + くらい、(hal yang dianggap mudah／minimal)
+catatan: Menganggap sesuatu kecil atau mudah, atau menyatakan minimal yang seharusnya dilakukan.
+catatan: Sering diikuti kalimat perintah, harapan, atau «pun bisa»: ～くらい、～てほしい／～できる.
+catatan: Bedakan dari くらい (perkiraan) dan (tingkat).
+@ 5 6 7 9 10
+お礼ぐらい、言ってほしい。 | Setidaknya ucapkan terima kasih. | ぐらい | setidaknya
+返事ぐらい、すぐにしなさい。 | Setidaknya balaslah segera. | ぐらい | setidaknya
+ご飯くらい、自分で作れるよ。 | Kalau cuma nasi, saya bisa membuatnya sendiri. | くらい | kalau cuma
+そのくらい、子どもでも分かるよ。 | Kalau cuma segitu, anak kecil pun mengerti. | くらい | kalau cuma
+一度くらい、本場の日本料理を食べてみたい。 | Setidaknya sekali, saya ingin mencoba masakan Jepang asli. | くらい | setidaknya
+一日くらい休んでも、問題ないでしょう。 | Libur sehari saja tidak masalah, kan? | くらい | sehari saja
+簡単な漢字くらい、読めるようになりたい。 | Kalau cuma kanji sederhana, saya ingin bisa membacanya. | くらい | kalau cuma
+風邪くらいで、会社を休むわけにはいかない。 | Hanya karena flu, saya tidak bisa libur kerja. | くらい | hanya karena
+友達の誕生日くらい、覚えておくべきだと思う。 | Setidaknya ulang tahun teman, kurasa harus diingat. | くらい | setidaknya
+そんなことくらいで泣かないで、がんばって。 | Jangan menangis hanya karena hal segitu, semangat. | くらい | hanya karena
+== くらい／ぐらい（tingkat・sampai） | Sampai (tingkat) | Kata kerja／sifat + くらい
+catatan: Menjelaskan tingkat suatu keadaan dengan perbandingan: «sampai (sebegitu)».
+catatan: Bagian depan menggambarkan akibat atau gambaran tingkat; sering bentuk negatif atau potensial.
+catatan: Bedakan dari くらい (perkiraan) dan (remeh).
+@ 8 11 12 13 14 15
+歯が痛くて、泣きたいくらいだった。 | Gigi saya sakit sampai ingin menangis. | くらい | sampai
+彼は、びっくりするくらい背が高い。 | Dia tinggi sampai mengejutkan. | くらい | sampai
+このスープは、舌をやけどするくらい熱い。 | Sup ini panas sampai lidah bisa melepuh. | くらい | sampai
+昨日は、立っていられないくらい眠かった。 | Kemarin saya mengantuk sampai tidak bisa berdiri. | くらい | sampai
+おなかがいっぱいで、もう食べられないくらいだ。 | Perut sudah penuh sampai tidak bisa makan lagi. | くらい | sampai
+声が出ないくらい、大きな声で応援した。 | Saya bersorak keras sampai suara hilang. | くらい | sampai
+この映画は、何度も見たくなるくらいおもしろい。 | Film ini seru sampai ingin menontonnya berkali-kali. | くらい | sampai
+彼女は、夜中に電話してもいいくらい、親しい友達だ。 | Dia teman akrab sampai boleh ditelepon tengah malam. | くらい | sampai
+毎日、一人でいると寂しくて、話し相手が欲しいくらいだ。 | Kalau sendiri tiap hari, saya kesepian sampai ingin punya teman bicara. | くらい | sampai
+== くらいなら（lebih baik） | Daripada ... lebih baik | V-る + くらいなら、(pilihan yang lebih baik)
+catatan: Menyatakan «daripada melakukan A (yang tidak disukai), lebih baik B».
+catatan: Bagian A dipandang buruk; bagian B sering ～ほうがいい／～ほうがましだ.
+catatan: Bedakan dari くらい (remeh) yang tidak berisi perbandingan pilihan.
+謝るくらいなら、最初からやらなければよかった。 | Daripada harus minta maaf, lebih baik dari awal tidak dilakukan. | くらいなら | daripada
+遅れるくらいなら、先に行ってください。 | Daripada terlambat, silakan berangkat duluan. | くらいなら | daripada
+無理して行くくらいなら、休んだほうがいい。 | Daripada memaksakan diri pergi, lebih baik libur. | くらいなら | daripada
+途中でやめるくらいなら、最初からやらないほうがいい。 | Daripada berhenti di tengah jalan, lebih baik tidak mulai sama sekali. | くらいなら | daripada
+人に頼むくらいなら、自分でやったほうが早い。 | Daripada meminta orang lain, lebih cepat mengerjakan sendiri. | くらいなら | daripada
+一人で悩むくらいなら、先生に相談したほうがいい。 | Daripada gelisah sendiri, lebih baik berkonsultasi pada guru. | くらいなら | daripada
+こんな安い服を買うくらいなら、貯金したほうがいい。 | Daripada membeli baju murah begini, lebih baik menabung. | くらいなら | daripada
+嘘をつくくらいなら、本当のことを言って怒られるほうがましだ。 | Daripada berbohong, lebih baik jujur lalu dimarahi. | くらいなら | daripada
+そんな人と結婚するくらいなら、一生一人でいたい。 | Daripada menikah dengan orang seperti itu, lebih baik sendiri seumur hidup. | くらいなら | daripada
+満員電車に乗るくらいなら、一時間早く家を出て歩くほうがいい。 | Daripada naik kereta yang penuh sesak, lebih baik berangkat sejam lebih awal dan berjalan kaki. | くらいなら | daripada
+コンビニの弁当を食べるくらいなら、家でおにぎりを作ったほうがいい。 | Daripada makan bento minimarket, lebih baik membuat onigiri di rumah. | くらいなら | daripada
+同じ失敗をくり返すくらいなら、先生に最初から教えてもらいたい。 | Daripada mengulang kesalahan yang sama, saya ingin diajari guru dari awal. | くらいなら | daripada
+少ししか勉強しないくらいなら、一か月だけ集中してやったほうがいい。 | Daripada belajar sedikit-sedikit, lebih baik berkonsentrasi penuh selama sebulan saja. | くらいなら | daripada
+高い薬を毎月買うくらいなら、生活を変えて健康になりたい。 | Daripada tiap bulan membeli obat mahal, saya ingin mengubah gaya hidup agar sehat. | くらいなら | daripada
+あの人の世話になるくらいなら、アルバイトを増やして自分で払う。 | Daripada merepotkan dia, saya menambah kerja sambilan dan membayar sendiri. | くらいなら | daripada
+
+#3 ほど
+== ほど（tingkat・sampai） | Sampai (tingkat) | Kata kerja／sifat + ほど
+catatan: Menjelaskan tingkat suatu keadaan dengan gambaran akibat: «sampai ...».
+catatan: Bagian depan sering bentuk potensial negatif atau kata kerja yang menggambarkan reaksi.
+catatan: Bedakan dari ほど (perkiraan) setelah angka.
+@ 1 2 3 4 5 8 9 10 11 12 13 14 15
+眠れないほど、おなかが空いていた。 | Saya lapar sampai tidak bisa tidur. | ほど | sampai
+泣きたいほど、悲しいニュースだった。 | Itu berita yang sedih sampai ingin menangis. | ほど | sampai
+== ほど（perkiraan） | Sekitar (perkiraan) | Angka／jumlah + ほど
+catatan: Dipasang setelah angka atau jumlah untuk menyatakan perkiraan «sekitar»; agak lebih formal daripada くらい.
+catatan: Sering dengan satuan waktu, jumlah, atau ukuran.
+catatan: Bedakan dari ほど (tingkat) yang menyatakan «sampai».
+@ 6 7
+二時間ほど、昼寝をした。 | Saya tidur siang sekitar dua jam. | ほど | sekitar
+一週間ほど、出張に行ってきます。 | Saya pergi dinas sekitar satu minggu. | ほど | sekitar
+一か月ほど前に、この町に引っ越してきました。 | Sekitar sebulan lalu saya pindah ke kota ini. | ほど | sekitar
+この本は、半分ほど読みました。 | Buku ini sudah saya baca sekitar setengah. | ほど | sekitar
+みかんを五つほど買ってきてください。 | Tolong belikan sekitar lima jeruk mandarin. | ほど | sekitar
+会議は、三十分ほどで終わる予定です。 | Rapat dijadwalkan selesai dalam sekitar tiga puluh menit. | ほど | sekitar
+彼女は、三年ほどフランスで勉強していた。 | Dia belajar di Prancis sekitar tiga tahun. | ほど | sekitar
+部屋には、十人ほどの学生が残っていた。 | Sekitar sepuluh siswa masih tinggal di ruangan. | ほど | sekitar
+来週、二日ほど休みをいただきたいのですが。 | Minggu depan saya ingin mengambil libur sekitar dua hari. | ほど | sekitar
+この仕事には、百万円ほどかかると思います。 | Kurasa pekerjaan ini memerlukan sekitar satu juta yen. | ほど | sekitar
+ここから山の頂上まで、一時間ほどかかります。 | Dari sini ke puncak gunung perlu sekitar satu jam. | ほど | sekitar
+去年の冬は、雪が三十センチほど積もりました。 | Musim dingin lalu salju menumpuk sekitar tiga puluh sentimeter. | ほど | sekitar
+駅から二百メートルほど歩くと、公園があります。 | Kalau berjalan sekitar dua ratus meter dari stasiun, ada taman. | ほど | sekitar
+
+#11 ずつ
+== ずつ（masing-masing・per） | Masing-masing / Per | Jumlah + ずつ
+catatan: Menyatakan jumlah yang sama untuk tiap orang, benda, atau waktu: «masing-masing／per».
+catatan: Dipasang setelah angka; jumlah tetap yang dibagi atau diulang.
+catatan: Bedakan dari ずつ (sedikit demi sedikit) yang dipakai dengan 少しずつ.
+@ 1 2 4 5 6 9 10 11 12
+全員に、飴を三つずつ配った。 | Saya membagikan tiga permen kepada masing-masing orang. | ずつ | masing-masing
+一日に二回ずつ、薬を飲んでください。 | Minumlah obat dua kali per hari. | ずつ | per hari
+毎月、五千円ずつ貯金している。 | Saya menabung lima ribu yen per bulan. | ずつ | per bulan
+二人ずつ、手をつないで歩いた。 | Kami berjalan bergandengan tangan, berdua-dua. | ずつ | berdua-dua
+グループごとに、三枚ずつ紙を取ってください。 | Setiap kelompok, silakan ambil masing-masing tiga lembar kertas. | ずつ | masing-masing
+私たちは、ケーキを一つずつ注文して、分け合った。 | Kami memesan masing-masing satu kue lalu saling berbagi. | ずつ | masing-masing
+== ずつ（sedikit demi sedikit） | Sedikit demi sedikit | 少し／だんだん + V + ずつ
+catatan: Dengan 少しずつ, menyatakan perubahan atau tindakan yang berlangsung perlahan dan bertahap.
+catatan: Kalimat biasanya berisi perubahan keadaan: ～てくる／～ていく／～ている.
+catatan: Bedakan dari ずつ (masing-masing／per) yang menyatakan jumlah tetap.
+@ 3 7 8 13 14
+毎日、少しずつ英語を勉強している。 | Saya belajar bahasa Inggris sedikit demi sedikit setiap hari. | ずつ | sedikit demi sedikit
+日本の生活に、少しずつ慣れてきた。 | Sedikit demi sedikit saya mulai terbiasa dengan kehidupan di Jepang. | ずつ | sedikit demi sedikit
+雪が、少しずつ解けている。 | Salju mencair sedikit demi sedikit. | ずつ | sedikit demi sedikit
+貯金が、少しずつ増えてきた。 | Tabungan bertambah sedikit demi sedikit. | ずつ | sedikit demi sedikit
+体の調子は、少しずつ良くなっている。 | Kondisi tubuh membaik sedikit demi sedikit. | ずつ | sedikit demi sedikit
+暗かった空が、少しずつ明るくなってきた。 | Langit yang gelap menjadi terang sedikit demi sedikit. | ずつ | sedikit demi sedikit
+借りたお金を、毎月、少しずつ返している。 | Uang yang saya pinjam saya kembalikan sedikit demi sedikit tiap bulan. | ずつ | sedikit demi sedikit
+赤ちゃんは、一日ごとに少しずつ大きくなる。 | Bayi tumbuh besar sedikit demi sedikit setiap hari. | ずつ | sedikit demi sedikit
+彼の話し方が、少しずつ変わってきたように思う。 | Rasanya cara bicaranya berubah sedikit demi sedikit. | ずつ | sedikit demi sedikit
+少しずつ時間をかけて、新しい仕事を覚えていった。 | Sedikit demi sedikit, dengan meluangkan waktu, saya mempelajari pekerjaan baru. | ずつ | sedikit demi sedikit
+
+#15 っぽい
+== っぽい（mudah・cenderung） | Mudah ～ / Cenderung | V-ます／N + っぽい（sifat）
+catatan: Menyatakan sifat atau kecenderungan seseorang untuk mudah melakukan atau mengalami sesuatu (怒りっぽい, 忘れっぽい).
+catatan: Biasanya bernada kurang baik; berubah menjadi sifat い: ～っぽい／～っぽくなる.
+catatan: Bedakan dari っぽい (mirip・bergaya) dan (warna・rasa・kesan).
+@ 2 4 5 11
+最近、疲れっぽくて、すぐ眠くなる。 | Belakangan saya mudah lelah dan cepat mengantuk. | っぽく | mudah lelah
+弟は泣きっぽくて、すぐ涙を流す。 | Adik saya mudah menangis dan cepat berlinang air mata. | っぽく | mudah menangis
+年を取ると、忘れっぽくなる。 | Kalau bertambah umur, orang jadi pelupa. | っぽく | pelupa
+父は最近、怒りっぽくなった。 | Ayah belakangan jadi mudah marah. | っぽく | mudah marah
+彼は、怒りっぽい人だが、本当は優しい。 | Dia orang yang mudah marah, tetapi sebenarnya baik hati. | っぽい | mudah marah
+彼は飽きっぽくて、何をしても長続きしない。 | Dia mudah bosan, apa pun yang dilakukan tidak bertahan lama. | っぽく | mudah bosan
+子供は、飽きっぽいので、おもちゃをすぐ変えたがる。 | Anak-anak mudah bosan, jadi cepat ingin ganti mainan. | っぽい | mudah bosan
+彼女は忘れっぽいので、大切なことは何度も言ったほうがいい。 | Dia pelupa, jadi hal penting sebaiknya dikatakan berkali-kali. | っぽい | pelupa
+疲れっぽい体を、毎日の運動で強くしたい。 | Saya ingin menguatkan tubuh yang mudah lelah dengan olahraga tiap hari. | っぽい | mudah lelah
+年のせいか、最近は泣きっぽくなって、ドラマでもすぐ涙が出る。 | Mungkin karena usia, belakangan saya mudah menangis, bahkan dengan drama pun air mata cepat keluar. | っぽく | mudah menangis
+私は飽きっぽい性格なので、同じ仕事を長く続けるのが苦手だ。 | Saya berwatak mudah bosan, jadi sulit melakukan pekerjaan yang sama dalam waktu lama. | っぽい | mudah bosan
+== っぽい（mirip・bergaya） | Seperti / Bergaya (kesan) | N + っぽい（tampak seperti N）
+catatan: Menyatakan kesan «seperti N» atau «bergaya N» pada penampilan, sikap, atau suasana.
+catatan: Sering memberi kesan agak negatif atau meremehkan (安っぽい, 子供っぽい), tetapi bisa netral (大人っぽい).
+catatan: Bedakan dari っぽい (mudah) dan (warna・rasa・kesan bahan).
+@ 3 6 9 13 14 15
+彼は、年より大人っぽく見える。 | Dia tampak lebih dewasa daripada umurnya. | っぽく | dewasa
+そのかばんは、ちょっと安っぽいね。 | Tas itu agak terlihat murahan. | っぽい | murahan
+この服は子供っぽすぎて、私には似合わない。 | Baju ini terlalu kekanak-kanakan, tidak cocok untuk saya. | っぽ | kekanak-kanakan
+あの人は、外国人っぽい顔をしている。 | Orang itu berwajah seperti orang asing. | っぽい | seperti orang asing
+彼の作った料理は、プロっぽい味がした。 | Masakan buatannya terasa seperti masakan profesional. | っぽい | seperti masakan profesional
+彼女は、男っぽい性格で、みんなに頼られている。 | Dia berwatak seperti laki-laki dan diandalkan semua orang. | っぽい | seperti laki-laki
+この写真は、昔の映画っぽい雰囲気がある。 | Foto ini bernuansa seperti film lama. | っぽい | seperti film lama
+彼は、いつも少年っぽい笑い方をする。 | Dia selalu tertawa seperti anak laki-laki. | っぽい | seperti anak laki-laki
+この映画は、少女っぽい雰囲気で、若い女性に人気がある。 | Film ini bernuansa seperti gadis remaja dan populer di kalangan wanita muda. | っぽい | seperti gadis remaja
+== っぽい（warna・rasa・kesan） | -an (warna / rasa / kesan bahan) | Warna／bahan + っぽい
+catatan: Menyatakan warna yang mendekati (黒っぽい «kehitaman») atau kesan benda berbau/berasa seperti bahan tertentu (水っぽい, 油っぽい).
+catatan: Dipasang pada nama warna atau bahan; sering memberi kesan agak berlebihan.
+catatan: Bedakan dari っぽい (mudah) dan (mirip・bergaya).
+@ 1 7 8 10 12
+彼女は、赤っぽいセーターを着ている。 | Dia memakai sweter kemerahan. | っぽい | kemerahan
+この写真は、全体に青っぽく写っている。 | Foto ini tampak kebiruan secara keseluruhan. | っぽく | kebiruan
+風が強い日は、道がほこりっぽい。 | Pada hari berangin, jalanan berdebu. | っぽい | berdebu
+朝から、なんとなく熱っぽい。 | Sejak pagi badan terasa agak demam. | っぽい | demam
+このスープは、塩っぽくて、飲みにくい。 | Sup ini terasa asin sekali sehingga sulit diminum. | っぽくて | asin
+このパンは、粉っぽくて、おいしくない。 | Roti ini terasa seperti tepung dan tidak enak. | っぽくて | seperti tepung
+茶色っぽい髪の男の人が、受付に立っている。 | Seorang pria berambut kecokelatan berdiri di resepsionis. | っぽい | kecokelatan
+この土は、少し砂っぽくて、野菜がよく育たない。 | Tanah ini agak berpasir sehingga sayuran sulit tumbuh. | っぽくて | berpasir
+黄色っぽい光の下で、本を読んでいる。 | Dia membaca buku di bawah cahaya kekuningan. | っぽい | kekuningan
+彼のスーツは、緑っぽい色で、とても目立つ。 | Setelan jasnya berwarna kehijauan dan sangat mencolok. | っぽい | kehijauan
+
+#22 きり
+== きり（hanya・saja） | Hanya / Saja (terbatas) | N（数・人）+ きり
+catatan: Menyatakan hanya itu saja, tanpa yang lain: 二人きり «berdua saja», 一人きり «sendirian».
+catatan: Dipasang pada kata bilangan atau orang; mirip だけ, tetapi menekankan keadaan terbatas.
+catatan: Bedakan dari きり (sejak itu) yang dipakai dengan V-たきり.
+@ 1 2 6 10 11 12
+今日は、家に私一人きりだ。 | Hari ini di rumah hanya saya sendirian. | きり | sendirian
+彼女と二人きりで食事をするのは、初めてだ。 | Ini pertama kalinya saya makan hanya berdua dengannya. | きり | hanya berdua
+人生は一度きりだから、好きなことをしよう。 | Hidup hanya sekali, jadi lakukan yang kita sukai. | きり | hanya sekali
+今回のチャンスは一度きりだから、大切にしたい。 | Kesempatan kali ini hanya sekali, jadi ingin saya hargai. | きり | hanya sekali
+部屋には、母と私の二人きりだった。 | Di kamar hanya ada ibu dan saya berdua. | きり | hanya ada
+彼は、一人きりで山の中に住んでいる。 | Dia tinggal sendirian di pegunungan. | きり | sendirian
+病気の母を、一人きりにしておくのは心配だ。 | Saya cemas membiarkan ibu yang sakit sendirian. | きり | sendirian
+一生に一度きりの旅行なので、一番いい部屋を予約した。 | Karena perjalanan yang hanya sekali seumur hidup, saya memesan kamar terbaik. | きり | hanya sekali
+二人きりになれる場所で、プロポーズするつもりだ。 | Saya berniat melamar di tempat yang hanya berdua saja. | きり | hanya berdua
+== きり（sejak itu） | Sejak itu (tidak lagi) | V-た + きり、(tidak ada kelanjutan)
+catatan: Menyatakan sejak tindakan itu dilakukan, tidak ada kelanjutan atau perubahan lagi.
+catatan: Kalimat kedua hampir selalu negatif: ～ない／～ていない／戻らない.
+catatan: Bedakan dari きり (hanya・saja) yang dipakai dengan jumlah atau orang.
+@ 3 4 5 7 8 9 13 14
+彼女は、結婚したきり、連絡がない。 | Dia menikah dan sejak itu tidak memberi kabar. | きり | sejak itu
+兄は、アメリカへ行ったきり、帰ってこない。 | Kakak pergi ke Amerika dan sejak itu tidak pernah pulang. | きり | sejak itu
+彼女に手紙を出したきり、返事が来ない。 | Saya mengirim surat padanya dan sejak itu tidak ada balasan. | きり | sejak itu
+祖母は、倒れたきり、起き上がれなくなった。 | Nenek jatuh dan sejak itu tidak bisa bangun lagi. | きり | sejak itu
+あの店には、一度行ったきり、もう行っていない。 | Saya sekali ke toko itu dan sejak itu tidak pernah lagi. | きり | sejak itu
+母は、病院に入ったきり、家に帰ってこなかった。 | Ibu masuk rumah sakit dan sejak itu tidak pulang ke rumah. | きり | sejak itu
+先生には、卒業式で会ったきり、一度も会っていない。 | Saya bertemu guru saat wisuda dan sejak itu tidak pernah bertemu lagi. | きり | sejak itu
+
+#29 かける
+== かけの（setengah jalan） | ～Setengah (belum selesai) | V-ます + かけの + N
+catatan: Menyatakan tindakan dihentikan di tengah jalan sehingga bendanya setengah jadi: 飲みかけの, 読みかけの.
+catatan: Hampir selalu dalam bentuk ～かけの + kata benda atau ～かけだ.
+catatan: Bedakan dari かける (baru mulai・hampir) dan 話しかける.
+@ 1 2 3 4 14
+食べかけのケーキを、冷蔵庫に入れた。 | Saya memasukkan kue yang baru setengah dimakan ke kulkas. | かけの | setengah dimakan
+やりかけの仕事を机に置いたまま、彼は帰った。 | Dia pulang meninggalkan pekerjaan yang baru setengah selesai di meja. | かけの | setengah selesai
+編みかけのマフラーが、いすの上にある。 | Syal yang baru setengah dirajut ada di atas kursi. | かけの | setengah dirajut
+飲みかけのお茶は、もう冷めてしまった。 | Teh yang baru setengah diminum sudah dingin. | かけの | setengah diminum
+洗いかけの皿が、流しに残っている。 | Piring yang baru setengah dicuci masih tertinggal di bak cuci. | かけの | setengah dicuci
+読みかけの雑誌を、ベッドの横に置いた。 | Saya meletakkan majalah yang baru setengah dibaca di samping ranjang. | かけの | setengah dibaca
+描きかけの絵を、友達に見られて恥ずかしかった。 | Saya malu lukisan yang baru setengah jadi dilihat teman. | かけの | setengah jadi
+作りかけの料理を、そのままにして、電話に出た。 | Saya membiarkan masakan yang baru setengah dibuat dan menjawab telepon. | かけの | setengah dibuat
+食べかけのおにぎりを、かばんに入れて出かけた。 | Saya memasukkan onigiri yang baru setengah dimakan ke tas lalu berangkat. | かけの | setengah dimakan
+母は、読みかけの小説にしおりをはさんで、電気を消した。 | Ibu menyelipkan pembatas di novel yang baru setengah dibaca lalu mematikan lampu. | かけの | setengah dibaca
+== かける（baru mulai・hampir） | Baru mulai / Hampir (V) | V-ます + かける
+catatan: Menyatakan tindakan baru dimulai atau hampir terjadi tetapi terputus: 言いかける, 死にかける.
+catatan: Sering diikuti kejadian lain yang memotong; juga untuk keadaan yang hampir tercapai.
+catatan: Bedakan dari かけの (setengah jalan) dan 話しかける.
+@ 5 8 9 10 11 12 13 15
+道を渡りかけたとき、車が来た。 | Ketika baru mulai menyeberang jalan, sebuah mobil datang. | かけた | baru mulai
+寝かけたところに、電話が鳴った。 | Saat hampir tertidur, telepon berdering. | かけた | hampir
+食べかけたとき、友達が来たので、箸を置いた。 | Ketika baru mulai makan, teman datang, jadi saya meletakkan sumpit. | かけた | baru mulai
+空が、だんだん暗くなりかけている。 | Langit mulai menjadi gelap perlahan. | かけて | mulai
+手がドアのノブに届きかけたとき、鍵が回った。 | Ketika tangan hampir menyentuh gagang pintu, kunci diputar. | かけた | hampir
+魚が釣り針にかかりかけたところで、逃げてしまった。 | Ikan itu kabur saat hampir terkait di kail. | かけた | hampir
+忘れかけた単語を、もう一度ノートで確認した。 | Saya memeriksa lagi di buku catatan kata yang hampir terlupa. | かけた | hampir
+== 話しかける（mengajak bicara） | Menyapa / Mengajak (ke arah orang) | V-ます + かける（話しかける・呼びかける）
+catatan: Dengan kata kerja ucapan, かける berarti mengarahkan tindakan kepada orang lain: 話しかける «mengajak bicara», 呼びかける «mengimbau».
+catatan: Orang yang dituju ditandai に.
+catatan: Bedakan dari かける (baru mulai・hampir) dan かけの (setengah jalan).
+@ 6 7
+彼女は、いつも笑顔で、みんなに話しかける。 | Dia selalu menyapa semua orang dengan senyum. | かける | menyapa
+先生は、生徒に優しく問いかけた。 | Guru bertanya dengan lembut kepada murid. | かけた | bertanya
+赤ちゃんに笑いかけると、笑い返してくれた。 | Ketika saya tersenyum pada bayi, dia membalas tersenyum. | かけると | tersenyum
+駅で、道を聞こうと、近くの人に話しかけた。 | Di stasiun, saya mengajak bicara orang di dekat saya untuk menanyakan jalan. | かけた | mengajak bicara
+市長は、市民に協力を呼びかけた。 | Wali kota mengimbau warga untuk bekerja sama. | かけた | mengimbau
+友達に話しかけたのに、返事がなかった。 | Saya mengajak bicara teman, tetapi tidak ada jawaban. | かけた | mengajak bicara
+母は、寝ている赤ちゃんに、小さな声で語りかけた。 | Ibu berbicara dengan suara pelan kepada bayi yang tidur. | かけた | berbicara
+新しく来た留学生に、みんなで話しかけてみた。 | Kami semua mencoba mengajak bicara mahasiswa asing yang baru datang. | かけて | mengajak bicara
+犬に呼びかけると、うれしそうにしっぽを振って走ってきた。 | Ketika saya memanggil anjing itu, dia berlari datang sambil mengibaskan ekor dengan gembira. | かけると | memanggil
+彼は、緊張して、好きな人にうまく話しかけられなかった。 | Karena gugup, dia tidak bisa menyapa orang yang disukainya dengan baik. | かけ | menyapa
+学校は、保護者に、防犯への協力を呼びかけている。 | Sekolah mengimbau para wali murid untuk bekerja sama dalam pencegahan kejahatan. | かけて | mengimbau
+先生が、「質問はありませんか」と、学生に問いかけた。 | Guru bertanya kepada mahasiswa, «Adakah pertanyaan?» | かけた | bertanya
+スピーチの中で、社長は、社員にこれからの目標を問いかけた。 | Dalam pidatonya, direktur bertanya kepada karyawan tentang tujuan ke depan. | かけた | bertanya
+
+#30 切る
+== 切る（tuntas・habis） | Tuntas / Habis (V) | V-ます + 切る（完了）
+catatan: Menyatakan tindakan dilakukan sampai tuntas atau sampai habis: 食べ切る, 走り切る.
+catatan: Menekankan selesai tanpa sisa atau sampai ujung.
+catatan: Bedakan dari 切る (sangat・sepenuhnya) yang dipakai dengan 疲れ切る／冷え切る.
+@ 1 2 3 4 5 6 7 8 9 10 13 14 15
+一人で十キロのコースを走り切った。 | Saya berlari sampai tuntas di rute sepuluh kilometer sendirian. | 切 | sampai tuntas
+買ったお菓子を、三日で食べ切ってしまった。 | Saya menghabiskan kue yang dibeli dalam tiga hari. | 切 | menghabiskan
+== 切る（sangat・sepenuhnya） | Sangat / Sepenuhnya | V-ます + 切る（状態）
+catatan: Dengan kata kerja keadaan (疲れ切る, 冷え切る, 分かり切る) menyatakan keadaan itu sudah mencapai puncaknya.
+catatan: Biasanya dipakai dalam bentuk ～切った／～切っている sebelum kata benda.
+catatan: Bedakan dari 切る (tuntas・habis) yang dipakai dengan tindakan.
+@ 11 12
+一日中歩いて、足が疲れ切った。 | Setelah berjalan seharian, kaki saya lelah sekali. | 切 | sekali
+冷え切ったコーヒーは、おいしくない。 | Kopi yang sudah dingin sekali tidak enak. | 切 | sekali
+彼は、仕事が忙しくて、疲れ切った顔をしている。 | Karena pekerjaan sibuk, wajahnya tampak lelah sekali. | 切 | sekali
+この問題の答えは、分かり切っている。 | Jawaban soal ini sudah jelas sekali. | 切 | sekali
+空気が澄み切った朝は、山がよく見える。 | Pada pagi yang udaranya jernih sekali, gunung terlihat jelas. | 切 | sekali
+困り切った顔で、彼は相談に来た。 | Dengan wajah yang bingung sekali, dia datang untuk berkonsultasi. | 切 | sekali
+二人の関係は、冷め切ってしまった。 | Hubungan mereka berdua sudah dingin sekali. | 切 | sekali
+熱が続いて、体が弱り切ってしまった。 | Demam terus berlanjut, dan tubuh menjadi lemah sekali. | 切 | sekali
+その結果は、見る前から分かり切っていた。 | Hasil itu sudah jelas sekali bahkan sebelum dilihat. | 切 | sekali
+彼女は、先生の言葉を、すっかり信じ切っている。 | Dia percaya sepenuhnya pada kata-kata gurunya. | 切 | sepenuhnya
+湖の水は、底まで澄み切っていて、魚が見えた。 | Air danau jernih sekali sampai ke dasar, dan ikan terlihat. | 切 | sekali
+母は、息子の帰りを信じ切って、毎日待っていた。 | Ibu percaya sepenuhnya pada kepulangan putranya dan menunggu setiap hari. | 切 | sepenuhnya
+長い会議で、みんな疲れ切って、何も言えなかった。 | Rapat yang panjang membuat semua orang lelah sekali dan tak bisa berkata apa pun. | 切 | sekali
+
+#32 込む
+== 込む（masuk ke dalam） | Masuk ke dalam | V-ます + 込む（方向）
+catatan: Menyatakan gerak masuk ke dalam suatu tempat atau wadah: 乗り込む, 積み込む.
+catatan: Tempat tujuan ditandai に; sering dengan kata kerja gerak.
+catatan: Bedakan dari 込む (larut・mendalam) yang menyatakan keadaan mendalam.
+@ 1 2 3 4 5 8 12 13
+ボールを、かごに投げ込んだ。 | Saya melemparkan bola ke dalam keranjang. | 込 | ke dalam
+カードを、機械に差し込んでください。 | Silakan masukkan kartu ke dalam mesin. | 込 | masukkan
+電話番号を、携帯に打ち込んだ。 | Saya mengetikkan nomor telepon ke dalam ponsel. | 込 | ke dalam
+猫が、部屋に入り込んで、ベッドで寝ていた。 | Kucing menyelinap masuk ke kamar dan tidur di ranjang. | 込 | masuk
+荷物を、トランクに運び込んだ。 | Saya membawa masuk barang ke bagasi. | 込 | masuk
+ドアから、冷たい風が吹き込んできた。 | Angin dingin berembus masuk dari pintu. | 込 | masuk
+彼は、急いで部屋に駆け込んだ。 | Dia bergegas berlari masuk ke kamar. | 込 | masuk
+== 込む（larut・mendalam） | Larut / Mendalam / Terus-menerus | V-ます + 込む（状態）
+catatan: Menyatakan keadaan mendalam atau berlangsung lama: 考え込む, 寝込む, 打ち込む, 落ち込む.
+catatan: Sering bernuansa tenggelam dalam suatu keadaan, tanpa arti masuk ke tempat.
+catatan: Bedakan dari 込む (masuk ke dalam) yang berisi gerak masuk.
+@ 6 7 9 10 11 14 15
+友達と話し込んで、気がついたら夜中だった。 | Asyik mengobrol dengan teman, ternyata sudah tengah malam. | 込 | asyik
+試験に落ちて、ひどく落ち込んでいる。 | Dia sangat terpuruk karena gagal ujian. | 込 | sangat terpuruk
+彼は、自分が正しいと思い込んでいる。 | Dia yakin begitu saja bahwa dirinya benar. | 込 | yakin begitu saja
+この辞書は、長く使い込んで、ぼろぼろになった。 | Kamus ini sudah lama dipakai sampai lusuh. | 込 | lusuh
+祖父は、疲れて、庭に座り込んでしまった。 | Kakek kelelahan dan terduduk lemas di halaman. | 込 | terduduk lemas
+先生は、生徒に基本を、ていねいに教え込んだ。 | Guru mengajarkan dasar-dasarnya secara mendalam kepada murid. | 込 | secara mendalam
+彼は、旅館に住み込んで、働いている。 | Dia bekerja sambil tinggal menetap di penginapan. | 込 | menetap
+説明書を、何度も読み込んで、使い方を覚えた。 | Saya membaca petunjuk berkali-kali dengan seksama dan menghafal cara pakainya. | 込 | dengan seksama
+
+#61 に対して
+== に対して（sasaran） | Terhadap / Kepada | N + に対して
+catatan: Menyatakan sasaran sikap, perasaan, atau tindakan: «terhadap／kepada».
+catatan: Kata sebelumnya orang atau hal yang dituju; diikuti sikap, ucapan, atau reaksi.
+catatan: Bedakan dari に対して (kontras) yang membandingkan dua hal.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== に対して（kontras） | Sedangkan (kontras) | A のに対して、B
+catatan: Membandingkan dua hal yang berlawanan: «A ..., sedangkan B ...».
+catatan: A biasanya berakhir dengan bentuk biasa + のに対して; B berisi hal yang kontras.
+catatan: Bedakan dari に対して (sasaran) yang berarti «terhadap».
+兄が静かなのに対して、弟はとてもにぎやかだ。 | Kakak pendiam, sedangkan adik sangat ramai. | に対して | sedangkan
+兄は理系なのに対して、私は文系だ。 | Kakak ke jurusan sains, sedangkan saya ke jurusan sastra. | に対して | sedangkan
+昨日は暑かったのに対して、今日はとても涼しい。 | Kemarin panas, sedangkan hari ini sangat sejuk. | に対して | sedangkan
+姉は料理が得意なのに対して、私は全然できない。 | Kakak perempuan pandai memasak, sedangkan saya sama sekali tidak bisa. | に対して | sedangkan
+夏は雨が多いのに対して、冬はほとんど降らない。 | Musim panas banyak hujan, sedangkan musim dingin hampir tidak turun. | に対して | sedangkan
+東京は人が多いのに対して、私の田舎は人が少ない。 | Tokyo banyak orang, sedangkan kampung saya sedikit orang. | に対して | sedangkan
+父が外で働くのに対して、母は家で仕事をしている。 | Ayah bekerja di luar, sedangkan ibu bekerja di rumah. | に対して | sedangkan
+日本は車が左側を走るのに対して、アメリカは右側を走る。 | Di Jepang mobil berjalan di sisi kiri, sedangkan di Amerika di sisi kanan. | に対して | sedangkan
+男性の参加者が十人なのに対して、女性は二十人もいた。 | Peserta pria ada sepuluh orang, sedangkan wanita ada dua puluh orang. | に対して | sedangkan
+去年は売り上げが増えたのに対して、今年は減ってしまった。 | Tahun lalu penjualan naik, sedangkan tahun ini malah turun. | に対して | sedangkan
+都会の生活は便利なのに対して、田舎の生活はゆっくりしている。 | Hidup di kota praktis, sedangkan hidup di desa santai. | に対して | sedangkan
+賛成する人が多かったのに対して、反対する人は意外に少なかった。 | Yang setuju banyak, sedangkan yang menentang ternyata sedikit. | に対して | sedangkan
+この店は昼間にぎやかなのに対して、夜は静かで落ち着いた雰囲気になる。 | Toko ini ramai di siang hari, sedangkan malam suasananya tenang dan santai. | に対して | sedangkan
+前の会社は給料が高かったのに対して、今の会社は休みが多くて働きやすい。 | Perusahaan sebelumnya bergaji tinggi, sedangkan perusahaan sekarang liburnya banyak dan enak untuk bekerja. | に対して | sedangkan
+日本語は漢字を使うのに対して、インドネシア語はアルファベットだけで書く。 | Bahasa Jepang memakai kanji, sedangkan bahasa Indonesia ditulis hanya dengan alfabet. | に対して | sedangkan
+
+#71 を通じて / を通して
+== を通じて／を通して（media） | Melalui | N + を通じて／を通して
+catatan: Menyatakan sarana, perantara, atau pengalaman yang dilalui: «melalui».
+catatan: N bisa orang (perantara), media (テレビ, インターネット), atau pengalaman.
+catatan: Bedakan dari を通じて (sepanjang) yang dipakai dengan satuan waktu.
+@ 1 2 3 5 6 7 8 9 11 12 13 14 15
+日本の友達を通じて、日本の習慣を知った。 | Saya mengenal kebiasaan Jepang melalui teman Jepang. | を通じて | melalui
+ラジオを通して、このニュースを聞いた。 | Saya mendengar berita ini melalui radio. | を通して | melalui
+== を通じて／を通して（sepanjang） | Sepanjang | 期間 + を通じて／を通して
+catatan: Dengan kata waktu (一年, 一日, 人生), menyatakan «sepanjang» seluruh periode tanpa putus.
+catatan: Isi kalimat berupa keadaan yang berlangsung terus selama periode itu.
+catatan: Bedakan dari を通じて (melalui) yang berarti perantara.
+@ 4 10
+一日を通して、雨が降り続いた。 | Hujan terus turun sepanjang hari. | を通して | sepanjang
+この地方は、一年を通して、気温の変化が小さい。 | Daerah ini perubahan suhunya kecil sepanjang tahun. | を通して | sepanjang
+彼は、人生を通して、一つの夢を追い続けた。 | Dia terus mengejar satu impian sepanjang hidupnya. | を通して | sepanjang
+この店は、年間を通して、お客さんが絶えない。 | Toko ini tidak pernah sepi pelanggan sepanjang tahun. | を通して | sepanjang
+この木は、四季を通じて、いろいろな表情を見せてくれる。 | Pohon ini menunjukkan berbagai wajah sepanjang empat musim. | を通じて | sepanjang
+彼女は、学生時代を通して、成績が一番だった。 | Dia selalu peringkat pertama sepanjang masa sekolahnya. | を通して | sepanjang
+夏を通して、この海岸には観光客が集まる。 | Sepanjang musim panas, wisatawan berkumpul di pantai ini. | を通して | sepanjang
+会議を通して、彼は一度も発言しなかった。 | Sepanjang rapat, dia tidak sekali pun berbicara. | を通して | sepanjang
+母は、病気の間を通して、一度も弱音を吐かなかった。 | Ibu tidak sekali pun mengeluh sepanjang masa sakitnya. | を通して | sepanjang
+試合を通して、彼は一度もミスをしなかった。 | Sepanjang pertandingan, dia tidak membuat kesalahan sekali pun. | を通して | sepanjang
+彼は、三日間を通して、一言も話さなかった。 | Sepanjang tiga hari, dia tidak berkata sepatah pun. | を通して | sepanjang
+学校生活を通じて、彼は一度も遅刻しなかった。 | Sepanjang kehidupan sekolah, dia tidak pernah terlambat sekali pun. | を通じて | sepanjang
+春から秋を通して、この花は咲き続ける。 | Bunga ini terus mekar sepanjang musim semi sampai musim gugur. | を通して | sepanjang
+
+#73 にしたがって
+== にしたがって（seiring） | Seiring (perubahan) | V-る／N + にしたがって
+catatan: Menyatakan dua perubahan yang berjalan bersama: ketika A berubah, B ikut berubah.
+catatan: Kedua bagian berisi perubahan bertahap (増える, 暗くなる, 上手になる).
+catatan: Bedakan dari にしたがって (mengikuti) yang berarti mengikuti petunjuk atau aturan.
+@ 1 2 3 4 7 8 10 11 13 14 15
+季節が進むにしたがって、昼の時間が短くなってきた。 | Seiring musim berganti, waktu siang makin pendek. | にしたがって | seiring
+日が暮れるにしたがって、風が冷たくなってきた。 | Seiring hari menjadi senja, angin menjadi dingin. | にしたがって | seiring
+人口が増えるにしたがって、ごみの問題も大きくなった。 | Seiring bertambahnya penduduk, masalah sampah ikut membesar. | にしたがって | seiring
+子供が成長するにしたがって、洋服のサイズも大きくなっていく。 | Seiring anak tumbuh, ukuran bajunya pun makin besar. | にしたがって | seiring
+== にしたがって（mengikuti） | Mengikuti / Sesuai | N + にしたがって
+catatan: Menyatakan bertindak mengikuti petunjuk, aturan, atau perintah dari seseorang atau sesuatu.
+catatan: N berupa orang, aturan, petunjuk, atau peta; diikuti tindakan sadar.
+catatan: Bedakan dari にしたがって (seiring) yang berarti perubahan bersamaan.
+@ 5 6 9 12
+地図にしたがって、駅まで歩いた。 | Saya berjalan ke stasiun mengikuti peta. | にしたがって | mengikuti
+案内板にしたがって進むと、出口に着く。 | Kalau maju mengikuti papan petunjuk, kita sampai di pintu keluar. | にしたがって | mengikuti
+母の言葉にしたがって、早く家に帰った。 | Saya pulang cepat sesuai perkataan ibu. | にしたがって | sesuai
+医者の注意にしたがって、薬を飲んでいる。 | Saya minum obat sesuai anjuran dokter. | にしたがって | sesuai
+レシピにしたがって作ったのに、味が違った。 | Padahal saya membuatnya mengikuti resep, rasanya berbeda. | にしたがって | mengikuti
+係の人にしたがって、順番に並んでください。 | Silakan mengantre berurutan mengikuti petugas. | にしたがって | mengikuti
+先生の話にしたがって、実験をやってみた。 | Saya mencoba eksperimen mengikuti penjelasan guru. | にしたがって | mengikuti
+会社の方針にしたがって、仕事を進めていく。 | Saya menjalankan pekerjaan sesuai kebijakan perusahaan. | にしたがって | sesuai
+ルールにしたがって、公平に試合をしましょう。 | Mari bertanding dengan adil sesuai aturan. | にしたがって | sesuai
+彼は、親の希望にしたがって、地元の大学に進学した。 | Dia melanjutkan ke universitas setempat sesuai harapan orang tuanya. | にしたがって | sesuai
+非常ベルが鳴ったら、放送の指示にしたがって避難してください。 | Jika alarm darurat berbunyi, silakan mengungsi mengikuti instruksi siaran. | にしたがって | mengikuti
+
+#75 と共に
+== と共に（bersama） | Bersama (orang) | N（人）+ と共に
+catatan: Menyatakan melakukan sesuatu bersama seseorang atau sekelompok orang; lebih formal daripada と一緒に.
+catatan: N berupa orang atau kelompok; diikuti tindakan bersama.
+catatan: Bedakan dari と共に (seiring) yang berisi perubahan atau kejadian bersamaan.
+@ 1 2 4 6 8 10 13
+友人と共に、ボランティア活動に参加した。 | Saya ikut kegiatan relawan bersama teman. | と共に | bersama
+彼女は、夫と共に会社を作った。 | Dia mendirikan perusahaan bersama suaminya. | と共に | bersama
+先輩と共に、新しい商品を考えた。 | Saya memikirkan produk baru bersama senior. | と共に | bersama
+家族と共に、お正月を祝った。 | Saya merayakan Tahun Baru bersama keluarga. | と共に | bersama
+兄と共に、毎朝山を走っている。 | Saya berlari di gunung tiap pagi bersama kakak. | と共に | bersama
+私は、祖母と共に、この家で育った。 | Saya dibesarkan di rumah ini bersama nenek. | と共に | bersama
+市民と共に、町の未来を考えたい。 | Saya ingin memikirkan masa depan kota bersama warga. | と共に | bersama
+仲間と共に、困難を乗り越えてきた。 | Saya telah melewati kesulitan bersama rekan-rekan. | と共に | bersama
+== と共に（seiring・bersamaan） | Seiring / Bersamaan dengan | N／V-る + と共に
+catatan: Menyatakan perubahan yang terjadi bersamaan dengan suatu kejadian atau perkembangan.
+catatan: Bisa juga dua hal terjadi sekaligus (結婚すると共に).
+catatan: Bedakan dari と共に (bersama) yang dipakai dengan orang.
+@ 3 5 7 9 11 12 14 15
+夏の訪れと共に、海に来る人が増えた。 | Seiring datangnya musim panas, orang yang datang ke laut bertambah. | と共に | seiring
+時間がたつと共に、悲しみは少しずつ薄れていった。 | Seiring berjalannya waktu, kesedihan perlahan memudar. | と共に | seiring
+都市の成長と共に、交通の問題も増えてきた。 | Seiring pertumbuhan kota, masalah lalu lintas pun bertambah. | と共に | seiring
+年齢と共に、好きな食べ物も変わってきた。 | Seiring usia, makanan kesukaan pun berubah. | と共に | seiring
+子供の成長と共に、親の悩みも変わっていく。 | Seiring anak tumbuh, kekhawatiran orang tua pun berubah. | と共に | seiring
+インターネットの普及と共に、店で買わない人が増えた。 | Seiring meluasnya internet, orang yang tidak membeli di toko bertambah. | と共に | seiring
+夜が明けると共に、鳥の声が聞こえはじめた。 | Seiring fajar tiba, suara burung mulai terdengar. | と共に | seiring
+
+#77 上で
+== 上で（setelah） | Setelah (lalu) | V-た + 上で、(tindakan berikut)
+catatan: Menyatakan setelah suatu tindakan selesai, barulah tindakan berikutnya dilakukan.
+catatan: Bagian depan bentuk V-た; diikuti keputusan atau tindakan penting (決める, 申し込む).
+catatan: Bedakan dari 上で (dalam hal) yang dipakai dengan V-る／N の.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== 上で（dalam hal・dalam melakukan） | Dalam hal / Dalam melakukan | V-る／N の + 上で
+catatan: Menyatakan «dalam melakukan A» atau «dalam hal A»; bagian belakang membahas hal yang penting atau perlu.
+catatan: Bagian depan V-る atau N の; diikuti 大切だ／必要だ／役に立つ.
+catatan: Bedakan dari 上で (setelah) yang dipakai dengan V-た.
+生活する上で、お金は大切だ。 | Dalam hal hidup sehari-hari, uang itu penting. | 上で | dalam hal
+この町で暮らす上で、車は必要だ。 | Dalam menjalani hidup di kota ini, mobil diperlukan. | 上で | dalam menjalani
+健康を保つ上で、睡眠はとても大切だ。 | Dalam menjaga kesehatan, tidur sangat penting. | 上で | dalam menjaga
+人と付き合う上で、気をつけていることがありますか。 | Dalam bergaul dengan orang, adakah hal yang Anda perhatikan? | 上で | dalam bergaul
+日本語を勉強する上で、辞書は欠かせない。 | Dalam belajar bahasa Jepang, kamus tak tergantikan. | 上で | dalam belajar
+仕事を進める上で、チームワークが一番大切だ。 | Dalam menjalankan pekerjaan, kerja sama tim paling penting. | 上で | dalam menjalankan
+外国で働く上で、一番大変なのは何ですか。 | Dalam bekerja di luar negeri, apa yang paling sulit? | 上で | dalam bekerja
+家を買う上で、まず考えなければならないのは予算だ。 | Dalam membeli rumah, hal pertama yang harus dipikirkan adalah anggaran. | 上で | dalam membeli
+契約書の内容は、仕事の上で、重要な意味を持っている。 | Isi kontrak memiliki arti penting dalam hal pekerjaan. | 上で | dalam hal
+子供を育てる上で、親が守るべきルールはいくつかある。 | Dalam membesarkan anak, ada beberapa aturan yang harus dipatuhi orang tua. | 上で | dalam membesarkan
+研究を続ける上で、予想もしなかった問題が次々に出てきた。 | Dalam meneruskan penelitian, muncul masalah tak terduga satu demi satu. | 上で | dalam meneruskan
+この資料は、会社を経営していく上で、役に立つはずだ。 | Materi ini seharusnya berguna dalam menjalankan perusahaan. | 上で | dalam menjalankan
+インターネットを使う上で、個人情報を守ることはとても重要だ。 | Dalam memakai internet, melindungi data pribadi sangat penting. | 上で | dalam memakai
+英語は、国際的な会社で働く上で、必要な条件の一つだ。 | Bahasa Inggris adalah salah satu syarat dalam bekerja di perusahaan internasional. | 上で | dalam bekerja
+計画の上では、来月完成するはずだったが、実際は遅れている。 | Menurut rencana seharusnya selesai bulan depan, tetapi kenyataannya terlambat. | 上で | menurut rencana
+
+#81 といい / たらいい
+== といい（harapan） | Semoga (harapan) | V-る／V-た + といい（な／ね）
+catatan: Menyatakan harapan atau keinginan agar sesuatu terjadi: «semoga».
+catatan: Sering diakhiri な／ね／んだけど; berisi hal di luar kendali pembicara.
+catatan: Bedakan dari たらいい (saran) yang menyuruh orang lain melakukan sesuatu.
+@ 1 2 3 4 5 8 9 13 15
+みんなが、無事に帰れるといいね。 | Semoga semuanya bisa pulang dengan selamat. | といい | semoga
+今度の試合に勝てるといいなあ。 | Semoga bisa menang di pertandingan kali ini. | といい | semoga
+新しい先生が優しい人だといいんだけど。 | Semoga guru yang baru orangnya baik hati. | といい | semoga
+この天気が、明日まで続くといいですね。 | Semoga cuaca ini terus bertahan sampai besok. | といい | semoga
+彼の病気が早く治るといいと思っている。 | Saya berharap semoga penyakitnya cepat sembuh. | といい | semoga
+今年は、いい年になるといいなと思います。 | Semoga tahun ini menjadi tahun yang baik. | といい | semoga
+== たらいい（saran） | Sebaiknya (saran) | V-たらいい（よ／と思う）
+catatan: Menyarankan atau menganjurkan lawan bicara melakukan sesuatu: «sebaiknya».
+catatan: Lebih lunak daripada ほうがいい; sering diakhiri よ／んじゃない／と思う.
+catatan: Bedakan dari といい (harapan) yang menyatakan keinginan.
+@ 6 7 10 11 12 14
+分からない言葉は、辞書で調べたらいいよ。 | Sebaiknya kata yang tidak dimengerti dicari di kamus. | たらいい | sebaiknya
+彼に直接聞いてみたらいいよ。 | Sebaiknya coba tanya langsung kepadanya. | たらいい | sebaiknya
+駅まで遠いなら、タクシーに乗ったらいいですよ。 | Kalau jauh ke stasiun, sebaiknya naik taksi. | たらいい | sebaiknya
+寒いなら、もう一枚着たらいいんじゃない？ | Kalau dingin, sebaiknya pakai satu lapis lagi, bukan? | たらいい | sebaiknya
+痩せたいなら、毎日歩いたらいいと思う。 | Kalau ingin kurus, kurasa sebaiknya berjalan tiap hari. | たらいい | sebaiknya
+眠いなら、コーヒーを飲んだらいいんじゃないですか。 | Kalau mengantuk, sebaiknya minum kopi, bukan? | だらいい | sebaiknya
+迷っているなら、先輩に相談してみたらいいですよ。 | Kalau masih ragu, sebaiknya coba berkonsultasi pada senior. | たらいい | sebaiknya
+お金が足りなければ、友達に少し借りたらいいんじゃないかな。 | Kalau uangnya kurang, sebaiknya pinjam sedikit dari teman. | たらいい | sebaiknya
+日本語が上手になりたいなら、日本人の友達を作ったらいいと思います。 | Kalau ingin pandai bahasa Jepang, kurasa sebaiknya punya teman orang Jepang. | たらいい | sebaiknya
+
+#142 まさか
+== まさか（masa sih） | Masa sih (tidak percaya) | まさか + ～の？／～よね
+catatan: Menyatakan kaget dan sulit percaya pada hal yang baru didengar atau dikhawatirkan, biasanya dalam pertanyaan.
+catatan: Sering diakhiri の？／んじゃない／よね; nada ragu atau cemas.
+catatan: Bedakan dari まさか (tak disangka) yang dipakai dengan ～なんて／～とは.
+@ 1 2 3 4 5 10 12
+まさか、鍵をかけ忘れたんじゃないでしょうね。 | Masa sih kamu lupa mengunci pintu? | まさか | masa sih
+まさか、これを全部一人で食べたの？ | Masa sih kamu makan semua ini sendirian? | まさか | masa sih
+まさか、あの二人が結婚するの？ | Masa sih mereka berdua mau menikah? | まさか | masa sih
+まさか、もう帰っちゃったんじゃないよね。 | Masa sih dia sudah pulang, kan? | まさか | masa sih
+まさか、試験の日を間違えたの？ | Masa sih kamu salah mengira hari ujiannya? | まさか | masa sih
+まさか、今日が締め切りだったの？ | Masa sih hari ini batas waktunya? | まさか | masa sih
+まさか、あの人が犯人なんてことはないよね。 | Masa sih orang itu pelakunya, tidak mungkin kan? | まさか | masa sih
+まさか、財布を電車の中に忘れてきたの？ | Masa sih kamu meninggalkan dompet di dalam kereta? | まさか | masa sih
+== まさか（tak disangka） | Tak disangka | まさか + ～なんて／～とは + 思わなかった
+catatan: Menyatakan hal yang benar-benar terjadi tetapi sama sekali tak diduga sebelumnya.
+catatan: Diikuti ～なんて／～とは／～とは思わなかった; berisi keterkejutan.
+catatan: Bedakan dari まさか (masa sih) yang berupa pertanyaan tidak percaya.
+@ 6 7 8 9 11 13 14 15
+まさか、彼が優勝するとは思わなかった。 | Tak disangka dia akan menjadi juara. | まさか | tak disangka
+まさか、こんなところで先生に会うとは。 | Tak disangka bertemu guru di tempat seperti ini. | まさか | tak disangka
+まさか、あの会社がつぶれるなんて。 | Tak disangka perusahaan itu bangkrut. | まさか | tak disangka
+まさか、自分が選ばれるとは思ってもみなかった。 | Tak disangka saya yang terpilih, sama sekali tak terpikir. | まさか | tak disangka
+まさか、彼女が先に結婚するなんて、思わなかった。 | Tak disangka dia menikah lebih dulu, saya tidak mengira. | まさか | tak disangka
+まさか、こんなに大きな地震が来るとは、誰も思っていなかった。 | Tak disangka gempa sebesar ini datang, tak seorang pun mengira. | まさか | tak disangka
+まさか、友達に裏切られるなんて、夢にも思わなかった。 | Tak disangka dikhianati teman, saya sama sekali tidak bermimpi. | まさか | tak disangka
+
+#135 じゃない
+== じゃない（menegaskan） | Kan / Bukankah (menegaskan) | ～じゃない（上昇調）
+catatan: Dengan nada naik, mengingatkan lawan bicara pada hal yang seharusnya sudah diketahui: «kan».
+catatan: Dipakai dalam percakapan akrab; sering di akhir kalimat.
+catatan: Bedakan dari じゃない（usul・dugaan） yang bentuknya ～んじゃない？.
+@ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+== んじゃない（usul・dugaan） | Bukankah / Kayaknya (usul・dugaan) | V／adj + んじゃない？
+catatan: Menyampaikan dugaan atau usul secara lunak dalam bentuk pertanyaan: «bukankah ...?».
+catatan: Dipakai dengan ほうがいい, だろう; nada lebih halus daripada menyuruh langsung.
+catatan: Bedakan dari じゃない (menegaskan) yang menegaskan hal yang sudah diketahui.
+もう寝たほうがいいんじゃない？ | Bukankah sebaiknya kamu tidur sekarang? | んじゃない | bukankah
+それは、ちょっと高すぎるんじゃない？ | Bukankah itu terlalu mahal? | んじゃない | bukankah
+今日は、雨が降るんじゃない？ 傘を持って行ったほうがいいよ。 | Bukankah hari ini akan hujan? Sebaiknya bawa payung. | んじゃない | bukankah
+彼は、もう会社に着いているんじゃない？ | Bukankah dia sudah sampai di kantor? | んじゃない | bukankah
+そんなに無理をしなくてもいいんじゃない？ | Bukankah tidak perlu memaksakan diri sampai segitu? | んじゃない | bukankah
+先生に聞いてみたら、分かるんじゃない？ | Bukankah kalau bertanya pada guru, kamu akan tahu? | んじゃない | bukankah
+もう少し待てば、バスが来るんじゃない？ | Bukankah kalau menunggu sebentar lagi, bus akan datang? | んじゃない | bukankah
+みんなで行ったほうが楽しいんじゃない？ | Bukankah lebih seru kalau pergi bersama-sama? | んじゃない | bukankah
+この色のほうが、あなたに似合うんじゃない？ | Bukankah warna ini lebih cocok untukmu? | んじゃない | bukankah
+今回の試験は、前回より難しいんじゃない？ | Bukankah ujian kali ini lebih sulit daripada yang lalu? | んじゃない | bukankah
+そのかばん、ちょっと子供っぽいんじゃない？ | Bukankah tas itu agak kekanak-kanakan? | んじゃない | bukankah
+彼女、本当は、君のことが好きなんじゃない？ | Bukankah dia sebenarnya menyukaimu? | んじゃない | bukankah
+そんなにおなかが痛いなら、病院へ行ったほうがいいんじゃない？ | Kalau perutnya sesakit itu, bukankah sebaiknya pergi ke rumah sakit? | んじゃない | bukankah
+毎日そんなに遅くまで働いたら、病気になるんじゃない？ | Kalau bekerja larut malam setiap hari begitu, bukankah kamu bisa sakit? | んじゃない | bukankah
+こんなに早く着いたら、まだお店は開いていないんじゃない？ | Kalau sampai sepagi ini, bukankah tokonya belum buka? | んじゃない | bukankah
+
+#0 だけ
+== だけ（hanya） | Hanya / Saja | N／V + だけ
+catatan: Membatasi pada satu hal saja: «hanya／saja».
+catatan: Bisa dipasang pada kata benda, jumlah, atau kata kerja (見るだけ, ～ただけ).
+catatan: Bedakan dari だけ (sebanyak・sesuai) yang berarti «sebanyak／sesuai batas».
+@ 1 2 3 4 7 8 10 11 12 13 14
+彼には、本当のことだけを話した。 | Saya hanya menceritakan yang sebenarnya kepadanya. | だけ | hanya
+今日は、野菜だけ食べて、肉は食べなかった。 | Hari ini saya hanya makan sayur dan tidak makan daging. | だけ | hanya
+ちょっと見ただけで、買いませんでした。 | Saya hanya melihat-lihat sebentar dan tidak membeli. | だけ | hanya
+私が知っているのは、これだけです。 | Yang saya ketahui hanya ini. | だけ | hanya
+== だけ（sebanyak・sesuai） | Sebanyak / Sebisa / Sepuasnya | V-たい／V-れる／N + だけ
+catatan: Menyatakan «sebanyak／sepuas／sebisa» sesuai batas keinginan atau kemampuan: 好きなだけ, できるだけ.
+catatan: Sering dengan V-たい, V-potensial, dan 必要な: ～たいだけ, ～れるだけ.
+catatan: Bedakan dari だけ (hanya) yang membatasi pada satu hal.
+@ 5 6 9
+ほしいだけ、持って行っていいですよ。 | Silakan bawa sebanyak yang Anda mau. | だけ | sebanyak
+好きなだけ、ここで休んでください。 | Silakan beristirahat di sini sepuasnya. | だけ | sepuasnya
+必要なだけ、お金を使ってもいいです。 | Boleh memakai uang sebanyak yang diperlukan. | だけ | sebanyak
+言いたいだけ言ったら、気持ちが楽になった。 | Setelah mengatakan sebanyak yang ingin dikatakan, hati terasa lega. | だけ | sebanyak
+泣きたいだけ泣いて、すっきりした。 | Saya menangis sepuasnya dan merasa lega. | だけ | sepuasnya
+食べられるだけ食べたら、おなかが痛くなった。 | Saya makan sebanyak yang bisa dimakan sampai perut sakit. | だけ | sebanyak
+飲みたいだけ飲んで、そのまま寝てしまった。 | Saya minum sepuasnya dan langsung tertidur. | だけ | sepuasnya
+子どもは、遊びたいだけ遊ぶと、ぐっすり眠った。 | Anak itu bermain sepuasnya lalu tidur lelap. | だけ | sepuasnya
+時間が許すだけ、このまま話していたい。 | Saya ingin terus mengobrol begini sebanyak waktu mengizinkan. | だけ | sebanyak
+できるだけ、毎日運動するようにしている。 | Saya berusaha berolahraga tiap hari sebisa mungkin. | だけ | sebisa mungkin
+できるだけ多くの人に、このニュースを知ってほしい。 | Saya ingin sebanyak mungkin orang mengetahui berita ini. | だけ | sebanyak
+持てるだけの荷物を持って、駅へ急いだ。 | Saya membawa barang sebanyak yang bisa dibawa dan bergegas ke stasiun. | だけ | sebanyak
