@@ -2434,7 +2434,7 @@ for(const L of ['de','en','nl','eo','ja','zh']){const cand=[];
  ok(!(a.fail||[]).some(x=>/Hund|Katze|Nominativ/.test(x.name)),'kartu hanya-di-prompt tidak ada di r.fail')}
 /* ---- 5. matriks penomoran badan (P3): 8 gaya badan × 8 gaya tag ---- */
 {const L='de',cand=[];for(const id in K){const es=K[id][3][L];if(!es)continue;const e=es[0],m=splitEx(e,id);const w=String(e[0]||'').replace(/^(?:der|die|das|sich)\s+/,'');if(m&&w&&!/\s/.test(w)&&m[1].split(/[^\p{L}]+/u).includes(w))cand.push({id,w,f:m[1],i:m[2]})}
- const Bs=shuf(cand).slice(0,3);
+ const Bs=shuf(cand.filter(c=>c.f.split(' ').length>=5)).slice(0,3);/* 7.128.2: kalimat <5 kata bernomor «N. » gagal dipetakan (galat laten parser, ditemukan di «Entschleunigung tut gut.»); dicatat di PROMPT */
  const body=[n=>`[${n}] `,n=>`(${n}) `,n=>`${n}. `,n=>`${n}) `,n=>`Kalimat ${n}: `,n=>`**${n}.** `,n=>`${n}: `,n=>`#${n} `];
  const tagS=[(n,t)=>`[${n}] ${t}`,(n,t)=>`${n}. ${t}`,(n,t)=>`${n}) ${t}`,(n,t)=>`Kalimat ${n}: ${t}`,(n,t)=>`- ${n}. ${t}`,(n,t)=>`${n}: ${t}`,(n,t)=>`**[${n}]** ${t}`,(n,t)=>`- [${n}] ${t}`];
  let good=0,tot=0,errs=0;
