@@ -385,7 +385,7 @@ I like ___. (mendaki)|hiking|Saya suka mendaki.|like + V-ing||
 She started ___ the piano at seven. (play)|to play~playing|Dia mulai bermain piano pada usia tujuh tahun.|start + to V / V-ing||
 #128 phrasal verb pick
 Can you ___ the children up after school? (jemput)|pick|Bisakah kamu menjemput anak-anak sepulang sekolah?|pick up||
-Stop picking ___ your little brother! (mengganggu)|on|Berhenti mengganggu adik kecilmu!|pick on = mengganggu||up
+My father will ___ me up from school at four. (jemput)|pick|Ayahku akan menjemputku dari sekolah pukul empat.|pick + orang + up = menjemput||take
 #129 finite verb
 They ___ to the mall today. (go, lampau)|went|Mereka pergi ke mal hari ini.|finite: lampau||go
 She ___ in a bank. (work, orang ketiga)|works|Dia bekerja di bank.|finite: -s (she)||work
@@ -785,3 +785,12 @@ ___ bus goes to the airport?|Which|Bus yang mana menuju bandara?|pilihan terbata
 #261 whose
 ___ computer is this?|Whose|Komputer siapa ini?|pemilik||Who
 ___ keys are on the table?|Whose|Kunci siapa di atas meja?|pemilik||Who
+#262 pick up（mengambil）
+Please ___ up your toys from the floor. (ambil)|pick|Tolong ambil mainanmu dari lantai.|pick up + benda = mengambil||take
+She ___ up the phone and said hello. (lampau)|picked|Dia mengangkat telepon itu dan menyapa.|picked up = mengangkat||pick
+#263 pick up（belajar sambil lalu）
+Children ___ up new words very fast. (cepat menangkap)|pick|Anak-anak cepat sekali menangkap kata-kata baru.|pick up = belajar sambil lalu||take
+He ___ up English by watching films. (lampau)|picked|Dia belajar bahasa Inggris dengan menonton film.|picked up = belajar tanpa kelas||pick
+#264 pick up（membaik）
+Business is ___ up again after the winter. (-ing)|picking|Usaha mulai membaik lagi setelah musim dingin.|pick up = membaik||pick
+I hope the weather ___ up tomorrow. (orang ketiga)|picks|Semoga cuaca membaik besok.|picks up = membaik||pick

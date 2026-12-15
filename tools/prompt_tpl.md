@@ -41,3 +41,16 @@ Untuk Jerman/Jepang/dst: lihat isi kartu lewat `V.D.G.filter(g=>g[1]==L&&g[2]==l
 - Belum dikerjakan/opsional: tampilan sorotan di tab Grammar (bukan kartu) tidak berubah; gsb-*.js akan membesar (≈15 KB per 10 kartu) — pecah per level sudah otomatis.
 
 Catatan: prompt lama (Grammar Cloze, Kelas AI, dsb.) diarsipkan UTUH di arsip/PROMPT_LANJUTAN_7.105.2_ARSIP.md — jangan diedit/diperbarui; tidak perlu dibaca untuk tugas ini.
+
+### Catatan 7.129.0 — PECAH MAKNA PHRASAL VERB INGGRIS
+- Spesifikasi: `tools/split_en/pv_B1.txt` (36 phrasal verb → 62 kartu makna, 5 kalimat/kartu; format di kepala berkas). `python3 -I tools/split_pv.py` (idempoten; kartu lama = makna pertama, kunci tetap; pecahan baru di AKHIR level; kartu duplikat B1 «pick on» dihapus karena sudah ada di A2) → `python3 tools/gsb_build.py`.
+- Duplikat kosakata↔grammar: `tools/dedup_pv.py` (sekali jalan; 35 entri kosakata Inggris dihapus, 6 konsep kosong dibuang; migrasi progres `docs/js/dedup-pv.js`, penanda S.o.dd5; laporan `tools/dedup_pv_laporan.csv`).
+- Game phv: `python3 -I tools/phv_add.py` menambah item per makna dari spesifikasi (id = `verba#label`, kolom ke-6 PHV; PHX dikunci id). Menambah makna baru → tulis di pv_B1.txt, jalankan split_pv, gsb_build, phv_add.
+- Belum: kartu kategori «Phrasal verb dengan COME/GET/…» (#149–158 B1) dan kartu preposisi (rely on, depend on, dst.) belum dipecah; sisa phrasal verb di kosakata (±540 entri) tetap kosakata.
+
+### Catatan 7.130.0 — KARTU KATEGORI PHRASAL VERB DIPECAH
+- Kartu «Phrasal verb dengan COME/GET/GIVE/LOOK/BREAK/PUT/RUN/TAKE» (B1 #151–158) → 47 kartu makna (39 baru) di akhir `tools/split_en/pv_B1.txt` (penanda «7.130.0»). Judul kartu lama sudah «verba（label）»; JANGAN ganti judul (key = judul; kartu jadi yatim).
+- Dedup gelombang 2: `tools/dedup_pv2.py` SEKALI JALAN (28 entri kosakata dihapus, 7 konsep dibuang; migrasi `docs/js/dedup-pv2.js`, penanda dd6). Jangan dijalankan lagi.
+- Game phv: 304 item. `tools/split_en/phv_extra.txt` = verba tambahan dari kosakata (format di kepala berkas; verba yang sudah ada di game dilewati otomatis — cek dulu dengan menjalankan `python3 -I tools/phv_add.py`). Sisa ±330 entri kosakata B1 bisa ditambah ±30 per rilis.
+- Dibiarkan (jenis tata bahasa/bukan phrasal verb): B1 #149, #150, #10, #137, #11, #211–215, #278–289. Ditunda fase 2: B2 #84, #86–#90 (buat `tools/gsb_src/en_B2.txt` bila belum ada).
+- Tes `test_tagreport.js` acak (sampel Jerman A1); toleransi dilonggarkan ke exp-5.
