@@ -10,7 +10,7 @@ function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(
       trennbar, zu-Infinitiv, Nebensatz, …) memakai bentuk kata kerja dari kartu verbmu
    6. 5 contoh dari Pustaka saat kartu dibuka
    ============================================================================================= */
-const GM_VER='7.128.11',GM_AT='2026-12-14T01:08:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
+const GM_VER='7.141.0',GM_AT='2026-12-15T08:27:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
 const gmB={n:0};
 const gmNorm=s=>String(s||'').toLowerCase().normalize('NFC').replace(/[〜～~\s()（）「」『』\[\]【】\/／・…*+,，、.。:：;；!！?？"'’`\-–—]/g,'');
 const gmHan=ch=>/[\u3400-\u9fff]/.test(ch);
@@ -828,6 +828,9 @@ function gmMergeLib(d){let a=0,b=0;
  return[a,b]}
 function gmImpData(d){const out=[];if(!(d.o&&d.o.dd3)){try{d=JSON.parse(JSON.stringify(d));ddMig(d,false)}catch(e){}}/* v7.111: berkas dari versi lama: kunci kartu N3 yang duplikat dipetakan ke N4/N5 dulu (tanpa menandai berkas) */
  if(!(d.o&&d.o.dd4)){try{d=JSON.parse(JSON.stringify(d));ddlMig(d,false)}catch(e){}}/* v7.125: sama, untuk duplikat lintas level semua bahasa */
+ if(!(d.o&&d.o.dd5)){try{d=JSON.parse(JSON.stringify(d));ddpMig(d,false)}catch(e){}}/* v7.129: duplikat phrasal verb Inggris (kosakata vs grammar) */
+ if(!(d.o&&d.o.dd6)){try{d=JSON.parse(JSON.stringify(d));ddqMig(d,false)}catch(e){}}/* v7.130: gelombang 2 */
+ if(!(d.o&&d.o.dd7)){try{d=JSON.parse(JSON.stringify(d));ddrMig(d,false)}catch(e){}}/* v7.131: gelombang 3 */
  const hasProg=['p','s','srs','lg','nw','rd','lt','ed'].some(k=>d[k]&&typeof d[k]=='object');
  if(hasProg){{const nw=(o,n)=>!o||!o.t||((n.r|0)>(o.r|0));for(const k in(d.srs||{})){const n=d.srs[k],o=S.srs[k];if(nw(o,n)&&!(o&&o.z))S.srs[k]=n;else if(o&&o.z&&!o.t)S.srs[k]=Object.assign({},n,{z:1})}for(const k in(d.p||{}))if(!(S.srs[k]&&S.srs[k].t)||S.p[k]===undefined)S.p[k]=Math.max(S.p[k]|0,d.p[k]|0);for(const k in(d.s||{}))S.s[k]=d.s[k]}Object.assign(S.lg,d.lg||{});for(const x in(d.bx||{})){const X=S.bx||(S.bx={}),a=d.bx[x],b=X[x]||(X[x]=[0,0,0,0,0,0,0,0]);for(let i=0;i<8;i++)b[i]=Math.max(b[i]|0,a[i]|0)}for(const x in(d.lgl||{})){const X=S.lgl||(S.lgl={});X[x]=Object.assign(X[x]||{},d.lgl[x])}for(const x in(d.nw||{}))S.nw[x]=Object.assign(S.nw[x]||{},d.nw[x]);stx.merge(S,d.nvk);Object.assign(S.rd,d.rd||{});S.gg=Object.assign(S.gg||{},d.gg||{});
   if(d.ed){for(const t of['g','v'])Object.assign(S.ed[t],d.ed[t]||{});edApplyAll()}

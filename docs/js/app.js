@@ -14,6 +14,12 @@ try{if(!S.o.dd3){if(Object.keys(S.srs).length||Object.keys(S.p).length){const bk
 /* v7.125: duplikasi kosakata ANTAR LEVEL (semua bahasa) dihapus; level terendah dipertahankan -> progres kartu level tinggi dipindah ke kartu level terendah (interval terjauh menang), sekali (S.o.dd4). Tabel & fungsi: js/dedup-lv.js */
 try{if(!S.o.dd4){if(Object.keys(S.srs).length||Object.keys(S.p).length){const bk=JSON.parse(JSON.stringify(S));bk.o.dd4=1;try{VRS.backup(bk,'dd4')}catch(e){}}
  const r=ddlMig(S);if(r){save();if(r.moved)setTimeout(()=>{try{toast('Duplikasi kosakata antar level dirapikan: progres '+r.moved+' kartu level tinggi dipindah ke kartu level terendah yang sama (interval terjauh dipakai).')}catch(e){}},5000)}}}catch(e){try{console.error('ddlMig',e)}catch(_){}}
+try{if(!S.o.dd5){if(Object.keys(S.srs).length||Object.keys(S.p).length){const bk=JSON.parse(JSON.stringify(S));bk.o.dd5=1;try{VRS.backup(bk,'dd5')}catch(e){}}
+ const r=ddpMig(S);if(r){save();if(r.moved)setTimeout(()=>{try{toast('Duplikat phrasal verb dirapikan: progres '+r.moved+' kartu kosakata dipindah ke kartu grammar yang sama.')}catch(e){}},7000)}}}catch(e){try{console.error('ddpMig',e)}catch(_){}}
+try{if(!S.o.dd6){if(Object.keys(S.srs).length||Object.keys(S.p).length){const bk=JSON.parse(JSON.stringify(S));bk.o.dd6=1;try{VRS.backup(bk,'dd6')}catch(e){}}
+ const r=ddqMig(S);if(r){save();if(r.moved)setTimeout(()=>{try{toast('Duplikat phrasal verb (gelombang 2) dirapikan: progres '+r.moved+' kartu kosakata dipindah ke kartu grammar yang sama.')}catch(e){}},7000)}}}catch(e){try{console.error('ddqMig',e)}catch(_){}}
+ try{if(!S.o.dd7){if(Object.keys(S.srs).length||Object.keys(S.p).length){const bk=JSON.parse(JSON.stringify(S));bk.o.dd7=1;try{VRS.backup(bk,'dd7')}catch(e){}}
+ const r=ddrMig(S);if(r){save();if(r.moved)setTimeout(()=>{try{toast('Duplikat phrasal verb (gelombang 3) dirapikan: progres '+r.moved+' kartu kosakata dipindah ke kartu grammar yang sama.')}catch(e){}},7500)}}}catch(e){try{console.error('ddrMig',e)}catch(_){}}
 const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);{const ok=x=>LN[String(x).split(':')[0]];S.f=S.f.filter(ok);S.o.ff=S.o.ff.filter(ok)}D.GL.forEach(l=>{if(!LN[l[0]])LN[l[0]]=l[1]});const GK={};D.G.forEach(g=>GK[g[0]]=g);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const st=k=>S.p[k]|0;
@@ -1634,7 +1640,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  if(b.dataset.sto=='drop'){if(!confirm('Hapus salinan lama di localStorage? Data aktif di IndexedDB tidak terpengaruh. Pastikan progres & Pustaka sudah lengkap (atau sudah Ekspor).'))return;
   VRS.flush().then(()=>{VRS.dropLegacy();toast('Salinan lama dihapus ✓');render()})}});
 /* v7.19.4: gabung dua tab (dipanggil VRS saat rev tersimpan lebih baru dari yang diketahui tab ini) */
-VRS.merge=function(o,m){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}/* v7.111: salinan dari tab/versi lama dimigrasi dulu */const A=o.srs||{};
+VRS.merge=function(o,m){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}try{if(!(o.o&&o.o.dd5))ddpMig(o)}catch(e){}try{if(!(o.o&&o.o.dd6))ddqMig(o)}catch(e){}try{if(!(o.o&&o.o.dd7))ddrMig(o)}catch(e){}/* v7.111: salinan dari tab/versi lama dimigrasi dulu */const A=o.srs||{};
  for(const k in A){const a=A[k],b=m.srs[k];if(!a)continue;if(!b||(a.r|0)>(b.r|0)||((a.r|0)==(b.r|0)&&(a.d||0)>(b.d||0))){m.srs[k]=a;if(a.t)fcSync(k,a)}}
  for(const k in(o.p||{})){const v=o.p[k];m.p[k]=k in m.p?Math.max(m.p[k]|0,v|0):v}
  for(const k in(o.s||{}))if(o.s[k])m.s[k]=1;
@@ -1647,5 +1653,5 @@ VRS.merge=function(o,m){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&
  for(const key of['lib','sl']){const ids=new Set((m[key]||[]).map(t=>t.id));for(const t of(o[key]||[]))if(t&&t.id&&!ids.has(t.id))m[key].push(t)}
  fcQV++};
 VRS.onMerged=()=>{fcQV++;try{render()}catch(e){}};
-VRS.onRemote=function(o){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}for(const k in o)S[k]=o[k];if(!Array.isArray(S.lib))S.lib=[];fcCur=null;fcRevd=false;fcUn=[];fcQV++;try{render()}catch(e){}};
+VRS.onRemote=function(o){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}try{if(!(o.o&&o.o.dd5))ddpMig(o)}catch(e){}try{if(!(o.o&&o.o.dd6))ddqMig(o)}catch(e){}try{if(!(o.o&&o.o.dd7))ddrMig(o)}catch(e){}for(const k in o)S[k]=o[k];if(!Array.isArray(S.lib))S.lib=[];fcCur=null;fcRevd=false;fcUn=[];fcQV++;try{render()}catch(e){}};
 try{render();vrInit();onbCheck()}catch(e){window.vrFatal&&vrFatal(e)}
