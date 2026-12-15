@@ -1,0 +1,27 @@
+/* Cek browser (Playwright, butuh server di :8765): layar Adaptasi Level end-to-end. Jalankan: (cd docs && python3 -m http.server 8765 &) ; node tests/browser_adapt.js */
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:390,height:844}});const errs=[];p.on('pageerror',e=>errs.push(String(e)));p.on('console',m=>{if(m.type()=='error')errs.push('console: '+m.text())});
+await p.goto('http://localhost:8765/index.html');await p.waitForTimeout(1500);
+await p.evaluate(()=>{const x=[...document.querySelectorAll('button')].find(b=>/Lewati/.test(b.textContent));if(x)x.click()});await p.waitForTimeout(300);
+await p.evaluate(()=>{[...document.querySelectorAll('nav#n button')].find(b=>/Pustaka/i.test(b.textContent)).click()});await p.waitForTimeout(400);
+console.log('btn',await p.evaluate(()=>!!document.querySelector('[data-a=adpt]')));
+await p.evaluate(()=>document.querySelector('[data-a=adpt]').click());await p.waitForTimeout(300);
+console.log('modal',await p.evaluate(()=>!!document.getElementById('adpm')));
+await p.fill('#adTx','政府は昨日、新しい経済政策を発表した。専門家によると、物価の上昇が続く中、家計への負担は増えると見られている。首相は「国民の生活を守る」と述べた。');
+await p.fill('#adTr','Pemerintah kemarin mengumumkan kebijakan ekonomi baru.');
+await p.click('[data-ad=det]');await p.click('[data-ad=lv][data-v="1"]');
+await p.click('#adGo');await p.waitForTimeout(1500);
+console.log('stats',await p.evaluate(()=>[...document.querySelectorAll('#adRep .ads')].map(e=>e.textContent).join(' | ')));
+await p.evaluate(()=>document.querySelector('#adRep .adt.ab').click());
+console.log('tip',await p.evaluate(()=>document.getElementById('adTip').textContent));
+await p.screenshot({path:'/tmp/s1.png'});
+console.log('prompt len',await p.evaluate(()=>document.getElementById('adPT').value.length));
+const ans='[TEKS]\n昨日、新しい店で百円の本を買いました。\n先生は日本語を勉強しています。\n[ARTI]\nKemarin saya membeli buku seratus yen di toko baru.\nGuru belajar bahasa Jepang.\n[CATATAN]\n- ok';
+await p.fill('#adAs',ans);await p.click('[data-ad=check]');await p.waitForTimeout(500);
+console.log('verdict',await p.evaluate(()=>document.querySelector('#adVr .adv').textContent));
+await p.screenshot({path:'/tmp/s2.png',fullPage:false});
+const n0=await p.evaluate(()=>S.lib.length);
+await p.click('[data-ad=save]');await p.waitForTimeout(800);
+console.log('saved',await p.evaluate(()=>({n:S.lib.length,t:S.lib[0]&&S.lib[0].t,L:S.lib[0]&&S.lib[0].L,k:S.lib[0]&&S.lib[0].k,ps:JSON.stringify(S.lib[0]&&S.lib[0].ps).slice(0,300),modal:!!document.getElementById('adpm')})),'before',n0);
+console.log('errs',errs.slice(0,5));
+await b.close()})();
