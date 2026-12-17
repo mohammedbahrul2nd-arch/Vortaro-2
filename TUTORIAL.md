@@ -234,3 +234,6 @@ Vortaro tidak memakai server sendiri (supaya gratis dan privat). Konsekuensinya:
 Intinya: pengingat bawaan = bantuan "lumayan"; **ntfy = jaminan harian**. Keduanya bisa dipakai bersamaan.
 
 Selamat menghafal! 🌟
+
+## Grammar di Teks (8.1.0)
+Pola grammar di Teks ditandai garis atas bergelombang + lencana «G»; ketuk untuk penjelasan. Nyalakan/matikan lewat tombol 🧩. Sumber tanda: AI, terverifikasi (bawaan), atau perkiraan.

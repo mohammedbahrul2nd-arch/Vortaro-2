@@ -1020,7 +1020,7 @@ const fcS=(f,l,op)=>`<label class=fcl><span>${l}</span><select data-i="fc_${f}" 
 function fcSett(){const o=S.o,sz=Object.values(S.srs).filter(c=>c.z).length;
  return dtag('fs')+'<summary>Pengaturan flashcard</summary><div class=card>'+
  fcS('fct','Jenis flashcard (kosakata &amp; grammar)',[['rumpang','Flashcard kalimat rumpang (bila ada kalimat)'],['biasa','Flashcard biasa'],['campur','Campur (acak per kartu)']])+
- fcS('fbm','Tombol jawaban',[['x','Lengkap — hingga 8 tombol (+ Sulit di arah ini, Sulit di arah lain, Tertukar, Salah artikel / Salah tone Mandarin / Salah bentuk verba)'],['c','Klasik — 4 tombol']])+fcS('fd','Sisi depan kartu (kosakata)',[['id','Bahasa Indonesia'],['fo','Bahasa asing (acak)'],['mix','Campur Indonesia & asing']])+
+ fcS('fbm','Tombol jawaban',[['x','Lengkap — hingga 8 tombol (+ Sulit di arah ini, Sulit di arah lain, Tertukar, Salah artikel)'],['c','Klasik — 4 tombol']])+fcS('fd','Sisi depan kartu (kosakata)',[['id','Bahasa Indonesia'],['fo','Bahasa asing (acak)'],['mix','Campur Indonesia & asing']])+
  fcN('nl','Kartu baru per hari',0,9999)+fcN('rl','Maks. ulasan per hari',0,9999)+fcN('xn','Tambahan kartu baru saat target selesai (per ketukan)',1,200)+fcN('xr','Tambahan ulasan saat target selesai (per ketukan)',1,500)+
  fcS('ord','Urutan kartu baru',[['seq','Berurutan'],['rand','Acak']])+
  fcS('no','Kartu baru vs ulasan',[['after','Baru setelah ulasan'],['before','Baru sebelum ulasan'],['mix','Campur']])+
@@ -1080,7 +1080,7 @@ document.addEventListener('keydown',e=>{if(tab!='fc'||document.getElementById('e
  if(k=='z'||k=='Z'){fcUndo();go=1}
  else if(fcCur&&!fcRevd&&(k==' '||k=='Enter')){fcRevd=true;fcAuto();go=1}
  else if(fcCur&&fcRevd&&(k==' '||k=='Enter')){fcAns(3);go=1}
- else if(fcCur&&fcRevd&&/^[0-9]$/.test(k)){const r=k=='0'?10:+k;if(r<=8||(typeof sxOk=='function'&&sxOk(r,fcCur))){fcAns(r);go=1}}
+ else if(fcCur&&fcRevd&&/^[1-8]$/.test(k)){fcAns(+k);go=1}
  if(go){e.preventDefault();save();render()}});
 setInterval(()=>{if(tab=='fc'&&!fcCur&&fcWait&&fcWait<=Date.now()+12e5&&!document.hidden)render()},15000);
 
