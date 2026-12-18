@@ -41,7 +41,7 @@ Untuk Jerman/Jepang/dst: lihat isi kartu lewat `V.D.G.filter(g=>g[1]==L&&g[2]==l
 - Cek browser singkat (opsional): serve docs/ dengan `python3 -m http.server 8765`, evaluasi `gmCollect(k,true).length`, `gmExBlock(k)`, `gzpCands(GK[k]).length` (sudah dicek untuk #0: 15/15, tanpa pageerror).
 - Belum dikerjakan/opsional: tampilan sorotan di tab Grammar (bukan kartu) tidak berubah; gsb-*.js akan membesar (≈15 KB per 10 kartu) — pecah per level sudah otomatis.
 
-Catatan: prompt lama (Grammar Cloze, Kelas AI, dsb.) diarsipkan UTUH di arsip/PROMPT_LANJUTAN_7.105.2_ARSIP.md — jangan diedit/diperbarui; tidak perlu dibaca untuk tugas ini.
+Catatan: prompt lama (Grammar Cloze, Kelas AI, dsb.) diarsipkan UTUH di arsip/ARSIP_PROMPT_LANJUTAN.md (bagian «berkas asal: arsip/PROMPT_LANJUTAN_7.105.2_ARSIP.md») — jangan diedit/diperbarui; tidak perlu dibaca untuk tugas ini.
 
 ### Catatan 7.129.0 — PECAH MAKNA PHRASAL VERB INGGRIS
 - Spesifikasi: `tools/split_en/pv_B1.txt` (36 phrasal verb → 62 kartu makna, 5 kalimat/kartu; format di kepala berkas). `python3 -I tools/split_pv.py` (idempoten; kartu lama = makna pertama, kunci tetap; pecahan baru di AKHIR level; kartu duplikat B1 «pick on» dihapus karena sudah ada di A2) → `python3 tools/gsb_build.py`.
@@ -55,3 +55,5 @@ Catatan: prompt lama (Grammar Cloze, Kelas AI, dsb.) diarsipkan UTUH di arsip/PR
 - Game phv: 304 item. `tools/split_en/phv_extra.txt` = verba tambahan dari kosakata (format di kepala berkas; verba yang sudah ada di game dilewati otomatis — cek dulu dengan menjalankan `python3 -I tools/phv_add.py`). Sisa ±330 entri kosakata B1 bisa ditambah ±30 per rilis.
 - Dibiarkan (jenis tata bahasa/bukan phrasal verb): B1 #149, #150, #10, #137, #11, #211–215, #278–289. Ditunda fase 2: B2 #84, #86–#90 (buat `tools/gsb_src/en_B2.txt` bila belum ada).
 - Tes `test_tagreport.js` acak (sampel Jerman A1); toleransi dilonggarkan ke exp-5.
+
+Catatan: laporan CSV skrip dedup sekali jalan (dedup_lv, dedup_pv, dedup_pv2, dedup_pv3) digabung utuh di tools/dedup_laporan_semua.txt; prompt lanjutan lama (arsip/) digabung di arsip/ARSIP_PROMPT_LANJUTAN.md.
