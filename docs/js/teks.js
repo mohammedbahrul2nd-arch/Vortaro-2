@@ -154,7 +154,7 @@ function vtReset(){VTC.clear();try{VTGC.clear()}catch(e){}}
    --------------------------------------------------------------------------------------------- */
 const VTLG=new Set(['zh','ja','de','nl','en','eo']);
 function vtO(){const o=S.o;if(o.vtM==null)o.vtM='all';if(!Array.isArray(o.vtH))o.vtH=[];if(o.vtLab==null)o.vtLab=0;if(o.vtShp==null)o.vtShp=0;
- if(o.vtSp==null)o.vtSp=1;if(o.vtPA==null)o.vtPA=1;if(o.vtSt==null)o.vtSt=1;
+ if(o.vtSp==null)o.vtSp=1;if(o.vtPA==null)o.vtPA=1;if(o.vtPR==null)o.vtPR=1;if(o.vtSt==null)o.vtSt=1;
  if(o.vtG==null)o.vtG=1;if(o.vtGM!='ai'&&o.vtGM!='est')o.vtGM='ver';if(!o.vtGMx||typeof o.vtGMx!='object')o.vtGMx={};return o}
 function vtStat(k){try{return String(k).slice(0,4)=='phv:'?'n':libSt(k)}catch(e){return'n'}}
 const VTS=new Map(),VTSK=new Map();let VTN=0;
@@ -204,13 +204,14 @@ function vtBar(L,open){const O=vtO(),sg=(n,ops)=>`<div class=seg2>${ops.map(([v,
   `<label class=fcl><span><input type=checkbox data-vt-c=vtSt${O.vtSt?' checked':''}> Sorot kata yang sedang lemah / dipelajari</span></label>`+
   ((L=='de'||L=='nl'||L=='en')?`<label class=fcl><span><input type=checkbox data-vt-c=vtSp${O.vtSp?' checked':''}> Tampilkan baris kata kerja terpisah di bawah kalimat</span></label>`:'')+
   `<label class=fcl><span><input type=checkbox data-vt-c=vtPA${O.vtPA?' checked':''}> Jeda pemutar saat popup kata dibuka</span></label>`+
+  `<label class=fcl><span><input type=checkbox data-vt-c=vtPR${O.vtPR?' checked':''}> Lanjutkan pemutar otomatis saat popup ditutup</span></label>`+
   `<small class=lbl>Grammar di teks <small>(garis atas bergelombang + lencana G)</small></small>${sg('vtG',[[1,'Tampil'],[0,'Mati']])}`+
   `<small class=lbl>Yang ditandai</small>${sg('vtGM',[['ai','Hanya tanda AI'],['ver','+ Terverifikasi pola'],['est','+ Perkiraan']])}`+
   `<label class=fcl><span>Sembunyikan grammar di atas levelku <select data-vt-sel=vtGMx style="width:auto"><option value=0>Tampilkan semua level</option>${vtLevels(L).map(x=>{const tt=vtTier(L,x);return`<option value=${tt}${+((O.vtGMx||{})[L]|0)==tt?' selected':''}>sampai ${esc(x)}</option>`}).join('')}</select></span></label>`+
   `<div class=vtleg2><span class="vgdemo gs-ai">AI ✓</span> pasti (ditandai AI) · <span class="vgdemo gs-ver">terverifikasi</span> cocok pola · <span class="vgdemo gs-est">perkiraan</span> pola longgar (titik-titik). Warna = level grammar; kosakata tetap garis bawah.</div>`+
   `<small>Warna garis = level kartu (hijau paling mudah → ungu paling sulit). Ketuk kata bergaris bawah untuk membuka kartunya; ketuk kata bergaris atas bergelombang (atau lencana G) untuk grammarnya.</small></details>`}
 function vtApply(){if(typeof S=='undefined'||!S||!S.o)return;document.body.classList.toggle('vtlab',!!vtO().vtLab);document.body.classList.toggle('vtshp',!!vtO().vtShp);document.body.classList.toggle('vtnost',!vtO().vtSt)}
-function vtRefresh(){vtApply();try{if(typeof LP!='undefined'&&LP&&document.getElementById('lpm')){lpNow();lpListR();lpSetR()}}catch(e){}
+function vtRefresh(){vtApply();try{if(VP)setTimeout(vtMark,0)}catch(e){}try{if(typeof LP!='undefined'&&LP&&document.getElementById('stm')){lpNow();lpListR();lpSetR();lpChipsR()}}catch(e){}
  try{if(typeof tab!='undefined'&&tab=='lib')render()}catch(e){}}
 document.addEventListener('toggle',e=>{if(e.target.dataset&&e.target.dataset.vtd)VTBO=e.target.open},true);let VTBO=false;
 
@@ -232,54 +233,122 @@ function vtForms(r){const L=r.L,w=r.w;let f='';
  const lb=L=='de'?['er/sie/es','Präteritum','Perfekt']:L=='nl'?['hij/zij','imperfectum','voltooid']:['bentuk','',''];
  if(L=='en')return`<div class=vtfm><b>Bentuk</b> ${esc(a.join(' · '))}</div>`;
  return`<div class=vtfm>${a.map((x,i)=>`<span><small>${lb[i]||''}</small> ${esc(x)}</span>`).join('')}</div>`}
-function vtPopHtml(){const P=VP;if(!P)return'';if(P.kind=='g')return vtGPopHtml();const sn=VTS.get(P.sid);if(!sn)return'';const segs=vtAnn(sn.L,sn.text),g=segs[P.i];if(!g)return'';
+/* ---- 8.3.1 Kartu Kata: sheet 3 ukuran (Intip/Setengah/Penuh), popover di layar lebar ---- */
+let VTZ=1,VTD=null,VTT=null;
+const vtWide=()=>{try{return matchMedia('(min-width:700px)').matches}catch(e){return false}};
+const VTST=['Belum','Dipelajari','Hafal'];
+const vtAc=(id,t,b)=>b?`<details class=vtd data-d=${id}><summary>${t}</summary><div class=vtdb>${b}</div></details>`:'';
+const vtStG=k=>`<div class=vtst role=group aria-label="Status kartu"><small>Status kartu</small>${VTST.map((t,v)=>`<button class="${(S.p[k]|0)==v?'on':''}" data-vt-a=st data-v=${v}>${t}</button>`).join('')}</div>`;
+const vtChip=k=>k?`<span class="vtchip s${S.p[k]|0}" id=vtStC>${VTST[S.p[k]|0]}</span>`:'';
+const vtHd=(inner,say)=>`<div class=vth><div class=vtw>${inner}</div><div class=vtbt>${say?`<button class="mini vtsay" data-vt-a=say data-v=w aria-label="Ucapkan">🔊</button><button class=mini data-vt-a=slow data-v=w aria-label="Ucapkan pelan">🐢</button>`:''}<button class=mini data-vt-a=close aria-label=Tutup>✕</button></div></div>`;
+const vtTrHtml=(sn,P)=>sn.tr?(P.tr?`<div class=idn>${esc(sn.tr)}</div>`:`<button class=mini data-vt-a=tr>👁 Lihat arti kalimat</button>`):'';
+const vtLibAc=(k,L)=>{try{if(!k||!S.lib||!S.lib.some(t=>t.L==L))return''}catch(e){return''}return vtAc('lib','Contoh lain di Pustaka',`<div class=vtlib data-k="${esc(k)}" data-l=${L}><small>Memuat…</small></div>`)};
+function vtPopHtml(){const P=VP;if(!P)return'';if(P.kind=='g')return vtGPopHtml();if(P.kind=='o')return vtOPopHtml();const sn=VTS.get(P.sid);if(!sn)return'';const segs=vtAnn(sn.L,sn.text),g=segs[P.i];if(!g)return'';
  const L=sn.L,refs=g.refs.filter((r,i,a)=>a.findIndex(x=>x.w==r.w&&x.lv==r.lv&&x.pos==r.pos)==i),r=refs[Math.min(P.c,refs.length-1)]||g.refs[0];
- const isP=String(r.k).slice(0,4)=='phv:',en=isP?{c:null,e:null}:vtEnt(r.k),e=en.e,rd=e&&e[1]?e[1]:'',st=isP?'':vtStat(r.k),sp=g.g&&g.refs[0]===refs[0]&&r===refs[0];
+ const isP=String(r.k).slice(0,4)=='phv:',en=isP?{c:null,e:null}:vtEnt(r.k),e=en.e,rd=e&&e[1]?e[1]:'';
  const surf=g.g?g.surf.join(' … '):sn.text.slice(g.a,g.b),isSepRef=!!(r.sp||(r.ph&&L=='en')),ex=e?vtSplitEx(e[2]):(r.ex?{f:r.ex[0],i:r.ex[1]}:{f:'',i:''});
- const rows=segs.filter(x=>x.refs&&x.refs.length);let h=`<div class=vth><div class=vtw><span class="vts t${r.t}">${esc(surf)}</span>${rd?` <span class=vtr>${esc(rd)}</span>`:''}</div>`+
-  `<div class=vtbt><button class=mini data-vt-a=say data-v=w aria-label="Ucapkan kata">🔊</button><button class=mini data-vt-a=close aria-label=Tutup>✕</button></div></div>`;
- h+=`<div class=vtmeta>${vtPill(L,r.lv||'')}${vtScale(L,r.t)}<span class=vtpos>${esc(VTPOS[r.pos]||'')}</span>${isP?'<span class=vtpos>dari daftar Phrasal Verb</span>':''}`+
-  (r.w&&r.w!=surf?`<span class=vtlem>kata dasar: <b>${esc(r.w)}</b></span>`:'')+`</div>`;
- if(g.g||(r.sp&&!g.g)||(isP&&g.g)){
-  const lem=esc(r.w);
-  h+=`<div class=vtsep><b>🔗 ${L=='en'?'Phrasal verb':L=='de'?'Trennbares Verb':'Scheidbaar werkwoord'}</b>`+
-   (g.g?` — <span class=vtjoin>${esc(g.surf.join(' … '))}</span> = <b>${lem}</b>${g.rel?` <small>(partikel agak jauh dari kata kerjanya)</small>`:''}`:` — bentuk menyatu dari <b>${lem}</b>${r.sp?` (partikel <b>${esc(r.sp)}</b> tidak dipisah di sini)`:''}`)+
-   `<div class=vtrule>${VTRULE[L]||''}</div>${vtForms(r)}</div>`}
+ let h=vtHd(`<span class="vts t${r.t}">${esc(surf)}</span>${rd?` <span class=vtr>${esc(rd)}</span>`:''}`,1);
+ h+=`<div class=vtmeta>${vtPill(L,r.lv||'')}${vtScale(L,r.t)}<span class=vtpos>${esc(VTPOS[r.pos]||'')}</span>${isP?'<span class=vtpos>Phrasal Verb</span>':vtChip(r.k)}<span id=vtPos class=vtposn></span></div>`;
  const mean=isP?r.m:(en.c?en.c[2]:r.m);
  h+=`<div class=vtmean>${esc(mean||'')}</div>`;
+ const lem=esc(r.w);let cx='';
+ if(g.g)cx=`Dalam kalimat ini: <b>${esc(surf)}</b> = <b>${lem}</b> (bagian terpisah)`;else if(r.w&&r.w!=surf)cx=`Dalam kalimat ini: <b>${esc(surf)}</b> — bentuk dari <b>${lem}</b>`;
+ if(cx)h+=`<div class=vtctx>${cx}</div>`;
+ h+='<div class=vtmore>';
  if(e&&e[4])h+=`<div class=vtnote>${esc(e[4])}</div>`;
- if(ex.f)h+=`<div class=vtex><div class=eo>${esc(ex.f)} <button class=mini data-vt-a=say data-v=ex aria-label="Ucapkan contoh">🔊</button></div>${ex.i?`<div class=idn>${esc(ex.i)}</div>`:''}</div>`;
- if(!isP){h+=`<div class=vtst role=group aria-label="Status kartu"><small>Status kartu</small>${[[0,'Belum'],[1,'Dipelajari'],[2,'Hafal']].map(([v,t])=>`<button class="${(S.p[r.k]|0)==v?'on':''}" data-vt-a=st data-v=${v}>${t}</button>`).join('')}</div>`}
- if(refs.length>1)h+=`<div class=vtalt><small>Kata ini juga cocok dengan:</small>${refs.map((x,i)=>i==Math.min(P.c,refs.length-1)?'':`<button data-vt-a=cand data-v=${i}><b>${esc(x.w)}</b> ${x.lv?`<span class="vtpill t${x.t}"><i></i>${esc(x.lv)}</span>`:''} <small>${esc((String(x.k).slice(0,4)=='phv:'?x.m:(K[base(x.k)]||[])[2])||'')}</small></button>`).join('')}</div>`;
- h+=`<div class=vtsn><small>Kalimat</small><div class=eo>${esc(sn.text)}</div>${sn.tr?(P.tr?`<div class=idn>${esc(sn.tr)}</div>`:`<button class=mini data-vt-a=tr>👁 Lihat arti kalimat</button>`):''}<button class=mini data-vt-a=say data-v=s>🔊 Ucapkan kalimat</button></div>`;
+ if(!isP)h+=vtStG(r.k);
+ if(g.g||(r.sp&&!g.g)||(isP&&g.g)){
+  const nm=L=='en'?'Phrasal verb':L=='de'?'Trennbares Verb':'Scheidbaar werkwoord';
+  h+=vtAc('rule',`🔗 ${nm} <small>${g.g?esc(g.surf.join(' … '))+' = '+lem:'menyatu: '+lem}</small>`,`<div class=vtrule>${VTRULE[L]||''}</div>`+(g.g&&g.rel?'<small>Partikel agak jauh dari kata kerjanya.</small>':''))}
+ let fm='';try{fm=isP?'':vtForms(r)}catch(x){}h+=vtAc('form','Bentuk kata',fm);
+ h+=vtAc('ex','Contoh',ex.f?`<div class=vtex><div class=eo>${esc(ex.f)} <button class=mini data-vt-a=say data-v=ex aria-label="Ucapkan contoh">🔊</button></div>${ex.i?`<div class=idn>${esc(ex.i)}</div>`:''}</div>`:'');
+ h+=vtAc('sn','Kalimat &amp; arti',`<div class=vtsn><div class=eo>${esc(sn.text)}</div><span id=vtTr>${vtTrHtml(sn,P)}</span> <button class=mini data-vt-a=say data-v=s>🔊 Ucapkan kalimat</button></div>`);
  let gov=[];try{gov=vtGOver(sn,g)}catch(x){gov=[]}
- if(gov.length)h+=`<div class=vtalt><small>Grammar di bagian ini:</small>${gov.slice(0,3).map(o=>`<button data-vt-a=g2 data-v=${o.i}>🧩 <b>${esc(String((GK[o.s.k]||[])[4]||o.s.k).slice(0,36))}</b> ${o.s.lv?`<span class="vtpill t${o.s.t}"><i></i>${esc(o.s.lv)}</span>`:''}${o.s.src=='est'?' <small>perkiraan</small>':''}</button>`).join('')}</div>`;
- h+=`<div class=vtact>`+(isP?'':`<button data-vt-a=card>📚 Buka kartu</button><button data-vt-a=find>🔎 Teks lain</button>`)+`<button data-vt-a=copy>📋 Salin</button></div>`;
- /* navigasi antar kata bergaris bawah */
- h+=`<div class=vtnav><button data-vt-a=prev aria-label="Kata sebelumnya">‹ Sebelumnya</button><span id=vtPos></span><button data-vt-a=next aria-label="Kata berikutnya">Berikutnya ›</button></div>`;
- return h}
-function vtPopEl(){let p=document.getElementById('vtp');if(!p){p=document.createElement('div');p.id='vtp';p.className='vtp';p.setAttribute('role','dialog');p.setAttribute('aria-label','Kamus kata');document.body.appendChild(p)}return p}
-function vtMark(){document.querySelectorAll('.vt-on').forEach(x=>x.classList.remove('vt-on'));const P=VP;if(!P)return;
+ if(gov.length)h+=vtAc('gr','Grammar di bagian ini',`<div class=vtalt>${gov.slice(0,3).map(o=>`<button data-vt-a=g2 data-v=${o.i}>🧩 <b>${esc(String((GK[o.s.k]||[])[4]||o.s.k).slice(0,36))}</b> ${o.s.lv?`<span class="vtpill t${o.s.t}"><i></i>${esc(o.s.lv)}</span>`:''}${o.s.src=='est'?' <small>perkiraan</small>':''}</button>`).join('')}</div>`);
+ if(refs.length>1)h+=vtAc('alt',`Cocok juga dengan… <small>${refs.length-1} kata</small>`,`<div class=vtalt>${refs.map((x,i)=>i==Math.min(P.c,refs.length-1)?'':`<button data-vt-a=cand data-v=${i}><b>${esc(x.w)}</b> ${x.lv?`<span class="vtpill t${x.t}"><i></i>${esc(x.lv)}</span>`:''} <small>${esc((String(x.k).slice(0,4)=='phv:'?x.m:(K[base(x.k)]||[])[2])||'')}</small></button>`).join('')}</div>`);
+ if(!isP)h+=vtLibAc(r.k,L);
+ return h+'</div>'}
+function vtOPopHtml(){const P=VP;return vtHd(`<span class="vts t0">${esc(P.word)}</span>`,1)+`<div class=vtmeta><span class=vtpos>${esc((typeof LN!='undefined'&&LN[P.L])||P.L)}</span><span id=vtPos class=vtposn></span></div><div class=vtmean>Belum ada di kamus</div><div class=vtctx>Kata ini tidak punya kartu. Kamu masih bisa mengucapkan atau menyalinnya.</div>`}
+function vtKeyNow(){const P=VP;if(!P)return'';if(P.kind=='g'){const C=vtGCur();return C?C.c.k:''}const C=vtCur();return C&&String(C.r.k).slice(0,4)!='phv:'?C.r.k:''}
+function vtCanPlay(){try{const el=VP&&VP.el,s=el&&el.closest&&el.closest('.rds');return!!(s&&s.querySelector('[data-rd=go],[data-a=libgo]'))}catch(e){return false}}
+function vtFootHtml(){const P=VP;if(!P)return'';const nv=(d,l,a)=>`<button class=vtnv data-vt-a=${d} aria-label="${a}">${l}</button>`;let main='',mn='';
+ if(P.kind=='o')main=`<button data-vt-a=say data-v=w>🔊 Ucapkan</button><button data-vt-a=copy>📋 Salin</button>`;
+ else{const k=vtKeyNow(),s=k?S.p[k]|0:0,g=P.kind=='g',lk=k&&!g?((vtO().vtLk||{})[base(k)]|0):0,C=g?null:vtCur(),isP=C&&String(C.r.k).slice(0,4)=='phv:';
+  main=(k?`<button id=vtLn class="${s?'on':''}" data-vt-a=learn>${s?'✓ '+VTST[s]:'＋ Pelajari'}</button>`:'')+(vtCanPlay()?`<button data-vt-a=play>▶ Putar dari sini</button>`:'')+`<button id=vtMb data-vt-a=more aria-expanded=false aria-label="Lainnya">⋯</button>`;
+  mn=`<button data-vt-a=copy>📋 Salin</button>`+(isP?'':g?`<button data-vt-a=gopen>📚 Buka kartu grammar</button>`:`<button data-vt-a=card>📚 Buka kartu</button>`)+(isP?'':`<button data-vt-a=find>🔎 Teks lain</button>`)+(lk>=3&&!s&&!g?`<button data-vt-a=learn>＋ Tambah ke latihan <small>(dicari ${lk}×)</small></button>`:'')}
+ return`<div class=vtmn id=vtMn hidden>${mn}</div><div class=vtrow>${nv('prev','‹','Kata sebelumnya')}${main}${nv('next','›','Kata berikutnya')}</div>`}
+function vtPopEl(){let p=document.getElementById('vtp');if(!p){p=document.createElement('div');p.id='vtp';p.className='vtp vz1';p.setAttribute('role','dialog');p.setAttribute('aria-modal','false');p.setAttribute('aria-label','Kartu Kata');
+ p.innerHTML='<div class=vtgrip role=separator aria-orientation=horizontal aria-label="Ubah ukuran kartu (seret)" tabindex=0><i></i></div><div class=vtbd id=vtBd aria-live=polite></div><div class=vtft id=vtFt></div>';document.body.appendChild(p)}return p}
+function vtMark(){document.querySelectorAll('.vt-on').forEach(x=>x.classList.remove('vt-on'));const P=VP;if(!P||P.kind=='o')return;
  const sn=VTS.get(P.sid);if(!sn)return;
  if(P.kind=='g'){document.querySelectorAll('.vg[data-gs="'+P.sid+'"][data-gi="'+P.i+'"]').forEach(x=>x.classList.add('vt-on'));return}
  const g=vtAnn(sn.L,sn.text)[P.i];if(!g)return;
  document.querySelectorAll('.vt[data-vs="'+P.sid+'"]').forEach(x=>{const o=vtAnn(sn.L,sn.text)[+x.dataset.vi];if(o&&(+x.dataset.vi==P.i||(g.g&&o.g==g.g)))x.classList.add('vt-on')})}
-function vtDraw(){const P=VP,p=vtPopEl();if(!P){p.remove();document.body.classList.remove('vtpo');return}
- const keep=p.scrollTop;p.innerHTML=vtPopHtml();p.scrollTop=keep;document.body.classList.add('vtpo');vtMark();
- const all=vtList(),cur=document.querySelector('.vt-on'),ix=all.indexOf(cur),pos=document.getElementById('vtPos');if(pos&&all.length)pos.textContent=(ix>=0?ix+1:'–')+' / '+all.length}
-function vtRoot(el){return(el&&el.closest('.lpn,.lpl,.lbd,.lbi,.sli,.vtex,.card'))||document.body}
+function vtSpacer(sc,h){try{let s=document.getElementById('vtsp');if(!h){if(s)s.remove();return}if(!s){s=document.createElement('div');s.id='vtsp';s.setAttribute('aria-hidden','true')}s.style.height=h+'px';(sc&&sc!==document.body?sc:document.body).appendChild(s)}catch(e){}}
+/* gulirkan kata terpilih ke area di atas sheet (tanpa padding body; spacer sementara hanya bila halaman tak cukup panjang) */
+function vtReveal(){try{const P=VP,el=P&&P.el,p=document.getElementById('vtp');if(!el||P.kind=='o'||!p||vtWide()||!el.getBoundingClientRect||!document.body.contains(el))return;
+ const st=p.getBoundingClientRect().top,r=el.getBoundingClientRect();let sc=el.parentElement;
+ while(sc&&sc!==document.body&&sc!==document.documentElement){const o=getComputedStyle(sc).overflowY;if((o=='auto'||o=='scroll')&&sc.scrollHeight>sc.clientHeight+1)break;sc=sc.parentElement}
+ const win=!sc||sc===document.body||sc===document.documentElement,top0=win?0:sc.getBoundingClientRect().top,hd=document.getElementById('rdhd'),hh=hd&&(win||sc.contains(hd))?hd.offsetHeight:0,lim=top0+hh+8;
+ let d=0;if(r.bottom>st-14)d=Math.min(r.bottom-(st-14),r.top-lim);else if(r.top<lim)d=r.top-lim;
+ if(Math.abs(d)<3)return;const cur=win?scrollY:sc.scrollTop,max=win?document.documentElement.scrollHeight-innerHeight:sc.scrollHeight-sc.clientHeight;
+ if(d>0&&cur+d>max)vtSpacer(win?null:sc,Math.ceil(cur+d-max)+6);
+ if(win)scrollTo({top:cur+d,behavior:'smooth'});else sc.scrollTo({top:cur+d,behavior:'smooth'})}catch(e){}}
+function vtPlace(){try{const p=document.getElementById('vtp'),P=VP;if(!p||!P)return;if(!vtWide()||!P.el||!P.el.getBoundingClientRect||P.kind=='o'&&!P.el.getBoundingClientRect){p.style.removeProperty('--px');p.style.removeProperty('--py');return}
+ const r=P.el.getBoundingClientRect(),W=innerWidth,H=innerHeight,ph=p.offsetHeight||300,x=Math.min(Math.max(8,r.left),W-388),y=(H-r.bottom>=ph+16||r.top<ph+16)?Math.min(r.bottom+8,Math.max(8,H-ph-8)):Math.max(8,r.top-ph-8);
+ p.style.setProperty('--px',x+'px');p.style.setProperty('--py',y+'px')}catch(e){}}
+function vtSz(n){const P=VP;if(!P)return;n=Math.max(1,Math.min(3,n|0));P.z=VTZ=n;const p=document.getElementById('vtp');if(!p)return;p.className='vtp vz'+n;
+ if(n>=2&&p.querySelectorAll)p.querySelectorAll('.vtd[data-d=ex],.vtd[data-d=sn]').forEach(d=>{d.open=true});
+ setTimeout(vtReveal,260)}
+function vtDraw(){const P=VP;let p=document.getElementById('vtp');if(!P){if(p)p.remove();vtSpacer(null,0);vtSheetClose();try{document.body.classList.remove('vtpo')}catch(e){}return}
+ p=vtPopEl();const bd=(p.querySelector&&p.querySelector('.vtbd'))||p,ft=p.querySelector&&p.querySelector('.vtft');
+ p.className='vtp vz'+(P.z||VTZ||1)+(P.kind=='o'?' vto':'');const keep=bd.scrollTop;bd.innerHTML=vtPopHtml();bd.scrollTop=P.keepTop?keep:0;if(ft)ft.innerHTML=vtFootHtml();vtMark();
+ if((P.z||1)>=2&&bd.querySelectorAll)bd.querySelectorAll('.vtd[data-d=ex],.vtd[data-d=sn]').forEach(d=>{d.open=true});
+ const all=vtList(),cur=document.querySelector('.vt-on'),ix=all.indexOf(cur),pos=document.getElementById('vtPos');if(pos&&all.length&&P.kind!='o')pos.textContent=(ix>=0?ix+1:'–')+' / '+all.length;
+ vtPlace();setTimeout(vtReveal,30)}
+/* pembaruan parsial: tanpa innerHTML penuh */
+function vtStUI(){const k=vtKeyNow();if(!k)return;const s=S.p[k]|0;
+ document.querySelectorAll('#vtp .vtst button,#vtl .vtst button').forEach(b=>b.classList.toggle('on',+b.dataset.v==s));
+ const c=document.getElementById('vtStC');if(c){c.textContent=VTST[s];c.className='vtchip s'+s}
+ const l=document.getElementById('vtLn');if(l){l.textContent=s?'✓ '+VTST[s]:'＋ Pelajari';l.classList.toggle('on',!!s)}}
+function vtTrUI(){const P=VP,sn=P&&VTS.get(P.sid),e=document.getElementById('vtTr');if(!sn||!e){vtDraw();return}e.innerHTML=vtTrHtml(sn,P)}
+function vtRoot(el){return(el&&el.closest&&el.closest('.lpn,.lpl,.lbd,.lbi,.sli,.vtex,.card,.stm,.rdm'))||document.body}
 function vtList(){const el=VP&&VP.el&&document.body.contains(VP.el)?VP.el:document.querySelector('.vt-on');const root=VP&&VP.root&&document.body.contains(VP.root)?VP.root:vtRoot(el);
  return[...root.querySelectorAll('.vt,.vg')].filter((x,i,a)=>{if(/\bvsc\b/.test(x.className))return false;
   if(x.classList&&x.classList.contains('vg')){return!a.some(y=>y!==x&&y.classList.contains('vg')&&y.dataset.gs==x.dataset.gs&&y.dataset.gi==x.dataset.gi&&a.indexOf(y)<i)}
   const f=a.find(y=>y.dataset.vs==x.dataset.vs&&y.dataset.vk==x.dataset.vk&&y.dataset.vi!=x.dataset.vi&&/\bvsp\b/.test(x.className)&&/\bvsp\b/.test(y.className));return!f||+f.dataset.vi>+x.dataset.vi})}
 const vtElP=el=>el.classList&&el.classList.contains('vg')?{kind:'g',sid:+el.dataset.gs,i:+el.dataset.gi}:{kind:'w',sid:+el.dataset.vs,i:+el.dataset.vi};
+function vtPause(){try{if(vtO().vtPA&&typeof LP!='undefined'&&LP&&LP.playing){lpPause();return 1}}catch(e){}return 0}
+function vtCount(){const C=vtCur();if(!C||String(C.r.k).slice(0,4)=='phv:')return;const O=vtO(),m=O.vtLk||(O.vtLk={}),b=base(C.r.k);m[b]=(m[b]|0)+1}
 function vtOpen(el){const E=vtElP(el),sid=E.sid,i=E.i;if(!VTS.get(sid))return;
- if(vtO().vtPA&&typeof LP!='undefined'&&LP&&LP.playing){try{lpPause()}catch(e){}}
- VP={kind:E.kind,sid,i,c:0,tr:0,el,root:vtRoot(el)};vtDraw();
- try{el.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'})}catch(e){}}
-function vtClose(){VP=null;vtDraw()}
+ const rs=VP?VP.rs:vtPause();
+ VP={kind:E.kind,sid,i,c:0,tr:0,el,root:vtRoot(el),z:VP?VP.z:1,rs:rs||0};try{vtCount()}catch(e){}vtDraw()}
+function vtOpenO(w,L,el){const rs=VP?VP.rs:vtPause();VP={kind:'o',word:w,L,c:0,tr:0,el,root:vtRoot(el),z:VP?VP.z:1,rs:rs||0};vtDraw()}
+function vtClose(nr){const rs=VP&&VP.rs;VP=null;vtDraw();
+ if(rs&&!nr&&vtO().vtPR!==0){try{if(typeof LP!='undefined'&&LP&&!LP.playing)lpSpeak()}catch(e){}}}
 function vtStep(d){const all=vtList();if(!all.length)return;const cur=document.querySelector('.vt-on'),ix=all.indexOf(cur);let n=ix<0?(d>0?0:all.length-1):(ix+d+all.length)%all.length;const el=all[n];
- VP=Object.assign(vtElP(el),{c:0,tr:0,el,root:VP&&VP.root});vtDraw();try{el.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}}
+ VP=Object.assign(vtElP(el),{c:0,tr:0,el,root:VP&&VP.root,z:VP?VP.z:VTZ,rs:VP?VP.rs:0});try{vtCount()}catch(e){}vtDraw();try{if(vtWide())el.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}}
+function vtSwipe(dx,dy,st){if(!VP)return false;const ax=Math.abs(dx),ay=Math.abs(dy);
+ if(ax>56&&ax>ay*1.5){vtStep(dx<0?1:-1);return'h'}
+ if(dy>70&&ay>ax*1.5&&!st){if((VP.z||1)>1)vtSz(VP.z-1);else vtClose();return'v'}return false}
+function vtSay(t,L,slow){if(!slow){try{say(t,L)}catch(e){}return}
+ try{if(!canSay())return toast('Perangkat ini belum mendukung suara.');const r=ttsVoice(L);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance((typeof ttsClean=='function'?ttsClean(t,L):String(t)).replace(/[~〜]/g,'').trim());u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=Math.max(.35,+(ttsRate()*.6).toFixed(2));speechSynthesis.speak(u)}catch(e){}}
+function vtSheet(t,h){vtSheetClose();const d=document.createElement('div');d.id='vtl';d.className='vtl';d.setAttribute('role','dialog');d.setAttribute('aria-label',t);d.innerHTML=`<div class=vtlh><button class=vtbk data-vt-a=sback>← Kembali</button><b>${esc(t)}</b></div><div class=vtlb>${h}</div>`;document.body.appendChild(d)}
+function vtSheetClose(){try{const d=document.getElementById('vtl');if(d)d.remove()}catch(e){}}
+function vtHitRows(k,L,max){const rows=[];(S.lib||[]).forEach(it=>{if(it.L!=L)return;let H=[];try{H=libHits(it,k)}catch(e){}if(H.length)rows.push({it,H})});rows.sort((a,b)=>b.H.length-a.H.length);return rows}
+const vtHitEl=(it,h,k,L)=>`<div class=lbs data-vt-a=jump data-id="${esc(it.id)}" data-v=${h.g} role=button tabindex=0><small>${esc(it.t)} · kalimat ${h.g+1}</small><div class=eo>${libHL(h.f,k,L)}</div><span class=lbgo>▶ Putar dari sini</span></div>`;
+function vtLibFill(box){if(!box||box.dataset.done)return;box.dataset.done=1;const k=box.dataset.k,L=box.dataset.l;const rows=vtHitRows(k,L);
+ if(!rows.length){box.innerHTML='<small>Belum ada kalimat di Pustaka yang memuat kata ini.</small>';return}
+ const tot=rows.reduce((a,x)=>a+x.H.length,0);let out=[];rows.forEach(({it,H})=>{if(out.length<2)H.slice(0,2-out.length).forEach(h=>out.push(vtHitEl(it,h,k,L)))});
+ box.innerHTML=out.join('')+(tot>2?`<button class=mini data-vt-a=finds>Lihat semua (${tot} kalimat)</button>`:'')}
+function vtFindSheet(k,L){const rows=vtHitRows(k,L);vtSheet('Teks lain',rows.length?rows.slice(0,12).map(({it,H})=>`<div class="card vtfr"><b>${esc(it.t)}</b> <small>${H.length} kalimat</small>${H.slice(0,2).map(h=>vtHitEl(it,h,k,L)).join('')}</div>`).join(''):'<p class=gsub>Belum ada teks di Pustaka yang memuat kata ini.</p>')}
+function vtCardSheet(C){const r=C.r,en=vtEnt(r.k),e=en.e,rd=e&&e[1]?e[1]:'',m=(K[base(r.k)]||[])[2]||r.m||'',ex=e?vtSplitEx(e[2]):{f:'',i:''};
+ vtSheet('Kartu: '+r.w,`<div class=vtw><span class="vts t${r.t}">${esc(r.w)}</span>${rd?` <span class=vtr>${esc(rd)}</span>`:''}</div><div class=vtmeta>${vtPill(C.sn.L,r.lv||'')}${vtScale(C.sn.L,r.t)}<span class=vtpos>${esc(VTPOS[r.pos]||'')}</span></div><div class=vtmean>${esc(m)}</div>${e&&e[4]?`<div class=vtnote>${esc(e[4])}</div>`:''}${ex.f?`<div class=vtex><div class=eo>${esc(ex.f)}</div>${ex.i?`<div class=idn>${esc(ex.i)}</div>`:''}</div>`:''}${vtStG(r.k)}<div class=vtact><button data-vt-a=cardfull>📚 Buka di tab Kartu <small>(menutup Studio)</small></button></div>`)}
+const vtStudio=()=>{try{return typeof LP!='undefined'&&LP&&!!document.getElementById('stm')}catch(e){return false}};
+function vtWordAt(x,y,L){let n,o;try{if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}else if(document.caretRangeFromPoint){const r=document.caretRangeFromPoint(x,y);if(r){n=r.startContainer;o=r.startOffset}}}catch(e){}
+ if(!n||n.nodeType!=3)return'';const t=n.nodeValue;
+ if(L=='ja'||L=='zh'){try{if(typeof Intl!='undefined'&&Intl.Segmenter){for(const s of new Intl.Segmenter(L,{granularity:'word'}).segment(t))if(o>=s.index&&o<=s.index+s.segment.length)return s.isWordLike?s.segment:''}}catch(e){}return/[\p{L}]/u.test(t[o]||'')?t[o]:''}
+ const re=/[\p{L}\p{M}\p{N}'’-]/u;let a=Math.min(o,t.length),b=a;if(a>0&&!re.test(t[a]||'')&&re.test(t[a-1]))a--,b--;while(a>0&&re.test(t[a-1]))a--;while(b<t.length&&re.test(t[b]))b++;return t.slice(a,b).replace(/^[-'’]+|[-'’]+$/g,'')}
 function vtCur(){const P=VP,sn=P&&VTS.get(P.sid);if(!sn||P.kind=='g')return null;const g=vtAnn(sn.L,sn.text)[P.i];if(!g)return null;
  const refs=g.refs.filter((r,i,a)=>a.findIndex(x=>x.w==r.w&&x.lv==r.lv&&x.pos==r.pos)==i);return{sn,g,r:refs[Math.min(P.c,refs.length-1)]||g.refs[0]}}
 function vtSetStatus(k,v){if(v)S.p[k]=v;else delete S.p[k];try{fcFS(k)}catch(e){}try{save()}catch(e){}
@@ -293,27 +362,54 @@ document.addEventListener('click',e=>{
   if(a=='tier'){const O=vtO(),t=+v,i=O.vtH.indexOf(t);if(i>=0)O.vtH.splice(i,1);else O.vtH.push(t);try{save()}catch(x){}vtRefresh();return}
   if(a=='gq'){const O=vtO();O.vtG=+O.vtG?0:1;try{save()}catch(x){}document.querySelectorAll('.vgq').forEach(b=>{b.classList.toggle('on',!!O.vtG);b.setAttribute('aria-pressed',!!O.vtG)});vtRefresh();return}
   if(a=='close'){vtClose();return}
+  if(a=='sback'){vtSheetClose();return}
+  if(a=='more'){const m=document.getElementById('vtMn');if(m){m.hidden=!m.hidden;b.setAttribute('aria-expanded',!m.hidden)}return}
+  if(a=='jump'){const it=(S.lib||[]).find(x=>x.id==b.dataset.id);if(it){const g=+v;if(VP)VP.rs=0;vtClose(1);try{lpOpen(it,g)}catch(x){}}return}
+  if(a=='finds'){const bx=b.closest('.vtlib');if(bx)vtFindSheet(bx.dataset.k,bx.dataset.l);return}
+  if(a=='learn'){const k=vtKeyNow();if(!k)return;const s0=S.p[k]|0,nm=VP&&VP.kind=='g'?'grammar':((vtCur()||{r:{w:''}}).r.w);
+   if(s0==0){vtSetStatus(k,1);try{navigator.vibrate&&navigator.vibrate(12)}catch(x){}vtStUI();vtNote('＋ Dipelajari: '+nm,()=>{vtSetStatus(k,0);vtStUI()})}
+   else{vtSetStatus(k,0);vtStUI();vtNote('Dikembalikan ke Belum',()=>{vtSetStatus(k,s0);vtStUI()})}return}
+  if(a=='play'){vtPlay();return}
+  if(VP&&VP.kind=='o'&&/^(say|slow|copy)$/.test(a)){if(a=='say'||a=='slow')vtSay(VP.word,VP.L,a=='slow');else if(a=='copy'){try{navigator.clipboard.writeText(VP.word).then(()=>toast('Disalin ✓')).catch(()=>toast(VP.word))}catch(x){toast(VP.word)}}return}
   if(a=='prev'){vtStep(-1);return}if(a=='next'){vtStep(1);return}
   if(a=='g2'){if(VP){VP=Object.assign({},VP,{kind:'g',i:+v,c:0});vtDraw()}return}
   if(VP&&VP.kind=='g'){vtGAct(a,v);return}
   const C=vtCur();
   if(!C)return;
   if(a=='cand'){VP.c=+v;vtDraw();return}
-  if(a=='tr'){VP.tr=1;vtDraw();return}
-  if(a=='say'){const t=v=='w'?(C.g.g?C.r.w.replace(/^(?:der|die|das|de|het|to|sich|zich)\s+/i,''):C.sn.text.slice(C.g.a,C.g.b)):v=='ex'?vtSplitEx((vtEnt(C.r.k).e||[])[2]||'').f||(C.r.ex||[])[0]:C.sn.text;
-   try{say(libSan(String(t||''),C.sn.L).f||t,C.sn.L)}catch(x){}return}
-  if(a=='st'){if(String(C.r.k).slice(0,4)!='phv:'){vtSetStatus(C.r.k,+v);vtDraw()}return}
-  if(a=='card'){try{if(typeof LP!='undefined'&&LP)lpClose()}catch(x){}const k=base(C.r.k);vtClose();tab='list';q='';fs='';try{fk=''}catch(x){}foc=k;try{libAddClose()}catch(x){}render();scrollTo(0,0);return}
-  if(a=='find'){const k=C.r.k;try{if(typeof LP!='undefined'&&LP)lpClose()}catch(x){}vtClose();libAct('libfind',null,k);render();scrollTo(0,0);return}
+  if(a=='tr'){VP.tr=1;vtTrUI();return}
+  if(a=='say'||a=='slow'){const t=v=='w'?(C.g.g?C.r.w.replace(/^(?:der|die|das|de|het|to|sich|zich)\s+/i,''):C.sn.text.slice(C.g.a,C.g.b)):v=='ex'?vtSplitEx((vtEnt(C.r.k).e||[])[2]||'').f||(C.r.ex||[])[0]:C.sn.text;
+   try{vtSay(libSan(String(t||''),C.sn.L).f||t,C.sn.L,a=='slow')}catch(x){}return}
+  if(a=='st'){if(String(C.r.k).slice(0,4)!='phv:'){vtSetStatus(C.r.k,+v);vtStUI()}return}
+  if(a=='card'){if(vtStudio()){vtCardSheet(C);return}vtGoCard(C);return}
+  if(a=='cardfull'){vtGoCard(C);return}
+  if(a=='find'){if(vtStudio()){vtFindSheet(C.r.k,C.sn.L);return}const k=C.r.k;vtClose(1);libAct('libfind',null,k);render();scrollTo(0,0);return}
   if(a=='copy'){const t=C.r.w+(vtEnt(C.r.k).e&&vtEnt(C.r.k).e[1]?' ('+vtEnt(C.r.k).e[1]+')':'')+' — '+((String(C.r.k).slice(0,4)=='phv:'?C.r.m:(K[base(C.r.k)]||[])[2])||'')+(C.r.lv?' ['+C.r.lv+']':'');
    try{navigator.clipboard.writeText(t).then(()=>toast('Disalin ✓')).catch(()=>toast(t))}catch(x){toast(t)}return}
   return}
  /* ketuk di luar popup menutupnya */
- if(VP&&!e.target.closest('#vtp')&&!e.target.closest('#vtp'))vtClose()},true);
+ if(VP&&!e.target.closest('#vtp,#vtl,#rdsn'))vtClose()},true);
+function vtNote(m,fn){try{if(typeof rdSnack=='function')rdSnack(m,'Urungkan',fn);else toast(m)}catch(e){}}
+function vtPlay(){const el=VP&&VP.el,s=el&&el.closest&&el.closest('.rds'),b=s&&s.querySelector('[data-rd=go],[data-a=libgo]');if(!b)return;VP.rs=0;vtClose(1);b.click()}
+function vtGoCard(C){vtClose(1);try{if(typeof LP!='undefined'&&LP)lpClose()}catch(x){}const k=base(C.r.k);tab='list';q='';fs='';try{fk=''}catch(x){}foc=k;try{libAddClose()}catch(x){}render();scrollTo(0,0)}
+document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.d=='lib'&&d.open)vtLibFill(d.querySelector('.vtlib'))},true);
+/* gestur: seret pegangan = ubah ukuran / tutup; geser kiri-kanan = kata lain; geser bawah = kecil/tutup */
+document.addEventListener('pointerdown',e=>{const g=e.target.closest&&e.target.closest('.vtgrip');if(!g||!VP)return;const p=document.getElementById('vtp');if(!p)return;VTD={y0:e.clientY,h0:p.getBoundingClientRect().height,p,h:0,mv:0};try{g.setPointerCapture(e.pointerId)}catch(x){}p.classList.add('vtdrag');p.style.height=VTD.h0+'px'},true);
+document.addEventListener('pointermove',e=>{if(!VTD)return;const dy=e.clientY-VTD.y0;VTD.mv=Math.max(VTD.mv,Math.abs(dy));VTD.h=Math.max(40,Math.min(innerHeight*.92,VTD.h0-dy));VTD.p.style.height=VTD.h+'px'},true);
+function vtDragEnd(){const D=VTD;VTD=null;if(!D)return;D.p.classList.remove('vtdrag');D.p.style.height='';if(!VP)return;const H=innerHeight;
+ if(D.mv<6){vtSz((VP.z||1)%3+1);return}
+ const h=D.h||D.h0;if(h<H*.17){vtClose();return}const fr=[.3,.58,.9],n=fr.reduce((b,f,i)=>Math.abs(h-f*H)<Math.abs(h-fr[b]*H)?i:b,0)+1;vtSz(n)}
+document.addEventListener('pointerup',vtDragEnd,true);document.addEventListener('pointercancel',vtDragEnd,true);
+document.addEventListener('touchstart',e=>{const b=e.target.closest&&e.target.closest('#vtp .vtbd');if(!b||!VP||!e.touches||!e.touches[0])return;VTT={x:e.touches[0].clientX,y:e.touches[0].clientY,b}},{passive:true});
+document.addEventListener('touchend',e=>{if(!VTT)return;const t=e.changedTouches[0],T=VTT;VTT=null;if(t)vtSwipe(t.clientX-T.x,t.clientY-T.y,T.b.scrollTop)},{passive:true});
+/* kata di luar kamus: ketuk dua kali → Intip minimal */
+document.addEventListener('dblclick',e=>{const t=e.target;if(!t.closest||t.closest('.vt,.vg,#vtp,#vtl,button,a,input,textarea'))return;const x=t.closest('.rdq,.lpfc,.lbd .eo,.vtex .eo');if(!x)return;
+ const L=vtGLangNow(),w=vtWordAt(e.clientX,e.clientY,L);if(w&&w.length<=40){try{getSelection().removeAllRanges()}catch(z){}vtOpenO(w,L,x)}},true);
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.vtC){vtO()[t.dataset.vtC]=t.checked?1:0;try{save()}catch(x){}vtRefresh()}
  else if(t.dataset&&t.dataset.vtSel=='vtGMx'){const O=vtO();O.vtGMx=O.vtGMx||{};O.vtGMx[vtGLangNow()]=+t.value||0;try{save()}catch(x){}vtRefresh()}});
 function vtGLangNow(){try{if(typeof LP!='undefined'&&LP&&LP.L)return LP.L}catch(e){}try{if(typeof libOpenId!='undefined'&&libOpenId){const it=S.lib.find(x=>x.id==libOpenId);if(it)return it.L}}catch(e){}return(typeof libLg!='undefined'&&libLg)||'de'}
 document.addEventListener('keydown',e=>{
+ if(e.key=='Escape'&&document.getElementById('vtl')){vtSheetClose();e.stopPropagation();return}
  if(e.key=='Escape'&&VP){vtClose();e.stopPropagation();return}
  if((e.key=='Enter'||e.key==' ')&&e.target.classList&&(e.target.classList.contains('vt')||e.target.classList.contains('vtlk')||e.target.classList.contains('vg'))){e.preventDefault();vtOpen(e.target)}
  else if(VP&&(e.key=='ArrowRight'&&e.altKey)){e.preventDefault();vtStep(1)}else if(VP&&(e.key=='ArrowLeft'&&e.altKey)){e.preventDefault();vtStep(-1)}},true);
@@ -487,32 +583,32 @@ function vtGCur(){const P=VP,sn=P&&VTS.get(P.sid);if(!sn||P.kind!='g')return nul
 function vtGMark(text,parts){let h='',p=0;parts.forEach(q=>{h+=esc(text.slice(p,q[0]))+'<mark>'+esc(text.slice(q[0],q[1]))+'</mark>';p=q[1]});return h+esc(text.slice(p))}
 function vtGPopHtml(){const C=vtGCur();if(!C)return'';const{sn,G,c,g}=C,L=sn.L;if(!g)return'';const P=VP,surf=G.parts.map(q=>sn.text.slice(q[0],q[1])).join(' … ');
  const est=c.src=='est'||((c.gen||c.mi)&&c.src!='ai');
- let h=`<div class=vth><div class=vtw><span class="vts vgs t${c.t}">${esc(String(g[4]||'').slice(0,60))}</span></div><div class=vtbt><button class=mini data-vt-a=say data-v=w aria-label="Ucapkan potongan">🔊</button><button class=mini data-vt-a=close aria-label=Tutup>✕</button></div></div>`;
- h+=`<div class=vtmeta><span class=vtpos>🧩 Grammar</span>${vtPill(L,g[2]||'')}${vtScale(L,c.t)}<span class="vtpos vgsrc ${est?'est':c.src}">${est?'perkiraan':VTGSRC[c.src]}</span></div>`;
- if(est)h+=`<div class="vtnote">Dikenali dari pola yang longgar, jadi bisa meleset. Cek penjelasan dan contoh di bawah.</div>`;
- if(g[6])h+=`<div class=vgpat>${esc(String(g[6]))}</div>`;
+ let h=vtHd(`<span class="vts vgs t${c.t}">${esc(String(g[4]||'').slice(0,60))}</span>`,1);
+ h+=`<div class=vtmeta><span class=vtpos>🧩 Grammar</span>${vtPill(L,g[2]||'')}${vtScale(L,c.t)}<span class="vtpos vgsrc ${est?'est':c.src}">${est?'perkiraan':VTGSRC[c.src]}</span>${vtChip(c.k)}<span id=vtPos class=vtposn></span></div>`;
  if(g[5])h+=`<div class=vtmean>${esc(String(g[5]))}</div>`;
+ if(g[6])h+=`<div class=vgpat>${esc(String(g[6]))}</div>`;
+ h+=`<div class=vtctx>Potongan di kalimat ini: <b>${esc(surf)}</b></div><div class=vtmore>`;
+ if(est)h+=`<div class="vtnote">Dikenali dari pola yang longgar, jadi bisa meleset. Cek penjelasan dan contoh di bawah.</div>`;
  const nt=(g[8]&&g[8][0])?String(g[8][0]):'';if(nt)h+=`<div class=vtnote>${esc(nt)}</div>`;
+ h+=vtStG(c.k);
  const exs=(g[7]||[]).slice(0,2).map(e=>{const ls=String(e).split('\n'),sp=vtSplitEx(ls[0]);return{f:sp.f,i:sp.i||ls.slice(1).join(' ')}}).filter(x=>x.f);
- if(exs.length)h+=`<div class=vtex><small>Contoh dari kartu</small>${exs.map(x=>`<div class=eo>${esc(x.f)}</div>${x.i?`<div class=idn>${esc(x.i)}</div>`:''}`).join('')}</div>`;
- h+=`<div class=vtsn><small>Potongan yang cocok di kalimat ini: <b>${esc(surf)}</b></small><div class=eo>${vtGMark(sn.text,G.parts)}</div>${sn.tr?(P.tr?`<div class=idn>${esc(sn.tr)}</div>`:`<button class=mini data-vt-a=tr>👁 Lihat arti kalimat</button>`):''}<button class=mini data-vt-a=say data-v=s>🔊 Ucapkan kalimat</button></div>`;
- /* kata bergaris bawah di dalam potongan */
+ h+=vtAc('ex','Contoh dari kartu',exs.length?`<div class=vtex>${exs.map(x=>`<div class=eo>${esc(x.f)}</div>${x.i?`<div class=idn>${esc(x.i)}</div>`:''}`).join('')}</div>`:'');
+ h+=vtAc('sn','Kalimat &amp; arti',`<div class=vtsn><div class=eo>${vtGMark(sn.text,G.parts)}</div><span id=vtTr>${vtTrHtml(sn,P)}</span> <button class=mini data-vt-a=say data-v=s>🔊 Ucapkan kalimat</button></div>`);
  const vs=vtAnn(L,sn.text),ins=[];vs.forEach((x,i)=>{if(x.refs&&x.refs.length&&G.parts.some(q=>x.a<q[1]&&q[0]<x.b)&&!ins.some(y=>y.refs[0]===x.refs[0]))ins.push(Object.assign({i},x))});
- if(ins.length)h+=`<div class=vtalt><small>Kosakata di potongan ini:</small>${ins.slice(0,4).map(x=>`<button data-vt-a=gword data-v=${x.i}><b>${esc(x.refs[0].w)}</b> ${x.refs[0].lv?`<span class="vtpill t${x.refs[0].t}"><i></i>${esc(x.refs[0].lv)}</span>`:''}</button>`).join('')}</div>`;
- h+=`<div class=vtst role=group aria-label="Status kartu grammar"><small>Status grammar</small>${[[0,'Belum'],[1,'Dipelajari'],[2,'Hafal']].map(([v,t])=>`<button class="${(S.p[c.k]|0)==v?'on':''}" data-vt-a=st data-v=${v}>${t}</button>`).join('')}</div>`;
- if(G.cands.length>1)h+=`<div class=vtalt><small>Potongan ini juga cocok dengan grammar:</small>${G.cands.map((x,i)=>i==Math.min(P.c,G.cands.length-1)?'':`<button data-vt-a=cand data-v=${i}><b>${esc(String((GK[x.k]||[])[4]||x.k).slice(0,40))}</b> ${x.lv?`<span class="vtpill t${x.t}"><i></i>${esc(x.lv)}</span>`:''}${x.src=='est'?' <small>perkiraan</small>':''}</button>`).join('')}</div>`;
- h+=`<div class=vtact><button data-vt-a=gopen>📚 Buka kartu grammar</button><button data-vt-a=find>🔎 Teks lain</button><button data-vt-a=copy>📋 Salin</button></div>`;
- h+=`<div class=vtnav><button data-vt-a=prev aria-label="Sebelumnya">‹ Sebelumnya</button><span id=vtPos></span><button data-vt-a=next aria-label="Berikutnya">Berikutnya ›</button></div>`;
- return h}
+ if(ins.length)h+=vtAc('kv','Kosakata di potongan ini',`<div class=vtalt>${ins.slice(0,4).map(x=>`<button data-vt-a=gword data-v=${x.i}><b>${esc(x.refs[0].w)}</b> ${x.refs[0].lv?`<span class="vtpill t${x.refs[0].t}"><i></i>${esc(x.refs[0].lv)}</span>`:''}</button>`).join('')}</div>`);
+ if(G.cands.length>1)h+=vtAc('alt',`Cocok juga dengan… <small>${G.cands.length-1} grammar</small>`,`<div class=vtalt>${G.cands.map((x,i)=>i==Math.min(P.c,G.cands.length-1)?'':`<button data-vt-a=cand data-v=${i}><b>${esc(String((GK[x.k]||[])[4]||x.k).slice(0,40))}</b> ${x.lv?`<span class="vtpill t${x.t}"><i></i>${esc(x.lv)}</span>`:''}${x.src=='est'?' <small>perkiraan</small>':''}</button>`).join('')}</div>`);
+ h+=vtLibAc(c.k,L);
+ return h+'</div>'}
 function vtGAct(a,v){const C=vtGCur();if(!C)return;const{sn,G,c,g}=C;
  if(a=='cand'){VP.c=+v;vtDraw();return}
- if(a=='tr'){VP.tr=1;vtDraw();return}
- if(a=='st'){vtSetStatus(c.k,+v);vtDraw();return}
+ if(a=='tr'){VP.tr=1;vtTrUI();return}
+ if(a=='st'){vtSetStatus(c.k,+v);vtStUI();return}
  if(a=='gword'){const vs=vtAnn(sn.L,sn.text),i=+v,el=document.querySelector('.vt[data-vs="'+VP.sid+'"][data-vi="'+i+'"]');if(vs[i]){VP={kind:'w',sid:VP.sid,i,c:0,tr:VP.tr,el:el||VP.el,root:VP.root};vtDraw()}return}
- if(a=='say'){const t=v=='s'?sn.text:G.parts.map(q=>sn.text.slice(q[0],q[1])).join(' ');try{say(libSan(String(t||''),sn.L).f||t,sn.L)}catch(x){}return}
- if(a=='gopen'){try{if(typeof LP!='undefined'&&LP)lpClose()}catch(x){}vtClose();
+ if(a=='say'||a=='slow'){const t=v=='s'?sn.text:G.parts.map(q=>sn.text.slice(q[0],q[1])).join(' ');try{vtSay(libSan(String(t||''),sn.L).f||t,sn.L,a=='slow')}catch(x){}return}
+ if(a=='gopen'&&vtStudio()){vtSheet('Grammar: '+String(g[4]||'').slice(0,40),`<div class=vtmean>${esc(String(g[5]||''))}</div>${g[6]?`<div class=vgpat>${esc(String(g[6]))}</div>`:''}${(g[8]&&g[8][0])?`<div class=vtnote>${esc(String(g[8][0]))}</div>`:''}${vtStG(c.k)}<div class=vtact><button data-vt-a=gfull>📚 Buka di tab Grammar <small>(menutup Studio)</small></button></div>`);return}
+ if(a=='gopen'||a=='gfull'){try{if(typeof LP!='undefined'&&LP)lpClose()}catch(x){}vtClose(1);
   try{const g0=GK[c.k];gFresh=0;S.gs=c.k;tab='gr';gFoc=1;if(g0){const f=g0[1]+':'+g0[2];if(!S.gf.includes(f)){S.gf=[f];S.o.gpri='';S.o.gfn=''}gLg=g0[1];gLv=1}try{save()}catch(x){}render();scrollTo(0,0)}catch(x){}return}
- if(a=='find'){try{if(typeof LP!='undefined'&&LP)lpClose()}catch(x){}vtClose();libAct('libfind',null,c.k);render();scrollTo(0,0);return}
+ if(a=='find'){if(vtStudio()){vtFindSheet(c.k,sn.L);return}vtClose(1);libAct('libfind',null,c.k);render();scrollTo(0,0);return}
  if(a=='copy'){const t=String(g[4]||'')+(g[6]?' — '+g[6]:'')+(g[5]?' — '+g[5]:'')+(g[2]?' ['+g[2]+']':'');try{navigator.clipboard.writeText(t).then(()=>toast('Disalin ✓')).catch(()=>toast(t))}catch(x){toast(t)}return}}
 /* dari popup kata -> grammar yang menutupi kata itu */
 function vtGOver(sn,g){const G=vtGAnn(sn.L,sn.text,{tg:sn.tg,sync:1}),O=vtO(),mx=O.vtGMx&&O.vtGMx[sn.L]?+O.vtGMx[sn.L]:0;const r=[];G.forEach((s,i)=>{if(O.vtH.indexOf(s.t)>=0||(mx&&s.t>mx))return;if(s.parts.some(q=>g.a<q[1]&&q[0]<g.b))r.push({i,s})});return r}

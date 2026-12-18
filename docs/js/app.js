@@ -295,7 +295,13 @@ function gjInfo(g){let r=gjIc.get(g[0]);if(r)return r;let bs=-1e9,bi=null,bsel=n
 function gjPatBlank(g){const C=gjCard(g),p=String(g[6]||'');if(!C.any)return'';const ks=[...new Set(C.f1.concat(C.f2).flat().map(x=>x.t).filter(t=>!GJ.cx[t]&&t.length<=8))].sort((a,b)=>b.length-a.length);let used=false,o='',l=0,m;const re=new RegExp(GJ.jp.source,'g');
  while((m=re.exec(p))){o+=esc(p.slice(l,m.index));l=m.index+m[0].length;if(ks.some(k=>m[0].includes(k)||k.includes(m[0]))){used=true;o+=`<span class=gzb style="--n:${[...m[0]].length}">&nbsp;</span>`}else o+=esc(m[0])}
  return used?o+esc(p.slice(l)):''}
-function gzjFront(g){const m=S.o.gz||'cloze',p=gjInfo(g),fn=`<div class=gzq><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`;
+/* ===== 8.2.0: ciri pembeda kartu grammar Jepang yang artinya mirip (data: ja-beda.js). Depan = chip tanpa bocoran bentuk; belakang = perbandingan dengan kartu kembar ===== */
+const jbOn=g=>g&&g[1]=='ja'&&typeof JB!='undefined'&&JB[g[0]]&&(S.o.jb||'on')!='off';
+function jbFront(g){if(!jbOn(g))return'';const h=JB[g[0]][0];return h&&h.length?`<div class=gzbd><span class=gl>Ciri</span>${h.map(x=>`<span class=gzbc>${esc(x)}</span>`).join('')}</div>`:''}
+function jbBack(g){if(!jbOn(g))return'';const sb=(JB[g[0]][1]||[]).filter(i=>GK[i]);if(!sb.length)return'';
+ const row=(x,me)=>{const j=typeof JB!='undefined'&&JB[x[0]],h=j&&j[0]?j[0].map(c=>`<span class=gzbc>${esc(c)}</span>`).join(''):'';return`<div class="gzbr${me?' me':''}"><b>${esc(x[4])}</b> <small>${esc(x[2])}</small><div class=gzbs>${esc(x[5])}</div>${h?`<div class=gzbd>${h}</div>`:''}</div>`};
+ return`<details class="gzd gzbk" open><summary>Bedakan dari kartu mirip (${sb.length})</summary>${row(g,1)}${sb.map(i=>row(GK[i],0)).join('')}</details>`}
+function gzjFront(g){const m=S.o.gz||'cloze',p=gjInfo(g),fn=`<div class=gzq><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`+jbFront(g);
  if(m=='cloze'&&p.i!=null){const a=gzLn(g[7][p.i]),s=String(a[0]).trim(),tr=gzTr(a);
   return fn+`<div class="gzc gzja">${gzeSeg(s,p.sel.bx,(w,n)=>`<span class=gzb style="--n:${n}">&nbsp;</span>`)}</div>`+(tr?`<div class=gzm>${gzTrH(tr)}</div>`:'')+`<div class=fchint><small>Isi bagian yang hilang &amp; ingat rumus polanya</small></div>`}
  let ex='';if(m!='fn'){const pb=p.i==null?gjPatBlank(g):'';if(pb)ex=`<div class="gzc gzja gzpb">${pb}</div>`;
@@ -310,6 +316,7 @@ function gzjBack(g,k){const p=gjInfo(g);let h=`<div class=gzt1>${esc(g[4])}</div
  h+=ord.map(i=>{const a=gzLn(g[7][i]),s=String(a[0]).trim(),sel=i==p.i?p.sel:gjSel(g,s),tr=gzTr(a);
   return`<div class="gex gzx"><div class=g1>${gzeSeg(s,sel?sel.bx:[],w=>`<mark class=gzh>${esc(w)}</mark>`)}${spk(s,'ja')}</div>${tr?`<div class=g2>${gzTrH(tr)}</div>`:''}</div>`}).join('');
  const n1=(g[8]||[]).length,n2=(g[9]||[]).length,num=(a,n,c)=>a.map((x,i)=>`<div class="${c}"><span class=gl>${n}${a.length>1?' '+(i+1):''}</span>${esc(x)}</div>`).join('');
+ h+=jbBack(g);
  if(n1+n2)h+=`<details class=gzd><summary>${n1?esc(g[12]||'Keterangan'):''}${n1&&n2?' &amp; ':''}${n2?'kasus khusus':''} (${n1+n2})</summary>${num(g[8]||[],g[12]||'Keterangan','gnt')}${num(g[9]||[],'Kasus khusus','gnt gkk')}</details>`;
  return`<div style="text-align:left">`+h+gmExBlock(k)+`</div>`}
 /* ===== v7.15: grammar Jerman (A1–C1) pada kartu rumpang. Kata kunci per jenis kartu: Preposisi → kolom Preposisi, konjungsi/W-Frage/zu → judul, kala (Perfekt, Passiv, Konjunktiv II …) → aturan per sub-bab, deklinasi → sel tabel; tabel tanpa kalimat → soal sel tabel. en/zh/ja tidak disentuh ===== */
@@ -809,7 +816,7 @@ let stFeat='';
 const STF=[['leech','🪨','Kartu bandel',()=>leechCard()],['eta','⏳','Perkiraan selesai',()=>etaCard()],['fcast','📈','Proyeksi beban',()=>fcastCard()],['gmap','🗺','Peta grammar',()=>gMap()||'<div class=card><small>Belum ada peta grammar.</small></div>'],['ret','📉','Retensi',()=>stx.card('ret')],['comp','🧩','Komposisi kartu',()=>stx.card('comp')],['ivl','📊','Sebaran interval',()=>stx.card('ivl')],['wkd','📅','Pola mingguan',()=>stx.card('wkd')],['lvl','🎓','Progres level',()=>stx.card('lvl')],['ach','🏆','Pencapaian',()=>stx.card('ach')]];
 function stFeatBar(){let n=0;try{n=lchItems().length}catch(e){}
  return`<div class=stf role=group aria-label="Fitur lain">`+STF.map(([k,i,t])=>`<button class="stfb${stFeat==k?' on':''}" data-a=stf data-v=${k} aria-expanded=${stFeat==k}><span>${i}</span><b>${t}</b>${k=='leech'&&n?`<em>${n}</em>`:''}</button>`).join('')+`</div>`+(stFeat?(STF.find(x=>x[0]==stFeat)||[0,0,0,()=>''])[3]():'')}
-function stats(){const T=stx.tab(),sec=T=='kosa'?stx.growth()+stx.card('comp')+stx.card('pos')+stx.card('lvl')+stx.card('ivl'):T=='gram'?stx.card('gram')+stx.card('ivg')+gMap():T=='anal'?stx.card('hfl')+stx.card('wtc')+stx.card('ret')+fcastCard()+etaCard()+stx.card('wkd')+leechCard():kpiCard()+fcStatsCard()+stx.card('hflm')+stx.week()+heatCard()+actCard()+stx.card('ach');return stx.tabs()+sec}
+function stats(){const T=stx.tab(),sec=T=='kosa'?stx.growth()+stx.card('comp')+stx.card('pos')+stx.card('lvl')+stx.card('ivl'):T=='gram'?stx.card('gram')+stx.card('ivg')+gMap():T=='anal'?stx.card('hfl')+stx.card('wtc')+stx.card('ret')+fcastCard()+etaCard()+stx.card('wkd')+leechCard():kpiCard()+fcStatsCard()+stx.card('hflm')+stx.week()+heatCard()+actCard()+stx.card('ach')+(typeof ltStatCard=='function'?ltStatCard():'');return stx.tabs()+sec}
 function stats1(){const P=gp(),n=[0,0,0];P.forEach(g=>n[st(g[0])]++);const t=P.length||1;return stats0()+`<div class=card><b>Grammar</b> — ${P.length} topik<div class=bar><i style="width:${n[2]/t*100}%;background:var(--s2)"></i><i style="width:${n[1]/t*100}%;background:var(--s1)"></i></div>Belum ${n[0]} · Sedang ${n[1]} · Selesai ${n[2]}</div>`}
 function list(){if(window.vrDaftar){try{const h=vrDaftar.view();if(h!=null)return h}catch(e){console.error(e)}}const t=q.toLowerCase();let r=D.C.filter(c=>{const v=vis(c);if(!v)return 0;const k=c[0],ss=[];if(fs!==''&&!Object.keys(v).some(l=>st(ik(k,l))==fs))return 0;
 return!t||c[2].toLowerCase().includes(t)||Object.values(v).flat().some(e=>(e[0]+e[1]+(e[4]||'')).toLowerCase().includes(t))});const n=r.length;
@@ -1024,6 +1031,7 @@ function fcSett(){const o=S.o,sz=Object.values(S.srs).filter(c=>c.z).length;
  fcN('nl','Kartu baru per hari',0,9999)+fcN('rl','Maks. ulasan per hari',0,9999)+fcN('xn','Tambahan kartu baru saat target selesai (per ketukan)',1,200)+fcN('xr','Tambahan ulasan saat target selesai (per ketukan)',1,500)+
  fcS('ord','Urutan kartu baru',[['seq','Berurutan'],['rand','Acak']])+
  fcS('no','Kartu baru vs ulasan',[['after','Baru setelah ulasan'],['before','Baru sebelum ulasan'],['mix','Campur']])+
+ fcS('jb','Ciri pembeda kartu grammar Jepang yang mirip (sisi depan &amp; perbandingan di belakang)',[['on','Tampilkan (disarankan)'],['off','Jangan tampilkan']])+
  fcS('gz','Sisi depan kartu grammar (Mandarin, Inggris, Jepang, Jerman &amp; Belanda)',[['cloze','Soal rumpang + fungsi (disarankan)'],['fn','Fungsi saja'],['old','Judul (tampilan lama)']])+
  fcS('gzp','Sumber soal rumpang grammar',[['pl','Pustaka (acak) · cadangan contoh kartu'],['mix','Campur Pustaka &amp; contoh kartu'],['off','Contoh kartu saja']])+
  fcS('gzq','Kalimat Pustaka yang dipakai',[['auto','Bertag AI + terdeteksi otomatis'],['tag','Hanya yang bertag AI']])+

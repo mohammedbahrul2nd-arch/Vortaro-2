@@ -10,7 +10,7 @@ function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(
       trennbar, zu-Infinitiv, Nebensatz, …) memakai bentuk kata kerja dari kartu verbmu
    6. 5 contoh dari Pustaka saat kartu dibuka
    ============================================================================================= */
-const GM_VER='8.1.0',GM_AT='2026-12-17T13:06:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
+const GM_VER='8.2.0',GM_AT='2026-12-18T06:37:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
 const gmB={n:0};
 const gmNorm=s=>String(s||'').toLowerCase().normalize('NFC').replace(/[〜～~\s()（）「」『』\[\]【】\/／・…*+,，、.。:：;；!！?？"'’`\-–—]/g,'');
 const gmHan=ch=>/[\u3400-\u9fff]/.test(ch);
@@ -807,7 +807,7 @@ function gzpMask(h,parts){const ps=[...new Set(parts.map(x=>String(x).trim()).fi
 function gzTrG(g,t){if(typeof gzTrH!='function')return esc(t);const o=GZG;GZG=g;try{return gzTrH(t)}finally{GZG=o}}
 function gzpTr(g,row){if(!row.i)return'';if(row.ids&&row.ids.length){const h=gmHLS(row.i,row.ids,'id');if(h)return h.replace(/<mark>/g,'<mark class=gzh>')}return gzTrG(g,row.i)}
 function gzpFront(g,row){const L=g[1],base=String(gzFront(g)),m=base.match(/^<div class="gzq[^"]*">[\s\S]*?<\/div>/),
-  fn=m?gzpMask(m[0],row.sp.map(([a,b])=>row.t.slice(a,b))):'';
+  fn=m?gzpMask(m[0],row.sp.map(([a,b])=>row.t.slice(a,b))):''+(L=='ja'&&typeof jbFront=='function'?jbFront(g):'');
  return fn+`<div class="gzc ${gzpCls(L)}">${gzpSeg(row,(w)=>gzpBox(L,[...w.replace(/\s/g,'')].length))}</div>`+(row.i?`<div class=gzm>${gzpTr(g,row)}</div>`:'')+`<div class=fchint><small>Isi bagian yang hilang &amp; ingat rumus polanya · ${row.src=='b'?'📘 soal':'📚 soal dari Pustakamu'}</small></div>`}
 function gzpBack(g,row){const L=g[1];
  return`<div class=gzps><small class=gzpl>${row.src=='b'?'📘 Soal':'📚 Soal dari Pustakamu · '+(GMSRC[row.src]||'')+(row.lv==3?' · ✓ ditandai AI':' · terdeteksi otomatis')}</small><div class="gzc ${gzpCls(L)}">${gzpSeg(row,w=>`<mark class=gzh>${esc(w)}</mark>`)}${spk(row.f,L)}</div>${row.i?`<div class=gzm>${gzpTr(g,row)}</div>`:''}${row.r?`<div class="r rom">${esc(row.r)}</div>`:''}</div><hr>`}

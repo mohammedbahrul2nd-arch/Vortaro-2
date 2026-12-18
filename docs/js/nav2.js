@@ -10,7 +10,7 @@ function curTab(){var b=document.querySelector('nav .navi>button.on');return b?b
 function tabs(){return Array.prototype.slice.call(document.querySelectorAll('nav .navi>button[data-v]'))}
 function typing(t){return !!t&&(/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)||t.isContentEditable)}
 function say(m){try{toast(m)}catch(_){}}
-function dlg(){return !!document.querySelector('#edm,#lbm,#lpm,#aim,#vrbk,.cp,#nv2h')}
+function dlg(){return !!document.querySelector('#edm,#lbm,#lpm,#stm,#aim,#vrbk,.cp,#nv2h')}
 
 /* 1. ingatan gulir */
 function save(){var t=curTab();if(t)MEM[t]={y:scrollY,t:Date.now()}}

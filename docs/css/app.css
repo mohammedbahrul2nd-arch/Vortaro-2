@@ -577,3 +577,8 @@ mark.gzh{background:color-mix(in srgb,var(--a) 24%,transparent);color:inherit;bo
 .scn{font-size:1.3rem;font-weight:700;line-height:1.35;margin:6px 0 10px;word-break:normal;overflow-wrap:break-word;text-align:center}
 
 .fcmeta{display:inline-block;font-size:.78rem;font-weight:650;color:var(--m);border:1px solid var(--b);border-radius:999px;padding:2px 10px;margin:0 0 10px}
+
+/* 8.2.0 ciri pembeda grammar Jepang */
+.gzbd{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:-8px 0 14px}.gzbd .gl{width:100%;text-align:center;text-transform:uppercase;letter-spacing:.06em}
+.gzbc{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--c2);border:1px solid var(--b);font-size:.85rem;line-height:1.35;color:var(--t)}
+.gzbk .gzbr{padding:8px 10px;margin:6px 0;border:1px solid var(--b);border-radius:12px;background:var(--c2)}.gzbk .gzbr.me{border-color:var(--a)}.gzbk .gzbs{color:var(--m);font-size:.85rem;margin:2px 0 4px}.gzbk .gzbd{justify-content:flex-start;margin:4px 0 0}.gzbk summary{font-weight:600}

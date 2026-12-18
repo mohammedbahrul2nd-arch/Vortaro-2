@@ -5,7 +5,7 @@
 var armed=false,away=0,lastRoot=0;
 function lkOn(){try{return !!(S.o&&S.o.lkEnd&&S.o.lkEnd>Date.now())}catch(_){return false}}
 function msg(t){try{toast(t)}catch(_){}}
-function dlgOpen(){return !!document.querySelector('#edm,#lbm,#lpm,#aim')}
+function dlgOpen(){return !!document.querySelector('#edm,#lbm,#lpm,#stm,#aim')}
 function closeDlg(){document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}))}
 function clk(sel){var b=document.querySelector('#v '+sel);if(b){b.click();return true}return false}
 function lockDlg(rem){

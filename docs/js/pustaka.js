@@ -811,6 +811,7 @@ function libFilter(){let a=libSecItems();const mc={},ws={};
  else if(libSort=='weak'){const W={};a.forEach(t=>{if(!W[t.L])W[t.L]=aiSort(aiPoolV(t.L),0).slice(0,25)});
   a.forEach(t=>{const d=libDoc(t);let sc=0,n=0;W[t.L].forEach(x=>{const c=libCountKey(d,x.k);if(c>0){n++;sc+=Math.min(c,3)*(x.tier==1?2:1)}});ws[t.id]={n,of:W[t.L].length,sc}});
   a.sort((x,y)=>ws[y.id].sc-ws[x.id].sc||y.c-x.c)}
+ else if(libSort=='lvl'){const sc=new Map();a.forEach(t=>{const q=libInfo(t);sc.set(t.id,q.p==null?9:Math.abs(q.p-85))});a.sort((x,y)=>sc.get(x.id)-sc.get(y.id)||y.c-x.c)}
  else if(libSort=='title')a.sort((x,y)=>x.t.localeCompare(y.t));else a.sort((x,y)=>y.c-x.c);
  return{a,mc,ws}}
 const libDt=ts=>{const d=new Date(ts);return d.getDate()+' '+['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'][d.getMonth()]};
@@ -833,12 +834,15 @@ function libHL(f,key,L,E){const F=libForms(key,E);if(!F)return esc(f);
  return o+esc(S0.slice(last))}
 function libSnips(it){const H=libHits(it,libCard);if(!H.length)return'';const L=it.L;
  return`<div class=lbsn><small class=lbl>Ada di ${H.length} kalimat</small>`+H.slice(0,6).map(h=>`<div class=lbs data-a=libgo data-k="${esc(it.id)}" data-v=${h.g}><small>Paragraf ${h.pi+1} · kalimat ${h.si+1}</small><div class=eo>${(h.sf&&h.sf.length&&gmHLS(h.f,h.sf,L))||libHL(h.f,libCard,L)}</div>${h.i?`<div class=idn>${(h.idh&&h.idh.length&&gmHLS(h.i,h.idh,'id'))||esc(h.i)}</div>`:''}<span class=lbgo>▶ Putar dari sini</span></div>`).join('')+(H.length>6?`<small>…dan ${H.length-6} kalimat lain (buka Rincian).</small>`:'')+`</div>`}
+function libInfo(it){const A=libAnalyze(it);let tot=0,kn=0;A.forEach(x=>{tot+=x.n;if(libSt(x.k)!='n')kn+=x.n});return{tot,kn,p:tot?Math.round(kn/tot*100):null}}
+function libInfoHtml(it,ns){const q=libInfo(it),n=Math.max(1,ns),lp=it.h?100:Math.round(Math.min(n,it.lp|0)/n*100),rp=it.r?100:Math.round(Math.min(n,it.rp|0)/n*100);
+ return`<div class=lbst><span>≈ ${rdMins(it)} mnt</span>${q.p!=null?`<span class="lbk${q.p>=80?' hi':q.p<50?' lo':''}">${q.p}% kata dikenal</span>`:''}</div>`+(lp||rp?`<div class=lbpg>${rp?`<span>📖 ${rp}%<i style="width:${rp}%"></i></span>`:''}${lp?`<span>🎧 ${lp}%<i style="width:${lp}%"></i></span>`:''}</div>`:'')}
 function libRow(it,mc,ws){const ns=libNS(it),op=libOpenId==it.id,kd=libKind(it),id=esc(it.id);
  const btn=kd=='r'?`<button class=pri data-a=libdet data-k="${id}" style="flex:1.2">${op?'Tutup':'📖 Baca'}</button><button class=pri data-a=libplay data-k="${id}" style="flex:1.2">▶ Putar</button></div><div class=fct><button class="${it.r?'on':''}" data-a=libr data-k="${id}">${it.r?'✓ Dibaca':'Tandai dibaca'}</button><button class="${it.h?'on':''}" data-a=libh data-k="${id}">${it.h?'✓ Didengar':'Tandai didengar'}</button>`
   :`<button class=pri data-a=libplay data-k="${id}" style="flex:1.4">▶ Putar</button><button data-a=libdet data-k="${id}">${op?'Tutup':'📖 Baca'}</button><button class="${it.h?'on':''}" data-a=libh data-k="${id}">${it.h?'✓ Selesai':'Tandai selesai'}</button>`;
  const bd=kd=='r'?(it.r&&it.h?'<span class=bdg>✓ tuntas</span>':(it.r?'<span class=bdg>📖 dibaca</span>':'')+(it.h?'<span class=bdg>🎧 didengar</span>':'')):(it.h?'<span class=bdg>💬 selesai</span>':'');
  return`<div class="card lbi"><div class=hd><span>${esc(libNm(it.L))} · ${it.ps.length} paragraf · ${ns} kalimat · ${libDt(it.c)}</span><span>${bd}</span></div>`+
-  `<div class=mean style="font-size:1.12rem;margin:2px 0 6px">${esc(it.t)}</div>`+
+  `<div class=mean style="font-size:1.12rem;margin:2px 0 4px">${esc(it.t)}</div>`+libInfoHtml(it,ns)+
   (mc!=null?`<div class=lbm1><b>${esc(libLbl(libCard).w)}</b> muncul <b>${mc}×</b> di teks ini</div>`:'')+
   (ws?`<div class=lbm1>Memuat <b>${ws.n}</b> dari ${ws.of} kartu lemahmu</div>`:'')+
   (mc!=null?libSnips(it):'')+`<div class=fct>${btn}</div>`+(op?libDetail(it):'')+`</div>`}
@@ -888,7 +892,7 @@ function libView(){libRepairAll();const sec=libSecV(),all=S.lib,lib=libSecItems(
  if(sec=='s')return h+slView();
  const stt=sec=='r'?[['','Semua'],['nr','📖 Belum','Belum dibaca'],['nh','🎧 Belum','Belum didengar'],['r','📖 Sudah','Sudah dibaca'],['h','🎧 Sudah','Sudah didengar'],['b','✓ Tuntas','Tuntas (dibaca dan didengar)']]:[['','Semua'],['nh','Belum'],['h','Sudah']];
  h+=`<div class="chips lbrow lbfs">${stt.map(([v,t,al])=>`<button class="chip${libStt==v?' on':''}" data-a=libst data-v="${v}" aria-label="${al||t}">${t}</button>`).join('')}`+
-  (libCard?'':`<i class=lbdv aria-hidden=true></i>${[['new','Terbaru'],['title','A–Z'],['weak','Kartu lemah']].map(([v,t])=>`<button class="chip${libSort==v?' on':''}" data-a=libsrt data-v=${v}>${t}</button>`).join('')}`)+`</div>`;
+  (libCard?'':`<i class=lbdv aria-hidden=true></i>${[['new','Terbaru'],['title','A–Z'],['weak','Kartu lemah'],['lvl','Sesuai level saya']].map(([v,t])=>`<button class="chip${libSort==v?' on':''}" data-a=libsrt data-v=${v}>${t}</button>`).join('')}`)+`</div>`;
  return h+'<div id=lbl>'+libListHtml()+'</div>'}
 
 /* ---------- Pustaka → Kalimat: bank kalimat tunggal ---------- */
@@ -928,7 +932,7 @@ function libAct(a,x,k,b){const it=k&&S.lib.find(t=>t.id==k);
  else if(a=='libmv'&&it){it.k=libKind(it)=='r'?'d':'r';S.o.libSec=it.k;libOpenId=it.id;libStt='';libLg='';save();toast('Dipindah ke '+LIBKN[it.k]+' ✓')}
  else if(a=='libplay'){if(it)lpOpen(it);return 1}
  else if(a=='libgo'){if(it)lpOpen(it,+x);return 1}
- else if(a=='libdet'){libOpenId=libOpenId==k?'':k;libAnaF='all';libAnaLim=40}
+ else if(a=='libdet'){libAnaF='all';libAnaLim=40;if(it){lpOpen(it,null,'b');return 1}}
  else if(a=='slh'){const x2=S.sl.find(y=>y.id==k);if(x2)x2.d=x2.d?0:Date.now()}
  else if(a=='sldel'){if(!confirm('Hapus kalimat ini dari Pustaka?'))return 1;S.sl=S.sl.filter(y=>y.id!=k);libSD.delete(k+'|0|0');save();render();return 1}
  else if(a=='slmore')slLim+=40;
@@ -947,10 +951,13 @@ function libAct(a,x,k,b){const it=k&&S.lib.find(t=>t.id==k);
  return 0}
 
 /* ---------------------------------------------------------------------------------------------
-   6. PEMUTAR LISTENING
+   6. STUDIO TEKS (8.3.0): satu layar Baca · Dengar · Latih + mini-player tertambat. LP = state studio (nama lama dipertahankan)
    --------------------------------------------------------------------------------------------- */
 let LP=null;
-const lpO=()=>{const o=S.o;if(o.lpM==null)o.lpM='s';if(o.lpPause==null)o.lpPause=1;if(o.lpRep==null)o.lpRep=1;if(o.lpAuto==null)o.lpAuto=1;if(o.lpLoop==null)o.lpLoop=0;if(!o.lpT)o.lpT='show';if(o.lpRom==null)o.lpRom=1;if(!o.lpLs)o.lpLs='f';return o};
+const ST=()=>LP;
+const lpO=()=>{const o=S.o;if(o.lpM==null)o.lpM='s';if(o.lpPause==null)o.lpPause=1;if(o.lpRep==null)o.lpRep=1;if(o.lpAuto==null)o.lpAuto=1;if(o.lpLoop==null)o.lpLoop=0;if(!o.lpT)o.lpT='show';if(o.lpRom==null)o.lpRom=1;if(!o.lpLs)o.lpLs='f';if(o.lpSN==null)o.lpSN=0;return o};
+const stSvg=p=>`<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true" focusable="false">${p}</svg>`;
+const STIC={prev:stSvg('<path d="M6 6h2v12H6zM20 6v12L9.5 12z"/>'),next:stSvg('<path d="M16 6h2v12h-2zM4 6v12l10.5-6z"/>'),back:stSvg('<path d="M11 6v12L2.5 12zM21.5 6v12L13 12z"/>'),fwd:stSvg('<path d="M13 6v12l8.5-6zM2.5 6v12L11 12z"/>'),play:stSvg('<path d="M8 5v14l11-7z"/>'),pause:stSvg('<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>')};
 function lpBuild(it,mode){const sents=[],paras=[];
  it.ps.forEach((p,pi)=>{const a=p.a!==0,from=sents.length;
   p.f.forEach((f,si)=>sents.push({f,pi,si,tg:p.tg&&p.tg[si]||null,r:p.r&&p.r.length?(a?(p.r[si]||((it.L=='ja'||it.L=='zh')?libAutoRom(it.L,f):'')):p.r.join(' ')):((it.L=='ja'||it.L=='zh')?libAutoRom(it.L,f):''),au:!(p.r&&p.r.length),sp:p.sp&&p.sp[si]||'',i:p.i&&p.i.length?(a?(p.i[si]||''):p.i.join(' ')):'',pa:!a}));
@@ -958,31 +965,58 @@ function lpBuild(it,mode){const sents=[],paras=[];
  const units=mode=='p'?paras.map(q=>{const ss=sents.slice(q.from,q.to+1),a=it.ps[q.pi].a!==0;return{chunks:ss.map(s=>s.f),cs:ss.map(s=>s.sp),from:q.from,to:q.to,pi:q.pi,f:ss.map(s=>s.f).join(' '),r:ss.map(s=>s.r).filter(Boolean).join(' '),i:a?ss.map(s=>s.i).filter(Boolean).join(' '):ss[0].i,is:a?ss.map(s=>s.i):null,rs:ss.map(s=>s.r),tgs:ss.map(s=>s.tg)}})
   :sents.map((s,i)=>({chunks:[s.f],cs:[s.sp],from:i,to:i,pi:s.pi,f:s.f,r:s.r,i:s.i,tgs:[s.tg]}));
  return{sents,units}}
-function lpOpen(it,startS){libRepairAll();lpClose(true);const o=lpO(),b=lpBuild(it,o.lpM);
- LP={it,L:it.L,mode:o.lpM,sents:b.sents,units:b.units,idx:Math.max(0,b.units.findIndex(u=>startS>=u.from&&startS<=u.to)),rep:0,tok:0,playing:false,peek:0,timer:null,t0:0,wl:null};
- const m=document.createElement('div');m.id='lpm';m.className='edm';
- m.innerHTML=`<div class="eds lps" role=dialog aria-modal=true aria-label="Pemutar teks"><div class=edh><div><b>📖🎧 ${esc(it.t)}</b><small>${esc(libNm(it.L))} · <span id=lpPos></span></small></div><button class=mini data-lp=close aria-label=Tutup>✕</button></div><div class=lpt><div id=lpNow></div><div id=lpCtl></div></div><div class="edb lpb"><div id=lpSpd></div><div id=lpSet></div><div class=gsec style="margin-top:12px" id=lpLh></div><div id=lpList class=lpl></div></div><div class=edf><button data-lp=heard id=lpHd>Tandai didengar</button><button data-lp=close>Tutup</button></div></div>`;
- document.body.appendChild(m);document.body.style.overflow='hidden';
- lpNow();lpCtl();lpSetR();lpListR();
+function lpOpen(it,startS,tab){libRepairAll();
+ if(LP&&LP.it.id==it.id&&!it.temp){if(startS!=null)lpGoS(+startS);lpShow(tab||(startS!=null?'d':null));return}
+ lpStop(true);const o=lpO(),b=lpBuild(it,o.lpM);let st=startS;const resumed=st==null&&!it.temp&&it.lp>0&&it.lp<b.sents.length;if(resumed)st=it.lp;
+ LP={it,L:it.L,mode:o.lpM,sents:b.sents,units:b.units,idx:Math.max(0,b.units.findIndex(u=>st>=u.from&&st<=u.to)),rep:0,tok:0,playing:false,peek:0,timer:null,t0:0,wl:null,tab:tab||'d',open:0,ab:null,sleep:0,sheet:0,pass:0,blind:0,reveal:0,lim:40};
+ lpShow(tab||'d');if(resumed)toast('Lanjut dari kalimat '+(st+1)+' ✓');
+ if(tab=='b')return;
  if(!canSay()){toast('Perangkat ini belum mendukung suara. Teks tetap bisa dibaca.')}else lpSpeak()}
 function lpOpenTemp(o){lpOpen({id:o.id,L:o.L,t:o.t,ps:o.ps,temp:1})}
-function lpClose(quiet){if(!LP){const m=document.getElementById('lpm');if(m)m.remove();return}
- LP.tok++;clearTimeout(LP.timer);try{speechSynthesis.cancel()}catch(e){}lpWake(0);LP=null;const m=document.getElementById('lpm');if(m)m.remove();
- if(!quiet&&!document.getElementById('aim')&&!document.getElementById('lbm'))document.body.style.overflow=''}
+function lpShow(tab){const P=LP;if(!P||typeof document=='undefined')return;if(tab)P.tab=tab;
+ let m=document.getElementById('stm');
+ if(!m){m=document.createElement('div');m.id='stm';m.className='edm stm';
+  m.innerHTML=`<div class="eds sts" role=dialog aria-modal=true aria-label="Studio Teks"><div class=sth><div class=stt><b id=stTi></b><small id=stSu></small></div><button class=mini data-lp=sheet aria-label="Pengaturan pemutar">⚙</button><button class=mini data-lp=close aria-label="Tutup Studio">✕</button></div><div class=stab role=tablist id=stTab></div><div class=stbd id=stBd></div><div id=lpSet class=stsh hidden></div></div>`;document.body.appendChild(m)}
+ document.body.style.overflow='hidden';P.open=1;lpMiniR();lpStudioR()}
+function lpStudioR(){const P=LP,bd=document.getElementById('stBd');if(!P||!bd)return;
+ const ti=document.getElementById('stTi');if(ti)ti.textContent=P.it.t;
+ const tb=document.getElementById('stTab');if(tb)tb.innerHTML=[['b','📖 Baca'],['d','🎧 Dengar'],['l','🎯 Latih']].map(([v,t])=>`<button role=tab aria-selected=${P.tab==v} class="${P.tab==v?'on':''}" data-lp=tab data-v=${v}>${t}</button>`).join('');
+ if(P.tab=='d'){bd.className='stbd stdn';bd.innerHTML=`<div class=stcard><div id=lpNow data-lp=card></div></div><div id=lpBar class=stbar role=slider aria-label="Posisi putar" data-lp=seek tabindex=0></div><div id=lpCtl></div><div id=lpChips class=stch></div><div class=stlh id=lpLh></div><div id=lpList class="lpl stlist"></div>`;
+  lpNow();lpBarR();lpCtl();lpChipsR();lpListR()}
+ else if(P.tab=='b'){bd.className='stbd stread';bd.innerHTML=rdHtml(P);rdAfter()}
+ else{bd.className='stbd stlat';bd.innerHTML=lpLatHtml(P)}
+ lpSetR()}
+function lpGoS(s){const P=LP;if(!P)return;const i=P.units.findIndex(u=>s>=u.from&&s<=u.to);if(i>=0)lpGo(i)}
+function lpOverflow(quiet){if(!quiet&&typeof document!='undefined'&&!document.getElementById('aim')&&!document.getElementById('lbm')&&!document.getElementById('stm'))document.body.style.overflow=''}
+/* tutup layar Studio; bila sedang memutar, pemutaran lanjut lewat mini-player */
+function lpClose(quiet){const P=LP,m=typeof document!='undefined'&&document.getElementById('stm');if(m)m.remove();
+ if(P&&P.playing&&!quiet){P.open=0;P.sheet=0;lpMiniR();lpOverflow(0);return}
+ lpStop(quiet)}
+function lpStop(quiet){const P=LP;rdClr();try{ltStop(P)}catch(e){}if(P){P.tok++;clearTimeout(P.timer);clearTimeout(P.sleepT);try{speechSynthesis.cancel()}catch(e){}lpWake(0);lpSaveNow()}
+ LP=null;if(typeof document=='undefined')return;const m=document.getElementById('stm');if(m)m.remove();const mi=document.getElementById('lpmini');if(mi)mi.remove();lpOverflow(quiet)}
+let lpSvT=0;
+function lpSaveNow(){clearTimeout(lpSvT);try{save()}catch(e){}}
+function lpMiniR(){if(typeof document=='undefined')return;const P=LP;let e=document.getElementById('lpmini');
+ if(!P||P.open){if(e)e.remove();return}
+ if(!e){e=document.createElement('div');e.id='lpmini';e.className='lpmini';e.setAttribute('role','region');e.setAttribute('aria-label','Mini-player');document.body.appendChild(e)}
+ const u=P.units[P.idx]||{f:''};
+ e.innerHTML=`<div class=lmb data-lp=expand role=button tabindex=0 aria-label="Buka Studio Teks"><b>${esc(P.it.t)}</b><small>${P.idx+1}/${P.units.length} · ${esc(String(u.f).slice(0,70))}</small></div><button data-lp=${P.playing?'pause':'play'} aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?STIC.pause:STIC.play}</button><button data-lp=next aria-label="Berikutnya">${STIC.next}</button><button data-lp=stop aria-label="Hentikan pemutar">✕</button><i class=lmp style="width:${((P.idx+1)/P.units.length*100).toFixed(1)}%"></i>`}
 async function lpWake(on){try{if(!LP&&on)return;if(on){if(LP&&!LP.wl&&navigator.wakeLock)LP.wl=await navigator.wakeLock.request('screen')}else if(LP&&LP.wl){LP.wl.release();LP.wl=null}}catch(e){}}
 /* kalimat panjang dipecah di tanda koma agar tidak terputus di tengah (Android/Chrome sering memotong ucapan panjang) */
 function lpSplitLong(t,L){const max=(L=='ja'||L=='zh')?70:170;if(t.length<=max)return[t];
  const parts=t.match(/[^、，,;；:：]+[、，,;；:：]?\s*/g)||[t],out=[];let cur='';
  for(const q of parts){if(cur&&(cur+q).length>max){out.push(cur.trim());cur=q}else cur+=q}if(cur.trim())out.push(cur.trim());return out}
 function lpSpeak(){const P=LP;if(!P||!canSay())return;const tok=++P.tok;clearTimeout(P.timer);try{speechSynthesis.cancel()}catch(e){}
- const u=P.units[P.idx];if(!u)return;P.t0=Date.now();P.playing=true;lpCtl();lpNow();lpListCur();lpWake(1);
- const ch=u.chunks.flatMap((c,ci)=>lpSplitLong(lpClean(c,P.L),P.L).map(t=>({t,sp:(u.cs||[])[ci]||''}))).filter(x=>x.t),vv=ttsVoice(P.L),rate=ttsRate();
+ const u=P.units[P.idx];if(!u)return;P.t0=Date.now();P.playing=true;P.reveal=0;
+ if(!P.it.temp){P.it.lp=u.from;clearTimeout(lpSvT);lpSvT=setTimeout(()=>{try{save()}catch(e){}},1500)}
+ lpCtl();lpNow();lpBarR();lpChipsR();lpListCur();lpWake(1);
+ const o=lpO(),ch=u.chunks.flatMap((c,ci)=>{const cl=lpClean(c,P.L);let pos=0;return lpSplitLong(cl,P.L).map(t=>{const off=Math.max(0,cl.indexOf(t,pos));pos=off+t.length;return{t,sp:(u.cs||[])[ci]||'',g:u.from+(u.chunks.length>1?ci:0),cl,off}})}).filter(x=>x.t),vv=ttsVoice(P.L),r0=ttsRate(),rate=(o.lpSN&&!P.pass)?Math.max(.4,+(r0*.7).toFixed(2)):r0;
  P.spm=P.spm||{};const pitchOf=sp=>{if(!sp)return 1;if(!(sp in P.spm))P.spm[sp]=[1,1.3,.8,1.15][Object.keys(P.spm).length%4];return P.spm[sp]};
  if(!vv.v&&VZ.length){P.playing=false;lpCtl();return toast('Suara '+libNm(P.L)+' belum terpasang di perangkat ini.')}
  if(!ch.length){lpDone();return}
  const next=j=>{if(P.tok!=tok)return;if(j+1<ch.length)run(j+1);else lpDone()};
  const run=j=>{if(P.tok!=tok)return;const text=ch[j]&&ch[j].t;if(!text){next(j);return}
-  const ut=new SpeechSynthesisUtterance(text);ut.lang=vv.v?vv.v.lang:vv.lc;if(vv.v)ut.voice=vv.v;ut.rate=rate;ut.pitch=pitchOf(ch[j].sp);
+  rdSync(ch[j].g);const ut=new SpeechSynthesisUtterance(text);ut.onboundary=ev=>{if(P.tok!=tok||(ev&&ev.name&&ev.name!='word'))return;rdSync(ch[j].g,{cl:ch[j].cl,ix:ch[j].off+((ev&&ev.charIndex)|0)})};ut.lang=vv.v?vv.v.lang:vv.lc;if(vv.v)ut.voice=vv.v;ut.rate=rate;ut.pitch=pitchOf(ch[j].sp);
   let done=0,wd=0,poll=0,idle=0;const t1=Date.now();
   const fin=()=>{if(done||P.tok!=tok)return;done=1;clearTimeout(wd);clearInterval(poll);next(j)};
   const est=text.length*((P.L=='ja'||P.L=='zh')?200:120)/rate+3000;wd=setTimeout(fin,est*1.8);
@@ -995,20 +1029,32 @@ function lpSpeak(){const P=LP;if(!P||!canSay())return;const tok=++P.tok;clearTim
 function lpAfter(fn,el){const o=lpO(),tok=LP.tok;const ms=o.lpPause=='sd'?Math.min(12000,Math.max(1000,el)):Math.max(0,+o.lpPause)*1000;
  LP.timer=setTimeout(()=>{if(LP&&LP.tok==tok)fn()},ms)}
 function lpDone(){const P=LP;if(!P)return;const o=lpO(),el=Date.now()-P.t0;
- if(P.rep<(+o.lpRep)-1){P.rep++;lpAfter(()=>lpSpeak(),el);return}
- P.rep=0;
+ if(o.lpSN&&!P.pass){P.pass=1;lpAfter(()=>lpSpeak(),Math.min(el,800));return}
+ if(P.blind&&!P.reveal){P.reveal=1;lpNow()}
+ if(P.rep<(+o.lpRep)-1){P.rep++;P.pass=0;lpAfter(()=>lpSpeak(),el);return}
+ P.rep=0;try{ltCnt('sd',1)}catch(e){}
+ if(P.ab&&P.ab[1]!=null&&P.idx>=P.ab[1]){lpAfter(()=>{P.idx=P.ab[0];P.pass=0;P.peek=0;lpSpeak()},el);return}
  if(!o.lpAuto){P.playing=false;lpCtl();lpWake(0);return}
- if(P.idx+1<P.units.length){lpAfter(()=>{P.idx++;P.peek=0;lpSpeak()},el)}
- else if(+o.lpLoop){lpAfter(()=>{P.idx=0;P.peek=0;lpSpeak()},el)}
+ if(P.idx+1<P.units.length){lpAfter(()=>{P.idx++;P.pass=0;P.peek=0;lpSpeak()},el)}
+ else if(+o.lpLoop&&!(P.sleep&&P.sleep.end)){lpAfter(()=>{P.idx=0;P.pass=0;P.peek=0;lpSpeak()},el)}
  else lpFinish()}
-function lpFinish(){const P=LP;if(!P)return;P.playing=false;lpCtl();lpWake(0);const it=P.it;
- if(!it.temp&&!it.h){it.h=Date.now();it.n=(it.n|0)+1;save();toast('Selesai didengar ✓ Ditandai sudah didengar.');if(typeof tab!='undefined'&&tab=='lib')render()}else toast('Selesai.')}
-function lpPause(){const P=LP;if(!P)return;P.tok++;clearTimeout(P.timer);try{speechSynthesis.cancel()}catch(e){}P.playing=false;lpCtl();lpWake(0)}
-function lpGo(i){const P=LP;if(!P)return;P.idx=Math.max(0,Math.min(P.units.length-1,i));P.rep=0;P.peek=0;lpSpeak()}
+function lpFinish(){const P=LP;if(!P)return;rdClr();P.playing=false;lpCtl();lpWake(0);const it=P.it;
+ if(!it.temp){it.lp=0;if(!it.h){it.h=Date.now();it.n=(it.n|0)+1;toast('Selesai didengar ✓ Ditandai sudah didengar.')}else toast('Selesai.');save();if(typeof tab!='undefined'&&tab=='lib'&&!P.open)render();try{ltPlaylistNext(P)}catch(e){}}else toast('Selesai.')}
+function lpPause(){const P=LP;if(!P)return;rdClr();P.tok++;clearTimeout(P.timer);try{speechSynthesis.cancel()}catch(e){}P.playing=false;lpCtl();lpWake(0)}
+function lpGo(i){const P=LP;if(!P)return;P.idx=Math.max(0,Math.min(P.units.length-1,i));P.rep=0;P.peek=0;P.pass=0;P.reveal=0;lpSpeak()}
+function lpPar(d){const P=LP;if(!P)return;const cur=P.units[P.idx];if(!cur)return;let i=P.idx;
+ if(d>0){while(i<P.units.length-1&&P.units[i].pi==cur.pi)i++}else{while(i>0&&P.units[i].pi==cur.pi)i--;while(i>0&&P.units[i-1].pi==P.units[i].pi)i--;if(P.units[P.idx].pi!=cur.pi||P.idx==0)i=Math.max(0,i)}
+ if(d<0&&i==P.idx)i=Math.max(0,i-1);lpGo(i)}
 function lpMode(m){const P=LP;if(!P||P.mode==m)return;const cur=P.units[P.idx],sent=cur?cur.from:0;lpO().lpM=m;save();
- const was=P.playing;lpPause();const b=lpBuild(P.it,m);P.mode=m;P.sents=b.sents;P.units=b.units;P.idx=Math.max(0,b.units.findIndex(u=>sent>=u.from&&sent<=u.to));P.rep=0;P.peek=0;lpNow();lpCtl();lpSetR();lpListR();if(was)lpSpeak()}
-function lpNow(){const P=LP,e=document.getElementById('lpNow');if(!P||!e)return;const u=P.units[P.idx]||{f:'',r:'',i:''},o=lpO();
- const pos=document.getElementById('lpPos');if(pos)pos.textContent=(P.mode=='p'?'Paragraf ':'Kalimat ')+(P.idx+1)+' / '+P.units.length;
+ const was=P.playing;lpPause();const b=lpBuild(P.it,m);P.mode=m;P.sents=b.sents;P.units=b.units;P.idx=Math.max(0,b.units.findIndex(u=>sent>=u.from&&sent<=u.to));P.rep=0;P.peek=0;P.ab=null;lpNow();lpBarR();lpCtl();lpChipsR();lpSetR();lpListR();if(was)lpSpeak()}
+function lpAB(i){const P=LP;if(!P)return;if(!P.ab)P.ab=[i,null];else if(P.ab[1]==null){P.ab=i<P.ab[0]?[i,P.ab[0]]:[P.ab[0],i];toast('Loop A–B aktif: '+(P.ab[0]+1)+'–'+(P.ab[1]+1))}else{P.ab=null;toast('Loop A–B dimatikan')}
+ lpChipsR();lpBarR();lpListCur()}
+function lpSleep(){const P=LP;if(!P)return;const seq=[0,15,30,60,'end'],cur=P.sleep?(P.sleep.end?'end':P.sleep.m):0,n=seq[(seq.indexOf(cur)+1)%seq.length];
+ clearTimeout(P.sleepT);P.sleep=0;
+ if(n=='end'){P.sleep={end:1};toast('Berhenti di akhir teks')}else if(n){P.sleep={m:n};P.sleepT=setTimeout(()=>{if(LP===P){lpPause();P.sleep=0;lpChipsR();toast('Pewaktu tidur: pemutaran dihentikan')}},n*60000);toast('Pewaktu tidur '+n+' menit')}else toast('Pewaktu tidur mati');
+ lpChipsR()}
+function lpHdr(){const P=LP,s=typeof document!='undefined'&&document.getElementById('stSu');if(P&&s)s.textContent=libNm(P.L)+' · '+(P.mode=='p'?'Paragraf ':'Kalimat ')+(P.idx+1)+' / '+P.units.length}
+function lpNow(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpNow');lpHdr();if(!P||!e)return;const u=P.units[P.idx]||{f:'',r:'',i:''},o=lpO();
  /* terjemahan: tiap kalimat punya blok sendiri, jadi sensor / lihat arti hanya membuka SATU blok yang diketuk */
  const parts=u.is&&u.is.filter(Boolean).length>1?u.is.filter(Boolean):(u.i?[u.i]:[]);let tr='';
  if(parts.length){tr=parts.map((t,j)=>{const pk=P.peek&&P.peek[j];
@@ -1019,59 +1065,271 @@ function lpNow(){const P=LP,e=document.getElementById('lpNow');if(!P||!e)return;
  const rom=u.rs&&u.rs.filter(Boolean).length>1?u.rs.filter(Boolean).join(' '):u.r;
  const VH=typeof vtHtml=='function'?(t,j)=>vtHtml(P.L,t,{tr:(u.is&&u.is[j])||(u.chunks&&u.chunks.length==1?u.i:''),tg:(u.tgs&&u.tgs[j])||null}):t=>esc(t),VL=typeof vtLinks=='function'?(t,j)=>vtLinks(P.L,t,(u.is&&u.is[j])||(u.chunks&&u.chunks.length==1?u.i:'')):()=>'';
  const lf=u.cs&&u.cs.some(Boolean)?u.chunks.map((t,j)=>`<div class=lpf><b class=spk>${esc(u.cs[j]||'')}</b> ${VH(t,j)}${VL(t,j)}</div>`).join(''):(u.chunks&&u.chunks.length>1?u.chunks.map((t,j)=>`<span class=lpfc>${VH(t,j)}</span> `).join('')+u.chunks.map((t,j)=>VL(t,j)).join('').replace(/<\/div><div class=vtlks>/g,''):`<div class=lpf>${VH(u.f,0)}${VL(u.f,0)}</div>`);
- e.innerHTML=`<div class=lpn>${lf}${o.lpRom&&rom?`<div class="r rom">${esc(rom)}</div>`:''}${tr}${u.pa&&u.i?`<small class=lbl>Terjemahan seluruh paragraf</small>`:''}</div>`}
-function lpCtl(){const P=LP,e=document.getElementById('lpCtl');if(!P||!e)return;const sp=ttsRate();
- e.innerHTML=`<div class=lpc><button data-lp=prev aria-label="Sebelumnya">⏮</button><button class="lpp" data-lp=${P.playing?'pause':'play'} aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?'⏸':'▶'}</button><button data-lp=next aria-label="Berikutnya">⏭</button><button data-lp=rep title="Ulang ${P.mode=='p'?'paragraf':'kalimat'} ini" aria-label="Ulang">🔁</button>${typeof vtO=='function'?`<button data-vt-a=gq class="vgq${+vtO().vtG?' on':''}" aria-pressed=${!!+vtO().vtG} title="Penanda grammar" aria-label="Penanda grammar">🧩</button>`:''}</div>`;
- const sd=document.getElementById('lpSpd');
- if(sd&&!sd.firstChild)sd.innerHTML=`<div class=lps2><label>Kecepatan <b id=lpSpv></b></label><input type=range min=.5 max=1.2 step=.05 data-lpr=sp aria-label="Kecepatan suara"><div class=chips id=lpSpc style="margin:4px 0 0"></div></div>`;
- if(sd){const r=sd.querySelector('input[type=range]'),v=document.getElementById('lpSpv'),c=document.getElementById('lpSpc');
-  if(r&&document.activeElement!==r)r.value=sp;if(v)v.textContent=sp.toFixed(2).replace(/0$/,'')+'×';
-  if(c)c.innerHTML=[.5,.7,.8,.9,1,1.2].map(x=>`<button class="chip${Math.abs(sp-x)<.001?' on':''}" data-lp=spd data-v=${x}>${x}×</button>`).join('')}
- const hd=document.getElementById('lpHd');if(hd)hd.textContent=P.it.temp?'—':(P.it.h?'✓ Sudah didengar':'Tandai didengar');if(hd)hd.disabled=!!P.it.temp}
-function lpSetR(){const P=LP,e=document.getElementById('lpSet');if(!P||!e)return;const o=lpO(),sg=(n,ops)=>`<div class=seg2>${ops.map(([v,t])=>`<button class="${o[n]==v?'on':''}" data-lp=opt data-o=${n} data-v="${v}">${t}</button>`).join('')}</div>`,vs=ttsVoices(P.L);
- e.innerHTML=`<details class=lpd${P.setOpen?' open':''} data-lpd=1><summary>Pengaturan pemutar</summary>`+
+ const bl=P.blind&&!P.reveal;
+ e.innerHTML=`<div class="lpn${bl?' stblind':''}">${lf}${o.lpRom&&rom?`<div class="r rom">${esc(rom)}</div>`:''}${tr}${u.pa&&u.i?`<small class=lbl>Terjemahan seluruh paragraf</small>`:''}</div>${bl?'<div class=stbh>Ketuk untuk mengintip teks</div>':''}`}
+function lpBarR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpBar');if(!P||!e)return;const n=P.units.length;
+ e.innerHTML=n<=80?P.units.map((u,i)=>`<i class="${i<P.idx?'dn':i==P.idx?'cu':''}${P.ab&&i>=P.ab[0]&&i<=(P.ab[1]==null?P.ab[0]:P.ab[1])?' ab':''}"></i>`).join(''):`<span class=stfill style="width:${((P.idx+1)/n*100).toFixed(1)}%"></span>`;
+ e.setAttribute('aria-valuemin',1);e.setAttribute('aria-valuemax',n);e.setAttribute('aria-valuenow',P.idx+1)}
+function lpCtl(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpCtl');rdPPR();try{ltMedia()}catch(x){}
+ if(P&&P.open===0)lpMiniR();
+ if(!P||!e)return;
+ e.innerHTML=`<div class=lpc><button data-lp=pprev aria-label="Paragraf sebelumnya">${STIC.prev}</button><button data-lp=prev aria-label="Kalimat sebelumnya">${STIC.back}</button><button class=lpp data-lp=${P.playing?'pause':'play'} aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?STIC.pause:STIC.play}</button><button data-lp=next aria-label="Kalimat berikutnya">${STIC.fwd}</button><button data-lp=pnext aria-label="Paragraf berikutnya">${STIC.next}</button></div>`;
+ const hd=document.getElementById('lpHd');if(hd){hd.textContent=P.it.temp?'—':(P.it.h?'✓ Sudah didengar':'Tandai didengar');hd.disabled=!!P.it.temp}}
+function lpChipsR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpChips');if(!P||!e)return;const o=lpO(),sp=ttsRate(),T={show:'Tampil',blur:'Sensor',hide:'Sembunyi'},ab=P.ab;
+ e.innerHTML=`<span class=stsp><button data-lp=spm aria-label="Lebih lambat">−</button><b aria-live=polite>${sp.toFixed(2).replace(/0$/,'')}×</b><button data-lp=spp aria-label="Lebih cepat">+</button></span>`+
+  `<button class="chip${+o.lpRep>1?' on':''}" data-lp=cyc data-o=lpRep>Ulang ${o.lpRep}×</button>`+
+  `<button class="chip${+o.lpPause!==1?' on':''}" data-lp=cyc data-o=lpPause>Jeda ${o.lpPause=='sd'?'auto':o.lpPause+'s'}</button>`+
+  `<button class="chip${o.lpT!='show'?' on':''}" data-lp=cyc data-o=lpT>Arti: ${T[o.lpT]}</button>`+
+  (typeof vtO=='function'?`<button data-vt-a=gq class="chip vgq${+vtO().vtG?' on':''}" aria-pressed=${!!+vtO().vtG} aria-label="Penanda grammar">🧩</button>`:'')+
+  `<button class="chip${o.lpSN?' on':''}" data-lp=sn aria-pressed=${!!o.lpSN} title="Putar lambat dulu, lalu normal">🐢→1×</button>`+
+  `<button class="chip${ab?' on':''}" data-lp=ab>${!ab?'A–B':ab[1]==null?'A:'+(ab[0]+1)+' → B?':'A–B '+(ab[0]+1)+'–'+(ab[1]+1)+' ✕'}</button>`+
+  `<button class="chip${P.sleep?' on':''}" data-lp=sleep aria-label="Pewaktu tidur">😴${P.sleep?(P.sleep.end?' akhir':' '+P.sleep.m+'m'):''}</button>`}
+function lpSetR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpSet');if(!P||!e)return;const o=lpO(),sg=(n,ops)=>`<div class=seg2>${ops.map(([v,t])=>`<button class="${o[n]==v?'on':''}" data-lp=opt data-o=${n} data-v="${v}">${t}</button>`).join('')}</div>`,vs=ttsVoices(P.L);
+ e.hidden=!P.sheet;
+ e.innerHTML=`<div class=stsc data-lp=sheet></div><div class=stsp2 role=dialog aria-label="Pengaturan pemutar"><div class=stgr></div><div class=sth><b>Pengaturan pemutar</b><button class=mini data-lp=sheet aria-label="Tutup pengaturan">✕</button></div><div class=stsb>`+
   `<small class=lbl>Satuan putar</small>${sg('lpM',[['s','Per kalimat'],['p','Per paragraf']])}`+
   `<small class=lbl>Jeda antar ${P.mode=='p'?'paragraf':'kalimat'}</small>${sg('lpPause',[[0,'0'],[1,'1 dtk'],[2,'2 dtk'],[3,'3 dtk'],[5,'5 dtk'],['sd','Seperti durasinya']])}`+
-  `<small class=lbl>Ulangi tiap ${P.mode=='p'?'paragraf':'kalimat'}</small>${sg('lpRep',[[1,'1×'],[2,'2×'],[3,'3×']])}`+
+  `<small class=lbl>Ulangi tiap ${P.mode=='p'?'paragraf':'kalimat'}</small>${sg('lpRep',[[1,'1×'],[2,'2×'],[3,'3×'],[5,'5×']])}`+
   `<small class=lbl>Terjemahan Indonesia</small>${sg('lpT',[['show','Tampil'],['blur','Sensor'],['hide','Sembunyi']])}`+
   `<small class=lbl>Daftar kalimat di bawah</small>${sg('lpLs',[['f','Lengkap (garis bawah + arti)'],['s','Ringkas']])}`+
   (typeof vtBar=='function'?vtBar(P.L):'')+
   ((P.L=='ja'||P.L=='zh')?`<small class=lbl>Romanisasi${P.it.ps.some(p=>p.r&&p.r.length)?'':' (otomatis, perkiraan)'}</small>${sg('lpRom',[[1,'Tampil'],[0,'Sembunyi']])}`:'')+
-  `<label class=fcl><span><input type=checkbox data-lpc=lpAuto${o.lpAuto?' checked':''}> Lanjut otomatis ke berikutnya</span></label><label class=fcl><span><input type=checkbox data-lpc=lpLoop${+o.lpLoop?' checked':''}> Ulangi dari awal setelah selesai</span></label>`+
+  `<label class=fcl><span><input type=checkbox data-lpc=lpAuto${o.lpAuto?' checked':''}> Lanjut otomatis ke berikutnya</span></label><label class=fcl><span><input type=checkbox data-lpc=lpLoop${+o.lpLoop?' checked':''}> Ulangi dari awal setelah selesai</span></label><label class=fcl><span><input type=checkbox data-lpc=lpSN${+o.lpSN?' checked':''}> Lambat dulu, lalu normal (🐢→1×)</span></label>`+
   `<label class=fcl><span>Suara</span><select data-lpv=1 style="width:auto;max-width:60%"><option value="">Otomatis</option>${vs.map(v=>`<option value="${esc(v.voiceURI)}"${(S.o.lpV||{})[P.L]==v.voiceURI?' selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select></label>`+
-  `<small>${vs.length?'Kualitas dan kecepatan dasar tiap suara berbeda; coba suara lain bila terasa lambat atau kaku.':'Belum ada suara '+esc(libNm(P.L))+' di perangkat ini. Pasang suara bahasa tersebut di pengaturan sistem (Text-to-speech).'}</small></details>`}
-function lpListR(){const P=LP,e=document.getElementById('lpList'),h=document.getElementById('lpLh');if(!P||!e)return;if(h)h.innerHTML=(P.mode=='p'?'Daftar paragraf':'Daftar kalimat')+` <button class="mini lnk" data-lp=cur style="float:right">↧ Ke yang sedang diputar</button>`;
- const full=lpO().lpLs!='s'&&typeof vtHtml=='function',tm=S.o.rdt=='off'?0:S.o.rdt=='blur'?1:2,rm=P.L=='ja'||P.L=='zh';
- e.innerHTML=P.units.map((u,i)=>{if(!full)return`<div class="lpi${i==P.idx?' cur':''}" data-lp=go data-v=${i}><i>${i+1}</i><span>${esc(u.f)}</span></div>`;
+  `<small>${vs.length?'Kualitas dan kecepatan dasar tiap suara berbeda; coba suara lain bila terasa lambat atau kaku.':'Belum ada suara '+esc(libNm(P.L))+' di perangkat ini. Pasang suara bahasa tersebut di pengaturan sistem (Text-to-speech).'}</small>`+
+  `<button id=lpHd data-lp=heard style="width:100%;margin-top:10px">${P.it.temp?'—':(P.it.h?'✓ Sudah didengar':'Tandai didengar')}</button></div></div>`}
+function lpListR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpList'),h=document.getElementById('lpLh');if(!P||!e)return;if(h)h.innerHTML=(P.mode=='p'?'Daftar paragraf':'Daftar kalimat')+` <small>(tahan 2 baris = loop A–B)</small> <button class="mini lnk" data-lp=cur style="float:right">↧ Ke yang sedang diputar</button>`;
+ const full=lpO().lpLs!='s'&&typeof vtHtml=='function',tm=S.o.rdt=='off'?0:S.o.rdt=='blur'?1:2,rm=P.L=='ja'||P.L=='zh',lim=Math.max(P.lim||40,P.idx+12),N=Math.min(lim,P.units.length);
+ e.innerHTML=P.units.slice(0,N).map((u,i)=>{if(!full)return`<div class="lpi${i==P.idx?' cur':''}" data-lp=go data-v=${i}><i>${i+1}</i><span>${esc(u.f)}</span></div>`;
   const ch=u.chunks&&u.chunks.length>1?u.chunks:[u.f],rr=u.rs&&u.rs.filter(Boolean).length>1?u.rs.filter(Boolean).join(' '):u.r;
-  return`<div class="lpi${i==P.idx?' cur':''}" data-lp=go data-v=${i}><i>${i+1}</i><span>${ch.map((t,j)=>vtHtml(P.L,t,{tr:(u.is&&u.is[j])||(ch.length==1?u.i:''),tg:(u.tgs&&u.tgs[j])||null})).join(' ')}${rm&&rr?`<div class="r rom">${esc(rr)}</div>`:''}${tm&&u.i?`<div class="idn${tm==1?' ltm mnh':''}">${esc(u.i)}</div>`:''}</span></div>`}).join('');lpListCur(1)}
-function lpListCur(){const P=LP,e=document.getElementById('lpList');if(!P||!e)return;e.querySelectorAll('.lpi').forEach((x,i)=>x.classList.toggle('cur',i==P.idx))}
+  return`<div class="lpi${i==P.idx?' cur':''}" data-lp=go data-v=${i}><i>${i+1}</i><span>${ch.map((t,j)=>vtHtml(P.L,t,{tr:(u.is&&u.is[j])||(ch.length==1?u.i:''),tg:(u.tgs&&u.tgs[j])||null})).join(' ')}${rm&&rr?`<div class="r rom">${esc(rr)}</div>`:''}${tm&&u.i?`<div class="idn${tm==1?' ltm mnh':''}">${esc(u.i)}</div>`:''}</span></div>`}).join('')+(N<P.units.length?`<button data-lp=more style="margin:8px;width:calc(100% - 16px)">Tampilkan lebih banyak (${P.units.length-N})</button>`:'');lpListCur()}
+function lpListCur(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpList');if(!P||!e)return;e.querySelectorAll('.lpi').forEach((x,i)=>{x.classList.toggle('cur',i==P.idx);x.classList.toggle('ab',!!(P.ab&&i>=P.ab[0]&&i<=(P.ab[1]==null?P.ab[0]:P.ab[1])))})}
 /* tidak ada scroll otomatis: pergantian kalimat tidak boleh menggeser layar. Tombol “Ke yang sedang diputar” menggulung atas permintaan. */
-function lpScrollCur(){const c=document.querySelector('#lpList .lpi.cur'),sc=document.querySelector('#lpm .lpb');if(c&&sc)sc.scrollTop+=c.getBoundingClientRect().top-sc.getBoundingClientRect().top-8}
-document.addEventListener('click',e=>{const m=document.getElementById('lpm');if(!m)return;
- if(e.target===m){lpClose();return}
+function lpScrollCur(){const c=document.querySelector('#lpList .lpi.cur'),sc=document.getElementById('lpList');if(c&&sc)sc.scrollTop+=c.getBoundingClientRect().top-sc.getBoundingClientRect().top-8}
+/* ---------------------------------------------------------------------------------------------
+   6b. MODE BACA modern (8.3.1): header lengket, Aa, Arti, ⋯, satu ▶ per kalimat, fokus, resume it.rp, tandai dibaca + Urungkan, it.bm, karaoke
+   --------------------------------------------------------------------------------------------- */
+const RDSZ=[.95,1.05,1.15,1.3,1.5],RDRE=/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu;
+function rdO(){const o=S.o;if(o.rdSz==null)o.rdSz=2;if(o.rdLh==null)o.rdLh=1;if(o.rdW==null)o.rdW=1;if(o.rdSf==null)o.rdSf=0;if(o.rdFol==null)o.rdFol=1;if(o.rdF==null)o.rdF=0;return o}
+const rdStyle=o=>`--rsz:${RDSZ[o.rdSz]||1.15}rem;--rlh:${[1.45,1.7,2][o.rdLh]||1.7};--rw:${[30,38,60][o.rdW]||38}rem`;
+const rdMode=()=>S.o.rdt=='off'?0:S.o.rdt=='blur'?1:2;
+function rdMins(it){const rm=it.L=='ja'||it.L=='zh',n=it.ps.reduce((s,p)=>s+p.f.reduce((q,f)=>q+(rm?String(f).replace(/\s/g,'').length:(String(f).trim().split(/\s+/).length)),0),0);return Math.max(1,Math.round(n/(rm?160:110)))}
+function rdSentHtml(P,pi,si,g){const it=P.it,p=it.ps[pi],a=p.a!==0,m=rdMode(),rom=it.L=='ja'||it.L=='zh',f=p.f[si],tr1=a?(p.i[si]||''):'',op=!!P.rdo[g],bm=it.bm&&it.bm[g]!=null;
+ let rr=p.r&&p.r.length&&a?(p.r[si]||''):'',au=0;if(!rr&&rom&&a){rr=libAutoRom(it.L,f);au=1}
+ const sp=p.sp&&p.sp[si]?`<b class=spk>${esc(p.sp[si])}</b> `:'',t=a&&p.i[si]?(m==2||op?`<div class=idn>${esc(p.i[si])}</div>`:m==1?`<div class="idn ltm mnh">${esc(p.i[si])}</div>`:''):'',nt=bm&&it.bm[g]?`<div class=rdnt>📝 ${esc(it.bm[g])}</div>`:'';
+ return`<div class="rds rdx${P.rc==g?' on':''}${op?' op':''}" data-g=${g} data-rd=sent><div class=rdl>${bm?'<span class=rdbm aria-label="Penanda">🔖</span>':''}${sp}<span class=rdq>${typeof vtHtml=='function'?vtHtml(it.L,f,{tr:tr1,tg:p.tg&&p.tg[si]||null}):esc(f)}</span><button class="mini lbgo" data-rd=go data-v=${g} aria-label="Putar dari kalimat ini">▶</button></div>`+
+  (rr?`<div class="r rom${au?' auto':''}">${esc(rr)}</div>`:'')+t+nt+(op?(typeof vtLinks=='function'?vtLinks(it.L,f,tr1):'')+`<div class=rdac><button data-rd=bm data-v=${g}>${bm?'✓ Penanda':'🔖 Penanda'}</button><button data-rd=note data-v=${g}>📝 Catatan</button></div>`:'')+(typeof gmTagChips=='function'?gmTagChips(p,si):'')+`</div>`}
+function rdPar(P,pi){const p=P.it.ps[pi],g0=P.rg0[pi],m=rdMode();
+ return`<div class="rdp${P.rc>=g0&&P.rc<g0+p.f.length?' on':''}" data-p=${pi}>`+p.f.map((f,si)=>rdSentHtml(P,pi,si,g0+si)).join('')+(p.a===0&&m?`${p.r&&p.r.length?`<div class="r rom">${esc(p.r.join(' '))}</div>`:''}${p.i.length?`<div class="idn${m==1?' ltm mnh':''}"><small>Terjemahan paragraf:</small> ${esc(p.i.join(' '))}</div>`:''}`:'')+`</div>`}
+function rdMoreHtml(P,target){let h='';while(P.rdP<P.it.ps.length&&P.rdS<target){h+=rdPar(P,P.rdP);P.rdS+=P.it.ps[P.rdP].f.length;P.rdP++}return h}
+function rdHd(P){const it=P.it,o=rdO(),tot=P.sents.length,A={0:'Sembunyi',1:'Ketuk',2:'Tampil'}[rdMode()];
+ return`<div class=rdbar><button class="rdpp" data-rd=pp aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?STIC.pause:STIC.play}</button><button data-rd=aa aria-expanded=${P.rdPn=='aa'} aria-label="Ukuran teks">Aa</button><button data-rd=arti aria-label="Tampilan arti">Arti<span class=rdst>: ${A}</span></button><button class="${o.rdF?'on':''}" data-rd=focus aria-pressed=${!!o.rdF}>◎ Fokus</button><button class="${o.rdFol?'on':''}" data-rd=fol aria-pressed=${!!o.rdFol} aria-label="Ikuti otomatis">⤓</button><button data-rd=menu aria-expanded=${P.rdPn=='mn'} aria-label="Kelola teks">⋯</button></div><div class=rdinf><span id=rdn>${Math.min(tot,(P.rv|0)+1)} / ${tot}</span><span>≈ ${rdMins(it)} mnt${it.r?' · ✓ dibaca':''}</span></div><i class=rdpg id=rdpg style="width:${tot?(((P.rv|0)+1)/tot*100).toFixed(1):0}%"></i>`}
+function rdFoot(P){const it=P.it;return(it.temp?'':`<div class=rdend>${it.r?`<span>✓ Sudah dibaca</span><button data-rd=unread>Urungkan</button>`:`<button class=pri data-rd=read>✓ Tandai dibaca</button>`}</div>`)+(P.rdP>=it.ps.length&&!it.temp?libAnaView(it):'')}
+function rdHtml(P){const o=rdO();P.rdo=P.rdo||{};P.rdP=0;P.rdS=0;let a=0;P.rg0=P.it.ps.map(p=>{const g=a;a+=p.f.length;return g});if(P.rc==null)P.rc=-1;if(P.rv==null)P.rv=(!P.it.temp&&P.it.rp)|0;
+ return`<div class=rdr id=rdr data-f=${o.rdF} data-sf=${o.rdSf} style="${rdStyle(o)}"><div class=rdhd id=rdhd>${rdHd(P)}</div><div class=rdpn id=rdpn hidden></div><div class=rdtx id=rdtx>${rdMoreHtml(P,Math.max(20,(P.rv|0)+14))}</div><div id=rdft>${rdFoot(P)}</div></div>`}
+function rdPnR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('rdpn');if(!P||!e)return;const o=rdO(),it=P.it;e.hidden=!P.rdPn;
+ const sg=(n,ops)=>`<div class=seg2>${ops.map(([v,t])=>`<button class="${o[n]==v?'on':''}" data-rd=set data-o=${n} data-v=${v}>${t}</button>`).join('')}</div>`;
+ if(P.rdPn=='aa')e.innerHTML=`<small class=lbl>Ukuran huruf</small><div class=rdsz><button data-rd=sz data-v=-1 aria-label="Perkecil">A−</button><b>${Math.round(RDSZ[o.rdSz]*100)}%</b><button data-rd=sz data-v=1 aria-label="Perbesar">A+</button></div><small class=lbl>Jarak baris</small>${sg('rdLh',[[0,'Rapat'],[1,'Normal'],[2,'Lega']])}<small class=lbl>Lebar kolom</small>${sg('rdW',[[0,'Sempit'],[1,'Sedang'],[2,'Lebar']])}<small class=lbl>Huruf</small>${sg('rdSf',[[0,'Sans'],[1,'Serif']])}<small class=lbl>Mode fokus</small>${sg('rdF',[[0,'Mati'],['s','Kalimat'],['p','Paragraf']])}`+(typeof vtBar=='function'?vtBar(P.L):'');
+ else if(P.rdPn=='mn'){const bm=it.bm?Object.keys(it.bm).map(Number).sort((a,b)=>a-b):[];
+  e.innerHTML=(it.temp?'':`<div class=rdmn><button data-rd=ren>✎ Ganti judul</button><button data-rd=mv>⇄ Pindah ke ${libKind(it)=='r'?'Dialog':'Teks'}</button><button data-rd=${it.r?'unread':'read'}>${it.r?'↺ Tandai belum dibaca':'✓ Tandai dibaca'}</button><button data-rd=del style="color:var(--bad)">🗑 Hapus</button></div>`)+`<small class=lbl>Penanda${bm.length?' ('+bm.length+')':''}</small>`+(bm.length?bm.map(g=>`<button class=rdbk data-rd=jump data-v=${g}>🔖 ${g+1}. ${esc(String((P.sents[g]||{f:''}).f).slice(0,60))}</button>`).join(''):'<small>Belum ada. Ketuk kalimat → 🔖 Penanda.</small>')+(P.rc>=0?`<button class=rdbk data-rd=jump data-v=${P.rc}>↧ Ke kalimat ${P.rc+1}</button>`:'')}}
+function rdHdR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('rdhd');if(P&&e)e.innerHTML=rdHd(P)}
+function rdPPR(){const P=LP,b=typeof document!='undefined'&&document.querySelector('#rdhd .rdpp');if(P&&b){b.innerHTML=P.playing?STIC.pause:STIC.play;b.setAttribute('aria-label',P.playing?'Jeda':'Putar')}}
+function rdAppend(P,target){const e=document.getElementById('rdtx');if(!e||P.rdP>=P.it.ps.length)return;e.insertAdjacentHTML('beforeend',rdMoreHtml(P,target));if(P.rdP>=P.it.ps.length){const f=document.getElementById('rdft');if(f)f.innerHTML=rdFoot(P)}}
+function rdFootR(){const P=LP,f=typeof document!='undefined'&&document.getElementById('rdft');if(P&&f)f.innerHTML=rdFoot(P)}
+function rdGet(g){return typeof document!='undefined'?document.querySelector('#rdtx .rds[data-g="'+g+'"]'):null}
+function rdEnsure(P,g){let el=rdGet(g);while(!el&&P.rdP<P.it.ps.length){rdAppend(P,P.rdS+20);el=rdGet(g)}return el}
+function rdAfter(){const P=LP,sc=document.getElementById('stBd');if(!P||!sc)return;rdPnR();sc.scrollTop=P.rdSt||0;
+ if(!P.rdRes){P.rdRes=1;const g=P.it.temp?0:(P.it.rp|0);if(g>0&&g<P.sents.length){const el=rdEnsure(P,g);if(el){rdScrollTo(el,0);toast('Lanjut membaca dari kalimat '+(g+1)+' ✓')}}}}
+function rdScrollTo(el,smooth){const sc=document.getElementById('stBd'),hd=document.getElementById('rdhd');if(!sc||!el)return;const hh=hd?hd.offsetHeight:0,r=el.getBoundingClientRect(),s=sc.getBoundingClientRect(),y=sc.scrollTop+r.top-s.top-hh-(smooth?(s.height-hh)*.28:8),red=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;sc.scrollTo({top:Math.max(0,y),behavior:smooth&&!red?'smooth':'auto'})}
+function rdMark(g){const P=LP;if(!P)return;P.rc=g;const c=document.getElementById('rdtx');if(!c)return;c.querySelectorAll('.rds.on,.rdp.on').forEach(x=>x.classList.remove('on'));const el=rdGet(g);if(el){el.classList.add('on');if(el.parentNode)el.parentNode.classList.add('on')}return el}
+/* karaoke: sorot kalimat (selalu) + kata aktif (CSS Custom Highlight API bila ada; kalau tidak, hanya kalimat) */
+function rdSync(g,w){const P=LP;if(!P||typeof document=='undefined')return;if(P.tab=='b')rdEnsure(P,g);const el=rdMark(g);if(!el)return;
+ if(P.tab=='b'&&P.playing&&rdO().rdFol&&Date.now()-(P.rdUs||0)>3500){const sc=document.getElementById('stBd'),hd=document.getElementById('rdhd');if(sc){const r=el.getBoundingClientRect(),s=sc.getBoundingClientRect(),t0=s.top+(hd?hd.offsetHeight:0)+6;if(r.top<t0||r.bottom>s.bottom-40)rdScrollTo(el,1)}}
+ rdHl(el,w)}
+function rdHl(el,w){try{if(typeof CSS=='undefined'||!CSS.highlights||typeof Highlight=='undefined')return;CSS.highlights.delete('rdkw');
+ if(!el||!w||!w.cl||LP.L=='ja'||LP.L=='zh')return;let n=-1,i=0,m;RDRE.lastIndex=0;const ws=[];while((m=RDRE.exec(w.cl))){ws.push(m);if(m.index<=w.ix)n=i;i++}
+ if(n<0||!ws[n])return;const t=el.querySelector(".rdq");if(!t)return;const tw=document.createTreeWalker(t,NodeFilter.SHOW_TEXT),ns=[];let full='',x;while((x=tw.nextNode())){ns.push([x,full.length]);full+=x.nodeValue}
+ const d=[];RDRE.lastIndex=0;while((m=RDRE.exec(full)))d.push(m);const dm=d[n];if(!dm||dm[0].toLowerCase()!=ws[n][0].toLowerCase())return;
+ const loc=o=>{for(let k=ns.length-1;k>=0;k--)if(ns[k][1]<=o)return[ns[k][0],o-ns[k][1]];return null},a=loc(dm.index),b=loc(dm.index+dm[0].length-1);if(!a||!b)return;
+ const r=document.createRange();r.setStart(a[0],a[1]);r.setEnd(b[0],b[1]+1);CSS.highlights.set('rdkw',new Highlight(r))}catch(e){}}
+function rdClr(){try{if(typeof CSS!='undefined'&&CSS.highlights)CSS.highlights.delete('rdkw')}catch(e){}}
+function rdSnack(msg,lbl,fn){if(typeof document=='undefined')return;let e=document.getElementById('rdsn');if(!e){e=document.createElement('div');e.id='rdsn';e.setAttribute('role','status');document.body.appendChild(e)}
+ e.innerHTML=`<span>${esc(msg)}</span><button data-rd=snack>${esc(lbl)}</button>`;e.className='on';rdSnack.fn=fn;clearTimeout(rdSnack.t);rdSnack.t=setTimeout(()=>{e.className='';rdSnack.fn=null},6000)}
+function rdSetRead(it,on){if(on){it.rpPrev=it.rp|0;it.r=Date.now();it.rp=0}else{it.r=0;it.rp=it.rpPrev|0;delete it.rpPrev}save();rdHdR();rdFootR();if(typeof tab!='undefined'&&tab=='lib'&&typeof render=='function')render()}
+function rdScroll(sc){const P=LP;if(!P||P.tab!='b')return;if(P.rdRaf)return;P.rdRaf=1;requestAnimationFrame(()=>{P.rdRaf=0;if(!LP||LP!==P||P.tab!='b')return;
+ P.rdSt=sc.scrollTop;const hd=document.getElementById('rdhd'),t0=sc.getBoundingClientRect().top+(hd?hd.offsetHeight:0)+2;let g=P.rv|0;
+ for(const el of sc.querySelectorAll('#rdtx .rds')){if(el.getBoundingClientRect().bottom>t0){g=+el.dataset.g;break}}
+ P.rv=g;const tot=P.sents.length,n=document.getElementById('rdn'),pg=document.getElementById('rdpg');if(n)n.textContent=(g+1)+' / '+tot;if(pg)pg.style.width=((g+1)/tot*100).toFixed(1)+'%';
+ if(!P.it.temp&&!P.it.r){P.it.rp=g;clearTimeout(lpSvT);lpSvT=setTimeout(()=>{try{save()}catch(e){}},1200)}
+ const left=sc.scrollHeight-sc.scrollTop-sc.clientHeight;
+ if(P.rdP<P.it.ps.length&&left<600)rdAppend(P,P.rdS+20);
+ else if(P.rdP>=P.it.ps.length&&left<90&&sc.scrollTop>40&&!P.it.temp&&!P.it.r){rdSetRead(P.it,1);rdSnack('Ditandai sudah dibaca ✓','Urungkan',()=>rdSetRead(P.it,0))}})}
+function rdAct(b,e){const P=LP;if(!P)return;const a=b.dataset.rd,v=b.dataset.v,it=P.it,o=rdO();
+ if(a=='snack'){const f=rdSnack.fn;rdSnack.fn=null;const s=document.getElementById('rdsn');if(s)s.className='';if(f)f();return}
+ if(a=='sent'){const g=+b.dataset.g;P.rdo[g]=P.rdo[g]?0:1;const el=rdGet(g);if(el){const pi=+el.parentNode.dataset.p,si=g-P.rg0[pi],on=P.rc==g;el.outerHTML=rdSentHtml(P,pi,si,g);if(on||true)rdMark(g)}return}
+ if(a=='go'){P.pass=0;rdMark(+v);lpGoS(+v);return}
+ if(a=='pp'){if(P.playing)lpPause();else{P.pass=0;if(P.rc>=0)lpGoS(P.rc);else lpSpeak()}return}
+ if(a=='aa'||a=='menu'){const k=a=='aa'?'aa':'mn';P.rdPn=P.rdPn==k?'':k;rdPnR();rdHdR();return}
+ if(a=='arti'){S.o.rdt=rdMode()==2?'blur':rdMode()==1?'off':'on';save();lpStudioR();return}
+ if(a=='focus'){o.rdF=o.rdF?0:(P.rdFp||'s');if(o.rdF)P.rdFp=o.rdF;save();const r=document.getElementById('rdr');if(r)r.dataset.f=o.rdF;rdHdR();return}
+ if(a=='fol'){o.rdFol=o.rdFol?0:1;save();rdHdR();return}
+ if(a=='sz'){o.rdSz=Math.max(0,Math.min(RDSZ.length-1,o.rdSz+(+v)));save();rdApply();rdPnR();return}
+ if(a=='set'){const n=b.dataset.o;o[n]=(n=='rdF'&&isNaN(+v))?v:+v||(v==0?0:v);if(n=='rdF'&&v!='0')P.rdFp=v;save();rdApply();rdPnR();rdHdR();return}
+ if(a=='read'){rdSetRead(it,1);rdSnack('Ditandai sudah dibaca ✓','Urungkan',()=>rdSetRead(it,0));return}
+ if(a=='unread'){rdSetRead(it,0);return}
+ if(a=='jump'){P.rdPn='';rdPnR();rdHdR();const el=rdEnsure(P,+v);if(el){rdMark(+v);rdScrollTo(el,1)}return}
+ if(a=='bm'){const g=+v;it.bm=it.bm||{};if(it.bm[g]!=null)delete it.bm[g];else it.bm[g]='';save();rdRedo(g);return}
+ if(a=='note'){const g=+v,n=prompt('Catatan untuk kalimat '+(g+1)+':',(it.bm&&it.bm[g])||'');if(n==null)return;it.bm=it.bm||{};if(n.trim())it.bm[g]=n.trim().slice(0,300);else if(it.bm[g]!=null&&!it.bm[g])delete it.bm[g];else if(!n.trim())delete it.bm[g];save();rdRedo(g);return}
+ if(a=='ren'){const n=prompt('Judul baru:',it.t);if(n&&n.trim()){it.t=n.trim().slice(0,120);save();const ti=document.getElementById('stTi');if(ti)ti.textContent=it.t}return}
+ if(a=='mv'){it.k=libKind(it)=='r'?'d':'r';S.o.libSec=it.k;save();toast('Dipindah ke '+LIBKN[it.k]+' ✓');rdPnR();return}
+ if(a=='del'){if(!confirm('Hapus teks “'+it.t+'” dari Pustaka?'))return;const id=it.id;lpStop();S.lib=S.lib.filter(t=>t.id!=id);libForget(id);libOpenId='';save();if(typeof render=='function')render();return}}
+function rdRedo(g){const P=LP,el=rdGet(g);if(!P||!el)return;const pi=+el.parentNode.dataset.p;el.outerHTML=rdSentHtml(P,pi,g-P.rg0[pi],g);rdMark(g)}
+function rdApply(){const r=document.getElementById('rdr');if(!r)return;const o=rdO();r.setAttribute('style',rdStyle(o));r.dataset.f=o.rdF;r.dataset.sf=o.rdSf}
+if(typeof document!='undefined'){
+let lpTx=0,lpTy=0,lpLpT=0;
+document.addEventListener('touchstart',e=>{const t=e.touches[0];lpTx=t.clientX;lpTy=t.clientY;const r=e.target.closest&&e.target.closest('.stm .lpi');clearTimeout(lpLpT);
+ if(r&&LP){const i=+r.dataset.v;lpLpT=setTimeout(()=>{LP&&(LP.lpg=Date.now(),lpAB(i))},520)}},{passive:true});
+document.addEventListener('touchmove',()=>clearTimeout(lpLpT),{passive:true});
+document.addEventListener('touchend',e=>{clearTimeout(lpLpT);if(!LP||!e.target.closest||!e.target.closest('#lpNow'))return;const t=e.changedTouches[0],dx=t.clientX-lpTx,dy=t.clientY-lpTy;
+ if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5){LP.sw=Date.now();lpGo(LP.idx+(dx<0?1:-1))}},{passive:true});
+document.addEventListener('click',e=>{if(!LP)return;
+ const m=document.getElementById('stm');
+ if(m&&e.target===m){lpClose();return}
  if(e.target.closest&&e.target.closest('.vt,.vtlk,.vg,#vtp'))return;
- const b=e.target.closest('[data-lp]');if(!b||!LP)return;const a=b.dataset.lp,P=LP,o=lpO();
- if(a=='close'){lpClose();return}
+ const b=e.target.closest('[data-lp]');if(!b)return;const a=b.dataset.lp,P=LP,o=lpO();
+ if(a=='go'&&P.lpg&&Date.now()-P.lpg<700){e.stopPropagation();return}
  e.stopPropagation();
- if(a=='play')lpSpeak();else if(a=='pause')lpPause();else if(a=='next')lpGo(P.idx+1);else if(a=='prev')lpGo(P.idx-1);else if(a=='rep'){P.rep=0;lpSpeak()}
+ if(a=='close')lpClose();else if(a=='stop')lpStop();else if(a=='expand')lpShow('d');
+ else if(a=='tab'){if(P.lt&&b.dataset.v!='l')ltExit(P,1);P.tab=b.dataset.v;lpStudioR()}
+ else if(a=='sheet'){P.sheet=P.sheet?0:1;lpSetR()}
+ else if(a=='play'){P.pass=0;lpSpeak()}else if(a=='pause')lpPause();else if(a=='next')lpGo(P.idx+1);else if(a=='prev')lpGo(P.idx-1);else if(a=='pnext')lpPar(1);else if(a=='pprev')lpPar(-1);else if(a=='rep'){P.rep=0;P.pass=0;lpSpeak()}
  else if(a=='go')lpGo(+b.dataset.v);
+ else if(a=='more'){P.lim=(P.lim||40)+40;lpListR()}
+ else if(a=='seek'){const r=b.getBoundingClientRect(),n=P.units.length;lpGo(Math.max(0,Math.min(n-1,Math.floor((e.clientX-r.left)/Math.max(1,r.width)*n))))}
+ else if(a=='card'){if(P.blind&&!P.reveal){P.reveal=1;lpNow();return}const t=Date.now();if(P.sw&&t-P.sw<400)return;if(P.tap&&t-P.tap<350){P.tap=0;P.rep=0;P.pass=0;lpSpeak()}else P.tap=t}
  else if(a=='cur')lpScrollCur();
  else if(a=='peek'){P.peek=P.peek||{};P.peek[+b.dataset.v||0]=1;lpNow()}
- else if(a=='spd'){S.o.ttsr=+b.dataset.v;save();lpCtl();if(P.playing)lpSpeak()}
- else if(a=='opt'){const n=b.dataset.o,v=b.dataset.v;if(n=='lpM')lpMode(v);else{o[n]=(n=='lpT')?v:(v=='sd'?'sd':+v);save();P.setOpen=1;lpSetR();lpNow();if(n=='lpPause'||n=='lpRep')lpCtl()}}
- else if(a=='heard'&&!P.it.temp){P.it.h=P.it.h?0:Date.now();save();lpCtl();if(typeof tab!='undefined'&&tab=='lib')render()}},true);
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset&&t.dataset.lpr=='sp'&&LP){const v=+t.value,s=document.getElementById('lpSpv');if(s)s.textContent=v.toFixed(2).replace(/0$/,'')+'×'}});
+ else if(a=='spm'||a=='spp'){const v=Math.max(.5,Math.min(1.3,Math.round((ttsRate()+(a=='spp'?.1:-.1))*100)/100));S.o.ttsr=v;save();lpChipsR();if(P.playing){P.pass=0;lpSpeak()}}
+ else if(a=='cyc'){const n=b.dataset.o,seq=n=='lpRep'?[1,2,3,5]:n=='lpPause'?[0,1,2,3,'sd']:['show','blur','hide'],i=seq.findIndex(x=>x==o[n]);o[n]=seq[(i+1)%seq.length];save();lpChipsR();lpNow();lpSetR()}
+ else if(a=='sn'){o.lpSN=o.lpSN?0:1;save();lpChipsR();lpSetR()}
+ else if(a=='ab')lpAB(P.idx);else if(a=='sleep')lpSleep();
+ else if(a=='blind'){P.blind=P.blind?0:1;P.reveal=0;P.tab='d';lpStudioR();if(P.blind&&!P.playing)lpSpeak()}
+ else if(a=='opt'){const n=b.dataset.o,v=b.dataset.v;if(n=='lpM')lpMode(v);else{o[n]=(n=='lpT'||n=='lpLs')?v:(v=='sd'?'sd':+v);save();lpSetR();lpNow();lpChipsR();if(n=='lpLs')lpListR()}}
+ else if(a=='heard'&&!P.it.temp){P.it.h=P.it.h?0:Date.now();save();lpCtl();lpSetR();if(typeof tab!='undefined'&&tab=='lib')render()}},true);
 document.addEventListener('change',e=>{const t=e.target;if(!LP||!t.dataset)return;
- if(t.dataset.lpr=='sp'){S.o.ttsr=Math.round(+t.value*100)/100;save();lpCtl();if(LP.playing)lpSpeak()}
- else if(t.dataset.lpc){lpO()[t.dataset.lpc]=t.checked?1:0;save()}
+ if(t.dataset.lpc){lpO()[t.dataset.lpc]=t.checked?1:0;save();lpChipsR()}
  else if(t.dataset.lpv){S.o.lpV=S.o.lpV||{};if(t.value)S.o.lpV[LP.L]=t.value;else delete S.o.lpV[LP.L];save();if(LP.playing)lpSpeak()}});
-document.addEventListener('toggle',e=>{if(LP&&e.target.dataset&&e.target.dataset.lpd)LP.setOpen=e.target.open},true);
-document.addEventListener('keydown',e=>{if(!LP||!document.getElementById('lpm'))return;const tg=(e.target&&e.target.tagName)||'';if(/INPUT|TEXTAREA|SELECT/.test(tg)&&e.key!='Escape')return;
- if(e.key=='Escape')lpClose();else if(e.key==' '){e.preventDefault();LP.playing?lpPause():lpSpeak()}else if(e.key=='ArrowRight'){e.preventDefault();lpGo(LP.idx+1)}else if(e.key=='ArrowLeft'){e.preventDefault();lpGo(LP.idx-1)}else if(e.key=='r'||e.key=='R'){LP.rep=0;lpSpeak()}});
+document.addEventListener('keydown',e=>{if(!LP)return;const tg=(e.target&&e.target.tagName)||'';if(/INPUT|TEXTAREA|SELECT/.test(tg)&&e.key!='Escape')return;
+ if(!document.getElementById('stm')){return}
+ if(e.key=='Escape'){if(LP.sheet){LP.sheet=0;lpSetR()}else lpClose()}else if(e.key==' '){e.preventDefault();LP.playing?lpPause():lpSpeak()}else if(e.key=='ArrowRight'){e.preventDefault();lpGo(LP.idx+1)}else if(e.key=='ArrowLeft'){e.preventDefault();lpGo(LP.idx-1)}else if(e.key=='r'||e.key=='R'){LP.rep=0;LP.pass=0;lpSpeak()}});
+document.addEventListener('click',e=>{if(!LP||!e.target.closest)return;
+ if(e.target.closest('.vt,.vtlk,.vg,#vtp,a'))return;
+ const b=e.target.closest('[data-rd]');if(b){if(b.dataset.rd=='sent'&&e.target.closest('button,.rdac'))return;e.stopPropagation();rdAct(b,e);return}
+ const a=e.target.closest('#stBd [data-a]');if(a&&/^(libana|libanamore|libgm)$/.test(a.dataset.a))setTimeout(rdFootR,30);
+ else if(a&&/^(libpick|libfind)$/.test(a.dataset.a))setTimeout(()=>{if(LP)lpClose()},0)},true);
+document.addEventListener('click',e=>{const s=document.getElementById('rdsn');if(!s||!e.target.closest)return;const b=e.target.closest('#rdsn [data-rd=snack]');if(b){const f=rdSnack.fn;rdSnack.fn=null;s.className='';if(f)f()}},false);
+document.addEventListener('scroll',e=>{const sc=e.target;if(LP&&sc&&sc.id=='stBd'&&sc.classList.contains('stread'))rdScroll(sc)},true);
+['touchstart','wheel'].forEach(n=>document.addEventListener(n,e=>{if(LP&&e.target.closest&&e.target.closest('.stread'))LP.rdUs=Date.now()},{passive:true,capture:true}));
 try{speechSynthesis.addEventListener('voiceschanged',()=>{if(LP)lpSetR()})}catch(e){}
 document.addEventListener('visibilitychange',()=>{if(LP&&!document.hidden&&LP.playing&&!LP.wl)lpWake(1)});
+}
 
+
+/* ---------------------------------------------------------------------------------------------
+   6c. LATIH (8.3.1 Fase 3): Dikte, Rumpang dengar, Shadowing, Playlist, statistik sesi, eksperimen (Media Session, rekam suara)
+   Event memakai data-lt (Studio=data-lp, Mode Baca=data-rd, daftar=data-a). Kode DOM hanya di dalam pelindung `typeof document`.
+   --------------------------------------------------------------------------------------------- */
+function ltO(){const o=S.o;if(o.ltTol==null)o.ltTol=1;if(o.ltPl==null)o.ltPl=0;if(o.ltMS==null)o.ltMS=0;if(o.ltRec==null)o.ltRec=0;if(o.ltSub!='s')o.ltSub='k';if(!o.ses||typeof o.ses!='object')o.ses={};return o}
+function ltDay(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function ltCnt(k,n){const o=ltO(),d=ltDay(),r=o.ses[d]||(o.ses[d]={rd:0,hr:0,sd:0});r[k]=(r[k]|0)+n;const ks=Object.keys(o.ses);if(ks.length>150)ks.sort().slice(0,ks.length-120).forEach(x=>delete o.ses[x])}
+const ltStrip=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase();
+const ltN1=(w,tol)=>tol?ltStrip(w):String(w).toLowerCase().normalize('NFC');
+function ltLcs(a,b){const n=a.length,m=b.length,t=[];for(let i=0;i<=n;i++){t.push(new Array(m+1).fill(0))}
+ for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)t[i][j]=a[i]===b[j]?t[i+1][j+1]+1:Math.max(t[i+1][j],t[i][j+1]);
+ const ia=[];let i=0,j=0;while(i<n&&j<m){if(a[i]===b[j]){ia.push(i);i++;j++}else if(t[i+1][j]>=t[i][j+1])i++;else j++}return{n:t[0][0],ia}}
+/* bandingkan jawaban dengan kalimat asli: toleran aksen (opsional) dan romaji/pinyin untuk ja/zh */
+function ltCmp(exp,got,L,tol){exp=String(exp||'');got=String(got||'');
+ if(L=='ja'||L=='zh'){const nm=s=>s.normalize('NFC').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu,''),e=nm(exp),g=nm(got);let ok=!!e&&e==g,note=0;
+  if(!ok&&tol&&g&&/^[a-z0-9\s'’-]+$/i.test(got.trim())){let r='';try{r=typeof libAutoRom=='function'?libAutoRom(L,exp):''}catch(x){}const a=ltStrip(r).replace(/[^a-z0-9]/g,''),b=ltStrip(got).replace(/[^a-z0-9]/g,'');if(a&&a==b){ok=true;note=1}}
+  const acc=ok?1:(e.length?ltLcs([...e],[...g]).n/e.length:0);return{ok,acc,note,html:esc(exp)}}
+ const toks=[...exp.matchAll(/[\p{L}\p{N}]+/gu)],Gr=got.match(/[\p{L}\p{N}]+/gu)||[],E=toks.map(m=>ltN1(m[0],tol)),G=Gr.map(w=>ltN1(w,tol)),lc=ltLcs(E,G),hit=new Set(lc.ia);
+ let html='',p=0;toks.forEach((m,j)=>{html+=esc(exp.slice(p,m.index))+`<span class="ltwd ${hit.has(j)?'ok':'bad'}">${esc(m[0])}</span>`;p=m.index+m[0].length});html+=esc(exp.slice(p));
+ const ok=E.length>0&&lc.n==E.length&&G.length==E.length,note=ok&&tol&&Gr.map(w=>w.toLowerCase().normalize('NFC')).join(' ')!=toks.map(m=>m[0].toLowerCase().normalize('NFC')).join(' ')?1:0;
+ return{ok,acc:E.length?lc.n/E.length:0,note,html}}
+/* kata kunci rumpang: kosakata bergaris bawah (level tidak disembunyikan), utamakan yang belum hafal */
+function ltPickBlanks(f,L){const t=String(f||''),cjk=L=='ja'||L=='zh';let segs=[];try{if(typeof vtAnn=='function')segs=vtAnn(L,t)}catch(e){}
+ const hid=(typeof vtO=='function'?vtO().vtH:[])||[];
+ let c=segs.filter(x=>x.refs&&x.refs.length&&!x.g&&(x.b-x.a)>=(cjk?1:3)&&hid.indexOf(x.refs[0].t)<0);
+ c.sort((a,b)=>((S.p[a.refs[0].k]|0)==2)-((S.p[b.refs[0].k]|0)==2)||(a.a-b.a));let pick=c.slice(0,3).map(x=>({a:x.a,b:x.b}));
+ if(!pick.length){const w=[...t.matchAll(/[\p{L}\p{N}]+/gu)].filter(m=>m[0].length>=(cjk?1:4)).sort((a,b)=>b[0].length-a[0].length).slice(0,2);pick=w.map(m=>({a:m.index,b:m.index+m[0].length}))}
+ return pick.sort((a,b)=>a.a-b.a).filter((x,i,a)=>!i||x.a>=a[i-1].b).map(x=>({a:x.a,b:x.b,w:t.slice(x.a,x.b)}))}
+function ltShuf(ws,seed){const a=ws.map((w,i)=>i);let s=seed*9301+49297;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=s%(i+1);[a[i],a[j]]=[a[j],a[i]]}
+ if(a.length>1&&a.every((x,i)=>x==i))a.push(a.shift());return a}
+function ltSpeak(text,L,rate,cb){try{if(typeof canSay!='function'||!canSay())return false;const vv=ttsVoice(L);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(ttsClean(text,L));u.lang=vv.v?vv.v.lang:vv.lc;if(vv.v)u.voice=vv.v;u.rate=rate||ttsRate();
+  const t0=Date.now();let d=0;const fin=()=>{if(d)return;d=1;clearTimeout(wd);if(cb)cb(Date.now()-t0)},wd=setTimeout(fin,Math.max(3000,String(text).length*150/u.rate+3000));u.onend=fin;u.onerror=fin;speechSynthesis.speak(u);return true}catch(e){return false}}
+function ltStop(P){P=P||LP;const T=P&&P.lt;if(!T)return;T.tok=(T.tok|0)+1;clearTimeout(T.tm);try{speechSynthesis.cancel()}catch(e){}try{if(T.rec&&T.rec.state!='inactive')T.rec.stop()}catch(e){}}
+function ltExit(P,quiet){P=P||LP;if(!P)return;ltStop(P);P.lt=null;if(!quiet)ltRender(P)}
+function ltRender(P){if(typeof document=='undefined'||!P||P.tab!='l')return;const bd=document.getElementById('stBd');if(bd){bd.innerHTML=lpLatHtml(P);const i=bd.querySelector('#ltIn');if(i&&P.lt&&!P.lt.res)try{i.focus({preventScroll:true})}catch(e){}}}
+function ltStart(P,m){if(!P)return;try{lpPause()}catch(e){}ltStop(P);const o=ltO(),i=Math.max(0,(P.units[P.idx]||{from:0}).from);P.lt={m,i,sub:(m=='dk'&&o.ltSub=='s'&&P.L!='ja'&&P.L!='zh')?'s':'k',res:null,picked:[],tok:0,run:0,dur:{},cnt:{},n:0};ltSet(P);ltRender(P)}
+function ltSet(P){const T=P.lt,s=P.sents[T.i];T.res=null;T.picked=[];T.ph='idle';T.bl=null;T.shuf=null;if(!s)return;
+ if(T.m=='rp')T.bl=ltPickBlanks(s.f,P.L);
+ if(T.m=='dk'){T.ws=(s.f.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu)||[]);T.shuf=ltShuf(T.ws,T.i+1)}}
+function ltHear(P,slow){const T=P.lt,s=T&&P.sents[T.i];if(!s)return;if(!ltSpeak(s.f,P.L,slow?Math.max(.4,ttsRate()*.6):0,()=>{}))toast('Perangkat ini belum mendukung suara.')}
+function ltCheck(P){const T=P.lt,s=P.sents[T.i];if(!T||!s||T.res)return;const tol=!!ltO().ltTol,L=P.L;let r;
+ if(T.m=='rp'){const ins=[...document.querySelectorAll('#stBd .ltbl')];const R=T.bl.map((b,j)=>ltCmp(b.w,ins[j]?ins[j].value:'',L,tol));const okc=R.filter(x=>x.ok).length;
+  let h='',p=0;T.bl.forEach((b,j)=>{h+=esc(s.f.slice(p,b.a))+`<span class="ltwd ${R[j].ok?'ok':'bad'}">${esc(b.w)}</span>`;p=b.b});h+=esc(s.f.slice(p));
+  r={ok:okc==R.length,acc:R.length?okc/R.length:0,note:R.some(x=>x.note),html:h}}
+ else{const got=T.sub=='s'?T.picked.map(i=>T.ws[T.shuf[i]]).join(' '):((document.getElementById('ltIn')||{}).value||'');if(!String(got).trim())return toast('Tulis dulu yang kamu dengar.');r=ltCmp(s.f,got,L,tol)}
+ T.res=r;if(r.acc>=.8&&!T.cnt[T.i]){T.cnt[T.i]=1;T.n++;ltCnt('sd',1);try{save()}catch(e){}}ltRender(P)}
+function ltNext(P){const T=P.lt;if(!T)return;ltStop(P);T.i++;if(T.i>=P.sents.length){toast('Latihan selesai ✓ '+T.n+' kalimat');ltExit(P);return}ltSet(P);ltRender(P)}
+function ltRecStart(T,ms){try{const o=ltO();if(!o.ltRec||!navigator.mediaDevices||typeof MediaRecorder=='undefined')return;navigator.mediaDevices.getUserMedia({audio:true}).then(st=>{const rc=new MediaRecorder(st),ch=[];T.rec=rc;rc.ondataavailable=e=>ch.push(e.data);rc.onstop=()=>{try{st.getTracks().forEach(x=>x.stop())}catch(e){}if(ch.length)T.recUrl=URL.createObjectURL(new Blob(ch,{type:rc.mimeType||'audio/webm'}))};rc.start();setTimeout(()=>{try{if(rc.state!='inactive')rc.stop()}catch(e){}},ms)}).catch(()=>toast('Mikrofon tidak tersedia.'))}catch(e){}}
+function ltShRun(P){const T=P.lt;if(!T||T.m!='sh'||!T.run)return;const s=P.sents[T.i],tok=++T.tok;if(!s){T.run=0;ltRender(P);return}
+ T.ph='say';ltRender(P);const go=d=>{if(P.lt!==T||T.tok!=tok||!T.run)return;T.dur[T.i]=d;const ms=Math.round(d*1.15+700);T.ph='wait';T.ms=ms;ltRecStart(T,ms);ltRender(P);
+  T.tm=setTimeout(()=>{if(P.lt!==T||T.tok!=tok||!T.run)return;if(!T.cnt[T.i]){T.cnt[T.i]=1;T.n++;ltCnt('sd',1)}T.i++;if(T.i>=P.sents.length){T.run=0;toast('Shadowing selesai ✓ '+T.n+' kalimat');ltExit(P);return}ltSet(P);T.ph='idle';ltShRun(P)},ms)};
+ if(!ltSpeak(s.f,P.L,0,go))go(T.dur[T.i]||2500)}
+function ltNextText(it){const l=(S.lib||[]).filter(t=>t.L==it.L&&t.id!=it.id&&!t.h&&libKind(t)==libKind(it));return l[0]||null}
+function ltPlaylistNext(P){const it=P&&P.it;if(!it||it.temp||!ltO().ltPl)return;const n=ltNextText(it);if(!n)return;toast('Berikutnya: '+n.t);
+ setTimeout(()=>{if(typeof LP=='undefined'||LP!==P)return;const was=P.open;try{lpOpen(n,null,'d')}catch(e){return}if(!was&&LP){const m=document.getElementById('stm');if(m)m.remove();LP.open=0;lpMiniR();lpOverflow(0)}},1400)}
+function ltMedia(){try{const ms=navigator.mediaSession;if(!ms)return;const P=LP,o=ltO();
+ if(!o.ltMS||!P){['play','pause','nexttrack','previoustrack'].forEach(a=>{try{ms.setActionHandler(a,null)}catch(e){}});if(!o.ltMS)ms.metadata=null;return}
+ ms.metadata=new MediaMetadata({title:P.it.t,artist:'Vortaro',album:libNm(P.L)});
+ ms.setActionHandler('play',()=>{if(LP)lpSpeak()});ms.setActionHandler('pause',()=>{if(LP)lpPause()});ms.setActionHandler('nexttrack',()=>{if(LP)lpGo(LP.idx+1)});ms.setActionHandler('previoustrack',()=>{if(LP)lpGo(LP.idx-1)});ms.playbackState=P.playing?'playing':'paused'}catch(e){}}
+const ltMin=s=>{const m=Math.round(s/60);return m+' mnt'};
+function ltStatCard(){const o=S.o;if(!o||!o.ses)return'';const ks=Object.keys(o.ses);if(!ks.length)return'';const days=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=ltDay(d),r=o.ses[k]||{rd:0,hr:0,sd:0};days.push({k,d,r})}
+ const T=days[6].r,sum=k=>days.reduce((a,x)=>a+(x.r[k]|0),0),mx=Math.max(60,...days.map(x=>(x.r.rd|0)+(x.r.hr|0))),nm=['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
+ return`<div class=card><b>🎧 Teks &amp; Latih</b><p class=gsub style="margin:2px 0 8px">Hari ini: 📖 ${ltMin(T.rd|0)} baca · 🎧 ${ltMin(T.hr|0)} dengar/latih · ✅ ${T.sd|0} kalimat selesai</p>`+
+  `<div class=ltb>${days.map(x=>{const v=(x.r.rd|0)+(x.r.hr|0);return`<div title="${x.k}: ${ltMin(v)}, ${x.r.sd|0} kalimat"><span><i style="height:${Math.max(v?4:0,v/mx*100).toFixed(0)}%"></i></span><small>${nm[x.d.getDay()]}</small></div>`}).join('')}</div>`+
+  `<p class=gsub style="margin:6px 0 0">7 hari: 📖 ${ltMin(sum('rd'))} · 🎧 ${ltMin(sum('hr'))} · ✅ ${sum('sd')} kalimat</p></div>`}
+function lpLatHtml(P){if(P.lt)return ltExHtml(P);const o=ltO(),nx=P.it.temp?null:ltNextText(P.it),cj=P.L=='ja'||P.L=='zh',T0=o.ses[ltDay()]||{rd:0,hr:0,sd:0};
+ return`<div class=card><b>🎧 Dengar murni</b><p class=gsub>Teks disamarkan saat diputar; ketuk kartu untuk mengintip. Cocok untuk menguji pemahaman telinga.</p><button class=pri data-lp=blind>${P.blind?'Matikan Dengar murni':'Mulai Dengar murni'}</button></div>`+
+ `<div class=card><b>🎯 Latihan kalimat</b><p class=gsub>Mulai dari kalimat yang sedang dipilih (${(P.units[P.idx]||{from:0}).from+1}/${P.sents.length}).</p><div class=ltg><button class=pri data-lt=start data-v=dk>✍️ Dikte</button><button class=pri data-lt=start data-v=rp>🕳 Rumpang dengar</button><button class=pri data-lt=start data-v=sh>🗣 Shadowing</button></div>`+
+ `<label class=fcl><span><input type=checkbox data-ltc=ltTol${o.ltTol?' checked':''}> Toleran aksen${cj?' &amp; romaji/pinyin':''}</span></label></div>`+
+ `<div class=card><b>📻 Playlist</b><label class=fcl><span><input type=checkbox data-ltc=ltPl${o.ltPl?' checked':''}> Putar teks berikutnya otomatis</span></label>${nx?`<p class=gsub>Berikutnya: <b>${esc(nx.t)}</b></p><button data-lt=pnext>▶ Putar sekarang</button>`:'<p class=gsub>Tidak ada teks berikutnya yang belum didengar.</p>'}</div>`+
+ `<div class=card><b>📊 Sesi hari ini</b><p class=gsub>📖 ${ltMin(T0.rd|0)} baca · 🎧 ${ltMin(T0.hr|0)} dengar/latih · ✅ ${T0.sd|0} kalimat selesai. Rekap ada di tab Statistik.</p></div>`+
+ `<details class=card><summary><b>🧪 Eksperimen</b> <small>(default mati)</small></summary><label class=fcl><span><input type=checkbox data-ltc=ltMS${o.ltMS?' checked':''}> Kontrol layar kunci / Media Session</span></label><label class=fcl><span><input type=checkbox data-ltc=ltRec${o.ltRec?' checked':''}> Rekam suaraku saat Shadowing</span></label><p class=gsub>Mungkin tidak bekerja di semua perangkat; rekaman tidak disimpan.</p></details>`}
+function ltExHtml(P){const T=P.lt,s=P.sents[T.i],L=P.L,n=P.sents.length,cj=L=='ja'||L=='zh';if(!s)return'<div class=card>Selesai.</div>';
+ const ti={dk:'✍️ Dikte',rp:'🕳 Rumpang dengar',sh:'🗣 Shadowing'}[T.m],hd=`<div class=lthd><b>${ti}</b><small>kalimat ${T.i+1} / ${n} · ✅ ${T.n}</small><button class=mini data-lt=exit aria-label="Selesai latihan">✕</button></div>`;
+ const hear=`<div class=ltg><button class=pri data-lt=hear>🔊 Dengar</button><button data-lt=slow>🐢 Pelan</button></div>`;
+ const res=T.res?`<div class="ltr ${T.res.ok?'ok':'bad'}" role=status><b>${T.res.ok?(T.res.note?'✓ Benar — perhatikan aksen/ejaannya':'✓ Benar'):'✗ Belum tepat · '+Math.round(T.res.acc*100)+'%'}</b><div class=eo>${T.res.html}</div>${s.r&&cj?`<div class="r rom">${esc(s.r)}</div>`:''}${s.i?`<div class=idn>${esc(s.i)}</div>`:''}<button class=pri data-lt=next>Berikutnya ▶</button></div>`:'';
+ if(T.m=='dk'){const sw=cj?'':`<div class=seg2><button class="${T.sub=='k'?'on':''}" data-lt=sub data-v=k>Ketik</button><button class="${T.sub=='s'?'on':''}" data-lt=sub data-v=s>Susun kata</button></div>`;
+  const inp=T.sub=='s'?`<div class=ltans aria-label="Jawabanmu">${T.picked.map(i=>`<button class="ltch on" data-lt=unpick data-v=${i}>${esc(T.ws[T.shuf[i]])}</button>`).join('')||'<small>Ketuk kata di bawah sesuai urutan yang kamu dengar.</small>'}</div><div class=ltpool>${T.shuf.map((x,i)=>T.picked.includes(i)?'':`<button class=ltch data-lt=pick data-v=${i}>${esc(T.ws[x])}</button>`).join('')}</div>`
+   :`<textarea id=ltIn rows=2 placeholder="Ketik yang kamu dengar…" autocapitalize=off autocomplete=off autocorrect=off spellcheck=false ${T.res?'readonly':''}></textarea>`;
+  return`<div class="card ltx">${hd}${hear}${sw}${inp}${T.res?'':'<button class=pri data-lt=check>Periksa</button>'}${res}</div>`}
+ if(T.m=='rp'){let h='',p=0;T.bl.forEach((b,j)=>{h+=esc(s.f.slice(p,b.a))+`<input class=ltbl data-i=${j} style="width:${Math.max(4,b.w.length+2)}ch" autocapitalize=off autocomplete=off autocorrect=off spellcheck=false aria-label="Kata ke-${j+1}">`;p=b.b});h+=esc(s.f.slice(p));
+  return`<div class="card ltx">${hd}${hear}<p class=gsub>Dengarkan, lalu isi kata yang hilang (kosakata levelmu).</p>${T.res?'':`<div class="eo ltsn">${h}</div><button class=pri data-lt=check>Periksa</button>`}${res}</div>`}
+ const w=T.ph=='wait';return`<div class="card ltx">${hd}<div class="eo ltsn">${esc(s.f)}</div>${s.r&&cj?`<div class="r rom">${esc(s.r)}</div>`:''}${T.ph=='say'?'<p class=gsub role=status>🔊 Dengarkan…</p>':w?`<p class=gsub role=status>🗣 Ulangi sekarang!</p><div class=ltpb><i style="animation-duration:${T.ms}ms"></i></div>`:'<p class=gsub>Dengar satu kalimat, lalu ulangi dengan suaramu selama jeda sepanjang durasi kalimat itu.</p>'}`+
+  `<div class=ltg>${T.run?'<button class=pri data-lt=shstop>⏹ Berhenti</button>':'<button class=pri data-lt=shgo>▶ Mulai shadowing</button>'}<button data-lt=slow>🐢 Pelan</button></div>${T.recUrl?`<audio controls src="${T.recUrl}" style="width:100%;margin-top:8px"></audio>`:''}${s.i?`<div class=idn>${esc(s.i)}</div>`:''}</div>`}
+if(typeof document!='undefined'&&document.addEventListener&&typeof setInterval=='function'){
+ document.addEventListener('click',e=>{if(!LP||!e.target.closest)return;const b=e.target.closest('[data-lt]');if(!b)return;e.stopPropagation();const P=LP,a=b.dataset.lt,v=b.dataset.v,T=P.lt;
+  if(a=='start')ltStart(P,v);else if(a=='exit')ltExit(P);else if(!T&&a=='pnext'){const n=ltNextText(P.it);if(n)lpOpen(n,null,'d')}
+  else if(!T)return;
+  else if(a=='hear')ltHear(P,0);else if(a=='slow')ltHear(P,1);else if(a=='check')ltCheck(P);else if(a=='next')ltNext(P);
+  else if(a=='sub'){T.sub=v;ltO().ltSub=v;T.picked=[];ltRender(P)}else if(a=='pick'){T.picked.push(+v);ltRender(P)}else if(a=='unpick'){T.picked=T.picked.filter(x=>x!=+v);ltRender(P)}
+  else if(a=='shgo'){T.run=1;ltShRun(P)}else if(a=='shstop'){T.run=0;ltStop(P);T.ph='idle';ltRender(P)}},true);
+ document.addEventListener('change',e=>{const t=e.target;if(!LP||!t.dataset||!t.dataset.ltc)return;ltO()[t.dataset.ltc]=t.checked?1:0;try{save()}catch(x){}if(t.dataset.ltc=='ltMS')ltMedia()},true);
+ document.addEventListener('keydown',e=>{if(!LP||!LP.lt||!e.target||e.target.id!='ltIn')return;if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();e.stopPropagation();LP.lt.res?ltNext(LP):ltCheck(LP)}},true);
+ let ltN=0;setInterval(()=>{try{if(document.hidden||typeof LP=='undefined'||!LP)return;const r=(ltO().ses[ltDay()]||(ltO().ses[ltDay()]={rd:0,hr:0,sd:0}));
+  if(LP.playing||(LP.open&&LP.tab=='l'&&LP.lt))r.hr+=5;else if(LP.open&&LP.tab=='b'&&document.getElementById('stm'))r.rd+=5;else return;if(++ltN%6==0)save()}catch(e){}},5000)}
 
 /* ---------------------------------------------------------------------------------------------
    7. KARTU BANDEL (leech): lupa >= ambang (default 4×)

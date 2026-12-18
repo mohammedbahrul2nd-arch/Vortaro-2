@@ -23,10 +23,10 @@ for(const [name,vp,scheme] of [['ponsel',{width:390,height:844},'light'],['ponse
  await p.click('[data-vt-a=close]');await p.waitForTimeout(200);ok(await p.evaluate(()=>!document.getElementById('vtp')),name+': popup tertutup');
  /* pemutar */
  await p.evaluate(()=>{libAct('libgo',0,'t0');});await p.waitForTimeout(600);
- const pl=await p.evaluate(()=>({m:!!document.getElementById('lpm'),vt:document.querySelectorAll('#lpm .vt').length,list:document.querySelectorAll('#lpList .vt').length}));
+ const pl=await p.evaluate(()=>({m:!!document.getElementById('stm'),vt:document.querySelectorAll('#stm .vt').length,list:document.querySelectorAll('#lpList .vt').length}));
  ok(pl.m&&pl.vt>0&&pl.list>0,name+': pemutar memuat garis bawah ('+JSON.stringify(pl)+')');
  await p.screenshot({path:`${out}/${name}_pemutar.png`});
- await p.click('#lpNow .vt');await p.waitForTimeout(300);ok(await p.evaluate(()=>!!document.getElementById('vtp')&&!!document.getElementById('lpm')),name+': ketuk kata di pemutar membuka popup tanpa menutup pemutar');
+ await p.click('#lpNow .vt');await p.waitForTimeout(300);ok(await p.evaluate(()=>!!document.getElementById('vtp')&&!!document.getElementById('stm')),name+': ketuk kata di pemutar membuka popup tanpa menutup pemutar');
  await p.evaluate(()=>{vtClose();lpClose()});
  /* bahasa lain: waktu indeks + tidak ada galat */
  const tm=await p.evaluate(()=>{const r={};for(const L of ['nl','en','zh','ja']){const t=performance.now();vtAnn(L,'Test');r[L]=Math.round(performance.now()-t)}return r});console.log(name,'indeks ms',JSON.stringify(tm),'render awal',seed.ms+'ms');
