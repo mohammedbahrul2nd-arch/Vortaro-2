@@ -1960,3 +1960,74 @@
 再见！ | Sampai jumpa! | 再见 | Sampai jumpa
 有 人 在 家 吗？ | Ada orang di rumah? | 有 | Ada
 那 个 电脑 多少 钱？ | Berapa harga komputer itu? | 多少 | Berapa
+#51 数词: 百 / 零 (Ratusan)
+这 个 杯子 三百 块。 | Cangkir ini tiga ratus yuan. | 三百 | tiga ratus
+我们 学校 有 五百 个 学生。 | Sekolah kami punya lima ratus siswa. | 五百 | lima ratus
+他 家 有 九百 本 书。 | Di rumahnya ada sembilan ratus buku. | 九百 | sembilan ratus
+我 买 了 一百零五 个 苹果。 | Aku membeli seratus lima apel. | 一百零五 | seratus lima
+我 有 七百零九 块 钱。 | Aku punya tujuh ratus sembilan yuan. | 七百零九 | tujuh ratus sembilan
+#57 名量词: 间 (Ruangan)
+他 的 家 有 五 间 房子。 | Rumahnya punya lima ruangan. | 间 | lima ruangan
+我们 学校 有 十 间 房子。 | Sekolah kami punya sepuluh ruangan. | 间 | sepuluh ruangan
+我 朋友 有 七 间 房子。 | Temanku punya tujuh ruangan. | 间 | tujuh ruangan
+老师 的 家 有 四 间 房子。 | Rumah guru punya empat ruangan. | 间 | empat ruangan
+那 个 人 有 八 间 房子。 | Orang itu punya delapan ruangan. | 间 | delapan ruangan
+#63 方位名词: 下 (Di Bawah)
+猫 在 椅子 下。 | Kucing ada di bawah kursi. | 下 | di bawah
+钱 在 书 下。 | Uang ada di bawah buku. | 下 | di bawah
+狗 在 桌子 下 睡觉。 | Anjing tidur di bawah meja. | 下 | di bawah
+我 看见 一 只 狗 在 树 下。 | Aku melihat seekor anjing di bawah pohon. | 下 | di bawah
+椅子 下 没有 人。 | Di bawah kursi tidak ada orang. | 下 | Di bawah
+#91 钱数表示法: 块 (Yuan)
+这 件 衣服 三十 块 五。 | Pakaian ini tiga puluh yuan lima. | 块 | yuan
+一 个 苹果 两 块 五。 | Satu apel dua yuan lima. | 块 | yuan
+这 杯 咖啡 十八 块 八。 | Kopi ini delapan belas yuan delapan. | 块 | yuan
+那 本 书 二十 块 四。 | Buku itu dua puluh yuan empat. | 块 | yuan
+这 个 菜 十六 块 五。 | Masakan ini enam belas yuan lima. | 块 | yuan
+#92 钱数表示法: 毛 / 分 (Satuan Kecil)
+一 个 杯子 两 块 三 毛。 | Satu cangkir dua yuan tiga mao. | 毛 | tiga mao
+这 本 书 九 块 八 毛。 | Buku ini sembilan yuan delapan mao. | 毛 | delapan mao
+我 的 米饭 五 块 五 毛。 | Nasiku lima yuan lima mao. | 毛 | lima mao
+一 杯 茶 三 块 六 毛 五 分。 | Satu cangkir teh tiga yuan enam mao lima fen. | 毛 | enam mao
+那 个 杯子 十一 块 二 毛。 | Cangkir itu sebelas yuan dua mao. | 毛 | dua mao
+#102 能愿动词: 会 (Bisa, Hasil Belajar)
+我 会 做 饭。 | Aku bisa memasak. | 会 | bisa
+他 会 写 汉字。 | Dia bisa menulis aksara Mandarin. | 会 | bisa
+我 的 同学 不 会 开车。 | Teman sekelasku tidak bisa menyetir. | 会 | tidak bisa
+你 会 说 英语 吗？ | Apakah kamu bisa berbicara bahasa Inggris? | 会 | bisa
+爸爸 不 会 做 中国 菜。 | Ayah tidak bisa memasak masakan Mandarin. | 会 | tidak bisa
+#56 名量词: 口 (Anggota Keluarga)
+我 家 有 七 口 人。 | Keluargaku ada tujuh orang. | 口 | tujuh orang
+他们 家 有 两 口 人。 | Keluarga mereka ada dua orang. | 口 | dua orang
+你 朋友 家 有 几 口 人？ | Keluarga temanmu ada berapa orang? | 口 | berapa orang
+我 同学 家 有 四 口 人。 | Keluarga teman sekelasku ada empat orang. | 口 | empat orang
+#63 方位名词: 下 (Di Bawah)
+椅子 下 有 一 只 小 猫。 | Di bawah kursi ada seekor anak kucing. | 下 | Di bawah
+树 下 有 三 个 人。 | Di bawah pohon ada tiga orang. | 下 | Di bawah
+我 的 钱 在 杯子 下。 | Uangku ada di bawah cangkir. | 下 | di bawah
+狗 不 在 树 下。 | Anjing tidak ada di bawah pohon. | 下 | di bawah
+#70 “有”字句: 存在 (Ada di Tempat)
+书 里 有 一 个 名字。 | Di dalam buku ada sebuah nama. | 有 | ada
+医院 里 有 很 多 人。 | Di rumah sakit ada banyak orang. | 有 | ada
+我们 学校 后边 有 一 个 商店。 | Di belakang sekolah kami ada sebuah toko. | 有 | ada
+你 家 里 有 几 个 人？ | Di rumahmu ada berapa orang? | 有 | ada
+#90 时间表示法: 差 (Kurang)
+现在 差 十分 四点。 | Sekarang kurang sepuluh menit jam empat. | 差 | kurang
+他 差 五分 六点 来 我 家。 | Dia datang ke rumahku jam enam kurang lima menit. | 差 | kurang
+我们 差 十分 十二点 吃饭。 | Kami makan jam dua belas kurang sepuluh menit. | 差 | kurang
+昨天 医生 差 一分 九点 到 学校。 | Kemarin dokter tiba di sekolah jam sembilan kurang semenit. | 差 | kurang
+#93 钱数表示法: 零 (Nol di Tengah)
+这 个 杯子 六 块 零 三。 | Cangkir ini enam yuan nol tiga. | 零 | nol
+一 本 书 十五 块 零 二。 | Satu buku lima belas yuan nol dua. | 零 | nol
+这 个 电视 四百 零 五 块。 | Televisi ini empat ratus nol lima yuan. | 零 | nol
+我 的 咖啡 八 块 零 九。 | Kopiku delapan yuan nol sembilan. | 零 | nol
+#97 介词: 跟、和 (Preposisi: Dengan / Bersama)
+我 想 和 朋友 去 北京。 | Aku ingin pergi ke Beijing bersama teman. | 和 | bersama
+她 每 天 跟 爸爸 说话。 | Setiap hari dia berbicara dengan ayahnya. | 跟 | dengan
+星期天 我 和 哥哥 在 家 看 电视。 | Hari Minggu aku dan kakak menonton televisi di rumah. | 和 | dan
+他 昨天 跟 我 一起 吃饭。 | Kemarin dia makan bersamaku. | 跟 | bersamaku
+#104 祈使句 (Kalimat Perintah / Permintaan)
+请 你 明天 早上 八 点 来 这儿。 | Silakan datang ke sini besok pagi jam delapan. | 请 | Silakan
+请 喝 茶，别客气。 | Silakan minum teh, jangan sungkan. | 请 | Silakan
+别 在 这儿 吃饭，去 饭馆 吧。 | Jangan makan di sini, pergilah ke restoran. | 别 | Jangan
+别 说话，孩子 在 睡觉。 | Jangan bicara, anak sedang tidur. | 别 | Jangan

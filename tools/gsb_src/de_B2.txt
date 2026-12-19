@@ -12,6 +12,8 @@ Die Kamera erkennt Gesichter auf dreißig Meter Entfernung. | Kamera itu mengena
 Der Laserpointer ist auf fünfhundert Meter Entfernung sichtbar. | Penunjuk laser itu terlihat dalam jarak lima ratus meter. | auf fünfhundert Meter Entfernung | dalam jarak
 Der Lärm der Baustelle war noch auf achthundert Meter Entfernung zu spüren. | Kebisingan proyek itu masih terasa dalam jarak delapan ratus meter. | auf achthundert Meter Entfernung | dalam jarak
 Er schoss auf fünfzig Meter Entfernung genau ins Ziel. | Dia menembak tepat sasaran dalam jarak lima puluh meter. | auf fünfzig Meter Entfernung | dalam jarak
+Bei klarem Wetter sieht man die Alpen schon auf vierzig Kilometer Entfernung. | Saat cuaca cerah, Pegunungan Alpen sudah terlihat dalam jarak empat puluh kilometer. | auf vierzig Kilometer Entfernung | dalam jarak
+Den Rauch konnte man noch auf sechs Kilometer Entfernung riechen. | Asapnya masih bisa tercium dalam jarak enam kilometer. | auf sechs Kilometer Entfernung | dalam jarak
 #1 Auf (Akk): Karena / Atas dasar
 Das Zimmer wird auf Wunsch gereinigt. | Kamar dibersihkan atas permintaan. | auf Wunsch | atas
 Er kam auf meine Bitte hin zurück. | Dia kembali atas permintaanku. | auf meine Bitte | atas
@@ -27,6 +29,7 @@ Sie bewarb sich auf Anregung ihrer Lehrerin um das Stipendium. | Dia melamar bea
 Das Programm wurde auf Vorschlag der Mitarbeiter geändert. | Programnya diubah atas usulan para karyawan. | auf Vorschlag | atas
 Die Heizung wurde auf Veranlassung des Vermieters erneuert. | Pemanasnya diperbarui atas prakarsa pemilik rumah. | auf Veranlassung | atas
 Er wechselte auf eigenen Wunsch die Abteilung. | Dia pindah departemen atas keinginannya sendiri. | auf eigenen Wunsch | atas
+Das Zertifikat wird auf Anfrage zugeschickt. | Sertifikat itu dikirim atas permintaan. | auf Anfrage | atas
 #2 Bei (Dativ): Jika / Dalam kondisi
 Wir machen den Ausflug bei Regen nicht. | Kami tidak jadi tamasya jika hujan. | bei Regen | jika
 Viele Autofahrer fahren bei Nebel langsamer. | Banyak pengemudi melaju lebih pelan jika berkabut. | bei Nebel | jika
@@ -42,6 +45,7 @@ Wir verlängern die Frist bei Krankheit. | Kami memperpanjang tenggat jika sakit
 Die Versicherung zahlt bei Diebstahl nur mit Anzeige. | Asuransi hanya membayar jika terjadi pencurian dan ada laporan polisi. | bei Diebstahl | jika
 Sagen Sie bei Verspätung bitte kurz Bescheid. | Jika terlambat, tolong beri kabar singkat. | bei Verspätung | Jika
 Die Veranstaltung wird bei schlechtem Wetter verschoben. | Acara ditunda jika cuaca buruk. | bei schlechtem Wetter | jika
+Die Firma haftet bei Schäden durch höhere Gewalt nicht. | Perusahaan tidak bertanggung jawab jika terjadi kerusakan akibat keadaan memaksa. | bei Schäden | jika
 #3 Bei (Dativ): Karena / Akibat
 Ich kann bei dem Lärm nicht schlafen. | Aku tidak bisa tidur karena kebisingan itu. | bei dem Lärm | karena
 Ich habe bei der Hitze keinen Hunger. | Aku tidak lapar karena panas ini. | bei der Hitze | karena
@@ -57,6 +61,7 @@ Sie schafft es bei den vielen Hausaufgaben nicht auszugehen. | Karena PR yang ba
 Man sieht bei dieser Dunkelheit kaum die Hand vor Augen. | Karena segelap ini, tangan sendiri hampir tak terlihat. | bei dieser Dunkelheit | Karena
 Er kann sich bei seinem Gehalt kein Auto leisten. | Karena gajinya, dia tidak mampu membeli mobil. | bei seinem Gehalt | Karena
 Ich würde bei so einem Chef sofort kündigen. | Karena atasan seperti itu, aku akan langsung mengundurkan diri. | bei so einem Chef | Karena
+Er konnte bei dem Kindergeschrei kaum telefonieren. | Dia hampir tidak bisa menelepon karena teriakan anak-anak itu. | bei dem Kindergeschrei | karena
 #4 Bei (Dativ): Di dekat / Sekitar
 Meine Tante wohnt bei Köln. | Bibiku tinggal di dekat Köln. | bei Köln | di dekat
 Das Dorf liegt bei Dresden. | Desa itu terletak di dekat Dresden. | bei Dresden | di dekat
@@ -72,6 +77,7 @@ Das Flugzeug stürzte bei München ab. | Pesawat itu jatuh di dekat München. | 
 Er hat sein Haus bei Salzburg gebaut. | Dia membangun rumahnya di sekitar Salzburg. | bei Salzburg | di sekitar
 Der Spielplatz ist beim Rathaus. | Taman bermain ada di dekat balai kota. | beim Rathaus | di dekat
 Es gibt bei Berlin viele Seen. | Ada banyak danau di sekitar Berlin. | bei Berlin | di sekitar
+Wir haben ein Wochenendhaus bei Potsdam. | Kami punya rumah akhir pekan di dekat Potsdam. | bei Potsdam | di dekat
 #5 Bei (Dativ): Dengan / Dalam
 Er schläft bei geöffnetem Fenster. | Dia tidur dengan jendela terbuka. | bei geöffnetem Fenster | dengan
 Sie kann bei eingeschaltetem Fernseher nicht lernen. | Dia tidak bisa belajar dengan televisi menyala. | bei eingeschaltetem Fernseher | dengan
@@ -87,6 +93,7 @@ Er duscht bei offener Badezimmertür. | Dia mandi dengan pintu kamar mandi terbu
 Ich kann bei zugezogenen Vorhängen nicht schlafen. | Aku tidak bisa tidur dengan tirai tertutup. | bei zugezogenen Vorhängen | dengan
 Man darf bei angezogener Handbremse nicht losfahren. | Orang tidak boleh berangkat dengan rem tangan tertarik. | bei angezogener Handbremse | dengan
 Wir übernachteten bei geöffnetem Zelteingang. | Kami menginap dengan pintu tenda terbuka. | bei geöffnetem Zelteingang | dengan
+Ich kann nur bei laufender Musik joggen. | Saya hanya bisa jogging dengan musik yang menyala. | bei laufender Musik | dengan
 #6 Bis auf (Akkusativ): Kecuali / Selain
 Ich habe das ganze Buch gelesen bis auf die Schlussbemerkungen. | Aku sudah membaca seluruh buku kecuali catatan penutup. | bis auf die Schlussbemerkungen | kecuali
 Alle sind gekommen bis auf Peter. | Semua sudah datang kecuali Peter. | bis auf Peter | kecuali
@@ -102,6 +109,7 @@ Die Straße ist bis auf eine Spur gesperrt. | Jalan ditutup kecuali satu lajur. 
 Ich habe bis auf zwei Stunden die ganze Nacht durchgearbeitet. | Aku bekerja sepanjang malam kecuali dua jam. | bis auf zwei Stunden | kecuali
 Alle Zimmer sind bis auf eines belegt. | Semua kamar terisi kecuali satu. | bis auf eines | kecuali
 Das Essen war bis auf den Nachtisch ausgezeichnet. | Makanannya luar biasa kecuali hidangan penutup. | bis auf den Nachtisch | kecuali
+Die Schüler haben bis auf zwei Aufgaben alles gelöst. | Para siswa sudah mengerjakan semuanya kecuali dua soal. | bis auf zwei Aufgaben | kecuali
 #7 Für (Akkusativ): Untuk ukuran
 Es ist für die Jahreszeit zu kalt. | Untuk ukuran musim ini, cuacanya terlalu dingin. | für die Jahreszeit | Untuk ukuran
 Er ist für sein Alter sehr groß. | Untuk ukuran usianya, dia sangat tinggi. | für sein Alter | Untuk ukuran
@@ -117,6 +125,7 @@ Es ist für Dezember ungewöhnlich warm. | Untuk ukuran bulan Desember, cuacanya
 Sie kocht für eine Studentin außergewöhnlich gut. | Untuk ukuran seorang mahasiswi, dia memasak luar biasa baik. | für eine Studentin | Untuk ukuran
 Die Pizza ist für ein Straßencafé überraschend lecker. | Untuk ukuran kafe pinggir jalan, pizza ini mengejutkan enaknya. | für ein Straßencafé | Untuk ukuran
 Das Auto ist für seine Größe sehr sparsam. | Untuk ukuran besarnya, mobil ini sangat irit. | für seine Größe | Untuk ukuran
+Das Zimmer ist für ein Hotel in dieser Gegend sehr sauber. | Kamar itu sangat bersih untuk ukuran hotel di daerah ini. | für ein Hotel | untuk ukuran
 #8 Über (Akkusativ): Di atas / Mengusap
 Sie strich dem Kind über das Haar. | Dia mengusap rambut anak itu. | über das Haar | mengusap
 Er fuhr mit der Hand über den Tisch. | Dia mengusapkan tangannya di atas meja. | über den Tisch | mengusapkan
@@ -132,6 +141,7 @@ Er fuhr der Katze über den Rücken. | Dia mengusap punggung kucing itu. | über
 Ein Schauer lief ihm über den Rücken. | Rasa merinding menjalar di punggungnya. | über den Rücken | menjalar
 Sie fuhr mit dem Finger über die Karte. | Dia menggerakkan jarinya di atas peta. | über die Karte | di atas
 Der Vater strich seiner Tochter über den Kopf. | Sang ayah mengusap kepala putrinya. | über den Kopf | mengusap
+Er fuhr sich müde über die Augen. | Dia mengusap matanya dengan lelah. | über die Augen | mengusap
 #9 Unter (Dativ): Di bawah / Berdasarkan
 Sie arbeiten unter meiner Aufsicht. | Mereka bekerja di bawah pengawasanku. | unter meiner Aufsicht | di bawah
 Das Orchester spielt unter der Leitung von Herrn Weber. | Orkestra itu bermain di bawah pimpinan Pak Weber. | unter der Leitung | di bawah
@@ -147,6 +157,7 @@ Das Projekt wurde unter großem Zeitdruck fertiggestellt. | Proyek itu diselesai
 Sie arbeitet unter der Leitung einer erfahrenen Ärztin. | Dia bekerja di bawah pimpinan seorang dokter berpengalaman. | unter der Leitung | di bawah
 Das Team arbeitet unter hohem Druck. | Tim itu bekerja di bawah tekanan tinggi. | unter hohem Druck | di bawah
 Die Kinder spielen unter Aufsicht der Erzieherin. | Anak-anak bermain di bawah pengawasan pengasuh. | unter Aufsicht | di bawah
+Das Treffen findet unter freiem Himmel statt. | Pertemuan itu diadakan di bawah langit terbuka. | unter freiem Himmel | di bawah
 #10 Von (Dativ): Dari
 Drei Schritte von mir blieb er stehen. | Tiga langkah dari saya dia berhenti. | von mir | dari
 Das Hotel liegt nur zwei Minuten von der Küste entfernt. | Hotel itu hanya dua menit dari pantai. | von der Küste | dari
@@ -162,6 +173,7 @@ Die Farm liegt weit von der nächsten Stadt. | Peternakan itu jauh dari kota ter
 Ich wohne drei Haltestellen von der Uni entfernt. | Aku tinggal tiga halte dari kampus. | von der Uni | dari
 Das Museum ist zu Fuß nur fünf Minuten vom Hotel entfernt. | Museum itu hanya lima menit berjalan kaki dari hotel. | vom Hotel | dari
 Der Flughafen liegt fern von jeder Stadt. | Bandara itu terletak jauh dari kota mana pun. | von jeder Stadt | dari
+Das Ferienhaus liegt nur ein paar Schritte vom Strand entfernt. | Rumah liburan itu hanya beberapa langkah dari pantai. | vom Strand | dari
 #11 Von (Dativ): Karena / Akibat
 Sie verstarb aufgrund von Alkoholmissbrauch. | Dia meninggal dunia akibat penyalahgunaan alkohol. | aufgrund von Alkoholmissbrauch | akibat
 Der Flug fiel aufgrund von Nebel aus. | Penerbangan dibatalkan akibat kabut. | aufgrund von Nebel | akibat
@@ -177,6 +189,7 @@ Wir kamen aufgrund von Stau zu spät. | Kami terlambat akibat kemacetan. | aufgr
 Die Preise stiegen aufgrund von Inflation. | Harga naik akibat inflasi. | aufgrund von Inflation | akibat
 Das Gebäude brach aufgrund von Materialermüdung zusammen. | Bangunan itu runtuh akibat kelelahan material. | aufgrund von Materialermüdung | akibat
 Mehrere Flüge wurden aufgrund von Streik gestrichen. | Beberapa penerbangan dibatalkan akibat pemogokan. | aufgrund von Streik | akibat
+Die Veranstaltung fiel aufgrund von Personalmangel aus. | Acara itu dibatalkan akibat kekurangan tenaga kerja. | aufgrund von Personalmangel | akibat
 #12 Angesichts (Genetiv): Mengingat / Mengamati
 Die Bank muss angesichts der Wirtschaftskrise die Zinsen senken. | Bank harus menurunkan suku bunga mengingat krisis ekonomi. | angesichts der Wirtschaftskrise | mengingat
 Wir verzichten angesichts der hohen Kosten auf die Reise. | Kami membatalkan perjalanan mengingat biayanya yang tinggi. | angesichts der hohen Kosten | mengingat
@@ -192,6 +205,7 @@ Die Sängerin zeigte sich angesichts des Erfolgs bescheiden. | Sang penyanyi tet
 Er wurde angesichts des Todes plötzlich ganz ruhig. | Dia mendadak sangat tenang menghadapi kematian. | angesichts des Todes | menghadapi
 Die Eltern waren angesichts der schlechten Noten besorgt. | Orang tua khawatir mengingat nilai-nilai yang buruk. | angesichts der schlechten Noten | mengingat
 Wir sollten angesichts der Probleme einen Plan B haben. | Kita sebaiknya punya rencana cadangan mengingat masalah-masalah itu. | angesichts der Probleme | mengingat
+Die Stadt plant angesichts der steigenden Mieten neue Sozialwohnungen. | Kota merencanakan rumah sosial baru mengingat sewa yang terus naik. | angesichts der steigenden Mieten | mengingat
 #13 Anstatt / Statt (Genetiv): Alih-alih / Daripada
 Ich ziehe anstatt des gelben Kleides lieber das rote an. | Alih-alih gaun kuning, aku lebih suka memakai yang merah. | anstatt des gelben Kleides | Alih-alih
 Ich nehme statt des Autos heute das Fahrrad. | Alih-alih mobil, hari ini aku naik sepeda. | statt des Autos | Alih-alih
@@ -207,6 +221,7 @@ Sie las statt eines Romans ein Sachbuch. | Alih-alih novel, dia membaca buku non
 Es kam anstatt des Lehrers eine Vertretung. | Alih-alih guru, yang datang adalah pengganti. | anstatt des Lehrers | Alih-alih
 Wir spielten statt des Fußballs Tennis. | Alih-alih sepak bola, kami bermain tenis. | statt des Fußballs | Alih-alih
 Er schrieb statt eines Aufsatzes ein Gedicht. | Alih-alih esai, dia menulis puisi. | statt eines Aufsatzes | Alih-alih
+Wir feiern statt der großen Party nur im kleinen Kreis. | Kami merayakannya hanya dalam lingkaran kecil alih-alih pesta besar. | statt der großen Party | alih-alih
 #14 Außerhalb (Genetiv): Di luar (waktu)
 Er ruft außerhalb der Sprechzeit an. | Dia menelepon di luar jam konsultasi. | außerhalb der Sprechzeit | di luar
 Sie arbeitet auch außerhalb der Geschäftszeiten. | Dia juga bekerja di luar jam kerja toko. | außerhalb der Geschäftszeiten | di luar
@@ -222,6 +237,7 @@ Das Café ist außerhalb der Mittagszeit ruhig. | Kafe itu sepi di luar jam maka
 Die Flüge sind außerhalb der Ferien billiger. | Penerbangan lebih murah di luar masa liburan. | außerhalb der Ferien | di luar
 Er beantwortet E-Mails außerhalb der Arbeitszeit nicht. | Dia tidak membalas email di luar jam kerja. | außerhalb der Arbeitszeit | di luar
 Wir bieten Termine auch außerhalb der Sprechstunde an. | Kami menawarkan janji temu juga di luar jam praktik. | außerhalb der Sprechstunde | di luar
+Der Zahnarzt behandelt Notfälle auch außerhalb der Praxiszeiten. | Dokter gigi itu menangani kasus darurat juga di luar jam praktik. | außerhalb der Praxiszeiten | di luar
 #15 Binnen (Dativ / Genetiv): Dalam kurun waktu / Dalam
 Ich muss die Hausarbeit binnen einer Woche abgeben. | Aku harus mengumpulkan tugas dalam kurun waktu seminggu. | binnen einer Woche | dalam kurun waktu
 Das Paket kommt binnen zwei Tagen an. | Paket itu tiba dalam kurun waktu dua hari. | binnen zwei Tagen | dalam kurun waktu
@@ -237,6 +253,7 @@ Das Problem wird binnen einer Stunde gelöst. | Masalah itu akan diselesaikan da
 Er verlor sein Vermögen binnen eines Monats. | Dia kehilangan hartanya dalam kurun waktu sebulan. | binnen eines Monats | dalam kurun waktu
 Das Visum wird binnen zehn Tagen ausgestellt. | Visa diterbitkan dalam kurun waktu sepuluh hari. | binnen zehn Tagen | dalam kurun waktu
 Die Stadt änderte sich binnen weniger Jahre völlig. | Kota itu berubah total dalam beberapa tahun. | binnen weniger Jahre | dalam
+Die Antwort der Behörde kam binnen drei Wochen. | Jawaban dari instansi itu datang dalam kurun waktu tiga minggu. | binnen drei Wochen | dalam kurun waktu
 #16 Gemäß (Dativ): Sesuai dengan / Berdasarkan
 Der unpünktliche Mitarbeiter wurde gemäß der Anweisung des Chefs entlassen. | Karyawan yang tidak tepat waktu itu dipecat sesuai dengan instruksi atasan. | gemäß der Anweisung | sesuai dengan
 Wir handeln gemäß den Vorschriften. | Kami bertindak sesuai dengan peraturan. | gemäß den Vorschriften | sesuai dengan
@@ -252,6 +269,7 @@ Das Gericht urteilte gemäß dem Gesetz. | Pengadilan memutuskan berdasarkan und
 Die Daten werden gemäß den Datenschutzregeln gespeichert. | Data disimpan sesuai dengan aturan perlindungan data. | gemäß den Datenschutzregeln | sesuai dengan
 Er ging gemäß der Empfehlung des Arztes ins Bett. | Dia tidur sesuai dengan anjuran dokter. | gemäß der Empfehlung | sesuai dengan
 Der Kurs verläuft gemäß dem Stundenplan. | Kursus berjalan sesuai dengan jadwal. | gemäß dem Stundenplan | sesuai dengan
+Die Lieferung erfolgt gemäß unserer Vereinbarung. | Pengiriman dilakukan sesuai dengan kesepakatan kita. | gemäß unserer Vereinbarung | sesuai dengan
 #17 Infolge (Genetiv): Akibat dari / Karena
 Der Gebirgspass war infolge des starken Schneefalls gesperrt. | Jalur pegunungan ditutup akibat dari hujan salju lebat. | infolge des starken Schneefalls | akibat dari
 Er kam infolge eines Unfalls zu spät. | Dia terlambat akibat dari sebuah kecelakaan. | infolge eines Unfalls | akibat dari
@@ -267,6 +285,7 @@ Das Unternehmen machte infolge der Krise Verluste. | Perusahaan merugi akibat da
 Er konnte infolge einer Erkrankung nicht teilnehmen. | Dia tidak bisa ikut karena sakit. | infolge einer Erkrankung | karena
 Mehrere Waldbrände entstanden infolge der Hitze. | Beberapa kebakaran hutan terjadi akibat dari panas. | infolge der Hitze | akibat dari
 Die Strecke wurde infolge eines Erdrutsches unterbrochen. | Jalur itu terputus akibat dari tanah longsor. | infolge eines Erdrutsches | akibat dari
+Der Verkehr kam infolge eines Wasserrohrbruchs zum Erliegen. | Lalu lintas lumpuh akibat dari pipa air yang pecah. | infolge eines Wasserrohrbruchs | akibat dari
 #18 Innerhalb (Genetiv): Dalam / Di dalam (waktu)
 Sie müssen innerhalb einer Woche die Rechnung begleichen. | Anda harus melunasi tagihan itu dalam seminggu. | innerhalb einer Woche | dalam
 Das Paket kommt innerhalb der nächsten drei Tage. | Paket itu datang dalam tiga hari ke depan. | innerhalb der nächsten drei Tage | dalam
@@ -282,6 +301,7 @@ Der Wert stieg innerhalb eines Monats um zehn Prozent. | Nilainya naik sepuluh p
 Die Wunde heilte innerhalb weniger Tage. | Lukanya sembuh dalam beberapa hari. | innerhalb weniger Tage | dalam
 Es gab innerhalb des Teams einen Streit. | Ada pertengkaran di dalam tim. | innerhalb des Teams | di dalam
 Bitte melden Sie sich innerhalb der nächsten Woche. | Silakan menghubungi kami dalam minggu depan. | innerhalb der nächsten Woche | dalam
+Der Vertrag muss innerhalb von zwei Wochen unterschrieben werden. | Kontrak itu harus ditandatangani dalam dua minggu. | innerhalb von zwei Wochen | dalam
 #19 Je (Akkusativ): Per / Setiap
 Die Tomaten kosten zwei Euro je Kilo. | Tomat itu harganya dua euro per kilo. | je Kilo | per
 Der Eintritt beträgt fünf Euro je Person. | Tiket masuk lima euro per orang. | je Person | per
@@ -297,6 +317,7 @@ Das Auto verbraucht sechs Liter je hundert Kilometer. | Mobil itu memakai enam l
 Wir bestellten je Gast ein Glas Wein. | Kami memesan satu gelas anggur setiap tamu. | je Gast | setiap
 Die Steuer beträgt zwei Prozent je Jahr. | Pajaknya dua persen per tahun. | je Jahr | per
 Es gibt je Teilnehmer ein Zertifikat. | Ada satu sertifikat setiap peserta. | je Teilnehmer | setiap
+Die Miete beträgt achthundert Euro je Monat. | Sewanya delapan ratus euro per bulan. | je Monat | per
 #20 Mitsamt (Dativ): Bersama dengan / Beserta
 Sie kam mitsamt ihren Kindern. | Dia datang beserta anak-anaknya. | mitsamt ihren Kindern | beserta
 Das Haus wurde mitsamt dem Garten verkauft. | Rumah itu dijual beserta kebunnya. | mitsamt dem Garten | beserta
@@ -312,6 +333,7 @@ Die Firma zog mitsamt allen Mitarbeitern um. | Perusahaan itu pindah beserta sem
 Wir übernehmen das Geschäft mitsamt dem Personal. | Kami mengambil alih toko itu beserta stafnya. | mitsamt dem Personal | beserta
 Er fiel mitsamt dem Stuhl um. | Dia jatuh bersama dengan kursinya. | mitsamt dem Stuhl | bersama dengan
 Das Schiff sank mitsamt der Ladung. | Kapal itu tenggelam beserta muatannya. | mitsamt der Ladung | beserta
+Sie haben das Boot mitsamt dem Motor gekauft. | Mereka membeli perahu itu beserta mesinnya. | mitsamt dem Motor | beserta
 #21 Nahe (Dativ): Dekat dengan
 Das Theater liegt nahe dem Rathaus. | Teater itu terletak dekat dengan balai kota. | nahe dem Rathaus | dekat dengan
 Wir wohnen nahe dem Fluss. | Kami tinggal dekat dengan sungai. | nahe dem Fluss | dekat dengan
@@ -327,6 +349,7 @@ Das Krankenhaus befindet sich nahe dem Flughafen. | Rumah sakit itu berada dekat
 Er stand nahe dem Fenster. | Dia berdiri dekat dengan jendela. | nahe dem Fenster | dekat dengan
 Die Schule liegt nahe der Kirche. | Sekolah itu terletak dekat dengan gereja. | nahe der Kirche | dekat dengan
 Sie trafen sich nahe dem Museum. | Mereka bertemu dekat dengan museum. | nahe dem Museum | dekat dengan
+Sie haben sich ein Haus nahe dem Waldrand gebaut. | Mereka membangun rumah dekat dengan tepi hutan. | nahe dem Waldrand | dekat dengan
 #22 Nebst (Dativ): Beserta / Dan juga
 Die Feuerwehr befreite die zwei Menschen nebst Hund aus dem Zelt. | Pemadam kebakaran menyelamatkan dua orang beserta anjing dari tenda. | nebst Hund | beserta
 Das Haus wird nebst Garage verkauft. | Rumah itu dijual beserta garasinya. | nebst Garage | beserta
@@ -342,6 +365,7 @@ Der Bauer verkaufte die Kuh nebst Kalb. | Petani itu menjual sapi beserta anakny
 Er überreichte den Preis nebst Urkunde. | Dia menyerahkan hadiah itu beserta piagam. | nebst Urkunde | beserta
 Man besichtigte das Schloss nebst Park. | Orang-orang mengunjungi istana beserta tamannya. | nebst Park | beserta
 Sie fanden den Koffer nebst Inhalt wieder. | Mereka menemukan kembali koper beserta isinya. | nebst Inhalt | beserta
+Er erbte das Haus nebst Grundstück. | Dia mewarisi rumah itu beserta tanahnya. | nebst Grundstück | beserta
 #23 Per (Akkusativ): Per / Setiap
 Die Gebühren betragen 6,50 Euro per eingeschriebenen Brief. | Biayanya 6,50 euro per surat tercatat. | per eingeschriebenen Brief | per
 Der Preis beträgt zwei Euro per Kilo. | Harganya dua euro per kilo. | per Kilo | per
@@ -357,6 +381,7 @@ Der Versand kostet vier Euro per Paket. | Ongkos kirim empat euro per paket. | p
 Die Strafe beträgt zehn Euro per Verstoß. | Dendanya sepuluh euro per pelanggaran. | per Verstoß | per
 Wir verlangen fünf Euro per Kopie. | Kami meminta lima euro per salinan. | per Kopie | per
 Der Preis liegt bei neun Euro per Quadratmeter. | Harganya sembilan euro per meter persegi. | per Quadratmeter | per
+Wir berechnen vierzig Cent per Kilometer. | Kami menagih empat puluh sen per kilometer. | per Kilometer | per
 #24 Samt (Dativ): Beserta dengan / Bersama
 Er hat das Geld samt der Brieftasche verloren. | Dia kehilangan uang itu beserta dengan dompetnya. | samt der Brieftasche | beserta dengan
 Das Haus wird samt Inventar verkauft. | Rumah itu dijual beserta dengan isinya. | samt Inventar | beserta dengan
@@ -372,6 +397,7 @@ Das Kind fiel samt Fahrrad hin. | Anak itu jatuh bersama sepedanya. | samt Fahrr
 Sie brachte den Kuchen samt Kerzen. | Dia membawa kue beserta dengan lilinnya. | samt Kerzen | beserta dengan
 Er kaufte das Grundstück samt Haus. | Dia membeli tanah beserta dengan rumahnya. | samt Haus | beserta dengan
 Der Lehrer kam samt Klasse. | Guru itu datang bersama kelasnya. | samt Klasse | bersama
+Die Eltern bezahlten die Reise samt Hotel. | Orang tuanya membayar perjalanan itu beserta dengan hotelnya. | samt Hotel | beserta dengan
 #25 Unterhalb (Genetiv): Di bawah / Lebih rendah dari
 Er hatte sich unterhalb des Knies verletzt. | Dia terluka di bagian bawah lututnya. | unterhalb des Knies | di bagian bawah
 Das Dorf liegt unterhalb des Berges. | Desa itu terletak di bawah gunung. | unterhalb des Berges | di bawah
@@ -387,6 +413,7 @@ Die Straße führt unterhalb des Waldes entlang. | Jalan itu membentang di bawah
 Das Wasser fließt unterhalb der Staumauer weiter. | Air mengalir terus di bawah bendungan. | unterhalb der Staumauer | di bawah
 Der Wanderweg verläuft unterhalb des Gipfels. | Jalur pendakian melintas di bawah puncak. | unterhalb des Gipfels | di bawah
 Das Ergebnis lag unterhalb der Erwartungen. | Hasilnya lebih rendah dari harapan. | unterhalb der Erwartungen | lebih rendah dari
+Die Hütte liegt unterhalb der Baumgrenze. | Pondok itu terletak di bawah batas pepohonan. | unterhalb der Baumgrenze | di bawah
 #26 Vis-à-vis (Dativ / Genetiv): Di seberang / Berhadapan dengan
 Das Hotel steht dem Bahnhof vis-à-vis. | Hotel itu berdiri tepat di seberang stasiun. | dem Bahnhof vis-à-vis | di seberang
 Die Bank liegt der Post vis-à-vis. | Bank itu terletak di seberang kantor pos. | der Post vis-à-vis | di seberang
@@ -402,6 +429,7 @@ Er parkte vis-à-vis dem Haus. | Dia memarkir mobil di seberang rumah. | vis-à-
 Sie wohnte vis-à-vis der Bäckerei. | Dia tinggal di seberang toko roti. | vis-à-vis der Bäckerei | di seberang
 Die Tankstelle liegt vis-à-vis dem Supermarkt. | Pom bensin itu berada di seberang supermarket. | vis-à-vis dem Supermarkt | di seberang
 Der Eingang ist dem Parkplatz vis-à-vis. | Pintu masuk itu berada di seberang tempat parkir. | dem Parkplatz vis-à-vis | di seberang
+Das Kino liegt dem Dom vis-à-vis. | Bioskop itu terletak di seberang katedral. | dem Dom vis-à-vis | di seberang
 #27 Wegen (Genetiv): Mengenai / Terkait
 Sie müssen sich wegen dieses Problems an den Leiter wenden. | Mengenai masalah ini, Anda harus menghubungi pimpinan. | wegen dieses Problems | Mengenai
 Ich rufe wegen der Wohnung an. | Aku menelepon terkait apartemen itu. | wegen der Wohnung | terkait
@@ -417,6 +445,7 @@ Kommen Sie wegen der Reparatur morgen wieder. | Datanglah lagi besok terkait per
 Wir sprachen wegen des Urlaubs mit dem Chef. | Kami berbicara dengan atasan mengenai cuti. | wegen des Urlaubs | mengenai
 Sie beschwerte sich wegen des Lärms beim Vermieter. | Dia mengeluh kepada pemilik rumah terkait kebisingan. | wegen des Lärms | terkait
 Ich schreibe Ihnen wegen der Anmeldung. | Saya menulis kepada Anda mengenai pendaftaran. | wegen der Anmeldung | mengenai
+Ich habe eine Frage wegen der Hausordnung. | Saya punya pertanyaan mengenai tata tertib rumah. | wegen der Hausordnung | mengenai
 #28 Wider (Akkusativ): Menentang / Melawan
 Er handelte wider das Gesetz. | Dia bertindak menentang hukum. | wider das Gesetz | menentang
 Das geschah wider alle Erwartung. | Itu terjadi menentang semua harapan. | wider alle Erwartung | menentang
@@ -432,6 +461,7 @@ Das Urteil wurde wider alle Vorschriften gefällt. | Putusan itu dijatuhkan mene
 Sie hoffte wider alle Hoffnung. | Dia berharap melawan segala harapan. | wider alle Hoffnung | melawan
 Er entschied wider den Rat seiner Freunde. | Dia memutuskan menentang saran teman-temannya. | wider den Rat | menentang
 Das Gericht sprach wider den Angeklagten. | Pengadilan memutuskan melawan terdakwa. | wider den Angeklagten | melawan
+Er heiratete wider den Willen seiner Eltern. | Dia menikah menentang kehendak orang tuanya. | wider den Willen | menentang
 #29 Wider (Akkusativ): Pada / Bersandar pada
 Die Kellnerin stand wider die Mauer gelehnt. | Pelayan wanita itu berdiri bersandar pada tembok. | wider die Mauer | bersandar pada
 Er lehnte das Fahrrad wider die Wand. | Dia menyandarkan sepeda pada dinding. | wider die Wand | pada
@@ -447,3 +477,4 @@ Die Kinder warfen Steine wider die Mauer. | Anak-anak melempar batu pada tembok.
 Der Wind blies wider die Segel. | Angin bertiup pada layar. | wider die Segel | pada
 Er stellte den Stuhl wider die Wand. | Dia menaruh kursi bersandar pada dinding. | wider die Wand | bersandar pada
 Sie drückte sich wider die Wand. | Dia menekan tubuhnya pada dinding. | wider die Wand | pada
+Er lehnte den Spaten wider die Hauswand. | Dia menyandarkan sekop pada dinding rumah. | wider die Hauswand | pada
