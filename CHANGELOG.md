@@ -1,3 +1,73 @@
+## 8.11.4
+- **Adaptasi Level: taksonomi grammar (TX) membantu padanan dan tangga konversi level (adapt.js saja).**
+  - `adTx(L)` (info per kartu: tag fn.* beserta induknya, bobot IDF per bahasa, prioritas, register, relasi `TX.R`), `adTxSim` (kosinus fungsi), `adGEqFn` (padanan di pita level target: skor = .6 fungsi + .4 arti Indonesia, −.25 bila lebih formal, −.08 `pri.rare`, +.04 `pri.core`).
+  - **Aturan:** kartu berelasi `contrast` dengan pola asal DIBUANG; `confusable` ikut dengan catatan «beda: …» dari taksonomi. Bila arti Indonesia berbagi >=1 token, ambang .35; bila hanya fungsi yang sama, ambang .6 dan diberi label «fungsi sama, arti bisa beda» (`AD_TXG`).
+  - **Terpasang di:** `adGEq` (padanan turun/naik: arti dulu, fungsi melengkapi bila <2), `adGLadder` (cadangan fungsi bila tangga arti kosong), `adGShow` (label), dan `adBandCore` → daftar «Pola level X» di prompt mode naik (+ kartu `pri.core` per fungsi, tanpa kartu kata tunggal).
+  - **Pengukuran (kartu di atas B1/N3/HSK 3, kalimat contoh ada):** padanan arti saja → dengan fungsi: ja 279 → 374 dari 450, zh 2 → 155 dari 213, en 18 → 227 dari 263, de 7 → 48 dari 57, nl 1 → 45 dari 135, eo 14 → 72 dari 123; pola tulisan tangan `AD_GP` di atas level yang punya padanan: zh 7/12, en 6/10, ja 10/16 (sebelumnya zh/en hampir kosong). Relasi contrast lolos 0; >=60% padanan fungsi juga berbagi token arti Indonesia.
+- Tes: test_adapt_gram.js 94 asersi; 74 berkas lulus.
+- **Batas:** tag fn.* kasar, jadi padanan fungsi tetap «perkiraan»: sebagian pasangan (mis. Voltooid deelwoord + -e → mooi) mirip fungsi tetapi bukan setara; label menandai yang arti Indonesianya tidak berbagi token. Tidak ada uji makna dengan penutur/AI nyata. `TX.K` belum dipakai (hanya `TX.R`); cakupan kontras kecil (31-59 kartu per bahasa).
+- **Berikutnya (8.11.5):** panel UI «Grammar di teks ini» (adGCards + fungsi); uji jawaban AI sungguhan; putuskan selisih level (CHANGELOG 8.11.1); pakai `TX.K` untuk catatan kluster.
+
+## 8.11.3
+- **Taksonomi grammar: tetangga (`TX.N`) dilengkapi untuk semua kartu (data.js + alat baru).** Audit: 4051/4051 kartu D.G sudah punya `TX.G`, tanpa entri yatim, tanpa ID ganda, semua tag/rujukan N/R/K/P valid. Yang belum punya tetangga: **565 kartu** (en 469, ja 89, nl 4, de 3) + 10 daftar kosong; kini **0**.
+- `tools/tx_tetangga.py` (`--uji`, `--tulis`): hanya MENAMBAH, entri lama tidak disentuh. Skor = kosinus tag `fn.*` (tag induk ikut, bobot IDF per bahasa) + kemiripan kata judul/arti + kedekatan level; maks 5 tetangga, bahasa sama. Uji sanity: algoritma menemukan ulang 45-72% tetangga lama (zh 50, ja 64, de 72, eo 63, nl 45, en 64). Kartu tanpa tag fn bersama (9) memakai cadangan kata judul / tag non-fn, 4 di antaranya dikoreksi tangan (`KOREKSI` di alat).
+- Hasil: 565 kartu bertetangga baru (ja 89, en 469, de 3, nl 4); distribusi 5 tetangga untuk 3586 kartu. data.js hanya baris `const TX=`; bentuk JSON identik (round-trip diuji).
+- Tes: test_adapt_gram.js 80 asersi (taksonomi: semua kartu ada, >=1 tetangga, tetangga valid); 74 berkas lulus. sw.js dan GM_VER 8.11.3.
+- **Batas:** tetangga baru dibuat otomatis (bukan kurasi tangan) sehingga kualitasnya setara perkiraan; kluster (`TX.K`) dan kontras (`TX.R`) tidak diubah (en 16%, nl 24% kartu bergabung kluster; kontras 31-59 kartu per bahasa). **Berikutnya (8.11.4):** muat `TX` di harness dan pakai tag fungsi untuk padanan/tangga adaptasi (lihat PROMPT_LANJUTAN_8.11.3.md).
+
+## 8.11.2
+- **Adaptasi Level: kalimat teks pengguna dicocokkan ke SEMUA kartu grammar database (adapt.js saja).** `adFeat` (ja/zh n-gram huruf 2-3; bahasa lain kata + bigram kata), `adGIdx` (indeks per bahasa: bobot IDF antar kartu, fitur umum >25% kartu dibuang; dibangun sekali per sesi, ±0,1-0,7 dtk), `adGScore` (kosinus; mendukung leave-one-out), `adGMatch` (kartu teratas + skor + selisih + `sure`/`maybe`), `adGCards` (daftar kartu terdeteksi di teks, untuk panel/info).
+- **Pengukuran leave-one-out (contoh kartu dikeluarkan lalu dicari lagi):** ja skor>=.5 & selisih>=.2: presisi kartu 96% (222 dari 2811 kalimat), level atas salah 0; en skor>=.8: 100% tetapi hanya 11 dari 3415; zh 16%, nl 67%, eo 58% (tidak dipakai menandai). Kecocokan LEVEL kartu teratas (skor>=.3): sama 90% ja, 69% zh, 71% en, 74% nl, 88% eo; ±1 level 83-96%.
+- **Gerbang `AD_GFPG`:** hanya ja dan en yang dipakai MENANDAI. Di `adGram`, kartu yang lolos gerbang dan berlevel di atas target ditambahkan (`fp:true`) bila kalimat belum tertandai pola lain. Bahasa lain hanya lewat `adGCards` sebagai «mungkin».
+- Tes: test_adapt_gram.js 77 asersi (LOO ja dalam tes); 74 berkas lulus.
+- **Batas:** contoh kartu hanya 1-4 kalimat sehingga recall kecil (ja ±8% kalimat contoh); kecocokan kartu persis lemah di zh/en/nl/eo karena kosakata sama dianggap mirip. **Belum:** panel UI «Grammar di teks ini» (fungsi `adGCards` siap dipakai), tag grammar otomatis di Pustaka, skor memperhitungkan jangkar nama kartu.
+
+## 8.11.1
+- **Adaptasi Level: pola otomatis en/nl + pola de (adapt.js saja).**
+  - `adGAuto` kini juga membangun pola dari kartu database untuk **en** (frasa huruf kecil 2-4 kata, mis. because of, as long as, even though, in advance), **nl** (frasa 2-4 kata, mis. naar aanleiding van, rekening houden met, ook al; kata tunggal >=6 huruf hanya dari level B1+) lewat `adLexAnchors`/`adLexRx`. Penyaring presisi sama dengan ja/zh (>=50% contoh sendiri cocok, <=1 kalimat contoh level lebih rendah). Kartu A1 tidak dipakai.
+  - **de:** kartu preposisi Jerman tidak punya jangkar bersih (nama «Auf (Dativ): ...»), jadi ditambah 1 pola tulisan tangan: Genitiv-/Dativ-Präposition (wegen, trotz, statt/anstatt, innerhalb, außerhalb, dank) B1.
+  - **Pengukuran (kalimat contoh database):** en A2 salah tandai 0,3%, en B1 0,0%, nl A2 0,0%, nl B1 0,0% (di level sendiri); recall en B1 di target A2 23%, nl C1 di target B1 23%. nl A1 2,2% (kata «vandaan» A2/C1 di kalimat A1; data level, bukan galat pola).
+- **Laporan selisih level (usul 4, tanpa perubahan):** pola tulisan tangan vs kartu tertaut: ja ようにする/なる N3↔N4, ばかり N3↔N4, において N2↔N3, をはじめ N2↔N3, かねない N1↔N2; zh 虽然…但是 HSK4↔HSK2, 以便/从而 HSK6↔HSK5, 对…来说 HSK4↔HSK3, 难道 HSK5↔HSK3; nl terwijl B1↔A2, aangezien B2↔B1, tenzij/mits B2↔C2; eo Kondiĉa -us B1↔C1. Tautan en `whose`↔A1 dan de Passiv↔«Von (Dativ)» salah-tautan, abaikan. Putuskan manual sebelum mengubah.
+- Tes: test_adapt_gram.js 69 asersi; 74 berkas lulus.
+- **Belum:** usul 2 (jawaban AI sungguhan dari pengguna), usul 3 (`on time` C1: data), pola eo otomatis, C2.
+
+## 8.11.0
+- **Adaptasi Level: deteksi & konversi grammar diperkuat (adapt.js saja).**
+  - **Pola otomatis dari kartu database** (`adGAuto`, `adGpAll`): untuk ja dan zh, jangkar teks diambil dari NAMA kartu `D.G` (ja: kana/kanji >=3 huruf; zh: rangkaian hanzi, pola «A……B» dua bagian). Penyaring presisi memakai data sendiri: jangkar harus muncul di >=50% contoh kartunya DAN tidak muncul di >1 kalimat contoh kartu level lebih rendah; pola tulisan tangan `AD_GP` menang bila tumpang tindih. Hasil: ja +435, zh +166 pola (pembangunan ±0,3 dtk, sekali per sesi).
+  - **Pengukuran (kalimat contoh database):** deteksi grammar di atas level naik drastis — ja N2 3% → 65%, ja N1 0% → 46%, ja N3 10% → 59%, zh HSK 5 8% → 37%, zh HSK 4 9% → 39%; kalimat contoh N5 yang salah ditandai oleh pola otomatis hanya ±1% (ja) dan 0% (zh HSK 1).
+  - Dipakai di `adGram` (turun), `adGramHit` («terlalu mudah» mode naik) dan `adGramLow` (padanan naik). Daftar «pola yang dianjurkan» (`adBandGram`) tetap pola tulisan tangan agar prompt ringkas.
+  - **Padanan lebih akurat:** `adGTok` memetakan sinonim arti Indonesia ke token kanonik (karena/sebab/lantaran, meskipun/walaupun/biarpun, jika/kalau/bila, harus/wajib, hanya/cuma, dst.); `adGLink` menautkan pola tulisan tangan ke kartu bila >=50% contoh cocok (sebelumnya harus semua).
+  - **Hasil sebelum → sesudah:** pratinjau menampilkan «pola tata bahasa di atas level A → B (hilang: …)» (`adGDelta`).
+- Tes: test_adapt_gram.js 57 asersi (presisi/recall terukur di dalam tes); 74 berkas lulus; browser_adapt lulus.
+- **Batas:** en/de/nl/eo belum otomatis (nama kartu deskriptif/tabel; tetap pola tulisan tangan, 87 pola). Padanan arti masih sering kosong untuk kartu bergloss panjang. **Temuan data:** manual `虽然…但是` diberi HSK 4, tetapi kartu database `虽然……，但是` bertingkat HSK 2 — level pola tulisan tangan mungkin perlu mengikuti database.
+
+## 8.10.4
+- **Perbaikan dari uji ujung-ke-ujung (adapt.js saja).** Uji: prompt en B1 → jawaban bergaya AI (ditulis Claude, BUKAN dari AI lain/pengguna) → `adCheck`. Temuan: (1) AI memakai `although` sesuai padanan yang disarankan, tetapi aplikasi menandainya sebagai «Concessive [B2]» (kontradiksi). Regex en diubah: hanya despite/whereas/nevertheless/notwithstanding/in spite of yang B2; although/even though (kartu B1) tidak ditandai. (2) `adGEq` kini menyaring padanan yang cocok dengan regex pola yang sedang ditandai (mencegah saran melingkar di bahasa lain).
+- Tes: test_adapt_gram.js 46 asersi; 74 berkas lulus.
+- **Data (bukan kode):** `on time` bertingkat C1 di database (janggal, seharusnya ±A2–B1); `mayor` B2 mungkin terlalu tinggi bila kata kunci topik. Uji dengan jawaban AI NYATA dari pengguna tetap diperlukan.
+
+## 8.10.3
+- **Adaptasi Level (adapt.js saja):** (1) `AD_GP` +11 pola: eo (-ind-/-ebl-, nek…nek, konektiloj formalaj, kies), de C1 (Genitiv-Präposition, Funktionsverbgefüge), en C1 (subjunctive, inverted conditional), nl C1 (derhalve/aldus…). (2) **Toleransi grammar +1 level di mode naik** (`adBad`): SATU pola tepat 1 level di atas target dalam kalimat >=8 kata, tanpa kata di atas level, tidak ditandai (padanan toleransi kata 8.9.3); >=2 pola/kata atau selisih >=2 level tetap ditandai; mode turun tidak berubah.
+- Tes: test_adapt_gram.js 43 asersi; 74 berkas lulus.
+- **Belum:** uji dengan jawaban AI sungguhan (butuh jawaban nyata dari pengguna); zh pola +2 level (mis. 以便 HSK6 di HSK4) tetap ditandai sesuai desain.
+
+## 8.10.2
+- **Adaptasi Level: `AD_GP` diperluas 47 → 76 pola** (adapt.js saja). de: falls/sobald/solange/indem/sodass, konektor dua bagian, dessen/deren · en: present perfect continuous, wish/if only, future perfect, inversi negatif · ja: はず, に違いない, わけにはいかない, に対して, に関して, において, をはじめ, つつある, がち, に伴い, をめぐって, かねない, ずにはいられない · nl: wanneer/toen, waarvan/waarop…, tenzij/mits/indien, zowel…als/noch…noch · zh: 除了…以外, 否则, 对…来说, 随着, 难道, 假如/倘若/要是, 宁可/宁愿.
+- Tiap pola diuji positif dan negatif; tautan ke kartu database dicek. test_adapt_gram.js 31 asersi.
+- **Belum:** uji dengan jawaban AI sungguhan; eo belum diperluas; level pola baru berdasarkan perkiraan JLPT/HSK/CEFR umum (periksa bila ada yang janggal).
+
+## 8.10.1
+- **Adaptasi Level: panel hasil pindai mode naik menampilkan padanan tata bahasa** (`adUpHtml`: pola dasar di teks → padanan pita lewat `adGramLow` + `adGEqTxt`), sebelumnya hanya di prompt. adapt.js saja; test_adapt_gram.js 16 asersi.
+
+## 8.10.0
+- **Adaptasi Level: tata bahasa ikut menyesuaikan, naik maupun turun (adapt.js saja).** Padanan dicari lewat ARTI INDONESIA kartu grammar database (`D.G`: nama g[4], arti g[5], contoh g[7]): `adGMap` (indeks kartu per bahasa, token arti), `adGLink` (pola `AD_GP` → kartu: nama dulu, lalu semua contoh cocok regex pada level sama), `adGSim` (Jaccard token arti), `adGEq/adGEqTxt`.
+  - **Turun:** pola di atas level mendapat padanan arti-sama di level ≤ target (mis. en Concessive although/despite [B2] «Meskipun» → although [B1] / even though [B1]); muncul di prompt lengkap, ringkas, 🛠 Perbaiki (per kalimat) dan panel hasil pindai.
+  - **Naik:** pola dasar di teks (`adGramLow`) dicarikan padanan di pita; ditambah «tangga» dasar→pita (`adGLadder`, ambang ketat: ≥2 token arti sama, Jaccard ≥ .67, tanpa pasangan bernama sama, tanpa kartu «kasar/laki-laki»).
+  - Prompt menambah langkah «arti Indonesia dulu» (`adGPivot`): pahami arti kalimat, lalu tulis ulang dari arti itu dengan pola padanan, bukan menyalin struktur sumber. Semua padanan diberi label «perkiraan; pakai bila konteks kalimat cocok».
+  - **Clue konteks kosakata:** `adEquiv(L,up,ti,cl)` bisa menambahkan clue e[4] (maks 38 karakter) pada padanan; dipakai di prompt lengkap dan 🛠 Perbaiki.
+- Tes: test_adapt_gram.js 15 asersi; 74 berkas lulus.
+- **Batas:** padanan grammar hanya untuk pola di `AD_GP` (47 pola; de/nl berbasis tabel konjugasi sebagian tak tertaut ke kartu); kecocokan arti berbasis token gloss pendek sehingga perkiraan.
+
 ## 8.9.4
 - **Adaptasi Level: prompt 🛠 untuk kalimat «terlalu mudah» (adapt.js saja).** Uji ujung-ke-ujung putaran 1 → 🛠 → putaran 2 mode naik: alur benar (kalimat ditandai, prompt perbaikan memuat pola pita, putaran 2 tetap naik), tetapi bila `hint` kosong AI tidak diberi bahan kata. `adFixPrompt` kini menambah «Contoh kata level B1–B2 yang boleh dipakai» (12 kata dari `adBandWords`, tidak memuat kata kalimat itu). Prompt perbaikan mode turun murni tidak berubah.
 - Tes: test_adapt_naik.js 91 asersi; 73 berkas; browser_adapt lulus.

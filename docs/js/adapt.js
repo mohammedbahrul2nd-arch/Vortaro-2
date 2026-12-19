@@ -96,22 +96,68 @@ const AD_GP={
  de:[['Perfekt (haben/sein + Partizip II)','A2',adRx('«(?:habe|hast|hat|haben|habt|bin|bist|ist|sind|seid)»(?:\\s+\\S+){0,6}?\\s+'+AD_PDE)],['Nebensatz weil/dass/wenn','A2',adRx('«(?:weil|dass|wenn)»')],
   ['Nebensatz obwohl/damit/während','B1',adRx('«(?:obwohl|damit|während|nachdem|bevor)»')],['um … zu + Infinitiv','B1',adRx('«um»(?:\\s+\\S+){0,8}?\\s+zu\\s+\\p{L}+en»')],['Passiv (werden + Partizip II)','B1',adRx('«(?:wird|werden|wurde|wurden)»(?:\\s+\\S+){0,6}?\\s+'+AD_PDE)],
   ['Konjunktiv II (würde/hätte/wäre)','B1',adRx('«(?:würde|würden|würdest|hätte|hätten|wäre|wären|könnte|könnten)»')],['Plusquamperfekt','B1',adRx('«(?:hatte|hatten|war|waren)»(?:\\s+\\S+){0,6}?\\s+'+AD_PDE)],
-  ['Genitiv (des/der + nomen-s)','B2',adRx('«des»\\s+\\p{L}+(?:s|es)»')],['Nominalisierung (-ungen, -keiten, -heiten)','B2',adRx('«\\p{L}{4,}(?:ungen|keiten|heiten)»'),true]],
+  ['Genitiv (des/der + nomen-s)','B2',adRx('«des»\\s+\\p{L}+(?:s|es)»')],['Nominalisierung (-ungen, -keiten, -heiten)','B2',adRx('«\\p{L}{4,}(?:ungen|keiten|heiten)»'),true],
+  ['Nebensatz falls/sobald/solange/indem/sodass','B1',adRx('«(?:falls|sobald|solange|indem|sodass)»')],['Zweiteilige Konnektoren (sowohl…als auch, weder…noch, entweder…oder, je…desto)','B2',adRx('«(?:sowohl|weder|entweder)»(?:\\s+\\S+){1,8}?\\s+«(?:als|noch|oder)»|«je»(?:\\s+\\S+){1,8}?\\s+«(?:desto|umso)»')],['Relativpronomen dessen/deren','B2',adRx('«(?:dessen|deren)»')],
+  ['Genitiv-Präposition (aufgrund, angesichts, infolge, hinsichtlich)','C1',adRx('«(?:aufgrund|angesichts|infolge|mithilfe|anlässlich|hinsichtlich|bezüglich|seitens)»')],['Genitiv-/Dativ-Präposition (wegen, trotz, statt/anstatt, innerhalb, außerhalb, dank)','B1',adRx('«(?:wegen|trotz|statt|anstatt|innerhalb|außerhalb|dank)»')],['Funktionsverbgefüge (in Betracht ziehen, zur Verfügung stehen)','C1',adRx('«(?:in\\s+Betracht|zur\\s+Verfügung|zur\\s+Kenntnis|in\\s+Anspruch)»')]],
  en:[['Present perfect','B1',/\b(?:have|has)\s+(?:\w+ed|been|done|gone|seen|made|taken|had|got|given|known)\b/i],['Passive','B1',/\b(?:is|are|was|were|been|being)\s+(?!(?:tired|excited|interested|worried|scared|bored|surprised|pleased|married|crowded|relaxed|embarrassed|confused|annoyed|shocked|amazed|disappointed|frightened|satisfied|retired|used|closed|packed|prepared|limited|talented|advanced|supposed|related|located|named|called)\b)(?:\w+ed|made|done|given|taken|known|seen|written|built)\b/i],
-  ['Conditional (would)','B1',/\bwould\b(?!\s+(?:you\s+like|you\s+mind|like|love|prefer|rather)\b)/i],['Relative whose/whom','B2',/\b(?:whom|whose)\b/i],['Past perfect / would have','B2',/\b(?:had\s+(?:been|\w+ed)|would have|could have|should have)\b/i],['Concessive although/despite','B2',/\b(?:although|despite|whereas|nevertheless)\b/i]],
+  ['Conditional (would)','B1',/\bwould\b(?!\s+(?:you\s+like|you\s+mind|like|love|prefer|rather)\b)/i],['Relative whose/whom','B2',/\b(?:whom|whose)\b/i],['Past perfect / would have','B2',/\b(?:had\s+(?:been|\w+ed)|would have|could have|should have)\b/i],['Concessive although/despite','B2',/\b(?:despite|whereas|nevertheless|notwithstanding|in spite of)\b/i]/* v8.10.4: although/even though = B1, tidak lagi ditandai */,
+  ['Present perfect continuous','B1',/\b(?:have|has)\s+been\s+\w+ing\b/i],['Wish / if only','B2',/\bif only\b|\bwish(?:ed)?\b[^.!?]{0,25}\b(?:were|had|would|could)\b/i],['Future perfect (will have + participle)','B2',/\bwill have\s+(?:been|\w+ed|done|gone|made|taken|seen)\b/i],['Negative inversion (never/rarely/not only + auxiliary)','C1',/\b(?:never|rarely|seldom|hardly|scarcely|not only)\s+(?:have|has|had|did|do|does|can|could|will|would)\s+(?:I|you|he|she|we|they|it|\w+)\b/i],
+  ['Subjunctive (suggest/insist that + base form)','C1',/\b(?:suggest|recommend|insist|demand|propose|require)(?:s|ed|ing)?\s+that\s+\w+\s+(?:be|not\s+be|have|not\s+have)\b/i],['Inverted conditional (Had I… / Were it… / Should you…)','C1',/^(?!.*\?\s*$)\s*(?:had|were|should)\s+(?:I|you|he|she|we|they|it)\b[^,]*,/i]],
  ja:[['〜なければならない','N4',/なければなり|なくてはいけ|なくてはなら/],['〜ので','N4',/ので(?!す)/],['〜ようと思う','N4',/ようと思/],['受身・可能 〜られる','N4',/られ(?:る|ます|た|て|ない)/],
   ['〜ことになる','N3',/ことにな[るっ]/],['〜ようにする/なる','N3',/ように(?:し|す|な)/],['〜わけ','N3',/わけ(?:が|で|に|だ)/],['〜によって/により','N3',/によって|により/],['〜ばかり','N3',/ばかり/],['使役受身 〜させられる','N3',/させられ/],
-  ['〜とされている','N2',/とされて/],['〜にもかかわらず','N2',/にもかかわらず/],['〜ざるを得ない','N2',/ざるを得/]],
+  ['〜とされている','N2',/とされて/],['〜にもかかわらず','N2',/にもかかわらず/],['〜ざるを得ない','N2',/ざるを得/],
+  ['〜はずだ','N4',/はず(?:だ|です|が|の|な)/],['〜に違いない','N3',/に違いな/],['〜わけにはいかない','N3',/わけにはいかな/],['〜に対して/に対する','N3',/に対し[てよ]|に対する/],['〜に関して/に関する','N3',/に関して|に関する/],
+  ['〜において/における','N2',/において|における/],['〜をはじめ','N2',/をはじめ/],['〜つつある','N2',/つつあ/],['〜がちだ','N2',/がち(?:だ|で|な|です)/],['〜に伴い','N2',/に伴[いっうえ]/],['〜をめぐって','N2',/をめぐ[っる]/],['〜かねない','N1',/かねな/],['〜ずにはいられない','N1',/ずにはいられ/]],
  nl:[['Perfectum (hebben/zijn + voltooid deelwoord)','A2',adRx('«(?:heb|hebt|heeft|hebben|ben|bent|is|zijn)»(?:\\s+\\S+){0,5}?\\s+'+AD_PNL)],['Bijzin omdat/zodat','A2',adRx('«(?:omdat|zodat)»')],
   ['Bijzin terwijl/hoewel/nadat/voordat','B1',adRx('«(?:terwijl|hoewel|nadat|voordat|doordat)»')],['Passief (worden + voltooid deelwoord)','B1',adRx('«(?:wordt|worden|werd|werden)»(?:\\s+\\S+){0,5}?\\s+'+AD_PNL)],
   ['Voorwaardelijke wijs (zou/zouden)','B1',adRx('«(?:zou|zouden)»')],['om … te + infinitief','B1',adRx('«om»(?:\\s+\\S+){0,8}?\\s+te\\s+\\p{L}{3,}»')],
-  ['Formeel voegwoord (aangezien, waarbij, waardoor)','B2',adRx('«(?:aangezien|waarbij|waardoor|waarmee|hetgeen)»')],['Nominalisatie (-heden, -ingen)','B2',adRx('«\\p{L}{4,}(?:heden|ingen)»'),true]],
+  ['Formeel voegwoord (aangezien, waarbij, waardoor)','B2',adRx('«(?:aangezien|waarbij|waardoor|waarmee|hetgeen)»')],['Nominalisatie (-heden, -ingen)','B2',adRx('«\\p{L}{4,}(?:heden|ingen)»'),true],
+  ['Bijzin als/wanneer/toen','A2',adRx('«(?:wanneer|toen)»')],['Relatieve bijwoorden (waarvan, waarop, waarover)','B2',adRx('«(?:waarvan|waarop|waaraan|waarover|waaruit|waarin)»')],['Voegwoord tenzij/mits/indien/ofschoon','B2',adRx('«(?:tenzij|mits|indien|ofschoon|alhoewel)»')],['Tweeledig voegwoord (zowel … als, noch … noch)','B2',adRx('«zowel»(?:\\s+\\S+){1,8}?\\s+«als»|«noch»(?:\\s+\\S+){1,8}?\\s+«noch»')],
+  ['Formeel (derhalve, dienaangaande, aldus, niettemin)','C1',adRx('«(?:derhalve|dienaangaande|aldus|desalniettemin|niettemin)»')]],
  eo:[['Participoj -ant-/-int-/-ont-','B1',adRx('«\\p{L}{2,}[aio]nt[aoe]j?n?»'),true],['Pasivo estas + -at-/-it-/-ot-','B1',adRx('«(?:estas|estis|estos)»\\s+\\p{L}{2,}[aio]t[aoe]j?n?»')],
-  ['Kondiĉa modo -us','B1',adRx('«(?!plus|minus|ĝus|ĵus)\\p{L}{2,}us»')],['Koncesiaj kvankam/malgraŭ/tamen','B1',adRx('«(?:kvankam|malgraŭ|tamen)»')]],
+  ['Kondiĉa modo -us','B1',adRx('«(?!plus|minus|ĝus|ĵus)\\p{L}{2,}us»')],['Koncesiaj kvankam/malgraŭ/tamen','B1',adRx('«(?:kvankam|malgraŭ|tamen)»')],
+  ['Sufiksoj -ind-/-ebl-','B2',adRx('«\\p{L}{2,}(?:ind|ebl)[aoe]j?n?»')],['Nek … nek','B2',adRx('«nek»(?:\\s+\\S+){1,8}?\\s+«nek»')],['Formalaj konektiloj (sekve, konsekvence, aliflanke, cetere)','B2',adRx('«(?:sekve|konsekvence|aliflanke|cetere)»')],['Posesiva rilata kies','B2',adRx('«kies»')]],
  zh:[['把字句','HSK 3',/(?<![一二两三几每])把(?![手握柄])/u],['被字句','HSK 4',/被(?!子)/u],['虽然…但是 / 尽管','HSK 4',/虽然|尽管/u],['越…越…','HSK 4',/越[^，。！？]{0,6}越/u],
-  ['连…都/也','HSK 4',/连[^，。！？]{1,8}[都也]/u],['不但/不仅','HSK 4',/不但|不仅/u],['即使/无论/不管/既然','HSK 5',/即使|无论|不管|既然/u],['以便/从而/因而/以至/鉴于','HSK 6',/以便|从而|因而|以至|鉴于/u]]};
+  ['连…都/也','HSK 4',/连[^，。！？]{1,8}[都也]/u],['不但/不仅','HSK 4',/不但|不仅/u],['即使/无论/不管/既然','HSK 5',/即使|无论|不管|既然/u],['以便/从而/因而/以至/鉴于','HSK 6',/以便|从而|因而|以至|鉴于/u],
+  ['除了…以外','HSK 3',/除了[^，。！？]{1,10}(?:以外|之外)/u],['否则','HSK 4',/否则/u],['对…来说','HSK 4',/对[^，。！？]{1,6}来说/u],['随着','HSK 5',/随着/u],['难道','HSK 5',/难道/u],['假如/倘若/要是','HSK 5',/假如|倘若|要是/u],['宁可/宁愿','HSK 6',/宁可|宁愿/u]]};
+const AD_GAUTO={};
+/* ===== v8.11.0: pola grammar OTOMATIS dari kartu database (ja, zh, frasa en) =====
+   Jangkar (potongan teks khas) diambil dari NAMA kartu D.G, lalu disaring dengan data sendiri: jangkar harus muncul di contoh kartunya
+   (>=50%) dan JANGAN muncul di >1 kalimat contoh kartu level lebih rendah (tanda jangkar terlalu umum). Pola tulisan tangan (AD_GP) menang bila tumpang tindih. */
+const adGSp=t=>String(t||'').replace(/\s+/g,'');
+function adJaAnchors(name){let t=String(name||'').replace(/[（(][^）)]*[）)]/g,'').trim();const core=t.replace(/^[〜～~\s]+|[〜～~\s]+$/g,'');if(!core||/[〜～~…]/.test(core)||/[A-Za-z0-9]/.test(core))return[];
+ return core.split(/[\/／・、,，]/).map(x=>x.replace(/\s+/g,'')).filter(x=>x.length>=3&&/^[\u3040-\u30ff\u3400-\u9fff]+$/.test(x))}
+function adZhParts(name){let t=String(name||'').replace(/[（(][^）)]*[）)]/g,'');const k=t.search(/[:：]/);if(k>=0)t=t.slice(k+1);t=t.trim();
+ if(!t||/\//.test(t)&&/[\u4e00-\u9fff]\s*\/|\/\s*[\u4e00-\u9fff]/.test(t))return null;if(!/^[\u4e00-\u9fff…\.。，,\s]+$/.test(t))return null;
+ const p=t.match(/[\u4e00-\u9fff]+/g)||[];const tot=p.join('').length;if(!p.length||tot<2||(p.length==1&&p[0].length<2)||(p.length>1&&!p.some(x=>x.length>=2)&&tot<3))return null;return p}
+const adRxCh=s=>Array.from(s).map(c=>c.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('\\s*');
+function adEnPhrase(name){const t=String(name||'').trim();return /^[a-z]+(?: [a-z']+){1,3}$/.test(t)?t:''}
+/* v8.11.1: jangkar leksikal en/de/nl. en/nl: nama huruf kecil 2-4 kata (nl juga 1 kata >=6 huruf); de: kata/«a / b» sebelum «(arti)». Penyaring presisi sama seperti ja/zh. */
+function adLexAnchors(L,name,li){let t=String(name||'').replace(/\s*[（(][^）)]*[）)]/g,'').trim();if(!t)return[];
+ const ok=x=>L=='de'?/^[a-zäöüß]{5,}$/.test(x):L=='nl'?(/^[a-zëïéèüö]+(?: [a-zëïéèüö']+){1,3}$/.test(x)||(li>=2&&/^[a-zëïéèüö]{6,}$/.test(x))):/^[a-z']+(?: [a-z']+){1,3}$/.test(x);
+ return t.split(/\s*\/\s*/).map(x=>x.trim()).filter(ok)}
+const adLexRx=a=>new RegExp(a.map(x=>'(?<![\\p{L}])'+x.replace(/ /g,'\\s+')+"(?![\\p{L}'’])").join('|'),'iu');
+function adGAuto(L){if(L in AD_GAUTO&&AD_GAUTO[L].n==D.G.length)return AD_GAUTO[L].a;const out=[];
+ try{if(L=='ja'||L=='zh'||L=='en'||L=='de'||L=='nl'){const M=adGMap(L).a,man=AD_GP[L]||[],cand=[];
+  M.forEach(c=>{if(!c.exs.length)return;let spec=null;
+   if(L=='ja'){const al=adJaAnchors(c.name);if(al.length)spec={al,flat:al,re:new RegExp(al.map(adRxCh).join('|'),'u')}}
+   else if(L=='zh'){const p=adZhParts(c.name);if(p)spec={al:[p.join('')],parts:p,re:new RegExp(p.map(adRxCh).join('[^。！？!?]*?'),'u')}}
+   else if(c.li>=1){const al=adLexAnchors(L,c.name,c.li);if(al.length)spec={al,re:adLexRx(al)}}
+   if(spec)cand.push({c,spec})});
+  const corp=[];M.forEach(c=>c.exs.forEach(e=>corp.push({li:c.li,id:c.id,f:(L=='ja'||L=='zh')?adGSp(e):e})));
+  const seen=new Set();
+  cand.forEach(({c,spec})=>{const re=spec.re;let own=0;c.exs.forEach(e=>{if(re.test((L=='ja'||L=='zh')?adGSp(e):e))own++});if(own<Math.ceil(c.exs.length/2))return;
+   let low=0;for(const x of corp){if(x.li<c.li&&re.test(x.f)){low++;if(low>1)break}}if(low>1)return;
+   if(man.some(m=>adGCore(m[0])==adGCore(c.name)))return;
+   let cov=0;c.exs.forEach(e=>{if(man.some(m=>{try{return m[2].test(e)}catch(x){return false}}))cov++});if(cov>=Math.ceil(c.exs.length/2))return;
+   const key=spec.al.join('|');if(seen.has(key))return;seen.add(key);out.push([c.name,c.lv,re,L=='en',c])})}}catch(e){}
+ AD_GAUTO[L]={n:D.G.length,a:out};return out}
+const adGpAll=L=>(AD_GP[L]||[]).concat(adGAuto(L));
 /* pola di atas level target: [{name,lv,n,ex}] terbanyak dulu; n = jumlah kalimat yang memuat pola */
-function adGram(L,sents,ti){const out=[];(AD_GP[L]||[]).forEach(([name,lv,re,lex])=>{if(adLvIdx(L,lv)<=ti)return;let n=0,ex='';sents.forEach(f=>{const m=f.match(re);if(!m)return;if(lex&&adKnownLow(L,m[0],ti))return;n++;if(!ex)ex=f});if(n)out.push({name,lv,n,ex})});return out.sort((a,b)=>b.n-a.n)}
+function adGram(L,sents,ti){const out=[];adGpAll(L).forEach(([name,lv,re,lex])=>{if(adLvIdx(L,lv)<=ti)return;let n=0,ex='';sents.forEach(f=>{const m=f.match(re);if(!m)return;if(lex&&adKnownLow(L,m[0],ti))return;n++;if(!ex)ex=f});if(n)out.push({name,lv,n,ex})});
+ /* v8.11.2: kartu database yang cocok lewat sidik jari contoh (hanya bila yakin dan di atas level, belum tertandai pola lain) */
+ try{if(AD_GFPG[L]){const seen=new Set(out.map(x=>adGCore(x.name)));sents.forEach(f=>{const m=adGMatch(L,f);if(!m||!m.sure||m.c.li<=ti)return;const nm=m.c.name,kk=adGCore(nm);if(adGpAll(L).some(p=>{try{return p[2].test(f)}catch(e){return false}}))return;let o=out.find(x=>x.fp&&adGCore(x.name)==kk);if(!o){o={name:nm,lv:m.c.lv,n:0,ex:f,fp:true};out.push(o)}o.n++})}}catch(e){}
+ return out.sort((a,b)=>b.n-a.n)}
 /* v8.8.5: kata (atau bentuk dasarnya) sudah ada di database pada level <= target */
 function adKnownLow(L,w,ti){try{let e=xcFind(L,w);if(!e){const h=adStem(L,String(w).toLowerCase());if(h)e=xcFind(L,h)}if(!e)return false;const i=adLvIdx(L,e.e[3]);return i>=0&&i<=ti}catch(x){return false}}
 /* ---------- 1c. v8.8.6 Tahap E: saran level, gaya (register/genre), prompt ringkas ---------- */
@@ -143,15 +189,129 @@ function adBandWords(L,ti,n,srcTxt){const cjk=L=='zh'||L=='ja',a=adBandLo(ti),po
  const u=Array.from(new Set(pool)),rnd=adRng(L+'|up|'+ti+'|'+(AD.round||1));for(let i=u.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[u[i],u[j]]=[u[j],u[i]]}return u.slice(0,n)}
 /* pola tata bahasa level sasaran (dari AD_GP) dan jumlah kalimat yang memuat pola itu */
 function adBandGram(L,ti){const a=adBandLo(ti),o=[],seen=new Set();(AD_GP[L]||[]).forEach(([name,lv])=>{const i=adLvIdx(L,lv);if(i>=a&&i<=ti&&!seen.has(name)){seen.add(name);o.push({name,lv})}});return o}
-function adGramHit(L,sents,ti){const a=adBandLo(ti);let n=0;(AD_GP[L]||[]).forEach(([name,lv,re])=>{const i=adLvIdx(L,lv);if(i<a||i>ti)return;sents.forEach(f=>{if(re.test(f))n++})});return n}
+function adGramHit(L,sents,ti){const a=adBandLo(ti);let n=0;adGpAll(L).forEach(([name,lv,re])=>{const i=adLvIdx(L,lv);if(i<a||i>ti)return;sents.forEach(f=>{if(re.test(f))n++})});return n}
+/* ===== v8.10.0: padanan TATA BAHASA lewat arti Indonesia (naik & turun) =====
+   Kartu grammar database (D.G: nama g[4], arti Indonesia g[5], contoh g[7]) dikelompokkan menurut ARTI-nya: pola di atas level
+   dicari pasangannya yang artinya sama tetapi levelnya ≤ target (turun); pola di bawah pita dicari pasangannya di pita (naik).
+   Prompt meminta AI memahami arti Indonesia kalimat dulu, baru menulis ulang dengan pola padanan (bukan menyalin struktur sumber). */
+const AD_GSTOP=new Set('yang dan untuk dengan di ke dari pada atau sebagai dalam oleh ini itu adalah ialah juga lebih menyatakan menunjukkan menggunakan digunakan dipakai dipakai pola bentuk kata kalimat sebuah suatu dapat bisa akan tentang mengenai secara agar-nya nya'.split(' '));
+/* v8.11.0: sinonim arti Indonesia → satu token kanonik, supaya «karena/sebab/lantaran» atau «meskipun/walaupun/biarpun» dianggap sama */
+const AD_GSYN={};'karena sebab alasan lantaran gara-gara|meskipun walaupun biarpun sekalipun kendati padahal|jika kalau bila apabila seandainya andaikan|harus wajib mesti|hanya cuma saja melulu sekadar semata-mata|sudah telah|sedang tengah lagi|ingin mau hendak|boleh diizinkan|bisa dapat mampu|setelah sesudah usai|ketika saat waktu tatkala|sambil seraya|agar supaya demi|menurut berdasarkan|tentang mengenai perihal|terlalu berlebihan kelewat|sangat amat sekali|tidak tak bukan|biasanya lazimnya|segera lekas|selalu senantiasa|mungkin barangkali kemungkinan|sebaiknya seharusnya|walau meskipun'.split('|').forEach(g=>{const w=g.split(' ');w.forEach(x=>{if(!AD_GSYN[x])AD_GSYN[x]=w[0]})});
+const adGTok=s=>{const o=new Set();String(s||'').toLowerCase().replace(/\([^)]*\)/g,' ').split(/[^\p{L}]+/u).forEach(w=>{if(w.length>=3&&!AD_GSTOP.has(w))o.add(AD_GSYN[w]||w)});return o};
+const AD_GM={};
+function adGMap(L){const n=(typeof D!='undefined'&&D.G)?D.G.length:0,m=AD_GM[L];if(m&&m.n==n)return m;const a=[];
+ for(const g of D.G){if(g[1]!=L)continue;const li=adLvIdx(L,g[2]);if(li<0)continue;const mean=String(g[5]||'').trim(),exs=(g[7]||[]).map(e=>String(e).split('\n')[0]).filter(Boolean);
+  a.push({id:g[0],name:String(g[4]||''),lv:g[2],li,mean,toks:adGTok(mean+' '+(String(g[4]||'').match(/[（(]([^）)]*)[）)]/)||['',''])[1]),exs,ex:exs[0]||''})}
+ return AD_GM[L]={n,a}}
+/* ===== v8.11.2: sidik jari kartu grammar — cocokkan kalimat teks pengguna ke SEMUA kartu D.G lewat contoh kartunya =====
+   Fitur: ja/zh n-gram huruf 2-3; bahasa lain kata + bigram kata. Bobot IDF antar kartu; skor = kosinus (kalimat biner × kartu berbobot frekuensi contoh).
+   Dipakai untuk kartu yang tidak punya pola/jangkar bersih (mis. de, eo, kartu bernama deskriptif). */
+const AD_GFP={};
+function adFeat(L,t){const s=new Set();
+ if(L=='ja'||L=='zh'){const x=adGSp(t).replace(/[。、！？!?，,．.「」『』（）()…・~〜～:：;；"'“”‘’\d]/g,'');for(let n=2;n<=3;n++)for(let i=0;i+n<=x.length;i++)s.add(x.substr(i,n))}
+ else{const w=String(t).toLowerCase().match(/[\p{L}']+/gu)||[];w.forEach((a,i)=>{s.add(a);if(i)s.add(w[i-1]+' '+a)})}
+ return s}
+function adGIdx(L){const n=(typeof D!='undefined'&&D.G)?D.G.length:0,m=AD_GFP[L];if(m&&m.n==n)return m;
+ const M=adGMap(L).a,cards=[],df=new Map();
+ M.forEach(c=>{if(!c.exs.length)return;const sets=c.exs.map(e=>adFeat(L,e)),cnt=new Map();sets.forEach(st=>st.forEach(f=>cnt.set(f,(cnt.get(f)||0)+1)));cnt.forEach((v,f)=>df.set(f,(df.get(f)||0)+1));cards.push({c,sets,cnt,ne:c.exs.length})});
+ const N=cards.length,idf=new Map(),inv=new Map(),stop=Math.max(8,N*.25);
+ df.forEach((d,f)=>{if(d<=stop)idf.set(f,Math.log(1+N/d))});
+ cards.forEach((k,i)=>{let nn=0;k.cnt.forEach((v,f)=>{const w=idf.get(f);if(!w)return;nn+=(v*w/k.ne)**2;let a=inv.get(f);if(!a)inv.set(f,a=[]);a.push(i)});k.norm=Math.sqrt(nn)||1});
+ return AD_GFP[L]={n,cards,idf,inv}}
+/* skip={ci,ei}: contoh ke-ei dari kartu ci dikeluarkan (untuk uji leave-one-out) */
+function adGScore(L,sent,skip){const X=adGIdx(L),q=adFeat(L,sent),sc=new Map();let qn=0;
+ q.forEach(f=>{const w=X.idf.get(f);if(!w)return;qn+=w*w;const a=X.inv.get(f);if(!a)return;a.forEach(i=>{if(skip&&skip.ci==i)return;const k=X.cards[i];sc.set(i,(sc.get(i)||0)+w*w*(k.cnt.get(f)/k.ne))})});
+ const out=[];sc.forEach((v,i)=>out.push([i,v/(X.cards[i].norm*Math.sqrt(qn||1))]));
+ if(skip){const k=X.cards[skip.ci],ne=k.ne-1;if(ne>0){const cnt=new Map();k.sets.forEach((st,j)=>{if(j!=skip.ei)st.forEach(f=>cnt.set(f,(cnt.get(f)||0)+1))});let nn=0,v=0;cnt.forEach((c2,f)=>{const w=X.idf.get(f);if(!w)return;nn+=(c2*w/ne)**2;if(q.has(f))v+=w*w*(c2/ne)});if(v)out.push([skip.ci,v/((Math.sqrt(nn)||1)*Math.sqrt(qn||1))])}}
+ out.sort((a,b)=>b[1]-a[1]);return out.slice(0,5).map(([i,v])=>({c:X.cards[i].c,score:v}))}
+/* Gerbang per bahasa (diukur leave-one-out di tes): hanya bahasa dengan presisi >=90% yang dipakai untuk menandai; lainnya hanya info («mungkin»). */
+const AD_GFPG={ja:{s:.5,m:.2},en:{s:.8,m:.1}};
+function adGMatch(L,sent){const r=adGScore(L,sent);if(!r.length)return null;const top=r[0],m=top.score-(r[1]?r[1].score:0),g=AD_GFPG[L];
+ return {c:top.c,score:top.score,margin:m,sure:!!(g&&top.score>=g.s&&m>=g.m),maybe:top.score>=.3&&m>=.1}}
+/* Daftar kartu grammar database yang terdeteksi di teks (untuk panel/info): yakin = lolos gerbang; mungkin = skor >=.3 & selisih >=.1 (level ±1 benar ±91-96% di uji, kartu persisnya kurang pasti) */
+function adGCards(L,sents,max){const mp=new Map();try{sents.forEach(f=>{const m=adGMatch(L,f);if(!m||!(m.sure||m.maybe))return;let o=mp.get(m.c.id);if(!o)mp.set(m.c.id,o={id:m.c.id,name:m.c.name,lv:m.c.lv,li:m.c.li,sure:m.sure,n:0,ex:f});o.n++;if(m.sure)o.sure=true})}catch(e){}
+ return[...mp.values()].sort((a,b)=>(b.sure-a.sure)||b.n-a.n||b.li-a.li).slice(0,max||12)}
+/* pola AD_GP → kartu database (contoh kartu yang cocok dengan regex pola) */
+const AD_GLK={};
+const adGCore=t=>String(t||'').toLowerCase().replace(/[〜～~\s（）()\[\]「」…・\/／+,，:：]/g,'');
+function adGLink(L,name){const k=L+'|'+name;if(k in AD_GLK)return AD_GLK[k];const p=adGpAll(L).find(x=>x[0]==name);let best=null;
+ if(p&&p[4]){best=p[4]}else if(p){const M=adGMap(L).a,nc=adGCore(name),pc=adGCore(String(name).replace(/[（(].*$/,''));
+  best=M.find(c=>c.exs.length&&adGCore(c.name)==nc)||(pc.length>=2&&M.find(c=>c.exs.length&&c.lv==p[1]&&adGCore(c.name)==pc))||null;
+  if(!best){let bs=0;M.forEach(c=>{if(!c.exs.length)return;let m=0;c.exs.forEach(e=>{try{if(p[2].test(L=='zh'?adGSp(e):e))m++}catch(x){}});if(!m||m/c.exs.length<.5)return;const cn=adGCore(c.name),sc=m/c.exs.length*10+(c.lv==p[1]?5:0)+(cn&&pc&&(cn.indexOf(pc)>=0||pc.indexOf(cn)>=0)?5:0);if(sc>bs){bs=sc;best=c}})}}
+ return AD_GLK[k]=best}
+function adGSim(a,b){if(!a.size||!b.size)return 0;let i=0;a.forEach(t=>{if(b.has(t))i++});return i?i/(a.size+b.size-i):0}
+/* padanan satu kartu: kartu lain di L pada rentang level [lo..hi] yang artinya sama */
+function adGEqCards(L,card,lo,hi,max,hiFirst,minS){if(!card)return[];const out=[],cc=adGCore(card.name);
+ adGMap(L).a.forEach(c=>{if(c===card||c.id==card.id||c.li<lo||c.li>hi||!c.exs.length||c.name==card.name||/\b(?:kasar|laki-laki)\b/i.test(c.mean))return;const c2=adGCore(c.name);if(c2.length>=2&&cc.length>=2&&(c2.indexOf(cc)>=0||cc.indexOf(c2)>=0))return;const s=adGSim(card.toks,c.toks);if(minS>=.67){let sh=0;card.toks.forEach(t=>{if(c.toks.has(t))sh++});if(sh<2)return}if(s>=(minS||.5))out.push({c,s})});
+ out.sort((x,y)=>y.s-x.s||(hiFirst?y.c.li-x.c.li:x.c.li-y.c.li));return out.slice(0,max||2).map(x=>x.c)}
+/* ===== v8.11.4: TAKSONOMI grammar (TX) membantu padanan konversi level =====
+   Tiap kartu punya tag fungsi fn.* (hierarkis), prioritas pri.*, register reg.*; TX.R memuat relasi contrast/confusable. Padanan fungsi = kartu berlevel di pita target
+   yang berbagi fungsi (bobot IDF per bahasa) + arti Indonesia mirip; kartu relasi 'contrast' dibuang, 'confusable' diberi catatan beda; register tidak boleh lebih formal. */
+const AD_TXC={};
+const adTxShort=g=>/^(eo|nl|en)-/.test(g)?g:String(g).slice(3);
+function adTxExp(tags){const s=new Set();tags.forEach(x=>{if(!x.startsWith('fn.'))return;const p=x.split('.');for(let k=2;k<=p.length;k++)s.add(p.slice(0,k).join('.'))});return s}
+function adTx(L){if(typeof TX=='undefined'||!TX.G)return null;const n=Object.keys(TX.G).length,m=AD_TXC[L];if(m&&m.n==n)return m;
+ const info={},df={};let N=0;
+ adGMap(L).a.forEach(c=>{const v=TX.G[c.id];if(!v)return;const tg=v[1].split(' ').filter(Boolean),fn=adTxExp(tg);info[c.id]={sh:adTxShort(v[0]),fn,pri:tg.includes('pri.core')?1:tg.includes('pri.rare')?3:2,reg:new Set(tg.filter(x=>x.startsWith('reg.'))),nm:0};N++;fn.forEach(f=>df[f]=(df[f]||0)+1)});
+ const idf={};Object.keys(df).forEach(f=>idf[f]=Math.log(1+N/df[f]));
+ Object.values(info).forEach(o=>{let q=0;o.fn.forEach(f=>q+=idf[f]**2);o.nm=Math.sqrt(q)||1});
+ const rel={};(TX.R||[]).forEach(([a,b,ty,note])=>{const x=adTxShort(a),y=adTxShort(b);[[x,y],[y,x]].forEach(([p,q])=>(rel[p]||(rel[p]={}))[q]={ty,note})});
+ return AD_TXC[L]={n,info,idf,rel}}
+/* skor fungsi (kosinus berbobot IDF) antara dua kartu; 0 bila tak ada tag bersama */
+function adTxSim(T,a,b){const x=T.info[a.id],y=T.info[b.id];if(!x||!y)return 0;let s=0;x.fn.forEach(f=>{if(y.fn.has(f))s+=T.idf[f]**2});return s/(x.nm*y.nm)}
+const AD_TXG={min:.35,weak:.6};/* min: ambang skor bila arti Indonesia berbagi >=1 token; weak: ambang bila hanya fungsi yang sama (diberi label «arti bisa beda») */
+function adGEqFn(L,card,lo,hi,max,hiFirst,exclude){const T=adTx(L);if(!T||!card||!T.info[card.id])return[];const cc=adGCore(card.name),mine=T.info[card.id],rl=T.rel[mine.sh]||{},out=[];
+ adGMap(L).a.forEach(c=>{if(c===card||c.id==card.id||c.li<lo||c.li>hi||!c.exs.length||c.name==card.name||/\b(?:kasar|laki-laki)\b/i.test(c.mean))return;const o=T.info[c.id];if(!o)return;
+  const c2=adGCore(c.name);if(c2.length>=2&&cc.length>=2&&(c2.indexOf(cc)>=0||cc.indexOf(c2)>=0))return;
+  const r=rl[o.sh];if(r&&r.ty=='contrast')return;
+  let rg=0;o.reg.forEach(x=>{if(!mine.reg.has(x))rg=1});
+  const fs=adTxSim(T,card,c);if(fs<=0)return;const gs=adGSim(card.toks,c.toks);
+  let sc=.6*fs+.4*gs-(rg?.25:0)-(o.pri==3?.08:0)+(o.pri==1?.04:0);
+  const weak=gs<=0;if(sc<(weak?AD_TXG.weak:AD_TXG.min))return;
+  if(exclude&&exclude.some(e=>e.id==c.id))return;
+  out.push({c,sc,weak,note:r&&r.ty=='confusable'?String(r.note||'').slice(0,80):''})});
+ out.sort((x,y)=>y.sc-x.sc||(hiFirst?y.c.li-x.c.li:x.c.li-y.c.li));
+ return out.slice(0,max||2).map(x=>Object.assign({},x.c,{via:'fn',weak:x.weak,note:x.note,fnSc:x.sc}))}
+/* pola anjuran pita dari taksonomi: kartu pri.core di pita [adBandLo..ti] dengan fungsi berbeda (satu per fungsi utama), melengkapi AD_GP */
+function adBandCore(L,ti,max,skip){const T=adTx(L);if(!T)return[];const a=adBandLo(ti),have=new Set((skip||[]).map(x=>adGCore(x.name))),fnSeen=new Set(),out=[];
+ adGMap(L).a.filter(c=>c.li>=a&&c.li<=ti&&c.exs.length&&T.info[c.id]&&T.info[c.id].pri==1&&String(c.mean||'').length>2&&!((L=='en'||L=='nl')&&/^[a-zëé']+(?: \([^)]*\))?$/i.test(c.name))).sort((x,y)=>y.li-x.li||x.name.length-y.name.length).forEach(c=>{if(out.length>=(max||6))return;const f=[...T.info[c.id].fn].sort((p,q)=>q.length-p.length)[0];if(!f||fnSeen.has(f)||have.has(adGCore(c.name)))return;fnSeen.add(f);out.push({name:c.name,lv:c.lv,mean:c.mean,fn:f,tx:1})});return out}
+const adGClip=(t,n)=>{t=String(t||'').replace(/\s+/g,' ').trim();return t.length>n?t.slice(0,n-1)+'…':t};
+const adGShow=c=>c.name+' ['+c.lv+'] «'+adGClip(c.mean,48)+'»'+(c.ex?' mis. '+adGClip(c.ex,40):'')+(c.via=='fn'?' ('+(c.weak?'fungsi sama, arti bisa beda':'fungsi dan arti mirip')+(c.note?'; beda: '+adGClip(c.note,60):'')+')':'');
+const AD_GEQC={};
+/* padanan pola AD_GP bernama name: dir 'turun' → level ≤ ti; 'naik' → pita [adBandLo(ti)..ti] */
+function adGEq(L,name,ti,dir){const k=[L,name,ti,dir].join('|');if(k in AD_GEQC)return AD_GEQC[k];let r=[];try{const cd=adGLink(L,name),gp=adGpAll(L).find(x=>x[0]==name);
+  const okc=c=>{try{return!(gp&&gp[2].test(String(c.name).replace(/[〜～~]/g,'')))}catch(e){return true}},lo=dir=='naik'?adBandLo(ti):0;
+  if(cd){r=adGEqCards(L,cd,lo,ti,2,dir=='naik',dir=='naik'?.67:.5).filter(okc);
+   if(r.length<2)r=r.concat(adGEqFn(L,cd,lo,ti,2-r.length,dir=='naik',r).filter(okc))}}catch(e){r=[]}
+ return AD_GEQC[k]=r}
+/* teks padanan untuk daftar pola [{name,lv,...}]; mean = arti Indonesia pola sumber */
+function adGEqTxt(L,list,ti,dir,max){const o=[];(list||[]).forEach(g=>{if(o.length>=(max||5))return;const cd=adGLink(L,g.name),q=adGEq(L,g.name,ti,dir);if(!q.length)return;
+  o.push(g.name+' ['+g.lv+']'+(cd&&cd.mean?' «'+adGClip(cd.mean,48)+'»':'')+' → '+q.map(adGShow).join(' / '))});return o}
+/* mode naik: pola AD_GP yang muncul di teks tetapi levelnya DI BAWAH pita */
+function adGramLow(L,sents,ti){const a=adBandLo(ti),out=[];adGpAll(L).forEach(([name,lv,re])=>{const i=adLvIdx(L,lv);if(i<0||i>=a)return;let n=0;sents.forEach(f=>{if(re.test(f))n++});if(n)out.push({name,lv,n})});return out.sort((x,y)=>y.n-x.n)}
+/* tangga padanan: pasangan «dasar → naik» dengan arti Indonesia sama (kartu pita dengan kartu di bawah pita) */
+const AD_GLD={};
+function adGLadder(L,ti,n,seed){const k=L+'|'+ti;let all=AD_GLD[k];const M=adGMap(L);if(!all||all.n!=M.n){const a=adBandLo(ti),res=[];
+  M.a.forEach(c=>{if(c.li<a||c.li>ti||!c.exs.length||c.toks.size<1)return;const lo=adGEqCards(L,c,0,a-1,1,true,.67)[0]||adGEqFn(L,c,0,a-1,1,true)[0];if(lo)res.push({lo,hi:c})});all=AD_GLD[k]={n:M.n,res}}
+ const u=all.res.slice(),rnd=adRng(L+'|gl|'+ti+'|'+(seed||1));for(let i=u.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[u[i],u[j]]=[u[j],u[i]]}
+ return u.slice(0,n||4).map(x=>x.lo.name+' ['+x.lo.lv+'] «'+adGClip(x.lo.mean,36)+'» → '+adGShow(x.hi))}
+/* langkah «arti Indonesia dulu» untuk prompt (dir 'turun' | 'naik') */
+function adGmEqLine(L,gm,ti,max){try{const q=adGEqTxt(L,gm,ti,'turun',max||5);return q.length?'Padanan pola (arti Indonesia sama, level ≤ target; perkiraan, pakai hanya bila konteks kalimat cocok): '+q.join('; ')+'\n'+adGPivot('turun')+'\n':''}catch(e){return''}}
+const adGPivot=dir=>dir=='naik'?'Untuk kalimat yang tata bahasanya masih dasar: (1) baca baris «Arti» kalimat itu (arti Indonesia), (2) tulis ulang dari ARTI itu memakai pola padanan setingkat pita (daftar di atas), jangan hanya menambah kata pada struktur lama.':'Untuk kalimat dengan pola di atas level: (1) pahami ARTI Indonesia kalimat itu dulu, (2) tulis ulang dari arti itu memakai pola padanan yang dianjurkan (setelah tanda →), jangan menerjemahkan struktur sumber kata demi kata.';
 function adUpEqList(c,L,ti,max){const eq=[];(c.lowL||[]).forEach(x=>{if(eq.length>=max)return;const q=adUpEquiv(L,x.w,x.k,ti,2);if(q.length)eq.push(x.w+' ['+x.lv+'] → '+q.join(' / '))});return eq}
 /* bagian pindai untuk prompt lengkap (mode naik) */
-function adUpScan(c,L,ti){const lvs=xcLevels(L),lv=AD.lv,bl=adBandLbl(L,ti),eq=adUpEqList(c,L,ti,20),bw=adBandWords(L,ti,25,adCur()),bg=adBandGram(L,ti),still=c.eff>=0&&c.eff<ti;
+function adUpScan(c,L,ti){const lvs=xcLevels(L),lv=AD.lv,bl=adBandLbl(L,ti),eq=adUpEqList(c,L,ti,20),bw=adBandWords(L,ti,25,adCur()),bg=(()=>{const b=adBandGram(L,ti);try{return b.concat(adBandCore(L,ti,Math.max(0,8-b.length),b))}catch(e){return b}})(),still=c.eff>=0&&c.eff<ti;
  const head=still?`HASIL PINDAI APLIKASI (teks sumber${AD.round>1?' = hasil adaptasi putaran sebelumnya':''}): teks ini LEBIH MUDAH daripada level ${lv}. Kosakata berlevelnya kebanyakan setara ${lvs[c.eff]||lvs[0]}; kata setingkat ${bl} hanya ${c.bandPct}% (${c.band} kata). Tugasmu: NAIKKAN teks ke level ${lv}.\n`
   :`HASIL PINDAI APLIKASI (teks sumber${AD.round>1?' = hasil adaptasi putaran sebelumnya':''}): ${c.pct}% kata setara ${lv} atau lebih rendah; kata setingkat ${bl} ${c.bandPct}%. Tujuan tetap MENAIKKAN teks ke level ${lv}: kalimat yang masih hanya berisi kata dan pola dasar harus dinaikkan.\n`;
  return head+(eq.length?`Kata sumber yang bisa DINAIKKAN (ganti dengan padanan setingkat ${bl} bila maknanya tetap pas; padanan di kanan →): ${eq.join(', ')}\n`:'')
   +(bw.length?`Contoh kata level ${bl} yang dianjurkan dipakai (belum ada di teks sumber; pilih yang cocok dengan isi, jangan dipaksakan): ${bw.join(', ')}\n`:'')
-  +(bg.length?`Pola TATA BAHASA level ${bl} yang dianjurkan (variasikan di banyak kalimat): ${bg.map(g=>g.name+' ['+g.lv+']').join(', ')}\n`:'')}
+  +(bg.length?`Pola TATA BAHASA level ${bl} yang dianjurkan (variasikan di banyak kalimat): ${bg.map(g=>g.name+' ['+g.lv+']').join(', ')}\n`:'')
+  +adUpGram(L,ti,8)}
+/* v8.10.0: tata bahasa mode naik: pola dasar yang terdeteksi + tangga padanan «dasar → pita» menurut arti Indonesia */
+function adUpGram(L,ti,max){let o='';try{const lw=adGramLow(L,adSplit(adCur()),ti),eq=adGEqTxt(L,lw,ti,'naik',Math.min(max,4)),ld=adGLadder(L,ti,Math.min(max,4),AD.round||1);
+ if(eq.length)o+='Pola tata bahasa DASAR di teks sumber, padanan setingkat pita (arti sama; perkiraan, pakai hanya bila konteks kalimat cocok): '+eq.join('; ')+'\n';
+ if(ld.length)o+='Contoh tangga tata bahasa «dasar → pita» menurut arti Indonesia (perkiraan): '+ld.join('; ')+'\n';
+ if(o)o+=adGPivot('naik')+'\n'}catch(e){}return o}
 function adUpGoal(L,ti){const lv=AD.lv,lvs=xcLevels(L),bl=adBandLbl(L,ti);
  return 'teks sumber terlalu mudah; tulis ulang agar kosakata dan tata bahasanya terasa level '+lv+': di setiap kalimat pakai kata dan/atau pola level '+bl+' (bukan hanya kata dasar), gabungkan kalimat pendek menjadi kalimat majemuk atau pakai anak kalimat/penghubung yang sesuai level, dan variasikan struktur kalimat. JANGAN melewati level '+lv+': kata/pola di atas '+lv+' hanya bila mutlak perlu (nama, istilah kunci). Isi dan fakta tetap sama. Level yang tersedia: '+lvs.join(', ')+'.'
   +(AD.round>1?' Ini putaran '+AD.round+': teks sumber adalah hasil putaran sebelumnya; NAIKKAN LAGI kalimat yang masih hanya berisi kata dan pola dasar, dan sederhanakan kata/pola yang melewati level '+lv+' (daftar di atas); jangan mengubah hal lain.':'')}
@@ -159,7 +319,7 @@ function adUpGoalC(L,ti){const lv=AD.lv,lvs=xcLevels(L),bl=adBandLbl(L,ti);
  return 'teks sumber terlalu mudah; tulis ulang agar kosakata dan tata bahasanya setara '+lv+' (tiap kalimat memuat kata/pola level '+bl+'; gabung kalimat pendek jadi majemuk), TANPA melewati level '+lv+' (level: '+lvs.join(', ')+'); isi, nama, angka, istilah kunci tetap.'
   +(AD.round>1?' Putaran '+AD.round+': naikkan lagi yang masih dasar, sederhanakan yang melewati level, jangan ubah hal lain.':'')}
 function adUpCompact(c,L,ti){const bl=adBandLbl(L,ti),eq=adUpEqList(c,L,ti,8),bw=adBandWords(L,ti,12,adCur()),bg=adBandGram(L,ti).slice(0,4);
- return(eq.length?'Kata sumber yang bisa dinaikkan: '+eq.join(', ')+'.\n':'')+(bw.length?'Kata level '+bl+' dianjurkan (belum ada di teks): '+bw.join(', ')+'.\n':'')+(bg.length?'Pola level '+bl+': '+bg.map(g=>g.name).join(', ')+'.\n':'')}
+ return(eq.length?'Kata sumber yang bisa dinaikkan: '+eq.join(', ')+'.\n':'')+(bw.length?'Kata level '+bl+' dianjurkan (belum ada di teks): '+bw.join(', ')+'.\n':'')+(bg.length?'Pola level '+bl+': '+bg.map(g=>g.name).join(', ')+'.\n':'')+adUpGram(L,ti,3)}
 function adUp0(){try{const L=AD.L,ti=adLvIdx(L,AD.lv),a=adSplit(AD.orig||AD.src);if(!a.length)return null;const c=adCover(L,a,ti);return{eff:c.eff,bandPct:c.bandPct}}catch(e){return null}}
 const AD_REG=[['','Sama dengan sumber'],['formal','Formal / sopan'],['santai','Santai / sehari-hari']];
 const AD_GEN=[['','Sama dengan sumber'],['berita','Artikel berita'],['cerita','Cerita pendek'],['dialog','Percakapan (dialog)'],['email','Surat / email'],['penjelasan','Penjelasan / deskripsi']];
@@ -172,7 +332,7 @@ function adPromptCompact(){const L=AD.L,nm=xcLn(L),rom=(L=='ja'||L=='zh'),lvs=xc
  const nS=Math.max(6,Math.min(60,c?c.nS:18)),ti=adLvIdx(L,lv),mx=adMaxLen(L,ti,adUpMode()),unit=(L=='zh'||L=='ja')?'karakter':'kata',nv=adNvOf();
  const nk=adUpMode()&&!!c&&!!src,nkl=nk?adUpCompact(c,L,ti):'';
  const up=c&&c.up.length?'Ganti kata di atas level: '+c.up.slice(0,12).map(x=>{const q=adEquiv(L,x,ti);return x.w+(q.length?'→'+q.slice(0,2).join('/'):'')}).join(', ')+'.\n':'';
- const gm=c&&c.gm&&c.gm.length?'Pola tata bahasa di atas level (sederhanakan): '+c.gm.slice(0,4).map(g=>g.name).join(', ')+'.\n':'';
+ const gm=c&&c.gm&&c.gm.length?'Pola tata bahasa di atas level (sederhanakan): '+c.gm.slice(0,4).map(g=>g.name).join(', ')+'.\n'+adGmEqLine(L,c.gm,ti,3):'';
  const un=c&&c.un.length?'Kata belum di database (bila dipakai, masukkan ke KOSAKATA BARU): '+c.un.slice(0,12).map(x=>x.w).join(', ')+'.\n':'';
  const acc=AD.acc&&AD.acc.length?' Jangan ulangi: '+AD.acc.slice(0,25).map(x=>x.w).join(', ')+'.':'';
  return`${nk?'Naikkan level':'Adaptasi'} ${src?'teks':'topik'} ${nm} ke level ${lv} untuk penutur Indonesia, plus daftar kosakata baru untuk flashcard.
@@ -222,10 +382,10 @@ function adExamples(L,ti,n){const cjk=L=='zh'||L=='ja',pools=[];for(let i=0;i<=t
  const nT=ti?Math.ceil(n*.45):n,rest=ti?Math.ceil((n-nT)/ti):0,out=[];
  pools.forEach((a,i)=>{const k=i==ti?nT:rest,pick=a.slice(0,k);if(pick.length)out.push({lv:xcLevels(L)[i],ws:pick})});return out}
 /* padanan level ≤ ti untuk kata di atas level: dari kartu yang sama, lalu kartu lain dengan judul arti sama */
-function adEquiv(L,up,ti){const byK=new Map(),byT=new Map();
+function adEquiv(L,up,ti,cl){const byK=new Map(),byT=new Map();
  for(const c of D.C){if(!c[3][L])continue;byK.set(c[0],c);const a=byT.get(c[2]);if(a)a.push(c);else byT.set(c[2],[c])}
  const out=[],seen=new Set();
- const take=c=>{(c[3][L]||[]).forEach(e=>{const li=adLvIdx(L,e[3]),h=adHw(e[0]);if(li>=0&&li<=ti&&h&&h!=adHw(up.w)&&!seen.has(h)&&out.length<2){seen.add(h);out.push(String(e[0]).trim()+' ['+e[3]+']')}})};
+ const take=c=>{(c[3][L]||[]).forEach(e=>{const li=adLvIdx(L,e[3]),h=adHw(e[0]);if(li>=0&&li<=ti&&h&&h!=adHw(up.w)&&!seen.has(h)&&out.length<2){seen.add(h);out.push(String(e[0]).trim()+' ['+e[3]+']'+(cl&&e[4]&&typeof adGClip=='function'?' «'+adGClip(e[4],38)+'»':''))}})};
  const c0=byK.get(up.k);if(c0){take(c0);if(out.length<2)(byT.get(c0[2])||[]).forEach(c=>{if(c!==c0)take(c)})}
  return out}
 /* verba terpisah (de trennbar / nl scheidbaar / en phrasal): aturan khusus di prompt */
@@ -245,8 +405,8 @@ function adPrompt(){
  const lst=(a,f)=>a.slice(0,40).map(f).join(', ');
  const up=adUpMode()&&!!c&&!!src,bl=ti>=0?adBandLbl(L,ti):lv;
  const scan=c?(up?adUpScan(c,L,ti):`HASIL PINDAI APLIKASI (teks sumber${AD.round>1?' = hasil adaptasi putaran sebelumnya':''}): hanya ${c.pct}% kata yang dikenali berada di level ${lv} atau lebih rendah; ${c.pUp}% di atas level ${lv}; ${c.pUn}% belum ada di database aplikasi.\n`)+
-  (c.up.length?`Kata di ATAS level ${lv} (ganti dengan padanan yang dianjurkan bila ada → di kanan; bila tidak ada, pakai kata level ${lv} atau lebih rendah, atau sederhanakan kalimatnya): ${c.up.slice(0,30).map(x=>{const q=adEquiv(L,x,ti);return x.w+' ['+x.lv+']'+(q.length?' → '+q.join(' / '):'')}).join(', ')}\n`:'')+
-  (c.gm&&c.gm.length?`Pola TATA BAHASA di atas level ${lv} yang terdeteksi (perkiraan; ganti dengan struktur yang lebih sederhana): ${c.gm.slice(0,8).map(g=>g.name+' ['+g.lv+'] ×'+g.n).join(', ')}\n`:'')+
+  (c.up.length?`Kata di ATAS level ${lv} (ganti dengan padanan yang dianjurkan bila ada → di kanan; bila tidak ada, pakai kata level ${lv} atau lebih rendah, atau sederhanakan kalimatnya): ${c.up.slice(0,30).map(x=>{const q=adEquiv(L,x,ti,1);return x.w+' ['+x.lv+']'+(q.length?' → '+q.join(' / '):'')}).join(', ')}\n`:'')+
+  (c.gm&&c.gm.length?`Pola TATA BAHASA di atas level ${lv} yang terdeteksi (perkiraan; ganti dengan struktur yang lebih sederhana): ${c.gm.slice(0,8).map(g=>g.name+' ['+g.lv+'] ×'+g.n).join(', ')}\n`+adGmEqLine(L,c.gm,ti):'')+
   (c.un.length?`Kata yang BELUM ada di database aplikasi (hindari bila ada padanan yang lebih umum; jika tetap dipakai, WAJIB masuk daftar KOSAKATA BARU): ${lst(c.un,x=>x.w+(x.maybe?' (mungkin bentuk dari '+x.maybe+')':''))}\n`:''):'';
  return `Kamu adalah penulis materi belajar ${nm} untuk penutur Indonesia. Tugasmu: ${up?'NAIKKAN LEVEL':'ADAPTASI'} ${src?'teks sumber di bawah':'topik di bawah'} ke level ${lv} (${nm}) dan sekaligus menyiapkan daftar kosakata baru untuk aplikasi flashcard.
 
@@ -388,11 +548,11 @@ function adLab(r){const a=[];(r.ps||[]).forEach((q,p)=>(q.f||[]).forEach((f,j)=>
 /* v8.8.5: kalimat bermasalah = memuat kata di atas level ATAU pola tata bahasa di atas level (perkiraan); gm = daftar pola */
 function adBad(L,r,ti){const o=[],um=adUpMode();adLab(r).forEach(x=>{const c=adCover(L,[x.f],ti),g=adGram(L,[x.f],ti);
   /* v8.9.3 mode naik: SATU kata tepat 1 level di atas target dalam kalimat panjang (>=8 kata) tidak dianggap bermasalah (kalimat B2 baik sering memuat 1 kata C1); >=2 kata, selisih >=2 level, atau pola tata bahasa tetap ditandai */
-  const tol=um&&c.upN==1&&c.T>=8&&c.up[0]&&adLvIdx(L,c.up[0].lv)==ti+1;if((c.upN&&!tol)||g.length)o.push(Object.assign({},x,{n:c.upN,up:c.up||[],gm:g}));
+  const tol=um&&c.upN==1&&c.T>=8&&c.up[0]&&adLvIdx(L,c.up[0].lv)==ti+1;/* v8.10.3: mode naik: SATU pola tata bahasa tepat 1 level di atas target (1 kalimat >=8 kata, tanpa kata di atas level) juga ditoleransi */const gtol=um&&!c.upN&&c.T>=8&&g.length==1&&g[0].n==1&&adLvIdx(L,g[0].lv)==ti+1;if((c.upN&&!tol)||(g.length&&!gtol))o.push(Object.assign({},x,{n:c.upN,up:c.up||[],gm:g}));
   /* v8.9.0 mode naik: kalimat TERLALU MUDAH = tak ada kata maupun pola setingkat level target (pita ti-1..ti) */
   else if(um&&!c.upN&&(c.nK>=3||(c.nK>=2&&!c.unN)||(L=='ja'&&c.nK>=1&&!c.unN))&&!c.band&&!adGramHit(L,[x.f],ti)){/* v8.9.1: kalimat pendek (nK=2) dan ja berkana (nK>=1) juga bisa «terlalu mudah» bila semua katanya dikenal */const h=[];(c.lowL||[]).forEach(w=>{if(h.length>=3)return;const q=adUpEquiv(L,w.w,w.k,ti,1);if(q.length)h.push(w.w+' → '+q[0])});o.push(Object.assign({},x,{n:0,up:[],gm:[],lo:true,hint:h}))}});return o.sort((a,b)=>(b.n+b.gm.length)-(a.n+a.gm.length)||a.p-b.p||a.j-b.j)}
 function adFixPrompt(){const R=AD.res;if(!R||R.err||!R.bad||!R.bad.length)return'';const L=AD.L,nm=xcLn(L),lv=AD.lv,ti=adLvIdx(L,lv),rom=L=='ja'||L=='zh',mx=adMaxLen(L,ti,adUpMode()),unit=rom?'karakter':'kata',bad=R.bad.slice(0,15),bl=adBandLbl(L,ti),bg=adBandGram(L,ti),hasU=bad.some(x=>!x.lo),hasL=bad.some(x=>x.lo);let bwL=[];try{bwL=hasL?adBandWords(L,ti,12,bad.map(x=>x.f).join(' ')):[]}catch(e){}
- const it=bad.map(x=>{const q=R.r.ps[x.p],ar=(q.i&&q.i[x.j])||'';return`[${x.lab}] ${x.f}\n   Arti saat ini: ${ar||'-'}\n   ${x.up.length?'Kata terlarang: '+x.up.map(u=>{const e=adEquiv(L,u,ti);return u.w+' ['+u.lv+']'+(e.length?' → '+e.join(' / '):'')}).join(', '):''}${x.gm&&x.gm.length?(x.up.length?'\n   ':'')+'Pola tata bahasa di atas level (ganti dengan struktur lebih sederhana): '+x.gm.map(g=>g.name+' ['+g.lv+']').join(', '):''}${x.lo?'Terlalu mudah untuk level '+lv+' (hanya kata/pola dasar): naikkan ke level '+bl+(x.hint&&x.hint.length?'; saran kata: '+x.hint.join(', '):'')+(bg.length?'; pola yang bisa dipakai: '+bg.slice(0,2).map(g=>g.name).join(' / '):''):''}`}).join('\n');
+ const it=bad.map(x=>{const q=R.r.ps[x.p],ar=(q.i&&q.i[x.j])||'';return`[${x.lab}] ${x.f}\n   Arti saat ini: ${ar||'-'}\n   ${x.up.length?'Kata terlarang: '+x.up.map(u=>{const e=adEquiv(L,u,ti,1);return u.w+' ['+u.lv+']'+(e.length?' → '+e.join(' / '):'')}).join(', '):''}${x.gm&&x.gm.length?(x.up.length?'\n   ':'')+'Pola tata bahasa di atas level (ganti dengan struktur lebih sederhana): '+x.gm.map(g=>g.name+' ['+g.lv+']').join(', ')+(adGEqTxt(L,x.gm,ti,'turun',2).length?' → padanan: '+adGEqTxt(L,x.gm,ti,'turun',2).map(t=>t.replace(/^.*? → /,'')).join(' | '):''):''}${x.lo?'Terlalu mudah untuk level '+lv+' (hanya kata/pola dasar): naikkan ke level '+bl+(x.hint&&x.hint.length?'; saran kata: '+x.hint.join(', '):'')+(bg.length?'; pola yang bisa dipakai: '+bg.slice(0,2).map(g=>g.name).join(' / '):''):''}`}).join('\n');
  return`Perbaiki HANYA kalimat ${nm} di bawah ini. ${!hasL?`Tiap kalimat masih memuat kata atau pola tata bahasa di atas level ${lv}. Tulis ulang kalimat itu memakai kata dan struktur level ${lv} atau lebih rendah (padanan yang dianjurkan ada setelah tanda →), dengan makna yang sama.`:hasU?`Kalimat bermasalah dua jenis (tertera di bawah tiap kalimat): (a) memuat kata atau pola di atas level ${lv} → sederhanakan ke level ${lv} atau lebih rendah (padanan setelah tanda →); (b) terlalu mudah → naikkan ke level ${bl}. Jangan melewati level ${lv}. Makna tetap sama.`:`Tiap kalimat masih TERLALU MUDAH untuk level ${lv}. Tulis ulang memakai kosakata dan struktur setingkat ${bl} (saran di bawah tiap kalimat), JANGAN melewati level ${lv}, dengan makna yang sama.`} Nama diri, angka, dan istilah kunci tetap.
 
 KALIMAT:
@@ -431,7 +591,8 @@ function adApplyFix(raw){const R=AD.res,want=AD.fixP||[],p=adParseFix(raw,want);
  AD.undo={ps:snap,h:AD.hist.length,cek:R.cek,vs:R.vs};
  AD.res=adBuild(R.r,R.rows,{cek:null,hasV:R.hasV});AD.hist.push({r:AD.round,t:'fix',from:before,to:AD.res.now.pct});
  AD.fixP=null;AD.out='';AD.fixMsg='✓ '+n+' kalimat diganti ('+before+'% → '+AD.res.now.pct+'%). Kalimat lain tidak diubah.'+(n<want.length?' '+(want.length-n)+' kalimat yang diminta belum dijawab.':'');adRender()}
-const adGmHtml=g=>g&&g.length?`<small class=gsub style="display:block;margin-top:4px"><b>Pola tata bahasa di atas level (perkiraan):</b> ${g.slice(0,6).map(x=>esc(x.name)+' ('+esc(x.lv)+') ×'+x.n).join(', ')}</small>`:'';
+const adGmHtml=g=>g&&g.length?`<small class=gsub style="display:block;margin-top:4px"><b>Pola tata bahasa di atas level (perkiraan):</b> ${g.slice(0,6).map(x=>esc(x.name)+' ('+esc(x.lv)+') ×'+x.n).join(', ')}</small>${adGmEqHtml(g)}`:'';
+function adGmEqHtml(g){try{const L=AD.L,ti=adLvIdx(L,AD.lv),q=adGEqTxt(L,g,ti,'turun',3);return q.length?`<small class=gsub style="display:block;margin-top:2px"><b>Padanan menurut arti Indonesia:</b> ${q.map(esc).join('; ')}</small>`:''}catch(e){return''}}
 const adHist=()=>AD.hist.length?`<small class=gsub style="display:block;margin-top:4px">Riwayat: ${AD.hist.map(h=>h.t=='fix'?'🛠 '+h.from+'% → '+h.to+'%':'Putaran '+h.r+': '+(h.from==null?'?':h.from+'%')+' → '+h.to+'%'+(h.d!=null&&Math.abs(h.d)>15?' (AI '+(h.d>0?'+':'')+h.d+')':'')).join(' · ')}</small>`:'';
 const adBadHtml=R=>{if(!R.bad||!R.bad.length)return'';const nu=R.bad.filter(x=>!x.lo),nl=R.bad.filter(x=>x.lo),bl=adBandLbl(AD.L,adLvIdx(AD.L,AD.lv)),hd=[];
  if(nu.length)hd.push(nu.length+' kalimat masih berisi kata'+(nu.some(x=>x.gm&&x.gm.length)?' atau pola tata bahasa':'')+' di atas level '+esc(AD.lv));
@@ -468,7 +629,8 @@ ${AD.parts.length>1?`<div class="card adcv"><b>Teks panjang: ${adSplit(AD.src).l
  adHist()+`<div class=edf style="padding:8px 0"><button data-ad=step data-v=out>Tempel hasil AI →</button></div>`}
 /* ringkasan netral (tanpa target): jumlah kalimat yang masih memuat kata di atas level */
 function adNBad(L,lv,sents){const ti=adLvIdx(L,lv);let n=0;try{(sents||[]).forEach(f=>{if(adCover(L,[f],ti).upN)n++})}catch(e){}return n}
-function adUpHtml(c){if(!c||c.dir!='naik')return'';const L=AD.L,ti=adLvIdx(L,AD.lv),eq=adUpEqList(c,L,ti,5);return eq.length?`<small class=gsub style="display:block;margin-top:6px"><b>Bisa dinaikkan:</b> ${eq.map(esc).join(', ')}</small>`:''}
+function adUpHtml(c){if(!c||c.dir!='naik')return'';const L=AD.L,ti=adLvIdx(L,AD.lv),eq=adUpEqList(c,L,ti,5);let gq=[];try{gq=adGEqTxt(L,adGramLow(L,adSplit(adCur()),ti),ti,'naik',3)}catch(e){}
+ return(eq.length?`<small class=gsub style="display:block;margin-top:6px"><b>Bisa dinaikkan:</b> ${eq.map(esc).join(', ')}</small>`:'')+(gq.length?`<small class=gsub style=\"display:block;margin-top:4px\"><b>Tata bahasa dasar → padanan pita (arti Indonesia sama):</b> ${gq.map(esc).join('; ')}</small>`:'')}
 function adSumm(c,lv,k){if(c.dir=='naik'){const lvs=xcLevels(AD.L),ti=adLvIdx(AD.L,lv);return`⬆ Teks ini <b>lebih mudah</b> daripada ${esc(lv)}: kosakata ±${esc(lvs[c.eff]||'')} · kata setingkat ${esc(adBandLbl(AD.L,ti))}: <b>${c.bandPct}%</b>. Prompt akan meminta AI <b>menaikkan</b> teks ke ${esc(lv)} (tanpa melewati ${esc(lv)})${c.upN?' · '+c.upN+' kata di atas level akan diganti':''}`}
  return c.upN?`Setara ${esc(lv)}: <b>${c.pct}%</b> · di atas level: <b>${c.upN}</b> kata · <b>${k}</b> kalimat masih berisi kata di atas level`:`✓ Tidak ada kata di atas level yang terdeteksi <small>(setara ${esc(lv)}: ${c.pct}%)</small>`}
 const adSugHtml=c=>!c||!c.sg?'':`<div class=gsub style="margin-top:6px"><b>💡 Saran level:</b> hanya ${c.sg.pct}% kata teks ini setara ${esc(AD.lv)} (di bawah ${AD_SUG_MIN}%). ${c.sg.to?`Teks ini lebih cocok untuk <b>${esc(c.sg.to)}</b> (${c.sg.pctTo}%). Tetap di ${esc(AD.lv)} berarti penulisan ulang besar-besaran. <button class=mini data-ad=sugLv data-v="${esc(c.sg.to)}">Pakai level ${esc(c.sg.to)}</button>`:'Teks jauh di atas semua level yang tersedia; hasilnya akan berupa penulisan ulang bebas.'}</div>`;
@@ -502,9 +664,12 @@ ${adUpMode()?adMeter(R.now.bandPct,R.now.bandPct,'Kata setingkat '+adBandLbl(AD.
 /* ---------- v8.8.6 Tahap E: pratinjau sebelum→sesudah + Kembalikan ---------- */
 function adPairs(a,b){const n=Math.max(a.length,b.length),o=[];for(let i=0;i<n;i++)o.push({a:a[i]||'',b:b[i]||'',same:!!a[i]&&a[i]==b[i]});return o}
 const adCut=(t,n)=>t.length>n?t.slice(0,n)+'…':t;
+/* v8.11.0: pola tata bahasa di atas level, sebelum → sesudah adaptasi */
+function adGDelta(L,before,after,ti){try{const b=adGram(L,before,ti),a=adGram(L,after,ti);if(!b.length&&!a.length)return'';const an=new Set(a.map(x=>x.name)),gone=b.filter(x=>!an.has(x.name));
+ return' · pola tata bahasa di atas level '+b.length+' → '+a.length+(gone.length?' (hilang: '+esc(gone.slice(0,3).map(x=>String(x.name).replace(/\s*\(.*$/,'')).join(', '))+')':'')}catch(e){return''}}
 function adPreviewHtml(R){if(!R||R.err||!AD.orig||!AD.orig.trim())return'';const L=AD.L,ti=adLvIdx(L,AD.lv),a=adSplit(AD.orig);if(!a.length)return'';
  let A=null;try{A=adCover(L,a,ti)}catch(e){}if(!A)return'';const pr=adPairs(a,R.sents),ch=pr.filter(x=>!x.same).length;
- return`<details class="card adcv"><summary><span><b>Pratinjau sebelum → sesudah</b> · ${a.length} → ${R.sents.length} kalimat · ${ch} berubah · kata di atas level ${A.upN} → ${R.now.upN}</span></summary>`+
+ return`<details class="card adcv"><summary><span><b>Pratinjau sebelum → sesudah</b> · ${a.length} → ${R.sents.length} kalimat · ${ch} berubah · kata di atas level ${A.upN} → ${R.now.upN}${adGDelta(L,a,R.sents,ti)}</span></summary>`+
   (a.length!=R.sents.length?'<small class=gsub style="display:block">Jumlah kalimat berbeda; pasangan di bawah hanya berdasarkan urutan (perkiraan).</small>':'')+
   pr.slice(0,6).map((x,i)=>`<div class=gsub style="margin-top:6px"><b>${i+1}.</b> ${x.same?'<i>tidak berubah:</i> '+esc(adCut(x.a,120)):'<s>'+esc(adCut(x.a,120))+'</s><br>→ '+esc(adCut(x.b,120))}</div>`).join('')+(pr.length>6?`<small class=gsub style="display:block;margin-top:4px">… +${pr.length-6} pasangan lagi</small>`:'')+`</details>`}
 /* Kembalikan perbaikan 🛠 terakhir (snapshot kalimat sebelum diganti) */
