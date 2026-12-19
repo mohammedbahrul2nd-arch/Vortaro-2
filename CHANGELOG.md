@@ -1,3 +1,208 @@
+## 8.9.4
+- **Adaptasi Level: prompt 🛠 untuk kalimat «terlalu mudah» (adapt.js saja).** Uji ujung-ke-ujung putaran 1 → 🛠 → putaran 2 mode naik: alur benar (kalimat ditandai, prompt perbaikan memuat pola pita, putaran 2 tetap naik), tetapi bila `hint` kosong AI tidak diberi bahan kata. `adFixPrompt` kini menambah «Contoh kata level B1–B2 yang boleh dipakai» (12 kata dari `adBandWords`, tidak memuat kata kalimat itu). Prompt perbaikan mode turun murni tidak berubah.
+- Tes: test_adapt_naik.js 91 asersi; 73 berkas; browser_adapt lulus.
+- **Tidak dikerjakan (data):** menambah kata hilang di database (en quick, de entscheiden/wegziehen, eo reformo) dan merapikan level janggal; jawaban AI sungguhan belum diuji.
+
+## 8.9.3
+- **Adaptasi Level, mode NAIK: toleransi kata +1 level (adapt.js saja; temuan 1 dari PROMPT_LANJUTAN_8.9.2).** `adBad`: pada mode naik, kalimat dengan tepat SATU kata di atas level yang hanya satu tingkat di atas target (mis. postpone [C1] di B2) dan ≥ 8 kata tidak lagi masuk «kalimat bermasalah». Dua kata atau lebih, selisih ≥ 2 level, kalimat pendek, dan pola tata bahasa di atas level tetap ditandai. Mode turun tidak berubah. Kalimat yang memuat kata di atas level juga tidak lagi bisa ditandai «terlalu mudah». Tanpa target persen.
+- **Diperiksa, tidak perlu diubah:** ja kana-berat (きのうはあめでした。) — semua kata sudah ada di database (unN=0) sehingga ditandai «terlalu mudah» dengan benar; `adVet` sudah memperingatkan level kata baru yang jauh dari bentuk dasarnya di database.
+- Tes: test_adapt_naik.js 89 asersi; 73 berkas; browser_adapt lulus.
+- **Batas jujur:** kata dengan level janggal di database (en reconsider = C2) tetap ikut ditandai; jawaban AI sungguhan belum diuji.
+
+## 8.9.2
+- **Uji ujung-ke-ujung naik/turun (adapt.js saja).** Jawaban AI disimulasikan untuk 8 skenario (en/de/ja/nl naik; en/de/zh/eo turun) dan dibaca lewat `adCheck`. Deteksi kata di atas level, kalimat «terlalu mudah», kosakata baru, dan peringatan «kata belum ada di database» bekerja pada semua skenario. Kekurangan yang ditemukan dan diperbaiki:
+- **de:** `bin/bist/seid` ditambah ke `AD_FW` (sebelumnya «bin» terhitung kata belum ada). `adStem` mengenali partisip kuat (ablaut ie↔ei, awalan ge-) dan infinitif ber-«zu» (wegzuziehen → wegziehen) bila verbanya ada di database. `adVet` tidak lagi memberi peringatan palsu «tidak terlihat di teks» untuk entscheiden ↔ entschieden.
+- **ja/zh:** nama negara/kota umum (日本, 北京, 东京 …) dikecualikan dari «belum ada» (`AD_NAMES_CJK`).
+- Tes: test_adapt_naik.js 83 asersi.
+- **Batas jujur (data, bukan kode):** database tidak memuat beberapa kata umum (en quick, de entscheiden/wegziehen, eo reformo) sehingga muncul di «belum ada»; level di database kadang tak sesuai (ja 終わる = N2). Jawaban AI sungguhan tetap belum diuji.
+
+## 8.9.1
+- **Perbaikan mode NAIK/TURUN Adaptasi Level (adapt.js saja).**
+- **Bug putaran ≥2:** `AD.upm` hanya dihitung di putaran 1, sehingga niat lama menempel bila level/bahasa diganti di putaran 2. Kini `adRun` menghitung ulang `upm` tiap putaran dari teks ASLI (`AD.orig` bila putaran ≥2, selain itu teks sekarang) pada level terpilih; handler `chgL`/`chgLv`/`sugLv` memanggil `adRun`. Repro lama (en B2 → A1 di putaran 2) kini memberi prompt mode turun.
+- **Batas panjang kalimat:** `adMaxLen(L,ti,up)`: pada mode naik batas +50% dan dicabut mulai level t≥.6 (en B2 tidak lagi «MAKSIMAL 20» padahal prompt menyuruh menggabungkan kalimat); dipakai `adPrompt`, `adPromptCompact`, `adFixPrompt`. Mode turun tidak berubah.
+- **Kalimat pendek «terlalu mudah»:** ambang turun dari nK≥3 ke nK≥2 (semua kata dikenal) dan ja berkana nK≥1; `adCover` menambah `nA` (token berrujukan). Diverifikasi: 12 kalimat B2 baik (en/de/nl/eo/zh/ja) 0 salah-tanda; «Ich heiße Anna.», わたしはたなかです。 dst. ditandai.
+- **Kata di luar database:** kartu hasil mode naik menampilkan «Kata belum ada di database (cek manual, mungkin melewati level X)» dari `now.un` (kata yang sudah dilaporkan di KOSAKATA BARU tidak diulang); `adVet` sudah memperingatkan baris berlevel > target (kini ada tesnya).
+- **Meter:** hasil naik memakai «kata setingkat pita» (`bandPct`) sebagai bar utama; «Setara B2» menjadi info kecil (juga di kartu pindai). Hanya tampilan, tanpa target.
+- Tes: test_adapt_naik.js 78 asersi; `browser_adapt.js` bagian 3 (mode naik, putaran 2, 320 px) 14 asersi; seluruh browser_adapt 81 asersi lulus di Chromium. 73 berkas pada `jalankan.js`.
+- **Batas jujur:** kalimat en/zh B2 yang memuat kata C1 di database tetap ditandai «di atas level» (bukan «terlalu mudah»); ja satu-kata-berlevel hanya ditandai bila semua katanya dikenal; jawaban AI sungguhan belum diuji.
+
+## 8.9.0
+- **Adaptasi Level: arah NAIK otomatis (adapt.js; pustaka.js hanya teks tombol).** Sebelumnya fitur hanya menyederhanakan. Kini cukup pilih level: bila teks sumber lebih mudah dari level itu (mis. perkenalan A1 → pilih B2), aplikasi memakai mode NAIK; bila lebih sulit, mode lama (turun). Tanpa pengaturan tambahan.
+- **Penentu arah** (`adDirOf`): `adCover` kini mengembalikan sebaran level (`hist`, `eff` = level terendah yang menampung ≥85% kata berlevel, `band`/`bandPct` = kata setingkat pita level target ti-1..ti, `lowL`). Arah «naik» bila `eff` < level target, kata belum-ada ≤25%, dan ≥5 kata berlevel; selain itu «turun». Teks berbagian: arah dari SELURUH sumber. Niat naik disimpan di `AD.upm` (putaran 1 dari sumber; putaran berikut tetap), ikut draf (`up`).
+- **Prompt mode naik** (lengkap & ringkas): «NAIKKAN LEVEL», pindai «lebih mudah daripada», kata sumber yang bisa dinaikkan (padanan pita level target), contoh kata pita (kata kerja/sifat/penghubung didahulukan, nomina hanya sisa), pola tata bahasa pita dari `AD_GP`, aturan «JANGAN melewati level», uji mandiri per kalimat. Format keluaran SAMA (parser tidak berubah), tanpa target persen.
+- **Hasil:** kalimat «terlalu mudah» (tanpa kata maupun pola pita level target) ditandai dan dihitung terpisah dari «di atas level»; 🛠 Perbaiki membuat prompt «naikkan» (campuran naik+turun didukung); kartu «⬆ Naik level: ±A1 → ±B2 · kata setingkat B1–B2: x% → y% (info)»; tombol «↻ Naikkan lagi».
+- Tes: `test_adapt_naik.js` 40 asersi; 73 berkas pada `jalankan.js`. **Belum teruji:** tampilan peramban (Chromium tidak tersedia saat pengerjaan; jalankan `tests/browser_adapt.js`). **Batas jujur:** deteksi pola tata bahasa pita hanya untuk bahasa dengan `AD_GP`; padanan «bisa dinaikkan» sering kosong karena database hanya punya sedikit sinonim berbeda level; daftar kata sasaran tidak tahu topik teks.
+
+## 8.8.9
+- **Perbaikan temuan uji 8.8.8 (adapt.js saja).**
+- **Label baris AI (bug nyata):** jawaban dengan «Translation:», «Meaning:», «Artinya:», «Indonesian:», «Terjemahan Indonesia:», «Arti Indonesia:» terbaca sebagai kalimat tetapi labelnya ikut TERSIMPAN dalam arti («Translation: Aku pergi.»). Kini `adLabels` menyamakan label di awal baris: arti → `Arti:`, romanisasi (Pinyin/Romanization/Transliteration/Reading/Romanisasi) → `Romaji:`, kata (Words/Vocab/Vocabulary/Kosakata/Kata kunci) → `Kata:`; dipakai `adSplitOut` (teks saja; judul «KOSAKATA BARU» tidak disentuh) dan `adParseFix`.
+- **Nama diri:** `AD_NAMES` (±150 nama orang dan tempat umum, termasuk bentuk genitif -s: Annas) dikecualikan dari «belum ada» di semua bahasa beralfabet; hitungan masuk «n nama/kata ganti dikecualikan». Hanya kata tak ambigu (tanpa Mark, Rose, Will, dst.). Nama di luar daftar tetap perlu dikenali manual / aturan huruf kapital en/nl/eo.
+- **Mandarin:** karakter tunggal tak dikenal (serpihan 依存, 日益 yang gagal dipecah) tidak lagi masuk «belum ada»; dihitung terpisah (`frN`, tidak masuk penyebut persen).
+- Tes: test_adapt.js 323 asersi; browser_adapt 67 asersi (lulus).
+- **Belum diperbaiki (data, bukan kode):** kosakata Esperanto B1+ di database sedikit (teks sulit mentok ±57%). Nama diri di luar daftar untuk Jerman tetap bisa masuk «belum ada».
+
+## 8.8.8
+- **Adaptasi Level, Tahap G: uji menyeluruh + rapikan (adapt.js saja).**
+- **Uji peramban nyata** (`tests/browser_adapt.js`, Playwright/Chromium, server statis `docs/` di :8765; tidak ikut `jalankan.js`): 67 asersi. Bagian 1: untuk de/en/ja/nl/eo/zh alur klik penuh — buka layar, pilih level, 🔍 Periksa, prompt lengkap + ringkas, tempel jawaban AI tiruan (berpagar ```, CRLF, **tebal**, «Cek: 85–90%»), Periksa hasil, Simpan ke Pustaka; putaran 2 + «Kembali ke hasil putaran 1»; prompt ringkas + register/genre; viewport 320 px tanpa gulir horizontal. Bagian 2: 🛠 Perbaiki + ↩ Kembalikan lewat klik, teks panjang 2 bagian digabung, 8 masukan aneh (kosong, angka, emoji, 400 kalimat, HTML/skrip, campur bahasa, umlaut), 5 jawaban AI rusak, HTML berbahaya di teks sumber dan jawaban AI tidak dieksekusi (di-escape), tanpa galat JS/konsol.
+- **Perbaikan:** (1) jawaban AI yang hanya berisi blok «KOSAKATA BARU» (tanpa kalimat) tadinya hanya memunculkan toast «Tempel jawaban AI dulu» yang menyesatkan; kini kartu galat «Hanya blok KOSAKATA BARU yang terbaca … kirim ulang SELURUH jawaban». (2) Judul kartu «Pratinjau sebelum → sesudah» terpecah menjadi kolom flex yang aneh di layar sempit; kini satu `<span>`.
+- **Diperiksa, tidak ada masalah:** tidak ada nama global ganda untuk `ad*`/`AD_*`; semua fungsi `ad*` dipakai; pindai 600 kalimat ≈ 0,23 dtk; `laporan_adapt.js`: teks sulit selalu jauh di bawah teks mudah di 6 bahasa.
+- Tes: test_adapt.js 308 asersi; 72 berkas pada `jalankan.js`.
+- **Batas jujur yang diketahui:** nama diri Jerman/Esperanto (Anna, Berlin) tetap masuk «belum ada»; Esperanto kosakata B1+ sedikit; zh kadang memecah kata majemuk; semua pola tata bahasa heuristik regex (perkiraan). Jawaban AI sungguhan belum diuji (hanya tiruan); label berbahasa lain («Meaning:») ditolak dengan pesan.
+
+## 8.8.x — ringkasan seri Adaptasi Level
+0 (8.8.0) tanpa target persen · 8.8.1 verba terpisah · A (8.8.2) korpus uji + perbaikan stem -n · B (8.8.3) kalibrasi klaim «Cek» · C (8.8.4) validasi kosakata baru · D (8.8.5) pindai tata bahasa · E (8.8.6) pratinjau, Kembalikan, prompt ringkas, register/genre, saran level · F (8.8.7) contoh mini + parser tahan banting · G (8.8.8) uji peramban + rapikan.
+
+## 8.8.7
+- **Adaptasi Level, Tahap F: contoh mini format + ketahanan parser (adapt.js saja).**
+- **Contoh mini** (`adMini`, `AD_MINI`): bagian «CONTOH BENTUK» di akhir prompt, 6 bahasa (ja/zh dengan baris Romaji). Prompt lengkap 2 kalimat, prompt ringkas 1 kalimat; satu baris kosakata dengan level terendah bahasa itu (de/nl memakai verba terpisah «aufstehen/opstaan» sebagai teladan). Tanpa angka persen; diberi catatan «JANGAN disalin». Prompt ringkas tetap < 3500 karakter (≈1,4–1,8 rb).
+- **Pembersih keluaran** (`adClean`, dipakai `adSplitOut`, `adParseVocab`, `adParseFix`): CRLF → LF; bila jawaban berpagar ```, hanya isi pagar yang memuat format (Arti:/[1.1]/KOSAKATA BARU) dibaca, sehingga pembuka/penutup di luar pagar tidak ikut jadi kalimat; pagar tanpa format dilepas saja.
+- **Judul blok kosakata** dikenali juga sebagai «### KOSAKATA BARU», «KOSAKATA BARU (12 kata):», «NEW VOCABULARY», berbungkus ** atau `.
+- **Baris kosakata:** pipa ｜ │ ¦ lebar penuh, pemisah tab, tanda ** / ` di sel dibuang, level «(A1)» / «[A1]», dan baris tanpa kolom bacaan («kata | arti | N | A1») digeser otomatis bila kolom ke-3 jelas berupa jenis kata.
+- **«Cek:»** terbaca dalam **Cek:** 90%, «Cek: [90]%», «~ 90 %»; rentang «85–90%» memakai nilai terendah (hanya info).
+- **Perbaikan 🛠:** `**Arti:**` bertebal tidak lagi meninggalkan «** » di awal arti; «(1.2)» diterima selain «[1.2]»; pagar kode dilepas.
+- Tes: test_adapt.js 306 asersi (mini 6 bahasa, 21 variasi keluaran AI, adParseFix, adCheck utuh berpagar + CRLF). `tests/adapt_harness.js` mengekspor `libParse`, `adSentsOf`, `adClean`, `adMini`. **Belum teruji:** tampilan peramban. **Batas jujur:** hanya format yang diuji; AI yang mengubah label («Meaning:») tetap ditolak dengan pesan spesifik.
+
+## 8.8.6
+- **Adaptasi Level, Tahap E (adapt.js saja).**
+- **Pratinjau sebelum → sesudah** (`adPreviewHtml`): teks asli putaran 1 (`AD.orig`) dibandingkan dengan hasil sekarang; ringkasan «n → m kalimat · k berubah · kata di atas level a → b» dan 6 pasangan pertama (berpasangan menurut urutan; diberi catatan bila jumlah kalimat berbeda).
+- **Kembalikan:** «↩ Kembalikan perbaikan terakhir» memulihkan kalimat dan riwayat sebelum 🛠 Perbaiki (`adUndo`, snapshot satu langkah); «↩ Kembali ke hasil putaran n» (`adBack`) memuat ulang sumber, jawaban AI, dan kosakata putaran sebelumnya lalu membacanya lagi (satu langkah, tidak untuk teks berbagian).
+- **Prompt ringkas** (centang di langkah 1, `AD.cp`): format keluaran sama persis (parser tidak berubah), tanpa 45 kata patokan, daftar dipangkas (12 kata di atas level, 4 pola, 12 belum-ada); kerangka < 3500 karakter di 6 bahasa (diuji).
+- **Register & genre** (`AD.reg`, `AD.gen`): sama dengan sumber / formal / santai; berita / cerita / dialog / email / penjelasan; baris «GAYA:» di kedua jenis prompt (ja: です・ます / だ形; de: Sie / du).
+- **Saran level** (`adLvSug`): bila < 40% kata setara level terpilih, kartu pindai menyarankan level terendah yang ≥ 40% dengan tombol «Pakai level X» (atau menyatakan teks jauh di atas semua level); prompt diberi catatan «boleh menulis ulang bebas». Hanya info, tanpa target persen.
+- Draf `S.adDraft` menyimpan cp/reg/gen (opsional, tidak ikut ekspor); undo/prev hanya sesi.
+- Tes: test_adapt.js 260 asersi. **Belum teruji:** tampilan peramban.
+
+## 8.8.5
+- **Adaptasi Level, Tahap D: pindai tata bahasa (adapt.js saja).**
+- **Salah positif dikurangi:** pola memakai lookaround Unicode (`\b` lama tidak mengenali ä/ö/ü/ĝ, sehingga «gewählt» tak terdeteksi); de Perfekt/Passiv/Plusquamperfekt mengecualikan gegen/geben/gehen/gern/genau/genug, memungkinkan awalan terpisah (angerufen, aufgestanden) dan jarak ≤ 6 kata; en Passive mengecualikan adjektiva (tired, excited, married, …), Conditional mengecualikan «would like/love/prefer/you like»; ja ので tidak lagi cocok dengan のです. Pola bertanda leksikal (-ungen/-keiten, -heden/-ingen, participoj -ant-) dilewati bila kata/bentuk dasarnya sudah dikenal di level ≤ target (`adKnownLow`).
+- **Pola baru:** nl 8 (perfectum, omdat, terwijl/hoewel, passief, zou, om … te, voegwoord formeel, nominalisatie), eo 4 (participoj, pasivo, -us, kvankam/malgraŭ/tamen), zh 8 (把, 被, 虽然, 越…越, 连…都, 不但, 即使/无论, 以便/从而). Mandarin: 把 sebagai pengukur («一把椅子») dan 被子 dikecualikan.
+- **Kalimat grammar ke `adBad`:** kalimat dengan pola di atas level kini masuk «kalimat bermasalah» (`x.gm`), tampil dengan «pola: …», dan ikut prompt «🛠 Perbaiki» («Pola tata bahasa di atas level (ganti dengan struktur lebih sederhana)»). Ringkasan hasil menambah «k kalimat berpola tata bahasa di atas level (perkiraan)». `adBuild` kini mengisi `gm` (sebelumnya hilang setelah perbaikan kalimat).
+- Tes: test_adapt.js 227 asersi (termasuk korpus 6 bahasa: teks sulit punya lebih banyak pola daripada mudah). **Batas jujur:** semua pola tetap heuristik regex (perkiraan); nl «is/zijn + ge…» dan zh 连/越 masih bisa salah tanda. Tampilan peramban belum diuji.
+
+## 8.8.4
+- **Adaptasi Level, Tahap C: validasi KOSAKATA BARU (adapt.js saja).**
+- `adVet(L,rows,sents,ti,nv)` hanya MENANDAI baris (tidak menolak, tidak ada lulus/gagal): (1) **mungkin sudah ada**: kata yang tidak identik dengan kartu mana pun tetapi cocok dengan bentuk dasar di database lewat `adStem` (Hunde → der Hund, werkte, walked) diberi label «bentuk dari …» dan TIDAK terpilih otomatis (bisa dicentang manual); (2) **usul level** untuk baris tanpa level: level kata dasar bila ada, selain itu level target; tombol «Terapkan usul level (n)» mengisi semuanya (baris «mungkin sudah ada» tetap tak tercentang); (3) **peringatan**: level di atas target, level jauh (≥ 2 tingkat) dari kata dasar, nomina de/nl tanpa artikel, verba de/nl bukan infinitif, mengandung angka, arti > 45 karakter, kata tidak terlihat di teks adaptasi (perkiraan; bentuk berumlaut/tak beraturan bisa salah tanda).
+- **Opsi jumlah kosakata baru 10/20/30** di langkah 1 (`AD.nv`, default 30; tersimpan di draf `S.adDraft.nv`, opsional, tidak ikut ekspor). Prompt: «HINGGA n … jangan melebihi n» + «level kata ITU SENDIRI, bukan level target». Baris melebihi batas tetap terbaca tetapi tidak terpilih otomatis dan diberi peringatan.
+- Ringkasan daftar: «n kata · terpilih · sudah ada · mungkin sudah ada · perlu level · dengan peringatan».
+- Tes: test_adapt.js 188 asersi. **Belum teruji:** tampilan peramban. **Batas jujur:** «mungkin sudah ada» memakai stem heuristik (kadang salah, mis. werkte → het werk); karena itu hanya saran.
+
+## 8.8.3
+- **Adaptasi Level, Tahap B: kalibrasi klaim AI vs pindai (adapt.js saja).**
+- `adCalib(cek,pct)`: selisih klaim `Cek: n%` AI dengan pindai aplikasi (setara level, termasuk kosakata baru = `est.pct2`); > +15 «AI terlalu optimis», < −15 «terlalu pesimis», selain itu «≈». Hanya info, tidak ada lulus/gagal.
+- Hasil periksa menampilkan «Klaim AI ~n% vs pindai m%: AI terlalu optimis (+d poin)». Riwayat putaran menyimpan `cek` dan `d` dan menandai «(AI +d)» bila |d| > 15.
+- `adCalibWarn`: bila AI optimis (> 15) pada **2 putaran berturut-turut terakhir** (spesifikasi menulis «> 2 putaran»; dipakai ambang 2 karena sesi biasanya hanya 2–3 putaran), prompt berikutnya diawali «PERINGATAN: perkiraan «Cek» … terlalu tinggi (rata-rata N poin); periksa lebih ketat». Putaran tanpa klaim Cek, atau tidak berturut-turut, tidak memicu peringatan.
+- Riwayat tidak ikut draf `S.adDraft` (seperti sebelumnya), jadi peringatan hanya berlaku dalam satu sesi dialog.
+- Tes: test_adapt.js 168 asersi. **Belum teruji:** tampilan peramban.
+
+## 8.8.2
+- **Adaptasi Level, Tahap A: korpus uji + ukuran mutu (tanpa AI).**
+- `tests/korpus/` (12 teks buatan sendiri, 2 tingkat × de/en/ja/nl/eo/zh), `tests/adapt_harness.js` (memuat aplikasi tanpa DOM, dipakai bersama) dan `tools/laporan_adapt.js` (per teks: token, % kumulatif per level, kata di atas level/belum ada, pola grammar). `tests/test_korpus.js` (64 asersi): teks «sulit» harus punya % setara level terendah jauh di bawah teks «mudah» (≥ 25 poin), % naik monoton 0–100, setara + di atas + belum ada ≈ 100%.
+- **Bug nyata ditemukan korpus (pustaka.js):** `stemOf` (de) dan `reg` (nl) memotong «en» lalu «n» sekaligus sehingga stem berakhir -n kehilangan hurufnya: *wohnen* → «wohe, wohst», *wonen* → «wo». Akibatnya «Ich wohne» tidak dikenali (juga kennen, nennen, brennen, trennen, …). Diperbaiki; berlaku untuk seluruh kosakata/garis bawah Teks, bukan hanya Adaptasi.
+- `AD_FW` (dikecualikan dari «belum ada»): de mein/dein/zum/zur/im/am/beim/vom/ans/aufs/fürs/ums/übers/durchs; nl heb/hebt/ben/bent; en nor. Ini bentuk kata A1 yang tidak ada di database; dikecualikan dari hitungan, bukan dihitung sebagai setara.
+- Temuan yang TIDAK diubah (belum terbukti salah di adapt.js): eo kosakata level B1+ sedikit (teks sulit mentok 57%); zh kadang memecah kata majemuk jadi karakter tunggal (依, 益, 则) yang muncul di «belum ada»; nama diri Jerman (Anna, Berlin) tidak bisa dibedakan dari kata benda berhuruf kapital sehingga tetap masuk «belum ada».
+- Tes: 72 berkas. **Belum teruji:** tampilan peramban.
+
+## 8.8.1
+- **Verba terpisah (de trennbar, nl scheidbaar, en phrasal) — deteksi dan Pustaka.**
+- Temuan: teks Pustaka sudah mengenali verba terpisah untuk kartu bawaan (data DX: «steht auf»), tetapi kartu BARU tanpa data itu (termasuk dari Adaptasi Level) hanya dikenali sebagian: bentuk finit tanpa awalan ditandai sebagai kata tunggal, partikelnya tidak, dan bagian kedua tidak ikut digaris-bawahi.
+- `pustaka.js`: kartu baru de/nl kini mendaftarkan bentuk finit sebagai pasangan «kata kerja … partikel» (`o.sep`), sehingga «Sie räumt den Tisch ab», «Ik gooi de krant weg» dikenali utuh (hanya bila partikel di ujung klausa, aturan lama). `libPfx`: awalan TERPANJANG yang cocok (sebelumnya `zurückkommen` terbaca `zu`+`rückkommen`, `heraus` → `her`+`aus`, `vorbeikommen` → `vor`+`beikommen`). Daftar awalan diperluas (de: vorbei, heim, zurecht, nieder, entgegen, hoch, herunter, hinauf, …; nl: rond, neer, los, voort, thuis, voorbij, vooruit, …). Awalan ambigu (um, durch, über, unter, wieder) sengaja tidak ditebak.
+- `adapt.js`: (1) `adCover` menghitung verba terpisah/phrasal SEKALI (sebelumnya dua token); (2) prompt: aturan «infinitif BERSAMBUNG» (aufstehen/opstaan), phrasal verb lengkap (get up), dan baris `Kata:` memakai dua pasangan dengan arti sama (stehe=bangun; auf=bangun) agar kedua bagian tersorot; (3) `adSepNorm`: «steht auf», «räumt … ab», «aufstehen (steht auf)», «sta op» → infinitif bersambung (dicek ke database dulu), diberi label «verba terpisah» + «dari «…»»; dup terdeteksi setelah normalisasi.
+- Tes: test_adapt.js 160 asersi.
+- **Batas jujur:** infinitif hasil normalisasi adalah tebakan (kata kerja kuat dengan umlaut/ablaut, mis. «fährt … ab», tidak ditebak benar kecuali kartunya sudah ada); verba berawalan ambigu harus punya data DX atau ditulis bersambung. Phrasal verb Inggris baru hanya dikenali bila ada di kosakata/daftar game atau ditambahkan lewat kosakata baru. Tampilan peramban belum diuji.
+
+## 8.8.0
+- **Adaptasi Level, Tahap 0: tanpa target persen (adapt.js saja).**
+- Dihapus: pilihan «Target kosakata», `AD_GOALS`, `AD.goal`. Langkah 1 kini hanya bahasa + level + teks/topik.
+- `adPrompt`: baris TARGET diganti «SASARAN: kosakata dan tata bahasa level X atau lebih rendah untuk SEMUA kalimat; di atas level hanya bila mutlak perlu». Putaran ≥ 2 menambah «SEDERHANAKAN LAGI» yang menunjuk daftar kata/pola di atas level. Baris `Cek: n%` tetap (info).
+- Kartu pindai dan hasil periksa: ringkasan netral «Setara X: n% · di atas level: m kata · k kalimat masih berisi kata di atas level», atau «✓ Tidak ada kata di atas level yang terdeteksi» (`adSumm`, `adNBad`).
+- «↗ Naikkan lagi» → «↻ Sederhanakan lagi»: level tetap, hasil jadi sumber putaran berikut. Riwayat «Putaran n: x% → y%» tanpa kata target.
+- Draf lama `S.adDraft` berisi `goal` tetap terbaca (field diabaikan); draf baru tanpa `goal`.
+- | Sebelum (8.7.8) | Sesudah (8.8.0) |
+  |---|---|
+  | Pilih target 80–95% | Tanpa target |
+  | Lulus/gagal «Target tercapai» | Ringkasan netral kata/kalimat di atas level |
+  | Naikkan lagi (target naik) | Sederhanakan lagi (level tetap) |
+- Tes: test_adapt.js 143 asersi; suite 71 tes lulus. **Belum teruji:** tampilan di peramban (tak ada Chromium di sandbox).
+
+## 8.7.8
+- **Pindai grammar (menggantikan usulan 8.7.6), adapt.js saja.** Alih-alih `gmCollect`, dipakai tabel regex sendiri `AD_GP` (de 9 pola, en 6, ja 13; pola berlevel A2–B2 / B1–B2 / N4–N2). `adGram(L,sents,ti)` melaporkan pola di atas level target beserta jumlah kalimat yang memuatnya; tampil di kartu pindai dan hasil periksa («perkiraan»), dan dikirim ke prompt («Pola TATA BAHASA di atas level … ganti dengan struktur lebih sederhana»). nl/eo/zh: kosong (tanpa galat).
+- **Batas jujur:** regex heuristik, bisa salah positif/negatif (mis. Perfekt dengan kata menengah, 〜られる yang bukan pasif); level pola menurut kebiasaan buku ajar umum, bukan dari database grammar aplikasi; tidak memengaruhi persentase kosakata.
+- Tes: test_adapt.js 134 asersi. Tampilan peramban belum diuji.
+
+## 8.7.7
+- **Adaptasi Level, Tahap 4 + 5 (adapt.js saja).**
+- **Teks panjang:** > 1500 karakter atau > 25 kalimat → kartu «Teks panjang» dengan kotak «Potong otomatis per paragraf» (`adParts`: paragraf dikelompokkan ≤ ~1200 karakter / 18 kalimat; paragraf raksasa dipecah per kalimat). Pindai dan prompt per bagian («BAGIAN k dari N», daftar kosakata bagian sebelumnya agar tak diulang); navigasi ◀ ▶ antarbagian. Hasil tiap bagian ditempel berurutan (`AD.done`), «Bagian k+1 →»; setelah bagian terakhir semua digabung (`adMergeParts`) lalu alur biasa (periksa, 🛠 perbaiki, Cukup, Naikkan lagi). Riwayat memakai % seluruh teks sumber.
+- **Draf sementara** `S.adDraft` (L, level, target, teks, topik, putaran, bagian, hasil tertempel): disimpan otomatis 0,8 dtk setelah mengetik dan pada tiap aksi, dipulihkan saat 🎯 dibuka kosong, dibuang saat «Cukup». Field opsional; TIDAK masuk ekspor/cadangan (ekspor memakai daftar field tetap), jadi cadangan/impor lama tak terpengaruh. Bila penyimpanan menolak field asing, draf hanya hilang.
+- **Pesan kesalahan parser spesifik:** tanpa baris «Arti:» / tanpa kalimat bernomor; «Teks adaptasi tidak terbaca: …»; bagian belum ditempel; blok KOSAKATA BARU tidak ada / kosong / tak punya baris «kata | bacaan | arti …».
+- Tes: test_adapt.js 128 asersi (potong, gabung bagian, draf, kesalahan). Seluruh suite 71 tes lulus.
+- **Ringkasan sebelum/sesudah (8.7.3 → 8.7.7)**
+
+| Aspek | Sebelum | Sesudah |
+|---|---|---|
+| Patokan level di prompt | hanya nama level | +45 contoh kata level ≤ target + padanan kata di atas level |
+| Panjang kalimat | «pendek sesuai level» | batas kata/karakter konkret + jumlah kalimat ±20% |
+| Uji mandiri AI | tidak ada | baris `Cek: n%` (info, diabaikan parser) |
+| Perbaikan | ulang semua («Naikkan lagi») | 🛠 hanya kalimat bermasalah, digabung per nomor |
+| Riwayat | tidak ada | «Putaran n: x% → y%» |
+| Persentase | token saja; «Sie» dihitung belum ada | token + kata unik; kata ganti dikecualikan; «Anggap dikenal» |
+| Teks panjang | satu prompt | dipotong per bagian, digabung otomatis |
+| Draf | hilang bila layar tertutup | tersimpan di S.adDraft |
+| Galat parser | pesan umum | pesan spesifik per kasus |
+
+- **Belum teruji / jujur:** seluruh tampilan di peramban (Chromium tidak ada di sandbox: tata letak kartu, tombol ◀ ▶, kotak centang, toast pemulihan draf); pindai grammar hanya usulan (lihat 8.7.6); «frekuensi tinggi» contoh kata hanya didekati (tidak ada data frekuensi); kualitas hasil AI nyata belum diukur pada model sungguhan.
+
+## 8.7.6
+- **Adaptasi Level, Tahap 3: akurasi persentase (adapt.js saja; Seleksi/XC_FW tidak diubah).**
+- Dikecualikan dari hitungan: kata ganti/milik khusus adapt (`AD_FW`: «Sie», «ihnen», «zij», «you»… per bahasa) dan nama diri. Temuan: `xcCands` SUDAH melewati kata berkapital di tengah kalimat (en/nl/eo) dan hanya menangkap huruf (angka tak pernah dihitung); `adIsName` ditambahkan sebagai pengaman. Jerman tidak dicoba karena semua nomina berkapital. Tanggal berupa angka sudah tak terhitung; nama bulan tetap kata biasa.
+- Dua angka: per **token** (dipakai untuk target) dan per **kata unik** (`pctU`, `pctU2`, `uT`), keduanya tampil di kartu pindai.
+- «Mungkin bentuk dari…» (adStem) kini kelompok terpisah dengan tombol **Anggap dikenal** per kata (`AD.known`, hanya memori sesi; dihitung masuk level target; direset saat teks/bahasa berubah, Simpan, atau tombol Reset).
+- **Pindai grammar: TIDAK dikerjakan, usulan saja.** `gmCollect` mengumpulkan kalimat Pustaka yang memuat kata sebuah kartu grammar, bukan mendeteksi pola di teks bebas, jadi tidak murah dipakai untuk teks sumber. Usulan: tabel regex pola per kartu grammar (mis. Konjunktiv II, Passiv, ～ている) hanya untuk level ≥ B1/N3, hitung kemunculan di teks, lalu kirim «pola di atas level» ke prompt.
+- Tes: test_adapt.js 98 asersi (de/nl/en/eo/ja/zh). Uji tampilan peramban belum dilakukan.
+
+## 8.7.5
+- **Adaptasi Level, Tahap 2: perbaikan terarah (adapt.js saja).**
+- `adBad`: tiap kalimat hasil dipindai sendiri; yang masih berisi kata di atas level ditampilkan terburuk dulu dengan label `[paragraf.kalimat]` dan kata bermasalahnya (8 teratas).
+- Tombol **🛠 Perbaiki kalimat bermasalah saja** (`adFixPrompt`): prompt kecil berisi HANYA kalimat itu (maks 15) + Arti saat ini + kata terlarang + padanan + batas panjang. Jawaban AI (`[1.3] …`, Romaji/Arti/Kata) diurai `adParseFix` dan digabung `adMergeFix` ke kalimat bernomor sama; kalimat lain tidak disentuh. Kesalahan jelas: tanpa nomor, nomor tak cocok, kalimat kosong, tanpa baris Arti: (tidak ada yang diubah bila ada kesalahan).
+- Riwayat putaran kecil: «Putaran 1: 62% → 78% · 🛠 78% → 85%». «Naikkan lagi» tetap. Field baru `AD.hist/fixP/fixMsg` hanya di memori (tidak menyentuh S/cadangan).
+- Tes: test_adapt.js 81 asersi (merge, kalimat lain utuh, nomor tak cocok). Uji tampilan peramban belum dilakukan.
+
+## 8.7.4
+- **Adaptasi Level, Tahap 1 (adPrompt; adapt.js saja, Seleksi tidak diubah).**
+- Prompt kini memuat **PATOKAN LEVEL**: ±45 contoh kata level ≤ target (45% dari level target, sisanya dibagi rata ke level di bawahnya), diacak deterministik per bahasa+level. Database tidak punya angka frekuensi, jadi «frekuensi tinggi» didekati dengan konsep yang ada di ≥3 bahasa + kata tunggal pendek (`adExamples`).
+- Kata di atas level dikirim dengan **padanan level target** bila ada (`adEquiv`: entri lain di kartu yang sama, lalu kartu lain berjudul arti sama), mis. `wort [B2] → x [A2] / y [A1]`; maksimum 30 kata.
+- Batas panjang kalimat per level (`adMaxLen`): A1/N5/HSK1 ≤ 8 kata, A2 ≤ 11, B1 ≤ 15, B2 ≤ 20, C1+ bebas (6 level: dua teratas bebas); ja ≤ 14/20/28/38 karakter, zh ≤ 10/14/18/24. Jumlah kalimat ±20%.
+- Larangan mengubah nama diri, angka/tanggal, istilah kunci. Instruksi **uji mandiri** + baris akhir `Cek: n% perkiraan`: `adSplitOut` membuangnya dari teks maupun blok kosakata (tidak memengaruhi parser) dan hasil periksa menampilkan «Klaim AI: ~n%» sebagai info.
+- `adCover.up[]` kini menyimpan `k` (kunci kartu). Tes: test_adapt.js 69 asersi (de/nl/en/eo/ja/zh: patokan, tanpa undefined/NaN, panjang < 6000 karakter, padanan, Cek). Uji tampilan peramban belum dilakukan.
+
+## 8.7.3
+- **Tugas B (b)+(c): Dengar digabung ke Baca** (pustaka.js, ui.css; mengikuti rekomendasi di rancangan/GABUNG_BACA_DENGAR.md).
+- Tab Studio Teks: **📖 Baca & Dengar · 🎯 Latih**. `'d'` dipertahankan sebagai ALIAS (`lpOpen(it,s,'d')`, `lpShow('d')`, mini-player ↗, ▶ Putar, tab/ikon lama) → membuka Baca; ▶ Putar tetap memutar otomatis, 📖 Baca tidak.
+- **Dok pemutar** (sticky di bawah Baca, awalan baru `rdk*`: `rdkHtml/rdkR/rdkBlind`, kelas `.rdkd/.rdkc/.rdkh/.rdblind`, id `rdkd`): ⏮ ◀ ▶/⏸ ▶ ⏭ + ⋯ → kecepatan −/+, Ulang N×, Jeda, grammar 🧩, 🐢→1×, A–B, 😴, 🙈 Murni (+ 👁 Intip). Memakai ulang semua aksi `data-lp` yang sudah ada (tidak ada logika pemutar baru). `lpChipsR` dipecah: `lpChipsHtml(P,dock)` + render ke `#lpChips`/dok.
+- 🙈 Dengar murni di Baca: kelas `rdblind` mengaburkan kalimat/romaji/arti; kabur kembali tiap pindah kalimat; 👁 Intip membuka.
+- Pengaturan ⚙ (Satuan putar per kalimat/paragraf, jeda, ulang, suara, «Tandai didengar») tetap; opsi «Terjemahan Indonesia (lpT)» dan «Daftar kalimat (lpLs)» dihapus dari sheet karena hanya berlaku di tampilan Dengar lama; terjemahan kini lewat tombol «Arti» Baca. Nilai lama `S.o.lpT/lpLs` tidak dihapus.
+- **Data tidak diubah**: `S.lib`, `it.h` (didengar) dan `it.r` (dibaca) tetap dua penanda terpisah; cadangan/impor tidak disentuh.
+- Kode tampilan Dengar lama (`lpNow/lpBarR/lpListR`, cabang `'d'` di lpStudioR) tidak dihapus dan tidak terjangkau (aman, semua penjaga `getElementById`); dibersihkan di tahap (d).
+- Tes: test_studio.js 26 asersi (alias, tab baru, dok, Murni); seluruh suite lulus. **Uji tampilan di peramban BELUM dilakukan** (tidak ada Chromium di sandbox): posisi sticky dok, tinggi dok di layar kecil, dan kabur blur perlu dicek manual.
+
+## 8.7.2
+- Tugas B tahap (a): hanya dokumen `rancangan/GABUNG_BACA_DENGAR.md` (petakan fitur Baca vs Dengar di Studio Teks, usulan struktur, 5 pertanyaan). TIDAK ada perubahan kode selain nomor versi. Temuan: Baca/Dengar = tab Studio Teks; `libKind` r/d = Teks/Dialog (bukan Baca/Dengar).
+
+## 8.7.1
+- **Tugas A (adapt.js saja; Seleksi di kosabaru.js tidak diubah).** Audit: `vtAnn` sudah mengenali jamak/kala tak beraturan di database (children, went, ate, mice, gingen, gelaufen, kinderen, gegeten, infanoj…). Celah nyata: bentuk yang tidak dihasilkan database (de «Hause», en «barked» bila kamus hanya punya nomina «bark»).
+- Pencocokan **cadangan** `adStem`/`adBases` (akhiran en/de/nl/eo; tidak untuk ja/zh) HANYA sebagai langkah terakhir: kata tetap dihitung «belum ada», tetapi diberi petunjuk «mungkin bentuk dari <kata kamus>» di kartu dan di prompt. Tidak pernah dianggap dikenal.
+- Kartu hasil pindai menampilkan rincian: kata berbentuk lain yang sudah dikenali (+ bentuk unik), kata di atas level, kata unik belum ada (+ berapa yang «mungkin» bentuk lain). Field baru adCover: `foN, foW, unW, mbW`, dan `maybe` pada tiap kandidat.
+- Pindai grammar: TIDAK dikerjakan (usulan: bila murah, hitung kartu grammar yang polanya terdeteksi `gmCollect` di teks sumber lalu tampilkan «pola dikenal: n»; ditunda karena menyentuh gram.js).
+- Catatan: kata ganti «Sie» (de) muncul di «belum ada» karena tidak ada di XC_FW kosabaru.js; tidak diubah agar Seleksi tak berubah.
+- Tes: test_adapt.js 47 asersi; semua tes lulus. Uji tampilan di peramban belum dilakukan.
+
+## 8.7.0
+- **🎯 Adaptasi Level jadi fitur sendiri** (docs/js/adapt.js; tombol 🎯 di bilah Pustaka). 🧬 Kosakata tinggal Seleksi · Tambah/Impor · Daftar (tab «1 · Adaptasi level» lama dihapus).
+- Alur: tempel teks → pilih bahasa, level target, target % (80/85/90/95) → **🔍 Periksa teks**: aplikasi memindai % kata yang setara level itu (kartu level ≤ target), % di atas level, % belum ada di database, plus daftar kata penyebabnya → **📋 Salin prompt**.
+- Prompt memuat hasil pindai, daftar kata di atas level yang harus diganti, dan daftar kata belum-di-database; meminta SATU jawaban berisi teks adaptasi (format Pustaka) + blok `=== KOSAKATA BARU ===` (hingga 30 baris `kata | bacaan | arti | jenis | level | contoh`).
+- Langkah 2 «Tempel hasil AI»: satu tempelan → teks adaptasi + daftar kartu baru (kata yang sudah ada di database ditandai, level bisa dikoreksi, pilihan kartu menghitung ulang perkiraan %). Dua pilihan: **✓ Cukup** (kartu baru masuk database + teks masuk Pustaka → Teks) atau **↗ Naikkan lagi** (hasil jadi teks sumber putaran berikut, target naik satu tingkat, kartu yang belum disimpan terbawa).
+- Pemindai Jepang: kandidat «belum ada» hanya deretan kanji; pecahan kana 1–2 huruf tidak dihitung. Persentase = kosakata saja (tata bahasa hanya lewat instruksi prompt, belum dipindai).
+- Tes baru test_adapt.js (35 asersi); tes lama tetap lulus (71). Uji tampilan di peramban nyata belum dilakukan di sandbox.
+
 ## 8.6.40
 - Perampingan zip (tanpa mengubah fitur/data/progres): AUDIT_B.md, PROGRES_7.130.md, rancangan/TEMUAN_PUSTAKA_8.3.md digabung utuh ke arsip/ARSIP_PROMPT_LANJUTAN.md (175 → 172 berkas). Tes lulus (70).
 

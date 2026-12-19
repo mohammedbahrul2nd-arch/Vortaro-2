@@ -399,8 +399,10 @@ function libPolishPs(ps,L,dlg){const rom=L=='ja'||L=='zh';let ch=0;
 const libSet=a=>new Set(a.filter(Boolean));
 const libC1=w=>String(w||'').replace(/\([^)]*\)/g,' ').replace(/[~〜～…]/g,' ').replace(/\s+/g,' ').trim();
 const libLow=s=>s.toLowerCase().normalize('NFC');
-const LIBSEP_DE=['ab','an','auf','aus','bei','ein','fest','her','hin','los','mit','nach','vor','weg','zu','zurück','zusammen','weiter','heraus','hinaus','herein','hinein','fern','statt','teil'];
-const LIBSEP_NL=['aan','af','bij','door','in','mee','na','om','op','over','toe','uit','vast','voor','weg','terug','samen','binnen'];
+const LIBSEP_DE=['ab','an','auf','aus','bei','ein','fest','her','hin','los','mit','nach','vor','weg','zu','zurück','zusammen','weiter','heraus','hinaus','herein','hinein','fern','statt','teil','vorbei','heim','zurecht','nieder','entgegen','hoch','voran','voraus','dar','bereit','frei','empor','herunter','hinunter','hinauf','herauf','zuvor','umher','hinzu','rauf','runter','raus','rein','rüber'];
+const LIBSEP_NL=['aan','af','bij','door','in','mee','na','om','op','over','toe','uit','vast','voor','weg','terug','samen','binnen','rond','neer','los','voort','thuis','voorbij','vooruit','achterna','tegemoet'];
+/* awalan terpanjang yang cocok (zurück ≠ zu+rück, heraus ≠ her+aus, vorbei ≠ vor+bei) */
+const libPfx=(L,w)=>(L=='de'?LIBSEP_DE:LIBSEP_NL).filter(p=>w.startsWith(p)&&w.length>p.length+3).sort((a,b)=>b.length-a.length)[0];
 const libEnd=(stem,a)=>a.map(x=>stem+x);
 const libUml=w=>{const o=[];for(const [a,b] of[['au','äu'],['a','ä'],['o','ö'],['u','ü']]){const i=w.lastIndexOf(a);if(i>=0){o.push(w.slice(0,i)+b+w.slice(i+a.length));break}}return o};
 const libAdjEnd=['','e','en','em','er','es'];
@@ -412,7 +414,7 @@ function libDeNoun(raw){const o=new Set(),w0=libC1(raw).replace(/^(?:(?:der|die|
  for(const p of pl.split(/\s*\/\s*/)){const l=libLow(libC1(p));if(l){o.add(l);if(!/[ns]$/.test(l))o.add(l+'n')}}
  return o}
 function libDeVerb(raw){const o=new Set(),w=libLow(libC1(raw).replace(/^sich\s+/i,'')).trim();if(!w||/\s/.test(w))return o;
- const info=((typeof DX!='undefined'&&DX&&DX.v[raw])||'').split(' · ').map(x=>x.trim()),stemOf=x=>/(?:ern|eln)$/.test(x)?x.slice(0,-1):x.replace(/en$/,'').replace(/n$/,'');
+ const info=((typeof DX!='undefined'&&DX&&DX.v[raw])||'').split(' · ').map(x=>x.trim()),stemOf=x=>/(?:ern|eln)$/.test(x)?x.slice(0,-1):/en$/.test(x)?x.slice(0,-2):x.replace(/n$/,'');
  const reg=(st,P)=>{const pre=P||'';[ 'e','st','t','en','et','est','n','te','test','ten','tet','ete','etest','eten','etet'].forEach(s=>o.add(st+s));
   o.add(pre+'ge'+st+'t');o.add(pre+'ge'+st+'et');o.add(pre+'ge'+st+'en');o.add(pre+'ge'+st+'te')};
  o.add(w);reg(stemOf(w));
@@ -423,7 +425,7 @@ function libDeVerb(raw){const o=new Set(),w=libLow(libC1(raw).replace(/^sich\s+/
   if(part&&w.startsWith(libLow(part))){const sp=o.sep=new Map();[h3,h3+'st',hr,hr+'st',hr+'en',hr+'t',hr+'e'].forEach(x=>sp.set(libLow(x),libLow(part)))}
   if(ppw&&!/^(?:hat|ist|haben|sein)$/.test(ppw)){const q=libLow(ppw);[q,q+'e',q+'en',q+'er',q+'em',q+'es'].forEach(x=>o.add(x))}
   if(part&&w.startsWith(part)){const P=libLow(part),h=libLow(h3),r=libLow(hr);[P+h,P+r,P+r+'en',P+h+'st'].forEach(x=>o.add(x));const base=w.slice(P.length);o.add(P+'zu'+base);reg(stemOf(base),P)}}
- else{const pf=LIBSEP_DE.find(p=>w.startsWith(p)&&w.length>p.length+3);if(pf){const base=w.slice(pf.length);reg(stemOf(base),pf);o.add(pf+'zu'+base);libEnd(stemOf(base),['e','st','t','en','te','ten']).forEach(x=>o.add(x))}}
+ else{const pf=libPfx('de',w);if(pf){const base=w.slice(pf.length);reg(stemOf(base),pf);o.add(pf+'zu'+base);const fin=libEnd(stemOf(base),['e','st','t','en','et','est','te','test','ten','tet']);fin.forEach(x=>o.add(x));const sp=o.sep=new Map();fin.forEach(x=>sp.set(x,pf))}}
  return o}
 function libDeAdj(raw){const o=new Set(),l=libLow(libC1(raw)),bs=[l];if(l.endsWith('e'))bs.push(l.slice(0,-1));
  const all=[];bs.forEach(b=>{all.push(b);libUml(b).forEach(u=>all.push(u))});
@@ -442,7 +444,7 @@ function libNlNoun(raw){const o=new Set(),w0=libC1(raw).replace(/^(?:(?:de|het)(
  for(const p of pl.split(/\s*\/\s*/)){const l=libLow(libC1(p));if(l)o.add(l)}return o}
 function libNlVerb(raw){const o=new Set(),w=libLow(libC1(raw).replace(/^zich\s+/i,'')).trim();if(!w||/\s/.test(w))return o;
  const info=((typeof DXN!='undefined'&&DXN&&DXN.v[raw])||'').split(' · ').map(x=>x.trim());
- const reg=(inf,P)=>{const pre=P||'',base=inf.replace(/en$/,'').replace(/n$/,'');
+ const reg=(inf,P)=>{const pre=P||'',base=/en$/.test(inf)?inf.slice(0,-2):inf.replace(/n$/,'');
   for(const st of libNlFix(base)){[st,st+'t',st+'en',st+'te',st+'de',st+'ten',st+'den'].forEach(x=>o.add(pre+x));
    const nge=/^(?:be|ge|her|ont|ver|er)/.test(inf)&&!P;
    [nge?'':'ge'].forEach(g=>{o.add(pre+g+st+'t');o.add(pre+g+st+'d');o.add(pre+g+st+'te')})}
@@ -456,7 +458,7 @@ function libNlVerb(raw){const o=new Set(),w=libLow(libC1(raw).replace(/^zich\s+/
   if(part&&w.startsWith(part)){const sp=o.sep=new Map();st.forEach(s=>[s,s+'t',s+'en'].forEach(x=>sp.set(x,part)));[hr,hr+(/e$/.test(hr)?'n':'en')].forEach(x=>sp.set(x,part))}
   if(ppw&&!/^(?:heeft|is|hebben|zijn)$/.test(ppw)){o.add(ppw);o.add(ppw+'e')}
   if(part&&w.startsWith(part)){const base=w.slice(part.length);st.forEach(s=>{o.add(part+s);o.add(part+s+'t')});o.add(part+hr);o.add(part+hr+(/e$/.test(hr)?'n':'en'));reg(base,part)}}
- else{const pf=LIBSEP_NL.find(p=>w.startsWith(p)&&w.length>p.length+3);if(pf)reg(w.slice(pf.length),pf)}
+ else{const pf=libPfx('nl',w);if(pf){const base=w.slice(pf.length);reg(base,pf);const sp=o.sep=new Map();/* bentuk finit tanpa awalan: «gooi … weg» */const b0=base.replace(/en$/,'').replace(/n$/,'');for(const st of libNlFix(b0))[st,st+'t',st+'en',st+'te',st+'de',st+'ten',st+'den'].forEach(x=>{o.add(x);sp.set(x,pf)})}}
  return o}
 function libNlAdj(raw){const o=new Set(),l=libLow(libC1(raw)),cmp=((typeof DXN!='undefined'&&DXN&&DXN.a[raw])||'').toLowerCase();
  const bs=new Set([l]);let m=l.match(/^(.*[^aeiou])([aeiou])\2([^aeiou])$/);if(m)bs.add(m[1]+m[2]+m[3]);if(/f$/.test(l))bs.add(l.slice(0,-1)+'v');if(/s$/.test(l))bs.add(l.slice(0,-1)+'z');
@@ -881,7 +883,7 @@ function libView(){libRepairAll();const sec=libSecV(),all=S.lib,lib=libSecItems(
  const nR=lib.filter(t=>t.r).length,nH=lib.filter(t=>t.h).length,nB=lib.filter(t=>t.r&&t.h).length,
   done=sec=='s'?lib.filter(t=>t.d).length:sec=='r'?nB:nH,tot=sec=='s'?S.sl.length:lib.length,
   verb=sec=='s'?'hafal':sec=='r'?'tuntas':'selesai';
- let h=`<div class=lbbar><div class=lbseg role=tablist aria-label="Jenis isi Pustaka">${['r','d','s'].map(v=>`<button class="${sec==v?'on':''}" data-a=libsec data-v=${v} role=tab aria-selected=${sec==v} title="${esc(LIBKN[v])}"><span>${LIBKI[v]}</span><b>${LIBKN[v]}</b><em>${N[v]}</em></button>`).join('')}</div><button class=lbai data-a=libai aria-label="Kelas AI" title="Kelas AI: buat prompt untuk kartu yang belum punya contoh, lalu simpan hasilnya ke Pustaka">🎓<b>Kelas AI</b></button><button class=lbai data-xc=open aria-label="Kosakata baru" title="Adaptasi level, seleksi kosakata baru, tambah kartu">🧬<b>Kosakata</b></button></div>`;
+ let h=`<div class=lbbar><div class=lbseg role=tablist aria-label="Jenis isi Pustaka">${['r','d','s'].map(v=>`<button class="${sec==v?'on':''}" data-a=libsec data-v=${v} role=tab aria-selected=${sec==v} title="${esc(LIBKN[v])}"><span>${LIBKI[v]}</span><b>${LIBKN[v]}</b><em>${N[v]}</em></button>`).join('')}</div><button class=lbai data-a=libai aria-label="Kelas AI" title="Kelas AI: buat prompt untuk kartu yang belum punya contoh, lalu simpan hasilnya ke Pustaka">🎓<b>Kelas AI</b></button><button class=lbai data-ad=open aria-label="Adaptasi level" title="Adaptasi level: sederhanakan ATAU naikkan teks ke level target (otomatis), sekaligus kosakata baru">🎯<b>Adaptasi</b></button><button class=lbai data-xc=open aria-label="Kosakata baru" title="Seleksi kosakata baru, tambah kartu, daftar">🧬<b>Kosakata</b></button></div>`;
  if(!lib.length){const oth=Object.keys(N).filter(x=>x!=sec&&N[x]);return h+`<div class="card empty"><b>${LIBKN[sec]} masih kosong</b>${LIBDESC[sec].replace(/\.$/,'')}.<br><button class=pri data-a=libai style="margin-top:12px;min-height:46px">🎓 Buat ${LIBKN[sec].toLowerCase()} dengan Kelas AI</button>${oth.length?`<div class="chips" style="justify-content:center;margin-top:12px"><small style="width:100%">Bagian lain yang sudah terisi:</small>${oth.map(x=>`<button class=chip data-a=libsec data-v=${x}>${LIBKI[x]} ${LIBKN[x]} <small>${N[x]}</small></button>`).join('')}</div>`:''}</div>`}
  h+=`<div class=lbpr><span>${sec=='r'?`<b>${nR}</b> dibaca · <b>${nH}</b> didengar · <b>${nB}</b> tuntas <small>dari ${tot}</small>`:`<b>${done}</b> dari ${tot} ${verb}`}</span><span class=tr><i style="width:${tot?(done/tot*100).toFixed(1):0}%"></i></span></div>`;
  h+=libToolbar(sec,lib,cnt);
@@ -954,20 +956,20 @@ function lpBuild(it,mode){const sents=[],paras=[];
  return{sents,units}}
 function lpOpen(it,startS,tab){libRepairAll();
  if(LP&&LP.it.id==it.id&&!it.temp){if(startS!=null)lpGoS(+startS);lpShow(tab||(startS!=null?'d':null));return}
- lpStop(true);const o=lpO(),b=lpBuild(it,o.lpM);let st=startS;const resumed=st==null&&!it.temp&&it.lp>0&&it.lp<b.sents.length;if(resumed)st=it.lp;
- LP={it,L:it.L,mode:o.lpM,sents:b.sents,units:b.units,idx:Math.max(0,b.units.findIndex(u=>st>=u.from&&st<=u.to)),rep:0,tok:0,playing:false,peek:0,timer:null,t0:0,wl:null,tab:tab||'d',open:0,ab:null,sleep:0,sheet:0,pass:0,blind:0,reveal:0,lim:40};
- lpShow(tab||'d');if(resumed)toast('Lanjut dari kalimat '+(st+1)+' ✓');
- if(tab=='b')return;
+ lpStop(true);const quiet=tab=='b';if(!tab||tab=='d')tab='b';const o=lpO(),b=lpBuild(it,o.lpM);let st=startS;const resumed=st==null&&!it.temp&&it.lp>0&&it.lp<b.sents.length;if(resumed)st=it.lp;
+ LP={it,L:it.L,mode:o.lpM,sents:b.sents,units:b.units,idx:Math.max(0,b.units.findIndex(u=>st>=u.from&&st<=u.to)),rep:0,tok:0,playing:false,peek:0,timer:null,t0:0,wl:null,tab:tab,open:0,ab:null,sleep:0,sheet:0,pass:0,blind:0,reveal:0,lim:40};
+ lpShow(tab);if(resumed)toast('Lanjut dari kalimat '+(st+1)+' ✓');
+ if(quiet)return;
  if(!canSay()){toast('Perangkat ini belum mendukung suara. Teks tetap bisa dibaca.')}else lpSpeak()}
 function lpOpenTemp(o){lpOpen({id:o.id,L:o.L,t:o.t,ps:o.ps,temp:1})}
-function lpShow(tab){const P=LP;if(!P||typeof document=='undefined')return;if(tab)P.tab=tab;
+function lpShow(tab){const P=LP;if(!P||typeof document=='undefined')return;if(tab)P.tab=tab=='d'?'b':tab;/* 8.7.3: Dengar = alias Baca */
  let m=document.getElementById('stm');
  if(!m){m=document.createElement('div');m.id='stm';m.className='edm stm';
   m.innerHTML=`<div class="eds sts" role=dialog aria-modal=true aria-label="Studio Teks"><div class=sth><div class=stt><b id=stTi></b><small id=stSu></small></div><button class=mini data-xc=studio aria-label="Seleksi kosakata teks ini" title="Seleksi kosakata">🧬</button><button class=mini data-lp=sheet aria-label="Pengaturan pemutar">⚙</button><button class=mini data-lp=close aria-label="Tutup Studio">✕</button></div><div class=stab role=tablist id=stTab></div><div class=stbd id=stBd></div><div id=lpSet class=stsh hidden></div></div>`;document.body.appendChild(m)}
  document.body.style.overflow='hidden';P.open=1;lpMiniR();lpStudioR()}
-function lpStudioR(){const P=LP,bd=document.getElementById('stBd');if(!P||!bd)return;
+function lpStudioR(){const P=LP,bd=document.getElementById('stBd');if(!P||!bd)return;if(P.tab=='d')P.tab='b';
  const ti=document.getElementById('stTi');if(ti)ti.textContent=P.it.t;
- const tb=document.getElementById('stTab');if(tb)tb.innerHTML=[['b','📖 Baca'],['d','🎧 Dengar'],['l','🎯 Latih']].map(([v,t])=>`<button role=tab aria-selected=${P.tab==v} class="${P.tab==v?'on':''}" data-lp=tab data-v=${v}>${t}</button>`).join('');
+ const tb=document.getElementById('stTab');if(tb)tb.innerHTML=[['b','📖 Baca &amp; Dengar'],['l','🎯 Latih']].map(([v,t])=>`<button role=tab aria-selected=${P.tab==v} class="${P.tab==v?'on':''}" data-lp=tab data-v=${v}>${t}</button>`).join('');
  if(P.tab=='d'){bd.className='stbd stdn';bd.innerHTML=`<div class=stcard><div id=lpNow data-lp=card></div></div><div id=lpBar class=stbar role=slider aria-label="Posisi putar" data-lp=seek tabindex=0></div><div id=lpCtl></div><div id=lpChips class=stch></div><div class=stlh id=lpLh></div><div id=lpList class="lpl stlist"></div>`;
   lpNow();lpBarR();lpCtl();lpChipsR();lpListR()}
  else if(P.tab=='b'){bd.className='stbd stread';bd.innerHTML=rdHtml(P);rdAfter()}
@@ -1058,28 +1060,31 @@ function lpNow(){const P=LP,e=typeof document!='undefined'&&document.getElementB
 function lpBarR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpBar');if(!P||!e)return;const n=P.units.length;
  e.innerHTML=n<=80?P.units.map((u,i)=>`<i class="${i<P.idx?'dn':i==P.idx?'cu':''}${P.ab&&i>=P.ab[0]&&i<=(P.ab[1]==null?P.ab[0]:P.ab[1])?' ab':''}"></i>`).join(''):`<span class=stfill style="width:${((P.idx+1)/n*100).toFixed(1)}%"></span>`;
  e.setAttribute('aria-valuemin',1);e.setAttribute('aria-valuemax',n);e.setAttribute('aria-valuenow',P.idx+1)}
-function lpCtl(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpCtl');rdPPR();try{ltMedia()}catch(x){}
+function lpCtl(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpCtl');rdPPR();rdkR();try{ltMedia()}catch(x){}
  if(P&&P.open===0)lpMiniR();
  if(!P||!e)return;
  e.innerHTML=`<div class=lpc><button data-lp=pprev aria-label="Paragraf sebelumnya">${STIC.prev}</button><button data-lp=prev aria-label="Kalimat sebelumnya">${STIC.back}</button><button class=lpp data-lp=${P.playing?'pause':'play'} aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?STIC.pause:STIC.play}</button><button data-lp=next aria-label="Kalimat berikutnya">${STIC.fwd}</button><button data-lp=pnext aria-label="Paragraf berikutnya">${STIC.next}</button></div>`;
  const hd=document.getElementById('lpHd');if(hd){hd.textContent=P.it.temp?'—':(P.it.h?'✓ Sudah didengar':'Tandai didengar');hd.disabled=!!P.it.temp}}
-function lpChipsR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpChips');if(!P||!e)return;const o=lpO(),sp=ttsRate(),T={show:'Tampil',blur:'Sensor',hide:'Sembunyi'},ab=P.ab;
- e.innerHTML=`<span class=stsp><button data-lp=spm aria-label="Lebih lambat">−</button><b aria-live=polite>${sp.toFixed(2).replace(/0$/,'')}×</b><button data-lp=spp aria-label="Lebih cepat">+</button></span>`+
+function lpChipsHtml(P,dock){const o=lpO(),sp=ttsRate(),T={show:'Tampil',blur:'Sensor',hide:'Sembunyi'},ab=P.ab;
+ return `<span class=stsp><button data-lp=spm aria-label="Lebih lambat">−</button><b aria-live=polite>${sp.toFixed(2).replace(/0$/,'')}×</b><button data-lp=spp aria-label="Lebih cepat">+</button></span>`+
   `<button class="chip${+o.lpRep>1?' on':''}" data-lp=cyc data-o=lpRep>Ulang ${o.lpRep}×</button>`+
   `<button class="chip${+o.lpPause!==1?' on':''}" data-lp=cyc data-o=lpPause>Jeda ${o.lpPause=='sd'?'auto':o.lpPause+'s'}</button>`+
-  `<button class="chip${o.lpT!='show'?' on':''}" data-lp=cyc data-o=lpT>Arti: ${T[o.lpT]}</button>`+
+  (dock?'':`<button class="chip${o.lpT!='show'?' on':''}" data-lp=cyc data-o=lpT>Arti: ${T[o.lpT]}</button>`)+
   (typeof vtO=='function'?`<button data-vt-a=gq class="chip vgq${+vtO().vtG?' on':''}" aria-pressed=${!!+vtO().vtG} aria-label="Penanda grammar">🧩</button>`:'')+
   `<button class="chip${o.lpSN?' on':''}" data-lp=sn aria-pressed=${!!o.lpSN} title="Putar lambat dulu, lalu normal">🐢→1×</button>`+
   `<button class="chip${ab?' on':''}" data-lp=ab>${!ab?'A–B':ab[1]==null?'A:'+(ab[0]+1)+' → B?':'A–B '+(ab[0]+1)+'–'+(ab[1]+1)+' ✕'}</button>`+
-  `<button class="chip${P.sleep?' on':''}" data-lp=sleep aria-label="Pewaktu tidur">😴${P.sleep?(P.sleep.end?' akhir':' '+P.sleep.m+'m'):''}</button>`}
+  `<button class="chip${P.sleep?' on':''}" data-lp=sleep aria-label="Pewaktu tidur">😴${P.sleep?(P.sleep.end?' akhir':' '+P.sleep.m+'m'):''}</button>`+(dock?`<button class="chip${P.blind?' on':''}" data-lp=blind aria-pressed=${!!P.blind} title="Dengar murni: teks disamarkan">🙈 Murni</button>`+(P.blind?`<button class="chip${P.reveal?' on':''}" data-lp=reveal>👁 Intip</button>`:''):'')}
+function lpChipsR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpChips');if(!P)return;rdkR();if(!e)return;e.innerHTML=lpChipsHtml(P)}
+/* 8.7.3: dok pemutar di tab Baca (awalan rdk*): kontrol Dengar dipindah ke sini, memakai ulang aksi data-lp */
+function rdkHtml(P){try{return`<div class=rdkc><button data-lp=pprev aria-label="Paragraf sebelumnya">${STIC.prev}</button><button data-lp=prev aria-label="Kalimat sebelumnya">${STIC.back}</button><button class=lpp data-lp=${P.playing?'pause':'play'} aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?STIC.pause:STIC.play}</button><button data-lp=next aria-label="Kalimat berikutnya">${STIC.fwd}</button><button data-lp=pnext aria-label="Paragraf berikutnya">${STIC.next}</button><button class="${P.rdkOpen?'on':''}" data-lp=rdk aria-expanded=${!!P.rdkOpen} aria-label="Kontrol putar lainnya">⋯</button></div>${P.rdkOpen?`<div class="stch rdkh">${lpChipsHtml(P,1)}</div>`:''}`}catch(e){return''}}
+function rdkR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('rdkd');if(!P||!e)return;e.innerHTML=rdkHtml(P)}
+function rdkBlind(){const P=LP,r=typeof document!='undefined'&&document.getElementById('rdr');if(P&&r)r.classList.toggle('rdblind',!!(P.blind&&!P.reveal))}
 function lpSetR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpSet');if(!P||!e)return;const o=lpO(),sg=(n,ops)=>`<div class=seg2>${ops.map(([v,t])=>`<button class="${o[n]==v?'on':''}" data-lp=opt data-o=${n} data-v="${v}">${t}</button>`).join('')}</div>`,vs=ttsVoices(P.L);
  e.hidden=!P.sheet;
  e.innerHTML=`<div class=stsc data-lp=sheet></div><div class=stsp2 role=dialog aria-label="Pengaturan pemutar"><div class=stgr></div><div class=sth><b>Pengaturan pemutar</b><button class=mini data-lp=sheet aria-label="Tutup pengaturan">✕</button></div><div class=stsb>`+
   `<small class=lbl>Satuan putar</small>${sg('lpM',[['s','Per kalimat'],['p','Per paragraf']])}`+
   `<small class=lbl>Jeda antar ${P.mode=='p'?'paragraf':'kalimat'}</small>${sg('lpPause',[[0,'0'],[1,'1 dtk'],[2,'2 dtk'],[3,'3 dtk'],[5,'5 dtk'],['sd','Seperti durasinya']])}`+
   `<small class=lbl>Ulangi tiap ${P.mode=='p'?'paragraf':'kalimat'}</small>${sg('lpRep',[[1,'1×'],[2,'2×'],[3,'3×'],[5,'5×']])}`+
-  `<small class=lbl>Terjemahan Indonesia</small>${sg('lpT',[['show','Tampil'],['blur','Sensor'],['hide','Sembunyi']])}`+
-  `<small class=lbl>Daftar kalimat di bawah</small>${sg('lpLs',[['f','Lengkap (garis bawah + arti)'],['s','Ringkas']])}`+
   (typeof vtBar=='function'?vtBar(P.L):'')+
   ((P.L=='ja'||P.L=='zh')?`<small class=lbl>Romanisasi${P.it.ps.some(p=>p.r&&p.r.length)?'':' (otomatis, perkiraan)'}</small>${sg('lpRom',[[1,'Tampil'],[0,'Sembunyi']])}`:'')+
   `<label class=fcl><span><input type=checkbox data-lpc=lpAuto${o.lpAuto?' checked':''}> Lanjut otomatis ke berikutnya</span></label><label class=fcl><span><input type=checkbox data-lpc=lpLoop${+o.lpLoop?' checked':''}> Ulangi dari awal setelah selesai</span></label><label class=fcl><span><input type=checkbox data-lpc=lpSN${+o.lpSN?' checked':''}> Lambat dulu, lalu normal (🐢→1×)</span></label>`+
@@ -1114,7 +1119,7 @@ function rdHd(P){const it=P.it,o=rdO(),tot=P.sents.length,A={0:'Sembunyi',1:'Ket
  return`<div class=rdbar><button class="rdpp" data-rd=pp aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?STIC.pause:STIC.play}</button><button data-rd=aa aria-expanded=${P.rdPn=='aa'} aria-label="Ukuran teks">Aa</button><button data-rd=arti aria-label="Tampilan arti">Arti<span class=rdst>: ${A}</span></button><button class="${o.rdF?'on':''}" data-rd=focus aria-pressed=${!!o.rdF}>◎ Fokus</button><button class="${o.rdFol?'on':''}" data-rd=fol aria-pressed=${!!o.rdFol} aria-label="Ikuti otomatis">⤓</button><button data-rd=menu aria-expanded=${P.rdPn=='mn'} aria-label="Kelola teks">⋯</button></div><div class=rdinf><span id=rdn>${Math.min(tot,(P.rv|0)+1)} / ${tot}</span><span>≈ ${rdMins(it)} mnt${it.r?' · ✓ dibaca':''}</span></div><i class=rdpg id=rdpg style="width:${tot?(((P.rv|0)+1)/tot*100).toFixed(1):0}%"></i>`}
 function rdFoot(P){const it=P.it;return(it.temp?'':`<div class=rdend>${it.r?`<span>✓ Sudah dibaca</span><button data-rd=unread>Urungkan</button>`:`<button class=pri data-rd=read>✓ Tandai dibaca</button>`}</div>`)+(P.rdP>=it.ps.length&&!it.temp?(it.nt?`<details class=lbn><summary>Catatan pembentuk dari AI</summary><div class=gsub style="white-space:pre-line">${esc(it.nt)}</div></details>`:'')+libAnaView(it):'')}
 function rdHtml(P){const o=rdO();P.rdo=P.rdo||{};P.rdP=0;P.rdS=0;let a=0;P.rg0=P.it.ps.map(p=>{const g=a;a+=p.f.length;return g});if(P.rc==null)P.rc=-1;if(P.rv==null)P.rv=(!P.it.temp&&P.it.rp)|0;
- return`<div class=rdr id=rdr data-f=${o.rdF} data-sf=${o.rdSf} style="${rdStyle(o)}"><div class=rdhd id=rdhd>${rdHd(P)}</div><div class=rdpn id=rdpn hidden></div><div class=rdtx id=rdtx>${rdMoreHtml(P,Math.max(20,(P.rv|0)+14))}</div><div id=rdft>${rdFoot(P)}</div></div>`}
+ return`<div class="rdr${P.blind&&!P.reveal?' rdblind':''}" id=rdr data-f=${o.rdF} data-sf=${o.rdSf} style="${rdStyle(o)}"><div class=rdhd id=rdhd>${rdHd(P)}</div><div class=rdpn id=rdpn hidden></div><div class=rdtx id=rdtx>${rdMoreHtml(P,Math.max(20,(P.rv|0)+14))}</div><div id=rdft>${rdFoot(P)}</div><div class=rdkd id=rdkd>${rdkHtml(P)}</div></div>`}
 function rdPnR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('rdpn');if(!P||!e)return;const o=rdO(),it=P.it;e.hidden=!P.rdPn;
  const sg=(n,ops)=>`<div class=seg2>${ops.map(([v,t])=>`<button class="${o[n]==v?'on':''}" data-rd=set data-o=${n} data-v=${v}>${t}</button>`).join('')}</div>`;
  if(P.rdPn=='aa')e.innerHTML=`<small class=lbl>Ukuran huruf</small><div class=rdsz><button data-rd=sz data-v=-1 aria-label="Perkecil">A−</button><b>${Math.round(RDSZ[o.rdSz]*100)}%</b><button data-rd=sz data-v=1 aria-label="Perbesar">A+</button></div><small class=lbl>Jarak baris</small>${sg('rdLh',[[0,'Rapat'],[1,'Normal'],[2,'Lega']])}<small class=lbl>Lebar kolom</small>${sg('rdW',[[0,'Sempit'],[1,'Sedang'],[2,'Lebar']])}<small class=lbl>Huruf</small>${sg('rdSf',[[0,'Sans'],[1,'Serif']])}<small class=lbl>Mode fokus</small>${sg('rdF',[[0,'Mati'],['s','Kalimat'],['p','Paragraf']])}`+`<small class=lbl>Garis bawah kosakata &amp; grammar</small><button data-lp=sheet style="width:100%">🎨 Atur di Pengaturan ⚙</button>`;
@@ -1131,7 +1136,7 @@ function rdAfter(){const P=LP,sc=document.getElementById('stBd');if(!P||!sc)retu
 function rdScrollTo(el,smooth){const sc=document.getElementById('stBd'),hd=document.getElementById('rdhd');if(!sc||!el)return;const hh=hd?hd.offsetHeight:0,r=el.getBoundingClientRect(),s=sc.getBoundingClientRect(),y=sc.scrollTop+r.top-s.top-hh-(smooth?(s.height-hh)*.28:8),red=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;sc.scrollTo({top:Math.max(0,y),behavior:smooth&&!red?'smooth':'auto'})}
 function rdMark(g){const P=LP;if(!P)return;P.rc=g;const c=document.getElementById('rdtx');if(!c)return;c.querySelectorAll('.rds.on,.rdp.on').forEach(x=>x.classList.remove('on'));const el=rdGet(g);if(el){el.classList.add('on');if(el.parentNode)el.parentNode.classList.add('on')}return el}
 /* karaoke: sorot kalimat (selalu) + kata aktif (CSS Custom Highlight API bila ada; kalau tidak, hanya kalimat) */
-function rdSync(g,w){const P=LP;if(!P||typeof document=='undefined')return;if(P.tab=='b')rdEnsure(P,g);const el=rdMark(g);if(!el)return;
+function rdSync(g,w){const P=LP;if(!P||typeof document=='undefined')return;if(P.blind&&P.reveal)P.reveal=0;rdkBlind();if(P.tab=='b')rdEnsure(P,g);const el=rdMark(g);if(!el)return;
  if(P.tab=='b'&&P.playing&&rdO().rdFol&&Date.now()-(P.rdUs||0)>3500){const sc=document.getElementById('stBd'),hd=document.getElementById('rdhd');if(sc){const r=el.getBoundingClientRect(),s=sc.getBoundingClientRect(),t0=s.top+(hd?hd.offsetHeight:0)+6;if(r.top<t0||r.bottom>s.bottom-40)rdScrollTo(el,1)}}
  rdHl(el,w)}
 function rdHl(el,w){try{if(typeof CSS=='undefined'||!CSS.highlights||typeof Highlight=='undefined')return;CSS.highlights.delete('rdkw');
@@ -1189,7 +1194,7 @@ document.addEventListener('click',e=>{if(!LP)return;
  if(a=='go'&&P.lpg&&Date.now()-P.lpg<700){e.stopPropagation();return}
  e.stopPropagation();
  if(a=='close')lpClose();else if(a=='stop')lpStop();else if(a=='expand')lpShow('d');
- else if(a=='tab'){if(P.lt&&b.dataset.v!='l')ltExit(P,1);P.tab=b.dataset.v;lpStudioR()}
+ else if(a=='tab'){if(P.lt&&b.dataset.v!='l')ltExit(P,1);P.tab=b.dataset.v=='d'?'b':b.dataset.v;lpStudioR()}
  else if(a=='sheet'){P.sheet=P.sheet?0:1;lpSetR()}
  else if(a=='play'){P.pass=0;lpSpeak()}else if(a=='pause')lpPause();else if(a=='next')lpGo(P.idx+1);else if(a=='prev')lpGo(P.idx-1);else if(a=='pnext')lpPar(1);else if(a=='pprev')lpPar(-1);else if(a=='rep'){P.rep=0;P.pass=0;lpSpeak()}
  else if(a=='go')lpGo(+b.dataset.v);
@@ -1203,7 +1208,9 @@ document.addEventListener('click',e=>{if(!LP)return;
  else if(a=='cyc'){const n=b.dataset.o,seq=n=='lpRep'?[1,2,3,5]:n=='lpPause'?[0,1,2,3,'sd']:['show','blur','hide'],i=seq.findIndex(x=>x==o[n]);o[n]=seq[(i+1)%seq.length];save();lpChipsR();lpNow();lpSetR()}
  else if(a=='sn'){o.lpSN=o.lpSN?0:1;save();lpChipsR();lpSetR()}
  else if(a=='ab')lpAB(P.idx);else if(a=='sleep')lpSleep();
- else if(a=='blind'){P.blind=P.blind?0:1;P.reveal=0;P.tab='d';lpStudioR();if(P.blind&&!P.playing)lpSpeak()}
+ else if(a=='blind'){P.blind=P.blind?0:1;P.reveal=0;if(P.tab!='b'){P.tab='b';lpStudioR()}rdkBlind();rdkR();if(P.blind&&!P.playing)lpSpeak()}
+  else if(a=='reveal'){P.reveal=P.reveal?0:1;rdkBlind();rdkR()}
+  else if(a=='rdk'){P.rdkOpen=P.rdkOpen?0:1;rdkR()}
  else if(a=='opt'){const n=b.dataset.o,v=b.dataset.v;if(n=='lpM')lpMode(v);else{o[n]=(n=='lpT'||n=='lpLs')?v:(v=='sd'?'sd':+v);save();lpSetR();lpNow();lpChipsR();if(n=='lpLs')lpListR()}}
  else if(a=='heard'&&!P.it.temp){P.it.h=P.it.h?0:Date.now();save();lpCtl();lpSetR();if(typeof tab!='undefined'&&tab=='lib')render()}},true);
 document.addEventListener('change',e=>{const t=e.target;if(!LP||!t.dataset)return;

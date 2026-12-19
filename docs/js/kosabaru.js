@@ -4,7 +4,7 @@
    Bagian 3 : sorotan kosakata asing saat terjemahan Indonesia diketuk (mode Dengar)
    Bagian 4 : kandidat kata belum terindeks dari teks/kalimat Pustaka
    Bagian 5 : prompt 1 (Adaptasi Level) dan prompt 2 (Seleksi Kosakata + penentuan level)
-   Bagian 6 : layar 🧬 Kosakata (Adaptasi · Seleksi · Tambah/Impor) */
+   Bagian 6 : layar 🧬 Kosakata (Seleksi · Tambah/Impor · Daftar). 8.7.0: adaptasi level pindah ke adapt.js (🎯); xcP1 tinggal dipakai tes lama */
 
 /* ---------- 1. basis data ---------- */
 const XC_POS={N:'Nomina',V:'Verba',A:'Adjektiva',O:'Lainnya'};
@@ -127,30 +127,25 @@ KELUARAN: HANYA satu objek JSON valid (tanpa markdown, tanpa komentar), skema:
 Keterangan pos: N=nomina, V=verba, A=adjektiva, O=lainnya. Semua kandidat harus muncul tepat sekali, di "kata" atau di "ditolak".`}
 
 /* ---------- 6. layar ---------- */
-let XC={tab:'a',L:'en',rows:[]};
+let XC={tab:'s',L:'en',rows:[]};
 const xcEl=id=>document.getElementById(id),xcV=id=>{const e=xcEl(id);return e?e.value:''};
 const xcOpts=(a,sel)=>a.map(([v,t])=>`<option value="${esc(v)}"${v==sel?' selected':''}>${esc(t)}</option>`).join('');
-function xcClose(){const m=xcEl('xcm');if(m)m.remove();if(!xcEl('stm')&&!xcEl('lbm')&&!xcEl('aim')&&!xcEl('lpm'))document.body.style.overflow=''}
+function xcClose(){const m=xcEl('xcm');if(m)m.remove();if(!xcEl('stm')&&!xcEl('lbm')&&!xcEl('aim')&&!xcEl('lpm')&&!xcEl('adm'))document.body.style.overflow=''}
 function xcOpen(o){o=o||{};xcClose();if(o.L)XC.L=o.L;if(o.tab)XC.tab=o.tab;XC.pre=o.pre||null;XC.rows=[];XC.ed=null;XC.q='';XC.fl='';XC.fv='';XC.lim=40;XC.bt=1;if(o.src)XC.src2=o.src;
  const m=document.createElement('div');m.id='xcm';m.className='edm';
- m.innerHTML=`<div class=eds role=dialog aria-modal=true aria-label="Kosakata baru"><div class=edh><div><b>🧬 Kosakata &amp; Adaptasi</b><small>Prompt AI → Pustaka → kartu flashcard baru</small></div><button class=mini data-xc=close aria-label=Tutup>✕</button></div><div class=edb><div class=chips id=xcTabs></div><div id=xcBd></div></div></div>`;
+ m.innerHTML=`<div class=eds role=dialog aria-modal=true aria-label="Kosakata baru"><div class=edh><div><b>🧬 Kosakata</b><small>Seleksi kata baru · tambah kartu · daftar</small></div><button class=mini data-xc=close aria-label=Tutup>✕</button></div><div class=edb><div class=chips id=xcTabs></div><div id=xcBd></div></div></div>`;
  document.body.appendChild(m);document.body.style.overflow='hidden';xcDraw()}
 function xcDraw(){const t=xcEl('xcTabs'),b=xcEl('xcBd');if(!t||!b)return;
- t.innerHTML=[['a','1 · Adaptasi level'],['s','2 · Seleksi kosakata'],['t','＋ Tambah / Impor'],['l','📚 Daftar']].map(([v,l])=>`<button class="chip${XC.tab==v?' on':''}" data-xc=tab data-v=${v}>${l}</button>`).join('');
- b.innerHTML=XC.tab=='a'?xcHtmlA():XC.tab=='s'?xcHtmlS():XC.tab=='l'?xcHtmlL():xcHtmlT();if(XC.tab=='s')xcPrevS();if(XC.tab=='t')xcRowsR();if(XC.tab=='l'){xcUnR();xcListR()}}
+ t.innerHTML=[['s','Seleksi kosakata'],['t','＋ Tambah / Impor'],['l','📚 Daftar']].map(([v,l])=>`<button class="chip${XC.tab==v?' on':''}" data-xc=tab data-v=${v}>${l}</button>`).join('');
+ b.innerHTML=XC.tab=='s'?xcHtmlS():XC.tab=='l'?xcHtmlL():xcHtmlT();if(XC.tab=='s')xcPrevS();if(XC.tab=='t')xcRowsR();if(XC.tab=='l'){xcUnR();xcListR()}}
 const xcLangSel=(id,sel)=>`<select id=${id} data-xc=chg>${xcOpts(xcLangs(),sel)}</select>`;
-function xcHtmlA(){const L=XC.L,lv=xcLevels(L);return`<p class=gsub>Prompt 1: minta AI menulis ulang teks ke level tertentu. Hasilnya ditempel lewat Pustaka (＋ Tambah, jenis Teks).</p>
-<div class=aio><label class=edl>Bahasa ${xcLangSel('xcL',L)}</label><label class=edl>Level target<select id=xcLv>${xcOpts(lv.map(x=>[x,x]),XC.lv&&lv.includes(XC.lv)?XC.lv:lv[Math.min(2,lv.length-1)])}</select></label><label class=edl>Jumlah kalimat<input id=xcN type=number min=6 max=60 value=${XC.n||18}></label></div>
-<label class=edl>Teks sumber (opsional)<small>Kosongkan bila ingin AI memilih sendiri dari topik.</small><textarea id=xcSrc rows=5 spellcheck=false>${esc(XC.src||'')}</textarea></label>
-<label class=edl>Topik (bila tanpa teks sumber)<input id=xcTp value="${esc(XC.tp||'')}" placeholder="mis. banjir di Asia Selatan"></label>
-<div class=edf style="padding:6px 0"><button class=pri data-xc=copy1>📋 Salin prompt 1</button><button data-xc=addtext>＋ Buka Pustaka · Tambah</button></div>
-<small class=gsub>Setelah teks tersimpan, lanjut ke tab 2.</small>`}
 function xcItems(){const a=S.lib.filter(x=>x&&x.L&&typeof libKind=='function'?libKind(x)!='s':1).slice(0,40).map(x=>[x.id,x.t+' · '+xcLn(x.L)]);const ls=Array.from(new Set(S.sl.map(x=>x.L)));return a.concat(ls.map(l=>['sl:'+l,'Kalimat tersimpan · '+xcLn(l)]))}
-function xcHtmlS(){const it=xcItems();if(!it.length)return`<div class="card empty"><b>Pustaka masih kosong</b>Tambahkan teks dulu (tab 1), lalu kembali ke sini.</div>`;
+function xcHtmlS(){const it=xcItems();if(!it.length)return`<div class="card empty"><b>Pustaka masih kosong</b>Tambahkan teks dulu (＋ di Pustaka, atau lewat 🎯 Adaptasi Level), lalu kembali ke sini.</div>`;
  const cur=XC.src2&&it.some(x=>x[0]==XC.src2)?XC.src2:it[0][0];XC.src2=cur;
  return`<p class=gsub>Prompt 2: AI menilai kata yang belum terindeks: layak jadi flashcard atau tidak, sekaligus menentukan levelnya.</p>
 <label class=edl>Teks / kalimat<select id=xcSel data-xc=chg2>${xcOpts(it,cur)}</select></label><div id=xcPv class=gsub style="margin:6px 0"></div>
-<div class=edf style="padding:6px 0"><button class=pri data-xc=copy2>📋 Salin prompt 2</button><button data-xc=gotoT>Tempel hasil AI →</button></div>`}
+<div class=edf style="padding:6px 0"><button class=pri data-xc=copy2>📋 Salin prompt 2</button><button data-xc=gotoT>Tempel hasil AI →</button></div>
+<small class=gsub>Ingin menaikkan level sebuah teks? Pakai <b>🎯 Adaptasi Level</b>: teks adaptasi dan kosakata barunya datang dari satu prompt.</small> <button class=mini data-ad=open>🎯 Buka</button>`}
 function xcCand2(){const u=xcUnits(XC.src2);if(!u)return null;const c=xcCands(u.L,u.sents);return{u,c}}
 const XC_BATCH=80;
 function xcPrevS(){const e=xcEl('xcPv');if(!e)return;const r=xcCand2();if(!r){e.textContent='Teks tidak ditemukan.';return}XC.L=r.u.L;
@@ -271,9 +266,8 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  if(a=='more'){XC.lim=(XC.lim||40)+40;xcListR();return}
  if(a=='reload'){location.reload();return}
  if(a=='addtext'){xcKeep();xcClose();try{libAddOpen('', 'r')}catch(x){}return}
- if(a=='copy1'||a=='copy2'){xcKeep();let t='';
-  if(a=='copy1'){const L=xcV('xcL'),lv=xcV('xcLv'),n=Math.max(6,Math.min(60,+xcV('xcN')||18)),src=xcV('xcSrc');t=xcP1({L,lv,n,src,topic:xcV('xcTp')})}
-  else{const r=xcCand2();if(!r||!r.c.length){toast('Tidak ada kandidat baru di teks ini');return}
+ if(a=='copy2'){xcKeep();let t='';
+  {const r=xcCand2();if(!r||!r.c.length){toast('Tidak ada kandidat baru di teks ini');return}
    const B=Math.ceil(r.c.length/XC_BATCH),bt=Math.min(Math.max(1,XC.bt|0),B),off=(bt-1)*XC_BATCH;
    t=xcP2(r.u.L,r.u.title,r.c.slice(off,off+XC_BATCH),B>1?'CATATAN: daftar ini hanya BAGIAN '+bt+' dari '+B+' untuk teks yang sama. Nomor kandidat melanjutkan bagian sebelumnya. Nilai hanya kandidat yang tercantum.':'',off)}
   try{navigator.clipboard.writeText(t).then(()=>toast('Prompt disalin ✓ — tempel di ChatGPT / Claude / Gemini')).catch(()=>toast('Izin clipboard ditolak'))}catch(x){toast('Salin manual tidak didukung')}return}
@@ -286,7 +280,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  if(a=='parse'){try{XC.rows=xcParse(xcV('xcJ'),xcV('xcL2')||XC.L);xcRowsR()}catch(x){toast('Gagal membaca: '+x.message)}return}
  if(a=='addrows'){let n=0;XC.rows.forEach(r=>{if(r.ck&&r.v&&!r.dup){const c=xcCommit({L:r.L,w:r.w,r:r.r,n:r.n,p:r.p,e:r.e,v:r.v},xcEl('xcLn2')?xcEl('xcLn2').checked:1);if(c.ok)n++}});
   toast(n+' kartu baru ditambahkan ✓');XC.rows=[];xcRowsR();try{if(typeof render=='function')render()}catch(x){}return}});
-function xcKeep(){const g=id=>xcEl(id)?xcEl(id).value:null;if(XC.tab=='a'){if(g('xcL'))XC.L=g('xcL');XC.lv=g('xcLv')||XC.lv;XC.n=+g('xcN')||XC.n;XC.src=g('xcSrc')||'';XC.tp=g('xcTp')||''}}
+function xcKeep(){}
 document.addEventListener('change',e=>{const b=e.target.closest&&e.target.closest('[data-xc]');if(!b)return;const a=b.dataset.xc,i=+b.dataset.i;
  if(a=='chg'){xcKeep();XC.L=b.value;XC.pre=null;xcDraw();return}
  if(a=='chg2'){XC.src2=b.value;XC.bt=1;xcPrevS();return}

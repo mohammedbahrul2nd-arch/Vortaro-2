@@ -818,3 +818,24 @@ body.vtshp .vt.t4{text-decoration-style:double}body.vtshp .vt.t5{text-decoration
 .lbi .fct.lbtg{margin:8px 0 0;flex-wrap:nowrap}.lbtg button{flex:1;min-height:38px;font-size:.8rem;padding:4px 8px}
 .lbplayall{width:100%;min-height:46px;margin-bottom:8px}
 .chips.lbrow .chip.lbkc{min-height:40px}
+
+/* 8.7.0 🎯 Adaptasi Level (#adm) — memakai gaya yang sama dengan #xcm */
+#adm .edl{display:flex;flex-direction:column;gap:4px;margin:6px 0}
+#adm input,#adm select,#adm textarea{width:100%;box-sizing:border-box;font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--b);background:transparent;color:inherit}
+#adm .xcr{padding:8px 0;border-bottom:1px solid var(--b);display:flex;flex-direction:column;gap:6px}
+#adm .xcr label{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#adm input[type=checkbox]{width:auto}
+#adm .adcv{margin:8px 0;padding:10px 12px}
+.adbar{position:relative;display:flex;height:10px;margin:8px 0 2px;border-radius:99px;border:1px solid var(--b);overflow:hidden}
+.adbar i{display:block;background:var(--t,currentColor)}
+.adbar u{display:block;background:repeating-linear-gradient(45deg,var(--t,currentColor) 0 3px,transparent 3px 6px);opacity:.45;text-decoration:none}
+.lbai{width:54px}
+
+/* 8.7.3 dok pemutar di tab Baca */
+.rdkd{position:sticky;bottom:0;z-index:4;background:var(--bg);border-top:1px solid var(--b);margin:8px -14px 0;padding:6px 14px calc(6px + env(safe-area-inset-bottom))}
+.rdkc{display:flex;gap:6px;justify-content:center;align-items:center}
+.rdkc button{flex:1;max-width:64px;min-width:44px;min-height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:0}
+.rdkc .lpp{flex:1.4;max-width:88px;background:var(--a);color:var(--oa);border-color:var(--a)}
+.rdkc button.on{background:color-mix(in srgb,var(--a) 22%,var(--c));border-color:var(--a)}
+.rdkh{padding:6px 0 0}
+.rdblind .rdq,.rdblind .rom,.rdblind .idn{filter:blur(9px);user-select:none}

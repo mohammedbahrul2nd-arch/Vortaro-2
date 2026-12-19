@@ -1,0 +1,4 @@
+# PROMPT LANJUTAN — Vortaro 8.7.2 → 8.7.3+
+Lampirkan `vortaro-pwa-8_7_2.zip`, ekstrak, `node tests/jalankan.js` (harus «SEMUA LULUS: 71 tes»). Free plan: bertahap, tanpa agen/subagen, balasan singkat; tiap tahap naikkan versi (sw.js VERSION = GM_VER, GM_NEWS, CHANGELOG), zip ulang, present_files.
+Tugas A selesai (8.7.1). Tugas B tahap (a) selesai: baca `rancangan/GABUNG_BACA_DENGAR.md` (tabel fitur + 5 pertanyaan). Tulis jawaban persetujuanmu di pesan pertama, lalu lanjut tahap (b) gabung struktur/tab (Dengar = alias ke Baca, awalan baru rdk*), (c) pindahkan fitur Dengar satu per satu, (d) rapikan + tes + changelog.
+Wajib: data S.lib lama & cadangan tidak rusak; tanpa tabrakan id/kelas/fungsi (tests/test_globals.js); back/Esc menutup lapisan teratas; katakan jujur bagian yang belum teruji tampilannya.
