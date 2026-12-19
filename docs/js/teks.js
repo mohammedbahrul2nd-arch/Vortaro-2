@@ -272,7 +272,7 @@ function vtOPopHtml(){const P=VP;return vtHd(`<span class="vts t0">${esc(P.word)
 function vtKeyNow(){const P=VP;if(!P)return'';if(P.kind=='g'){const C=vtGCur();return C?C.c.k:''}const C=vtCur();return C&&String(C.r.k).slice(0,4)!='phv:'?C.r.k:''}
 function vtCanPlay(){try{const el=VP&&VP.el,s=el&&el.closest&&el.closest('.rds');return!!(s&&s.querySelector('[data-rd=go],[data-a=libgo]'))}catch(e){return false}}
 function vtFootHtml(){const P=VP;if(!P)return'';const nv=(d,l,a)=>`<button class=vtnv data-vt-a=${d} aria-label="${a}">${l}</button>`;let main='',mn='';
- if(P.kind=='o')main=`<button data-vt-a=say data-v=w>🔊 Ucapkan</button><button data-vt-a=copy>📋 Salin</button>`;
+ if(P.kind=='o')main=`<button data-vt-a=say data-v=w>🔊 Ucapkan</button><button data-vt-a=copy>📋 Salin</button><button data-vt-a=newcard>＋ Kartu baru</button>`;
  else{const k=vtKeyNow(),s=k?S.p[k]|0:0,g=P.kind=='g',lk=k&&!g?((vtO().vtLk||{})[base(k)]|0):0,C=g?null:vtCur(),isP=C&&String(C.r.k).slice(0,4)=='phv:';
   main=(k?`<button id=vtLn class="${s?'on':''}" data-vt-a=learn>${s?'✓ '+VTST[s]:'＋ Pelajari'}</button>`:'')+(vtCanPlay()?`<button data-vt-a=play>▶ Putar dari sini</button>`:'')+`<button id=vtMb data-vt-a=more aria-expanded=false aria-label="Lainnya">⋯</button>`;
   mn=`<button data-vt-a=copy>📋 Salin</button>`+(isP?'':g?`<button data-vt-a=gopen>📚 Buka kartu grammar</button>`:`<button data-vt-a=card>📚 Buka kartu</button>`)+(isP?'':`<button data-vt-a=find>🔎 Teks lain</button>`)+(lk>=3&&!s&&!g?`<button data-vt-a=learn>＋ Tambah ke latihan <small>(dicari ${lk}×)</small></button>`:'')}
@@ -370,6 +370,7 @@ document.addEventListener('click',e=>{
    if(s0==0){vtSetStatus(k,1);try{navigator.vibrate&&navigator.vibrate(12)}catch(x){}vtStUI();vtNote('＋ Dipelajari: '+nm,()=>{vtSetStatus(k,0);vtStUI()})}
    else{vtSetStatus(k,0);vtStUI();vtNote('Dikembalikan ke Belum',()=>{vtSetStatus(k,s0);vtStUI()})}return}
   if(a=='play'){vtPlay();return}
+  if(VP&&VP.kind=='o'&&a=='newcard'){const w=VP.word,L=VP.L;let cx='';try{const el=VP.el&&VP.el.closest&&VP.el.closest('.lpf,.lpfc,.rdq,.lpl,.lbd,.lbi');cx=el?el.textContent.trim().slice(0,200):''}catch(x){}vtClose();try{xcOpen({tab:'t',L,pre:{L,w,e:cx}})}catch(x){}return}
   if(VP&&VP.kind=='o'&&/^(say|slow|copy)$/.test(a)){if(a=='say'||a=='slow')vtSay(VP.word,VP.L,a=='slow');else if(a=='copy'){try{navigator.clipboard.writeText(VP.word).then(()=>toast('Disalin ✓')).catch(()=>toast(VP.word))}catch(x){toast(VP.word)}}return}
   if(a=='prev'){vtStep(-1);return}if(a=='next'){vtStep(1);return}
   if(a=='g2'){if(VP){VP=Object.assign({},VP,{kind:'g',i:+v,c:0});vtDraw()}return}

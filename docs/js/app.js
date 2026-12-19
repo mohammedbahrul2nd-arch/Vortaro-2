@@ -7,7 +7,10 @@ const FCD={gz:'cloze',nl:20,rl:200,fd:'id',ff:[],fm:'or',fmin:1,deck:'v',ord:'se
 const SENS={cv:'both',rom:1,cgL:'blur',cgK:'blur',cgF:'blur',cpl:'blur',cvb:'blur',ckp:'blur',rdt:'blur',lm:1,ps:'id'};S.o=Object.assign(S.o,SENS);S.o={th:'auto',ac:'indigo',fz:'m',tts:1,ttsa:0,hap:1,gr:25,ttsr:.9,libMin:4,...S.o};if(!Array.isArray(S.lib))S.lib=[];S.lib=S.lib.filter(t=>t&&typeof t=='object');S.lib.forEach(t=>{if(!Array.isArray(t.ps))t.ps=[]});if(!Array.isArray(S.sl))S.sl=[];S.sl=S.sl.filter(t=>t&&typeof t=='object');if(!Array.isArray(S.o.gff))S.o.gff=(S.gf||[]).slice();
 let fcQV=0;if(!S.v)S.v=1;
 const save=()=>{fcQV++;VRS.save(S);window.vrSnapSoon&&vrSnapSoon()};
+try{if(typeof xcApply=='function')xcApply(D,S)}catch(e){}/* 8.4.0: kosakata buatan pengguna (S.xc) disuntik ke D.C sebelum K dibuat */
 const K={};D.C.forEach(c=>K[c[0]]=c);
+/* 8.6.0: clue kosakata untuk kata yang artinya sama (docs/js/vclue.js, dibuat oleh tools/vclue_build.js) → kolom clue e[4], hanya bila masih kosong */
+if(typeof VCX!='undefined')for(const L in VCX)for(const id in VCX[L]){const c=K[id];if(!c||!c[3][L])continue;c[3][L].forEach(e=>{const t=VCX[L][id][e[0]];if(t&&!e[4])e[4]=t})}
 /* v7.111: duplikasi kosakata N3 yang sudah ada di N4/N5 dihapus -> progres kartu N3 dipindah ke kartu N4/N5 (interval terjauh menang), sekali (S.o.dd3). Tabel & fungsi: js/dedup-n3.js */
 try{if(!S.o.dd3){if(Object.keys(S.srs).length||Object.keys(S.p).length){const bk=JSON.parse(JSON.stringify(S));bk.o.dd3=1;try{VRS.backup(bk,'dd3')}catch(e){}}
  const r=ddMig(S);if(r){save();if(r.moved)setTimeout(()=>{try{toast('Duplikasi kosakata N3 dirapikan: progres '+r.moved+' kartu N3 dipindah ke kartu N4/N5 yang sama (interval terjauh dipakai).')}catch(e){}},2500)}}}catch(e){try{console.error('ddMig',e)}catch(_){}}
@@ -298,9 +301,22 @@ function gjPatBlank(g){const C=gjCard(g),p=String(g[6]||'');if(!C.any)return'';c
 /* ===== 8.2.0: ciri pembeda kartu grammar Jepang yang artinya mirip (data: ja-beda.js). Depan = chip tanpa bocoran bentuk; belakang = perbandingan dengan kartu kembar ===== */
 const jbOn=g=>g&&g[1]=='ja'&&typeof JB!='undefined'&&JB[g[0]]&&(S.o.jb||'on')!='off';
 function jbFront(g){if(!jbOn(g))return'';const h=JB[g[0]][0];return h&&h.length?`<div class=gzbd><span class=gl>Ciri</span>${h.map(x=>`<span class=gzbc>${esc(x)}</span>`).join('')}</div>`:''}
-function jbBack(g){if(!jbOn(g))return'';const sb=(JB[g[0]][1]||[]).filter(i=>GK[i]);if(!sb.length)return'';
- const row=(x,me)=>{const j=typeof JB!='undefined'&&JB[x[0]],h=j&&j[0]?j[0].map(c=>`<span class=gzbc>${esc(c)}</span>`).join(''):'';return`<div class="gzbr${me?' me':''}"><b>${esc(x[4])}</b> <small>${esc(x[2])}</small><div class=gzbs>${esc(x[5])}</div>${h?`<div class=gzbd>${h}</div>`:''}</div>`};
- return`<details class="gzd gzbk" open><summary>Bedakan dari kartu mirip (${sb.length})</summary>${row(g,1)}${sb.map(i=>row(GK[i],0)).join('')}</details>`}
+/* 8.5.0: kartu mirip = daftar manual (JB) + tambahan hasil pencarian (JBX, ja-beda2.js); belakang hanya menampilkan yang SEDANG DIPELAJARI, sisanya terlipat */
+const jbHas=g=>g&&g[1]=='ja'&&((typeof JB!='undefined'&&JB[g[0]])||(typeof JBX!='undefined'&&JBX[g[0]]))&&(S.o.jb||'on')!='off';
+function jbSim(g){const m=typeof JB!='undefined'&&JB[g[0]]?JB[g[0]][1]:[],x=typeof JBX!='undefined'&&JBX[g[0]]?JBX[g[0]]:[],o=[],seen=new Set([g[0]]);
+ m.forEach(i=>{if(GK[i]&&!seen.has(i)){seen.add(i);o.push({k:i,auto:0})}});x.forEach(i=>{if(GK[i]&&!seen.has(i)){seen.add(i);o.push({k:i,auto:1})}});return o}
+/* status belajar: jadwal SRS bila ada (t=1 baru/learning, t=2 ulas, ≥FC_DONE hari = selesai), kalau tidak chip manual (1 = Sedang) */
+function jbLearning(k){const c=S.srs[k];if(c&&c.t)return!(c.t==2&&c.i>=FC_DONE);return st(k)==1}
+const jbClue=(a,b)=>typeof JBC!='undefined'&&JBC[a<b?a+'||'+b:b+'||'+a]||'';
+function jbBack(g){if(!jbHas(g))return'';const all=jbSim(g);if(!all.length)return'';
+ const L=all.filter(x=>jbLearning(x.k)),O=all.filter(x=>!jbLearning(x.k));
+ const row=(x,me,auto)=>{const j=typeof JB!='undefined'&&JB[x[0]],h=j&&j[0]?j[0].map(c=>`<span class=gzbc>${esc(c)}</span>`).join(''):'',cl=me?'':jbClue(g[0],x[0]);
+  return`<div class="gzbr${me?' me':''}"><b>${esc(x[4])}</b> <small>${esc(x[2])}</small>${auto?' <small class=gzbx>kemungkinan tertukar</small>':''}<div class=gzbs>${esc(x[5])}</div>${h?`<div class=gzbd>${h}</div>`:''}${cl?`<div class=gzbl>💡 ${esc(cl)}</div>`:''}</div>`};
+ const stt=k=>{const c=S.srs[k];return c&&c.t==2&&c.i>=FC_DONE||!(c&&c.t)&&st(k)==2?'selesai':'belum dipelajari'};
+ let h=`<details class="gzd gzbk" open><summary>Bedakan dari kartu mirip (${L.length} sedang belajar)</summary>`;
+ h+=L.length?row(g,1)+L.map(x=>row(GK[x.k],0,x.auto)).join(''):`<div class=gzbs>Belum ada kartu mirip yang sedang dipelajari.</div>`;
+ if(O.length)h+=`<details class=gzbo><summary>Kartu mirip lainnya (${O.length})</summary>${O.map(x=>`<div class=gzbt>${stt(x.k)}</div>`+row(GK[x.k],0,x.auto)).join('')}</details>`;
+ return h+'</details>'}
 function gzjFront(g){const m=S.o.gz||'cloze',p=gjInfo(g),fn=`<div class=gzq><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`+jbFront(g);
  if(m=='cloze'&&p.i!=null){const a=gzLn(g[7][p.i]),s=String(a[0]).trim(),tr=gzTr(a);
   return fn+`<div class="gzc gzja">${gzeSeg(s,p.sel.bx,(w,n)=>`<span class=gzb style="--n:${n}">&nbsp;</span>`)}</div>`+(tr?`<div class=gzm>${gzTrH(tr)}</div>`:'')+`<div class=fchint><small>Isi bagian yang hilang &amp; ingat rumus polanya</small></div>`}
@@ -1659,7 +1675,8 @@ VRS.merge=function(o,m){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&
  stx.merge(m,o.nvk);
  if(o.sd&&o.sd.d===m.sd.d)for(const x of['n','r','x','y'])m.sd[x]=Math.max(m.sd[x]|0,o.sd[x]|0);
  for(const key of['lib','sl']){const ids=new Set((m[key]||[]).map(t=>t.id));for(const t of(o[key]||[]))if(t&&t.id&&!ids.has(t.id))m[key].push(t)}
+ try{if(typeof xcMergeInto=='function')xcMergeInto(m,o)}catch(e){}/* 8.4.1: kosakata buatan pengguna ikut digabung antar-tab */
  fcQV++};
-VRS.onMerged=()=>{fcQV++;try{render()}catch(e){}};
-VRS.onRemote=function(o){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}try{if(!(o.o&&o.o.dd5))ddpMig(o)}catch(e){}try{if(!(o.o&&o.o.dd6))ddqMig(o)}catch(e){}try{if(!(o.o&&o.o.dd7))ddrMig(o)}catch(e){}for(const k in o)S[k]=o[k];if(!Array.isArray(S.lib))S.lib=[];fcCur=null;fcRevd=false;fcUn=[];fcQV++;try{render()}catch(e){}};
+VRS.onMerged=()=>{fcQV++;try{if(typeof xcApply=='function')xcApply(D,S)}catch(e){}try{render()}catch(e){}};
+VRS.onRemote=function(o){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}try{if(!(o.o&&o.o.dd5))ddpMig(o)}catch(e){}try{if(!(o.o&&o.o.dd6))ddqMig(o)}catch(e){}try{if(!(o.o&&o.o.dd7))ddrMig(o)}catch(e){}for(const k in o)S[k]=o[k];if(!Array.isArray(S.lib))S.lib=[];try{if(typeof xcApply=='function')xcApply(D,S)}catch(e){}/* 8.4.1 */fcCur=null;fcRevd=false;fcUn=[];fcQV++;try{render()}catch(e){}};
 try{render();vrInit();onbCheck()}catch(e){window.vrFatal&&vrFatal(e)}

@@ -181,3 +181,212 @@ B. Fase 3 KODE sudah ditulis (belum diuji di browser): pustaka.js bagian "6c. LA
 1. Tambahkan blok uji browser Fase 3 di tests/browser_pustaka.js (setelah blok Kartu Kata; patch terakhir mungkin belum tertulis — cek `grep "Fase 3: tab Latih"`): tab Latih (3 tombol mulai, tanpa "Segera hadir"), Dikte ketik benar/salah, susun kata, Rumpang, Shadowing (ph=='wait', .ltpb), playlist (ltNextText), Statistik (.ltb, "Teks & Latih"; cek nama tab statistik di app.js). Jalankan, LIHAT PNG (latih, dikte, rumpang, shadow) di 390 & 360, mode gelap; perbaiki bug.
 2. Cek: tanpa pageerror, tanpa gulir horizontal, target sentuh ≥44px di tab Latih.
 3. Rilis akhir: SW VERSION tetap 8.3.1 (+SHELL bila ada berkas baru; saat ini tidak ada), CHANGELOG 8.3.1 digabung (hapus "bagian 1 dari 2"; ringkas Kartu Kata + Fase 3), README "8.3.1" (hapus "-wip"), tulis PROMPT_LANJUTAN_8.3.2.md (sisa saja), pindahkan PROMPT_LANJUTAN_8.3.1.md, _B.md, _C.md ke arsip/. Keluaran: vortaro-pwa-8_3_1.zip (folder dalam zip tetap vortaro/) + ringkasan ≤10 baris.
+
+
+---
+
+# [Digabung utuh dari AUDIT_B.md — audit B; berkas aslinya sudah dihapus karena isinya ada di sini]
+
+# Audit B — kartu grammar Esperanto yang memuat >1 materi (v7.19.2)
+
+> STATUS v7.19.3: bagian PECAH (EO) SELESAI (33 kartu → 78; 2 PERIKSA dibiarkan satu konsep). SISA: saring zh, ja, de, nl, en.
+
+Dasar: heuristik judul pada 3.451 kartu D.G (888 kandidat semua bahasa; EO 62 kandidat), disaring manual.
+Format: level | judul | jumlah materi | rencana
+
+## PECAH (EO) — 40 kartu → ±99 kartu
+A1 | Konjungsi Koordinatif (aŭ, kaj, nek, sed, tamen) | 5 | aŭ / kaj / nek / sed / tamen
+A2 | ĉi tiu (ini) vs tiu (itu) | 2 | tiu · ĉi tiu
+A2 | tiu vs ĉi tiu: yang pertama dan yang terakhir | 2 | PERIKSA dulu: bisa satu konsep (former/latter)
+A2 | Bentuk Kepemilikan ties / ĉi ties | 2 | ties · ĉi ties
+A2 | Adverbia Tempat tie / ĉi tie | 2 | tie · ĉi tie
+A2 | Arah dengan tien / ĉi tien | 2 | tien · ĉi tien
+A2 | Perbandingan Kata Sifat (pli, plej) | 2 | pli · plej
+A2 | malpli dan malplej | 2 | malpli · malplej
+A2 | Membedakan diri, paroli, rakonti | 3 | per kata kerja
+A2 | Anak Kalimat Sebab (ĉar, tial ke) | 2 | ĉar · tial ke
+A2 | Infinitif dengan anstataŭ, por, antaŭ ol | 3 | per preposisi
+A2 | da vs de (keseluruhan tertentu) | 2 | da · de
+A2 | Adverbia + da vs Kata Sifat Jumlah | 2 | adverbia + da · kata sifat jumlah
+A2 | Akusatif Waktu vs Adverbia Frekuensi | 2 | akusatif waktu · adverbia frekuensi
+A2 | Preposisi + Adverbia / Preposisi lain | 2 | preposisi + adverbia · preposisi lain
+A2 | Pronomo Tanya kiu / kies | 2 | kiu · kies
+B1 | koni vs scii | 2 | koni · scii
+B1 | tempo vs fojo | 2 | tempo · fojo
+B1 | loĝi vs vivi | 2 | loĝi · vivi
+B1 | antikva vs maljuna vs malnova | 3 | per kata sifat
+B1 | Gelar dan Sapaan | 2 | gelar · sapaan
+B1 | Salam dan Seruan (Akusatif) | 2 | salam · seruan
+B1 | Bilangan Puluhan, Ratusan, Ribuan | 3 | -dek · -cent · -mil
+B2 | Akhiran -uj- (Wadah, Pohon, Negeri) | 3 | tiga fungsi -uj-
+C1 | Adverbia Negatif nenial / neniel / neniom | 3 | nenial · neniel · neniom
+C1 | Tiga Bentuk: -i, -ig-i, -iĝ-i | 3 | -i · -ig- · -iĝ-
+C1 | Partikel ajn (Apa pun / Mana pun) | 1–2 | PERIKSA
+C2 | Tekad dan Ajakan (Orang I) | 2 | tekad · ajakan
+C2 | Perintah dan Larangan (Orang II/III) | 2 | perintah · larangan
+C2 | Imperatif untuk Permohonan, Harapan, Saran | 3 | per fungsi
+C2 | Izin (Permesi, Lasi, Imperatif) | 3 | permesi · lasi · imperatif
+C2 | Kemungkinan dan Probabilitas | 2 | kemungkinan · probabilitas
+C2 | Awalan bo- dan duon- | 2 | bo- · duon-
+C2 | Akhiran -ĉj- dan -nj- | 2 | -ĉj- · -nj-
+C2 | Satuan Berat dan Ukuran | 2 | berat · ukuran
+
+## DIKECUALIKAN (satu konsep)
+- Kala majemuk "estis + -anta", "estos + -inta", pasif "estas + -ata/-ita" (≥12 kartu): satu rumus per kala.
+- Pronomo/adverbia berpasangan dasar–akusatif/jamak: tiu / tiuj, ĉiu / ĉiuj, iu / ies?, kie / kien, ĉie / ĉien, ie / ien, nenie / nenien, neniu / nenies (jamak/akusatif dari satu korelatif; "ies", "nenies" PERIKSA: bisa dipecah seperti ties).
+- Cara dan Ciri dengan kun; Adverbia Cara dan Tingkat tiel; Adverbia (Definisi dan Jenis); Akhiran -iĝ-; awalan pra-; Gugus Konsonan & Suku Kata; Kata Kerja + Adverbia + da.
+
+## Catatan teknis untuk pemecahan
+- Kunci rumpang EO ada di tabel GOR (judul→kunci); tiap kartu baru perlu entri GOR sendiri.
+- ID: pecahan pertama memakai ID lama; lainnya `g|eo|LEVEL|judul`; perbarui TX (legacy_id), data.js, xlsx sheet "ESP A1–C2" (kolom 10, 11, 12, 13, 20), HTML.
+- Bahasa lain (zh 176, ja 28, de 127, nl 72, en 423 kandidat heuristik) belum disaring.
+
+
+---
+
+# [Digabung utuh dari PROGRES_7.130.md — progres lama 7.130; berkas aslinya sudah dihapus karena isinya ada di sini]
+
+## PROGRES TUGAS 7.130 (belum dirilis; sw.js masih 7.129.0)
+
+### SELESAI
+- **Fase 0 audit**: `audit_pv.py en 3` → 10 kartu (B1 #151–158, B2 #87, #88). Tabel keputusan:
+  | Kartu | Keputusan |
+  |---|---|
+  | B1 #151 COME, #152 GET, #153 GIVE, #154 LOOK, #155 BREAK, #156 PUT, #157 RUN, #158 TAKE | DIPECAH (47 kartu makna; give up/break down/take off dilewati karena sudah ada) |
+  | B1 #11 «about to» (BE) | DIBIARKAN: satu konstruksi, satu makna |
+  | B1 #149 preposisional, #150 intransitif, #10, #137 | DIBIARKAN: kartu jenis tata bahasa |
+  | B1 #278–289 (believe in … insist on) | DIBIARKAN: satu makna per kartu |
+  | B1 #211–215 have/make/get/take/give | DIBIARKAN: kartu «light verb» (nomina menentukan arti), bukan phrasal verb |
+  | B1 #102, #378; B2 #37, #85 | positif palsu |
+  | B2 #84, #86–#90, #87, #88 | DITUNDA ke fase 2 (belum dikerjakan) |
+- **Fase 1**: blok baru di akhir `tools/split_en/pv_B1.txt` (penanda «7.130.0»). 8 kartu kategori → 47 kartu makna (8 memakai kartu lama sebagai makna pertama, 39 kartu baru; termasuk tambahan makna `run into（mengalami masalah）`). Judul kartu lama sudah berganti jadi «verba（label）». `split_pv.py` dan `gsb_build.py` sudah dijalankan, galat 0.
+- **Fase G**: `phv_add.py` diperbaiki (verba diambil dari judul item untuk blok «Phrasal verb dengan X»; verba SINGLE yang sudah ada tidak ditambah ulang; membaca `tools/split_en/phv_extra.txt`). Game phv 242 → 300 item (+21 dari kartu, +37 dari phv_extra). Dua baris lama dikoreksi manual (`take up`, `run into`: kalimat polisemi tercampur).
+- **Dedup gelombang 2**: `tools/dedup_pv2.py` sudah dijalankan: 28 entri kosakata dihapus, 7 konsep dibuang, `docs/js/dedup-pv2.js` (ddqMig, penanda dd6) terpasang di index.html, sw.js SHELL, app.js (blok S.o + merge + onRemote), gram.js gmImpData, vr-store.js BK, tests/load.js. «get on» (naik kendaraan) sengaja TIDAK dihapus dari kosakata (makna berbeda dari «akur»).
+- **Tes**: `test_pv_kategori.js` ditambahkan di tests/semua_tes.txt. `node tests/jalankan.js` → SEMUA LULUS: 60 tes.
+
+### BELUM
+1. Cek browser opsional (game Phrasal Verb: mode pilih arti/partikel/ketik; item `verba#label`).
+2. Tambah verba kosakata ke game bila ingin lebih (37 sudah masuk; sisa ±330 entri kosakata B1 bisa ditambah di phv_extra.txt, ±30–40 per rilis).
+3. Fase 2 opsional: B2 #84, #86–#90.
+4. Rilis: `python3 tools/gsb_release.py "<ringkasan>" 7.130.0` (otomatis: build, versi, CHANGELOG, tes, PROMPT_LANJUTAN_7.130.0.md, zip). Pastikan CHANGELOG hanya SATU entri 7.130.0 dan masukkan tabel keputusan di atas.
+5. Laporan akhir: kartu kategori dipecah 8 → 47 kartu (39 baru), game 242 → 300, kosakata dihapus 28 entri (+7 konsep), daftar dilewati beserta alasan (lihat tabel).
+
+### Jangan diulang
+- `dedup_pv2.py` bersifat sekali jalan (sudah ada dedup-pv2.js); jangan jalankan lagi.
+- Jangan ganti judul kartu hasil pecahan (key kartu baru = judul; mengganti judul membuat kartu yatim). Untuk mengubah judul, ekstrak ulang zip dasar 7.129.0 lalu ulangi pipeline.
+- Urutan bila mengulang dari zip 7.129.0: salin pv_B1.txt, phv_add.py, phv_extra.txt, dedup_pv2.py → `split_pv.py` → `gsb_build.py` → `phv_add.py` → koreksi manual 2 baris game → `dedup_pv2.py` → pasang dd6.
+
+
+---
+
+# [Digabung utuh dari rancangan/TEMUAN_PUSTAKA_8.3.md — temuan/rancangan Pustaka 8.3; berkas aslinya sudah dihapus karena isinya ada di sini]
+
+# Temuan & rancangan — perombakan Pustaka Reading/Listening (menuju 8.3.0)
+
+Hasil pengerjaan 1 (riset saja, kode aplikasi TIDAK diubah). Baseline: `node tests/jalankan.js` → **63 tes lulus**.
+Cuplikan baseline 390px: `rancangan/baseline_baca_390.png`, `rancangan/baseline_putar_390.png` (ulang dengan `tests/browser_pustaka.js`).
+
+## 1. Peta kode (docs/js/pustaka.js, 1137 baris, tanpa build)
+| Bagian | Fungsi / baris | Catatan |
+|---|---|---|
+| Daftar teks | `libView` 877, `libListHtml` 868, `libRow` 836 | kartu per teks; tombol 📖 Baca / ▶ Putar / Tandai dibaca / Tandai didengar |
+| Pembaca | `libDetail` 845 | **dibuka inline di dalam kartu** (`libOpenId`), bukan layar sendiri |
+| Aksi | `libAct` 924 (`libdet`, `libplay`, `libgo`, `libr`, `libh`, `libren`, `libmv`, `libdel`) | delegasi event lewat `data-a` |
+| Pemutar | `lpOpen` 961, `lpSpeak` 977, `lpDone` 997, `lpNow` 1010, `lpCtl` 1023, `lpSetR` 1031, `lpListR` 1043, klik/ubah/tombol keyboard 1052–1075 | modal `#lpm.edm > .eds.lps`; state global `LP` |
+| Opsi tersimpan | `lpO()` 953 → `S.o.lpM lpPause lpRep lpAuto lpLoop lpT lpRom lpLs lpV`, plus `S.o.rdt` (terjemahan), `S.o.ttsr` (kecepatan) | |
+| Garis bawah/popup kamus | `docs/js/teks.js` (`vtHtml`, `vtBar`, `vtRefresh`, `vtRoot` pakai selektor `.lpn,.lpl,.lbd,.lbi,.sli,.vtex,.card`) | pembaca/pemutar baru WAJIB masuk selektor ini |
+| CSS | `docs/css/app.css` 250–252 (`.edm/.eds`), 274–276, 325–344 (`.lbd .lp*`); `docs/css/ui.css` 214–216, 475–490, 615–617 | blok baru → tambahkan di akhir `ui.css` dengan komentar `/* 8.3.0 ... */` |
+Model data teks: `it={id,t,L,c,r,h,n,k,nt,temp?, ps:[{f[],i[],r[],sp[],tg[],a}]}`; `a===0` = terjemahan per paragraf.
+
+## 2. Temuan UX — PEMBACA (📖)
+1. **Tidak ada layar baca.** Teks mengembang di dalam kartu daftar; bar tab melayang menimpa konten; teks pertama baru muncul ±550px dari atas karena tertimbun: 3 tombol kelola (Judul/Pindah/Hapus), tombol Grammar, legenda "Garis bawah level".
+2. **Dua tombol per kalimat** (🔊 dan ▶) → membungkus ke baris baru, memotong alur baca. Bedanya tidak jelas bagi pengguna.
+3. **Terjemahan tersensor per kalimat tanpa cara membuka cepat** (harus tahan/ketuk tiap blur); tidak ada sakelar Tampil/Sensor/Sembunyi di layar baca.
+4. **Tidak ada kontrol tipografi** (ukuran huruf, jarak baris, lebar baris). Teks `1.04rem`.
+5. **Tidak ada posisi terakhir / progres baca.** Tutup lalu buka = mulai dari atas; "dibaca" hanya tombol manual.
+6. Tindakan merusak (🗑 Hapus) sejajar tombol biasa; tanpa menu ⋯.
+7. Aksi `libmv/libren/libdel` memicu render ulang penuh daftar → posisi gulir hilang.
+
+## 3. Temuan UX — PEMUTAR (🎧)
+1. **Kontrol memakan ±55% layar** (kartu kalimat + 5 tombol + slider + 6 chip kecepatan + akordeon) → daftar kalimat hanya terlihat 1–2 baris di 390×844. Chip kecepatan membungkus (1.2× jadi baris sendiri).
+2. **Tidak ada bilah progres / geser posisi**; hanya teks "Kalimat 1 / 4".
+3. **Ikon jeda ⏸ tampil sebagai ▮ kecil**; ikon 🔁 (ulang) dan 🧩 (grammar) tanpa label → ambigu.
+4. **Kecepatan** = slider + 6 chip (dobel). Cukup stepper `− 0.9× +` + chip cepat opsional.
+5. **Opsi utama terkubur** di "Pengaturan pemutar" (jeda, ulang N×, terjemahan). Yang sering dipakai (ulang N×, jeda, sembunyikan teks) harus 1 ketukan.
+6. **Tidak ada mode "dengar murni"** (teks asing disamarkan sampai diketuk) — padahal inti latihan listening.
+7. **Tidak ada pewaktu tidur, tidak ada posisi lanjut** (`it.lp` belum disimpan), tidak ada Media Session (kontrol layar kunci/headset).
+8. Tombol footer "Tandai didengar/Tutup" menghabiskan tinggi permanen; "Tutup" ganda dengan ✕.
+9. Perpindahan kalimat sengaja TIDAK menggulung daftar (keputusan lama). Pertahankan, tapi beri chip melayang "↧ Sedang diputar" saat baris aktif di luar layar.
+10. Kartu kalimat `max-height:30dvh` dengan gulir sendiri → kalimat panjang sulit dibaca; garis grammar/kamus ada tapi kecil di jari.
+11. Gestur: tidak ada geser kiri/kanan untuk kalimat berikutnya/sebelumnya.
+12. Aksesibilitas: target sentuh beberapa <44px (`.lbgo` 30px, chip kecepatan), tidak ada `aria-live` untuk kalimat berjalan.
+
+## 4. Rancangan (urut prioritas)
+**Tahap A — Pemutar (dampak terbesar)**
+- Susun ulang atas→bawah: header ringkas (judul, ✕) → kartu kalimat sekarang (teks besar, arti, romanisasi) → **bilah progres bersegmen** (satu segmen per kalimat/paragraf, ketuk untuk loncat, label `3 / 12`) → baris transport `⏮ ⏪ ▶/⏸ ⏩ ⏭` (ikon SVG inline, label aria) → baris chip cepat 1 ketukan: `0.9× ▾` (stepper), `Ulang 2×`, `Jeda 2s`, `Arti: Sensor`, `🧩` → daftar kalimat (flex:1, gulir sendiri).
+- Pengaturan lengkap pindah ke lembar bawah (bottom sheet) `⚙`.
+- Mode **Dengar murni**: teks asing diblur sampai diketuk / sampai kalimat selesai diputar; opsi tersimpan `S.o.lpBlind`.
+- Posisi lanjut `it.lp` (indeks kalimat) + tombol "Lanjut dari kalimat N".
+- Pewaktu tidur (15/30/60 mnt, akhir teks), `S.o` tidak perlu; state di `LP`.
+- Geser kiri/kanan pada kartu kalimat = berikutnya/sebelumnya; chip melayang "↧ Sedang diputar".
+- Footer: hanya satu tombol `✓ Tandai didengar` (otomatis tertanda saat selesai, tetap).
+- Eksperimen opsional (beri sakelar, default mati): Media Session + audio senyap agar kontrol layar kunci muncul — **risiko**: speechSynthesis tidak selalu hidup saat layar mati; jangan menjanjikan putar latar.
+
+**Tahap B — Pembaca**
+- Layar baca penuh (sheet `#rdm`, pola sama dengan `#lpm`) dibuka dari 📖 Baca; kartu daftar tidak lagi mengembang inline (hapus jalur `libOpenId` inline, tetap dukung `libOpenId` untuk kompatibilitas tes).
+- Header lengket: ✕, judul, bilah progres gulir, tombol `Aa` (ukuran huruf S/M/L/XL, jarak baris, lebar), tombol `Arti` (Tampil/Sensor/Sembunyi), tombol `⋯` (Ganti judul, Pindah, Hapus, Tandai).
+- Satu tombol ▶ per kalimat (gabung dengan 🔊): ketuk nomor kalimat di gutter kiri; garis grammar/kamus tetap.
+- Terjemahan: ketuk kalimat → buka artinya (per kalimat); tombol "Buka semua arti".
+- Simpan posisi gulir `it.rp` (paragraf+kalimat) dan tawarkan "Lanjut"; otomatis tandai dibaca saat mencapai akhir (dengan Urungkan).
+- Legenda & Grammar ON dipindah ke lembar `Aa`.
+
+**Tahap C — Pelengkap (hanya bila muat)**: kartu daftar lebih ringkas (progres per teks), pemutar → pembaca sinkron (kalimat yang diputar menyorot di layar baca), mode fokus 1 paragraf.
+
+## 5. Risiko & batasan teknis (jangan dilanggar)
+- **Tes bergantung pada HTML lama**: `tests/semua_tes.txt` ~2683 mengecek `libDetail` memuat `class="vt `, `data-a=libgo`, `vtbar`. Pertahankan `libDetail(it)` sebagai fungsi murni (boleh dipakai ulang di layar baca) atau perbarui tes secara sadar.
+- Tes memuat `pustaka.js` di `vm` tanpa DOM penuh (stub `lpOpen:noop`, `libAddClose:noop`); kode baru tidak boleh menyentuh `document` saat dimuat tanpa pelindung `typeof document`.
+- `vtRefresh()` (teks.js) memanggil `lpNow(); lpListR(); lpSetR()` → nama & perilaku fungsi itu dipertahankan atau teks.js disesuaikan. `vtRefresh` tidak boleh menutup popup kamus yang terbuka.
+- Z-index: popup kamus `#vtp` harus tetap di atas lembar baru (`.edm` = 100).
+- `document.body.style.overflow` diatur di `lpOpen/lpClose/libAddClose`; lembar baca baru harus memakai pola serupa agar tidak saling mengunci.
+- Event: penangan klik global memakai `data-a` (libAct) dan `data-lp`; tambah `data-rd` terpisah, jangan tabrakan.
+- Tema gelap, ≤380px, `prefers-reduced-motion`, `env(safe-area-inset-*)`, target sentuh ≥44px.
+- Setiap rilis: naikkan `VERSION` di `docs/sw.js`, tambah entri teratas `CHANGELOG.md`, perbarui `README.md` (versi), jalankan `node tests/jalankan.js`. Jangan jalankan `dedup_pv*.py`.
+- Kinerja: `libDetail` untuk teks panjang sudah berat (garis bawah per kalimat) → render layar baca bertahap (±20 kalimat/tahap lewat `requestIdleCallback`/`IntersectionObserver`).
+
+## 6. REVISI: rancangan ADVANCE (menggantikan prioritas §4 bila bertentangan)
+Permintaan pengguna: perubahan harus benar-benar terasa, bukan sekadar rapi-rapi. Konsep: **Studio Teks** — satu layar imersif untuk membaca + mendengar, dengan pemutar yang tetap hidup saat pengguna berpindah layar.
+1. **Studio Teks (satu layar, 3 mode via tab atas: Baca · Dengar · Latih)** menggantikan `#rdm` dan `#lpm` terpisah; satu state `ST` (turunan `LP` agar `vtRefresh/lpNow/lpListR/lpSetR` tetap ada sebagai pembungkus).
+2. **Karaoke read-along**: kalimat aktif disorot dan, bila tersedia, kata aktif disorot lewat `SpeechSynthesisUtterance.onboundary` (`charIndex`); fallback ke sorotan kalimat bila suara tidak mengirim boundary (sering terjadi di Android). Opsi "Ikuti otomatis" (gulir halus ke kalimat aktif, default hidup di mode Baca; kartu daftar di Dengar tetap tanpa gulir paksa).
+3. **Mini-player tertambat** di bawah layar Pustaka (judul, ▶/⏸, ⏭, progres tipis) — pemutaran lanjut saat pengguna menelusuri daftar/tab lain; ketuk = buka Studio. `LP` tidak lagi dibunuh saat Studio ditutup, hanya saat ✕ di mini-player / selesai.
+4. **Antrean/Playlist**: "Putar berikutnya" di akhir teks (teks belum didengar bahasa sama, urut terbaru), ulang semua.
+5. **Mode Latih (listening aktif)**: (a) *Dengar murni* — teks diblur, ketuk untuk mengungkap; (b) *Dikte* — putar kalimat, pengguna mengetik/menyusun kata, cek per kata (toleransi aksen/romaji); (c) *Rumpang dengar* — 1–2 kata kunci (dari kosakata level pengguna) disembunyikan; (d) *Shadowing* — jeda otomatis sepanjang durasi kalimat agar pengguna menirukan.
+6. **Pola putar cerdas**: "Lambat→Normal" (kalimat diputar 0.7× lalu 1×), ulang N×, jeda proporsional, loncat A–B (tahan di dua kalimat), geser kiri/kanan untuk kalimat, ketuk-ganda kartu = ulang.
+7. **Pembaca modern**: tipografi (ukuran/jarak/lebar/serif), mode fokus 1 kalimat/1 paragraf, terjemahan per-kalimat ketuk-buka, tahan kata → popup kamus + "tambah ke kartu" (sudah ada `vtSetStatus`), penanda & catatan per kalimat (`it.bm`), progres baca + resume `it.rp`, perkiraan waktu baca.
+8. **Wawasan teks**: persentase kata yang sudah dikenal pengguna (dari status kartu/`vtStat`) ditampilkan di kartu daftar dan header Studio; urut "Sesuai level saya"; statistik sesi (menit baca/dengar, kalimat selesai) disimpan ringkas di `S.o` agar masuk Statistik.
+9. **Kenyamanan sistem**: pewaktu tidur, wake lock (sudah ada), Media Session sebagai sakelar eksperimen, haptik ringan (`S.o.hap`), mode gelap/AMOLED, ≤360px, `prefers-reduced-motion`, aria-live.
+Batas kenyataan: speechSynthesis tidak andal saat layar mati; boundary kata tidak tersedia di semua suara; rekam/penilaian suara (SpeechRecognition) hanya eksperimen opsional, jangan jadi syarat.
+
+## 7. POPUP KATA saat teks diketuk ("Kartu Kata") — temuan & rancangan
+Kode: `docs/js/teks.js` `vtOpen` ±276, `vtPopHtml` 235, `vtGPopHtml` 488, `vtDraw` 267, `vtStep` 281, `vtRoot` 270, klik global ±290; CSS `docs/css/ui.css` 584–613 (`.vtp`, `body.vtpo`). Baseline: `rancangan/baseline_popup_390.png`.
+**Temuan (terukur di 390×844):** isi popup 803px, hanya 489px terlihat; popup mulai di y=354.
+1. **Menutup teks yang sedang dibaca** (58dvh) — kata yang diketuk dan kalimatnya ikut tertutup; `body.vtpo` menambah padding 60vh sehingga halaman melompat/bergeser saat dibuka-tutup.
+2. **Arti kata terkubur**: urutan = kata → level → blok aturan kata kerja terpisah (panjang, selalu terbuka) → baru arti. Informasi terpenting harus pertama.
+3. **Semua bagian terbuka sekaligus** (aturan, bentuk kata, contoh, status, kandidat lain, kalimat, grammar, 4 tombol, navigasi) → harus gulir di dalam popup kecil.
+4. **Di pemutar, popup (z 150) menutupi kontrol transport** (z 100); pemutaran tidak otomatis jeda kecuali `vtPA`.
+5. **"📚 Buka kartu" / "🔎 Teks lain" menutup pemutar (`lpClose`)** dan pindah tab → konteks dengar hilang.
+6. Tidak ada gestur: tak bisa geser-bawah untuk tutup, tak bisa geser kiri/kanan antar kata; tak ada pegangan/ukuran bertingkat; hanya ketuk di luar.
+7. Seluruh popup dirender ulang lewat `innerHTML` pada tiap perubahan kecil (status, lihat arti) → kedip, fokus hilang.
+8. 🔊 kecil (`mini`), hanya satu kecepatan; tidak ada ucapan lambat. Tidak ada "contoh lain di Pustaka" walau `libHits/libSnips` sudah ada.
+9. Hanya kata bergaris bawah yang bisa diketuk; kata di luar kamus tidak memberi respons sama sekali.
+10. Di layar lebar (≥700px) tetap lembar bawah penuh, bukan popover.
+**Rancangan (Kartu Kata):**
+- **Tiga ukuran**: *Intip* (±24–28dvh: kata + bacaan, pil level, **arti 1–2 baris**, 🔊 besar, chip status Belum/Dipelajari/Hafal, tombol ⤢) → *Setengah* (+contoh, bentuk kata, kalimat & arti) → *Penuh*. Pegangan seret; geser ke bawah = tutup; geser kiri/kanan = kata sebelumnya/berikutnya (pertahankan tombol ‹ ›); Esc = tutup.
+- **Tidak menutup konteks**: tanpa `body.vtpo` padding; setelah dibuka, gulirkan kata terpilih ke area terlihat di atas sheet (hitung `getBoundingClientRect` vs tinggi sheet), sorot kata dan kalimatnya. Non-modal: ketuk kata lain langsung berganti.
+- **Urutan isi**: kata+bacaan → arti → "Dalam kalimat ini" (bentuk yang terbaca, mis. *bentuk lampau dari aufstehen*, kata dasar) → status → akordeon tertutup (Aturan kata kerja terpisah [ringkas 1 baris saat tertutup], Bentuk kata, Contoh, Kalimat & arti, Grammar di bagian ini, Cocok juga dengan…, **Contoh lain di Pustaka** 2 cuplikan dengan ketuk-untuk-loncat).
+- **Aksi utama** (maks 4 tombol, ≥44px): 🔊 normal + 🐢 lambat (0.6×), `＋ Pelajari` (ubah status + haptik + toast Urungkan), `▶ Putar dari sini` (mulai Studio dari kalimat itu), `⋯` (Salin, Buka kartu, Teks lain).
+- **Buka kartu / Teks lain = lembar bertingkat** di atas Studio (tombol Kembali), TANPA `lpClose`, tanpa pindah tab bila memungkinkan.
+- **Pemutar**: popup menempel di atas transport (bukan menutupnya); pilihan "Jeda otomatis saat popup terbuka, lanjut otomatis saat ditutup" (`S.o.vtPA` + `S.o.vtPR`).
+- **Kata dicari berulang**: hitung `S.o.vtLk[k]`; bila ≥3× tawarkan "Tambah ke latihan" (status Dipelajari) dan tandai sebagai kandidat kartu lemah.
+- **Kata di luar kamus**: ketukan di kata tanpa garis bawah (deteksi via `caretRangeFromPoint`/`caretPositionFromPoint` dalam kontainer teks) menampilkan Intip minimal: "Belum ada di kamus" + Ucapkan, Salin, Simpan ke Kalimat. Jangan membungkus semua kata dengan `<span>` (jaga kinerja).
+- **Layar lebar (≥700px)**: popover bertambat di dekat kata; ponsel tetap sheet bawah.
+- **Teknis**: pisahkan *render awal* dan *pembaruan parsial* (status/arti kalimat) tanpa `innerHTML` penuh; pertahankan nama `vtPopHtml/vtGPopHtml/vtDraw/vtOpen/vtClose/vtStep/vtList/vtRoot` (tes ±2665 memanggil `vtOpen` lalu `vtPopHtml` dan mengharapkan `vtw` ada; tes ±2719 memeriksa `vtGPopHtml` panjang>50). Popup grammar (`kind:'g'`) memakai kerangka sheet yang sama. Tema gelap, ≤360px, `prefers-reduced-motion`, `env(safe-area-inset-bottom)`, `role=dialog` non-modal + `aria-live` untuk pergantian kata.

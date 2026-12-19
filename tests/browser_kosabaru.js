@@ -1,0 +1,44 @@
+/* Uji browser 8.4.0 (Playwright; server :8765): sorotan terjemahan, layar 🧬, tambah kartu, impor JSON */
+const {chromium}=require('playwright');const out=process.argv[2]||'/tmp/kb_png';require('fs').mkdirSync(out,{recursive:true});
+(async()=>{const b=await chromium.launch();const errs=[];let bad=0;const ok=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
+const p=await b.newPage({viewport:{width:390,height:844},colorScheme:'dark'});p.on('pageerror',e=>errs.push(String(e)));p.on('console',m=>{if(m.type()=='error')errs.push(m.text())});
+await p.goto('http://localhost:8765/index.html');await p.waitForTimeout(1500);
+await p.evaluate(()=>{const x=[...document.querySelectorAll('button')].find(b=>/Lewati/.test(b.textContent));if(x)x.click();document.querySelectorAll('.vrob,.onb').forEach(e=>e.remove());document.body.style.overflow=''});
+await p.evaluate(()=>{const f=['She turned it off.','They look forward to the weekend.','The levee broke near the village.'],i=['Dia mematikannya.','Mereka menantikan akhir pekan.','Tanggul jebol dekat desa.'];
+ S.lib=[{id:'t0',t:'Adaptasi B2 · Uji',L:'en',c:Date.now(),ps:[{f,i,r:f.map(()=>''),a:1}],h:0,r:0,n:0,k:'r'}];S.o.libSec='r';S.o.lpT='show';tab='lib';render();lpOpen(S.lib[0],null,'d')});
+await p.waitForTimeout(800);
+ok(await p.evaluate(()=>!!document.querySelector('#lpNow .idn[data-lp=idn]')),'terjemahan punya data-lp=idn');
+await p.evaluate(()=>document.querySelector('#lpNow .idn').click());await p.waitForTimeout(300);
+const n=await p.evaluate(()=>document.querySelectorAll('#lpNow .vt.vthl').length);console.log('sorotan:',n);ok(n>=1,'kosakata tersorot setelah terjemahan diketuk');
+await p.screenshot({path:out+'/sorot.png'});
+await p.evaluate(()=>document.querySelector('#lpNow .idn').click());await p.waitForTimeout(200);
+ok(await p.evaluate(()=>document.querySelectorAll('#lpNow .vt.vthl').length)==0,'ketuk lagi = sorotan mati');
+await p.evaluate(()=>{lpClose(true);tab='lib';render()});await p.waitForTimeout(300);
+ok(await p.evaluate(()=>!!document.querySelector('[data-xc=open]')),'tombol 🧬 di Pustaka');
+await p.evaluate(()=>document.querySelector('[data-xc=open]').click());await p.waitForTimeout(300);
+await p.screenshot({path:out+'/tab1.png'});
+await p.evaluate(()=>{XC.src2='t0';document.querySelector('[data-xc=tab][data-v=s]').click()});await p.waitForTimeout(300);
+const pv=await p.evaluate(()=>document.getElementById('xcPv').innerText);console.log('kandidat:',pv);ok(/kandidat|terindeks/.test(pv),'pratinjau kandidat');await p.screenshot({path:out+'/tab2.png'});
+await p.evaluate(()=>document.querySelector('[data-xc=gotoT]').click());await p.waitForTimeout(200);
+const r=await p.evaluate(()=>{const s=(id,v)=>{const e=document.getElementById(id);e.value=v};s('xcJ',JSON.stringify({bahasa:'en',kata:[{w:'levee',rd:'',idn:'Tanggul uji',pos:'N',lv:'b2',ex:'The levee held. (Tanggul itu bertahan.)'},{w:'sandbagging',idn:'Penumpukan karung pasir',pos:'N',lv:'C1'}],ditolak:[]}));document.querySelector('[data-xc=parse]').click();return document.getElementById('xcRows').innerText});
+console.log(r.replace(/\n/g,' | '));await p.screenshot({path:out+'/tab3.png'});
+await p.evaluate(()=>document.querySelector('[data-xc=addrows]').click());await p.waitForTimeout(300);
+const st=await p.evaluate(()=>({xc:S.xc.map(x=>x.w+':'+x.v),f:!!xcFind('en','levee'),p:Object.keys(S.p).filter(k=>/x-/.test(k))}));console.log(JSON.stringify(st));
+ok(st.f&&st.xc.some(x=>x=='levee:B2'),'kartu baru tersimpan dengan level');ok(st.p.length>=1,'masuk antrean belajar');
+await p.evaluate(()=>{xcClose();lpOpen(S.lib[0],null,'d')});await p.waitForTimeout(600);
+await p.evaluate(()=>{LP.idx=2;lpNow()});await p.evaluate(()=>document.querySelector('#lpNow .idn').click());await p.waitForTimeout(300);
+const h2=await p.evaluate(()=>[...document.querySelectorAll('#lpNow .vt.vthl')].map(e=>e.textContent));console.log('sorotan kalimat 3:',h2);ok(h2.some(x=>/levee/i.test(x)),'kata baru ikut tersorot dan bergaris bawah');
+await p.screenshot({path:out+'/sorot2.png'});
+// mode Baca
+await p.evaluate(()=>{xcClose();lpClose(true);S.o.rdM=2;lpOpen(S.lib[0],null,'b')});await p.waitForTimeout(800);
+const bd=await p.evaluate(()=>({idn:document.querySelectorAll('.rds [data-rd=idn]').length,t:S.o.lpT}));console.log('baca:',JSON.stringify(bd));
+if(bd.idn){await p.evaluate(()=>document.querySelectorAll('.rds [data-rd=idn]')[2].click());await p.waitForTimeout(300);
+ const hb=await p.evaluate(()=>[...document.querySelectorAll('.rds .vthl')].map(e=>e.textContent));console.log('sorotan baca:',hb);ok(hb.length>=1,'Baca: sorotan menyala');
+ await p.screenshot({path:out+'/baca.png'});
+ await p.evaluate(()=>document.querySelectorAll('.rds [data-rd=idn]')[2].click());await p.waitForTimeout(200);
+ ok(await p.evaluate(()=>document.querySelectorAll('.rds .vthl').length)==0,'Baca: ketuk lagi mematikan')}else ok(false,'Baca: terjemahan tidak tampil (atur mode Arti)');
+// reload: kartu dari S.xc tetap ada
+await p.reload();await p.waitForTimeout(1500);
+ok(await p.evaluate(()=>!!xcFind('en','levee')),'kartu bertahan setelah muat ulang');
+ok(!errs.length,'tanpa galat konsol: '+errs.slice(0,3).join(' || '));
+console.log(bad?'ADA GAGAL '+bad:'BROWSER OK');await b.close()})();
