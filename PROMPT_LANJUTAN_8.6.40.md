@@ -1,3 +1,10 @@
+## 8.6.42 — UI/UX Pustaka (selesai)
+- Satu kolom cari untuk judul + isi + kartu (saran kartu muncul di bawahnya; filter kartu punya stepper «≥ N×»). Pencarian kartu terpisah dihapus.
+- Satu baris urutan (select «Urutkan») di atas daftar; chip bahasa hanya tampil bila >1 bahasa. Chip status tetap.
+- Kartu teks: judul besar, menu ⋯ (membuka Studio dengan menu Kelola), Putar + Baca, dua penanda status. Detail inline `libDetail` dihapus (duplikat Studio → Baca); Catatan AI (`it.nt`) dipindah ke footer Studio.
+- Studio: «Tandai dibaca» tidak lagi dobel di menu ⋯; opsi garis bawah kosakata hanya di ⚙ (panel Aa menautkan ke sana).
+- Kelas CSS grammar multi-bagian `.vgp` → `.vgm` (8.6.41, tabrakan dengan kontrol latihan ucapan).
+
 ## TUGAS AKTIF 8.6.40 — CLUE KOSAKATA MIRIP / RAWAN TERTUKAR: BAHASA BELANDA (nl) A1–A2
 
 **Aku memakai Claude FREE PLAN**: per batch kecil (±100–150 clue), JANGAN menjalankan agen/subagen, balasan singkat. SETIAP SELESAI satu batch (atau bila token hampir habis) naikkan versi, salin zip + PROMPT lanjutan baru ke /mnt/user-data/outputs/ lalu `present_files`.

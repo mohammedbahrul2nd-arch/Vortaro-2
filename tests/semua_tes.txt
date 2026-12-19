@@ -2131,7 +2131,7 @@ const ctx={ik:(a,b)=>b+':'+a,confirm:()=>true,toast:m=>TS.push(m),libOpenId:'',c
 vm.createContext(ctx);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)};";
 const STUB="const LT=n=>S.lt[n]||(S.lt[n]={}),GCAP=20;let SI={w:{},g:{}};const KM={},PRK={},PRR={},PRIL={},txT=()=>[],txFn=()=>[],txPri=()=>0,txL=x=>x,txNm=k=>k;";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+STUB+'\n'+J('pustaka.js')+'\n;this.X={lpOpen,lpStop,lpBuild,rdO,rdHtml,rdMoreHtml,rdSentHtml,rdMins,rdSetRead,rdAct,rdStyle,libInfo,libInfoHtml,libFilter,libDetail,getLP:()=>LP,setSort:v=>{libSort=v}};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+STUB+'\n'+J('pustaka.js')+'\n;this.X={lpOpen,lpStop,lpBuild,rdO,rdHtml,rdMoreHtml,rdSentHtml,rdMins,rdSetRead,rdAct,rdStyle,libInfo,libInfoHtml,libFilter,getLP:()=>LP,setSort:v=>{libSort=v}};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,6).join(' | '));process.exit(2)}
 const X=ctx.X;
 const mk=n=>({id:'r1',t:'Tes',L:'de',c:Date.now(),ps:Array.from({length:n},(_,k)=>({f:['A'+k+' eins.','B'+k+' zwei.','C'+k+' drei.','D'+k+' vier.'],i:['1','2','3','4'],r:['','','',''],a:1}))});
@@ -2882,7 +2882,7 @@ const dtag=()=>'';const ctx={dtag,confirm:()=>true,toast:noop,libOpenId:'',conso
 vm.createContext(ctx);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;";
 const PH="const aiRem=()=>false;function phAll(){return[['give up','up','menyerah'],['turn off','off','mematikan'],['pick up','up','mengambil'],['look forward to','forward','menantikan']].map(a=>({v:a[0],id:a[0],p:a[1],ar:a[2],s:'x {'+a[1]+'}',tr:'x',pt:a[1],ss:[]}))}";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+PH+'\n'+J('teks.js')+'\n;this.X={vtTier,vtAnn,vtHtml,vtLinks,vtBar,vtOpen,vtDraw,vtPopHtml,vtClose,VTS,libKind,libSecV,libSecN,libView,libRow,libDetail,libFilter,libAct,libId,libParse,libSaveR,LIBKN,K,D,vtO,get VP(){return VP}};',ctx,{filename:'t.js'})}
+try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+PH+'\n'+J('teks.js')+'\n;this.X={vtTier,vtAnn,vtHtml,vtLinks,vtBar,vtOpen,vtDraw,vtPopHtml,vtClose,VTS,libKind,libSecV,libSecN,libView,libRow,libFilter,libAct,libId,libParse,libSaveR,LIBKN,K,D,vtO,get VP(){return VP}};',ctx,{filename:'t.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,6).join(' | '));process.exit(2)}
 const X=ctx.X;
 /* 1. tier: level naik → tier naik, HSK/JLPT/CEFR */
@@ -2939,7 +2939,9 @@ ok(st('b')==1,'filter Tuntas: 1');ok(st('r')==2,'filter Sudah dibaca: 2');ok(st(
 const v=X.libView();ok(/dibaca/.test(v)&&/didengar/.test(v)&&/tuntas/.test(v),'libView: progres dibaca/didengar/tuntas');
 ok(!/Listening/.test(v)&&/Teks/.test(v),'libView: tab Teks (tanpa Listening)');
 const row=X.libRow(rd,null,null);ok(/data-a=libdet/.test(row)&&/data-a=libplay/.test(row)&&/data-a=libr/.test(row)&&/data-a=libh/.test(row),'libRow Teks: Baca + Putar + dua penanda');
-const det=X.libDetail(rd);ok(/class="vt /.test(det)&&/data-a=libgo/.test(det)&&/vtbar/.test(det),'libDetail: garis bawah + ▶ per kalimat + opsi');
+ok(!/class=lbd/.test(row)&&/data-a=libmenu/.test(row)&&/lbact/.test(row),'libRow: tanpa detail inline (baca = Studio), ada menu ⋯ kelola');
+const tb=X.libView();ok(((tb.match(/<input[^>]*type=search/g)||[]).length)==1&&!/data-l=fq/.test(tb),'libView: hanya SATU kolom cari (judul + isi + kartu)');
+ok(((tb.match(/data-l=srt/g)||[]).length)==1,'libView: urutan dipilih di satu tempat');
 /* simpan: 'l' → 'r' */
 const r=X.libParse('=== TEKS DEUTSCH ===\n[1.1] Ich stehe auf.\n\n=== TERJEMAHAN INDONESIA ===\n[1.1] Aku bangun.',{L:'de',title:'',fmt:'auto'});
 const l0=S.lib.length;X.libSaveR(r,'l',0,true);ok(S.lib.length==l0+1&&S.lib[0].k=='r','libSaveR dengan jenis lama "l" disimpan sebagai Teks');
@@ -2957,7 +2959,7 @@ const dtag=()=>'';const ctx={dtag,confirm:()=>true,toast:noop,libOpenId:'',conso
 vm.createContext(ctx);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;";
 const PH="const aiRem=()=>false;function phAll(){return[['give up','up','menyerah'],['turn off','off','mematikan'],['pick up','up','mengambil'],['look forward to','forward','menantikan']].map(a=>({v:a[0],id:a[0],p:a[1],ar:a[2],s:'x {'+a[1]+'}',tr:'x',pt:a[1],ss:[]}))}";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+PH+'\n'+J('teks.js')+'\n;this.X={vtHtml0,vtGAnn,vtGPopHtml,vtTier,vtAnn,vtHtml,vtLinks,vtBar,vtOpen,vtDraw,vtPopHtml,vtClose,VTS,libKind,libSecV,libSecN,libView,libRow,libDetail,libFilter,libAct,libId,libParse,libSaveR,LIBKN,K,D,vtO,get VP(){return VP}};',ctx,{filename:'t.js'})}
+try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+PH+'\n'+J('teks.js')+'\n;this.X={vtHtml0,vtGAnn,vtGPopHtml,vtTier,vtAnn,vtHtml,vtLinks,vtBar,vtOpen,vtDraw,vtPopHtml,vtClose,VTS,libKind,libSecV,libSecN,libView,libRow,libFilter,libAct,libId,libParse,libSaveR,LIBKN,K,D,vtO,get VP(){return VP}};',ctx,{filename:'t.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,6).join(' | '));process.exit(2)}
 const X=ctx.X;
 const O=X.vtO();O.vtG=1;O.vtGM='ver';

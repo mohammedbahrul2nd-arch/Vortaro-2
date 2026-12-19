@@ -572,7 +572,7 @@ function vtHtmlG(L,text,x,GS,O){const segs=O.vtM=='off'?[]:vtAnn(L,text),sid=vtS
  for(let n=0;n<cs.length-1;n++){const a=cs[n],b=cs[n+1];if(a>=b)continue;const piece=text.slice(a,b);
   const q=cover(GP,a,b,'a','b'),v=cover(vA,a,b,'a','b'),vv=v&&v.v;
   if(q!==cur){if(cur)h+='</span>';cur=null}
-  if(q&&!cur){const s=q.s,c0=GK[s.k],cls='vg g'+s.t+' gs-'+s.src+(q.np>1?' vgp'+(q.pi==0?' vgf':q.pi==q.np-1?' vgl':''):'')+(q.pi==q.np-1?' vgb':'')+((c0&&(s.cands[0].gen||s.cands[0].mi))&&s.src!='ai'?' gs-gen':'');
+  if(q&&!cur){const s=q.s,c0=GK[s.k],cls='vg g'+s.t+' gs-'+s.src+(q.np>1?' vgm'+(q.pi==0?' vgf':q.pi==q.np-1?' vgl':''):'')+(q.pi==q.np-1?' vgb':'')+((c0&&(s.cands[0].gen||s.cands[0].mi))&&s.src!='ai'?' gs-gen':'');
    h+=`<span class="${cls}" data-gs=${sid} data-gi=${q.gi} data-gk="${esc(s.k)}" tabindex=0 role=button title="Grammar: ${esc(c0?c0[4]:s.k)}${s.lv?' · '+esc(s.lv):''}${s.src=='est'?' (perkiraan)':''}">`;cur=q}
   if(vv){const r=vv.r,g=vv.g,cls='vt t'+r.t+' s-'+vv.st+(g.g?' vsp'+(g.gn==0?' vsf':g.gn==g.gl-1?' vsl':''):(r.sp?' vsa':''))+(a>g.a?' vsc':'');
    h+=`<span class="${cls}" data-vs=${sid} data-vi=${vv.i} data-vk="${esc(r.k)}" data-lv="${esc(vtLvLbl(r))}" tabindex=0 role=button title="${esc(r.w)}${r.lv?' · '+esc(r.lv):''}${g.g?' (terpisah)':''}">${esc(piece)}</span>`}
