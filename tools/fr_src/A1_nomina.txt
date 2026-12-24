@@ -1,0 +1,464 @@
+l’homme|m|les hommes|/le.z‿ɔm/
+la femme|f|les femmes|/le fam/
+l’enfant|m|les enfants|/le.z‿ɑ̃.fɑ̃/
+l’ami|m|les amis|/le.z‿a.mi/
+la famille|f|les familles|/le fa.mij/
+le père|m|les pères|/le pɛʁ/
+la mère|f|les mères|/le mɛʁ/
+le frère|m|les frères|/le fʁɛʁ/
+la sœur|f|les sœurs|/le sœʁ/
+le fils|m|les fils|/le fis/
+la fille|f|les filles|/le fij/
+le nom|m|les noms|/le nɔ̃/
+la maison|f|les maisons|/le mɛ.zɔ̃/
+la chambre|f|les chambres|/le ʃɑ̃bʁ/
+la porte|f|les portes|/le pɔʁt/
+la fenêtre|f|les fenêtres|/le fə.nɛtʁ/
+la table|f|les tables|/le tabl/
+la chaise|f|les chaises|/le ʃɛz/
+le lit|m|les lits|/le li/
+le livre|m|les livres|/le livʁ/
+le stylo|m|les stylos|/le sti.lo/
+l’école|f|les écoles|/le.z‿e.kɔl/
+le professeur|m|les professeurs|/le pʁɔ.fɛ.sœʁ/
+l’étudiant|m|les étudiants|/le.z‿e.ty.djɑ̃/
+la ville|f|les villes|/le vil/
+la rue|f|les rues|/le ʁy/
+le magasin|m|les magasins|/le ma.ɡa.zɛ̃/
+le restaurant|m|les restaurants|/le ʁɛs.tɔ.ʁɑ̃/
+la gare|f|les gares|/le ɡaʁ/
+le train|m|les trains|/le tʁɛ̃/
+le bus|m|les bus|/le bys/
+la voiture|f|les voitures|/le vwa.tyʁ/
+le vélo|m|les vélos|/le ve.lo/
+l’eau|f|les eaux|/le.z‿o/
+le pain|m|les pains|/le pɛ̃/
+le lait|m|les laits|/le lɛ/
+le café|m|les cafés|/le ka.fe/
+le thé|m|les thés|/le te/
+la pomme|f|les pommes|/le pɔm/
+l’œuf|m|les œufs|/le.z‿ø/
+le fromage|m|les fromages|/le fʁɔ.maʒ/
+le poisson|m|les poissons|/le pwa.sɔ̃/
+le fruit|m|les fruits|/le fʁɥi/
+le jour|m|les jours|/le ʒuʁ/
+la semaine|f|les semaines|/le sə.mɛn/
+le mois|m|les mois|/le mwa/
+l’année|f|les années|/le.z‿a.ne/
+l’heure|f|les heures|/le.z‿œʁ/
+le matin|m|les matins|/le ma.tɛ̃/
+la nuit|f|les nuits|/le nɥi/
+le travail|m|les travaux|/le tʁa.vo/
+l’argent|m|(lazim tunggal)|
+le téléphone|m|les téléphones|/le te.le.fɔn/
+le chien|m|les chiens|/le ʃjɛ̃/
+le chat|m|les chats|/le ʃa/
+l’œil|m|les yeux|/le.z‿jø/
+la main|f|les mains|/le mɛ̃/
+le médecin|m|les médecins|/le med.sɛ̃/
+l’infirmier|m|les infirmiers|/le.z‿ɛ̃.fiʁ.mje/
+le mari|m|les maris|/le ma.ʁi/
+le bébé|m|les bébés|/le be.be/
+le grand-père|m|les grands-pères|/le ɡʁɑ̃.pɛʁ/
+la grand-mère|f|les grands-mères|/le ɡʁɑ̃.mɛʁ/
+la cuisine|f|les cuisines|/le kɥi.zin/
+la salle de bains|f|les salles de bains|/le sal də bɛ̃/
+le jardin|m|les jardins|/le ʒaʁ.dɛ̃/
+la clé|f|les clés|/le kle/
+le sac|m|les sacs|/le sak/
+les vêtements|m|(sudah jamak)|/le vɛt.mɑ̃/
+la chemise|f|les chemises|/le ʃə.miz/
+le chapeau|m|les chapeaux|/le ʃa.po/
+la robe|f|les robes|/le ʁɔb/
+le pantalon|m|les pantalons|/le pɑ̃.ta.lɔ̃/
+l’hôpital|m|les hôpitaux|/le.z‿o.pi.to/
+la banque|f|les banques|/le bɑ̃k/
+le marché|m|les marchés|/le maʁ.ʃe/
+le parc|m|les parcs|/le paʁk/
+l’aéroport|m|les aéroports|/le.z‿a.e.ʁɔ.pɔʁ/
+la mer|f|les mers|/le mɛʁ/
+la montagne|f|les montagnes|/le mɔ̃.taɲ/
+la rivière|f|les rivières|/le ʁi.vjɛʁ/
+l’arbre|m|les arbres|/le.z‿aʁbʁ/
+la fleur|f|les fleurs|/le flœʁ/
+la pluie|f|les pluies|/le plɥi/
+la viande|f|les viandes|/le vjɑ̃d/
+le légume|m|les légumes|/le le.ɡym/
+le riz|m|les riz|/le ʁi/
+la soupe|f|les soupes|/le sup/
+le sucre|m|les sucres|/le sykʁ/
+le sel|m|les sels|/le sɛl/
+le poulet|m|les poulets|/le pu.lɛ/
+la banane|f|les bananes|/le ba.nan/
+l’orange|f|les oranges|/le.z‿ɔ.ʁɑ̃ʒ/
+la pomme de terre|f|les pommes de terre|/le pɔm də tɛʁ/
+le jus|m|les jus|/le ʒy/
+le vin|m|les vins|/le vɛ̃/
+la bière|f|les bières|/le bjɛʁ/
+le petit-déjeuner|m|les petits-déjeuners|/le pə.ti.de.ʒœ.ne/
+le déjeuner|m|les déjeuners|/le de.ʒœ.ne/
+le dîner|m|les dîners|/le di.ne/
+la tête|f|les têtes|/le tɛt/
+le pied|m|les pieds|/le pje/
+la bouche|f|les bouches|/le buʃ/
+le nez|m|les nez|/le ne/
+les cheveux|m|(sudah jamak; tunggal: le cheveu)|/le ʃə.vø/
+le papier|m|les papiers|/le pa.pje/
+le pays|m|les pays|/le pe.i/
+le billet|m|les billets|/le bi.jɛ/
+l’ordinateur|m|les ordinateurs|/le.z‿ɔʁ.di.na.tœʁ/
+janvier|m|(lazim tanpa jamak)|
+février|m|(lazim tanpa jamak)|
+mars|m|(lazim tanpa jamak)|
+avril|m|(lazim tanpa jamak)|
+mai|m|(lazim tanpa jamak)|
+juin|m|(lazim tanpa jamak)|
+juillet|m|(lazim tanpa jamak)|
+août|m|(lazim tanpa jamak)|
+septembre|m|(lazim tanpa jamak)|
+octobre|m|(lazim tanpa jamak)|
+novembre|m|(lazim tanpa jamak)|
+décembre|m|(lazim tanpa jamak)|
+lundi|m|(lazim tanpa jamak)|
+mardi|m|(lazim tanpa jamak)|
+mercredi|m|(lazim tanpa jamak)|
+jeudi|m|(lazim tanpa jamak)|
+vendredi|m|(lazim tanpa jamak)|
+samedi|m|(lazim tanpa jamak)|
+la minute|f|les minutes|/le mi.nyt/
+l’après-midi|m|les après-midi|/le.z‿a.pʁɛ.mi.di/
+le soir|m|les soirs|/le swaʁ/
+le week-end|m|les week-ends|/le wi.kɛnd/
+les parents|m|(sudah jamak)|/le pa.ʁɑ̃/
+l’oncle|m|les oncles|/le.z‿ɔ̃kl/
+la tante|f|les tantes|/le tɑ̃t/
+le voisin|m|les voisins|/le vwa.zɛ̃/
+le copain|m|les copains|/le kɔ.pɛ̃/
+la copine|f|les copines|/le kɔ.pin/
+l’agriculteur|m|les agriculteurs|/le.z‿a.ɡʁi.kyl.tœʁ/
+le policier|m|les policiers|/le pɔ.li.sje/
+le boulanger|m|les boulangers|/le bu.lɑ̃.ʒe/
+le dentiste|m|les dentistes|/le dɑ̃.tist/
+le chanteur|m|les chanteurs|/le ʃɑ̃.tœʁ/
+le vendeur|m|les vendeurs|/le vɑ̃.dœʁ/
+le bureau|m|les bureaux|/le by.ʁo/
+la plage|f|les plages|/le plaʒ/
+les toilettes|f|(sudah jamak)|/le twa.lɛt/
+la lampe|f|les lampes|/le lɑ̃p/
+le mur|m|les murs|/le myʁ/
+le salon|m|les salons|/le sa.lɔ̃/
+la salle à manger|f|les salles à manger|/le sa.l‿a mɑ̃.ʒe/
+l’escalier|m|les escaliers|/le.z‿ɛs.ka.lje/
+l’étagère|f|les étagères|/le.z‿e.ta.ʒɛʁ/
+le tiroir|m|les tiroirs|/le ti.ʁwaʁ/
+l’oreiller|m|les oreillers|/le.z‿ɔ.ʁɛ.je/
+la couverture|f|les couvertures|/le ku.vɛʁ.tyʁ/
+l’évier|m|les éviers|/le.z‿e.vje/
+le métro|m|les métros|/le me.tʁo/
+la montre|f|les montres|/le mɔ̃tʁ/
+le portefeuille|m|les portefeuilles|/le pɔʁ.tə.fœj/
+les chaussures|f|(sudah jamak)|/le ʃo.syʁ/
+les lunettes|f|(sudah jamak)|/le ly.nɛt/
+les gants|m|(sudah jamak)|/le ɡɑ̃/
+l’écharpe|f|les écharpes|/le.z‿e.ʃaʁp/
+la cravate|f|les cravates|/le kʁa.vat/
+la ceinture|f|les ceintures|/le sɛ̃.tyʁ/
+le pull|m|les pulls|/le pyl/
+les bottes|f|(sudah jamak)|/le bɔt/
+le crayon|m|les crayons|/le kʁɛ.jɔ̃/
+la cuillère|f|les cuillères|/le kɥi.jɛʁ/
+la brosse à dents|f|les brosses à dents|/le bʁɔ.s‿a dɑ̃/
+la boîte|f|les boîtes|/le bwat/
+le soleil|m|les soleils|/le sɔ.lɛj/
+le vent|m|les vents|/le vɑ̃/
+la météo|f|les météos|/le me.te.o/
+l’étoile|f|les étoiles|/le.z‿e.twal/
+le ciel|m|les ciels|/le sjɛl/
+l’oiseau|m|les oiseaux|/le.z‿wa.zo/
+le cheval|m|les chevaux|/le ʃə.vo/
+la vache|f|les vaches|/le vaʃ/
+le mouton|m|les moutons|/le mu.tɔ̃/
+le cochon|m|les cochons|/le kɔ.ʃɔ̃/
+le lapin|m|les lapins|/le la.pɛ̃/
+la souris|f|les souris|/le su.ʁi/
+l’éléphant|m|les éléphants|/le.z‿e.le.fɑ̃/
+le singe|m|les singes|/le sɛ̃ʒ/
+le tigre|m|les tigres|/le tiɡʁ/
+l’ours|m|les ours|/le.z‿uʁs/
+le canard|m|les canards|/le ka.naʁ/
+le lion|m|les lions|/le ljɔ̃/
+la grenouille|f|les grenouilles|/le ɡʁə.nuj/
+le papillon|m|les papillons|/le pa.pi.jɔ̃/
+la tomate|f|les tomates|/le tɔ.mat/
+la poire|f|les poires|/le pwaʁ/
+la fraise|f|les fraises|/le fʁɛz/
+la pêche|f|les pêches|/le pɛʃ/
+l’ananas|m|les ananas|/le.z‿a.na.na/
+la pastèque|f|les pastèques|/le pas.tɛk/
+le gâteau|m|les gâteaux|/le ɡa.to/
+le miel|m|les miels|/le mjɛl/
+la farine|f|les farines|/le fa.ʁin/
+la saucisse|f|les saucisses|/le so.sis/
+le concombre|m|les concombres|/le kɔ̃.kɔ̃bʁ/
+la salade|f|les salades|/le sa.lad/
+le visage|m|les visages|/le vi.zaʒ/
+le bras|m|les bras|/le bʁa/
+la langue|f|les langues|/le lɑ̃ɡ/
+le genou|m|les genoux|/le ʒə.nu/
+la joue|f|les joues|/le ʒu/
+le pouce|m|les pouces|/le pus/
+la télévision|f|les télévisions|/le te.le.vi.zjɔ̃/
+le numéro|m|les numéros|/le ny.me.ʁo/
+l’étage|m|les étages|/le.z‿e.taʒ/
+le corps|m|les corps|/le kɔʁ/
+le temps|m|les temps|/le tɑ̃/
+le camarade|m|les camarades|/le ka.ma.ʁad/
+les gens|m|(sudah jamak)|/le ʒɑ̃/
+la nourriture|f|les nourritures|/le nu.ʁi.tyʁ/
+le conducteur|m|les conducteurs|/le kɔ̃.dyk.tœʁ/
+le tennis|m|les tennis|/le te.nis/
+la blague|f|les blagues|/le blaɡ/
+le touriste|m|les touristes|/le tu.ʁist/
+la cour|f|les cours|/le kuʁ/
+l’écrivain|m|les écrivains|/le.z‿e.kʁi.vɛ̃/
+le moteur|m|les moteurs|/le mɔ.tœʁ/
+l’or|m|les ors|/le.z‿ɔʁ/
+le bois|m|les bois|/le bwa/
+l’âge|m|les âges|/le.z‿aʒ/
+le cuir|m|les cuirs|/le kɥiʁ/
+le sable|m|les sables|/le sabl/
+la pierre|f|les pierres|/le pjɛʁ/
+le monde|m|les mondes|/le mɔ̃d/
+le cerveau|m|les cerveaux|/le sɛʁ.vo/
+le jouet|m|les jouets|/le ʒwɛ/
+le sang|m|les sangs|/le sɑ̃/
+l’enveloppe|f|les enveloppes|/le.z‿ɑ̃.vlɔp/
+le joueur|m|les joueurs|/le ʒwœʁ/
+la fumée|f|les fumées|/le fy.me/
+le concert|m|les concerts|/le kɔ̃.sɛʁ/
+le soldat|m|les soldats|/le sɔl.da/
+l’insecte|m|les insectes|/le.z‿ɛ̃.sɛkt/
+l’adresse|f|les adresses|/le.z‿a.dʁɛs/
+l’os|m|les os|/le.z‿o/
+la roue|f|les roues|/le ʁu/
+l’essence|f|les essences|/le.z‿e.sɑ̃s/
+la feuille|f|les feuilles|/le fœj/
+le plastique|m|les plastiques|/le plas.tik/
+le roi|m|les rois|/le ʁwa/
+la reine|f|les reines|/le ʁɛn/
+le maïs|m|les maïs|/le ma.is/
+le biscuit|m|les biscuits|/le bis.kɥi/
+le verre|m|les verres|/le vɛʁ/
+le piano|m|les pianos|/le pja.no/
+le placard|m|les placards|/le pla.kaʁ/
+la moustache|f|les moustaches|/le mus.taʃ/
+le serpent|m|les serpents|/le sɛʁ.pɑ̃/
+le badminton|m|les badmintons|/le bad.min.tɔn/
+la vague|f|les vagues|/le vaɡ/
+le couple|m|les couples|/le kupl/
+le pilote|m|les pilotes|/le pi.lɔt/
+la confiture|f|les confitures|/le kɔ̃.fi.tyʁ/
+la cacahuète|f|les cacahuètes|/le ka.ka.wɛt/
+la sauce|f|les sauces|/le sos/
+les sandales|f|(sudah jamak)|/le sɑ̃.dal/
+le chef|m|les chefs|/le ʃɛf/
+la boue|f|les boues|/le bu/
+les frites|f|(sudah jamak)|/le fʁit/
+le sourire|m|les sourires|/le su.ʁiʁ/
+la branche|f|les branches|/le bʁɑ̃ʃ/
+l’hélicoptère|m|les hélicoptères|/le.z‿e.li.kɔp.tɛʁ/
+le bonbon|m|les bonbons|/le bɔ̃.bɔ̃/
+l’inconnu|m|les inconnus|/le.z‿ɛ̃.kɔ.ny/
+les courses|f|(sudah jamak)|/le kuʁs/
+la guitare|f|les guitares|/le ɡi.taʁ/
+le bœuf|m|les bœufs|/le bø/
+la cuisinière|f|les cuisinières|/le kɥi.zi.njɛʁ/
+la poche|f|les poches|/le pɔʃ/
+le bouton|m|les boutons|/le bu.tɔ̃/
+le coton|m|les cotons|/le kɔ.tɔ̃/
+la poupée|f|les poupées|/le pu.pe/
+la natation|f|les natations|/le na.ta.sjɔ̃/
+le peigne|m|les peignes|/le pɛɲ/
+le feu rouge|m|les feux rouges|/le fø ʁuʒ/
+le camion|m|les camions|/le ka.mjɔ̃/
+l’arc-en-ciel|m|les arcs-en-ciel|/le.z‿aʁ.k‿ɑ̃.sjɛl/
+le collier|m|les colliers|/le kɔ.lje/
+l’acteur|m|les acteurs|/le.z‿ak.tœʁ/
+l’actrice|f|les actrices|/le.z‿ak.tʁis/
+le seau|m|les seaux|/le so/
+le drapeau|m|les drapeaux|/le dʁa.po/
+le coude|m|les coudes|/le kud/
+la peinture|f|les peintures|/le pɛ̃.tyʁ/
+le bâton|m|les bâtons|/le ba.tɔ̃/
+la poussière|f|les poussières|/le pu.sjɛʁ/
+le portail|m|les portails|/le pɔʁ.taj/
+la clôture|f|les clôtures|/le klo.tyʁ/
+le haricot|m|les haricots|/le a.ʁi.ko/
+la plante|f|les plantes|/le plɑ̃t/
+la poubelle|f|les poubelles|/le pu.bɛl/
+l’abeille|f|les abeilles|/le.z‿a.bɛj/
+l’avion|m|les avions|/le.z‿a.vjɔ̃/
+le cirque|m|les cirques|/le siʁk/
+les lèvres|f|(sudah jamak)|/le lɛvʁ/
+la pièce|f|les pièces|/le pjɛs/
+le brouillard|m|les brouillards|/le bʁu.jaʁ/
+la planète|f|les planètes|/le pla.nɛt/
+la chèvre|f|les chèvres|/le ʃɛvʁ/
+la fourmi|f|les fourmis|/le fuʁ.mi/
+la corde|f|les cordes|/le kɔʁd/
+la cascade|f|les cascades|/le kas.kad/
+l’araignée|f|les araignées|/le.z‿a.ʁɛ.ɲe/
+le dictionnaire|m|les dictionnaires|/le dik.sjɔ.nɛʁ/
+la leçon|f|les leçons|/le lə.sɔ̃/
+la question|f|les questions|/le kɛs.tjɔ̃/
+le mot|m|les mots|/le mo/
+la phrase|f|les phrases|/le fʁaz/
+les devoirs|m|(sudah jamak)|/le də.vwaʁ/
+l’examen|m|les examens|/le.z‿ɛɡ.za.mɛ̃/
+l’université|f|les universités|/le.z‿y.ni.vɛʁ.si.te/
+le musée|m|les musées|/le my.ze/
+le cinéma|m|les cinémas|/le si.ne.ma/
+la poste|f|les postes|/le pɔst/
+la boulangerie|f|les boulangeries|/le bu.lɑ̃ʒ.ʁi/
+le supermarché|m|les supermarchés|/le sy.pɛʁ.maʁ.ʃe/
+la pharmacie|f|les pharmacies|/le faʁ.ma.si/
+l’église|f|les églises|/le.z‿e.ɡliz/
+la bibliothèque|f|les bibliothèques|/le bi.bli.jɔ.tɛk/
+l’hôtel|m|les hôtels|/le.z‿o.tɛl/
+le pont|m|les ponts|/le pɔ̃/
+la neige|f|les neiges|/le nɛʒ/
+la saison|f|les saisons|/le sɛ.zɔ̃/
+le printemps|m|les printemps|/le pʁɛ̃.tɑ̃/
+l’été|m|les étés|/le.z‿e.te/
+l’automne|m|les automnes|/le.z‿o.tɔn/
+l’hiver|m|les hivers|/le.z‿i.vɛʁ/
+les vacances|f|(sudah jamak)|/le va.kɑ̃s/
+l’anniversaire|m|les anniversaires|/le.z‿a.ni.vɛʁ.sɛʁ/
+le cadeau|m|les cadeaux|/le ka.do/
+la fête|f|les fêtes|/le fɛt/
+le prix|m|les prix|/le pʁi/
+la bouteille|f|les bouteilles|/le bu.tɛj/
+la tasse|f|les tasses|/le tas/
+l’assiette|f|les assiettes|/le.z‿a.sjɛt/
+la fourchette|f|les fourchettes|/le fuʁ.ʃɛt/
+le couteau|m|les couteaux|/le ku.to/
+le frigo|m|les frigos|/le fʁi.ɡo/
+la jupe|f|les jupes|/le ʒyp/
+le manteau|m|les manteaux|/le mɑ̃.to/
+la chaussette|f|les chaussettes|/le ʃo.sɛt/
+le parapluie|m|les parapluies|/le pa.ʁa.plɥi/
+la valise|f|les valises|/le va.liz/
+le cou|m|les cous|/le ku/
+le dos|m|les dos|/le do/
+le ventre|m|les ventres|/le vɑ̃tʁ/
+le doigt|m|les doigts|/le dwa/
+le cousin|m|les cousins|/le ku.zɛ̃/
+le petit-fils|m|les petits-fils|/le pə.ti.fis/
+le neveu|m|les neveux|/le nə.vø/
+la nièce|f|les nièces|/le njɛs/
+monsieur|m|les messieurs|/me.sjø/
+madame|f|les mesdames|/me.dam/
+le prénom|m|les prénoms|/le pʁe.nɔ̃/
+la classe|f|les classes|/le klas/
+le cahier|m|les cahiers|/le ka.je/
+le chocolat|m|les chocolats|/le ʃɔ.kɔ.la/
+le beurre|m|les beurres|/le bœʁ/
+la carotte|f|les carottes|/le ka.ʁɔt/
+l’oignon|m|les oignons|/le.z‿ɔ.ɲɔ̃/
+le citron|m|les citrons|/le si.tʁɔ̃/
+le repas|m|les repas|/le ʁə.pa/
+la boisson|f|les boissons|/le bwa.sɔ̃/
+l’oreille|f|les oreilles|/le.z‿ɔ.ʁɛj/
+la dent|f|les dents|/le dɑ̃/
+le cœur|m|les cœurs|/le kœʁ/
+la veste|f|les vestes|/le vɛst/
+la couleur|f|les couleurs|/le ku.lœʁ/
+le bateau|m|les bateaux|/le ba.to/
+la moto|f|les motos|/le mo.to/
+le taxi|m|les taxis|/le tak.si/
+l’arrêt de bus|m|les arrêts de bus|/le.z‿a.ʁɛ də bys/
+la piscine|f|les piscines|/le pi.sin/
+la forêt|f|les forêts|/le fɔ.ʁɛ/
+le lac|m|les lacs|/le lak/
+l’île|f|les îles|/le.z‿il/
+la musique|f|les musiques|/le my.zik/
+la chanson|f|les chansons|/le ʃɑ̃.sɔ̃/
+le sport|m|les sports|/le spɔʁ/
+le football|m|les footballs|/le fut.bol/
+le voyage|m|les voyages|/le vwa.jaʒ/
+le verre à eau|m|les verres à eau|/le vɛʁ a o/
+le film|m|les films|/le film/
+la lettre|f|les lettres|/le lɛtʁ/
+la carte|f|les cartes|/le kaʁt/
+l’invité|m|les invités|/le.z‿ɛ̃.vi.te/
+l’air|m|les airs|/le.z‿ɛʁ/
+la vie|f|les vies|/le vi/
+l’image|f|les images|/le.z‿i.maʒ/
+le village|m|les villages|/le vi.laʒ/
+l’être humain|m|les êtres humains|/le.z‿ɛ.tʁə.z‿y.mɛ̃/
+l’épouse|f|les épouses|/le.z‿e.puz/
+la chambre à coucher|f|les chambres à coucher|/le ʃɑ̃.bʁ‿a ku.ʃe/
+le bistrot|m|les bistrots|/le bis.tʁo/
+l’appartement|m|les appartements|/le.z‿a.paʁ.tə.mɑ̃/
+midi|m|les midis|/le mi.di/
+minuit|m|les minuits|/le mi.nɥi/
+l’endroit|m|les endroits|/le.z‿ɑ̃.dʁwa/
+le problème|m|les problèmes|/le pʁɔ.blɛm/
+l’histoire|f|les histoires|/le.z‿is.twaʁ/
+le journal|m|les journaux|/le ʒuʁ.no/
+l’animal|m|les animaux|/le.z‿a.ni.mo/
+l’amour|m|les amours|/le.z‿a.muʁ/
+l’adulte|m/f|les adultes|/le.z‿a.dylt/
+l’entreprise|f|les entreprises|/le.z‿ɑ̃.tʁə.pʁiz/
+la place|f|les places|/le plas/
+le passeport|m|les passeports|/le pas.pɔʁ/
+la voix|f|les voix|/le vwa/
+l’appareil photo|m|les appareils photo|/le.z‿a.pa.ʁɛj fɔ.to/
+la photo|f|les photos|/le fɔ.to/
+l’internet|m|les internets|/le.z‿ɛ̃.tɛʁ.nɛt/
+la radio|f|les radios|/le ʁa.djo/
+le feu|m|les feux|/le fø/
+le canapé|m|les canapés|/le ka.na.pe/
+le médicament|m|les médicaments|/le me.di.ka.mɑ̃/
+l’huile|f|les huiles|/le.z‿ɥil/
+le mariage|m|les mariages|/le ma.ʁjaʒ/
+le cours|m|les cours|/le kuʁ/
+le loyer|m|les loyers|/le lwa.je/
+l’ascenseur|m|les ascenseurs|/le.z‿a.sɑ̃.sœʁ/
+la chose|f|les choses|/le ʃoz/
+la promenade|f|les promenades|/le pʁɔm.nad/
+l’entrée|f|les entrées|/le.z‿ɑ̃.tʁe/
+la sortie|f|les sorties|/le sɔʁ.ti/
+la réponse|f|les réponses|/le ʁe.pɔ̃s/
+le portable|m|les portables|/le pɔʁ.tabl/
+la personne|f|les personnes|/le pɛʁ.sɔn/
+la droite|f|les droites|/le dʁwat/
+la moitié|f|les moitiés|/le mwa.tje/
+l’épaule|f|les épaules|/le.z‿e.pol/
+la jambe|f|les jambes|/le ʒɑ̃b/
+le sol|m|les sols|/le sɔl/
+l’armoire|f|les armoires|/le.z‿aʁ.mwaʁ/
+le miroir|m|les miroirs|/le mi.ʁwaʁ/
+la douche|f|les douches|/le duʃ/
+les pâtes|f|les pâtes|/le pɑt/
+la glace|f|les glaces|/le ɡlas/
+la serviette|f|les serviettes|/le sɛʁ.vjɛt/
+le menu|m|les menus|/le mə.ny/
+le serveur|m|les serveurs|/le sɛʁ.vœʁ/
+l’addition|f|les additions|/le.z‿a.di.sjɔ̃/
+la seconde|f|les secondes|/le sə.ɡɔ̃d/
+la date|f|les dates|/le dat/
+le nuage|m|les nuages|/le nɥaʒ/
+l’élève|m/f|les élèves|/le.z‿e.lɛv/
+le cuisinier|m|les cuisiniers|/le kɥi.zi.nje/
+le secrétaire|m|les secrétaires|/le sə.kʁe.tɛʁ/
+l’avocat|m|les avocats|/le.z‿a.vɔ.ka/
+l’ingénieur|m|les ingénieurs|/le.z‿ɛ̃.ʒe.njœʁ/
+le métier|m|les métiers|/le me.tje/
+le short|m|les shorts|/le ʃɔʁt/
+le million|m|les millions|/le mi.ljɔ̃/
+le poivre|m|les poivres|/le pwavʁ/
+la mairie|f|les mairies|/le mɛ.ʁi/
+le ticket|m|les tickets|/le ti.kɛ/
+le tee-shirt|m|les tee-shirts|/le ti.ʃœʁt/
+le jean|m|les jeans|/le dʒin/

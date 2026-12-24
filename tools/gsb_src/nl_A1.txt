@@ -556,7 +556,7 @@ Zij heeft een nieuwe fiets gekocht. | Dia membeli sepeda baru. | Zij | dia
 Haar kinderen spelen graag in de tuin. | Anak-anaknya suka bermain di kebun. | Haar | anak-anaknya
 Ze is al drie jaar mijn beste vriendin. | Dia sudah tiga tahun menjadi sahabat terbaikku. | Ze | dia
 Mijn buurvrouw is erg aardig, ik help haar graag. | Tetangga perempuanku sangat ramah, aku senang membantu dia. | haar | dia
-Zij is ziek, dus blijft ze vandaag thuis. | Dia sakit, jadi dia tinggal di rumah hari ini. | Zij | dia
+Zij is ziek, dus blijft ze vandaag thuis. | Dia sakit, jadi dia tinggal di rumah hari ini. | Zij | dia#1
 
 #57 Orang ke-3 netral
 Het regent. | Hujan. | Het | -
@@ -570,7 +570,7 @@ Het is een mooie dag. | Ini hari yang indah. | Het | ini
 Het is al laat, ik ga naar huis. | Sudah malam, aku pulang. | Het | -
 Het is niet ver naar de markt. | Tidak jauh ke pasar. | Het | -
 Mijn huis is oud, maar het is erg gezellig. | Rumahku tua, tetapi rumah itu sangat nyaman. | het | rumah itu
-Ik ken dat café, het is heel gezellig. | Aku tahu kafe itu, kafe itu sangat nyaman. | het | kafe itu
+Ik ken dat café, het is heel gezellig. | Aku tahu kafe itu, kafe itu sangat nyaman. | het | kafe itu#2
 Ik heb een boek en ik lees het elke avond. | Aku punya sebuah buku dan aku membacanya setiap malam. | het | membacanya
 Als het morgen mooi weer is, gaan wij zwemmen. | Kalau besok cuacanya bagus, kami pergi berenang. | het | -
 Het kind is moe, want het heeft de hele dag gespeeld. | Anak itu capek karena dia bermain sepanjang hari. | het heeft | dia
@@ -800,20 +800,20 @@ Helaas kan ik morgen niet komen. | Sayangnya aku tidak bisa datang besok. | niet
 Ik wil niet naar het feest, want ik ben moe. | Aku tidak mau pergi ke pesta karena aku capek. | niet | tidak
 Mijn vriend heeft zijn sleutel niet bij zich. | Temanku tidak membawa kuncinya. | niet | tidak
 #72 Jawaban 'Jawel'
-Kom je niet? Jawel, ik kom. | Kamu tidak datang? Datang, aku datang. | Jawel | datang
-Ben je niet moe? Jawel, heel erg. | Kamu tidak capek? Capek, sangat. | Jawel | capek
-Is het niet koud? Jawel, het is erg koud. | Tidak dingin? Dingin, sangat dingin. | Jawel | dingin
+Kom je niet? Jawel, ik kom. | Kamu tidak datang? Datang, aku datang. | Jawel | datang#2
+Ben je niet moe? Jawel, heel erg. | Kamu tidak capek? Capek, sangat. | Jawel | capek#2
+Is het niet koud? Jawel, het is erg koud. | Tidak dingin? Dingin, sangat dingin. | Jawel | dingin#2
 Woon je niet hier? Jawel, ik woon hier. | Kamu tidak tinggal di sini? Ya, aku tinggal di sini. | Jawel | ya
-Heb je geen honger? Jawel, ik heb honger. | Kamu tidak lapar? Lapar, aku lapar. | Jawel | lapar
-Spreek je geen Frans? Jawel, een beetje. | Kamu tidak bisa bahasa Prancis? Bisa, sedikit. | Jawel | bisa
-Mag je niet naar buiten? Jawel, vanmiddag wel. | Kamu tidak boleh keluar? Boleh, sore ini boleh. | Jawel | boleh
-Is de winkel niet open? Jawel, tot zes uur. | Tokonya tidak buka? Buka, sampai jam enam. | Jawel | buka
-Kun je niet koken? Jawel, ik kook elke dag. | Kamu tidak bisa memasak? Bisa, aku memasak setiap hari. | Jawel | bisa
-Heb je geen tijd? Jawel, ik heb tijd. | Kamu tidak punya waktu? Punya, aku punya waktu. | Jawel | punya
-Heeft zij geen fiets? Jawel, zij heeft een rode fiets. | Dia tidak punya sepeda? Punya, dia punya sepeda merah. | Jawel | punya
-Werkt hij niet vandaag? Jawel, hij werkt tot vijf uur. | Dia tidak bekerja hari ini? Bekerja, dia bekerja sampai jam lima. | Jawel | bekerja
-Ga je niet naar het feest? Jawel, maar ik kom later. | Kamu tidak pergi ke pesta? Pergi, tetapi aku datang nanti. | Jawel | pergi
-Hebben jullie geen kinderen? Jawel, wij hebben twee dochters. | Kalian tidak punya anak? Punya, kami punya dua putri. | Jawel | punya
+Heb je geen honger? Jawel, ik heb honger. | Kamu tidak lapar? Lapar, aku lapar. | Jawel | lapar#2
+Spreek je geen Frans? Jawel, een beetje. | Kamu tidak bisa bahasa Prancis? Bisa, sedikit. | Jawel | bisa#2
+Mag je niet naar buiten? Jawel, vanmiddag wel. | Kamu tidak boleh keluar? Boleh, sore ini boleh. | Jawel | boleh#2
+Is de winkel niet open? Jawel, tot zes uur. | Tokonya tidak buka? Buka, sampai jam enam. | Jawel | buka#2
+Kun je niet koken? Jawel, ik kook elke dag. | Kamu tidak bisa memasak? Bisa, aku memasak setiap hari. | Jawel | bisa#2
+Heb je geen tijd? Jawel, ik heb tijd. | Kamu tidak punya waktu? Punya, aku punya waktu. | Jawel | punya#2
+Heeft zij geen fiets? Jawel, zij heeft een rode fiets. | Dia tidak punya sepeda? Punya, dia punya sepeda merah. | Jawel | punya#2
+Werkt hij niet vandaag? Jawel, hij werkt tot vijf uur. | Dia tidak bekerja hari ini? Bekerja, dia bekerja sampai jam lima. | Jawel | bekerja#2
+Ga je niet naar het feest? Jawel, maar ik kom later. | Kamu tidak pergi ke pesta? Pergi, tetapi aku datang nanti. | Jawel | pergi#2
+Hebben jullie geen kinderen? Jawel, wij hebben twee dochters. | Kalian tidak punya anak? Punya, kami punya dua putri. | Jawel | punya#2
 Wonen jullie niet in het centrum? Jawel, wij wonen dicht bij het station. | Kalian tidak tinggal di pusat kota? Ya, kami tinggal dekat stasiun. | Jawel | ya
 #73 Er is
 Er is een supermarkt. | Ada satu supermarket. | Er is | ada
@@ -1002,7 +1002,7 @@ De kinderen spelen in de tuin. | Anak-anak bermain di kebun. | in de tuin | di
 Ik werk in een ziekenhuis. | Aku bekerja di rumah sakit. | in een ziekenhuis | di
 Mijn zus studeert in Leiden. | Adikku kuliah di Leiden. | in Leiden | di
 Er zit een kat in de doos. | Ada kucing di dalam kotak. | in de doos | di dalam
-Wij eten vanavond in een restaurant in het centrum. | Kami makan malam ini di sebuah restoran di pusat kota. | in een restaurant | di
+Wij eten vanavond in een restaurant in het centrum. | Kami makan malam ini di sebuah restoran di pusat kota. | in een restaurant | di#1
 Ik zie veel boeken in jouw kamer. | Aku melihat banyak buku di kamarmu. | in jouw kamer | di
 Zij wonen in België. | Mereka tinggal di Belgia. | in België | di
 Het water in de fles is nog koud. | Air di dalam botol masih dingin. | in de fles | di dalam
@@ -1023,7 +1023,7 @@ Wij staan op het plein. | Kami berdiri di alun-alun. | op het plein | di
 Zij woont op de tweede verdieping. | Dia tinggal di lantai dua. | op de tweede | di
 De kinderen lopen op straat. | Anak-anak berjalan di jalan. | op straat | di
 Op woensdag heb ik les tot vier uur. | Pada hari Rabu aku ada pelajaran sampai jam empat. | Op woensdag | pada
-Mijn broer studeert op een universiteit in Amsterdam. | Kakakku kuliah di sebuah universitas di Amsterdam. | op een universiteit | di
+Mijn broer studeert op een universiteit in Amsterdam. | Kakakku kuliah di sebuah universitas di Amsterdam. | op een universiteit | di#1
 #86 naar
 Ik ga naar Amsterdam. | Aku pergi ke Amsterdam. | naar Amsterdam | ke
 Ik kijk naar de tv. | Aku menonton TV. | kijk naar | menonton
@@ -1116,7 +1116,7 @@ Ik koop brood bij de bakker. | Aku membeli roti di toko roti. | bij de bakker | 
 De kinderen zijn bij de buren. | Anak-anak ada di rumah tetangga. | bij de buren | di rumah
 Staat de fiets bij de deur? | Apakah sepeda itu ada di dekat pintu? | bij de deur | di dekat
 Ik blijf een week bij mijn tante in Rotterdam. | Aku tinggal seminggu di rumah tanteku di Rotterdam. | bij mijn tante | di rumah
-Mijn zus werkt bij een groot bedrijf in Amsterdam. | Adikku bekerja di sebuah perusahaan besar di Amsterdam. | bij een groot bedrijf | di
+Mijn zus werkt bij een groot bedrijf in Amsterdam. | Adikku bekerja di sebuah perusahaan besar di Amsterdam. | bij een groot bedrijf | di#1
 Wij wachten bij de bushalte tot de bus komt. | Kami menunggu di halte sampai bus datang. | bij de bushalte | di
 Zij woont bij haar oom en tante in een klein dorp. | Dia tinggal bersama paman dan bibinya di desa kecil. | bij haar oom | bersama
 Mijn vriend is ziek, dus ik ga vanmiddag bij hem langs. | Temanku sakit, jadi sore ini aku mampir ke rumahnya. | bij hem | ke rumahnya

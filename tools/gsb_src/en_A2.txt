@@ -29,7 +29,7 @@ The women in my class are learning how to use new phones. | Para wanita di kelas
 Please give me your address, and I will send you the photos. | Tolong beri saya alamatmu, dan saya akan mengirimkan fotonya kepadamu. | your | alamatmu
 This is the smallest room, but it is the quietest place in the whole house. | Ini kamar terkecil, tetapi tempat paling tenang di seluruh rumah. | quietest | paling tenang
 Anna's friends saw her at the station. | Teman-teman Anna melihatnya di stasiun. | her | -
-The teacher helped us with our homework. | Guru membantu kami mengerjakan PR kami. | us | kami
+The teacher helped us with our homework. | Guru membantu kami mengerjakan PR kami. | us | kami#1
 #2 Possessive pronoun (mine, yours, his, hers, ours, theirs)
 That book is mine! | Buku itu milikku! | is mine | milikku
 Is this pen yours or mine? | Apakah pena ini milikmu atau milikku? | or mine | milikku
@@ -108,7 +108,7 @@ That is why I always take the early bus to school. | Itulah sebabnya saya selalu
 This is Ben, and he works with my father. | Ini Ben, dan dia bekerja dengan ayahku. | This | Ini
 I remember our first trip to Bali, and those were wonderful days. | Saya ingat perjalanan pertama kami ke Bali, dan itu hari-hari yang indah. | those | itu
 That is the woman who helped us at the airport last year. | Itu wanita yang membantu kami di bandara tahun lalu. | That | Itu
-This is the best day of the week for me, because I finish work early. | Ini hari terbaik minggu ini bagiku, karena saya selesai kerja lebih awal. | This | Ini
+This is the best day of the week for me, because I finish work early. | Ini hari terbaik minggu ini bagiku, karena saya selesai kerja lebih awal. | This | Ini#1
 In 1990 my parents lived in Tokyo, and those were their happiest years. | Pada tahun 1990 orang tuaku tinggal di Tokyo, dan itu tahun-tahun paling bahagia mereka. | those | itu
 #7 Whose sebagai interrogative pronoun
 Whose is this bag? | Milik siapa tas ini? | Whose | Milik siapa
@@ -297,7 +297,7 @@ The advice from my teacher was very useful. | Saran dari guruku sangat berguna. 
 I lost the money you gave me yesterday. | Saya kehilangan uang yang kamu berikan kemarin. | the money | uang
 The information on this website is not correct. | Informasi di situs ini tidak benar. | The information | Informasi
 We enjoyed the weather during our week in Spain. | Kami menikmati cuaca selama seminggu di Spanyol. | the weather | cuaca
-I like the bread from that bakery because it is always fresh. | Saya suka roti dari toko roti itu karena selalu segar. | the bread | roti
+I like the bread from that bakery because it is always fresh. | Saya suka roti dari toko roti itu karena selalu segar. | the bread | roti#1
 The furniture that we bought last week is too big for the room. | Perabot yang kami beli minggu lalu terlalu besar untuk ruangan itu. | The furniture | Perabot
 The traffic in the city center was terrible this morning. | Lalu lintas di pusat kota sangat buruk pagi ini. | The traffic | Lalu lintas
 The water in the river is clean, so children swim there in summer. | Air di sungai itu bersih, jadi anak-anak berenang di sana pada musim panas. | The water | Air
@@ -315,7 +315,7 @@ He gave me some good advice, and I always follow it. | Dia memberiku saran yang 
 There is a lot of snow outside, and it is still falling. | Ada banyak salju di luar, dan salju itu masih turun. | it is | salju itu
 I put the bread on the table, but the dog ate it before dinner. | Saya menaruh roti di meja, tetapi anjing memakannya sebelum makan malam. | ate it | memakannya
 My homework is difficult, so I am asking my teacher about it. | PR saya sulit, jadi saya bertanya kepada guru tentang PR itu. | about it | tentang PR itu
-The weather was bad yesterday, but it is much better today. | Cuaca buruk kemarin, tetapi cuaca jauh lebih baik hari ini. | it is | cuaca
+The weather was bad yesterday, but it is much better today. | Cuaca buruk kemarin, tetapi cuaca jauh lebih baik hari ini. | it is | cuaca#2
 We bought new furniture last month, and we are still paying for it. | Kami membeli perabot baru bulan lalu, dan kami masih membayarnya. | for it | membayarnya
 This information is very useful, so please read it carefully before the test. | Informasi ini sangat berguna, jadi tolong baca dengan saksama sebelum ujian. | read it | baca
 #20 Kesesuaian verba dengan uncountable noun
@@ -444,8 +444,8 @@ The water is boiling, so please turn off the stove. | Airnya sedang mendidih, ja
 I usually walk to school, but today I am taking the bus because it is raining. | Saya biasanya berjalan kaki ke sekolah, tetapi hari ini saya naik bus karena hujan. | am taking | naik
 Tom speaks English well, but he is learning German at the moment. | Tom berbicara bahasa Inggris dengan baik, tetapi saat ini dia sedang belajar bahasa Jerman. | is learning | sedang belajar
 My parents live in Medan, but they are staying at a hotel in Jakarta this week. | Orang tuaku tinggal di Medan, tetapi minggu ini mereka menginap di hotel di Jakarta. | are staying | menginap
-She usually wears jeans, but she is wearing a dress today because it is her birthday. | Dia biasanya memakai jeans, tetapi hari ini dia memakai gaun karena ini ulang tahunnya. | is wearing | memakai
-We often eat lunch at school, but this week we are eating at home because the canteen is closed. | Kami sering makan siang di sekolah, tetapi minggu ini kami makan di rumah karena kantinnya tutup. | are eating | makan
+She usually wears jeans, but she is wearing a dress today because it is her birthday. | Dia biasanya memakai jeans, tetapi hari ini dia memakai gaun karena ini ulang tahunnya. | is wearing | memakai#2
+We often eat lunch at school, but this week we are eating at home because the canteen is closed. | Kami sering makan siang di sekolah, tetapi minggu ini kami makan di rumah karena kantinnya tutup. | are eating | makan#2
 #28 Stative vs action verbs pada present
 I know John. | Saya kenal John. | know | kenal
 She likes tea. | Dia suka teh. | likes | suka
@@ -587,8 +587,8 @@ The children are playing outside. | Anak-anak sedang bermain di luar. | are | se
 We might go to the beach this weekend. | Kami mungkin pergi ke pantai akhir pekan ini. | might | mungkin
 You needn't bring anything to the party. | Kamu tidak perlu membawa apa pun ke pesta. | needn't | tidak perlu
 My grandfather used to walk five kilometers to school every day. | Kakekku dulu berjalan lima kilometer ke sekolah setiap hari. | used to | dulu
-I would like some tea, please, and my friend would like coffee. | Saya mau teh, dan temanku mau kopi. | would like some | mau
-She could read when she was four, and now she can speak three languages. | Dia sudah bisa membaca saat berumur empat tahun, dan sekarang dia bisa berbicara tiga bahasa. | could | bisa
+I would like some tea, please, and my friend would like coffee. | Saya mau teh, dan temanku mau kopi. | would like some | mau#1
+She could read when she was four, and now she can speak three languages. | Dia sudah bisa membaca saat berumur empat tahun, dan sekarang dia bisa berbicara tiga bahasa. | could | bisa#1
 We must hurry because the train will leave in ten minutes, and we don't have our tickets yet. | Kita harus bergegas karena kereta akan berangkat sepuluh menit lagi, dan kita belum punya tiketnya. | must | harus
 #37 Mengenali auxiliary: inversi dan 'not'
 Can you swim? | Bisakah kamu berenang? | Can you | Bisakah kamu
@@ -925,7 +925,7 @@ The end of the film was sad. | Akhir filmnya sedih. | of the film | -
 She is afraid of dogs. | Dia takut pada anjing. | of dogs | pada
 He is a member of the club. | Dia anggota klub itu. | of the club | -
 The top of the mountain is cold. | Puncak gunung itu dingin. | of the mountain | -
-Many of them come from small villages. | Banyak dari mereka berasal dari desa kecil. | of them | dari
+Many of them come from small villages. | Banyak dari mereka berasal dari desa kecil. | of them | dari#1
 #58 Verba gerak: to vs in/into; go home
 I went to London last year. | Saya pergi ke London tahun lalu. | went to London | pergi ke London
 She goes home at six. | Dia pulang pukul enam. | goes home | pulang
@@ -2043,7 +2043,7 @@ The baby began crying. | Bayi itu mulai menangis. | began crying | mulai menangi
 The baby began to cry. | Bayi itu mulai menangis lagi. | began to cry | mulai menangis
 My parents love traveling to new places. | Orang tua saya suka bepergian ke tempat-tempat baru. | love traveling | suka bepergian
 We love to cook together on weekends. | Kami suka memasak bersama pada akhir pekan. | love to cook | suka memasak
-I prefer to study in the morning, but my brother prefers to study at night. | Saya lebih suka belajar pada pagi hari, tetapi kakak saya lebih suka belajar pada malam hari. | I prefer to study | Saya lebih suka belajar
+I prefer to study in the morning, but my brother prefers to study at night. | Saya lebih suka belajar pada pagi hari, tetapi kakak saya lebih suka belajar pada malam hari. | I prefer to study | Saya lebih suka belajar#1
 When the concert began, everyone stopped talking and started listening carefully. | Ketika konser dimulai, semua orang berhenti berbicara dan mulai mendengarkan dengan saksama. | started listening | mulai mendengarkan
 My grandmother likes to sit in the garden and likes watching the birds in the afternoon. | Nenek saya suka duduk di kebun dan suka mengamati burung pada sore hari. | likes to sit | suka duduk
 #128 pick up（menjemput）
@@ -2057,7 +2057,7 @@ They went to the mall today. | Mereka pergi ke mal hari ini. | went | pergi
 My aunt works in a hospital downtown. | Bibi saya bekerja di rumah sakit di pusat kota. | works | bekerja
 We live in a quiet street near the river. | Kami tinggal di jalan yang tenang dekat sungai. | live | tinggal
 He plays football every Saturday. | Dia bermain sepak bola setiap Sabtu. | plays | bermain
-We ate rice for lunch. | Kami makan nasi untuk makan siang. | ate | makan
+We ate rice for lunch. | Kami makan nasi untuk makan siang. | ate | makan#1
 The bus arrives at ten. | Bus itu tiba pukul sepuluh. | arrives | tiba
 My parents own a small shop. | Orang tua saya punya toko kecil. | own | punya
 The children are sleeping. | Anak-anak sedang tidur. | are sleeping | sedang tidur

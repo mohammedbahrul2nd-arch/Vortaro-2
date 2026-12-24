@@ -93,7 +93,7 @@ Am Morgen sehen wir viele Vögel im Garten. | Pagi hari kami melihat banyak buru
 Er sieht seine Eltern nur zweimal im Jahr. | Dia hanya bertemu orang tuanya dua kali setahun. | sieht | bertemu
 Im Zoo sehen die Kinder Elefanten, Affen und viele andere Tiere. | Di kebun binatang anak-anak melihat gajah, monyet, dan banyak hewan lain. | sehen | melihat
 Bei klarem Wetter sieht man von hier aus die Berge. | Saat cuaca cerah, kita bisa melihat pegunungan dari sini. | sieht | melihat
-Jeden Morgen schaue ich aus dem Fenster und sehe, ob die Sonne scheint. | Setiap pagi saya melihat keluar jendela dan melihat apakah matahari bersinar. | sehe | melihat
+Jeden Morgen schaue ich aus dem Fenster und sehe, ob die Sonne scheint. | Setiap pagi saya melihat keluar jendela dan melihat apakah matahari bersinar. | sehe | melihat#2
 #6 dürfen
 Ich darf hier parken. | Saya boleh parkir di sini. | darf | boleh
 Darf ich hereinkommen? | Bolehkah saya masuk? | Darf | Bolehkah
@@ -269,7 +269,7 @@ Ich habe keinem Menschen davon erzählt. | Saya tidak menceritakannya kepada sia
 Der Lehrer erklärt dem Schüler die Aufgabe. | Guru itu menjelaskan tugas itu kepada murid itu. | dem | kepada
 Ich wohne bei einem netten Mann in der Nähe vom Bahnhof. | Saya tinggal di rumah seorang pria yang baik dekat stasiun. | einem | -
 Meine Mutter kauft dem Jungen ein Eis, weil er so brav war. | Ibuku membelikan anak laki-laki itu es krim, karena dia sangat baik. | dem | -
-Ich habe dem Mann an der Kasse mein Geld gegeben, aber er hat mir kein Wechselgeld zurückgegeben. | Saya memberikan uang saya kepada pria di kasir itu, tetapi dia tidak memberikan uang kembalian kepada saya. | dem | kepada
+Ich habe dem Mann an der Kasse mein Geld gegeben, aber er hat mir kein Wechselgeld zurückgegeben. | Saya memberikan uang saya kepada pria di kasir itu, tetapi dia tidak memberikan uang kembalian kepada saya. | dem | kepada#1
 #17 Feminin Dativ
 Ich helfe der Frau. | Saya membantu wanita itu. | der | -
 Er gibt der Lehrerin das Heft. | Dia memberikan buku tulis itu kepada guru perempuan itu. | der | kepada
@@ -351,7 +351,7 @@ Meine Mutter sagt, dass ich dir danken soll. | Ibuku bilang saya harus berterima
 Hat dir der Film gestern Abend gefallen? | Apakah kamu suka film kemarin malam? | dir | -
 Wenn du Probleme hast, helfe ich dir gern bei den Hausaufgaben. | Kalau kamu ada masalah, saya senang membantumu mengerjakan PR. | dir | membantumu
 #22 ihm
-Ich antworte ihm. | Saya menjawabnya. | ihm | menjawabnya
+Ich antworte ihm. | Saya menjawabnya. | ihm | nya
 Ich helfe ihm gern. | Saya senang membantunya. | ihm | membantunya
 Das Essen schmeckt ihm nicht. | Makanan itu tidak enak baginya. | ihm | baginya
 Gib ihm bitte das Buch. | Tolong berikan buku itu kepadanya. | ihm | kepadanya
@@ -367,7 +367,7 @@ Ich zeige ihm morgen unsere neue Wohnung. | Besok saya akan menunjukkan aparteme
 Mein Bruder braucht Hilfe, deshalb bringe ich ihm das Werkzeug. | Kakakku butuh bantuan, makanya saya membawakan perkakas itu kepadanya. | ihm | kepadanya
 Wenn er Hunger hat, koche ich ihm immer eine Suppe. | Kalau dia lapar, saya selalu memasakkan sup untuknya. | ihm | untuknya
 #23 ihr
-Ich helfe ihr. | Saya membantunya. | ihr | membantunya
+Ich helfe ihr. | Saya membantunya. | ihr | nya
 Das Kleid passt ihr gut. | Gaun itu cocok untuknya. | ihr | untuknya
 Gib ihr bitte das Buch. | Tolong berikan buku itu kepadanya. | ihr | kepadanya
 Ihr ist heute kalt. | Dia merasa dingin hari ini. | Ihr | -
@@ -429,7 +429,7 @@ Ich schreibe euch aus dem Urlaub eine Karte. | Saya akan menulis sebuah kartu un
 Mein Bruder zeigt euch morgen den Weg zum See. | Kakakku akan menunjukkan jalan ke danau kepada kalian besok. | euch | kepada kalian
 Ich glaube euch nicht, ihr habt das Fenster kaputt gemacht. | Saya tidak percaya kepada kalian, kalian yang merusakkan jendela itu. | euch | kepada kalian
 Wir kommen am Samstag zu euch und bringen etwas zu essen mit. | Hari Sabtu kami datang ke rumah kalian dan membawa sesuatu untuk dimakan. | euch | rumah kalian
-Wenn ihr Zeit habt, helfe ich euch am Samstag beim Umzug. | Kalau kalian ada waktu, hari Sabtu saya membantu kalian pindahan. | euch | kalian
+Wenn ihr Zeit habt, helfe ich euch am Samstag beim Umzug. | Kalau kalian ada waktu, hari Sabtu saya membantu kalian pindahan. | euch | kalian#2
 #27 ihnen
 Ich helfe ihnen. | Saya membantu mereka. | ihnen | mereka
 Wir danken ihnen. | Kami berterima kasih kepada mereka. | ihnen | kepada mereka
@@ -461,7 +461,7 @@ Ist Ihnen kalt, oder soll ich das Fenster zumachen? | Apakah Anda kedinginan, at
 Ich schicke Ihnen die Rechnung morgen per E-Mail. | Besok saya mengirimkan tagihan itu kepada Anda lewat e-mail. | Ihnen | kepada Anda
 Guten Tag, Frau Müller, kann ich Ihnen helfen? | Selamat siang, Bu Müller, bisakah saya membantu Anda? | Ihnen | Anda
 Wir wünschen Ihnen eine schöne Reise und einen guten Flug. | Kami mengucapkan selamat jalan dan penerbangan yang menyenangkan kepada Anda. | Ihnen | kepada Anda
-Wenn Sie Fragen haben, antworte ich Ihnen gern per Telefon oder per E-Mail. | Kalau Anda punya pertanyaan, saya senang menjawab Anda lewat telepon atau e-mail. | Ihnen | Anda
+Wenn Sie Fragen haben, antworte ich Ihnen gern per Telefon oder per E-Mail. | Kalau Anda punya pertanyaan, saya senang menjawab Anda lewat telepon atau e-mail. | Ihnen | Anda#2
 #29 Feste Akkusativ
 Das Geschenk ist für dich. | Hadiah itu untukmu. | für | untuk
 Ich gehe ohne Jacke. | Saya pergi tanpa jaket. | ohne | tanpa
@@ -524,7 +524,7 @@ Ich lege die Jacke über den Stuhl. | Saya menaruh jaket itu di atas kursi. | ü
 Das Auto fährt vor das Haus. | Mobil itu maju ke depan rumah. | vor | ke depan
 Er stellt sich zwischen die Kinder. | Dia berdiri di antara anak-anak. | zwischen | di antara
 Ich lege den Schlüssel in die Tasche, bevor ich aus dem Haus gehe. | Saya memasukkan kunci ke dalam tas sebelum keluar rumah. | in die | ke dalam
-Am Wochenende gehen wir ins Kino und danach in ein Restaurant. | Pada akhir pekan kami pergi ke bioskop dan sesudahnya ke sebuah restoran. | ins | ke
+Am Wochenende gehen wir ins Kino und danach in ein Restaurant. | Pada akhir pekan kami pergi ke bioskop dan sesudahnya ke sebuah restoran. | ins | ke#1
 Die Kinder stellen ihre Schuhe hinter die Tür und gehen ins Wohnzimmer. | Anak-anak menaruh sepatu mereka ke belakang pintu dan masuk ke ruang tamu. | hinter | ke belakang
 #33 Wo? (Dativ)
 Ich bin in der Küche. | Saya ada di dapur. | in der | di
@@ -539,9 +539,9 @@ Die Lampe hängt über dem Tisch. | Lampu itu tergantung di atas meja. | über |
 Das Café ist zwischen der Bank und dem Supermarkt. | Kafe itu ada di antara bank dan supermarket. | zwischen | di antara
 Wir sitzen im Zug und lesen die Zeitung. | Kami duduk di dalam kereta dan membaca koran. | im | di dalam
 Meine Schwester arbeitet in einem Krankenhaus. | Adik perempuanku bekerja di sebuah rumah sakit. | in einem | di
-Am Wochenende treffen wir uns am See und grillen dort. | Pada akhir pekan kami bertemu di danau dan memanggang daging di sana. | am See | di
+Am Wochenende treffen wir uns am See und grillen dort. | Pada akhir pekan kami bertemu di danau dan memanggang daging di sana. | am See | di#1
 Die Kinder warten vor der Schule auf ihren Lehrer. | Anak-anak menunggu guru mereka di depan sekolah. | vor | di depan
-Auf dem Balkon steht ein kleiner Tisch mit zwei Stühlen, und dort frühstücken wir im Sommer. | Di balkon ada sebuah meja kecil dengan dua kursi, dan di sana kami sarapan pada musim panas. | Auf | Di
+Auf dem Balkon steht ein kleiner Tisch mit zwei Stühlen, und dort frühstücken wir im Sommer. | Di balkon ada sebuah meja kecil dengan dua kursi, dan di sana kami sarapan pada musim panas. | Auf | Di#1
 #34 Rumus Utama (Perfekt)
 Ich habe Pizza gegessen. | Saya sudah makan pizza. | habe … gegessen | sudah
 Du hast gut geschlafen. | Kamu tidur dengan nyenyak. | hast … geschlafen | -
@@ -1180,7 +1180,7 @@ Ich möchte einmal nach Japan reisen. | Saya ingin sekali bepergian ke Jepang. |
 Wie komme ich am besten nach Köln? | Bagaimana cara terbaik saya pergi ke Köln? | nach | ke
 Mein Bruder ist vor zwei Jahren nach Kanada ausgewandert. | Saudara laki-lakiku beremigrasi ke Kanada dua tahun yang lalu. | nach | ke
 Der Flug nach New York dauert fast acht Stunden. | Penerbangan ke New York memakan waktu hampir delapan jam. | nach | ke
-Im Urlaub fahren wir mit dem Auto nach Frankreich und dann in den Süden. | Saat liburan kami berkendara mobil ke Prancis lalu ke selatan. | nach | ke
+Im Urlaub fahren wir mit dem Auto nach Frankreich und dann in den Süden. | Saat liburan kami berkendara mobil ke Prancis lalu ke selatan. | nach | ke#1
 Viele Touristen kommen im Sommer nach Deutschland, weil das Wetter dann schön ist. | Banyak turis datang ke Jerman pada musim panas karena cuaca saat itu bagus. | nach | ke
 Ich habe gestern gehört, dass meine Freundin bald nach Australien umziehen will. | Kemarin saya dengar bahwa teman perempuanku akan segera pindah ke Australia. | nach | ke
 #74 Ohne (Akkusativ): Tanpa

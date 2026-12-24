@@ -183,7 +183,7 @@ Ze lagen toch net nog hier op tafel? | Tadi kan masih ada di sini di atas meja? 
 Hij komt vast wel, denk ik. | Dia pasti datang, kira-kira begitu. | vast wel | pasti
 Ik kom zo wel even langs, goed? | Saya mampir sebentar nanti, ya? | wel even | sebentar
 Die jongen is nogal lastig, zeg. | Anak itu cukup merepotkan, lho. | zeg | lho
-Ja, 'k wil wel, maar ik heb eigenlijk geen tijd. | Ya, saya mau, tapi sebenarnya saya tidak punya waktu. | 'k | saya
+Ja, 'k wil wel, maar ik heb eigenlijk geen tijd. | Ya, saya mau, tapi sebenarnya saya tidak punya waktu. | 'k | saya#1
 Zullen we gewoon even wachten? | Bagaimana kalau kita tunggu saja? | gewoon even | saja
 Weet je wat, laten we 't er gewoon bij laten. | Begini saja, kita sudahi saja. | 't | -
 Gelukkig staat m'n fiets d'r nog, ze hebben 'm niet meegenomen. | Untung sepeda saya masih ada di situ, mereka tidak membawanya. | m'n | saya
@@ -326,7 +326,7 @@ Als ik me goed herinner, was het toen dinsdag. | Kalau saya tidak salah ingat, w
 Kun je je de eerste schooldag nog herinneren? | Apakah kamu masih ingat hari pertama sekolah? | herinneren | ingat
 Wij herinneren ons de zomer van 1995 nog heel goed. | Kami masih sangat ingat musim panas 1995. | herinneren | ingat
 Hij kan zich niet meer herinneren waar hij zijn sleutels heeft gelegd. | Dia tidak ingat lagi di mana dia meletakkan kuncinya. | herinneren | ingat
-Weet je nog? Ik herinner me hoe we samen in de regen naar huis liepen. | Ingat tidak? Saya ingat bagaimana kita berjalan pulang bersama di tengah hujan. | herinner | ingat
+Weet je nog? Ik herinner me hoe we samen in de regen naar huis liepen. | Ingat tidak? Saya ingat bagaimana kita berjalan pulang bersama di tengah hujan. | herinner | ingat#2
 Ik herinner me vaag dat er die avond iets vreemds gebeurde. | Saya samar-samar ingat bahwa malam itu terjadi sesuatu yang aneh. | herinner | ingat
 Niemand herinnerde zich nog hoe het dorp er vroeger had uitgezien. | Tidak ada yang ingat lagi bagaimana rupa desa itu dulu. | herinnerde | ingat
 Kunt u zich herinneren wat de getuige verklaarde? | Apakah Anda ingat apa yang dinyatakan saksi? | herinneren | ingat
@@ -358,13 +358,13 @@ Ik weet dat de man die daar staat, mijn oom is. | Saya tahu bahwa pria yang berd
 De vrouw die ik gisteren sprak, zei dat ze het dossier niet had gezien. | Perempuan yang kemarin saya ajak bicara bilang dia belum melihat berkas itu. | die | yang
 Hij vertelde dat hij het huis waarin hij geboren was, wilde terugkopen. | Dia bercerita bahwa dia ingin membeli kembali rumah tempat dia lahir. | waarin | tempat dia lahir
 De man, die al jaren in Brussel woonde, vroeg hulp omdat hij de taal niet sprak. | Pria yang sudah bertahun-tahun tinggal di Brussel itu meminta bantuan karena dia tidak bisa berbahasa itu. | omdat | karena
-Het onderzoek dat de student schreef die bij ons stage liep, is gepubliceerd. | Penelitian yang ditulis mahasiswa yang magang di tempat kami sudah diterbitkan. | die | yang
+Het onderzoek dat de student schreef die bij ons stage liep, is gepubliceerd. | Penelitian yang ditulis mahasiswa yang magang di tempat kami sudah diterbitkan. | die | yang#2
 Wie beweert dat de regels die we invoerden te streng zijn, heeft ze niet gelezen. | Siapa pun yang mengatakan bahwa aturan yang kami terapkan terlalu ketat, belum membacanya. | die | aturan yang kami terapkan
 De burgemeester zei dat de maatregelen die de raad had genomen, onvermijdelijk waren omdat de kas leeg was. | Wali kota berkata bahwa langkah yang diambil dewan tidak terhindarkan karena kas sudah kosong. | omdat | karena
-Dit is het verhaal van een man die dacht dat hij kon winnen van het systeem dat hem had verraden. | Ini kisah seorang pria yang mengira dia bisa mengalahkan sistem yang telah mengkhianatinya. | die | yang
+Dit is het verhaal van een man die dacht dat hij kon winnen van het systeem dat hem had verraden. | Ini kisah seorang pria yang mengira dia bisa mengalahkan sistem yang telah mengkhianatinya. | die | yang#1
 Zij herinnerde zich het gesprek dat ze had gevoerd met de vrouw bij wie ze de kamer had gehuurd. | Dia teringat percakapan yang pernah dia lakukan dengan perempuan yang kamarnya dia sewa. | bij wie | yang kamarnya dia sewa
 De uitleg die de leraar gaf aan de leerlingen die niet wisten wat er van hen verwacht werd, was onvoldoende. | Penjelasan guru kepada murid-murid yang tidak tahu apa yang diharapkan dari mereka tidak memadai. | die niet wisten | yang tidak tahu
-De schrijver die het boek dat ik gisteren las, in vijf maanden schreef, woont in Gent. | Penulis yang menulis buku yang kemarin saya baca dalam lima bulan itu tinggal di Gent. | die | yang
+De schrijver die het boek dat ik gisteren las, in vijf maanden schreef, woont in Gent. | Penulis yang menulis buku yang kemarin saya baca dalam lima bulan itu tinggal di Gent. | die | yang#1
 Hij kende alle details, hoewel hij beweerde dat hij het verslag dat zijn collega's hadden geschreven, nooit had gelezen. | Dia tahu semua detailnya, meskipun dia mengaku tidak pernah membaca laporan yang ditulis rekan-rekannya. | hoewel | meskipun
 #25 Frasa kata benda panjang
 Het door hem geschreven boek ligt in de winkel. | Buku yang ditulisnya ada di toko. | door hem geschreven | yang ditulisnya
@@ -488,12 +488,12 @@ Wat wij nu nodig hebben, is een nieuw plan. | Yang kita butuhkan sekarang adalah
 Wat ik me afvraag, is of hij het wel meent. | Yang saya pertanyakan adalah apakah dia sungguh-sungguh. | Wat … is | Yang … adalah
 Wat mij verbaast, is hoe rustig ze bleef. | Yang membuat saya heran adalah betapa tenangnya dia tetap. | Wat … is | Yang … adalah
 Wat de regering niet zegt, is hoeveel het gaat kosten. | Yang tidak dikatakan pemerintah adalah berapa biayanya. | Wat … is | Yang … adalah
-Wat ze het liefst terug zou willen, is het gewone dagelijkse leven. | Yang paling ingin dia dapatkan kembali adalah kehidupan sehari-hari yang biasa. | Wat … is | Yang … adalah
-Wat we hier zien, is een patroon dat zich steeds herhaalt. | Yang kita lihat di sini adalah pola yang terus berulang. | Wat … is | Yang … adalah
+Wat ze het liefst terug zou willen, is het gewone dagelijkse leven. | Yang paling ingin dia dapatkan kembali adalah kehidupan sehari-hari yang biasa. | Wat … is | Yang#1 … adalah
+Wat we hier zien, is een patroon dat zich steeds herhaalt. | Yang kita lihat di sini adalah pola yang terus berulang. | Wat … is | Yang#1 … adalah
 Wat zij van ons verlangt, is dat wij zonder klagen doorwerken. | Yang dia tuntut dari kita adalah agar kita terus bekerja tanpa mengeluh. | Wat … is | Yang … adalah
 Wat de schrijver duidelijk wil maken, is dat vrijheid nooit vanzelf spreekt. | Yang ingin diperjelas penulis adalah bahwa kebebasan tidak pernah otomatis. | Wat … is | Yang … adalah
 Wat me bijblijft van die vakantie, is de stilte in de bergen. | Yang membekas bagi saya dari liburan itu adalah keheningan di pegunungan. | Wat … is | Yang … adalah
-Wat een goede leider onderscheidt, is het vermogen om anderen te laten uitpraten. | Yang membedakan pemimpin yang baik adalah kemampuan membiarkan orang lain selesai bicara. | Wat … is | Yang … adalah
+Wat een goede leider onderscheidt, is het vermogen om anderen te laten uitpraten. | Yang membedakan pemimpin yang baik adalah kemampuan membiarkan orang lain selesai bicara. | Wat … is | Yang#1 … adalah
 #33 ik zou zeggen
 Ik zou zeggen: probeer het gewoon. | Menurut saya, coba saja. | Ik zou zeggen | Menurut saya
 Ik zou zeggen dat je gelijk hebt. | Menurut saya kamu benar. | Ik zou zeggen | Menurut saya
@@ -710,28 +710,28 @@ Wacht even, 'k kom eraan. | Tunggu sebentar, aku segera datang. | 'k | aku
 Sorry, 'k had je bericht niet gezien. | Maaf, aku tidak melihat pesanmu. | 'k | aku
 Morgen heb 'k een afspraak met de tandarts. | Besok aku ada janji dengan dokter gigi. | 'k | aku
 Als het mag, neem 'k een koffie. | Kalau boleh, aku pesan kopi. | 'k | aku
-Ik zei dat 'k niet kon komen. | Aku bilang aku tidak bisa datang. | 'k | aku
+Ik zei dat 'k niet kon komen. | Aku bilang aku tidak bisa datang. | 'k | aku#2
 Ik denk dat 'k vanavond maar thuisblijf. | Kayaknya aku di rumah saja malam ini. | 'k | aku
 Waarom denk je dat 'k dat gedaan heb? | Kenapa kamu pikir aku melakukannya? | 'k | aku
-Zodra 'k thuis ben, bel ik je meteen. | Begitu aku sampai rumah, aku langsung meneleponmu. | 'k | aku
+Zodra 'k thuis ben, bel ik je meteen. | Begitu aku sampai rumah, aku langsung meneleponmu. | 'k | aku#1
 Zoals 'k al zei, hou ik niet van verrassingen. | Seperti kataku, aku tidak suka kejutan. | 'k | aku
 Gisteren zat 'k urenlang in de file en kwam ik veel te laat thuis. | Kemarin aku berjam-jam terjebak macet dan sampai rumah terlalu larut. | 'k | aku
 'k Vind dat een prima plan, maar misschien moeten we eerst even overleggen. | Menurutku itu rencana bagus, tetapi mungkin kita perlu berunding dulu. | 'k | Menurutku
 Als jij het niet doet, zorg 'k er zelf wel voor dat het vandaag nog gebeurt. | Kalau kamu tidak melakukannya, aku sendiri yang akan memastikan itu terjadi hari ini juga. | 'k | aku
 #47 het → 't
 Doe 't maar. | Lakukan saja. | 't | -
-Heb je 't al gezien? | Apakah kamu sudah melihatnya? | 't | -
+Heb je 't al gezien? | Apakah kamu sudah melihatnya? | 't | nya
 Geef 't maar aan mij. | Berikan saja padaku. | 't | -
 Ik weet 't echt niet meer. | Saya benar-benar sudah tidak ingat. | 't | -
 Hij zei dat 't niet waar was. | Dia bilang itu tidak benar. | 't | itu
 Laat 't me weten als je wilt komen. | Kabari saya kalau kamu mau datang. | 't | -
-Volgens mij ligt 't boek nog in de auto. | Menurutku bukunya masih di mobil. | 't | -
+Volgens mij ligt 't boek nog in de auto. | Menurutku bukunya masih di mobil. | 't | nya
 Zeg, 't is lekker weer vandaag. | Eh, cuacanya enak hari ini. | 't | -
-Is 't niet gek dat niemand iets gemerkt heeft? | Bukankah aneh kalau tak seorang pun menyadarinya? | 't | -
+Is 't niet gek dat niemand iets gemerkt heeft? | Bukankah aneh kalau tak seorang pun menyadarinya? | 't | nya
 Ze vond 't jammer dat hij al weg moest. | Dia merasa sayang bahwa dia sudah harus pergi. | 't | -
 Ik doe 't morgen wel, ik heb nu geen tijd. | Besok saja aku kerjakan, sekarang aku tak punya waktu. | 't | -
 Kijk, zo gaat 't dus altijd bij ons thuis. | Lihat, beginilah selalu di rumah kami. | 't | -
-Ik had 't nooit durven vragen als jij er niet bij was geweest. | Aku tidak akan berani menanyakannya kalau kamu tidak ada di sana. | 't | -
+Ik had 't nooit durven vragen als jij er niet bij was geweest. | Aku tidak akan berani menanyakannya kalau kamu tidak ada di sana. | 't | nya
 Als je 't mij vraagt, is het allemaal een kwestie van geduld. | Kalau kamu tanya aku, semuanya soal kesabaran. | 't | -
 De buurvrouw weet 't altijd als er iets gebeurd is in de straat. | Tetangga perempuan itu selalu tahu kalau ada kejadian di jalan. | 't | -
 #48 hem → 'm
@@ -740,11 +740,11 @@ Bel 'm maar even op. | Telepon dia saja sebentar. | 'm | dia
 Ik heb 'm gisteren nog gezien. | Aku masih melihat dia kemarin. | 'm | dia
 Vraag 'm gerust om hulp. | Silakan minta bantuan padanya. | 'm | padanya
 Ik vertrouw 'm voor geen cent. | Aku sama sekali tidak percaya padanya. | 'm | padanya
-Laat 'm maar slapen, hij is moe. | Biarkan dia tidur, dia capek. | 'm | dia
+Laat 'm maar slapen, hij is moe. | Biarkan dia tidur, dia capek. | 'm | dia#1
 Ik ken 'm nog van de lagere school. | Aku kenal dia sejak SD. | 'm | dia
 We hebben 'm nog nooit boos gezien. | Kami belum pernah melihat dia marah. | 'm | dia
 Heb je 'm al gesproken sinds de ruzie? | Sudahkah kamu bicara dengannya sejak pertengkaran itu? | 'm | dengannya
-Zal ik 'm even vragen of hij mee wil? | Perlukah aku tanya dia apakah dia mau ikut? | 'm | dia
+Zal ik 'm even vragen of hij mee wil? | Perlukah aku tanya dia apakah dia mau ikut? | 'm | dia#1
 Als je 'm ziet, zeg dan dat ik gebeld heb. | Kalau kamu melihat dia, bilang aku sudah menelepon. | 'm | dia
 Niemand durft 'm tegen te spreken, zelfs de directeur niet. | Tak ada yang berani membantahnya, bahkan direktur pun tidak. | 'm | membantahnya
 Ik zou 'm niet zomaar geloven, hij overdrijft altijd. | Aku tidak akan langsung percaya padanya, dia selalu melebih-lebihkan. | 'm | padanya
@@ -1379,4 +1379,4 @@ Dankzij de vele kanalen was Vlaanderen in de Middeleeuwen een centrum van handel
 Het strand van Vlaanderen is maar vijfenzestig kilometer lang. | Pantai Flandria panjangnya hanya enam puluh lima kilometer. | Vlaanderen | Flandria
 Aan de universiteit van Leuven in Vlaanderen studeren duizenden internationale studenten. | Di universitas Leuven di Flandria, ribuan mahasiswa internasional belajar. | Vlaanderen | Flandria
 Vlaanderen en Wallonië hebben ieder hun eigen regering, ook al zijn ze onderdeel van één federale staat. | Flandria dan Wallonia masing-masing punya pemerintahan sendiri, meski bagian dari satu negara federal. | Vlaanderen | Flandria
-Het Vlaams Parlement zetelt in Brussel, maar bestuurt alleen Vlaanderen en de Nederlandstalige inwoners van de hoofdstad. | Parlemen Flandria berkedudukan di Brussel, tetapi hanya mengatur Flandria dan penduduk berbahasa Belanda di ibu kota. | Vlaanderen | Flandria
+Het Vlaams Parlement zetelt in Brussel, maar bestuurt alleen Vlaanderen en de Nederlandstalige inwoners van de hoofdstad. | Parlemen Flandria berkedudukan di Brussel, tetapi hanya mengatur Flandria dan penduduk berbahasa Belanda di ibu kota. | Vlaanderen | Flandria#2

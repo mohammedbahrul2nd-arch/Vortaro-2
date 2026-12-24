@@ -33,7 +33,7 @@ There isn't a supermarket in our village, so we go to the city. | Tidak ada supe
 #2 Object pronouns
 Help me, please. | Tolong saya. | me | saya
 Give it to me. | Berikan itu kepada saya. | me | saya
-Come with me. | Ikut denganku. | with me | ku
+Come with me. | Ikut denganku. | with me | denganku
 She calls me every night. | Dia menelepon saya setiap malam. | me | saya
 Can you give me the book? | Bisakah kamu memberi saya buku itu? | me | saya
 Please tell me your name. | Tolong beri tahu saya namamu. | tell me | saya
@@ -41,11 +41,11 @@ My mother calls me every evening. | Ibu menelepon saya setiap malam. | me | saya
 Don't wait for me after class. | Jangan menunggu saya setelah kelas. | me | saya
 The teacher gave me a new pen. | Guru memberi saya pena baru. | me | saya
 Can you show me the way to the station? | Bisakah kamu menunjukkan saya jalan ke stasiun? | me | saya
-My friends often invite me to dinner. | Teman-teman saya sering mengundang saya makan malam. | me | saya
+My friends often invite me to dinner. | Teman-teman saya sering mengundang saya makan malam. | me | saya#2
 He sent me a message this morning. | Dia mengirimi saya pesan tadi pagi. | sent me | saya
-Look at me, I am very happy today! | Lihat saya, saya sangat senang hari ini! | me | saya
+Look at me, I am very happy today! | Lihat saya, saya sangat senang hari ini! | me | saya#1
 Please text me when you arrive at the airport. | Tolong kirim pesan ke saya saat kamu tiba di bandara. | me | saya
-My sister lives near me, and we eat lunch together. | Kakak perempuan saya tinggal dekat saya, dan kami makan siang bersama. | me | saya
+My sister lives near me, and we eat lunch together. | Kakak perempuan saya tinggal dekat saya, dan kami makan siang bersama. | me | saya#2
 #3 Pronoun orang ketiga sesuai noun
 The baby is happy, and he smiles. | Bayi itu senang, dan dia tersenyum. | he smiles | dia
 My sister is tall, and she sings well. | Kakak perempuanku tinggi, dan dia bernyanyi dengan baik. | she | dia
@@ -87,7 +87,7 @@ It is a small cat. | Itu seekor kucing kecil. | It | Itu
 We are from Indonesia. | Kami berasal dari Indonesia. | We | Kami
 They are in the garden. | Mereka ada di taman. | They | Mereka
 Are you hungry now? | Apakah kamu lapar sekarang? | you | kamu
-Today we are meeting our new teacher. | Hari ini kami bertemu guru baru kami. | we | kami
+Today we are meeting our new teacher. | Hari ini kami bertemu guru baru kami. | we | kami#1
 My sister is nice, and she helps everyone. | Kakakku baik, dan dia membantu semua orang. | she | dia
 Every morning I walk to school with my friends. | Setiap pagi saya berjalan kaki ke sekolah bersama teman-teman. | I | saya
 In the evening they play cards in the living room. | Pada malam hari mereka bermain kartu di ruang tamu. | they | mereka
@@ -101,29 +101,29 @@ She sees us. | Dia melihat kami. | us | kami
 They help her. | Mereka membantu dia. | her | dia
 We love them. | Kami mencintai mereka. | them | mereka
 Please tell me the truth. | Tolong katakan yang sebenarnya kepada saya. | me | saya
-He gave her a small gift. | Dia memberi hadiah kecil kepada dia. | He | Dia
+He gave her a small gift. | Dia memberi hadiah kecil kepada dia. | He | Dia#1
 My parents call us every Sunday. | Orang tuaku menelepon kami setiap hari Minggu. | us | kami
 She and I study English together. | Dia dan saya belajar bahasa Inggris bersama. | She and I | Dia dan saya
 The teacher asked him a question. | Guru itu mengajukan sebuah pertanyaan kepada dia. | him | dia
-We invited them, but they did not come. | Kami mengundang mereka, tetapi mereka tidak datang. | them | mereka
+We invited them, but they did not come. | Kami mengundang mereka, tetapi mereka tidak datang. | them | mereka#1
 When Tom calls, he usually asks me about homework. | Kalau Tom menelepon, dia biasanya bertanya kepada saya soal PR. | me about | saya
 I can't hear you because they are very loud. | Saya tidak bisa mendengar kamu karena mereka sangat berisik. | you | kamu
-Our teacher likes us because we always do our homework. | Guru kami menyukai kami karena kami selalu mengerjakan PR. | us because | kami
+Our teacher likes us because we always do our homework. | Guru kami menyukai kami karena kami selalu mengerjakan PR. | us because | kami#2
 My little brother loves cartoons, and I watch them with him on Sundays. | Adik laki-lakiku suka kartun, dan saya menontonnya bersama dia pada hari Minggu. | him | dia
 #7 Possessive determiner
 My name is Ben. | Nama saya Ben. | My | saya
-I often call my grandmother on Sundays. | Saya sering menelepon nenek saya pada hari Minggu. | my | saya
+I often call my grandmother on Sundays. | Saya sering menelepon nenek saya pada hari Minggu. | my | saya#2
 My brother works in a bank. | Kakak saya bekerja di bank. | My | saya
 This is my phone. | Ini ponsel saya. | my | saya
-I love my family very much. | Saya sangat sayang keluarga saya. | my | saya
+I love my family very much. | Saya sangat sayang keluarga saya. | my | saya#2
 My house is near the school. | Rumah saya dekat sekolah. | My | saya
-I am washing my hands before lunch. | Saya mencuci tangan saya sebelum makan siang. | my | saya
+I am washing my hands before lunch. | Saya mencuci tangan saya sebelum makan siang. | my | saya#2
 My teacher is from Canada. | Guru saya berasal dari Kanada. | My | saya
 Where is my bag? | Di mana tas saya? | my | saya
-I forgot my keys at home, so I am late. | Saya lupa kunci saya di rumah, jadi saya terlambat. | my | saya
-My favorite color is blue, and I like it a lot. | Warna favorit saya biru, dan saya sangat menyukainya. | My | saya
+I forgot my keys at home, so I am late. | Saya lupa kunci saya di rumah, jadi saya terlambat. | my | saya#2
+My favorite color is blue, and I like it a lot. | Warna favorit saya biru, dan saya sangat menyukainya. | My | saya#1
 My parents are at work, but the children are at home. | Orang tua saya di tempat kerja, tetapi anak-anak di rumah. | My | saya
-I play football with my friends every Saturday. | Saya bermain sepak bola dengan teman-teman saya setiap Sabtu. | my | saya
+I play football with my friends every Saturday. | Saya bermain sepak bola dengan teman-teman saya setiap Sabtu. | my | saya#2
 My little sister goes to bed early because she is tired. | Adik perempuan saya tidur cepat karena dia lelah. | My | saya
 Please close the window, because my room is cold. | Tolong tutup jendelanya, karena kamar saya dingin. | my | saya
 #8 This, that, these, those sebagai pronoun
@@ -139,7 +139,7 @@ This is delicious! | Ini lezat! | This | Ini
 Look at this, it is so funny. | Lihat ini, lucu sekali. | this | ini
 Who made this for you? | Siapa yang membuat ini untukmu? | this | ini
 I don't understand this, so please help me. | Saya tidak mengerti ini, jadi tolong bantu saya. | this | ini
-This is not my house; it belongs to my aunt. | Ini bukan rumah saya; ini milik bibi saya. | This | Ini
+This is not my house; it belongs to my aunt. | Ini bukan rumah saya; ini milik bibi saya. | This | Ini#1
 Do you want this or the red one? | Apakah kamu mau ini atau yang merah? | this | ini
 This is my first day at school, and I am a little nervous. | Ini hari pertama saya di sekolah, dan saya agak gugup. | This | Ini
 #9 Demonstrative pronoun vs adjective
@@ -155,7 +155,7 @@ I don't like these. | Saya tidak suka yang ini. | these | ini
 Can I try these shoes? | Bolehkah saya mencoba sepatu ini? | these | ini
 She wants to photograph this painting. | Dia ingin memotret lukisan ini. | this | ini
 That man over there is my English teacher. | Pria itu di sana guru bahasa Inggris saya. | That | itu
-I really love this, so I will buy it today. | Saya sangat suka ini, jadi saya akan membelinya hari ini. | this | ini
+I really love this, so I will buy it today. | Saya sangat suka ini, jadi saya akan membelinya hari ini. | this | ini#1
 Those flowers in the garden are beautiful in spring. | Bunga-bunga di taman itu indah pada musim semi. | Those | itu
 I don't know that woman, but she looks kind. | Saya tidak kenal wanita itu, tetapi dia tampak baik. | that | itu
 #10 Kalimat lengkap: subjek + predikat
@@ -316,7 +316,7 @@ I don't like hot weather. | Saya tidak suka cuaca panas. | like | suka
 Tom wants to play football after school. | Tom mau bermain sepak bola sepulang sekolah. | wants | mau
 My parents love to travel in the summer. | Orang tuaku suka bepergian pada musim panas. | love | suka
 We want a table for four near the window, please. | Kami mau meja untuk empat orang dekat jendela. | want | mau
-She likes reading books, but she doesn't like watching TV. | Dia suka membaca buku, tetapi tidak suka menonton TV. | likes | suka
+She likes reading books, but she doesn't like watching TV. | Dia suka membaca buku, tetapi tidak suka menonton TV. | likes | suka#1
 I love my job because I want to help people every day. | Saya sangat suka pekerjaanku karena saya ingin membantu orang setiap hari. | love | suka
 #20 Common noun vs proper noun
 He sat on the chair. | Dia duduk di kursi itu. | chair | kursi
@@ -363,7 +363,7 @@ My brother is back from college. | Kakakku sudah kembali dari kuliah. | is | -
 The children are playing in the garden. | Anak-anak sedang bermain di taman. | are | sedang
 The teacher was angry, but the students were quiet. | Guru itu marah, tetapi para siswa diam. | was | -
 The books on the shelf are very old. | Buku-buku di rak itu sangat tua. | are | -
-My friend lives near the sea, and her parents live in the mountains. | Temanku tinggal dekat laut, dan orang tuanya tinggal di pegunungan. | lives | tinggal
+My friend lives near the sea, and her parents live in the mountains. | Temanku tinggal dekat laut, dan orang tuanya tinggal di pegunungan. | lives | tinggal#1
 Every student in my class has a laptop. | Setiap siswa di kelasku punya laptop. | has | punya
 The women at the bus stop are talking about the new teacher. | Para wanita di halte bus sedang membicarakan guru baru. | are | sedang
 #23 Jamak beraturan: +s dan +es
@@ -444,7 +444,7 @@ Why are you laughing at me? | Mengapa kamu sedang menertawakan saya? | are | sed
 I am not studying now because my friends are here. | Saya sedang tidak belajar sekarang karena teman-teman saya ada di sini. | am not | tidak
 Where is your sister going with that big bag? | Kakakmu sedang pergi ke mana dengan tas besar itu? | is your | sedang
 My parents aren't sleeping, because the TV is still on. | Orang tuaku tidak sedang tidur, karena TV-nya masih menyala. | aren't | tidak
-Are the children doing their homework, or are they playing outside? | Apakah anak-anak sedang mengerjakan PR, atau mereka sedang bermain di luar? | Are the children | sedang
+Are the children doing their homework, or are they playing outside? | Apakah anak-anak sedang mengerjakan PR, atau mereka sedang bermain di luar? | Are the children | sedang#1
 He is not driving to work today, so he is taking the bus. | Dia sedang tidak mengemudi ke kantor hari ini, jadi dia naik bus. | is not | tidak
 #28 Present simple dengan be
 I am from the United States. | Saya berasal dari Amerika Serikat. | am | berasal
@@ -519,13 +519,13 @@ We play tennis. | Kami bermain tenis. | play | bermain
 My friend plays tennis. | Temanku bermain tenis. | plays | bermain
 I work in an office. | Saya bekerja di kantor. | work | bekerja
 My father works in a factory. | Ayahku bekerja di pabrik. | works | bekerja
-They live near the park, but he lives in the city center. | Mereka tinggal dekat taman, tetapi dia tinggal di pusat kota. | lives | tinggal
-Our cat sleeps on the sofa, but the dogs sleep outside. | Kucing kami tidur di sofa, tetapi anjing-anjing tidur di luar. | sleeps | tidur
-I drink coffee, but my wife drinks tea. | Saya minum kopi, tetapi istri saya minum teh. | drinks | minum
+They live near the park, but he lives in the city center. | Mereka tinggal dekat taman, tetapi dia tinggal di pusat kota. | lives | tinggal#2
+Our cat sleeps on the sofa, but the dogs sleep outside. | Kucing kami tidur di sofa, tetapi anjing-anjing tidur di luar. | sleeps | tidur#1
+I drink coffee, but my wife drinks tea. | Saya minum kopi, tetapi istri saya minum teh. | drinks | minum#2
 You speak English well, and your brother speaks it very well too. | Kamu berbicara bahasa Inggris dengan baik, dan kakakmu juga sangat baik. | speaks | berbicara
-We watch the news every night, and our grandfather watches it too. | Kami menonton berita setiap malam, dan kakek kami juga menontonnya. | watches | menonton
-My brother studies law, and his friends study medicine. | Kakakku belajar hukum, dan teman-temannya belajar kedokteran. | studies | belajar
-I go to school by bus, but my sister goes by bike. | Saya pergi ke sekolah naik bus, tetapi kakakku naik sepeda. | goes | naik
+We watch the news every night, and our grandfather watches it too. | Kami menonton berita setiap malam, dan kakek kami juga menontonnya. | watches | menonton#2
+My brother studies law, and his friends study medicine. | Kakakku belajar hukum, dan teman-temannya belajar kedokteran. | studies | belajar#1
+I go to school by bus, but my sister goes by bike. | Saya pergi ke sekolah naik bus, tetapi kakakku naik sepeda. | goes | naik#2
 #33 Konjugasi lengkap be
 I am at school. | Saya ada di sekolah. | I am | ada
 I am twenty-five years old now. | Sekarang saya berusia dua puluh lima tahun. | I am | -
@@ -553,7 +553,7 @@ He studies at night. | Dia belajar pada malam hari. | studies | belajar
 My brother is running in the park. | Kakakku sedang berlari di taman. | running | sedang
 She watches TV after dinner. | Dia menonton TV setelah makan malam. | watches | menonton
 The cat is lying on the sofa. | Kucing itu sedang berbaring di sofa. | lying | sedang
-Our neighbor fixes bikes, and he is fixing mine now. | Tetangga kami memperbaiki sepeda, dan sekarang dia sedang memperbaiki sepedaku. | fixes | memperbaiki
+Our neighbor fixes bikes, and he is fixing mine now. | Tetangga kami memperbaiki sepeda, dan sekarang dia sedang memperbaiki sepedaku. | fixes | memperbaiki#1
 The baby is smiling because her father makes funny faces. | Bayi itu sedang tersenyum karena ayahnya membuat wajah lucu. | smiling | sedang
 My sister is writing an email, and she carries her phone everywhere. | Kakakku sedang menulis email, dan dia membawa ponselnya ke mana-mana. | writing | sedang
 The teacher goes to the office, and the students are chatting in the classroom. | Guru itu pergi ke kantor, dan para siswa mengobrol di kelas. | goes | pergi
@@ -601,7 +601,7 @@ The shops aren't open today. | Toko-toko tidak buka hari ini. | aren't | tidak
 My brother isn't at school today. | Kakakku tidak ada di sekolah hari ini. | isn't | tidak
 I am not from here, but I like this city. | Saya bukan dari sini, tetapi saya suka kota ini. | am not | bukan
 The soup is not hot enough. | Supnya tidak cukup panas. | is not | tidak
-Your phone is not on the desk, and it isn't in my bag. | Ponselmu tidak ada di meja, dan tidak ada di tasku. | is not | tidak
+Your phone is not on the desk, and it isn't in my bag. | Ponselmu tidak ada di meja, dan tidak ada di tasku. | is not | tidak#1
 My parents are not at home because they are at the market. | Orang tuaku tidak ada di rumah karena mereka ada di pasar. | are not | tidak
 This exercise is not difficult, but it is very long. | Latihan ini tidak sulit, tetapi sangat panjang. | is not | tidak
 We are not hungry now, because we ate a big lunch. | Kami tidak lapar sekarang, karena kami makan siang banyak. | are not | tidak
@@ -810,8 +810,8 @@ I was born in Bandung. | Saya lahir di Bandung. | in Bandung | di
 Is your brother in the kitchen? | Apakah kakakmu ada di dapur? | in the | di
 The teacher is in the classroom now. | Gurunya ada di kelas sekarang. | in the | di
 My grandparents live in a small village. | Kakek-nenek saya tinggal di desa kecil. | in a | di
-Please sit in this chair, and I will sit on the sofa. | Silakan duduk di kursi ini, dan saya duduk di sofa. | in this | di
-The photos are in the red box on the shelf. | Foto-fotonya ada di kotak merah di rak. | in the | di
+Please sit in this chair, and I will sit on the sofa. | Silakan duduk di kursi ini, dan saya duduk di sofa. | in this | di#1
+The photos are in the red box on the shelf. | Foto-fotonya ada di kotak merah di rak. | in the | di#1
 We have breakfast in the kitchen every morning. | Kami sarapan di dapur setiap pagi. | in the | di
 She keeps her money in her purse. | Dia menyimpan uangnya di dompetnya. | in her | di
 #51 Preposisi: from, to, with, for, of
@@ -1469,7 +1469,7 @@ What do they sell in that shop? | Apa yang mereka jual di toko itu? | What | Apa
 What sport do you like? | Olahraga apa yang kamu suka? | What | apa
 What is the date today? | Tanggal berapa hari ini? | What | Tanggal berapa
 What time does the bank open? | Jam berapa bank buka? | What time | Jam berapa
-Do you know what he wants? | Apakah kamu tahu apa yang dia mau? | what | apa
+Do you know what he wants? | Apakah kamu tahu apa yang dia mau? | what | apa#2
 #92 which
 Which bus goes to the airport? | Bus mana yang pergi ke bandara? | Which | mana
 Which is your house? | Yang mana rumahmu? | Which | mana

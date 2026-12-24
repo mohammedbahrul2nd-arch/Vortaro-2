@@ -298,7 +298,7 @@ Es wird heute Abend sicher wieder lange dauern. | Malam ini pasti akan memakan w
 Ich werde nie vergessen, wie nett du zu mir warst. | Saya tidak akan pernah lupa betapa baiknya kamu kepadaku. | werde … vergessen | akan
 Der Chef wird morgen die neue Mitarbeiterin vorstellen. | Besok atasan akan memperkenalkan karyawan baru. | wird … vorstellen | akan
 Wir werden im Sommer eine große Party im Garten machen. | Pada musim panas kami akan mengadakan pesta besar di kebun. | werden … machen | akan
-Du wirst sehen, dass alles gut wird. | Kamu akan lihat bahwa semuanya akan baik-baik saja. | wirst … sehen | akan
+Du wirst sehen, dass alles gut wird. | Kamu akan lihat bahwa semuanya akan baik-baik saja. | wirst … sehen | akan#1
 Ich werde jeden Tag eine Stunde Deutsch lernen, damit ich die Prüfung bestehe. | Saya akan belajar bahasa Jerman satu jam setiap hari agar lulus ujian. | werde … lernen | akan
 Die Kinder werden sich freuen, wenn sie die Geschenke unter dem Baum finden. | Anak-anak akan senang kalau mereka menemukan hadiah di bawah pohon. | werden … freuen | akan
 Wenn ich mein Studium beendet habe, werde ich zuerst ein Jahr lang durch Asien reisen. | Setelah menyelesaikan kuliah, saya akan lebih dulu berkeliling Asia selama setahun. | werde … reisen | akan
@@ -487,7 +487,7 @@ Der alte Mann sitzt jeden Tag im Park. | Pria tua itu duduk di taman setiap hari
 Die schwarze Katze schläft auf dem Sofa. | Kucing hitam itu tidur di sofa. | schwarze | hitam
 Das neue Handy war ziemlich teuer. | Ponsel baru itu cukup mahal. | neue | baru
 Die leckeren Kekse sind schon alle weg. | Kue-kue lezat itu sudah habis semua. | leckeren | lezat
-Der kalte Winter dauert dieses Jahr sehr lange. | Musim dingin yang dingin itu tahun ini berlangsung sangat lama. | kalte | dingin
+Der kalte Winter dauert dieses Jahr sehr lange. | Musim dingin yang dingin itu tahun ini berlangsung sangat lama. | kalte | dingin#2
 Das große Haus am See gehört einer Familie aus Berlin. | Rumah besar di tepi danau itu milik sebuah keluarga dari Berlin. | große | besar
 Die fleißigen Studenten lernen auch am Wochenende. | Para mahasiswa yang rajin itu belajar juga pada akhir pekan. | fleißigen | rajin
 Der freundliche Verkäufer hat mir sofort geholfen. | Penjual yang ramah itu langsung membantu saya. | freundliche | ramah
@@ -556,7 +556,7 @@ Ihr kleiner Hund bellt jeden Morgen. | Anjing kecilnya menggonggong setiap pagi.
 Euer schönes Haus ist wirklich groß. | Rumah kalian yang indah itu benar-benar besar. | schönes | indah
 Unsere netten Nachbarn laden uns oft ein. | Tetangga kami yang ramah sering mengundang kami. | netten | ramah
 Mein erster Arbeitstag war aufregend, aber meine Kollegen haben mir geholfen. | Hari kerja pertamaku mendebarkan, tetapi rekan-rekanku membantu saya. | erster | pertama
-Ihr alter Chef ist schon lange in Rente, aber ihr Team ist noch jung. | Atasan lamanya sudah lama pensiun, tetapi timnya masih muda. | alter | lama
+Ihr alter Chef ist schon lange in Rente, aber ihr Team ist noch jung. | Atasan lamanya sudah lama pensiun, tetapi timnya masih muda. | alter | lama#1
 Dein großer Traum ist es, ein eigenes Restaurant zu eröffnen, und deine Ideen sind sehr gut. | Mimpi besarmu adalah membuka restoran sendiri, dan ide-ide kamu sangat bagus. | großer | besar
 #35 Akkusativ
 Ich besuche meinen alten Lehrer. | Saya mengunjungi guruku yang sudah tua. | alten | tua
@@ -799,21 +799,21 @@ Ihr werdet zur Party eingeladen, wenn ihr früh zusagt. | Kalian diundang ke pes
 Das neue Museum wird im Sommer von vielen Touristen besucht. | Museum baru itu dikunjungi banyak turis pada musim panas. | wird … besucht | dikunjungi
 Bei uns werden alle Anrufe sofort beantwortet, und jede E-Mail wird innerhalb von zwei Stunden gelesen. | Di tempat kami semua telepon langsung dijawab, dan setiap e-mail dibaca dalam dua jam. | werden … beantwortet | dijawab
 #50 Kata Kerja Bantu: werden
-Ich werde oft zum Essen eingeladen. | Saya sering diundang makan. | werde | -
-Du wirst morgen angerufen. | Kamu akan ditelepon besok. | wirst | -
-Er wird vom Trainer kritisiert. | Dia dikritik oleh pelatih. | wird | -
-Wir werden zum Konzert mitgenommen. | Kami dibawa ke konser. | werden | -
-Ihr werdet nach dem Unterricht abgeholt. | Kalian dijemput setelah pelajaran. | werdet | -
-Die Gäste werden herzlich begrüßt. | Para tamu disambut dengan hangat. | werden | -
-Das Haus wird gerade renoviert. | Rumah itu sedang direnovasi. | wird | -
-Ich werde im Restaurant sehr freundlich bedient. | Saya dilayani dengan sangat ramah di restoran. | werde | -
-Du wirst von allen gemocht, weil du so nett bist. | Kamu disukai semua orang karena kamu sangat baik. | wirst | -
-Die Waren werden täglich geliefert. | Barang-barang dikirim setiap hari. | werden | -
-Das Auto wird heute Nachmittag abgeholt. | Mobil itu diambil sore ini. | wird | -
-Wir werden leider erst nächste Woche informiert. | Sayangnya kami baru diberi tahu minggu depan. | werden | -
-Ihr werdet beim Eingang kontrolliert, deshalb haltet bitte eure Tickets bereit. | Kalian diperiksa di pintu masuk, karena itu siapkan tiket kalian. | werdet | -
-Die Prüfungen werden von zwei Lehrern korrigiert, damit alles gerecht ist. | Ujian-ujian itu dikoreksi oleh dua guru supaya semuanya adil. | werden | -
-Ich werde jeden Morgen vom Lärm der Straße geweckt, obwohl ich im vierten Stock wohne. | Saya dibangunkan oleh kebisingan jalan setiap pagi, padahal saya tinggal di lantai empat. | werde | -
+Ich werde oft zum Essen eingeladen. | Saya sering diundang makan. | werde | diundang
+Du wirst morgen angerufen. | Kamu akan ditelepon besok. | wirst | ditelepon
+Er wird vom Trainer kritisiert. | Dia dikritik oleh pelatih. | wird | dikritik
+Wir werden zum Konzert mitgenommen. | Kami dibawa ke konser. | werden | dibawa
+Ihr werdet nach dem Unterricht abgeholt. | Kalian dijemput setelah pelajaran. | werdet | dijemput
+Die Gäste werden herzlich begrüßt. | Para tamu disambut dengan hangat. | werden | disambut
+Das Haus wird gerade renoviert. | Rumah itu sedang direnovasi. | wird | direnovasi
+Ich werde im Restaurant sehr freundlich bedient. | Saya dilayani dengan sangat ramah di restoran. | werde | dilayani
+Du wirst von allen gemocht, weil du so nett bist. | Kamu disukai semua orang karena kamu sangat baik. | wirst | disukai
+Die Waren werden täglich geliefert. | Barang-barang dikirim setiap hari. | werden | dikirim
+Das Auto wird heute Nachmittag abgeholt. | Mobil itu diambil sore ini. | wird | diambil
+Wir werden leider erst nächste Woche informiert. | Sayangnya kami baru diberi tahu minggu depan. | werden | diberi tahu
+Ihr werdet beim Eingang kontrolliert, deshalb haltet bitte eure Tickets bereit. | Kalian diperiksa di pintu masuk, karena itu siapkan tiket kalian. | werdet | diperiksa
+Die Prüfungen werden von zwei Lehrern korrigiert, damit alles gerecht ist. | Ujian-ujian itu dikoreksi oleh dua guru supaya semuanya adil. | werden | dikoreksi
+Ich werde jeden Morgen vom Lärm der Straße geweckt, obwohl ich im vierten Stock wohne. | Saya dibangunkan oleh kebisingan jalan setiap pagi, padahal saya tinggal di lantai empat. | werde | dibangunkan
 #51 Contoh Kalimat Sederhana
 Das Essen wird gekocht. | Makanan dimasak. | gekocht | dimasak
 Die Tür wird geschlossen. | Pintu ditutup. | geschlossen | ditutup
@@ -845,7 +845,7 @@ Der Brief wurde von einem Anwalt unterschrieben. | Surat itu ditandatangani oleh
 Das Haus wird von einer jungen Architektin geplant. | Rumah itu dirancang oleh seorang arsitek perempuan muda. | von | oleh
 Der Film wurde von einem berühmten Regisseur gedreht, den viele Menschen kennen. | Film itu disutradarai oleh seorang sutradara terkenal yang dikenal banyak orang. | von | oleh
 Die Schüler werden von den Eltern zur Schule gebracht, wenn das Wetter schlecht ist. | Para murid diantar ke sekolah oleh orang tua kalau cuaca buruk. | von | oleh
-Das Fest wird jedes Jahr von den Mitarbeitern der Firma organisiert und von der Stadt unterstützt. | Pesta itu diselenggarakan setiap tahun oleh para karyawan perusahaan dan didukung oleh kota. | von den | oleh
+Das Fest wird jedes Jahr von den Mitarbeitern der Firma organisiert und von der Stadt unterstützt. | Pesta itu diselenggarakan setiap tahun oleh para karyawan perusahaan dan didukung oleh kota. | von den | oleh#1
 #53 Contoh Kasus Orang
 Die Haare werden vom Friseur geschnitten. | Rambut dipotong oleh tukang cukur. | vom | oleh
 Das Brot wird vom Bäcker frisch gebacken. | Roti dipanggang segar oleh tukang roti. | vom | oleh
@@ -877,7 +877,7 @@ Das Wasser wird durch einen Filter gereinigt. | Air dibersihkan melalui sebuah f
 Die Tür wird durch einen Schlüssel geöffnet. | Pintu dibuka dengan sebuah kunci. | durch | dengan
 Der Bahnhof wurde durch den Streik komplett geschlossen. | Stasiun itu ditutup total akibat mogok kerja. | durch | akibat
 Die Vorlesung wird durch eine Videokonferenz übertragen. | Kuliah itu disiarkan lewat konferensi video. | durch | lewat
-Durch die neue Brücke wird die Stadt besser mit dem Umland verbunden. | Dengan jembatan baru, kota itu lebih baik terhubung dengan daerah sekitarnya. | Durch | Dengan
+Durch die neue Brücke wird die Stadt besser mit dem Umland verbunden. | Dengan jembatan baru, kota itu lebih baik terhubung dengan daerah sekitarnya. | Durch | Dengan#1
 #55 Contoh Kasus Benda
 Das Haus wurde durch einen Brand zerstört. | Rumah itu hancur akibat kebakaran. | durch | akibat
 Die Straße wurde durch den Regen überflutet. | Jalan itu tergenang akibat hujan. | durch | akibat
@@ -911,21 +911,21 @@ Die Mauer wurde im Herbst 1989 geöffnet, und danach änderte sich das Leben vie
 Das alte Rathaus wurde nach dem Brand mit viel Geld wieder aufgebaut. | Balai kota tua itu dibangun kembali dengan banyak uang setelah kebakaran. | wurde … aufgebaut | dibangun
 Als ich ein Kind war, wurde jeden Sonntag in unserer Familie ein großer Kuchen gebacken. | Waktu saya kecil, setiap Minggu di keluarga kami dipanggang sebuah kue besar. | wurde … gebacken | dipanggang
 #57 Kata Kerja Bantu: wurden
-Ich wurde 1998 in Hamburg geboren. | Saya dilahirkan di Hamburg pada tahun 1998. | wurde | -
-Du wurdest zum Fest eingeladen. | Kamu diundang ke pesta itu. | wurdest | -
-Er wurde vom Lehrer gelobt. | Dia dipuji oleh guru. | wurde | -
-Wir wurden vom Regen überrascht. | Kami dikejutkan oleh hujan. | wurden | -
-Ihr wurdet nicht informiert. | Kalian tidak diberi tahu. | wurdet | -
-Die Schüler wurden nach Hause geschickt. | Para murid dipulangkan. | wurden | -
-Mein Vater wurde im Büro angerufen. | Ayahku ditelepon di kantor. | wurde | -
-Das Fenster wurde offen gelassen. | Jendela itu dibiarkan terbuka. | wurde | -
-Du wurdest von allen sehr freundlich empfangen. | Kamu disambut dengan sangat ramah oleh semua orang. | wurdest | -
-Das Essen wurde sofort serviert. | Makanan langsung disajikan. | wurde | -
-Wir wurden vom Hotel zum Bahnhof gefahren. | Kami diantar dari hotel ke stasiun. | wurden | -
-Ihr wurdet vom Chef zu einem Gespräch gebeten. | Kalian diminta atasan untuk berbincang. | wurdet | -
-Die Wohnung wurde letztes Jahr komplett renoviert, bevor wir einzogen. | Apartemen itu direnovasi total tahun lalu sebelum kami pindah. | wurde | -
-Die Touristen wurden von einem freundlichen Guide durch die ganze Altstadt geführt. | Para turis dipandu oleh pemandu ramah keliling seluruh kota tua. | wurden | -
-Als wir ankamen, wurden wir von der ganzen Familie begrüßt und sofort zum Essen eingeladen. | Ketika kami tiba, kami disambut seluruh keluarga dan langsung diundang makan. | wurden | -
+Ich wurde 1998 in Hamburg geboren. | Saya dilahirkan di Hamburg pada tahun 1998. | wurde | dilahirkan
+Du wurdest zum Fest eingeladen. | Kamu diundang ke pesta itu. | wurdest | diundang
+Er wurde vom Lehrer gelobt. | Dia dipuji oleh guru. | wurde | dipuji
+Wir wurden vom Regen überrascht. | Kami dikejutkan oleh hujan. | wurden | dikejutkan
+Ihr wurdet nicht informiert. | Kalian tidak diberi tahu. | wurdet | diberi tahu
+Die Schüler wurden nach Hause geschickt. | Para murid dipulangkan. | wurden | dipulangkan
+Mein Vater wurde im Büro angerufen. | Ayahku ditelepon di kantor. | wurde | ditelepon
+Das Fenster wurde offen gelassen. | Jendela itu dibiarkan terbuka. | wurde | dibiarkan
+Du wurdest von allen sehr freundlich empfangen. | Kamu disambut dengan sangat ramah oleh semua orang. | wurdest | disambut
+Das Essen wurde sofort serviert. | Makanan langsung disajikan. | wurde | disajikan
+Wir wurden vom Hotel zum Bahnhof gefahren. | Kami diantar dari hotel ke stasiun. | wurden | diantar
+Ihr wurdet vom Chef zu einem Gespräch gebeten. | Kalian diminta atasan untuk berbincang. | wurdet | diminta
+Die Wohnung wurde letztes Jahr komplett renoviert, bevor wir einzogen. | Apartemen itu direnovasi total tahun lalu sebelum kami pindah. | wurde | direnovasi
+Die Touristen wurden von einem freundlichen Guide durch die ganze Altstadt geführt. | Para turis dipandu oleh pemandu ramah keliling seluruh kota tua. | wurden | dipandu
+Als wir ankamen, wurden wir von der ganzen Familie begrüßt und sofort zum Essen eingeladen. | Ketika kami tiba, kami disambut seluruh keluarga dan langsung diundang makan. | wurden | disambut … diundang
 #58 Contoh Kalimat Lampau
 Das Schloss wurde im achtzehnten Jahrhundert gebaut. | Istana itu dibangun pada abad kedelapan belas. | gebaut | dibangun
 Die Universität wurde 1386 gegründet. | Universitas itu didirikan pada tahun 1386. | gegründet | didirikan
@@ -1306,7 +1306,7 @@ Von diesem Geld kauft er ein Fahrrad. | Dengan uang ini dia membeli sepeda. | di
 Nach dieser Arbeit bin ich müde. | Setelah pekerjaan ini saya lelah. | dieser | ini
 Er schreibt diesen Studenten eine E-Mail. | Dia menulis e-mail kepada para mahasiswa ini. | diesen | ini
 Ich gratuliere diesem Mann zum Geburtstag. | Saya mengucapkan selamat ulang tahun kepada pria ini. | diesem | ini
-Aus diesem Grund bleibe ich heute länger im Büro. | Karena alasan ini saya tinggal lebih lama di kantor hari ini. | diesem | ini
+Aus diesem Grund bleibe ich heute länger im Büro. | Karena alasan ini saya tinggal lebih lama di kantor hari ini. | diesem | ini#1
 In diesen Büchern stehen viele nützliche Tipps. | Di buku-buku ini tertulis banyak tips berguna. | diesen | ini
 Mit dieser Frau arbeite ich seit zwei Jahren zusammen. | Saya bekerja sama dengan wanita ini sejak dua tahun. | dieser | ini
 Mit diesen Schuhen kann man lange laufen. | Dengan sepatu ini orang bisa berjalan lama. | diesen | ini
@@ -1484,7 +1484,7 @@ Meine Oma betet auf Polnisch. | Nenekku berdoa dalam bahasa Polandia. | auf | da
 Auf Japanisch gibt es keine Artikel. | Dalam bahasa Jepang tidak ada artikel. | Auf | Dalam
 Sie schreibt ihr Tagebuch auf Englisch, damit sie die Sprache besser lernt. | Dia menulis buku hariannya dalam bahasa Inggris agar belajar bahasa itu lebih baik. | auf | dalam
 Er hat die Präsentation auf Italienisch gehalten, obwohl alle Deutsch verstanden hätten. | Dia membawakan presentasi dalam bahasa Italia, padahal semua orang mengerti bahasa Jerman. | auf | dalam
-Auf Deutsch klingt dieser Satz viel höflicher als auf Englisch. | Dalam bahasa Jerman kalimat ini terdengar jauh lebih sopan daripada dalam bahasa Inggris. | Auf Deutsch | Dalam
+Auf Deutsch klingt dieser Satz viel höflicher als auf Englisch. | Dalam bahasa Jerman kalimat ini terdengar jauh lebih sopan daripada dalam bahasa Inggris. | Auf Deutsch | Dalam#1
 Viele Touristen versuchen, das Menü auf Deutsch zu lesen, obwohl es schwierig ist. | Banyak turis mencoba membaca menu dalam bahasa Jerman, meskipun sulit. | auf | dalam
 #93 Auf (Akk): Atas / Berdasarkan
 Das Dokument wird auf Anfrage geschickt. | Dokumen itu dikirim berdasarkan permintaan. | auf | berdasarkan
@@ -1562,7 +1562,7 @@ Er war lange bei der Feuerwehr. | Dia lama bekerja di pemadam kebakaran. | bei |
 Ich habe mich bei vielen Firmen beworben. | Saya melamar ke banyak perusahaan. | bei | ke
 Sie ist schon lange bei derselben Firma. | Dia sudah lama di perusahaan yang sama. | bei | di
 Mein Bruder hat bei einem Verlag angefangen. | Kakakku mulai bekerja di sebuah penerbit. | bei | di
-Er ist bei einem großen Automobilhersteller in Stuttgart beschäftigt. | Dia bekerja di sebuah produsen mobil besar di Stuttgart. | bei | di
+Er ist bei einem großen Automobilhersteller in Stuttgart beschäftigt. | Dia bekerja di sebuah produsen mobil besar di Stuttgart. | bei | di#1
 Sie hat bei der Deutschen Bahn ihre Ausbildung gemacht. | Dia menjalani pelatihan kerjanya di Deutsche Bahn. | bei | di
 Wer bei diesem Unternehmen tätig ist, bekommt jedes Jahr einen Bonus. | Siapa yang bekerja di perusahaan ini mendapat bonus setiap tahun. | bei | di
 Er war zuerst bei einer kleinen Firma und ist dann zu einem Konzern gewechselt. | Dia mula-mula di sebuah perusahaan kecil lalu pindah ke sebuah konglomerat. | bei | di
@@ -1643,7 +1643,7 @@ Durch Zusammenarbeit kann man mehr erreichen. | Dengan kerja sama orang bisa men
 Durch den Einsatz neuer Maschinen wird die Produktion schneller. | Dengan penggunaan mesin baru, produksi menjadi lebih cepat. | Durch | Dengan
 Durch eine Spende von hundert Euro half er der Schule. | Dengan sumbangan seratus euro dia membantu sekolah itu. | Durch | Dengan
 Durch Zuhören versteht man andere Menschen besser. | Dengan mendengarkan orang memahami orang lain lebih baik. | Durch | Dengan
-Durch kleine Schritte kommt man oft weiter als durch große Sprünge. | Dengan langkah kecil orang sering maju lebih jauh daripada dengan lompatan besar. | Durch kleine | Dengan
+Durch kleine Schritte kommt man oft weiter als durch große Sprünge. | Dengan langkah kecil orang sering maju lebih jauh daripada dengan lompatan besar. | Durch kleine | Dengan#1
 Durch freundliche Worte konnte sie den Streit beenden. | Dengan kata-kata yang ramah dia bisa mengakhiri pertengkaran. | Durch | Dengan
 Durch jahrelange Erfahrung und gute Planung konnte das Team das Projekt pünktlich abschließen. | Dengan pengalaman bertahun-tahun dan perencanaan baik, tim itu bisa menyelesaikan proyek tepat waktu. | Durch | Dengan
 #103 Für (Akkusativ): Atas nama / Menggantikan
@@ -1940,7 +1940,7 @@ Sie ist die Freundin von meinem Bruder. | Dia pacar dari kakakku. | von | dari
 Er ist einer von uns. | Dia salah satu dari kami. | von | dari
 Ich kenne viele von ihnen. | Saya kenal banyak dari mereka. | von | dari
 Sie ist Mitglied von einem Sportverein. | Dia anggota dari sebuah klub olahraga. | von | dari
-Drei von zehn Schülern kommen aus dem Ausland. | Tiga dari sepuluh murid berasal dari luar negeri. | von | dari
+Drei von zehn Schülern kommen aus dem Ausland. | Tiga dari sepuluh murid berasal dari luar negeri. | von | dari#1
 Das ist ein Foto von meiner Familie. | Itu foto dari keluargaku. | von | dari
 Ein Stück von dem Kuchen bitte. | Sepotong dari kue itu, tolong. | von | dari
 Er ist der Bruder von meiner Frau. | Dia saudara laki-laki dari istriku. | von | dari
@@ -2061,7 +2061,7 @@ Der Mann reiste per Flugzeug nach New York. | Pria itu bepergian dengan pesawat 
 Sie hat sich per Fax beworben, obwohl das heute selten ist. | Dia melamar lewat faks, meskipun itu sekarang jarang. | per | lewat
 Wir bestellen die Möbel per Internet und lassen sie liefern. | Kami memesan perabot lewat internet dan minta diantar. | per | lewat
 Der Vertrag wurde per Einschreiben verschickt, damit niemand sagen kann, er habe ihn nicht bekommen. | Kontrak itu dikirim lewat pos tercatat agar tak seorang pun bisa bilang belum menerimanya. | per | lewat
-Die Tickets bekommen Sie per E-Mail, und die Rechnung schicken wir Ihnen per Post. | Tiket Anda terima lewat e-mail, dan tagihannya kami kirim lewat pos. | per E-Mail | lewat
+Die Tickets bekommen Sie per E-Mail, und die Rechnung schicken wir Ihnen per Post. | Tiket Anda terima lewat e-mail, dan tagihannya kami kirim lewat pos. | per E-Mail | lewat#1
 #129 Per (Akkusativ): Per (tanggal)
 Der Vertrag endet per 31. Dezember. | Kontrak itu berakhir per 31 Desember. | per | per
 Wir kündigen die Wohnung per Ende des Monats. | Kami menghentikan sewa apartemen per akhir bulan. | per | per

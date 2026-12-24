@@ -1,0 +1,528 @@
+#0 ser
+Yo soy estudiante universitario. | Saya seorang mahasiswa universitas. | soy | -
+Tú eres muy alto. | Kamu sangat tinggi. | eres | -
+Él es mi hermano. | Dia adalah saudara saya. | es | adalah
+Somos amigos desde niños. | Kami berteman sejak kecil. | Somos | -
+Ellos son de Perú. | Mereka berasal dari Peru. | son | berasal
+Mi mamá es doctora. | Ibu saya adalah dokter. | es | adalah
+Hoy es un día bonito. | Hari ini adalah hari yang indah. | es | adalah
+El piso es de madera. | Lantai itu terbuat dari kayu. | es | -
+¿Tú eres de Yakarta? | Apakah kamu berasal dari Jakarta? | eres | berasal
+Nosotros somos tres hermanos. | Kami adalah tiga bersaudara. | somos | adalah
+Las clases son difíciles. | Pelajarannya sulit. | son | -
+Mi gato es negro. | Kucing saya berwarna hitam. | es | -
+Soy una persona tranquila. | Saya adalah orang yang tenang. | Soy | adalah
+Ustedes son mis invitados. | Kalian adalah tamu saya. | son | adalah
+Son las tres de la tarde. | Sekarang pukul tiga sore. | Son | -
+#1 estar
+Estoy en la oficina. | Saya sedang di kantor. | Estoy | sedang
+¿Dónde estás ahora mismo? | Kamu ada di mana sekarang? | estás | ada
+Mi papá está cansado. | Ayah saya sedang lelah. | está | sedang
+Estamos listos para salir. | Kami sudah siap berangkat. | Estamos | -
+Los niños están dormidos. | Anak-anak sedang tidur. | están | sedang
+La farmacia está cerca. | Apotek itu berada dekat. | está | berada
+Hoy estoy muy feliz. | Hari ini saya sangat bahagia. | estoy | -
+Tú estás en mi silla. | Kamu ada di kursi saya. | estás | ada
+La sopa está fría. | Supnya sudah dingin. | está | -
+Nosotros estamos en México. | Kami sedang berada di Meksiko. | estamos | berada
+Las llaves están aquí. | Kuncinya ada di sini. | están | ada
+Mi hermana está enferma. | Saudara perempuan saya sedang sakit. | está | sedang
+El banco está cerrado hoy. | Bank sedang tutup hari ini. | está | sedang
+¿Ustedes están en casa? | Apakah kalian ada di rumah? | están | ada
+La ventana está abierta. | Jendela itu sedang terbuka. | está | sedang
+#2 hay
+Hay un gato afuera. | Ada seekor kucing di luar. | Hay | Ada
+Hay muchas personas aquí. | Ada banyak orang di sini. | Hay | Ada
+En mi cuarto hay dos camas. | Di kamar saya ada dua tempat tidur. | hay | ada
+¿Hay un baño cerca? | Apakah ada kamar mandi di dekat sini? | Hay | ada
+No hay agua caliente. | Tidak ada air panas. | hay | ada
+Hay una fiesta esta noche. | Ada pesta malam ini. | Hay | Ada
+En la mesa hay tres platos. | Di meja ada tiga piring. | hay | ada
+Hoy no hay clases. | Hari ini tidak ada kelas. | hay | ada
+¿Cuántos libros hay allí? | Ada berapa buku di sana? | hay | Ada
+Hay mucho tráfico hoy. | Hari ini ada banyak kemacetan. | Hay | ada
+En el parque hay árboles grandes. | Di taman ada pohon-pohon besar. | hay | ada
+Hay una carta para ti. | Ada surat untukmu. | Hay | Ada
+En mi pueblo hay un río. | Di desa saya ada sungai. | hay | ada
+¿Qué hay en la caja? | Apa isi kotak itu? | hay | -
+Solo hay un boleto. | Hanya ada satu tiket. | hay | ada
+#3 artikel
+El sol brilla mucho. | Matahari bersinar terik. | El | -
+La comida está lista. | Makanannya sudah siap. | La | -
+Tengo un perro pequeño. | Saya punya seekor anjing kecil. | un | seekor
+Quiero una taza de té. | Saya mau secangkir teh. | una | secangkir
+El niño come pan. | Anak itu makan roti. | El | itu
+La niña canta bien. | Anak perempuan itu pandai menyanyi. | La | itu
+Es un día perfecto. | Ini hari yang sempurna. | un | -
+Vivo en una ciudad grande. | Saya tinggal di sebuah kota besar. | una | sebuah
+El carro es nuevo. | Mobil itu baru. | El | itu
+La tienda abre temprano. | Toko itu buka pagi. | La | itu
+Necesito un bolígrafo azul. | Saya perlu sebuah bolpoin biru. | un | sebuah
+Ella tiene una bicicleta roja. | Dia punya sebuah sepeda merah. | una | sebuah
+El agua está fría. | Airnya dingin. | El | -
+La mano me duele. | Tangan saya sakit. | La | -
+Busco un hotel barato. | Saya mencari sebuah hotel murah. | un | sebuah
+#4 jamak
+Los libros están aquí. | Buku-buku itu ada di sini. | Los libros | Buku-buku
+Las casas son blancas. | Rumah-rumah itu putih. | Las casas | Rumah-rumah
+Me lavo las manos. | Saya mencuci kedua tangan saya. | las manos | kedua tangan
+Los árboles son altos. | Pohon-pohon itu tinggi. | Los árboles | Pohon-pohon
+Quiero tres tacos, por favor. | Saya mau tiga tako, tolong. | tacos | tako
+Hay muchas flores aquí. | Ada banyak bunga di sini. | flores | bunga
+Mis amigos viven lejos. | Teman-teman saya tinggal jauh. | amigos | Teman-teman
+Las canciones son bonitas. | Lagu-lagunya indah. | Las canciones | Lagu-lagunya
+Los relojes son caros. | Jam-jam tangan itu mahal. | Los relojes | Jam-jam tangan
+Tengo dos exámenes mañana. | Saya ada dua ujian besok. | exámenes | ujian
+Hoy compro cuatro panes. | Hari ini saya membeli empat roti. | panes | roti
+Los lunes trabajo mucho. | Setiap hari Senin saya banyak bekerja. | Los lunes | hari Senin
+Las luces están apagadas. | Lampu-lampunya mati. | Las luces | Lampu-lampunya
+Estos zapatos son cómodos. | Sepatu ini nyaman. | zapatos | Sepatu
+Los profesores son amables. | Para guru itu ramah. | Los profesores | Para guru
+#5 presente -ar
+Hablo con mi mamá. | Saya berbicara dengan ibu saya. | Hablo | berbicara
+¿Tú trabajas los sábados? | Apakah kamu bekerja tiap Sabtu? | trabajas | bekerja
+Ella estudia medicina aquí. | Dia belajar kedokteran di sini. | estudia | belajar
+Hoy cocinamos todos juntos. | Hari ini kami semua memasak bersama. | cocinamos | memasak
+Los niños cantan una canción. | Anak-anak menyanyikan sebuah lagu. | cantan | menyanyikan
+Camino a la escuela. | Saya berjalan kaki ke sekolah. | Camino | berjalan kaki
+Mi papá maneja muy bien. | Ayah saya pandai menyetir. | maneja | menyetir
+Compramos fruta en el mercado. | Kami membeli buah di pasar. | Compramos | membeli
+Escucho música por la noche. | Saya mendengarkan musik pada malam hari. | Escucho | mendengarkan
+¿Ustedes bailan salsa hoy? | Apakah kalian menari salsa hari ini? | bailan | menari
+Ana limpia su cuarto. | Ana membersihkan kamarnya. | limpia | membersihkan
+Tú preparas la cena. | Kamu menyiapkan makan malam. | preparas | menyiapkan
+Siempre viajamos en camión. | Kami selalu bepergian naik bus. | viajamos | bepergian
+Ellos descansan en casa. | Mereka beristirahat di rumah. | descansan | beristirahat
+El maestro explica la lección. | Guru menjelaskan pelajarannya. | explica | menjelaskan
+#6 presente -er -ir
+Como en casa hoy. | Hari ini saya makan di rumah. | Como | makan
+¿Tú bebes café negro? | Apakah kamu minum kopi hitam? | bebes | minum
+Él lee el periódico. | Dia membaca koran. | lee | membaca
+Ahora vivimos en Guadalajara. | Sekarang kami tinggal di Guadalajara. | vivimos | tinggal
+Ellos escriben muchos mensajes. | Mereka menulis banyak pesan. | escriben | menulis
+Abro la ventana temprano. | Saya membuka jendela pagi-pagi. | Abro | membuka
+Aquí aprendemos español juntos. | Di sini kami belajar bahasa Spanyol bersama. | aprendemos | belajar
+La tienda vende pan. | Toko itu menjual roti. | vende | menjual
+¿Ustedes comprenden la pregunta? | Apakah kalian memahami pertanyaannya? | comprenden | memahami
+Mi hijo corre rápido. | Anak saya berlari cepat. | corre | berlari
+Recibo una carta hoy. | Saya menerima surat hari ini. | Recibo | menerima
+Tú subes por la escalera. | Kamu naik lewat tangga. | subes | naik
+Comemos tacos los viernes. | Kami makan tako tiap Jumat. | Comemos | makan
+Mis primos viven cerca. | Sepupu saya tinggal dekat. | viven | tinggal
+Ella abre su libro. | Dia membuka bukunya. | abre | membuka
+#7 gustar
+Me gusta mucho México. | Saya sangat suka Meksiko. | Me gusta | suka
+¿Te gusta la música? | Apakah kamu suka musik? | Te gusta | suka
+A Ana le gusta leer. | Ana suka membaca. | le gusta | suka
+Nos gusta la playa. | Kami suka pantai. | Nos gusta | suka
+Les gusta jugar futbol. | Mereka suka bermain sepak bola. | Les gusta | suka
+Me gustan los perros. | Saya suka anjing. | Me gustan | suka
+¿Te gustan las fresas? | Apakah kamu suka stroberi? | Te gustan | suka
+A mi papá le gusta cocinar. | Ayah saya suka memasak. | le gusta | suka
+Nos gustan las películas viejas. | Kami suka film-film lama. | Nos gustan | suka
+A ellos les gustan los tacos. | Mereka suka tako. | les gustan | suka
+No me gusta el frío. | Saya tidak suka hawa dingin. | me gusta | suka
+Me gusta tu camisa nueva. | Saya suka kemeja barumu. | Me gusta | suka
+¿Qué fruta te gusta? | Buah apa yang kamu suka? | te gusta | suka
+Me gustan tus zapatos. | Saya suka sepatumu. | Me gustan | suka
+A mi abuela le gustan las flores. | Nenek saya suka bunga. | le gustan | suka
+#8 negasi
+No tengo tiempo ahora. | Saya tidak punya waktu sekarang. | No tengo | tidak punya
+No soy de aquí. | Saya bukan orang sini. | No soy | bukan
+Él no habla inglés. | Dia tidak berbicara bahasa Inggris. | no habla | tidak berbicara
+Hoy no trabajo en la tarde. | Hari ini saya tidak bekerja pada sore hari. | no trabajo | tidak bekerja
+No quiero más café. | Saya tidak mau kopi lagi. | No quiero | tidak mau
+Mi hermano no come verdura. | Saudara saya tidak makan sayur. | no come | tidak makan
+No entiendo la pregunta. | Saya tidak mengerti pertanyaannya. | No entiendo | tidak mengerti
+Ellos no viven aquí. | Mereka tidak tinggal di sini. | no viven | tidak tinggal
+No sé su nombre. | Saya tidak tahu namanya. | No sé | tidak tahu
+La puerta no está cerrada. | Pintunya tidak tertutup. | no está | tidak
+¿No quieres ir con nosotros? | Kamu tidak mau ikut kami? | No quieres | tidak mau
+No puedo dormir hoy. | Saya tidak bisa tidur hari ini. | No puedo | tidak bisa
+Nunca tomo leche fría. | Saya tidak pernah minum susu dingin. | Nunca | tidak pernah
+Ella no es mi novia. | Dia bukan pacar saya. | no es | bukan
+Yo tampoco quiero ir. | Saya juga tidak mau pergi. | tampoco | juga tidak
+#9 kata tanya
+¿Qué haces los domingos? | Apa yang kamu lakukan tiap Minggu? | Qué | Apa
+¿Dónde vive tu abuela? | Di mana nenekmu tinggal? | Dónde | Di mana
+¿Cuándo llega el tren? | Kapan keretanya tiba? | Cuándo | Kapan
+¿Quién es esa mujer? | Siapa wanita itu? | Quién | Siapa
+¿Cómo se llama usted? | Siapa nama Anda? | Cómo | Siapa
+¿Cuánto cuesta este libro? | Berapa harga buku ini? | Cuánto | Berapa
+¿Cuántos años tienes ahora? | Berapa umurmu sekarang? | Cuántos | Berapa
+¿Qué hora es ahora? | Jam berapa sekarang? | Qué | berapa
+¿Dónde están mis llaves? | Di mana kunci saya? | Dónde | Di mana
+¿Cuándo empieza la clase? | Kapan kelasnya mulai? | Cuándo | Kapan
+¿Por qué estás triste? | Mengapa kamu sedih? | Por qué | Mengapa
+¿Cuál es tu dirección? | Apa alamatmu? | Cuál | Apa
+¿Cómo está tu familia? | Bagaimana kabar keluargamu? | Cómo | Bagaimana
+¿Quién quiere más sopa? | Siapa yang mau tambah sup? | Quién | Siapa
+¿Qué comes en la mañana? | Apa yang kamu makan pagi hari? | Qué | Apa
+#10 ir
+Yo voy al parque. | Saya pergi ke taman. | voy | pergi
+¿Tú vas al cine hoy? | Apakah kamu pergi ke bioskop hari ini? | vas | pergi
+Mi papá va al trabajo. | Ayah saya pergi ke tempat kerja. | va | pergi
+Vamos a la playa juntos. | Kami pergi ke pantai bersama. | Vamos | pergi
+Ellos van a la iglesia. | Mereka pergi ke gereja. | van | pergi
+Voy a la tienda ahora. | Saya pergi ke toko sekarang. | Voy | pergi
+Ella va a la universidad. | Dia pergi ke universitas. | va | pergi
+¿Adónde van ustedes mañana? | Kalian pergi ke mana besok? | van | pergi
+Siempre voy en autobús. | Saya selalu pergi naik bus. | voy | pergi
+¿Vas solo al médico? | Apakah kamu pergi ke dokter sendirian? | Vas | pergi
+Nosotros vamos a pie. | Kami pergi dengan jalan kaki. | vamos | pergi
+Mi abuela va al mercado. | Nenek saya pergi ke pasar. | va | pergi
+Los domingos voy al gimnasio. | Tiap Minggu saya pergi ke pusat kebugaran. | voy | pergi
+Los niños van a la escuela. | Anak-anak pergi ke sekolah. | van | pergi
+¿Vamos juntos al restaurante? | Kita pergi bersama ke restoran? | Vamos | pergi
+#11 ir a
+Voy a comer ahora. | Saya akan makan sekarang. | Voy a | akan
+¿Vas a salir esta noche? | Apakah kamu akan keluar malam ini? | Vas a | akan
+Mi mamá va a cocinar. | Ibu saya akan memasak. | va a | akan
+Vamos a ver una película. | Kita akan menonton film. | Vamos a | akan
+Ellos van a viajar pronto. | Mereka akan segera bepergian. | van a | akan
+Voy a llamar a mi hermano. | Saya akan menelepon saudara saya. | Voy a | akan
+Hoy va a hacer calor. | Hari ini akan panas. | va a | akan
+¿Qué vas a comprar? | Kamu akan membeli apa? | vas a | akan
+No voy a trabajar mañana. | Saya tidak akan bekerja besok. | voy a | akan
+Vamos a aprender juntos. | Kita akan belajar bersama. | Vamos a | akan
+La clase va a empezar. | Kelas akan mulai. | va a | akan
+¿Ustedes van a venir? | Apakah kalian akan datang? | van a | akan
+Mis padres van a vender la casa. | Orang tua saya akan menjual rumah itu. | van a | akan
+Voy a dormir temprano hoy. | Hari ini saya akan tidur lebih awal. | Voy a | akan
+Ella va a estudiar en México. | Dia akan kuliah di Meksiko. | va a | akan
+#12 tener
+Tengo un hermano mayor. | Saya punya seorang kakak laki-laki. | Tengo | punya
+¿Tienes un bolígrafo rojo? | Apakah kamu punya bolpoin merah? | Tienes | punya
+Ella tiene el pelo largo. | Dia berambut panjang. | tiene | -
+Tenemos una casa pequeña. | Kami punya rumah kecil. | Tenemos | punya
+Ellos tienen tres gatos. | Mereka punya tiga kucing. | tienen | punya
+Tengo mucha hambre ahora. | Saya sangat lapar sekarang. | Tengo | -
+¿Tienes sed después de correr? | Apakah kamu haus setelah berlari? | Tienes | -
+Mi abuelo tiene ochenta años. | Kakek saya berumur delapan puluh tahun. | tiene | berumur
+No tengo tiempo hoy. | Saya tidak punya waktu hari ini. | tengo | punya
+Tengo que estudiar más. | Saya harus belajar lebih banyak. | Tengo que | harus
+Tienes que comer algo. | Kamu harus makan sesuatu. | Tienes que | harus
+El niño tiene sueño. | Anak itu mengantuk. | tiene | -
+¿Cuántos hijos tienen ustedes? | Berapa anak kalian? | tienen | -
+Tenemos clase los lunes. | Kami ada kelas tiap Senin. | Tenemos | ada
+Hoy tengo mucho frío. | Hari ini saya sangat kedinginan. | tengo | -
+#13 akar berubah
+Quiero un café caliente. | Saya mau kopi panas. | Quiero | mau
+¿Quieres bailar conmigo hoy? | Kamu mau berdansa dengan saya hari ini? | Quieres | mau
+Ella puede hablar inglés. | Dia bisa berbicara bahasa Inggris. | puede | bisa
+No puedo ir hoy. | Saya tidak bisa pergi hari ini. | puedo | bisa
+Mi hijo duerme en su cuarto. | Anak saya tidur di kamarnya. | duerme | tidur
+La clase empieza a las ocho. | Kelas mulai pukul delapan. | empieza | mulai
+¿Entiendes la primera pregunta? | Apakah kamu mengerti pertanyaan pertama? | Entiendes | mengerti
+Siempre pido agua sin hielo. | Saya selalu memesan air tanpa es. | pido | memesan
+Ellos juegan fútbol los sábados. | Mereka bermain sepak bola tiap Sabtu. | juegan | bermain
+Yo pienso en mi familia. | Saya memikirkan keluarga saya. | pienso | memikirkan
+El niño cuenta hasta diez. | Anak itu berhitung sampai sepuluh. | cuenta | berhitung
+¿Cuándo vuelves a casa? | Kapan kamu pulang ke rumah? | vuelves | pulang
+Mi mamá sirve la cena. | Ibu saya menghidangkan makan malam. | sirve | menghidangkan
+Queremos visitar Oaxaca pronto. | Kami ingin segera mengunjungi Oaxaca. | Queremos | ingin
+La tienda cierra muy tarde. | Toko itu tutup sangat larut. | cierra | tutup
+#14 refleksif
+Me levanto muy temprano. | Saya bangun sangat pagi. | Me levanto | bangun
+¿A qué hora te levantas? | Jam berapa kamu bangun? | te levantas | bangun
+Mi papá se baña en la noche. | Ayah saya mandi pada malam hari. | se baña | mandi
+Nos acostamos a las diez. | Kami pergi tidur pukul sepuluh. | Nos acostamos | tidur
+Los niños se lavan las manos. | Anak-anak mencuci tangan mereka. | se lavan | mencuci
+Me llamo Daniel y soy nuevo. | Nama saya Daniel dan saya orang baru. | Me llamo | Nama
+Ella se peina en el baño. | Dia menyisir rambut di kamar mandi. | se peina | menyisir rambut
+Me cepillo los dientes después de comer. | Saya menyikat gigi setelah makan. | Me cepillo | menyikat
+¿Te sientas aquí conmigo? | Kamu mau duduk di sini bersama saya? | Te sientas | duduk
+Él se viste muy rápido. | Dia berpakaian sangat cepat. | se viste | berpakaian
+Me despierto con la alarma. | Saya terbangun karena alarm. | Me despierto | terbangun
+Mi mamá se maquilla en la mañana. | Ibu saya berdandan di pagi hari. | se maquilla | berdandan
+Nos vemos el viernes. | Sampai jumpa hari Jumat. | Nos vemos | Sampai jumpa
+El profesor se llama Carlos. | Guru itu bernama Carlos. | se llama | bernama
+Hoy me quedo en casa. | Hari ini saya tinggal di rumah. | me quedo | tinggal
+#15 kata sifat
+Mi casa es blanca. | Rumah saya putih. | blanca | putih
+El carro es rojo. | Mobil itu merah. | rojo | merah
+Las calles son largas. | Jalan-jalannya panjang. | largas | panjang
+Los libros son caros. | Buku-bukunya mahal. | caros | mahal
+Mi hermana es muy alta. | Saudara perempuan saya sangat tinggi. | alta | tinggi
+Tengo dos perros negros. | Saya punya dua anjing hitam. | negros | hitam
+Es una ciudad bonita. | Ini kota yang indah. | bonita | indah
+Las maletas son pesadas. | Koper-kopernya berat. | pesadas | berat
+El cuarto está limpio. | Kamar itu bersih. | limpio | bersih
+La sopa está muy rica. | Supnya enak sekali. | rica | enak
+Mis primos son simpáticos. | Sepupu-sepupu saya ramah. | simpáticos | ramah
+Vivimos en una casa grande. | Kami tinggal di rumah besar. | grande | besar
+Ella tiene ojos azules. | Dia bermata biru. | azules | biru
+Las niñas están contentas. | Anak-anak perempuan itu senang. | contentas | senang
+El examen no es difícil. | Ujiannya tidak sulit. | difícil | sulit
+#16 ser atau estar
+Mi papá es ingeniero. | Ayah saya seorang insinyur. | es | -
+Mi papá está en Monterrey. | Ayah saya ada di Monterrey. | está | ada
+Yo soy de Bandung. | Saya berasal dari Bandung. | soy | berasal
+Yo estoy muy cansado. | Saya sangat lelah. | estoy | -
+La boda es el sábado. | Pernikahannya hari Sabtu. | es | -
+El museo está en el centro. | Museum itu berada di pusat kota. | está | berada
+¿Eres estudiante de medicina? | Apakah kamu mahasiswa kedokteran? | Eres | -
+¿Todavía estás enojado conmigo? | Apakah kamu masih marah kepada saya? | estás | -
+Mis abuelos son muy amables. | Kakek dan nenek saya sangat ramah. | son | -
+Mis abuelos están de vacaciones. | Kakek dan nenek saya sedang berlibur. | están | sedang
+Hoy es mi cumpleaños. | Hari ini ulang tahun saya. | es | -
+El agua está muy caliente. | Airnya sangat panas. | está | -
+Somos muy buenos vecinos. | Kami adalah tetangga yang sangat baik. | Somos | adalah
+Ahora estamos en clase. | Sekarang kami sedang ada di kelas. | estamos | ada
+La puerta es de vidrio. | Pintu itu terbuat dari kaca. | es | -
+#17 posesif
+Mi teléfono es nuevo. | Telepon saya baru. | Mi | saya
+¿Dónde está tu mochila? | Di mana ranselmu? | tu | -
+Mis zapatos están sucios. | Sepatu saya kotor. | Mis | saya
+Su oficina está cerrada. | Kantornya tutup. | Su | -
+Nuestra escuela es grande. | Sekolah kami besar. | Nuestra | kami
+¿Tienes tus llaves ahora? | Apakah kunci-kuncimu ada padamu sekarang? | tus | -
+Ana visita a sus abuelos. | Ana mengunjungi kakek dan neneknya. | sus | -
+Nuestro perro duerme mucho. | Anjing kami banyak tidur. | Nuestro | kami
+Este es mi asiento. | Ini tempat duduk saya. | mi | saya
+¿Cómo se llama tu maestro? | Siapa nama gurumu? | tu | -
+Mis amigos viven en Puebla. | Teman-teman saya tinggal di Puebla. | Mis | saya
+Nuestras maletas son negras. | Koper-koper kami hitam. | Nuestras | kami
+Pedro lava su camioneta. | Pedro mencuci mobil pikapnya. | su | -
+Nuestros padres trabajan juntos. | Orang tua kami bekerja bersama. | Nuestros | kami
+Hoy vienen tus primos. | Hari ini sepupu-sepupumu datang. | tus | -
+#18 kata tunjuk
+Este café está delicioso. | Kopi ini enak sekali. | Este | ini
+Esta silla es muy cómoda. | Kursi ini sangat nyaman. | Esta | ini
+Estos tacos pican mucho. | Taco ini pedas sekali. | Estos | ini
+Estas flores son para ti. | Bunga-bunga ini untukmu. | Estas | ini
+¿Quién es ese señor? | Siapa bapak itu? | ese | itu
+Esa película es divertida. | Film itu seru. | Esa | itu
+Esos niños corren rápido. | Anak-anak itu berlari cepat. | Esos | itu
+Esas camisas cuestan poco. | Kemeja-kemeja itu murah. | Esas | itu
+Aquel edificio es un hospital. | Gedung di sana itu rumah sakit. | Aquel | di sana itu
+Aquella montaña tiene nieve. | Gunung di sana itu bersalju. | Aquella | di sana itu
+¿Cuánto cuesta este sombrero? | Berapa harga topi ini? | este | ini
+Quiero probar esa salsa. | Saya mau mencoba saus itu. | esa | itu
+Aquellos árboles son muy viejos. | Pohon-pohon di sana itu sangat tua. | Aquellos | di sana itu
+Aquellas casas son de madera. | Rumah-rumah di sana itu terbuat dari kayu. | Aquellas | di sana itu
+No conozco a ese hombre. | Saya tidak kenal pria itu. | ese | itu
+#19 jam cuaca
+Son las ocho en punto. | Sekarang tepat pukul delapan. | Son las | pukul
+Es la una de la tarde. | Sekarang pukul satu siang. | Es la | pukul
+La cena es a las nueve. | Makan malam pukul sembilan. | a las | pukul
+Hoy hace mucho frío afuera. | Hari ini di luar dingin sekali. | hace | -
+En abril hace calor aquí. | Pada bulan April di sini panas. | hace | -
+Hace mucho viento en la playa. | Di pantai anginnya kencang. | Hace | -
+Hoy hace sol en Guadalajara. | Hari ini cerah di Guadalajara. | hace | -
+En verano llueve casi diario. | Pada musim panas hujan turun hampir tiap hari. | llueve | hujan turun
+Está lloviendo muy fuerte ahora. | Sekarang sedang hujan sangat deras. | Está lloviendo | sedang hujan
+Son las diez y cuarto. | Sekarang pukul sepuluh lewat seperempat. | Son las | pukul
+El tren sale a las seis. | Kereta berangkat pukul enam. | a las | pukul
+¿A qué hora abren la tienda? | Jam berapa toko itu buka? | A qué hora | Jam berapa
+¿Qué tiempo hace en Cancún? | Bagaimana cuaca di Cancún? | Qué tiempo | Bagaimana cuaca
+En invierno nieva en las montañas. | Pada musim dingin turun salju di pegunungan. | nieva | turun salju
+Ya es la medianoche en Tijuana. | Sudah tengah malam di Tijuana. | es la | -
+#20 preposisi tempat
+Las llaves están en la mesa. | Kuncinya ada di meja. | en | di
+El libro está sobre la silla. | Buku itu ada di atas kursi. | sobre | di atas
+El perro duerme debajo del árbol. | Anjing itu tidur di bawah pohon. | debajo del | di bawah
+Mi escuela está cerca del parque. | Sekolah saya dekat taman. | cerca del | dekat
+El aeropuerto está lejos del centro. | Bandara itu jauh dari pusat kota. | lejos del | jauh dari
+La panadería está al lado del cine. | Toko roti itu di sebelah bioskop. | al lado del | di sebelah
+El jardín está detrás de la casa. | Kebun itu ada di belakang rumah. | detrás de | di belakang
+Hay un taxi delante del hotel. | Ada taksi di depan hotel. | delante del | di depan
+El banco está entre dos tiendas. | Bank itu berada di antara dua toko. | entre | di antara
+La pelota está dentro de la caja. | Bola itu ada di dalam kotak. | dentro de | di dalam
+Los niños juegan fuera de la casa. | Anak-anak bermain di luar rumah. | fuera de | di luar
+Hay un reloj encima del refrigerador. | Ada jam di atas kulkas. | encima del | di atas
+El baño está junto a la cocina. | Kamar mandi itu di samping dapur. | junto a | di samping
+La parada está frente al museo. | Halte itu di seberang museum. | frente al | di seberang
+Mi primo vive en Monterrey. | Sepupu saya tinggal di Monterrey. | en | di
+#21 kata ganti
+Yo trabajo en una farmacia. | Saya bekerja di apotek. | Yo | Saya
+¿Tú vives con tus papás? | Apakah kamu tinggal dengan orang tuamu? | Tú | kamu
+Él toca muy bien la guitarra. | Dia pandai sekali bermain gitar. | Él | Dia
+Ella prepara el desayuno. | Dia menyiapkan sarapan. | Ella | Dia
+¿Usted necesita ayuda, señora? | Apakah Anda perlu bantuan, Bu? | Usted | Anda
+¿Ustedes quieren más tortillas? | Apakah kalian mau tortilla lagi? | Ustedes | kalian
+Nosotros llegamos primero a clase. | Kami tiba lebih dulu di kelas. | Nosotros | Kami
+Ellos venden fruta en el mercado. | Mereka menjual buah di pasar. | Ellos | Mereka
+Ellas cantan en la iglesia. | Mereka bernyanyi di gereja. | Ellas | Mereka
+Nosotras estudiamos enfermería en Toluca. | Kami kuliah keperawatan di Toluca. | Nosotras | Kami
+Mi amiga y yo somos vecinas. | Teman saya dan saya bertetangga. | yo | -
+Señor Ruiz, ¿usted es de aquí? | Pak Ruiz, apakah Anda orang sini? | usted | Anda
+Ana, ¿tú tienes mi cuaderno? | Ana, apakah kamu yang memegang buku catatan saya? | tú | kamu
+Él no come carne nunca. | Dia tidak pernah makan daging. | Él | Dia
+¿Ella es tu nueva maestra? | Apakah dia guru barumu? | Ella | dia
+#22 al del
+Voy al banco antes de comer. | Saya pergi ke bank sebelum makan siang. | al | ke
+El perro del vecino ladra mucho. | Anjing tetangga itu banyak menggonggong. | del | -
+Llegamos al aeropuerto a las cinco. | Kami tiba di bandara pukul lima. | al | di
+La puerta del baño está abierta. | Pintu kamar mandi terbuka. | del | -
+Mi mamá va al mercado hoy. | Ibu saya pergi ke pasar hari ini. | al | ke
+Salgo del hotel a las nueve. | Saya keluar dari hotel pukul sembilan. | del | dari
+¿Quieres ir al cine conmigo? | Kamu mau pergi ke bioskop bersama saya? | al | ke
+Vivo cerca del centro. | Saya tinggal dekat pusat kota. | del | -
+El nombre del restaurante es bonito. | Nama restoran itu bagus. | del | -
+Los niños van al parque. | Anak-anak pergi ke taman. | al | ke
+Regresamos del viaje el domingo. | Kami pulang dari perjalanan hari Minggu. | del | dari
+Llamo al médico ahora mismo. | Saya menelepon dokter sekarang juga. | al | -
+Las llaves del carro no están. | Kunci mobil tidak ada. | del | -
+El gato sube al techo. | Kucing itu naik ke atap. | al | ke
+La maestra del niño es joven. | Guru anak itu masih muda. | del | -
+#23 yo tak teratur
+Hago ejercicio por la mañana. | Saya berolahraga pada pagi hari. | Hago | -
+Pongo la mesa para cenar. | Saya menata meja untuk makan malam. | Pongo | menata
+Salgo con mis amigos el sábado. | Saya pergi bersama teman-teman saya hari Sabtu. | Salgo | pergi
+Siempre traigo mi botella de agua. | Saya selalu membawa botol air saya. | traigo | membawa
+Sé manejar desde hace un año. | Saya bisa menyetir sejak setahun lalu. | Sé | bisa
+Conozco un buen restaurante. | Saya tahu restoran yang bagus. | Conozco | tahu
+Te doy mi número de teléfono. | Saya beri kamu nomor telepon saya. | doy | beri
+Veo televisión en la noche. | Saya menonton televisi pada malam hari. | Veo | menonton
+No hago nada los domingos. | Saya tidak melakukan apa-apa tiap Minggu. | hago | melakukan
+Pongo azúcar en mi café. | Saya menaruh gula di kopi saya. | Pongo | menaruh
+¿Salgo ahora o más tarde? | Saya keluar sekarang atau nanti? | Salgo | keluar
+No sé qué hora es. | Saya tidak tahu jam berapa sekarang. | sé | tahu
+Traigo pan dulce para todos. | Saya membawa roti manis untuk semua. | Traigo | membawa
+Conozco bien este barrio. | Saya kenal baik daerah ini. | Conozco | kenal
+Hoy hago la comida yo. | Hari ini saya yang memasak. | hago | -
+#24 saber conocer
+¿Sabes nadar en el mar? | Apakah kamu pandai berenang di laut? | Sabes | pandai
+¿Conoces la ciudad de Guadalajara? | Apakah kamu pernah ke kota Guadalajara? | Conoces | pernah
+Mi papá sabe arreglar carros. | Ayah saya bisa memperbaiki mobil. | sabe | bisa
+Ella conoce a mi hermana. | Dia kenal saudara perempuan saya. | conoce | kenal
+No sabemos la respuesta correcta. | Kami tidak tahu jawaban yang benar. | sabemos | tahu
+Conocemos un parque muy bonito. | Kami tahu taman yang sangat indah. | Conocemos | tahu
+Ellos saben tres idiomas. | Mereka menguasai tiga bahasa. | saben | menguasai
+¿Conocen ustedes al director? | Apakah kalian kenal direkturnya? | Conocen | kenal
+Yo sé dónde vive Carmen. | Saya tahu di mana Carmen tinggal. | sé | tahu
+Quiero conocer el mar. | Saya ingin melihat laut untuk pertama kali. | conocer | melihat
+¿Usted sabe la dirección? | Apakah Anda tahu alamatnya? | sabe | tahu
+Los niños ya saben leer. | Anak-anak sudah bisa membaca. | saben | bisa
+No conozco a nadie aquí. | Saya tidak kenal siapa pun di sini. | conozco | kenal
+Mi tía sabe mucho de plantas. | Bibi saya tahu banyak tentang tanaman. | sabe | tahu
+¿Sabes cuánto cuesta el boleto? | Kamu tahu berapa harga tiketnya? | Sabes | tahu
+#25 modal
+Quiero comprar un celular. | Saya mau membeli ponsel. | Quiero | mau
+¿Puedes abrir la ventana? | Bisakah kamu membuka jendela? | Puedes | Bisakah
+Debo terminar mi tarea hoy. | Saya harus menyelesaikan PR saya hari ini. | Debo | harus
+No podemos llegar tarde. | Kami tidak boleh datang terlambat. | podemos | boleh
+¿Quieren ver las fotos? | Kalian mau melihat foto-fotonya? | Quieren | mau
+Aquí no se puede fumar. | Di sini tidak boleh merokok. | se puede | boleh
+Debemos cuidar el agua. | Kita harus menghemat air. | Debemos | harus
+Mi hijo quiere ser doctor. | Anak saya ingin menjadi dokter. | quiere | ingin
+¿Puedo pagar con tarjeta? | Bolehkah saya membayar dengan kartu? | Puedo | Bolehkah
+Ustedes deben llegar temprano. | Kalian harus datang lebih awal. | deben | harus
+Ella puede tocar el piano. | Dia bisa bermain piano. | puede | bisa
+Queremos descansar un poco. | Kami mau istirahat sebentar. | Queremos | mau
+No debes comer tanto dulce. | Kamu tidak boleh makan terlalu banyak permen. | debes | boleh
+¿Pueden esperar cinco minutos? | Bisakah kalian menunggu lima menit? | Pueden | Bisakah
+Quiero vivir en Mérida. | Saya ingin tinggal di Mérida. | Quiero | ingin
+#26 muy mucho
+La película es muy larga. | Film itu sangat panjang. | muy | sangat
+Mi papá trabaja mucho los lunes. | Ayah saya banyak bekerja tiap Senin. | mucho | banyak
+Hay mucha gente en la plaza. | Ada banyak orang di alun-alun. | mucha | banyak
+Tenemos muchas tareas hoy. | Kami punya banyak PR hari ini. | muchas | banyak
+El mole está muy bueno. | Mole itu enak sekali. | muy | sekali
+No tengo mucho dinero. | Saya tidak punya banyak uang. | mucho | banyak
+Mi abuela camina muy despacio. | Nenek saya berjalan sangat pelan. | muy | sangat
+Hay muchos carros en la calle. | Ada banyak mobil di jalan. | muchos | banyak
+Te quiero mucho, mamá. | Aku sangat sayang Ibu. | mucho | sangat
+Hay mucha nieve en la montaña. | Di gunung itu saljunya banyak sekali. | mucha | banyak
+Es muy temprano todavía. | Ini masih sangat pagi. | muy | sangat
+Ella lee mucho en vacaciones. | Dia banyak membaca saat liburan. | mucho | banyak
+Compramos muchas frutas frescas. | Kami membeli banyak buah segar. | muchas | banyak
+Este hotel es muy caro. | Hotel ini sangat mahal. | muy | sangat
+Mi perro come mucho. | Anjing saya banyak makan. | mucho | banyak
+#27 kata sambung
+Compro pan y leche. | Saya membeli roti dan susu. | y | dan
+¿La clase es en la tarde o en la mañana? | Kelasnya sore atau pagi? | o | atau
+Quiero ir, pero no puedo. | Saya mau pergi, tetapi tidak bisa. | pero | tetapi
+Estudio porque tengo examen. | Saya belajar karena ada ujian. | porque | karena
+Mi casa es vieja pero bonita. | Rumah saya tua tetapi indah. | pero | tetapi
+Ana y Luis son novios. | Ana dan Luis berpacaran. | y | dan
+¿Quieres salsa verde o salsa picante? | Kamu mau saus hijau atau saus pedas? | o | atau
+No como chile porque pica. | Saya tidak makan cabai karena pedas. | porque | karena
+Hace sol, pero hace frío. | Cuacanya cerah, tetapi dingin. | pero | tetapi
+Duermo temprano porque trabajo mañana. | Saya tidur awal karena besok bekerja. | porque | karena
+Ella canta, baila, actúa y pinta. | Dia bernyanyi, menari, berakting, dan melukis. | y | dan
+Puedes pagar aquí o allá en la caja. | Kamu bisa bayar di sini atau di kasir sana. | o | atau
+El cuarto es chico, pero limpio. | Kamar itu kecil tetapi bersih. | pero | tetapi
+Bebo agua porque tengo sed. | Saya minum air karena haus. | porque | karena
+Tengo un gato y dos perros. | Saya punya seekor kucing dan dua anjing. | y | dan
+#28 tanggal
+Hoy es jueves por la mañana. | Sekarang Kamis pagi. | jueves | Kamis
+El lunes tengo una cita. | Hari Senin saya ada janji. | El lunes | Senin
+Los sábados no trabajo. | Tiap Sabtu saya tidak bekerja. | Los sábados | Tiap Sabtu
+Mi cumpleaños es en marzo. | Ulang tahun saya di bulan Maret. | en marzo | Maret
+La fiesta es el diez de mayo. | Pestanya tanggal sepuluh Mei. | el diez de mayo | tanggal sepuluh Mei
+Las clases empiezan en agosto. | Sekolah mulai pada bulan Agustus. | en agosto | Agustus
+Mañana es viernes, por fin. | Akhirnya besok hari Jumat. | viernes | Jumat
+El examen es el miércoles. | Ujiannya hari Rabu. | el miércoles | Rabu
+Vamos a Cancún en diciembre. | Kami pergi ke Cancún bulan Desember. | en diciembre | Desember
+Hoy es primero de enero. | Hari ini tanggal satu Januari. | primero de enero | tanggal satu Januari
+Los domingos comemos con mi abuela. | Tiap Minggu kami makan bersama nenek saya. | Los domingos | Tiap Minggu
+El banco no abre el domingo. | Bank tidak buka hari Minggu. | el domingo | Minggu
+En febrero hace un poco de frío. | Pada bulan Februari agak dingin. | En febrero | Februari
+La boda es el dos de abril. | Pernikahannya tanggal dua April. | el dos de abril | tanggal dua April
+¿Qué día es el concierto? | Konsernya hari apa? | Qué día | hari apa
+#29 gerundio
+Estoy leyendo un libro.|Saya sedang membaca buku.|Estoy leyendo|sedang
+¿Estás durmiendo?|Apakah kamu sedang tidur?|Estás durmiendo|sedang
+Mi mamá está cocinando.|Ibu saya sedang memasak.|está cocinando|sedang
+Estamos estudiando español.|Kami sedang belajar bahasa Spanyol.|Estamos estudiando|sedang
+Están viendo la tele.|Mereka sedang menonton TV.|Están viendo|sedang
+Estoy esperando el camión.|Saya sedang menunggu bus.|Estoy esperando|sedang
+Está lloviendo mucho.|Sedang hujan deras.|Está lloviendo|Sedang
+El bebé está llorando.|Bayi itu sedang menangis.|está llorando|sedang
+¿Con quién estás hablando?|Kamu sedang berbicara dengan siapa?|estás hablando|sedang
+Ana está escribiendo una carta.|Ana sedang menulis surat.|está escribiendo|sedang
+Los perros están corriendo.|Anjing-anjing itu sedang berlari.|están corriendo|sedang
+Estamos comiendo en casa.|Kami sedang makan di rumah.|Estamos comiendo|sedang
+¿Qué están haciendo ustedes?|Kalian sedang apa?|están haciendo|sedang
+Estoy trabajando ahora.|Saya sekarang sedang bekerja.|Estoy trabajando|sedang
+Mi hermano está jugando futbol.|Saudara saya sedang bermain sepak bola.|está jugando|sedang
+#30 también
+Yo también soy estudiante.|Saya juga mahasiswa.|también|juga
+Ella también habla inglés.|Dia juga berbicara bahasa Inggris.|también|juga
+Nosotros también vamos.|Kami juga pergi.|también|juga
+Yo tampoco sé.|Saya juga tidak tahu.|tampoco|juga tidak
+Él tampoco come carne.|Dia juga tidak makan daging.|tampoco|juga tidak
+—Me gusta el café. —A mí también.|—Saya suka kopi. —Saya juga.|también|juga
+—No quiero ir. —Yo tampoco.|—Saya tidak mau pergi. —Saya juga tidak.|tampoco|juga tidak
+Mañana también trabajo.|Besok saya juga bekerja.|también|juga
+Tampoco tengo dinero.|Saya juga tidak punya uang.|Tampoco|juga tidak
+¿Tú también vienes?|Kamu juga ikut?|también|juga
+También quiero agua.|Saya juga mau air.|También|juga
+Mi papá tampoco fuma.|Ayah saya juga tidak merokok.|tampoco|juga tidak
+Hoy también hace calor.|Hari ini juga panas.|también|juga
+No me gusta el frío y tampoco la lluvia.|Saya tidak suka dingin dan juga tidak suka hujan.|tampoco|juga tidak
+Luis también vive en Puebla.|Luis juga tinggal di Puebla.|también|juga
+#31 preposisi
+Es para mí.|Ini untuk saya.|para mí|untuk saya
+Esta carta es para ti.|Surat ini untukmu.|para ti|untukmu
+¿Quieres ir conmigo?|Kamu mau pergi denganku?|conmigo|denganku
+Quiero hablar contigo.|Saya ingin berbicara denganmu.|contigo|denganmu
+Ella vive cerca de mí.|Dia tinggal dekat saya.|de mí|saya
+Pienso en ti.|Saya memikirkanmu.|en ti|memikirkanmu
+No es por ti.|Bukan karena kamu.|por ti|kamu
+A mí me gusta bailar.|Kalau saya, suka menari.|A mí|saya
+¿Y a ti?|Kalau kamu?|a ti|kamu
+El café es para él.|Kopi itu untuknya.|para él|untuknya
+Vamos con ella.|Kami pergi bersamanya.|con ella|bersamanya
+El regalo es para usted.|Hadiah itu untuk Anda.|para usted|Anda
+Juega conmigo, por favor.|Tolong bermainlah dengan saya.|conmigo|saya
+Siéntate delante de mí.|Duduklah di depan saya.|de mí|saya
+No puedo vivir sin ti.|Saya tidak bisa hidup tanpamu.|sin ti|tanpamu
+#32 comparación
+Mi hermano es más alto que yo.|Saudara saya lebih tinggi daripada saya.|más … que|lebih
+Este libro es más caro que ese.|Buku ini lebih mahal daripada itu.|más … que|lebih
+El tren es más rápido que el camión.|Kereta lebih cepat daripada bus.|más … que|lebih
+Hoy hace más calor que ayer.|Hari ini lebih panas daripada kemarin.|más … que|lebih
+Ana es menos tímida que Luis.|Ana tidak sepemalu Luis.|menos … que|-
+Mi cuarto es menos grande que el tuyo.|Kamar saya tidak sebesar kamarmu.|menos … que|-
+Tengo más libros que tú.|Saya punya lebih banyak buku daripada kamu.|más … que|lebih
+Este café es mejor que el otro.|Kopi ini lebih enak daripada yang lain.|mejor que|lebih enak
+La película es peor que el libro.|Filmnya lebih buruk daripada bukunya.|peor que|lebih buruk
+Soy tan alto como mi papá.|Saya setinggi ayah saya.|tan … como|setinggi
+Ella es tan amable como su mamá.|Dia seramah ibunya.|tan … como|seramah
+El gato es más lento que el tigre.|Kucing lebih lambat daripada harimau.|más … que|lebih
+Puebla es menos grande que Monterrey.|Puebla tidak sebesar Monterrey.|menos … que|-
+Mi casa es más bonita que antes.|Rumah saya lebih bagus daripada dulu.|más … que|lebih
+El metro es más barato que el taxi.|Metro lebih murah daripada taksi.|más … que|lebih

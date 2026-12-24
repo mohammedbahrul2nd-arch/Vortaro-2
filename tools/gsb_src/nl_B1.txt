@@ -127,21 +127,21 @@ De stad wordt elk jaar door duizenden toeristen bezocht. | Kota itu dikunjungi o
 Het probleem wordt door het hele team serieus genomen. | Masalah itu ditanggapi serius oleh seluruh tim. | door het hele team | oleh
 De uitnodigingen zijn door de organisatie al naar alle gasten gestuurd. | Undangan sudah dikirim oleh panitia kepada semua tamu. | door de organisatie | oleh
 #8 Er-Passief
-Er wordt veel gedanst. | Banyak orang berdansa. | Er wordt … gedanst | -
-Er wordt aangebeld. | Ada yang membunyikan bel. | Er wordt aangebeld | -
+Er wordt veel gedanst. | Banyak orang berdansa. | Er wordt … gedanst | Banyak orang
+Er wordt aangebeld. | Ada yang membunyikan bel. | Er wordt aangebeld | Ada yang
 Er wordt hier niet gerookt. | Di sini tidak boleh merokok. | Er wordt … gerookt | -
 Er wordt gezegd dat het morgen sneeuwt. | Dikatakan bahwa besok akan turun salju. | Er wordt gezegd | Dikatakan
 Er wordt hard geklopt op de deur. | Pintu diketuk keras-keras. | Er wordt … geklopt | diketuk
-Er wordt in de kantine goed gegeten. | Di kantin orang makan dengan enak. | Er wordt … gegeten | -
-Er wordt op straat hard gewerkt. | Di jalan orang bekerja keras. | Er wordt … gewerkt | -
-In de pauze wordt er veel gelachen. | Saat istirahat orang banyak tertawa. | wordt er … gelachen | -
-Er wordt nog steeds gewacht op de dokter. | Orang masih menunggu dokter. | Er wordt … gewacht | -
+Er wordt in de kantine goed gegeten. | Di kantin orang makan dengan enak. | Er wordt … gegeten | orang
+Er wordt op straat hard gewerkt. | Di jalan orang bekerja keras. | Er wordt … gewerkt | orang
+In de pauze wordt er veel gelachen. | Saat istirahat orang banyak tertawa. | wordt er … gelachen | orang
+Er wordt nog steeds gewacht op de dokter. | Orang masih menunggu dokter. | Er wordt … gewacht | orang
 Er worden vanavond veel liedjes gezongen. | Malam ini banyak lagu dinyanyikan. | Er worden … gezongen | dinyanyikan
-Vroeger werd er veel meer gefietst dan nu. | Dulu orang jauh lebih banyak bersepeda daripada sekarang. | werd er … gefietst | -
-Op school wordt er niet gegeten tijdens de les. | Di sekolah orang tidak makan selama pelajaran. | wordt er … gegeten | -
+Vroeger werd er veel meer gefietst dan nu. | Dulu orang jauh lebih banyak bersepeda daripada sekarang. | werd er … gefietst | orang
+Op school wordt er niet gegeten tijdens de les. | Di sekolah orang tidak makan selama pelajaran. | wordt er … gegeten | orang
 Er wordt morgen gestaakt door de buschauffeurs. | Besok para sopir bus mogok kerja. | Er wordt … gestaakt | -
-Bij ons thuis wordt er altijd veel gepraat tijdens het avondeten. | Di rumah kami orang selalu banyak mengobrol saat makan malam. | wordt er … gepraat | -
-Er wordt in deze buurt veel geklaagd over het lawaai van het verkeer. | Di lingkungan ini banyak orang mengeluh tentang kebisingan lalu lintas. | Er wordt … geklaagd | -
+Bij ons thuis wordt er altijd veel gepraat tijdens het avondeten. | Di rumah kami orang selalu banyak mengobrol saat makan malam. | wordt er … gepraat | orang
+Er wordt in deze buurt veel geklaagd over het lawaai van het verkeer. | Di lingkungan ini banyak orang mengeluh tentang kebisingan lalu lintas. | Er wordt … geklaagd | banyak orang
 #9 Zijn-Passief (Keadaan)
 De winkel is gesloten. | Toko itu tutup. | is gesloten | tutup
 Het raam is kapot. | Jendela itu rusak. | is kapot | rusak
@@ -221,7 +221,7 @@ Er is weinig wat we nu nog kunnen doen. | Hanya sedikit yang masih bisa kita lak
 Hij zei iets wat niemand verwachtte. | Dia mengatakan sesuatu yang tidak diduga siapa pun. | wat | yang
 Het enige wat ik nodig heb, is een beetje rust. | Satu-satunya yang saya butuhkan hanyalah sedikit ketenangan. | wat | yang
 Ik weet nog steeds niet wat ik morgen moet aantrekken. | Saya masih belum tahu apa yang harus saya pakai besok. | wat | apa yang
-Het mooiste wat ik ooit heb gezien, was de zonsondergang boven de zee. | Yang terindah yang pernah saya lihat adalah matahari terbenam di atas laut. | wat | yang
+Het mooiste wat ik ooit heb gezien, was de zonsondergang boven de zee. | Yang terindah yang pernah saya lihat adalah matahari terbenam di atas laut. | wat | yang#2
 #14 wie
 Wie niet werkt, krijgt geen loon. | Siapa yang tidak bekerja tidak mendapat gaji. | Wie | Siapa yang
 Wie veel leest, leert veel. | Siapa yang banyak membaca, banyak belajar. | Wie | Siapa yang
@@ -619,7 +619,7 @@ We zijn niet blij met de nieuwe regels op ons werk. | Kami tidak senang dengan a
 Zij was zo blij met de brief dat ze meteen terugschreef. | Dia begitu senang dengan surat itu sampai langsung membalasnya. | blij met | senang
 De klanten zijn blij met de snelle service van het restaurant. | Para pelanggan senang dengan layanan cepat restoran itu. | blij met | senang
 Mijn ouders zijn blij met mijn keuze om te gaan studeren. | Orang tua saya senang dengan keputusan saya untuk kuliah. | blij met | senang
-Ik ben echt blij met hoe het feest is verlopen, want iedereen had plezier. | Saya sungguh senang dengan jalannya pesta, karena semua orang bersenang-senang. | blij met | senang
+Ik ben echt blij met hoe het feest is verlopen, want iedereen had plezier. | Saya sungguh senang dengan jalannya pesta, karena semua orang bersenang-senang. | blij met | senang#1
 Hij is blij met zijn oude auto en wil er voorlopig niet van af. | Dia senang dengan mobil lamanya dan belum mau menjualnya. | blij met | senang
 Als je blij met je werk bent, merk je dat ook aan de sfeer thuis. | Kalau kamu senang dengan pekerjaanmu, kamu juga merasakannya dari suasana di rumah. | blij met | senang
 #39 dol op

@@ -84,17 +84,17 @@
 你 每天 要 学习 多 长 时间？ | Berapa lama kamu belajar setiap hari? | 多 | Berapa
 你 在 北京 住 了 多 长 时间？ | Berapa lama kamu tinggal di Beijing? | 多 | Berapa
 #7 Frasa 的 (de)
-我 要 红 的。 | Aku mau yang merah. | 的 | yang merah
+我 要 红 的。 | Aku mau yang merah. | 的 | yang
 这 本 书 不 是 我 的。 | Buku ini bukan milikku. | 的 | milikku
-这 个 手机 是 谁 的？ | Ponsel ini milik siapa? | 的 | milik siapa
-这 个 大 的 太 贵 了。 | Yang besar ini terlalu mahal. | 的 | Yang besar
-他 做 的 面条 很 好吃。 | Mi buatannya sangat enak. | 的 | Mi buatannya
-我 喜欢 吃 妈妈 做 的 菜。 | Aku suka makan masakan buatan ibu. | 的 | masakan buatan ibu
-你 喝 的 是 什么？ | Yang kamu minum itu apa? | 的 | Yang kamu minum
-这 是 我 昨天 买 的。 | Ini kubeli kemarin. | 的 | kubeli kemarin
-穿 白 衣服 的 是 我 老师。 | Yang memakai baju putih adalah guruku. | 的 | Yang memakai baju putih
-在 教室 里 学习 的 学生 很 多。 | Siswa yang belajar di kelas sangat banyak. | 的 | Siswa yang belajar di kelas
-卖 水果 的 商店 在 学校 旁边。 | Toko yang menjual buah ada di samping sekolah. | 的 | Toko yang menjual buah
+这 个 手机 是 谁 的？ | Ponsel ini milik siapa? | 的 | -
+这 个 大 的 太 贵 了。 | Yang besar ini terlalu mahal. | 的 | yang
+他 做 的 面条 很 好吃。 | Mi buatannya sangat enak. | 的 | -
+我 喜欢 吃 妈妈 做 的 菜。 | Aku suka makan masakan buatan ibu. | 的 | -
+你 喝 的 是 什么？ | Yang kamu minum itu apa? | 的 | yang
+这 是 我 昨天 买 的。 | Ini kubeli kemarin. | 的 | -
+穿 白 衣服 的 是 我 老师。 | Yang memakai baju putih adalah guruku. | 的 | yang
+在 教室 里 学习 的 学生 很 多。 | Siswa yang belajar di kelas sangat banyak. | 的 | yang
+卖 水果 的 商店 在 学校 旁边。 | Toko yang menjual buah ada di samping sekolah. | 的 | yang
 #8 Kata Bantu 一下 (yíxià)
 我 看 一下。 | Aku lihat sebentar. | 一下 | sebentar
 请 你 等 一下。 | Tolong tunggu sebentar. | 一下 | sebentar
@@ -539,7 +539,7 @@
 她 比 我 写 得 好。 | Dia menulis lebih bagus daripada aku. | 比 … 得 | lebih … daripada
 我 比 他 学 得 慢。 | Aku belajar lebih lambat daripada dia. | 比 … 得 | lebih … daripada
 今天 我 比 昨天 起 得 早。 | Hari ini aku bangun lebih awal daripada kemarin. | 比 … 得 | lebih … daripada
-我 的 同学 比 我 唱 得 好，我 要 多 听 多 学。 | Temanku bernyanyi lebih bagus daripada aku, aku harus lebih banyak mendengar dan belajar. | 比 … 得 | lebih … daripada
+我 的 同学 比 我 唱 得 好，我 要 多 听 多 学。 | Temanku bernyanyi lebih bagus daripada aku, aku harus lebih banyak mendengar dan belajar. | 比 … 得 | lebih#1 … daripada
 他 学 汉语 比 我 学 得 快，因为 他 每 天 都 说。 | Dia belajar bahasa Mandarin lebih cepat daripada aku, karena dia berbicara setiap hari. | 比 … 得 | lebih … daripada
 我 妈妈 比 我 爸爸 起 得 早，每 天 六 点 就 做 好 饭 了。 | Ibuku bangun lebih awal daripada ayahku, setiap hari jam enam sudah selesai memasak. | 比 … 得 | lebih … daripada
 这 次 考试 我 比 上 次 考 得 好，老师 也 很 高兴。 | Ujian kali ini hasilku lebih baik daripada yang lalu, guru juga sangat senang. | 比 … 得 | lebih … daripada
@@ -548,15 +548,15 @@
 门 开 着 呢。 | Pintunya terbuka lho. | 着 | -
 他 穿 着 一 件 红 衣服。 | Dia mengenakan sebuah baju merah. | 着 | -
 桌子 上 放 着 一 本 书。 | Di atas meja tergeletak sebuah buku. | 着 | -
-他 坐 着 看 电视。 | Dia menonton TV sambil duduk. | 着 | -
-她 笑 着 说 谢谢。 | Dia berkata terima kasih sambil tersenyum. | 着 | -
-妈妈 在 家 等 着 你 呢。 | Ibu sedang menunggumu di rumah lho. | 着 | -
-你 看，外面 下 着 雨。 | Lihat, di luar sedang turun hujan. | 着 | -
-他 站 着 打 电话。 | Dia menelepon sambil berdiri. | 着 | -
+他 坐 着 看 电视。 | Dia menonton TV sambil duduk. | 着 | sambil
+她 笑 着 说 谢谢。 | Dia berkata terima kasih sambil tersenyum. | 着 | sambil
+妈妈 在 家 等 着 你 呢。 | Ibu sedang menunggumu di rumah lho. | 着 | sedang
+你 看，外面 下 着 雨。 | Lihat, di luar sedang turun hujan. | 着 | sedang
+他 站 着 打 电话。 | Dia menelepon sambil berdiri. | 着 | sambil
 老师 手 里 拿 着 一 本 汉语 书。 | Guru memegang sebuah buku bahasa Mandarin di tangannya. | 着 | -
-别 站 着，快 坐 下 吧。 | Jangan berdiri terus, ayo duduk. | 着 | -
-弟弟 坐 着 吃 面条。 | Adikku makan mi sambil duduk. | 着 | -
-听 着 音乐 做 饭，我 觉得 很 高兴。 | Memasak sambil mendengarkan musik, aku merasa sangat senang. | 着 | -
+别 站 着，快 坐 下 吧。 | Jangan berdiri terus, ayo duduk. | 着 | terus
+弟弟 坐 着 吃 面条。 | Adikku makan mi sambil duduk. | 着 | sambil
+听 着 音乐 做 饭，我 觉得 很 高兴。 | Memasak sambil mendengarkan musik, aku merasa sangat senang. | 着 | sambil
 他 的 手 里 拿 着 一 个 杯子，在 那儿 等 朋友。 | Dia memegang sebuah gelas di tangannya, menunggu temannya di sana. | 着 | -
 这 件 衣服 他 穿 着 太 大，你 看 看 有 没 有 小 一 点儿 的。 | Baju ini terlalu besar kalau dia pakai, coba lihat ada yang lebih kecil atau tidak. | 着 | -
 #40 Retoris Bukan... kah? (不是……吗)
@@ -585,7 +585,7 @@
 往 前 走 五 分钟，就 能 看 到 一 个 大 商店。 | Jalan ke depan lima menit, kamu bisa melihat sebuah toko besar. | 往 | ke
 你 一直 往 前 走，到 那 个 路口 就 能 看 到 学校。 | Terus jalan ke depan, sampai di persimpangan itu kamu bisa melihat sekolah. | 往 | ke
 这 个 飞机 往 上海 飞，两 个 小时 就 到。 | Pesawat ini terbang ke Shanghai, dua jam sudah sampai. | 往 | ke
-我 看 见 他 往 公司 走，你 去 那儿 找 他 吧。 | Aku melihat dia berjalan ke kantor, kamu cari dia ke sana. | 往 | ke
+我 看 见 他 往 公司 走，你 去 那儿 找 他 吧。 | Aku melihat dia berjalan ke kantor, kamu cari dia ke sana. | 往 | ke#1
 他 每 天 下班 以后 都 往 学校 走，去 看 他 的 孩子。 | Setiap hari sepulang kerja dia berjalan ke sekolah untuk menemui anaknya. | 往 | ke
 往 那 边 走 十 分钟，你 就 能 看 到 我们 的 学校。 | Jalan ke sana sepuluh menit, kamu bisa melihat sekolah kami. | 往 | ke
 #42 Pengalaman 过 (guo)
@@ -772,7 +772,7 @@
 周末 你 来 我 家 休息 休息 吧。 | Akhir pekan datanglah beristirahat sebentar di rumahku. | 休息 休息 | sebentar
 我 想 请 你 给 我 介绍 介绍 这 个 地方。 | Aku ingin meminta kamu memperkenalkan tempat ini sebentar. | 介绍 介绍 | sebentar
 我们 应该 多 运动 运动，对 身体 好。 | Kita seharusnya lebih sering berolahraga sebentar, baik bagi tubuh. | 运动 运动 | sebentar
-考试 快要 到 了，你 也 学习 学习 吧。 | Ujian sebentar lagi tiba, kamu juga belajarlah sebentar. | 学习 学习 | sebentar
+考试 快要 到 了，你 也 学习 学习 吧。 | Ujian sebentar lagi tiba, kamu juga belajarlah sebentar. | 学习 学习 | sebentar#2
 你 一 个 人 来 北京，先 休息 休息，明天 再 去 学校 吧。 | Kamu datang sendirian ke Beijing, istirahat dulu sebentar, besok baru ke sekolah. | 休息 休息 | sebentar
 我 想 让 老师 给 我 介绍 介绍 中国 的 菜。 | Aku ingin guru memperkenalkan masakan Tiongkok sebentar. | 介绍 介绍 | sebentar
 工作 了 一 天，回家 以后 先 休息 休息，再 做 饭。 | Setelah bekerja seharian, sesampai di rumah istirahat dulu sebentar, baru memasak. | 休息 休息 | sebentar
@@ -931,7 +931,7 @@
 那 个 男孩儿 高高 的。 | Anak lelaki itu tinggi. | 高高的 | tinggi
 我 想 买 一 个 大大 的 杯子。 | Aku ingin membeli gelas yang besar. | 大大的 | besar
 他 家 的 小 猫 白白 的，很 可爱。 | Kucing kecil di rumahnya putih dan sangat lucu. | 白白的 | putih
-冬天 到 了，早上 外面 冷冷 的。 | Musim dingin tiba, pagi hari di luar dingin. | 冷冷的 | dingin
+冬天 到 了，早上 外面 冷冷 的。 | Musim dingin tiba, pagi hari di luar dingin. | 冷冷的 | dingin#2
 桌子 上 有 一 杯 热热 的 茶。 | Di atas meja ada secangkir teh yang hangat. | 热热的 | hangat
 他 买 了 一 件 黑黑 的 新 衣服。 | Dia membeli sebuah baju baru yang hitam. | 黑黑的 | hitam
 她 笑 的 时候，眼睛 小小 的。 | Saat dia tertawa, matanya jadi kecil. | 小小的 | kecil
@@ -1099,7 +1099,7 @@
 昨天 他 来 找 我 两回，我 都 不 在 家。 | Kemarin dia datang mencariku dua kali, aku tidak ada di rumah. | 回 | dua kali
 我 昨天 去 找 他，他 不 在，我 又 去 了 一回。 | Kemarin aku mencarinya tetapi dia tidak ada, jadi aku pergi sekali lagi. | 回 | sekali
 他 说 他 以前 来 过 一回，可是 忘 了 路 了。 | Dia bilang dulu pernah datang sekali, tetapi lupa jalannya. | 回 | sekali
-这 本 书 很 有意思，我 打算 再 看 一回。 | Buku ini menarik sekali, aku berencana membacanya sekali lagi. | 回 | sekali
+这 本 书 很 有意思，我 打算 再 看 一回。 | Buku ini menarik sekali, aku berencana membacanya sekali lagi. | 回 | sekali#2
 #79 时量词 (Kata Satuan Durasi Waktu)
 我 等 了 十 分钟。 | Aku menunggu sepuluh menit. | 分钟 | menit
 我 学 了 一 年 汉语。 | Aku sudah belajar bahasa Mandarin satu tahun. | 年 | tahun
@@ -1124,8 +1124,8 @@
 我 喜欢 狗，我 弟弟 更 喜欢 猫。 | Aku suka anjing, adikku lebih suka kucing. | 更 | lebih
 我们 那儿 的 冬天 很 冷，北京 的 冬天 更 冷。 | Musim dingin di tempat kami dingin, musim dingin di Beijing lebih dingin lagi. | 更 | lebih
 我 觉得 这 件 衣服 比 那 件 更 漂亮。 | Menurutku baju ini lebih bagus daripada yang itu. | 更 | lebih
-你 学 得 很 好，要 是 再 多 练习，会 更 好。 | Kamu belajar dengan baik, kalau lebih banyak berlatih akan lebih baik lagi. | 更 | lebih
-医生 说 我 要 多 运动，身体 会 更 好。 | Dokter bilang aku harus lebih banyak berolahraga, badan akan lebih sehat. | 更 | lebih
+你 学 得 很 好，要 是 再 多 练习，会 更 好。 | Kamu belajar dengan baik, kalau lebih banyak berlatih akan lebih baik lagi. | 更 | lebih#2
+医生 说 我 要 多 运动，身体 会 更 好。 | Dokter bilang aku harus lebih banyak berolahraga, badan akan lebih sehat. | 更 | lebih#2
 他 很 忙，现在 工作 更 多 了，每 天 很 晚 才 回 家。 | Dia sibuk, sekarang pekerjaannya makin banyak, setiap hari pulang sangat larut. | 更 | makin
 昨天 的 作业 很 难，今天 的 作业 更 难，我 做 了 三 个 小时。 | PR kemarin sulit, PR hari ini lebih sulit lagi, aku mengerjakannya tiga jam. | 更 | lebih
 #81 程度副词: 挺 (Cukup / Lumayan)
@@ -1250,7 +1250,7 @@
 我 刚刚 起床，还 没 吃 早饭。 | Aku baru saja bangun, belum sarapan. | 刚刚 | baru saja
 老师 刚 说 完，大家 就 写 起 汉字 来。 | Begitu guru selesai berbicara, semuanya langsung mulai menulis aksara. | 刚 | selesai
 我 刚 来 北京 的 时候，一 句 汉语 也 不 会 说。 | Waktu aku baru datang ke Beijing, sepatah kata bahasa Mandarin pun tidak bisa kuucapkan. | 刚 | baru
-他 刚 买 了 一 个 新 手机，可是 已经 找 不 到 了。 | Dia baru membeli sebuah ponsel baru, tetapi sudah tidak bisa ditemukan. | 刚 | baru
+他 刚 买 了 一 个 新 手机，可是 已经 找 不 到 了。 | Dia baru membeli sebuah ponsel baru, tetapi sudah tidak bisa ditemukan. | 刚 | baru#1
 我 刚刚 给 你 打 了 电话，可是 你 不 在。 | Aku baru saja meneleponmu, tetapi kamu tidak ada. | 刚刚 | baru saja
 我 刚 洗 完 衣服，天 就 下 雨 了。 | Aku baru selesai mencuci baju, hujan pun turun. | 刚 | baru
 #90 时间副词: 还 (Masih)
@@ -1493,7 +1493,7 @@
 妈妈 早上 五 点 就 起床 做 饭 了。 | Ibu pagi jam lima sudah bangun memasak. | 就 | sudah
 我 学 了 一 个 月 就 会 说 汉语 了。 | Aku belajar sebulan sudah bisa berbicara bahasa Mandarin. | 就 | sudah
 今天 太 累 了，我 下午 四 点 就 回 家 了。 | Hari ini terlalu capek, aku jam empat sore sudah pulang. | 就 | sudah
-我 去 的 时候，他 已经 在 那儿 了，他 六 点 就 到 了。 | Waktu aku pergi, dia sudah di sana, dia jam enam sudah tiba. | 就 | sudah
+我 去 的 时候，他 已经 在 那儿 了，他 六 点 就 到 了。 | Waktu aku pergi, dia sudah di sana, dia jam enam sudah tiba. | 就 | sudah#2
 他 的 汉语 很 好，他 来 中国 一 年 就 能 看 汉语 书 了。 | Bahasa Mandarinnya bagus, baru setahun di Tiongkok dia sudah bisa membaca buku bahasa Mandarin. | 就 | sudah
 #108 语气副词: 正好 (Pas / Kebetulan)
 你 来 得 正好。 | Kamu datang pas sekali. | 正好 | pas
@@ -2292,7 +2292,7 @@
 商店 前边 站 着 很 多 人。 | Di depan toko ada banyak orang yang berdiri. | 着 | ada
 包 里 放 着 一 本 汉语 书。 | Di dalam tas ada sebuah buku Mandarin. | 着 | ada
 黑板 上 写 着 几 个 大 字。 | Di papan tulis ada beberapa aksara besar yang tertulis. | 着 | ada
-房间 里 开 着 电视，没 有 人。 | Di dalam kamar ada TV yang menyala, tetapi tidak ada orang. | 着 | ada
+房间 里 开 着 电视，没 有 人。 | Di dalam kamar ada TV yang menyala, tetapi tidak ada orang. | 着 | ada#1
 医院 旁边 住 着 一 位 老 医生。 | Di samping rumah sakit ada seorang dokter tua yang tinggal. | 着 | ada
 桌子 下边 睡 着 一 只 小 猫。 | Di bawah meja ada seekor kucing kecil yang tidur. | 着 | ada
 公园 里 走 着 很 多 人，大家 都 很 高兴。 | Di taman ada banyak orang berjalan, semuanya sangat gembira. | 着 | ada
@@ -2333,18 +2333,18 @@
 我 觉得 在 家 看 电影 不如 去 电影院 看。 | Menurutku menonton film di rumah tidak sebaik pergi ke bioskop. | 不如 | tidak sebaik
 他 个子 不如 他 哥哥 高，但 比 我 高。 | Tubuhnya tidak setinggi kakaknya, tetapi lebih tinggi daripadaku. | 不如 | tidak setinggi
 #174 比较句: A有B那么……
-他 有 我 这么 高。 | Dia sudah setinggi aku ini. | 这么 | -
-弟弟 有 我 那么 高 了。 | Adikku sudah setinggi aku. | 那么 | -
-这 个 房间 有 那 个 那么 大。 | Kamar ini sebesar kamar itu. | 那么 | -
-今天 有 昨天 那么 冷 吗？ | Apakah hari ini sedingin kemarin? | 那么 | -
-我 的 手机 没 有 你 的 那么 新。 | Ponselku tidak sebaru ponselmu. | 那么 | -
-北京 没 有 这儿 这么 热。 | Beijing tidak sepanas di sini. | 这么 | -
-他 的 汉语 有 老师 那么 好。 | Bahasa Mandarinnya sebaik bahasa Mandarin guru. | 那么 | -
-这 里 的 东西 没 有 那 里 那么 便宜。 | Barang di sini tidak semurah di sana. | 那么 | -
-我 的 书 没 有 你 的 那么 多。 | Bukuku tidak sebanyak bukumu. | 那么 | -
-这 个 孩子 有 他 爸爸 那么 高 了。 | Anak ini sudah setinggi ayahnya. | 那么 | -
-这 个 电影 没 有 我 想 的 那么 好看。 | Film ini tidak sebagus yang kukira. | 那么 | -
-他 家 没 有 我 家 这么 近。 | Rumahnya tidak sedekat rumahku. | 这么 | -
+他 有 我 这么 高。 | Dia sudah setinggi aku ini. | 这么 | setinggi
+弟弟 有 我 那么 高 了。 | Adikku sudah setinggi aku. | 那么 | setinggi
+这 个 房间 有 那 个 那么 大。 | Kamar ini sebesar kamar itu. | 那么 | sebesar
+今天 有 昨天 那么 冷 吗？ | Apakah hari ini sedingin kemarin? | 那么 | sedingin
+我 的 手机 没 有 你 的 那么 新。 | Ponselku tidak sebaru ponselmu. | 那么 | sebaru
+北京 没 有 这儿 这么 热。 | Beijing tidak sepanas di sini. | 这么 | sepanas
+他 的 汉语 有 老师 那么 好。 | Bahasa Mandarinnya sebaik bahasa Mandarin guru. | 那么 | sebaik
+这 里 的 东西 没 有 那 里 那么 便宜。 | Barang di sini tidak semurah di sana. | 那么 | semurah
+我 的 书 没 有 你 的 那么 多。 | Bukuku tidak sebanyak bukumu. | 那么 | sebanyak
+这 个 孩子 有 他 爸爸 那么 高 了。 | Anak ini sudah setinggi ayahnya. | 那么 | setinggi
+这 个 电影 没 有 我 想 的 那么 好看。 | Film ini tidak sebagus yang kukira. | 那么 | sebagus
+他 家 没 有 我 家 这么 近。 | Rumahnya tidak sedekat rumahku. | 这么 | sedekat
 #175 比较句3: A跟B一样 (相同 / 形容词)
 我 的 手机 跟 你 的 一样。 | Ponselku sama dengan punyamu. | 一样 | sama
 他 跟 我 一样 大。 | Dia sama besar denganku. | 一样 | sama
@@ -2356,8 +2356,8 @@
 我 买 的 衣服 跟 你 买 的 一样。 | Baju yang kubeli sama dengan yang kamu beli. | 一样 | sama
 他 的 汉语 跟 中国 人 一样 好。 | Bahasa Mandarinnya sama bagusnya dengan orang Tionghoa. | 一样 | sama
 这 家 的 水果 跟 那 家 的 一样 新。 | Buah toko ini sama segarnya dengan toko itu. | 一样 | sama
-你 想 的 跟 我 想 的 一样，我们 都 想 去 公园。 | Pikiranmu sama dengan pikiranku, kita sama-sama ingin ke taman. | 一样 | sama
-我 跟 他 一样，都 喜欢 喝 茶，不 喜欢 喝 水。 | Aku sama seperti dia, sama-sama suka teh dan tidak suka air putih. | 一样 | sama
+你 想 的 跟 我 想 的 一样，我们 都 想 去 公园。 | Pikiranmu sama dengan pikiranku, kita sama-sama ingin ke taman. | 一样 | sama#1
+我 跟 他 一样，都 喜欢 喝 茶，不 喜欢 喝 水。 | Aku sama seperti dia, sama-sama suka teh dan tidak suka air putih. | 一样 | sama#1
 #176 “是……的”句1: 强调句
 我 是 昨天 到 的。 | Aku tiba kemarin. | 是 昨天 到 的 | -
 他 是 骑 车 来 的。 | Dia datang naik sepeda. | 是 骑 车 来 的 | -
@@ -2415,7 +2415,7 @@
 我 很 累，他 更 累。 | Aku sangat capek, dia lebih capek lagi. | 更 | lebih
 这 个 孩子 很 高，他 弟弟 更 高。 | Anak ini sangat tinggi, adiknya lebih tinggi lagi. | 更 | lebih
 弟弟 喜欢 看 电视，更 喜欢 玩儿 手机。 | Adikku suka menonton TV, lebih suka lagi bermain ponsel. | 更 | lebih
-外面 很 冷，山 上 更 冷，你 要 多 穿 一 点儿。 | Di luar sangat dingin, di gunung lebih dingin lagi, pakailah baju lebih banyak. | 更 | lebih
+外面 很 冷，山 上 更 冷，你 要 多 穿 一 点儿。 | Di luar sangat dingin, di gunung lebih dingin lagi, pakailah baju lebih banyak. | 更 | lebih#1
 他 会 说 汉语，还 会 说 英语。 | Dia bisa berbahasa Mandarin, juga bisa berbahasa Inggris. | 还 | juga
 我 买 了 水果，还 买 了 牛奶。 | Aku membeli buah, juga membeli susu. | 还 | juga
 她 做 了 米饭，还 做 了 两 个 菜。 | Dia memasak nasi, juga memasak dua lauk. | 还 | juga
@@ -2576,8 +2576,8 @@
 老师 一 讲 完，同学们 就 都 站 起来 了。 | Begitu guru selesai bicara, para murid langsung berdiri. | 一 讲 完，同学们 就 | Begitu
 他 一 学 汉语 就 觉得 很 有 意思。 | Begitu belajar bahasa Mandarin, dia langsung merasa menarik. | 一 学 汉语 就 | Begitu
 #193 动作的态: 持续态 (动词+着)
-灯 一直 亮 着。 | Lampunya terus menyala. | 着 | -
-电视 一直 开 着。 | TV terus menyala. | 着 | -
+灯 一直 亮 着。 | Lampunya terus menyala. | 着 | terus
+电视 一直 开 着。 | TV terus menyala. | 着 | terus
 他 手 里 拿 着 一 本 汉语 书。 | Di tangannya ada sebuah buku Mandarin yang dipegang. | 着 | -
 孩子 在 车 旁边 站 着。 | Anak itu berdiri di samping mobil. | 着 | -
 他 穿 着 一 件 红色 的 衣服。 | Dia mengenakan baju merah. | 着 | -

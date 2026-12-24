@@ -1,0 +1,485 @@
+el hombre|m|los hombres
+la mujer|f|las mujeres
+el niño|m|los niños · f. la niña
+el amigo|m|los amigos · f. la amiga
+la familia|f|las familias
+el papá|m|los papás
+la mamá|f|las mamás
+el hermano|m|los hermanos
+la hermana|f|las hermanas
+el nombre|m|los nombres
+la casa|f|las casas
+el cuarto|m|los cuartos
+la puerta|f|las puertas
+la ventana|f|las ventanas
+la mesa|f|las mesas
+la silla|f|las sillas
+la cama|f|las camas
+el libro|m|los libros
+la escuela|f|las escuelas
+el maestro|m|los maestros · f. la maestra
+el estudiante|m/f|los estudiantes
+la ciudad|f|las ciudades
+la calle|f|las calles
+la tienda|f|las tiendas
+el restaurante|m|los restaurantes
+el carro|m|los carros
+el camión|m|los camiones
+el tren|m|los trenes
+el boleto|m|los boletos
+la computadora|f|las computadoras
+el teléfono|m|los teléfonos
+el dinero|m|los dineros (jarang)
+el trabajo|m|los trabajos
+el agua|f|las aguas
+el pan|m|los panes
+la leche|f|las leches (jarang)
+el café|m|los cafés
+el té|m|los tés
+la manzana|f|las manzanas
+el huevo|m|los huevos
+el arroz|m|los arroces
+el pollo|m|los pollos
+el jugo|m|los jugos
+la papa|f|las papas
+el día|m|los días
+la semana|f|las semanas
+el mes|m|los meses
+el año|m|los años
+la mañana|f|las mañanas
+la noche|f|las noches
+el perro|m|los perros
+el gato|m|los gatos
+la mano|f|las manos
+el ojo|m|los ojos
+los lentes|m|hanya/lazim jamak
+el departamento|m|los departamentos
+la alberca|f|las albercas
+la bolsa|f|las bolsas
+el lunes|m|los lunes
+el martes|m|los martes
+el miércoles|m|los miércoles
+el jueves|m|los jueves
+el viernes|m|los viernes
+el sábado|m|los sábados
+el abuelo|m|los abuelos · f. la abuela
+la abuela|f|las abuelas
+el hijo|m|los hijos · f. la hija
+la hija|f|las hijas
+el esposo|m|los esposos · f. la esposa
+el tío|m|los tíos · f. la tía
+la tía|f|las tías
+el bebé|m|los bebés · f. la bebé
+el doctor|m|los doctores · f. la doctora
+el hospital|m|los hospitales
+el baño|m|los baños
+la cocina|f|las cocinas
+el banco|m|los bancos
+el mercado|m|los mercados
+el aeropuerto|m|los aeropuertos
+el parque|m|los parques
+la playa|f|las playas
+el hotel|m|los hoteles
+la universidad|f|las universidades
+la clase|f|las clases
+la pregunta|f|las preguntas
+la palabra|f|las palabras
+el número|m|los números
+la hora|f|las horas
+el minuto|m|los minutos
+el desayuno|m|los desayunos
+la comida|f|las comidas
+la cena|f|las cenas
+la carne|f|las carnes
+el pescado|m|los pescados
+el queso|m|los quesos
+el azúcar|m|los azúcares
+la sal|f|las sales
+la sopa|f|las sopas
+la fruta|f|las frutas
+la verdura|f|las verduras
+el plátano|m|los plátanos
+la naranja|f|las naranjas
+el jitomate|m|los jitomates
+el pastel|m|los pasteles
+la cabeza|f|las cabezas
+la boca|f|las bocas
+la nariz|f|las narices
+el pie|m|los pies
+la camisa|f|las camisas
+los zapatos|m|lazim jamak · tunggal: el zapato
+los pantalones|m|lazim jamak · tunggal: el pantalón
+el sol|m|los soles
+la lluvia|f|las lluvias
+la flor|f|las flores
+el árbol|m|los árboles
+la llave|f|las llaves
+el país|m|los países
+la canción|f|las canciones
+la música|f|las músicas
+el lápiz|m|los lápices
+enero|m|lazim tanpa artikel
+febrero|m|lazim tanpa artikel
+marzo|m|lazim tanpa artikel
+abril|m|lazim tanpa artikel
+mayo|m|lazim tanpa artikel
+junio|m|lazim tanpa artikel
+julio|m|lazim tanpa artikel
+agosto|m|lazim tanpa artikel
+septiembre|m|lazim tanpa artikel
+octubre|m|lazim tanpa artikel
+noviembre|m|lazim tanpa artikel
+diciembre|m|lazim tanpa artikel
+la montaña|f|las montañas
+el río|m|los ríos
+el lago|m|los lagos
+el bosque|m|los bosques
+la isla|f|las islas
+la piedra|f|las piedras
+la arena|f|las arenas
+el cielo|m|los cielos
+la estrella|f|las estrellas
+el viento|m|los vientos
+la nieve|f|las nieves
+el clima|m|los climas
+la primavera|f|las primaveras
+el verano|m|los veranos
+el otoño|m|los otoños
+el invierno|m|los inviernos
+la hoja|f|las hojas
+el pájaro|m|los pájaros
+el caballo|m|los caballos
+la vaca|f|las vacas
+el cerdo|m|los cerdos
+el pato|m|los patos
+la serpiente|f|las serpientes
+el ratón|m|los ratones
+el elefante|m|los elefantes
+el león|m|los leones · f. la leona
+el cuerpo|m|los cuerpos
+la cara|f|las caras
+el pelo|m|los pelos
+la oreja|f|las orejas
+el diente|m|los dientes
+el estómago|m|los estómagos
+la espalda|f|las espaldas
+el dedo|m|los dedos
+el brazo|m|los brazos
+el cuello|m|los cuellos
+el corazón|m|los corazones
+la ropa|f|las ropas (jarang)
+la falda|f|las faldas
+el vestido|m|los vestidos
+el sombrero|m|los sombreros
+la chamarra|f|las chamarras
+los calcetines|m|lazim jamak · tunggal: el calcetín
+el suéter|m|los suéteres
+la cartera|f|las carteras
+el paraguas|m|los paraguas
+el cuchillo|m|los cuchillos
+el tenedor|m|los tenedores
+la cuchara|f|las cucharas
+el plato|m|los platos
+la taza|f|las tazas
+la botella|f|las botellas
+el refrigerador|m|los refrigeradores
+la estufa|f|las estufas
+el clóset|m|los clósets
+la lámpara|f|las lámparas
+la cobija|f|las cobijas
+la almohada|f|las almohadas
+la pared|f|las paredes
+la escalera|f|las escaleras
+la sala|f|las salas
+el papel|m|los papeles
+la pluma|f|las plumas
+el diccionario|m|los diccionarios
+la oficina|f|las oficinas
+la biblioteca|f|las bibliotecas
+la estación|f|las estaciones
+la farmacia|f|las farmacias
+el cine|m|los cines
+el puente|m|los puentes
+el avión|m|los aviones
+la bicicleta|f|las bicicletas
+el barco|m|los barcos
+el mar|m|los mares
+el mundo|m|los mundos
+el precio|m|los precios
+el alimento|m|los alimentos
+la bebida|f|las bebidas
+el regalo|m|los regalos
+el cumpleaños|m|los cumpleaños
+la fiesta|f|las fiestas
+las vacaciones|f|lazim jamak · tunggal: la vacación (jarang)
+el fin de semana|m|los fines de semana
+el viaje|m|los viajes
+el vecino|m|los vecinos · f. la vecina
+el primo|m|los primos · f. la prima
+los papás|m|lazim jamak (ayah dan ibu)
+el deporte|m|los deportes
+la televisión|f|las televisiones
+el examen|m|los exámenes
+la lección|f|las lecciones
+la oración|f|las oraciones
+la tarea|f|las tareas
+el compañero|m|los compañeros · f. la compañera
+el cuaderno|m|los cuadernos
+el novio|m|los novios
+la novia|f|las novias
+el señor|m|los señores
+la señora|f|las señoras
+la gente|f|las gentes (jarang)
+la pareja|f|las parejas
+el nieto|m|los nietos · f. la nieta
+el sobrino|m|los sobrinos
+la sobrina|f|las sobrinas
+el nombre de pila|m|los nombres de pila
+la dirección|f|las direcciones
+la edad|f|las edades
+el tiempo|m|los tiempos
+la tarde|f|las tardes
+el mediodía|m|los mediodías
+la medianoche|f|las medianoches
+el dentista|m|los dentistas · f. la dentista
+el enfermero|m|los enfermeros · f. la enfermera
+el policía|m|los policías · f. la policía
+el vendedor|m|los vendedores · f. la vendedora
+el chofer|m|los choferes
+el piloto|m|los pilotos · f. la piloto
+el escritor|m|los escritores · f. la escritora
+el cantante|m|los cantantes · f. la cantante
+el actor|m|los actores
+la actriz|f|las actrices
+el campesino|m|los campesinos · f. la campesina
+el turista|m|los turistas · f. la turista
+el desconocido|m|los desconocidos
+el rey|m|los reyes
+la reina|f|las reinas
+el supermercado|m|los supermercados
+la panadería|f|las panaderías
+el museo|m|los museos
+la iglesia|f|las iglesias
+el taxi|m|los taxis
+la motocicleta|f|las motocicletas
+el camión de carga|m|los camiones de carga
+el metro|m|los metros
+la parada|f|las paradas
+el semáforo|m|los semáforos
+la planta|f|las plantas
+el jardín|m|los jardines
+el chango|m|los changos
+el tigre|m|los tigres
+el oso|m|los osos
+el conejo|m|los conejos
+la cabra|f|las cabras
+la abeja|f|las abejas
+la hormiga|f|las hormigas
+la mariposa|f|las mariposas
+la araña|f|las arañas
+la miel|f|las mieles
+la cebolla|f|las cebollas
+la zanahoria|f|las zanahorias
+el color|m|los colores
+el chocolate|m|los chocolates
+la mantequilla|f|las mantequillas
+la sandía|f|las sandías
+la piña|f|las piñas
+la fresa|f|las fresas
+el durazno|m|los duraznos
+el limón|m|los limones
+el pepino|m|los pepinos
+el maíz|m|los maíces
+la ensalada|f|las ensaladas
+el dulce|m|los dulces
+la galleta|f|las galletas
+la cerveza|f|las cervezas
+la moneda|f|las monedas
+la caja|f|las cajas
+la maleta|f|las maletas
+la bandera|f|las banderas
+el platillo|m|los platillos
+el piso|m|los pisos
+el sanitario|m|los sanitarios
+el reloj|m|los relojes
+el abrigo|m|los abrigos
+la harina|f|las harinas
+el tenis|m|los tenis
+el chiste|m|los chistes
+el patio|m|los patios
+el vino|m|los vinos
+la máquina|f|las máquinas
+el estante|m|los estantes
+el oro|m|los oros
+la madera|f|las maderas
+la piel|f|las pieles
+el cerebro|m|los cerebros
+el juguete|m|los juguetes
+la sangre|f|las sangres (jarang)
+el sobre|m|los sobres
+el jugador|m|los jugadores · f. la jugadora
+el humo|m|los humos
+el concierto|m|los conciertos
+el borrego|m|los borregos
+el futbol|m|los futboles (jarang)
+el soldado|m|los soldados · f. la soldada
+el insecto|m|los insectos
+el hueso|m|los huesos
+la temporada|f|las temporadas
+la rueda|f|las ruedas
+la gasolina|f|las gasolinas
+los guantes|m|lazim jamak · tunggal: el guante
+el plástico|m|los plásticos
+la bufanda|f|las bufandas
+el cepillo de dientes|m|los cepillos de dientes
+la oficina de correos|f|las oficinas de correos
+el vidrio|m|los vidrios
+el comedor|m|los comedores
+el piano|m|los pianos
+el bigote|m|los bigotes
+la pera|f|las peras
+la corbata|f|las corbatas
+la salchicha|f|las salchichas
+el bádminton|m|tidak lazim jamak
+la ola|f|las olas
+la mermelada|f|las mermeladas
+el cacahuate|m|los cacahuates
+la salsa|f|las salsas
+las sandalias|f|lazim jamak · tunggal: la sandalia
+el líder|m|los líderes · f. la líder
+el lodo|m|los lodos
+la lengua|f|las lenguas
+las papas fritas|f|lazim jamak
+la sonrisa|f|las sonrisas
+la rama|f|las ramas
+el helicóptero|m|los helicópteros
+las compras|f|lazim jamak · tunggal: la compra
+la guitarra|f|las guitarras
+la carne de res|f|las carnes de res
+la bolsa del pantalón|f|las bolsas del pantalón
+el botón|m|los botones
+el cajón|m|los cajones
+el algodón|m|los algodones
+la muñeca|f|las muñecas
+la natación|f|tidak lazim jamak
+el peine|m|los peines
+el arcoíris|m|los arcoíris
+el collar|m|los collares
+la cubeta|f|las cubetas
+el codo|m|los codos
+la pintura|f|las pinturas
+el palo|m|los palos
+el polvo|m|los polvos
+el portón|m|los portones
+la cerca|f|las cercas
+el panadero|m|los panaderos · f. la panadera
+el frijol|m|los frijoles
+el circo|m|los circos
+el bote de basura|m|los botes de basura
+la rodilla|f|las rodillas
+los labios|m|lazim jamak · tunggal: el labio
+la neblina|f|las neblinas
+el planeta|m|los planetas
+la mejilla|f|las mejillas
+la rana|f|las ranas
+la cuerda|f|las cuerdas
+el atardecer|m|los atardeceres
+la cascada|f|las cascadas
+el cinturón|m|los cinturones
+el fregadero|m|los fregaderos
+las botas|f|lazim jamak · tunggal: la bota
+el pulgar|m|los pulgares
+el vaso|m|los vasos
+la película|f|las películas
+la carta|f|las cartas
+la tarjeta|f|las tarjetas
+el invitado|m|los invitados · f. la invitada
+el aire|m|los aires
+la vida|f|las vidas
+la imagen|f|las imágenes
+el pueblo|m|los pueblos
+el ser humano|m|los seres humanos
+la esposa|f|las esposas
+la recámara|f|las recámaras
+la cafetería|f|las cafeterías
+el padre|m|los padres
+la madre|f|las madres
+la niña|f|las niñas
+la persona|f|las personas
+el apellido|m|los apellidos
+la fecha|f|las fechas
+el correo|m|los correos
+el idioma|m|los idiomas
+la pierna|f|las piernas
+el dolor|m|los dolores
+la fiebre|f|las fiebres
+el médico|m|los médicos · f. la médica
+la medicina|f|las medicinas
+el refresco|m|los refrescos
+el ajo|m|los ajos
+la tortilla|f|las tortillas
+el chile|m|los chiles
+el aceite|m|los aceites
+el helado|m|los helados
+la servilleta|f|las servilletas
+la cuenta|f|las cuentas
+la propina|f|las propinas
+el hambre|f|las hambres
+la sed|f|las sedes (jarang)
+el espejo|m|los espejos
+el alumno|m|los alumnos · f. la alumna
+la mochila|f|las mochilas
+la respuesta|f|las respuestas
+la avenida|f|las avenidas
+la esquina|f|las esquinas
+el centro|m|los centros
+el pasaporte|m|los pasaportes
+el mapa|m|los mapas
+la derecha|f|las derechas
+la izquierda|f|las izquierdas
+el norte|m|los nortes (jarang)
+el sur|m|los sures (jarang)
+el celular|m|los celulares
+la foto|f|las fotos
+el juego|m|los juegos
+la luna|f|las lunas
+la nube|f|las nubes
+el peso|m|los pesos
+el domingo|m|los domingos
+el lugar|m|los lugares
+el cuento|m|los cuentos
+el periódico|m|los periódicos
+el animal|m|los animales
+el amor|m|los amores
+el adulto|m|los adultos · f. la adulta
+la empresa|f|las empresas
+la plaza|f|las plazas
+la voz|f|las voces
+la cámara|f|las cámaras
+el internet|m|los internets
+el radio|m|los radios
+el fuego|m|los fuegos
+el sofá|m|los sofás
+la boda|f|las bodas
+el curso|m|los cursos
+la renta|f|las rentas
+el elevador|m|los elevadores
+la cosa|f|las cosas
+el paseo|m|los paseos
+la entrada|f|las entradas
+la salida|f|las salidas
+el problema|m|los problemas
+el hombro|m|los hombros
+la regadera|f|las regaderas
+la pasta|f|las pastas
+el menú|m|los menús
+el mesero|m|los meseros · f. la mesera
+el cocinero|m|los cocineros · f. la cocinera
+el secretario|m|los secretarios · f. la secretaria
+el abogado|m|los abogados · f. la abogada
+el ingeniero|m|los ingenieros · f. la ingeniera
+la gorra|f|las gorras
+el calor|m|los calores
+el millón|m|los millones
+la pimienta|f|las pimientas
+la playera|f|las playeras

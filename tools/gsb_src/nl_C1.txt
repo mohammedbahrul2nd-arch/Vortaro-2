@@ -95,21 +95,21 @@ Ik vraag me af of hij ons komt ophalen. | Saya bertanya-tanya apakah dia akan me
 Zorg dat je het licht uitdoet als je weggaat. | Pastikan kamu mematikan lampu kalau kamu pergi. | uitdoet | -
 Ik begrijp niet waarom hij zijn jas aantrekt terwijl het zo warm is. | Saya tidak mengerti mengapa dia memakai jaketnya padahal cuacanya sangat panas. | aantrekt | -
 #6 Het is ... dat/die
-Het is Piet die het gedaan heeft. | Piet-lah yang melakukannya. | Het is … die | -
-Het is hier dat het gebeurde. | Di sinilah hal itu terjadi. | Het is … dat | -
-Het is mijn zus die in Parijs woont. | Adik saya-lah yang tinggal di Paris. | Het is … die | -
-Het is gisteren dat ik hem voor het eerst zag. | Kemarin itulah saat saya pertama kali melihatnya. | Het is … dat | -
-Het is jouw stem die ik elke dag mis. | Suaramulah yang saya rindukan setiap hari. | Het is … die | -
+Het is Piet die het gedaan heeft. | Piet-lah yang melakukannya. | Het is … die | lah
+Het is hier dat het gebeurde. | Di sinilah hal itu terjadi. | Het is … dat | lah
+Het is mijn zus die in Parijs woont. | Adik saya-lah yang tinggal di Paris. | Het is … die | lah
+Het is gisteren dat ik hem voor het eerst zag. | Kemarin itulah saat saya pertama kali melihatnya. | Het is … dat | lah
+Het is jouw stem die ik elke dag mis. | Suaramulah yang saya rindukan setiap hari. | Het is … die | lah
 Het is niet de kou die mij stoort, maar de wind. | Bukan dinginnya yang mengganggu saya, melainkan angin. | Het is … die | -
-Het is in dit café dat wij elkaar hebben ontmoet. | Di kafe inilah kami bertemu. | Het is … dat | -
-Het is de regering die de prijzen moet verlagen. | Pemerintahlah yang harus menurunkan harga. | Het is … die | -
-Het zijn de kleine dingen die het leven mooi maken. | Hal-hal kecil-lah yang membuat hidup indah. | Het zijn … die | -
-Het was de oude klok die haar dat gevoel gaf. | Jam tua itulah yang memberinya perasaan itu. | Het was … die | -
-Het is zijn eerlijkheid die ik het meest in hem waardeer. | Kejujurannyalah yang paling saya hargai darinya. | Het is … die | -
-Het is vooral de sfeer die deze stad zo bijzonder maakt. | Suasanalah yang terutama membuat kota ini begitu istimewa. | Het is … die | -
-Het is pas na de zomer dat de nieuwe school opengaat. | Baru setelah musim panas sekolah baru itu dibuka. | Het is … dat | -
-Het is met veel moeite dat ze dit diploma heeft gehaald. | Dengan susah payahlah dia meraih ijazah ini. | Het is … dat | -
-Het is mijn buurman die elke nacht zoveel lawaai maakt. | Tetangga saya-lah yang membuat begitu banyak kebisingan setiap malam. | Het is … die | -
+Het is in dit café dat wij elkaar hebben ontmoet. | Di kafe inilah kami bertemu. | Het is … dat | lah
+Het is de regering die de prijzen moet verlagen. | Pemerintahlah yang harus menurunkan harga. | Het is … die | lah
+Het zijn de kleine dingen die het leven mooi maken. | Hal-hal kecil-lah yang membuat hidup indah. | Het zijn … die | lah
+Het was de oude klok die haar dat gevoel gaf. | Jam tua itulah yang memberinya perasaan itu. | Het was … die | lah
+Het is zijn eerlijkheid die ik het meest in hem waardeer. | Kejujurannyalah yang paling saya hargai darinya. | Het is … die | lah
+Het is vooral de sfeer die deze stad zo bijzonder maakt. | Suasanalah yang terutama membuat kota ini begitu istimewa. | Het is … die | lah
+Het is pas na de zomer dat de nieuwe school opengaat. | Baru setelah musim panas sekolah baru itu dibuka. | Het is … dat | Baru#1
+Het is met veel moeite dat ze dit diploma heeft gehaald. | Dengan susah payahlah dia meraih ijazah ini. | Het is … dat | lah
+Het is mijn buurman die elke nacht zoveel lawaai maakt. | Tetangga saya-lah yang membuat begitu banyak kebisingan setiap malam. | Het is … die | lah
 #7 be- (tak terpisah, tak bertekanan)
 Ik beloof dat ik je zal helpen. | Saya berjanji akan menolongmu. | beloof | berjanji
 Ik bewonder jouw geduld. | Saya mengagumi kesabaranmu. | bewonder | mengagumi
@@ -933,7 +933,7 @@ Het journaal is net begonnen. | Berita baru saja dimulai. | net begonnen | baru 
 Ik heb hem net gebeld. | Saya baru saja menelepon dia. | net gebeld | baru saja menelepon
 De bus is net weg. | Bus itu baru saja pergi. | net weg | baru saja pergi
 Het feest is net afgelopen. | Pesta itu baru saja usai. | net afgelopen | baru saja usai
-Zij heeft net haar rijbewijs gehaald. | Dia baru saja mendapat SIM. | net haar | baru saja mendapat
+Zij heeft net haar rijbewijs gehaald. | Dia baru saja mendapat SIM. | net haar | baru saja
 De koffie is net gezet; wil je een kopje? | Kopi baru saja diseduh; mau secangkir? | net gezet | baru saja diseduh
 Wij waren net aan het eten toen de bel ging. | Kami baru saja makan ketika bel berbunyi. | net aan het eten | baru saja makan
 Ik had net mijn jas aangetrokken toen het ging regenen. | Saya baru saja memakai jas ketika mulai hujan. | had net | baru saja memakai
@@ -1673,7 +1673,7 @@ Wij hopen u hiermee voldoende te hebben geïnformeerd. Hoogachtend, J. van der B
 Wij vertrouwen erop dat u ons verzoek inwilligt. Hoogachtend, de directie. | Kami percaya Anda akan mengabulkan permohonan kami. Dengan hormat, direksi. | Hoogachtend | Dengan hormat
 Ik dank u voor de moeite die u heeft genomen. Hoogachtend, A. Hoekstra. | Saya berterima kasih atas usaha yang sudah Anda lakukan. Dengan hormat, A. Hoekstra. | Hoogachtend | Dengan hormat
 Hierbij bevestig ik mijn deelname aan de bijeenkomst. Hoogachtend, T. Mulder. | Dengan ini saya mengonfirmasi kehadiran saya di pertemuan itu. Dengan hormat, T. Mulder. | Hoogachtend | Dengan hormat
-Ik verzoek u vriendelijk om mijn aanvraag in behandeling te nemen. Hoogachtend, M. de Boer. | Saya mohon dengan hormat agar permohonan saya diproses. Dengan hormat, M. de Boer. | Hoogachtend | Dengan hormat
+Ik verzoek u vriendelijk om mijn aanvraag in behandeling te nemen. Hoogachtend, M. de Boer. | Saya mohon dengan hormat agar permohonan saya diproses. Dengan hormat, M. de Boer. | Hoogachtend | Dengan hormat#2
 Tot snel! Hartelijke groeten, Joost. | Sampai jumpa segera! Salam hangat, Joost. | Hartelijke groeten | Salam hangat
 Het was fijn om je weer te zien. Hartelijke groeten, Emma. | Senang sekali bertemu kamu lagi. Salam hangat, Emma. | Hartelijke groeten | Salam hangat
 Ik kijk uit naar je antwoord. Hartelijke groeten van mij en de kinderen, Karin. | Saya menantikan jawabanmu. Salam hangat dari saya dan anak-anak, Karin. | Hartelijke groeten | Salam hangat

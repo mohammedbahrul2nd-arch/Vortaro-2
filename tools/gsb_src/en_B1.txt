@@ -646,14 +646,14 @@ They will not come tonight. | Mereka tidak akan datang malam ini. | will not | t
 He has not been sleeping well. | Belakangan ini dia tidak tidur nyenyak. | has not been | tidak
 You should not have told him. | Seharusnya kamu tidak memberi tahu dia. | should not have | tidak
 It was not raining when we left home. | Hujan tidak turun saat kami berangkat dari rumah. | was not | tidak
-I had not met her before the party. | Saya belum pernah bertemu dengannya sebelum pesta. | had not | belum
+I had not met her before the party. | Saya belum pernah bertemu dengannya sebelum pesta. | had not | belum#1
 The shop would not have been open at that hour. | Toko itu tidak mungkin buka pada jam segitu. | would not have been | tidak
 We could not have finished the work without your help. | Kami tidak akan bisa menyelesaikan pekerjaan tanpa bantuanmu. | could not have | tidak
 My brother is not going to sell his old motorcycle. | Kakak saya tidak akan menjual motor tuanya. | is not going to | tidak akan
 They have not been playing football since the accident. | Mereka tidak bermain sepak bola sejak kecelakaan itu. | have not been | tidak
 By six o'clock the children will not have been waiting for long. | Pada pukul enam anak-anak belum menunggu lama. | will not have been | belum
 The manager might not have seen the message you sent yesterday. | Manajer mungkin tidak melihat pesan yang kamu kirim kemarin. | might not have | tidak
-If she had not missed the bus, she would not have been late for the interview. | Kalau dia tidak ketinggalan bus, dia tidak akan terlambat untuk wawancara. | had not | tidak
+If she had not missed the bus, she would not have been late for the interview. | Kalau dia tidak ketinggalan bus, dia tidak akan terlambat untuk wawancara. | had not | tidak#1
 #41 Emphatic do
 I do like your new haircut. | Saya memang suka potongan rambut barumu. | do like | memang suka
 She does look tired today. | Dia memang tampak lelah hari ini. | does look | memang tampak
@@ -1216,7 +1216,7 @@ Some games need two players, for example chess. | Beberapa permainan butuh dua p
 She speaks languages, for example Spanish. | Dia berbicara beberapa bahasa, misalnya Spanyol. | for example | misalnya
 #76 Menghilangkan verba utama setelah modal
 Can you swim? Yes, I can. | Bisakah kamu berenang? Ya, saya bisa. | I can | saya bisa
-Will she come? I think she will. | Apakah dia akan datang? Kurasa dia akan. | she will | dia akan
+Will she come? I think she will. | Apakah dia akan datang? Kurasa dia akan. | she will | dia akan#2
 Do you want to go? I would, but I'm busy. | Maukah kamu pergi? Mau sih, tetapi saya sibuk. | I would | Mau sih
 I can't swim, but my brother can. | Saya tidak bisa berenang, tetapi kakak saya bisa. | brother can | kakak saya bisa
 She promised she would help us, and I know she will. | Dia berjanji akan membantu kami, dan saya yakin dia akan. | she will | dia akan
@@ -1935,7 +1935,7 @@ According to the survey, most people shop online. | Menurut survei, kebanyakan o
 In my opinion, this restaurant is overrated. | Menurut pendapat saya, restoran ini terlalu dilebih-lebihkan. | In my opinion | Menurut pendapat saya
 According to the map, the station is five minutes from here. | Menurut peta, stasiun itu lima menit dari sini. | According to | Menurut
 #121 Relative adverb where/when/why
-The house where I was born is a very special place. | Rumah tempat saya lahir adalah tempat yang sangat istimewa. | where | tempat
+The house where I was born is a very special place. | Rumah tempat saya lahir adalah tempat yang sangat istimewa. | where | tempat#1
 I remember the day when we first met. | Aku ingat hari ketika kita pertama bertemu. | when | ketika
 That's the reason why I called you. | Itulah alasan mengapa aku meneleponmu. | why | mengapa
 This is the restaurant where we had our first date. | Ini restoran tempat kami kencan pertama. | where | tempat
@@ -2262,7 +2262,7 @@ Smoking is not allowed in the hospital. | Merokok tidak diperbolehkan di rumah s
 Her job is teaching small children. | Pekerjaannya mengajar anak-anak kecil. | teaching | mengajar
 Driving in heavy rain can be dangerous. | Mengemudi di tengah hujan lebat bisa berbahaya. | Driving | Mengemudi
 My favourite thing is walking along the beach. | Hal favoritku adalah berjalan di sepanjang pantai. | walking | berjalan
-Eating too many sweets between meals is bad for your teeth. | Makan terlalu banyak permen di sela waktu makan buruk bagi gigimu. | Eating | Makan
+Eating too many sweets between meals is bad for your teeth. | Makan terlalu banyak permen di sela waktu makan buruk bagi gigimu. | Eating | Makan#1
 Writing emails all day makes my eyes tired. | Menulis surel seharian membuat mataku lelah. | Writing | Menulis
 His main problem is forgetting names. | Masalah utamanya adalah melupakan nama. | forgetting | melupakan
 Making new friends is not always easy when you move to a new city. | Mencari teman baru tidak selalu mudah saat kamu pindah ke kota baru. | Making | Mencari
@@ -4807,7 +4807,7 @@ The baby takes after her dad. | Bayi itu mirip ayahnya. | takes after | mirip
 My daughter takes after me; she loves reading. | Putriku mirip denganku; dia suka membaca. | takes after | mirip
 Both of my sons take after their grandfather. | Kedua putraku mirip kakek mereka. | take after | mirip
 You take after your aunt: you're always happy and full of energy. | Kamu mirip bibimu: selalu ceria dan penuh tenaga. | take after | mirip
-She looks like her mother, but she takes after her father in character. | Dia mirip ibunya dalam penampilan, tetapi mirip ayahnya dalam sifat. | takes after | mirip
+She looks like her mother, but she takes after her father in character. | Dia mirip ibunya dalam penampilan, tetapi mirip ayahnya dalam sifat. | takes after | mirip#2
 My brother takes after our grandmother; he is very patient and never gets angry. | Kakakku mirip nenek kami; dia sangat sabar dan tidak pernah marah. | takes after | mirip
 People often say that I take after my uncle because we both love cooking and telling long stories. | Orang sering bilang aku mirip pamanku karena kami sama-sama suka memasak dan bercerita panjang. | take after | mirip
 #427 take over（mengambil alih）

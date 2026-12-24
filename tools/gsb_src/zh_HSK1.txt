@@ -145,18 +145,18 @@
 #9 Partikel Pemilik / Posesif 的
 我 的 书 在 这儿。 | Bukuku ada di sini. | 的 | Bukuku
 这 是 你 的 杯子。 | Ini gelasmu. | 的 | gelasmu
-这 是 老师 的 书。 | Ini buku guru. | 的 | buku guru
-他 是 我 的 好 朋友。 | Dia adalah teman baikku. | 的 | teman baikku
-你 的 小 狗 很 漂亮。 | Anjing kecilmu sangat cantik. | 的 | Anjing kecilmu
-我们 的 学校 很 大。 | Sekolah kami sangat besar. | 的 | Sekolah kami
-我 的 汉语 老师 很 好。 | Guru bahasa Mandarinku sangat baik. | 的 | Guru bahasa Mandarinku
-那 是 我 朋友 的 家。 | Itu adalah rumah temanku. | 的 | rumah temanku
-她 的 名字 叫 小{Xiǎo} 红{Hóng}。 | Nama dia adalah Xiao Hong. | 的 | Nama dia
-我 哥哥 的 朋友 是 医生。 | Teman kakakku adalah dokter. | 的 | Teman kakakku
-你 妈妈 的 衣服 很 漂亮。 | Baju ibumu sangat cantik. | 的 | Baju ibumu
+这 是 老师 的 书。 | Ini buku guru. | 的 | -
+他 是 我 的 好 朋友。 | Dia adalah teman baikku. | 的 | -
+你 的 小 狗 很 漂亮。 | Anjing kecilmu sangat cantik. | 的 | -
+我们 的 学校 很 大。 | Sekolah kami sangat besar. | 的 | -
+我 的 汉语 老师 很 好。 | Guru bahasa Mandarinku sangat baik. | 的 | -
+那 是 我 朋友 的 家。 | Itu adalah rumah temanku. | 的 | -
+她 的 名字 叫 小{Xiǎo} 红{Hóng}。 | Nama dia adalah Xiao Hong. | 的 | -
+我 哥哥 的 朋友 是 医生。 | Teman kakakku adalah dokter. | 的 | -
+你 妈妈 的 衣服 很 漂亮。 | Baju ibumu sangat cantik. | 的 | -
 我 很 喜欢 她 的 衣服。 | Aku sangat suka bajunya. | 的 | bajunya
-我 爸爸 的 电话 在 桌子 上。 | Telepon ayahku ada di atas meja. | 的 | Telepon ayahku
-我 家 的 小猫 在 桌子 下面。 | Kucing kecil di rumahku ada di bawah meja. | 的 | Kucing kecil di rumahku
+我 爸爸 的 电话 在 桌子 上。 | Telepon ayahku ada di atas meja. | 的 | -
+我 家 的 小猫 在 桌子 下面。 | Kucing kecil di rumahku ada di bawah meja. | 的 | -
 这 是 我 在 北京{Běijīng} 的 家。 | Ini adalah rumahku di Beijing. | 的 | rumahku
 #10 Kata Tunjuk 这 (Ini) dan 那 (Itu)
 这 是 书。 | Ini adalah buku. | 这 | Ini
@@ -607,9 +607,9 @@
 他 昨天 发烧 了。 | Kemarin dia demam. | 发烧 | demam
 我 朋友 发烧 了，在 医院。 | Temanku demam, dia ada di rumah sakit. | 发烧 | demam
 #38 Preposisi 给 untuk Penerima
-我 给 妈妈 打 电话。 | Aku menelepon ibuku. | 给 | menelepon ibuku
-我 给 朋友 打 电话。 | Aku menelepon temanku. | 给 | menelepon temanku
-他 给 我 打 电话。 | Dia menelepon aku. | 给 | menelepon aku
+我 给 妈妈 打 电话。 | Aku menelepon ibuku. | 给 | -
+我 给 朋友 打 电话。 | Aku menelepon temanku. | 给 | -
+他 给 我 打 电话。 | Dia menelepon aku. | 给 | -
 他 常 给 我 打 电话。 | Dia sering menelepon aku. | 给 | menelepon aku
 我 明天 给 你 打 电话。 | Besok aku menelepon kamu. | 给 | menelepon kamu
 你 给 他 打 电话 了 吗？ | Apakah kamu sudah menelepon dia? | 给 | menelepon dia
@@ -1786,17 +1786,17 @@
 他 是 一 个 很 好 的 老师。 | Dia guru yang sangat baik. | 很 好 的 | sangat baik
 #125 结构助词: 的 (Penjelas Kata Benda)
 你 的 电话 在 桌子 上。 | Teleponmu ada di atas meja. | 的 | Teleponmu
-他 是 我 的 同学。 | Dia teman sekelasku. | 的 | teman sekelasku
-那 是 我 爸爸 的 电脑。 | Itu komputer ayahku. | 的 | komputer ayahku
-我 妈妈 的 汉语 很 好。 | Bahasa Mandarin ibuku sangat bagus. | 的 | Bahasa Mandarin ibuku
-这 是 老师 的 椅子。 | Ini kursi guru. | 的 | kursi guru
+他 是 我 的 同学。 | Dia teman sekelasku. | 的 | -
+那 是 我 爸爸 的 电脑。 | Itu komputer ayahku. | 的 | -
+我 妈妈 的 汉语 很 好。 | Bahasa Mandarin ibuku sangat bagus. | 的 | -
+这 是 老师 的 椅子。 | Ini kursi guru. | 的 | -
 我 喜欢 你 的 名字。 | Aku suka namamu. | 的 | namamu
-这 是 中国 的 苹果。 | Ini apel Tiongkok. | 的 | apel Tiongkok
-我 想 买 一 个 大 的。 | Aku ingin membeli yang besar. | 的 | yang besar
+这 是 中国 的 苹果。 | Ini apel Tiongkok. | 的 | -
+我 想 买 一 个 大 的。 | Aku ingin membeli yang besar. | 的 | yang
 这 个 杯子 是 我 朋友 的。 | Gelas ini milik temanku. | 的 | milik temanku
-他 喜欢 喝 热 的。 | Dia suka minum yang panas. | 的 | yang panas
-我 在 北京 的 朋友 是 医生。 | Temanku yang di Beijing adalah dokter. | 的 | Temanku yang di Beijing
-学校 前面 的 饭店 很 漂亮。 | Restoran di depan sekolah sangat bagus. | 的 | Restoran di depan sekolah
+他 喜欢 喝 热 的。 | Dia suka minum yang panas. | 的 | yang
+我 在 北京 的 朋友 是 医生。 | Temanku yang di Beijing adalah dokter. | 的 | yang
+学校 前面 的 饭店 很 漂亮。 | Restoran di depan sekolah sangat bagus. | 的 | -
 #126 结构助词: 地 (Penjelas Kata Kerja)
 孩子 高兴 地 回 家。 | Anak itu pulang dengan gembira. | 地 | dengan gembira
 他 高兴 地 说 他 明天 回 家。 | Dia dengan gembira berkata bahwa dia akan pulang besok. | 地 | dengan gembira

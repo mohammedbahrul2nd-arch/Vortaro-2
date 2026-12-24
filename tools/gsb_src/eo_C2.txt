@@ -148,7 +148,7 @@ Je tri metroj de la pordo staras granda arbo. | Pada jarak tiga meter dari pintu
 Ni pagas la lupreton je la fino de la monato. | Kami membayar sewa pada akhir bulan. | je la fino | pada
 Je tiu rapideco la aŭto bezonos nur du horojn por atingi la urbon. | Dengan kecepatan itu mobil hanya butuh dua jam untuk sampai ke kota. | Je tiu rapideco | Dengan
 Je lia granda ĝojo, la filino ricevis stipendion. | Yang sangat menggembirakannya, putrinya menerima beasiswa. | Je lia granda | menggembirakannya
-La tago komenciĝas je la sunleviĝo kaj finiĝas je la sunsubiro. | Hari dimulai saat matahari terbit dan berakhir saat matahari terbenam. | je la sunleviĝo | saat
+La tago komenciĝas je la sunleviĝo kaj finiĝas je la sunsubiro. | Hari dimulai saat matahari terbit dan berakhir saat matahari terbenam. | je la sunleviĝo | saat#1
 #11 Akhiran -op- (Kelompok Bilangan)
 Ni iris duope al la kino. | Kami pergi berdua ke bioskop. | duope | berdua
 La infanoj eniris la ĉambron triope. | Anak-anak masuk ke ruangan bertiga. | triope | bertiga
@@ -389,37 +389,37 @@ Ve, la tuta rikolto estas detruita de la hajlo! | Aduh, seluruh panen hancur ole
 Hura! kriis la knaboj, kiam la fina bato eniris la golejon. | Hore! teriak anak-anak ketika tendangan terakhir masuk ke gawang. | Hura | Hore
 Adiaŭ, ni diris sur la kajo, kaj la ŝipo malproksimiĝis en la nebulo. | Selamat tinggal, kata kami di dermaga, dan kapal menjauh dalam kabut. | Adiaŭ | Selamat tinggal
 #26 Posisi Pronomo Tak Bertekanan
-Mi volas lin vidi. | Saya ingin melihat dia. | lin vidi | -
-Ŝi ne povas ĝin trovi. | Dia tidak bisa menemukannya. | ĝin trovi | -
-Ni devas ilin helpi. | Kita harus membantu mereka. | ilin helpi | -
-Mi ne volas ĝin manĝi. | Saya tidak mau memakannya. | ĝin manĝi | -
-Li kuraĝis ŝin inviti al la danco. | Dia berani mengajaknya ke dansa. | ŝin inviti | -
-Ŝi provis min konvinki, sed vane. | Dia mencoba meyakinkan saya, tetapi sia-sia. | min konvinki | -
-Mi ne ŝatus vin ĝeni. | Saya tidak ingin mengganggumu. | vin ĝeni | -
-Mi esperas lin renkonti ĉe la stacidomo. | Saya berharap bertemu dengannya di stasiun. | lin renkonti | -
-La kuracisto bezonas vin ekzameni denove. | Dokter perlu memeriksamu lagi. | vin ekzameni | -
-Ni ne havas tempon ĝin ripari hodiaŭ. | Kita tidak punya waktu memperbaikinya hari ini. | ĝin ripari | -
-Ŝi ne intencis ilin ofendi per tiu rimarko. | Dia tidak bermaksud menyinggung mereka dengan komentar itu. | ilin ofendi | -
-Li petis min lin akompani al la flughaveno. | Dia memintaku menemaninya ke bandara. | lin akompani | -
-Ni ĉiuj promesis ŝin viziti ĉiumonate. | Kami semua berjanji mengunjunginya setiap bulan. | ŝin viziti | -
-Ni ne havas kialon ilin dubi, ĉar ili ĉiam diris la veron. | Kita tak punya alasan meragukan mereka, karena mereka selalu berkata jujur. | ilin dubi | -
-Mi ne scias, kiel mi povus ilin danki por la tuta helpo, kiun ili donis al ni. | Saya tidak tahu bagaimana saya bisa berterima kasih kepada mereka atas semua bantuan yang mereka berikan. | ilin danki | -
+Mi volas lin vidi. | Saya ingin melihat dia. | lin vidi | melihat dia
+Ŝi ne povas ĝin trovi. | Dia tidak bisa menemukannya. | ĝin trovi | menemukannya
+Ni devas ilin helpi. | Kita harus membantu mereka. | ilin helpi | membantu mereka
+Mi ne volas ĝin manĝi. | Saya tidak mau memakannya. | ĝin manĝi | memakannya
+Li kuraĝis ŝin inviti al la danco. | Dia berani mengajaknya ke dansa. | ŝin inviti | mengajaknya
+Ŝi provis min konvinki, sed vane. | Dia mencoba meyakinkan saya, tetapi sia-sia. | min konvinki | meyakinkan saya
+Mi ne ŝatus vin ĝeni. | Saya tidak ingin mengganggumu. | vin ĝeni | mengganggumu
+Mi esperas lin renkonti ĉe la stacidomo. | Saya berharap bertemu dengannya di stasiun. | lin renkonti | bertemu dengannya
+La kuracisto bezonas vin ekzameni denove. | Dokter perlu memeriksamu lagi. | vin ekzameni | memeriksamu
+Ni ne havas tempon ĝin ripari hodiaŭ. | Kita tidak punya waktu memperbaikinya hari ini. | ĝin ripari | memperbaikinya
+Ŝi ne intencis ilin ofendi per tiu rimarko. | Dia tidak bermaksud menyinggung mereka dengan komentar itu. | ilin ofendi | menyinggung mereka
+Li petis min lin akompani al la flughaveno. | Dia memintaku menemaninya ke bandara. | lin akompani | menemaninya
+Ni ĉiuj promesis ŝin viziti ĉiumonate. | Kami semua berjanji mengunjunginya setiap bulan. | ŝin viziti | mengunjunginya
+Ni ne havas kialon ilin dubi, ĉar ili ĉiam diris la veron. | Kita tak punya alasan meragukan mereka, karena mereka selalu berkata jujur. | ilin dubi | meragukan mereka
+Mi ne scias, kiel mi povus ilin danki por la tuta helpo, kiun ili donis al ni. | Saya tidak tahu bagaimana saya bisa berterima kasih kepada mereka atas semua bantuan yang mereka berikan. | ilin danki | berterima kasih kepada mereka
 #27 Kata Kerja Intransitif yang Dijadikan Transitif
-Li boligas la akvon. | Dia mendidihkan air. | boligas | -
-Ŝi bruligis la leteron. | Dia membakar surat itu. | bruligis | -
-La pluvo kreskigis la herbon. | Hujan menumbuhkan rumput. | kreskigis | -
-La ludo ridigis ĉiujn. | Permainan itu membuat semua orang tertawa. | ridigis | -
-Li falligis la vazon de la breto. | Dia menjatuhkan vas dari rak. | falligis | -
-Ŝi sidigis la infanon sur la seĝon. | Dia mendudukkan anak itu di kursi. | sidigis | -
-La suno sekigas la lavaĵon rapide. | Matahari mengeringkan cucian dengan cepat. | sekigas | -
-La knabo ekdormigis la beboon. | Anak laki-laki itu menidurkan bayi. | ekdormigis | -
-Mi ruligis la barelon laŭ la deklivo. | Saya menggulirkan tong itu menuruni lereng. | ruligis | -
-La ŝoforo haltigis la aŭton antaŭ la pordo. | Sopir menghentikan mobil di depan pintu. | haltigis | -
-La instruisto trankviligis la timemajn infanojn. | Guru menenangkan anak-anak yang ketakutan. | trankviligis | -
-Ŝi plorigis la spektantojn per sia kanto. | Dia membuat penonton menangis dengan lagunya. | plorigis | -
-La kuiristo frostigis la restaĵojn por la sekva semajno. | Koki membekukan sisa makanan untuk minggu depan. | frostigis | -
-Per rapida movo li turnigis la radon kaj la maŝino ekfunkciis. | Dengan gerakan cepat dia memutar roda itu dan mesin mulai bekerja. | turnigis | -
-La ĝojaj novaĵoj ekbriligis la okulojn de la maljunulino. | Kabar gembira membuat mata sang nenek berbinar. | ekbriligis | -
+Li boligas la akvon. | Dia mendidihkan air. | boligas | mendidihkan
+Ŝi bruligis la leteron. | Dia membakar surat itu. | bruligis | membakar
+La pluvo kreskigis la herbon. | Hujan menumbuhkan rumput. | kreskigis | menumbuhkan
+La ludo ridigis ĉiujn. | Permainan itu membuat semua orang tertawa. | ridigis | membuat … tertawa
+Li falligis la vazon de la breto. | Dia menjatuhkan vas dari rak. | falligis | menjatuhkan
+Ŝi sidigis la infanon sur la seĝon. | Dia mendudukkan anak itu di kursi. | sidigis | mendudukkan
+La suno sekigas la lavaĵon rapide. | Matahari mengeringkan cucian dengan cepat. | sekigas | mengeringkan
+La knabo ekdormigis la beboon. | Anak laki-laki itu menidurkan bayi. | ekdormigis | menidurkan
+Mi ruligis la barelon laŭ la deklivo. | Saya menggulirkan tong itu menuruni lereng. | ruligis | menggulirkan
+La ŝoforo haltigis la aŭton antaŭ la pordo. | Sopir menghentikan mobil di depan pintu. | haltigis | menghentikan
+La instruisto trankviligis la timemajn infanojn. | Guru menenangkan anak-anak yang ketakutan. | trankviligis | menenangkan
+Ŝi plorigis la spektantojn per sia kanto. | Dia membuat penonton menangis dengan lagunya. | plorigis | membuat … menangis
+La kuiristo frostigis la restaĵojn por la sekva semajno. | Koki membekukan sisa makanan untuk minggu depan. | frostigis | membekukan
+Per rapida movo li turnigis la radon kaj la maŝino ekfunkciis. | Dengan gerakan cepat dia memutar roda itu dan mesin mulai bekerja. | turnigis | memutar
+La ĝojaj novaĵoj ekbriligis la okulojn de la maljunulino. | Kabar gembira membuat mata sang nenek berbinar. | ekbriligis | membuat … berbinar
 #28 Akhiran -er- (Satuan Bagian)
 Fajrero falis sur la tapiŝon. | Percikan api jatuh ke atas karpet. | Fajrero | Percikan api
 Ĉiu neĝero estas malsama. | Setiap kepingan salju berbeda. | neĝero | kepingan salju
@@ -484,21 +484,21 @@ Bonvolu respondi al mi tuj, kiam vi havos tempon. | Mohon balas saya segera sete
 Atendante vian respondon, mi restas kun estimo. | Sambil menunggu jawabanmu, saya tetap dengan hormat, | Atendante vian respondon | Sambil menunggu jawabanmu
 Skribu baldaŭ, ĉar ni ĉiuj sopiras vin kaj atendas viajn novaĵojn. | Segera menulislah, karena kami semua merindukanmu dan menunggu kabarmu. | Skribu baldaŭ | Segera menulislah
 #32 Kata Kerja Transitif yang Dijadikan Intransitif (-iĝ-)
-La laboro finiĝas nun. | Pekerjaan itu selesai sekarang. | finiĝas | -
-La pordo malfermiĝis mem. | Pintu itu terbuka sendiri. | malfermiĝis | -
-La glaso rompiĝis sur la planko. | Gelas itu pecah di lantai. | rompiĝis | -
-La neĝo fandiĝas en la printempo. | Salju mencair di musim semi. | fandiĝas | -
-La kunveno komenciĝos je la deka. | Rapat akan dimulai pukul sepuluh. | komenciĝos | -
-Mi ne scias, kie la hundo kaŝiĝis. | Saya tidak tahu di mana anjing itu bersembunyi. | kaŝiĝis | -
-Ŝi ŝanĝiĝis tre multe en la lastaj jaroj. | Dia berubah banyak dalam beberapa tahun terakhir. | ŝanĝiĝis | -
-La libro vendiĝas bone en ĉiuj libroservoj. | Buku itu laris di semua toko buku. | vendiĝas | -
-Mia ĉemizo malsekiĝis, ĉar mi forgesis la pluvombrelon. | Kemeja saya basah karena saya lupa payung. | malsekiĝis | -
-La vento trankviliĝis antaŭ la mateno. | Angin mereda sebelum pagi. | trankviliĝis | -
-La ŝipo turniĝis kaj ekveturis al la haveno. | Kapal itu berputar lalu berlayar menuju pelabuhan. | turniĝis | -
-La instruisto ĉagreniĝis, kiam la studentoj ne alportis siajn hejmtaskojn. | Guru jengkel ketika para murid tidak membawa PR. | ĉagreniĝis | -
-La temo longe diskutiĝis en la parlamento sen ia decido. | Topik itu lama dibahas di parlemen tanpa keputusan apa pun. | diskutiĝis | -
-Post la longa pluvo la rivero larĝiĝis kaj inundis la kampojn. | Setelah hujan panjang sungai itu melebar dan membanjiri ladang. | larĝiĝis | -
-La nova ponto konstruiĝis en nur du jaroj, kvankam oni atendis kvin. | Jembatan baru itu rampung dibangun hanya dalam dua tahun, padahal orang menduga lima tahun. | konstruiĝis | -
+La laboro finiĝas nun. | Pekerjaan itu selesai sekarang. | finiĝas | selesai
+La pordo malfermiĝis mem. | Pintu itu terbuka sendiri. | malfermiĝis | terbuka
+La glaso rompiĝis sur la planko. | Gelas itu pecah di lantai. | rompiĝis | pecah
+La neĝo fandiĝas en la printempo. | Salju mencair di musim semi. | fandiĝas | mencair
+La kunveno komenciĝos je la deka. | Rapat akan dimulai pukul sepuluh. | komenciĝos | dimulai
+Mi ne scias, kie la hundo kaŝiĝis. | Saya tidak tahu di mana anjing itu bersembunyi. | kaŝiĝis | bersembunyi
+Ŝi ŝanĝiĝis tre multe en la lastaj jaroj. | Dia berubah banyak dalam beberapa tahun terakhir. | ŝanĝiĝis | berubah
+La libro vendiĝas bone en ĉiuj libroservoj. | Buku itu laris di semua toko buku. | vendiĝas | laris
+Mia ĉemizo malsekiĝis, ĉar mi forgesis la pluvombrelon. | Kemeja saya basah karena saya lupa payung. | malsekiĝis | basah
+La vento trankviliĝis antaŭ la mateno. | Angin mereda sebelum pagi. | trankviliĝis | mereda
+La ŝipo turniĝis kaj ekveturis al la haveno. | Kapal itu berputar lalu berlayar menuju pelabuhan. | turniĝis | berputar
+La instruisto ĉagreniĝis, kiam la studentoj ne alportis siajn hejmtaskojn. | Guru jengkel ketika para murid tidak membawa PR. | ĉagreniĝis | jengkel
+La temo longe diskutiĝis en la parlamento sen ia decido. | Topik itu lama dibahas di parlemen tanpa keputusan apa pun. | diskutiĝis | dibahas
+Post la longa pluvo la rivero larĝiĝis kaj inundis la kampojn. | Setelah hujan panjang sungai itu melebar dan membanjiri ladang. | larĝiĝis | melebar
+La nova ponto konstruiĝis en nur du jaroj, kvankam oni atendis kvin. | Jembatan baru itu rampung dibangun hanya dalam dua tahun, padahal orang menduga lima tahun. | konstruiĝis | dibangun
 #33 Elisi (Penghilangan Huruf)
 L' espero ne mortas. | Harapan tidak mati. | L' espero | -
 Dank' al vi mi sukcesis. | Berkat kamu saya berhasil. | Dank' al | Berkat
@@ -604,7 +604,7 @@ Mia aŭto konsumas ses litrojn por cent kilometroj. | Mobil saya menghabiskan en
 La domo havas ĝardenon de duono de hektaro. | Rumah itu punya kebun seluas setengah hektare. | hektaro | hektare
 La maratono longas kvardek du kilometrojn. | Maraton itu panjangnya empat puluh dua kilometer. | kilometrojn | kilometer
 La rivero estas ĉirkaŭ cent metrojn larĝa en tiu loko. | Sungai itu lebarnya sekitar seratus meter di tempat itu. | metrojn | meter
-La naĝejo estas kvindek metrojn longa kaj dudek metrojn larĝa. | Kolam renang itu panjangnya lima puluh meter dan lebarnya dua puluh meter. | kvindek metrojn | meter
+La naĝejo estas kvindek metrojn longa kaj dudek metrojn larĝa. | Kolam renang itu panjangnya lima puluh meter dan lebarnya dua puluh meter. | kvindek metrojn | meter#1
 Ĉiu familio ricevas po cent litrojn da akvo ĉiutage. | Setiap keluarga menerima seratus liter air setiap hari. | litrojn | liter
 La bieno de mia avo ampleksas kvindek hektarojn da kampoj kaj arbaroj. | Peternakan kakek saya mencakup lima puluh hektare ladang dan hutan. | hektarojn | hektare
 Ĝis la proksima benzinejo estas ankoraŭ naŭdek kilometrojn, kaj la benzino preskaŭ elĉerpiĝis. | Sampai pompa bensin berikutnya masih sembilan puluh kilometer, dan bensinnya hampir habis. | kilometrojn | kilometer

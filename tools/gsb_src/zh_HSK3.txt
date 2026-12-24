@@ -61,7 +61,7 @@
 小 鸟儿{niǎor} 在 树 上 唱 歌，听 起来 真 舒服。 | Burung kecil bernyanyi di pohon, terdengar sangat nyaman. | 鸟儿 | Burung
 我 想 找 个 地方 玩儿 一会儿，你 有 什么 好 地方 吗？ | Aku ingin mencari tempat untuk bermain sebentar, apakah kamu tahu tempat yang bagus? | 玩儿 | bermain
 他 在 公司 里 没 什么 事儿{shìr}，所以 下午 常常 去 打 球。 | Dia tidak punya banyak urusan di kantor, jadi sore hari sering pergi main bola. | 事儿 | urusan
-她 说 她 小时候 最 喜欢 的 就 是 画 画儿，一 画 就 是 一 下午。 | Dia bilang waktu kecil yang paling dia suka adalah menggambar, sekali menggambar bisa sampai sore. | 画儿 | menggambar
+她 说 她 小时候 最 喜欢 的 就 是 画 画儿，一 画 就 是 一 下午。 | Dia bilang waktu kecil yang paling dia suka adalah menggambar, sekali menggambar bisa sampai sore. | 画儿 | menggambar#1
 #4 后缀: -家
 他 是 一 个 作家。 | Dia seorang penulis. | 作家 | penulis
 她 想 当 画家。 | Dia ingin menjadi pelukis. | 画家 | pelukis
@@ -93,7 +93,7 @@
 你们 说 的 那 家 饭馆 在 哪儿，我 也 想 去 试试。 | Restoran yang kalian bicarakan itu di mana? Aku juga ingin mencoba. | 你们 | kalian
 孩子们 看到 雪，高兴 得 又 跳 又 叫。 | Anak-anak melihat salju, begitu gembira sampai melompat dan berteriak. | 孩子们 | Anak-anak
 学校 里 的 老师 和 同学们 都 来 给 她 过 生日。 | Para guru dan teman-teman sekolah semuanya datang untuk merayakan ulang tahunnya. | 同学们 | teman-teman
-听说 他们 公司 的 人 都 很 年轻，所以 下班 以后 大家 常常 一起 去 运动。 | Katanya orang-orang di perusahaan mereka masih muda-muda, jadi setelah pulang kerja mereka sering berolahraga bersama. | 他们 | mereka
+听说 他们 公司 的 人 都 很 年轻，所以 下班 以后 大家 常常 一起 去 运动。 | Katanya orang-orang di perusahaan mereka masih muda-muda, jadi setelah pulang kerja mereka sering berolahraga bersama. | 他们 | mereka#1
 #6 后缀: -头
 路 上 有 一 块 石头{shítou}。 | Di jalan ada sebongkah batu. | 石头 | batu
 这 张 桌子 是 木头{mùtou} 做 的。 | Meja ini terbuat dari kayu. | 木头 | kayu
@@ -122,7 +122,7 @@
 孩子 的 裤子{kùzi} 太 小 了，得 买 新 的。 | Celana anak itu sudah terlalu kecil, harus beli yang baru. | 裤子 | Celana
 她 把 本子{běnzi} 放 在 包 里，然后 去 上课 了。 | Dia memasukkan buku tulisnya ke dalam tas, lalu pergi ke kelas. | 本子 | buku tulis
 桌子{zhuōzi} 上 放 着 一 杯 热 茶，是 妈妈 给 你 准备 的。 | Di atas meja ada secangkir teh panas, ibu menyiapkannya untukmu. | 桌子 | meja
-这 个 瓶子 里 的 水 已经 喝 完 了，请 再 给 我 一 瓶。 | Air di dalam botol ini sudah habis diminum, tolong beri aku satu botol lagi. | 瓶子 | botol
+这 个 瓶子 里 的 水 已经 喝 完 了，请 再 给 我 一 瓶。 | Air di dalam botol ini sudah habis diminum, tolong beri aku satu botol lagi. | 瓶子 | botol#1
 教室 里 的 椅子{yǐzi} 不 够，有 几 个 学生 只 能 站 着。 | Kursi di kelas tidak cukup, beberapa murid terpaksa berdiri. | 椅子 | Kursi
 她 的 孩子{háizi} 今年 上 小学，每 天 自己 坐 公共汽车 回家。 | Anaknya tahun ini masuk sekolah dasar, setiap hari pulang sendiri naik bus. | 孩子 | Anaknya
 他们 的 房子{fángzi} 不 大，但是 离 学校 很 近，孩子 上学 很 方便。 | Rumah mereka tidak besar, tapi dekat dengan sekolah, sehingga anak mudah pergi ke sekolah. | 房子 | Rumah
@@ -349,7 +349,7 @@
 我 去 医院 看 朋友 的 时候，带 了 一 束 花。 | Saat menjenguk temanku di rumah sakit, aku membawa seikat bunga. | 一束 | seikat
 她 把 两 束 花 放 在 桌子 上，房间 里 马上 变 香 了。 | Dia menaruh dua ikat bunga di atas meja, kamar langsung jadi harum. | 两束 | dua ikat
 今天 是 我们 结婚 十 年 的 日子，他 买 了 一 束 花 回来。 | Hari ini peringatan sepuluh tahun pernikahan kami, dia pulang membawa seikat bunga. | 一束 | seikat
-这 束 花 虽然 不 贵，但是 是 我 收到 的 最 好 的 礼物。 | Meski bunga ini tidak mahal, ini hadiah terbaik yang pernah kuterima. | 这束 | ini
+这 束 花 虽然 不 贵，但是 是 我 收到 的 最 好 的 礼物。 | Meski bunga ini tidak mahal, ini hadiah terbaik yang pernah kuterima. | 这束 | ini#1
 你 看，桌子 旁边 那 束 花 开 得 多 漂亮 啊！ | Lihat, bunga di samping meja itu mekar indah sekali! | 那束 | itu
 朋友们 每 人 带 了 一 束 花 来 看 我，我 的 房间 变 得 很 漂亮。 | Teman-temanku masing-masing membawa seikat bunga untuk menjengukku, kamarku jadi sangat indah. | 一束 | seikat
 #22 名量词: 双
@@ -1242,7 +1242,7 @@
 学生 们 按 名字 坐 好。 | Para murid duduk sesuai nama. | 按 | sesuai
 请 按照 菜单 点菜。 | Silakan memesan sesuai menu. | 按照 | sesuai
 他 总是 按 自己 的 想法 做 事。 | Dia selalu bertindak sesuai pikirannya sendiri. | 按 | sesuai
-这 种 水果 按 斤 卖，一 斤 五 块 钱。 | Buah ini dijual per jin, lima yuan per jin. | 按 | per
+这 种 水果 按 斤 卖，一 斤 五 块 钱。 | Buah ini dijual per jin, lima yuan per jin. | 按 | per#1
 按照 老师 的 要求，我们 要 在 周五 以前 交 作业。 | Sesuai permintaan guru, kami harus mengumpulkan PR sebelum hari Jumat. | 按照 | Sesuai
 你 要 按照 药 瓶 上 写 的 方法 吃，不 能 多 吃。 | Kamu harus minum sesuai cara yang tertulis di botol obat, tidak boleh lebih banyak. | 按照 | sesuai
 这 个 城市 的 地铁 是 按 站 数 收 钱 的，坐 得 越 远 越 贵。 | Kereta bawah tanah kota ini dibayar per jumlah stasiun, makin jauh makin mahal. | 按 | per

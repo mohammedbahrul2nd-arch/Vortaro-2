@@ -1,0 +1,125 @@
+ser|soy,eres,es,somos,son|fui,fuiste,fue,fuimos,fueron|sido
+tener|tengo,tienes,tiene,tenemos,tienen|tuve,tuviste,tuvo,tuvimos,tuvieron|tenido
+ir|voy,vas,va,vamos,van|fui,fuiste,fue,fuimos,fueron|ido
+venir|vengo,vienes,viene,venimos,vienen|vine,viniste,vino,vinimos,vinieron|venido
+comer|como,comes,come,comemos,comen|comí,comiste,comió,comimos,comieron|comido
+beber|bebo,bebes,bebe,bebemos,beben|bebí,bebiste,bebió,bebimos,bebieron|bebido
+hablar|hablo,hablas,habla,hablamos,hablan|hablé,hablaste,habló,hablamos,hablaron|hablado
+vivir|vivo,vives,vive,vivimos,viven|viví,viviste,vivió,vivimos,vivieron|vivido
+gustar|gusto,gustas,gusta,gustamos,gustan|gusté,gustaste,gustó,gustamos,gustaron|gustado
+querer|quiero,quieres,quiere,queremos,quieren|quise,quisiste,quiso,quisimos,quisieron|querido
+poder|puedo,puedes,puede,podemos,pueden|pude,pudiste,pudo,pudimos,pudieron|podido
+hacer|hago,haces,hace,hacemos,hacen|hice,hiciste,hizo,hicimos,hicieron|hecho
+leer|leo,lees,lee,leemos,leen|leí,leíste,leyó,leímos,leyeron|leído
+escribir|escribo,escribes,escribe,escribimos,escriben|escribí,escribiste,escribió,escribimos,escribieron|escrito
+comprar|compro,compras,compra,compramos,compran|compré,compraste,compró,compramos,compraron|comprado
+dormir|duermo,duermes,duerme,dormimos,duermen|dormí,dormiste,durmió,dormimos,durmieron|dormido
+trabajar|trabajo,trabajas,trabaja,trabajamos,trabajan|trabajé,trabajaste,trabajó,trabajamos,trabajaron|trabajado
+aprender|aprendo,aprendes,aprende,aprendemos,aprenden|aprendí,aprendiste,aprendió,aprendimos,aprendieron|aprendido
+platicar|platico,platicas,platica,platicamos,platican|platiqué,platicaste,platicó,platicamos,platicaron|platicado
+abrir|abro,abres,abre,abrimos,abren|abrí,abriste,abrió,abrimos,abrieron|abierto
+cerrar|cierro,cierras,cierra,cerramos,cierran|cerré,cerraste,cerró,cerramos,cerraron|cerrado
+ver|veo,ves,ve,vemos,ven|vi,viste,vio,vimos,vieron|visto
+escuchar|escucho,escuchas,escucha,escuchamos,escuchan|escuché,escuchaste,escuchó,escuchamos,escucharon|escuchado
+entender|entiendo,entiendes,entiende,entendemos,entienden|entendí,entendiste,entendió,entendimos,entendieron|entendido
+saber|sé,sabes,sabe,sabemos,saben|supe,supiste,supo,supimos,supieron|sabido
+ayudar|ayudo,ayudas,ayuda,ayudamos,ayudan|ayudé,ayudaste,ayudó,ayudamos,ayudaron|ayudado
+esperar|espero,esperas,espera,esperamos,esperan|esperé,esperaste,esperó,esperamos,esperaron|esperado
+llegar|llego,llegas,llega,llegamos,llegan|llegué,llegaste,llegó,llegamos,llegaron|llegado
+salir|salgo,sales,sale,salimos,salen|salí,saliste,salió,salimos,salieron|salido
+entrar|entro,entras,entra,entramos,entran|entré,entraste,entró,entramos,entraron|entrado
+tomar|tomo,tomas,toma,tomamos,toman|tomé,tomaste,tomó,tomamos,tomaron|tomado
+dar|doy,das,da,damos,dan|di,diste,dio,dimos,dieron|dado
+preguntar|pregunto,preguntas,pregunta,preguntamos,preguntan|pregunté,preguntaste,preguntó,preguntamos,preguntaron|preguntado
+contestar|contesto,contestas,contesta,contestamos,contestan|contesté,contestaste,contestó,contestamos,contestaron|contestado
+caminar|camino,caminas,camina,caminamos,caminan|caminé,caminaste,caminó,caminamos,caminaron|caminado
+correr|corro,corres,corre,corremos,corren|corrí,corriste,corrió,corrimos,corrieron|corrido
+jugar|juego,juegas,juega,jugamos,juegan|jugué,jugaste,jugó,jugamos,jugaron|jugado
+cocinar|cocino,cocinas,cocina,cocinamos,cocinan|cociné,cocinaste,cocinó,cocinamos,cocinaron|cocinado
+lavar|lavo,lavas,lava,lavamos,lavan|lavé,lavaste,lavó,lavamos,lavaron|lavado
+pagar|pago,pagas,paga,pagamos,pagan|pagué,pagaste,pagó,pagamos,pagaron|pagado
+buscar|busco,buscas,busca,buscamos,buscan|busqué,buscaste,buscó,buscamos,buscaron|buscado
+encontrar|encuentro,encuentras,encuentra,encontramos,encuentran|encontré,encontraste,encontró,encontramos,encontraron|encontrado
+empezar|empiezo,empiezas,empieza,empezamos,empiezan|empecé,empezaste,empezó,empezamos,empezaron|empezado
+usar|uso,usas,usa,usamos,usan|usé,usaste,usó,usamos,usaron|usado
+regresar|regreso,regresas,regresa,regresamos,regresan|regresé,regresaste,regresó,regresamos,regresaron|regresado
+llevar|llevo,llevas,lleva,llevamos,llevan|llevé,llevaste,llevó,llevamos,llevaron|llevado
+recibir|recibo,recibes,recibe,recibimos,reciben|recibí,recibiste,recibió,recibimos,recibieron|recibido
+oír|oigo,oyes,oye,oímos,oyen|oí,oíste,oyó,oímos,oyeron|oído
+pensar|pienso,piensas,piensa,pensamos,piensan|pensé,pensaste,pensó,pensamos,pensaron|pensado
+decir|digo,dices,dice,decimos,dicen|dije,dijiste,dijo,dijimos,dijeron|dicho
+olvidar|olvido,olvidas,olvida,olvidamos,olvidan|olvidé,olvidaste,olvidó,olvidamos,olvidaron|olvidado
+intentar|intento,intentas,intenta,intentamos,intentan|intenté,intentaste,intentó,intentamos,intentaron|intentado
+visitar|visito,visitas,visita,visitamos,visitan|visité,visitaste,visitó,visitamos,visitaron|visitado
+mandar|mando,mandas,manda,mandamos,mandan|mandé,mandaste,mandó,mandamos,mandaron|mandado
+poner|pongo,pones,pone,ponemos,ponen|puse,pusiste,puso,pusimos,pusieron|puesto
+conocer|conozco,conoces,conoce,conocemos,conocen|conocí,conociste,conoció,conocimos,conocieron|conocido
+llorar|lloro,lloras,llora,lloramos,lloran|lloré,lloraste,lloró,lloramos,lloraron|llorado
+viajar|viajo,viajas,viaja,viajamos,viajan|viajé,viajaste,viajó,viajamos,viajaron|viajado
+vender|vendo,vendes,vende,vendemos,venden|vendí,vendiste,vendió,vendimos,vendieron|vendido
+contar|cuento,cuentas,cuenta,contamos,cuentan|conté,contaste,contó,contamos,contaron|contado
+explicar|explico,explicas,explica,explicamos,explican|expliqué,explicaste,explicó,explicamos,explicaron|explicado
+parar|paro,paras,para,paramos,paran|paré,paraste,paró,paramos,pararon|parado
+terminar|termino,terminas,termina,terminamos,terminan|terminé,terminaste,terminó,terminamos,terminaron|terminado
+elegir|elijo,eliges,elige,elegimos,eligen|elegí,elegiste,eligió,elegimos,eligieron|elegido
+bailar|bailo,bailas,baila,bailamos,bailan|bailé,bailaste,bailó,bailamos,bailaron|bailado
+nadar|nado,nadas,nada,nadamos,nadan|nadé,nadaste,nadó,nadamos,nadaron|nadado
+limpiar|limpio,limpias,limpia,limpiamos,limpian|limpié,limpiaste,limpió,limpiamos,limpiaron|limpiado
+cantar|canto,cantas,canta,cantamos,cantan|canté,cantaste,cantó,cantamos,cantaron|cantado
+dibujar|dibujo,dibujas,dibuja,dibujamos,dibujan|dibujé,dibujaste,dibujó,dibujamos,dibujaron|dibujado
+manejar|manejo,manejas,maneja,manejamos,manejan|manejé,manejaste,manejó,manejamos,manejaron|manejado
+deber|debo,debes,debe,debemos,deben|debí,debiste,debió,debimos,debieron|debido
+repetir|repito,repites,repite,repetimos,repiten|repetí,repetiste,repitió,repetimos,repitieron|repetido
+llamar|llamo,llamas,llama,llamamos,llaman|llamé,llamaste,llamó,llamamos,llamaron|llamado
+trepar|trepo,trepas,trepa,trepamos,trepan|trepé,trepaste,trepó,trepamos,treparon|trepado
+ponerse|me pongo,te pones,se pone,nos ponemos,se ponen|me puse,te pusiste,se puso,nos pusimos,se pusieron|puesto
+colocar|coloco,colocas,coloca,colocamos,colocan|coloqué,colocaste,colocó,colocamos,colocaron|colocado
+volar|vuelo,vuelas,vuela,volamos,vuelan|volé,volaste,voló,volamos,volaron|volado
+reír|río,ríes,ríe,reímos,ríen|reí,reíste,rio,reímos,rieron|reído
+poseer|poseo,posees,posee,poseemos,poseen|poseí,poseíste,poseyó,poseímos,poseyeron|poseído
+sentarse|me siento,te sientas,se sienta,nos sentamos,se sientan|me senté,te sentaste,se sentó,nos sentamos,se sentaron|sentado
+apagar|apago,apagas,apaga,apagamos,apagan|apagué,apagaste,apagó,apagamos,apagaron|apagado
+bañarse|me baño,te bañas,se baña,nos bañamos,se bañan|me bañé,te bañaste,se bañó,nos bañamos,se bañaron|bañado
+creer|creo,crees,cree,creemos,creen|creí,creíste,creyó,creímos,creyeron|creído
+pararse|me paro,te paras,se para,nos paramos,se paran|me paré,te paraste,se paró,nos paramos,se pararon|parado
+fabricar|fabrico,fabricas,fabrica,fabricamos,fabrican|fabriqué,fabricaste,fabricó,fabricamos,fabricaron|fabricado
+tener permiso|tengo permiso,tienes permiso,tiene permiso,tenemos permiso,tienen permiso|tuve permiso,tuviste permiso,tuvo permiso,tuvimos permiso,tuvieron permiso|tenido permiso
+brillar|brillo,brillas,brilla,brillamos,brillan|brillé,brillaste,brilló,brillamos,brillaron|brillado
+hornear|horneo,horneas,hornea,horneamos,hornean|horneé,horneaste,horneó,horneamos,hornearon|horneado
+narrar|narro,narras,narra,narramos,narran|narré,narraste,narró,narramos,narraron|narrado
+necesitar|necesito,necesitas,necesita,necesitamos,necesitan|necesité,necesitaste,necesitó,necesitamos,necesitaron|necesitado
+mirar|miro,miras,mira,miramos,miran|miré,miraste,miró,miramos,miraron|mirado
+costar|cuesto,cuestas,cuesta,costamos,cuestan|costé,costaste,costó,costamos,costaron|costado
+traer|traigo,traes,trae,traemos,traen|traje,trajiste,trajo,trajimos,trajeron|traído
+encantar|encanto,encantas,encanta,encantamos,encantan|encanté,encantaste,encantó,encantamos,encantaron|encantado
+preferir|prefiero,prefieres,prefiere,preferimos,prefieren|preferí,preferiste,prefirió,preferimos,prefirieron|preferido
+amar|amo,amas,ama,amamos,aman|amé,amaste,amó,amamos,amaron|amado
+estudiar|estudio,estudias,estudia,estudiamos,estudian|estudié,estudiaste,estudió,estudiamos,estudiaron|estudiado
+enseñar|enseño,enseñas,enseña,enseñamos,enseñan|enseñé,enseñaste,enseñó,enseñamos,enseñaron|enseñado
+recordar|recuerdo,recuerdas,recuerda,recordamos,recuerdan|recordé,recordaste,recordó,recordamos,recordaron|recordado
+volver|vuelvo,vuelves,vuelve,volvemos,vuelven|volví,volviste,volvió,volvimos,volvieron|vuelto
+despertarse|me despierto,te despiertas,se despierta,nos despertamos,se despiertan|me desperté,te despertaste,se despertó,nos despertamos,se despertaron|despertado
+levantarse|me levanto,te levantas,se levanta,nos levantamos,se levantan|me levanté,te levantaste,se levantó,nos levantamos,se levantaron|levantado
+vestirse|me visto,te vistes,se viste,nos vestimos,se visten|me vestí,te vestiste,se vistió,nos vestimos,se vistieron|vestido
+llamarse|me llamo,te llamas,se llama,nos llamamos,se llaman|me llamé,te llamaste,se llamó,nos llamamos,se llamaron|llamado
+pedir|pido,pides,pide,pedimos,piden|pedí,pediste,pidió,pedimos,pidieron|pedido
+seguir|sigo,sigues,sigue,seguimos,siguen|seguí,seguiste,siguió,seguimos,siguieron|seguido
+llover|—,—,llueve,—,llueven|—,—,llovió,—,llovieron|llovido
+descansar|descanso,descansas,descansa,descansamos,descansan|descansé,descansaste,descansó,descansamos,descansaron|descansado
+aceptar|acepto,aceptas,acepta,aceptamos,aceptan|acepté,aceptaste,aceptó,aceptamos,aceptaron|aceptado
+empujar|empujo,empujas,empuja,empujamos,empujan|empujé,empujaste,empujó,empujamos,empujaron|empujado
+jalar|jalo,jalas,jala,jalamos,jalan|jalé,jalaste,jaló,jalamos,jalaron|jalado
+besar|beso,besas,besa,besamos,besan|besé,besaste,besó,besamos,besaron|besado
+cruzar|cruzo,cruzas,cruza,cruzamos,cruzan|crucé,cruzaste,cruzó,cruzamos,cruzaron|cruzado
+bajar|bajo,bajas,baja,bajamos,bajan|bajé,bajaste,bajó,bajamos,bajaron|bajado
+desayunar|desayuno,desayunas,desayuna,desayunamos,desayunan|desayuné,desayunaste,desayunó,desayunamos,desayunaron|desayunado
+agradecer|agradezco,agradeces,agradece,agradecemos,agradecen|agradecí,agradeciste,agradeció,agradecimos,agradecieron|agradecido
+prender|prendo,prendes,prende,prendemos,prenden|prendí,prendiste,prendió,prendimos,prendieron|prendido
+subir|subo,subes,sube,subimos,suben|subí,subiste,subió,subimos,subieron|subido
+perder|pierdo,pierdes,pierde,perdemos,pierden|perdí,perdiste,perdió,perdimos,perdieron|perdido
+estar|estoy,estás,está,estamos,están|estuve,estuviste,estuvo,estuvimos,estuvieron|estado
+mostrar|muestro,muestras,muestra,mostramos,muestran|mostré,mostraste,mostró,mostramos,mostraron|mostrado
+sentir|siento,sientes,siente,sentimos,sienten|sentí,sentiste,sintió,sentimos,sintieron|sentido
+invitar|invito,invitas,invita,invitamos,invitan|invité,invitaste,invitó,invitamos,invitaron|invitado
+quedarse|me quedo,te quedas,se queda,nos quedamos,se quedan|me quedé,te quedaste,se quedó,nos quedamos,se quedaron|quedado
+acostarse|me acuesto,te acuestas,se acuesta,nos acostamos,se acuestan|me acosté,te acostaste,se acostó,nos acostamos,se acostaron|acostado
