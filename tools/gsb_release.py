@@ -2,8 +2,8 @@
 """SATU perintah untuk menutup batch (hemat token):
   python3 tools/gsb_release.py "<ringkasan batch>" [versi]
 Melakukan: build semua bahasa (galat -> berhenti) · naikkan VERSION sw.js (patch+1 bila versi tak diberi) · tambah CHANGELOG
-(otomatis memuat progres & kartu <15 kalimat) · jalankan semua tes (hanya tampilkan yang GAGAL) · tulis PROMPT_LANJUTAN_<v>.md dari
-tools/prompt_tpl.md + tools/gsb_lessons.md + progres otomatis · hapus prompt lama · zip ../vortaro-pwa-<v>.zip · salin ke /home/claude/out."""
+(otomatis memuat progres & kartu <15 kalimat) · jalankan semua tes (hanya tampilkan yang GAGAL) · tulis prompt/kalimat-grammar.md dari
+tools/prompt_tpl.md + tools/gsb_lessons.md + progres otomatis · zip ../vortaro-pwa-<v>.zip · salin ke /home/claude/out."""
 import sys,os,re,glob,subprocess,shutil
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));os.chdir(R)
 summ=sys.argv[1];sw=open('docs/sw.js',encoding='utf8').read()
@@ -33,9 +33,8 @@ ch=open('CHANGELOG.md',encoding='utf8').read()
 open('CHANGELOG.md','w',encoding='utf8').write('## %s\n- %s\n- Progres: %s\n- Kartu <15 kalimat (natural, memakai Pustaka sebagai pelengkap): %s\n\n'%(new,summ,' | '.join(prog),' | '.join(short))+ch)
 r=subprocess.run(['node','tests/jalankan.js'],capture_output=True,text=True)  # v7.118: semua tes ada di tests/semua_tes.txt
 if r.returncode: print('TES GAGAL:\n'+r.stdout[-1500:]);sys.exit(1)
-tpl=open('tools/prompt_tpl.md',encoding='utf8').read();les=open('tools/gsb_lessons.md',encoding='utf8').read()
-for f in glob.glob('PROMPT_LANJUTAN_*.md'): os.remove(f)
-pf='PROMPT_LANJUTAN_%s.md'%new
+tpl=open('prompt/_template-kalimat-grammar.md',encoding='utf8').read();les=open('tools/gsb_lessons.md',encoding='utf8').read()
+pf='prompt/kalimat-grammar.md'
 open(pf,'w',encoding='utf8').write(tpl.replace('{{VER}}',new).replace('{{PROGRES}}','\n'.join('- '+x for x in prog)).replace('{{PENDEK}}','\n'.join('- '+x for x in short)).replace('{{PELAJARAN}}',les))
 os.chdir('..');z='vortaro-pwa-%s.zip'%new
 for f in glob.glob('vortaro-pwa-*.zip'): os.remove(f)
@@ -43,4 +42,4 @@ subprocess.run(['zip','-qr',z,'vortaro','-x','*/__pycache__/*'],check=True)
 os.makedirs('/home/claude/out',exist_ok=True)
 for f in glob.glob('/home/claude/out/*'): os.remove(f)
 shutil.copy(z,'/home/claude/out/');shutil.copy('vortaro/'+pf,'/home/claude/out/')
-print('OK versi',new,'| total kalimat',tot,'| kirim: /home/claude/out/'+z,'dan /home/claude/out/'+pf)
+print('OK versi',new,'| total kalimat',tot,'| kirim: /home/claude/out/'+z,'dan /home/claude/out/'+os.path.basename(pf))

@@ -55,7 +55,7 @@ def parse():
         if raw.startswith('catatan:'): it['n'].append(raw[8:].strip());continue
         if raw.startswith('@'): it['old']+= [int(x) for x in raw[1:].split()];continue
         p=[x.strip() for x in raw.split('|')]
-        if len(p) not in (4,5): errs.append('%d: kalimat | arti | kunci | sorotan [| romaji] (4-5 kolom)'%ln);continue
+        if len(p) not in (4,5,6): errs.append('%d: kalimat | arti | kunci | sorotan [| romaji] (4-5 kolom)'%ln);continue
         if len(p)==4: p.append('')
         it['new'].append(p+[ln])
     return P,errs
@@ -120,9 +120,11 @@ open(dp,'w',encoding='utf8').write('\n'.join(S))
 pos=lvidx();idx={G[p][0]:n for n,p in enumerate(pos)};OUT=dict(ORI)
 for key,(t,rows) in newsrc.items():
     n=idx[key];OUT[n]={'h':'#%d %s'%(n,t),'rows':rows}
+# baris yang masih di kartu yang sama dipertahankan utuh dari sumber sekarang (hasil audit: kunci, arti, romaji, sorotan)
+CUR={(i_,r[0]):r for i_,b_ in blocks(SRC).items() for r in b_['rows']}
 with open(SRC,'w',encoding='utf8') as f:
     for n in sorted(OUT):
         f.write(OUT[n]['h'] if n in [idx[k] for k in newsrc] else OUT[n]['h'])
         f.write('\n')
-        for r in OUT[n]['rows']: f.write(' | '.join(r[:5])+'\n')
+        for r in OUT[n]['rows']: f.write(' | '.join(CUR.get((n,r[0]),r)[:6])+'\n')
 print('OK: data.js dan',os.path.basename(SRC),'ditulis')

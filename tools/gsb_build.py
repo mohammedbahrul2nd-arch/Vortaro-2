@@ -6,7 +6,7 @@ Sumber: tools/gsb_src/<lang>_<level>.txt  (mis. zh_HSK1.txt)
   - zh: kalimat boleh dipisah spasi per kata (pinyin otomatis dari kamus data; override 咱们{zánmen}); disimpan TANPA spasi.
   - ja: kolom 5 = romaji (opsional).  de/nl/en/eo: tanpa romanisasi.
   - kunci: potongan terpendek yang utuh dari kalimat (SATU jawaban wajar); pola terpisah: 'A … B'. Harus muncul TEPAT SEKALI.
-  - sorotan: potongan di kolom arti (salin persis, huruf besar/kecil bebas); pola terpisah 'A … B'; '-' bila tak ada padanan.
+  - sorotan: potongan di kolom arti (salin persis, huruf besar/kecil bebas); pola terpisah 'A … B'; 'kata#2' = hanya kemunculan ke-2; '-' bila tak ada padanan (tidak menyorot apa pun).
   Maks 15 kalimat per kartu (GSBN). >=15 -> kartu tidak memakai Pustaka lagi.
 Keluaran: docs/js/gsb-all.js (gabungan semua bahasa/level)  + sinkron daftar <script> di docs/index.html dan SHELL di docs/sw.js.
 """
@@ -48,6 +48,8 @@ def build(lang,dmp,files):
             c=[x.strip() for x in raw.split('|')]
             if len(c)<4: errs.append(ctx+' kurang kolom (kalimat | arti | kunci | sorotan)');continue
             sent,arti,key,hl=c[0],c[1],c[2],c[3];rom=c[4] if len(c)>4 else ''
+            fh=c[5] if len(c)>5 else ''
+            hl,_,dimid=[x.strip() for x in hl.partition('//')]
             flat=re.sub(r'\{[^}]*\}','',sent)
             t=re.sub(r'\s+','',flat) if lang in CJ else re.sub(r'\s+',' ',flat).strip()
             kp=[re.sub(r'\s+','',x) if lang in CJ else x for x in parts(key)]
@@ -61,10 +63,18 @@ def build(lang,dmp,files):
                 if j<p: errs.append(ctx+' urutan bagian kunci salah');ok=False;break
                 p=j+len(x)
             if not ok: continue
+            if lang=='fr':
+                if not re.match(r'^/[^/|]+/$',rom): errs.append(ctx+' IPA wajib di kolom 5 (/.../)');continue
+                if hl!='-' and any('#' not in x and cnt_once(arti,x,False)!=1 for x in parts(hl)): errs.append(ctx+' sorotan %r harus kata utuh dan muncul tepat sekali (atau pakai kata#n)'%hl);continue
+            if lang=='es' and hl!='-' and any('#' not in x and cnt_once(arti,x,False)!=1 for x in parts(hl)): errs.append(ctx+' sorotan %r harus kata utuh dan muncul tepat sekali'%hl);continue
             if hl!='-' :
-                hp=parts(hl)
-                if not hp or not find_in(arti,hp,False,True): errs.append(ctx+' sorotan %r tidak ada di arti'%hl);continue
-            else: hl=''
+                hp=parts(hl);occ=[re.match(r'^(.*?)#(\d+)$',x) for x in hp]
+                if any(m and arti.lower().count(m.group(1).lower())<int(m.group(2)) for m in occ): errs.append(ctx+' sorotan %r: kemunculan ke-n tidak ada'%hl);continue
+                if not hp or not find_in(arti,[m.group(1) if m else x for x,m in zip(hp,occ)],False,True): errs.append(ctx+' sorotan %r tidak ada di arti'%hl);continue
+            flatt=re.sub(r'\s+','',t)
+            if any(x!='-' and re.sub(r'#\d+$','',x).lower() not in arti.lower() for x in parts(dimid)): errs.append(ctx+' sorotan gelap tidak ada di arti');continue
+            if any(x!='-' and re.sub(r'\s+','',re.sub(r'#\d+$','',x)) not in flatt for g in fh.split('//') for x in parts(g.strip())): errs.append(ctx+' sorotan asing tidak ada di kalimat');continue
+            if dimid: hl=hl+' // '+dimid
             n=len(re.sub(r'\s+','',t)) if lang in CJ else len(re.findall(r'\w+',t))
             lim=(5,70,16) if lang in CJ else (4,32,6)
             bl=0
@@ -77,7 +87,7 @@ def build(lang,dmp,files):
             seen[nk]=ln
             if lang=='zh': rom=G.pin_tokens(sent,dmp['pin'],errs,ctx)
             if len(out[cur])>=N: errs.append(ctx+' lebih dari %d kalimat untuk kartu ini'%N);continue
-            out[cur].append([t,rom,arti,'…'.join(kp) if False else (' … '.join(kp) if len(kp)>1 else kp[0]),hl]);total+=1
+            out[cur].append([t,rom,arti,'…'.join(kp) if False else (' … '.join(kp) if len(kp)>1 else kp[0]),hl]+([fh] if fh else []));total+=1
     return out,errs,warn,total
 def sync(names):
     p=os.path.join(ROOT,'docs','index.html');s=open(p,encoding='utf8').read()
@@ -89,7 +99,7 @@ def sync(names):
     s=re.sub(r"'js/gsb-[^']+',","",s);a="'js/ai-cloze.js',";assert a in s
     s=s.replace(a,''.join("'js/%s',"%n for n in names)+a,1);open(p,'w',encoding='utf8').write(s)
 def main():
-    dmp=G.dump();langs=list(G.OUT);bad=0;names=[];chunks=[]  # v7.118: selalu bangun SEMUA bahasa -> satu berkas docs/js/gsb-all.js
+    dmp=G.dump();langs=list(G.OUT)+['fr','es'];bad=0;names=[];chunks=[]  # v7.118: selalu bangun SEMUA bahasa -> satu berkas docs/js/gsb-all.js
     for lang in langs:
         for f in sorted(glob.glob(os.path.join(ROOT,'tools','gsb_src',lang+'_*.txt'))):
             lv=re.match(r'^%s_(.+)\.txt$'%lang,os.path.basename(f)).group(1)
