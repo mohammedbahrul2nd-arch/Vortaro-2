@@ -8,8 +8,8 @@
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Vortaro"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/ui.css"></head><body><main id="v"><div class="skl" aria-hidden="true"><i class="sk t"></i><i class="sk c h1"></i><i class="sk c"></i><i class="sk c h2"></i></div></main><nav id="n"></nav>
-<script src="js/data.js"></script><script src="js/dedup-n3.js"></script><script src="js/dedup-lv.js"></script><script src="js/dedup-pv.js"></script><script src="js/dedup-pv2.js"></script><script src="js/dedup-pv3.js"></script>
-<script src="js/ai-class.js"></script>
+<script src="js/data.js"></script><script src="js/dedup-n3.js"></script><script src="js/dedup-lv.js"></script><script src="js/dedup-pv.js"></script><script src="js/dedup-pv2.js"></script><script src="js/dedup-pv3.js"></script><script src="js/data-fr.js"></script><script src="js/data-es.js"></script>
+<script src="js/ai-class.js"></script><script src="js/prompt/ai-kelas-guru.js"></script><script src="js/prompt/ai-kelas-bahan.js"></script><script src="js/prompt/ai-kelas-format.js"></script>
 <script src="js/pustaka.js"></script>
 <script src="js/gram.js"></script>
 <script src="js/ja-beda.js"></script>
@@ -23,13 +23,13 @@
 <script src="js/games2.js"></script>
 <script src="js/games3.js"></script>
 <script src="js/gamedata-b.js"></script><script src="js/gamedata-gcl.js"></script>
-<script src="js/gsk-ja-N3.js"></script><script src="js/gsb-all.js"></script><script src="js/ai-cloze.js"></script><script src="js/ai-gameq.js"></script>
+<script src="js/gsk-ja-N3.js"></script><script src="js/gsb-all.js"></script><script src="js/ai-cloze.js"></script><script src="js/prompt/ai-cloze.js"></script><script src="js/ai-gameq.js"></script><script src="js/prompt/ai-soal-game.js"></script>
 <script src="js/campur.js"></script>
 <script src="js/daftar.js"></script>
 <script src="js/statx.js"></script>
 <script src="js/srsx.js"></script>
 <script src="js/teks.js"></script>
-<script src="js/kosabaru.js"></script><script src="js/adapt.js"></script>
+<script src="js/kosabaru.js"></script><script src="js/prompt/kosakata-baru.js"></script><script src="js/adapt.js"></script><script src="js/prompt/adapt-konversi.js"></script><script src="js/prompt/adapt-naik-turun.js"></script><script src="js/prompt/adapt-perbaikan.js"></script>
 <script src="js/vr-store.js"></script>
 <script>/* muat data dari IndexedDB dulu (migrasi otomatis dari localStorage), baru jalankan aplikasi */
 VRS.boot(typeof SK!='undefined'?SK:undefined).then(()=>{const s=document.createElement('script');s.src='js/app.js';s.onerror=()=>vrFatal(new Error('app.js gagal dimuat (jaringan/cache)'));document.body.appendChild(s)}).catch(vrFatal)</script>

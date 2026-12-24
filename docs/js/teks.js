@@ -152,7 +152,7 @@ function vtReset(){VTC.clear();try{VTGC.clear()}catch(e){}}
 /* ---------------------------------------------------------------------------------------------
    3. PENGATURAN + HTML GARIS BAWAH
    --------------------------------------------------------------------------------------------- */
-const VTLG=new Set(['zh','ja','de','nl','en','eo']);
+const VTLG=new Set(['zh','ja','de','nl','en','eo','fr','es']);
 function vtO(){const o=S.o;if(o.vtM==null)o.vtM='all';if(!Array.isArray(o.vtH))o.vtH=[];if(o.vtLab==null)o.vtLab=0;if(o.vtShp==null)o.vtShp=0;
  if(o.vtSp==null)o.vtSp=1;if(o.vtPA==null)o.vtPA=1;if(o.vtPR==null)o.vtPR=1;if(o.vtSt==null)o.vtSt=1;
  if(o.vtG==null)o.vtG=1;if(o.vtGM!='ai'&&o.vtGM!='est')o.vtGM='ver';if(!o.vtGMx||typeof o.vtGMx!='object')o.vtGMx={};return o}
@@ -162,18 +162,37 @@ function vtSid(L,text,tr,tg){const tgs=tg&&tg.length?tg.map(q=>(q.t||'')+(q.k||'
  if(VTS.size>5000){VTS.clear();VTSK.clear()}id=++VTN;VTSK.set(key,id);VTS.set(id,{L,text,tr:tr||'',tg:tg&&tg.length?tg:null});return id}
 const vtLvLbl=r=>r&&r.lv?r.lv:'';
 /* kalimat/teks -> HTML dengan <span class="vt t3 s-n"> di tiap kosakata yang dikenali */
+/* ===== v8.11.5: SEMUA kata di teks bisa diketuk. Kata tanpa kartu dibungkus span.vx (ketuk tunggal); popup memakai glosarium kata fungsi bila ada.
+   Tidak ada arti yang ditebak: kata di luar glosarium dan kamus hanya diberi popup «Belum ada di kamus» (ucapkan/salin). ===== */
+const VTFWS={
+de:'der=artikel «der»: yang (maskulin nominatif; juga feminin datif/genitif, jamak genitif)|die=artikel «die»: yang (feminin dan jamak)|das=artikel «das»: yang (netral); juga «itu»|den=artikel: yang (maskulin akusatif; jamak datif)|dem=artikel: yang (maskulin/netral datif)|des=artikel: dari yang (maskulin/netral genitif)|ein=sebuah / satu (maskulin/netral)|eine=sebuah / satu (feminin)|einen=sebuah / satu (maskulin akusatif)|einem=sebuah / satu (maskulin/netral datif)|einer=sebuah / satu (feminin datif/genitif)|eines=sebuah / satu (maskulin/netral genitif)|ich=saya|du=kamu|er=dia (laki-laki)|sie=dia (perempuan) / mereka; «Sie» huruf besar = Anda (sopan)|es=itu / dia (netral)|wir=kami / kita|ihr=kalian; juga «miliknya (perempuan) / milik mereka»|mich=saya (akusatif)|mir=kepada saya (datif)|dich=kamu (akusatif)|dir=kepada kamu (datif)|ihn=dia laki-laki (akusatif)|ihm=kepada dia (datif)|ihnen=kepada mereka (datif)|uns=kami / kita (akusatif/datif)|euch=kalian (akusatif/datif)|mein=milik saya|meine=milik saya|meinen=milik saya|meiner=milik saya|meinem=milik saya|dein=milik kamu|deine=milik kamu|seine=miliknya (laki-laki/netral)|seinen=miliknya (laki-laki/netral)|seinem=miliknya (laki-laki/netral)|seiner=miliknya (laki-laki/netral)|unser=milik kami|unsere=milik kami|ihre=miliknya (perempuan) / milik mereka|ihren=miliknya (perempuan) / milik mereka|sind=adalah (bentuk «sein» untuk wir/sie/Sie)|bin=adalah (bentuk «sein» untuk ich)|bist=adalah (bentuk «sein» untuk du)|seid=adalah (bentuk «sein» untuk ihr)|hast=punya / telah (bentuk «haben» untuk du)|kann=bisa / dapat (ich/er/sie/es)|kannst=bisa / dapat (du)|musst=harus (du)|im=«in dem»: di dalam|am=«an dem»: di / pada|zum=«zu dem»: ke / untuk|zur=«zu der»: ke / untuk|beim=«bei dem»: di dekat / saat|ins=«in das»: ke dalam|vom=«von dem»: dari|alle=semua|alles=semuanya|jeden=setiap (akusatif)|jeder=setiap / semua orang|diese=ini|dieser=ini|dieses=ini|diesem=ini|diesen=ini|keine=tidak ada / bukan|keinen=tidak ada / bukan|keinem=tidak ada / bukan|zwei=dua|drei=tiga|fünf=lima|zehn=sepuluh',
+nl:'de=artikel «de»: yang (maskulin/feminin/jamak)|het=artikel «het»: yang (netral); juga «itu»|een=sebuah / satu|is=adalah (bentuk «zijn» untuk hij/zij/het)|zij=dia (perempuan) / mereka|wij=kami / kita|je=kamu; juga «milikmu»|jij=kamu (penekanan)|u=Anda (sopan)|ik=saya|hij=dia (laki-laki)|we=kami / kita|me=saya (objek)|ons=kami / kita (objek); juga «milik kami»|onze=milik kami|er=di sana; juga kata pengisi «ada»|heb=punya (bentuk «hebben» untuk ik)|ben=adalah (bentuk «zijn» untuk ik)|ga=pergi (bentuk «gaan» untuk ik)|kun=bisa (bentuk «kunnen» untuk je/jij setelah kata kerja)|kunt=bisa (bentuk «kunnen» untuk u)|geweest=pernah ada / sudah menjadi (participle «zijn»)|zo=begitu / seperti itu',
+en:'a=sebuah / seorang|an=sebuah / seorang (sebelum bunyi vokal)|the=(artikel tentu) itu / yang disebutkan|yourself=dirimu sendiri',
+ja:'を=penanda objek|が=penanda subjek|に=ke / di / pada|の=milik / penghubung kata benda|は=penanda topik|で=di / dengan / menggunakan|と=dan / dengan / kutipan|も=juga|へ=ke (arah)|から=dari / karena|まで=sampai|ので=karena|か=partikel tanya|ね=ya? / kan? (meminta persetujuan)|よ=penegas «lho»|な=akhiran sifat «na» / larangan|です=adalah (sopan)|だ=adalah (biasa)|ます=akhiran sopan|した=bentuk lampau «melakukan»|ない=tidak|たい=ingin|さん=sufiks sapaan sopan «Tuan/Nyonya»|お=awalan sopan|ご=awalan sopan|って=kutipan / informal «と»|て=bentuk-te (penyambung)|し=penyambung alasan|た=akhiran lampau',
+zh:'的=partikel kepemilikan/penjelas|了=partikel perubahan/selesai|在=di / sedang|是=adalah|和=dan|也=juga|不=tidak|我=saya|你=kamu|他=dia (laki-laki)|她=dia (perempuan)|们=akhiran jamak'};
+const VTFW={};
+function vtFWGet(L,w){let m=VTFW[L];if(!m){m=VTFW[L]=new Map();String(VTFWS[L]||'').split('|').forEach(x=>{const i=x.indexOf('=');if(i>0)m.set(x.slice(0,i),x.slice(i+1))})}return m.get(vtNorm(w,L))||m.get(w)||''}
+VTFWS.fr="le=artikel: si / sang (maskulin)|la=artikel: si / sang (feminin); «-nya»|les=artikel jamak; mereka (objek)|un=sebuah / seorang (maskulin)|une=sebuah / seorang (feminin)|des=beberapa; dari para|du=sebagian; dari (de+le)|de=dari / milik|à=di / ke / pada|au=ke / di (à+le)|aux=ke / kepada (à+les)|en=di / ke; darinya|dans=di dalam|sur=di atas / tentang|sous=di bawah|avec=dengan|sans=tanpa|pour=untuk|par=oleh / lewat|chez=di rumah / tempat|et=dan|ou=atau|où=di mana|mais=tetapi|donc=jadi|car=karena|que=bahwa / yang / apa|qui=siapa / yang|quand=kapan / ketika|comme=seperti|si=jika; ya (bantahan)|ne=penanda negasi (bersama pas)|pas=tidak|plus=lebih; tidak lagi|très=sangat|aussi=juga|je=saya|tu=kamu|il=dia (lk) / itu|elle=dia (pr)|on=kita / orang|nous=kami / kita|vous=Anda / kalian|ils=mereka|elles=mereka (pr)|me=saya (objek)|te=kamu (objek)|se=diri sendiri|y=di sana|ce=ini / itu|cette=ini / itu (feminin)|ces=ini / itu (jamak)|mon=-ku|ma=-ku (feminin)|mes=-ku (jamak)|ton=-mu|son=-nya|est=adalah|sont=adalah (jamak)";
+VTFWS.es="el=artikel: si / sang (maskulin)|la=artikel: si / sang (feminin); «-nya»|los=artikel jamak (maskulin)|las=artikel jamak (feminin)|un=sebuah / seorang (maskulin)|una=sebuah / seorang (feminin)|de=dari / milik|del=dari (de+el)|a=ke / pada; penanda objek orang|al=ke (a+el)|en=di / dalam|con=dengan|sin=tanpa|para=untuk|por=karena / lewat / per|sobre=di atas / tentang|y=dan|o=atau|pero=tetapi|porque=karena|que=bahwa / yang|qué=apa|quién=siapa|cuando=ketika|dónde=di mana|como=seperti|si=jika|sí=ya|no=tidak|muy=sangat|más=lebih|también=juga|yo=saya|tú=kamu|él=dia (lk)|ella=dia (pr)|usted=Anda|nosotros=kami / kita|ustedes=kalian / Anda sekalian|ellos=mereka|ellas=mereka (pr)|me=saya (objek)|te=kamu (objek)|se=diri sendiri|lo=itu (objek)|le=kepadanya|mi=-ku|tu=-mu|su=-nya / mereka / Anda|este=ini (maskulin)|esta=ini (feminin)|ese=itu|hay=ada|es=adalah|son=adalah (jamak)|está=sedang / berada|estoy=saya sedang / berada";
+/* token kata dalam teks: huruf+angka (ja/zh: segmentasi kata Intl bila ada, kalau tidak per huruf) */
+function vtTokens(L,text){const out=[];if(L=='ja'||L=='zh'){let ok=false;try{if(typeof Intl!='undefined'&&Intl.Segmenter){for(const g of new Intl.Segmenter(L,{granularity:'word'}).segment(text))if(g.isWordLike)out.push({a:g.index,b:g.index+g.segment.length});ok=true}}catch(e){}if(!ok){const re=/[\p{L}\p{N}]/gu;let m;while((m=re.exec(text)))out.push({a:m.index,b:m.index+m[0].length})}}
+ else{const re=/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu;let m;while((m=re.exec(text)))out.push({a:m.index,b:m.index+m[0].length})}return out}
+/* HTML untuk celah [a,b) yang tak tertutup anotasi: tiap kata jadi span.vx (ketuk tunggal → popup) */
+function vtGap(L,text,a,b){if(a>=b)return'';const O=vtO();if(O.vtM=='off'||!VTLG.has(L))return esc(text.slice(a,b));let h='',p=a;
+ for(const t of vtTokens(L,text)){if(t.b<=a)continue;if(t.a>=b)break;const x=Math.max(a,t.a),y=Math.min(b,t.b);h+=esc(text.slice(p,x))+`<span class=vx data-vx="${esc(text.slice(t.a,t.b))}" data-vl=${L} tabindex=0 role=button>${esc(text.slice(x,y))}</span>`;p=y}
+ return h+esc(text.slice(p,b))}
 function vtHtml0(L,text,x){text=String(text==null?'':text);const O=vtO();
  if(O.vtM=='off'||!text||!VTLG.has(L))return esc(text);
- const segs=vtAnn(L,text);if(!segs.length)return esc(text);
+ const segs=vtAnn(L,text);if(!segs.length)return vtGap(L,text,0,text.length);
  const sid=vtSid(L,text,x&&x.tr);let h='',p=0;
  for(let i=0;i<segs.length;i++){const g=segs[i],r=g.refs[0];if(g.a<p)continue;
   const st=vtStat(r.k);
   if(O.vtH.indexOf(r.t)>=0||(O.vtM=='new'&&st=='m'))continue;
-  h+=esc(text.slice(p,g.a));
+  h+=vtGap(L,text,p,g.a);
   const cls='vt t'+r.t+' s-'+st+(g.g?' vsp'+(g.gn==0?' vsf':g.gn==g.gl-1?' vsl':''):(r.sp?' vsa':''));
   h+=`<span class="${cls}" data-vs=${sid} data-vi=${i} data-vk="${esc(r.k)}" data-lv="${esc(vtLvLbl(r))}" tabindex=0 role=button title="${esc(r.w)}${r.lv?' · '+esc(r.lv):''}${g.g?' (terpisah)':''}">${esc(text.slice(g.a,g.b))}</span>`;
   p=g.b}
- return h+esc(text.slice(p))}
+ return h+vtGap(L,text,p,text.length)}
 /* 8.1.0: kosakata + grammar. Tanpa span grammar (opsi mati / tak ada) hasilnya IDENTIK dengan vtHtml0 (8.0.0). */
 function vtHtml(L,text,x){text=String(text==null?'':text);const O=vtO();
  if(!vtGOn()||!text||!VTLG.has(L))return vtHtml0(L,text,x);
@@ -228,10 +247,10 @@ const VTRULE={
  nl:'Scheidbaar werkwoord: di klausa utama partikel lepas dan pindah ke ujung klausa (<b>Ik sta … op</b>). Di klausa bawahan dan infinitif partikel menyatu (<b>omdat ik opsta · opstaan</b>); participle: <b>op·ge·staan → opgestaan</b>.',
  en:'Phrasal verb: partikel (up, off, out, on…) mengubah arti kata kerja. Bila objeknya kata ganti, partikel wajib dipisah (<b>turn it off</b>); bila objek berupa kata benda boleh dua cara (<b>turn off the light / turn the light off</b>).'};
 function vtForms(r){const L=r.L,w=r.w;let f='';
- try{if(L=='de'&&typeof DX!='undefined')f=DX.v[w]||'';else if(L=='nl'&&typeof DXN!='undefined')f=DXN.v[w]||'';else if(L=='en')f=libEnDx('v',w)||''}catch(e){}
+ try{if(L=='de'&&typeof DX!='undefined')f=DX.v[w]||'';else if(L=='nl'&&typeof DXN!='undefined')f=DXN.v[w]||'';else if(L=='en')f=libEnDx('v',w)||'';else if(L=='fr'&&typeof DXF!='undefined')f=DXF.v[w]||'';else if(L=='es'&&typeof DXS!='undefined')f=DXS.v[w]||''}catch(e){}
  if(!f)return'';const a=f.split(' · ').map(x=>x.trim());
  const lb=L=='de'?['er/sie/es','Präteritum','Perfekt']:L=='nl'?['hij/zij','imperfectum','voltooid']:['bentuk','',''];
- if(L=='en')return`<div class=vtfm><b>Bentuk</b> ${esc(a.join(' · '))}</div>`;
+ if(L=='en'||L=='fr'||L=='es')return`<div class=vtfm><b>Bentuk</b> ${esc(a.join(' · '))}</div>`;
  return`<div class=vtfm>${a.map((x,i)=>`<span><small>${lb[i]||''}</small> ${esc(x)}</span>`).join('')}</div>`}
 /* ---- 8.3.1 Kartu Kata: sheet 3 ukuran (Intip/Setengah/Penuh), popover di layar lebar ---- */
 let VTZ=1,VTD=null,VTT=null;
@@ -268,7 +287,12 @@ function vtPopHtml(){const P=VP;if(!P)return'';if(P.kind=='g')return vtGPopHtml(
  if(refs.length>1)h+=vtAc('alt',`Cocok juga dengan… <small>${refs.length-1} kata</small>`,`<div class=vtalt>${refs.map((x,i)=>i==Math.min(P.c,refs.length-1)?'':`<button data-vt-a=cand data-v=${i}><b>${esc(x.w)}</b> ${x.lv?`<span class="vtpill t${x.t}"><i></i>${esc(x.lv)}</span>`:''} <small>${esc((String(x.k).slice(0,4)=='phv:'?x.m:(K[base(x.k)]||[])[2])||'')}</small></button>`).join('')}</div>`);
  if(!isP)h+=vtLibAc(r.k,L);
  return h+'</div>'}
-function vtOPopHtml(){const P=VP;return vtHd(`<span class="vts t0">${esc(P.word)}</span>`,1)+`<div class=vtmeta><span class=vtpos>${esc((typeof LN!='undefined'&&LN[P.L])||P.L)}</span><span id=vtPos class=vtposn></span></div><div class=vtmean>Belum ada di kamus</div><div class=vtctx>Kata ini tidak punya kartu. Kamu masih bisa mengucapkan atau menyalinnya.</div>`}
+function vtOMean(L,w){const g=vtFWGet(L,w);if(g)return{m:g,c:'Kata fungsi (artikel, kata ganti, partikel, bentuk kata kerja bantu) — tidak punya kartu sendiri.'};
+ if(/^\p{N}+$/u.test(w))return{m:'Angka',c:'Bilangan; tidak perlu kartu.'};
+ if((L=='ja'||L=='zh')&&/^[A-Za-z]+$/.test(w))return{m:'Teks Latin',c:'Kata asing atau romanisasi di dalam teks; bukan kata bahasa ini.'};
+ if(L=='ja'&&/^[ぁ-ゟ]{1,2}$/.test(w))return{m:'Potongan kata / akhiran',c:'Kana pendek ini biasanya bagian konjugasi atau okurigana, bukan kata mandiri.'};
+ return{m:'Belum ada di kamus',c:'Kata ini tidak punya kartu. Kamu masih bisa mengucapkan atau menyalinnya.'}}
+function vtOPopHtml(){const P=VP,o=vtOMean(P.L,P.word);return vtHd(`<span class="vts t0">${esc(P.word)}</span>`,1)+`<div class=vtmeta><span class=vtpos>${esc((typeof LN!='undefined'&&LN[P.L])||P.L)}</span><span id=vtPos class=vtposn></span></div><div class=vtmean>${esc(o.m)}</div><div class=vtctx>${esc(o.c)}</div>`}
 function vtKeyNow(){const P=VP;if(!P)return'';if(P.kind=='g'){const C=vtGCur();return C?C.c.k:''}const C=vtCur();return C&&String(C.r.k).slice(0,4)!='phv:'?C.r.k:''}
 function vtCanPlay(){try{const el=VP&&VP.el,s=el&&el.closest&&el.closest('.rds');return!!(s&&s.querySelector('[data-rd=go],[data-a=libgo]'))}catch(e){return false}}
 function vtFootHtml(){const P=VP;if(!P)return'';const nv=(d,l,a)=>`<button class=vtnv data-vt-a=${d} aria-label="${a}">${l}</button>`;let main='',mn='';
@@ -354,7 +378,8 @@ function vtCur(){const P=VP,sn=P&&VTS.get(P.sid);if(!sn||P.kind=='g')return null
 function vtSetStatus(k,v){if(v)S.p[k]=v;else delete S.p[k];try{fcFS(k)}catch(e){}try{save()}catch(e){}
  document.querySelectorAll('.vt[data-vk="'+CSS.escape(k)+'"]').forEach(x=>{x.classList.remove('s-n','s-w','s-m');x.classList.add('s-'+vtStat(k))})}
 document.addEventListener('click',e=>{
- const w=e.target.closest&&e.target.closest('.vt,.vtlk,.vg');
+ const xo=e.target.closest&&e.target.closest('.vx');if(xo&&xo.dataset.vx){e.preventDefault();e.stopPropagation();vtOpenO(xo.dataset.vx,xo.dataset.vl,xo);return}
+  const w=e.target.closest&&e.target.closest('.vt,.vtlk,.vg');
  if(w&&(w.dataset.vs||w.dataset.gs)){e.preventDefault();e.stopPropagation();vtOpen(w);return}
  const b=e.target.closest&&e.target.closest('[data-vt-a]');
  if(b){e.stopPropagation();const a=b.dataset.vtA,v=b.dataset.v;
@@ -413,6 +438,7 @@ document.addEventListener('keydown',e=>{
  if(e.key=='Escape'&&document.getElementById('vtl')){vtSheetClose();e.stopPropagation();return}
  if(e.key=='Escape'&&VP){vtClose();e.stopPropagation();return}
  if((e.key=='Enter'||e.key==' ')&&e.target.classList&&(e.target.classList.contains('vt')||e.target.classList.contains('vtlk')||e.target.classList.contains('vg'))){e.preventDefault();vtOpen(e.target)}
+ if((e.key=='Enter'||e.key==' ')&&e.target.classList&&e.target.classList.contains('vx')&&e.target.dataset.vx){e.preventDefault();vtOpenO(e.target.dataset.vx,e.target.dataset.vl,e.target)}
  else if(VP&&(e.key=='ArrowRight'&&e.altKey)){e.preventDefault();vtStep(1)}else if(VP&&(e.key=='ArrowLeft'&&e.altKey)){e.preventDefault();vtStep(-1)}},true);
 try{document.addEventListener('DOMContentLoaded',vtApply);addEventListener('load',()=>setTimeout(vtApply,400))}catch(e){}
 
@@ -576,7 +602,7 @@ function vtHtmlG(L,text,x,GS,O){const segs=O.vtM=='off'?[]:vtAnn(L,text),sid=vtS
    h+=`<span class="${cls}" data-gs=${sid} data-gi=${q.gi} data-gk="${esc(s.k)}" tabindex=0 role=button title="Grammar: ${esc(c0?c0[4]:s.k)}${s.lv?' · '+esc(s.lv):''}${s.src=='est'?' (perkiraan)':''}">`;cur=q}
   if(vv){const r=vv.r,g=vv.g,cls='vt t'+r.t+' s-'+vv.st+(g.g?' vsp'+(g.gn==0?' vsf':g.gn==g.gl-1?' vsl':''):(r.sp?' vsa':''))+(a>g.a?' vsc':'');
    h+=`<span class="${cls}" data-vs=${sid} data-vi=${vv.i} data-vk="${esc(r.k)}" data-lv="${esc(vtLvLbl(r))}" tabindex=0 role=button title="${esc(r.w)}${r.lv?' · '+esc(r.lv):''}${g.g?' (terpisah)':''}">${esc(piece)}</span>`}
-  else h+=esc(piece)}
+  else h+=vtGap(L,text,a,b)}
  if(cur)h+='</span>';return h}
 /* ---- popup grammar (VP.kind=='g') ---- */
 const VTGSRC={ai:'ditandai AI ✓',ver:'terverifikasi pola',est:'perkiraan'};

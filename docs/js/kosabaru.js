@@ -68,7 +68,9 @@ function xcHlToggle(j){const P=LP;if(!P)return;P.hlI=P.idx;P.hl=P.hl===j&&P.hlI=
 
 /* ---------- 4. kandidat kata belum terindeks ---------- */
 /* kata fungsi: tidak pernah jadi kartu, jangan dibebankan ke AI */
-const XC_FW={en:'the and for are but not you all any can her was one our out has have had his how its may new now see two way who did let say she too use that this with from they will would there their what about which when your been were them then than into some could other these those also just only over such very more most much many each both after before because while where being does done doing here every'.split(' '),de:'der die das und ist nicht ein eine einen einem einer eines mit von zu den dem des auf für sich auch als wie oder aber wenn dann noch nur schon sehr bei nach aus über unter durch sind war waren wird werden wurde kann können hat haben hatte dass diese dieser dieses diesem diesen'.split(' '),nl:'de het een van en dat die dit zijn was waren niet met voor ook als maar bij naar uit dan nog wel hij zij wij jullie hun haar ons onze heeft hebben wordt worden werd kan kunnen deze door over onder'.split(' '),eo:'kaj estas ankaŭ sed por kun pri sur sub tiu tio tiuj kiu kio kiuj nun tre jam nur plej pli mia via lia ŝia nia ilia'.split(' ')};
+const XC_FW={fr:'le la les un une des du de est sont et ou je tu il elle nous vous ils elles ne pas que qui dans pour avec sur au aux ce cette mon ma mes son sa ses très plus mais',
+ es:'el la los las un una unos unas de del al es son está están y o yo tú él ella nosotros ustedes ellos no que por para con pero mi mis su sus muy más como hay',
+ en:'the and for are but not you all any can her was one our out has have had his how its may new now see two way who did let say she too use that this with from they will would there their what about which when your been were them then than into some could other these those also just only over such very more most much many each both after before because while where being does done doing here every'.split(' '),de:'der die das und ist nicht ein eine einen einem einer eines mit von zu den dem des auf für sich auch als wie oder aber wenn dann noch nur schon sehr bei nach aus über unter durch sind war waren wird werden wurde kann können hat haben hatte dass diese dieser dieses diesem diesen'.split(' '),nl:'de het een van en dat die dit zijn was waren niet met voor ook als maar bij naar uit dan nog wel hij zij wij jullie hun haar ons onze heeft hebben wordt worden werd kan kunnen deze door over onder'.split(' '),eo:'kaj estas ankaŭ sed por kun pri sur sub tiu tio tiuj kiu kio kiuj nun tre jam nur plej pli mia via lia ŝia nia ilia'.split(' ')};
 const XC_CJK=/[぀-ヿ㐀-鿿々ー]/;
 function xcUnits(src){/* src = 'sl:<L>' atau id teks Pustaka -> {L,title,sents:[{f,i}]} */
  if(String(src).slice(0,3)=='sl:'){const L=src.slice(3),a=S.sl.filter(x=>x.L==L).slice(0,60);return{L,title:'Kalimat tersimpan',sents:a.map(x=>({f:x.f,i:x.i||''}))}}
@@ -84,48 +86,7 @@ function xcCands(L,sents){const out=new Map();const add=(w,ctx,i)=>{const k=w.to
 /* ---------- 5. prompt ---------- */
 const XC_LN={zh:'Mandarin',ja:'Jepang',de:'Jerman',en:'Inggris',nl:'Belanda',eo:'Esperanto'};
 const xcLn=L=>(D.L.find(x=>x[0]==L)||[0,XC_LN[L]||L])[1];
-function xcP1(o){const L=o.L,nm=xcLn(L),rom=(L=='ja'||L=='zh');const lvs=xcLevels(L);
- return `Kamu adalah penulis materi belajar ${nm} untuk penutur Indonesia. Tugasmu: ADAPTASI ${o.src?'teks sumber di bawah':'topik di bawah'} ke level ${o.lv} (${nm}).
-
-${o.src?'TEKS SUMBER:\n"""\n'+o.src.trim()+'\n"""':'TOPIK: '+(o.topic||'(bebas, pilih topik umum yang menarik)')}
-
-ATURAN:
-1. Tulis ulang dalam ${nm} level ${o.lv} saja. Pakai kosakata dan tata bahasa yang umum dikuasai pembelajar level ${o.lv} (level yang tersedia: ${lvs.join(', ')}). Kata di atas level ${o.lv} boleh muncul hanya bila mutlak perlu (nama, istilah kunci), maksimal sekitar 5% dari kata.
-2. Isi harus setia pada ${o.src?'fakta teks sumber':'topik'}; jangan menambah fakta baru. Kalimat harus NATURAL seperti ditulis penutur asli, bukan terjemahan kaku.
-3. Panjang: sekitar ${o.n} kalimat, dibagi dalam 2–4 paragraf. Satu kalimat = satu baris, pendek sesuai level.
-4. ${rom?`Setiap kalimat diberi ${L=='ja'?'romaji':'pinyin bernada'} pada baris "Romaji:".`:'Tanpa baris romanisasi.'} Setiap kalimat diberi terjemahan Indonesia yang alami pada baris "Arti:".
-5. Setelah baris "Arti:", tambahkan baris "Kata:" berisi pasangan kata/frasa penting di kalimat ${nm} dengan padanannya dalam kalimat Indonesia pada baris "Arti:". Format: Kata: asing=indonesia; asing=indonesia. Tulis bagian asing PERSIS seperti di kalimat (bentuk berinfleksi apa adanya${rom?', aksara asli bukan romanisasi':''}) dan bagian Indonesia PERSIS seperti di baris "Arti:". Pilih 2–6 pasangan kata isi (kata benda, kata kerja, kata sifat, frasa tetap); lewati kata fungsi dan nama diri. Tanpa tanda "=" lain di dalam pasangan. Baris ini boleh dihilangkan bila kalimat terlalu pendek.
-6. Jangan pakai markdown (tanpa **, #, tabel). Jangan beri komentar, pembuka, atau penutup di luar format.
-
-FORMAT KELUARAN (persis, tempel langsung ke Pustaka):
-Judul: Adaptasi ${o.lv} · [judul dalam ${nm}] | [arti judul Indonesia]
-
-Paragraf 1
-[1.1] [kalimat ${nm}]
-${rom?'Romaji: [romanisasi]\n':''}Arti: [arti Indonesia]
-Kata: [asing]=[indonesia]; [asing]=[indonesia]
-
-[1.2] …
-
-Paragraf 2
-[2.1] …`}
-function xcP2(L,title,cands,note,off){off=off|0;const nm=xcLn(L),lvs=xcLevels(L),tbl=cands.map((c,i)=>`${i+1+off}. ${c.w} (${c.n}×) — «${String(c.ctx).slice(0,140)}»`).join('\n');
- return `Kamu adalah penyeleksi kosakata untuk aplikasi flashcard ${nm} (penutur Indonesia). Teks "${title}" sudah dibaca aplikasi; daftar di bawah berisi kata/potongan yang BELUM ada di database flashcard (hasil pindai otomatis, jadi bisa berupa bentuk berinfleksi, potongan salah, nama diri, atau angka).
-
-KANDIDAT:
-${tbl}
-
-TUGAS: untuk tiap kandidat putuskan apakah LAYAK jadi kartu flashcard baru.
-LAYAK bila: kata isi yang berguna dan akan dijumpai lagi (kata umum, kolokasi, istilah topik yang sering muncul di bacaan), dan kamu yakin artinya.
-TIDAK layak bila: nama orang/tempat/merek, angka, potongan kata yang salah dipenggal, kata sangat langka/teknis sekali pakai, atau ejaan keliru.
-Jika layak, kembalikan ke BENTUK KAMUS (lemma): kata kerja bentuk dasar/infinitif, nomina bentuk tunggal${L=='de'||L=='nl'?' dengan artikel (der/die/das atau de/het)':''}${L=='ja'?', kata kerja bentuk kamus, tulis kanji bila lazim':''}${L=='zh'?' dengan pinyin bernada pada "rd"':''}.
-
-PENENTUAN LEVEL ("lv"): isi SATU nilai persis dari daftar ini: ${lvs.join(' | ')}. Pilih level tempat pembelajar lazim mempelajari kata itu (pertimbangkan frekuensi dan kerumitan, bukan sulitnya teks ini). Ragu antara dua level → pilih yang lebih tinggi.
-${note?note+'\n':''}
-KELUARAN: HANYA satu objek JSON valid (tanpa markdown, tanpa komentar), skema:
-{"bahasa":"${L}","kata":[{"w":"bentuk kamus","rd":"${L=='zh'?'pinyin':L=='ja'?'bacaan/romaji':'(kosongkan)'}","idn":"arti Indonesia singkat (1–3 kata, tanpa titik)","pos":"N|V|A|O","lv":"salah satu level di atas","ex":"kalimat contoh ${nm} sederhana (terjemahan Indonesia)"}],"ditolak":[{"w":"kandidat","alasan":"singkat"}]}
-Keterangan pos: N=nomina, V=verba, A=adjektiva, O=lainnya. Semua kandidat harus muncul tepat sekali, di "kata" atau di "ditolak".`}
-
+/* v8.11.7: fungsi PROMPT pindah ke js/prompt/ (lihat js/prompt/README.md): kosakata-baru.js */
 /* ---------- 6. layar ---------- */
 let XC={tab:'s',L:'en',rows:[]};
 const xcEl=id=>document.getElementById(id),xcV=id=>{const e=xcEl(id);return e?e.value:''};

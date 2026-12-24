@@ -31,10 +31,12 @@ function adCands(L,ss){const a=xcCands(L,ss);if(L!='ja')return a;const m=new Map
    adBases(L): Map huruf-kecil kata tunggal kamus -> bentuk kamus asli. adStem(L,w): kata kamus yang mungkin menjadi dasar w, atau ''. */
 const AD_BASE={};
 function adBases(L){if(AD_BASE[L])return AD_BASE[L];const m=new Map();
- for(const c of D.C)(c[3][L]||[]).forEach(e=>{const w=String(e[0]||'').toLowerCase().replace(/\([^)]*\)/g,'').split(/\s*[\/,;]\s*/)[0].replace(/^(?:to|der|die|das|de|het|een|sich|a|an|the)\s+/,'').trim();
+ for(const c of D.C)(c[3][L]||[]).forEach(e=>{const w=String(e[0]||'').toLowerCase().replace(/\([^)]*\)/g,'').split(/\s*[\/,;]\s*/)[0].replace(/^(?:to|der|die|das|de|het|een|sich|a|an|the|le|la|les|un|une|el|los|las|se)\s+|l['’]/,'').trim();
   if(w&&!/\s/.test(w)&&w.length>=3&&!m.has(w))m.set(w,String(e[0]))});
  return AD_BASE[L]=m}
 const AD_SUF={
+ fr:[[/aux$/,'al'],[/(?:s|x|e|es)$/,''],[/(?:e|es|ons|ez|ent|ais|ait|é|ée|és|ées)$/,'er'],[/(?:is|it|issons|issez|issent|i)$/,'ir'],[/(?:s|ons|ez|ent)$/,'re']],
+ es:[[/ces$/,'z'],[/(?:es|s)$/,''],[/a$/,'o'],[/(?:o|as|a|amos|an|é|aste|ó|aron|ado|ando)$/,'ar'],[/(?:o|es|e|emos|en|í|iste|ió|ieron|ido|iendo)$/,'er'],[/(?:o|es|e|imos|en|í|iste|ió|ieron|ido)$/,'ir']],
  en:[[/ies$/,'y'],[/ied$/,'y'],[/(?:es|s)$/,''],[/ed$/,''],[/ed$/,'e'],[/ing$/,''],[/ing$/,'e'],[/(.)\1ed$/,'$1'],[/(.)\1ing$/,'$1'],[/ers?$/,''],[/est$/,''],[/ly$/,''],[/n't$/,'']],
  de:[[/(?:e|en|n|er|es|em|s|st|t|te|ten)$/,''],[/(?:e|st|t|te|ten|en)$/,'en'],[/^ge(.+)(?:t|en)$/,'$1en'],[/^ge(.+)t$/,'$1'],[/ä(?=[^aeiouäöü]*(?:e|er|en|s)?$)/,'a'],[/ö(?=[^aeiouäöü]*(?:e|er|en|s)?$)/,'o'],[/ü(?=[^aeiouäöü]*(?:e|er|en|s)?$)/,'u']],
  nl:[[/(?:en|s|e|t|te|de|ten|den|je|tje)$/,''],[/(?:t|te|de|ten|den|e)$/,'en'],[/^ge(.+)[dt]$/,'$1en'],[/zen$/,'s'],[/ven$/,'f']]};
@@ -51,6 +53,7 @@ const adHw=w=>String(w||'').toLowerCase().replace(/\([^)]*\)/g,'').split(/\s*[\/
 const AD_FW={de:['sie','ihnen','ihr','ihre','ihren','ihrem','ihrer','ihres','wir','uns','unser','euch','mich','dich','mir','dir','mein','dein','bin','bist','seid','zum','zur','im','am','beim','vom','ans','aufs','fürs','ums','übers','durchs'],nl:['zij','jullie','hun','haar','mij','jou','jouw','uw','mijn','zijn','heb','hebt','ben','bent'],en:['nor','you','your','yours','them','their','theirs','she','her','hers','its'],eo:['mia','via','lia','ŝia','nia','ilia','min','vin','lin','ŝin','nin','ilin']};
 /* nama diri (en/nl/eo): kata selalu berhuruf kapital dan tidak pernah di awal kalimat pada konteks yang ada. Jerman tidak dicoba (semua nomina berkapital). */
 /* v8.8.9: nama orang/tempat umum (huruf kapital; bentuk genitif -s dikenali). Hanya yang tidak ambigu dengan kata biasa. */
+for(const l of['fr','es'])AD_FW[l]=(l=='fr'?'le la les un une des du de à au aux en dans sur sous avec sans pour par chez et ou où mais donc car que qui quand comme si ne pas plus très aussi je tu il elle on nous vous ils elles me te se y ce cette ces mon ma mes ton son est sont':'el la los las un una de del a al en con sin para por sobre y o pero porque que qué quién cuando dónde como si sí no muy más también yo tú él ella usted nosotros ustedes ellos ellas me te se lo le mi tu su este esta ese hay es son está estoy').split(' ');
 const AD_NAMES=new Set(('anna maria peter paul hans karl thomas michael julia sarah lisa laura lena sophie max felix lukas jan tim tom john david james emma sven jonas klaus petra sabine monika andrea stefan markus eva ali budi siti ahmed mehmet hiroshi yuki kenji lars piet kees jeroen marieke sanne daan emily jack oliver george charlie '+
  'berlin münchen hamburg köln frankfurt stuttgart düsseldorf dresden leipzig bremen hannover nürnberg wien zürich genf bern basel salzburg deutschland österreich schweiz europa asien afrika amerika australien indonesien jakarta bali paris london rom madrid amsterdam brüssel moskau tokio peking japan china frankreich italien spanien polen türkei '+
  'nederland holland duitsland frankrijk engeland brussel rotterdam utrecht antwerpen tokyo beijing england germany france spain italy europe asia africa america australia indonesia vienna munich berlijn parizo londono romo eŭropo azio afriko ameriko japanio ĉinio francio germanio italio hispanio').split(' '));
@@ -276,13 +279,13 @@ function adGEqFn(L,card,lo,hi,max,hiFirst,exclude){const T=adTx(L);if(!T||!card|
 function adBandCore(L,ti,max,skip){const T=adTx(L);if(!T)return[];const a=adBandLo(ti),have=new Set((skip||[]).map(x=>adGCore(x.name))),fnSeen=new Set(),out=[];
  adGMap(L).a.filter(c=>c.li>=a&&c.li<=ti&&c.exs.length&&T.info[c.id]&&T.info[c.id].pri==1&&String(c.mean||'').length>2&&!((L=='en'||L=='nl')&&/^[a-zëé']+(?: \([^)]*\))?$/i.test(c.name))).sort((x,y)=>y.li-x.li||x.name.length-y.name.length).forEach(c=>{if(out.length>=(max||6))return;const f=[...T.info[c.id].fn].sort((p,q)=>q.length-p.length)[0];if(!f||fnSeen.has(f)||have.has(adGCore(c.name)))return;fnSeen.add(f);out.push({name:c.name,lv:c.lv,mean:c.mean,fn:f,tx:1})});return out}
 const adGClip=(t,n)=>{t=String(t||'').replace(/\s+/g,' ').trim();return t.length>n?t.slice(0,n-1)+'…':t};
-const adGShow=c=>c.name+' ['+c.lv+'] «'+adGClip(c.mean,48)+'»'+(c.ex?' mis. '+adGClip(c.ex,40):'')+(c.via=='fn'?' ('+(c.weak?'fungsi sama, arti bisa beda':'fungsi dan arti mirip')+(c.note?'; beda: '+adGClip(c.note,60):'')+')':'');
+const adGShow=c=>c.name+' ['+c.lv+'] «'+adGClip(c.mean,48)+'»'+(c.ex&&c.via!='fn'?' mis. '+adGClip(c.ex,40):'')+(c.via=='fn'?(c.weak?' (fungsi sama; arti bisa beda)':' (fungsi mirip)')+(c.note?' beda: '+adGClip(c.note,40):''):'');
 const AD_GEQC={};
 /* padanan pola AD_GP bernama name: dir 'turun' → level ≤ ti; 'naik' → pita [adBandLo(ti)..ti] */
 function adGEq(L,name,ti,dir){const k=[L,name,ti,dir].join('|');if(k in AD_GEQC)return AD_GEQC[k];let r=[];try{const cd=adGLink(L,name),gp=adGpAll(L).find(x=>x[0]==name);
   const okc=c=>{try{return!(gp&&gp[2].test(String(c.name).replace(/[〜～~]/g,'')))}catch(e){return true}},lo=dir=='naik'?adBandLo(ti):0;
   if(cd){r=adGEqCards(L,cd,lo,ti,2,dir=='naik',dir=='naik'?.67:.5).filter(okc);
-   if(r.length<2)r=r.concat(adGEqFn(L,cd,lo,ti,2-r.length,dir=='naik',r).filter(okc))}}catch(e){r=[]}
+   if(!r.length)r=adGEqFn(L,cd,lo,ti,1,dir=='naik').filter(okc)}}catch(e){r=[]}
  return AD_GEQC[k]=r}
 /* teks padanan untuk daftar pola [{name,lv,...}]; mean = arti Indonesia pola sumber */
 function adGEqTxt(L,list,ti,dir,max){const o=[];(list||[]).forEach(g=>{if(o.length>=(max||5))return;const cd=adGLink(L,g.name),q=adGEq(L,g.name,ti,dir);if(!q.length)return;
@@ -292,68 +295,22 @@ function adGramLow(L,sents,ti){const a=adBandLo(ti),out=[];adGpAll(L).forEach(([
 /* tangga padanan: pasangan «dasar → naik» dengan arti Indonesia sama (kartu pita dengan kartu di bawah pita) */
 const AD_GLD={};
 function adGLadder(L,ti,n,seed){const k=L+'|'+ti;let all=AD_GLD[k];const M=adGMap(L);if(!all||all.n!=M.n){const a=adBandLo(ti),res=[];
-  M.a.forEach(c=>{if(c.li<a||c.li>ti||!c.exs.length||c.toks.size<1)return;const lo=adGEqCards(L,c,0,a-1,1,true,.67)[0]||adGEqFn(L,c,0,a-1,1,true)[0];if(lo)res.push({lo,hi:c})});all=AD_GLD[k]={n:M.n,res}}
+  M.a.forEach(c=>{if(c.li<a||c.li>ti||!c.exs.length||c.toks.size<1)return;let lo=adGEqCards(L,c,0,a-1,1,true,.67)[0],fn=0;if(!lo){const f=adGEqFn(L,c,0,a-1,1,true)[0];if(f&&!f.weak){lo=f;fn=1}}if(lo)res.push({lo,hi:c,fn})});all=AD_GLD[k]={n:M.n,res}}
  const u=all.res.slice(),rnd=adRng(L+'|gl|'+ti+'|'+(seed||1));for(let i=u.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[u[i],u[j]]=[u[j],u[i]]}
- return u.slice(0,n||4).map(x=>x.lo.name+' ['+x.lo.lv+'] «'+adGClip(x.lo.mean,36)+'» → '+adGShow(x.hi))}
-/* langkah «arti Indonesia dulu» untuk prompt (dir 'turun' | 'naik') */
-function adGmEqLine(L,gm,ti,max){try{const q=adGEqTxt(L,gm,ti,'turun',max||5);return q.length?'Padanan pola (arti Indonesia sama, level ≤ target; perkiraan, pakai hanya bila konteks kalimat cocok): '+q.join('; ')+'\n'+adGPivot('turun')+'\n':''}catch(e){return''}}
-const adGPivot=dir=>dir=='naik'?'Untuk kalimat yang tata bahasanya masih dasar: (1) baca baris «Arti» kalimat itu (arti Indonesia), (2) tulis ulang dari ARTI itu memakai pola padanan setingkat pita (daftar di atas), jangan hanya menambah kata pada struktur lama.':'Untuk kalimat dengan pola di atas level: (1) pahami ARTI Indonesia kalimat itu dulu, (2) tulis ulang dari arti itu memakai pola padanan yang dianjurkan (setelah tanda →), jangan menerjemahkan struktur sumber kata demi kata.';
+ const gl=u.filter(x=>!x.fn),fx=u.filter(x=>x.fn).slice(0,1),pick=gl.slice(0,n||4);if(pick.length<(n||4)&&fx.length)pick.push(fx[0]);return pick.map(x=>x.lo.name+' ['+x.lo.lv+'] «'+adGClip(x.lo.mean,36)+'» → '+adGShow(x.hi))}
+/* v8.11.7: fungsi PROMPT pindah ke js/prompt/ (lihat js/prompt/README.md): adapt-naik-turun.js, adapt-konversi.js, adapt-perbaikan.js */const adGPivot=dir=>dir=='naik'?'Untuk kalimat yang tata bahasanya masih dasar: (1) baca baris «Arti» kalimat itu (arti Indonesia), (2) tulis ulang dari ARTI itu memakai pola padanan setingkat pita (daftar di atas), jangan hanya menambah kata pada struktur lama.':'Untuk kalimat dengan pola di atas level: (1) pahami ARTI Indonesia kalimat itu dulu, (2) tulis ulang dari arti itu memakai pola padanan yang dianjurkan (setelah tanda →), jangan menerjemahkan struktur sumber kata demi kata.';
 function adUpEqList(c,L,ti,max){const eq=[];(c.lowL||[]).forEach(x=>{if(eq.length>=max)return;const q=adUpEquiv(L,x.w,x.k,ti,2);if(q.length)eq.push(x.w+' ['+x.lv+'] → '+q.join(' / '))});return eq}
-/* bagian pindai untuk prompt lengkap (mode naik) */
-function adUpScan(c,L,ti){const lvs=xcLevels(L),lv=AD.lv,bl=adBandLbl(L,ti),eq=adUpEqList(c,L,ti,20),bw=adBandWords(L,ti,25,adCur()),bg=(()=>{const b=adBandGram(L,ti);try{return b.concat(adBandCore(L,ti,Math.max(0,8-b.length),b))}catch(e){return b}})(),still=c.eff>=0&&c.eff<ti;
- const head=still?`HASIL PINDAI APLIKASI (teks sumber${AD.round>1?' = hasil adaptasi putaran sebelumnya':''}): teks ini LEBIH MUDAH daripada level ${lv}. Kosakata berlevelnya kebanyakan setara ${lvs[c.eff]||lvs[0]}; kata setingkat ${bl} hanya ${c.bandPct}% (${c.band} kata). Tugasmu: NAIKKAN teks ke level ${lv}.\n`
-  :`HASIL PINDAI APLIKASI (teks sumber${AD.round>1?' = hasil adaptasi putaran sebelumnya':''}): ${c.pct}% kata setara ${lv} atau lebih rendah; kata setingkat ${bl} ${c.bandPct}%. Tujuan tetap MENAIKKAN teks ke level ${lv}: kalimat yang masih hanya berisi kata dan pola dasar harus dinaikkan.\n`;
- return head+(eq.length?`Kata sumber yang bisa DINAIKKAN (ganti dengan padanan setingkat ${bl} bila maknanya tetap pas; padanan di kanan →): ${eq.join(', ')}\n`:'')
-  +(bw.length?`Contoh kata level ${bl} yang dianjurkan dipakai (belum ada di teks sumber; pilih yang cocok dengan isi, jangan dipaksakan): ${bw.join(', ')}\n`:'')
-  +(bg.length?`Pola TATA BAHASA level ${bl} yang dianjurkan (variasikan di banyak kalimat): ${bg.map(g=>g.name+' ['+g.lv+']').join(', ')}\n`:'')
-  +adUpGram(L,ti,8)}
 /* v8.10.0: tata bahasa mode naik: pola dasar yang terdeteksi + tangga padanan «dasar → pita» menurut arti Indonesia */
 function adUpGram(L,ti,max){let o='';try{const lw=adGramLow(L,adSplit(adCur()),ti),eq=adGEqTxt(L,lw,ti,'naik',Math.min(max,4)),ld=adGLadder(L,ti,Math.min(max,4),AD.round||1);
  if(eq.length)o+='Pola tata bahasa DASAR di teks sumber, padanan setingkat pita (arti sama; perkiraan, pakai hanya bila konteks kalimat cocok): '+eq.join('; ')+'\n';
  if(ld.length)o+='Contoh tangga tata bahasa «dasar → pita» menurut arti Indonesia (perkiraan): '+ld.join('; ')+'\n';
  if(o)o+=adGPivot('naik')+'\n'}catch(e){}return o}
-function adUpGoal(L,ti){const lv=AD.lv,lvs=xcLevels(L),bl=adBandLbl(L,ti);
- return 'teks sumber terlalu mudah; tulis ulang agar kosakata dan tata bahasanya terasa level '+lv+': di setiap kalimat pakai kata dan/atau pola level '+bl+' (bukan hanya kata dasar), gabungkan kalimat pendek menjadi kalimat majemuk atau pakai anak kalimat/penghubung yang sesuai level, dan variasikan struktur kalimat. JANGAN melewati level '+lv+': kata/pola di atas '+lv+' hanya bila mutlak perlu (nama, istilah kunci). Isi dan fakta tetap sama. Level yang tersedia: '+lvs.join(', ')+'.'
-  +(AD.round>1?' Ini putaran '+AD.round+': teks sumber adalah hasil putaran sebelumnya; NAIKKAN LAGI kalimat yang masih hanya berisi kata dan pola dasar, dan sederhanakan kata/pola yang melewati level '+lv+' (daftar di atas); jangan mengubah hal lain.':'')}
-function adUpGoalC(L,ti){const lv=AD.lv,lvs=xcLevels(L),bl=adBandLbl(L,ti);
- return 'teks sumber terlalu mudah; tulis ulang agar kosakata dan tata bahasanya setara '+lv+' (tiap kalimat memuat kata/pola level '+bl+'; gabung kalimat pendek jadi majemuk), TANPA melewati level '+lv+' (level: '+lvs.join(', ')+'); isi, nama, angka, istilah kunci tetap.'
-  +(AD.round>1?' Putaran '+AD.round+': naikkan lagi yang masih dasar, sederhanakan yang melewati level, jangan ubah hal lain.':'')}
 function adUpCompact(c,L,ti){const bl=adBandLbl(L,ti),eq=adUpEqList(c,L,ti,8),bw=adBandWords(L,ti,12,adCur()),bg=adBandGram(L,ti).slice(0,4);
  return(eq.length?'Kata sumber yang bisa dinaikkan: '+eq.join(', ')+'.\n':'')+(bw.length?'Kata level '+bl+' dianjurkan (belum ada di teks): '+bw.join(', ')+'.\n':'')+(bg.length?'Pola level '+bl+': '+bg.map(g=>g.name).join(', ')+'.\n':'')+adUpGram(L,ti,3)}
 function adUp0(){try{const L=AD.L,ti=adLvIdx(L,AD.lv),a=adSplit(AD.orig||AD.src);if(!a.length)return null;const c=adCover(L,a,ti);return{eff:c.eff,bandPct:c.bandPct}}catch(e){return null}}
 const AD_REG=[['','Sama dengan sumber'],['formal','Formal / sopan'],['santai','Santai / sehari-hari']];
 const AD_GEN=[['','Sama dengan sumber'],['berita','Artikel berita'],['cerita','Cerita pendek'],['dialog','Percakapan (dialog)'],['email','Surat / email'],['penjelasan','Penjelasan / deskripsi']];
-function adStyle(){const L=AD.L,r=AD_REG.find(x=>x[0]==AD.reg),g=AD_GEN.find(x=>x[0]==AD.gen);if(!AD.reg&&!AD.gen)return'';
- const nu=AD.reg=='formal'?(L=='ja'?' (です・ます)':L=='de'?' (Sie)':''):AD.reg=='santai'?(L=='ja'?' (だ形)':L=='de'?' (du)':''):'';
- return'GAYA: '+(AD.reg?'register '+r[1].toLowerCase()+nu:'')+(AD.reg&&AD.gen?'; ':'')+(AD.gen?'genre '+g[1].toLowerCase()+(AD.gen=='dialog'?' (tiap ucapan satu kalimat bernomor; tanpa nama pembicara di luar kalimat bila bisa)':''):'')+'. Sesuaikan gaya penulisan tanpa mengubah fakta.\n'}
 const adFar=c=>c&&c.sg?'CATATAN: teks sumber jauh di atas level; boleh meringkas dan menulis ulang bebas, pertahankan gagasan pokok.\n':'';
-/* prompt RINGKAS: format sama persis (parser tidak berubah), tanpa patokan 45 kata, daftar dipangkas; kerangka < 3500 karakter */
-function adPromptCompact(){const L=AD.L,nm=xcLn(L),rom=(L=='ja'||L=='zh'),lvs=xcLevels(L),lv=AD.lv,c=AD.cov,src=adCur().trim(),N=adMulti()?AD.parts.length:1,k=AD.pi+1;
- const nS=Math.max(6,Math.min(60,c?c.nS:18)),ti=adLvIdx(L,lv),mx=adMaxLen(L,ti,adUpMode()),unit=(L=='zh'||L=='ja')?'karakter':'kata',nv=adNvOf();
- const nk=adUpMode()&&!!c&&!!src,nkl=nk?adUpCompact(c,L,ti):'';
- const up=c&&c.up.length?'Ganti kata di atas level: '+c.up.slice(0,12).map(x=>{const q=adEquiv(L,x,ti);return x.w+(q.length?'→'+q.slice(0,2).join('/'):'')}).join(', ')+'.\n':'';
- const gm=c&&c.gm&&c.gm.length?'Pola tata bahasa di atas level (sederhanakan): '+c.gm.slice(0,4).map(g=>g.name).join(', ')+'.\n'+adGmEqLine(L,c.gm,ti,3):'';
- const un=c&&c.un.length?'Kata belum di database (bila dipakai, masukkan ke KOSAKATA BARU): '+c.un.slice(0,12).map(x=>x.w).join(', ')+'.\n':'';
- const acc=AD.acc&&AD.acc.length?' Jangan ulangi: '+AD.acc.slice(0,25).map(x=>x.w).join(', ')+'.':'';
- return`${nk?'Naikkan level':'Adaptasi'} ${src?'teks':'topik'} ${nm} ke level ${lv} untuk penutur Indonesia, plus daftar kosakata baru untuk flashcard.
-${N>1?'BAGIAN '+k+' dari '+N+': adaptasi HANYA bagian ini; penomoran mulai Paragraf 1.\n':''}${src?'TEKS:\n"""\n'+src+'\n"""':'TOPIK: '+(AD.tp||'(bebas)')}
-${adCalibWarn()}${adStyle()}${adFar(c)}${up}${gm}${un}${nkl}SASARAN: ${nk?adUpGoalC(L,ti):`kosakata dan tata bahasa level ${lv} atau lebih rendah di SEMUA kalimat (level: ${lvs.join(', ')}); nama, angka, istilah kunci tetap.${AD.round>1?' Putaran '+AD.round+': sederhanakan lagi yang masih di atas level, jangan ubah hal lain.':''}`}
-ATURAN:
-1. Sekitar ${nS} kalimat dalam 2–4 paragraf, satu kalimat per baris${mx?', maks '+mx+' '+unit:''}. Alami, setia pada isi, tanpa fakta baru.
-2. Setelah tiap kalimat: ${rom?'"Romaji:" ('+(L=='ja'?'romaji':'pinyin bernada')+'), ':''}"Arti:" (Indonesia), "Kata:" asing=indonesia; asing=indonesia (2–6 kata isi, PERSIS seperti di kalimat dan di "Arti:"; boleh dihapus).${adSepKata(L)}
-3. Tanpa markdown, komentar, pembuka, atau penutup.
-4. Kosakata baru: HINGGA ${nv} kata/frasa dari teksmu yang mungkin belum ada di flashcard (bukan nama, angka, kata fungsi), bentuk kamus${L=='de'||L=='nl'?', nomina dengan artikel':''}.${acc}${adSepRule(L)}
-FORMAT (persis):
-Judul: Adaptasi ${lv} · [judul ${nm}] | [arti Indonesia]
-Paragraf 1
-[1.1] [kalimat ${nm}]
-${rom?'Romaji: [...]\n':''}Arti: [...]
-Kata: [asing]=[indonesia]; [asing]=[indonesia]
-=== KOSAKATA BARU ===
-kata | ${L=='ja'?'bacaan':L=='zh'?'pinyin':'bacaan (boleh kosong)'} | arti singkat | N/V/A/O | level kata itu sendiri (${lvs.join('/')}) | contoh ${nm} (arti)
-Cek: [angka]% perkiraan (kata isi level ${lv} atau lebih rendah; hanya info)
-
-${adMini(L,lvs,1)}`}
 
 /* v8.8.7 Tahap F: contoh mini BENTUK keluaran (bukan isi). Lengkap = 2 kalimat; ringkas (cp) = 1 kalimat. */
 const AD_MINI={
@@ -363,9 +320,6 @@ const AD_MINI={
  eo:{s:['Mi ellitiĝas je la sepa.','Aku bangun jam tujuh.','ellitiĝas=bangun; sepa=ketujuh'],v:['ellitiĝi','','bangun','V','Mi ellitiĝas frue. (Aku bangun pagi.)']},
  ja:{s:['私は七時に起きます。','Aku bangun jam tujuh.','七時=jam tujuh; 起きます=bangun'],r:'Watashi wa shichiji ni okimasu.',v:['起きる','おきる','bangun','V','毎朝六時に起きます。(Aku bangun jam enam tiap pagi.)']},
  zh:{s:['我七点起床。','Aku bangun jam tujuh.','七点=jam tujuh; 起床=bangun'],r:'Wǒ qī diǎn qǐchuáng.',v:['起床','qǐchuáng','bangun','V','我每天早上六点起床。(Aku bangun jam enam tiap pagi.)']}};
-function adMini(L,lvs,cp){const m=AD_MINI[L];if(!m)return'';const rom=!!m.r,l0=lvs[0]||'';
- const sen=`[1.1] ${m.s[0]}\n${rom?'Romaji: '+m.r+'\n':''}Arti: ${m.s[1]}\nKata: ${m.s[2]}`;
- return`CONTOH BENTUK (hanya ilustrasi struktur; JANGAN disalin, isi dan kosakata dari teksmu sendiri):\nParagraf 1\n${sen}\n${cp?'':'\n[1.2] …\n'}=== KOSAKATA BARU ===\n${m.v.slice(0,4).join(' | ')} | ${l0} | ${m.v[4]}`}
 
 /* ---------- 2. prompt ---------- */
 /* v8.7.4 (Tahap 1): patokan level konkret, padanan kata di atas level, batas panjang kalimat */
@@ -397,58 +351,6 @@ const adCalibTxt=(c,cek,pct)=>!c?'':c.tag=='ok'?` Klaim AI ~${cek}% ≈ pindai $
 /* AI optimis pada ≥ 2 putaran terakhir berturut-turut → baris peringatan di prompt berikutnya */
 function adCalibWarn(){const h=AD.hist.filter(x=>x.t=='full'&&x.d!=null);if(h.length<2)return'';const l=h.slice(-2);if(!l.every(x=>x.d>15))return'';
  const avg=Math.round(l.reduce((a,x)=>a+x.d,0)/l.length);return`PERINGATAN: perkiraan «Cek» pada ${l.length} putaran terakhir terlalu tinggi (rata-rata ${avg} poin di atas pindai aplikasi). Periksa lebih ketat: kata yang kamu ragukan anggap DI ATAS level dan ganti.\n\n`}
-function adPrompt(){
- if(AD.cp)return adPromptCompact();
- const L=AD.L,nm=xcLn(L),rom=(L=='ja'||L=='zh'),lvs=xcLevels(L),lv=AD.lv,c=AD.cov,src=adCur().trim(),N=adMulti()?AD.parts.length:1,k=AD.pi+1;
- const nS=Math.max(6,Math.min(60,c?c.nS:18)),ti=adLvIdx(L,lv),mx=adMaxLen(L,ti,adUpMode()),unit=(L=='zh'||L=='ja')?'karakter':'kata';
- const ex=ti>=0?adExamples(L,ti,45).map(g=>g.lv+': '+g.ws.join(', ')).join('\n'):'';
- const lst=(a,f)=>a.slice(0,40).map(f).join(', ');
- const up=adUpMode()&&!!c&&!!src,bl=ti>=0?adBandLbl(L,ti):lv;
- const scan=c?(up?adUpScan(c,L,ti):`HASIL PINDAI APLIKASI (teks sumber${AD.round>1?' = hasil adaptasi putaran sebelumnya':''}): hanya ${c.pct}% kata yang dikenali berada di level ${lv} atau lebih rendah; ${c.pUp}% di atas level ${lv}; ${c.pUn}% belum ada di database aplikasi.\n`)+
-  (c.up.length?`Kata di ATAS level ${lv} (ganti dengan padanan yang dianjurkan bila ada → di kanan; bila tidak ada, pakai kata level ${lv} atau lebih rendah, atau sederhanakan kalimatnya): ${c.up.slice(0,30).map(x=>{const q=adEquiv(L,x,ti,1);return x.w+' ['+x.lv+']'+(q.length?' → '+q.join(' / '):'')}).join(', ')}\n`:'')+
-  (c.gm&&c.gm.length?`Pola TATA BAHASA di atas level ${lv} yang terdeteksi (perkiraan; ganti dengan struktur yang lebih sederhana): ${c.gm.slice(0,8).map(g=>g.name+' ['+g.lv+'] ×'+g.n).join(', ')}\n`+adGmEqLine(L,c.gm,ti):'')+
-  (c.un.length?`Kata yang BELUM ada di database aplikasi (hindari bila ada padanan yang lebih umum; jika tetap dipakai, WAJIB masuk daftar KOSAKATA BARU): ${lst(c.un,x=>x.w+(x.maybe?' (mungkin bentuk dari '+x.maybe+')':''))}\n`:''):'';
- return `Kamu adalah penulis materi belajar ${nm} untuk penutur Indonesia. Tugasmu: ${up?'NAIKKAN LEVEL':'ADAPTASI'} ${src?'teks sumber di bawah':'topik di bawah'} ke level ${lv} (${nm}) dan sekaligus menyiapkan daftar kosakata baru untuk aplikasi flashcard.
-
-${N>1?'BAGIAN '+k+' dari '+N+': teks sumber panjang dipotong; adaptasi HANYA bagian ini'+(k>1?', dengan gaya dan istilah yang konsisten dengan bagian sebelumnya':'')+(k<N?' (jangan menyimpulkan cerita)':'')+'. Mulai penomoran dari Paragraf 1.\n\n':''}${src?'TEKS SUMBER:\n"""\n'+src+'\n"""':'TOPIK: '+(AD.tp||'(bebas, pilih topik umum yang menarik)')}
-
-${adCalibWarn()}${adStyle()}${adFar(c)}${scan}
-${ex?'PATOKAN LEVEL (contoh kata level '+lv+' atau lebih rendah yang BOLEH dipakai bebas; kata yang jelas lebih sulit dari contoh-contoh ini anggap di atas level):\n'+ex+'\n\n':''}SASARAN: ${up?adUpGoal(L,ti):`pakai kosakata dan tata bahasa level ${lv} atau lebih rendah untuk SEMUA kalimat; kata/pola di atas level hanya bila mutlak perlu (nama, istilah kunci). Level yang tersedia: ${lvs.join(', ')}.${AD.round>1?' Ini putaran '+AD.round+': teks sumber adalah hasil putaran sebelumnya; SEDERHANAKAN LAGI kata dan pola yang masih di atas level (daftar di atas), jangan mengubah hal lain.':''}`}
-
-ATURAN TEKS:
-1. ${up?`Tulis ulang dalam ${nm} level ${lv} dengan kosakata dan tata bahasa yang LEBIH KAYA: ganti kata dasar/umum dengan padanan setingkat ${bl} (daftar di atas), pakai penghubung dan anak kalimat sesuai level, variasikan pola kalimat. Boleh menambah ungkapan atau penghubung yang wajar, tetapi TANPA fakta baru.`:`Tulis ulang dalam ${nm} level ${lv}. Pakai kosakata dan pola tata bahasa yang umum dikuasai pembelajar level ${lv}. Kata di atas level hanya bila mutlak perlu.`}
-   JANGAN mengubah nama diri, angka/tanggal, dan istilah kunci topik (aplikasi tidak menghitungnya sebagai kata di atas level); tulis persis seperti di sumber.
-2. Setia pada ${src?'fakta teks sumber':'topik'}; jangan menambah fakta baru. Kalimat NATURAL seperti ditulis penutur asli, bukan terjemahan kaku.
-3. Panjang sekitar ${nS} kalimat (±20%), dibagi dalam 2–4 paragraf. Satu kalimat = satu baris; ${mx?'MAKSIMAL '+mx+' '+unit+' per kalimat (pecah kalimat yang lebih panjang).':'panjang kalimat bebas.'}
-4. ${rom?`Setiap kalimat diberi ${L=='ja'?'romaji':'pinyin bernada'} pada baris "Romaji:".`:'Tanpa baris romanisasi.'} Setiap kalimat diberi terjemahan Indonesia yang alami pada baris "Arti:".
-5. Setelah baris "Arti:", tambahkan baris "Kata:" berisi 2–6 pasangan kata isi di kalimat ${nm} dan padanannya di baris "Arti:". Format: Kata: asing=indonesia; asing=indonesia. Bagian asing PERSIS seperti di kalimat${rom?' (aksara asli, bukan romanisasi)':''}; bagian Indonesia PERSIS seperti di baris "Arti:". Lewati kata fungsi dan nama diri. Baris ini boleh dihilangkan bila kalimat terlalu pendek.${adSepKata(L)}
-6. Jangan pakai markdown (tanpa **, #, tabel). Tanpa komentar, pembuka, atau penutup di luar format.
-7. UJI MANDIRI: ${up?`sebelum menjawab, periksa tiap kalimat: ada sedikitnya satu kata atau pola level ${bl} (bila belum, naikkan) dan tidak ada kata/pola di atas level ${lv} (bila ada, ganti).`:`sebelum menjawab, hitung ulang berapa persen kata isi di teksmu yang masih di atas level ${lv}; ganti yang tersisa.`} Lalu tulis SATU baris terakhir persis: Cek: [angka]% perkiraan (persen kata yang setara ${lv} atau lebih rendah). Hanya informasi.
-
-ATURAN KOSAKATA BARU:
-Setelah seluruh teks, tulis satu baris persis "=== KOSAKATA BARU ===" lalu daftar HINGGA ${adNvOf()} kata/frasa (urut dari yang paling penting; jangan melebihi ${adNvOf()}) dari teks hasil adaptasimu yang kemungkinan belum ada di database flashcard. Prioritas: (a) kata dari daftar "belum ada di database" di atas yang kamu pakai; (b) kata isi lain yang berguna dan akan dijumpai lagi. Jangan masukkan nama orang/tempat, angka, atau kata fungsi.${AD.acc&&AD.acc.length?' JANGAN ulangi kata yang sudah ada di daftar sebelumnya: '+AD.acc.slice(0,40).map(x=>x.w).join(', ')+'.':''} Tulis dalam BENTUK KAMUS (kata kerja bentuk dasar${L=='de'||L=='nl'?', nomina dengan artikel der/die/das atau de/het':''}${L=='ja'?', tulis kanji bila lazim':''}).${adSepRule(L)}
-Satu kata per baris, kolom dipisah " | " (6 kolom, kolom kosong tetap ditulis):
-kata | ${L=='ja'?'bacaan/romaji':L=='zh'?'pinyin bernada':'bacaan (boleh kosong)'} | arti Indonesia singkat (1–3 kata) | jenis (N=nomina, V=verba, A=adjektiva, O=lainnya) | level kata ITU SENDIRI, bukan level target (salah satu: ${lvs.join(' / ')}) | kalimat contoh ${nm} sederhana (terjemahan Indonesia)
-
-FORMAT KELUARAN (persis):
-Judul: Adaptasi ${lv} · [judul dalam ${nm}] | [arti judul Indonesia]
-
-Paragraf 1
-[1.1] [kalimat ${nm}]
-${rom?'Romaji: [romanisasi]\n':''}Arti: [arti Indonesia]
-Kata: [asing]=[indonesia]; [asing]=[indonesia]
-
-[1.2] …
-
-Paragraf 2
-[2.1] …
-
-=== KOSAKATA BARU ===
-[baris kosakata sesuai kolom di atas]
-
-Cek: [angka]% perkiraan
-
-${adMini(L,lvs,0)}`}
 
 /* ---------- 3. penguraian jawaban AI ---------- */
 function adPos(s){const t=String(s||'').trim().toLowerCase();if(!t)return'N';if(/^(n|noun|nomina|kata benda)/.test(t))return'N';if(/^(v|verb|kata kerja)/.test(t))return'V';if(/^(a|adj)/.test(t))return'A';return'O'}
@@ -482,7 +384,8 @@ function adVet(L,rows,sents,ti,nv){const txt=sents.join('\n').toLowerCase(),cj=L
   if(x.over){wn.push('melebihi batas '+nv+' kata baru; tidak dipilih otomatis');if(!x.overSet){x.ck=false;x.overSet=1}}
   if(vi>=0&&ti>=0&&vi>ti)wn.push('level '+x.v+' di atas target '+AD.lv+' (kata ini ikut membuat teks di atas level)');
   if(x.mb&&bl&&vi>=0&&Math.abs(vi-adLvIdx(L,bl))>=2&&lvN>2)wn.push('level '+x.v+' jauh dari «'+x.mb+'» ('+bl+')');
-  if((L=='de'||L=='nl')&&x.pr){if(x.p=='N'&&!/^(?:der|die|das|de|het)\s/i.test(x.w))wn.push('nomina tanpa artikel '+(L=='de'?'der/die/das':'de/het'));if(x.p=='V'&&!x.sep&&!/n$/i.test(core))wn.push('kata kerja bukan bentuk dasar (infinitif)')}
+  if((L=='fr'||L=='es')&&x.pr&&x.p=='N'&&!/^(?:(?:le|la|les|un|une|el|los|las) |l['’])/i.test(x.w))wn.push('nomina tanpa artikel');
+ if((L=='de'||L=='nl')&&x.pr){if(x.p=='N'&&!/^(?:der|die|das|de|het)\s/i.test(x.w))wn.push('nomina tanpa artikel '+(L=='de'?'der/die/das':'de/het'));if(x.p=='V'&&!x.sep&&!/n$/i.test(core))wn.push('kata kerja bukan bentuk dasar (infinitif)')}
   if(/\d/.test(x.w))wn.push('mengandung angka');
   if(String(x.n).length>45)wn.push('arti terlalu panjang (>45 karakter)');
   if(txt&&!x.sep&&core){const t=core.toLowerCase(),st=cj?t:t.length>5?t.slice(0,t.length-2):t.length>3?t.slice(0,t.length-1):t;
@@ -551,24 +454,6 @@ function adBad(L,r,ti){const o=[],um=adUpMode();adLab(r).forEach(x=>{const c=adC
   const tol=um&&c.upN==1&&c.T>=8&&c.up[0]&&adLvIdx(L,c.up[0].lv)==ti+1;/* v8.10.3: mode naik: SATU pola tata bahasa tepat 1 level di atas target (1 kalimat >=8 kata, tanpa kata di atas level) juga ditoleransi */const gtol=um&&!c.upN&&c.T>=8&&g.length==1&&g[0].n==1&&adLvIdx(L,g[0].lv)==ti+1;if((c.upN&&!tol)||(g.length&&!gtol))o.push(Object.assign({},x,{n:c.upN,up:c.up||[],gm:g}));
   /* v8.9.0 mode naik: kalimat TERLALU MUDAH = tak ada kata maupun pola setingkat level target (pita ti-1..ti) */
   else if(um&&!c.upN&&(c.nK>=3||(c.nK>=2&&!c.unN)||(L=='ja'&&c.nK>=1&&!c.unN))&&!c.band&&!adGramHit(L,[x.f],ti)){/* v8.9.1: kalimat pendek (nK=2) dan ja berkana (nK>=1) juga bisa «terlalu mudah» bila semua katanya dikenal */const h=[];(c.lowL||[]).forEach(w=>{if(h.length>=3)return;const q=adUpEquiv(L,w.w,w.k,ti,1);if(q.length)h.push(w.w+' → '+q[0])});o.push(Object.assign({},x,{n:0,up:[],gm:[],lo:true,hint:h}))}});return o.sort((a,b)=>(b.n+b.gm.length)-(a.n+a.gm.length)||a.p-b.p||a.j-b.j)}
-function adFixPrompt(){const R=AD.res;if(!R||R.err||!R.bad||!R.bad.length)return'';const L=AD.L,nm=xcLn(L),lv=AD.lv,ti=adLvIdx(L,lv),rom=L=='ja'||L=='zh',mx=adMaxLen(L,ti,adUpMode()),unit=rom?'karakter':'kata',bad=R.bad.slice(0,15),bl=adBandLbl(L,ti),bg=adBandGram(L,ti),hasU=bad.some(x=>!x.lo),hasL=bad.some(x=>x.lo);let bwL=[];try{bwL=hasL?adBandWords(L,ti,12,bad.map(x=>x.f).join(' ')):[]}catch(e){}
- const it=bad.map(x=>{const q=R.r.ps[x.p],ar=(q.i&&q.i[x.j])||'';return`[${x.lab}] ${x.f}\n   Arti saat ini: ${ar||'-'}\n   ${x.up.length?'Kata terlarang: '+x.up.map(u=>{const e=adEquiv(L,u,ti,1);return u.w+' ['+u.lv+']'+(e.length?' → '+e.join(' / '):'')}).join(', '):''}${x.gm&&x.gm.length?(x.up.length?'\n   ':'')+'Pola tata bahasa di atas level (ganti dengan struktur lebih sederhana): '+x.gm.map(g=>g.name+' ['+g.lv+']').join(', ')+(adGEqTxt(L,x.gm,ti,'turun',2).length?' → padanan: '+adGEqTxt(L,x.gm,ti,'turun',2).map(t=>t.replace(/^.*? → /,'')).join(' | '):''):''}${x.lo?'Terlalu mudah untuk level '+lv+' (hanya kata/pola dasar): naikkan ke level '+bl+(x.hint&&x.hint.length?'; saran kata: '+x.hint.join(', '):'')+(bg.length?'; pola yang bisa dipakai: '+bg.slice(0,2).map(g=>g.name).join(' / '):''):''}`}).join('\n');
- return`Perbaiki HANYA kalimat ${nm} di bawah ini. ${!hasL?`Tiap kalimat masih memuat kata atau pola tata bahasa di atas level ${lv}. Tulis ulang kalimat itu memakai kata dan struktur level ${lv} atau lebih rendah (padanan yang dianjurkan ada setelah tanda →), dengan makna yang sama.`:hasU?`Kalimat bermasalah dua jenis (tertera di bawah tiap kalimat): (a) memuat kata atau pola di atas level ${lv} → sederhanakan ke level ${lv} atau lebih rendah (padanan setelah tanda →); (b) terlalu mudah → naikkan ke level ${bl}. Jangan melewati level ${lv}. Makna tetap sama.`:`Tiap kalimat masih TERLALU MUDAH untuk level ${lv}. Tulis ulang memakai kosakata dan struktur setingkat ${bl} (saran di bawah tiap kalimat), JANGAN melewati level ${lv}, dengan makna yang sama.`} Nama diri, angka, dan istilah kunci tetap.
-
-KALIMAT:
-${it}${R.bad.length>bad.length?'\n(masih ada '+(R.bad.length-bad.length)+' kalimat lain; perbaiki dulu yang ini)':''}${hasL&&bwL.length?'\n\nContoh kata level '+bl+' yang boleh dipakai (pilih yang cocok dengan makna): '+bwL.join(', '):''}
-
-ATURAN:
-1. Satu jawaban per kalimat dengan NOMOR YANG SAMA persis seperti di atas, urutan bebas. Jangan menambah, menghapus, atau menggabung nomor.
-2. ${mx?'Maksimal '+mx+' '+unit+' per kalimat.':'Panjang kalimat bebas.'} Kalimat natural, seperti ditulis penutur asli.
-3. Jangan pakai markdown, komentar, pembuka, atau penutup.
-
-FORMAT (persis):
-[${bad[0].lab}] [kalimat ${nm} baru]
-${rom?'Romaji: [romanisasi]\n':''}Arti: [arti Indonesia]
-Kata: [asing]=[indonesia]; [asing]=[indonesia]
-
-[nomor berikutnya] …`}
 /* uraikan jawaban perbaikan: {map:Map lab->{lab,f,i,r,wm},err} */
 function adParseFix(raw,want){const m=new Map();let cur=null;
  adLabels(adClean(raw).replace(AD_CEK,'')).split('\n').forEach(l0=>{const l=l0.trim().replace(/^[*_>#`\s]+/,'');if(!l)return;const h=l.match(/^[\[(](\d+)\.(\d+)[\])]\s*[*_]*\s*(.*)$/);
@@ -655,7 +540,7 @@ function adHtmlRes(){const R=AD.res;if(!R)return AD.fixMsg?`<div class="card emp
  const rows=R.rows,ok=rows.filter(x=>x.ck).length,nb=(R.bad||[]).filter(x=>x.up&&x.up.length).length,ng=(R.bad||[]).filter(x=>!x.lo&&!(x.up&&x.up.length)).length,nlo=(R.bad||[]).filter(x=>x.lo).length;
  return fm+`<div class="card adcv"><b>${esc(R.r.title||'(tanpa judul)')}</b><small class=gsub style="display:block">${R.sents.length} kalimat · ${(R.vs||(R.hasV?'ok':'none'))=='ok'?rows.length+' kosakata baru terbaca':R.vs=='empty'?'<b>blok KOSAKATA BARU kosong</b>':R.vs=='bad'?'<b>blok KOSAKATA BARU tidak terbaca (tak ada baris «kata | bacaan | arti …»)</b>':'<b>blok KOSAKATA BARU tidak ditemukan</b>'}</small>
 ${adUpMode()?adMeter(R.now.bandPct,R.now.bandPct,'Kata setingkat '+adBandLbl(AD.L,adLvIdx(AD.L,AD.lv))):adMeter(R.now.pct,R.est.pct2,'Setara '+AD.lv)}<div class=gsub style="margin-top:4px">${adUpMode()?'Kata setingkat <b>'+esc(adBandLbl(AD.L,adLvIdx(AD.L,AD.lv)))+'</b>: <b>'+R.now.bandPct+'%</b> <small>(info; setara '+esc(AD.lv)+' '+R.now.pct+'% → '+R.est.pct2+'% bila kosakata baru ditambahkan, perkiraan)</small>':'Setara '+esc(AD.lv)+': <b>'+R.now.pct+'%</b> sekarang → <b>'+R.est.pct2+'%</b> bila kosakata baru ditambahkan (perkiraan).'} ${R.cek!=null?' <small>'+adCalibTxt(adCalib(R.cek,R.est.pct2),R.cek,R.est.pct2)+' (info saja)</small>':''}</div>
-<div style="margin-top:6px">${R.now.upN?`Di atas level: <b>${R.now.upN}</b> kata · <b>${nb}</b> kalimat masih berisi kata di atas level`:'✓ Tidak ada kata di atas level yang terdeteksi'}${ng?` · <b>${ng}</b> kalimat berpola tata bahasa di atas level (perkiraan)`:''}${nlo?` · <b>${nlo}</b> kalimat masih terlalu mudah (belum setingkat ${esc(AD.lv)})`:''}</div>${adUpRes(R)}${adHist()}${adGmHtml(R.gm)}</div>`+adPreviewHtml(R)+adBadHtml(R)+
+<div style="margin-top:6px">${R.now.upN?`Di atas level: <b>${R.now.upN}</b> kata · <b>${nb}</b> kalimat masih berisi kata di atas level`:'✓ Tidak ada kata di atas level yang terdeteksi'}${ng?` · <b>${ng}</b> kalimat berpola tata bahasa di atas level (perkiraan)`:''}${nlo?` · <b>${nlo}</b> kalimat masih terlalu mudah (belum setingkat ${esc(AD.lv)})`:''}</div>${adUpRes(R)}${adSizeHtml(R)}${adHist()}${adGmHtml(R.gm)}</div>`+adPreviewHtml(R)+adBadHtml(R)+
  (rows.length?`<div class=gsub style="margin:8px 0"><b>${rows.length}</b> kata · terpilih <b>${ok}</b> · ${rows.filter(x=>x.dup).length} sudah ada · ${rows.filter(x=>x.mb&&!x.dup&&!x.bad).length} mungkin sudah ada · ${rows.filter(x=>!x.v&&!x.dup&&!x.bad).length} perlu level · ${rows.filter(x=>(x.wn||[]).length).length} dengan peringatan</div>`+(rows.some(x=>!x.v&&x.sug&&!x.dup&&!x.bad)?`<div class=edf style="padding:0 0 6px"><button class=mini data-ad=sugall>Terapkan usul level (${rows.filter(x=>!x.v&&x.sug&&!x.dup&&!x.bad).length})</button></div>`:'')+
   rows.map((x,i)=>`<div class=xcr><label><input type=checkbox data-ad=ck data-i=${i}${x.ck?' checked':''}${x.dup||x.bad?' disabled':''}> <b>${esc(x.w||'?')}</b>${x.r?' <small>'+esc(x.r)+'</small>':''} — ${esc(x.n||'?')}${x.sep?' <small class=lbl>'+(x.L=='en'?'phrasal':'verba terpisah')+'</small>':''}${x.wf?' <small class=lbl>dari «'+esc(x.wf)+'»</small>':''}</label>`+
    (x.dup?`<small class=lbl>sudah ada (${esc(x.dup)})</small>`:x.bad?'<small class=lbl>data kurang</small>':(x.mb?`<small class=lbl>mungkin sudah ada: bentuk dari «${esc(x.mb)}»</small>`:'')+`<select data-ad=lvr data-i=${i} aria-label="Level">${xcOpts([['',x.sug?'— level? usul: '+x.sug+' —':'— level? —']].concat(xcLevels(x.L).map(t=>[t,t])),x.v)}</select>`+(x.sug&&!x.v?`<small class=gsub style="display:block">usul level ${esc(x.sug)} (${esc(x.sugWhy)})</small>`:'')+((x.wn||[]).length?`<small class=gsub style="display:block">⚠ ${x.wn.map(esc).join(' · ')}</small>`:''))+`</div>`).join(''):'')+
@@ -667,6 +552,23 @@ const adCut=(t,n)=>t.length>n?t.slice(0,n)+'…':t;
 /* v8.11.0: pola tata bahasa di atas level, sebelum → sesudah adaptasi */
 function adGDelta(L,before,after,ti){try{const b=adGram(L,before,ti),a=adGram(L,after,ti);if(!b.length&&!a.length)return'';const an=new Set(a.map(x=>x.name)),gone=b.filter(x=>!an.has(x.name));
  return' · pola tata bahasa di atas level '+b.length+' → '+a.length+(gone.length?' (hilang: '+esc(gone.slice(0,3).map(x=>String(x.name).replace(/\s*\(.*$/,'')).join(', '))+')':'')}catch(e){return''}}
+/* ===== v8.11.5: laporan MENYUSUT / MENGEMBANG teks hasil konversi (panjang kata; karakter untuk ja/zh) ===== */
+const AD_SZTOL=5;/* ±% di bawah ini dianggap «tetap» per paragraf */
+function adLen(L,t){t=String(t||'');return(L=='ja'||L=='zh')?t.replace(/[\s\p{P}\p{S}]/gu,'').length:(t.match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu)||[]).length}
+const adPct=(a,b)=>a>0?Math.round((b-a)*1000/a)/10:null;
+function adSize(L,base,R){base=String(base||'');if(!base.trim()||!R||!R.r)return null;
+ const resP=(R.r.ps||[]).map(q=>(q.f||[]).filter(Boolean).join(' ')).filter(x=>x.trim()),a=adLen(L,base),b=adLen(L,resP.join(' '));if(!a&&!b)return null;
+ const baseP=base.replace(/\r/g,'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean),o={unit:(L=='ja'||L=='zh')?'karakter':'kata',a,b,pct:adPct(a,b),sa:adSplit(base).length,sb:R.sents?R.sents.length:adSplit(resP.join('\n')).length,per:null,shr:0,gro:0,same:0};
+ if(baseP.length>1&&baseP.length==resP.length){o.per=baseP.map((x,i)=>{const p=adLen(L,x),q=adLen(L,resP[i]),c=adPct(p,q);if(c==null||Math.abs(c)<=AD_SZTOL)o.same++;else if(c<0)o.shr++;else o.gro++;return{a:p,b:q,pct:c}})}
+ return o}
+const adPctTxt=p=>p==null?'?':(p>0?'+':'')+String(p).replace('.',',')+'%';
+const adSizeWord=p=>p==null?'':Math.abs(p)<2?'hampir sama':p<0?'menyusut':'mengembang';
+function adSizeLine(z,lbl){if(!z)return'';let h=`${lbl}: <b>${z.a} → ${z.b} ${z.unit}</b> (<b>${adPctTxt(z.pct)}</b> ${adSizeWord(z.pct)})`;if(z.sa!=z.sb)h+=` · ${z.sa} → ${z.sb} kalimat`;
+ if(z.per){const big=z.per.map((x,i)=>({i,p:x.pct})).filter(x=>x.p!=null).sort((x,y)=>Math.abs(y.p)-Math.abs(x.p))[0];h+=` · paragraf: ${z.shr} menyusut, ${z.gro} mengembang, ${z.same} tetap${big&&Math.abs(big.p)>AD_SZTOL?` (terbesar P${big.i+1} ${adPctTxt(big.p)})`:''}`}return h}
+function adSizeHtml(R){try{if(!R||R.err)return'';const L=AD.L,multi=adMulti();let h='';
+ if(multi){h=adSizeLine(adSize(L,AD.parts[AD.pi]||'',R),'Panjang bagian '+(AD.pi+1)+' vs sumber')}
+ else{const o=AD.orig&&AD.orig.trim()?AD.orig:AD.src;h=adSizeLine(adSize(L,o,R),'Panjang vs teks asli');if(AD.round>1&&AD.src&&AD.orig&&AD.src!==AD.orig){const r=adSizeLine(adSize(L,AD.src,R),'vs putaran sebelumnya');if(r)h+='<br>'+r}}
+ return h?`<div class=gsub style="margin-top:6px">📏 ${h}</div>`:''}catch(e){return''}}
 function adPreviewHtml(R){if(!R||R.err||!AD.orig||!AD.orig.trim())return'';const L=AD.L,ti=adLvIdx(L,AD.lv),a=adSplit(AD.orig);if(!a.length)return'';
  let A=null;try{A=adCover(L,a,ti)}catch(e){}if(!A)return'';const pr=adPairs(a,R.sents),ch=pr.filter(x=>!x.same).length;
  return`<details class="card adcv"><summary><span><b>Pratinjau sebelum → sesudah</b> · ${a.length} → ${R.sents.length} kalimat · ${ch} berubah · kata di atas level ${A.upN} → ${R.now.upN}${adGDelta(L,a,R.sents,ti)}</span></summary>`+

@@ -9,7 +9,7 @@
    6 Salah artikel   : (nomina Jerman/Belanda saja) arti benar, artikel salah -> interval maks 4 hari, 2 uji produksi (depan Indonesia, sebut artikel + kata), ≤3 hari pada uji pertama. */
 const sxMode=()=>S.o.fbm!='c';
 const sxDir=()=>fcFr=='id'?'i':'f';
-function sxOk(r,k){if(r<5)return true;if(!sxMode())return false;if(r==7)return true;if(GK[k])return false;if(r==6){const b=K[base(k)],L=lang(k);return !!b&&b[1]=='N'&&(L=='de'||L=='nl')}return true}
+function sxOk(r,k){if(r<5)return true;if(!sxMode())return false;if(r==7)return true;if(GK[k])return false;if(r==6){const b=K[base(k)],L=lang(k);return !!b&&b[1]=='N'&&(L=='de'||L=='nl'||((L=='fr'||L=='es')&&/^(?:(?:le|la|les|un|une|el|los|las) |l['’])/i.test((b[3][L][0]||[])[0]||'')))}return true}
 function sxCap(n,td,m){if(n.t==2&&n.i>m){n.i=m;n.d=td+m}}
 /* menjaga/menurunkan penanda setelah tombol 1–4 */
 function sxKeep(c,n,r,td){
@@ -55,7 +55,7 @@ function sxNote(k){const c=S.srs[k];if(!c||!sxMode())return'';const t=[],pr=fcFr
  if(c.cf>0)it(7,'Sering tertukar — perhatikan konteks &amp; bedanya',c.cf);
  return t.length?`<div class=fsxn>${t.join('')}</div>`:''}
 const sxTag=c=>!c||c.z||!sxMode()?'':(c.w?(c.pa>0?' · 🗣 ucap':' · ↔ arah'):'')+(c.cf>0?' · 🔀 mirip':'')+(c.ar>0?' · 🏷 artikel':'');
-const SXB=[[5,'Sulit di arah ini','➡',()=>'Arah ini ('+sxD(0)+') terasa sulit. Arah yang sama diuji lagi besok'+(fcFr=='id'?' — diucapkan / dieja / ditulis':'')+'.'],[8,'Sulit di arah lain','↩',()=>'Arah ini ('+sxD(0)+') lancar, tapi arah lain ('+sxD(1)+') sulit. Arah itu diuji besok'+(fcFr=='id'?'':' — diucapkan / dieja / ditulis')+'.'],[7,'Tertukar','🔀','Tercampur dengan kata/pola yang mirip. Diulang lebih cepat dengan petunjuk konteks.'],[6,'Salah artikel','🏷','Artinya benar, artikelnya salah (der/die/das, de/het). Diulang lebih cepat dengan menyebut artikel + kata.']];
+const SXB=[[5,'Sulit di arah ini','➡',()=>'Arah ini ('+sxD(0)+') terasa sulit. Arah yang sama diuji lagi besok'+(fcFr=='id'?' — diucapkan / dieja / ditulis':'')+'.'],[8,'Sulit di arah lain','↩',()=>'Arah ini ('+sxD(0)+') lancar, tapi arah lain ('+sxD(1)+') sulit. Arah itu diuji besok'+(fcFr=='id'?'':' — diucapkan / dieja / ditulis')+'.'],[7,'Tertukar','🔀','Tercampur dengan kata/pola yang mirip. Diulang lebih cepat dengan petunjuk konteks.'],[6,'Salah artikel','🏷','Artinya benar, artikelnya salah (der/die/das, de/het, le/la, el/la). Diulang lebih cepat dengan menyebut artikel + kata.']];
 function sxBtns(c,k,g,now){
  const pv=n=>n.t==2?fcFmtD(n.i):fcFmt(n.d-now),kb=r=>`<kbd aria-hidden=true>${r}</kbd>`;
  let h='<div class=dock><div class=fcb>'+[1,2,3,4].map(r=>{const n=fcCalcX(c,r,now,false),nm=['Lagi','Sulit','Baik','Mudah'][r-1];return`<button class="fb fb${r}" data-a=fcans data-v=${r} aria-keyshortcuts=${r} aria-label="${nm}, ulang ${pv(n)}">${nm}<small>${pv(n)}</small>${kb(r)}</button>`}).join('')+'</div>';

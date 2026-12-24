@@ -4,7 +4,7 @@
    Semua nama global berawalan "sr" agar tidak bentrok (lihat tests/test_globals.js). */
 
 /* ---------- peta bahasa & pengenal ---------- */
-const SRL={zh:'zh-CN',ja:'ja-JP',de:'de-DE',nl:'nl-NL',en:'en-US',eo:'eo'};
+const SRL={zh:'zh-CN',ja:'ja-JP',de:'de-DE',nl:'nl-NL',en:'en-US',eo:'eo',fr:'fr-FR',es:'es-MX'};
 function srAPI(){const w=typeof window!='undefined'?window:null;return w&&(w.SpeechRecognition||w.webkitSpeechRecognition)||null}
 function srSupported(){return !!srAPI()}
 /* Esperanto: S.o.srEo = 'auto'|'it'|'es'|'off' */

@@ -107,6 +107,8 @@ button:disabled{opacity:.4;cursor:default}
 .bdg{display:inline-block;margin-left:6px;padding:0 8px;border-radius:99px;background:var(--c2);border:1px solid var(--b);color:var(--m);font-size:.74rem;line-height:1.6}
 .ltw .bdg{margin:0}.ltw .sp{margin-left:auto;display:flex;gap:6px;align-items:center}.ltw .sp button{margin:0}
 .romh .rom{filter:blur(7px);cursor:pointer;user-select:none}.romh .rom.rv{filter:none;user-select:auto}
+/* 8.11.5: romanisasi di Pustaka (baca/dengar/latih) bisa dibuka permanen lewat tombol Romaji/Pinyin */
+.romon #rdr .rom,.romon .lpi .rom,.romon .sli .rom{filter:none;cursor:auto;user-select:auto}
 .ltm.mnh:not(.rv){filter:blur(7px);cursor:pointer;user-select:none}
 .cz:not(.rv){filter:blur(8px);cursor:pointer;user-select:none;display:inline-block}
 .fx{font-size:.85rem;color:var(--m);margin:3px 0 5px}.fx .gl{margin-bottom:1px}.ltw .fx{flex-basis:100%;margin:0}
@@ -582,3 +584,15 @@ mark.gzh{background:color-mix(in srgb,var(--a) 24%,transparent);color:inherit;bo
 .gzbd{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:-8px 0 14px}.gzbd .gl{width:100%;text-align:center;text-transform:uppercase;letter-spacing:.06em}
 .gzbc{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--c2);border:1px solid var(--b);font-size:.85rem;line-height:1.35;color:var(--t)}
 .gzbk .gzbr{padding:8px 10px;margin:6px 0;border:1px solid var(--b);border-radius:12px;background:var(--c2)}.gzbk .gzbr.me{border-color:var(--a)}.gzbk .gzbs{color:var(--m);font-size:.85rem;margin:2px 0 4px}.gzbk .gzbd{justify-content:flex-start;margin:4px 0 0}.gzbk summary{font-weight:600}.gzbk .gzbl{margin:6px 0 0;padding:6px 9px;border-radius:9px;background:color-mix(in srgb,var(--a) 10%,transparent);font-size:.85rem;line-height:1.4;text-align:left}.gzbk .gzbx{color:var(--m);font-size:.72rem;border:1px dashed var(--b);border-radius:999px;padding:0 6px;vertical-align:middle}.gzbk .gzbo{margin-top:8px}.gzbk .gzbo>summary{font-weight:500;color:var(--m);font-size:.9rem}.gzbk .gzbt{color:var(--m);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;margin:8px 0 -2px}
+
+/* 8.11.5: kata tanpa kartu tetap bisa diketuk (popup kata fungsi / «Belum ada di kamus») */
+.vx{cursor:pointer;border-radius:3px}
+.vx:hover,.vx:focus-visible{background:color-mix(in srgb,var(--ac,#6366f1) 14%,transparent);outline:none}
+
+/* 8.11.6: folder Pustaka bahasa → level */
+.lbfo{display:flex;align-items:center;gap:6px;width:100%;text-align:left;margin:6px 0 0;padding:9px 12px;border-radius:10px;border:1px solid var(--bd,#d0d5dd);background:var(--card,#fff);color:inherit;font:inherit;cursor:pointer}
+.lbfo small{margin-left:auto;opacity:.65}
+.lbfo2{margin-left:14px;width:calc(100% - 14px);padding:7px 12px;font-size:.95em}
+.lbfb{margin-left:14px}
+
+mark.sgl{background:color-mix(in srgb,var(--a) 16%,transparent);color:inherit;border-radius:4px;padding:0 1px}

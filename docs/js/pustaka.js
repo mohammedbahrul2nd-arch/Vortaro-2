@@ -4,23 +4,25 @@
 /* ---------------------------------------------------------------------------------------------
    1. PARSER: teks tempelan dari AI -> paragraf -> kalimat (+ romanisasi + terjemahan)
    --------------------------------------------------------------------------------------------- */
-const LIBL=['zh','ja','de','nl','en','eo'];
+const LIBL=['zh','ja','de','nl','en','eo','fr','es'];
 const libNm=l=>(typeof LN!='undefined'&&LN[l])||({zh:'Mandarin',ja:'Jepang',de:'Jerman',nl:'Belanda',en:'Inggris',eo:'Esperanto'}[l])||l;
 const libId=()=>'t'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-const LIBHN={JEPANG:'ja',MANDARIN:'zh',JERMAN:'de',BELANDA:'nl',INGGRIS:'en',ENGLISH:'en',ESPERANTO:'eo'};
+const LIBHN={JEPANG:'ja',MANDARIN:'zh',JERMAN:'de',BELANDA:'nl',INGGRIS:'en',ENGLISH:'en',ESPERANTO:'eo',PRANCIS:'fr',SPANYOL:'es'};
 const LIBSW={
  id:'yang dan di untuk dengan ini itu saya tidak adalah ke dari pada akan juga dalam sudah bisa kami kita mereka dia aku kamu ada atau karena seperti oleh sebuah lebih sangat sedang mau harus hari'.split(' '),
  de:'der die das und ist nicht ich du er sie es wir ihr ein eine einen mit auf für von zu den dem im auch sich aber wie wenn bin sind war hat haben wird'.split(' '),
  nl:'de het een en is niet ik jij je hij zij ze wij we jullie van op voor met dat die dit zijn was heeft hebben wordt ook maar als naar bij'.split(' '),
   en:'the and are were of to that it you he she we they have has had will not for with this but be as at by on from or an his her their its our your my there which would could should been being does did than then them these those what when who'.split(' '),
- eo:'la kaj estas mi vi li ŝi ni ili ne en al por kun sur ĉi tio kio ke sed aŭ mia via lia ŝia'.split(' ')};
+ eo:'la kaj estas mi vi li ŝi ni ili ne en al por kun sur ĉi tio kio ke sed aŭ mia via lia ŝia'.split(' '),
+ fr:'le la les un une des est je tu il elle nous vous ils et ne pas que qui dans pour avec sur au aux ce cette mon ma très suis sont'.split(' '),
+ es:'el la los las un una es yo tú él ella nosotros ustedes y no que por para con pero mi su muy estoy está son hay del al'.split(' ')};
 const LIBSWS={};for(const l in LIBSW)LIBSWS[l]=new Set(LIBSW[l]);
 function libScore(text){const t=String(text).toLowerCase().match(/[\p{L}]+/gu)||[],o={};for(const l in LIBSWS)o[l]=t.reduce((a,w)=>a+(LIBSWS[l].has(w)?1:0),0);
- if(/[ĉĝĥĵŝŭ]/i.test(text))o.eo+=4;if(/[äöüß]/i.test(text))o.de+=2;if(/\b(ij|ui)\b|[a-z]ij/i.test(text))o.nl+=1;return o}
+ if(/[ĉĝĥĵŝŭ]/i.test(text))o.eo+=4;if(/[äöüß]/i.test(text))o.de+=2;if(/\b(ij|ui)\b|[a-z]ij/i.test(text))o.nl+=1;if(/[çœ]|[àèùâêîôû]/i.test(text))o.fr+=2;if(/[ñ¿¡]/i.test(text))o.es+=3;return o}
 const libCJK=s=>/[぀-ヿ㐀-鿿]/.test(s);
 function libDetectL(t){const kana=(t.match(/[぀-ヿ]/g)||[]).length,han=(t.match(/[㐀-鿿]/g)||[]).length;
  if(kana>=2||(kana>0&&han&&kana/han>.03))return'ja';if(han>=2)return'zh';
- const s=libScore(t);let b='',bv=1;for(const l of['de','nl','en','eo'])if(s[l]>bv){b=l;bv=s[l]}return b}
+ const s=libScore(t);let b='',bv=1;for(const l of['de','nl','en','eo','fr','es'])if(s[l]>bv){b=l;bv=s[l]}return b}
 function libClean(s){return String(s||'').replace(/\r\n?/g,'\n').replace(/^[ \t]*```[^\n`]*$/gm,'').replace(/\\[ \t]*$/gm,'').replace(/\\([!-\/:-@\[-`{-~’‘“”])/g,'$1').replace(/<\/?(?:underline|u|b|i|em|strong|mark|span|ins|del|br)\b[^>]*>/gi,'').replace(/[\u00a0\u200b\u2028\u2029]/g,' ')
  .replace(/(\*\*|__|`)/g,'').replace(/(^|[\s(「『“"])[*_]([^*_\n]+?)[*_](?=[\s.,!?;:)」』”"。、！？]|$)/g,'$1$2')
  .split('\n').map(l=>l.replace(/^(\s*(?:[-•]\s+)?)(\d{1,2})[.)]\s+(?=(?:V|K|G\d*)\s*[:：=])/i,'$1[$2] ').replace(/^\s*(?:#{1,6}\s+|>\s+|[-•]\s+|\d{1,2}[.)]\s+)/,'').replace(/[ \t]+$/,'')).join('\n')}
@@ -213,7 +215,22 @@ function libSpeakers(ps){let n=0,t=0;ps.forEach(p=>p.f.forEach(f=>{t++;if(LIBSPK
 const LIBWMRE=/^\s*(?:[-*•>]\s*)?(?:\*\*)?(?:kata|words?|wm)(?:\*\*)?\s*[:：]\s*(?:\*\*)?(.*[=＝].*)$/i;
 function libWmSplit(t){const a=[],b=[];let n=0;String(t).split('\n').forEach(l=>{const m=l.match(LIBWMRE);if(m){a.push('\uE000'+m[1].trim());n++}else{a.push(l);b.push(l)}});return{t:n?a.join('\n'):t,plain:n?b.join('\n'):t,n}}
 const libWmStr=g=>g&&g.wm&&g.wm.length?g.wm.join('; ').slice(0,500):'';
-function libParse(raw,opt){opt=opt||{};const t0=libClean(raw).trim();if(!t0)return{err:'Teks kosong.'};const sp0=gmSplitTag(t0),tw=libWmSplit(sp0.body.trim()),t=tw.plain.trim(),tU=tw.t.trim(),tagTxt=sp0.tag;
+/* ===== v8.11.6: bahasa & level ditetapkan OTOMATIS dari teks yang ditempel =====
+   Sumber (urut prioritas): baris «Bahasa: …» / «Level: …» di awal teks (dari prompt aplikasi); judul «Adaptasi N4 · …»; deteksi bahasa; perkiraan level dari kosakata (libEstLv). */
+const LIBLN={jepang:'ja',japanese:'ja',ja:'ja',mandarin:'zh',cina:'zh',tionghoa:'zh',chinese:'zh',zh:'zh',jerman:'de',german:'de',deutsch:'de',de:'de',belanda:'nl',dutch:'nl',nederlands:'nl',nl:'nl',inggris:'en',english:'en',en:'en',esperanto:'eo',eo:'eo',prancis:'fr',french:'fr','français':'fr',francais:'fr',fr:'fr',spanyol:'es',spanish:'es','español':'es',espanol:'es',es:'es'};
+function libLvNorm(L,s){const lv=typeof xcLevels=='function'?xcLevels(L):[],k=x=>String(x).toLowerCase().replace(/[\s.\-_]/g,''),t=k(s||'');return t&&lv.find(x=>k(x)==t)||''}
+function libMeta(raw){let L='',lv='';const lines=String(raw||'').replace(/\r/g,'').split('\n'),out=[];
+ for(let i=0;i<lines.length;i++){const l=lines[i];
+  if(i<14){const m=l.match(/^[\s>*#_`-]*(bahasa|language|level|tingkat)[\s*_`]*[:：][\s*_`]*([^\n*_`]{1,40}?)[\s*_`]*$/i);
+   if(m){if(/^(bahasa|language)$/i.test(m[1])){const c=LIBLN[m[2].trim().toLowerCase().replace(/^bahasa\s+/,'').split(/[\s(（]/)[0]];if(c){L=c;continue}}else{lv=m[2].trim();continue}}
+   const t=l.match(/adaptasi\s+([A-Za-z]{1,4}\s?\d)\s*[·•|:\-]/i);if(t&&!lv)lv=t[1].trim()}
+  out.push(l)}
+ return{L,lv,text:out.join('\n')}}
+function libEstLv(L,ps){try{if(typeof adCover!='function'||typeof xcLevels!='function')return'';const lv=xcLevels(L);if(!lv.length)return'';const sents=[];(ps||[]).forEach(p=>(p.f||[]).forEach(f=>{if(f)sents.push(f)}));if(!sents.length)return'';const c=adCover(L,sents.slice(0,150),lv.length-1);return c&&c.eff>=0&&lv[c.eff]?lv[c.eff]:''}catch(e){return''}}
+let libLvDirty=0;
+function libLvOf(it){if(it.lv==null){it.lv=libEstLv(it.L,it.ps||[]);libLvDirty=1}return it.lv||''}
+function libParse1(raw,opt){opt=opt||{};const m=libMeta(raw),o=Object.assign({},opt);if(!o.L&&m.L)o.L=m.L;const r=libParse0(m.text,o);if(r&&!r.err){const lv=libLvNorm(r.L,m.lv);if(lv)r.lv=lv}return r}
+function libParse0(raw,opt){opt=opt||{};const t0=libClean(raw).trim();if(!t0)return{err:'Teks kosong.'};const sp0=gmSplitTag(t0),tw=libWmSplit(sp0.body.trim()),t=tw.plain.trim(),tU=tw.t.trim(),tagTxt=sp0.tag;
  const fm=opt.fmt||'auto',L0=opt.L||'',lines=t.split('\n'),hasF=lines.some(l=>{const h=libHead(l);return h&&h.k=='f'});
  let r=null;
  if(fm=='aud'||(fm=='auto'&&hasF))r=libParseBlocks(t,L0,0);
@@ -237,7 +254,7 @@ const libHasTr=it=>it.ps.some(p=>p.i&&p.i.length);
    --------------------------------------------------------------------------------------------- */
 const LIBIDW=new Set(('yang dan di ke dari untuk dengan ini itu saya aku kamu anda dia kami kita mereka tidak bukan belum sudah telah akan sedang masih juga hanya sangat lebih paling sekali apa siapa mana kapan bagaimana mengapa kenapa adalah ialah merupakan ada punya bisa dapat boleh harus mau ingin perlu karena jika kalau tetapi tapi atau serta pada dalam oleh agar supaya sambil sebelum sesudah setelah ketika saat hari besok kemarin pagi siang sore malam minggu bulan tahun rumah sekolah buku makan minum pergi datang pulang melihat membaca menulis belajar bekerja bermain suka tolong terima kasih maaf selamat silakan silahkan permisi halo baik sehat kabar nama orang teman ibu bapak ayah anak kakak adik guru murid mahasiswa pelajar air kopi teh roti nasi uang mobil kereta jalan kota negara sini situ sana semua banyak sedikit satu dua tiga empat lima enam tujuh delapan sembilan sepuluh jam menit pukul sekarang nanti tadi lalu kemudian lagi dulu baru bersama bagi seorang sebuah seekor beberapa setiap tiap membeli menjual naik turun masuk keluar duduk berdiri tidur bangun mandi memasak minta ingat lupa tahu mengerti bicara berbicara berkata bertanya menjawab membantu membuka menutup mencari menemukan memakai membawa mengambil memberi menunggu bertemu tinggal hidup senang sedih marah takut lapar haus lelah capek cantik tampan besar kecil panjang pendek tinggi rendah lama murah mahal dingin panas enak sibuk mudah sulit susah penting benar salah kemana dimana berapa mungkin pasti tentu jangan ayo mari sampai kepada terhadap tentang antara tanpa melalui seperti sebagai menjadi menurut yaitu yakni').split(/\s+/));
 /* kata Indonesia yang bentuknya sama dengan kata bahasa lain: jangan dihitung sebagai bukti */
-const LIBIDX={ja:['kita','kami','aku','mana','sana','hari','mari','baru','lama','tahu'],zh:['ke','di','dan','mana','sana'],nl:['dan','kan','mau','sana'],eo:['ke','dia','sana'],de:['mau','sana']};
+const LIBIDX={ja:['kita','kami','aku','mana','sana','hari','mari','baru','lama','tahu'],zh:['ke','di','dan','mana','sana'],nl:['dan','kan','mau','sana'],eo:['ke','dia','sana'],de:['mau','sana'],es:['dan','ya','mana','sana']};
 const LIBJAW=new Set('wa ga wo o ni no de to mo ka ne yo da desu deshita masu mashita masen mashou deshou dewa janai nai imasu arimasu imashita arimasen kudasai onegai watashi boku ore anata kare kanojo kore sore are kono sono ano koko soko asoko doko nani dare itsu naze doushite totemo sugoku ima kyo ashita kinou ohayo konnichiwa konbanwa sayonara arigato sumimasen gomen hon gakusei sensei tomodachi nihon nihongo taberu nomu iku kuru miru suki kirai ii yoi warui ookii chiisai tte kara made yori demo mada mou desuka masuka'.split(' '));
 const libFold=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const libToks=s=>libFold(s).match(/[a-z]+/g)||[];
@@ -287,6 +304,7 @@ function libAsm(lines,L,dlg){const rom=L=='ja'||L=='zh',F=[],R=[],I=[];let seenI
 function libSan(f,L){const a=libAsm([String(f||'')],L);return{f:a.f||libSp(f),r:a.r,i:a.i}}
 /* teks yang BOLEH dibacakan suara: hanya bahasa asing */
 function ttsClean(t,L){let s=libSan(String(t||''),L).f;s=s.replace(LIBSPKS,'');
+ if(L=='fr'||L=='es')s=s.replace(/\/[^\/\n]*[ɛɔɑʁɥʒʃɲɡəˈ‿\u0303][^\/\n]*\//g,'');/* IPA tidak dibacakan */
  if(L=='ja'||L=='zh')s=s.replace(/[（(][^（）()]*[A-Za-zāīūēōǎ][^（）()]*[）)]/g,'');
  return libSp(s)}
 const LIBMARK=l=>/^(?:第[一二三四五六七八九十百\d]+[段章节部分]|paragra[fp]h?\s*\d+|段落?\s*\d+|[①-⑩])\s*[:：.]?$/i.test(l);
@@ -369,7 +387,7 @@ function libBodyNum(lines){if(lines.some(l=>LIBID1.test(l)||LIBID1P.test(l)))ret
  const hs=hit.filter(Boolean);if(!hs.length||hs[0].n!=1)return lines;let prev=1;for(const h of hs){if(h.n!=prev&&h.n!=prev+1)return lines;prev=h.n}
  return lines.map((l,i)=>hit[i]?'['+hit[i].n+'] '+hit[i].rest:l)}
 /* bank kalimat: banyak kalimat tunggal sekaligus */
-function libParseSents(raw,opt){opt=opt||{};let t=libClean(raw).trim();if(!t)return{err:'Teks kosong.'};const sp0=gmSplitTag(t);t=libWmSplit(sp0.body.trim()).t.trim();const tagTxt=sp0.tag;
+function libParseSents1(raw,opt){opt=opt||{};let t=libClean(raw).trim();if(!t)return{err:'Teks kosong.'};const sp0=gmSplitTag(t);t=libWmSplit(sp0.body.trim()).t.trim();const tagTxt=sp0.tag;
  let note='';const mi=t.search(LIBNOTE);if(mi>=0){note=t.slice(mi);t=t.slice(0,mi)}
  let lines=t.split('\n').map(x=>x.trim()).filter(x=>!/^(?:judul|title)\s*[:：]/i.test(x)&&!libHead(x));
  if(tagTxt)lines=libBodyNum(lines);
@@ -621,13 +639,22 @@ function libExDF(L){if(LIBEXDF[L])return LIBEXDF[L];const df=new Map();let n=0;f
 const libFM=new Map();
 /* v7.40: mode PER-ENTRI (E=true). Kartu kosakata di SRS = satu entri (kunci ...~N). Sebelumnya bentuk pencarian digabung dari SEMUA entri satu arti, sehingga kartu 吊るす bisa memanggil kalimat 掛ける. */
 function libEntOnly(key){if(GK[key])return null;const c=K[base(key)],es=c&&c[3][lang(key)];if(!es||es.length<2)return null;const e=es[ent(key)];return e?[e]:null}
+/* fr/es: artikel diabaikan; bentuk tak beraturan diambil dari tabel bentuk (DXF/DXS), bentuk teratur ditambah akhiran */
+const LIBRO_SKIP=new Set('je j tu il elle nous vous ils elles yo tú él ella usted nosotros ustedes ellos ellas le la les l un une des el los las me te se m f jamak passé composé futur présent presente pretérito participio'.split(' '));
+function libRoSets(raw,pos,L){const X=L=='es'?(typeof DXS!='undefined'?DXS:null):(typeof DXF!='undefined'?DXF:null),k={N:'n',V:'v',A:'a'}[pos];
+ let w=libLow(libC1(raw)).replace(/’/g,"'").replace(L=='fr'?/^(?:(?:le|la|les|un|une|des|du|de la|se) |(?:de )?l'|s')/:/^(?:el|la|los|las|un|una|unos|unas) /,'');
+ if(L=='es'&&pos=='V')w=w.replace(/([aei]r)se\b/,'$1');
+ const ws=w.split(/[\s'\-]+/).filter(Boolean);if(ws.length>1)return ws.map(x=>new Set([x]));
+ const o=new Set(ws);if(pos=='N'||pos=='A'){o.add(w+'s');if(L=='es'){if(!/[aeiou]$/.test(w))o.add(w.replace(/z$/,'c').replace(/ó(?=n$)/,'o')+'es')}else if(/al$/.test(w))o.add(w.slice(0,-2)+'aux')}
+ const t=k&&X&&X[k]&&X[k][raw];if(t)for(const x of libLow(t.replace(/\/[^\/]*\//g,' ')).match(/\p{L}+/gu)||[])if(!LIBRO_SKIP.has(x))o.add(x);
+ return[o]}
 function libForms(key,E){const ck=E?'E|'+key:key;if(libFM.has(ck))return libFM.get(ck);let F=null;
  if(GK[key]){try{F=libGramF(key)}catch(e){F=null}libFM.set(ck,F);return F}
  try{const b=base(key),L=lang(key),c=K[b],es=(E&&libEntOnly(key))||(c&&c[3][L]);if(es&&es.length){const pos=c[1];
   if(L=='zh')F={alts:[libZhF(es)],rom:libRomR(es,L)};
   else if(L=='ja')F={alts:[libJaF(es,pos)],rom:libRomR(es,L)};
   else{const single=new Set(),alts=[],sep=new Map(),plain=new Set();
-   const mk={de:libDeSets,nl:libNlSets,en:libEnSets,eo:libEo}[L];
+   const mk={de:libDeSets,nl:libNlSets,en:libEnSets,eo:libEo,fr:(r,p)=>libRoSets(r,p,'fr'),es:(r,p)=>libRoSets(r,p,'es')}[L];
    for(const e of es){const sets=mk(e[0],pos);if(sets.length==1){const s0=sets[0];s0.forEach(x=>{single.add(x);if(!(s0.sep&&s0.sep.has(x)))plain.add(x)});if(s0.sep)s0.sep.forEach((p,x)=>{if(!sep.has(x))sep.set(x,p);else if(sep.get(x)!=p)plain.add(x)})}else alts.push({k:'tok',sets})}
    plain.forEach(x=>sep.delete(x));
    if(single.size)alts.unshift({k:'tok',sets:[single],sep:sep.size?sep:null});F={alts}}}}catch(e){F=null}
@@ -766,7 +793,7 @@ function libSaveR(r,libAddK,play,stay){libAddK=libSecN(libAddK);
  if(libAddK=='s'){let n=0,d=0;const seen=new Set(S.sl.map(x=>x.L+'|'+x.f));
   r.sents.forEach(x=>{const key=r.L+'|'+x.f;if(seen.has(key)){d++;return}seen.add(key);S.sl.unshift({id:libId(),L:r.L,f:x.f,r:x.r||'',i:x.i||'',c:Date.now(),d:0,pb:x.pb||'',...(x.wm?{wm:x.wm}:{}),...(x.tg&&x.tg.length?{tg:x.tg}:{})});n++});
   if(S.sl.length>LIB_SL_MAX)S.sl.length=LIB_SL_MAX;S.o.libSec='s';save();libAddClose();toast(n+' kalimat disimpan di Pustaka → Kalimat'+(d?' ('+d+' sudah ada)':'')+' ✓');if(!stay&&typeof tab!='undefined'&&tab!='lib')tab='lib';render();return true}
- const it={id:libId(),t:r.title,L:r.L,c:Date.now(),ps:r.ps,h:0,r:0,n:0,k:libAddK};if(r.note)it.nt=r.note;
+ const it={id:libId(),t:r.title,L:r.L,c:Date.now(),ps:r.ps,h:0,r:0,n:0,k:libAddK};if(r.note)it.nt=r.note;if(r.lv)it.lv=r.lv;
  S.lib.unshift(it);if(S.lib.length>LIB_MAX)S.lib.length=LIB_MAX;S.o.libSec=libAddK;save();libAddClose();toast('Disimpan di Pustaka → '+LIBKN[libAddK]+' ✓');try{if(typeof xcToastNext=='function')xcToastNext(it)}catch(x){}
  if(!stay&&typeof tab!='undefined'&&tab!='lib'){tab='lib'}render();if(play)lpOpen(it,null,libAddK=='r'?'b':undefined);return true}
 document.addEventListener('click',e=>{const m=document.getElementById('lbm');if(!m)return;if(e.target===m){libAddClose();return}
@@ -818,7 +845,7 @@ document.addEventListener('focusin',e=>{const l=e.target.dataset&&e.target.datas
 const libHayC=new WeakMap();
 function libHay(t){const c=libHayC.get(t);if(c&&c[0]===t.ps&&c[1]===t.t)return c[2];const h=(t.t+' '+t.ps.map(p=>[...(p.f||[]),...(p.i||[]),...(p.r||[])].join(' ')).join(' ')).toLowerCase();libHayC.set(t,[t.ps,t.t,h]);return h}
 function libFilter(){let a=libSecItems();const mc={},ws={};
- if(libLg)a=a.filter(t=>t.L==libLg);
+ /* 8.11.6: filter bahasa diganti folder bahasa→level */
  {const q=libTq.trim().toLowerCase();if(q)a=a.filter(t=>libHay(t).includes(q))}
  if(libStt=='b')a=a.filter(t=>t.r&&t.h);else if(libStt=='nh')a=a.filter(t=>!t.h);else if(libStt=='nr')a=a.filter(t=>!t.r);else if(libStt=='h')a=a.filter(t=>t.h);else if(libStt=='r')a=a.filter(t=>t.r);
  if(libCard){const L=libOfKey(libCard),mn=libMinV();a=a.filter(t=>t.L==L);a.forEach(t=>mc[t.id]=libCountKey(libDoc(t),libCard));a=a.filter(t=>mc[t.id]>=mn).sort((x,y)=>mc[y.id]-mc[x.id])}
@@ -870,13 +897,27 @@ function libAnaView(it){const A=libAnalyze(it),tot=A.length,occ=A.reduce((s,x)=>
 const LIBDESC={r:'simpan teks dari AI (Kelas AI → tab <b>Teks</b>): baca dengan kosakata bergaris bawah sesuai level (ketuk untuk kamus), dengarkan dengan suara perangkat, tandai sudah dibaca / didengar, dan cari teks yang memuat kartumu.',
  d:'simpan dialog dua penutur dari AI (Kelas AI → tab <b>Dialog</b>); baca per penutur atau putar dengan suara, tandai selesai.',
  s:'kumpulan kalimat tunggal dalam jumlah banyak (Kelas AI → tab <b>Kalimat</b>, atau tempel sendiri sekaligus): cari, saring per kartu, dengarkan, tandai hafal.'};
+/* ===== v8.11.6: FOLDER Pustaka — lapisan 1 bahasa, lapisan 2 level; folder hanya ada bila berisi >=1 teks ===== */
+function libFoSet(){return new Set(Array.isArray(S.o.libFo)?S.o.libFo:[])}
+function libFoInit(a){if(Array.isArray(S.o.libFo))return;const n=a.slice().sort((x,y)=>y.c-x.c)[0];S.o.libFo=n?[n.L,n.L+'|'+libLvOf(n)]:[]}
+function libFolderHtml(a,mc,ws){libFoInit(a);const open=libFoSet(),G=new Map();
+ a.forEach(t=>{const L=t.L||'?',lv=libLvOf(t),g=G.get(L)||G.set(L,new Map()).get(L);(g.get(lv)||g.set(lv,[]).get(lv)).push(t)});
+ const lo=l=>{const i=LIBL.indexOf(l);return i<0?99:i};let h='';
+ [...G.keys()].sort((x,y)=>lo(x)-lo(y)).forEach(L=>{const g=G.get(L);let n=0;g.forEach(v=>n+=v.length);const oL=open.has(L);
+  h+=`<button class="lbfo lbfo1" data-a=libfo data-v="${esc(L)}" aria-expanded=${oL}>${oL?'📂':'📁'} <b>${esc(libNm(L))}</b> <small>${n}</small></button>`;
+  if(!oL)return;const lvs=typeof xcLevels=='function'?xcLevels(L):[],lvo=l=>l?(lvs.indexOf(l)<0?98:lvs.indexOf(l)):99;
+  [...g.keys()].sort((x,y)=>lvo(x)-lvo(y)).forEach(lv=>{const arr=g.get(lv),key=L+'|'+lv,oV=open.has(key);
+   h+=`<button class="lbfo lbfo2" data-a=libfo data-v="${esc(key)}" aria-expanded=${oV}>${oV?'📂':'📁'} ${lv?esc(lv):'Tanpa level'} <small>${arr.length}</small></button>`;
+   if(oV)h+=`<div class=lbfb>`+arr.slice(0,libLim).map(t=>libRow(t,null,libSort=='weak'?ws[t.id]:null)).join('')+(arr.length>libLim?`<button data-a=libmore style="width:100%;margin:6px 0">Tampilkan lebih banyak (${arr.length-libLim})</button>`:'')+`</div>`})});
+ if(libLvDirty){libLvDirty=0;try{save()}catch(e){}}return h}
 function libListHtml(){const {a,mc,ws}=libFilter();let h=libHeadRow(a.length,'teks');
  const q=libTq.trim();
  if(!a.length)return h+`<div class="card empty"><b>Tidak ada teks</b>${libCard?'Belum ada teks yang memuat kartu ini sebanyak itu. Kurangi angka “minimal muncul” di atas.':q?'Coba kata kunci lain atau ubah filter.':'Tidak ada teks dengan filter ini.'}</div>`;
- return h+a.slice(0,libLim).map(t=>libRow(t,libCard?mc[t.id]:null,libCard?null:libSort=='weak'?ws[t.id]:null)).join('')+(a.length>libLim?`<button data-a=libmore style="width:100%;margin-top:8px">Tampilkan lebih banyak (${a.length-libLim})</button>`:'')}
+ if(!q&&!libCard)return h+libFolderHtml(a,mc,ws);
+  return h+a.slice(0,libLim).map(t=>libRow(t,libCard?mc[t.id]:null,libCard?null:libSort=='weak'?ws[t.id]:null)).join('')+(a.length>libLim?`<button data-a=libmore style="width:100%;margin-top:8px">Tampilkan lebih banyak (${a.length-libLim})</button>`:'')}
 function libToolbar(sec,lib,cnt){const isS=sec=='s',langs=LIBL.filter(l=>cnt[l]);
  let h=`<div class=lbsr><input type=search class=lbq data-l=${isS?'slq':'tq'} placeholder="${isS?'Cari kalimat, arti, atau kartu…':'Cari judul, isi teks, atau kartu…'}" value="${esc(libTq)}" autocomplete=off enterkeyhint=search aria-label="Cari"></div><div id=libfr>${libSugHtml()}</div>${libCardBar(!isS)}`;
- if(langs.length>1)h+=`<div class="chips lbrow"><button class="chip${libLg?'':' on'}" data-a=liblg data-v="">Semua <small>${lib.length}</small></button>${langs.map(l=>`<button class="chip${libLg==l?' on':''}" data-a=liblg data-v=${l}>${libNm(l)} <small>${cnt[l]}</small></button>`).join('')}</div>`;
+ if(isS&&langs.length>1)h+=`<div class="chips lbrow"><button class="chip${libLg?'':' on'}" data-a=liblg data-v="">Semua <small>${lib.length}</small></button>${langs.map(l=>`<button class="chip${libLg==l?' on':''}" data-a=liblg data-v=${l}>${libNm(l)} <small>${cnt[l]}</small></button>`).join('')}</div>`;
  const stt=isS?[['','Semua'],['n','Belum hafal'],['d','Hafal']]:sec=='r'?[['','Semua'],['nr','📖 Belum','Belum dibaca'],['nh','🎧 Belum','Belum didengar'],['r','📖 Sudah','Sudah dibaca'],['h','🎧 Sudah','Sudah didengar'],['b','✓ Tuntas','Tuntas (dibaca dan didengar)']]:[['','Semua'],['nh','Belum selesai'],['h','Selesai']];
  return h+`<div class="chips lbrow lbfs">${stt.map(([v,t,al])=>`<button class="chip${libStt==v?' on':''}" data-a=libst data-v="${v}" aria-label="${al||t}">${t}</button>`).join('')}</div>`}
 function libView(){libRepairAll();const sec=libSecV(),all=S.lib,lib=libSecItems(),cnt={},N={r:0,d:0,s:S.sl.length};all.forEach(t=>N[libKind(t)]++);lib.forEach(t=>cnt[t.L]=(cnt[t.L]|0)+1);
@@ -932,6 +973,7 @@ function libAct(a,x,k,b){const it=k&&S.lib.find(t=>t.id==k);
  else if(a=='libren'&&it){const n=prompt('Judul baru:',it.t);if(n&&n.trim())it.t=n.trim().slice(0,120);else return 1}
  else if(a=='liblg'){libLg=x||'';libLim=30}else if(a=='libst'){libStt=x||'';libLim=30}else if(a=='libsrt'){libSort=x}
  else if(a=='libmore')libLim+=30;
+ else if(a=='libfo'){const st=libFoSet();if(st.has(x))st.delete(x);else st.add(x);S.o.libFo=[...st];save()}
  else if(a=='libpick'){libMinOv=0;libCard=k;libLg='';libQ='';libTq='';slQ='';libLim=30;slLim=40;if(libSecV()!='s'){try{if(!libFilter().a.length&&libMinV()>1){libMinOv=1;toast('Belum ada teks dengan kartu ini ≥ '+(+S.o.libMin||4)+'×, jadi ditampilkan mulai 1×')}}catch(x){}}const l=libOfKey(k);if(!libSecItems().some(t=>t.L==l))toast('Belum ada teks '+libNm(l)+' di '+LIBKN[libSecV()]+'.')}
  else if(a=='libclr'){libCard='';libQ='';libMinOv=0}
  else if(a=='libmin'){libMinOv=0;S.o.libMin=+x}
@@ -1092,7 +1134,7 @@ function lpSetR(){const P=LP,e=typeof document!='undefined'&&document.getElement
   `<small>${vs.length?'Kualitas dan kecepatan dasar tiap suara berbeda; coba suara lain bila terasa lambat atau kaku.':'Belum ada suara '+esc(libNm(P.L))+' di perangkat ini. Pasang suara bahasa tersebut di pengaturan sistem (Text-to-speech).'}</small>`+
   `<button id=lpHd data-lp=heard style="width:100%;margin-top:10px">${P.it.temp?'—':(P.it.h?'✓ Sudah didengar':'Tandai didengar')}</button></div></div>`}
 function lpListR(){const P=LP,e=typeof document!='undefined'&&document.getElementById('lpList'),h=document.getElementById('lpLh');if(!P||!e)return;if(h)h.innerHTML=(P.mode=='p'?'Daftar paragraf':'Daftar kalimat')+` <small>(tahan 2 baris = loop A–B)</small> <button class="mini lnk" data-lp=cur style="float:right">↧ Ke yang sedang diputar</button>`;
- const full=lpO().lpLs!='s'&&typeof vtHtml=='function',tm=S.o.rdt=='off'?0:S.o.rdt=='blur'?1:2,rm=P.L=='ja'||P.L=='zh',lim=Math.max(P.lim||40,P.idx+12),N=Math.min(lim,P.units.length);
+ const full=lpO().lpLs!='s'&&typeof vtHtml=='function',tm=S.o.rdt=='off'?0:S.o.rdt=='blur'?1:2,rm=P.L=='ja'||P.L=='zh'||P.L=='fr',lim=Math.max(P.lim||40,P.idx+12),N=Math.min(lim,P.units.length);
  e.innerHTML=P.units.slice(0,N).map((u,i)=>{if(!full)return`<div class="lpi${i==P.idx?' cur':''}" data-lp=go data-v=${i}><i>${i+1}</i><span>${esc(u.f)}</span></div>`;
   const ch=u.chunks&&u.chunks.length>1?u.chunks:[u.f],rr=u.rs&&u.rs.filter(Boolean).length>1?u.rs.filter(Boolean).join(' '):u.r;
   return`<div class="lpi${i==P.idx?' cur':''}" data-lp=go data-v=${i}><i>${i+1}</i><span>${ch.map((t,j)=>vtHtml(P.L,t,{tr:(u.is&&u.is[j])||(ch.length==1?u.i:''),tg:(u.tgs&&u.tgs[j])||null})).join(' ')}${rm&&rr?`<div class="r rom">${esc(rr)}</div>`:''}${tm&&u.i?`<div class="idn${tm==1?' ltm mnh':''}">${esc(u.i)}</div>`:''}</span></div>`}).join('')+(N<P.units.length?`<button data-lp=more style="margin:8px;width:calc(100% - 16px)">Tampilkan lebih banyak (${P.units.length-N})</button>`:'');lpListCur()}
@@ -1107,7 +1149,7 @@ function rdO(){const o=S.o;if(o.rdSz==null)o.rdSz=2;if(o.rdLh==null)o.rdLh=1;if(
 const rdStyle=o=>`--rsz:${RDSZ[o.rdSz]||1.15}rem;--rlh:${[1.45,1.7,2][o.rdLh]||1.7};--rw:${[30,38,60][o.rdW]||38}rem`;
 const rdMode=()=>S.o.rdt=='off'?0:S.o.rdt=='blur'?1:2;
 function rdMins(it){const rm=it.L=='ja'||it.L=='zh',n=it.ps.reduce((s,p)=>s+p.f.reduce((q,f)=>q+(rm?String(f).replace(/\s/g,'').length:(String(f).trim().split(/\s+/).length)),0),0);return Math.max(1,Math.round(n/(rm?160:110)))}
-function rdSentHtml(P,pi,si,g){const it=P.it,p=it.ps[pi],a=p.a!==0,m=rdMode(),rom=it.L=='ja'||it.L=='zh',f=p.f[si],tr1=a?(p.i[si]||''):'',op=!!P.rdo[g],bm=it.bm&&it.bm[g]!=null;
+function rdSentHtml(P,pi,si,g){const it=P.it,p=it.ps[pi],a=p.a!==0,m=rdMode(),rom=it.L=='ja'||it.L=='zh'||it.L=='fr',f=p.f[si],tr1=a?(p.i[si]||''):'',op=!!P.rdo[g],bm=it.bm&&it.bm[g]!=null;
  let rr=p.r&&p.r.length&&a?(p.r[si]||''):'',au=0;if(!rr&&rom&&a){rr=libAutoRom(it.L,f);au=1}
  const sp=p.sp&&p.sp[si]?`<b class=spk>${esc(p.sp[si])}</b> `:'',wa=p.wm&&p.wm[si]?` data-wm="${esc(p.wm[si])}"`:'',t=a&&p.i[si]?(m==2||op?`<div class="idn idnh" data-rd=idn${wa}>${esc(p.i[si])}</div>`:m==1?`<div class="idn idnh ltm mnh" data-rd=idn${wa}>${esc(p.i[si])}</div>`:''):'',nt=bm&&it.bm[g]?`<div class=rdnt>📝 ${esc(it.bm[g])}</div>`:'';
  return`<div class="rds rdx${P.rc==g?' on':''}${op?' op':''}" data-g=${g} data-rd=sent><div class=rdl>${bm?'<span class=rdbm aria-label="Penanda">🔖</span>':''}${sp}<span class=rdq>${typeof vtHtml=='function'?vtHtml(it.L,f,{tr:tr1,tg:p.tg&&p.tg[si]||null}):esc(f)}</span><button class="mini lbgo" data-rd=go data-v=${g} aria-label="Putar dari kalimat ini">▶</button></div>`+
@@ -1116,7 +1158,7 @@ function rdPar(P,pi){const p=P.it.ps[pi],g0=P.rg0[pi],m=rdMode();
  return`<div class="rdp${P.rc>=g0&&P.rc<g0+p.f.length?' on':''}" data-p=${pi}>`+p.f.map((f,si)=>rdSentHtml(P,pi,si,g0+si)).join('')+(p.a===0&&m?`${p.r&&p.r.length?`<div class="r rom">${esc(p.r.join(' '))}</div>`:''}${p.i.length?`<div class="idn${m==1?' ltm mnh':''}"><small>Terjemahan paragraf:</small> ${esc(p.i.join(' '))}</div>`:''}`:'')+`</div>`}
 function rdMoreHtml(P,target){let h='';while(P.rdP<P.it.ps.length&&P.rdS<target){h+=rdPar(P,P.rdP);P.rdS+=P.it.ps[P.rdP].f.length;P.rdP++}return h}
 function rdHd(P){const it=P.it,o=rdO(),tot=P.sents.length,A={0:'Sembunyi',1:'Ketuk',2:'Tampil'}[rdMode()];
- return`<div class=rdbar><button class="rdpp" data-rd=pp aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?STIC.pause:STIC.play}</button><button data-rd=aa aria-expanded=${P.rdPn=='aa'} aria-label="Ukuran teks">Aa</button><button data-rd=arti aria-label="Tampilan arti">Arti<span class=rdst>: ${A}</span></button><button class="${o.rdF?'on':''}" data-rd=focus aria-pressed=${!!o.rdF}>◎ Fokus</button><button class="${o.rdFol?'on':''}" data-rd=fol aria-pressed=${!!o.rdFol} aria-label="Ikuti otomatis">⤓</button><button data-rd=menu aria-expanded=${P.rdPn=='mn'} aria-label="Kelola teks">⋯</button></div><div class=rdinf><span id=rdn>${Math.min(tot,(P.rv|0)+1)} / ${tot}</span><span>≈ ${rdMins(it)} mnt${it.r?' · ✓ dibaca':''}</span></div><i class=rdpg id=rdpg style="width:${tot?(((P.rv|0)+1)/tot*100).toFixed(1):0}%"></i>`}
+ return`<div class=rdbar><button class="rdpp" data-rd=pp aria-label="${P.playing?'Jeda':'Putar'}">${P.playing?STIC.pause:STIC.play}</button><button data-rd=aa aria-expanded=${P.rdPn=='aa'} aria-label="Ukuran teks">Aa</button><button data-rd=arti aria-label="Tampilan arti">Arti<span class=rdst>: ${A}</span></button>${it.L=='ja'||it.L=='zh'?`<button data-rd=rom aria-label="Tampilan romanisasi" aria-pressed=${S.o.rdr=='on'}>${it.L=='ja'?'Romaji':'Pinyin'}<span class=rdst>: ${S.o.rdr=='on'?'Tampil':'Ketuk'}</span></button>`:''}<button class="${o.rdF?'on':''}" data-rd=focus aria-pressed=${!!o.rdF}>◎ Fokus</button><button class="${o.rdFol?'on':''}" data-rd=fol aria-pressed=${!!o.rdFol} aria-label="Ikuti otomatis">⤓</button><button data-rd=menu aria-expanded=${P.rdPn=='mn'} aria-label="Kelola teks">⋯</button></div><div class=rdinf><span id=rdn>${Math.min(tot,(P.rv|0)+1)} / ${tot}</span><span>≈ ${rdMins(it)} mnt${it.r?' · ✓ dibaca':''}</span></div><i class=rdpg id=rdpg style="width:${tot?(((P.rv|0)+1)/tot*100).toFixed(1):0}%"></i>`}
 function rdFoot(P){const it=P.it;return(it.temp?'':`<div class=rdend>${it.r?`<span>✓ Sudah dibaca</span><button data-rd=unread>Urungkan</button>`:`<button class=pri data-rd=read>✓ Tandai dibaca</button>`}</div>`)+(P.rdP>=it.ps.length&&!it.temp?(it.nt?`<details class=lbn><summary>Catatan pembentuk dari AI</summary><div class=gsub style="white-space:pre-line">${esc(it.nt)}</div></details>`:'')+libAnaView(it):'')}
 function rdHtml(P){const o=rdO();P.rdo=P.rdo||{};P.rdP=0;P.rdS=0;let a=0;P.rg0=P.it.ps.map(p=>{const g=a;a+=p.f.length;return g});if(P.rc==null)P.rc=-1;if(P.rv==null)P.rv=(!P.it.temp&&P.it.rp)|0;
  return`<div class="rdr${P.blind&&!P.reveal?' rdblind':''}" id=rdr data-f=${o.rdF} data-sf=${o.rdSf} style="${rdStyle(o)}"><div class=rdhd id=rdhd>${rdHd(P)}</div><div class=rdpn id=rdpn hidden></div><div class=rdtx id=rdtx>${rdMoreHtml(P,Math.max(20,(P.rv|0)+14))}</div><div id=rdft>${rdFoot(P)}</div><div class=rdkd id=rdkd>${rdkHtml(P)}</div></div>`}
@@ -1164,6 +1206,7 @@ function rdAct(b,e){const P=LP;if(!P)return;const a=b.dataset.rd,v=b.dataset.v,i
  if(a=='go'){P.pass=0;rdMark(+v);lpGoS(+v);return}
  if(a=='pp'){if(P.playing)lpPause();else{P.pass=0;if(P.rc>=0)lpGoS(P.rc);else lpSpeak()}return}
  if(a=='aa'||a=='menu'){const k=a=='aa'?'aa':'mn';P.rdPn=P.rdPn==k?'':k;rdPnR();rdHdR();return}
+ if(a=='rom'){S.o.rdr=S.o.rdr=='on'?'blur':'on';document.body.classList.toggle('romon',S.o.rdr=='on');save();rdHdR();return}
  if(a=='arti'){S.o.rdt=rdMode()==2?'blur':rdMode()==1?'off':'on';save();lpStudioR();return}
  if(a=='focus'){o.rdF=o.rdF?0:(P.rdFp||'s');if(o.rdF)P.rdFp=o.rdF;save();const r=document.getElementById('rdr');if(r)r.dataset.f=o.rdF;rdHdR();return}
  if(a=='fol'){o.rdFol=o.rdFol?0:1;save();rdHdR();return}
@@ -1390,3 +1433,17 @@ function libAutoRom(L,text){if(L!='ja'&&L!='zh')return'';const d=libRomDict()[L]
  let r=out.join(' ').replace(/\s+([.,!?;:)])/g,'$1').replace(/([("])\s+/g,'$1').replace(/\s+/g,' ').trim();
  if(L=='ja')r=r.replace(/ (wa|e|o)(?= )/g,' $1');
  return r.charAt(0).toUpperCase()+r.slice(1)}
+
+/* IPA (fr): baris «IPA: /…/» atau «/…/» dipisahkan sebelum parsing, lalu dipasang sebagai bacaan kalimat di atasnya */
+const libIpaK=s=>(String(s).toLowerCase().match(/\p{L}+/gu)||[]).join('');
+function libIpaSplit(raw){const map=[],out=[];let prev='';
+ for(const l of String(raw).split('\n')){const m=l.match(/^[\s>*_-]*(?:IPA\s*[:：]\s*[*_]*\s*(.+?)|(\/[^\/]+\/))[\s*_]*$/i);
+  if(m){const k=libIpaK(prev);if(k)map.push([k,(m[1]||m[2]).trim()]);continue}
+  out.push(l);if(l.trim()&&!/^[\s>*_-]*(?:arti|terjemahan)\s*[:：]/i.test(l))prev=l}
+ return{text:out.join('\n'),map}}
+/* cocokkan per kalimat: baris sumber berakhiran kalimat itu (boleh berlabel/bernomor) */
+const libIpaFind=(map,f)=>{const k=libIpaK(f),h=k&&(map.find(x=>x[0]==k)||map.find(x=>x[0].endsWith(k)));return h?h[1]:''};
+function libParse(raw,opt){const s=libIpaSplit(raw);if(!s.map.length)return libParse1(raw,opt);const r=libParse1(s.text,opt);
+ if(!r.err&&r.L=='fr')for(const p of r.ps)p.r=p.f.map((f,j)=>libIpaFind(s.map,f)||(p.r&&p.r[j])||'');return r}
+function libParseSents(raw,opt){const s=libIpaSplit(raw);if(!s.map.length)return libParseSents1(raw,opt);const r=libParseSents1(s.text,opt);
+ if(!r.err&&r.L=='fr')for(const x of r.sents)x.r=libIpaFind(s.map,x.f)||x.r||'';return r}

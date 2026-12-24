@@ -45,8 +45,8 @@ function migLegacy(langs){const lg=S.legacy;if(!lg)return 0;let n=0;
  return n}
 const DO=new Set(),dtag=id=>`<details data-d="${id}"${DO.has(id)?' open':''}>`;
 const ART=/^((?:der|die|das)(?:\/(?:der|die|das))*)(\s+)(.+)$/i,ARTN=/^((?:de|het)(?:\/(?:de|het))*)(\s+)(.+)$/i;
-function wd(t,pos,ctx,lang,force){const m=pos=='N'&&(lang=='de'?String(t).match(ART):lang=='nl'?String(t).match(ARTN):null);if(!m||force||S.o['cg'+ctx]!='blur')return esc(t);return`<span class=cz>${esc(m[1])}</span>${esc(m[2]+m[3])}`}
-function fmx(e,pos,lang,force){if((lang!='de'&&lang!='nl'&&lang!='en')||!DX)return'';let t,l,md;
+function wd(t,pos,ctx,lang,force){const m=pos=='N'&&(lang=='de'?String(t).match(ART):lang=='nl'?String(t).match(ARTN):lang=='fr'||lang=='es'?String(t).match(/^(le|la|les|un|une|el|los|las)(\s+)(.+)$/i):null);if(!m||force||S.o['cg'+ctx]!='blur')return esc(t);return`<span class=cz>${esc(m[1])}</span>${esc(m[2]+m[3])}`}
+function fmx(e,pos,lang,force){if(lang=='fr'||lang=='es'){const X=lang=='es'?(typeof DXS!='undefined'?DXS:null):(typeof DXF!='undefined'?DXF:null),k={N:'n',V:'v',A:'a'}[pos],t=k&&X?X[k][e[0]]:'',md={N:S.o.cpl,V:S.o.cvb,A:S.o.ckp}[pos];return t&&md!='off'?`<div class="r fx"><span class=gl>Bentuk</span><span class="${md=='blur'&&!force?'cz':''}">${esc(t)}</span></div>`:''}if((lang!='de'&&lang!='nl'&&lang!='en')||!DX)return'';let t,l,md;
  if(lang=='en'){const X=typeof DXE!='undefined'?DXE:null;if(!X)return'';if(pos=='N'){t=X.n[e[0]];l='Bentuk jamak';md=S.o.cpl}else if(pos=='V'){t=X.v[e[0]];l='3sg · past · participle · -ing';md=S.o.cvb}else if(pos=='A'){t=X.a[e[0]];l='Komparatif · superlatif';md=S.o.ckp}else return''}
  else if(lang=='nl'){if(pos=='N'){t=DXN.n[e[0]];l='Bentuk jamak';md=S.o.cpl}else if(pos=='V'){t=DXN.v[e[0]];l='hij/zij/het · verleden · voltooid';md=S.o.cvb}else if(pos=='A'){t=DXN.a[e[0]];l='Komparatif';md=S.o.ckp}else return''}
  else if(pos=='N'){t=DX.n[e[0]];l='Bentuk jamak';md=S.o.cpl}else if(pos=='V'){t=DX.v[e[0]];l='er/sie/es · Präteritum · Perfekt';md=S.o.cvb}else return'';
@@ -66,7 +66,7 @@ function card(k,full){const c=K[k],v=c&&vis(c,full);if(!v)return'<div class=card
 /* sensor per item: tiap bagian yang diblur punya penanda sendiri (data-rv) dan hanya bagian yang diketuk yang terbuka */
 const fo=S.o.cv=='fo'||S.o.cv=='both',idm=S.o.cv=='id'||S.o.cv=='both',rva=(key,on,base)=>{const rk=k+'|'+key;return on?` data-rv="${esc(rk)}" class="${base?base+' ':''}rvl${shown.has(rk)?' rv':''}"`:(base?` class="${base}"`:'')};
 return`<div class="card" data-k="${esc(k)}"><div class=hd><span>${PN[c[1]]}</span><span>${dn}/${ls.length} bahasa selesai${edBtn('v',k)}</span></div><div${rva('m',idm,'mean')}>${esc(c[2])}</div><div class=grid>`+
-D.L.filter(l=>v[l[0]]).map(([id,n,col])=>{const i=ik(k,id),s=st(i);return`<div class=lg style="--lc:${col}"><small class=lgh>${n}<button class="stp stp${s}" data-a=cyc data-k="${esc(i)}" title="Ketuk untuk mengubah status ${n}">${STN[s]}${fcTag(i)}</button>${aiBtn(i)}</small><div${rva(id,fo)}>`+v[id].map(e=>`<div class=w>${wd(e[0],c[1],'K',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${fmx(e,c[1],id)}${e[2]?`<div class=ex>${esc(e[2])}</div>`:''}${e[4]?`<div class=cx>💡 ${esc(e[4])}</div>`:''}`).join('')+'</div></div>'}).join('')+
+D.L.filter(l=>v[l[0]]).map(([id,n,col])=>{const i=ik(k,id),s=st(i);return`<div class=lg style="--lc:${col}"><small class=lgh>${n}<button class="stp stp${s}" data-a=cyc data-k="${esc(i)}" title="Ketuk untuk mengubah status ${n}">${STN[s]}${fcTag(i)}</button>${aiBtn(i)}</small><div${rva(id,fo)}>`+v[id].map(e=>`<div class=w>${wd(e[0],c[1],'K',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${fmx(e,c[1],id)}${e[2]?`<div class=ex>${esc(e[2])}</div>`:''}${e[5]?`<div class="r rom">${esc(e[5])}</div>`:''}${e[4]?`<div class=cx>💡 ${esc(e[4])}</div>`:''}`).join('')+'</div></div>'}).join('')+
 `</div></div>`}
 function filtBody(){return'<div class=chips><button class="chip'+(S.f.length?'':' on')+'" data-a=fall>Semua bahasa</button></div>'+
 D.L.map(l=>`<div><small>${l[1]}</small><div class=chips>`+l[4].map(v=>{const x=l[0]+':'+v;return`<button class="chip${S.f.includes(x)?' on':''}" data-a=fl data-v="${x}">${v}</button>`}).join('')+'</div></div>').join('')}
@@ -85,12 +85,12 @@ function gbody(g){const L=t=>`<div class=gsec>${t}</div>`,kv=g[10]||[],CJ=g[1]==
  if(g[5])h+=L(g[11]||'Fungsi')+`<div class=gtx>${esc(g[5])}</div>`;
  if(g[6])h+=L('Pola')+`<div class=gtx>${esc(g[6])}</div>`;
  const num=(a,n,c)=>a.map((x,i)=>`<div class="${c}"><span class=gl>${n}${a.length>1?' '+(i+1):''}</span>${esc(x)}</div>`).join('');
- if(g[7].length)h+='<div style="margin-top:10px"></div>'+g[7].map((e,i)=>{const a=e.split('\n');return`<div class=gex><span class=gl>Contoh${g[7].length>1?' '+(i+1):''}</span><div class=g1>${esc(a[0])}</div>${a.length>1?`<div class=g2>${g[1]=='zh'&&a.length>=3?`<span class=rom>${esc(a[1])}</span>\n${esc(a.slice(2).join('\n'))}`:esc(a.slice(1).join('\n'))}</div>`:''}</div>`}).join('');
+ if(g[7].length)h+='<div style="margin-top:10px"></div>'+g[7].map((e,i)=>{const a=e.split('\n');return`<div class=gex><span class=gl>Contoh${g[7].length>1?' '+(i+1):''}</span><div class=g1>${esc(a[0])}</div>${a.length>1?`<div class=g2>${(g[1]=='zh'||g[1]=='fr')&&a.length>=3?`<span class=rom>${esc(a[1])}</span>\n${esc(a.slice(2).join('\n'))}`:esc(a.slice(1).join('\n'))}</div>`:''}</div>`}).join('');
  if(g[8].length)h+=num(g[8],g[12]||'Keterangan','gnt');
  if(g[9].length)h+=num(g[9],'Kasus khusus','gnt gkk');
  return h}
 /* ===== v7.11: kartu grammar flashcard berbasis rumpang (cloze). Mandarin, Inggris (v7.12), Jepang (v7.13) dan Jerman (v7.15); bahasa lain cukup ditambahkan ke GZ ===== */
-const GZ={zh:/[㐀-鿿]+/g,en:1,ja:1,de:1,nl:1,eo:1};
+const GZ={zh:/[㐀-鿿]+/g,en:1,ja:1,de:1,nl:1,eo:1,fr:1,es:1};
 const gzLn=e=>{const a=String(e).split('\n');a[0]=a[0].replace(/^\s*\d+\s*[.、．)]\s*/,'');return a};
 const gzSp=s=>String(s||'').replace(/\s+/g,'');
 const gzOn=g=>!!GZ[g[1]]&&(S.o.gz||'cloze')!='old'&&!(typeof GZP!='undefined'&&GZP.cur&&GZP.cur.bi&&GZP.cur.k==g[0]);
@@ -104,12 +104,12 @@ const gzTr=a=>{let t=a.length>=3?a.slice(2).join('\n'):a.length==2?a[1]:'';t=t.t
 function gzPick(g){const keys=gzKeys(g);let best=null,bs=-1,mk=[];
  if(keys.length)(g[7]||[]).forEach((e,i)=>{const a=e.split('\n'),hit=new Set(gzSplit(a[0],keys).filter(x=>x[1]).map(x=>gzSp(x[0])));if(!hit.size)return;const n=hit.size,len=gzSp(a[0]).length,sc=(n>=2?100:50)-(n>2?(n-2)*10:0)+(a.length>=3?20:0)-Math.abs(len-12)*.5;if(sc>bs){bs=sc;best=i;mk=keys.filter(k=>hit.has(k)).slice(0,2)}});
  return{keys,mk,i:best}}
-function gzFront(g){GZG=g;if(g[1]=='en')return gzeFront(g);if(g[1]=='ja')return gzjFront(g);if(g[1]=='de')return gzdFront(g);if(g[1]=='nl')return gznFront(g);if(g[1]=='eo')return gzoFront(g);const m=S.o.gz||'cloze',p=gzPick(g),fn=`<div class="gzq${String(g[5]||'').length>60?' gzl':''}"><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`;
+function gzFront(g){GZG=g;if(g[1]=='en')return gzeFront(g);if(g[1]=='ja')return gzjFront(g);if(g[1]=='de')return gzdFront(g);if(g[1]=='nl')return gznFront(g);if(g[1]=='eo')return gzoFront(g);if(g[1]=='fr'||g[1]=='es')return gzfFront(g);const m=S.o.gz||'cloze',p=gzPick(g),fn=`<div class="gzq${String(g[5]||'').length>60?' gzl':''}"><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`;
  if(m=='cloze'&&p.i!=null){const a=gzLn(g[7][p.i]),tr=gzTr(a);
   return fn+`<div class=gzc>${gzSplit(a[0],p.mk).map(([t,h])=>h?`<span class=gzb style="--n:${[...gzSp(t)].length}">&nbsp;</span>`:esc(t)).join('')}</div>`+(tr?`<div class=gzm>${gzTrH(tr)}</div>`:'')+`<div class=fchint><small>Isi bagian yang hilang &amp; ingat rumus polanya</small></div>`}
  let ex='';if(m!='fn'){const k=(g[7]||[]).findIndex(e=>/[\u3400-\u9fff]/.test(e.split('\n')[0])&&e.split('\n').length>=2),a=(g[7]||[])[k>=0?k:0];if(a){const b=gzLn(a),t=gzTr(b);ex=`<div class=gzc style="font-size:1.5rem">${esc(b[0])}</div>`+(t?`<div class=gzm>${esc(t)}</div>`:'')}}
  return fn+ex+`<div class=fchint><small>Ingat: nama pola &amp; rumusnya</small></div>`}
-function gzBack(g,k){GZG=g;if(g[1]=='en')return gzeBack(g,k);if(g[1]=='ja')return gzjBack(g,k);if(g[1]=='de')return gzdBack(g,k);if(g[1]=='nl')return gznBack(g,k);if(g[1]=='eo')return gzoBack(g,k);const p=gzPick(g),ks=p.keys,hl=t=>gzSplit(t,ks).map(([x,h])=>h?`<mark class=gzh>${esc(x)}</mark>`:esc(x)).join('');
+function gzBack(g,k){GZG=g;if(g[1]=='en')return gzeBack(g,k);if(g[1]=='ja')return gzjBack(g,k);if(g[1]=='de')return gzdBack(g,k);if(g[1]=='nl')return gznBack(g,k);if(g[1]=='eo')return gzoBack(g,k);if(g[1]=='fr'||g[1]=='es')return gzfBack(g,k);const p=gzPick(g),ks=p.keys,hl=t=>gzSplit(t,ks).map(([x,h])=>h?`<mark class=gzh>${esc(x)}</mark>`:esc(x)).join('');
  let h=`<div class=gzt1>${esc(g[4])}</div><hr>`;
  if(g[6])h+=`<div class=gzp>${gzSplit(g[6],ks).map(([x,y])=>y?`<mark class=gzh>${esc(x)}</mark>`:esc(x)).join('')}</div>`;
  h+=`<div class=gzf>${esc(g[5])}</div>`;
@@ -117,6 +117,23 @@ function gzBack(g,k){GZG=g;if(g[1]=='en')return gzeBack(g,k);if(g[1]=='ja')retur
  h+=ord.map(i=>{const a=gzLn(g[7][i]),han=/[㐀-鿿]/.test(a[0]),pin=a.length>=3?a[1]:'',tr=gzTr(a);
   return`<div class="gex gzx"><div class=g1>${hl(a[0])}${han?spk(gzSp(a[0]),g[1]):''}</div>${pin?`<div class="g2 rom">${esc(pin)}</div>`:''}${tr?`<div class=g2>${gzTrH(tr)}</div>`:''}</div>`}).join('');
  const n1=(g[8]||[]).length,n2=(g[9]||[]).length,num=(a,n,c)=>a.map((x,i)=>`<div class="${c}"><span class=gl>${n}${a.length>1?' '+(i+1):''}</span>${esc(x)}</div>`).join('');
+ if(n1+n2)h+=`<details class=gzd><summary>${n1?esc(g[12]||'Keterangan'):''}${n1&&n2?' &amp; ':''}${n2?'kasus khusus':''} (${n1+n2})</summary>${num(g[8]||[],g[12]||'Keterangan','gnt')}${num(g[9]||[],'Kasus khusus','gnt gkk')}</details>`;
+ return`<div style="text-align:left">`+h+gmExBlock(k)+`</div>`}
+/* ===== v8.12.19: grammar Prancis. Contoh kartu "kalimat\nIPA\narti"; jawaban = kunci kalimat bawaan (GSB) kartu yang sama ===== */
+const gzfKeys=g=>typeof GSB!='undefined'&&GSB[g[0]]?[...new Set(GSB[g[0]].map(x=>x[3]).filter(Boolean))]:[];
+function gzfPick(g){const keys=gzfKeys(g),ex=(g[7]||[]).map(gzLn);for(let i=0;i<ex.length;i++){const p=keys.length?gzpFind(ex[i][0],keys,g[1]):null;if(p)return{i,p,keys}}return{i:null,p:null,keys}}
+function gzfFront(g){const m=S.o.gz||'cloze',p=gzfPick(g),fn=`<div class="gzq${String(g[5]||'').length>60?' gzl':''}"><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`;
+ if(m=='cloze'&&p.p){const tr=gzTr(gzLn(g[7][p.i]));
+  return fn+`<div class="gzc gzen gzde">${gzpSeg(p.p,w=>gzpBox(g[1],[...w.replace(/\s/g,'')].length))}</div>`+(tr?`<div class=gzm>${gzTrH(tr)}</div>`:'')+`<div class=fchint><small>Isi bagian yang hilang &amp; ingat rumus polanya</small></div>`}
+ let ex='';if(m!='fn'&&(g[7]||[]).length){const a=gzLn(g[7][0]),t=gzTr(a);ex=`<div class="gzc gzen gzde">${esc(a[0])}</div>`+(t?`<div class=gzm>${esc(t)}</div>`:'')}
+ return fn+ex+`<div class=fchint><small>Ingat: nama pola &amp; rumusnya</small></div>`}
+function gzfBack(g,k){const keys=gzfKeys(g),num=(a,n,c)=>a.map((x,i)=>`<div class="${c}"><span class=gl>${n}${a.length>1?' '+(i+1):''}</span>${esc(x)}</div>`).join('');
+ let h=`<div class=gzt1>${esc(g[4])}</div><hr>`;
+ if(g[6])h+=`<div class=gzp>${esc(g[6])}</div>`;
+ h+=`<div class=gzf>${esc(g[5])}</div>`;
+ h+=(g[7]||[]).map(e=>{const a=gzLn(e),p=keys.length?gzpFind(a[0],keys,g[1]):null,ipa=a.length>=3?a[1]:'',tr=gzTr(a);
+  return`<div class="gex gzx"><div class=g1>${p?gzpSeg(p,w=>`<mark class=gzh>${esc(w)}</mark>`):esc(a[0])}${spk(a[0],g[1])}</div>${ipa?`<div class="g2 rom">${esc(ipa)}</div>`:''}${tr?`<div class=g2>${gzTrH(tr)}</div>`:''}</div>`}).join('');
+ const n1=(g[8]||[]).length,n2=(g[9]||[]).length;
  if(n1+n2)h+=`<details class=gzd><summary>${n1?esc(g[12]||'Keterangan'):''}${n1&&n2?' &amp; ':''}${n2?'kasus khusus':''} (${n1+n2})</summary>${num(g[8]||[],g[12]||'Keterangan','gnt')}${num(g[9]||[],'Kasus khusus','gnt gkk')}</details>`;
  return`<div style="text-align:left">`+h+gmExBlock(k)+`</div>`}
 /* ===== v7.12: grammar Inggris (aksara Latin) pada kartu rumpang. Kata kunci diambil dari kolom Pola; zh tidak diubah ===== */
@@ -826,7 +843,7 @@ function gPick(){const bt=(c,v,t,sub,pct)=>`<button class=gpk data-a=${c} data-v
 function gFocus(){const P=gp(),i=P.findIndex(g=>g[0]==S.gs),L0=D.GL.find(x=>x[0]==gLg),g=GK[S.gs],lv=g?g[2]:'';
  const nav=`<div class=btns><button data-a=gprev>‹ Grammar sebelumnya</button><button class=pri data-a=gnext style="width:auto;flex:1">Grammar berikutnya ›</button></div>`;
  return`<div class=gfoc><div class=gcr style="flex-wrap:wrap"><button class=mini data-a=gback>‹ Bahasa</button><button class=mini data-a=gtolv>Level</button><button class=mini data-a=glist>☰ Daftar grammar</button></div><small class=gsub>${esc(L0?L0[1]:'')} · ${esc(lv)}${i>=0?' · '+(i+1)+' dari '+P.length:''}</small>`+nav+gcard(S.gs)+nav+`</div>`}
-function gram(){gSync();if(!gLg||!gLv)return gPick();if(gFoc&&S.gs&&GK[S.gs])return gFocus();const P=gp(),lv=gLvs(gLg),allL=S.gf.length>=lv.length,L0=D.GL.find(x=>x[0]==gLg);return`<div class=card><div class=gcr><button class=mini data-a=gback>‹ Ganti bahasa</button><b>${esc(L0[1])}</b></div><small class=lbl>Level (ketuk untuk memilih / menambah)</small><div class=chips><button class="chip${allL?' on':''}" data-a=glv data-v=all>Semua</button>`+lv.map(v=>`<button class="chip${!allL&&S.gf.includes(gLg+':'+v)?' on':''}" data-a=glv data-v="${v}">${v}</button>`).join('')+`</div></div>`+aiHub()+gNxtCard()+(()=>{const tf=gTaxFilt()+msel(),n=(S.o.gpri?1:0)+(S.o.gfn?1:0);return tf?dtag('gf')+'<summary>Filter lanjutan'+(n?` (${n} aktif)`:'')+'</summary>'+tf+'</details>':''})()+'<label class=fcl><span><input type=checkbox data-i=gseq'+(S.o.gseq?' checked':'')+'> Belajar grammar tanpa diacak (berurutan sesuai daftar &amp; filter)</span></label>'+(S.o.gseq?(()=>{const i=P.findIndex(g=>g[0]==S.gs);return'<div class=btns><button data-a=gprev>‹ Sebelumnya</button><button class=pri data-a=gnext style="width:auto;flex:2">Grammar berikutnya</button></div>'+(i>=0?'<p class=gsub style="text-align:center">'+(i+1)+' / '+P.length+'</p>':'')})():'<button class=pri data-a=groll>Acak 1 grammar</button>')+'<p></p>'+`<h1>Semua topik (${P.length})</h1>`+
+function gram(){gSync();if(!gLg||!gLv)return gPick();if(gFoc&&S.gs&&GK[S.gs])return gFocus();const P=gp(),lv=gLvs(gLg),allL=S.gf.length>=lv.length,L0=D.GL.find(x=>x[0]==gLg);return`<div class=card><div class=gcr><button class=mini data-a=gback>‹ Ganti bahasa</button><b>${esc(L0[1])}</b></div><small class=lbl>Level (ketuk untuk memilih / menambah)</small><div class=chips><button class="chip${allL?' on':''}" data-a=glv data-v=all>Semua</button>`+lv.map(v=>`<button class="chip${!allL&&S.gf.includes(gLg+':'+v)?' on':''}" data-a=glv data-v="${v}">${v}</button>`).join('')+`</div></div>`+gNxtCard()+(()=>{const tf=gTaxFilt()+msel(),n=(S.o.gpri?1:0)+(S.o.gfn?1:0);return tf?dtag('gf')+'<summary>Filter lanjutan'+(n?` (${n} aktif)`:'')+'</summary>'+tf+'</details>':''})()+'<label class=fcl><span><input type=checkbox data-i=gseq'+(S.o.gseq?' checked':'')+'> Belajar grammar tanpa diacak (berurutan sesuai daftar &amp; filter)</span></label>'+(S.o.gseq?(()=>{const i=P.findIndex(g=>g[0]==S.gs);return'<div class=btns><button data-a=gprev>‹ Sebelumnya</button><button class=pri data-a=gnext style="width:auto;flex:2">Grammar berikutnya</button></div>'+(i>=0?'<p class=gsub style="text-align:center">'+(i+1)+' / '+P.length+'</p>':'')})():'<button class=pri data-a=groll>Acak 1 grammar</button>')+'<p></p>'+`<h1>Semua topik (${P.length})</h1>`+
 P.slice(0,lim).map(g=>`<div class=row><div data-a=gopen data-k="${esc(g[0])}"><b>${esc(g[4])}</b><br><small>${LN[g[1]]||'Jerman'} ${g[2]}${g[3]?' · '+esc(g[3]):''}${txBdg(g[0])}</small></div><button class="stp stp${st(g[0])}" data-a=cyc data-k="${esc(g[0])}">${STN[st(g[0])]}</button></div>`).join('')+(P.length>lim?'<button data-a=more style="width:100%;margin-top:8px">Tampilkan lebih banyak</button>':'')}
 let stFeat='';
 const STF=[['leech','🪨','Kartu bandel',()=>leechCard()],['eta','⏳','Perkiraan selesai',()=>etaCard()],['fcast','📈','Proyeksi beban',()=>fcastCard()],['gmap','🗺','Peta grammar',()=>gMap()||'<div class=card><small>Belum ada peta grammar.</small></div>'],['ret','📉','Retensi',()=>stx.card('ret')],['comp','🧩','Komposisi kartu',()=>stx.card('comp')],['ivl','📊','Sebaran interval',()=>stx.card('ivl')],['wkd','📅','Pola mingguan',()=>stx.card('wkd')],['lvl','🎓','Progres level',()=>stx.card('lvl')],['ach','🏆','Pencapaian',()=>stx.card('ach')]];
@@ -1030,7 +1047,7 @@ function fcBody(k,rev){const g=GK[k];
  if(g){if(gzOn(g)){const pl=typeof gzpRow=='function'?gzpRow(k):null;if(pl)return rev?gzpBack(g,pl)+fcQBtns(k)+gzBack(g,k):gzpFront(g,pl);return rev?gzBack(g,k):gzFront(g)}const t=(g[3]?`<div class=gsub>${esc(g[3])}</div>`:'')+`<div class=mean>${esc(g[4])}</div>`;return rev?t+'<hr><div style="text-align:left">'+gbody(g)+gmExBlock(k)+'</div>':t}
  const b=base(k),L=lang(k),c=K[b],v0=fcVisE(c,k)||{},v=v0[L]?{[L]:v0[L]}:v0,f=fcFr,mean=`<div class=mean>${esc(fcMean(k))}</div>`;
  const lc=id=>D.L.find(l=>l[0]==id),ch=(n,col)=>`<span class=fch style="--lc:${col}">${esc(n)}</span>`;
- const blk=(ids,full)=>'<div class=grid>'+D.L.filter(l=>ids.includes(l[0])).map(([id,n,col])=>`<div class=lg style="--lc:${col}"><small>${n}</small>`+v[id].map(e=>`<div class=w>${wd(e[0],c[1],'F',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${full?fmx(e,c[1],id):''}${full&&e[2]?`<div class=ex>${esc(e[2])}</div>`:''}${full&&e[4]?`<div class=cx>💡 ${esc(e[4])}</div>`:''}`).join('')+'</div>').join('')+'</div>';
+ const blk=(ids,full)=>'<div class=grid>'+D.L.filter(l=>ids.includes(l[0])).map(([id,n,col])=>`<div class=lg style="--lc:${col}"><small>${n}</small>`+v[id].map(e=>`<div class=w>${wd(e[0],c[1],'F',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${full?fmx(e,c[1],id):''}${full&&e[2]?`<div class=ex>${esc(e[2])}</div>`:''}${full&&e[5]?`<div class="r rom">${esc(e[5])}</div>`:''}${full&&e[4]?`<div class=cx>💡 ${esc(e[4])}</div>`:''}`).join('')+'</div>').join('')+'</div>';
  const vr=typeof gzvRow=='function'?gzvRow(k):null;
  if(rev)return mean+(vr?gzvBack(vr)+fcQBtns(k):'')+'<hr>'+blk(Object.keys(v),1)+ggInfo(k)+gmExBlock(k);
  let p,t;
@@ -1048,7 +1065,7 @@ function fcSett(){const o=S.o,sz=Object.values(S.srs).filter(c=>c.z).length;
  fcS('ord','Urutan kartu baru',[['seq','Berurutan'],['rand','Acak']])+
  fcS('no','Kartu baru vs ulasan',[['after','Baru setelah ulasan'],['before','Baru sebelum ulasan'],['mix','Campur']])+
  fcS('jb','Ciri pembeda kartu grammar Jepang yang mirip (sisi depan &amp; perbandingan di belakang)',[['on','Tampilkan (disarankan)'],['off','Jangan tampilkan']])+
- fcS('gz','Sisi depan kartu grammar (Mandarin, Inggris, Jepang, Jerman &amp; Belanda)',[['cloze','Soal rumpang + fungsi (disarankan)'],['fn','Fungsi saja'],['old','Judul (tampilan lama)']])+
+ fcS('gz','Sisi depan kartu grammar (Mandarin, Inggris, Jepang, Jerman, Belanda, Esperanto &amp; Prancis)',[['cloze','Soal rumpang + fungsi (disarankan)'],['fn','Fungsi saja'],['old','Judul (tampilan lama)']])+
  fcS('gzp','Sumber soal rumpang grammar',[['pl','Pustaka (acak) · cadangan contoh kartu'],['mix','Campur Pustaka &amp; contoh kartu'],['off','Contoh kartu saja']])+
  fcS('gzq','Kalimat Pustaka yang dipakai',[['auto','Bertag AI + terdeteksi otomatis'],['tag','Hanya yang bertag AI']])+
  fcS('gzv','Soal rumpang kartu kosakata dari Pustaka (Jerman/Belanda: artikel + kata benda)',[['on','Aktif (bila ada kalimat Pustaka)'],['off','Mati']])+
@@ -1127,7 +1144,7 @@ function gSrs(k,m){fcQV++;const c=S.srs[k];if(!c||!c.t||c.z)return;const n=fcCal
 
 /* === v4.3–v4.5 taksonomi grammar (v4.5: + Jerman A1–C1): lihat kartu "Taksonomi grammar" di tab Atur untuk catatan update dan aturan konsistensi === */
 const TXG={};for(const k in TX.G)TXG[TX.G[k][0]]=k;
-const txT=k=>TX.G[k]?TX.G[k][1].split(' '):[],txL=t=>(TX.T[t]||[0,t])[1],txS=g=>g.startsWith('eo-')||g.startsWith('nl-')||g.startsWith('en-')?g:g.slice(3),txK=s=>TXG[s]||TXG['ja-'+s]||TXG['de-'+s]||TXG['zh-'+s];
+const txT=k=>TX.G[k]?TX.G[k][1].split(' '):[],txL=t=>(TX.T[t]||[0,t])[1],txS=g=>g.startsWith('eo-')||g.startsWith('nl-')||g.startsWith('en-')||g.startsWith('fr-')||g.startsWith('es-')?g:g.slice(3),txK=s=>TXG[s]||TXG['ja-'+s]||TXG['de-'+s]||TXG['zh-'+s];
 (function(){TX.R.forEach(([a,b,ty,n])=>{const x=TXG[a],y=TXG[b];if(!x||!y)return;[[x,y],[y,x]].forEach(([p,q])=>{const l=GR[p]||(GR[p]=[]);if(!l.some(z=>z.o==q))l.push({o:q,n})})})})();
 const KM={};(function(){TX.K.forEach((c,i)=>{const m=c[1].map(([s,n])=>[txK(s),n]).filter(x=>x[0]);m.forEach(([a,na])=>{(KM[a]||(KM[a]=[])).push(i);m.forEach(([b,nb])=>{if(a==b)return;const l=GR[a]||(GR[a]=[]);if(!l.some(z=>z.o==b))l.push({o:b,n:txNm(a)+': '+na+' · '+txNm(b)+': '+nb})})})})})();
 function cxRel(k){const e=(GR[k]||[]).map(x=>({...x,r:1})),gid=TX.G[k]&&TX.G[k][0];if(!gid)return e;const my=txT(k),have=new Set(e.map(x=>x.o));
@@ -1135,7 +1152,7 @@ function cxRel(k){const e=(GR[k]||[]).map(x=>({...x,r:1})),gid=TX.G[k]&&TX.G[k][
 function txLine(k){const t=txT(k);if(!t.length)return'';const gid=TX.G[k][0],nb=(TX.N[txS(gid)]||[]).map(txK).filter(Boolean).map(o=>GK[o]&&txNm(o));
  return`<div class=gsub style="margin-top:6px">Fungsi: ${t.filter(x=>x.startsWith('fn.')).map(x=>esc(txL(x))).join(' · ')}${txPri(k)?' · Prioritas: '+PRIL[txPri(k)]:''}${t.some(x=>x.startsWith('att.'))?' · Sebelum pola: '+t.filter(x=>x.startsWith('att.')).map(x=>esc(txL(x))).join(', '):''}${t.some(x=>/^(kas|gen|pos|slot|cls|fin|ser|kol|afk)\./.test(x))?' · '+t.filter(x=>/^(kas|gen|pos|slot|cls|fin|ser|kol|afk)\./.test(x)).map(x=>esc(txL(x))).join(', '):''}${nb.length?'<br>Mirip: '+nb.map(esc).join(', '):''}</div>`}
 /* === v4.4 taksonomi N5–N1: prioritas, tangga fungsi, kluster, prasyarat, rekomendasi, peta === */
-const TXLG=['zh','ja','de','eo','nl','en'],TXLV={zh:['HSK 1','HSK 2','HSK 3','HSK 4','HSK 5'],ja:['N5','N4','N3','N2','N1'],de:['A1','A2','B1','B2','C1'],eo:['A1','A2','B1','B2','C1','C2'],nl:['A1','A2','B1','B2','C1','C2'],en:['A1','A2','B1','B2','C1','C2']},TXLN={zh:'Mandarin',ja:'Jepang',de:'Jerman',eo:'Esperanto',nl:'Belanda',en:'Inggris'},PRIL={1:'Inti',2:'Umum',3:'Jarang'};D.GL.forEach(l=>{if(TXLV[l[0]])TXLV[l[0]]=l[3].slice()});
+const TXLG=['zh','ja','de','eo','nl','en','fr','es'],TXLV={zh:['HSK 1','HSK 2','HSK 3','HSK 4','HSK 5'],ja:['N5','N4','N3','N2','N1'],de:['A1','A2','B1','B2','C1'],eo:['A1','A2','B1','B2','C1','C2'],nl:['A1','A2','B1','B2','C1','C2'],en:['A1','A2','B1','B2','C1','C2'],fr:[],es:[]},TXLN={zh:'Mandarin',ja:'Jepang',de:'Jerman',eo:'Esperanto',nl:'Belanda',en:'Inggris',fr:'Prancis',es:'Spanyol (Meksiko)'},PRIL={1:'Inti',2:'Umum',3:'Jarang'};D.GL.forEach(l=>{if(TXLV[l[0]])TXLV[l[0]]=l[3].slice()});
 const txLgs=()=>TXLG.filter(l=>!S.gf.length||S.gf.some(x=>x.startsWith(l+':')));
 function txNm(k){const g=GK[k];if(g[1]!='de'&&g[1]!='nl'&&g[1]!='en')return(g[1]=='zh'||g[1]=='eo')&&g[4].length>42?g[4].slice(0,40)+'…':g[4];if((g[3]||'').trim()=='Preposisi'){const d=(g[5]||'').replace(/\s+/g,' ').trim();return g[4]+(d?' — '+(d.length>38?d.slice(0,36)+'…':d):'')}
  const c=(g[3]||'').split(' › ').pop().replace(/\s*\$\\rightarrow\$\s*/g,'→').replace(/^[\d.\s&-]+/,'').replace(/\s+/g,' ').trim();return g[4]+(c&&c!=g[4]?' · '+(c.length>30?c.slice(0,28)+'…':c):'')}
@@ -1342,7 +1359,7 @@ n.addEventListener('keydown',e=>{const k=e.key;if(!['ArrowLeft','ArrowRight','Ho
  const end=e=>{if(!on)return;on=0;const b=pk;if(pk)pk.classList.remove('pk');pk=null;n.classList.remove('scrub');
   if(n._drag){n._drag=0;n._sc=1;setTimeout(()=>{n._sc=0},400);if(b&&!b.classList.contains('on')){const k=b.dataset.v;n._sc=0;b.click();n._sc=1}}};
  n.addEventListener('pointerup',end);n.addEventListener('pointercancel',end)})();
-function render(){document.querySelectorAll('details[data-d]').forEach(d=>d.open?DO.add(d.dataset.d):DO.delete(d.dataset.d));sBuild();document.body.classList.toggle('romh',!!S.o.rom);const T={gm:['Games',ggView,'Games'],fc:['Kartu',()=>vrPromo()+fcView(),'Kartu'+vrBadge()],gr:['Grammar',gram,'Grammar'],list:['Daftar',list,'Daftar'],lib:['Pustaka',libView,'Pustaka'],stats:['Statistik',stats,'Statistik'],set:['Pengaturan',set,'Atur']};
+function render(){document.querySelectorAll('details[data-d]').forEach(d=>d.open?DO.add(d.dataset.d):DO.delete(d.dataset.d));sBuild();document.body.classList.toggle('romh',!!S.o.rom);document.body.classList.toggle('romon',S.o.rdr=='on');const T={gm:['Games',ggView,'Games'],fc:['Kartu',()=>vrPromo()+fcView(),'Kartu'+vrBadge()],gr:['Grammar',gram,'Grammar'],list:['Daftar',list,'Daftar'],lib:['Pustaka',libView,'Pustaka'],stats:['Statistik',stats,'Statistik'],set:['Pengaturan',set,'Atur']};
 if(!T[tab])tab='fc';const ch=tab!==lastTab,sy=window.scrollY,ks=Object.keys(T),dr=ks.indexOf(tab)<ks.indexOf(lastTab)?' vdb':' vdf';lastTab=tab;if(ch)DO.clear();v.className=ch?'fade'+(navFirst?'':dr):'';navFirst=0;
 v.innerHTML=vrBanner()+(ok?'':'<div class=warn>Penyimpanan lokal diblokir, progres tidak akan tersimpan. Matikan mode privat atau izinkan penyimpanan situs.</div>')+`<h1>${T[tab][0]}</h1>`+T[tab][1]();
 navUpd(T);
@@ -1387,7 +1404,7 @@ function applyTheme(){const o=S.o,r=document.documentElement,dk=o.th=='dark'||(o
 try{matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{if(S.o.th=='auto')applyTheme()})}catch(e){}
 
 /* ---------- suara (text-to-speech) ---------- */
-const TL={zh:'zh-CN',ja:'ja-JP',de:'de-DE',nl:'nl-NL',en:'en-US',eo:'eo'};let VZ=[];
+const TL={zh:'zh-CN',ja:'ja-JP',de:'de-DE',nl:'nl-NL',en:'en-US',eo:'eo',fr:'fr-FR',es:'es-MX'};let VZ=[];
 try{const lv=()=>{VZ=speechSynthesis.getVoices()};lv();speechSynthesis.addEventListener('voiceschanged',lv)}catch(e){}
 const canSay=()=>'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
 function say(t,l){if(!canSay())return toast('Perangkat ini belum mendukung suara.');
@@ -1576,7 +1593,7 @@ const OG=new Map(),cp=x=>JSON.parse(JSON.stringify(x)),edSrc=(t,id)=>t=='g'?GK[i
 let edCtx=null;
 function edApply(t,id){const ed=S.ed[t][id],s=edSrc(t,id);if(!ed||!s)return;if(!OG.has(t+id))OG.set(t+id,cp(s));
  if(t=='g'){if(ed.t!=null)s[4]=ed.t;if(ed.f!=null)s[5]=ed.f;if(ed.p!=null)s[6]=ed.p;if(ed.x)s[7]=cp(ed.x);if(ed.n)s[8]=cp(ed.n);if(ed.k)s[9]=cp(ed.k);if(ed.r)s[10]=cp(ed.r)}
- else{if(ed.m!=null)s[2]=ed.m;if(ed.e)for(const l in ed.e){const ar=s[3][l];if(ar)ed.e[l].forEach((x,i)=>{if(ar[i]&&x){ar[i][0]=x[0];ar[i][1]=x[1];ar[i][2]=x[2]}})}}}
+ else{if(ed.m!=null)s[2]=ed.m;if(ed.e)for(const l in ed.e){const ar=s[3][l];if(ar)ed.e[l].forEach((x,i)=>{if(ar[i]&&x){ar[i][0]=x[0];ar[i][1]=x[1];ar[i][2]=x[2];if(l=='fr'&&x[3]!=null)ar[i][5]=x[3]}})}}}
 function edRestore(t,id){const o=OG.get(t+id),s=edSrc(t,id);if(!o||!s)return;o.forEach((v,i)=>{s[i]=cp(v)})}
 function edApplyAll(){for(const t of['g','v'])for(const id in S.ed[t])edApply(t,id)}
 edApplyAll();
@@ -1592,7 +1609,7 @@ function edOpen(t,id){const s=edSrc(t,id);if(!s)return;edClose();if(!OG.has(t+id
    T('k','Kasus khusus',s[9].join('\n'),2,'Satu poin per baris (boleh kosong).')+
    T('r','Rincian (tabel)',(s[10]||[]).map(p=>p[0]+' | '+p[1]).join('\n'),Math.min(10,(s[10]||[]).length+1),'Format: label | isi, satu per baris (boleh kosong).')}
  else{ttl='Edit kosakata';sub=PN[s[1]];b=I('m','Arti (Bahasa Indonesia)',s[2]);
-  D.L.filter(l=>s[3][l[0]]).forEach(([lid,n,col])=>{s[3][lid].forEach((e,i)=>{b+=`<fieldset class=edfs style="--lc:${col}"><legend>${n}${s[3][lid].length>1?' '+(i+1):''}</legend>`+I(`e.${lid}.${i}.0`,'Kata',e[0])+I(`e.${lid}.${i}.1`,'Bacaan',e[1]||'')+T(`e.${lid}.${i}.2`,'Keterangan / contoh',e[2]||'',3)+'</fieldset>'})})}
+  D.L.filter(l=>s[3][l[0]]).forEach(([lid,n,col])=>{s[3][lid].forEach((e,i)=>{b+=`<fieldset class=edfs style="--lc:${col}"><legend>${n}${s[3][lid].length>1?' '+(i+1):''}</legend>`+I(`e.${lid}.${i}.0`,'Kata',e[0])+I(`e.${lid}.${i}.1`,'Bacaan',e[1]||'')+T(`e.${lid}.${i}.2`,'Keterangan / contoh',e[2]||'',3)+(lid=='fr'?I(`e.${lid}.${i}.5`,'IPA contoh',e[5]||''):'')+'</fieldset>'})})}
  const m=document.createElement('div');m.id='edm';m.className='edm';
  m.innerHTML=`<div class=eds role=dialog aria-modal=true aria-label="${ttl}"><div class=edh><div><b>${ttl}</b><small>${esc(sub)} · ${esc(t=='g'?s[4]:s[2])}</small></div><button class=mini data-e=close aria-label=Tutup>✕</button></div><div class=edb>${b}</div><div class=edf><button data-e=reset${S.ed[t][id]?'':' disabled'}>Kembalikan asli</button><button class=pri data-e=save>Simpan</button></div></div>`;
  document.body.appendChild(m);document.body.style.overflow='hidden';
@@ -1606,8 +1623,8 @@ function edSave(){if(!edCtx)return;const{t,id}=edCtx,m=document.getElementById('
   if(!t1)return toast('Judul tidak boleh kosong.');
   if(t1!==base[4])ed.t=t1;if(f!==base[5])ed.f=f;if(p!==base[6])ed.p=p;if(J(x)!==J(base[7]))ed.x=x;if(J(n)!==J(base[8]))ed.n=n;if(J(k)!==J(base[9]))ed.k=k;if(J(r)!==J(base[10]||[]))ed.r=r}
  else{const m1=V('m').trim();if(!m1)return toast('Arti tidak boleh kosong.');if(m1!==base[2])ed.m=m1;
-  for(const l in base[3]){const o=base[3][l],arr=o.map((e,i)=>{const w=V(`e.${l}.${i}.0`).trim();return[w||e[0],V(`e.${l}.${i}.1`).trim(),V(`e.${l}.${i}.2`).trim()]});
-   if(arr.some((x,i)=>x[0]!==o[i][0]||x[1]!==(o[i][1]||'')||x[2]!==(o[i][2]||'')))(ed.e=ed.e||{})[l]=arr}}
+  for(const l in base[3]){const o=base[3][l],arr=o.map((e,i)=>{const w=V(`e.${l}.${i}.0`).trim();return[w||e[0],V(`e.${l}.${i}.1`).trim(),V(`e.${l}.${i}.2`).trim(),l=='fr'?V(`e.${l}.${i}.5`).trim():'']});
+   if(arr.some((x,i)=>x[0]!==o[i][0]||x[1]!==(o[i][1]||'')||x[2]!==(o[i][2]||'')||(l=='fr'&&x[3]!==(o[i][5]||''))))(ed.e=ed.e||{})[l]=arr}}
  edRestore(t,id);const any=Object.keys(ed).length;if(any)S.ed[t][id]=ed;else delete S.ed[t][id];edApply(t,id);
  edClose();save();render();toast(any?'Perubahan disimpan ✓':'Tidak ada perubahan.')}
 function edReset(){if(!edCtx)return;const{t,id}=edCtx;edRestore(t,id);delete S.ed[t][id];edClose();save();render();toast('Dikembalikan ke versi asli.')}
