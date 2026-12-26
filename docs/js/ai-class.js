@@ -36,6 +36,30 @@ AIP.es={n:'Spanyol (Meksiko)',fmt:'kalimat Spanyol ragam Meksiko / arti Indonesi
   lens:['gender & artikel (el/la) dan jamak','konjugasi presente, pretérito vs imperfecto, perubahan akar','ser vs estar, por vs para, pola gustar','tú vs usted, ustedes (tanpa vosotros), kosakata khas Meksiko (carro, computadora, platicar)','aksen, ñ, dan letak tekanan'],
   mn:'kognat dengan Inggris/Portugis/Indonesia, kata dihafal bersama el/la, kalimat jangkar sehari-hari Meksiko',
   jb:'jangan menerjemahkan kata per kata dari bahasa Indonesia; pakai ragam Meksiko, bukan Spanyol Eropa (tanpa vosotros)'};
+AIP.ko={n:'Korea',fmt:'kalimat Korea (hangeul) / arti Indonesia',
+  lens:['partikel (은/는, 이/가, 을/를, 에, 에서) dan alasan memilihnya','akhiran kalimat dan tingkat kesopanan (해요체, 합니다체, 반말)','perubahan akar (ㅂ, ㄷ, ㅅ, 르, 으) dan harmoni vokal','urutan SOV dan pelesapan subjek','angka asli Korea vs Sino-Korea beserta kata satuannya','perubahan bunyi saat dibaca (받침, 연음)'],
+  mn:'pecah suku kata hangeul, kaitkan kata Sino-Korea dengan kata lain yang seakar, asosiasi bunyi dengan kata Indonesia, kalimat jangkar sopan sehari-hari',
+  jb:'jangan memindahkan urutan kata Indonesia; kata kerja selalu di akhir, partikel menempel pada kata sebelumnya, dan ragam sopan (해요체) adalah pilihan aman'};
+AIP.ru={n:'Rusia',fmt:'kalimat Rusia (Kiril) / arti Indonesia',
+  lens:['gender dan kasus (enam kasus) beserta akhiran yang berubah','aspek kata kerja: imperfektif vs perfektif','kata kerja gerak (идти/ходить, ехать/ездить)','kesesuaian kata sifat dan posesif','letak tekanan kata dan vokal tanpa tekanan','ты vs вы'],
+  mn:'akar kata + awalan/akhiran, serapan yang mirip bahasa Indonesia, hafalkan kata kerja berpasangan (imperfektif/perfektif), kalimat jangkar yang memuat kasusnya',
+  jb:'jangan memakai bentuk kamus untuk semua posisi; kasus wajib berubah, dan kala kini tidak memakai kata «adalah»'};
+AIP.tr={n:'Turki',fmt:'kalimat Turki / arti Indonesia',
+  lens:['harmoni vokal (a/e, ı/i/u/ü) pada setiap akhiran','urutan akhiran: jamak, milik, kasus','perubahan konsonan (k→ğ, p→b, ç→c, t→d)','urutan SOV','kala -iyor, -di, -ecek, -ir dan perbedaannya','sen vs siz'],
+  mn:'pecah kata menjadi akar + akhiran satu per satu, kelompokkan akhiran menurut harmoni vokal, serapan Arab yang juga ada di bahasa Indonesia',
+  jb:'jangan memakai kata depan terpisah seperti bahasa Indonesia; hubungan di/ke/dari/milik ditulis sebagai akhiran'};
+AIP.tl={n:'Tagalog',fmt:'kalimat Tagalog / arti Indonesia',
+  lens:['fokus kata kerja (-um-, mag-, -in, i-, -an)','aspek (selesai, berlangsung, akan) dan pengulangan suku kata','penanda ang/ng/sa serta si/ni/kay','penghubung na/-ng','kata ganti pendek yang pindah ke posisi kedua','po/opo dan kesopanan'],
+  mn:'temukan akar kata lalu tambahkan imbuhannya, kognat dengan bahasa Indonesia/Melayu (waspadai yang artinya bergeser), serapan Spanyol',
+  jb:'jangan menyamakan ang/ng dengan «yang»; predikat biasanya di depan, dan imbuhan menentukan fokus kalimat'};
+AIP.pt={n:'Portugis (Brasil)',fmt:'kalimat Portugis ragam Brasil / arti Indonesia',
+  lens:['gender & artikel (o/a) dan jamak','gabungan preposisi (no, na, do, da, ao, pelo)','ser vs estar','pretérito perfeito vs imperfeito','você / a gente dan kesesuaian kata kerjanya','vokal sengau dan bunyi khas Brasil'],
+  mn:'kognat dengan Spanyol/Inggris/Indonesia, kata dihafal bersama o/a, kalimat jangkar sehari-hari Brasil',
+  jb:'jangan menerjemahkan kata per kata; pakai ragam Brasil, bukan Portugal, dan jangan mencampur dengan bahasa Spanyol'};
+AIP.ar={n:'Arab',fmt:'kalimat Arab fusha (MSA) berharakat lengkap / arti Indonesia',
+  lens:['akar tiga huruf dan pola kata','gender serta kesesuaian sifat dan kata kerja','tentu vs tak tentu (الـ dan tanwin)','i‘rab: akhir kata menurut posisi','lampau (الماضي) vs kini (المضارع) dan pelaku di dalam kata kerja','tunggal, dual, jamak teratur, jamak taksir'],
+  mn:'kelompokkan kata seakar (k-t-b: buku, penulis, kantor), serapan Arab dalam bahasa Indonesia beserta pergeseran artinya, kalimat jangkar berharakat',
+  jb:'jangan mencampur dialek dengan fusha, tulis harakat lengkap, dan ingat kata sifat mengikuti gender, jumlah, serta ketentuan kata bendanya'};
 const AIX=['','Sering lupa'];
 let aiCtx=null,aiLastPrompt='';
 const aiO=()=>{const o=S.o;if(!o.aiM)o.aiM='all';if(!o.aiN)o.aiN=10;if(!o.aiW)o.aiW=16;if(o.aiG==null)o.aiG=1;if(!o.aiT)o.aiT='long';if(!o.aiP)o.aiP=4;if(o.aiT=='mid'||o.aiT=='listen')o.aiT='read';if(o.aiLT=='listen')o.aiLT='read';if(o.aiT=='short')o.aiT='sent';if(!o.aiDn)o.aiDn=10;if(!o.aiSn)o.aiSn=20;if(!o.aiK)o.aiK='own';if(!o.aiTm)o.aiTm='talk';if(!o.aiSit)o.aiSit='free';if(!o.aiTn)o.aiTn=8;if(!o.aiR)o.aiR=5;if(o.aiMs==null)o.aiMs=1;if(!o.aiMW)o.aiMW=24;if(!o.aiMG)o.aiMG=8;if(o.aiLW==null)o.aiLW=8;if(o.aiLG==null)o.aiLG=3;if(o.aiPMW==null)o.aiPMW=o.aiMW||24;if(o.aiPMG==null)o.aiPMG=o.aiMG||8;if(!o.aiLL)o.aiLL='';if(!o.aiLT)o.aiLT='';if(o.aiNew==null)o.aiNew=1;if(!o.aiNW)o.aiNW=6;if(o.aiNG==null)o.aiNG=3;if(!o.aiLvs||typeof o.aiLvs!='object')o.aiLvs={};if(!aiOvr){o.aiLW=AIDEF.LW;o.aiLG=AIDEF.LG;o.aiPMW=AIDEF.MW;o.aiPMG=AIDEF.MG;o.aiNew=1;o.aiNW=AIDEF.NW;o.aiNG=AIDEF.NG}return o};
@@ -188,7 +212,7 @@ const aiNum=(arr)=>arr.map((x,i)=>`${i+1}. ${x}`).join('\n');
 const aiIntroFmt=d=>`FORMAT KELUARAN — ikuti PERSIS. Hasilnya akan langsung ditempel ke ${AIDEST[d].lib} di aplikasi hafalanku dan dibaca otomatis oleh program, jadi format yang melenceng berarti error.`;
 
 /* ---------- blok TAG: grammar & bentuk kata kerja per kalimat (dibaca program untuk menghubungkan kartu ⇄ Pustaka) ---------- */
-const AIFORM={fr:'présent, passé composé, imparfait, futur proche, futur simple, impératif, conditionnel',es:'presente, pretérito, imperfecto, ir a + infinitivo, futuro, imperativo, subjuntivo',ja:'ます形, ない形, て形, た形, 意向形, 使役, 受身, 可能, 条件(ば), 命令, たい形, たら, たり; gabungkan dengan “+” bila bertumpuk (mis. 使役+た形)',de:'Präsens, Präteritum, Partizip II, Infinitiv mit zu, trennbar (tulis dua bagian dipisah “ … ”, mis. steht … auf), Konjunktiv II, Imperativ',nl:'Presens, Imperfectum, Voltooid deelwoord, scheidbaar (tulis dua bagian dipisah “ … ”, mis. belt … op), Imperatief',en:'Present simple, Present continuous, Past simple, Past continuous, Present perfect, Past perfect, Future (will / be going to), Passive (be + V3), Modal + V, Conditional, Gerund (V-ing), To-infinitive, Phrasal verb terpisah (tulis dua bagian dipisah “ … ”, mis. pick … up), Imperative'};
+const AIFORM={ko:'해요체, 합니다체, 과거 (-았/었-), 미래 (-(으)ㄹ 거예요), 부정 (안 / -지 않다), 연결형 (-고, -아서/어서, -지만), 관형형 (-는, -(으)ㄴ, -(으)ㄹ), 명령 (-(으)세요)',ru:'настоящее время, прошедшее время, будущее время, инфинитив, императив; untuk nomina/adjektiva tulis kasusnya (именительный, родительный, дательный, винительный, творительный, предложный) dan jamak bila jamak',tr:'şimdiki zaman, geniş zaman, geçmiş zaman, gelecek zaman, emir, istek; untuk nomina tulis akhirannya (çoğul, belirtme, yönelme, bulunma, ayrılma, iyelik)',tl:'selesai, berlangsung, akan, perintah; tulis juga fokusnya bila perlu (-um-, mag-, -in, i-, -an)',pt:'presente, pretérito perfeito, pretérito imperfeito, futuro com ir, gerúndio, particípio, imperativo',ar:'الماضي, المضارع, الأمر, المستقبل (سـ / سوف); untuk nomina: مثنى, جمع, atau dengan akhiran milik',fr:'présent, passé composé, imparfait, futur proche, futur simple, impératif, conditionnel',es:'presente, pretérito, imperfecto, ir a + infinitivo, futuro, imperativo, subjuntivo',ja:'ます形, ない形, て形, た形, 意向形, 使役, 受身, 可能, 条件(ば), 命令, たい形, たら, たり; gabungkan dengan “+” bila bertumpuk (mis. 使役+た形)',de:'Präsens, Präteritum, Partizip II, Infinitiv mit zu, trennbar (tulis dua bagian dipisah “ … ”, mis. steht … auf), Konjunktiv II, Imperativ',nl:'Presens, Imperfectum, Voltooid deelwoord, scheidbaar (tulis dua bagian dipisah “ … ”, mis. belt … op), Imperatief',en:'Present simple, Present continuous, Past simple, Past continuous, Present perfect, Past perfect, Future (will / be going to), Passive (be + V3), Modal + V, Conditional, Gerund (V-ing), To-infinitive, Phrasal verb terpisah (tulis dua bagian dipisah “ … ”, mis. pick … up), Imperative'};
 /* bagian isi yang sama untuk semua prompt pustaka: topik utama, pembentuk, aturan wajib */
 function aiBodyParts(ctx,extra){const o=aiO(),L=ctx.L,P=AIP[L],mi=aiMainInfo(ctx),add=aiAddBlock(ctx,1),T=[AINAT];
  if(ctx.cov){const pw=ctx.pw||[],pg=ctx.pg||[];if(pw.length||pg.length||!((ctx.nw||[]).length||(ctx.ng||[]).length))T.push(aiCB(`KARTU PRIORITAS (kartu yang BELUM punya contoh kalimat di Pustakaku, atau contohnya paling sedikit — inilah yang paling perlu dilatih lewat kalimat baru):\n`+(pw.length?`Kosakata ${P.n}:\n`+pw.map(x=>`- ${aiWordLine(x.c,L,x)} — ${x.tags[0]}`).join('\n'):'')+(pw.length&&pg.length?'\n\n':'')+(pg.length?`Grammar ${P.n}:\n`+pg.map(x=>`- ${x.g[4]} [${x.g[2]}]${x.g[6]?' · pola: '+aiClean(x.g[6]):''} — ${x.tags[0]}`).join('\n'):'')+(!pw.length&&!pg.length?'(belum ada kartu yang bisa diprioritaskan; pakai kosakata dan tata bahasa umum sesuai level)':'')));
@@ -230,9 +254,31 @@ const AISIT={free:'Pilih sendiri satu situasi sehari-hari yang paling wajar untu
 const aiBuild=ctx=>{const t=aiO().aiT;if(ctx.mn)return aiBuildMn(ctx);return t=='talk'?aiBuildT(ctx):t=='acc'?aiBuildAcc(ctx):t=='sent'?aiBuildSent(ctx):t=='dialog'?aiBuildDialog(ctx):(t=='read'||t=='listen')?aiBuildText(ctx,t):ctx.v?aiBuildV(ctx):aiBuildG(ctx)};
 
 /* ---------- UI ---------- */
-const aiBtn=(k,txt)=>`<button class="mini aibtn" data-ai=open data-k="${esc(k)}" title="Salin prompt belajar komprehensif untuk AI (ChatGPT / Claude / Gemini)" aria-label="Kelas AI">🎓${txt?' '+txt:''}</button>`;
+const aiBtn=(k,txt)=>!AIP[typeof GK!='undefined'&&GK[k]?GK[k][1]:lang(k)]?'':`<button class="mini aibtn" data-ai=open data-k="${esc(k)}" title="Salin prompt belajar komprehensif untuk AI (ChatGPT / Claude / Gemini)" aria-label="Kelas AI">🎓${txt?' '+txt:''}</button>`;
 function aiTitle(ctx){return ctx.v?`${AIP[ctx.L].n} · ${aiEntW(K[base(ctx.k)],ctx.L,ctx.k)}`:`${AIP[ctx.L].n} ${GK[ctx.k][2]} · ${GK[ctx.k][4]}`}
-function aiPanel(){aiPanel0();aiFootUpd()}
+/* 8.12.89 (F1a): panel dibagi 3 langkah (Atur → Kirim → Tempel). Hanya MEMINDAHKAN elemen yang sudah dibuat aiPanel0:
+   isi prompt, tombol data-ai, id (aiTxt, aiPasteTa, aiPv, aiAddW) dan pembaca hasil tidak berubah. */
+let aiStep=1,aiSent={},aiLast=1;
+function aiSteps(){const m=document.getElementById('aim'),c=aiCtx;if(!m||!c)return;const b=m.querySelector('.edb');if(c.mn){return}
+ const S1=[],S2=[],S3=[],kids=[].slice.call(b.children);
+ kids.forEach(el=>{if(el.classList.contains('aiact')){const st=el.querySelectorAll(':scope>.aistep');if(st[0])S2.push(st[0]);[].slice.call(el.children).forEach(x=>{if(x!==st[0])S3.push(x)})}
+  else if(el.querySelector(':scope>textarea#aiTxt,:scope>textarea#aiTxt2'))S2.push(el);else S1.push(el)});
+ const has3=S3.length>0,N=[['Atur',S1],['Kirim',S2]].concat(has3?[['Tempel',S3]]:[]);if(aiStep>N.length)aiStep=1;
+ /* panel Pustaka tidak punya pratinjau prompt di versi lama: tambahkan «Lihat / edit prompt» */
+ if(c.cov){const sp=aiSp(),d=document.createElement('details');d.className='aiview';d.innerHTML='<summary>Lihat / edit prompt</summary>'+aiPrev(c.raw);S2.push(d)}
+ if(has3){const t=document.createElement('p');t.className='aitip';t.textContent='💡 Pakai paket gratis? Untuk membuat isi Pustaka, Claude paling disarankan.';S2.unshift(t)}
+ b.textContent='';
+ const nav=document.createElement('div');nav.className='aisteps';nav.setAttribute('role','tablist');
+ nav.innerHTML=N.map((x,i)=>`<button type=button role=tab data-ai=step data-v=${i+1} aria-selected=${aiStep==i+1} class="${aiStep==i+1?'on':''}"><b>${i+1}</b> ${x[0]}</button>`).join('');b.appendChild(nav);
+ N.forEach((x,i)=>{const s=document.createElement('section');s.className='aisec';s.hidden=aiStep!=i+1;x[1].forEach(e=>s.appendChild(e));
+  if(i<N.length-1){const n=document.createElement('button');n.type='button';n.className='pri ainext';n.dataset.ai='step';n.dataset.v=i+2;n.textContent='Lanjut: '+N[i+1][0]+' →';s.appendChild(n)}b.appendChild(s)});
+ aiMarkSent()}
+function aiMarkSent(){[1,2].forEach(w=>document.querySelectorAll('#aim .aifc'+w).forEach(x=>x.classList.toggle('aiok',!!aiSent[w])))}
+/* tombol yang baru disentuh tetap di tempatnya saat panel digambar ulang */
+function aiPanel(){const m=document.getElementById('aim'),K=e=>JSON.stringify(Object.assign({},e.dataset)),J=aiJg&&aiJg.isConnected&&m&&m.contains(aiJg)?[K(aiJg),aiJg.getBoundingClientRect().top]:null;aiJg=null;
+ aiPanel0();aiSteps();aiFootUpd();aiMarkSent();
+ if(J){const eb=m.querySelector('.edb'),e=eb&&[...eb.querySelectorAll('button')].find(x=>K(x)==J[0]);if(e&&e.getClientRects().length)eb.scrollTop+=e.getBoundingClientRect().top-J[1]}}
+let aiJg=null;if(typeof document!='undefined'&&document.addEventListener)document.addEventListener('click',e=>{aiJg=e.target&&e.target.closest?e.target.closest('#aim .edb button'):null},true);
 function aiPanel0(){const c=aiCtx,o=aiO(),m=document.getElementById('aim');if(!m)return;m.classList.remove('aipu');if(c&&c.cov)return aiLibPanel(c,o,m);
  if(c&&!c.mn&&AILT[o.aiT]){const fk=c.k;aiCtx=aiGatherLib(c.L);aiCtx.fk=fk;o.aiLL=c.L;o.aiLT=o.aiT;const hs=m.querySelector('.edh small');if(hs)hs.textContent='Prompt isi Pustaka · '+AIP[c.L].n;return aiLibPanel(aiCtx,o,m)}
  if(c.mn){const cc=S.srs[c.k]||{},text=aiBuild(c);c.raw=text;c.text=aiFlat(text);
@@ -261,11 +307,11 @@ function aiDestBox(c,o){const rom=c.L=='ja'?'romaji':c.L=='zh'?'pinyin':'',d=AID
   return`<div class=aidest><b>${d.ic} Hasil prompt ini ditempel di ${esc(d.lib)}</b><small>Salin ① instruksi → kirim ke AI → (AI membalas “Instruksi diterima”) → salin ② daftar kartu → kirim → salin jawaban AI → buka <b>${esc(d.lib)}</b> → “＋ Tambah” → Tempel. Format: ${FMT}.${rom?` Semua baris bernomor sehingga ${rom} dicocokkan lewat nomor — tidak bisa tertukar atau bergeser walau AI melewatkan satu baris.`:' Nomor memastikan terjemahan selalu cocok dengan kalimatnya.'}</small><button class=mini data-ai=golib>📚 Buka ${esc(d.lib)}</button></div>`}
  return`<div class=aidest><b>💬 Hasil prompt ini dibaca langsung di chat AI</b><small>Tidak perlu ditempel ke Pustaka. Untuk hasil yang masuk Pustaka pakai tab <b>Teks</b>, <b>Dialog</b>, atau <b>Kalimat</b>.</small></div>`}
 function aiOpen(k,mn){if(!k||(!aiIsV(k)&&!GK[k])||(aiIsV(k)&&!K[base(k)]))return;const L=aiIsV(k)?lang(k):GK[k][1];if(!AIP[L]){toast('Bahasa ini belum didukung Kelas AI.');return}
- aiClose();aiCtx=aiGather(k,0);aiCtx.mn=!!mn;
+ aiClose();aiStep=1;aiSent={};aiLast=1;aiCtx=aiGather(k,0);aiCtx.mn=!!mn;
  const m=document.createElement('div');m.id='aim';m.className='edm';
  m.innerHTML=`<div class=eds role=dialog aria-modal=true aria-label="Kelas AI"><div class=edh><div><b>🎓 Kelas AI · salin prompt belajar</b><small>${esc(aiTitle(aiCtx))}</small></div><button class=mini data-ai=close aria-label=Tutup>✕</button></div><div class=edb></div><div class="edf aif"><button class="pri aifcopy aifc1" data-ai=copy1>📋 ① Salin instruksi</button><button class="pri aifcopy aifc2" data-ai=copy2>📋 ② Salin daftar kartu</button><div class=aisites><a data-ai=site href="https://chatgpt.com/" target=_blank rel=noopener>ChatGPT</a><a data-ai=site href="https://claude.ai/new" target=_blank rel=noopener>Claude</a><a data-ai=site href="https://gemini.google.com/app" target=_blank rel=noopener>Gemini</a>${navigator.share?'<button data-ai=share>Bagikan</button>':''}</div></div></div>`;
  document.body.appendChild(m);document.body.style.overflow='hidden';aiPanel()}
-function aiClose(){const m=document.getElementById('aim');if(m)m.remove();document.body.style.overflow='';aiCtx=null}
+function aiClose(){const m=document.getElementById('aim');if(m)m.remove();document.body.style.overflow='';aiCtx=null;aiDone=null}
 const aiSp=()=>aiSplit(aiCtx?(aiCtx.raw!=null?aiCtx.raw:aiCtx.text):'');
 const aiText=w=>{const t=document.getElementById(w==2?'aiTxt2':'aiTxt');return t&&t.value.trim()?t.value:(w==2?aiSp().cards:aiSp().ins)};
 function aiPrev(raw){const sp=aiSplit(raw),f=n=>n.toLocaleString('id-ID');
@@ -284,12 +330,12 @@ function ltCopy(t){t=String(t==null?'':t);
  try{if(navigator.clipboard&&navigator.clipboard.writeText&&window.isSecureContext!==false)return navigator.clipboard.writeText(t).then(()=>true,()=>fb())}catch(e){}
  return Promise.resolve(fb())}
 function aiCopy(w){w=w==2?2:1;const sp=aiSp(),t=aiText(w);if(!t){toast('Prompt ini tidak punya daftar kartu terpisah. Pakai tombol ① saja.');return false}
- aiLastPrompt=sp.flat;/* utuh (instruksi + kartu): dipakai laporan kartu di Pustaka */
+ aiLastPrompt=sp.flat;aiLast=w;aiSent[w]=1;aiMarkSent();/* utuh (instruksi + kartu): dipakai laporan kartu di Pustaka */
  ltCopy(t).then(ok=>{if(ok)toast(w==2?'② Daftar kartu disalin ✓ Kirim setelah AI membalas “Instruksi diterima”':sp.has?'① Instruksi disalin ✓ Kirim ke AI, lalu salin ② daftar kartu':'Prompt disalin ✓ Tempel di AI favoritmu');else{const x=document.getElementById(w==2?'aiTxt2':'aiTxt');if(x){x.focus();x.select()}toast('Salin otomatis gagal. Teks prompt sudah terpilih — tekan Ctrl/Cmd+C atau tahan lalu pilih Salin.')}});return true}
 document.addEventListener('click',e=>{const m=document.getElementById('aim');
  if(m&&e.target===m){e.stopPropagation();aiClose();return}
  const b=e.target.closest&&e.target.closest('[data-ai]');if(!b)return;const a=b.dataset.ai;
- if(a=='site'){aiCopy(1);return}
+ if(a=='site'){aiCopy(aiLast);return}
  e.stopPropagation();e.preventDefault();
  if(a=='open'){aiOpen(b.dataset.k)}
  else if(a=='leech'){aiOpen(b.dataset.k,1)}
@@ -300,14 +346,17 @@ document.addEventListener('click',e=>{const m=document.getElementById('aim');
  else if(a=='copy'||a=='copy1')aiCopy(1);
  else if(a=='copy2')aiCopy(2);
  else if(a=='lppaste')aiPasteRead();
- else if(a=='lpadd')aiPasteAdd();
+ else if(a=='lpadd'){aiPasteAdd();const eb=m&&m.querySelector('.edb'),d=eb&&eb.querySelector('.aidest');if(aiDone&&d)d.scrollIntoView({block:'nearest'})}
+ else if(a=='lpsame'){aiPaste.L=aiCtx.L;aiPasteUpd()}
+ else if(a=='next'){aiDone=null;aiSent={};aiLast=1;if(!aiCtx.cov){const x=m&&m.querySelector('[data-ai=reroll]');if(x){x.click();return}}aiPanel();const eb=m&&m.querySelector('.edb');if(eb)eb.scrollTop=0}
  else if(a=='share'){const t=aiText(1);try{navigator.share({title:'Prompt Kelas AI',text:t}).catch(()=>{})}catch(x){}}
+ else if(a=='step'){aiStep=+b.dataset.v;aiPanel();const eb=m&&m.querySelector('.edb');if(eb)eb.scrollTop=0}
  else if(a=='adv'){aiAdvOpen=!aiAdvOpen;aiPanel()}
- else if(a=='reroll'&&aiCtx.cov){aiCtx=aiGatherLib(aiCtx.L,4);aiPanel()}
- else if(a=='reroll'){const o=aiO();aiCtx.poolV=aiSort(aiPoolV(aiCtx.L,aiCtx.k),4);aiCtx.poolG=aiSort(aiPoolG(aiCtx.L,aiCtx.k),4);aiCtx.words=aiTake(aiCtx.poolV,o.aiW);aiCtx.gr=aiCtx.poolG.slice(0,aiCtx.v?2:3);aiCtx.off=new Set();{const pm=aiPoolM(aiCtx.L,aiCtx.k);aiCtx.poolMW=aiSort(pm.W,6);aiCtx.poolMG=aiSort(pm.G,6);aiCtx.mw=aiTake(aiCtx.poolMW,o.aiMW);aiCtx.mg=aiCtx.poolMG.slice(0,o.aiMG)}aiPanel()}
- else if(a=='chip'){const i=+b.dataset.v;aiCtx.off.has(i)?aiCtx.off.delete(i):aiCtx.off.add(i);aiPanel()}
- else if(a=='lv'||a=='lvall'||a=='lvclr'){const o=aiO(),L=aiCtx.L,all=aiLvAll(L);if(a=='lvall')o.aiLvs[L]=all.slice();else if(a=='lvclr')delete o.aiLvs[L];else{const v=b.dataset.v,cur=aiLvAct(L).exp?(o.aiLvs[L]||[]).slice():[],i=cur.indexOf(v);if(i>=0)cur.splice(i,1);else cur.push(v);o.aiLvs[L]=cur}save();aiCtx=aiGatherLib(L);aiPanel()}
- else if(a=='opt'){const o=aiO(),n=b.dataset.o;if(n=='aiLT'||n=='aiLL'||n=='aiT')aiPaste.t='';o[n]=(n=='aiM'||n=='aiT'||n=='aiDest'||n=='aiK'||n=='aiTm'||n=='aiSit'||n=='aiLT'||n=='aiLL')?b.dataset.v:+b.dataset.v;if(n=='aiT'&&aiCtx.cov&&aiCtx.fk){if(AILT[o.aiT])o.aiLT=o.aiT;else{const fk=aiCtx.fk;save();aiOpen(fk);return}}if(aiCtx.cov){aiCtx=aiGatherLib(o.aiLL||aiCtx.L);save();aiPanel();return}if(n=='aiW'){aiCtx.words=aiTake(aiCtx.poolV,o.aiW);aiCtx.off=new Set()}if(n=='aiMW'||n=='aiMG'){aiCtx.mw=aiTake(aiCtx.poolMW,o.aiMW);aiCtx.mg=aiCtx.poolMG.slice(0,o.aiMG)}save();aiPanel()}
+ else if(a=='reroll'&&aiCtx.cov&&(aiSent={},aiLast=1)){aiCtx=aiGatherLib(aiCtx.L,4);aiPanel()}
+ else if(a=='reroll'){aiSent={};aiLast=1;const o=aiO();aiCtx.poolV=aiSort(aiPoolV(aiCtx.L,aiCtx.k),4);aiCtx.poolG=aiSort(aiPoolG(aiCtx.L,aiCtx.k),4);aiCtx.words=aiTake(aiCtx.poolV,o.aiW);aiCtx.gr=aiCtx.poolG.slice(0,aiCtx.v?2:3);aiCtx.off=new Set();{const pm=aiPoolM(aiCtx.L,aiCtx.k);aiCtx.poolMW=aiSort(pm.W,6);aiCtx.poolMG=aiSort(pm.G,6);aiCtx.mw=aiTake(aiCtx.poolMW,o.aiMW);aiCtx.mg=aiCtx.poolMG.slice(0,o.aiMG)}aiPanel()}
+ else if(a=='chip'){aiSent={};aiLast=1;const i=+b.dataset.v;aiCtx.off.has(i)?aiCtx.off.delete(i):aiCtx.off.add(i);aiPanel()}
+ else if(a=='lv'||a=='lvall'||a=='lvclr'){aiSent={};aiLast=1;const o=aiO(),L=aiCtx.L,all=aiLvAll(L);if(a=='lvall')o.aiLvs[L]=all.slice();else if(a=='lvclr')delete o.aiLvs[L];else{const v=b.dataset.v,cur=aiLvAct(L).exp?(o.aiLvs[L]||[]).slice():[],i=cur.indexOf(v);if(i>=0)cur.splice(i,1);else cur.push(v);o.aiLvs[L]=cur}save();aiCtx=aiGatherLib(L);aiPanel()}
+ else if(a=='opt'){const o=aiO(),n=b.dataset.o;aiSent={};aiLast=1;aiDone=null;o[n]=(n=='aiM'||n=='aiT'||n=='aiDest'||n=='aiK'||n=='aiTm'||n=='aiSit'||n=='aiLT'||n=='aiLL')?b.dataset.v:+b.dataset.v;if(n=='aiT'&&aiCtx.cov&&aiCtx.fk){if(AILT[o.aiT])o.aiLT=o.aiT;else{const fk=aiCtx.fk;save();aiOpen(fk);return}}if(aiCtx.cov){aiCtx=aiGatherLib(o.aiLL||aiCtx.L);save();aiPanel();return}if(n=='aiW'){aiCtx.words=aiTake(aiCtx.poolV,o.aiW);aiCtx.off=new Set()}if(n=='aiMW'||n=='aiMG'){aiCtx.mw=aiTake(aiCtx.poolMW,o.aiMW);aiCtx.mg=aiCtx.poolMG.slice(0,o.aiMG)}save();aiPanel()}
 },true);
 document.addEventListener('keydown',e=>{if(!document.getElementById('aim'))return;if(e.key=='Escape'){aiClose()}else if((e.ctrlKey||e.metaKey)&&e.key=='Enter'){e.preventDefault();aiCopy(1)}});
 
@@ -336,8 +385,6 @@ function aiPins(){const o=[];for(const x of aiPinsRaw()){const k=GK[x]?x:(aiIsV(
 function aiFcMark(k){try{const g=GK[k],L=g?g[1]:lang(k);if(typeof AIP=='undefined'||!AIP[L])return{ok:0,why:'bahasa ini belum didukung Kelas AI'};if(S.srs[k]&&S.srs[k].z)return{ok:0,why:'kartu sedang ditangguhkan'};
  const kb=k,cd=aiCovCands(L),inc=g?(cd.g.includes(kb)||cd.fg.some(x=>x.k==kb)):(cd.w.includes(kb)||cd.fw.some(x=>x.k==kb));
  if(!inc)return{ok:0,why:'di luar level / filter Kelas AI'};return{ok:1,n:g?0:gmVerNE(kb),L,g:!!g}}catch(e){return null}}
-function aiMarkHtml(k){const m=aiFcMark(k);if(!m)return'';const lg=(typeof aiO=='function'&&aiO().aiLL&&aiO().aiLL!=m.L)?` · pilih bahasa ${esc(LN[m.L]||m.L)} di Kelas AI Pustaka`:'';
- return m.ok?`<div class="aimk ok">✅ Masuk Kelas AI Pustaka (prioritas)${m.g?'':m.n?' · '+m.n+' contoh terverifikasi':' · belum ada contoh terverifikasi'}${lg}</div>`:`<div class="aimk no">⛔ Tidak masuk Kelas AI Pustaka: ${esc(m.why)}</div>`}
 function aiCovCands(L){const o=aiO(),act=aiLvAct(L),sc=act.set,inSc=lv=>!sc.size||sc.has(lv),seen=new Set(),w=[],g=[],pro=new Set(),fw=[],fg=[];
  /* v7.60: kandidat kosakata PER ENTRI (kunci kartu~N), bukan per arti: tiap kata punya hitungan contoh & barisnya sendiri di prompt */
  const entOk=(k,es)=>{const e=es[ent(k)];return!!e&&es.findIndex(x=>x[0]==e[0])==ent(k)},eKey=(c,i)=>ik(c[0],L)+(i>0?'~'+i:'');
@@ -377,7 +424,8 @@ function aiCoverage(L){const o=aiO(),sig=(typeof fcCur!='undefined'&&fcCur||'')+
  cd.fg.forEach(x=>{const g=GK[x.k];if(!g)return;let n=0;try{n=d.sents.length?gmCount(d,x.k):0}catch(e){}FG.push({k:x.k,g,n,st:-1,pr:0,fr:1,r:x.r})});
  return aiCovC[L]={sig,lvC:aiLvCount(L),W,G,F,FG,nS:d.sents.length,act:cd.act,vW:W.concat(F).filter(x=>x.v>0).length,aW:W.concat(F).filter(x=>!x.v&&x.a>0).length}}
 /* v7.107: tempel output AI langsung di panel Kelas AI Pustaka (tanpa kotak teks): pratinjau + daftar tag gagal + laporan kartu, lalu "Tambahkan ke Pustaka" */
-const aiPaste={t:''},AILK={read:'r',listen:'r',dialog:'d',sent:'s'};
+let aiDone=null;/* ringkasan simpan terakhir */
+const aiPaste={t:'',L:''},AILK={read:'r',listen:'r',dialog:'d',sent:'s'};
 function aiPasteParse(c,lt){const t=aiPaste.t;if(!t.trim())return null;
  try{return lt=='sent'?libParseSents(t,{L:c.L}):libParse(t,{L:c.L,title:'',fmt:'auto',dlg:lt=='dialog'})}catch(e){return{err:'Teks tidak bisa dibaca: '+(e&&e.message||e)}}}
 /* tiap jenis punya format sendiri: cek hasil tempelan cocok dengan jenis yang dipilih, kalau tidak beri tahu tab yang benar */
@@ -390,19 +438,26 @@ function aiPasteCheck(lt,t){const eq=/^\s*={2,}\s*\S/m.test(t),dot=/^\s*\[\d+\.\
 /* v7.112.2: seperti ＋ Tambah di versi lama, jawaban AI ditempel di KOTAK TEKS (textarea) sehingga baris baru ([1] / Romaji: / Arti:) utuh.
    prompt() di Chrome HP membuang baris baru → format rusak, jadi tidak dipakai lagi */
 function aiPasteLt(){const c=aiCtx,o=aiO();return c&&c.cov?(o.aiLT||'read'):'sent'}
+/* jenis yang cocok dengan format tempelan (untuk tombol "Pindah ke …") */
+function aiPasteKind(t){if(/^\s*={2,}\s*\S/m.test(t))return'read';if(/^\s*\[\d+\.\d+\]/m.test(t))return/^\s*\[\d+\.\d+\]\s*[AB]\s*[:：]/m.test(t)?'dialog':'read';return/^\s*\[\d+\]/m.test(t)?'sent':''}
+function aiDoneBox(c){const d=aiDone;if(!d||d.L!=c.L||aiPaste.t)return'';const z=d.z;
+ return`<div class=aidest><b>✓ ${esc(d.msg)}</b><small>${z?`<b>${z.ok} dari ${z.n} kartu</b> di prompt terverifikasi${z.unv.length?' · '+z.unv.length+' bertag tapi belum terverifikasi':''}${z.miss.length?' · '+z.miss.length+' belum masuk':''}.`:'Tidak ada laporan kartu untuk hasil ini.'}</small>${z&&(z.unv.length||z.miss.length)?libRepHtml(z):''}<button class="pri aiaddb" data-ai=next>➡ Batch berikutnya</button></div>`}
 function aiPasteState(c,lt){let r=aiPasteParse(c,lt);const K=AILK[lt]||'r',NM={read:'Teks',listen:'Teks',dialog:'Dialog',sent:'Kalimat'}[lt];
- if(r&&!r.err){const e=aiPasteCheck(lt,aiPaste.t);if(e)r={err:e}}
+ let mv='';
+ if(r){const e=aiPasteCheck(lt,aiPaste.t);if(e){r={err:e};const k=c.cov?aiPasteKind(aiPaste.t):'';if(k&&k!=lt)mv=`<button class="pri aiaddb" data-ai=opt data-o=${c.fk?'aiT':'aiLT'} data-v=${k}>⇄ Pindah ke ${LIBKN[AILK[k]]}</button>`}}
+ if(r&&aiPaste.L&&aiPaste.L!=c.L){const nm=l=>esc(AIP[l]?AIP[l].n:l);
+  return{pv:`<span style="color:var(--bad)">Draf ini ditempel saat bahasa ${nm(aiPaste.L)} dipilih.</span>`,ok:false,add:(c.cov?`<button class="pri aiaddb" data-ai=opt data-o=aiLL data-v="${aiPaste.L}">⇄ Kembali ke ${nm(aiPaste.L)}</button>`:'')+`<button class=mini data-ai=lpsame>Pakai untuk ${nm(c.L)}</button>`}}
  const fmt=`<pre class=aifmt style="white-space:pre-wrap;font-size:.76rem;margin:4px 0 0">${esc(aiPasteFmt(c,lt))}</pre>`;
  let pv=`<small>Format ${NM} yang dibaca:</small>${fmt}`,ok=false;
  if(r){if(r.err)pv=`<span style="color:var(--bad)">${esc(r.err)}</span>${fmt}`;else{ok=true;try{pv=libPrevHtml(r,{x:aiPaste.t,t:'',L:c.L,f:'auto'},K,c.text||'')}catch(e){pv='Terbaca ✓'}}}
- return{pv,ok,add:ok?`<button class="pri aiaddb" data-ai=lpadd>➕ Tambahkan ke Pustaka → ${LIBKN[K]}</button>`:''}}
+ return{pv,ok,add:ok?`<button class="pri aiaddb" data-ai=lpadd>➕ Tambahkan ke Pustaka → ${LIBKN[K]}</button>`:mv}}
 function aiPasteBox(c,lt){const NM={read:'Teks',listen:'Teks',dialog:'Dialog',sent:'Kalimat'}[lt],st=aiPasteState(c,lt),sp=aiSplit(c.raw!=null?c.raw:c.text),nch=sp.ins.length.toLocaleString('id-ID'),nc2=sp.cards.length.toLocaleString('id-ID');
- return`<div class="aio aiact" style="margin-top:12px"><div class=aistep><span class=aisn>1</span><div class=aisb><button class="pri aicopyb aifc1" data-ai=copy1>📋 ① Salin instruksi <i>${nch} karakter</i></button>${sp.has?`<button class="pri aicopyb aifc2" data-ai=copy2>📋 ② Salin daftar kartu <i>${nc2} karakter</i></button>`:''}<small>${sp.has?'Kirim ① ke ChatGPT, Claude, atau Gemini; setelah AI membalas “Instruksi diterima”, kirim ②.':'Tempel ke ChatGPT, Claude, atau Gemini.'}</small></div></div>`+
+ return aiDoneBox(c)+`<div class="aio aiact" style="margin-top:12px"><div class=aistep><span class=aisn>1</span><div class=aisb><button class="pri aicopyb aifc1" data-ai=copy1>📋 ① Salin instruksi <i>${nch} karakter</i></button>${sp.has?`<button class="pri aicopyb aifc2" data-ai=copy2>📋 ② Salin daftar kartu <i>${nc2} karakter</i></button>`:''}<small>${sp.has?'Kirim ① ke ChatGPT, Claude, atau Gemini; setelah AI membalas “Instruksi diterima”, kirim ②.':'Tempel ke ChatGPT, Claude, atau Gemini.'}</small></div></div>`+
   `<div class=aistep><span class=aisn>2</span><div class=aisb><button class=aipasteb data-ai=lppaste>📥 Tempel output ${NM}</button><textarea id=aiPasteTa rows=4 spellcheck=false autocomplete=off placeholder="Atau tempel jawaban AI di sini (tahan lalu pilih Tempel)" style="width:100%;margin-top:6px;font-size:.82rem">${esc(aiPaste.t)}</textarea><small>Salin jawaban AI, tekan tombol di atas, atau tempel manual di kotak ini.</small></div></div>`+
   `<div class=gsub id=aiPv style="margin:8px 0">${st.pv}</div><div id=aiAddW>${st.add}</div></div>`}
 function aiPasteUpd(){const c=aiCtx;if(!c)return;const st=aiPasteState(c,aiPasteLt()),a=document.getElementById('aiPv'),b=document.getElementById('aiAddW');if(a)a.innerHTML=st.pv;if(b)b.innerHTML=st.add}
-document.addEventListener('input',e=>{if(e.target&&e.target.id=='aiPasteTa'){aiPaste.t=e.target.value;aiPasteUpd()}});
-function aiPasteApply(t){aiPaste.t=String(t||'');aiPanel();const ta=document.getElementById('aiPasteTa');if(ta)ta.value=aiPaste.t}
+document.addEventListener('input',e=>{if(e.target&&e.target.id=='aiPasteTa'){if(!aiPaste.t||e.inputType=='insertFromPaste')aiPaste.L=aiCtx?aiCtx.L:'';aiPaste.t=e.target.value;aiDone=null;aiPasteUpd()}});
+function aiPasteApply(t){aiPaste.t=String(t||'');aiPaste.L=aiCtx?aiCtx.L:'';aiDone=null;aiPanel();const ta=document.getElementById('aiPasteTa');if(ta)ta.value=aiPaste.t}
 function aiPasteManual(msg){const ta=document.getElementById('aiPasteTa');if(ta){ta.focus();try{ta.scrollIntoView({block:'center'})}catch(e){}}toast(msg||'Tempel jawaban AI di kotak teks (tahan lalu pilih Tempel).')}
 function aiPasteRead(){
  try{if(navigator.clipboard&&navigator.clipboard.readText&&window.isSecureContext!==false){navigator.clipboard.readText().then(t=>{if(!String(t||'').trim())toast('Clipboard kosong. Salin jawaban AI dulu.');else aiPasteApply(t)},()=>aiPasteManual('Akses clipboard ditolak. Tempel manual di kotak teks.'));return}}catch(e){}
@@ -415,7 +470,10 @@ function aiTryNote(r,c,raw){try{const z=gmTagReport(r,c.text||'',raw,c.L);if(!z)
  const bs=new Set(bad.map(m=>m.k));/* terverifikasi / tidak dicoba: yang lolos dihapus */
  (z.n-bad.length>0)&&Object.keys(t).forEach(k=>{if(!bs.has(k)&&t[k]&&!z.miss.some(m=>m.k==k)&&!z.unv.some(m=>m.k==k)&&gmPromptCards(c.text||'',c.L).some(x=>x.k==k))delete t[k]})}catch(e){}}
 function aiPasteAdd(){const c=aiCtx,o=aiO(),lt=c&&c.cov?(o.aiLT||'read'):'sent';if(!c||(!c.cov&&o.aiT!='acc'))return;const r=aiPasteParse(c,lt),ce=r&&!r.err?aiPasteCheck(lt,aiPaste.t):'';if(!r||r.err||ce){toast(ce||(r&&r.err)||'Tempel output dulu.');return}
- if(c.cov)aiTryNote(r,c,aiPaste.t);libSaveR(r,AILK[lt]||'r',0,true);aiPaste.t='';if(!c.cov){aiPanel();return}aiCtx=aiGatherLib(c.L);aiCtx.fk=c.fk;aiPanel()}
+ if(aiPaste.L&&aiPaste.L!=c.L){aiPasteUpd();return}
+ let z=null;try{z=gmTagReport(r,c.text||'',aiPaste.t,c.L)}catch(e){}
+ const n0=S.sl.length;if(c.cov)aiTryNote(r,c,aiPaste.t);libSaveR(r,AILK[lt]||'r',0,true);aiPaste.t='';aiSent={};aiLast=1;
+ aiDone={L:c.L,z,msg:lt=='sent'?(S.sl.length-n0)+' kalimat disimpan di Pustaka → Kalimat':'Disimpan di Pustaka → '+LIBKN[AILK[lt]||'r']};if(!c.cov){aiPanel();return}aiCtx=aiGatherLib(c.L);aiCtx.fk=c.fk;aiPanel()}
 function aiGatherLib(L,jit){const o=aiO(),cv=aiCoverage(L),j=jit||1;
  const pins=aiPins(),pn=x=>pins.includes(x.k)?1:0,srt=(a,b)=>pn(b)-pn(a)||(aiTry(a.k)>=2)-(aiTry(b.k)>=2)||a.n-b.n||b.pr-a.pr||b.st-a.st||a.j-b.j,tg=x=>[x.v!=null?x.v+' contoh terverifikasi di Pustaka':x.n==0?'0 contoh di Pustaka':x.n+' contoh di Pustaka'];
  const W=cv.W.concat(cv.F.filter(x=>pins.includes(x.k))).map(x=>({...x,j:Math.random()*j})).sort(srt),G=cv.G.concat(cv.FG.filter(x=>pins.includes(x.k))).map(x=>({...x,j:Math.random()*j})).sort(srt);
@@ -430,11 +488,11 @@ function aiGatherLib(L,jit){const o=aiO(),cv=aiCoverage(L),j=jit||1;
  return{k:'',v:false,L,cov:1,fk:(aiCtx&&aiCtx.cov&&aiCtx.fk)||'',nS:cv.nS,vW:cv.vW,aW:cv.aW,pw,pg,nw,ng,poolV:wv,poolG:wg,words:aiTake(wv,o.aiW),gr:wg.slice(0,3),off:new Set(),poolMW:mv,poolMG:mgp,mw:aiTake(mv,o.aiPMW),mg:mgp.slice(0,o.aiPMG),lvC:cv.lvC,zeroW:aw.filter(x=>x.n==0).length,zeroG:ag.filter(x=>x.n==0).length,totW:aw.length,totG:ag.length,freshW:cv.F.length,freshG:cv.FG.length,freshWz:cv.F.filter(x=>x.n==0).length,freshGz:cv.FG.filter(x=>x.n==0).length,lvTxt,lvExp:cv.act.exp}}
 const aiLibBuild=(c,lt)=>lt=='sent'?aiBuildSent(c):lt=='dialog'?aiBuildDialog(c):aiBuildText(c,lt=='listen'?'listen':'read');
 function aiLibOpen(){aiClose();const o=aiO(),avail=Object.keys(AIP).filter(l=>D.L.some(x=>x[0]==l));if(!avail.length)return;
- let L=o.aiLL;if(!avail.includes(L))L=avail.includes(S.o.lang)?S.o.lang:avail[0];o.aiLL=L;
+ let L=o.aiLL;const ak=aktifLg().find(l=>avail.includes(l));if(ak&&!aktifLg().includes(L))L=ak;if(!avail.includes(L))L=avail.includes(S.o.lang)?S.o.lang:avail[0];o.aiLL=L;
  const sm={r:'read',l:'read',d:'dialog',s:'sent'};o.aiLT=sm[typeof libSecV=='function'?libSecV():'r']||'read';
- aiCtx=aiGatherLib(L);
+ aiStep=1;aiSent={};aiLast=1;aiCtx=aiGatherLib(L);
  const m=document.createElement('div');m.id='aim';m.className='edm';
- m.innerHTML=`<div class=eds role=dialog aria-modal=true aria-label="Kelas AI Pustaka"><div class=edh><div><b>🎓 Kelas AI · isi Pustaka</b><small>Prompt untuk kartu yang belum punya contoh kalimat</small></div><button class=mini data-ai=close aria-label=Tutup>✕</button></div><div class=edb></div><div class="edf aif"><button class="pri aifcopy aifc1" data-ai=copy1>📋 ① Salin instruksi</button><button class="pri aifcopy aifc2" data-ai=copy2>📋 ② Salin daftar kartu</button><div class=aisites><a data-ai=site href="https://chatgpt.com/" target=_blank rel=noopener>ChatGPT</a><a data-ai=site href="https://claude.ai/new" target=_blank rel=noopener>Claude</a><a data-ai=site href="https://gemini.google.com/app" target=_blank rel=noopener>Gemini</a>${navigator.share?'<button data-ai=share>Bagikan</button>':''}</div></div></div>`;
+ m.innerHTML=`<div class=eds role=dialog aria-modal=true aria-label="Kelas AI Pustaka"><div class=edh><div><b>🎓 Kelas AI · isi Pustaka</b><small>Pilih, salin ke ChatGPT, Claude, atau Gemini, lalu tempel jawabannya di sini</small></div><button class=mini data-ai=close aria-label=Tutup>✕</button></div><div class=edb></div><div class="edf aif"><button class="pri aifcopy aifc1" data-ai=copy1>📋 ① Salin instruksi</button><button class="pri aifcopy aifc2" data-ai=copy2>📋 ② Salin daftar kartu</button><div class=aisites><a data-ai=site href="https://chatgpt.com/" target=_blank rel=noopener>ChatGPT</a><a data-ai=site href="https://claude.ai/new" target=_blank rel=noopener>Claude</a><a data-ai=site href="https://gemini.google.com/app" target=_blank rel=noopener>Gemini</a>${navigator.share?'<button data-ai=share>Bagikan</button>':''}</div></div></div>`;
  document.body.appendChild(m);document.body.style.overflow='hidden';aiPanel()}
 function aiLvRow(c){const lvs=aiLvAll(c.L),act=aiLvAct(c.L);
  return `<div class=aio><small>Level aktif${act.exp?'':' — sekarang mengikuti filter flashcard ('+(act.list.length?act.list.join(', '):'semua level')+')'}</small><div class=chips>${lvs.map(v=>`<button class="chip${act.exp&&act.set.has(v)?' on':''}" data-ai=lv data-v="${esc(v)}">${esc(v)}</button>`).join('')}<button class=chip data-ai=lvall>Semua</button>${act.exp?'<button class=chip data-ai=lvclr>Ikuti filter</button>':''}</div>${aiLvCountHtml(c)}</div>`}

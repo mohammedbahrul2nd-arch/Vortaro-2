@@ -45,7 +45,9 @@ const sxOpen=()=>S.o.fbo==null?(typeof innerHeight=='undefined'||innerHeight>=80
 let sxLast='';
 /* pastikan kartu tidak tertutup dock: gulir kartu ke atas layar saat kartu baru muncul / jawaban dibuka */
 function sxFit(k,rev){const id=k+'|'+(rev?1:0);if(id==sxLast)return;sxLast=id;if(typeof document=='undefined')return;
- setTimeout(()=>{const c=document.querySelector('.fcard');if(!c)return;const d=document.querySelector('.dock'),r=c.getBoundingClientRect(),dt=d?d.getBoundingClientRect().top:innerHeight,top=(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--navh'))||0)+10;
+ /* kartu berganti karena pengaturan/filter disentuh, bukan karena kartunya dijawab: jangan dikejar */
+ if(typeof fcAtur!='undefined'&&fcAtur||typeof jgE!='undefined'&&jgE&&jgE.at!=null)return;
+ setTimeout(()=>{const c=document.querySelector('.fcard');if(!c)return;const d=document.querySelector('.dock'),r=c.getBoundingClientRect(),dt=d?d.getBoundingClientRect().top:innerHeight,top=(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--navh'))||0)+10+(document.querySelector('.ses')?56:0);
   if(r.top<top||r.bottom>dt-4||(r.top+Math.min(r.height,220))>dt)scrollBy({top:r.top-top,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},80)}
 function sxToggle(a){if(a=='fcsxt'){S.o.fbo=sxOpen()?0:1}else if(a=='fcsxq'){sxHelp=!sxHelp}}
 function sxNote(k){const c=S.srs[k];if(!c||!sxMode())return'';const t=[],pr=fcFr=='id';
@@ -58,13 +60,13 @@ const sxTag=c=>!c||c.z||!sxMode()?'':(c.w?(c.pa>0?' · 🗣 ucap':' · ↔ arah'
 const SXB=[[5,'Sulit di arah ini','➡',()=>'Arah ini ('+sxD(0)+') terasa sulit. Arah yang sama diuji lagi besok'+(fcFr=='id'?' — diucapkan / dieja / ditulis':'')+'.'],[8,'Sulit di arah lain','↩',()=>'Arah ini ('+sxD(0)+') lancar, tapi arah lain ('+sxD(1)+') sulit. Arah itu diuji besok'+(fcFr=='id'?'':' — diucapkan / dieja / ditulis')+'.'],[7,'Tertukar','🔀','Tercampur dengan kata/pola yang mirip. Diulang lebih cepat dengan petunjuk konteks.'],[6,'Salah artikel','🏷','Artinya benar, artikelnya salah (der/die/das, de/het, le/la, el/la). Diulang lebih cepat dengan menyebut artikel + kata.']];
 function sxBtns(c,k,g,now){
  const pv=n=>n.t==2?fcFmtD(n.i):fcFmt(n.d-now),kb=r=>`<kbd aria-hidden=true>${r}</kbd>`;
- let h='<div class=dock><div class=fcb>'+[1,2,3,4].map(r=>{const n=fcCalcX(c,r,now,false),nm=['Lagi','Sulit','Baik','Mudah'][r-1];return`<button class="fb fb${r}" data-a=fcans data-v=${r} aria-keyshortcuts=${r} aria-label="${nm}, ulang ${pv(n)}">${nm}<small>${pv(n)}</small>${kb(r)}</button>`}).join('')+'</div>';
+ let h='<div class=dock><div class=fcb>'+[1,2,3,4].map(r=>{const n=fcCalcX(c,r,now,false),nm=['Lagi','Sulit','Baik','Mudah'][r-1];return`<button class="fb fb${r}" data-a=fcans data-v=${r} aria-keyshortcuts=${r}>${nm} <small>${pv(n)}</small>${kb(r)}</button>`}).join('')+'</div>';
  if(sxMode()){const xs=SXB.filter(x=>sxOk(x[0],k)).map(x=>[x[0],x[1],x[2],typeof x[3]=='function'?x[3]():x[3]]),op=sxOpen();
   if(xs.length){
    h+=`<div class=fsxh><button type=button class=fsxt data-a=fcsxt aria-expanded=${op}><span>Ingat, tapi…</span><em>${op?'Sembunyikan':xs.length+' pilihan'}</em><i aria-hidden=true>${op?'▾':'▸'}</i></button>${op?`<button type=button class="fsxq${sxHelp?' on':''}" data-a=fcsxq aria-pressed=${sxHelp} aria-label="Penjelasan tombol">?</button>`:''}</div>`;
    if(op){h+=`<div class="fcb fsx" style="--n:${xs.length}">`+xs.map(([r,t,i,d])=>{const n=fcCalcX(c,r,now,false);return`<button class="fb fb${r}" data-a=fcans data-v=${r} aria-keyshortcuts=${r} aria-label="${t}, ${d}">${kb(r)}<span class=fi>${i}</span><span class=fl>${t}</span><small>${pv(n)}</small></button>`}).join('')+'</div>';
     if(sxHelp)h+='<div class=fsxl>'+xs.map(([r,t,i,d])=>`<div class="t${r}"><b>${i} ${t}</b><span>${d}</span></div>`).join('')+'<button type=button class=fsxs data-a=fcsxst>📊 Lihat statistik hafalan</button></div>'}}}
- return h+'</div>'}
+ return h+(typeof hiPandu=='function'?hiPandu():'')+'</div>'}
 /* ---------- 7.124: pencatatan pemakaian tombol (S.bx = {hari:[c1..c8]}) untuk grafik Statistik ---------- */
 function sxLog(r,td){if(!(r>=1&&r<=8))return;const X=S.bx||(S.bx={}),a=X[td]||(X[td]=[0,0,0,0,0,0,0,0]);a[r-1]=(a[r-1]|0)+1;for(const d in X)if(+d<td-400)delete X[d]}
 function sxUnlog(r,td){const a=S.bx&&S.bx[td];if(!a||!(r>=1&&r<=8))return;if(a[r-1]>0)a[r-1]--;if(!a.some(v=>v>0))delete S.bx[td]}

@@ -1,8 +1,11 @@
 function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(s).replace(/\(\?<[=!][^)]*\)/g,''),f)}}
-let S={rd:{},p:{},s:{},ses:{},gs:0,f:[],gf:[],srs:{},sd:{d:-1,n:0,r:0,x:0,y:0},lg:{},lgl:{},bx:{},nw:{},lib:[],sl:[],lt:{h:[],g:{},d:{}},o:{}},ok=true,tab='fc',q='',fs='',lim=50,shown=new Set;
+let S={rd:{},p:{},s:{},ses:{},gs:0,f:[],gf:[],srs:{},sd:{d:-1,n:0,r:0,x:0,y:0},lg:{},lgl:{},bx:{},nw:{},lib:[],sl:[],lt:{h:[],g:{},d:{}},o:{}},ok=true,tab='hm',q='',fs='',lim=50,shown=new Set;
 /* v7.9: data dimuat dari IndexedDB lewat VRS.boot() (dijalankan sebelum berkas ini; migrasi otomatis dari localStorage) */
+/* 8.12.97: data rusak dibersihkan sebelum dipakai; salinan aslinya disimpan sebagai cadangan 'fix' */
+try{const raw=JSON.stringify(VRS.initial);if(vrClean(VRS.initial))VRS.backup(JSON.parse(raw),'fix')}catch(e){try{console.error('vrClean',e)}catch(_){}}
 try{Object.assign(S,VRS.initial)}catch(e){ok=false}VRS.onError=()=>{ok=false;try{typeof toast=='function'&&toast('Gagal menyimpan ke penyimpanan browser. Buat cadangan (Ekspor) sekarang.')}catch(e){}};
-const FCD={gz:'cloze',nl:20,rl:200,fd:'id',ff:[],fm:'or',fmin:1,deck:'v',ord:'seq',no:'after',ls:'1 10',rs:'10',gi:1,ei:4,se:250,eb:130,hi:120,ni:0,im:100,mx:36500,lk:1,mig:0,sp:[],lch:4,xn:10,xr:50};const LTD={lm:1,pl:'zh',plv:[],pn:1,pa:1,pv:1,po:1,ps:'full',pw:'all',pg:'all',pe:1,lx:1};S.o={hide:0,rom:0,minL:1,mode:'mix',...FCD,...LTD,...S.o};if(!S.o.cv)S.o.cv=S.o.hide?'fo':'none';S.o={cgL:'blur',cgK:'show',cgF:'show',cpl:'blur',cvb:'blur',ckp:'blur',rdt:'blur',...S.o};
+if((!S.o||!Object.keys(S.o).length)&&!Object.keys(S.srs||{}).length&&!Object.keys(S.p||{}).length)S.o={fbm:'c'};
+const FCD={gz:'cloze',nl:20,rl:200,fd:'id',ff:[],fm:'or',fmin:1,deck:'all',ord:'seq',udh:'baru',no:'after',ls:'1 10',rs:'10',gi:1,ei:4,se:250,eb:130,hi:120,ni:0,im:100,mx:36500,lk:1,mig:0,sp:[],lch:4,xn:10,xr:50};const LTD={lm:1,pl:'zh',plv:[],pn:1,pa:1,pv:1,po:1,ps:'full',pw:'all',pg:'all',pe:1,lx:1};S.o={hide:0,rom:0,minL:1,mode:'mix',...FCD,...LTD,...S.o};if(!S.o.cv)S.o.cv=S.o.hide?'fo':'none';S.o={cgL:'blur',cgK:'show',cgF:'show',cpl:'blur',cvb:'blur',ckp:'blur',rdt:'blur',...S.o};
 /* v7.5: semua sensor SELALU aktif dan tidak bisa dikonfigurasi (pengaturannya dihapus). cv:'both' = bahasa asing & Indonesia sama-sama disensor per bagian. */
 const SENS={cv:'both',rom:1,cgL:'blur',cgK:'blur',cgF:'blur',cpl:'blur',cvb:'blur',ckp:'blur',rdt:'blur',lm:1,ps:'id'};S.o=Object.assign(S.o,SENS);S.o={th:'auto',ac:'indigo',fz:'m',tts:1,ttsa:0,hap:1,gr:25,ttsr:.9,libMin:4,...S.o};if(!Array.isArray(S.lib))S.lib=[];S.lib=S.lib.filter(t=>t&&typeof t=='object');S.lib.forEach(t=>{if(!Array.isArray(t.ps))t.ps=[]});if(!Array.isArray(S.sl))S.sl=[];S.sl=S.sl.filter(t=>t&&typeof t=='object');if(!Array.isArray(S.o.gff))S.o.gff=(S.gf||[]).slice();
 let fcQV=0;if(!S.v)S.v=1;
@@ -26,7 +29,7 @@ try{if(!S.o.dd6){if(Object.keys(S.srs).length||Object.keys(S.p).length){const bk
 const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);{const ok=x=>LN[String(x).split(':')[0]];S.f=S.f.filter(ok);S.o.ff=S.o.ff.filter(ok)}D.GL.forEach(l=>{if(!LN[l[0]])LN[l[0]]=l[1]});const GK={};D.G.forEach(g=>GK[g[0]]=g);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const st=k=>S.p[k]|0;
-const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\d+$/,'')},ent=k=>{const m=/~(\d+)$/.exec(String(k));return m?+m[1]:0},ik=(k,l)=>k+SEP+l;
+const SEP='@',base=k=>{const i=String(k).lastIndexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).lastIndexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\d+$/,'')},ent=k=>{const m=/~(\d+)$/.exec(String(k));return m?+m[1]:0},ik=(k,l)=>k+SEP+l;
 /* progres kosakata disimpan per (kartu, bahasa): item = "kartu@bahasa". Grammar tetap per id. */
 const items=(c,v)=>Object.keys(v).map(l=>ik(c[0],l));
 const cs=(c,v)=>{if(GK[c[0]])return st(c[0]);v=v||vis(c);if(!v)return 0;let m=2;for(const l in v)m=Math.min(m,st(ik(c[0],l)));return m};
@@ -46,11 +49,31 @@ function migLegacy(langs){const lg=S.legacy;if(!lg)return 0;let n=0;
 const DO=new Set(),dtag=id=>`<details data-d="${id}"${DO.has(id)?' open':''}>`;
 const ART=/^((?:der|die|das)(?:\/(?:der|die|das))*)(\s+)(.+)$/i,ARTN=/^((?:de|het)(?:\/(?:de|het))*)(\s+)(.+)$/i;
 function wd(t,pos,ctx,lang,force){const m=pos=='N'&&(lang=='de'?String(t).match(ART):lang=='nl'?String(t).match(ARTN):lang=='fr'||lang=='es'?String(t).match(/^(le|la|les|un|une|el|los|las)(\s+)(.+)$/i):null);if(!m||force||S.o['cg'+ctx]!='blur')return esc(t);return`<span class=cz>${esc(m[1])}</span>${esc(m[2]+m[3])}`}
-function fmx(e,pos,lang,force){if(lang=='fr'||lang=='es'){const X=lang=='es'?(typeof DXS!='undefined'?DXS:null):(typeof DXF!='undefined'?DXF:null),k={N:'n',V:'v',A:'a'}[pos],t=k&&X?X[k][e[0]]:'',md={N:S.o.cpl,V:S.o.cvb,A:S.o.ckp}[pos];return t&&md!='off'?`<div class="r fx"><span class=gl>Bentuk</span><span class="${md=='blur'&&!force?'cz':''}">${esc(t)}</span></div>`:''}if((lang!='de'&&lang!='nl'&&lang!='en')||!DX)return'';let t,l,md;
+/* tabel konjugasi es/fr: teks DXS/DXF («kala: a; b · kala: …») dipecah jadi tabel; teks sumbernya tidak diubah (dipakai juga oleh sorotan) */
+const VBX={gustar:'gusta|gustan|gustó|gustaron|gustado',encantar:'encanta|encantan|encantó|encantaron|encantado',costar:'cuesta|cuestan|costó|costaron|costado'};
+function vbTbl(t,w,lang){
+ const ln=(l,v)=>`<div class=vbl><small>${esc(l)}</small> ${esc(v)}</div>`;
+ if(lang=='es'&&VBX[w]){const a=VBX[w].split('|');return ln('presente',a[0]+' (satu) · '+a[1]+' (banyak)')+ln('pretérito',a[2]+' · '+a[3])+ln('participio',a[4])+(w=='costar'?'':ln('pola','me / te / le / nos / les + '+a[0]))}
+ if(lang=='es'&&w=='llover')return ln('presente','llueve')+ln('pretérito','llovió')+ln('participio','llovido');
+ const cols=[],rest=[];
+ String(t).split(' · ').forEach((s,i)=>{const m=s.match(/^([^:;]+):\s*(.*)$/),lb=m?m[1]:(i?'':'présent'),b=m?m[2]:s;
+  if(b.includes(';'))cols.push([lb,b.split(';').map(x=>x.trim())]);else rest.push([lb,b])});
+ let h='';
+ if(cols.length){const es=lang=='es',rows=cols[0][1].map((x,i)=>{const p=es?x.split(' ')[0].replace('ustedes','uds.'):'';return`<tr>${es?`<th>${esc(p)}</th>`:''}${cols.map(c=>{const v=c[1][i]||'';return`<td>${esc(es?v.slice(v.indexOf(' ')+1):v)}</td>`}).join('')}</tr>`}).join('');
+  h=`<table class="gtb vbt"><tr>${es?'<th></th>':''}${cols.map(c=>`<th>${esc(c[0])}</th>`).join('')}</tr>${rows}</table>`}
+ const im=lang=='es'&&typeof kjEs=='function'?kjEs(w,t):null;
+ return h+rest.map(r=>ln(r[0],r[1])).join('')+(im?ln('imperativo',im):'')}
+/* Portugis & Arab: DXP/DXA = {n:{kata:teks},v:{kata:data},a:{kata:teks}}; tabel verbanya dari konjug.js */
+function fmxPA(e,pos,lang,force){const X=lang=='pt'?(typeof DXP!='undefined'?DXP:null):(typeof DXA!='undefined'?DXA:null),w=e[0];if(!X)return'';
+ const k=X.v[w]&&(pos=='V'||!X.n[w]&&!X.a[w])?'v':pos=='A'&&X.a[w]?'a':X.n[w]?'n':X.a[w]?'a':'';if(!k)return'';const md={n:S.o.cpl,v:S.o.cvb,a:S.o.ckp}[k];if(md=='off')return'';const z=md=='blur'&&!force?'cz':'';
+ if(k=='v'){const h=kjTbl(lang,w,X.v[w]);return h?`<div class="r fx"><span class=gl>Bentuk</span><div class="vbw ${z}">${h}</div></div>`:''}
+ return`<div class="r fx"><span class=gl>${k=='n'?'Nomina':'Adjektiva'}</span><span class="${z}">${X[k][w].split(' · ').map(x=>`<span class=fxi dir=auto>${esc(x)}</span>`).join('')}</span></div>`}
+function fmx(e,pos,lang,force){if(pos=='N'&&(lang=='zh'||lang=='ja'||lang=='ko')){const md=S.o.cpl,t=typeof satuanTeks=='function'?satuanTeks(lang,e[0]):'';if(!t||md=='off')return'';return`<div class="r fx"><span class=gl>Satuan</span><span class="${md=='blur'&&!force?'cz':''}">${esc(t)}</span></div>`}if(lang=='pt'||lang=='ar')return fmxPA(e,pos,lang,force);if(pos=='V'&&'ru tl tr ja ko'.split(' ').includes(lang)&&typeof kjTbl=='function'){const md=S.o.cvb;if(md=='off')return'';const X=lang=='ru'?(typeof DXR!='undefined'?DXR:null):lang=='tl'?(typeof DXL!='undefined'?DXL:null):null,s=X?X.v[e[0]]||'':'';const h=(s||(lang!='ru'&&lang!='tl'))?kjTbl(lang,e[0],s,e[1]):'';if(h)return`<div class="r fx"><span class=gl>Bentuk</span><div class="vbw ${md=='blur'&&!force?'cz':''}">${h}</div></div>`;if(!s)return''}if(lang=='fr'||lang=='es'||lang=='ru'||lang=='tl'){const X=lang=='tl'?(typeof DXL!='undefined'?DXL:null):lang=='ru'?(typeof DXR!='undefined'?DXR:null):lang=='es'?(typeof DXS!='undefined'?DXS:null):(typeof DXF!='undefined'?DXF:null),k={N:'n',V:'v',A:'a'}[pos],t=k&&X?X[k][e[0]]:'',md={N:S.o.cpl,V:S.o.cvb,A:S.o.ckp}[pos];if(!t||md=='off')return'';const z=md=='blur'&&!force?'cz':'';return`<div class="r fx"><span class=gl>Bentuk</span>${pos=='V'&&(lang=='es'||lang=='fr')?`<div class="vbw ${z}">${vbTbl(t,e[0],lang)}</div>`:`<span class="${z}">${esc(t)}</span>`}</div>`}if((lang!='de'&&lang!='nl'&&lang!='en')||!DX)return'';let t,l,md;
  if(lang=='en'){const X=typeof DXE!='undefined'?DXE:null;if(!X)return'';if(pos=='N'){t=X.n[e[0]];l='Bentuk jamak';md=S.o.cpl}else if(pos=='V'){t=X.v[e[0]];l='3sg · past · participle · -ing';md=S.o.cvb}else if(pos=='A'){t=X.a[e[0]];l='Komparatif · superlatif';md=S.o.ckp}else return''}
  else if(lang=='nl'){if(pos=='N'){t=DXN.n[e[0]];l='Bentuk jamak';md=S.o.cpl}else if(pos=='V'){t=DXN.v[e[0]];l='hij/zij/het · verleden · voltooid';md=S.o.cvb}else if(pos=='A'){t=DXN.a[e[0]];l='Komparatif';md=S.o.ckp}else return''}
  else if(pos=='N'){t=DX.n[e[0]];l='Bentuk jamak';md=S.o.cpl}else if(pos=='V'){t=DX.v[e[0]];l='er/sie/es · Präteritum · Perfekt';md=S.o.cvb}else return'';
  if(!t||md=='off')return'';
+ if(pos=='V'&&(lang=='de'||lang=='nl')&&typeof kjTbl=='function'){const h=kjTbl(lang,e[0],t);if(h)return`<div class="r fx"><span class=gl>Bentuk</span><div class="vbw ${md=='blur'&&!force?'cz':''}">${h}</div></div>`}
  return`<div class="r fx"><span class=gl>${l}</span><span class="${md=='blur'&&!force?'cz':''}">${esc(t)}</span></div>`}
 const csel=(k,l,op,di)=>`<label class=fcl><span>${l}</span><select data-i="${di||k}" style="width:auto;margin:0">${op.map(([v,t])=>`<option value="${v}"${S.o[k]==v?' selected':''}>${t}</option>`).join('')}</select></label>`;
 const SH=[['show','Tampil'],['blur','Sensor (blur)']],SH3=[['show','Tampil'],['blur','Sensor (blur)'],['off','Tidak ditampilkan']];
@@ -66,7 +89,7 @@ function card(k,full){const c=K[k],v=c&&vis(c,full);if(!v)return'<div class=card
 /* sensor per item: tiap bagian yang diblur punya penanda sendiri (data-rv) dan hanya bagian yang diketuk yang terbuka */
 const fo=S.o.cv=='fo'||S.o.cv=='both',idm=S.o.cv=='id'||S.o.cv=='both',rva=(key,on,base)=>{const rk=k+'|'+key;return on?` data-rv="${esc(rk)}" class="${base?base+' ':''}rvl${shown.has(rk)?' rv':''}"`:(base?` class="${base}"`:'')};
 return`<div class="card" data-k="${esc(k)}"><div class=hd><span>${PN[c[1]]}</span><span>${dn}/${ls.length} bahasa selesai${edBtn('v',k)}</span></div><div${rva('m',idm,'mean')}>${esc(c[2])}</div><div class=grid>`+
-D.L.filter(l=>v[l[0]]).map(([id,n,col])=>{const i=ik(k,id),s=st(i);return`<div class=lg style="--lc:${col}"><small class=lgh>${n}<button class="stp stp${s}" data-a=cyc data-k="${esc(i)}" title="Ketuk untuk mengubah status ${n}">${STN[s]}${fcTag(i)}</button>${aiBtn(i)}</small><div${rva(id,fo)}>`+v[id].map(e=>`<div class=w>${wd(e[0],c[1],'K',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${fmx(e,c[1],id)}${e[2]?`<div class=ex>${esc(e[2])}</div>`:''}${e[5]?`<div class="r rom">${esc(e[5])}</div>`:''}${e[4]?`<div class=cx>💡 ${esc(e[4])}</div>`:''}`).join('')+'</div></div>'}).join('')+
+(()=>{const L=D.L.filter(l=>v[l[0]]),pl=typeof vrDaftar!='undefined'&&vrDaftar._p&&D.L.some(l=>l[0]==vrDaftar._p.lg)?[vrDaftar._p.lg]:aktifLg(),U=pl.length?L.filter(l=>pl.includes(l[0])):[],R=U.length?L.filter(l=>!pl.includes(l[0])):[];const T=([id,n,col])=>{const i=ik(k,id),s=st(i);return`<div class=lg style="--lc:${col}"><small class=lgh>${n}<button class="stp stp${s}" data-a=cyc data-k="${esc(i)}" title="Ketuk untuk mengubah status ${n}">${STN[s]}${fcTag(i)}</button>${aiBtn(i)}</small><div${rva(id,fo)}>`+v[id].map(e=>`<div class=w>${wd(e[0],c[1],'K',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${fmx(e,c[1],id)}${e[2]?`<div class=ex>${esc(e[2])}</div>`:''}${e[5]?`<div class="r rom">${esc(e[5])}</div>`:''}${e[4]?`<div class=cx>💡 ${esc(e[4])}</div>`:''}`).join('')+'</div></div>'};return(U.length?U:L).map(T).join('')+(R.length?`<details class=lglain><summary>${R.length} bahasa lain</summary><div class=grid>${R.map(T).join('')}</div></details>`:'')})()+
 `</div></div>`}
 function filtBody(){return'<div class=chips><button class="chip'+(S.f.length?'':' on')+'" data-a=fall>Semua bahasa</button></div>'+
 D.L.map(l=>`<div><small>${l[1]}</small><div class=chips>`+l[4].map(v=>{const x=l[0]+':'+v;return`<button class="chip${S.f.includes(x)?' on':''}" data-a=fl data-v="${x}">${v}</button>`}).join('')+'</div></div>').join('')}
@@ -85,12 +108,12 @@ function gbody(g){const L=t=>`<div class=gsec>${t}</div>`,kv=g[10]||[],CJ=g[1]==
  if(g[5])h+=L(g[11]||'Fungsi')+`<div class=gtx>${esc(g[5])}</div>`;
  if(g[6])h+=L('Pola')+`<div class=gtx>${esc(g[6])}</div>`;
  const num=(a,n,c)=>a.map((x,i)=>`<div class="${c}"><span class=gl>${n}${a.length>1?' '+(i+1):''}</span>${esc(x)}</div>`).join('');
- if(g[7].length)h+='<div style="margin-top:10px"></div>'+g[7].map((e,i)=>{const a=e.split('\n');return`<div class=gex><span class=gl>Contoh${g[7].length>1?' '+(i+1):''}</span><div class=g1>${esc(a[0])}</div>${a.length>1?`<div class=g2>${(g[1]=='zh'||g[1]=='fr')&&a.length>=3?`<span class=rom>${esc(a[1])}</span>\n${esc(a.slice(2).join('\n'))}`:esc(a.slice(1).join('\n'))}</div>`:''}</div>`}).join('');
+ if(g[7].length)h+='<div style="margin-top:10px"></div>'+g[7].map((e,i)=>{const a=e.split('\n'),q=ghlOf(g,i),z=a[a.length-1];return`<div class=gex><span class=gl>Contoh${g[7].length>1?' '+(i+1):''}</span><div class=g1>${q&&ghlT(a[0],q[1],g[1])||esc(a[0])}</div>${a.length>1?`<div class=g2>${['zh','fr','ko','ru','ar'].includes(g[1])&&a.length>=3?`<span class=rom>${esc(a[1])}</span>\n${q&&ghlT(z,q[0],'id')||esc(a.slice(2).join('\n'))}`:q&&a.length==2&&ghlT(z,q[0],'id')||esc(a.slice(1).join('\n'))}</div>`:''}</div>`}).join('');
  if(g[8].length)h+=num(g[8],g[12]||'Keterangan','gnt');
  if(g[9].length)h+=num(g[9],'Kasus khusus','gnt gkk');
  return h}
 /* ===== v7.11: kartu grammar flashcard berbasis rumpang (cloze). Mandarin, Inggris (v7.12), Jepang (v7.13) dan Jerman (v7.15); bahasa lain cukup ditambahkan ke GZ ===== */
-const GZ={zh:/[㐀-鿿]+/g,en:1,ja:1,de:1,nl:1,eo:1,fr:1,es:1};
+const GZ={zh:/[㐀-鿿]+/g,en:1,ja:1,de:1,nl:1,eo:1,fr:1,es:1,ko:1,ru:1,tr:1,tl:1,pt:1,ar:1};
 const gzLn=e=>{const a=String(e).split('\n');a[0]=a[0].replace(/^\s*\d+\s*[.、．)]\s*/,'');return a};
 const gzSp=s=>String(s||'').replace(/\s+/g,'');
 const gzOn=g=>!!GZ[g[1]]&&(S.o.gz||'cloze')!='old'&&!(typeof GZP!='undefined'&&GZP.cur&&GZP.cur.bi&&GZP.cur.k==g[0]);
@@ -104,12 +127,12 @@ const gzTr=a=>{let t=a.length>=3?a.slice(2).join('\n'):a.length==2?a[1]:'';t=t.t
 function gzPick(g){const keys=gzKeys(g);let best=null,bs=-1,mk=[];
  if(keys.length)(g[7]||[]).forEach((e,i)=>{const a=e.split('\n'),hit=new Set(gzSplit(a[0],keys).filter(x=>x[1]).map(x=>gzSp(x[0])));if(!hit.size)return;const n=hit.size,len=gzSp(a[0]).length,sc=(n>=2?100:50)-(n>2?(n-2)*10:0)+(a.length>=3?20:0)-Math.abs(len-12)*.5;if(sc>bs){bs=sc;best=i;mk=keys.filter(k=>hit.has(k)).slice(0,2)}});
  return{keys,mk,i:best}}
-function gzFront(g){GZG=g;if(g[1]=='en')return gzeFront(g);if(g[1]=='ja')return gzjFront(g);if(g[1]=='de')return gzdFront(g);if(g[1]=='nl')return gznFront(g);if(g[1]=='eo')return gzoFront(g);if(g[1]=='fr'||g[1]=='es')return gzfFront(g);const m=S.o.gz||'cloze',p=gzPick(g),fn=`<div class="gzq${String(g[5]||'').length>60?' gzl':''}"><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`;
+function gzFront(g){GZG=g;if(g[1]=='en')return gzeFront(g);if(g[1]=='ja')return gzjFront(g);if(g[1]=='de')return gzdFront(g);if(g[1]=='nl')return gznFront(g);if(g[1]=='eo')return gzoFront(g);if(g[1]=='fr'||g[1]=='es'||LEKAT.has(g[1]))return gzfFront(g);const m=S.o.gz||'cloze',p=gzPick(g),fn=`<div class="gzq${String(g[5]||'').length>60?' gzl':''}"><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`;
  if(m=='cloze'&&p.i!=null){const a=gzLn(g[7][p.i]),tr=gzTr(a);
   return fn+`<div class=gzc>${gzSplit(a[0],p.mk).map(([t,h])=>h?`<span class=gzb style="--n:${[...gzSp(t)].length}">&nbsp;</span>`:esc(t)).join('')}</div>`+(tr?`<div class=gzm>${gzTrH(tr)}</div>`:'')+`<div class=fchint><small>Isi bagian yang hilang &amp; ingat rumus polanya</small></div>`}
  let ex='';if(m!='fn'){const k=(g[7]||[]).findIndex(e=>/[\u3400-\u9fff]/.test(e.split('\n')[0])&&e.split('\n').length>=2),a=(g[7]||[])[k>=0?k:0];if(a){const b=gzLn(a),t=gzTr(b);ex=`<div class=gzc style="font-size:1.5rem">${esc(b[0])}</div>`+(t?`<div class=gzm>${esc(t)}</div>`:'')}}
  return fn+ex+`<div class=fchint><small>Ingat: nama pola &amp; rumusnya</small></div>`}
-function gzBack(g,k){GZG=g;if(g[1]=='en')return gzeBack(g,k);if(g[1]=='ja')return gzjBack(g,k);if(g[1]=='de')return gzdBack(g,k);if(g[1]=='nl')return gznBack(g,k);if(g[1]=='eo')return gzoBack(g,k);if(g[1]=='fr'||g[1]=='es')return gzfBack(g,k);const p=gzPick(g),ks=p.keys,hl=t=>gzSplit(t,ks).map(([x,h])=>h?`<mark class=gzh>${esc(x)}</mark>`:esc(x)).join('');
+function gzBack(g,k){GZG=g;if(g[1]=='en')return gzeBack(g,k);if(g[1]=='ja')return gzjBack(g,k);if(g[1]=='de')return gzdBack(g,k);if(g[1]=='nl')return gznBack(g,k);if(g[1]=='eo')return gzoBack(g,k);if(g[1]=='fr'||g[1]=='es'||LEKAT.has(g[1]))return gzfBack(g,k);const p=gzPick(g),ks=p.keys,hl=t=>gzSplit(t,ks).map(([x,h])=>h?`<mark class=gzh>${esc(x)}</mark>`:esc(x)).join('');
  let h=`<div class=gzt1>${esc(g[4])}</div><hr>`;
  if(g[6])h+=`<div class=gzp>${gzSplit(g[6],ks).map(([x,y])=>y?`<mark class=gzh>${esc(x)}</mark>`:esc(x)).join('')}</div>`;
  h+=`<div class=gzf>${esc(g[5])}</div>`;
@@ -120,7 +143,10 @@ function gzBack(g,k){GZG=g;if(g[1]=='en')return gzeBack(g,k);if(g[1]=='ja')retur
  if(n1+n2)h+=`<details class=gzd><summary>${n1?esc(g[12]||'Keterangan'):''}${n1&&n2?' &amp; ':''}${n2?'kasus khusus':''} (${n1+n2})</summary>${num(g[8]||[],g[12]||'Keterangan','gnt')}${num(g[9]||[],'Kasus khusus','gnt gkk')}</details>`;
  return`<div style="text-align:left">`+h+gmExBlock(k)+`</div>`}
 /* ===== v8.12.19: grammar Prancis. Contoh kartu "kalimat\nIPA\narti"; jawaban = kunci kalimat bawaan (GSB) kartu yang sama ===== */
-const gzfKeys=g=>typeof GSB!='undefined'&&GSB[g[0]]?[...new Set(GSB[g[0]].map(x=>x[3]).filter(Boolean))]:[];
+/* sorotan dua warna contoh di badan kartu (GHL[id kartu]=[[arti,asing],...], dibuat tools/gram_baru.py) */
+const ghlOf=(g,i)=>typeof GHL!='undefined'&&GHL[g[0]]&&GHL[g[0]][i]||null;
+const ghlT=(t,h,L)=>{const x=h?gmHLS(t,[h],L):null;return x?x.replace(/<mark>/g,'<mark class=gzh>'):null};
+const gzfKeys=g=>!LEKAT.has(g[1])&&typeof GSB!='undefined'&&GSB[g[0]]?[...new Set(GSB[g[0]].map(x=>x[3]).filter(Boolean))]:[];
 function gzfPick(g){const keys=gzfKeys(g),ex=(g[7]||[]).map(gzLn);for(let i=0;i<ex.length;i++){const p=keys.length?gzpFind(ex[i][0],keys,g[1]):null;if(p)return{i,p,keys}}return{i:null,p:null,keys}}
 function gzfFront(g){const m=S.o.gz||'cloze',p=gzfPick(g),fn=`<div class="gzq${String(g[5]||'').length>60?' gzl':''}"><span class=gl>${esc(g[11]||'Fungsi')}</span>${esc(g[5])}</div>`;
  if(m=='cloze'&&p.p){const tr=gzTr(gzLn(g[7][p.i]));
@@ -131,8 +157,8 @@ function gzfBack(g,k){const keys=gzfKeys(g),num=(a,n,c)=>a.map((x,i)=>`<div clas
  let h=`<div class=gzt1>${esc(g[4])}</div><hr>`;
  if(g[6])h+=`<div class=gzp>${esc(g[6])}</div>`;
  h+=`<div class=gzf>${esc(g[5])}</div>`;
- h+=(g[7]||[]).map(e=>{const a=gzLn(e),p=keys.length?gzpFind(a[0],keys,g[1]):null,ipa=a.length>=3?a[1]:'',tr=gzTr(a);
-  return`<div class="gex gzx"><div class=g1>${p?gzpSeg(p,w=>`<mark class=gzh>${esc(w)}</mark>`):esc(a[0])}${spk(a[0],g[1])}</div>${ipa?`<div class="g2 rom">${esc(ipa)}</div>`:''}${tr?`<div class=g2>${gzTrH(tr)}</div>`:''}</div>`}).join('');
+ h+=(g[7]||[]).map((e,i)=>{const a=gzLn(e),p=keys.length?gzpFind(a[0],keys,g[1]):null,ipa=a.length>=3?a[1]:'',tr=gzTr(a),q=ghlOf(g,i),qf=q&&ghlT(a[0],q[1],g[1]),qi=q&&ghlT(tr,q[0],'id');
+  return`<div class="gex gzx"><div class=g1>${qf||(p?gzpSeg(p,w=>`<mark class=gzh>${esc(w)}</mark>`):esc(a[0]))}${spk(a[0],g[1])}</div>${ipa?`<div class="g2 rom">${esc(ipa)}</div>`:''}${tr?`<div class=g2>${qi||gzTrH(tr)}</div>`:''}</div>`}).join('');
  const n1=(g[8]||[]).length,n2=(g[9]||[]).length;
  if(n1+n2)h+=`<details class=gzd><summary>${n1?esc(g[12]||'Keterangan'):''}${n1&&n2?' &amp; ':''}${n2?'kasus khusus':''} (${n1+n2})</summary>${num(g[8]||[],g[12]||'Keterangan','gnt')}${num(g[9]||[],'Kasus khusus','gnt gkk')}</details>`;
  return`<div style="text-align:left">`+h+gmExBlock(k)+`</div>`}
@@ -837,29 +863,29 @@ const gLvs=l=>(D.GL.find(x=>x[0]==l)||[0,0,0,[]])[3];
 function gSync(){if(S.gf.length){const l=S.gf[0].split(':')[0];if(S.gf.some(x=>!x.startsWith(l+':')))S.gf=S.gf.filter(x=>x.startsWith(l+':'));if(!gFresh&&gLg!=l){gLg=l;gLv=1}}else if(gLv||gLg){gLg='';gLv=0}}
 function gStat(l,v){const a=D.G.filter(g=>g[1]==l&&(!v||g[2]==v));const d=a.filter(g=>st(g[0])==2).length;return{n:a.length,d}}
 function gPick(){const bt=(c,v,t,sub,pct)=>`<button class=gpk data-a=${c} data-v="${v}"><b>${t}</b><small>${sub}</small>${pct?`<i style="width:${pct}%"></i>`:''}</button>`;
- if(!gLg)return`<div class=card><b>Pilih bahasa grammar</b><div class=gpg>`+D.GL.map(l=>{const t=gStat(l[0]);return bt('glg',l[0],esc(l[1]),t.n+' topik · '+t.d+' selesai',t.n?Math.round(t.d/t.n*100):0)}).join('')+`</div></div>`;
+ if(!gLg){const mk=hiSafe(hiMasukG,''),ak=aktifLg();return mk+(mk?'<details class=lglain><summary>Bahasa lain</summary>':'')+`<div class=card><b>Pilih bahasa grammar</b><div class=gpg>`+lgDulu(D.GL).filter(l=>!mk||!ak.slice(0,4).includes(l[0])).map(l=>{const t=gStat(l[0]);return bt('glg',l[0],esc(l[1]),t.n+' topik · '+t.d+' selesai',t.n?Math.round(t.d/t.n*100):0)}).join('')+`</div></div>`+(mk?'</details>':'')}
  const l=D.GL.find(x=>x[0]==gLg);
- return`<div class=card><div class=gcr><button class=mini data-a=gback>‹ Ganti bahasa</button><b>${esc(l[1])}</b></div><b>Pilih level</b><div class=gpg>`+bt('glv','all','Semua level',gStat(gLg).n+' topik',0)+l[3].map(v=>{const t=gStat(gLg,v);return bt('glv',v,v,t.n+' topik · '+t.d+' selesai',t.n?Math.round(t.d/t.n*100):0)}).join('')+`</div></div>`}
-function gFocus(){const P=gp(),i=P.findIndex(g=>g[0]==S.gs),L0=D.GL.find(x=>x[0]==gLg),g=GK[S.gs],lv=g?g[2]:'';
+ return`<div class=card><div class=gcr><button class=mini data-a=gback>‹ Ganti bahasa</button><b>${esc(l[1])}</b></div>${hrTombol(gLg)}<b>Pilih level</b><div class=gpg>`+bt('glv','all','Semua level',gStat(gLg).n+' topik',0)+l[3].filter(v=>gStat(gLg,v).n).map(v=>{const t=gStat(gLg,v);return bt('glv',v,v,t.n+' topik · '+t.d+' selesai',t.n?Math.round(t.d/t.n*100):0)}).join('')+`</div>${l[3].some(v=>!gStat(gLg,v).n)?'<small class=gsub>Level lain menyusul.</small>':''}</div>`}
+function gFocus(){hiSafe(hiTandai);const P=gp(),i=P.findIndex(g=>g[0]==S.gs),L0=D.GL.find(x=>x[0]==gLg),g=GK[S.gs],lv=g?g[2]:'';
  const nav=`<div class=btns><button data-a=gprev>‹ Grammar sebelumnya</button><button class=pri data-a=gnext style="width:auto;flex:1">Grammar berikutnya ›</button></div>`;
  return`<div class=gfoc><div class=gcr style="flex-wrap:wrap"><button class=mini data-a=gback>‹ Bahasa</button><button class=mini data-a=gtolv>Level</button><button class=mini data-a=glist>☰ Daftar grammar</button></div><small class=gsub>${esc(L0?L0[1]:'')} · ${esc(lv)}${i>=0?' · '+(i+1)+' dari '+P.length:''}</small>`+nav+gcard(S.gs)+nav+`</div>`}
-function gram(){gSync();if(!gLg||!gLv)return gPick();if(gFoc&&S.gs&&GK[S.gs])return gFocus();const P=gp(),lv=gLvs(gLg),allL=S.gf.length>=lv.length,L0=D.GL.find(x=>x[0]==gLg);return`<div class=card><div class=gcr><button class=mini data-a=gback>‹ Ganti bahasa</button><b>${esc(L0[1])}</b></div><small class=lbl>Level (ketuk untuk memilih / menambah)</small><div class=chips><button class="chip${allL?' on':''}" data-a=glv data-v=all>Semua</button>`+lv.map(v=>`<button class="chip${!allL&&S.gf.includes(gLg+':'+v)?' on':''}" data-a=glv data-v="${v}">${v}</button>`).join('')+`</div></div>`+gNxtCard()+(()=>{const tf=gTaxFilt()+msel(),n=(S.o.gpri?1:0)+(S.o.gfn?1:0);return tf?dtag('gf')+'<summary>Filter lanjutan'+(n?` (${n} aktif)`:'')+'</summary>'+tf+'</details>':''})()+'<label class=fcl><span><input type=checkbox data-i=gseq'+(S.o.gseq?' checked':'')+'> Belajar grammar tanpa diacak (berurutan sesuai daftar &amp; filter)</span></label>'+(S.o.gseq?(()=>{const i=P.findIndex(g=>g[0]==S.gs);return'<div class=btns><button data-a=gprev>‹ Sebelumnya</button><button class=pri data-a=gnext style="width:auto;flex:2">Grammar berikutnya</button></div>'+(i>=0?'<p class=gsub style="text-align:center">'+(i+1)+' / '+P.length+'</p>':'')})():'<button class=pri data-a=groll>Acak 1 grammar</button>')+'<p></p>'+`<h1>Semua topik (${P.length})</h1>`+
+function gram(){gSync();if(!gLg||!gLv)return gPick();if(gFoc&&S.gs&&GK[S.gs])return gFocus();const P=gp(),lv=gLvs(gLg),allL=S.gf.length>=lv.length,L0=D.GL.find(x=>x[0]==gLg);return`<div class=card><div class=gcr><button class=mini data-a=gback>‹ Ganti bahasa</button><b>${esc(L0[1])}</b></div><small class=lbl>Level (ketuk untuk memilih / menambah)</small><div class=chips><button class="chip${allL?' on':''}" data-a=glv data-v=all>Semua</button>`+lv.filter(v=>gStat(gLg,v).n).map(v=>`<button class="chip${!allL&&S.gf.includes(gLg+':'+v)?' on':''}" data-a=glv data-v="${v}">${v}</button>`).join('')+`</div></div>`+gNxtCard()+(()=>{const tf=gTaxFilt()+msel(),n=(S.o.gpri?1:0)+(S.o.gfn?1:0);return tf?dtag('gf')+'<summary>Filter lanjutan'+(n?` (${n} aktif)`:'')+'</summary>'+tf+'</details>':''})()+'<label class=fcl><span><input type=checkbox data-i=gseq'+(S.o.gseq?' checked':'')+'> Belajar grammar tanpa diacak (berurutan sesuai daftar &amp; filter)</span></label>'+(S.o.gseq?(()=>{const i=P.findIndex(g=>g[0]==S.gs);return'<div class=btns><button data-a=gprev>‹ Sebelumnya</button><button class=pri data-a=gnext style="width:auto;flex:2">Grammar berikutnya</button></div>'+(i>=0?'<p class=gsub style="text-align:center">'+(i+1)+' / '+P.length+'</p>':'')})():'<button class=pri data-a=groll>Acak 1 grammar</button>')+'<p></p>'+`<h1>Semua topik (${P.length})</h1>`+
 P.slice(0,lim).map(g=>`<div class=row><div data-a=gopen data-k="${esc(g[0])}"><b>${esc(g[4])}</b><br><small>${LN[g[1]]||'Jerman'} ${g[2]}${g[3]?' · '+esc(g[3]):''}${txBdg(g[0])}</small></div><button class="stp stp${st(g[0])}" data-a=cyc data-k="${esc(g[0])}">${STN[st(g[0])]}</button></div>`).join('')+(P.length>lim?'<button data-a=more style="width:100%;margin-top:8px">Tampilkan lebih banyak</button>':'')}
 let stFeat='';
 const STF=[['leech','🪨','Kartu bandel',()=>leechCard()],['eta','⏳','Perkiraan selesai',()=>etaCard()],['fcast','📈','Proyeksi beban',()=>fcastCard()],['gmap','🗺','Peta grammar',()=>gMap()||'<div class=card><small>Belum ada peta grammar.</small></div>'],['ret','📉','Retensi',()=>stx.card('ret')],['comp','🧩','Komposisi kartu',()=>stx.card('comp')],['ivl','📊','Sebaran interval',()=>stx.card('ivl')],['wkd','📅','Pola mingguan',()=>stx.card('wkd')],['lvl','🎓','Progres level',()=>stx.card('lvl')],['ach','🏆','Pencapaian',()=>stx.card('ach')]];
 function stFeatBar(){let n=0;try{n=lchItems().length}catch(e){}
  return`<div class=stf role=group aria-label="Fitur lain">`+STF.map(([k,i,t])=>`<button class="stfb${stFeat==k?' on':''}" data-a=stf data-v=${k} aria-expanded=${stFeat==k}><span>${i}</span><b>${t}</b>${k=='leech'&&n?`<em>${n}</em>`:''}</button>`).join('')+`</div>`+(stFeat?(STF.find(x=>x[0]==stFeat)||[0,0,0,()=>''])[3]():'')}
-function stats(){const T=stx.tab(),sec=T=='kosa'?stx.growth()+stx.card('comp')+stx.card('pos')+stx.card('lvl')+stx.card('ivl'):T=='gram'?stx.card('gram')+stx.card('ivg')+gMap():T=='anal'?stx.card('hfl')+stx.card('wtc')+stx.card('ret')+fcastCard()+etaCard()+stx.card('wkd')+leechCard():kpiCard()+fcStatsCard()+stx.card('hflm')+stx.week()+heatCard()+actCard()+stx.card('ach')+(typeof ltStatCard=='function'?ltStatCard():'');return stx.tabs()+sec}
+function stats(){return stx.page()}
 function stats1(){const P=gp(),n=[0,0,0];P.forEach(g=>n[st(g[0])]++);const t=P.length||1;return stats0()+`<div class=card><b>Grammar</b> — ${P.length} topik<div class=bar><i style="width:${n[2]/t*100}%;background:var(--s2)"></i><i style="width:${n[1]/t*100}%;background:var(--s1)"></i></div>Belum ${n[0]} · Sedang ${n[1]} · Selesai ${n[2]}</div>`}
 function list(){if(window.vrDaftar){try{const h=vrDaftar.view();if(h!=null)return h}catch(e){console.error(e)}}const t=q.toLowerCase();let r=D.C.filter(c=>{const v=vis(c);if(!v)return 0;const k=c[0],ss=[];if(fs!==''&&!Object.keys(v).some(l=>st(ik(k,l))==fs))return 0;
 return!t||c[2].toLowerCase().includes(t)||Object.values(v).flat().some(e=>(e[0]+e[1]+(e[4]||'')).toLowerCase().includes(t))});const n=r.length;
 return(foc&&K[foc]?`<div class=gsub style="margin:0 0 6px">Dibuka dari bagian lain · <button class="lnk" data-a=wclose>tutup</button></div>`+card(foc,1):'')+
 `<div class=sbar><input type=search placeholder="Cari arti, kata, bacaan, atau kalimat buatanmu" value="${esc(q)}" data-i=q><select data-i=fs>${['Semua status',...STN].map((x,i)=>`<option value="${i?i-1:''}"${String(fs)===String(i?i-1:'')?' selected':''}>${x}</option>`).join('')}</select></div><small>${n} kartu${(q||fs!=='')?' · <button class=lnk data-a=lreset>reset filter</button>':''}</small>`+
 r.slice(0,lim).map(c=>{const v=vis(c),k=c[0];return`<div class=row><div data-a=wtog data-k="${esc(k)}"><b>${esc(c[2])}</b> <small>${PN[c[1]]}</small><br><small>${Object.entries(v).map(([id,e])=>wd(e[0][0],c[1],'K',id)).join(' · ')}</small>${cxRow(v)}</div><div class=pls>${Object.keys(v).map(l=>{const i=ik(k,l),s=st(i);return`<button class="stp stpl stp${s}" data-a=cyc data-k="${esc(i)}" title="${esc(LN[l])}: ${STN[s]}">${l.toUpperCase()} · ${STN[s]}</button>`}).join('')}</div></div>`+(xo.has(k)?card(k,1):'')}).join('')+(n>lim?'<button data-a=more style="width:100%;margin-top:8px">Tampilkan lebih banyak</button>':'')}
-function pcard(){const lg=S.legacy,nl=lg?Object.keys(lg.p).length:0,act=[...new Set(S.f.map(x=>String(x).split(':')[0]))];
+function pcard(){const lg=S.legacy,nl=lg?Object.keys(lg.p).length:0;if(!nl)return'';const act=[...new Set(S.f.map(x=>String(x).split(':')[0]))];
  return`<div class=card><b>Progres per bahasa</b>`+
- (nl?`<small>${nl} kartu dari progres lama (per kartu) tersimpan sebagai cadangan. Tombol di bawah menyalinnya ke bahasa yang aktif di filter Kata (${act.length?act.map(x=>LN[x]).join(', '):'semua bahasa'}), hanya untuk item yang belum punya status.</small><button data-a=miglg style="width:100%;margin-top:8px">Terapkan progres lama ke bahasa aktif</button>`:'<small>Tidak ada progres lama yang perlu dimigrasi.</small>')+'</div>'}
-function set(){return fcSett()+verCard()+vrCard()+vrAppCard()+uiCard()+pcard()+edCard()+dataCard()+(ok?'':'<p><small>Penyimpanan lokal tidak tersedia.</small></p>')}
+ `<small>${nl} kartu dari progres lama (per kartu) tersimpan sebagai cadangan. Tombol di bawah menyalinnya ke bahasa yang aktif di filter Kata (${act.length?act.map(x=>LN[x]).join(', '):'semua bahasa'}), hanya untuk item yang belum punya status.</small><button data-a=miglg style="width:100%;margin-top:8px">Terapkan progres lama ke bahasa aktif</button>`+'</div>'}
+function set(){return caraCard()+fcSett()+verCard()+vrCard()+vrAppCard()+uiCard()+(typeof nyKartu=='function'?nyKartu():'')+pcard()+edCard()+dataCard()+(ok?'':'<p><small>Penyimpanan lokal tidak tersedia.</small></p>')}
 /* ===== Flashcard + SRS (algoritma ala Anki / SM-2) ===== */
 const FCNUM={gr:[0,100],fmin:[1,4],nl:[0,9999],rl:[0,9999],gi:[1,365],ei:[1,365],se:[130,500],eb:[100,300],hi:[100,200],ni:[0,100],im:[50,200],mx:[1,36500],lch:[2,50],xn:[1,200],xr:[1,500]};
 let fcCur=null,fcRevd=false,fcFr='id',fcFrK=null,fcUn=[],fcWait=0;
@@ -931,16 +957,24 @@ function fcQ(){fcRoll();const now=Date.now(),td=fcDay(now),o=S.o,sd=S.sd;
  if(!fcQC||fcQC.v!==fcQV||fcQC.td!==td){const R=[],Nw=[],lrn=[];let tm=0;
   const P0=fcPool();for(const k of P0){const c=S.srs[k];if(!c||!c.t){Nw.push(k);continue}
    if(c.t==2){if(c.d<=td)R.push(k);else if(c.d==td+1)tm++}else lrn.push(k)}
-  fcQC={v:fcQV,td,R,Nw:fcMixNew(fcRoNew(Nw)),tm,lrn,ps:new Set(P0)}}
+  fcQC={v:fcQV,td,R,Nw:fcMixNew(udUrut(fcRoNew(Nw))),tm,lrn,ps:new Set(P0)}}
  const L=[],ah=[];let next=0;
  for(const k of fcQC.lrn){const d=S.srs[k].d;if(d<=now)L.push(k);else if(d<=now+12e5)ah.push(k);else if(!next||d<next)next=d}
  return{L,R:fcQC.R.slice(),Nw:fcQC.Nw.slice(),ah,next,tm:fcQC.tm,nL:Math.max(0,o.nl+(sd.x|0)-sd.n),rL:Math.max(0,o.rl+(sd.y|0)-sd.r)}}
 const fcMin=a=>a.reduce((x,y)=>S.srs[x].d<=S.srs[y].d?x:y);
-function fcPick(q){const o=S.o;if(q.L.length)return fcMin(q.L);
+/* temuan 10: kartu semakna (entri sama di bahasa lain, atau arti sama) tidak muncul berurutan selama masih ada kartu lain */
+const fcTw=(a,b)=>{if(!a||!b||a===b||GK[a]||GK[b])return false;if(base(a)===base(b))return true;const m=fcMean(a);return!!m&&m===fcMean(b)};
+function fcPick(q){const last=S.o.fcn,ok=k=>!fcTw(last,k),L=q.L.filter(ok);if(L.length)return fcMin(L);
  const nn=Math.min(q.Nw.length,q.nL),rr=Math.min(q.R.length,q.rL);
- const rp=A=>{const v=A.filter(k=>gmHasEx(k)),B=v.length?v:A;return B[Math.random()*B.length|0]},pn=()=>{if(o.ord!='rand')return q.Nw[0];if(o.deck=='all'){const G=q.Nw.filter(k=>GK[k]),V=q.Nw.filter(k=>!GK[k]);if(G.length&&V.length){const A=Math.random()<(o.gr==null?25:o.gr)/100?G:V;return rp(A)}}return rp(q.Nw)},pr=()=>q.R[Math.random()*q.R.length|0];
- if(nn&&rr){const useN=o.no=='before'||(o.no=='mix'&&Math.random()<nn/(nn+rr));return useN?pn():pr()}
- if(nn)return pn();if(rr)return pr();if(q.ah.length)return fcMin(q.ah);return null}
+ const x=fcPickNR(q,ok,nn&&q.Nw.some(ok),rr&&q.R.some(ok));if(x)return x;
+ const ah=q.ah.filter(ok);if(ah.length)return fcMin(ah);
+ if(q.L.length)return fcMin(q.L);
+ return fcPickNR(q,ok,nn,rr)||(q.ah.length?fcMin(q.ah):null)}
+function fcPickNR(q,ok,hasN,hasR){const o=S.o;
+ const nn=Math.min(q.Nw.length,q.nL),rr=Math.min(q.R.length,q.rL);
+ const any=A=>{let k;for(let i=0;i<8;i++){k=A[Math.random()*A.length|0];if(ok(k))return k}return A.find(ok)||k},rp=A=>{const v=A.filter(k=>gmHasEx(k));return any(v.some(ok)||!A.some(ok)?(v.length?v:A):A)},pn=()=>{if(o.ord!='rand')return q.Nw.find(ok)||q.Nw[0];if(o.deck=='all'){const G=q.Nw.filter(k=>GK[k]),V=q.Nw.filter(k=>!GK[k]);if(G.length&&V.length){const A=Math.random()<(o.gr==null?25:o.gr)/100?G:V;return rp(A.some(ok)?A:q.Nw)}}return rp(q.Nw)},pr=()=>any(q.R);
+ if(hasN&&hasR){const useN=o.no=='before'||(o.no=='mix'&&Math.random()<nn/(nn+rr));return useN?pn():pr()}
+ if(hasN)return pn();if(hasR)return pr();return null}
 /* v7.110: status Selesai = interval ulasan tersimpan ≥ 90 hari. Hanya dihitung ulang saat kartu diulas (interval tersimpan, bukan sisa hari ke jadwal berikutnya). */
 const FC_DONE=90;
 function fcSync(k,n){fcQV++;if(!S.o.lk)return;S.p[k]=n.t==2&&n.i>=FC_DONE?2:1;S.s[k]=1}
@@ -959,16 +993,21 @@ function fcSyncAll(){let a=0,b=0;
  for(const k in S.srs){const c=S.srs[k];if(c.t){const v=c.t==2&&c.i>=FC_DONE?2:1;if(S.p[k]!==v){S.p[k]=v;b++}}}
  return[a,b]}
 function fcTag(k){const c=S.srs[k];if(!c||!c.t)return'';if(c.t!=2)return' · belajar';const d=c.d-fcDay(Date.now());return' · ulas '+(d<=0?'hari ini':d==1?'besok':d+' hr')}
+/* «Sudah tahu»: kartu baru langsung dijadwalkan 90 hari, tanpa memakai jatah harian; bisa diurungkan */
+function fcSkip(){const k=fcCur,c=k&&S.srs[k];if(!k||c&&c.t)return;fcQV++;fcRoll();const now=Date.now(),td=fcDay(now);
+ fcUn.push({k,r:4,c:c?{...c}:undefined,sd:{...S.sd},p:S.p[k],td,lg:S.lg[td]?[...S.lg[td]]:undefined,lx:S.lgl&&S.lgl[td]?JSON.stringify(S.lgl[td]):undefined});if(fcUn.length>30)fcUn.shift();
+ const n=fcCalc(c,4,now,false);n.t=2;n.i=Math.min(S.o.mx,90);n.d=td+n.i;S.srs[k]=n;fcHdMark(k,n);fcSync(k,n);save();toast('Dijadwalkan '+n.i+' hari lagi');fcCur=null;fcRevd=false}
+function caraCard(){return'<div class=card><b>Cara pakai</b><p><b>Ulangan berjarak (SRS).</b> Kartu muncul lagi saat kamu mulai hampir lupa. Makin lancar, makin jarang muncul.</p><p><b>Tombol jawaban.</b> Lagi: lupa. Sulit: ingat dengan susah payah. Baik: ingat. Mudah: langsung ingat. Sudah tahu (kartu baru): muncul lagi sekitar 90 hari.</p><p><b>Cadangan.</b> Progres tersimpan di perangkat ini saja. Buka Saya → Pengaturan → Cadangan, tekan Simpan cadangan, lalu taruh berkasnya di Drive atau tempat lain.</p><details class=cist><summary>Arti istilah</summary><dl>'+[['A0','Tahap sebelum level pertama: mengenal huruf dan menulisnya.'],['Kartu baru, belajar, ulas','Baru: belum pernah kamu lihat. Belajar: sedang dihafal hari ini. Ulas: sudah hafal dan waktunya diulang.'],['Matang','Kartu yang baru perlu diulang tiga minggu lagi atau lebih.'],['Ease','Angka di balik jadwal. Makin besar, makin jarang kartu itu muncul.'],['Kartu bandel','Kartu yang sering terlupa.'],['Grammar','Tata bahasa: cara menyusun kalimat.'],['Kalimat rumpang','Kalimat dengan bagian kosong yang harus kamu isi.'],['Furigana, romaji, pinyin','Bantuan cara baca untuk huruf Jepang dan Mandarin.'],['A1, A2, B1 …','Level bahasa Eropa. A1 paling dasar, C2 paling tinggi.'],['N5 … N1','Level ujian bahasa Jepang (JLPT). N5 paling dasar.'],['HSK, TOPIK','Ujian bahasa Mandarin dan Korea. Angka 1 paling dasar.']].map(x=>'<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>').join('')+'</dl></details><p class=gsub>Urutan goresan: KanjiVG oleh Ulrich Apel (CC BY-SA 3.0) untuk Jepang, Make Me a Hanzi (Arphic Public License) untuk Mandarin; keduanya disederhanakan.</p></div>'}
 function fcAns(r){const k=fcCur;if(!k||!fcRevd)return;if(r>4&&!(typeof sxOk=='function'&&sxOk(r,k)))return;fcQV++;fcRoll();const now=Date.now(),td=fcDay(now),c=S.srs[k],had=c&&c.t;
  fcUn.push({k,r,c:c?{...c}:undefined,sd:{...S.sd},p:S.p[k],td,lg:S.lg[td]?[...S.lg[td]]:undefined,lx:S.lgl&&S.lgl[td]?JSON.stringify(S.lgl[td]):undefined});if(fcUn.length>30)fcUn.shift();
  const n=typeof fcCalcX=='function'?fcCalcX(c,r,now,true):fcCalc(c,r,now,true);if(GK[k])gCap(k,n);S.srs[k]=n;buzz(r==1?[16,40,16]:10);if(typeof sxLog=='function'){sxLog(r,td);if(r>4)toast(sxMsg(r,n,now))};if(r==1&&(n.l|0)==lchN())setTimeout(()=>toast('🪨 Kartu bandel: sudah lupa '+n.l+'×. Tekan “🧠 Mnemonik” untuk prompt khusus kartu ini.'),60);
- if(!had){S.sd.n++;const lg=GK[k]?GK[k][1]:lang(k),w=S.nw[td]||(S.nw[td]={});w[lg]=(w[lg]|0)+1;for(const d in S.nw)if(+d<td-200)delete S.nw[d];if(!GK[k]&&stx.rec(k,td))fcUn[fcUn.length-1].nv=1}else if(c.t==2)S.sd.r++;
+ if(!had){S.sd.n++;const lg=GK[k]?GK[k][1]:lang(k),w=S.nw[td]||(S.nw[td]={});w[lg]=(w[lg]|0)+1;for(const d in S.nw)if(+d<td-200)delete S.nw[d];udCatat(k,1);if(!GK[k]&&stx.rec(k,td))fcUn[fcUn.length-1].nv=1}else if(c.t==2)S.sd.r++;
  const L=S.lg[td]||(S.lg[td]=[0,0]);L[0]++;if(r==1)L[1]++;
  /* v7.112: rincian per bahasa + kartu unik per hari (untuk grafik Aktivitas belajar) */
  {const l2=GK[k]?GK[k][1]:lang(k),X=S.lgl||(S.lgl={}),dx=X[td]||(X[td]={}),e=dx[l2]||(dx[l2]=[0,[]]);e[0]++;if(!e[1].includes(k))e[1].push(k);for(const d in X)if(+d<td-60)delete X[d]}
  for(const d in S.lg)if(+d<td-400)delete S.lg[d];
  fcHdMark(k,n);fcSync(k,n);fcCur=null;fcRevd=false}
-function fcUndo(){const u=fcUn.pop();if(!u)return;fcQV++;if(typeof sxUnlog=='function'&&u.r)sxUnlog(u.r,u.td);fcHdMark(u.k,null);if(u.c)S.srs[u.k]=u.c;else{delete S.srs[u.k];if(u.nv)stx.unrec(u.k);const lg=GK[u.k]?GK[u.k][1]:lang(u.k),w=S.nw[u.td];if(w&&w[lg]>0)w[lg]--}S.sd=u.sd;
+function fcUndo(){const u=fcUn.pop();if(!u)return;fcQV++;try{LV.urung(u.r)}catch(e){}if(typeof sxUnlog=='function'&&u.r)sxUnlog(u.r,u.td);fcHdMark(u.k,null);if(u.c)S.srs[u.k]=u.c;else{delete S.srs[u.k];udCatat(u.k,-1);if(u.nv)stx.unrec(u.k);const lg=GK[u.k]?GK[u.k][1]:lang(u.k),w=S.nw[u.td];if(w&&w[lg]>0)w[lg]--}S.sd=u.sd;
  if(u.p===undefined)delete S.p[u.k];else S.p[u.k]=u.p;if(u.lg)S.lg[u.td]=u.lg;else delete S.lg[u.td];if(S.lgl){if(u.lx)S.lgl[u.td]=JSON.parse(u.lx);else delete S.lgl[u.td]}fcCur=u.k;fcRevd=false;fcFrK=null}
 function fcAct(a,x,k){fcQV++;
  if(a=='fcshow'){fcRevd=true;fcAuto()}
@@ -976,7 +1015,7 @@ function fcAct(a,x,k){fcQV++;
  else if(a=='fclkm'){const o=S.o;let m=(o.lkM==null?0:o.lkM)+ +x;if(m<0)m=55;if(m>55)m=0;o.lkM=m}
  else if(a=='fclkgo'){const o=S.o,mn=(o.lkH==null?1:o.lkH)*60+(o.lkM==null?0:o.lkM);if(mn<1){toast('Atur durasi dulu (jam / menit).');return}o.lkEnd=Date.now()+mn*6e4;o.lkDur=mn;o.lkDone=''}
  else if(a=='fclkstop'){lkFinish(1)}
- else if(a=='fcans')fcAns(+x);
+ else if(a=='fcans')fcAns(+x);else if(a=='fcskip')fcSkip();else if(a=='fctext'){fcDgOpen=fcCur;render()}
  else if(a=='fcsxt'||a=='fcsxq')sxToggle(a);
  else if(a=='fcsxst'){stx.act('sxtab','anal');const nb=document.querySelector('.navi>button[data-v=stats]');if(nb)nb.click()}
  else if(a=='fcundo')fcUndo();
@@ -994,6 +1033,7 @@ function fcAct(a,x,k){fcQV++;
  else if(a=='fcro'){const r=Object.assign({},S.o.ro||{});if(r[x])delete r[x];else r[x]=1;S.o.ro=r;fcCur=null}
  else if(a=='fcfall'){S.o.ff=[];fcCur=null}
  else if(a=='fcdeck'){S.o.deck=x;fcCur=null}
+ else if(a=='fcpb'){const p=Object.assign({},S.o.pb||{});p[k]=+x;S.o.pb=p;fcCur=null}
  else if(a=='fcgall'){S.o.gff=[];fcCur=null}
  else if(a=='fcgl'){const f=S.o.gff.slice(),i=f.indexOf(x);i<0?f.push(x):f.splice(i,1);S.o.gff=f;fcCur=null}
  else if(a=='fcglg'){const xs=D.GL.find(l=>l[0]==x)[3].map(v=>x+':'+v);let f=S.o.gff.slice();f=xs.every(y=>f.includes(y))?f.filter(y=>!xs.includes(y)):f.concat(xs.filter(y=>!f.includes(y)));S.o.gff=f;fcCur=null}
@@ -1047,7 +1087,7 @@ function fcBody(k,rev){const g=GK[k];
  if(g){if(gzOn(g)){const pl=typeof gzpRow=='function'?gzpRow(k):null;if(pl)return rev?gzpBack(g,pl)+fcQBtns(k)+gzBack(g,k):gzpFront(g,pl);return rev?gzBack(g,k):gzFront(g)}const t=(g[3]?`<div class=gsub>${esc(g[3])}</div>`:'')+`<div class=mean>${esc(g[4])}</div>`;return rev?t+'<hr><div style="text-align:left">'+gbody(g)+gmExBlock(k)+'</div>':t}
  const b=base(k),L=lang(k),c=K[b],v0=fcVisE(c,k)||{},v=v0[L]?{[L]:v0[L]}:v0,f=fcFr,mean=`<div class=mean>${esc(fcMean(k))}</div>`;
  const lc=id=>D.L.find(l=>l[0]==id),ch=(n,col)=>`<span class=fch style="--lc:${col}">${esc(n)}</span>`;
- const blk=(ids,full)=>'<div class=grid>'+D.L.filter(l=>ids.includes(l[0])).map(([id,n,col])=>`<div class=lg style="--lc:${col}"><small>${n}</small>`+v[id].map(e=>`<div class=w>${wd(e[0],c[1],'F',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${full?fmx(e,c[1],id):''}${full&&e[2]?`<div class=ex>${esc(e[2])}</div>`:''}${full&&e[5]?`<div class="r rom">${esc(e[5])}</div>`:''}${full&&e[4]?`<div class=cx>💡 ${esc(e[4])}</div>`:''}`).join('')+'</div>').join('')+'</div>';
+ const blk=(ids,full)=>'<div class=grid>'+D.L.filter(l=>ids.includes(l[0])).map(([id,n,col])=>`<div class=lg style="--lc:${col}"><small>${n}</small>`+v[id].map(e=>`<div class=w>${wd(e[0],c[1],'F',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${full?fmx(e,c[1],id):''}${full&&e[2]?(x=>`<div class=ex><div class=exf lang=${id} dir=auto>${esc(x.f)}${spk(x.f,id)}</div>${x.i?`<div class=exi>${esc(x.i)}</div>`:''}</div>`)(vtSplitEx(e[2])):''}${full&&e[5]?`<div class="r rom">${esc(e[5])}</div>`:''}${full&&e[4]?`<div class=cx>💡 ${esc(e[4])}</div>`:''}`).join('')+'</div>').join('')+'</div>';
  const vr=typeof gzvRow=='function'?gzvRow(k):null;
  if(rev)return mean+(vr?gzvBack(vr)+fcQBtns(k):'')+'<hr>'+blk(Object.keys(v),1)+ggInfo(k)+gmExBlock(k);
  let p,t;
@@ -1057,25 +1097,23 @@ function fcBody(k,rev){const g=GK[k];
  return p+`<div class=fchint><small>Ingat dalam:</small>${t.join('')}</div>`+((f=='id'||!v[f])?fcxFront(c,L,v[L]):'')}
 const fcN=(f,l,mn,mx)=>`<label class=fcl><span>${l}</span><input type=number inputmode=numeric data-i="fc_${f}" value="${S.o[f]}" min=${mn} max=${mx}></label>`;
 const fcS=(f,l,op)=>`<label class=fcl><span>${l}</span><select data-i="fc_${f}" style="width:auto;margin:0">${op.map(([v,t])=>`<option value="${v}"${S.o[f]==v?' selected':''}>${t}</option>`).join('')}</select></label>`;
+/* 9.6.0: yang sering dipakai di depan; urutan, bentuk soal, dan rumus jadwal dilipat. Semua pilihan lama tetap ada. */
+function fcPorsi(){const l=aktifLg();if(l.length<2)return'';const t=l.reduce((a,x)=>a+udPorsi(x),0);
+ return`<div class=pbk><b>Porsi bahasa</b><p class=gsub>Bahasa mana yang lebih sering muncul sebagai kartu baru.</p>${l.map(x=>`<div class=pbr><span>${esc(LN[x]||x)}<small>${Math.round(udPorsi(x)/t*100)}%</small></span><div class=seg2>${[[1,'Sedikit'],[2,'Biasa'],[4,'Banyak']].map(([v,n])=>`<button class="${udPorsi(x)==v?'on':''}" data-a=fcpb data-k=${x} data-v=${v} aria-pressed=${udPorsi(x)==v}>${n}</button>`).join('')}</div></div>`).join('')}</div>`}
 function fcSett(){const o=S.o,sz=Object.values(S.srs).filter(c=>c.z).length;
  return dtag('fs')+'<summary>Pengaturan flashcard</summary><div class=card>'+
- fcS('fct','Jenis flashcard (kosakata &amp; grammar)',[['rumpang','Flashcard kalimat rumpang (bila ada kalimat)'],['biasa','Flashcard biasa'],['campur','Campur (acak per kartu)']])+
- fcS('fbm','Tombol jawaban',[['x','Lengkap — hingga 8 tombol (+ Sulit di arah ini, Sulit di arah lain, Tertukar, Salah artikel)'],['c','Klasik — 4 tombol']])+fcS('fd','Sisi depan kartu (kosakata)',[['id','Bahasa Indonesia'],['fo','Bahasa asing (acak)'],['mix','Campur Indonesia & asing']])+
- fcN('nl','Kartu baru per hari',0,9999)+fcN('rl','Maks. ulasan per hari',0,9999)+fcN('xn','Tambahan kartu baru saat target selesai (per ketukan)',1,200)+fcN('xr','Tambahan ulasan saat target selesai (per ketukan)',1,500)+
- fcS('ord','Urutan kartu baru',[['seq','Berurutan'],['rand','Acak']])+
- fcS('no','Kartu baru vs ulasan',[['after','Baru setelah ulasan'],['before','Baru sebelum ulasan'],['mix','Campur']])+
- fcS('jb','Ciri pembeda kartu grammar Jepang yang mirip (sisi depan &amp; perbandingan di belakang)',[['on','Tampilkan (disarankan)'],['off','Jangan tampilkan']])+
- fcS('gz','Sisi depan kartu grammar (Mandarin, Inggris, Jepang, Jerman, Belanda, Esperanto &amp; Prancis)',[['cloze','Soal rumpang + fungsi (disarankan)'],['fn','Fungsi saja'],['old','Judul (tampilan lama)']])+
- fcS('gzp','Sumber soal rumpang grammar',[['pl','Pustaka (acak) · cadangan contoh kartu'],['mix','Campur Pustaka &amp; contoh kartu'],['off','Contoh kartu saja']])+
- fcS('gzq','Kalimat Pustaka yang dipakai',[['auto','Bertag AI + terdeteksi otomatis'],['tag','Hanya yang bertag AI']])+
- fcS('gzv','Soal rumpang kartu kosakata dari Pustaka (Jerman/Belanda: artikel + kata benda)',[['on','Aktif (bila ada kalimat Pustaka)'],['off','Mati']])+
- fcS('gzd','Arah soal rumpang kosakata',[['mix','Acak: kosongkan kata asing / kata Indonesia'],['f','Kosongkan kata asing (arti Indonesia ditandai)'],['i','Kosongkan kata Indonesia (kata asing ditandai)']])+
- fcS('fcx','Petunjuk konteks di sisi depan kosakata',[['auto','Otomatis (arti kembar / ada beberapa kata)'],['on','Selalu, bila ada'],['off','Jangan tampilkan']])+
- `<label class=fcl><span><input type=checkbox data-i=fc_lk${o.lk?' checked':''}> Integrasikan progres Kartu ↔ Kosakata</span></label><div class=btns><button data-a=fcsyncall>Sinkronkan sekarang</button></div>`+
- dtag('fl')+'<summary>Lanjutan (parameter algoritma)</summary>'+
- `<label class=fcl><span>Langkah belajar (menit)</span><input data-i=fc_ls value="${esc(o.ls)}"></label>`+
- `<label class=fcl><span>Langkah belajar ulang (menit)</span><input data-i=fc_rs value="${esc(o.rs)}"></label>`+
- fcN('gi','Interval lulus (hari)',1,365)+fcN('ei','Interval "Mudah" (hari)',1,365)+fcN('se','Ease awal (%)',130,500)+fcN('eb','Bonus Mudah (%)',100,300)+fcN('hi','Pengali Sulit (%)',100,200)+fcN('ni','Interval setelah lupa (%)',0,100)+fcN('im','Pengubah interval (%)',50,200)+fcN('mx','Interval maksimum (hari)',1,36500)+fcN('lch','Ambang kartu bandel (lupa ≥)',2,50)+'</details>'+
+ fcN('nl','Kartu baru per hari',0,9999)+fcN('rl','Maks. ulasan per hari',0,9999)+fcPorsi()+
+ fcS('fct','Jenis flashcard (kosakata &amp; grammar)',[['rumpang','Flashcard kalimat rumpang (bila ada kalimat)'],['biasa','Flashcard biasa'],['campur','Campur (acak per kartu)']])+fcS('fd','Sisi depan kartu (kosakata)',[['id','Bahasa Indonesia'],['fo','Bahasa asing (acak)'],['mix','Campur Indonesia & asing']])+fcS('ld','Latihan dengar (suara dulu)',[[0,'Mati'],[1,'Nyala']])+
+ dtag('fu')+'<summary>Urutan kartu</summary>'+
+ fcS('ord','Urutan kartu baru',[['seq','Berurutan'],['rand','Acak']])+fcS('udh','Kata penting muncul lebih dulu',[['baru','Hanya bahasa baru (Prancis–Arab)'],['semua','Semua bahasa'],['off','Mati']])+fcS('no','Kartu baru vs ulasan',[['after','Baru setelah ulasan'],['before','Baru sebelum ulasan'],['mix','Campur']])+
+ fcN('xn','Tambahan kartu baru saat target selesai (per ketukan)',1,200)+fcN('xr','Tambahan ulasan saat target selesai (per ketukan)',1,500)+'</details>'+
+ dtag('fl')+'<summary>Bentuk soal dan tombol</summary>'+
+ fcS('fbm','Tombol jawaban',[['x','Lengkap — hingga 8 tombol (+ Sulit di arah ini, Sulit di arah lain, Tertukar, Salah artikel)'],['c','Klasik — 4 tombol']])+fcS('jb','Ciri pembeda kartu grammar Jepang yang mirip (sisi depan &amp; perbandingan di belakang)',[['on','Tampilkan (disarankan)'],['off','Jangan tampilkan']])+fcS('gz','Sisi depan kartu grammar (Mandarin, Inggris, Jepang, Jerman, Belanda, Esperanto, Prancis &amp; Spanyol)',[['cloze','Soal rumpang + fungsi (disarankan)'],['fn','Fungsi saja'],['old','Judul (tampilan lama)']])+fcS('gzp','Sumber soal rumpang grammar',[['pl','Pustaka (acak) · cadangan contoh kartu'],['mix','Campur Pustaka &amp; contoh kartu'],['off','Contoh kartu saja']])+fcS('gzq','Kalimat Pustaka yang dipakai',[['auto','Bertag AI + terdeteksi otomatis'],['tag','Hanya yang bertag AI']])+fcS('gzv','Soal rumpang kartu kosakata dari Pustaka (Jerman/Belanda: artikel + kata benda)',[['on','Aktif (bila ada kalimat Pustaka)'],['off','Mati']])+fcS('gzd','Arah soal rumpang kosakata',[['mix','Acak: kosongkan kata asing / kata Indonesia'],['f','Kosongkan kata asing (arti Indonesia ditandai)'],['i','Kosongkan kata Indonesia (kata asing ditandai)']])+fcS('fcx','Petunjuk konteks di sisi depan kosakata',[['auto','Otomatis (arti kembar / ada beberapa kata)'],['on','Selalu, bila ada'],['off','Jangan tampilkan']])+'</details>'+
+ dtag('fr')+'<summary>Rumus jadwal ulang</summary><p class=gsub>Angka bawaan sudah cocok untuk hampir semua orang. Ubah hanya kalau kamu paham akibatnya.</p>'+
+ `<label class=fcl><span>Jeda kartu baru sebelum lulus (menit)</span><input data-i=fc_ls value="${esc(o.ls)}"></label>`+
+ `<label class=fcl><span>Jeda kartu yang terlupa (menit)</span><input data-i=fc_rs value="${esc(o.rs)}"></label>`+
+ fcN('gi','Jarak ulang pertama setelah lulus (hari)',1,365)+fcN('ei','Jarak ulang pertama bila «Mudah» (hari)',1,365)+fcN('se','Laju awal pertambahan jarak, ease (%)',130,500)+fcN('eb','Tambahan jarak untuk «Mudah» (%)',100,300)+fcN('hi','Pertambahan jarak untuk «Sulit» (%)',100,200)+fcN('ni','Jarak yang tersisa setelah lupa (%)',0,100)+fcN('im','Kalikan semua jarak ulang (%)',50,200)+fcN('mx','Jarak ulang terjauh (hari)',1,36500)+fcN('lch','Disebut kartu bandel setelah lupa (kali)',2,50)+'</details>'+
+ `<label class=fcl><span><input type=checkbox data-i=fc_lk${o.lk?' checked':''}> Status di daftar Kosakata mengikuti kartu</span></label><div class=btns><button data-a=fcsyncall>Sinkronkan sekarang</button></div>`+
  `<div class=btns>${sz?`<button data-a=fcunsusp>Aktifkan kembali ${sz} kartu ditangguhkan</button>`:''}<button data-a=fcrst>Reset jadwal flashcard</button></div></div></details>`}
 function fcDone(q,nn,rr){const now=Date.now();
  if(!fcPool().length)return`<div class="card empty"><b>Tidak ada kartu yang cocok</b>Deck ${DK.find(d=>d[0]==S.o.deck)[1]} dengan filter saat ini tidak punya kartu aktif (kartu yang ditangguhkan tidak dihitung).<div class=btns><button data-a=fcrstf>Reset semua filter</button><button data-a=fcunsusp>Aktifkan lagi yang ditangguhkan</button></div></div>`;
@@ -1094,24 +1132,36 @@ function lkBar(){const o=S.o;
  const h=o.lkH==null?1:o.lkH,m=o.lkM==null?0:o.lkM;
  return`<div class=card id=lkbar style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap"><span>🔒 <b>Lock-in</b> <button class=mini data-a=fclkh data-v=-1>−</button> <b>${h}</b> jam <button class=mini data-a=fclkh data-v=1>+</button> <button class=mini data-a=fclkm data-v=-5>−</button> <b>${m}</b> menit <button class=mini data-a=fclkm data-v=5>+</button></span><button class=pri data-a=fclkgo>Mulai</button>${o.lkDone?`<small style="flex-basis:100%">${esc(o.lkDone)}</small>`:''}</div>`}
 setInterval(()=>{const o=S.o;if(!o||!o.lkEnd)return;if(Date.now()>=o.lkEnd){lkFinish(0);save();if(tab=='fc')render();return}const t=document.getElementById('lkt');if(t)t.textContent=lkTx(lkRem())},15000);
+/* temuan 12: «Lanjutkan» — topik grammar terakhir & teks Pustaka yang belum selesai */
+function todayNext(){let h=hrSaran();const g=S.gs&&GK[S.gs];if(g)h+=`<button data-a=gopen data-k="${esc(S.gs)}"><b>📖 ${esc(g[4])}</b><small>Grammar ${esc(LN[g[1]]||'Jerman')} ${esc(g[2])}</small></button>`;
+ const t=(S.lib||[]).find(x=>!x.r&&!x.h);if(t)h+=`<button data-a=tab data-v=lib><b>📄 ${esc(t.t)}</b><small>Teks belum dibaca di Pustaka</small></button>`;
+ return h?`<div class=today><h2>Lanjutkan</h2>${h}</div>`:''}
+/* latihan dengar: kartu kosakata diputar dulu, teks asingnya baru tampil bila diminta */
+let fcDgOpen='',fcDgSaid='';
+function fcDengar(k){const c=K[base(k)],l=lang(k),w=c&&c[3][l]&&c[3][l][0][0];
+ if(S.o.ld!=1||fcDgOpen===k||!w||!S.o.tts||!canSay()||!TL[l])return'';
+ if(fcDgSaid!==k){fcDgSaid=k;setTimeout(()=>say(w,l),250)}
+ return`<div class=fcf><p>Dengarkan, lalu tebak artinya.</p><button data-a=say data-k="${esc(w)}" data-v=${l}>🔊 Putar suara</button> <button data-a=fctext>Tampilkan teks</button></div>`}
 function fcView(){const q=fcQ(),o=S.o,now=Date.now();
  if(!fcCur||!fcOk(fcCur)){fcCur=fcPick(q);fcRevd=false;fcFrK=null;if(fcCur&&String(fcCur).indexOf(SEP)>=0&&!GK[fcCur]&&S.p[fcCur]===undefined){S.p[fcCur]=1;if(ent(fcCur)>0){const k0=base(fcCur)+SEP+lang(fcCur);if(S.p[k0]===undefined)S.p[k0]=1}}}
  if(fcCur&&S.o.fcn!==fcCur){S.o.fcl=S.o.fcn||'';S.o.fcn=fcCur}
  if(fcCur&&fcFrK!==fcCur){fcFr=fcFront(fcCur);fcFrK=fcCur;if(typeof gzpRoll=='function')gzpRoll(fcCur)}
  fcWait=fcCur?0:q.next;
  const nn=Math.min(q.Nw.length,q.nL),rr=Math.min(q.R.length,q.rL),ln=q.L.length+(nn+rr?0:q.ah.length);
- let h=fcHero(q,nn,rr)+`<div class=fcc><span class=k1><b>${nn}</b><small>Baru</small></span><span class=k2><b>${ln}</b><small>Belajar</small></span><span class=k3><b>${rr}</b><small>Ulas</small></span></div>`;
+ let h=fcCur?sesiBar(q,nn,rr,ln):fcHero(q,nn,rr)+`<div class=fcc><span class=k1><b>${nn}</b><small>Baru</small></span><span class=k2><b>${ln}</b><small>Belajar</small></span><span class=k3><b>${rr}</b><small>Ulas</small></span></div>`;
+ if(fcCur&&sesCukup())return sesiHabis();
  if(fcCur){const k=fcCur,c=S.srs[k],g=GK[k],rev=fcRevd;
   const hd=g?`${LN[g[1]]||'Jerman'} ${g[2]} · Grammar`:PN[K[base(k)][1]]+' · '+(LN[lang(k)]||'')+(()=>{try{const v=fcVisE(K[base(k)],k),e=v&&v[lang(k)]&&v[lang(k)][0];return e&&e[3]?' '+e[3]:''}catch(x){return''}})();
-  h+=`<div class="card fcard"${rev?'':' data-a=fcshow'}><div class=hd><span>${esc(hd)}</span><span class=${c&&c.t?(c.t==2?'k3':'k2'):'k1'}>${fcInfo(c)}</span></div>${typeof sxNote=='function'?sxNote(k):''}<div class=fcf>${fcBody(k,rev)}</div>${rev&&typeof aiMarkHtml=='function'?aiMarkHtml(k):''}</div>`;
+  h+=`<div class="card fcard"${rev?'':' data-a=fcshow'}><div class=hd><span>${esc(hd)}</span><span class=${c&&c.t?(c.t==2?'k3':'k2'):'k1'}>${!c||!c.t?'Baru':c.t==2?'Diulang tiap '+c.i+' hari':c.t==3?'Belajar ulang':'Sedang dihafal'}</span></div>${typeof sxNote=='function'?sxNote(k):''}${!rev&&!g&&fcDengar(k)||!rev&&!g&&S.o.ld==1&&fcDgOpen===k&&`<div class=fcf><h2>${esc(K[base(k)][3][lang(k)][0][0])}</h2>${spk(K[base(k)][3][lang(k)][0][0],lang(k))}</div>`||`<div class=fcf>${kkHtml(fcBody(k,rev),k)}</div>`}${rev?'<div class=blurhint>👆 Ketuk bagian buram untuk melihat</div>':''}</div>`;
   if(typeof sxFit=='function')sxFit(k,rev);
-  h+=rev?(typeof sxBtns=='function'?sxBtns(c,k,g,now):`<div class=dock><div class=fcb>${[1,2,3,4].map(r=>{const n=fcCalc(c,r,now,false);return`<button class="fb fb${r}" data-a=fcans data-v=${r}>${['Lagi','Sulit','Baik','Mudah'][r-1]}<small>${n.t==2?fcFmtD(n.i):fcFmt(n.d-now)}</small></button>`}).join('')}</div></div>`):'<div class=dock><button class=pri data-a=fcshow>Tampilkan jawaban</button></div>';
-  h+=`<div class=fct><button data-a=fcundo${fcUn.length?'':' disabled'}>Urungkan</button><button data-a=fcsusp data-k="${esc(k)}">Tangguhkan</button>${aiBtn(k,'Kelas AI')}${isLch(k)?`<button class=on data-ai=leech data-k="${esc(k)}">🧠 Mnemonik</button>`:''}${S.lib.some(t=>t.L==(g?g[1]:lang(k)))?`<button data-a=libfind data-k="${esc(k)}">📚 Teks</button>`:''}<button class="${S.ed[g?'g':'v'][g?k:base(k)]?'on':''}" data-a=edit data-k="${esc(g?k:base(k))}" data-v=${g?'g':'v'}>✎ ${S.ed[g?'g':'v'][g?k:base(k)]?'Diedit':'Edit'}</button>${c&&c.t?`<button data-a=fcforget data-k="${esc(k)}">Reset kartu</button>`:''}${(()=>{try{const n=(S.lib.length||S.sl.length)?gmExamples(k,10).n:0;return n?`<button data-a=fcxuntagall data-k="${esc(k)}" title="Lepas semua tag kalimat yang berkaitan dengan kartu ini (kalimat tetap di Pustaka)">🏷✕ Lepas tag kalimat (${n})</button>`:''}catch(e){return''}})()}</div>`}
- else{h+=fcDone(q,nn,rr);fcCelebrate(q,nn,rr)}
- return lkBar()+fcDeckBar()+fcFilt()+h}
+  h+=rev?(typeof sxBtns=='function'?sxBtns(c,k,g,now):`<div class=dock><div class=fcb>${[1,2,3,4].map(r=>{const n=fcCalc(c,r,now,false);return`<button class="fb fb${r}" data-a=fcans data-v=${r}>${['Lagi','Sulit','Baik','Mudah'][r-1]}<small>${n.t==2?fcFmtD(n.i):fcFmt(n.d-now)}</small></button>`}).join('')}</div></div>`):'<div class=dock>'+(typeof hiPandu0=='function'?hiPandu0():'')+'<button class=pri data-a=fcshow>Tampilkan jawaban</button>'+(c&&c.t?'':'<button data-a=fcskip style="width:100%;margin-top:8px" title="Tidak memakai jatah kartu baru; muncul lagi 90 hari">Sudah tahu</button>')+'</div>';
+  h+=`<div class=fct><button data-a=fcundo${fcUn.length?'':' disabled'}>Urungkan</button><button data-a=fcsusp data-k="${esc(k)}">Tangguhkan</button>${aiBtn(k,'Kelas AI')}${isLch(k)?`<button class=on data-ai=leech data-k="${esc(k)}">🧠 Mnemonik</button>`:''}${S.lib.some(t=>t.L==(g?g[1]:lang(k)))?`<button data-a=libfind data-k="${esc(k)}">📚 Teks</button>`:''}<button class="${S.ed[g?'g':'v'][g?k:base(k)]?'on':''}" data-a=edit data-k="${esc(g?k:base(k))}" data-v=${g?'g':'v'}>✎ ${S.ed[g?'g':'v'][g?k:base(k)]?'Diedit':'Edit'}</button><button data-lapor="${esc(k)}" data-v=${g?'g':'v'}>⚑ Lapor salah</button>${c&&c.t?`<button data-a=fcforget data-k="${esc(k)}">Reset kartu</button>`:''}${(()=>{try{const n=(S.lib.length||S.sl.length)?gmExamples(k,10).n:0;return n?`<button data-a=fcxuntagall data-k="${esc(k)}" title="Lepas semua tag kalimat yang berkaitan dengan kartu ini (kalimat tetap di Pustaka)">🏷✕ Lepas tag kalimat (${n})</button>`:''}catch(e){return''}})()}${!NY.bc||!canSay()?'':'<button data-ses=baca>Bacakan</button>'}${rev&&typeof tlTombol=='function'?tlTombol(k):''}</div>${c&&c.t?`<p class=fcdt>Jadwal: ${fcInfo(c)}</p>`:''}`}
+ else{h+=fcDone(q,nn,rr)+(fcPool().length?hiSafe(hiRencana,''):'');fcCelebrate(q,nn,rr);return lkBar()+fcApa()+h+hrSaran()}
+ /* mode belajar: bilah, kartu, dan tombol lebih dulu; pilihan deck, Lock-in, dan alat di bawahnya */
+ const d=h.indexOf('<div class="card fcard"'),j=h.indexOf('<div class=sesc>');return h.slice(0,j)+`<div class=sesd>${fcApa()}${h.slice(j,d)}</div>`+(S.o.lkEnd?lkBar():'')+h.slice(d)+(S.o.lkEnd?'':lkBar())+todayNext()}
 function fcStatsCard(){fcRoll();const td=fcDay(Date.now()),P=fcPool(),n={n:0,l:0,y:0,m:0},fc=Array(7).fill(0);
  for(const k of P){const c=S.srs[k];if(!c||!c.t){n.n++;continue}
-  if(c.t!=2)n.l++;else{c.i>=21?n.m++:n.y++;const d=c.d-td;if(d<=6)fc[Math.max(0,d)]++}}
+  c.t!=2?n.l++:c.i>=21?n.m++:n.y++;const d=(c.t==2?c.d:fcDay(c.d))-td;if(d<=6)fc[Math.max(0,d)]++}/* kartu «Belajar» ikut dihitung, sama seperti Ulasan terjadwal */
  const t=P.length||1,sz=Object.values(S.srs).filter(c=>c.z).length,lg=S.lg[td]||[0,0];let t30=0,a30=0;
  for(let d=td-29;d<=td;d++){const x=S.lg[d];if(x){t30+=x[0];a30+=x[1]}}
  const mv=Math.max(1,...fc),w=x=>x/t*100;
@@ -1152,7 +1202,7 @@ function cxRel(k){const e=(GR[k]||[]).map(x=>({...x,r:1})),gid=TX.G[k]&&TX.G[k][
 function txLine(k){const t=txT(k);if(!t.length)return'';const gid=TX.G[k][0],nb=(TX.N[txS(gid)]||[]).map(txK).filter(Boolean).map(o=>GK[o]&&txNm(o));
  return`<div class=gsub style="margin-top:6px">Fungsi: ${t.filter(x=>x.startsWith('fn.')).map(x=>esc(txL(x))).join(' · ')}${txPri(k)?' · Prioritas: '+PRIL[txPri(k)]:''}${t.some(x=>x.startsWith('att.'))?' · Sebelum pola: '+t.filter(x=>x.startsWith('att.')).map(x=>esc(txL(x))).join(', '):''}${t.some(x=>/^(kas|gen|pos|slot|cls|fin|ser|kol|afk)\./.test(x))?' · '+t.filter(x=>/^(kas|gen|pos|slot|cls|fin|ser|kol|afk)\./.test(x)).map(x=>esc(txL(x))).join(', '):''}${nb.length?'<br>Mirip: '+nb.map(esc).join(', '):''}</div>`}
 /* === v4.4 taksonomi N5–N1: prioritas, tangga fungsi, kluster, prasyarat, rekomendasi, peta === */
-const TXLG=['zh','ja','de','eo','nl','en','fr','es'],TXLV={zh:['HSK 1','HSK 2','HSK 3','HSK 4','HSK 5'],ja:['N5','N4','N3','N2','N1'],de:['A1','A2','B1','B2','C1'],eo:['A1','A2','B1','B2','C1','C2'],nl:['A1','A2','B1','B2','C1','C2'],en:['A1','A2','B1','B2','C1','C2'],fr:[],es:[]},TXLN={zh:'Mandarin',ja:'Jepang',de:'Jerman',eo:'Esperanto',nl:'Belanda',en:'Inggris',fr:'Prancis',es:'Spanyol (Meksiko)'},PRIL={1:'Inti',2:'Umum',3:'Jarang'};D.GL.forEach(l=>{if(TXLV[l[0]])TXLV[l[0]]=l[3].slice()});
+const TXLG=['zh','ja','de','eo','nl','en','fr','es','ko','ru','tr','tl','pt','ar'],TXLV={zh:['HSK 1','HSK 2','HSK 3','HSK 4','HSK 5'],ja:['N5','N4','N3','N2','N1'],de:['A1','A2','B1','B2','C1'],eo:['A1','A2','B1','B2','C1','C2'],nl:['A1','A2','B1','B2','C1','C2'],en:['A1','A2','B1','B2','C1','C2'],fr:[],es:[],ko:[],ru:[],tr:[],tl:[],pt:[],ar:[]},TXLN={zh:'Mandarin',ja:'Jepang',de:'Jerman',eo:'Esperanto',nl:'Belanda',en:'Inggris',fr:'Prancis',es:'Spanyol (Meksiko)',ko:'Korea',ru:'Rusia',tr:'Turki',tl:'Tagalog',pt:'Portugis (Brasil)',ar:'Arab'},PRIL={1:'Inti',2:'Umum',3:'Jarang'};D.GL.forEach(l=>{if(TXLV[l[0]])TXLV[l[0]]=l[3].slice()});
 const txLgs=()=>TXLG.filter(l=>!S.gf.length||S.gf.some(x=>x.startsWith(l+':')));
 function txNm(k){const g=GK[k];if(g[1]!='de'&&g[1]!='nl'&&g[1]!='en')return(g[1]=='zh'||g[1]=='eo')&&g[4].length>42?g[4].slice(0,40)+'…':g[4];if((g[3]||'').trim()=='Preposisi'){const d=(g[5]||'').replace(/\s+/g,' ').trim();return g[4]+(d?' — '+(d.length>38?d.slice(0,36)+'…':d):'')}
  const c=(g[3]||'').split(' › ').pop().replace(/\s*\$\\rightarrow\$\s*/g,'→').replace(/^[\d.\s&-]+/,'').replace(/\s+/g,' ').trim();return g[4]+(c&&c!=g[4]?' · '+(c.length>30?c.slice(0,28)+'…':c):'')}
@@ -1246,7 +1296,7 @@ function actChart(A,mode){const isU=mode=='u',cols=A.cols,n=cols.length,td=A.td,
   let yb=Y(0);const segs=A.langs.map(l=>[(isU?c.uni[l]:c.cnt[l])|0,lgCol(l)]);if(!isU)segs.push([c.old,'var(--m)']);
   for(const[v,col]of segs){const hh=v/ym*chh;if(hh>0){yb-=hh;bars+=`<rect x=${bx.toFixed(1)} y=${yb.toFixed(1)} width=${bw.toFixed(1)} height=${hh.toFixed(1)} rx=1.5 style="fill:${col}${col=='var(--m)'?';opacity:.4':''}"></rect>`}}
   bars+=`<rect data-a=actday data-v=${c.d} x=${x0.toFixed(1)} y=0 width=${cw.toFixed(1)} height=${H-pb+2} style="fill:transparent;cursor:pointer"><title>${dLbl(c.d)}: ${val(c)} kartu</title></rect>`;
-  if(n<=14||i%(n>=30?5:2)==(n-1)%(n>=30?5:2)||c.d==sel)lab+=`<text x=${(x0+cw/2).toFixed(1)} y=${H-7} text-anchor=middle class="${c.d==td?'td':wk?'wk':''}${c.d==sel?' sl':''}">${c.d==td?'Hari ini':dd.getDate()}</text>`});
+  if((n<=14||i%(n>=30?5:2)==(n-1)%(n>=30?5:2)||c.d==sel)&&!(n>7&&i==n-2))lab+=`<text x=${(c.d==td&&n>7?W-2:x0+cw/2).toFixed(1)} y=${H-7} text-anchor=${c.d==td&&n>7?'end':'middle'} class="${c.d==td?'td':wk?'wk':''}${c.d==sel?' sl':''}">${c.d==td?'Hari ini':dd.getDate()}</text>`});
  const sum=cols.reduce((a,x)=>a+val(x),0),avg=sum/n,act=cols.filter(x=>val(x)>0).length,best=cols.reduce((b,x)=>val(x)>val(b)?x:b,cols[0]);
  const ln=`<line x1=${pl} x2=${W-pr} y1=${Y(avg).toFixed(1)} y2=${Y(avg).toFixed(1)} stroke="var(--a)" stroke-width=1.3 stroke-dasharray="4 3"></line>`;
  const svg=`<svg class=fcsvg viewBox="0 0 ${W} ${H}" role=img aria-label="Grafik ${isU?'kartu unik':'jumlah kartu'} ${n} hari terakhir">${g}${bars}${ln}${lab}</svg>`;
@@ -1263,7 +1313,7 @@ function actCard(){const A=actData(),td=A.td,u=actMd=='u';
 document.addEventListener('toggle',e=>{const d=e.target.dataset&&e.target.dataset.d;if(d){e.target.open?DO.add(d):DO.delete(d)}},true);
 sMig();
 document.addEventListener('click',e=>{let m=e.target.closest&&e.target.closest('.rvl:not(.rv),.mnh:not(.rv),.cz:not(.rv)');if(m){m.classList.add('rv');if(m.dataset.rv)shown.add(m.dataset.rv);e.stopPropagation();e.preventDefault();return}const r=e.target.closest&&e.target.closest('.rom');if(r&&document.body.classList.contains('romh')&&!r.classList.contains('rv')){r.classList.add('rv');e.stopPropagation();e.preventDefault()}},true);
-const IC={gm:'<rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M7 10v4M5 12h4M16 11h.01M18.5 13h.01"/>',fc:'<rect x="3" y="7" width="15" height="12" rx="2"/><path d="M6 4h15v12"/>',gr:'<path d="M4 6h16M4 12h10M4 18h14"/>',list:'<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>',stats:'<path d="M5 20V11M12 20V4M19 20v-6"/>',lib:'<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',set:'<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'};
+const IC={hm:'<path d="M4 11l8-7 8 7v8a1.5 1.5 0 0 1-1.5 1.5h-3.5v-6h-6v6H5.500A1.500 1.500 0 0 1 4 19z"/>',mt:'<path d="M12 6.500C10 5 7 4.500 3.500 5v13c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500v13"/>',sy:'<circle cx="12" cy="8" r="3.500"/><path d="M5 20c.5-4 3.500-6 7-6s6.500 2 7 6"/>',gm:'<rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M7 10v4M5 12h4M16 11h.01M18.5 13h.01"/>',fc:'<rect x="3" y="7" width="15" height="12" rx="2"/><path d="M6 4h15v12"/>',gr:'<path d="M4 6h16M4 12h10M4 18h14"/>',list:'<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>',stats:'<path d="M5 20V11M12 20V4M19 20v-6"/>',lib:'<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',set:'<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'};
 /* v7.114: navigasi — tab aktif melebar menampilkan label, indikator mengikuti animasi, sembunyi saat gulir turun, geser jari di bar untuk pindah tab */
 let navKey='',navRaf=0,navHid=false,navFirst=1;
 const navDesk=()=>matchMedia('(min-width:960px)').matches;
@@ -1271,11 +1321,11 @@ function navPos(){const ind=n.querySelector('.navind'),b=n.querySelector('button
  ind.style.setProperty('--tc',getComputedStyle(b).getPropertyValue('--tc'));ind.style.width=b.offsetWidth+'px';ind.style.height=b.offsetHeight+'px';ind.style.transform='translate('+b.offsetLeft+'px,'+b.offsetTop+'px)'}
 function navInd(anim){cancelAnimationFrame(navRaf);navPos();if(!anim)return;const t0=performance.now(),st=()=>{navPos();if(performance.now()-t0<560)navRaf=requestAnimationFrame(st)};navRaf=requestAnimationFrame(st)}
 function navHide(h){h=!!h&&!navDesk();if(h===navHid)return;navHid=h;document.body.classList.toggle('navhide',h)}
-function navUpd(T){const ent=Object.entries(T),key=ent.map(e=>e[0]).join(),fresh=navKey!==key||!n.firstChild;
+function navUpd(T){const ent=MNU.map(m=>[m[0],T[m[2][0]]]),key=ent.map(e=>e[0]).join(),fresh=navKey!==key||!n.firstChild;
  if(fresh){navKey=key;n.setAttribute('aria-label','Navigasi utama');
-  n.innerHTML='<div class=navi><i class=navind aria-hidden=true style="position:absolute;left:0;top:0;pointer-events:none"></i>'+ent.map(([k,x])=>`<button type=button data-a=tab data-v=${k}><span class=ni><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg></span><em></em></button>`).join('')+'</div><button type=button class=navk aria-label="Pencarian cepat"><svg viewBox="0 0 24 24" aria-hidden=true><circle cx=11 cy=11 r=6.5 /><path d="M16 16l4.5 4.5"/></svg><span>Cari</span><kbd>Ctrl K</kbd></button>';
+  n.innerHTML='<div class=navi><i class=navind aria-hidden=true style="position:absolute;left:0;top:0;pointer-events:none"></i>'+ent.map(([k,x])=>`<button type=button data-a=tab data-g=${k}><span class=ni><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg></span><em></em></button>`).join('')+'</div><button type=button class=navk aria-label="Pencarian cepat"><svg viewBox="0 0 24 24" aria-hidden=true><circle cx=11 cy=11 r=6.5 /><path d="M16 16l4.5 4.5"/></svg><span>Cari</span><kbd>Ctrl K</kbd></button>';
   document.body.classList.add('navx')}
- n.querySelectorAll('.navi>button').forEach(b=>{const k=b.dataset.v,x=T[k],on=k==tab,lb=x[2]||x[0];
+ n.querySelectorAll('.navi>button').forEach(b=>{const m=MNU.find(z=>z[0]==b.dataset.g),k=mnuKe(m),x=T[k],on=m[2].includes(tab),lb=m[2].length>1?m[1]:x[2]||x[0];b.dataset.v=k;
   b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
   if(b._lb!==lb){b._lb=lb;const t=document.createElement('div');t.innerHTML=lb;const nb=t.querySelector('.nb'),cnt=nb?nb.textContent:'';if(nb)nb.remove();
    const nm=t.textContent;b.querySelector('em').textContent=nm;b.setAttribute('aria-label',nm+(cnt?', '+cnt+' menunggu':''));
@@ -1291,7 +1341,7 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>navInd(fal
  document.addEventListener('focusin',e=>{const t=e.target;if(n.contains(t))navHide(false);else if(!navDesk()&&t&&/^(INPUT|TEXTAREA)$/.test(t.tagName)&&!/^(checkbox|radio|range|button|file)$/.test(t.type||'')&&!t.closest('.cp')){document.body.classList.add('kbd')}});
  document.addEventListener('focusout',()=>setTimeout(()=>{const t=document.activeElement;if(!(t&&/^(INPUT|TEXTAREA)$/.test(t.tagName)))document.body.classList.remove('kbd')},120))})();
 /* bilah judul ringkas + garis progres gulir (HP): muncul setelah judul halaman tergulir keluar */
-(function(){const tb=document.createElement('div');tb.className='ctb';tb.innerHTML='<button type=button class=ctt></button><button type=button class="cts" aria-label="Pencarian cepat"><svg viewBox="0 0 24 24" aria-hidden=true><circle cx=11 cy=11 r=6.5 /><path d="M16 16l4.5 4.5"/></svg></button><i class=ctp></i>';document.body.appendChild(tb);
+(function(){const tb=document.createElement('div');tb.className='ctb';tb.innerHTML='<button type=button class=ctt aria-label="Gulir ke atas"></button><button type=button class="cts" aria-label="Pencarian cepat"><svg viewBox="0 0 24 24" aria-hidden=true><circle cx=11 cy=11 r=6.5 /><path d="M16 16l4.5 4.5"/></svg></button><i class=ctp></i>';document.body.appendChild(tb);
  const tt=tb.firstChild,pg=tb.lastChild;let on=0,tk=0;
  const upd=()=>{tk=0;const h=v.querySelector(':scope>h1'),y=scrollY,show=!navDesk()&&!!h&&y>h.offsetTop+h.offsetHeight+10;
   if(show!==!!on){on=show?1:0;document.body.classList.toggle('ctbon',show)}
@@ -1301,12 +1351,12 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>navInd(fal
  new MutationObserver(()=>{if(!tk){tk=1;requestAnimationFrame(upd)}}).observe(v,{childList:true});
  tt.addEventListener('click',()=>{buzz(6);scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})})();
 /* ===== v7.114.2: Pencarian cepat (palet perintah) — Ctrl/⌘+K, tekan lama bar menu, atau tombol cari ===== */
-(function(){const TN={gm:'Games',fc:'Kartu',gr:'Grammar',list:'Daftar',lib:'Pustaka',stats:'Statistik',set:'Pengaturan'},TD={gm:'Latihan singkat',fc:'Belajar & ulas kartu',gr:'Pelajari tata bahasa',list:'Cari kata & arti',lib:'Teks bacaan & Kelas AI',stats:'Grafik & prakiraan',set:'Tampilan, cadangan, pengingat'};
+(function(){const TN={hm:'Beranda',fc:'Kartu',gm:'Games',gr:'Grammar',list:'Kosakata',lib:'Pustaka',stats:'Statistik',set:'Pengaturan'},TD={hm:'Rencana hari ini',gm:'Latihan singkat',fc:'Belajar & ulas kartu',gr:'Pelajari tata bahasa',list:'Cari kata & arti',lib:'Teks bacaan & Kelas AI',stats:'Grafik & prakiraan',set:'Tampilan, cadangan, pengingat'};
  let el=null,items=[],sel=0,prevFocus=null;
  const act=(a,x,k)=>{const b=document.createElement('button');b.dataset.a=a;if(x!=null)b.dataset.v=x;if(k!=null)b.dataset.k=k;b.style.display='none';document.body.appendChild(b);b.click();b.remove()};
- const go=t=>{const b=n.querySelector('.navi>button[data-v='+t+']');if(b&&b.dataset.v!=tab)b.click();else if(b)scrollTo({top:0,behavior:'smooth'})};
+ const go=t=>{if(t!=tab)act('tab',t);else scrollTo({top:0,behavior:'smooth'})};
  function build(text){const t=text.trim().toLowerCase(),all=[];
-  Object.keys(TN).forEach((k,i)=>all.push({ic:IC[k],t:TN[k],d:TD[k],kb:'Alt+'+(i+1),f:()=>go(k),w:3}));
+  Object.keys(TN).forEach(k=>all.push({ic:IC[k],t:TN[k],d:TD[k],kb:MNU.some(m=>m[2][0]==k)?'Alt+'+(MNU.findIndex(m=>m[2][0]==k)+1):'',f:()=>go(k),w:3}));
   try{D.GL.forEach(l=>all.push({ic:IC.gr,t:'Grammar '+l[1],d:'Buka topik grammar',f:()=>{go('gr');act('glg',l[0])},w:1}))}catch(_){}
   try{D.L.forEach(l=>all.push({ic:IC.list,t:'Daftar '+l[1],d:'Telusuri kata',f:()=>{go('list');act('lg',l[0])},w:1}))}catch(_){}
   all.push({ic:IC.fc,t:'Mulai belajar',d:'Ke tab Kartu',f:()=>go('fc'),w:2,k:'review ulas latihan'});
@@ -1314,9 +1364,16 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>navInd(fal
   all.push({ic:IC.stats,t:'Statistik hafalan',d:'Pemakaian tombol & kartu dalam pengawasan',f:()=>{stx.act('sxtab','anal');go('stats')},w:1,k:'tombol hanya arah sulit tertukar salah artikel kondisi'});
   all.push({ic:IC.set,t:'Cadangan & ekspor',d:'Pengaturan',f:()=>go('set'),w:1,k:'backup impor simpan'});
   let r=all;
-  if(t){r=all.map(x=>{const h=(x.t+' '+(x.k||'')).toLowerCase(),i=h.indexOf(t);let sc=i<0?-1:(i==0?100:60)-i;if(sc<0){let j=0;for(const c of h){if(c==t[j])j++;if(j==t.length)break}if(j==t.length)sc=10}return sc<0?null:Object.assign({sc:sc+x.w},x)}).filter(Boolean).sort((a,b)=>b.sc-a.sc);
-   r.push({ic:IC.list,t:'Cari «'+text.trim()+'» di Daftar',d:'Cari kata, arti, atau bacaan',f:()=>{go('list');q=text.trim();lim=50;render();const i=document.querySelector('[data-i=q]');if(i)i.value=q},w:0,sc:-1})}
+  if(t){r=all.map(x=>{const h=(x.t+' '+(x.k||'')).toLowerCase(),i=h.indexOf(t);let sc=i<0?-1:(i==0?100:60)-i;if(sc<0){let j=0;for(const c of x.t.toLowerCase()){if(c==t[j])j++;if(j==t.length)break}if(j==t.length)sc=10}return sc<0?null:Object.assign({sc:sc+x.w},x)}).filter(Boolean).sort((a,b)=>b.sc-a.sc);
+   const w=cpWords(t);r=r.slice(0,w.length?3:8).concat(w);
+   r.push({ic:IC.list,t:'Cari «'+text.trim()+'» di Kosakata',d:'Cari kata, arti, atau bacaan',f:()=>{go('list');q=text.trim();lim=50;render();const i=document.querySelector('[data-i=q]');if(i)i.value=q},w:0,sc:-1})}
   return r.slice(0,9)}
+ function cpWords(t){if(t.length<2)return[];const hit=[];
+  const ak=aktifLg(),pd=x=>String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\s'’.-]/g,''),lg=x=>pd(x).replace(/k/g,'g').replace(/t/g,'d').replace(/p/g,'b').replace(/l/g,'r'),tp=pd(t),tl=lg(t);
+  for(const c of D.C){const id=c[2].toLowerCase();let sc=id==t||id.split(/\s*\/\s*/).includes(t)?0:id.startsWith(t)?1:-1,w='';
+   for(const l in c[3])for(const e of c[3][l]){const f=String(e[0]).toLowerCase(),r=String(e[1]||'').toLowerCase();if(f==t||r==t){sc=0;w=e[0]}else if(sc<0&&(f.startsWith(t)||r.startsWith(t)||tp.length>3&&(pd(f).startsWith(tp)||l=='ko'&&lg(r).startsWith(tl)))){sc=2;w=e[0]}}
+   if(sc<0&&(id.indexOf(t)>=0||tp.length>3&&pd(id).indexOf(tp)>=0))sc=3;if(sc>=0)hit.push([sc+(ak.length&&!ak.some(l=>c[3][l])?10:0),id.length,c,w])}
+  return hit.sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,5).map(([,,c,w])=>({ic:IC.list,t:c[2],d:(w?[w]:lgDulu(D.L).filter(l=>c[3][l[0]]&&(!ak.length||!ak.some(z=>c[3][z])||ak.includes(l[0]))).map(l=>c[3][l[0]][0][0])).slice(0,4).join(' · '),f:()=>{go('list');foc=c[0];render();scrollTo(0,0)}}))}
  function hl(s,t){if(!t)return esc(s);const i=s.toLowerCase().indexOf(t.toLowerCase());return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+t.length))+'</mark>'+esc(s.slice(i+t.length))}
  function draw(){const inp=el.querySelector('input'),t=inp.value.trim();items=build(inp.value);if(sel>=items.length)sel=0;
   el.querySelector('.cpl').innerHTML=items.length?items.map((x,i)=>`<button type=button role=option class="cpi${i==sel?' on':''}" data-i=${i} aria-selected=${i==sel}><span class=cpe><svg viewBox="0 0 24 24" aria-hidden=true>${x.ic}</svg></span><span class=cpt><b>${hl(x.t,t)}</b><small>${esc(x.d)}</small></span>${x.kb?'<kbd>'+x.kb+'</kbd>':''}</button>`).join(''):'<p class=cpn>Tidak ada hasil.</p>';
@@ -1359,11 +1416,12 @@ n.addEventListener('keydown',e=>{const k=e.key;if(!['ArrowLeft','ArrowRight','Ho
  const end=e=>{if(!on)return;on=0;const b=pk;if(pk)pk.classList.remove('pk');pk=null;n.classList.remove('scrub');
   if(n._drag){n._drag=0;n._sc=1;setTimeout(()=>{n._sc=0},400);if(b&&!b.classList.contains('on')){const k=b.dataset.v;n._sc=0;b.click();n._sc=1}}};
  n.addEventListener('pointerup',end);n.addEventListener('pointercancel',end)})();
-function render(){document.querySelectorAll('details[data-d]').forEach(d=>d.open?DO.add(d.dataset.d):DO.delete(d.dataset.d));sBuild();document.body.classList.toggle('romh',!!S.o.rom);document.body.classList.toggle('romon',S.o.rdr=='on');const T={gm:['Games',ggView,'Games'],fc:['Kartu',()=>vrPromo()+fcView(),'Kartu'+vrBadge()],gr:['Grammar',gram,'Grammar'],list:['Daftar',list,'Daftar'],lib:['Pustaka',libView,'Pustaka'],stats:['Statistik',stats,'Statistik'],set:['Pengaturan',set,'Atur']};
-if(!T[tab])tab='fc';const ch=tab!==lastTab,sy=window.scrollY,ks=Object.keys(T),dr=ks.indexOf(tab)<ks.indexOf(lastTab)?' vdb':' vdf';lastTab=tab;if(ch)DO.clear();v.className=ch?'fade'+(navFirst?'':dr):'';navFirst=0;
-v.innerHTML=vrBanner()+(ok?'':'<div class=warn>Penyimpanan lokal diblokir, progres tidak akan tersimpan. Matikan mode privat atau izinkan penyimpanan situs.</div>')+`<h1>${T[tab][0]}</h1>`+T[tab][1]();
-navUpd(T);
+function render(){document.querySelectorAll('details[data-d]').forEach(d=>d.open?DO.add(d.dataset.d):DO.delete(d.dataset.d));sBuild();document.body.classList.toggle('romh',!!S.o.rom);document.body.classList.toggle('romon',S.o.rdr=='on');const T={hm:['Beranda',beranda,'Beranda'],fc:['Kartu',()=>vrPromo()+fcView(),'Kartu'+vrBadge()],gm:['Games',ggView,'Games'],gr:['Grammar',gram,'Grammar'],list:['Daftar',list,'Daftar'],lib:['Pustaka',libView,'Pustaka'],stats:['Statistik',stats,'Statistik'],set:['Pengaturan',set,'Atur']};
+if(!T[tab])tab='hm';if(tab!='fc')sesS=null;const nyM=nyIngat(v);const ch=tab!==lastTab,sub=mnuSub();if(ch&&tab!='fc')fcAtur=0;const sy=window.scrollY,ks=Object.keys(T),dr=ks.indexOf(tab)<ks.indexOf(lastTab)?' vdb':' vdf';lastTab=tab;if(ch)DO.clear();v.className=ch?'fade'+(navFirst?'':dr):'';navFirst=0;
+v.innerHTML=vrBanner()+(ok?'':'<div class=warn>Penyimpanan lokal diblokir, progres tidak akan tersimpan. Matikan mode privat atau izinkan penyimpanan situs.</div>')+`<h1${sub||tab=='hm'?' class=sro':''}>${T[tab][0]}</h1>`+sub+T[tab][1]();
+navUpd(T);sesiKelas();nyRapi(v);nyFokus(v,nyM);nyOtomatis();
 if(!ch&&sy>0){const de=document.documentElement,pm=de.style.scrollBehavior;de.style.scrollBehavior='auto';window.scrollTo(0,sy);de.style.scrollBehavior=pm}
+if(!ch)jgPasang();else jgBatal();LV.cek()
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;fcQV++;const a=b.dataset.a,k=b.dataset.k,x=b.dataset.v,y=scrollY;
 if(a.slice(0,2)=='fc'){fcAct(a,x,k)}else if(a.slice(0,2)=='gg'){ggAct(a,x,k)}else if(a.slice(0,3)=='kpi'){kpiAct(a,x)}else if(a.slice(0,3)=='lib'||a=='slh'||a=='sldel'||a=='slmore'||a=='slplay'){if(libAct(a,x,k,b))return}else if(a.slice(0,3)=='lch'){lchAct(a,x)}else if(a.slice(0,3)=='eta'){etaAct(a,x)}else if(a.slice(0,2)=='sx'){stx.act(a,x)}else if(a=='tab'){if(x=='gr'&&tab!='gr'){gLg='';gLv=0;gFoc=0;gFresh=1}if(x=='list'&&tab!='list'&&window.vrDaftar)try{vrDaftar.reset()}catch(_){}tab=x;lim=50;goTop=1}else if(a=='set'){e.stopPropagation();S.p[k]=+x;if(!+x)delete S.p[k];fcFS(k)}else if(a=='flip'){shown.has(k)?shown.delete(k):shown.add(k)}
@@ -1374,15 +1432,19 @@ else if(a=='gopen'){gFresh=0;S.gs=k;tab='gr';gFoc=1;const g0=GK[k];if(g0){const 
 else if(a=='stf'){stFeat=stFeat==x?'':x}else if(a=='lreset'){q='';fs='';fk='';lim=50}else if(a=='wopen'){tab='list';q='';fs='';fk='';foc=k;lim=50;goTop=1}else if(a=='wtog'){xo.has(k)?xo.delete(k):xo.add(k)}else if(a=='wclose'){foc=''}
 else if(a=='say'){say(k,x);return}else if(a=='edit'){edOpen(x,k);return}else if(a=='edall'){if(!confirm('Kembalikan semua grammar & kosakata yang diedit ke versi asli?'))return;for(const t of['g','v'])for(const id in S.ed[t])edRestore(t,id);S.ed={g:{},v:{}};toast('Semua edit dikembalikan.')}else if(a=='ui'){S.o[k]=x;applyTheme()}else if(a=='sday'){fcSel=+x}else if(a=='srng'){fcRg=+x;fcSel=0}else if(a=='slg'){fcLgF=x;fcSel=0}else if(a=='hday'){heatSel=+x}else if(a=='actday'){actSel=+x}else if(a=='actrg'){actRg=+x;actSel=0}else if(a=='actmd'){actMd=x==='u'?'u':'n'}
 else if(a=='more')lim+=50;else if(a=='miglg'){const L=[...new Set(S.f.map(x=>String(x).split(':')[0]))],n=migLegacy(L);toast(n+' item bahasa diperbarui dari progres lama.')}
-else if(a=='exp'){gmExpProgress();setTimeout(gmExpLibrary,600);return}else if(a=='expp'){gmExpProgress();return}else if(a=='expl'){gmExpLibrary();return}
-else if(a=='rst'){if(!confirm('Hapus semua progres?'))return;VRS.backup(S,'pre');VRS.force();S.p={};S.s={};S.srs={};S.lg={};S.lgl={};S.bx={};S.nw={};S.nvk={};S.o.nvm=0;S.rd={};S.gg={};S.ggd={d:-1,n:0,r:0,x:0};S.gxd=null;ggCur=null;ggRes=null;S.lib.forEach(t=>{t.h=0;t.r=0});S.sl.forEach(t=>{t.d=0});S.lt={h:[],g:{},d:{},a:{},x:{},q:{},pt:{}};xo=new Set;foc='';S.sd={d:-1,n:0,r:0,x:0,y:0};fcUn=[];fcCur=null}
-save();render();
+else if(a=='exp'){gmExpProgress();setTimeout(gmExpLibrary,600);return}else if(a=='expp'){gmExpProgress();render();return}else if(a=='expsnz'){S.o.expSnz=fcDay(Date.now())+3;save();render();return}else if(a=='expl'){gmExpLibrary();return}
+else if(a=='rst'){if(!confirm('Hapus semua progres?'))return;VRS.backup(S,'pre');VRS.force();S.p={};S.s={};S.srs={};S.lg={};S.lgl={};S.bx={};S.nw={};S.nvk={};S.o.nvm=0;S.rd={};S.gg={};S.ggd={d:-1,n:0,r:0,x:0};S.gxd=null;S.xp=null;LV._atur();ggCur=null;ggRes=null;S.lib.forEach(t=>{t.h=0;t.r=0});S.sl.forEach(t=>{t.d=0});S.lt={h:[],g:{},d:{},a:{},x:{},q:{},pt:{}};xo=new Set;foc='';S.sd={d:-1,n:0,r:0,x:0,y:0};fcUn=[];fcCur=null}
+save();render();if(goSec||goTop)jgBatal();
 if(goSec){const el=document.getElementById(goSec),sm=goSm,id=goSec;goSec='';goSm=0;if(el){el.scrollIntoView({block:'start',behavior:sm?'smooth':'auto'})}else scrollTo(0,goTop?0:y)}else scrollTo(0,goTop?0:y);goTop=0});
 document.addEventListener('change',e=>{const i=e.target.dataset.i;if(!i)return;
 if(i.slice(0,3)=='fc_')fcSet(i,e.target);else if(i.slice(0,3)=='gg_')ggSet(i,e.target);else if(i.slice(0,3)=='ui_'){S.o[i.slice(3)]=e.target.type=='checkbox'?+e.target.checked:e.target.value;applyTheme()}else if(i=='mode')S.o.mode=e.target.value;else if(i=='minL')S.o.minL=+e.target.value;else if(i=='fs')fs=e.target.value;else if(i=='fk')fk=e.target.value;else if(i=='gseq')S.o.gseq=+e.target.checked;else if(['cv','cgL','cgK','cgF','cpl','cvb','ckp','rdt'].includes(i))S.o[i]=e.target.value;else if(i=='rom')S.o.rom=+e.target.checked;
 else if(i=='imp'){gmImpFiles(e.target.files);e.target.value='';return}
 save();render()});
-document.addEventListener('input',e=>{if(e.target.dataset.i=='q'){q=e.target.value;const p=e.target.selectionStart;render();const el=document.querySelector('[data-i=q]');el.focus();el.setSelectionRange(p,p)}});
+/* P3: hasil pencarian digambar setelah jeda mengetik singkat, bukan di tiap huruf; tidak menggambar saat huruf IME (Jepang/Mandarin) masih disusun */
+let qTm=0;
+function qDraw(){clearTimeout(qTm);qTm=setTimeout(()=>{const old=document.querySelector('[data-i=q]');if(!old)return;const on=document.activeElement===old,p=old.selectionStart;render();const el=document.querySelector('[data-i=q]');if(el&&on){el.focus();el.setSelectionRange(p,p)}},180)}
+document.addEventListener('input',e=>{if(e.target.dataset.i=='q'){q=e.target.value;if(e.isComposing)clearTimeout(qTm);else qDraw()}});
+document.addEventListener('compositionend',e=>{if(e.target.dataset&&e.target.dataset.i=='q'){q=e.target.value;qDraw()}});
 
 /* ===== Vortaro 3.0: prakiraan ulasan, ringkasan, heatmap, tema, suara, perayaan ===== */
 const HF=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],BL=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
@@ -1390,7 +1452,7 @@ const dDate=d=>new Date(d*864e5+144e5+new Date().getTimezoneOffset()*6e4+216e5);
 const dLbl=d=>{const x=dDate(d);return HF[x.getDay()]+', '+x.getDate()+' '+BL[x.getMonth()]};
 let fcRg=30,fcLgF='',fcSel=0,heatSel=-1;
 const buzz=p=>{if(S.o.hap&&navigator.vibrate)try{navigator.vibrate(p)}catch(e){}};
-function toast(m){let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.setAttribute('role','status');document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(toast.t);toast.t=setTimeout(()=>{t.className=''},3200)}
+function toast(m){let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.setAttribute('role','status');document.body.appendChild(t)}t.textContent=m;t.className='on';clearTimeout(toast.t);toast.t=setTimeout(()=>{t.className=''},Math.max(4000,String(m).length*75))}
 
 /* ---------- tema, aksen, ukuran huruf ---------- */
 const ACC={indigo:null,teal:['#0f766e','#2dd4bf'],sky:['#0369a1','#38bdf8'],violet:['#7c3aed','#a78bfa'],rose:['#e11d48','#fb7185'],amber:['#b45309','#fbbf24']};
@@ -1404,9 +1466,9 @@ function applyTheme(){const o=S.o,r=document.documentElement,dk=o.th=='dark'||(o
 try{matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{if(S.o.th=='auto')applyTheme()})}catch(e){}
 
 /* ---------- suara (text-to-speech) ---------- */
-const TL={zh:'zh-CN',ja:'ja-JP',de:'de-DE',nl:'nl-NL',en:'en-US',eo:'eo',fr:'fr-FR',es:'es-MX'};let VZ=[];
+const TL={zh:'zh-CN',ja:'ja-JP',de:'de-DE',nl:'nl-NL',en:'en-US',eo:'eo',fr:'fr-FR',es:'es-MX',ko:'ko-KR',ru:'ru-RU',tr:'tr-TR',tl:'fil-PH',pt:'pt-BR',ar:'ar-SA'};let VZ=[];
 try{const lv=()=>{VZ=speechSynthesis.getVoices()};lv();speechSynthesis.addEventListener('voiceschanged',lv)}catch(e){}
-const canSay=()=>'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+const canSay=()=>!(typeof nyDiam=='function'&&nyDiam())&&'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
 function say(t,l){if(!canSay())return toast('Perangkat ini belum mendukung suara.');
  const code=TL[l];if(!code)return;const r=ttsVoice(l);
  if(!r.v&&VZ.length){return toast('Suara '+(LN[l]||l)+' belum terpasang di perangkat ini.')}
@@ -1430,7 +1492,7 @@ function fcHdMark(k,n){try{const h=fcHdGet();if(n&&n.t==2)h.c[k]=1;else delete h
 function fcHero(q,nn,rr){const td=fcDay(Date.now()),h=fcHdGet(),ps=fcQC&&fcQC.ps;let cl=0;for(const k in h.c)if(!ps||ps.has(k))cl++;
  const pend=(fcQC&&fcQC.lrn?fcQC.lrn.length:q.L.length+q.ah.length)+nn+rr,done=cl,left=q.L.length+nn+rr,tot=cl+pend,pct=tot?Math.min(1,done/tot):0,sk=fcStreak(),R=28,C=2*Math.PI*R;
  const msg=left==0&&pend==0?(done?'Target hari ini tercapai 🎉':'Tidak ada kartu yang menunggu'):`${Math.max(left,pend)} kartu lagi · ±${Math.max(1,Math.ceil(left*25/60))} menit`;
- return`<div class=hero><div class=ring><svg viewBox="0 0 64 64" aria-hidden="true"><circle class=tr cx=32 cy=32 r=${R}></circle><circle class=pg cx=32 cy=32 r=${R} style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${(C*(1-pct)).toFixed(1)}"></circle></svg><b>${Math.round(pct*100)}%</b></div><div class=ht><b>${done} dari ${tot} kartu hari ini</b><small>${msg}</small></div><div class=streak title="Hari beruntun belajar">🔥 ${sk.run}<small>hari</small></div></div>`}
+ return`<div class=hero data-hi=buka role=button tabindex=0 aria-label="${done} dari ${tot} kartu hari ini. Buka rencana hari ini"><div class=ring><svg viewBox="0 0 64 64" aria-hidden="true"><circle class=tr cx=32 cy=32 r=${R}></circle><circle class=pg cx=32 cy=32 r=${R} style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${(C*(1-pct)).toFixed(1)}"></circle></svg><b>${Math.round(pct*100)}%</b></div><div class=ht><b>${done} dari ${tot} kartu hari ini</b><small>${msg}</small></div><span class=hero-p aria-hidden=true>›</span><div class=streak title="Hari beruntun belajar">🔥 ${sk.run}<small>hari</small></div></div>`}
 function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.getAttribute('data-vr-an')=='off')return;
  const c=document.createElement('canvas');c.className='confetti';c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);
  const x=c.getContext('2d'),cl=['#f59e0b','#10b981','#3b82f6','#ef4444','#a855f7','#eab308'];
@@ -1468,7 +1530,7 @@ function fcastCard(){const td=fcDay(Date.now()),F=fcForecast(90),rg=fcRg,days=F.
   (X.t?`<small>Belajar ${X.l} · Muda ${X.y} · Matang ${X.m} · kumulatif ${cum}</small>`+lgs.map(([k,n])=>{const l=D.L.find(z=>z[0]==k);return`<div class=lgb style="--lc:${l?l[2]:'var(--m)'}"><em>${l?l[1]:'Grammar'}</em><span class=tr><i style="width:${n/lm*100}%"></i></span><b>${n}</b></div>`}).join(''):'<small>Tidak ada ulasan pada hari ini.</small>')+
   (sel==0&&F.late?`<p class=gsub style="margin:8px 0 0">⚠ ${F.late} kartu sudah lewat jadwal (tercakup di hari ini).</p>`:'')+'</div>';
  const any=Object.values(S.srs).some(c=>c.t);
- const chips=`<div class=chips><button class="chip${fcLgF?'':' on'}" data-a=slg data-v="">Semua</button>`+D.L.map(l=>`<button class="chip${fcLgF==l[0]?' on':''}" data-a=slg data-v=${l[0]}>${l[0].toUpperCase()}</button>`).join('')+`<button class="chip${fcLgF=='g'?' on':''}" data-a=slg data-v=g>Grammar</button></div>`;
+ const chips=`<div class=chips><button class="chip${fcLgF?'':' on'}" data-a=slg data-v="">Semua</button>`+D.L.filter(l=>fcLgF==l[0]||stx.langs().includes(l[0])).map(l=>`<button class="chip${fcLgF==l[0]?' on':''}" data-a=slg data-v=${l[0]}>${esc(l[1])}</button>`).join('')+`<button class="chip${fcLgF=='g'?' on':''}" data-a=slg data-v=g>Grammar</button></div>`;
  return`<div class=card><b>Ulasan terjadwal</b> — ${rg} hari ke depan`+
   `<div class=seg2>${[7,14,30,60,90].map(n=>`<button class="${rg==n?'on':''}" data-a=srng data-v=${n}>${n} hari</button>`).join('')}</div>`+chips+
   (any?`<div class=kpis><div><b>${tot}</b><small>Total</small></div><div><b>${avg>=10?Math.round(avg):avg.toFixed(1)}</b><small>Rata-rata/hari</small></div><div><b>${days[busy].t}</b><small>Tersibuk · ${dDate(td+busy).getDate()} ${BL[dDate(td+busy).getMonth()]}</small></div><div><b>${F.late}</b><small>Terlambat</small></div></div>`+svg+
@@ -1494,7 +1556,7 @@ function kpiAct(a,x){if(a=='kpi'){kpiOpen=kpiOpen==x?'':x;kpiLim=40;kpiLg=''}els
 function kpiCard(){const td=fcDay(Date.now()),done=(S.lg[td]||[0])[0]|0,sk=fcStreak();let mat=0;
  for(const k of fcPool()){const c=S.srs[k];if(c&&c.t==2&&c.i>=21)mat++}
  const fin=Object.keys(S.p).filter(k=>S.p[k]==2).length;
- return`<div class=kpis>${[['🔥',sk.run,'hari beruntun'],['✅',done,'ulasan hari ini'],['🌳',mat,'kartu matang','mat'],['🏁',fin,'kartu selesai','fin']].map(([i,n,t,k])=>k?`<button class="kpb${kpiOpen==k?' on':''}" data-a=kpi data-v=${k} aria-expanded=${kpiOpen==k}><span>${i}</span><b>${n}</b><small>${t} ▾</small></button>`:`<div><span>${i}</span><b>${n}</b><small>${t}</small></div>`).join('')}</div>`+(kpiOpen?kpiList():'')}
+ return`<div class=kpis>${[['🔥',sk.run,'hari beruntun'],['✅',done,'ulasan hari ini'],['🌳',mat,'kartu matang','mat'],['🏁',fin,'kartu selesai','fin']].map(([i,n,t,k])=>k?`<button class="kpb${kpiOpen==k?' on':''}" data-a=kpi data-v=${k} aria-expanded=${kpiOpen==k}><span>${ikon(i)}</span><b>${n}</b><small>${t} ▾</small></button>`:`<div><span>${ikon(i)}</span><b>${n}</b><small>${t}</small></div>`).join('')}</div>`+(kpiOpen?kpiList():'')}
 /* ===== v6.0: perkiraan kapan semua kartu tuntas ===== */
 const fmtDt=n=>{const d=dDate(fcDay(Date.now())+n);return d.getDate()+' '+BL[d.getMonth()]+' '+d.getFullYear()};
 const fmtN=n=>n.toLocaleString('id-ID',{maximumFractionDigits:1});
@@ -1546,7 +1608,7 @@ function etaCard(){const o=S.o,E=etaData(),N=E.N,tot=E.P.length,sn=o.fsn||'avg',
  h+=`<details style="margin-top:10px"><summary>Cara menghitung &amp; asumsi</summary><small>Laju hafalan: ${E.span?E.introd+' kartu dikenalkan dalam '+E.span+' hari (≈ '+fmtN(E.introd/E.span)+'/hari)':'belum cukup data'}${E.nsp>=3?`; 14 hari terakhir ≈ ${fmtN(R.rec)} kartu baru/hari`:'; laju 14 hari terakhir tersedia setelah ≥ 3 hari belajar di versi 6'}. Ulasan ≈ ${fmtN(E.r14)}/hari (14 hari). Tingkat lupa ${Math.round(E.p*100)}%${E.rv>=40?' (dari 30 hari terakhir)':' (asumsi, data belum cukup)'}.<br>Waktu matang tiap kartu disimulasikan memakai pengaturan SRS-mu (langkah belajar, interval, ease): kartu baru ≈ ${fcFmtD(E.newMed)} (median), ${fcFmtD(E.newT)} (perkiraan aman, persentil 80). Kartu yang sedang dipelajari (${E.nIp}) disimulasikan dari kondisinya sekarang. Tanggal "semua matang" = waktu kartu terakhir dikenalkan + perkiraan aman. Asumsi: kamu mengerjakan ulasan setiap hari, tidak ada kartu yang ditangguhkan, dan kartu matang tidak lupa lagi. Status Selesai mengikuti matang bila “Sinkron status” aktif.</small></details></div>`;
  return h}
 function etaAct(a,x){if(a=='etasc'){S.o.fsc=x}else if(a=='etasn'){S.o.fsn=x}else if(a=='etawi'){S.o.fwi=+x}}
-function heatCard(){fcRoll();const td=fcDay(Date.now()),W=14,w0=dDate(td).getDay(),start=td-(W-1)*7-w0,sk=fcStreak();
+function heatCard(){fcRoll();const td=fcDay(Date.now()),W=8,w0=dDate(td).getDay(),start=td-(W-1)*7-w0,sk=fcStreak();
  /* v7.107: warna terang penuh (level 4) = 200 kartu (baru + ulasan) dalam sehari; latihan soal saja = level 1 */
  const lv=(f,l)=>f>=200?4:f>=100?3:f>=50?2:f>0?1:0;let cells='',act=0,tot=0,span=0;
  const sd=heatSel<0||heatSel>td?td:heatSel;
@@ -1554,19 +1616,28 @@ function heatCard(){fcRoll();const td=fcDay(Date.now()),W=14,w0=dDate(td).getDay
   const f=(S.lg[d]||[0])[0]|0,l=0,n=f;if(n){act++;tot+=n}
   cells+=`<button class="hz${lv(f,l)}${d==sd?' sel':''}" data-a=hday data-v=${d} title="${esc(dLbl(d))}: ${f} kartu" aria-label="${esc(dLbl(d))}: ${n} kartu"></button>`}
  const f=(S.lg[sd]||[0])[0]|0;
- return`<div class=card><b>Konsistensi belajar</b> — ${W} minggu<div class=heat>${cells}</div><div class=hcap><b>${dLbl(sd)}</b> · ${f} ulasan kartu</div><div class=kpis style="margin:10px 0 0"><div><b>${sk.run}</b><small>Rentetan kini</small></div><div><b>${sk.best}</b><small>Terbaik</small></div><div><b>${act}/${span}</b><small>Hari aktif</small></div><div><b>${tot}</b><small>Total ulasan</small></div></div><div class=leg style="margin-top:10px"><span>Sedikit</span>${[0,1,2,3,4].map(n=>`<i class="hz${n}" style="width:12px;height:12px;display:inline-block;border-radius:3px;border:1px solid var(--b)"></i>`).join('')}<span>≥ 200 kartu</span></div></div>`}
+ return`<div class=card><b>Konsistensi belajar</b> — ${W} minggu<div class=heat>${cells}</div><div class=hcap><b>${dLbl(sd)}</b> · ${f} ulasan kartu</div><p class=gsub style="margin:4px 0 0">${act} dari ${span} hari aktif · ${tot.toLocaleString('id-ID')} ulasan · rentetan terbaik ${sk.best} hari</p><div class=leg style="margin-top:10px"><span>Sedikit</span>${[0,1,2,3,4].map(n=>`<i class="hz${n}" style="width:12px;height:12px;display:inline-block;border-radius:3px;border:1px solid var(--b)"></i>`).join('')}<span>≥ 200 kartu</span></div></div>`}
 
 /* ---------- kartu pengaturan tampilan ---------- */
 function uiCard(){const o=S.o,seg=(k,op)=>`<div class=seg2>${op.map(([v,t])=>`<button class="${o[k]==v?'on':''}" data-a=ui data-k=${k} data-v=${v}>${t}</button>`).join('')}</div>`,ck=(k,t)=>`<label class=fcl><span><input type=checkbox data-i="ui_${k}"${o[k]?' checked':''}> ${t}</span></label>`;
- return`<div class=card><b>Tampilan &amp; kenyamanan</b><small class=lbl>Tema</small>`+seg('th',[['auto','Otomatis'],['light','Terang'],['dark','Gelap']])+
- `<small class=lbl>Warna aksen</small><div class=swatches>${Object.entries(ACC).map(([n,a])=>`<button class="sw${(o.ac||'indigo')==n?' on':''}" data-a=ui data-k=ac data-v=${n} style="--sw:${a?a[0]:'#4f46e5'}" aria-label="Aksen ${n}" title="${n}"></button>`).join('')}</div>`+
+ return`<div class=card><b>Tema, suara &amp; huruf</b><small class=lbl>Tema</small>`+seg('th',[['auto','Otomatis'],['light','Terang'],['dark','Gelap']])+(typeof pembukaPilih=='function'?pembukaPilih():'')+
+ `<small class=lbl>Warna aksen</small><div class=swatches>${Object.entries(ACC).map(([n,a])=>`<button class="sw${(o.ac||'indigo')==n?' on':''}" data-a=ui data-k=ac data-v=${n} style="--sw:${a?a[0]:'#2c5fa8'}" aria-label="Aksen ${n}" title="${n}"></button>`).join('')}</div>`+
  `<small class=lbl>Ukuran huruf kata</small>`+seg('fz',[['m','Normal'],['l','Besar'],['xl','Sangat besar']])+
  `<small class=lbl>Kecepatan suara 🔊 &amp; pemutar</small>`+seg('ttsr',[['.5','0.5×'],['.7','0.7×'],['.9','0.9×'],['1','1×'],['1.2','1.2×']])+ck('tts','Tampilkan tombol suara 🔊 di samping kata')+ck('ttsa','Ucapkan otomatis saat jawaban dibuka')+ck('hap','Getar halus saat menilai kartu (HP)')+ck('nowk','Izinkan layar mati sendiri saat belajar (hemat baterai)')+
  `</div>`}
 
 /* ===== Filter deck flashcard (kosakata / grammar / keduanya) ===== */
+/* 9.3.9: latihan flashcard dimulai dengan kosakata + grammar. Data lama menyimpan 'v' (bawaan lama), jadi dialihkan SEKALI saja; sesudah itu pilihan pengguna selalu diikuti.
+   Filter grammar yang masih kosong (= semua bahasa) disamakan dengan bahasa & level kosakatanya. */
+function dkAwal(){const o=S.o;if(o.dkA)return;o.dkA=1;if(o.deck!='v')return;o.deck='all';
+ if(!(o.gff||[]).length&&(o.ff||[]).length){const r=[];for(const l of D.GL){const f=o.ff.filter(x=>x.startsWith(l[0]+':'));if(!f.length)continue;const a=l[3].filter(v=>f.includes(l[0]+':'+v));(a.length?a:l[3].slice(-1)).forEach(v=>r.push(l[0]+':'+v))}if(r.length)o.gff=r}}
+dkAwal();
 const DK=[['v','Kosakata'],['g','Grammar'],['all','Keduanya']];
-function fcPoolV(al){al=al||fcAL();const o=S.o,a=[];for(const c of D.C){if(o.sp.length&&!o.sp.includes(c[1]))continue;const v=fcVis(c,al);if(v)for(const l in v){const all=c[3][l]||[];v[l].forEach(e=>{const i=all.indexOf(e);a.push(ik(c[0],l)+(i>0?'~'+i:''))})}}return a}
+/* P1: daftar kartu kosakata hanya dibangun ulang bila filter, kosakata buatan, atau editan berubah (bukan di tiap ketukan) */
+let fcPV=null;
+function fcPoolV(al){if(al)return fcPoolVRaw(al);const o=S.o,sig=JSON.stringify([o.ff,o.sp,o.fm,o.fmin,typeof xcCV=='number'?xcCV:0,D.C.length,S.ed&&S.ed.v]);
+ if(!fcPV||fcPV.sig!==sig)fcPV={sig,a:fcPoolVRaw()};return fcPV.a}
+function fcPoolVRaw(al){al=al||fcAL();const o=S.o,a=[];for(const c of D.C){if(o.sp.length&&!o.sp.includes(c[1]))continue;const v=fcVis(c,al);if(v)for(const l in v){const all=c[3][l]||[];v[l].forEach(e=>{const i=all.indexOf(e);a.push(ik(c[0],l)+(i>0?'~'+i:''))})}}return a}
 function fcGOk(g){const f=S.o.gff;return!f.length||f.includes(g[1]+':'+g[2])}
 function fcGP(){return D.G.filter(fcGOk)}
 function fcMixNew(N){const o=S.o;N=gmVerFirst(N);if(o.deck!='all')return N;
@@ -1597,7 +1668,11 @@ function edApply(t,id){const ed=S.ed[t][id],s=edSrc(t,id);if(!ed||!s)return;if(!
 function edRestore(t,id){const o=OG.get(t+id),s=edSrc(t,id);if(!o||!s)return;o.forEach((v,i)=>{s[i]=cp(v)})}
 function edApplyAll(){for(const t of['g','v'])for(const id in S.ed[t])edApply(t,id)}
 edApplyAll();
-function edBtn(t,id){const on=!!S.ed[t][id];return`<button class="mini ed${on?' on':''}" data-a=edit data-k="${esc(id)}" data-v=${t} title="${on?'Sudah diedit · ':''}Edit keterangan" aria-label="Edit keterangan">✎${on?' diedit':''}</button>`}
+function edBtn(t,id){const on=!!S.ed[t][id];return`<button class="mini ed${on?' on':''}" data-a=edit data-k="${esc(id)}" data-v=${t} title="${on?'Sudah diedit · ':''}Edit keterangan" aria-label="Edit keterangan">✎${on?' diedit':''}</button><button class="mini" data-lapor="${esc(id)}" data-v=${t} title="Laporkan kesalahan" aria-label="Laporkan kesalahan">⚑</button>`}
+/* 8.12.98: laporan kesalahan isi kartu — disalin ke papan klip (belum ada server) */
+function lapTeks(t,id){const c=K[base(id)],L=lang(id),d=t=='g'?GK[id]:c&&L?{arti:c[2],[L]:c[3][L]}:c;return'LAPORAN KESALAHAN Vortaro '+(typeof GM_VER=='string'?GM_VER:'')+'\nKartu: '+id+'\nIsi: '+JSON.stringify(d||null).slice(0,6000)+'\nYang salah: '}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lapor]');if(!b)return;e.preventDefault();e.stopPropagation();const s=lapTeks(b.dataset.v,b.dataset.lapor),manual=()=>{prompt('Salin teks ini, lalu kirim ke pembuat aplikasi:',s)};
+ try{navigator.clipboard.writeText(s).then(()=>toast('Laporan disalin. Tempel, tulis yang salah, lalu kirim ke pembuat aplikasi.'),manual)}catch(_){manual()}},true);
 function edOpen(t,id){const s=edSrc(t,id);if(!s)return;edClose();if(!OG.has(t+id))OG.set(t+id,cp(s));edCtx={t,id};
  const I=(k,l,v)=>`<label class=edl>${l}<input data-f="${k}" value="${esc(v)}" autocomplete=off></label>`,
   T=(k,l,v,r,h)=>`<label class=edl>${l}${h?`<small>${h}</small>`:''}<textarea data-f="${k}" rows=${r}>${esc(v)}</textarea></label>`;
@@ -1633,51 +1708,34 @@ document.addEventListener('keydown',e=>{if(!document.getElementById('edm'))retur
 function edCard(){const ng=Object.keys(S.ed.g).length,nv=Object.keys(S.ed.v).length;
  return`<div class=card><b>Edit keterangan</b><small>${ng} grammar · ${nv} kosakata sudah diedit.</small>${ng+nv?'<button data-a=edall style="width:100%;margin-top:8px">Kembalikan semua ke asli</button>':''}</div>`}
 
+if(typeof nySelaras=='function')nySelaras();
 applyTheme();
-try{const _t=new URLSearchParams(location.search).get('tab');if(_t&&['fc','gm','gr','list','lib','stats','set'].includes(_t))tab=_t}catch(e){}
+try{const _t=new URLSearchParams(location.search).get('tab');if(_t&&['hm','fc','gm','gr','list','lib','stats','set'].includes(_t))tab=_t}catch(e){}
 
-/* ---------- v7.5: pertama kali membuka aplikasi → pilih bahasa, lalu level (boleh lebih dari satu) ---------- */
-const onb={step:1,lang:'',lv:new Set()};
+/* ---------- pertama kali membuka aplikasi: SATU alur sambutan, di sambut.js (.vrob). 8.12.163: layar lama #onb (hanya satu bahasa) dihapus ---------- */
 function onbFresh(){return!S.o.onb&&!Object.keys(S.p).length&&!Object.keys(S.srs).length&&!S.lib.length&&!S.sl.length&&!S.f.length&&!S.gf.length&&!(S.o.ff||[]).length&&!(S.o.gff||[]).length&&!Object.keys(S.rd||{}).length}
-function onbLevels(L){const l=D.L.find(x=>x[0]==L),g=D.GL.find(x=>x[0]==L),vs=l?l[4]:[],gs=g?g[3]:[],all=[...gs];vs.forEach(v=>{if(!all.includes(v))all.push(v)});
- const wc={},gc={};D.C.forEach(c=>{(c[3][L]||[]).forEach(e=>{wc[e[3]]=(wc[e[3]]||0)+1})});D.G.forEach(x=>{if(x[1]==L)gc[x[2]]=(gc[x[2]]||0)+1});
- return all.map(v=>({v,w:vs.includes(v)?(wc[v]||0):0,g:gs.includes(v)?(gc[v]||0):0}))}
-function onbHtml(){const h=[];
- if(onb.step==1){h.push(`<div class=onbs>Langkah 1 dari 2</div><h1>Selamat datang di Vortaro 👋</h1><p class=gsub>Bahasa apa yang sedang kamu pelajari?</p><div class=onbg>`+D.L.map(l=>{const n=D.C.filter(c=>(c[3][l[0]]||[]).length).length;return`<button class=onbb data-o=lg data-v="${l[0]}" style="--lc:${l[2]}"><b>${esc(l[1])}</b><small>${n.toLocaleString('id-ID')} kata · ${D.G.filter(g=>g[1]==l[0]).length} grammar</small></button>`}).join('')+`</div>`)}
- else{const L0=D.L.find(x=>x[0]==onb.lang),lv=onbLevels(onb.lang);
-  h.push(`<div class=onbs>Langkah 2 dari 2</div><button class=mini data-o=back>‹ Ganti bahasa</button><h1>${esc(L0[1])} — dari level mana?</h1><p class=gsub>Boleh pilih lebih dari satu level.</p><div class=onbg>`+lv.map(x=>`<button class="onbb${onb.lv.has(x.v)?' on':''}" data-o=lv data-v="${esc(x.v)}" style="--lc:${L0[2]}"><b>${esc(x.v)}</b><small>${x.w?x.w.toLocaleString('id-ID')+' kata':''}${x.w&&x.g?' · ':''}${x.g?x.g+' grammar':''}</small></button>`).join('')+`</div><div class=btns style="margin-top:14px"><button data-o=all>${onb.lv.size>=lv.length?'Kosongkan':'Pilih semua'}</button><button class=pri data-o=go${onb.lv.size?'':' disabled'}>Mulai belajar${onb.lv.size?' ('+onb.lv.size+' level)':''}</button></div>`)}
- return`<div class=onbc>${h.join('')}</div>`}
-function onbDraw(){const m=document.getElementById('onb');if(m)m.innerHTML=onbHtml()}
-function onbFinish(){const L=onb.lang,l=D.L.find(x=>x[0]==L),g=D.GL.find(x=>x[0]==L),lv=[...onb.lv];
- const vf=lv.filter(v=>l&&l[4].includes(v)).map(v=>L+':'+v),gf=lv.filter(v=>g&&g[3].includes(v)).map(v=>L+':'+v);
- S.f=vf;S.o.ff=vf.slice();S.gf=gf;S.o.gff=gf.slice();S.o.pl=L;S.o.onb=1;S.o.lang=L;S.o.plv=[];
- const m=document.getElementById('onb');if(m)m.remove();document.body.style.overflow='';tab='fc';gFresh=1;gLg='';gLv=0;save();render();scrollTo(0,0);toast('Siap! Kartu & grammar disesuaikan ke '+l[1]+' ('+lv.join(', ')+')')}
-function onbClick(e){const b=e.target.closest&&e.target.closest('[data-o]');if(!b||b.disabled)return;const a=b.dataset.o,v=b.dataset.v;
- if(a=='lg'){onb.lang=v;onb.step=2;onb.lv=new Set();const lv=onbLevels(v);if(lv[0])onb.lv.add(lv[0].v);onbDraw()}
- else if(a=='back'){onb.step=1;onbDraw()}
- else if(a=='lv'){onb.lv.has(v)?onb.lv.delete(v):onb.lv.add(v);onbDraw()}
- else if(a=='all'){const lv=onbLevels(onb.lang);onb.lv=onb.lv.size>=lv.length?new Set():new Set(lv.map(x=>x.v));onbDraw()}
- else if(a=='go'&&onb.lv.size)onbFinish()}
 function onbCheck(){if(S.o.onb)return;if(!onbFresh()){S.o.onb=1;try{save()}catch(e){}return}
- const m=document.createElement('div');m.id='onb';m.className='onb';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.addEventListener('click',onbClick);document.body.appendChild(m);document.body.style.overflow='hidden';onbDraw()}
+ if(document.querySelector('.vrob'))return;/* sambut.js sudah membukanya selagi data dimuat */
+ let baru=1,ls=1;try{baru=!localStorage.getItem('vr_onb')}catch(e){ls=0}
+ vrobBuka(ls&&!baru?'lg':'intro')}
 /* ---------- v7.9: kartu penyimpanan (IndexedDB) ---------- */
 const stoMB=n=>(n/1048576).toFixed(n<1048576*10?1:0)+' MB';
+/* temuan 4: ingatkan ekspor bila ekspor terakhir (atau, bila belum pernah, awal belajar) lebih dari 14 hari lalu */
+const EXP_DAYS=14;
+function expDue(){const td=fcDay(Date.now()),o=S.o;if(o.expSnz>td)return false;const d=Object.keys(S.lg||{}).map(Number);if(!o.expAt&&!d.length)return false;return td-(o.expAt?fcDay(o.expAt):Math.min(...d))>EXP_DAYS}
+function expBanner(){if(!expDue())return'';return`<div class="card expb"><span><b>💾 Cadangkan progresmu</b><small>${S.o.expAt?'Terakhir lebih dari '+EXP_DAYS+' hari lalu.':'Supaya tidak hilang kalau HP rusak.'}</small></span><button class=mini data-cd=${cdBisaKirim()?'kirim':'simpan'}>${cdBisaKirim()?'Kirim':'Simpan'}</button><button class=mini data-a=expsnz aria-label="Ingatkan 3 hari lagi" title="Ingatkan 3 hari lagi">Nanti</button></div>`}
 /* v7.110: SATU kartu «Cadangan & penyimpanan» (dulu dua kartu: Cadangan data + Penyimpanan) */
 function dataCard(){const idb=VRS.mode=='idb',lg=VRS.legacyBytes|0,nl=S.lib.length,ns=S.sl.length,nt=S.lib.reduce((a,t)=>a+t.ps.reduce((b,p)=>b+(p.tg?p.tg.filter(Boolean).length:0),0),0)+S.sl.filter(x=>x.tg&&x.tg.length).length;
  setTimeout(()=>VRS.estimate().then(e=>{const el=document.getElementById('stoq');if(el&&e&&e.quota)el.textContent=' · terpakai situs '+stoMB(e.use)+' dari ±'+stoMB(e.quota)}),0);
- return`<div class=card><b>Cadangan & penyimpanan</b><div class=btns style="margin-top:0"><button class=pri data-a=expp>Ekspor progres (JSON)</button><button class=pri data-a=expl>Ekspor pustaka (JSON)</button></div>`+
- `<p class=gsub style="margin:6px 0 8px">Progres: ${Object.keys(S.p).length} kartu bertanda, ${S.lt.h.length} kalimat latihan · Pustaka: ${nl} teks, ${ns} kalimat, ${nt} kalimat bertag.</p>`+
- `<p><small>Impor cadangan</small><br><input type=file accept=.json multiple data-i=imp></p>`+
- (idb?`<div class=btns><button class=mini data-sto=bak>Pulihkan dari cadangan otomatis…</button></div><small>Cadangan otomatis: kemarin, dua hari lalu, sebelum Hapus/Impor terakhir.</small>`:'')+
+ return`<div class=card><b>Cadangan & penyimpanan</b>`+cdKartu()+
+ (idb?`<div class=btns><button class=mini data-sto=bak>Kembali ke keadaan kemarin…</button></div><div id=cdl></div><small>Aplikasi menyimpan sendiri salinan kemarin, dua hari lalu, dan sebelum Hapus atau Pulihkan terakhir. Salinan ini ikut hilang kalau HP hilang.</small>`:'')+
  (VRS.err?`<div class=warn style="margin-top:6px">${esc(VRS.err)}</div>`:'')+
+ dtag('cdx')+'<summary>Rincian dan ekspor terpisah</summary>'+`<p class=gsub style="margin:6px 0 8px">Progres: ${Object.keys(S.p).length} kartu bertanda, ${S.lt.h.length} kalimat latihan · Pustaka: ${nl} teks, ${ns} kalimat, ${nt} kalimat bertag.</p><div class=btns><button class=mini data-a=expp>Ekspor progres saja</button><button class=mini data-a=expl>Ekspor pustaka saja</button></div>`+
  `<p class=gsub style="margin:8px 0 0">${idb?'Disimpan di IndexedDB.':'IndexedDB tidak tersedia; memakai localStorage (±5 MB).'} Data: ${stoMB(VRS.bytes|0)}<span id=stoq></span>.</p>`+
  (idb&&lg?`<div class=btns style="margin-top:8px"><button class=mini data-sto=drop>Hapus salinan lama (localStorage, ${stoMB(lg)})</button></div><small>Salinan lama dibiarkan sebagai cadangan setelah migrasi. Hapus kalau data di sini sudah terlihat lengkap.</small>`:'')+
- `<button data-a=rst style="margin-top:10px">Hapus semua progres</button></div>`}
+ `</details><button data-a=rst style="margin-top:10px">Hapus semua progres</button></div>`}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-sto]');if(!b)return;
- if(b.dataset.sto=='bak'){VRS.flush().then(()=>VRS.backups()).then(L=>{if(!L.length){toast('Belum ada cadangan.');return}
-  const f=t=>t?new Date(t).toLocaleString('id-ID'):'?',n=prompt('Pilih cadangan (angka):\n'+L.map((x,i)=>(i+1)+') '+x.label+' — '+f(x.t)+' · '+x.cards.toLocaleString('id-ID')+' kartu').join('\n'),'1'),x=L[(n|0)-1];if(!x)return;
-  if(!confirm('Pulihkan "'+x.label+'" ('+f(x.t)+', '+x.cards.toLocaleString('id-ID')+' kartu)? Keadaan sekarang disimpan dulu sebagai cadangan "Sebelum pemulihan terakhir".'))return;
-  VRS.restore(S,x.key).then(()=>location.reload()).catch(e=>toast('Gagal memulihkan: '+(e&&e.message||e)))});return}
+ if(b.dataset.sto=='bak'){cdDaftar(document.getElementById('cdl'));return}
  if(b.dataset.sto=='drop'){if(!confirm('Hapus salinan lama di localStorage? Data aktif di IndexedDB tidak terpengaruh. Pastikan progres & Pustaka sudah lengkap (atau sudah Ekspor).'))return;
   VRS.flush().then(()=>{VRS.dropLegacy();toast('Salinan lama dihapus ✓');render()})}});
 /* v7.19.4: gabung dua tab (dipanggil VRS saat rev tersimpan lebih baru dari yang diketahui tab ini) */
@@ -1689,7 +1747,7 @@ VRS.merge=function(o,m){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&
  for(const d in(o.lgl||{})){const X=m.lgl||(m.lgl={}),w=X[d]||(X[d]={});for(const l in o.lgl[d]){const a=o.lgl[d][l],b=w[l];if(!b)w[l]=a;else{b[0]=Math.max(b[0]|0,a[0]|0);for(const k of a[1])if(!b[1].includes(k))b[1].push(k)}}}
  for(const d in(o.bx||{})){const X=m.bx||(m.bx={}),a=o.bx[d],b=X[d]||(X[d]=[0,0,0,0,0,0,0,0]);for(let i=0;i<8;i++)b[i]=Math.max(b[i]|0,a[i]|0)}
  for(const d in(o.nw||{})){const w=m.nw[d]||(m.nw[d]={});for(const l in o.nw[d])w[l]=Math.max(w[l]|0,o.nw[d][l]|0)}
- stx.merge(m,o.nvk);
+ stx.merge(m,o.nvk);try{LV.gabung(m,o.xp)}catch(e){}
  if(o.sd&&o.sd.d===m.sd.d)for(const x of['n','r','x','y'])m.sd[x]=Math.max(m.sd[x]|0,o.sd[x]|0);
  for(const key of['lib','sl']){const ids=new Set((m[key]||[]).map(t=>t.id));for(const t of(o[key]||[]))if(t&&t.id&&!ids.has(t.id))m[key].push(t)}
  try{if(typeof xcMergeInto=='function')xcMergeInto(m,o)}catch(e){}/* 8.4.1: kosakata buatan pengguna ikut digabung antar-tab */

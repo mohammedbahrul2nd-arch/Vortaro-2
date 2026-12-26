@@ -1,4 +1,5 @@
 /* Vortaro v7.73 — Tombol back Android + peringatan Lock-in. MANDIRI (hanya memakai API publik app.js lewat klik/penekanan tombol).
+   (Akar sejak 8.12.161: Beranda.)
    Tombol back tidak pernah menutup aplikasi: ia menutup dialog → mundur satu langkah di layar yang sedang dibuka → kembali ke Kartu →
    di Kartu (akar) hanya menampilkan petunjuk. Bila Lock-in berjalan, di akar muncul peringatan. */
 (function(){
@@ -15,13 +16,17 @@ function lockDlg(rem){
  o.innerHTML='<div class=card style="max-width:360px;width:100%;margin:0"><b>🔒 Lock-in masih berjalan</b><p style="margin:8px 0">Sisa <b>'+rem+'</b>. Keluar dari Vortaro sekarang akan memutus waktu fokusmu.</p><div class=btns><button class=pri data-vbk=stay style="flex:1">Lanjut belajar</button><button data-vbk=stop style="flex:1">Hentikan Lock-in</button></div></div>';
  document.body.appendChild(o)}
 function onBack(){
+ try{if(typeof kkTutup==='function'&&kkTutup())return}catch(_){}
+ try{if(typeof nyTutup==='function'&&nyTutup())return}catch(_){}
  if(document.getElementById('vrbk')){document.getElementById('vrbk').remove();return}
- var ob=document.querySelector('.vrob');if(ob){var a=ob.querySelector('a');if(a)a.click();else ob.remove();return}
+ var ob=document.querySelector('.vrob');if(ob){if(window.vrobMundur)vrobMundur();else ob.remove();return}
+ try{if(typeof hrMundur==='function'&&hrMundur())return}catch(_){}
+ try{if(typeof hiMundur==='function'&&hiMundur())return}catch(_){}
  if(dlgOpen()){closeDlg();return}
  try{if(window.vrDaftar&&vrDaftar.back())return}catch(_){}
  if(clk('[data-a=ggxsrx]')||clk('[data-a=ggxhome]')||clk('[data-a=glist]')||clk('[data-a=gtolv]')||clk('[data-a=gback]')||clk('[data-a=kpi]'))return;
  var cur=document.querySelector('nav [aria-current=page]');
- if(cur&&cur.getAttribute('data-v')!=='fc'){var k=document.querySelector('nav [data-a=tab][data-v=fc]');if(k){k.click();return}}
+ if(cur&&cur.getAttribute('data-v')!=='hm'){var k=document.querySelector('nav [data-a=tab][data-v=hm]');if(k){k.click();return}}
  /* akar (Kartu) */
  if(lkOn()){var m=0;try{m=lkRem()}catch(_){}lockDlg(typeof lkTx==='function'?lkTx(m):m+' menit');return}
  var n=Date.now();msg('Gunakan tombol Beranda untuk keluar dari Vortaro');lastRoot=n}

@@ -179,8 +179,8 @@ function shSplit(raw,l){let s=String(raw||'').replace(/\s+/g,' ').trim(),t='';if
  if(shCJK(l)){s=s.replace(/\s+/g,'');if(!/[\u3040-\u30ff\u3400-\u9fff]/.test(s))return null}
  else if(!/\p{L}/u.test(s))return null;
  return{f:s,t}}
-function shItem(f,t,r,lv,src,ck,w,l){const u=srShUnits(f,l),c=shCls(u.length,l);if(!c)return null;
- return{f,t:t||'',r:r||'',lv:lv||'',s:src,ck:ck||'',w:w||'',c,l,k:SHPRE(l)+shHash(srShNorm(f,l))}}
+function shItem(f,t,r,lv,src,ck,w,l){const n=srShNorm(f,l),c=shCls(!n?0:SRCJK(l)?Array.from(n).length:n.split(' ').length,l);if(!c)return null;
+ return{f,t:t||'',r:r||'',lv:lv||'',s:src,ck:ck||'',w:w||'',c,l,k:SHPRE(l)+shHash(n)}}
 function shPool(l){if(SHPOOL[l])return SHPOOL[l];const out=[],seen=new Set(),add=it=>{if(!it||seen.has(it.k))return;seen.add(it.k);out.push(it)};
  try{for(const c of(typeof D!='undefined'&&D.C)||[]){const es=c[3]&&c[3][l];if(!es)continue;
   es.forEach((e,i)=>{if(!e[2])return;const p=shSplit(e[2],l);if(!p)return;

@@ -41,7 +41,7 @@ ${tbl}
 TUGAS: untuk tiap kandidat putuskan apakah LAYAK jadi kartu flashcard baru.
 LAYAK bila: kata isi yang berguna dan akan dijumpai lagi (kata umum, kolokasi, istilah topik yang sering muncul di bacaan), dan kamu yakin artinya.
 TIDAK layak bila: nama orang/tempat/merek, angka, potongan kata yang salah dipenggal, kata sangat langka/teknis sekali pakai, atau ejaan keliru.
-Jika layak, kembalikan ke BENTUK KAMUS (lemma): kata kerja bentuk dasar/infinitif, nomina bentuk tunggal${L=='de'||L=='nl'?' dengan artikel (der/die/das atau de/het)':''}${L=='fr'?', nomina dengan artikel (le/la/l’/les)':L=='es'?', nomina dengan artikel (el/la/los/las), kosakata ragam Meksiko':''}${L=='ja'?', kata kerja bentuk kamus, tulis kanji bila lazim':''}${L=='zh'?' dengan pinyin bernada pada "rd"':''}.
+Jika layak, kembalikan ke BENTUK KAMUS (lemma): kata kerja bentuk dasar/infinitif, nomina bentuk tunggal${L=='de'||L=='nl'?' dengan artikel (der/die/das atau de/het)':''}${L=='fr'?', nomina dengan artikel (le/la/l’/les)':L=='es'?', nomina dengan artikel (el/la/los/las), kosakata ragam Meksiko':typeof adLema=='function'?adLema(L):''}${L=='ja'?', kata kerja bentuk kamus, tulis kanji bila lazim':''}${L=='zh'?' dengan pinyin bernada pada "rd"':''}.
 
 PENENTUAN LEVEL ("lv"): isi SATU nilai persis dari daftar ini: ${lvs.join(' | ')}. Pilih level tempat pembelajar lazim mempelajari kata itu (pertimbangkan frekuensi dan kerumitan, bukan sulitnya teks ini). Ragu antara dua level → pilih yang lebih tinggi.
 ${note?note+'\n':''}

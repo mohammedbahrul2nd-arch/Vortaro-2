@@ -18,7 +18,21 @@ function vrSnapNow(){
  return{ts:Date.now(),td,L,R:q.R.length,Nw:q.Nw.length,tm:q.tm,nl:S.o.nl,rl:S.o.rl,
   a:L+Math.min(q.R.length,q.rL),b:Math.min(q.Nw.length,q.nL),streak:run,studied:act>0};
 }
-async function vrSnap(){try{vrBC.at=0;await VR.put('snap',vrSnapNow())}catch(e){}}
+async function vrSnap(){try{vrBC.at=0;const s=vrSnapNow();vrDone(s);await VR.put('snap',s)}catch(e){}}
+
+/* ---------- G: tanda "selesai" untuk pengingat ntfy. Hanya tanggal WIB yang dikirim; nama topik disimpan di localStorage (di luar S, jadi tidak ikut cadangan) ---------- */
+const vrTopic=()=>{try{return localStorage.getItem('vr_ntfy')||''}catch(e){return''}};
+const vrTopicOk=t=>/^[-_A-Za-z0-9]{1,56}$/.test(t);
+let vrDoneBusy=0;
+async function vrDone(s){
+ const t=vrTopic();if(!t||vrDoneBusy||!s.studied||s.a+s.b>0)return;
+ const d=new Date(Date.now()+7*36e5).toISOString().slice(0,10),key=t+'|'+d;
+ try{const l=JSON.parse(localStorage.getItem('vr_ntfy_sent')||'{}');if(l.k==key&&Date.now()-l.at<6*36e5)return}catch(e){}
+ vrDoneBusy=1;/* dikirim ulang tiap >6 jam karena ntfy hanya menyimpan pesan sementara */
+ try{const r=await fetch('https://ntfy.sh/'+t+'-selesai',{method:'POST',body:d});if(r.ok)localStorage.setItem('vr_ntfy_sent',JSON.stringify({k:key,at:Date.now()}))}catch(e){}
+ vrDoneBusy=0;
+}
+window.addEventListener('online',()=>vrSnapSoon());
 function vrSnapSoon(){vrBC.at=0;clearTimeout(vrT);vrT=setTimeout(vrSnap,1500)}
 
 /* ---------- sinkronkan pengaturan ke penyimpanan bersama service worker ---------- */
@@ -78,7 +92,7 @@ function vrBadge(){
   const now=Date.now();
   if(now-vrBC.at>5e3){const q=fcQ();vrBC={at:now,n:q.L.length+Math.min(q.R.length,q.rL)+Math.min(q.Nw.length,q.nL)}}
   try{if(navigator.setAppBadge){vrBC.n>0?navigator.setAppBadge(vrBC.n):navigator.clearAppBadge()}}catch(e){}
-  return vrBC.n>0?`<span class=nb>${vrBC.n>99?'99+':vrBC.n}</span>`:'';
+  return vrBC.n>0?`<span class=nb aria-hidden=true>${vrBC.n>99?'99+':vrBC.n}</span>`:'';
  }catch(e){return ''}
 }
 function vrBanner(){
@@ -102,14 +116,15 @@ function vrCard(){
  `<button class="${c.on?'':'pri'}" style="width:100%" data-r=toggle>${c.on?'Matikan pengingat':'Aktifkan pengingat'}</button>`+
  (c.on?`<div class=gsec>Jam pengingat</div><div class=vrt>${[0,1,2].map(i=>`<input type=time data-r=t${i} value="${esc(c.times[i]||'')}" aria-label="Jam pengingat ${i+1}">`).join('')}</div><small>Kosongkan kolom untuk menonaktifkan jam itu.</small>`+
  `<label class=fcl><span><input type=checkbox data-r=due${c.due?' checked':''}> Hanya ingatkan jika masih ada kartu yang perlu dikerjakan</span></label>`+
- `<div class=btns><button data-r=test>Kirim notifikasi uji</button></div><ul class=vrs>${st.map(x=>`<li>${x}</li>`).join('')}</ul>`:'')+`</div>`;
+ `<div class=btns><button data-r=test>Kirim notifikasi uji</button></div><ul class=vrs>${st.map(x=>`<li>${x}</li>`).join('')}</ul>`:'')+
+ `<label class=fcl><span>Topik ntfy (opsional)</span><input data-r=ntfy value="${esc(vrTopic())}" placeholder="kosong = mati" autocomplete=off autocapitalize=off spellcheck=false></label><small>Bila diisi, saat kartu hari ini habis hanya tanggal yang dikirim ke ntfy.sh, supaya pengingat GitHub dilewati.</small></div>`;
 }
 function vrAppCard(){
  const sa=vrStand();
  return`<div class=card><b>📲 Aplikasi Vortaro</b><p class=gsub style="margin:4px 0 8px">${sa?'Terpasang sebagai aplikasi ✅ — berjalan offline.':'Pasang ke layar utama: terbuka layar penuh dan jalan offline.'}</p>`+
  (!sa&&vrInst?`<button class=pri data-r=install style="width:100%;margin-bottom:8px">Pasang Vortaro</button>`:'')+
  (!sa&&!vrInst?`<small>${vrIOS()?'iPhone/iPad (Safari): ketuk Bagikan → “Tambah ke Layar Utama”.':'Chrome Android: menu ⋮ → “Instal aplikasi” / “Tambahkan ke layar utama”.'}</small>`:'')+
- `<div class=btns><button data-r=upd>Cek pembaruan aplikasi</button></div><small style="display:block;margin-top:6px">Vortaro 3.0 · data tersimpan di perangkat ini. Cadangkan progres secara berkala.</small></div>`;
+ `<div class=btns><button data-r=upd>Cek pembaruan aplikasi</button></div><small style="display:block;margin-top:6px">Vortaro ${typeof GM_VER!='undefined'?GM_VER:''} · data tersimpan di perangkat ini. Cadangkan progres secara berkala.</small></div>`;
 }
 
 /* ---------- penangan event (pakai atribut data-r agar tidak bentrok dengan app.js) ---------- */
@@ -123,11 +138,26 @@ document.addEventListener('click',async e=>{
  else if(a=='go'){vrMsg=null;tab='fc';render();scrollTo(0,0)}
  else if(a=='bx'){vrMsg=null;render()}
  else if(a=='install'&&vrInst){vrInst.prompt();try{await vrInst.userChoice}catch(_){}vrInst=null;render()}
- else if(a=='upd'){try{const r=await navigator.serviceWorker.getRegistration();if(r)await r.update()}catch(_){}location.reload()}
+ else if(a=='upd'){try{const r=await navigator.serviceWorker.getRegistration();if(r){await r.update();const w=r.installing||r.waiting;if(w){await updReady(w);if(w.state=='installed'){updApply(w);return}}}}catch(_){}location.reload()}
 });
 document.addEventListener('change',async e=>{
  const a=e.target.dataset&&e.target.dataset.r;if(!a)return;
  const c=vrCfg();
- if(/^t[0-2]$/.test(a)){const t=c.times.slice();t[+a[1]]=e.target.value;vrSet({times:t});await vrSync();render()}
+ if(a=='ntfy'){const v=e.target.value.trim();if(v&&!vrTopicOk(v)){toast('Nama topik hanya huruf, angka, - dan _ (maks. 56)');return}try{v?localStorage.setItem('vr_ntfy',v):localStorage.removeItem('vr_ntfy')}catch(x){}vrSnapSoon()}
+ else if(/^t[0-2]$/.test(a)){const t=c.times.slice();t[+a[1]]=e.target.value;vrSet({times:t});await vrSync();render()}
  else if(a=='due'){vrSet({due:e.target.checked?1:0});await vrSync()}
 });
+
+/* ---------- temuan 3: tanya dulu sebelum mengaktifkan versi baru ---------- */
+let updGo=0;
+const updReady=w=>new Promise(ok=>{if(w.state!='installing')return ok();const t=setTimeout(ok,20000);w.addEventListener('statechange',()=>{if(w.state!='installing'){clearTimeout(t);ok()}})});
+function updApply(w){updGo=1;w.postMessage('skip');setTimeout(()=>location.reload(),8000)}
+function updBar(w){if(document.getElementById('updbar'))return;const d=document.createElement('div');d.id='updbar';d.className='updbar';d.setAttribute('role','status');
+ d.innerHTML='<span>Versi baru Vortaro sudah siap.</span><button class=pri>Perbarui</button><button>Nanti</button>';
+ const b=d.querySelectorAll('button');b[0].onclick=()=>{b[0].disabled=true;updApply(w)};b[1].onclick=()=>d.remove();document.body.appendChild(d)}
+if(typeof navigator!='undefined'&&navigator.serviceWorker&&navigator.serviceWorker.ready){
+ const sc=navigator.serviceWorker;
+ sc.addEventListener('controllerchange',()=>{if(updGo){updGo=0;location.reload()}});
+ sc.ready.then(reg=>{const watch=async w=>{if(!w)return;await updReady(w);if(w.state=='installed'&&sc.controller)updBar(w)};
+  watch(reg.waiting||reg.installing);reg.addEventListener('updatefound',()=>watch(reg.installing))}).catch(()=>{});
+}

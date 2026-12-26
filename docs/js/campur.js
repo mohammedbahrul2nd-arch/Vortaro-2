@@ -4,7 +4,7 @@
 (function(){
 var LV=['A1','A2','B1','B2','C1','C2'];
 /* Kesetaraan level ke skala A1-C2 (ubah di sini bila ingin memakai patokan lain). de/eo/nl/en sudah A1-C2. */
-var MAP={zh:{'HSK 1':'A1','HSK 2':'A2','HSK 3':'B1','HSK 4':'B2','HSK 5':'C1','HSK 6':'C1','HSK 7-9':'C2'},
+var MAP={ko:{'TOPIK 1':'A1','TOPIK 2':'A2','TOPIK 3':'B1','TOPIK 4':'B2','TOPIK 5':'C1','TOPIK 6':'C2'},zh:{'HSK 1':'A1','HSK 2':'A2','HSK 3':'B1','HSK 4':'B2','HSK 5':'C1','HSK 6':'C1','HSK 7-9':'C2'},
  ja:{N5:'A1',N4:'A2',N3:'B1',N2:'B2',N1:'C1'}};
 var OPEN=new Set(),OFF=new Set(),lastLv=null,IDX=null,CNT=null;
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}

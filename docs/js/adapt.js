@@ -12,7 +12,7 @@ const adEl=id=>document.getElementById(id),adV=id=>{const e=adEl(id);return e?e.
 /* ---------- 1. pemindai level ---------- */
 function adLvIdx(L,v){const t=xcLv(L,v);return t?xcLevels(L).indexOf(t):-1}
 /* teks -> daftar kalimat (satu baris atau lebih; dipenggal di . ! ? 。！？) */
-function adSplit(text){const out=[];String(text||'').replace(/\r/g,'').split(/\n+/).forEach(l=>{l=l.trim();if(!l)return;const m=l.match(/[^.!?。！？]+[.!?。！？]*/g)||[l];m.forEach(x=>{x=x.trim();if(x)out.push(x)})});return out}
+function adSplit(text){const out=[];String(text||'').replace(/\r/g,'').split(/\n+/).forEach(l=>{l=l.trim();if(!l)return;const m=l.match(/[^.!?。！？؟]+[.!?。！？؟]*/g)||[l];m.forEach(x=>{x=x.trim();if(x)out.push(x)})});return out}
 /* v8.7.4 Tahap 4: teks panjang dipotong per bagian (paragraf dikelompokkan ≤ ~1200 karakter / 18 kalimat) */
 const AD_LONG_CH=1500,AD_LONG_S=25,AD_PART_CH=1200,AD_PART_S=18;
 function adParts(src){const t=String(src||'').trim(),ss=adSplit(t);if(t.length<=AD_LONG_CH&&ss.length<=AD_LONG_S)return[t];
@@ -54,6 +54,7 @@ const AD_FW={de:['sie','ihnen','ihr','ihre','ihren','ihrem','ihrer','ihres','wir
 /* nama diri (en/nl/eo): kata selalu berhuruf kapital dan tidak pernah di awal kalimat pada konteks yang ada. Jerman tidak dicoba (semua nomina berkapital). */
 /* v8.8.9: nama orang/tempat umum (huruf kapital; bentuk genitif -s dikenali). Hanya yang tidak ambigu dengan kata biasa. */
 for(const l of['fr','es'])AD_FW[l]=(l=='fr'?'le la les un une des du de à au aux en dans sur sous avec sans pour par chez et ou où mais donc car que qui quand comme si ne pas plus très aussi je tu il elle on nous vous ils elles me te se y ce cette ces mon ma mes ton son est sont':'el la los las un una de del a al en con sin para por sobre y o pero porque que qué quién cuando dónde como si sí no muy más también yo tú él ella usted nosotros ustedes ellos ellas me te se lo le mi tu su este esta ese hay es son está estoy').split(' ');
+for(const l of BTL)AD_FW[l]=String(VTFWS[l]||'').split('|').map(x=>x.split('=')[0]).filter(Boolean);
 const AD_NAMES=new Set(('anna maria peter paul hans karl thomas michael julia sarah lisa laura lena sophie max felix lukas jan tim tom john david james emma sven jonas klaus petra sabine monika andrea stefan markus eva ali budi siti ahmed mehmet hiroshi yuki kenji lars piet kees jeroen marieke sanne daan emily jack oliver george charlie '+
  'berlin münchen hamburg köln frankfurt stuttgart düsseldorf dresden leipzig bremen hannover nürnberg wien zürich genf bern basel salzburg deutschland österreich schweiz europa asien afrika amerika australien indonesien jakarta bali paris london rom madrid amsterdam brüssel moskau tokio peking japan china frankreich italien spanien polen türkei '+
  'nederland holland duitsland frankrijk engeland brussel rotterdam utrecht antwerpen tokyo beijing england germany france spain italy europe asia africa america australia indonesia vienna munich berlijn parizo londono romo eŭropo azio afriko ameriko japanio ĉinio francio germanio italio hispanio').split(' '));
@@ -321,6 +322,23 @@ const AD_MINI={
  ja:{s:['私は七時に起きます。','Aku bangun jam tujuh.','七時=jam tujuh; 起きます=bangun'],r:'Watashi wa shichiji ni okimasu.',v:['起きる','おきる','bangun','V','毎朝六時に起きます。(Aku bangun jam enam tiap pagi.)']},
  zh:{s:['我七点起床。','Aku bangun jam tujuh.','七点=jam tujuh; 起床=bangun'],r:'Wǒ qī diǎn qǐchuáng.',v:['起床','qǐchuáng','bangun','V','我每天早上六点起床。(Aku bangun jam enam tiap pagi.)']}};
 
+/* 9.1.0: contoh bentuk + aturan khas untuk 8 bahasa baru (kalimat contoh diambil dari kartu) */
+Object.assign(AD_MINI,{
+ fr:{s:['Je me réveille à six heures.','Saya bangun pukul enam.','réveille=bangun; six=enam'],v:['se réveiller','','bangun','V','Je me réveille tôt. (Saya bangun pagi.)']},
+ es:{s:['Duermo ocho horas.','Saya tidur delapan jam.','Duermo=tidur; ocho=delapan; horas=jam'],v:['dormir','','tidur','V','Duermo ocho horas. (Saya tidur delapan jam.)']},
+ ko:{s:['저는 일찍 일어나요.','Saya bangun awal.','일찍=awal; 일어나요=bangun'],v:['일어나다','','bangun','V','일곱 시에 일어나요. (Saya bangun jam tujuh.)']},
+ ru:{s:['Я встаю в семь часов.','Saya bangun jam tujuh.','встаю=bangun; семь=tujuh'],v:['вставать','','bangun','V','Я всегда встаю рано. (Saya selalu bangun awal.)']},
+ tr:{s:['Saat yedide kalkıyorum.','Saya bangun jam tujuh.','yedide=jam tujuh; kalkıyorum=bangun'],v:['kalkmak','','bangun','V','Erken kalkıyorum. (Saya bangun awal.)']},
+ tl:{s:['Maaga akong bumangon.','Saya bangun awal.','Maaga=awal; bumangon=bangun'],v:['bumangon','','bangun','V','Maaga akong bumangon. (Saya bangun awal.)']},
+ pt:{s:['Eu acordo às sete.','Saya bangun jam tujuh.','acordo=bangun; sete=tujuh'],v:['acordar','','bangun','V','Eu acordo cedo. (Saya bangun awal.)']},
+ ar:{s:['أَسْتَيْقِظُ مُبَكِّرًا.','Saya bangun awal.','أَسْتَيْقِظُ=bangun; مُبَكِّرًا=awal'],v:['اِسْتَيْقَظَ','','bangun','V','أَسْتَيْقِظُ فِي السَّابِعَةِ. (Saya bangun jam tujuh.)']}});
+const AD_RAG={fr:'pakai bahasa Prancis baku; elisi (l’, j’, d’) dan aksen ditulis lengkap.',es:'pakai ragam Meksiko (ustedes, tanpa vosotros; carro, computadora); tanda ¿ ¡ dan aksen ditulis lengkap.',
+ ko:'pakai ragam sopan 해요체 secara konsisten (합니다체 hanya bila sumbernya resmi); spasi antar-kata baku; hangeul saja tanpa romanisasi atau hanja.',ru:'kasus dan aspek kata kerja harus tepat; tulis Kiril saja, tanpa tanda tekanan.',
+ tr:'harmoni vokal dan urutan akhiran harus tepat; huruf ı/i, ğ, ş, ç, ö, ü ditulis benar.',tl:'pakai Filipino/Tagalog sehari-hari yang baku; fokus dan aspek kata kerja harus tepat; hindari campuran Inggris bila ada kata umumnya.',
+ pt:'pakai ragam Brasil (você, trem, ônibus), bukan Portugal; aksen ditulis lengkap.',ar:'pakai Arab fusha (MSA) dengan harakat lengkap di setiap kata, tanpa dialek; tanda tanya ditulis ؟.'};
+const adRag=L=>AD_RAG[L]?' Khusus bahasa ini: '+AD_RAG[L]:'';
+const adLema=L=>({ko:', kata kerja/sifat bentuk -다',ru:', kata kerja infinitif, nomina nominatif tunggal, adjektiva maskulin',tr:', kata kerja -mak/-mek, nomina tanpa akhiran',tl:', kata kerja bentuk dasar berimbuhan (mag-, -um-, -in)',pt:', nomina dengan artikel (o/a), kosakata ragam Brasil',ar:', berharakat; kata kerja bentuk lampau «dia» (هُوَ), nomina tunggal tanpa الـ'}[L]||'');
+
 /* ---------- 2. prompt ---------- */
 /* v8.7.4 (Tahap 1): patokan level konkret, padanan kata di atas level, batas panjang kalimat */
 const AD_LEN={zh:[10,14,18,24],ja:[14,20,28,38],def:[8,11,15,20]};
@@ -414,7 +432,7 @@ function adMergeParts(){const L=AD.L,N=AD.parts.length;let r0=null;const ps=[];
   let r=null;try{r=libParse(adSplitOut(raw).text,{L,title:'',fmt:'auto',dlg:false})}catch(e){r={err:String(e&&e.message||e)}}
   if(!r||r.err)return{err:'Bagian '+(i+1)+': '+((r&&r.err)||'tidak terbaca')};if(!r0)r0=r;(r.ps||[]).forEach(q=>ps.push(q))}
  return Object.assign({},r0,{ps})}
-function adCheck(){
+function adCheck(){if(adHeld()){adRender();toast('Hasil ini dari bahasa lain — pastikan dulu');return}
  AD.out=adV('adOut');const L=AD.L,sp=adSplitOut(AD.out);
  if(!sp.text.trim()){if(AD.out.trim()){AD.res={err:'Hanya blok «KOSAKATA BARU» yang terbaca; teks adaptasi (kalimat bernomor + baris «Arti:») tidak ada di jawaban ini. Minta AI mengirim ulang SELURUH jawaban.'};adRender();return}toast('Tempel jawaban AI dulu');return}
  if(AD.fixP&&AD.res&&!AD.res.err){adApplyFix(AD.out);return}
@@ -438,9 +456,9 @@ function adCheck(){
  AD.hist=AD.hist.filter(h=>h.r!=AD.round||h.t!='full');{const cb=adCalib(sp.cek,AD.res.est.pct2);AD.hist.push({r:AD.round,t:'full',from,to:AD.res.now.pct,cek:sp.cek,d:cb?cb.d:null})}adDraftSave();adRender()}
 /* draf sementara di S.adDraft (opsional; tidak ikut ekspor/cadangan) */
 function adDraftSave(){try{if(typeof S!='object'||!S)return;if(!AD.src.trim()&&!AD.out.trim()&&!AD.tp.trim()){if(S.adDraft){delete S.adDraft;save()}return}
- S.adDraft={L:AD.L,lv:AD.lv,src:AD.src,tp:AD.tp,round:AD.round,out:AD.out,pi:AD.pi,done:AD.done.slice(),split:AD.split,nv:AD.nv,cp:AD.cp,reg:AD.reg,gen:AD.gen,up:AD.upm?1:0,at:Date.now()};save()}catch(e){}}
+ S.adDraft={L:AD.L,lv:AD.lv,src:AD.src,tp:AD.tp,round:AD.round,out:AD.out,outL:AD.outL,pi:AD.pi,done:AD.done.slice(),split:AD.split,nv:AD.nv,cp:AD.cp,reg:AD.reg,gen:AD.gen,up:AD.upm?1:0,at:Date.now()};save()}catch(e){}}
 function adDraftLoad(){try{const d=typeof S=='object'&&S&&S.adDraft;if(!d||!d.L||(!d.src&&!d.out&&!d.tp))return false;
- AD.L=d.L;AD.lv=d.lv||'';AD.src=d.src||'';AD.tp=d.tp||'';AD.round=d.round||1;AD.out=d.out||'';AD.split=d.split==null?1:d.split;AD.nv=AD_NVS.indexOf(+d.nv)>=0?+d.nv:30;AD.cp=d.cp?1:0;AD.upm=!!d.up;AD.reg=AD_REG.some(x=>x[0]==d.reg)?d.reg||'':'';AD.gen=AD_GEN.some(x=>x[0]==d.gen)?d.gen||'':'';AD.cov=null;AD.res=null;AD.acc=[];AD.hist=[];AD.known=new Set();
+ AD.L=d.L;AD.lv=d.lv||'';AD.src=d.src||'';AD.tp=d.tp||'';AD.round=d.round||1;AD.out=d.out||'';AD.outL=d.outL||(d.out?d.L:'');AD.split=d.split==null?1:d.split;AD.nv=AD_NVS.indexOf(+d.nv)>=0?+d.nv:30;AD.cp=d.cp?1:0;AD.upm=!!d.up;AD.reg=AD_REG.some(x=>x[0]==d.reg)?d.reg||'':'';AD.gen=AD_GEN.some(x=>x[0]==d.gen)?d.gen||'':'';AD.cov=null;AD.res=null;AD.acc=[];AD.hist=[];AD.known=new Set();
  adSetParts();AD.pi=Math.min(d.pi||0,Math.max(0,AD.parts.length-1));AD.done=Array.isArray(d.done)?d.done.slice(0,AD.parts.length):[];return true}catch(e){return false}}
 
 /* ---------- 3b. v8.7.4 Tahap 2: perbaikan terarah ---------- */
@@ -487,31 +505,45 @@ const adBadHtml=R=>{if(!R.bad||!R.bad.length)return'';const nu=R.bad.filter(x=>!
 /* ---------- 4. layar ---------- */
 const adMeter=(a,b,lbl)=>`<div class=adbar role=img aria-label="${esc(lbl)}"><i style="width:${Math.min(100,a)}%"></i><u style="width:${Math.max(0,Math.min(100,b)-Math.min(100,a))}%"></u></div>`;
 function adClose(){const m=adEl('adm');if(m)m.remove();if(!adEl('xcm')&&!adEl('stm')&&!adEl('lbm')&&!adEl('aim')&&!adEl('lpm'))document.body.style.overflow=''}
-function adOpen(o){o=o||{};try{xcClose()}catch(e){}adClose();
+/* v8.12.91 (F2): hasil yang ditempel milik bahasa lain -> ditahan sampai dipastikan */
+const adHeld=()=>!!(AD.out&&AD.out.trim()&&AD.outL&&AD.outL!=AD.L);
+const adHeldHtml=()=>adHeld()?`<div class="card empty"><b>Hasil ini ditempel saat bahasa ${esc(xcLn(AD.outL))} dipilih.</b><div class=edf style="padding:6px 0"><button class=pri data-ad=backL>⇄ Kembali ke ${esc(xcLn(AD.outL))}</button><button data-ad=useL>Pakai untuk ${esc(xcLn(AD.L))}</button></div></div>`:'';
+const adMisHtml=()=>/===\s*(KOSAKATA BARU|NEW VOCAB)/i.test(AD.src)?`<button class="pri aiaddb" data-ad=toOut>⇄ Ini jawaban AI · Pindah ke Hasil${AD.out.trim()?' (ganti isi lama)':''}</button>`:'';
+function adSetLang(L){AD.known=new Set();AD.L=L;AD.lv='';AD.cov=null;AD.res=null;AD.acc=[];const lv=xcLevels(AD.L);AD.lv=lv[Math.min(2,lv.length-1)]||''}
+const adStepBox=(n,h)=>`<div class=aistep><span class=aisn>${n}</span><div class=aisb>${h}</div></div>`;
+function adDoneHtml(){const d=AD.saved;return`<div class=aidest><b>✓ Teks disimpan di Pustaka → Teks</b><small>${d.s} kalimat · ${d.n} kartu baru</small><button class="pri aiaddb" data-ad=next>➡ Teks berikutnya</button><button class=aiaddb data-ad=golib>📚 Buka Pustaka</button></div>`}
+function adOpen(o){o=o||{};AD.saved=null;try{xcClose()}catch(e){}adClose();
+ /* 9.1.0: buka pada bahasa dan level yang sedang dipelajari, bukan selalu Inggris B1 */
+ const ak=typeof hiLgs=='function'?hiLgs():[];if(!AD.L&&ak.length&&!(S&&S.adDraft))AD.L=ak[0];
  if(!AD.L)AD.L=(typeof XC!='undefined'&&XC.L)||'en';if(o.L&&o.L!=AD.L){AD.L=o.L;AD.lv='';AD.cov=null}
  if(!AD.src.trim()&&!AD.out.trim()&&o.src==null&&adDraftLoad())setTimeout(()=>{try{toast('Draf Adaptasi dipulihkan')}catch(e){}},0);
  if(o.src!=null){AD.src=o.src;adSetParts();AD.cov=null;AD.step='in';AD.round=1;AD.res=null;AD.acc=[];AD.hist=[];AD.fixP=null;AD.fixMsg='';AD.known=new Set();AD.orig='';AD.undo=null;AD.prev=null}
- const lv=xcLevels(AD.L);if(!AD.lv||adLvIdx(AD.L,AD.lv)<0)AD.lv=lv[Math.min(2,lv.length-1)]||'';
+ const lv=xcLevels(AD.L);if(!AD.lv||adLvIdx(AD.L,AD.lv)<0){const pk=ak.includes(AD.L)&&typeof hiLv=='function'?hiLv(AD.L).filter(x=>lv.includes(x)):[];AD.lv=pk.length&&pk.length<lv.length?pk[pk.length-1]:lv[Math.min(2,lv.length-1)]||''}
  const m=document.createElement('div');m.id='adm';m.className='edm';
- m.innerHTML=`<div class=eds role=dialog aria-modal=true aria-label="Adaptasi level"><div class=edh><div><b>🎯 Adaptasi Level</b><small>Sesuaikan teks ke levelmu · teks + kosakata baru sekaligus</small></div><button class=mini data-ad=close aria-label=Tutup>✕</button></div><div class=edb><div class=chips id=adTabs></div><div id=adBd></div></div></div>`;
+ m.innerHTML=`<div class=eds role=dialog aria-modal=true aria-label="Adaptasi level"><div class=edh><div><b>🎯 Adaptasi Level</b><small>Ubah teks jadi selevelmu dengan bantuan ChatGPT, Claude, atau Gemini</small></div><button class=mini data-ad=close aria-label=Tutup>✕</button></div><div class=edb><div class=chips id=adTabs></div><div id=adBd></div></div></div>`;
  document.body.appendChild(m);document.body.style.overflow='hidden';adRender()}
 function adRender(){const t=adEl('adTabs'),b=adEl('adBd');if(!t||!b)return;
- t.innerHTML=[['in','1 · Periksa &amp; prompt'],['out','2 · Tempel hasil '+(adMulti()?'bagian '+(AD.pi+1)+'/'+AD.parts.length:'AI')]].map(([v,l])=>`<button class="chip${AD.step==v?' on':''}" data-ad=step data-v=${v}>${l}</button>`).join('')+(AD.round>1?`<span class=chip style="pointer-events:none">Putaran ${AD.round}</span>`:'');
+ if(AD.saved){t.innerHTML='';b.innerHTML=adDoneHtml();return}
+ t.innerHTML=[['in','1–2 · Teks &amp; prompt'],['out','3 · Tempel hasil '+(adMulti()?'bagian '+(AD.pi+1)+'/'+AD.parts.length:'AI')]].map(([v,l])=>`<button class="chip${AD.step==v?' on':''}" data-ad=step data-v=${v}>${l}</button>`).join('')+(AD.round>1?`<span class=chip style="pointer-events:none">Putaran ${AD.round}</span>`:'');
  b.innerHTML=AD.step=='in'?adHtmlIn():adHtmlOut()}
 function adKeep(){const g=id=>adEl(id)?adEl(id).value:null;
  if(AD.step=='in'){const s=g('adSrc');if(s!=null&&s!==AD.src){AD.src=s;AD.cov=null;AD.known=new Set();adSetParts()}const sp=adEl('adSp');if(sp&&!!sp.checked!=!!AD.split){AD.split=sp.checked?1:0;AD.cov=null}if(g('adTp')!=null)AD.tp=g('adTp');if(g('adLv'))AD.lv=g('adLv')}
- else if(g('adOut')!=null)AD.out=g('adOut');
+ else if(g('adOut')!=null){const v=g('adOut');if(!v.trim())AD.outL='';else if(!AD.out.trim())AD.outL=AD.L;AD.out=v}
  const l=adEl('adLn');if(l)AD.learn=l.checked?1:0;adDraftSave()}
 function adHtmlIn(){const L=AD.L,lv=xcLevels(L),c=AD.cov;
- return`<p class=gsub>Tempel teks sumber, pilih level. Aplikasi memindai berapa persen kosakata teks yang sudah setara level itu, lalu menyiapkan prompt AI yang menyesuaikan teks ke level itu: teks yang <b>lebih sulit disederhanakan</b>, teks yang <b>lebih mudah dinaikkan</b> (otomatis menurut level pilihanmu, tanpa pengaturan tambahan). Jawaban AI berisi teks adaptasi <b>dan</b> kosakata baru sekaligus.</p>
-<div class=aio><label class=edl>Bahasa<select id=adL data-ad=chgL>${xcOpts(xcLangs(),L)}</select></label><label class=edl>Level<select id=adLv data-ad=chgLv>${xcOpts(lv.map(x=>[x,x]),AD.lv)}</select></label><label class=edl>Kosakata baru maks.<select id=adNv data-ad=nv>${xcOpts(AD_NVS.map(n=>[String(n),n+' kata']),String(adNvOf()))}</select></label></div>
-<div class=aio><label class=edl>Register<select id=adReg data-ad=reg>${xcOpts(AD_REG,AD.reg)}</select></label><label class=edl>Genre<select id=adGen data-ad=gen>${xcOpts(AD_GEN,AD.gen)}</select></label></div>
-<label class=edl style="flex-direction:row;gap:8px;align-items:center"><input type=checkbox id=adCp data-ad=cp${AD.cp?' checked':''}> Prompt ringkas (untuk AI gratis / konteks kecil; format jawaban sama)</label>
-<label class=edl>Teks sumber<textarea id=adSrc rows=6 spellcheck=false placeholder="Tempel teks ${esc(xcLn(L))} di sini">${esc(AD.src)}</textarea></label>
+ const src=`<p class=gsub>Tempel teks yang ingin kamu baca, lalu pilih levelmu. Teks sulit dibuat lebih mudah, teks terlalu mudah dinaikkan.</p>
+<div class=aio><label class=edl>Bahasa<select id=adL data-ad=chgL>${xcOpts(xcLangs(),L)}</select></label><label class=edl>Level<select id=adLv data-ad=chgLv>${xcOpts(lv.map(x=>[x,x]),AD.lv)}</select></label></div>
+<label class=edl>Teks sumber<textarea id=adSrc rows=6 spellcheck=false placeholder="Tempel teks ${esc(xcLn(L))} di sini">${esc(AD.src)}</textarea></label><div id=adMv>${adMisHtml()}</div>
 <label class=edl>Topik (hanya bila tanpa teks sumber)<input id=adTp value="${esc(AD.tp)}" placeholder="mis. banjir di Asia Selatan"></label>
 ${AD.parts.length>1?`<div class="card adcv"><b>Teks panjang: ${adSplit(AD.src).length} kalimat · ${AD.src.length} karakter</b><label class=edl style="flex-direction:row;gap:8px;align-items:center"><input type=checkbox id=adSp data-ad=splt${AD.split?' checked':''}> Potong otomatis per paragraf (${AD.parts.length} bagian)</label>${AD.split?`<div class=gsub>Bagian <b>${AD.pi+1}</b> dari ${AD.parts.length} · ${adSplit(adCur()).length} kalimat <button class=mini data-ad=part data-v=-1${AD.pi?'':' disabled'}>◀</button> <button class=mini data-ad=part data-v=1${AD.pi<AD.parts.length-1?'':' disabled'}>▶</button><br><small>Salin prompt tiap bagian, tempel hasilnya berurutan di langkah 2; semua bagian digabung otomatis.</small></div>`:''}</div>`:''}
-<div class=edf style="padding:6px 0"><button data-ad=scan>🔍 Periksa teks</button><button class=pri data-ad=copy>📋 Salin prompt</button>${AD.prev&&AD.round>1&&!adMulti()?'<button data-ad=back>↩ Kembali ke hasil putaran '+AD.prev.round+'</button>':''}</div>`+(c?adHtmlCov(c,AD.lv,adMulti()?'Bagian '+(AD.pi+1)+' dari '+AD.parts.length:AD.round>1?'Teks (hasil putaran '+(AD.round-1)+')':'Teks sumber'):'')+
- adHist()+`<div class=edf style="padding:8px 0"><button data-ad=step data-v=out>Tempel hasil AI →</button></div>`}
+<details id=adAdv${AD.adv?' open':''}><summary data-ad=adv>⚙ Opsi lanjutan</summary>
+<div class=aio><label class=edl>Kosakata baru maks.<select id=adNv data-ad=nv>${xcOpts(AD_NVS.map(n=>[String(n),n+' kata']),String(adNvOf()))}</select></label></div>
+<div class=aio><label class=edl>Register<select id=adReg data-ad=reg>${xcOpts(AD_REG,AD.reg)}</select></label><label class=edl>Genre<select id=adGen data-ad=gen>${xcOpts(AD_GEN,AD.gen)}</select></label></div>
+<label class=edl style="flex-direction:row;gap:8px;align-items:center"><input type=checkbox id=adCp data-ad=cp${AD.cp?' checked':''}> Prompt ringkas (untuk AI gratis / konteks kecil; format jawaban sama)</label>
+</details>`;
+ const act=`<div class=edf style="padding:6px 0"><button data-ad=scan>🔍 Periksa teks</button><button class=pri data-ad=copy>📋 Salin prompt</button>${AD.prev&&AD.round>1&&!adMulti()?'<button data-ad=back>↩ Kembali ke hasil putaran '+AD.prev.round+'</button>':''}</div><div class=aisites>${[['ChatGPT','https://chatgpt.com/'],['Claude','https://claude.ai/new'],['Gemini','https://gemini.google.com/app']].map(([n,u])=>`<button data-ad=site data-u="${u}">${n}</button>`).join('')}</div><small>Tombol AI di atas sekaligus menyalin prompt.</small>`;
+ return adStepBox(1,src)+adStepBox(2,act)+(c?adHtmlCov(c,AD.lv,adMulti()?'Bagian '+(AD.pi+1)+' dari '+AD.parts.length:AD.round>1?'Teks (hasil putaran '+(AD.round-1)+')':'Teks sumber'):'')+
+ adHist()+`<div class=edf style="padding:8px 0"><button data-ad=step data-v=out>③ Tempel hasil AI →</button></div>`}
 /* ringkasan netral (tanpa target): jumlah kalimat yang masih memuat kata di atas level */
 function adNBad(L,lv,sents){const ti=adLvIdx(L,lv);let n=0;try{(sents||[]).forEach(f=>{if(adCover(L,[f],ti).upN)n++})}catch(e){}return n}
 function adUpHtml(c){if(!c||c.dir!='naik')return'';const L=AD.L,ti=adLvIdx(L,AD.lv),eq=adUpEqList(c,L,ti,5);let gq=[];try{gq=adGEqTxt(L,adGramLow(L,adSplit(adCur()),ti),ti,'naik',3)}catch(e){}
@@ -526,7 +558,7 @@ function adHtmlCov(c,lv,ttl){const k=adNBad(AD.L,lv,adSplit(adCur()));
  (c.up.length?`<small class=gsub style="display:block;margin-top:6px"><b>Di atas level:</b> ${c.up.slice(0,10).map(x=>esc(x.w)+' ('+esc(x.lv)+')').join(', ')}${c.up.length>10?' …':''}</small>`:'')+
  (c.un.some(x=>!x.maybe)?`<small class=gsub style="display:block;margin-top:4px"><b>Belum di database:</b> ${c.un.filter(x=>!x.maybe).slice(0,10).map(x=>esc(x.w)).join(', ')}${c.un.filter(x=>!x.maybe).length>10?' …':''}</small>`:'')+
  (c.un.some(x=>x.maybe)?`<div class=gsub style="margin-top:6px"><b>Mungkin bentuk dari kata kamus</b> (belum dihitung dikenal):`+c.un.filter(x=>x.maybe).slice(0,10).map(x=>`<div>${esc(x.w)} → <i>${esc(x.maybe)}</i> <button class=mini data-ad=know data-w="${esc(x.w)}">Anggap dikenal</button></div>`).join('')+`<small>«Anggap dikenal» hanya berlaku untuk perhitungan sesi ini.</small></div>`:'')+(AD.known&&AD.known.size?`<small class=gsub style="display:block;margin-top:4px">Dianggap dikenal (sesi ini): ${esc(Array.from(AD.known).slice(0,10).join(', '))} <button class=mini data-ad=knowoff>Reset</button></small>`:'')+`</div>`}
-function adHtmlOut(){return`<p class=gsub>${adMulti()?'<b>Bagian '+(AD.pi+1)+' dari '+AD.parts.length+'</b>: ':''}Tempel <b>seluruh</b> jawaban AI: teks adaptasi + daftar “=== KOSAKATA BARU ===”.</p>
+function adHtmlOut(){return adHeldHtml()+`<p class=gsub>③ ${adMulti()?'<b>Bagian '+(AD.pi+1)+' dari '+AD.parts.length+'</b>: ':''}Tempel <b>seluruh</b> jawaban AI: teks adaptasi + daftar “=== KOSAKATA BARU ===”.</p>
 <label class=edl><textarea id=adOut rows=8 spellcheck=false placeholder="Judul: Adaptasi ${esc(AD.lv)} · …&#10;Paragraf 1&#10;[1.1] …&#10;=== KOSAKATA BARU ===&#10;kata | bacaan | arti | N | ${esc(AD.lv)} | contoh">${esc(AD.out)}</textarea></label>
 ${AD.fixP?`<div class="card adcv"><b>Mode perbaikan: ${AD.fixP.length} kalimat</b><small class=gsub style="display:block">Tempel HANYA kalimat pengganti ${AD.fixP.map(x=>'['+x+']').join(' ')} dari AI.</small><button class=mini data-ad=fixoff>Batal, tempel jawaban lengkap</button></div>`:''}<div class=edf style="padding:6px 0"><button data-ad=paste>📋 Tempel</button><button class=pri data-ad=check>Periksa hasil</button></div><div id=adRes>${adHtmlRes()}</div>`}
 function adUnWarn(R){/* v8.9.1: mode naik: kata yang tak ada di database & tak dilaporkan di KOSAKATA BARU bisa saja melewati level target (AI kebablasan) */
@@ -580,11 +612,11 @@ function adUndo(){const R=AD.res,u=AD.undo;if(!R||R.err||!u)return;R.r.ps=u.ps;A
 /* Kembali ke hasil putaran sebelumnya (jawaban AI putaran itu dibaca ulang) */
 function adBack(){const q=AD.prev;if(!q||q.multi)return;AD.src=q.src;AD.acc=q.acc;AD.round=q.round;AD.out=q.out;adSetParts();AD.hist=AD.hist.filter(h=>h.r<=q.round);AD.cov=null;AD.res=null;AD.fixP=null;AD.fixMsg='';AD.undo=null;AD.prev=null;AD.step='out';adRender();adCheck()}
 /* Cukup: kartu dulu (supaya garis bawah teks langsung mengenalinya), lalu teks ke Pustaka → Teks */
-function adSave(){const R=AD.res;if(!R||R.err||R.partDone)return;adKeep();let n=0;
+function adSave(){const R=AD.res;if(!R||R.err||R.partDone)return;adKeep();if(adHeld()){adRender();toast('Hasil ini dari bahasa lain — pastikan dulu');return}let n=0;
  R.rows.forEach(x=>{if(x.ck&&x.v&&!x.dup){const c=xcCommit({L:x.L,w:x.w,r:x.r,n:x.n,p:x.p,e:x.e,v:x.v},AD.learn);if(c.ok)n++}});
  const r=R.r;if(!r.title)r.title='Adaptasi '+AD.lv;
  try{libSaveR(r,'r',false,true)}catch(e){toast('Gagal menyimpan teks: '+(e&&e.message||e));return}
- AD.res=null;AD.acc=[];AD.out='';AD.round=1;AD.src='';AD.cov=null;AD.upm=false;AD.step='in';AD.hist=[];AD.fixP=null;AD.fixMsg='';AD.known=new Set();AD.parts=[];AD.pi=0;AD.done=[];AD.orig='';AD.undo=null;AD.prev=null;try{if(S.adDraft){delete S.adDraft;save()}}catch(e){}adClose();
+ const ns=R.sents.length;AD.res=null;AD.acc=[];AD.out='';AD.outL='';AD.tp='';AD.round=1;AD.src='';AD.cov=null;AD.upm=false;AD.step='in';AD.hist=[];AD.fixP=null;AD.fixMsg='';AD.known=new Set();AD.parts=[];AD.pi=0;AD.done=[];AD.orig='';AD.undo=null;AD.prev=null;try{if(S.adDraft){delete S.adDraft;save()}}catch(e){}AD.saved={s:ns,n};document.body.style.overflow='hidden';adRender();
  try{if(typeof render=='function')render()}catch(e){}
  toast('✓ Teks disimpan di Pustaka'+(n?' + '+n+' kartu baru':''))}
 /* Sederhanakan lagi: hasil jadi teks sumber putaran berikut, level tetap */
@@ -595,13 +627,19 @@ function adMore(){const R=AD.res;if(!R||R.err||R.partDone)return;adKeep();
 
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ad]');if(!b)return;const a=b.dataset.ad;
  if(a=='open'){adOpen({});return}
+ if(a=='adv'){AD.adv=!b.parentNode.open;return}
+ if(a=='next'){AD.saved=null;adRender();return}
+ if(a=='golib'){AD.saved=null;adClose();S.o.libSec='r';tab='lib';render();return}
+ if(a=='backL'){adKeep();adSetLang(AD.outL);adRun();AD.step='out';adRender();return}
+ if(a=='useL'){AD.outL=AD.L;adRender();adDraftSave();return}
+ if(a=='toOut'){adKeep();AD.out=AD.src;AD.outL=AD.L;AD.src='';adSetParts();AD.cov=null;AD.res=null;AD.step='out';adRender();adDraftSave();return}
  if(a=='close'){adKeep();adClose();return}
  if(a=='step'){adKeep();AD.step=b.dataset.v;adRender();return}
  if(a=='scan'){adKeep();if(!AD.src.trim()){toast('Tempel teks sumber dulu');return}adRun();adRender();return}
- if(a=='copy'){adKeep();if(AD.src.trim())adRun();else AD.cov=null;if(!AD.src.trim()&&!AD.tp.trim()){toast('Isi teks sumber atau topik dulu');return}
-  const t=adPrompt();adRender();
-  try{navigator.clipboard.writeText(t).then(()=>toast('Prompt disalin ✓ — kirim ke ChatGPT / Claude / Gemini, lalu tempel jawabannya di langkah 2')).catch(()=>toast('Izin clipboard ditolak'))}catch(x){toast('Salin manual tidak didukung')}return}
- if(a=='paste'){try{navigator.clipboard.readText().then(t=>{const x=adEl('adOut');if(x)x.value=t}).catch(()=>toast('Izin clipboard ditolak'))}catch(x){toast('Tempel manual')}return}
+ if(a=='copy'||a=='site'){adKeep();if(AD.src.trim())adRun();else AD.cov=null;if(!AD.src.trim()&&!AD.tp.trim()){toast('Isi teks sumber atau topik dulu');return}
+  const t=adPrompt();if(a=='copy')adRender();
+  try{navigator.clipboard.writeText(t).then(()=>toast('Prompt disalin ✓ — kirim ke ChatGPT / Claude / Gemini, lalu tempel jawabannya di langkah 2')).catch(()=>toast('Izin clipboard ditolak'))}catch(x){toast('Salin manual tidak didukung')}if(a=='site')window.open(b.dataset.u,'_blank','noopener');return}
+ if(a=='paste'){try{navigator.clipboard.readText().then(t=>{const x=adEl('adOut');if(x){x.value=t;AD.out=t;AD.outL=t.trim()?AD.L:'';adDraftSave()}}).catch(()=>toast('Izin clipboard ditolak'))}catch(x){toast('Tempel manual')}return}
  if(a=='check'){adKeep();adCheck();return}
  if(a=='save'){adSave();return}
  if(a=='more'){adMore();return}
@@ -617,7 +655,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  if(a=='knowoff'){adKeep();AD.known=new Set();adRun();adRender();return}
  if(a=='fixoff'){AD.fixP=null;AD.fixMsg='';adRender();return}});
 document.addEventListener('change',e=>{const b=e.target.closest&&e.target.closest('[data-ad]');if(!b)return;const a=b.dataset.ad,i=+b.dataset.i;
- if(a=='chgL'){adKeep();AD.known=new Set();AD.L=b.value;AD.lv='';AD.cov=null;AD.res=null;AD.acc=[];const lv=xcLevels(AD.L);AD.lv=lv[Math.min(2,lv.length-1)]||'';adRun();adRender();return}
+ if(a=='chgL'){adKeep();adSetLang(b.value);adRun();adRender();return}
  if(a=='nv'){AD.nv=+b.value;adDraftSave();return}
  if(a=='reg'){AD.reg=b.value;adDraftSave();return}
  if(a=='gen'){AD.gen=b.value;adDraftSave();return}
@@ -632,4 +670,4 @@ function adRefreshRes(){const R=AD.res;if(!R||R.err)return;adKeep();
  R.est=adCover(AD.L,R.sents,adLvIdx(AD.L,AD.lv),ext);const e=adEl('adRes');if(e)e.innerHTML=adHtmlRes()}
 
 /* draf: simpan otomatis 0,8 dtk setelah mengetik, supaya tidak hilang saat layar tertutup */
-document.addEventListener('input',e=>{const t=e.target;if(!t||(t.id!='adSrc'&&t.id!='adOut'&&t.id!='adTp'))return;clearTimeout(AD._t);AD._t=setTimeout(()=>{try{adKeep()}catch(x){}},800)});
+document.addEventListener('input',e=>{const t=e.target;if(!t||(t.id!='adSrc'&&t.id!='adOut'&&t.id!='adTp'))return;if(t.id=='adOut'&&e.inputType=='insertFromPaste'){AD.out=t.value;AD.outL=AD.L}if(t.id=='adSrc'){const h=adEl('adMv');if(h){const o=AD.src;AD.src=t.value;h.innerHTML=adMisHtml();AD.src=o}}clearTimeout(AD._t);AD._t=setTimeout(()=>{try{adKeep()}catch(x){}},800)});

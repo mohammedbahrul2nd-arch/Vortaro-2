@@ -5,7 +5,7 @@ const vgIs=g=>!!VG[g];
 const vgDef=g=>VG[g]?JSON.parse(JSON.stringify(VG[g].def)):null;
 let vgS={};
 const vgRr=()=>{try{if(typeof save=='function')save();if(typeof render=='function')render()}catch(e){}};
-function vgNoVoice(l){try{return typeof ttsVoice=='function'&&typeof VZ!='undefined'&&VZ.length>0&&!ttsVoice(l).v}catch(e){return false}}
+function vgNoVoice(l){try{if(typeof nyDiam=='function'&&nyDiam())return true;return typeof ttsVoice=='function'&&typeof VZ!='undefined'&&VZ.length>0&&!ttsVoice(l).v}catch(e){return false}}
 function vgInp(g){const l=VG[g].lg,o=GXO(g);return srSupported()&&o.inp!='t'&&!(l=='eo'&&srEoMode()=='off')?'v':'t'}
 function vgNext(g){const items=gxItems(g);gxFree=0;if(!items.length)return null;const q=gxQueue(g,items);let it=gxPickQ(q,items),r=null,t=0;
  while(it&&!r&&t++<6){r=it.aq?aqMake(g)(it):VG[g].make(it);if(!r)it=gxRnd(items)}

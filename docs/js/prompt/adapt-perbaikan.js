@@ -14,7 +14,7 @@ ${it}${R.bad.length>bad.length?'\n(masih ada '+(R.bad.length-bad.length)+' kalim
 
 ATURAN:
 1. Satu jawaban per kalimat dengan NOMOR YANG SAMA persis seperti di atas, urutan bebas. Jangan menambah, menghapus, atau menggabung nomor.
-2. ${mx?'Maksimal '+mx+' '+unit+' per kalimat.':'Panjang kalimat bebas.'} Kalimat natural, seperti ditulis penutur asli.
+2. ${mx?'Maksimal '+mx+' '+unit+' per kalimat.':'Panjang kalimat bebas.'} Kalimat natural, seperti ditulis penutur asli.${adRag(L)}
 3. Jangan pakai markdown, komentar, pembuka, atau penutup.
 
 FORMAT (persis):

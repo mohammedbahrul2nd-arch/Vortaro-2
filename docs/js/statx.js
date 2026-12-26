@@ -2,9 +2,9 @@
    Pencatatan : S.nvk = {kunciKartu: nomorHari} — hari PERTAMA sebuah kartu kosakata unik dinilai (setelah dibuka) di flashcard. Satu kartu hanya dihitung sekali
                 seumur hidup (lupa / hapus jadwal / ulang dari awal tidak menghitung lagi). nomorHari 0 = sebelum pencatatan (garis dasar).
    Tampilan   : growth() grafik pertumbuhan kosakata (bar bertumpuk per bahasa, akumulatif / harian), week() minggu ini vs lalu,
-                card(id): ret (retensi) · comp (komposisi) · ivl (sebaran interval) · wkd (pola mingguan) · lvl (progres level) · ach (pencapaian). */
+                card(id): ret (retensi) · vprog (progres kosakata per bahasa / per level) · ivl (sebaran interval) · wkd (pola mingguan). page() menyusun ke-4 tab. */
 (function(){
-var st={rg:30,mode:'cum',sel:0,rt:30,rsel:0,lv:'',tab:'ring',br:14,bsel:0,wl:6};
+var st={rg:30,mode:'cum',sel:0,rt:30,rsel:0,tab:'ring',br:14,bsel:0,wl:6,lg:null,lgx:0,gk:'s'};
 var STEPS=[1,2,5,10,20,25,50,100,200,250,500,1000,2000,2500,5000,10000,20000,50000,100000];
 var own=function(o,k){return Object.prototype.hasOwnProperty.call(o,k)};
 var nvk=function(){return S.nvk||(S.nvk={})};
@@ -105,7 +105,7 @@ function ret(){var td=td0(),rg=st.rt,D1=accSeries(rg,td),vals=D1.map(function(x)
  var seg='<div class=seg2>'+[30,60,90,180].map(function(r){return'<button class="'+(st.rt==r?'on':'')+'" data-a=sxrt data-v='+r+'>'+r+' hr</button>'}).join('')+'</div>',
   head='<div class=card><b>📉 Retensi (persentase benar)</b><p class=gsub style="margin:2px 0 6px">Garis = rata-rata 7 hari; titik = harian (min. 5 ulasan). Zona hijau 80–90% = sasaran SRS yang sehat.</p>'+seg;
  if(vals.length<2)return head+'<div class="card empty" style="margin:0"><b>Belum cukup data</b>Butuh beberapa hari ulasan.</div></div>';
- var lo=Math.max(0,Math.floor((Math.min.apply(null,vals.concat([80]))-5)/10)*10),hi=100,W=340,H=170,pl=30,pr=6,pt=8,pb=22,n=D1.length,cw=(W-pl-pr)/n,chh=H-pt-pb,Y=function(v){return pt+chh-(v-lo)/(hi-lo)*chh},X=function(i){return pl+i*cw+cw/2};
+ var lo=Math.max(0,Math.floor((Math.min.apply(null,vals.concat([80]))-5)/10)*10),hi=100,W=340,H=170,pl=36,pr=6,pt=8,pb=22,n=D1.length,cw=(W-pl-pr)/n,chh=H-pt-pb,Y=function(v){return pt+chh-(v-lo)/(hi-lo)*chh},X=function(i){return pl+i*cw+cw/2};
  var g='';for(var v=lo;v<=hi;v+=10)g+='<line x1='+pl+' x2='+(W-pr)+' y1='+Y(v).toFixed(1)+' y2='+Y(v).toFixed(1)+' stroke="var(--b)" stroke-width=.6></line><text x='+(pl-5)+' y='+(Y(v)+3).toFixed(1)+' text-anchor=end>'+v+'%</text>';
  var band='<rect x='+pl+' y='+Y(90).toFixed(1)+' width='+(W-pl-pr)+' height='+(Y(80)-Y(90)).toFixed(1)+' style="fill:var(--s2);opacity:.14"></rect>',
   sel=D1.some(function(x){return x.d==st.rsel})?st.rsel:td,dots='',lab='',path='',run=[];
@@ -127,15 +127,6 @@ function compData(byPos){var T={},mk=function(l){return T[l]||(T[l]={tot:0,m:0,y
  for(var i=0;i<D.C.length;i++){var c=D.C[i],id=c[0];for(var l in c[3]){var es=c[3][l];for(var j=0;j<es.length;j++){var k=ik(id,l)+(j>0?'~'+j:''),b=mk(byPos?c[1]:l),r=srs[k];b.tot++;
   if(r&&r.t){if(r.t==2)(r.i>=21?b.m++:b.y++);else b.l++}else if(P[k]==2)b.m++;else b.n++}}}
  return T}
-function comp(){var T=compData(),ls=order().filter(function(l){return T[l]&&T[l].tot}),A={tot:0,m:0,y:0,l:0,n:0};
- ls.forEach(function(l){for(var k in A)A[k]+=T[l][k]});
- var bar=function(b,h){var t=b.tot||1;return'<div class=bar style="height:'+h+'px">'+[['m','var(--s2)'],['y','var(--k1)'],['l','var(--s1)']].map(function(z){return'<i style="width:'+(b[z[0]]/t*100).toFixed(2)+'%;background:'+z[1]+'"></i>'}).join('')+'</div>'},
-  pc=function(b){return Math.round((b.tot-b.n)/(b.tot||1)*100)};
- return'<div class=card><b>🧩 Komposisi kartu per bahasa</b><p class=gsub style="margin:2px 0 8px">Seluruh kosakata di aplikasi (tanpa filter). Bagian abu-abu = belum pernah dikenalkan.</p>'+
-  '<div style="margin:0 0 10px"><div class=sxrow><b>Semua bahasa</b><span>'+fmt(A.tot-A.n)+' / '+fmt(A.tot)+' dikenalkan · '+pc(A)+'%</span></div>'+bar(A,12)+'</div>'+
-  ls.map(function(l){var b=T[l];return'<div class=sxlg style="--lc:'+lgCol(l)+'"><div class=sxrow><b><i></i>'+E(lgNm(l))+'</b><span>'+fmt(b.tot-b.n)+' / '+fmt(b.tot)+' · '+pc(b)+'%</span></div>'+bar(b,8)+
-   '<small>Matang '+fmt(b.m)+' · Muda '+fmt(b.y)+' · Belajar '+fmt(b.l)+' · Belum '+fmt(b.n)+'</small></div>'}).join('')+
-  '<div class=leg style="margin-top:8px"><span><i style="background:var(--s2)"></i>Matang/selesai</span><span><i style="background:var(--k1)"></i>Muda</span><span><i style="background:var(--s1)"></i>Belajar</span></div></div>'}
 
 /* ---------- 4. sebaran interval ---------- */
 var BK=[[0,0,'Belajar'],[1,1,'1 hr'],[2,3,'2–3'],[4,7,'4–7'],[8,14,'8–14'],[15,30,'15–30'],[31,60,'31–60'],[61,90,'61–90'],[91,180,'91–180'],[181,1e9,'181+']];
@@ -147,7 +138,7 @@ function ivl(g){var cnt=BK.map(function(){return 0}),iv=[],learn=0,srs=S.srs,ttl
  BK.forEach(function(b,i){var h=cnt[i]/mx*chh,x0=pl+i*cw,bw=cw*.72,col=i==0?'var(--s1)':b[1]<21?'var(--k1)':'var(--s2)';
   bars+='<rect x='+(x0+(cw-bw)/2).toFixed(1)+' y='+(pt+chh-h).toFixed(1)+' width='+bw.toFixed(1)+' height='+Math.max(cnt[i]?1.5:0,h).toFixed(1)+' rx=3 style="fill:'+col+'"><title>'+b[2]+': '+cnt[i]+' kartu</title></rect>';
   if(cnt[i])bars+='<text x='+(x0+cw/2).toFixed(1)+' y='+(pt+chh-h-4).toFixed(1)+' text-anchor=middle style="font-weight:700;fill:var(--t)">'+fmt(cnt[i])+'</text>';
-  lab+='<text x='+(x0+cw/2).toFixed(1)+' y='+(H-9)+' text-anchor=middle>'+b[2]+'</text>'});
+  lab+='<text x='+(x0+cw/2).toFixed(1)+' y='+(H-9)+' text-anchor=middle style="font-size:8px">'+b[2]+'</text>'});
  return'<div class=card><b>'+ttl+'</b><p class=gsub style="margin:2px 0 6px">Berapa lama jeda ulasan berikutnya (hari). Makin ke kanan = hafalan makin kuat.</p>'+
   '<div class=kpis><div><b>'+fmt(tot)+'</b><small>Kartu terjadwal</small></div><div><b>'+fmt(med)+' hr</b><small>Median interval</small></div><div><b>'+fmt1(avg)+' hr</b><small>Rata-rata</small></div><div><b>'+fmt(dn)+'</b><small>Interval ≥ '+done+' hr</small></div></div>'+
   '<svg class=fcsvg viewBox="0 0 340 170" role=img aria-label="Histogram interval kartu">'+bars+lab+'<line x1='+pl+' x2='+(W-pr)+' y1='+(pt+chh)+' y2='+(pt+chh)+' stroke="var(--b)"></line></svg>'+
@@ -177,29 +168,12 @@ function lvlData(){var T={},srs=S.srs,P=S.p;
  for(var i=0;i<D.C.length;i++){var c=D.C[i],id=c[0];for(var l in c[3]){var es=c[3][l];for(var j=0;j<es.length;j++){var lv=es[j][3]||'—',k=ik(id,l)+(j>0?'~'+j:''),b=((T[l]||(T[l]={}))[lv]||(T[l][lv]={tot:0,m:0,y:0,l:0,n:0})),r=srs[k];b.tot++;
   if(r&&r.t){if(r.t==2)(r.i>=21?b.m++:b.y++);else b.l++}else if(P[k]==2)b.m++;else b.n++}}}
  return T}
-function lvl(){var T=lvlData(),ls=order().filter(function(l){return T[l]});
- var intro=function(l){var a=0;for(var v in T[l])a+=T[l][v].tot-T[l][v].n;return a};
- if(!st.lv||!T[st.lv])st.lv=ls.slice().sort(function(a,b){return intro(b)-intro(a)})[0]||'';
- var chips='<div class=chips>'+ls.map(function(l){return'<button class="chip'+(st.lv==l?' on':'')+'" data-a=sxlv data-v='+l+'>'+E(lgNm(l))+'</button>'}).join('')+'</div>',L=T[st.lv]||{},lvs=Object.keys(L).sort(lvCmp);
- return'<div class=card><b>🎓 Progres per level</b><p class=gsub style="margin:2px 0 6px">Berapa persen kosakata tiap level (HSK / JLPT / CEFR) yang sudah dikenalkan.</p>'+chips+
-  lvs.map(function(v){var b=L[v],t=b.tot||1,p=Math.round((b.tot-b.n)/t*100);
-   return'<div class=sxlg style="--lc:'+lgCol(st.lv)+'"><div class=sxrow><b>'+E(v)+'</b><span>'+fmt(b.tot-b.n)+' / '+fmt(b.tot)+' · '+p+'%</span></div><div class=bar style="height:8px">'+[['m','var(--s2)'],['y','var(--k1)'],['l','var(--s1)']].map(function(z){return'<i style="width:'+(b[z[0]]/t*100).toFixed(2)+'%;background:'+z[1]+'"></i>'}).join('')+'</div><small>Matang '+fmt(b.m)+' · Muda '+fmt(b.y)+' · Belajar '+fmt(b.l)+'</small></div>'}).join('')+
-  '<div class=leg style="margin-top:8px"><span><i style="background:var(--s2)"></i>Matang/selesai</span><span><i style="background:var(--k1)"></i>Muda</span><span><i style="background:var(--s1)"></i>Belajar</span></div></div>'}
-
-/* ---------- 7. pencapaian ---------- */
-function ach(){var td=td0(),sk=typeof fcStreak=='function'?fcStreak():{run:0,best:0},days=Object.keys(S.lg).map(Number).filter(function(d){return (S.lg[d][0]|0)>0}).sort(function(a,b){return a-b}),
-  rev=0,bestD=0,bestDay=0;days.forEach(function(d){var n=S.lg[d][0]|0;rev+=n;if(n>bestD){bestD=n;bestDay=d}});
- var voc=Object.keys(nvk()).length,defs=[['📚','Kosakata',voc,[25,50,100,250,500,1000,2500,5000,10000]],['🔥','Rentetan terbaik (hari)',sk.best,[3,7,14,30,60,100,200,365]],['✅','Total ulasan',rev,[100,500,1000,2500,5000,10000,25000,50000]],['📆','Hari belajar',days.length,[7,14,30,60,100,200,365]]];
- var kp='<div class=kpis><div><b>'+fmt(voc)+'</b><small>Kosakata dipelajari</small></div><div><b>'+fmt(rev)+'</b><small>Total ulasan</small></div><div><b>'+fmt(bestD)+'</b><small>Rekor ulasan/hari'+(bestD?' · '+dDate(bestDay).getDate()+' '+BL[dDate(bestDay).getMonth()]:'')+'</small></div><div><b>'+days.length+'</b><small>Hari belajar'+(days.length?' · sejak '+dDate(days[0]).getDate()+' '+BL[dDate(days[0]).getMonth()]+' '+dDate(days[0]).getFullYear():'')+'</small></div></div>';
- var sec=defs.map(function(d){var v=d[2],th=d[3],got=th.filter(function(t){return v>=t}),nx=th.filter(function(t){return v<t})[0],prev=got.length?got[got.length-1]:0;
-  return'<div class=sxac><div class=sxrow><b>'+d[0]+' '+d[1]+'</b><span>'+fmt(v)+(nx?' → '+fmt(nx):' · semua tercapai')+'</span></div>'+
-   '<div class=bar style="height:7px"><i style="width:'+(nx?Math.min(100,(v-prev)/(nx-prev)*100):100).toFixed(1)+'%;background:var(--a)"></i></div>'+
-   '<div class=sxbg>'+th.map(function(t){return'<span class="sxb'+(v>=t?' on':'')+'" title="'+fmt(t)+'">'+(v>=t?'🏅':'🔒')+' '+(t>=1000?(t/1000)+'k':t)+'</span>'}).join('')+'</div></div>'}).join('');
- return'<div class=card><b>🏆 Pencapaian</b>'+kp+sec+'</div>'}
+function lvRows(l,L){return Object.keys(L).sort(lvCmp).map(function(v){var b=L[v],t=b.tot||1,p=Math.round((b.tot-b.n)/t*100);
+   return'<div class=sxlg style="--lc:'+lgCol(l)+'"><div class=sxrow><b>'+E(v)+'</b><span>'+fmt(b.tot-b.n)+' / '+fmt(b.tot)+' · '+p+'%</span></div><div class=bar style="height:8px">'+[['m','var(--s2)'],['y','var(--k1)'],['l','var(--s1)']].map(function(z){return'<i style="width:'+(b[z[0]]/t*100).toFixed(2)+'%;background:'+z[1]+'"></i>'}).join('')+'</div><small>Matang '+fmt(b.m)+' · Muda '+fmt(b.y)+' · Belajar '+fmt(b.l)+' · Belum '+fmt(b.n)+'</small></div>'}).join('')}
 
 /* ---------- v7.120: kerangka tab Statistik + grafik baru ---------- */
-var TABS=[['ring','Ringkasan','📊'],['kosa','Kosakata','🌐'],['gram','Grammar','📖'],['anal','Analisis','🔬']];
-function tabs(){var h='<div class=sxtabs role=tablist aria-label="Bagian statistik">'+TABS.map(function(t){return'<button role=tab class="'+(st.tab==t[0]?'on':'')+'" data-a=sxtab data-v='+t[0]+' aria-selected='+(st.tab==t[0])+'><span>'+t[2]+'</span><b>'+t[1]+'</b></button>'}).join('')+'</div>';return h}
+var TABS=[['ring','Ringkasan','📊'],['kosa','Kosakata','🌐'],['gram','Grammar','📖'],['anal','Analisis','🔬'],['lenc','Lencana','🏆']];
+function tabs(){var h='<div class=sxtabs role=tablist aria-label="Bagian statistik">'+TABS.map(function(t){return'<button role=tab class="'+(st.tab==t[0]?'on':'')+'" data-a=sxtab data-v='+t[0]+' aria-selected='+(st.tab==t[0])+'><span>'+ikon(t[2])+'</span><b>'+t[1]+'</b></button>'}).join('')+'</div>';return h}
 function pct(a,b){return b?Math.round(a/b*100):0}
 function bar3(a,b,c,tot,h,cols){tot=tot||1;return'<div class=bar style="height:'+h+'px">'+[[a,cols[0]],[b,cols[1]],[c,cols[2]]].map(function(z){return'<i style="width:'+(z[0]/tot*100).toFixed(2)+'%;background:'+z[1]+'"></i>'}).join('')+'</div>'}
 function donut(parts,mid,sub){var r=42,C=2*Math.PI*r,tot=parts.reduce(function(a,p){return a+p.v},0)||1,off=0,arcs='';
@@ -215,7 +189,7 @@ function status(o){var C=['var(--m)','var(--s1)','var(--k1)','var(--s2)'],tot=o.
   return'<div title="'+E(dLbl(d))+': '+v+' kartu jatuh tempo"><b>'+v+'</b><span class=cl><i style="height:'+Math.max(v?4:0,v/mx*100).toFixed(0)+'%"></i></span><small>'+nm+'</small></div>'}).join('')+'</div>';
  return'<div class=card><b>Status kartu</b> <small>· '+fmt(tot)+' kartu aktif di Kartu</small><div class=sxdw>'+donut(parts,pct(seen,tot)+'%','dikenalkan')+legRows(parts)+'</div>'+
   (o.sz?'<small>Ditangguhkan: '+fmt(o.sz)+'</small>':'')+'<p class=sxh>Jatuh tempo 7 hari ke depan</p>'+due+
-  '<p class=gsub style="margin:8px 0 0">30 hari terakhir: '+fmt(o.t30)+' ulasan'+(o.t30?' · '+Math.round((1-o.a30/o.t30)*100)+'% benar':'')+'</p></div>'}
+  '<button class="mini sxall" data-a=sxtab data-v=anal:fcast>Lihat jadwal lengkap ›</button></div>'}
 
 /* jenis kata (pengganti dropdown) */
 var POSN={N:'Kata benda',A:'Kata sifat',V:'Kata kerja',O:'Lainnya'};
@@ -233,25 +207,75 @@ function gData(){var by={},lv={};
   if(r&&r.t){b.seen++;if(r.t==2)(r.i>=21?b.m++:b.y++);else b.le++}else b.n++;
   if(p>0||(r&&r.t)){}}
  return{by:by,lv:lv}}
-function gram(){var G=gData(),ls=D.GL.map(function(x){return x[0]}).filter(function(l){return G.by[l]}),A={tot:0,p:[0,0,0],m:0,seen:0,y:0,le:0,n:0};
+var LGS=[['var(--s2)','Selesai'],['var(--s1)','Sedang'],['var(--c2);border:1px solid var(--b)','Belum']],LGM=[['var(--s2)','Matang'],['var(--k1)','Muda'],['var(--s1)','Belajar'],['var(--c2);border:1px solid var(--b)','Belum']];
+function legK(a){return'<div class=leg style="margin-top:10px">'+a.map(function(x){return'<span><i style="background:'+x[0]+'"></i>'+x[1]+'</span>'}).join('')+'</div>'}
+function gram(){var G=gData(),ada=D.GL.map(function(x){return x[0]}).filter(function(l){return G.by[l]}),pl=pilih(ada),ls=pl.lg?[pl.lg]:(st.lgx?ada:pl.ls),A={tot:0,p:[0,0,0],m:0,seen:0,y:0,le:0,n:0};
  ls.forEach(function(l){var b=G.by[l];A.tot+=b.tot;for(var i=0;i<3;i++)A.p[i]+=b.p[i];A.m+=b.m;A.y+=b.y;A.le+=b.le;A.n+=b.n;A.seen+=b.seen});
- var dn=[{l:'Selesai',v:A.p[2],c:'var(--s2)'},{l:'Sedang',v:A.p[1],c:'var(--s1)'},{l:'Belum',v:A.p[0],c:'#b4bbcb'}];
- var h='<div class=card><b>📖 Ringkasan grammar</b><div class=kpis style="margin:8px 0 6px"><div><b>'+fmt(A.tot)+'</b><small>Total topik</small></div><div><b>'+fmt(A.p[2])+'</b><small>Selesai</small></div><div><b>'+fmt(A.p[1])+'</b><small>Sedang</small></div><div><b>'+fmt(A.m)+'</b><small>Kartu matang</small></div></div>'+
-  '<div class=sxdw>'+donut(dn,pct(A.p[2]+A.p[1],A.tot)+'%','sudah dikenal')+legRows(dn)+'</div></div>';
- h+='<div class=card><b>🏳️ Grammar per bahasa</b><p class=gsub style="margin:2px 0 4px">Status topik yang kamu tandai (Belum / Sedang / Selesai).</p>'+ls.map(function(l){var b=G.by[l];
-  return'<div class=sxlg style="--lc:'+lgCol(l)+'"><div class=sxrow><b><i></i>'+E(lgNm(l))+'</b><span>'+b.p[2]+' selesai · '+b.p[1]+' sedang · '+b.tot+' topik</span></div>'+bar3(b.p[2],b.p[1],b.p[0],b.tot,10,['var(--s2)','var(--s1)','var(--c2)'])+'</div>'}).join('')+
-  '<div class=leg style="margin-top:10px"><span><i style="background:var(--s2)"></i>Selesai</span><span><i style="background:var(--s1)"></i>Sedang</span><span><i style="background:var(--c2);border:1px solid var(--b)"></i>Belum</span></div></div>';
+ var dn=[{l:'Selesai',v:A.p[2],c:'var(--s2)'},{l:'Sedang',v:A.p[1],c:'var(--s1)'},{l:'Belum',v:A.p[0],c:'#b4bbcb'}],CM=['var(--s2)','var(--k1)','var(--s1)'];
+ var h='<div class=card><b>📖 Ringkasan grammar</b>'+pl.h+'<div class=sxdw>'+donut(dn,pct(A.p[2]+A.p[1],A.tot)+'%','sudah dikenal')+legRows(dn)+'</div>'+
+  '<div class=sxlg><div class=sxrow><b>Kematangan kartu</b><span>'+fmt(A.seen)+' / '+fmt(A.tot)+' pernah diulas</span></div>'+bar3(A.m,A.y,A.le,A.tot,10,CM)+'<small>Matang '+fmt(A.m)+' · Muda '+fmt(A.y)+' · Belajar '+fmt(A.le)+'</small></div></div>';
+ if(pl.lg)return h;
+ var S1=st.gk!='m';
+ h+='<div class=card><b>🏳️ Grammar per bahasa</b><div class=seg2>'+[['s','Status topik'],['m','Kematangan kartu']].map(function(x){return'<button class="'+((x[0]=='s')==S1?'on':'')+'" data-a=sxgk data-v='+x[0]+'>'+x[1]+'</button>'}).join('')+'</div>'+ls.map(function(l){var b=G.by[l];
+  return'<button class="sxlg sxgo" data-a=sxbhs data-v='+l+' style="--lc:'+lgCol(l)+'"><span class=sxrow><b><i></i>'+E(lgNm(l))+'</b><span>'+(S1?b.p[2]+' selesai · '+b.p[1]+' sedang · '+b.tot+' topik':b.seen+' / '+b.tot+' diulas')+' ›</span></span>'+(S1?bar3(b.p[2],b.p[1],b.p[0],b.tot,10,['var(--s2)','var(--s1)','var(--c2)']):bar3(b.m,b.y,b.le,b.tot,10,CM))+'</button>'}).join('')+legK(S1?LGS:LGM)+'</div>';
  /* matriks bahasa × level */
- h+='<div class=card><b>🧱 Peta level</b><p class=gsub style="margin:2px 0 8px">Persen topik selesai atau sedang dipelajari di tiap level. Makin pekat = makin lengkap.</p><div class=sxmx>'+
+ h+='<div class=card><b>🧱 Peta level</b><p class=gsub style="margin:2px 0 8px">Persen topik selesai atau sedang dipelajari. Pilih satu bahasa di atas untuk peta lengkapnya.</p><div class=sxmx>'+
   ls.map(function(l){var L=D.GL.filter(function(x){return x[0]==l})[0],lvs=L[3]||Object.keys(G.lv[l]);
-   return'<div class=sxmr><em style="--lc:'+lgCol(l)+'">'+E(lgNm(l))+'</em>'+lvs.map(function(v){var x=G.lv[l][v];if(!x)return'<span class=e></span>';var dp=pct(x.d,x.tot),sp=pct(x.d+x.s,x.tot);
-    return'<span title="'+E(lgNm(l)+' '+v)+': '+x.d+' selesai, '+x.s+' sedang dari '+x.tot+'" style="--p:'+sp+'%"><small>'+E(v.replace('HSK ','H'))+'</small><b>'+sp+'%</b></span>'}).join('')+'</div>'}).join('')+'</div></div>';
- /* kematangan kartu grammar */
- h+='<div class=card><b>🌱 Kematangan kartu grammar</b><p class=gsub style="margin:2px 0 4px">Dari jadwal ulasan (SRS). Abu-abu = belum pernah diulas.</p>'+ls.filter(function(l){return G.by[l].tot}).map(function(l){var b=G.by[l];
-  return'<div class=sxlg style="--lc:'+lgCol(l)+'"><div class=sxrow><b><i></i>'+E(lgNm(l))+'</b><span>'+b.seen+' / '+b.tot+' diulas</span></div>'+bar3(b.m,b.y,b.le,b.tot,10,['var(--s2)','var(--k1)','var(--s1)'])+'</div>'}).join('')+
-  '<div class=leg style="margin-top:10px"><span><i style="background:var(--s2)"></i>Matang</span><span><i style="background:var(--k1)"></i>Muda</span><span><i style="background:var(--s1)"></i>Belajar</span></div></div>';
+   return'<div class=sxmr><em style="--lc:'+lgCol(l)+'">'+E(lgNm(l))+'</em>'+lvs.map(function(v){var x=G.lv[l][v];if(!x)return'<span class=e></span>';var sp=pct(x.d+x.s,x.tot);
+    return'<span title="'+E(lgNm(l)+' '+v)+': '+x.d+' selesai, '+x.s+' sedang dari '+x.tot+'" style="--p:'+sp+'%"><small>'+E(v.replace('HSK ','H').replace('TOPIK ','T'))+'</small><b>'+sp+'%</b></span>'}).join('')+'</div>'}).join('')+'</div></div>';
  return h}
 
+/* ---------- 9.4.0: pemilih bahasa bersama (Kosakata & Grammar) ---------- */
+function bhsAktif(){var ak=typeof aktifLg=='function'?aktifLg():[],pk={};
+ for(var k in S.srs)if(S.srs[k]&&S.srs[k].t)pk[typeof GK!='undefined'&&GK[k]?GK[k][1]:lgOf(k)]=1;
+ for(k in S.p)if(S.p[k])pk[typeof GK!='undefined'&&GK[k]?GK[k][1]:lgOf(k)]=1;
+ var a=order().filter(function(l){return ak.indexOf(l)>=0||pk[l]});return a.length?a:order()}
+/* ada = bahasa yang punya isi; hasil {lg: pilihan ('' = semua), ls: bahasa yang dipelajari, h: tombol} */
+function pilih(ada){var ls=bhsAktif().filter(function(l){return ada.indexOf(l)>=0});if(!ls.length)ls=ada;var lain=ada.filter(function(l){return ls.indexOf(l)<0}),lg=st.lg==null?(ls.length==1?ls[0]:''):st.lg;
+ if(lg&&ada.indexOf(lg)<0)lg='';var tm=st.lgx?ls.concat(lain):lg&&ls.indexOf(lg)<0?ls.concat([lg]):ls;
+ var b=function(v,n){return'<button class="chip'+(lg==v?' on':'')+'" data-a=sxbhs data-v="'+v+'" aria-pressed='+(lg==v)+'>'+n+'</button>'};
+ return{lg:lg,ls:ls,lain:lain,h:'<div class="chips sxpk" role=group aria-label="Pilih bahasa">'+b('',st.lgx||!lain.length?'Semua':'Yang dipelajari')+tm.map(function(l){return b(l,E(lgNm(l)))}).join('')+(lain.length?'<button class="chip sxln" data-a=sxbhl aria-expanded='+!!st.lgx+'>'+(st.lgx?'Ringkas':'+'+lain.length+' bahasa lain')+'</button>':'')+'</div>'}}
+/* progres kosakata: semua = per bahasa, satu bahasa = per level (dulu dua kartu dengan data yang sama) */
+function vprog(){var T=compData(),pl=pilih(order().filter(function(l){return T[l]&&T[l].tot})),C=['var(--s2)','var(--k1)','var(--s1)'],
+  h='<div class=card><b>🧩 Progres kosakata</b>'+pl.h;
+ if(pl.lg)return h+lvRows(pl.lg,lvlData()[pl.lg]||{})+legK(LGM)+'</div>';
+ var ls=st.lgx?pl.ls.concat(pl.lain):pl.ls,A={tot:0,m:0,y:0,l:0,n:0};ls.forEach(function(l){for(var k in A)A[k]+=T[l][k]});
+ return h+(ls.length>1?'<div class=sxlg><div class=sxrow><b>Gabungan</b><span>'+fmt(A.tot-A.n)+' / '+fmt(A.tot)+' dikenalkan · '+pct(A.tot-A.n,A.tot)+'%</span></div>'+bar3(A.m,A.y,A.l,A.tot,12,C)+'</div>':'')+
+  ls.map(function(l){var b=T[l];return'<button class="sxlg sxgo" data-a=sxbhs data-v='+l+' style="--lc:'+lgCol(l)+'"><span class=sxrow><b><i></i>'+E(lgNm(l))+'</b><span>'+fmt(b.tot-b.n)+' / '+fmt(b.tot)+' · '+pct(b.tot-b.n,b.tot)+'% ›</span></span>'+bar3(b.m,b.y,b.l,b.tot,8,C)+'<small>Matang '+fmt(b.m)+' · Muda '+fmt(b.y)+' · Belajar '+fmt(b.l)+' · Belum '+fmt(b.n)+'</small></button>'}).join('')+legK(LGM)+'</div>'}
+
+/* ---------- 9.4.0: bagian yang bisa dilipat; terbuka/tertutupnya diingat ---------- */
+var BUKA={fcast:1,ret:1};
+function terbuka(id){var m=S.o.sxf;return m&&own(m,id)?!!m[id]:!!BUKA[id]}
+function buka(id,v){if(v){st.bk=id;delete LHT[st.tab+'|sxf-'+id]}(S.o.sxf||(S.o.sxf={}))[id]=v?1:0}
+function lipat(id,ic,nm,info,fn){var on=terbuka(id),isi='';
+ if(on){isi=fn();if(!isi)return'';isi=isi.replace(/^<div class=card>(<b>[\s\S]*?<\/b>)?( — [^<]*| <small>·[^<]*<\/small>)?/,'')}
+ return'<div class="card sxf'+(on?' on':'')+'" id=sxf-'+id+'><button class=sxfh data-a=sxfold data-v='+id+' aria-expanded='+on+'><span>'+(typeof ikon=='function'?ikon(ic):ic)+'</span><b>'+nm+'</b><small>'+(info||'')+'</small></button>'+(on?isi:'</div>')}
+function sek(t){return'<h2 class=sxsec>'+t+'</h2>'}
+/* ---------- 9.4.0: animasi — grafik & batang tumbuh SEKALI saat pertama terlihat (bukan tiap ketukan).
+   Hanya transform/clip-path/opacity lewat Web Animations: bila tidak didukung atau dimatikan, isi tetap tampil biasa. ---------- */
+var LHT={},IOx=null;
+function gerakOk(){try{return S.o.u_an!==0&&!!window.IntersectionObserver&&!!Element.prototype.animate&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!document.documentElement.hasAttribute('data-ny-ger')}catch(e){return false}}
+function kk(c){var b=c.querySelector('b');return st.tab+'|'+(c.id||(b?b.textContent:''))}
+function tumbuh(c){var o={duration:520,easing:'cubic-bezier(.22,.8,.3,1)',fill:'backwards'},g=function(q,f){[].slice.call(c.querySelectorAll(q),0,40).forEach(function(e,i){var p={};for(var k in o)p[k]=o[k];p.delay=Math.min(i*28,280);e.animate(f(e),p)})};
+ g('.bar>i,.lvw>i,.lgb .tr>i,.sxbn .tr>i',function(e){e.style.transformOrigin='left';return[{transform:'scaleX(0)'},{transform:'none'}]});
+ g('.sxdue .cl>i,.ltb i',function(e){e.style.transformOrigin='bottom';return[{transform:'scaleY(0)'},{transform:'none'}]});
+ g('.fcsvg',function(){return[{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}]});
+ g('.sxdn',function(){return[{transform:'scale(.86) rotate(-24deg)',opacity:0},{transform:'none',opacity:1}]})}
+function pasangGerak(){if(IOx){IOx.disconnect();IOx=null}var v=document.getElementById('v');if(!v||typeof tab=='undefined'||tab!='stats'||!gerakOk())return;
+ IOx=new IntersectionObserver(function(a){a.forEach(function(x){if(!x.isIntersecting)return;var c=x.target;IOx&&IOx.unobserve(c);var k=kk(c);if(LHT[k])return;LHT[k]=1;try{tumbuh(c)}catch(e){}})},{rootMargin:'0px 0px -40px 0px'});
+ /* yang sudah tampak langsung bergerak sebelum layar dilukis (tanpa kedip); sisanya menunggu tergulir */
+ [].forEach.call(v.querySelectorAll('.card'),function(c){var k=kk(c);if(LHT[k]||c.parentNode.closest('.card'))return;var r=c.getBoundingClientRect();if(r.top<innerHeight-40&&r.bottom>0){LHT[k]=1;try{tumbuh(c)}catch(e){}}else IOx.observe(c)});
+ if(st.bk){var f=document.getElementById('sxf-'+st.bk);st.bk='';if(f)[].slice.call(f.children,1).forEach(function(e){e.animate([{opacity:0,transform:'translateY(-6px)'},{opacity:1,transform:'none'}],{duration:220,easing:'ease-out'})})}}
+function page(){try{var v0=document.getElementById('v');if(v0&&/\bfade\b/.test(v0.className))LHT={};queueMicrotask(pasangGerak)}catch(e){}
+ var T=st.tab,td=td0(),h=tabs();
+ if(T=='lenc'){setTimeout(function(){try{LV.lihat()}catch(e){}},0);return h+LV.page()}
+ if(T=='kosa')return h+growth()+card('vprog')+lipat('pos','🗂️','Jenis kata','Benda, kerja, sifat',function(){return card('pos')})+lipat('ivl','📊','Jarak ulasan','Seberapa kuat hafalanmu',function(){return card('ivl')});
+ if(T=='gram'){var g=card('gram'),pl=pilih(D.GL.map(function(x){return x[0]}));return h+g+(pl.lg?gMap1(pl.lg):'')+lipat('ivg','📊','Jarak ulasan grammar','Seberapa kuat hafalanmu',function(){return card('ivg')})}
+ if(T=='anal'){var L=lchItems().length,W=watchData().tot,p=periodStats(td-29,td,{}),b7=bxRange(7);
+  return h+sek('Jadwal')+lipat('fcast','📅','Ulasan terjadwal','Kapan kartumu perlu diulang',fcastCard)+lipat('eta','🎯','Perkiraan tuntas','Kapan semua kartu matang',etaCard)+
+   sek('Mutu hafalan')+lipat('ret','📉','Persentase benar',p.acc==null?'Belum ada data':Math.round(p.acc)+'% · 30 hari',function(){return card('ret')})+lipat('hfl','🎚','Kondisi hafalan',b7.sum?fmt(b7.sum)+' jawaban · 7 hari':'Tombol yang sering dipakai',function(){return card('hfl')})+
+   sek('Kartu yang perlu perhatian')+lipat('leech','🪨','Kartu bandel',L?fmt(L)+' kartu · lupa ≥ '+lchN()+'×':'Tidak ada',leechCard)+lipat('wtc','🔎','Kartu dalam pengawasan',W?fmt(W)+' kartu':'Tidak ada',function(){return card('wtc')})}
+ return h+kpiCard()+fcStatsCard()+card('hflm')+week()+sek('Kebiasaan belajar')+heatCard()+lipat('act','📈','Grafik ulasan harian','7–90 hari, per bahasa',actCard)+lipat('wkd','📅','Pola mingguan','Hari paling rajin',function(){return card('wkd')})+(typeof ltStatCard=='function'?ltStatCard():'')}
 
 /* ---------- v7.124: statistik tombol jawaban (S.bx) + kartu dalam pengawasan (field w/pa/cf/ar di S.srs) ---------- */
 var BN=[[1,'Lagi','#dc2626'],[2,'Sulit','#d97706'],[3,'Baik','#16a34a'],[4,'Mudah','#2563eb'],[5,'Sulit di arah ini','#0d9488'],[8,'Sulit di arah lain','#6d28d9'],[7,'Tertukar','#be185d'],[6,'Salah artikel','#c2410c']];
@@ -288,7 +312,7 @@ function hfl(){var R=bxRange(st.br),seg='<div class=seg2>'+[7,14,30,90].map(func
  h+='<div class=leg>'+BN.map(function(b){return'<span><i style="background:'+b[2]+'"></i>'+E(b[1])+'</span>'}).join('')+'</div></div>';return h}
 function hflm(){var R=bxRange(7),W=watchData();if(!R.sum&&!W.tot)return'';
  var sp=sumA(R.tot,[5,6,7,8]);
- return'<div class=card><div class=sxrow style="align-items:center"><b>🎚 Kondisi hafalan · 7 hari</b><button class=mini data-a=sxtab data-v=anal>Detail ›</button></div>'+
+ return'<div class=card><div class=sxrow style="align-items:center"><b>🎚 Kondisi hafalan · 7 hari</b><button class=mini data-a=sxtab data-v=anal:hfl>Detail ›</button></div>'+
   (R.sum?bxSeg(R.tot,R.sum)+'<div class=sxmini><span><b>'+fmt(R.sum)+'</b> jawaban</span><span><b>'+pct(sumA(R.tot,[3,4]),R.sum)+'%</b> lancar</span><span><b>'+pct(sp,R.sum)+'%</b> ingat, tapi…</span></div>':'<p class=gsub style="margin:6px 0 0">Belum ada jawaban 7 hari ini.</p>')+
   '<div class=sxmini style="margin-top:6px"><span>🔎 <b>'+fmt(W.tot)+'</b> kartu dalam pengawasan</span>'+(W.w?'<span>↔ '+W.w+'</span>':'')+(W.cf?'<span>🔀 '+W.cf+'</span>':'')+(W.ar?'<span>🏷 '+W.ar+'</span>':'')+'</div></div>'}
 function wtc(){var W=watchData(),head='<b>🔎 Kartu dalam pengawasan</b><p class=gsub style="margin:2px 0 8px">Kartu yang ditandai tombol «Ingat, tapi…» dan belum lulus ujiannya. Hilang otomatis setelah lulus.</p>';
@@ -302,11 +326,15 @@ function wtc(){var W=watchData(),head='<b>🔎 Kartu dalam pengawasan</b><p clas
   return'<div class="row sxwr"><div data-a='+(i.g?'gopen':'wopen')+' data-k="'+E(i.g?r.k:base(r.k))+'"><b>'+E(i.t)+'</b> '+(i.r?'<small>'+E(i.r)+'</small>':'')+'<br><small>'+E(i.sub)+'</small></div><div class=sxwf><span class=chp>'+fl.map(E).join('</span><span class=chp>')+'</span><small>uji '+dueTx(r)+'</small></div></div>'}).join('');
  return'<div class=card>'+head+kp+per+'<p class=sxh>Paling dekat diuji</p>'+rows+(W.rows.length>st.wl?'<button data-a=sxwmore style="width:100%;margin-top:8px">Tampilkan lebih banyak ('+(W.rows.length-st.wl)+')</button>':'')+'</div>'}
 
-var CARDS={hfl:hfl,hflm:hflm,wtc:wtc,ret:ret,comp:comp,ivl:ivl,wkd:wkd,lvl:lvl,ach:ach,pos:posCard,gram:gram,ivg:function(){return ivl(true)}};
+var CARDS={hfl:hfl,hflm:hflm,wtc:wtc,ret:ret,ivl:ivl,wkd:wkd,pos:posCard,vprog:vprog,gram:gram,ivg:function(){return ivl(true)}};
 function card(id){try{return CARDS[id]()}catch(e){try{console.error('statx',id,e)}catch(_){}return'<div class=card><small>Gagal memuat statistik ini.</small></div>'}}
 function act(a,x){
- if(a=='sxtab'){st.tab=x}else if(a=='sxrg'){st.rg=+x;st.sel=0}else if(a=='sxmode'){st.mode=x}else if(a=='sxsel'){st.sel=+x}
- else if(a=='sxrt'){st.rt=+x;st.rsel=0}else if(a=='sxrsel'){st.rsel=+x}else if(a=='sxlv'){st.lv=x}
+ if(a=='sxmd'||a=='sxmf'){LV.act(a,x);return}
+ if(a=='sxlvl'){if(typeof hiTutup=='function')hiTutup();tab='stats';a='sxtab';x='lenc'}
+ if(a=='sxtab'){/* «anal:hfl» = buka tab lalu bagiannya */var q=String(x).split(':');if(st.tab!=q[0])LHT={};st.tab=q[0];if(q[1]){buka(q[1],1);if(typeof goSec!='undefined')goSec='sxf-'+q[1]}else if(typeof goTop!='undefined')goTop=1}
+ else if(a=='sxfold')buka(x,!terbuka(x));else if(a=='sxbhs'){st.lg=x;st.lgx=0;delete LHT['kosa|🧩 Progres kosakata'];delete LHT['gram|📖 Ringkasan grammar']}else if(a=='sxbhl')st.lgx=st.lgx?0:1;else if(a=='sxgk')st.gk=x
+ else if(a=='sxrg'){st.rg=+x;st.sel=0}else if(a=='sxmode'){st.mode=x}else if(a=='sxsel'){st.sel=+x}
+ else if(a=='sxrt'){st.rt=+x;st.rsel=0}else if(a=='sxrsel'){st.rsel=+x}
  else if(a=='sxbr'){st.br=+x;st.bsel=0}else if(a=='sxbsel'){st.bsel=st.bsel==+x?0:+x}else if(a=='sxwmore'){st.wl+=10}}
-window.stx={tabs:tabs,status:status,tab:function(){return st.tab},rec:rec,unrec:unrec,mig:mig,merge:merge,series:series,agg:agg,growth:growth,week:week,card:card,act:act,accSeries:accSeries,periodStats:periodStats,_st:st};
+window.stx={tabs:tabs,page:page,langs:bhsAktif,lipat:lipat,status:status,tab:function(){return st.tab},rec:rec,unrec:unrec,mig:mig,merge:merge,series:series,agg:agg,growth:growth,week:week,card:card,act:act,accSeries:accSeries,periodStats:periodStats,_st:st};
 })();

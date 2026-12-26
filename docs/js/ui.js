@@ -4,15 +4,6 @@ var r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,s=document.create
 s.style.cssText='width:'+d+'px;height:'+d+'px;left:'+(e.clientX-r.left-d/2)+'px;top:'+(e.clientY-r.top-d/2)+'px';
 b.appendChild(s);setTimeout(function(){s.remove()},600);
 if(b.closest('nav')&&navigator.vibrate)try{navigator.vibrate(8)}catch(_){}},{passive:true})})();
-/* Tahap 3 (v7.61): gestur usap DIHAPUS; kartu dinilai lewat 4 tombol. Tersisa: onboarding sekali tampil */
-(function(){
-/* onboarding */
-try{if(localStorage.getItem('vr_onb')||!document.body)return}catch(_){return}
-var P=[['📚','Belajar tiap hari','Kartu muncul tepat saat hampir lupa, jadi hafalan awet.'],['👆','Jawab dengan 4 tombol','Ketuk kartu untuk membalik, lalu pilih Lagi, Sulit, Baik, atau Mudah. Di bawah tiap tombol tertulis kapan kartu itu muncul lagi.'],['🔔','Pasang seperti aplikasi','Tambahkan ke layar utama agar terbuka layar penuh, bahkan tanpa internet.']],i=0,o=document.createElement('div');o.className='vrob';
-function draw(){var p=P[i];o.innerHTML='<div class=vrobc><div class=vrobi>'+p[0]+'</div><h2>'+p[1]+'</h2><p>'+p[2]+'</p><div class=vrobd>'+P.map(function(_,j){return'<i'+(j==i?' class=on':'')+'></i>'}).join('')+'</div><button class=pri>'+(i<P.length-1?'Lanjut':'Mulai belajar')+'</button><a>Lewati</a></div>'}
-function close(){try{localStorage.setItem('vr_onb','1')}catch(_){}o.classList.add('out');setTimeout(function(){o.remove()},300)}
-o.addEventListener('click',function(e){if(e.target.closest('a'))return close();if(e.target.closest('button')){i<P.length-1?(i++,draw()):close()}});
-draw();addEventListener('load',function(){setTimeout(function(){document.body.appendChild(o)},400)})})();
 /* Tahap B: layar Kartu — yang utama (belajar) tampil dulu; Lock-in + Pengingat dilipat ("Alat belajar"), status diingat */
 /* v7.73: semua lipatan (dropdown) selalu TERTUTUP saat layar dibuka; status buka/tutup hanya diingat selama layar yang sama (tanpa disimpan) dan dikosongkan saat pindah layar */
 window.vrSess=function(){var s=window.__vrs;if(!s)s=window.__vrs={fold:0,sg:{},h:null};var v=document.getElementById('v'),h=v&&v.querySelector(':scope>h1'),t=h?h.textContent.trim():'';if(t&&t!==s.h){s.h=t;s.fold=0;s.sg={}}return s};
@@ -69,12 +60,12 @@ c.innerHTML='<b>\u2728 Tampilan &amp; Personalisasi</b><small class=gsub>Semua p
 '<small class=lbl>Nama panggilan</small><input type=text maxlength=20 data-vpi=u_nm value="'+esc(o.u_nm||'')+'" placeholder="Mis. Rina" aria-label="Nama panggilan" autocomplete=off>'+
 '<small class=lbl>Mode tampilan</small>'+seg('u_md',o.u_md==='s'?'s':'l',[['s','Sederhana'],['l','Lengkap']])+'<small class=gsub>Sederhana: hanya yang utama di depan; Filter, tombol tambahan, dan Alat belajar dilipat ("Lainnya"). Semua tetap bisa dibuka.</small>'+
 '<small class=lbl>Kepadatan</small>'+seg('u_dn',o.u_dn==='p'?'p':'n',[['n','Nyaman'],['p','Padat']])+
-'<small class=lbl>Target kartu baru per hari</small><div class=vrtg><button type=button class=mini data-vp=nl data-v=-5 aria-label="Kurangi target">\u2212</button><b>'+(o.nl|0)+'</b><button type=button class=mini data-vp=nl data-v=5 aria-label="Tambah target">+</button></div>'+
-'<small class=lbl>Jam belajar favorit</small><input type=time data-vpi=u_hr value="'+esc(o.u_hr||'')+'" aria-label="Jam belajar favorit">'+
+'<small class=lbl>Jam belajar favorit (hanya untuk sapaan)</small><input type=time data-vpi=u_hr value="'+esc(o.u_hr||'')+'" aria-label="Jam belajar favorit">'+
+'<small class=gsub>Hanya ditampilkan di layar Kartu; tidak membunyikan apa pun. Untuk notifikasi, atur jam di Pengingat.</small>'+
 
-'<small class=lbl>Umpan balik</small>'+ck('hap',!!o.hap,'Getar saat menilai kartu')+ck('tts',!!o.tts,'Tombol suara \uD83D\uDD0A di samping kata')+ck('ttsa',!!o.ttsa,'Ucapkan otomatis saat jawaban dibuka')+ck('u_an',o.u_an!==0,'Animasi')+
-'<small class=gsub>Warna aksen, tema, dan ukuran huruf ada di kartu "Tampilan &amp; kenyamanan" di bawah.</small><div class=btns><button type=button data-vp=reset>Kembalikan personalisasi</button></div>';
-h.insertAdjacentElement('afterend',c)}
+'<small class=lbl>Umpan balik</small>'+ck('u_an',o.u_an!==0,'Animasi')+
+'<small class=gsub>Warna aksen, tema, dan ukuran huruf ada di kartu "Tema, suara &amp; huruf", bersama suara dan getar.</small><div class=btns><button type=button data-vp=reset>Kembalikan personalisasi</button></div>';
+(v.querySelector(':scope>.snav')||h).insertAdjacentElement('afterend',c)}
 function tidyC(){var v=document.getElementById('v');if(!v)return;applyU();var h=v.querySelector(':scope>h1');if(!h)return;var t=h.textContent.trim();
 if(t==='Kartu'){greet(v,h);simple(v)}else if(t==='Pengaturan')card(v,h)}
 function redo(){var y=scrollY;try{render()}catch(_){}scrollTo(0,y)}
@@ -105,7 +96,7 @@ function run(){var v=document.getElementById('v');if(!v)return;var o=v.querySele
 function boot(){var v=document.getElementById('v');if(!v||!O())return setTimeout(boot,200);new MutationObserver(run).observe(v,{childList:true});run()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()})();
 /* Tahap D1: layar Pengaturan — kelompok bisa dilipat (status diingat di S.o.u_sg), kolom cari, ikon */
-(function(){var IC=[['Pengaturan flashcard','\u2699\uFE0F'],['Vortaro v','\uD83C\uDD95'],['Pengingat','\uD83D\uDD14'],['Aplikasi Vortaro','\uD83D\uDCF2'],['Tampilan & kenyamanan','\uD83C\uDFA8'],['Progres per bahasa','\uD83C\uDF10'],['Edit keterangan','\u270E'],['Cadangan','\uD83D\uDCBE'],['Penyimpanan','\uD83D\uDDC4\uFE0F']];
+(function(){var IC=[['Cara pakai','\u2753'],['Pengaturan flashcard','\u2699\uFE0F'],['Vortaro v','\uD83C\uDD95'],['Pengingat','\uD83D\uDD14'],['Aplikasi Vortaro','\uD83D\uDCF2'],['Tema, suara & huruf','\uD83C\uDFA8'],['Progres per bahasa','\uD83C\uDF10'],['Edit keterangan','\u270E'],['Cadangan','\uD83D\uDCBE'],['Kenyamanan','\u2728'],['Penyimpanan','\uD83D\uDDC4\uFE0F']];
 function O(){try{return S.o}catch(_){return null}}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function icon(t){for(var i=0;i<IC.length;i++)if(t.indexOf(IC[i][0])>=0)return IC[i][1];return'\u25AB\uFE0F'}
@@ -116,19 +107,37 @@ function wrap(v){var kids=[].slice.call(v.children);
 kids.forEach(function(el){if(el.matches('h1,.vrsq,.vrg,p,.warn,.vrb'))return;var isDet=el.tagName==='DETAILS',t;
 if(el.matches('.vrp'))t='\u2728 Tampilan & Personalisasi';else if(isDet){var sm=el.querySelector(':scope>summary');t=sm?sm.textContent:'Pengaturan'}else{var b=el.querySelector('b');if(!b)return;t=b.textContent}
 var k=el.matches('.vrp')?'personal':(isDet&&el.dataset.d?el.dataset.d:key(t)),lab=el.matches('.vrp')?'Tampilan & Personalisasi':label(t);
-if(isDet){el.classList.add('vrg');el.dataset.vk=k;var sm2=el.querySelector(':scope>summary');if(sm2&&!sm2.querySelector('.vrgi')){sm2.innerHTML='<span class=vrgi>'+icon(t)+'</span><span class=vrgl>'+esc(lab)+'</span>'+(sm2.querySelector('.cnt')?sm2.querySelector('.cnt').outerHTML:'')}var s0=st();el.open=s0[k]!=null?!!s0[k]:false;el.addEventListener('toggle',function(){if(el.dataset.sq)return;var s3=st(),n3=el.open?1:0;if(s3[k]!==n3){s3[k]=n3;try{save()}catch(_){}}});return}
+if(isDet){el.classList.add('vrg');el.dataset.vk=k;var sm2=el.querySelector(':scope>summary');if(sm2&&!sm2.querySelector('.vrgi')){sm2.innerHTML='<span class=vrgi>'+ikon(icon(t))+'</span><span class=vrgl>'+esc(lab)+'</span>'+(sm2.querySelector('.cnt')?sm2.querySelector('.cnt').outerHTML:'')}var s0=st();el.open=s0[k]!=null?!!s0[k]:false;el.addEventListener('toggle',function(){if(el.dataset.sq)return;var s3=st(),n3=el.open?1:0;if(s3[k]!==n3){s3[k]=n3;try{save()}catch(_){}}});return}
 var d=document.createElement('details');d.className='vrg';d.dataset.vk=k;var s=st(),op=s[k]!=null?!!s[k]:false;if(op)d.open=true;
-d.innerHTML='<summary><span class=vrgi>'+(el.matches('.vrp')?'\u2728':icon(t))+'</span><span class=vrgl>'+esc(lab)+'</span></summary>';
+d.innerHTML='<summary><span class=vrgi>'+ikon(el.matches('.vrp')?'\u2728':icon(t))+'</span><span class=vrgl>'+esc(lab)+'</span></summary>';
 el.parentNode.insertBefore(d,el);var body=document.createElement('div');body.className='vrgb';body.appendChild(el);d.appendChild(body);
 var fe=el.firstElementChild;if(fe&&fe.tagName==='B')el.classList.add('vrdup');
 d.addEventListener('toggle',function(){if(d.dataset.sq)return;var s2=st(),n=d.open?1:0;if(s2[k]!==n){s2[k]=n;try{save()}catch(_){}}})})}
+var SEC=[['Belajar',['carapakai','fs','progresperbahasa','editketerangan']],['Tampilan & suara',['personal','temasuarahuruf','kenyamanan']],['Pengingat',['pengingathafalan']],['Data & aplikasi',['cadanganpenyimpana','aplikasivortaro','versipembaruan']]];
+function sections(v){var gs=[].slice.call(v.querySelectorAll(':scope>.vrg'));if(!gs.length||v.querySelector(':scope>.vrsec'))return;var end=gs[gs.length-1].nextSibling,used=[];
+function head(t){var x=document.createElement('h2');x.className='vrsec';x.textContent=t;v.insertBefore(x,end)}
+SEC.forEach(function(S4,i){var m=[];S4[1].forEach(function(k){gs.forEach(function(d){if(d.dataset.vk===k)m.push(d)})});if(i===3)gs.forEach(function(d){if(used.indexOf(d)<0&&m.indexOf(d)<0&&!SEC.some(function(z){return z[1].indexOf(d.dataset.vk)>=0}))m.push(d)});
+if(!m.length)return;head(S4[0]);m.forEach(function(d){used.push(d);v.insertBefore(d,end)})})}
 function search(v){var h=v.querySelector(':scope>h1');if(!h||v.querySelector(':scope>.vrsq'))return;
-var w=document.createElement('div');w.className='vrsq';w.innerHTML='<input type=search data-vsq placeholder="Cari pengaturan\u2026" aria-label="Cari pengaturan" autocomplete=off><small class=vrsn hidden>Tidak ada pengaturan yang cocok.</small>';h.insertAdjacentElement('afterend',w)}
+var w=document.createElement('div');w.className='vrsq';w.innerHTML='<input type=search data-vsq placeholder="Cari pengaturan\u2026" aria-label="Cari pengaturan" autocomplete=off><small class=vrsn hidden>Tidak ada pengaturan yang cocok.</small>';(v.querySelector(':scope>.snav')||h).insertAdjacentElement('afterend',w)}
+function txt(el){return(el.textContent+' '+(el.getAttribute('aria-label')||'')+' '+(el.placeholder||'')).toLowerCase()}
+/* satu "baris" = label.lbl beserta kontrol di bawahnya, atau satu kotak centang/pilihan */
+function blocks(box){var out=[],cur=null;[].forEach.call(box.children,function(el){if(el.tagName==='SUMMARY'||el.matches('b,.vrdup>b'))return;
+if(el.tagName==='DETAILS'){out=out.concat(blocks(el).map(function(x){x.det=(x.det||[]).concat(el);return x}));cur=null;return}
+if(el.matches('.card,.vrgb')){out=out.concat(blocks(el));cur=null;return}
+if(el.matches('.lbl,.gsec')){cur={els:[el]};out.push(cur)}else if(el.matches('label.fcl,.btns')){out.push({els:[el]});cur=null}else if(cur)cur.els.push(el);else out.push({els:[el]})});return out}
+function unfilter(d){[].forEach.call(d.querySelectorAll('[data-sqh]'),function(el){el.hidden=false;el.removeAttribute('data-sqh')});
+[].forEach.call(d.querySelectorAll('details[data-sqo]'),function(x){x.open=x.getAttribute('data-sqo')==='1';x.removeAttribute('data-sqo')})}
+function filter(d,q){unfilter(d);var lab=d.querySelector(':scope>summary .vrgl');if(lab&&lab.textContent.toLowerCase().indexOf(q)>=0)return true;
+var bs=blocks(d),hit=bs.filter(function(b){return b.els.some(function(el){return txt(el).indexOf(q)>=0})});if(!hit.length)return false;
+bs.forEach(function(b){if(hit.indexOf(b)<0)b.els.forEach(function(el){if(!el.hidden){el.hidden=true;el.setAttribute('data-sqh','1')}})});
+hit.forEach(function(b){(b.det||[]).forEach(function(x){if(!x.hasAttribute('data-sqo'))x.setAttribute('data-sqo',x.open?'1':'0');x.open=true})});return true}
 document.addEventListener('input',function(e){var t=e.target;if(!t.hasAttribute||!t.hasAttribute('data-vsq'))return;var q=t.value.trim().toLowerCase(),v=document.getElementById('v'),gs=v.querySelectorAll(':scope>.vrg'),hit=0;
-gs.forEach(function(d){if(!q){if(d.dataset.sq){d.open=d.dataset.po==='1';delete d.dataset.sq}d.hidden=false;hit++;return}
-if(!d.dataset.sq){d.dataset.po=d.open?'1':'0';d.dataset.sq='1'}var m=d.textContent.toLowerCase().indexOf(q)>=0;d.hidden=!m;if(m){d.open=true;hit++}});
+gs.forEach(function(d){if(!q){unfilter(d);if(d.dataset.sq){d.open=d.dataset.po==='1';delete d.dataset.sq}d.hidden=false;hit++;return}
+if(!d.dataset.sq){d.dataset.po=d.open?'1':'0';d.dataset.sq='1'}var m=filter(d,q);d.hidden=!m;if(m){d.open=true;hit++}});
+[].forEach.call(v.querySelectorAll(':scope>.vrsec'),function(h){var x=h.nextElementSibling,any=false;while(x&&x.classList.contains('vrg')){if(!x.hidden)any=true;x=x.nextElementSibling}h.hidden=!any});
 var n=v.querySelector('.vrsn');if(n)n.hidden=!q||hit>0});
-function run(){var v=document.getElementById('v');if(!v||!O())return;var h=v.querySelector(':scope>h1');if(!h||h.textContent.trim()!=='Pengaturan')return;if(v.querySelector(':scope>.vrg'))return;search(v);wrap(v)}
+function run(){var v=document.getElementById('v');if(!v||!O())return;var h=v.querySelector(':scope>h1');if(!h||h.textContent.trim()!=='Pengaturan')return;if(v.querySelector(':scope>.vrg'))return;search(v);wrap(v);sections(v)}
 function boot(){var v=document.getElementById('v');if(!v||!O())return setTimeout(boot,200);new MutationObserver(run).observe(v,{childList:true});run()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()})();
 /* Tahap D2: layar Statistik — heatmap berlabel (hari + bulan) dengan keterangan saat kosong, tombol 2x2 diberi penjelasan */
@@ -174,7 +183,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 /* Tahap D3: layar Daftar — header satu baris, chip status ringkas (kode bahasa + penanda), legenda, keadaan kosong */
 (function(){var G={'Belum':'\u25CB','Sedang':'\u25D0','Selesai':'\u25CF'};
 function chips(v){[].forEach.call(v.querySelectorAll('.pls .stpl:not([data-vd])'),function(b){b.setAttribute('data-vd','1');var m=/^(\S+)\s*\u00b7\s*(\S+)/.exec(b.textContent.trim());if(!m)return;
-b.classList.add('vrcp');if(!b.getAttribute('aria-label'))b.setAttribute('aria-label',b.title||b.textContent.trim());b.innerHTML='<b>'+m[1]+'</b><i class=vrch aria-hidden=true>'+(G[m[2]]||'')+'</i>'})}
+b.classList.add('vrcp');if(!b.getAttribute('aria-label'))b.setAttribute('aria-label',b.title||b.textContent.trim());var solo=b.parentNode.children.length===1;/* satu bahasa: tulis statusnya, kode bahasa tidak perlu */if(solo)b.parentNode.classList.add('solo');b.innerHTML=solo?'<i class=vrch aria-hidden=true>'+(G[m[2]]||'')+'</i><b>'+m[2]+'</b>':'<b>'+m[1]+'</b><i class=vrch aria-hidden=true>'+(G[m[2]]||'')+'</i>'})}
 function head(v){var s=v.querySelector(':scope>.sbar');if(!s||s.classList.contains('vrdh'))return;s.classList.add('vrdh');var i=s.querySelector('input[type=search]');if(i){i.placeholder='Cari kata, arti, atau bacaan';i.setAttribute('aria-label','Cari kartu')}
 var sel=s.querySelector('select');if(sel){sel.setAttribute('aria-label','Filter status');if(sel.options[0]&&sel.options[0].text==='Semua status')sel.options[0].text='Semua'}
 var c=s.nextElementSibling;if(c&&c.tagName==='SMALL'&&!v.querySelector('.vrls')){var l=document.createElement('small');l.className='vrls';l.innerHTML='\u25CB belum \u00b7 \u25D0 sedang \u00b7 \u25CF selesai \u00b7 ketuk untuk mengubah';c.insertAdjacentElement('afterend',l)}}
@@ -196,3 +205,8 @@ if(b.dataset.a==='libren')b.textContent='✎ Judul';else if(b.dataset.a==='libmv
 function run(){var v=document.getElementById('v');if(!v)return;var h=v.querySelector(':scope>h1');if(!h||h.textContent.trim()!=='Pustaka')return;chips(v);det(v)}
 function boot(){var v=document.getElementById('v');if(!v)return setTimeout(boot,200);new MutationObserver(run).observe(v,{childList:true,subtree:true});run()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()})();
+
+/* pembaca layar: umumkan isi kartu saat berganti / dibalik */
+(function(){var v=document.getElementById('v');if(!v||typeof MutationObserver!='function')return;
+var live=document.createElement('div');live.className='srlive';live.setAttribute('aria-live','polite');document.body.appendChild(live);
+var last='';new MutationObserver(function(){var f=v.querySelector('.fcard .fcf'),t=f?f.innerText.trim():'';if(t!==last){last=t;live.textContent=t}}).observe(v,{childList:true,subtree:true})})();
