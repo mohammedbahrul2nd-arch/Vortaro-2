@@ -5,13 +5,13 @@ Duplikat = entri kosakata Inggris (D.C) yang teksnya sama dengan sebuah phrasal 
 (daftar judul di tools/split_en/pv_B1.txt + 'rely on'). Kartu grammar dipertahankan (isinya lebih lengkap: makna dipecah, 5 kalimat);
 entri kosakata dihapus. Konsep (baris Indonesia) hanya dibuang bila tak punya entri bahasa apa pun lagi.
 Kartu grammar duplikat B1 «pick on» (sudah ada di A2) ikut dipetakan ke kartu A2 (kartunya sudah dihapus oleh tools/split_pv.py).
-Keluaran: docs/js/data.js (entri dihapus; indeks entri jamak bergeser), docs/js/dedup-pv.js (tabel + ddpMig: progres pengguna dimigrasi SEKALI, penanda S.o.dd5),
+Keluaran: tools/data_src/data.js (entri dihapus; indeks entri jamak bergeser), docs/js/dedup-pv.js (tabel + ddpMig: progres pengguna dimigrasi SEKALI, penanda S.o.dd5),
 tools/dedup_pv_laporan.csv. Sekali jalan: bila dedup-pv.js sudah ada, berhenti. Pakai: python3 -I tools/dedup_pv.py [--dry]"""
 import json,re,sys,os,collections,csv
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));DRY='--dry' in sys.argv
 JS=os.path.join(ROOT,'docs','js');OUT=os.path.join(JS,'dedup-pv.js')
 if os.path.exists(OUT) and not DRY: sys.exit('dedup-pv.js sudah ada: migrasi sudah dibuat.')
-dp=os.path.join(JS,'data.js');s=open(dp,encoding='utf-8').read()
+dp=os.path.join(JS,'..','..','tools','data_src','data.js');s=open(dp,encoding='utf-8').read()
 i0=s.find('"C":[')+4;C,i1=json.JSONDecoder().raw_decode(s,i0)
 assert json.dumps(C,separators=(',',':'),ensure_ascii=False)==s[i0:i1],'serialisasi C tidak identik'
 l0=s.split('\n')[0];g0=l0.find('"G":[')+4;G,_=json.JSONDecoder().raw_decode(l0,g0)

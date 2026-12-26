@@ -60,7 +60,7 @@ def parse():
         it['new'].append(p+[ln])
     return P,errs
 P,errs=parse()
-dp=os.path.join(ROOT,'docs','js','data.js');S=open(dp,encoding='utf8').read().split('\n')
+dp=os.path.join(ROOT,'tools','data_src','data.js');S=open(dp,encoding='utf8').read().split('\n')
 l0=S[0];i0=l0.find('"G":[')+4;G,i1=json.JSONDecoder().raw_decode(l0,i0)
 l6=S[6];j0=l6.find('"G":{')+4;TG,j1=json.JSONDecoder().raw_decode(l6,j0)
 t0=l6.find('"T":{')+4;TT,t1=json.JSONDecoder().raw_decode(l6,t0)

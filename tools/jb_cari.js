@@ -5,7 +5,7 @@
    Jalankan dari akar proyek: node tools/jb_cari.js        (clue pasangan dibaca dari tools/jb_clue.json, hasil tulis tangan)  */
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const R=path.join(__dirname,'..');const J=f=>fs.readFileSync(path.join(R,'docs/js',f),'utf8');
-const ctx={};vm.createContext(ctx);vm.runInContext(J('data.js')+'\n'+J('ja-beda.js')+'\nthis.X={D,JB};',ctx);
+const ctx={};vm.createContext(ctx);vm.runInContext(J('../../tools/data_src/data.js')+'\n'+J('ja-beda.js')+'\nthis.X={D,JB};',ctx);
 const {D,JB}=ctx.X;const ja=D.G.filter(g=>g[1]=='ja'),ID=new Set(ja.map(g=>g[0]));
 const LV={N5:5,N4:4,N3:3,N2:2,N1:1};
 const STOP=new Set('yang dan di ke dari untuk dengan adalah atau dalam pada itu ini saya dia kita akan sudah tidak bisa lebih juga sebagai oleh karena saat ketika bentuk kata benda kerja sifat'.split(' '));

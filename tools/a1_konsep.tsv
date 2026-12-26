@@ -1,0 +1,938 @@
+1	V:mencintai	V	Mencintai / Suka
+2	O:delapan	O	Delapan
+3	N:ayah	N	Ayah / Papa
+4	A:putih	A	Putih
+5	O:seratus	O	Seratus
+6	N:kelas	N	Kelas (Kelompok)
+7	O:setengah	O	Setengah
+8	V:membantu	V	Membantu
+9	N:tas	N	Tas / Bungkus
+10	N:gelas	N	Gelas / Cangkir
+11	N:utara	N	Utara
+12	A:salah	A	Salah / Tidak benar
+13	O:sama-sama	O	Sama-sama / Terima kasih kembali
+14	O:tidak	O	Tidak
+15	N:hidangan	N	Hidangan / Sayuran
+16	N:teh	N	Teh
+17	A:kurang	A	Kurang / Buruk
+18	O:sering	O	Sering
+19	V:makan	V	Makan
+20	V:keluar	V	Keluar
+21	V:memakai	V	Memakai (pakaian/sepatu)
+22	O:dari	O	Dari
+23	V:menelepon	V	Menelepon / Mengontak
+24	V:membuka	V	Membuka / Menyalakan
+25	A:besar	A	Besar / Luas
+26	N:universitas	N	Universitas / Perguruan tinggi
+27	V:tiba	V	Tiba / Sampai / Mencapai
+28	V:menunggu	V	Menunggu
+29	N:tempat	N	Tempat / Lokasi / Daerah
+30	N:peta	N	Peta
+31	N:telepon	N	Telepon
+32	N:komputer	N	Komputer
+33	N:televisi	N	Televisi / TV
+34	N:film	N	Film / Bioskop
+35	N:bioskop	N	Bioskop (Tempat)
+36	O:semua	O	Semua / Seluruhnya
+37	V:membaca	V	Membaca / Belajar
+38	A:benar	A	Benar / Tepat
+39	O:maaf	O	Maaf / Mohon maaf
+40	O:berapa	O	Berapa (banyak)
+41	N:anak laki-laki	N	Anak laki-laki / Putra
+42	O:dua	O	Dua
+43	N:nasi	N	Nasi / Makanan / Hidangan
+44	N:restoran	N	Restoran / Rumah makan / Hotel
+45	N:kamar	N	Kamar / Ruangan
+46	N:rumah	N	Rumah / Bangunan
+47	V:menaruh	V	Menaruh / Meletakkan / Melepaskan
+48	V:terbang	V	Terbang
+49	O:sangat	O	Sangat / Luar biasa
+50	N:menit	N	Menit / Nilai / Sen (Mata uang)
+51	N:angin	N	Angin
+52	A:bersih	A	Bersih
+53	V:melakukan	V	Melakukan / Mengerjakan (Ragam lisan)
+54	A:tinggi	A	Tinggi
+55	N:lagu	N	Lagu / Nyanyian
+56	V:memberi	V	Memberi / Kepada
+57	O:dengan	O	Dengan / Dan / Ikut
+58	N:pekerjaan	N	Pekerjaan / Bekerja
+59	V:menutup	V	Menutup / Mematikan
+60	A:mahal	A	Mahal / Berharga
+61	N:negara	N	Negara
+62	O:masih	O	Masih / Juga / Mendingan
+63	N:anak	N	Anak / Anak-anak
+64	A:baik	A	Baik / Bagus
+65	A:enak	A	Enak / Lezat (Makanan)
+66	N:nomor	N	Nomor / Tanggal
+67	V:minum	V	Minum
+68	O:dan	O	Dan / Bersama
+69	N:bunga	N	Bunga
+70	N:kata	N	Kata / Ucapan / Pembicaraan
+71	V:kembali	V	Kembali / Pulang
+72	V:menjawab	V	Menjawab / Jawaban
+73	V:bisa	V	Bisa / Sanggup / Akan
+74	N:bandara	N	Bandara / Bandar udara
+75	N:telur	N	Telur (ayam)
+76	V:ingat	V	Ingat / Masih ingat
+77	V:melihat	V	Melihat / Bertemu
+78	V:mengajar	V	Mengajar / Melatih
+79	V:masuk	V	Masuk
+80	O:sembilan	O	Sembilan
+81	V:merasa	V	Merasa / Berpikir / Menurut
+82	N:ujian	N	Ujian / Menempuh ujian
+83	N:pelajaran	N	Pelajaran / Mata kuliah
+84	N:mulut	N	Mulut / Teguk (Satuan)
+85	A:cepat	A	Cepat / Segera
+86	V:datang	V	Datang
+87	A:tua	A	Tua / Berusia
+88	N:guru	N	Guru / Pengajar
+89	A:lelah	A	Lelah / Capek
+90	A:dingin	A	Dingin
+91	O:nol	O	Nol / 0
+92	O:enam	O	Enam
+93	N:lantai	N	Lantai / Gedung
+94	N:jalan	N	Jalan / Rute (Bus)
+95	N:ibu	N	Ibu / Mama
+96	N:jalan raya	N	Jalan raya
+97	O:segera	O	Segera / Sekarang juga
+98	V:membeli	V	Membeli
+99	A:lambat	A	Lambat / Pelan
+100	A:sibuk	A	Sibuk
+101	O:tidak ada apa-apa	O	Tidak ada apa-apa / Bukan apa-apa
+102	N:pintu	N	Pintu / Gerbang
+103	N:roti	N	Roti
+104	N:nama	N	Nama
+105	V:mengambil	V	Mengambil / Membawa
+106	O:itu	O	Itu / Kalau begitu
+107	O:di sana	O	Di sana / Tempat itu
+108	N:susu	N	Susu
+109	N:nenek	N	Nenek (dari pihak ayah)
+110	N:pacar laki-laki	N	Pacar laki-laki
+111	N:pria	N	Pria / Lelaki dewasa
+112	N:selatan	N	Selatan
+113	A:sulit	A	Sulit / Susah
+114	O:kamu	O	Kamu / Anda
+115	O:kalian	O	Kalian
+116	N:tahun	N	Tahun
+117	O:anda	O	Anda (Sopan/Hormat)
+118	N:anak perempuan	N	Anak perempuan / Putri
+119	N:pacar perempuan	N	Pacar perempuan
+120	N:wanita	N	Wanita / Perempuan dewasa
+121	V:berlari	V	Berlari / Berlari-lari
+122	N:teman	N	Teman / Sahabat
+123	N:tiket	N	Tiket / Karcis
+124	O:tujuh	O	Tujuh
+125	V:bangun	V	Bangun / Bangkit / Mulai
+126	N:mobil	N	Mobil / Otomotif
+127	N:uang	N	Uang
+128	N:dompet	N	Dompet / Kantong uang
+129	V:pergi	V	Pergi / Menuju ke
+130	A:panas	A	Panas / Hangat
+131	N:orang	N	Orang / Manusia
+132	N:hari	N	Hari / Tanggal / Matahari
+133	N:tanggal	N	Tanggal / Momen batasan waktu
+134	N:daging	N	Daging
+135	O:tiga	O	Tiga
+136	N:gunung	N	Gunung
+137	N:toko	N	Toko
+138	N:tubuh	N	Tubuh / Badan / Kesehatan
+139	A:marah	A	Marah / Gusar
+140	O:sepuluh	O	Sepuluh
+141	N:waktu	N	Waktu / Saat / Ketika
+142	V:mencoba	V	Mencoba / Mengetes
+143	V:adalah	V	Adalah / Ya / Benar
+144	N:tangan	N	Tangan
+145	N:ponsel	N	Ponsel / Telepon genggam
+146	N:buku	N	Buku
+147	N:pohon	N	Pohon
+148	N:air	N	Air
+149	N:buah	N	Buah / Buah-buahan
+150	V:tidur	V	Tidur
+151	V:berbicara	V	Berbicara / Mengatakan / Berkata
+152	O:empat	O	Empat
+153	O:dia	O	Dia / Ia (Laki-laki / Netral)
+154	O:mereka	O	Mereka (Laki-laki / Campuran)
+155	O:terlalu	O	Terlalu / Terlampau
+156	N:cuaca	N	Cuaca
+157	V:mendengar	V	Mendengar / Mendengarkan
+158	N:teman sekelas	N	Teman sekelas / Rekan sekolah
+159	N:perpustakaan	N	Perpustakaan
+160	V:bermain	V	Bermain / Bersenang-senang / Berwisata
+161	N:makan malam	N	Makan malam
+162	V:lupa	V	Lupa
+163	V:bertanya	V	Bertanya / Menanyakan
+164	O:saya	O	Saya / Aku
+165	O:kami	O	Kami / Kita
+166	O:lima	O	Lima
+167	N:makan siang	N	Makan siang
+168	V:mencuci	V	Mencuci / Membasuh
+169	N:toilet	N	Toilet / Kamar kecil / Restroom
+170	V:turun hujan	V	Turun hujan / Hujan
+171	N:tuan	N	Tuan / Pak / Suami
+172	V:ingin	V	Ingin / Berpikir / Merindukan
+173	A:kecil	A	Kecil
+174	N:jam	N	Jam (Durasi)
+175	V:tertawa	V	Tertawa / Tersenyum
+176	V:menulis	V	Menulis
+177	O:terima kasih	O	Terima kasih
+178	A:baru	A	Baru
+179	N:minggu	N	Minggu / Hari
+180	N:hari minggu	N	Hari Minggu
+181	V:beristirahat	V	Beristirahat / Istirahat
+182	V:belajar	V	Belajar / Mempelajari
+183	N:siswa	N	Siswa / Murid / Mahasiswa
+184	N:sekolah	N	Sekolah / Kampus
+185	N:kakek	N	Kakek (dari pihak ayah)
+186	O:juga	O	Juga / Pun
+187	O:satu	O	Satu
+188	N:pakaian	N	Pakaian / Baju
+189	N:dokter	N	Dokter
+190	N:rumah sakit	N	Rumah sakit
+191	A:sama	A	Sama / Persis
+192	O:sedikit	O	Sedikit
+193	O:bersama	O	Bersama / Bersama-sama
+194	O:beberapa	O	Beberapa / Sejumlah
+195	V:menggunakan	V	Menggunakan / Memakai
+196	V:mempunyai	V	Mempunyai / Ada
+197	A:terkenal	A	Terkenal / Masyhur
+198	O:kadang-kadang	O	Kadang-kadang / Ada kalanya
+199	N:kanan	N	Kanan
+200	N:hujan	N	Hujan
+201	N:bulan	N	Bulan / Tanggal bulan
+202	O:sampai jumpa	O	Sampai jumpa / Selamat tinggal
+203	O:di	O	Di / Berada di / Sedang (Progresif)
+204	O:di rumah	O	Di rumah / Ada di rumah
+205	N:sarapan	N	Sarapan / Makan pagi
+206	N:stasiun	N	Stasiun / Halte / Berdiri
+207	V:mencari	V	Mencari
+208	V:menemukan	V	Menemukan / Berhasil mencari
+209	O:ini	O	Ini
+210	O:di sini	O	Di sini / Tempat ini
+211	V:tahu	V	Tahu / Mengetahui / Memahami
+212	A:berat	A	Berat
+213	A:penting	A	Penting / Urgen
+214	V:tinggal	V	Tinggal / Menetap / Tinggal di
+215	N:meja	N	Meja
+216	V:berjalan	V	Berjalan / Pergi / Berangkat
+217	N:kiri	N	Kiri
+218	V:duduk	V	Duduk / Naik (Kendaraan)
+219	N:cinta	N	Cinta (asmara)
+220	A:tenang	A	Tenang
+221	A:aman	A	Aman / Keamanan
+222	N:kantor	N	Kantor
+223	N:tengah malam	N	Tengah malam
+224	N:koran	N	Koran
+225	V:harus	V	Harus
+226	V:menjadi	V	Menjadi
+227	N:jam tangan	N	Jam tangan
+228	A:berbeda	A	Berbeda
+229	N:menu	N	Menu
+230	V:mengunjungi	V	Mengunjungi (objek wisata)
+231	A:panjang	A	Panjang
+232	N:supermarket	N	Supermarket
+233	V:mengulang	V	Mengulang
+234	V:berangkat	V	Berangkat
+235	N:taksi	N	Taksi
+236	N:kapal	N	Kapal
+237	N:musim semi	N	Musim semi
+238	N:kamus	N	Kamus
+239	V:bekerja	V	Bekerja (paruh waktu)
+240	N:laut	N	Laut
+241	N:orang dewasa	N	Orang dewasa
+242	A:keras	A	Keras (suara)
+243	N:mantel	N	Mantel
+244	V:membawa	V	Membawa
+245	V:mendapat	V	Mendapat
+246	O:jika	O	Jika (kata bantu)
+247	N:lampu	N	Lampu
+248	A:rendah	A	Rendah
+249	N:kereta bawah tanah	N	Kereta bawah tanah
+250	N:musim dingin	N	Musim dingin
+251	V:mengerti	V	Mengerti
+252	N:hewan	N	Hewan
+253	A:pendek	A	Pendek
+254	V:mengirim	V	Mengirim / Mengeluarkan
+255	V:meletakkan	V	Meletakkan
+256	N:surat	N	Surat (kata benda)
+257	V:berterima kasih	V	Berterima kasih
+258	N:bus	N	Bus
+259	N:perusahaan	N	Perusahaan
+260	N:taman	N	Taman
+261	N:anjing	N	Anjing
+262	N:cerita	N	Cerita
+263	V:mematikan	V	Mematikan (HP/Komp)
+264	N:alun-alun	N	Alun-alun / Lapangan
+265	N:pantai	N	Pantai
+266	N:sungai	N	Sungai
+267	A:hitam	A	Hitam / Gelap
+268	A:merah	A	Merah
+269	N:danau	N	Danau
+270	N:paspor	N	Paspor
+271	A:kuning	A	Kuning
+272	O:atau	O	Atau
+273	N:ayam	N	Ayam
+274	N:keluarga	N	Keluarga
+275	N:orang tua	N	Orang tua
+276	N:liburan	N	Liburan
+277	V:bertemu	V	Bertemu / Melihat
+278	A:sehat	A	Sehat
+279	N:sudut	N	Sudut / Perspektif
+280	N:kaki	N	Kaki
+281	V:menerima	V	Menerima (panggilan/surat)
+282	N:hotel	N	Hotel
+283	N:kalimat	N	Kalimat
+284	N:kartu	N	Kartu
+285	V:menyalakan	V	Menyalakan (HP/Komp)
+286	A:senang	A	Senang
+287	N:tamu	N	Tamu
+288	N:udara	N	Udara
+289	V:menangis	V	Menangis
+290	A:bahagia	A	Bahagia
+291	V:menarik	V	Menarik
+292	A:biru	A	Biru
+293	O:selalu	O	Selalu
+294	N:hadiah	N	Hadiah
+295	N:wajah	N	Wajah
+296	A:terang	A	Terang
+297	V:bepergian	V	Bepergian / Wisata
+298	A:hijau	A	Hijau
+299	V:menjual	V	Menjual
+300	A:penuh	A	Penuh
+301	N:kucing	N	Kucing
+302	N:tepung	N	Tepung / Mie
+303	N:bintang	N	Bintang (selebritas)
+304	O:begitu	O	Begitu / Seperti itu
+305	A:sedih	A	Sedih
+306	A:jelek	A	Jelek
+307	A:muda	A	Muda
+308	N:burung	N	Burung
+309	A:murah	A	Murah
+310	A:cantik	A	Cantik / Bagus
+311	N:botol	N	Botol
+312	N:dinding	N	Dinding
+313	A:ringan	A	Ringan
+314	N:musim gugur	N	Musim gugur
+315	O:kemudian	O	Kemudian
+316	A:ramah	A	Ramah / Antusias
+317	N:orang-orang	N	Orang-orang
+318	N:pintu masuk	N	Pintu masuk
+319	N:kehidupan	N	Kehidupan / Hidup
+320	N:suara	N	Suara
+321	N:makanan	N	Makanan
+322	N:kota	N	Kota
+323	V:menghitung	V	Menghitung
+324	V:menjelaskan	V	Menjelaskan / Penjelasan
+325	N:pengemudi	N	Pengemudi
+326	O:jadi	O	Jadi
+327	N:nyonya	N	Nyonya
+328	N:matahari	N	Matahari
+329	N:olahraga	N	Olahraga
+330	V:mendengarkan	V	Mendengarkan (ceramah)
+331	V:berhenti	V	Berhenti
+332	N:kepala	N	Kepala
+333	N:rambut	N	Rambut
+334	N:gambar	N	Gambar
+335	V:mendorong	V	Mendorong
+336	V:menyelesaikan	V	Menyelesaikan
+337	N:tenis	N	Tenis
+338	O:ke	O	Ke / Menuju
+339	O:untuk	O	Untuk / Oleh
+340	O:mengapa	O	Mengapa
+341	O:halo	O	Halo
+342	V:mencium	V	Mencium (bau)
+343	N:masalah	N	Masalah / Pertanyaan
+344	V:mandi	V	Mandi
+345	N:musim panas	N	Musim panas
+346	V:percaya	V	Percaya
+347	N:kamera	N	Kamera
+348	N:lelucon	N	Lelucon
+349	N:sepatu	N	Sepatu
+350	V:memilih	V	Memilih
+351	N:salju	N	Salju
+352	N:warna	N	Warna
+353	N:mata	N	Mata
+354	N:obat	N	Obat
+355	N:apotek	N	Apotek
+356	O:mungkin	O	Mungkin
+357	N:malam	N	Malam
+358	O:sudah	O	Sudah
+359	N:kursi	N	Kursi
+360	O:karena	O	Karena
+361	N:musik	N	Musik
+362	N:bank	N	Bank
+363	N:minyak	N	Minyak
+364	N:turis	N	Turis
+365	A:menarik	A	Menarik
+366	N:ikan	N	Ikan
+367	N:bahasa	N	Bahasa
+368	N:halaman	N	Halaman / Fakultas
+369	N:awan	N	Awan
+370	A:kotor	A	Kotor
+371	V:berdiri	V	Berdiri / Berhenti
+372	N:foto	N	Foto
+373	O:hanya	O	Hanya
+374	N:kertas	N	Kertas
+375	N:pusat	N	Pusat
+376	N:akhir pekan	N	Akhir pekan
+377	N:ulang tahun	N	Ulang tahun (peristiwa)
+378	N:sepeda	N	Sepeda
+379	A:bebas	A	Bebas
+380	N:penulis	N	Penulis
+381	N:pekerjaan rumah	N	Pekerjaan rumah
+382	V:memasak	V	Memasak
+383	N:punggung	N	Punggung / Menghafal
+384	N:selimut	N	Selimut
+385	V:menunjukkan	V	Menunjukkan / Menyatakan
+386	N:kemeja	N	Kemeja
+387	N:desa	N	Desa
+388	O:di antara	O	Di antara / Di tengah
+389	N:pisau	N	Pisau
+390	O:di bawah	O	Di bawah
+391	V:memesan	V	Memesan / Berlangganan
+392	N:celana pendek	N	Celana pendek
+393	A:kaya	A	Kaya / Memperkaya
+394	V:membayar	V	Membayar
+395	N:penyanyi	N	Penyanyi
+396	N:insinyur	N	Insinyur
+397	A:terbuka	A	Terbuka / Membuka
+398	V:menonton	V	Menonton
+399	N:anggur	N	Anggur (merah)
+400	N:internet	N	Internet
+401	V:hidup	V	Hidup
+402	N:api	N	Api
+403	N:mesin	N	Mesin
+404	N:harga	N	Harga
+405	N:rak	N	Rak
+406	A:kuat	A	Kuat / Tangguh
+407	A:sederhana	A	Sederhana
+408	N:emas	N	Emas
+409	N:polisi	N	Polisi
+410	N:kopi	N	Kopi
+411	V:mulai	V	Mulai
+412	A:kosong	A	Kosong
+413	O:di dalam	O	Di dalam
+414	N:kuda	N	Kuda
+415	O:setiap	O	Setiap
+416	A:indah	A	Indah
+417	N:kayu	N	Kayu
+418	N:usia	N	Usia
+419	N:sapi	N	Sapi
+420	N:petani	N	Petani
+421	A:hangat	A	Hangat
+422	A:gemuk	A	Gemuk
+423	N:kulit	N	Kulit / Kulit buah
+424	N:bir	N	Bir
+425	N:apel	N	Apel
+426	N:jembatan	N	Jembatan
+427	N:rok	N	Rok
+428	N:manusia	N	Manusia
+429	A:mudah	A	Mudah
+430	O:bagaimana	O	Bagaimana
+431	N:sofa	N	Sofa
+432	N:pasir	N	Pasir
+433	O:di atas	O	Di atas
+434	V:naik	V	Naik / Meningkat
+435	A:dalam	A	Dalam
+436	V:kehilangan	V	Kehilangan
+437	N:batu	N	Batu
+438	V:membuat	V	Membuat / Memerintahkan
+439	N:dunia	N	Dunia
+440	N:pasar	N	Pasar
+441	N:radio	N	Radio
+442	N:jari	N	Jari
+443	V:mengikuti	V	Mengikuti
+444	N:sup	N	Sup
+445	N:gula	N	Gula
+446	N:langit	N	Langit
+447	V:menari	V	Menari
+448	A:sakit	A	Sakit
+449	N:otak	N	Otak / Pikiran
+450	O:di luar	O	Di luar
+451	N:mainan	N	Mainan
+452	A:berbahaya	A	Berbahaya
+453	V:turun	V	Turun (ke arah pembicara)
+454	O:cukup	O	Cukup / Setara
+455	N:pisang	N	Pisang
+456	N:darah	N	Darah
+457	N:amplop	N	Amplop
+458	N:pemain	N	Pemain / Atlet
+459	N:asap	N	Asap / Rokok
+460	N:konser	N	Konser
+461	N:domba	N	Domba / Kambing
+462	O:sejak	O	Sejak
+463	V:berenang	V	Berenang / Berwisata
+464	N:permainan	N	Permainan
+465	N:profesi	N	Profesi / Pekerjaan
+466	N:babi	N	Babi
+467	N:sepak bola	N	Sepak bola
+468	N:bibi	N	Bibi / Tante
+469	A:gelap	A	Gelap
+470	N:bayi	N	Bayi
+471	A:bodoh	A	Bodoh
+472	N:kulkas	N	Kulkas
+473	N:tentara	N	Tentara
+474	N:serangga	N	Serangga
+475	N:pintu keluar	N	Pintu keluar / Ekspor
+476	N:jendela	N	Jendela
+477	N:jawaban	N	Jawaban
+478	V:membersihkan	V	Membersihkan
+479	N:paman	N	Paman / Kakek
+480	N:alamat	N	Alamat
+481	N:lift	N	Lift
+482	N:perut	N	Perut
+483	N:tulang	N	Tulang
+484	A:tebal	A	Tebal
+485	N:perawat	N	Perawat
+486	N:pernikahan	N	Pernikahan
+487	N:musim	N	Musim
+488	N:saudara perempuan	N	Saudara perempuan
+489	N:cermin	N	Cermin
+490	N:pesta	N	Pesta / Kumpul-kumpul
+491	A:lebar	A	Lebar
+492	N:suami	N	Suami
+493	N:istri	N	Istri
+494	N:kereta	N	Kereta
+495	N:tangga	N	Tangga
+496	N:pengacara	N	Pengacara
+497	N:roda	N	Roda / Giliran
+498	N:topi	N	Topi
+499	N:sekretaris	N	Sekretaris
+500	O:yang mana	O	Yang mana
+501	N:piring	N	Piring / Putaran
+502	N:bensin	N	Bensin
+503	N:cokelat	N	Cokelat
+504	A:miskin	A	Miskin
+505	A:lemah	A	Lemah
+506	N:payung	N	Payung
+507	N:hutan	N	Hutan
+508	A:baik hati	A	Baik hati
+509	A:basah	A	Basah
+510	N:benda	N	Benda / Hal
+511	N:sarung tangan	N	Sarung tangan
+512	N:daun	N	Daun
+513	V:berpikir	V	Berpikir
+514	N:plastik	N	Plastik
+515	V:berbaring	V	Berbaring
+516	N:kaus kaki	N	Kaus kaki
+517	N:raja	N	Raja
+518	N:syal	N	Syal
+519	N:semangka	N	Semangka
+520	N:kotak	N	Kotak
+521	N:koper	N	Koper / Kotak
+522	N:saudara laki-laki	N	Saudara laki-laki
+523	N:gigi	N	Gigi
+524	N:sikat gigi	N	Sikat gigi
+525	A:serius	A	Serius
+526	N:garam	N	Garam
+527	N:kacamata	N	Kacamata
+528	N:kantor pos	N	Kantor pos
+529	N:jagung	N	Jagung
+530	N:berat	N	Berat
+531	N:hidung	N	Hidung
+532	N:kue	N	Kue (pipih)
+533	N:biskuit	N	Biskuit
+534	N:kaca	N	Kaca
+535	N:museum	N	Museum
+536	O:tidak pernah	O	Tidak pernah
+537	A:buruk	A	Buruk / Tidak sehat
+538	N:ruang makan	N	Ruang makan / Restoran
+539	N:garpu	N	Garpu / Menyilang
+540	N:dapur	N	Dapur
+541	O:semua orang	O	Semua orang / Kalian semua
+542	N:gajah	N	Gajah
+543	N:telinga	N	Telinga
+544	N:pulpen	N	Pulpen
+545	N:piano	N	Piano
+546	O:di depan	O	Di depan
+547	N:kunci	N	Kunci / Kritis
+548	N:lemari	N	Lemari
+549	N:monyet	N	Monyet
+550	N:kumis	N	Kumis / Jenggot
+551	N:harimau	N	Harimau
+552	N:bahu	N	Bahu
+553	V:boleh	V	Boleh / Dapat
+554	N:ruang tamu	N	Ruang tamu
+555	N:pir	N	Pir
+556	N:tetangga	N	Tetangga
+557	N:dasi	N	Dasi
+558	N:detik	N	Detik
+559	N:ular	N	Ular
+560	A:kurus	A	Kurus
+561	N:tikus	N	Tikus
+562	N:kentang	N	Kentang
+563	N:kelinci	N	Kelinci
+564	N:kamar tidur	N	Kamar tidur
+565	N:tomat	N	Tomat
+566	N:sosis	N	Sosis
+567	N:beruang	N	Beruang
+568	N:bebek	N	Bebek
+569	V:mengundang	V	Mengundang / Undangan
+570	O:baiklah	O	Baiklah / Sama saja
+571	N:minuman	N	Minuman
+572	N:kolam renang	N	Kolam renang
+573	N:bulu tangkis	N	Bulu tangkis
+574	O:sampai	O	Sampai / Paling
+575	A:ungu	A	Ungu
+576	O:lalu	O	Lalu / Jadi
+577	N:ombak	N	Ombak
+578	N:koki	N	Koki
+579	N:pasangan	N	Pasangan
+580	N:pulau	N	Pulau
+581	V:menyeberang	V	Menyeberang
+582	N:pilot	N	Pilot
+583	N:selai	N	Selai
+584	N:kacang tanah	N	Kacang tanah
+585	N:saus	N	Saus / Pasta
+586	N:gereja	N	Gereja
+587	N:sandal	N	Sandal
+588	V:mengobrol	V	Mengobrol / Hanya
+589	N:pemimpin	N	Pemimpin
+590	O:lain	O	Lain / Lainnya
+591	N:lumpur	N	Lumpur / Tanah liat
+592	N:pensil	N	Pensil
+593	N:lidah	N	Lidah
+594	V:kenal	V	Kenal / Tahu
+595	N:kentang goreng	N	Kentang goreng
+596	N:rasa sakit	N	Rasa sakit / Nyeri
+597	N:murid	N	Murid / Magang
+598	N:ratu	N	Ratu
+599	N:tempat tidur	N	Tempat tidur (dalam kereta)
+600	N:tip	N	Tip
+601	N:senyum	N	Senyum
+602	N:jantung	N	Jantung
+603	N:kebun	N	Kebun / Tempat
+604	N:cabang	N	Cabang / Batang
+605	N:helikopter	N	Helikopter
+606	N:pagi	N	Pagi
+607	O:sana	O	Sana (arah/orang)
+608	N:apartemen	N	Apartemen
+609	N:permen	N	Permen
+610	O:kapan	O	Kapan
+611	A:berisik	A	Berisik / Menyebalkan
+612	N:jaket	N	Jaket / Baju luar
+613	O:ya	O	Ya
+614	N:orang asing	N	Orang asing
+615	N:belanja	N	Belanja
+616	V:pulang	V	Pulang
+617	N:cangkir	N	Cangkir
+618	A:lucu	A	Lucu
+619	N:gitar	N	Gitar
+620	N:kafe	N	Kafe
+621	N:daging sapi	N	Daging sapi
+622	N:jalan-jalan	N	Jalan-jalan
+623	N:pertanyaan	N	Pertanyaan / Bertanya
+624	N:kompor	N	Kompor / Pemanas
+625	N:sendok	N	Sendok
+626	A:sempit	A	Sempit
+627	O:seribu	O	Seribu
+628	O:banyak	O	Banyak
+629	A:menyenangkan	A	Menyenangkan
+630	O:siapa	O	Siapa
+631	O:seseorang	O	Seseorang
+632	O:di mana	O	Di mana
+633	O:apa	O	Apa
+634	N:buku tulis	N	Buku tulis
+635	N:mentega	N	Mentega
+636	N:setengah	N	Setengah
+637	N:siang	N	Siang
+638	N:saku	N	Saku
+639	N:kancing	N	Kancing
+640	O:lurus	O	Lurus
+641	V:memanggil	V	Memanggil
+642	N:perjalanan	N	Perjalanan / Bepergian
+643	N:dokter gigi	N	Dokter gigi
+644	V:bersinar	V	Bersinar
+645	N:laci	N	Laci
+646	N:leher	N	Leher
+647	N:katun	N	Katun
+648	N:panas	N	Panas / demam
+649	N:boneka	N	Boneka
+650	V:berkata	V	Berkata (sopan)
+651	N:salad	N	Salad
+652	N:renang	N	Renang
+653	N:lengan	N	Lengan
+654	O:tolong	O	Tolong / pasti
+655	N:es krim	N	Es krim
+656	A:berikutnya	A	Berikutnya (pagi/hari)
+657	V:memanggang	V	Memanggang
+658	N:sepupu	N	Sepupu
+659	N:sepeda motor	N	Sepeda motor
+660	O:selamat datang	O	Selamat datang (pulang)
+661	O:selamat pagi	O	Selamat pagi
+662	V:menceritakan	V	Menceritakan
+663	N:sisir	N	Sisir
+664	O:permisi	O	Permisi (di depan pintu)
+665	O:sekarang	O	Sekarang...
+666	O:selamat siang	O	Selamat siang
+667	O:selamat malam	O	Selamat malam
+668	O:selamat tinggal	O	Selamat tinggal
+669	N:jus	N	Jus
+670	N:tengah hari	N	Tengah hari
+671	N:aktris	N	Aktris
+672	N:lampu lalu lintas	N	Lampu lalu lintas
+673	N:marga	N	Marga
+674	O:situ	O	Situ (sopan)
+675	O:tetapi	O	Tetapi
+676	N:keju	N	Keju
+677	N:sabtu	N	Sabtu
+678	N:truk	N	Truk
+679	N:gaun	N	Gaun
+680	O:sesuatu	O	Sesuatu
+681	N:pelangi	N	Pelangi
+682	N:kalung	N	Kalung
+683	N:aktor	N	Aktor
+684	N:ember	N	Ember
+685	N:bendera	N	Bendera
+686	O:dua puluh	O	Dua puluh
+687	N:siku	N	Siku
+688	N:cat	N	Cat
+689	N:tongkat	N	Tongkat
+690	N:debu	N	Debu
+691	N:cucu	N	Cucu
+692	N:gerbang	N	Gerbang
+693	N:pagar	N	pagar
+694	N:jeruk	N	jeruk
+695	O:dengan cepat	O	dengan cepat/segera
+696	N:kamar mandi	N	kamar mandi
+697	N:nama depan	N	nama depan
+698	N:sewa	N	sewa
+699	N:toko roti	N	toko roti
+700	N:tagihan	N	tagihan/bill
+701	N:kursus	N	kursus
+702	N:demam	N	demam
+703	N:haus	N	haus
+704	N:lapar	N	lapar
+705	V:suka	V	suka
+706	V:berkenalan	V	berkenalan
+707	V:berharga	V	berharga/biaya
+708	V:bernama	V	bernama/disebut
+709	V:sarapan	V	sarapan
+710	V:mengemudi	V	mengemudi/berkendara
+711	V:membutuhkan	V	membutuhkan
+712	O:tidak ada	O	tidak ada
+713	O:milik kami	O	milik kami/kita
+714	A:terakhir	A	terakhir
+715	A:tutup	A	tutup
+716	A:menikah	A	menikah
+717	O:dengan senang hati	O	dengan senang hati
+718	O:kemarin	O	kemarin
+719	O:hari ini	O	hari ini
+720	O:di belakang	O	di belakang
+721	O:besok	O	besok
+722	O:melalui	O	melalui
+723	O:tanpa	O	tanpa
+724	O:sebelum	O	sebelum/di depan
+725	N:tukang roti	N	tukang roti
+726	N:pelayan	N	pelayan
+727	A:abu-abu	A	abu-abu
+728	A:merah muda	A	merah muda
+729	N:januari	N	Januari
+730	N:februari	N	Februari
+731	N:maret	N	Maret
+732	N:april	N	April
+733	N:mei	N	Mei
+734	N:juni	N	Juni
+735	N:juli	N	Juli
+736	N:agustus	N	Agustus
+737	N:september	N	September
+738	N:oktober	N	Oktober
+739	N:november	N	November
+740	N:desember	N	Desember
+741	N:senin	N	Senin
+742	N:selasa	N	Selasa
+743	N:rabu	N	Rabu
+744	N:kamis	N	Kamis
+745	N:jumat	N	Jumat
+746	A:kedua	A	kedua
+747	A:pirang	A	pirang
+748	N:kacang	N	kacang
+749	A:jahat	A	jahat/marah
+750	O:setuju	O	setuju/tidak setuju
+751	O:bahwa	O	bahwa
+752	N:pancuran	N	pancuran
+753	A:cerdas	A	cerdas
+754	N:tanaman	N	tanaman
+755	N:balai kota	N	balai kota
+756	N:ransel	N	ransel
+757	V:menyanyi	V	menyanyi
+758	V:menggambar	V	menggambar
+759	N:sirkus	N	sirkus
+760	N:lemon	N	lemon
+761	N:tempat sampah	N	tempat sampah
+762	A:siap	A	siap
+763	N:lebah	N	lebah
+764	A:cokelat	A	cokelat
+765	A:pertama	A	pertama
+766	N:pesawat	N	pesawat
+767	O:baik	O	baik
+768	N:madu	N	madu
+769	N:wortel	N	wortel
+770	N:bantal	N	bantal
+771	V:memanjat	V	memanjat
+772	N:lutut	N	lutut
+773	A:kiri	A	kiri
+774	N:bibir	N	bibir
+775	N:singa	N	singa
+776	O:kurang	O	kurang
+777	N:koin	N	koin
+778	O:setelah	O	setelah
+779	N:kabut	N	kabut
+780	O:sama	O	sama
+781	V:berada	V	berada
+782	O:selama	O	selama
+783	N:planet	N	Planet
+784	N:pipi	N	Pipi
+785	A:lezat	A	Lezat
+786	N:persik	N	Persik
+787	N:tungkai	N	Tungkai
+788	N:kambing	N	Kambing
+789	N:katak	N	Katak
+790	N:kupu-kupu	N	Kupu-kupu
+791	N:semut	N	Semut
+792	N:stroberi	N	Stroberi
+793	N:bawang	N	Bawang
+794	N:nanas	N	Nanas
+795	N:tali	N	Tali
+796	N:celana	N	Celana
+797	N:petang	N	Petang / Sore
+798	O:terlambat	O	Terlambat
+799	O:hai	O	Hai (sapaan)
+800	O:dengan lambat	O	Dengan lambat
+801	V:berpakaian	V	Berpakaian
+802	N:air terjun	N	Air terjun
+803	N:laba-laba	N	Laba-laba
+804	N:lada	N	Lada / Merica
+805	N:bawang putih	N	Bawang putih
+806	N:surel	N	Surel (e-mail)
+807	O:tiga puluh	O	Tiga puluh
+808	O:empat puluh	O	Empat puluh
+809	O:lima puluh	O	Lima puluh
+810	O:enam puluh	O	Enam puluh
+811	O:tujuh puluh	O	Tujuh puluh
+812	O:delapan puluh	O	Delapan puluh
+813	O:sembilan puluh	O	Sembilan puluh
+814	N:cabai	N	Cabai
+815	O:dekat	O	Dekat
+816	N:sayur	N	Sayur
+817	O:miliknya	O	Miliknya (perempuan)
+818	O:jauh	O	Jauh
+819	O:delapan belas	O	Delapan belas
+820	N:halte bus	N	Halte bus
+821	O:tiga belas	O	Tiga belas
+822	O:sebelas	O	Sebelas
+823	O:berapa lama	O	Berapa lama
+824	N:timun	N	Timun
+825	O:juta	O	Juta
+826	O:sembilan belas	O	Sembilan belas
+827	O:dua belas	O	Dua belas
+828	O:empat belas	O	Empat belas
+829	O:lima belas	O	Lima belas
+830	O:enam belas	O	Enam belas
+831	O:tujuh belas	O	Tujuh belas
+832	O:juga tidak	O	Juga tidak
+833	N:pasta	N	Pasta
+834	V:lebih suka	V	Lebih suka
+835	N:ikat pinggang	N	Ikat pinggang
+836	N:sweter	N	Sweter
+837	O:-ku	O	-ku
+838	O:-mu	O	-mu
+839	O:milik mereka	O	Milik mereka
+840	V:punya	V	Punya / memiliki
+841	V:cinta	V	Cinta / sangat suka
+842	A:ketiga	A	Ketiga
+843	A:maaf	A	Maaf
+844	O:lebih awal	O	Lebih awal
+845	N:bak cuci	N	Bak cuci
+846	N:soda	N	Soda
+847	N:kaos oblong	N	Kaos oblong
+848	N:jin	N	Jin
+849	N:bot	N	Bot
+850	N:jempol	N	Jempol
+851	N:pramuniaga	N	Pramuniaga
+852	A:bosan	A	Bosan
+853	V:benci	V	Benci
+854	O:lebih banyak	O	Lebih banyak
+855	N:keponakan laki-laki	N	Keponakan laki-laki
+856	N:keponakan perempuan	N	Keponakan perempuan
+857	N:serbet	N	Serbet
+858	O:bersulang	O	Bersulang
+859	O:tentu	O	Tentu
+860	O:dengan buruk	O	Dengan buruk
+861	N:tortilla	N	Tortilla
+862	A:tertutup	A	Tertutup
+863	V:memuja	V	Memuja
+864	N:timur	N	Timur
+865	N:barat	N	Barat
+866	A:manis	A	Manis
+867	N:hobi	N	Hobi
+868	N:kartu pos	N	Kartu pos
+869	O:lagi	O	Lagi (Untuk masa depan) / Baru
+870	O:biasanya	O	Biasanya
+871	O:nanti	O	nanti
+872	O:silakan	O	Silakan
+873	O:setiap hari	O	Setiap hari
+874	N:bola	N	Bola
+875	V:merokok	V	Merokok
+876	V:memperkenalkan	V	Memperkenalkan / Mengenalkan
+877	V:lahir	V	Lahir
+878	N:ibu kota	N	Ibu kota
+879	A:lajang	A	Lajang
+880	N:yogurt	N	Yogurt
+881	N:majalah	N	Majalah
+882	N:huruf	N	Huruf
+883	N:teks	N	Teks / buku teks
+884	N:papan tulis	N	Papan tulis
+885	N:rekan kerja	N	Rekan kerja
+886	N:teater	N	Teater / Drama
+887	N:kebun binatang	N	Kebun binatang
+888	O:lusa	O	Lusa
+889	N:bangunan	N	Bangunan
+890	N:pesan	N	Pesan
+891	N:informasi	N	Informasi
+892	N:formulir	N	Formulir / Tabel
+893	O:paling	O	Paling / Ter-
+894	N:latihan	N	Latihan
+895	N:contoh	N	Contoh
+896	N:ukuran	N	Ukuran
+897	O:sendirian	O	Sendirian
+898	N:kilogram	N	Kilogram
+899	N:liter	N	Liter
+900	N:meter	N	Meter
+901	N:kilometer	N	Kilometer
+902	O:tentang	O	Tentang
+903	N:sejarah	N	Sejarah
+904	N:matematika	N	Matematika
+905	N:bagasi	N	Bagasi
+906	N:tempat duduk	N	Tempat duduk (kata benda)
+907	O:dari mana	O	dari mana
+908	A:gratis	A	gratis
+909	N:bahasa inggris	N	Bahasa Inggris
+910	N:indonesia	N	Indonesia
+911	N:kali	N	Kali (frekuensi)
+912	N:kelompok	N	Kelompok
+913	N:kewarganegaraan	N	Kewarganegaraan
+914	N:jurnalis	N	Jurnalis
+915	N:roti lapis	N	Roti lapis
+916	N:angka	N	Angka
+917	N:makanan penutup	N	makanan penutup
+918	N:bahasa asing	N	Bahasa asing
+919	N:bola basket	N	Bola basket
+920	N:percakapan	N	Percakapan
+921	N:tahun lalu	N	Tahun lalu
+922	N:tahun depan	N	Tahun depan
+923	N:toko buku	N	Toko buku
+924	N:ruang kelas	N	Ruang kelas
+925	N:balkon	N	Balkon
+926	N:pizza	N	pizza
+927	N:kakak laki-laki	N	Kakak laki-laki
+928	N:kakak perempuan	N	Kakak perempuan
+929	N:adik laki-laki	N	Adik laki-laki
+930	N:adik perempuan	N	Adik perempuan
+931	N:ranjang	N	Ranjang / Tempat tidur
+932	A:lama	A	Lama
+933	N:minggu lalu	N	Minggu lalu
+934	O:malam ini	O	Malam ini
+935	N:tempat parkir	N	Tempat parkir
+936	N:pusat kota	N	Pusat kota
+937	N:hari libur	N	Hari libur
+938	N:kesalahan	N	Kesalahan

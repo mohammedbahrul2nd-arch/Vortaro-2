@@ -1,0 +1,5364 @@
+# Level kosakata bahasa baru yang BUKAN level terendah. Kolom: kode|kunci konsep|level. Yang tak tercantum = A1 / TOPIK 1.
+# Dibaca lewat tools/level_baru.py oleh baru_build.py, fr_build.py, es_build.py. Satu kata = satu level per bahasa.
+fr|V:menaruh|A2
+fr|V:merasa|A2
+fr|N:dompet|A2
+fr|A:marah|A2
+fr|V:mencoba|A2
+fr|N:teman sekelas|A2
+fr|V:tertawa|A2
+fr|A:sama|A2
+fr|O:beberapa|A2
+fr|V:menggunakan|A2
+fr|V:mempunyai|B1
+fr|A:terkenal|A2
+fr|N:cinta|A2
+fr|A:tenang|A2
+fr|N:tengah malam|A2
+fr|V:harus|A2
+fr|V:menjadi|A2
+fr|A:berbeda|A2
+fr|N:orang dewasa|A2
+fr|A:keras|A2
+fr|V:membawa|A2
+fr|V:mendapat|A2
+fr|O:jika|A2
+fr|A:rendah|A2
+fr|V:berterima kasih|A2
+fr|N:perusahaan|A2
+fr|V:mematikan|A2
+fr|N:danau|A2
+fr|A:sehat|A2
+fr|V:menerima|A2
+fr|V:menyalakan|A2
+fr|N:udara|A2
+fr|V:menangis|A2
+fr|V:menarik|A2
+fr|A:terang|A2
+fr|V:menjual|A2
+fr|A:penuh|A2
+fr|N:tepung|A2
+fr|N:bintang|A2
+fr|A:jelek|A2
+fr|N:dinding|A2
+fr|A:ringan|A2
+fr|O:kemudian|A2
+fr|N:suara|A2
+fr|N:makanan|A2
+fr|V:menghitung|A2
+fr|V:menjelaskan|A2
+fr|N:pengemudi|A2
+fr|V:berhenti|A2
+fr|V:mendorong|A2
+fr|O:ke|A2
+fr|V:mencium|A2
+fr|V:percaya|A2
+fr|N:lelucon|A2
+fr|N:halaman|A2
+fr|N:awan|A2
+fr|A:kotor|A2
+fr|N:penulis|A2
+fr|N:selimut|A2
+fr|V:menunjukkan|A2
+fr|A:kaya|A2
+fr|V:hidup|A2
+fr|N:api|A2
+fr|N:mesin|B1
+fr|N:rak|A2
+fr|A:sederhana|A2
+fr|N:emas|A2
+fr|A:kosong|A2
+fr|N:kuda|A2
+fr|A:indah|A2
+fr|N:kayu|A2
+fr|N:sapi|A2
+fr|N:petani|A2
+fr|A:hangat|A2
+fr|A:gemuk|A2
+fr|N:kulit|A2
+fr|N:jembatan|A2
+fr|N:manusia|B1
+fr|N:pasir|A2
+fr|A:dalam|A2
+fr|V:kehilangan|A2
+fr|N:batu|A2
+fr|V:membuat|B1
+fr|N:jari|A2
+fr|N:otak|B1
+fr|O:di luar|A2
+fr|N:mainan|A2
+fr|A:berbahaya|A2
+fr|V:turun|A2
+fr|O:cukup|A2
+fr|N:darah|A2
+fr|N:amplop|A2
+fr|N:pemain|A2
+fr|N:asap|B1
+fr|N:domba|A2
+fr|O:sejak|A2
+fr|N:profesi|A2
+fr|N:babi|A2
+fr|A:gelap|A2
+fr|A:bodoh|A2
+fr|N:tentara|A2
+fr|N:serangga|B1
+fr|N:tulang|B1
+fr|A:tebal|A2
+fr|N:pernikahan|A2
+fr|N:cermin|A2
+fr|A:lebar|A2
+fr|N:pengacara|A2
+fr|N:roda|B1
+fr|N:bensin|A2
+fr|A:miskin|A2
+fr|A:lemah|A2
+fr|N:hutan|A2
+fr|A:basah|A2
+fr|N:sarung tangan|A2
+fr|N:daun|A2
+fr|N:plastik|A2
+fr|N:kaus kaki|A2
+fr|N:raja|A2
+fr|N:syal|A2
+fr|N:semangka|A2
+fr|N:kotak|A2
+fr|N:sikat gigi|A2
+fr|A:serius|B1
+fr|N:jagung|A2
+fr|N:biskuit|A2
+fr|N:kaca|A2
+fr|N:garpu|A2
+fr|N:gajah|A2
+fr|N:monyet|A2
+fr|N:kumis|A2
+fr|N:harimau|A2
+fr|N:bahu|A2
+fr|N:pir|A2
+fr|N:dasi|A2
+fr|N:detik|A2
+fr|N:ular|A2
+fr|A:kurus|A2
+fr|N:tikus|A2
+fr|N:kelinci|A2
+fr|N:sosis|A2
+fr|N:beruang|A2
+fr|N:bebek|A2
+fr|V:mengundang|A2
+fr|N:bulu tangkis|A2
+fr|A:ungu|A2
+fr|O:lalu|A2
+fr|N:ombak|B1
+fr|N:koki|A2
+fr|N:pasangan|A2
+fr|N:pulau|A2
+fr|V:menyeberang|A2
+fr|N:pilot|A2
+fr|N:selai|A2
+fr|N:kacang tanah|B1
+fr|N:saus|A2
+fr|N:sandal|A2
+fr|V:mengobrol|B1
+fr|N:pemimpin|A2
+fr|N:lumpur|B1
+fr|N:ratu|A2
+fr|N:senyum|B1
+fr|N:jantung|A2
+fr|N:cabang|B1
+fr|N:helikopter|B1
+fr|N:permen|A2
+fr|A:berisik|A2
+fr|N:orang asing|B1
+fr|A:lucu|A2
+fr|N:jalan-jalan|A2
+fr|N:kompor|A2
+fr|N:sendok|A2
+fr|A:sempit|A2
+fr|A:menyenangkan|A2
+fr|O:seseorang|A2
+fr|N:setengah|A2
+fr|N:saku|A2
+fr|N:kancing|A2
+fr|N:dokter gigi|A2
+fr|V:bersinar|B1
+fr|N:laci|B1
+fr|N:leher|A2
+fr|N:katun|B1
+fr|N:boneka|A2
+fr|V:memanggang|A2
+fr|V:menceritakan|A2
+fr|N:sisir|A2
+fr|N:lampu lalu lintas|A2
+fr|N:truk|A2
+fr|N:pelangi|B1
+fr|N:kalung|A2
+fr|N:ember|B1
+fr|N:bendera|A2
+fr|N:siku|B1
+fr|N:cat|A2
+fr|N:tongkat|B1
+fr|N:debu|B1
+fr|N:cucu|A2
+fr|N:gerbang|B1
+fr|N:pagar|B1
+fr|N:sewa|A2
+fr|V:mengemudi|A2
+fr|V:membutuhkan|A2
+fr|N:kacang|A2
+fr|A:jahat|A2
+fr|N:tanaman|A2
+fr|N:balai kota|A2
+fr|N:sirkus|A2
+fr|N:tempat sampah|A2
+fr|N:lebah|A2
+fr|N:madu|A2
+fr|N:bantal|A2
+fr|N:lutut|A2
+fr|N:bibir|A2
+fr|N:singa|A2
+fr|N:koin|A2
+fr|N:kabut|A2
+fr|O:sama|A2
+fr|O:selama|A2
+fr|N:planet|B1
+fr|N:pipi|B1
+fr|A:lezat|A2
+fr|N:persik|A2
+fr|N:kambing|A2
+fr|N:katak|A2
+fr|N:kupu-kupu|A2
+fr|N:semut|A2
+fr|N:nanas|A2
+fr|N:tali|B1
+fr|O:dengan lambat|A2
+fr|V:berpakaian|A2
+fr|N:air terjun|B1
+fr|N:laba-laba|A2
+fr|O:juta|A2
+fr|N:ikat pinggang|A2
+fr|V:punya|A2
+fr|N:bak cuci|B1
+fr|N:bot|A2
+fr|N:jempol|B1
+fr|V:benci|A2
+fr|N:keponakan laki-laki|A2
+fr|N:keponakan perempuan|A2
+fr|N:serbet|A2
+fr|V:memuja|A2
+es|V:mencintai|A2
+es|N:hidangan|A2
+es|V:menaruh|A2
+es|O:masih|A2
+es|V:ingat|A2
+es|V:merasa|A2
+es|O:segera|A2
+es|A:marah|A2
+es|V:mencoba|A2
+es|V:tertawa|A2
+es|O:beberapa|A2
+es|V:menggunakan|A2
+es|V:mempunyai|B1
+es|A:terkenal|A2
+es|N:cinta|A2
+es|A:tenang|A2
+es|A:aman|B1
+es|N:tengah malam|A2
+es|V:harus|A2
+es|N:orang dewasa|A2
+es|A:keras|A2
+es|V:mendapat|A2
+es|V:berterima kasih|A2
+es|N:cerita|A2
+es|V:mematikan|A2
+es|N:danau|A2
+es|A:sehat|A2
+es|N:sudut|A2
+es|V:menerima|A2
+es|V:menyalakan|A2
+es|N:udara|A2
+es|V:menangis|A2
+es|V:menarik|B1
+es|A:terang|A2
+es|A:penuh|A2
+es|N:tepung|A2
+es|N:bintang|A2
+es|O:begitu|A2
+es|N:dinding|A2
+es|A:ringan|A2
+es|N:suara|A2
+es|N:makanan|A2
+es|V:menghitung|A2
+es|V:menjelaskan|A2
+es|N:pengemudi|A2
+es|V:berhenti|A2
+es|V:mendorong|B1
+es|O:ke|A2
+es|V:mencium|A2
+es|V:percaya|A2
+es|N:lelucon|B1
+es|V:memilih|A2
+es|N:halaman|A2
+es|N:awan|A2
+es|A:kotor|A2
+es|V:berdiri|A2
+es|N:penulis|A2
+es|N:selimut|A2
+es|V:menunjukkan|A2
+es|N:api|A2
+es|N:mesin|A2
+es|N:rak|A2
+es|A:kuat|A2
+es|A:sederhana|A2
+es|N:emas|A2
+es|A:kosong|A2
+es|A:indah|A2
+es|N:kayu|A2
+es|N:petani|A2
+es|A:hangat|B1
+es|N:kulit|A2
+es|N:jembatan|A2
+es|N:manusia|B1
+es|N:pasir|A2
+es|A:dalam|A2
+es|V:kehilangan|A2
+es|N:batu|A2
+es|V:membuat|B1
+es|N:jari|A2
+es|V:mengikuti|A2
+es|N:otak|B1
+es|N:mainan|A2
+es|A:berbahaya|A2
+es|O:cukup|A2
+es|N:darah|A2
+es|N:pemain|A2
+es|N:asap|B1
+es|N:domba|A2
+es|O:sejak|A2
+es|N:babi|A2
+es|A:gelap|A2
+es|N:tentara|A2
+es|N:serangga|B1
+es|N:tulang|B1
+es|A:tebal|A2
+es|N:pernikahan|A2
+es|N:musim|A2
+es|N:cermin|A2
+es|A:lebar|A2
+es|N:roda|B1
+es|N:bensin|A2
+es|A:miskin|A2
+es|A:lemah|A2
+es|N:hutan|A2
+es|A:basah|A2
+es|N:sarung tangan|A2
+es|N:daun|A2
+es|N:plastik|A2
+es|V:berbaring|A2
+es|N:kaus kaki|A2
+es|N:syal|A2
+es|N:semangka|A2
+es|N:kotak|A2
+es|N:sikat gigi|A2
+es|A:serius|B1
+es|N:jagung|A2
+es|N:berat|A2
+es|N:biskuit|A2
+es|N:kaca|A2
+es|N:garpu|A2
+es|N:gajah|A2
+es|N:monyet|A2
+es|N:harimau|A2
+es|N:bahu|B1
+es|N:pir|A2
+es|N:dasi|A2
+es|N:ular|A2
+es|N:tikus|A2
+es|N:kelinci|A2
+es|N:sosis|A2
+es|N:beruang|A2
+es|N:bebek|A2
+es|V:mengundang|A2
+es|O:baiklah|A2
+es|N:bulu tangkis|A2
+es|A:ungu|A2
+es|N:ombak|B1
+es|N:koki|A2
+es|N:pulau|A2
+es|V:menyeberang|A2
+es|N:pilot|A2
+es|N:selai|A2
+es|N:kacang tanah|B1
+es|N:saus|A2
+es|N:sandal|A2
+es|V:mengobrol|A2
+es|N:pemimpin|B1
+es|N:lumpur|B1
+es|N:lidah|A2
+es|N:rasa sakit|A2
+es|N:tip|A2
+es|N:senyum|B1
+es|N:jantung|B1
+es|N:cabang|B1
+es|N:helikopter|B1
+es|N:permen|A2
+es|A:berisik|A2
+es|N:orang asing|B1
+es|A:lucu|A2
+es|N:jalan-jalan|A2
+es|N:kompor|A2
+es|N:sendok|A2
+es|A:sempit|A2
+es|A:menyenangkan|A2
+es|O:seseorang|A2
+es|N:saku|A2
+es|N:kancing|A2
+es|N:dokter gigi|A2
+es|V:bersinar|B1
+es|N:laci|B1
+es|N:leher|A2
+es|N:katun|B1
+es|N:boneka|A2
+es|V:memanggang|B1
+es|V:menceritakan|B1
+es|N:sisir|A2
+es|N:lampu lalu lintas|A2
+es|N:truk|A2
+es|N:pelangi|B1
+es|N:kalung|A2
+es|N:ember|B1
+es|N:bendera|A2
+es|N:siku|B1
+es|N:cat|B1
+es|N:tongkat|B1
+es|N:debu|B1
+es|N:gerbang|B1
+es|N:pagar|B1
+es|O:dengan cepat|A2
+es|N:sewa|A2
+es|N:demam|A2
+es|V:mengemudi|A2
+es|A:terakhir|A2
+es|N:tukang roti|A2
+es|A:pirang|A2
+es|N:kacang|A2
+es|N:ransel|A2
+es|V:menggambar|A2
+es|N:tempat sampah|A2
+es|N:lebah|A2
+es|N:madu|A2
+es|N:wortel|A2
+es|N:bantal|A2
+es|V:memanjat|B2
+es|N:lutut|B1
+es|N:bibir|A2
+es|N:singa|A2
+es|N:koin|A2
+es|N:kabut|B1
+es|O:sama|A2
+es|O:selama|A2
+es|N:planet|B1
+es|N:pipi|B1
+es|A:lezat|A2
+es|N:persik|A2
+es|N:kambing|A2
+es|N:katak|A2
+es|N:kupu-kupu|A2
+es|N:semut|A2
+es|N:stroberi|A2
+es|N:nanas|A2
+es|N:tali|B1
+es|N:petang|B1
+es|O:hai|A2
+es|N:air terjun|B1
+es|N:lada|A2
+es|N:bawang putih|A2
+es|O:juta|A2
+es|O:juga tidak|A2
+es|N:ikat pinggang|A2
+es|N:sweter|A2
+es|V:cinta|A2
+es|A:maaf|B2
+es|N:bak cuci|B1
+es|N:bot|A2
+es|N:jempol|B1
+es|N:keponakan perempuan|A2
+es|N:serbet|A2
+es|O:bersulang|A2
+pt|V:menaruh|A2
+pt|O:masih|A2
+pt|V:ingat|A2
+pt|N:jalan|B1
+pt|O:segera|A2
+pt|N:dompet|A2
+pt|A:marah|A2
+pt|V:mencoba|A2
+pt|V:tertawa|A2
+pt|O:beberapa|A2
+pt|V:menggunakan|A2
+pt|A:terkenal|A2
+pt|N:cinta|A2
+pt|A:tenang|A2
+pt|A:aman|B1
+pt|N:tengah malam|A2
+pt|V:harus|A2
+pt|A:berbeda|A2
+pt|V:berangkat|A2
+pt|N:kapal|A2
+pt|A:keras|A2
+pt|V:membawa|A2
+pt|V:mendapat|A2
+pt|O:jika|A2
+pt|V:berterima kasih|A2
+pt|N:perusahaan|A2
+pt|V:mematikan|A2
+pt|N:danau|A2
+pt|A:sehat|A2
+pt|N:sudut|B2
+pt|V:menerima|A2
+pt|V:menyalakan|A2
+pt|N:udara|A2
+pt|V:menangis|A2
+pt|A:terang|A2
+pt|V:menjual|A2
+pt|A:penuh|A2
+pt|N:tepung|A2
+pt|N:bintang|A2
+pt|O:begitu|A2
+pt|A:ringan|A2
+pt|N:suara|A2
+pt|V:menghitung|A2
+pt|V:menjelaskan|A2
+pt|N:pengemudi|A2
+pt|O:jadi|A2
+pt|V:berhenti|A2
+pt|V:mendorong|A2
+pt|V:mencium|B1
+pt|V:percaya|A2
+pt|N:lelucon|A2
+pt|V:memilih|A2
+pt|A:menarik|B2
+pt|N:awan|A2
+pt|A:kotor|A2
+pt|V:berdiri|A2
+pt|N:penulis|A2
+pt|N:selimut|A2
+pt|V:menunjukkan|A2
+pt|N:desa|A2
+pt|N:celana pendek|A2
+pt|A:kaya|A2
+pt|V:hidup|B1
+pt|N:api|A2
+pt|N:mesin|A2
+pt|N:rak|A2
+pt|A:sederhana|A2
+pt|N:emas|A2
+pt|A:kosong|A2
+pt|N:kuda|A2
+pt|A:indah|A2
+pt|N:sapi|A2
+pt|N:petani|A2
+pt|A:hangat|B1
+pt|N:kulit|B1
+pt|N:jembatan|A2
+pt|N:manusia|B1
+pt|N:pasir|A2
+pt|A:dalam|A2
+pt|V:kehilangan|A2
+pt|N:batu|A2
+pt|V:membuat|B1
+pt|N:jari|A2
+pt|V:mengikuti|A2
+pt|N:otak|B1
+pt|N:mainan|A2
+pt|A:berbahaya|A2
+pt|V:turun|A2
+pt|O:cukup|A2
+pt|N:amplop|A2
+pt|N:pemain|A2
+pt|N:asap|B1
+pt|N:domba|A2
+pt|O:sejak|A2
+pt|N:babi|A2
+pt|A:gelap|A2
+pt|A:bodoh|A2
+pt|N:tentara|A2
+pt|N:serangga|B1
+pt|N:tulang|B1
+pt|A:tebal|A2
+pt|N:pernikahan|A2
+pt|N:cermin|A2
+pt|N:pengacara|A2
+pt|N:roda|B1
+pt|N:bensin|A2
+pt|A:miskin|A2
+pt|N:hutan|A2
+pt|A:baik hati|B1
+pt|A:basah|A2
+pt|N:sarung tangan|A2
+pt|N:daun|A2
+pt|V:berpikir|B1
+pt|V:berbaring|A2
+pt|N:kaus kaki|A2
+pt|N:raja|A2
+pt|N:syal|A2
+pt|N:semangka|A2
+pt|N:kotak|A2
+pt|N:sikat gigi|A2
+pt|A:serius|B1
+pt|N:jagung|A2
+pt|N:berat|A2
+pt|N:biskuit|A2
+pt|A:buruk|B2
+pt|N:ruang makan|B1
+pt|N:gajah|A2
+pt|N:monyet|A2
+pt|N:kumis|A2
+pt|N:harimau|A2
+pt|N:bahu|A2
+pt|N:pir|A2
+pt|N:dasi|A2
+pt|N:detik|A2
+pt|N:ular|A2
+pt|N:tikus|A2
+pt|N:kelinci|A2
+pt|N:sosis|A2
+pt|N:beruang|A2
+pt|N:bebek|A2
+pt|V:mengundang|A2
+pt|N:bulu tangkis|A2
+pt|A:ungu|A2
+pt|O:lalu|B1
+pt|N:ombak|B1
+pt|N:koki|A2
+pt|N:pasangan|A2
+pt|N:pulau|A2
+pt|V:menyeberang|A2
+pt|N:pilot|A2
+pt|N:selai|A2
+pt|N:kacang tanah|B1
+pt|N:saus|A2
+pt|N:sandal|A2
+pt|V:mengobrol|B1
+pt|N:pemimpin|B1
+pt|N:lumpur|B1
+pt|N:lidah|A2
+pt|N:ratu|A2
+pt|N:tip|B1
+pt|N:senyum|B1
+pt|N:kebun|B1
+pt|N:cabang|B1
+pt|N:helikopter|B1
+pt|N:permen|A2
+pt|A:berisik|B1
+pt|A:lucu|A2
+pt|N:jalan-jalan|A2
+pt|N:kompor|A2
+pt|A:sempit|A2
+pt|A:menyenangkan|A2
+pt|O:seseorang|A2
+pt|N:setengah|A2
+pt|N:saku|A2
+pt|N:kancing|A2
+pt|N:dokter gigi|A2
+pt|V:bersinar|B1
+pt|N:laci|B1
+pt|N:leher|A2
+pt|N:katun|B1
+pt|N:panas|A2
+pt|N:boneka|A2
+pt|V:memanggang|B1
+pt|V:menceritakan|B1
+pt|N:sisir|A2
+pt|N:lampu lalu lintas|A2
+pt|N:truk|A2
+pt|N:pelangi|B1
+pt|N:kalung|A2
+pt|N:ember|B1
+pt|N:bendera|A2
+pt|N:siku|B1
+pt|N:cat|B1
+pt|N:tongkat|B2
+pt|N:debu|B1
+pt|N:gerbang|B1
+pt|N:pagar|B1
+pt|O:dengan cepat|A2
+pt|N:sewa|A2
+pt|N:demam|A2
+pt|V:berharga|B1
+pt|V:mengemudi|A2
+pt|A:terakhir|A2
+pt|A:menikah|A2
+pt|O:dengan senang hati|A2
+pt|O:melalui|B1
+pt|N:tukang roti|A2
+pt|A:pirang|A2
+pt|N:kacang|B1
+pt|A:jahat|B2
+pt|O:setuju|B1
+pt|N:balai kota|A2
+pt|N:ransel|A2
+pt|V:menggambar|A2
+pt|N:sirkus|A2
+pt|N:tempat sampah|A2
+pt|N:lebah|A2
+pt|N:madu|A2
+pt|N:wortel|A2
+pt|N:bantal|A2
+pt|V:memanjat|B1
+pt|N:lutut|A2
+pt|N:bibir|A2
+pt|N:singa|A2
+pt|N:koin|A2
+pt|N:kabut|B1
+pt|V:berada|A2
+pt|O:selama|A2
+pt|N:planet|B1
+pt|N:pipi|B1
+pt|A:lezat|A2
+pt|N:persik|A2
+pt|N:kambing|A2
+pt|N:katak|A2
+pt|N:kupu-kupu|A2
+pt|N:semut|A2
+pt|N:stroberi|A2
+pt|N:nanas|A2
+pt|N:tali|B1
+pt|N:petang|A2
+pt|O:dengan lambat|A2
+pt|V:berpakaian|A2
+pt|N:air terjun|B1
+pt|N:laba-laba|A2
+pt|N:lada|A2
+pt|N:bawang putih|A2
+pt|O:juta|A2
+pt|O:juga tidak|A2
+pt|V:lebih suka|A2
+pt|N:ikat pinggang|A2
+pt|N:sweter|A2
+pt|O:lebih awal|A2
+pt|N:bak cuci|B1
+pt|N:bot|A2
+pt|N:jempol|B1
+pt|A:bosan|B1
+pt|V:benci|B1
+pt|N:keponakan laki-laki|A2
+pt|N:keponakan perempuan|A2
+pt|N:serbet|A2
+pt|O:bersulang|A2
+pt|N:tortilla|B1
+pt|A:tertutup|B1
+pt|V:memuja|A2
+ru|O:setengah|A2
+ru|V:tiba|B1
+ru|V:kembali|A2
+ru|N:jalan|B1
+ru|O:segera|A2
+ru|O:itu|A2
+ru|N:dompet|A2
+ru|A:marah|A2
+ru|V:mencoba|A2
+ru|V:tertawa|A2
+ru|A:sama|A2
+ru|V:menggunakan|A2
+ru|A:terkenal|A2
+ru|N:cinta|A2
+ru|A:tenang|A2
+ru|A:aman|B1
+ru|N:tengah malam|A2
+ru|V:menjadi|A2
+ru|A:berbeda|A2
+ru|V:mengunjungi|B1
+ru|V:berangkat|A2
+ru|N:kapal|A2
+ru|V:membawa|A2
+ru|O:jika|A2
+ru|V:berterima kasih|A2
+ru|N:perusahaan|A2
+ru|N:cerita|A2
+ru|N:danau|A2
+ru|N:sudut|B1
+ru|V:menerima|A2
+ru|A:senang|B1
+ru|N:udara|A2
+ru|V:menangis|A2
+ru|V:menjual|A2
+ru|A:penuh|A2
+ru|N:bintang|A2
+ru|N:dinding|A2
+ru|A:ramah|A2
+ru|N:makanan|B1
+ru|V:menghitung|A2
+ru|V:mendengarkan|A2
+ru|V:berhenti|A2
+ru|V:mendorong|B1
+ru|V:menyelesaikan|A2
+ru|V:mencium|B1
+ru|V:percaya|A2
+ru|A:menarik|B2
+ru|N:awan|A2
+ru|A:kotor|A2
+ru|V:menunjukkan|A2
+ru|V:memesan|A2
+ru|N:celana pendek|A2
+ru|A:terbuka|A2
+ru|V:hidup|A2
+ru|N:api|A2
+ru|A:kuat|A2
+ru|N:emas|A2
+ru|A:kosong|A2
+ru|O:di dalam|A2
+ru|N:kuda|A2
+ru|A:indah|A2
+ru|N:kayu|C1
+ru|N:sapi|A2
+ru|N:petani|A2
+ru|A:gemuk|A2
+ru|N:kulit|B2
+ru|N:jembatan|A2
+ru|N:pasir|A2
+ru|V:naik|A2
+ru|A:dalam|A2
+ru|V:kehilangan|A2
+ru|N:batu|A2
+ru|V:membuat|B2
+ru|V:mengikuti|B1
+ru|N:otak|B1
+ru|O:di luar|B1
+ru|N:mainan|A2
+ru|V:turun|A2
+ru|O:cukup|A2
+ru|N:darah|A2
+ru|N:domba|A2
+ru|N:babi|A2
+ru|N:bayi|A2
+ru|A:bodoh|A2
+ru|N:tentara|A2
+ru|N:serangga|B1
+ru|N:tulang|B1
+ru|A:tebal|A2
+ru|N:pernikahan|A2
+ru|N:cermin|A2
+ru|N:pesta|A2
+ru|A:lebar|A2
+ru|N:tangga|A2
+ru|N:pengacara|A2
+ru|N:roda|B1
+ru|N:bensin|A2
+ru|A:lemah|A2
+ru|A:basah|B1
+ru|N:sarung tangan|A2
+ru|N:daun|A2
+ru|V:berpikir|B2
+ru|N:plastik|A2
+ru|N:kaus kaki|A2
+ru|N:raja|A2
+ru|N:syal|A2
+ru|N:semangka|A2
+ru|N:kotak|A2
+ru|A:serius|B1
+ru|N:jagung|B1
+ru|N:berat|B1
+ru|N:kue|B2
+ru|N:biskuit|A2
+ru|N:kaca|B1
+ru|A:buruk|B1
+ru|N:gajah|A2
+ru|O:di depan|A2
+ru|N:monyet|A2
+ru|N:kumis|A2
+ru|N:harimau|A2
+ru|N:bahu|A2
+ru|N:dasi|A2
+ru|N:ular|A2
+ru|A:kurus|A2
+ru|N:tikus|A2
+ru|N:kelinci|A2
+ru|N:beruang|A2
+ru|N:bebek|A2
+ru|O:baiklah|A2
+ru|N:bulu tangkis|A2
+ru|O:lalu|A2
+ru|N:ombak|B1
+ru|N:koki|A2
+ru|N:pasangan|A2
+ru|N:pulau|A2
+ru|N:pilot|A2
+ru|N:selai|A2
+ru|N:kacang tanah|B1
+ru|N:saus|A2
+ru|N:sandal|A2
+ru|V:mengobrol|B1
+ru|N:pemimpin|B1
+ru|N:lumpur|B1
+ru|V:kenal|A2
+ru|N:kentang goreng|A2
+ru|N:rasa sakit|A2
+ru|N:ratu|A2
+ru|N:tempat tidur|B1
+ru|N:tip|B1
+ru|N:senyum|B1
+ru|N:cabang|B1
+ru|N:helikopter|B1
+ru|A:berisik|B2
+ru|A:lucu|A2
+ru|N:jalan-jalan|A2
+ru|A:sempit|A2
+ru|A:menyenangkan|A2
+ru|O:seseorang|A2
+ru|N:mentega|A2
+ru|N:siang|B1
+ru|N:saku|A2
+ru|N:kancing|B1
+ru|N:dokter gigi|A2
+ru|V:bersinar|B1
+ru|N:laci|B1
+ru|N:leher|A2
+ru|N:katun|B1
+ru|N:boneka|A2
+ru|N:renang|A2
+ru|V:memanggang|B1
+ru|N:sepupu|A2
+ru|N:sisir|A2
+ru|N:truk|A2
+ru|O:sesuatu|A2
+ru|N:pelangi|B1
+ru|N:kalung|B1
+ru|N:ember|B1
+ru|N:bendera|A2
+ru|N:siku|B1
+ru|N:cat|B1
+ru|N:tongkat|B2
+ru|N:debu|B1
+ru|N:gerbang|B1
+ru|N:pagar|B1
+ru|O:dengan cepat|B1
+ru|N:sewa|A2
+ru|N:demam|B1
+ru|V:mengemudi|A2
+ru|V:membutuhkan|B1
+ru|A:terakhir|A2
+ru|A:menikah|A2
+ru|O:dengan senang hati|A2
+ru|N:tukang roti|B1
+ru|A:pirang|B2
+ru|A:jahat|B1
+ru|O:setuju|B1
+ru|N:tanaman|B1
+ru|N:balai kota|B1
+ru|N:ransel|A2
+ru|V:menggambar|A2
+ru|N:sirkus|A2
+ru|N:tempat sampah|B1
+ru|A:siap|A2
+ru|N:lebah|B1
+ru|V:memanjat|B1
+ru|N:lutut|A2
+ru|N:bibir|A2
+ru|N:singa|A2
+ru|O:kurang|A2
+ru|N:koin|A2
+ru|N:kabut|B1
+ru|O:sama|A2
+ru|V:berada|A2
+ru|O:selama|A2
+ru|N:planet|B1
+ru|N:pipi|B1
+ru|A:lezat|C2
+ru|N:persik|A2
+ru|N:tungkai|B1
+ru|N:kambing|A2
+ru|N:katak|B1
+ru|N:kupu-kupu|B1
+ru|N:semut|B1
+ru|N:stroberi|A2
+ru|N:nanas|A2
+ru|N:tali|B1
+ru|N:air terjun|B1
+ru|N:laba-laba|B1
+ru|N:surel|A2
+ru|N:cabai|B1
+ru|O:juta|A2
+ru|O:juga tidak|A2
+ru|V:lebih suka|B1
+ru|N:ikat pinggang|A2
+ru|V:cinta|B1
+ru|O:lebih awal|A2
+ru|N:bak cuci|B1
+ru|N:soda|B1
+ru|N:kaos oblong|A2
+ru|N:bot|A2
+ru|N:jempol|B1
+ru|A:bosan|A2
+ru|V:benci|B1
+ru|N:keponakan laki-laki|A2
+ru|N:keponakan perempuan|A2
+ru|N:serbet|A2
+ru|O:bersulang|B1
+ru|N:tortilla|B1
+ru|A:tertutup|A2
+ru|V:memuja|C1
+tr|V:tiba|A2
+tr|V:menaruh|A2
+tr|O:masih|A2
+tr|V:kembali|A2
+tr|V:ingat|A2
+tr|N:jalan|B2
+tr|O:segera|A2
+tr|O:itu|A2
+tr|N:dompet|A2
+tr|A:marah|A2
+tr|V:mencoba|A2
+tr|O:beberapa|A2
+tr|A:terkenal|A2
+tr|A:penting|A2
+tr|N:cinta|A2
+tr|A:tenang|A2
+tr|A:aman|B1
+tr|N:tengah malam|A2
+tr|V:harus|A2
+tr|V:menjadi|B1
+tr|A:berbeda|A2
+tr|V:berangkat|A2
+tr|N:kapal|A2
+tr|N:orang dewasa|A2
+tr|A:keras|A2
+tr|V:membawa|A2
+tr|V:mendapat|A2
+tr|O:jika|A2
+tr|V:berterima kasih|A2
+tr|N:perusahaan|A2
+tr|N:cerita|A2
+tr|V:mematikan|A2
+tr|N:alun-alun|A2
+tr|N:danau|A2
+tr|A:sehat|A2
+tr|N:sudut|B2
+tr|V:menerima|A2
+tr|V:menyalakan|A2
+tr|N:udara|A2
+tr|V:menarik|A2
+tr|A:terang|A2
+tr|N:tepung|A2
+tr|O:begitu|A2
+tr|N:dinding|A2
+tr|A:ramah|B1
+tr|N:suara|A2
+tr|V:menghitung|A2
+tr|V:menjelaskan|A2
+tr|O:jadi|A2
+tr|V:mendengarkan|B1
+tr|V:mendorong|A2
+tr|V:menyelesaikan|A2
+tr|O:ke|A2
+tr|V:mencium|B1
+tr|V:percaya|A2
+tr|N:lelucon|A2
+tr|V:memilih|A2
+tr|A:menarik|B2
+tr|V:berdiri|A2
+tr|N:penulis|A2
+tr|N:selimut|A2
+tr|V:menunjukkan|A2
+tr|N:desa|A2
+tr|V:memesan|A2
+tr|N:penyanyi|A2
+tr|A:terbuka|A2
+tr|V:hidup|B1
+tr|N:api|A2
+tr|N:mesin|A2
+tr|N:rak|A2
+tr|A:kuat|A2
+tr|A:sederhana|A2
+tr|N:emas|A2
+tr|A:kosong|B1
+tr|N:kuda|A2
+tr|A:indah|B1
+tr|N:sapi|A2
+tr|N:petani|A2
+tr|N:kulit|B1
+tr|N:jembatan|A2
+tr|N:manusia|B2
+tr|N:pasir|A2
+tr|V:naik|B1
+tr|A:dalam|A2
+tr|N:batu|A2
+tr|V:membuat|B1
+tr|V:mengikuti|B1
+tr|N:otak|B1
+tr|O:di luar|A2
+tr|N:mainan|A2
+tr|A:berbahaya|A2
+tr|V:turun|A2
+tr|O:cukup|A2
+tr|N:darah|A2
+tr|N:amplop|A2
+tr|N:pemain|A2
+tr|N:domba|A2
+tr|O:sejak|A2
+tr|N:babi|A2
+tr|A:gelap|A2
+tr|A:bodoh|A2
+tr|N:tentara|A2
+tr|N:serangga|B1
+tr|N:tulang|B1
+tr|N:pernikahan|A2
+tr|N:cermin|A2
+tr|N:roda|B1
+tr|N:bensin|A2
+tr|N:hutan|A2
+tr|A:baik hati|A2
+tr|A:basah|A2
+tr|N:daun|A2
+tr|V:berpikir|B2
+tr|N:plastik|A2
+tr|V:berbaring|A2
+tr|N:raja|A2
+tr|A:serius|B1
+tr|N:berat|A2
+tr|N:kue|A2
+tr|N:kaca|A2
+tr|O:tidak pernah|A2
+tr|A:buruk|B1
+tr|N:ruang makan|A2
+tr|N:gajah|A2
+tr|N:monyet|A2
+tr|N:harimau|A2
+tr|N:pir|A2
+tr|N:detik|A2
+tr|N:ular|A2
+tr|N:kelinci|A2
+tr|N:sosis|A2
+tr|N:beruang|A2
+tr|N:bebek|A2
+tr|V:mengundang|A2
+tr|N:bulu tangkis|A2
+tr|O:lalu|A2
+tr|N:ombak|B1
+tr|N:koki|A2
+tr|N:pasangan|A2
+tr|N:pulau|A2
+tr|V:menyeberang|A2
+tr|N:selai|A2
+tr|N:kacang tanah|B1
+tr|N:sandal|A2
+tr|V:mengobrol|A2
+tr|N:pemimpin|B1
+tr|N:lumpur|B1
+tr|V:kenal|A2
+tr|N:kentang goreng|A2
+tr|N:rasa sakit|A2
+tr|N:murid|B2
+tr|N:ratu|A2
+tr|N:tempat tidur|B2
+tr|N:tip|B1
+tr|N:senyum|B1
+tr|N:jantung|A2
+tr|N:cabang|B1
+tr|N:helikopter|B1
+tr|N:permen|A2
+tr|A:berisik|B1
+tr|A:lucu|A2
+tr|N:jalan-jalan|A2
+tr|A:menyenangkan|B1
+tr|O:seseorang|A2
+tr|N:mentega|A2
+tr|N:kancing|A2
+tr|O:lurus|A2
+tr|V:memanggil|A2
+tr|N:dokter gigi|A2
+tr|V:bersinar|B1
+tr|N:laci|B1
+tr|N:katun|B1
+tr|N:panas|A2
+tr|N:boneka|A2
+tr|V:memanggang|B1
+tr|N:sepeda motor|A2
+tr|N:aktris|A2
+tr|N:lampu lalu lintas|A2
+tr|N:truk|A2
+tr|N:pelangi|B1
+tr|N:kalung|A2
+tr|N:ember|B1
+tr|N:bendera|A2
+tr|N:siku|B1
+tr|N:cat|B1
+tr|N:tongkat|B1
+tr|N:debu|B1
+tr|N:gerbang|B1
+tr|N:pagar|B1
+tr|O:dengan cepat|A2
+tr|N:sewa|A2
+tr|N:tagihan|A2
+tr|N:demam|A2
+tr|N:haus|A2
+tr|V:berharga|B1
+tr|V:bernama|B2
+tr|V:membutuhkan|A2
+tr|A:terakhir|A2
+tr|A:menikah|A2
+tr|O:dengan senang hati|A2
+tr|O:melalui|A2
+tr|N:tukang roti|A2
+tr|A:pirang|A2
+tr|N:kacang|B1
+tr|A:jahat|B2
+tr|O:setuju|B1
+tr|O:bahwa|B1
+tr|A:cerdas|A2
+tr|N:tanaman|A2
+tr|N:balai kota|B1
+tr|N:ransel|A2
+tr|V:menggambar|A2
+tr|N:sirkus|A2
+tr|N:tempat sampah|A2
+tr|N:lebah|A2
+tr|N:bantal|A2
+tr|V:memanjat|B1
+tr|N:singa|A2
+tr|O:kurang|A2
+tr|N:koin|A2
+tr|O:sama|A2
+tr|V:berada|A2
+tr|O:selama|A2
+tr|N:planet|B1
+tr|N:pipi|B1
+tr|A:lezat|B1
+tr|N:persik|A2
+tr|N:kambing|A2
+tr|N:katak|A2
+tr|N:kupu-kupu|A2
+tr|N:semut|A2
+tr|N:nanas|A2
+tr|N:tali|B1
+tr|O:dengan lambat|A2
+tr|N:air terjun|B1
+tr|N:laba-laba|A2
+tr|N:lada|A2
+tr|N:cabai|A2
+tr|O:juga tidak|A2
+tr|V:lebih suka|A2
+tr|V:punya|A2
+tr|V:cinta|B1
+tr|O:lebih awal|A2
+tr|N:soda|A2
+tr|N:jempol|B1
+tr|N:pramuniaga|B1
+tr|A:bosan|A2
+tr|V:benci|B1
+tr|N:keponakan laki-laki|A2
+tr|N:keponakan perempuan|A2
+tr|N:serbet|A2
+tr|O:bersulang|A2
+tr|O:dengan buruk|B1
+tr|N:tortilla|B1
+tr|A:tertutup|B1
+tr|V:memuja|C1
+tl|V:menaruh|A2
+tl|O:masih|A2
+tl|V:ingat|A2
+tl|N:jalan|B1
+tl|O:segera|A2
+tl|O:itu|A2
+tl|N:dompet|A2
+tl|A:marah|A2
+tl|V:mencoba|A2
+tl|V:adalah|A2
+tl|O:terlalu|A2
+tl|V:tertawa|A2
+tl|O:beberapa|A2
+tl|V:menggunakan|A2
+tl|A:terkenal|A2
+tl|A:penting|A2
+tl|N:cinta|A2
+tl|A:tenang|A2
+tl|A:aman|B1
+tl|N:tengah malam|A2
+tl|V:menjadi|A2
+tl|A:berbeda|A2
+tl|V:berangkat|A2
+tl|N:kapal|A2
+tl|N:orang dewasa|A2
+tl|A:keras|A2
+tl|V:membawa|A2
+tl|V:mendapat|A2
+tl|O:jika|A2
+tl|A:rendah|A2
+tl|V:berterima kasih|A2
+tl|N:perusahaan|A2
+tl|N:cerita|A2
+tl|V:mematikan|A2
+tl|N:alun-alun|A2
+tl|N:danau|A2
+tl|A:sehat|A2
+tl|N:sudut|B2
+tl|V:menerima|A2
+tl|V:menyalakan|A2
+tl|A:senang|A2
+tl|N:udara|A2
+tl|V:menangis|A2
+tl|V:menarik|A2
+tl|A:terang|A2
+tl|V:menjual|A2
+tl|N:tepung|A2
+tl|N:bintang|A2
+tl|O:begitu|A2
+tl|A:jelek|A2
+tl|N:dinding|A2
+tl|A:ringan|A2
+tl|A:ramah|A2
+tl|N:suara|A2
+tl|V:menghitung|A2
+tl|V:menjelaskan|A2
+tl|N:pengemudi|A2
+tl|O:jadi|A2
+tl|V:mendengarkan|B1
+tl|V:berhenti|A2
+tl|V:mendorong|A2
+tl|V:menyelesaikan|A2
+tl|O:ke|A2
+tl|V:mencium|B1
+tl|V:percaya|A2
+tl|N:lelucon|A2
+tl|V:memilih|A2
+tl|A:menarik|B2
+tl|N:awan|A2
+tl|A:kotor|A2
+tl|V:berdiri|A2
+tl|A:bebas|A2
+tl|N:penulis|A2
+tl|N:selimut|A2
+tl|V:menunjukkan|A2
+tl|N:desa|A2
+tl|V:memesan|A2
+tl|A:kaya|A2
+tl|A:terbuka|A2
+tl|N:api|A2
+tl|N:mesin|A2
+tl|N:rak|A2
+tl|A:kuat|A2
+tl|A:sederhana|A2
+tl|N:emas|A2
+tl|A:kosong|A2
+tl|N:kuda|A2
+tl|A:indah|A2
+tl|N:kayu|A2
+tl|N:petani|A2
+tl|A:hangat|B1
+tl|A:gemuk|A2
+tl|N:kulit|A2
+tl|N:jembatan|A2
+tl|N:manusia|B2
+tl|N:pasir|A2
+tl|V:naik|A2
+tl|A:dalam|A2
+tl|V:kehilangan|A2
+tl|N:batu|A2
+tl|V:membuat|B1
+tl|N:jari|A2
+tl|V:mengikuti|A2
+tl|N:otak|B1
+tl|O:di luar|A2
+tl|N:mainan|A2
+tl|A:berbahaya|A2
+tl|V:turun|A2
+tl|O:cukup|A2
+tl|N:darah|A2
+tl|N:amplop|A2
+tl|N:pemain|A2
+tl|N:domba|A2
+tl|O:sejak|A2
+tl|N:profesi|A2
+tl|N:babi|A2
+tl|A:gelap|A2
+tl|A:bodoh|A2
+tl|N:tentara|A2
+tl|N:serangga|B1
+tl|N:tulang|B1
+tl|A:tebal|A2
+tl|N:pernikahan|A2
+tl|N:musim|A2
+tl|N:cermin|A2
+tl|A:lebar|A2
+tl|N:pengacara|A2
+tl|N:roda|B1
+tl|N:sekretaris|A2
+tl|N:bensin|A2
+tl|A:miskin|A2
+tl|A:lemah|A2
+tl|N:hutan|A2
+tl|A:basah|A2
+tl|N:sarung tangan|A2
+tl|N:daun|A2
+tl|V:berpikir|B2
+tl|N:plastik|A2
+tl|V:berbaring|A2
+tl|N:kaus kaki|A2
+tl|N:raja|A2
+tl|N:syal|A2
+tl|N:semangka|A2
+tl|N:kotak|A2
+tl|N:sikat gigi|A2
+tl|A:serius|B1
+tl|N:jagung|A2
+tl|N:berat|A2
+tl|N:kue|A2
+tl|N:biskuit|A2
+tl|N:kaca|A2
+tl|A:buruk|B1
+tl|N:ruang makan|A2
+tl|N:garpu|A2
+tl|N:gajah|A2
+tl|N:monyet|A2
+tl|N:kumis|A2
+tl|N:harimau|A2
+tl|N:bahu|A2
+tl|N:pir|A2
+tl|N:dasi|A2
+tl|N:detik|A2
+tl|N:ular|A2
+tl|A:kurus|A2
+tl|N:tikus|A2
+tl|N:kelinci|A2
+tl|N:sosis|A2
+tl|N:beruang|A2
+tl|N:bebek|A2
+tl|V:mengundang|A2
+tl|N:bulu tangkis|A2
+tl|A:ungu|A2
+tl|O:lalu|A2
+tl|N:ombak|B1
+tl|N:koki|A2
+tl|N:pasangan|A2
+tl|N:pulau|A2
+tl|V:menyeberang|A2
+tl|N:pilot|A2
+tl|N:selai|A2
+tl|N:kacang tanah|B1
+tl|N:saus|A2
+tl|N:sandal|A2
+tl|V:mengobrol|B1
+tl|N:pemimpin|B1
+tl|N:lumpur|B1
+tl|N:lidah|A2
+tl|N:kentang goreng|A2
+tl|N:rasa sakit|A2
+tl|N:ratu|A2
+tl|N:tempat tidur|B1
+tl|N:tip|B1
+tl|N:senyum|B1
+tl|N:jantung|A2
+tl|N:kebun|A2
+tl|N:cabang|B1
+tl|N:helikopter|B1
+tl|N:permen|A2
+tl|A:berisik|B1
+tl|N:orang asing|A2
+tl|A:lucu|A2
+tl|N:jalan-jalan|A2
+tl|N:kompor|A2
+tl|N:sendok|A2
+tl|A:sempit|A2
+tl|O:seseorang|A2
+tl|N:mentega|A2
+tl|N:saku|A2
+tl|N:kancing|A2
+tl|V:memanggil|A2
+tl|N:dokter gigi|A2
+tl|V:bersinar|B1
+tl|N:laci|B1
+tl|N:leher|A2
+tl|N:katun|B1
+tl|N:panas|A2
+tl|N:boneka|A2
+tl|V:memanggang|B1
+tl|N:sepeda motor|A2
+tl|V:menceritakan|A2
+tl|N:sisir|A2
+tl|N:aktris|A2
+tl|N:lampu lalu lintas|A2
+tl|N:truk|A2
+tl|O:sesuatu|A2
+tl|N:pelangi|B1
+tl|N:kalung|A2
+tl|N:ember|B1
+tl|N:bendera|A2
+tl|N:siku|B1
+tl|N:cat|B1
+tl|N:tongkat|B1
+tl|N:debu|B1
+tl|N:cucu|A2
+tl|N:gerbang|B1
+tl|N:pagar|B1
+tl|O:dengan cepat|A2
+tl|N:sewa|A2
+tl|N:tagihan|A2
+tl|N:demam|A2
+tl|V:berharga|A2
+tl|V:bernama|A2
+tl|V:sarapan|A2
+tl|V:mengemudi|A2
+tl|A:terakhir|A2
+tl|A:menikah|A2
+tl|O:dengan senang hati|A2
+tl|O:melalui|B1
+tl|N:tukang roti|A2
+tl|A:pirang|B1
+tl|N:kacang|B1
+tl|A:jahat|B1
+tl|O:setuju|B1
+tl|A:cerdas|A2
+tl|N:tanaman|A2
+tl|N:balai kota|B1
+tl|N:ransel|A2
+tl|V:menggambar|A2
+tl|N:sirkus|A2
+tl|N:tempat sampah|A2
+tl|A:siap|A2
+tl|N:lebah|A2
+tl|N:madu|A2
+tl|N:wortel|A2
+tl|N:bantal|A2
+tl|V:memanjat|B1
+tl|N:lutut|A2
+tl|N:bibir|A2
+tl|N:singa|A2
+tl|O:kurang|A2
+tl|N:koin|A2
+tl|N:kabut|A2
+tl|O:sama|A2
+tl|V:berada|B1
+tl|O:selama|A2
+tl|N:planet|B1
+tl|N:pipi|B1
+tl|A:lezat|B1
+tl|N:persik|A2
+tl|N:kambing|A2
+tl|N:katak|A2
+tl|N:kupu-kupu|A2
+tl|N:semut|A2
+tl|N:stroberi|A2
+tl|N:nanas|A2
+tl|N:tali|B1
+tl|O:dengan lambat|A2
+tl|V:berpakaian|A2
+tl|N:air terjun|B1
+tl|N:laba-laba|A2
+tl|N:lada|A2
+tl|N:bawang putih|A2
+tl|N:cabai|A2
+tl|O:juta|A2
+tl|O:juga tidak|A2
+tl|V:lebih suka|A2
+tl|N:ikat pinggang|A2
+tl|N:sweter|A2
+tl|V:punya|A2
+tl|V:cinta|A2
+tl|O:lebih awal|A2
+tl|N:bak cuci|A2
+tl|N:soda|A2
+tl|N:bot|A2
+tl|N:jempol|B1
+tl|N:pramuniaga|A2
+tl|A:bosan|A2
+tl|V:benci|B1
+tl|N:keponakan laki-laki|A2
+tl|N:keponakan perempuan|A2
+tl|N:serbet|A2
+tl|O:bersulang|A2
+tl|O:dengan buruk|A2
+tl|N:tortilla|B1
+tl|A:tertutup|A2
+tl|V:memuja|B2
+ar|V:menaruh|A2
+ar|O:masih|A2
+ar|V:ingat|A2
+ar|O:segera|A2
+ar|N:dompet|A2
+ar|A:marah|A2
+ar|V:mencoba|A2
+ar|V:adalah|A2
+ar|O:terlalu|A2
+ar|V:tertawa|A2
+ar|O:beberapa|A2
+ar|V:menggunakan|A2
+ar|A:terkenal|A2
+ar|A:penting|A2
+ar|N:cinta|A2
+ar|A:tenang|A2
+ar|A:aman|B1
+ar|N:tengah malam|A2
+ar|V:harus|A2
+ar|V:menjadi|A2
+ar|A:berbeda|A2
+ar|V:berangkat|A2
+ar|N:kapal|A2
+ar|N:orang dewasa|A2
+ar|A:keras|A2
+ar|V:membawa|A2
+ar|V:mendapat|A2
+ar|O:jika|A2
+ar|A:rendah|A2
+ar|V:berterima kasih|A2
+ar|N:perusahaan|A2
+ar|N:cerita|A2
+ar|V:mematikan|A2
+ar|N:danau|A2
+ar|A:sehat|A2
+ar|N:sudut|B1
+ar|V:menerima|A2
+ar|V:menyalakan|A2
+ar|A:senang|A2
+ar|N:udara|A2
+ar|V:menangis|A2
+ar|A:terang|A2
+ar|V:menjual|A2
+ar|A:penuh|A2
+ar|N:tepung|A2
+ar|N:bintang|A2
+ar|O:begitu|A2
+ar|A:jelek|A2
+ar|N:dinding|A2
+ar|A:ringan|A2
+ar|A:ramah|A2
+ar|N:suara|A2
+ar|V:menghitung|A2
+ar|V:menjelaskan|A2
+ar|N:pengemudi|A2
+ar|O:jadi|A2
+ar|V:berhenti|A2
+ar|V:menyelesaikan|A2
+ar|V:mencium|B1
+ar|V:percaya|A2
+ar|N:lelucon|B1
+ar|V:memilih|A2
+ar|A:menarik|B1
+ar|N:awan|A2
+ar|A:kotor|A2
+ar|V:berdiri|A2
+ar|A:bebas|A2
+ar|N:penulis|A2
+ar|N:selimut|A2
+ar|V:menunjukkan|A2
+ar|N:desa|A2
+ar|V:memesan|A2
+ar|A:kaya|A2
+ar|V:hidup|B1
+ar|N:api|A2
+ar|N:mesin|A2
+ar|N:rak|A2
+ar|A:kuat|A2
+ar|A:sederhana|A2
+ar|N:emas|A2
+ar|A:kosong|A2
+ar|N:kuda|A2
+ar|A:indah|A2
+ar|N:kayu|A2
+ar|N:sapi|A2
+ar|N:petani|A2
+ar|A:gemuk|A2
+ar|N:kulit|B1
+ar|N:jembatan|A2
+ar|N:manusia|A2
+ar|N:pasir|A2
+ar|V:naik|B1
+ar|A:dalam|A2
+ar|V:kehilangan|A2
+ar|N:batu|A2
+ar|V:membuat|A2
+ar|N:jari|A2
+ar|V:mengikuti|A2
+ar|N:otak|B1
+ar|O:di luar|A2
+ar|N:mainan|A2
+ar|A:berbahaya|A2
+ar|V:turun|A2
+ar|O:cukup|A2
+ar|N:darah|A2
+ar|N:amplop|A2
+ar|N:pemain|A2
+ar|N:asap|A2
+ar|N:domba|A2
+ar|O:sejak|A2
+ar|N:babi|A2
+ar|A:gelap|A2
+ar|N:bayi|A2
+ar|A:bodoh|A2
+ar|N:tentara|A2
+ar|N:serangga|B1
+ar|N:tulang|B1
+ar|A:tebal|A2
+ar|N:pernikahan|A2
+ar|N:cermin|A2
+ar|A:lebar|A2
+ar|N:pengacara|A2
+ar|N:roda|B1
+ar|N:bensin|A2
+ar|A:miskin|A2
+ar|A:lemah|A2
+ar|N:hutan|A2
+ar|A:baik hati|A2
+ar|A:basah|A2
+ar|N:sarung tangan|A2
+ar|N:daun|A2
+ar|V:berpikir|B1
+ar|N:plastik|A2
+ar|V:berbaring|A2
+ar|N:kaus kaki|A2
+ar|N:raja|A2
+ar|N:syal|A2
+ar|N:semangka|A2
+ar|N:kotak|A2
+ar|N:sikat gigi|A2
+ar|A:serius|B1
+ar|N:jagung|A2
+ar|N:berat|A2
+ar|N:kue|A2
+ar|N:biskuit|A2
+ar|N:kaca|A2
+ar|A:buruk|B1
+ar|N:ruang makan|B1
+ar|N:garpu|A2
+ar|N:gajah|A2
+ar|N:monyet|A2
+ar|N:kumis|A2
+ar|N:harimau|A2
+ar|N:bahu|A2
+ar|N:pir|A2
+ar|N:dasi|A2
+ar|N:detik|A2
+ar|N:ular|A2
+ar|A:kurus|A2
+ar|N:tikus|A2
+ar|N:kelinci|A2
+ar|N:sosis|A2
+ar|N:beruang|A2
+ar|N:bebek|A2
+ar|V:mengundang|A2
+ar|N:bulu tangkis|A2
+ar|A:ungu|A2
+ar|O:lalu|A2
+ar|N:ombak|B1
+ar|N:koki|A2
+ar|N:pasangan|A2
+ar|N:pulau|A2
+ar|V:menyeberang|A2
+ar|N:pilot|A2
+ar|N:selai|A2
+ar|N:kacang tanah|B1
+ar|N:saus|A2
+ar|N:sandal|A2
+ar|V:mengobrol|B1
+ar|N:pemimpin|B1
+ar|N:lumpur|B1
+ar|N:lidah|A2
+ar|V:kenal|A2
+ar|N:kentang goreng|A2
+ar|N:rasa sakit|A2
+ar|N:ratu|A2
+ar|N:tip|B1
+ar|N:senyum|B1
+ar|N:jantung|A2
+ar|N:kebun|B1
+ar|N:cabang|B1
+ar|N:helikopter|B1
+ar|N:permen|A2
+ar|A:berisik|B1
+ar|A:lucu|A2
+ar|N:jalan-jalan|A2
+ar|N:kompor|A2
+ar|N:sendok|A2
+ar|A:sempit|A2
+ar|O:seseorang|A2
+ar|N:mentega|A2
+ar|N:saku|A2
+ar|N:kancing|A2
+ar|O:lurus|A2
+ar|V:memanggil|A2
+ar|N:dokter gigi|A2
+ar|V:bersinar|B1
+ar|N:laci|B1
+ar|N:leher|A2
+ar|N:katun|B1
+ar|N:panas|A2
+ar|N:boneka|A2
+ar|V:memanggang|B1
+ar|N:sepeda motor|A2
+ar|V:menceritakan|A2
+ar|N:sisir|A2
+ar|N:aktris|A2
+ar|N:lampu lalu lintas|A2
+ar|N:truk|A2
+ar|O:sesuatu|A2
+ar|N:pelangi|B1
+ar|N:kalung|A2
+ar|N:ember|B1
+ar|N:bendera|A2
+ar|N:siku|B1
+ar|N:cat|B1
+ar|N:tongkat|B1
+ar|N:debu|B1
+ar|N:cucu|A2
+ar|N:gerbang|B1
+ar|N:pagar|B1
+ar|O:dengan cepat|A2
+ar|N:sewa|A2
+ar|N:tagihan|A2
+ar|N:demam|A2
+ar|V:berharga|B1
+ar|V:bernama|B1
+ar|V:sarapan|A2
+ar|V:mengemudi|A2
+ar|V:membutuhkan|A2
+ar|A:terakhir|A2
+ar|A:menikah|A2
+ar|O:dengan senang hati|A2
+ar|O:melalui|B1
+ar|N:tukang roti|B1
+ar|N:pelayan|A2
+ar|A:pirang|A2
+ar|N:kacang|B1
+ar|A:jahat|B1
+ar|O:setuju|B1
+ar|O:bahwa|A2
+ar|A:cerdas|A2
+ar|N:tanaman|A2
+ar|N:balai kota|B1
+ar|N:ransel|A2
+ar|V:menggambar|A2
+ar|N:sirkus|A2
+ar|N:tempat sampah|A2
+ar|A:siap|A2
+ar|N:lebah|B1
+ar|N:madu|A2
+ar|N:wortel|A2
+ar|N:bantal|A2
+ar|V:memanjat|B1
+ar|N:lutut|A2
+ar|N:bibir|A2
+ar|N:singa|A2
+ar|O:kurang|A2
+ar|N:koin|A2
+ar|N:kabut|B1
+ar|O:sama|A2
+ar|V:berada|B1
+ar|O:selama|A2
+ar|N:planet|B1
+ar|N:pipi|B1
+ar|A:lezat|B1
+ar|N:persik|A2
+ar|N:kambing|A2
+ar|N:katak|B1
+ar|N:kupu-kupu|B1
+ar|N:semut|B1
+ar|N:stroberi|A2
+ar|N:nanas|A2
+ar|N:tali|B1
+ar|O:dengan lambat|A2
+ar|V:berpakaian|B1
+ar|N:air terjun|B1
+ar|N:laba-laba|B1
+ar|N:lada|A2
+ar|N:bawang putih|A2
+ar|N:cabai|A2
+ar|O:juta|A2
+ar|O:juga tidak|A2
+ar|V:lebih suka|A2
+ar|N:ikat pinggang|A2
+ar|N:sweter|A2
+ar|V:punya|A2
+ar|O:lebih awal|A2
+ar|N:bak cuci|B1
+ar|N:soda|A2
+ar|N:bot|A2
+ar|N:jempol|B1
+ar|N:pramuniaga|A2
+ar|A:bosan|A2
+ar|V:benci|B1
+ar|N:keponakan laki-laki|A2
+ar|N:keponakan perempuan|A2
+ar|N:serbet|A2
+ar|O:bersulang|A2
+ar|O:dengan buruk|B1
+ar|N:tortilla|B1
+ar|A:tertutup|B1
+ar|V:memuja|B2
+ko|V:terbang|TOPIK 2
+ko|A:tua|TOPIK 2
+ko|N:jalan|TOPIK 5
+ko|O:kalian|TOPIK 2
+ko|V:mencoba|TOPIK 2
+ko|O:di|TOPIK 2
+ko|V:menemukan|TOPIK 3
+ko|A:aman|TOPIK 2
+ko|N:tengah malam|TOPIK 3
+ko|V:harus|TOPIK 2
+ko|N:jam tangan|TOPIK 3
+ko|V:mengulang|TOPIK 3
+ko|O:jika|TOPIK 2
+ko|N:alun-alun|TOPIK 3
+ko|N:pantai|TOPIK 3
+ko|N:danau|TOPIK 2
+ko|N:sudut|TOPIK 5
+ko|A:penuh|TOPIK 3
+ko|A:jelek|TOPIK 2
+ko|O:kemudian|TOPIK 2
+ko|N:pengemudi|TOPIK 3
+ko|V:mendengarkan|TOPIK 2
+ko|V:berhenti|TOPIK 3
+ko|N:rambut|TOPIK 2
+ko|V:mendorong|TOPIK 3
+ko|O:untuk|TOPIK 2
+ko|V:mencium|TOPIK 3
+ko|V:percaya|TOPIK 2
+ko|N:lelucon|TOPIK 3
+ko|N:turis|TOPIK 2
+ko|A:menarik|TOPIK 4
+ko|N:bahasa|TOPIK 3
+ko|A:bebas|TOPIK 3
+ko|N:penulis|TOPIK 3
+ko|N:selimut|TOPIK 2
+ko|N:kemeja|TOPIK 3
+ko|A:kaya|TOPIK 2
+ko|N:insinyur|TOPIK 3
+ko|N:anggur|TOPIK 3
+ko|V:hidup|TOPIK 3
+ko|N:mesin|TOPIK 3
+ko|N:rak|TOPIK 4
+ko|N:emas|TOPIK 3
+ko|A:kosong|TOPIK 3
+ko|N:petani|TOPIK 3
+ko|A:gemuk|TOPIK 2
+ko|N:kulit|TOPIK 4
+ko|N:manusia|TOPIK 3
+ko|N:pasir|TOPIK 3
+ko|A:dalam|TOPIK 2
+ko|N:batu|TOPIK 2
+ko|N:otak|TOPIK 4
+ko|N:mainan|TOPIK 2
+ko|O:cukup|TOPIK 3
+ko|N:konser|TOPIK 2
+ko|A:bodoh|TOPIK 3
+ko|N:serangga|TOPIK 4
+ko|N:tulang|TOPIK 3
+ko|N:saudara perempuan|TOPIK 3
+ko|N:roda|TOPIK 4
+ko|N:sekretaris|TOPIK 3
+ko|N:piring|TOPIK 2
+ko|N:bensin|TOPIK 4
+ko|A:miskin|TOPIK 2
+ko|A:lemah|TOPIK 3
+ko|N:hutan|TOPIK 3
+ko|A:basah|TOPIK 3
+ko|N:daun|TOPIK 2
+ko|N:plastik|TOPIK 3
+ko|N:raja|TOPIK 3
+ko|N:syal|TOPIK 2
+ko|N:koper|TOPIK 2
+ko|A:serius|TOPIK 4
+ko|N:jagung|TOPIK 3
+ko|N:berat|TOPIK 3
+ko|A:buruk|TOPIK 4
+ko|N:ruang makan|TOPIK 3
+ko|N:garpu|TOPIK 3
+ko|N:gajah|TOPIK 2
+ko|N:monyet|TOPIK 3
+ko|N:kumis|TOPIK 3
+ko|V:boleh|TOPIK 2
+ko|N:tetangga|TOPIK 2
+ko|N:ular|TOPIK 3
+ko|N:tikus|TOPIK 3
+ko|N:kelinci|TOPIK 2
+ko|N:kamar tidur|TOPIK 2
+ko|N:sosis|TOPIK 3
+ko|N:beruang|TOPIK 3
+ko|N:bulu tangkis|TOPIK 2
+ko|A:ungu|TOPIK 2
+ko|N:ombak|TOPIK 3
+ko|N:koki|TOPIK 2
+ko|N:pasangan|TOPIK 2
+ko|N:pilot|TOPIK 4
+ko|N:selai|TOPIK 3
+ko|N:kacang tanah|TOPIK 3
+ko|N:saus|TOPIK 3
+ko|N:sandal|TOPIK 3
+ko|V:mengobrol|TOPIK 3
+ko|N:pemimpin|TOPIK 4
+ko|N:lumpur|TOPIK 5
+ko|N:lidah|TOPIK 3
+ko|N:kentang goreng|TOPIK 3
+ko|N:rasa sakit|TOPIK 4
+ko|N:murid|TOPIK 4
+ko|N:ratu|TOPIK 3
+ko|N:tempat tidur|TOPIK 4
+ko|N:tip|TOPIK 4
+ko|N:senyum|TOPIK 3
+ko|N:jantung|TOPIK 3
+ko|N:kebun|TOPIK 3
+ko|N:cabang|TOPIK 4
+ko|N:helikopter|TOPIK 4
+ko|A:berisik|TOPIK 3
+ko|N:kompor|TOPIK 4
+ko|O:seseorang|TOPIK 2
+ko|N:mentega|TOPIK 3
+ko|N:setengah|TOPIK 3
+ko|N:kancing|TOPIK 4
+ko|N:dokter gigi|TOPIK 2
+ko|V:bersinar|TOPIK 4
+ko|N:laci|TOPIK 3
+ko|N:katun|TOPIK 2
+ko|N:salad|TOPIK 2
+ko|N:sepeda motor|TOPIK 3
+ko|N:sisir|TOPIK 3
+ko|N:tengah hari|TOPIK 3
+ko|N:aktris|TOPIK 2
+ko|N:lampu lalu lintas|TOPIK 2
+ko|N:keju|TOPIK 3
+ko|N:truk|TOPIK 2
+ko|O:sesuatu|TOPIK 2
+ko|N:pelangi|TOPIK 3
+ko|N:ember|TOPIK 5
+ko|N:bendera|TOPIK 4
+ko|N:siku|TOPIK 4
+ko|N:cat|TOPIK 4
+ko|N:tongkat|TOPIK 4
+ko|N:debu|TOPIK 3
+ko|N:cucu|TOPIK 3
+ko|N:gerbang|TOPIK 4
+ko|N:pagar|TOPIK 4
+ko|O:dengan cepat|TOPIK 3
+ko|N:kamar mandi|TOPIK 3
+ko|N:tagihan|TOPIK 3
+ko|V:berkenalan|TOPIK 3
+ko|V:berharga|TOPIK 4
+ko|V:bernama|TOPIK 2
+ko|A:tutup|TOPIK 2
+ko|O:dengan senang hati|TOPIK 4
+ko|O:melalui|TOPIK 3
+ko|N:tukang roti|TOPIK 5
+ko|A:merah muda|TOPIK 2
+ko|A:pirang|TOPIK 4
+ko|A:jahat|TOPIK 4
+ko|O:setuju|TOPIK 3
+ko|O:bahwa|TOPIK 3
+ko|N:pancuran|TOPIK 3
+ko|A:cerdas|TOPIK 2
+ko|N:tanaman|TOPIK 3
+ko|N:ransel|TOPIK 3
+ko|N:sirkus|TOPIK 3
+ko|N:lemon|TOPIK 3
+ko|N:tempat sampah|TOPIK 2
+ko|A:siap|TOPIK 3
+ko|N:lebah|TOPIK 3
+ko|N:madu|TOPIK 3
+ko|N:bantal|TOPIK 3
+ko|V:memanjat|TOPIK 5
+ko|N:bibir|TOPIK 3
+ko|N:singa|TOPIK 3
+ko|O:kurang|TOPIK 2
+ko|N:kabut|TOPIK 3
+ko|V:berada|TOPIK 3
+ko|N:planet|TOPIK 5
+ko|N:pipi|TOPIK 4
+ko|A:lezat|TOPIK 4
+ko|N:kambing|TOPIK 4
+ko|N:katak|TOPIK 4
+ko|N:kupu-kupu|TOPIK 3
+ko|N:semut|TOPIK 3
+ko|N:nanas|TOPIK 2
+ko|N:tali|TOPIK 3
+ko|N:air terjun|TOPIK 4
+ko|N:laba-laba|TOPIK 4
+ko|N:lada|TOPIK 3
+ko|O:miliknya|TOPIK 2
+ko|O:berapa lama|TOPIK 2
+ko|O:juta|TOPIK 2
+ko|N:pasta|TOPIK 2
+ko|N:ikat pinggang|TOPIK 3
+ko|O:milik mereka|TOPIK 2
+ko|N:bak cuci|TOPIK 3
+ko|N:soda|TOPIK 3
+ko|N:bot|TOPIK 3
+ko|N:jempol|TOPIK 4
+ko|A:bosan|TOPIK 2
+ko|N:keponakan laki-laki|TOPIK 2
+ko|N:keponakan perempuan|TOPIK 2
+ko|N:serbet|TOPIK 3
+ko|O:dengan buruk|TOPIK 2
+ko|N:tortilla|TOPIK 4
+ko|A:tertutup|TOPIK 3
+ko|V:memuja|TOPIK 6
+fr|N:akhir|A2
+fr|N:awal|A2
+fr|N:alasan|A2
+fr|N:alat|A2
+fr|N:arti|A2
+fr|N:acara|A2
+fr|N:aturan|A2
+fr|N:budaya|A2
+fr|N:daftar|A2
+fr|N:derajat|A2
+fr|N:hasil|A2
+fr|N:hewan peliharaan|A2
+fr|N:ide|A2
+fr|N:ilmu pengetahuan|A2
+fr|N:istirahat|A2
+fr|N:jamur|A2
+fr|N:janji temu|A2
+fr|N:kalender|A2
+fr|N:kebiasaan|A2
+fr|N:kecelakaan|A2
+fr|N:kegiatan|A2
+fr|N:kesehatan|A2
+fr|N:keberuntungan|A2
+fr|N:kebahagiaan|A2
+fr|N:langkah|A2
+fr|N:lalu lintas|A2
+fr|N:listrik|A2
+fr|N:luar negeri|A2
+fr|N:mangkuk|A2
+fr|N:masa depan|A2
+fr|N:mesin cuci|A2
+fr|N:musisi|A2
+fr|N:pabrik|A2
+fr|N:pekerja|A2
+fr|N:pelanggan|A2
+fr|N:pemandangan|A2
+fr|N:penyakit|A2
+fr|N:pendapat|A2
+fr|N:pengalaman|A2
+fr|N:perabotan|A2
+fr|N:perasaan|A2
+fr|N:pertunjukan|A2
+fr|N:pusat perbelanjaan|A2
+fr|N:program|A2
+fr|N:rapat|A2
+fr|N:rencana|A2
+fr|N:rokok|A2
+fr|N:rumput|A2
+fr|N:sabun|A2
+fr|N:sampah|A2
+fr|N:sakit kepala|A2
+fr|N:seni|A2
+fr|N:seragam|A2
+fr|N:situs web|A2
+fr|N:suhu|A2
+fr|N:sisi|A2
+fr|N:tanah|A2
+fr|N:tanda|A2
+fr|N:tim|A2
+fr|N:topik|A2
+fr|N:tugas|A2
+fr|N:undangan|A2
+fr|N:remaja|A2
+fr|N:tujuan|A2
+fr|N:berita|A2
+fr|N:bos|A2
+fr|N:bukit|A2
+fr|N:cincin|A2
+fr|N:gunting|A2
+fr|N:liburan musim panas|A2
+fr|N:mata pelajaran|A2
+fr|N:masyarakat|A2
+fr|N:kunjungan|A2
+fr|N:lapangan olahraga|A2
+fr|N:panci|A2
+fr|N:badai|A2
+fr|N:kacamata hitam|A2
+fr|N:biaya|A2
+fr|N:bagian|A2
+fr|N:obral|A2
+fr|N:lansia|A2
+fr|N:tempat kerja|A2
+fr|N:tempat tinggal|A2
+fr|N:pegawai|A2
+fr|N:tahun baru|A2
+fr|N:ac|A2
+fr|N:kepala sekolah|A2
+fr|N:rumah tangga|A2
+fr|N:loket|A2
+fr|N:tisu|A2
+fr|N:kosmetik|A2
+fr|N:alat musik|A2
+fr|N:tas tangan|A2
+fr|N:kue kering|A2
+fr|N:cahaya|A2
+fr|N:demam|A2
+fr|N:tengah|A2
+fr|N:bangku|A2
+fr|N:biro perjalanan|A2
+fr|N:pasang|A2
+fr|N:persimpangan|A2
+fr|N:mi|A2
+fr|N:jalan tol|A2
+fr|N:keran|A2
+fr|N:penata rambut|A2
+fr|N:bawang putih|A2
+fr|N:buku catatan|A2
+fr|N:gorden|A2
+fr|N:kabar|A2
+fr|N:kelahiran|A2
+fr|N:nilai|A2
+fr|N:penghapus|A2
+fr|N:perkemahan|A2
+fr|N:telur dadar|A2
+fr|N:artikel|A2
+fr|N:kantin|A2
+fr|N:komik|A2
+fr|N:tata bahasa|A2
+fr|N:bea cukai|A2
+fr|N:kartun|A2
+fr|N:pelafalan|A2
+fr|N:penari|A2
+fr|N:sapu|A2
+fr|N:bohlam|A2
+fr|N:jalan setapak|A2
+fr|N:kastil|A2
+fr|N:piyama|A2
+fr|N:sma|A2
+fr|N:terjemahan|A2
+fr|N:kekuatan|A2
+fr|N:panggung|A2
+fr|N:poster|A2
+fr|N:penonton|A2
+fr|N:pom bensin|B1
+fr|N:pemanas|B1
+fr|N:ekor|A2
+fr|N:sakit perut|A2
+fr|N:zebra cross|A2
+fr|N:seperempat|A2
+fr|V:berbohong|A2
+fr|V:berdoa|A2
+fr|V:berhasil|A2
+fr|V:berharap|A2
+fr|V:berlatih|A2
+fr|V:bergerak|A2
+fr|V:bermimpi|A2
+fr|V:bernapas|A2
+fr|V:berteriak|A2
+fr|V:berubah|A2
+fr|V:jatuh|A2
+fr|V:ikut serta|A2
+fr|V:melompat|A2
+fr|V:memperbaiki|A2
+fr|V:membangun|A2
+fr|V:membangunkan|A2
+fr|V:memberitahu|A2
+fr|V:memegang|A2
+fr|V:memotong|A2
+fr|V:memotret|A2
+fr|V:memutuskan|A2
+fr|V:menabung|A2
+fr|V:menang|A2
+fr|V:mencetak|A2
+fr|V:mendaftar|A2
+fr|V:mendiskusikan|A2
+fr|V:menebak|A2
+fr|V:mengisi|A2
+fr|V:mengganti|A2
+fr|V:mengembalikan|A2
+fr|V:mengubah|A2
+fr|V:mengumpulkan|A2
+fr|V:menikah|A2
+fr|V:menikmati|A2
+fr|V:meninggal|A2
+fr|V:menjemput|A2
+fr|V:menawarkan|A2
+fr|V:menyentuh|A2
+fr|V:menyewa|A2
+fr|V:menyiapkan|A2
+fr|V:menyimpan|A2
+fr|V:menyelamatkan|A2
+fr|V:merayakan|A2
+fr|V:merawat|A2
+fr|V:merebus|A2
+fr|V:merapikan|A2
+fr|V:meminjam|A2
+fr|V:meminjamkan|A2
+fr|V:pindah rumah|A2
+fr|V:setuju|A2
+fr|V:tumbuh|A2
+fr|V:terjadi|A2
+fr|V:mendaki|A2
+fr|V:menggantung|A2
+fr|V:menekan|B1
+fr|V:menandatangani|A2
+fr|V:menuangkan|A2
+fr|V:mengangkat|A2
+fr|V:bertambah|A2
+fr|V:berbagi|A2
+fr|V:memperhatikan|A2
+fr|V:mengantar|A2
+fr|V:mencatat|A2
+fr|V:menambah|A2
+fr|V:berolahraga|A2
+fr|V:parkir|A2
+fr|V:menginap|A2
+fr|V:mengajar|A2
+fr|V:bangun|A2
+fr|V:bersepeda|A2
+fr|V:menangkap|A2
+fr|V:membiarkan|A2
+fr|V:berarti|A2
+fr|V:berbaring|A2
+fr|V:makan siang|A2
+fr|V:mengaduk|A2
+fr|V:memukul|A2
+fr|V:mengikuti|A2
+fr|V:berbelok|A2
+fr|V:menempel|A2
+fr|V:merekam|A2
+fr|V:melepas|A2
+fr|V:berlanjut|A2
+fr|V:hilang|A2
+fr|V:mencukur|A2
+fr|V:mengklik|A2
+fr|V:berjalan santai|A2
+fr|V:meninggalkan|B1
+fr|A:aneh|A2
+fr|A:asing|A2
+fr|A:berguna|A2
+fr|A:berawan|A2
+fr|A:cerah|A2
+fr|A:gugup|A2
+fr|A:hamil|A2
+fr|A:hati-hati|A2
+fr|A:istimewa|A2
+fr|A:kering|A2
+fr|A:lembut|A2
+fr|A:malas|A2
+fr|A:matang|B1
+fr|A:modern|A2
+fr|A:mungkin|A2
+fr|A:mustahil|A2
+fr|A:membosankan|A2
+fr|A:nyaman|A2
+fr|A:perlu|A2
+fr|A:populer|A2
+fr|A:puas|A2
+fr|A:rusak|A2
+fr|A:segar|A2
+fr|A:sopan|A2
+fr|A:terkejut|A2
+fr|A:umum|B1
+fr|A:normal|A2
+fr|A:luar biasa|A2
+fr|A:pahit|A2
+fr|A:ketat|A2
+fr|A:terjaga|A2
+fr|A:imut|A2
+fr|A:aman|A2
+fr|A:hebat|A2
+fr|A:mengerikan|A2
+fr|A:mati|A2
+fr|A:gembira|A2
+fr|A:otomatis|B1
+fr|A:ingin tahu|A2
+fr|A:menakutkan|B1
+fr|A:sangat baik|A2
+fr|A:bangga|B1
+fr|O:akhirnya|A2
+fr|O:belum|A2
+fr|O:hampir|A2
+fr|O:namun|A2
+fr|O:di mana-mana|A2
+fr|O:sebenarnya|A2
+fr|O:sekali|A2
+fr|O:baru saja|A2
+fr|O:sayangnya|A2
+fr|O:di seberang|A2
+fr|O:saat ini|A2
+fr|O:kira-kira|A2
+fr|O:pertama-tama|A2
+fr|O:tepat|A2
+fr|O:seperti|A2
+fr|O:sendiri|A2
+fr|O:melawan|A2
+fr|O:satu sama lain|A2
+fr|O:tetap|A2
+fr|O:dua kali|A2
+fr|O:keduanya|A2
+fr|O:di sebelah|A2
+fr|O:sungguh|A2
+fr|O:mungkin besar|B1
+fr|O:secara teratur|B1
+fr|O:sebentar lagi|A2
+fr|O:pada saat yang sama|A2
+fr|O:siapa pun|A2
+fr|O:sebentar|A2
+fr|O:agak|A2
+fr|O:sekitar|A2
+fr|O:sedikit demi sedikit|A2
+fr|O:sepenuhnya|A2
+fr|O:masing-masing|A2
+fr|O:tiba-tiba|B1
+fr|O:kembali|A2
+es|N:akhir|A2
+es|N:awal|A2
+es|N:alasan|A2
+es|N:alat|A2
+es|N:arti|A2
+es|N:acara|A2
+es|N:aturan|A2
+es|N:budaya|A2
+es|N:daftar|A2
+es|N:derajat|A2
+es|N:es|A2
+es|N:hasil|A2
+es|N:handuk|A2
+es|N:hewan peliharaan|A2
+es|N:ide|A2
+es|N:ilmu pengetahuan|A2
+es|N:istirahat|A2
+es|N:jamur|A2
+es|N:janji temu|A2
+es|N:kalender|A2
+es|N:kebiasaan|A2
+es|N:kecelakaan|A2
+es|N:kegiatan|A2
+es|N:kesehatan|A2
+es|N:keberuntungan|A2
+es|N:kebahagiaan|A2
+es|N:langkah|A2
+es|N:lalu lintas|A2
+es|N:listrik|A2
+es|N:masa depan|A2
+es|N:mesin cuci|A2
+es|N:musisi|A2
+es|N:pabrik|A2
+es|N:pelanggan|A2
+es|N:pemandangan|A2
+es|N:penyakit|A2
+es|N:pendapat|A2
+es|N:pengalaman|A2
+es|N:perabotan|A2
+es|N:perasaan|A2
+es|N:pertunjukan|A2
+es|N:pusat perbelanjaan|A2
+es|N:program|A2
+es|N:rapat|A2
+es|N:rencana|A2
+es|N:rokok|A2
+es|N:rumput|A2
+es|N:sampah|A2
+es|N:sakit kepala|A2
+es|N:seni|A2
+es|N:seragam|A2
+es|N:situs web|A2
+es|N:suhu|A2
+es|N:sisi|A2
+es|N:tanah|A2
+es|N:tanda|A2
+es|N:tim|A2
+es|N:topik|A2
+es|N:undangan|A2
+es|N:remaja|A2
+es|N:tujuan|A2
+es|N:berita|A2
+es|N:bos|A2
+es|N:bukit|A2
+es|N:cincin|A2
+es|N:gunting|A2
+es|N:liburan musim panas|A2
+es|N:mata pelajaran|A2
+es|N:masyarakat|A2
+es|N:kunjungan|A2
+es|N:lapangan olahraga|A2
+es|N:panci|A2
+es|N:badai|A2
+es|N:kacamata hitam|A2
+es|N:biaya|A2
+es|N:bagian|A2
+es|N:obral|A2
+es|N:lansia|A2
+es|N:tempat kerja|A2
+es|N:tempat tinggal|A2
+es|N:pegawai|A2
+es|N:tahun baru|A2
+es|N:bumi|A2
+es|N:salam|A2
+es|N:rumah tangga|A2
+es|N:loket|A2
+es|N:tisu|A2
+es|N:kosmetik|A2
+es|N:alat musik|A2
+es|N:bersepeda|A2
+es|N:cahaya|A2
+es|V:berbohong|A2
+es|V:berdoa|A2
+es|V:berhasil|A2
+es|V:berharap|A2
+es|V:berlatih|A2
+es|V:bergerak|A2
+es|V:bermimpi|A2
+es|V:bernapas|A2
+es|V:berteriak|A2
+es|V:berubah|A2
+es|V:jatuh|A2
+es|V:ikut serta|A2
+es|V:melompat|A2
+es|V:memperbaiki|A2
+es|V:membangun|A2
+es|V:membangunkan|A2
+es|V:memberitahu|A2
+es|V:memegang|A2
+es|V:memotong|A2
+es|V:memotret|A2
+es|V:memutuskan|A2
+es|V:menabung|A2
+es|V:menang|A2
+es|V:mencetak|A2
+es|V:mendaftar|A2
+es|V:mendiskusikan|A2
+es|V:menebak|A2
+es|V:mengisi|A2
+es|V:mengganti|A2
+es|V:mengembalikan|A2
+es|V:mengubah|A2
+es|V:mengumpulkan|A2
+es|V:menikah|A2
+es|V:menikmati|A2
+es|V:meninggal|A2
+es|V:menjemput|A2
+es|V:menawarkan|A2
+es|V:menyentuh|A2
+es|V:menyewa|A2
+es|V:menyiapkan|A2
+es|V:menyimpan|A2
+es|V:menyelamatkan|A2
+es|V:merayakan|A2
+es|V:merawat|A2
+es|V:merebus|A2
+es|V:merapikan|A2
+es|V:meminjam|A2
+es|V:meminjamkan|A2
+es|V:pindah rumah|A2
+es|V:setuju|A2
+es|V:tumbuh|A2
+es|V:terjadi|A2
+es|V:mendaki|A2
+es|V:menggantung|A2
+es|V:menekan|B1
+es|V:menuangkan|A2
+es|V:mengangkat|A2
+es|V:bertambah|A2
+es|V:berbagi|A2
+es|V:memperhatikan|A2
+es|V:mengantar|A2
+es|V:mencatat|A2
+es|V:menambah|A2
+es|V:berolahraga|A2
+es|V:parkir|A2
+es|V:menginap|A2
+es|A:aneh|A2
+es|A:berguna|A2
+es|A:berawan|A2
+es|A:cerah|A2
+es|A:gugup|A2
+es|A:hamil|A2
+es|A:hati-hati|A2
+es|A:istimewa|A2
+es|A:kering|A2
+es|A:lembut|A2
+es|A:malas|A2
+es|A:matang|B1
+es|A:modern|A2
+es|A:mungkin|A2
+es|A:mustahil|A2
+es|A:nyaman|A2
+es|A:perlu|A2
+es|A:populer|A2
+es|A:puas|A2
+es|A:rusak|A2
+es|A:segar|A2
+es|A:sopan|A2
+es|A:terkejut|A2
+es|A:umum|A2
+es|A:normal|A2
+es|A:luar biasa|A2
+es|A:pahit|A2
+es|A:ketat|A2
+es|A:terjaga|A2
+es|A:imut|A2
+es|O:akhirnya|A2
+es|O:belum|A2
+es|O:hampir|A2
+es|O:namun|A2
+es|O:di mana-mana|A2
+es|O:sebenarnya|A2
+es|O:sekali|A2
+es|O:baru saja|A2
+es|O:sayangnya|A2
+es|O:di seberang|A2
+es|O:saat ini|A2
+es|O:karena itu|A2
+es|O:kira-kira|A2
+es|O:tepat|A2
+es|O:seperti|A2
+es|O:sendiri|A2
+es|O:melawan|A2
+es|O:satu sama lain|A2
+es|O:tetap|B1
+es|N:bola voli|A2
+es|N:bangku|A2
+es|N:catur|A2
+es|N:perahu|A2
+es|N:persimpangan|A2
+es|N:mi|A2
+es|N:kuil|A2
+es|N:ladang|A2
+es|N:potongan|A2
+es|N:anak anjing|A2
+es|N:baris|A2
+es|N:balon|A2
+es|N:biji|A2
+es|N:bisbol|A2
+es|N:buku catatan|A2
+es|N:gorden|A2
+es|N:ham|A2
+es|N:kasir|A2
+es|N:kipas|A2
+es|N:nilai|A2
+es|N:sikat|A2
+es|N:steak|A2
+es|N:artikel|A2
+es|N:daging babi|A2
+es|N:tata bahasa|A2
+es|N:pelafalan|A2
+es|N:sapu|A2
+es|N:mangga|A2
+es|N:penari|A2
+es|N:ayam jantan|A2
+es|N:blus|A2
+es|N:bohlam|A2
+es|N:kelapa|A2
+es|N:sakit perut|A2
+es|N:sma|A2
+es|N:terjemahan|A2
+es|N:bayangan|A2
+es|N:kain|A2
+es|N:selada|A2
+es|N:pom bensin|B1
+es|N:makanan cepat saji|A2
+es|N:penonton|A2
+es|N:perak|A2
+es|N:tisu toilet|A2
+es|N:kura-kura|A2
+es|N:setengah|A2
+es|V:ada|A2
+es|V:mencapai|A2
+es|V:menangkap|A2
+es|V:berarti|A2
+es|V:membiarkan|A2
+es|V:mendapatkan|A2
+es|V:mengaduk|A2
+es|V:menjahit|A2
+es|V:menyetrika|A2
+es|V:menggambarkan|A2
+es|V:menunjuk|A2
+es|V:berbelok|A2
+es|V:menempel|A2
+es|V:cocok|A2
+es|V:merekam|A2
+es|V:berpisah|A2
+es|V:melepas|A2
+es|V:berlanjut|A2
+es|V:mempercayai|B1
+es|V:patah|B1
+es|V:mengeluarkan|A2
+es|V:bersepeda|A2
+es|V:hilang|A2
+es|V:kelihatan|A2
+es|A:bersemangat|A2
+es|A:bersyukur|A2
+es|A:sangat baik|A2
+es|A:mengerikan|A2
+es|A:mati|A2
+es|A:otomatis|B1
+es|O:bahkan|A2
+es|O:dua kali|A2
+es|O:keduanya|A2
+es|O:apa pun|A2
+es|O:di sebelah|A2
+es|O:sungguh|A2
+es|O:sebentar|A2
+es|O:sedikit demi sedikit|A2
+es|O:agak|A2
+es|O:sekitar|A2
+es|O:selain|A2
+es|O:barangkali|A2
+es|O:mungkin besar|A2
+es|O:pada saat yang sama|A2
+es|O:sebentar lagi|A2
+es|O:suatu saat|A2
+es|O:kembali|A2
+ko|N:akhir|TOPIK 2
+ko|N:awal|TOPIK 2
+ko|N:alasan|TOPIK 2
+ko|N:arti|TOPIK 2
+ko|N:acara|TOPIK 2
+ko|N:aturan|TOPIK 2
+ko|N:budaya|TOPIK 2
+ko|N:es|TOPIK 2
+ko|N:hasil|TOPIK 2
+ko|N:handuk|TOPIK 2
+ko|N:ide|TOPIK 2
+ko|N:janji temu|TOPIK 2
+ko|N:kalender|TOPIK 2
+ko|N:kebiasaan|TOPIK 2
+ko|N:kecelakaan|TOPIK 2
+ko|N:kesehatan|TOPIK 2
+ko|N:kebahagiaan|TOPIK 2
+ko|N:langkah|TOPIK 2
+ko|N:lalu lintas|TOPIK 2
+ko|N:listrik|TOPIK 2
+ko|N:luar negeri|TOPIK 2
+ko|N:mangkuk|TOPIK 2
+ko|N:masa depan|TOPIK 2
+ko|N:mesin cuci|TOPIK 2
+ko|N:musisi|TOPIK 2
+ko|N:pabrik|TOPIK 2
+ko|N:pekerja|TOPIK 2
+ko|N:pemandangan|TOPIK 2
+ko|N:pengalaman|TOPIK 2
+ko|N:perabotan|TOPIK 2
+ko|N:perasaan|TOPIK 2
+ko|N:pusat perbelanjaan|TOPIK 2
+ko|N:program|TOPIK 2
+ko|N:rapat|TOPIK 2
+ko|N:rencana|TOPIK 2
+ko|N:sabun|TOPIK 2
+ko|N:sampah|TOPIK 2
+ko|N:sakit kepala|TOPIK 2
+ko|N:seni|TOPIK 2
+ko|N:suhu|TOPIK 2
+ko|N:sisi|TOPIK 2
+ko|N:tanah|TOPIK 2
+ko|N:tim|TOPIK 2
+ko|N:undangan|TOPIK 2
+ko|N:remaja|TOPIK 2
+ko|N:tujuan|TOPIK 2
+ko|N:berita|TOPIK 2
+ko|N:bos|TOPIK 2
+ko|N:cincin|TOPIK 2
+ko|N:gunting|TOPIK 2
+ko|N:liburan musim panas|TOPIK 2
+ko|N:kunjungan|TOPIK 2
+ko|N:lapangan olahraga|TOPIK 2
+ko|N:panci|TOPIK 2
+ko|N:badai|TOPIK 2
+ko|N:bagian|TOPIK 2
+ko|N:lansia|TOPIK 2
+ko|N:tempat kerja|TOPIK 2
+ko|N:pegawai|TOPIK 2
+ko|N:tahun baru|TOPIK 2
+ko|N:ac|TOPIK 2
+ko|N:salam|TOPIK 2
+ko|N:pekerjaan rumah tangga|TOPIK 2
+ko|N:tisu|TOPIK 2
+ko|N:kosmetik|TOPIK 2
+ko|N:alat musik|TOPIK 2
+ko|V:berbohong|TOPIK 2
+ko|V:berhasil|TOPIK 2
+ko|V:berharap|TOPIK 2
+ko|V:berlatih|TOPIK 2
+ko|V:bergerak|TOPIK 2
+ko|V:berubah|TOPIK 2
+ko|V:jatuh|TOPIK 2
+ko|V:melompat|TOPIK 2
+ko|V:memperbaiki|TOPIK 2
+ko|V:membangun|TOPIK 2
+ko|V:memberitahu|TOPIK 2
+ko|V:memegang|TOPIK 2
+ko|V:memotong|TOPIK 2
+ko|V:memotret|TOPIK 2
+ko|V:memutuskan|TOPIK 2
+ko|V:menabung|TOPIK 2
+ko|V:menang|TOPIK 2
+ko|V:mendaftar|TOPIK 2
+ko|V:mengganti|TOPIK 2
+ko|V:mengembalikan|TOPIK 2
+ko|V:mengumpulkan|TOPIK 2
+ko|V:menikmati|TOPIK 2
+ko|V:meninggal|TOPIK 2
+ko|V:menganjurkan|TOPIK 2
+ko|V:menyentuh|TOPIK 2
+ko|V:menyiapkan|TOPIK 2
+ko|V:menyelamatkan|TOPIK 2
+ko|V:mengucapkan selamat|TOPIK 2
+ko|V:merebus|TOPIK 2
+ko|V:merapikan|TOPIK 2
+ko|V:meminjamkan|TOPIK 2
+ko|V:meminta|TOPIK 2
+ko|V:pindah rumah|TOPIK 2
+ko|V:tumbuh|TOPIK 2
+ko|V:mendaki|TOPIK 2
+ko|V:menggantung|TOPIK 2
+ko|V:menekan|TOPIK 2
+ko|V:tampak|TOPIK 2
+ko|V:mengangkat|TOPIK 2
+ko|V:bertambah|TOPIK 2
+ko|V:terburu-buru|TOPIK 2
+ko|V:berbagi|TOPIK 2
+ko|V:mengantar|TOPIK 2
+ko|V:mencatat|TOPIK 2
+ko|V:menambah|TOPIK 2
+ko|V:berolahraga|TOPIK 2
+ko|V:parkir|TOPIK 2
+ko|A:aneh|TOPIK 2
+ko|A:berawan|TOPIK 2
+ko|A:cerah|TOPIK 2
+ko|A:gugup|TOPIK 2
+ko|A:istimewa|TOPIK 2
+ko|A:lembut|TOPIK 2
+ko|A:malas|TOPIK 2
+ko|A:matang|TOPIK 2
+ko|A:membosankan|TOPIK 2
+ko|A:nyaman|TOPIK 2
+ko|A:populer|TOPIK 2
+ko|A:rusak|TOPIK 2
+ko|A:segar|TOPIK 2
+ko|A:sejuk|TOPIK 2
+ko|A:takut|TOPIK 2
+ko|A:tampan|TOPIK 2
+ko|A:terkejut|TOPIK 2
+ko|A:kesepian|TOPIK 2
+ko|A:luar biasa|TOPIK 2
+ko|A:imut|TOPIK 2
+ko|O:akhirnya|TOPIK 2
+ko|O:hampir|TOPIK 2
+ko|O:namun|TOPIK 2
+ko|O:di mana-mana|TOPIK 2
+ko|O:sebenarnya|TOPIK 2
+ko|O:baru saja|TOPIK 2
+ko|O:di seberang|TOPIK 2
+ko|O:saat ini|TOPIK 2
+ko|O:karena itu|TOPIK 2
+ko|O:pertama-tama|TOPIK 2
+ko|O:sendiri|TOPIK 2
+ko|O:melawan|TOPIK 2
+ko|O:satu sama lain|TOPIK 2
+ko|N:nyamuk|TOPIK 2
+ko|N:cara|TOPIK 2
+ko|V:muncul|TOPIK 2
+ko|N:bagian dalam|TOPIK 2
+ko|O:agak|TOPIK 2
+ko|V:melewati|TOPIK 2
+ko|O:berbagai|TOPIK 2
+ko|V:membuang|TOPIK 2
+ko|N:jenis|TOPIK 2
+ko|N:hati|TOPIK 2
+ko|N:hubungan|TOPIK 2
+ko|N:penampilan|TOPIK 2
+ko|N:kali ini|TOPIK 2
+ko|O:pertama kali|TOPIK 2
+ko|N:waktu itu|TOPIK 2
+ko|O:terutama|TOPIK 2
+ko|N:isi|TOPIK 2
+ko|V:memasukkan|TOPIK 2
+ko|V:merasakan|TOPIK 2
+ko|N:tenaga|TOPIK 2
+ko|V:timbul|TOPIK 2
+ko|O:baru-baru ini|TOPIK 2
+ko|O:akhir-akhir ini|TOPIK 2
+ko|V:pergi ke sekolah|TOPIK 2
+ko|V:tersisa|TOPIK 2
+ko|V:terjatuh|TOPIK 2
+ko|O:begitu saja|TOPIK 2
+ko|O:sebentar lagi|TOPIK 2
+ko|N:minat|TOPIK 2
+ko|O:memang|TOPIK 2
+ko|N:iklan|TOPIK 2
+ko|V:meninggalkan|TOPIK 2
+ko|N:barisan|TOPIK 2
+ko|N:alam|TOPIK 2
+ko|N:sehari|TOPIK 2
+ko|N:profesor|TOPIK 2
+ko|V:berakhir|TOPIK 2
+ko|A:memakan waktu|TOPIK 2
+ko|V:mematuhi|TOPIK 2
+ko|N:rasa|TOPIK 2
+ko|O:kebanyakan|TOPIK 2
+ko|N:kepribadian|TOPIK 2
+ko|O:terus|TOPIK 2
+ko|N:suasana|TOPIK 2
+ko|O:terlebih dahulu|TOPIK 2
+ko|N:samping|TOPIK 2
+ko|V:mengalir|TOPIK 2
+ko|N:bentuk|TOPIK 2
+ko|V:menaikkan|TOPIK 2
+ko|O:tiba-tiba|TOPIK 2
+ko|A:mahir|TOPIK 2
+ko|N:arah|TOPIK 2
+ko|N:lomba|TOPIK 2
+ko|A:melelahkan|TOPIK 2
+ko|V:berusaha|TOPIK 2
+ko|N:tingkat kelas|TOPIK 2
+ko|N:suasana hati|TOPIK 2
+ko|N:mimpi|TOPIK 2
+ko|V:memecahkan|TOPIK 2
+ko|N:kampung halaman|TOPIK 2
+ko|V:menghabiskan waktu|TOPIK 2
+ko|N:novel|TOPIK 2
+ko|V:berkumpul|TOPIK 2
+ko|O:dulu|TOPIK 2
+ko|V:melempar|TOPIK 2
+ko|O:kalau begitu|TOPIK 2
+ko|N:bawah|TOPIK 2
+ko|O:sekitar|TOPIK 2
+ko|O:giliran|TOPIK 2
+ko|V:naik ke atas|TOPIK 2
+ko|N:pasien|TOPIK 2
+ko|N:beras|TOPIK 2
+ko|V:menempelkan|TOPIK 2
+ko|N:bantuan|TOPIK 2
+ko|O:sebentar|TOPIK 2
+ko|N:pertandingan|TOPIK 2
+ko|N:bahan|TOPIK 2
+ko|A:mirip|TOPIK 2
+ko|V:mirip|TOPIK 2
+ko|A:parah|TOPIK 2
+ko|N:kesempatan|TOPIK 2
+ko|V:mengeluarkan|TOPIK 2
+ko|V:menyampaikan|TOPIK 2
+ko|O:tidak begitu|TOPIK 2
+ko|V:menentukan|TOPIK 2
+ko|V:mengelap|TOPIK 2
+ko|N:air mata|TOPIK 2
+ko|N:pemilik|TOPIK 2
+ko|V:memberikan|TOPIK 2
+ko|N:kenangan|TOPIK 2
+ko|V:terdengar|TOPIK 2
+ko|V:memelihara|TOPIK 2
+ko|V:membesarkan|TOPIK 2
+ko|V:mengurangi|TOPIK 2
+ko|V:menginginkan|TOPIK 2
+ko|N:pertemuan|TOPIK 2
+ko|V:berbelok|TOPIK 2
+ko|V:memeluk|TOPIK 2
+ko|N:penjelasan|TOPIK 2
+ko|A:cocok|TOPIK 2
+ko|V:bertengkar|TOPIK 2
+ko|N:fajar|TOPIK 2
+ko|N:bau|TOPIK 2
+ko|N:kabar|TOPIK 2
+ko|N:pinggang|TOPIK 2
+ko|V:melepas|TOPIK 2
+ko|N:senior|TOPIK 2
+ko|N:adik kelas|TOPIK 2
+ko|V:khawatir|TOPIK 2
+ko|O:semakin|TOPIK 2
+ko|O:kalau|TOPIK 2
+ko|O:sebelumnya|TOPIK 2
+ko|V:bertiup|TOPIK 2
+ko|V:menanam|TOPIK 2
+ko|V:macet|TOPIK 2
+ko|A:rumit|TOPIK 2
+ko|N:rahasia|TOPIK 2
+ko|O:tadi|TOPIK 2
+ko|V:menunjuk|TOPIK 2
+ko|N:keringat|TOPIK 2
+ko|O:barangkali|TOPIK 2
+ko|V:menanyakan|TOPIK 2
+ko|N:stres|TOPIK 2
+ko|N:judul|TOPIK 2
+ko|N:kesalahan|TOPIK 2
+ko|V:memutus|TOPIK 2
+ko|V:sembuh|TOPIK 2
+ko|V:menumis|TOPIK 2
+ko|O:sedikit demi sedikit|TOPIK 2
+ko|N:ibu rumah tangga|TOPIK 2
+ko|V:mekar|TOPIK 2
+ko|V:kalah|TOPIK 2
+ko|A:penasaran|TOPIK 2
+ko|V:mencampur|TOPIK 2
+ko|N:urutan|TOPIK 2
+ko|V:mampir|TOPIK 2
+ko|V:berjalan kaki|TOPIK 2
+ko|A:berharga|TOPIK 2
+ko|N:komik|TOPIK 2
+ko|V:teringat|TOPIK 2
+ko|N:kosakata|TOPIK 2
+ko|V:menolong|TOPIK 2
+ko|V:berpisah|TOPIK 2
+ko|V:menghubungi|TOPIK 2
+ko|V:terbangun|TOPIK 2
+ko|N:uang tunai|TOPIK 2
+ko|A:malu|TOPIK 2
+ko|V:iri|TOPIK 2
+ko|O:dua hari|TOPIK 2
+ko|A:mendesak|TOPIK 2
+ko|N:nilai|TOPIK 2
+ko|N:kerabat|TOPIK 2
+ko|V:mengupas|TOPIK 2
+ko|N:semester|TOPIK 2
+ko|N:sopir|TOPIK 2
+ko|N:mie instan|TOPIK 2
+ko|N:cucian|TOPIK 2
+ko|V:memungut|TOPIK 2
+ko|V:berkurang|TOPIK 2
+ko|V:menghapus|TOPIK 2
+ko|V:mendidih|TOPIK 2
+ko|V:melupakan|TOPIK 2
+ko|V:memuji|TOPIK 2
+ko|A:kokoh|TOPIK 2
+ko|V:terluka|TOPIK 2
+ko|A:akrab|TOPIK 2
+ko|V:berteman|TOPIK 2
+ko|N:lauk|TOPIK 2
+ko|V:melunasi|TOPIK 2
+ko|A:tipis|TOPIK 2
+ko|N:buku harian|TOPIK 2
+ko|N:taman kanak-kanak|TOPIK 2
+ko|N:jurusan|TOPIK 2
+ko|N:gaji|TOPIK 2
+ko|N:poin|TOPIK 2
+ko|V:melipat|TOPIK 2
+ko|V:terbiasa|TOPIK 2
+ko|N:hari raya|TOPIK 2
+ko|V:berganti pakaian|TOPIK 2
+ko|N:pesanan|TOPIK 2
+ko|N:sumpit|TOPIK 2
+ko|N:mi|TOPIK 2
+ko|N:asrama|TOPIK 2
+ko|N:keponakan|TOPIK 2
+ko|A:keren|TOPIK 2
+ko|O:tadi malam|TOPIK 2
+ko|V:pulang kerja|TOPIK 2
+ko|V:membatalkan|TOPIK 2
+ko|N:reservasi|TOPIK 2
+ko|V:mencuci piring|TOPIK 2
+ko|N:diskon|TOPIK 2
+ko|N:camilan|TOPIK 2
+ko|V:pindah kendaraan|TOPIK 2
+ko|N:kipas angin|TOPIK 2
+ko|N:paket|TOPIK 2
+ko|N:jadwal pelajaran|TOPIK 2
+ko|A:asam|TOPIK 2
+ko|N:apoteker|TOPIK 2
+ko|N:hari kerja|TOPIK 2
+ko|N:salon|TOPIK 2
+ko|O:pasti|TOPIK 2
+ko|O:jauh lebih|TOPIK 2
+ko|O:secara langsung|TOPIK 2
+ko|A:rajin|TOPIK 2
+ru|N:awal|A2
+ru|N:alat|A2
+ru|N:arti|A2
+ru|N:acara|A2
+ru|N:aturan|A2
+ru|N:budaya|A2
+ru|N:daftar|A2
+ru|N:derajat|A2
+ru|N:es|A2
+ru|N:hasil|A2
+ru|N:hewan peliharaan|A2
+ru|N:ide|A2
+ru|N:ilmu pengetahuan|A2
+ru|N:istirahat|A2
+ru|N:jamur|A2
+ru|N:janji temu|A2
+ru|N:kalender|A2
+ru|N:kebiasaan|A2
+ru|N:kecelakaan|A2
+ru|N:kesehatan|A2
+ru|N:keberuntungan|A2
+ru|N:kebahagiaan|A2
+ru|N:langkah|A2
+ru|N:mangkuk|A2
+ru|N:masa depan|A2
+ru|N:mesin cuci|A2
+ru|N:pelanggan|A2
+ru|N:pemandangan|A2
+ru|N:penyakit|A2
+ru|N:pengalaman|A2
+ru|N:perasaan|A2
+ru|N:pertunjukan|A2
+ru|N:pusat perbelanjaan|A2
+ru|N:program|A2
+ru|N:rencana|A2
+ru|N:rumput|A2
+ru|N:sampah|A2
+ru|N:seni|A2
+ru|N:seragam|A2
+ru|N:situs web|A2
+ru|N:sisi|A2
+ru|N:tanah|A2
+ru|N:topik|A2
+ru|N:undangan|A2
+ru|N:remaja|A2
+ru|N:tujuan|A2
+ru|N:berita|A2
+ru|N:bos|A2
+ru|N:cincin|A2
+ru|N:liburan musim panas|A2
+ru|N:mata pelajaran|A2
+ru|N:lapangan olahraga|A2
+ru|N:panci|A2
+ru|N:obral|A2
+ru|N:bumi|A2
+ru|N:ac|A2
+ru|N:bersepeda|A2
+ru|N:tas tangan|A2
+ru|V:berharap|A2
+ru|V:berlatih|A2
+ru|V:bergerak|A2
+ru|V:bermimpi|A2
+ru|V:bernapas|A2
+ru|V:berteriak|A2
+ru|V:ikut serta|A2
+ru|V:melompat|A2
+ru|V:memperbaiki|A2
+ru|V:membangun|A2
+ru|V:membangunkan|A2
+ru|V:memberitahu|A2
+ru|V:memegang|A2
+ru|V:memotong|A2
+ru|V:memotret|A2
+ru|V:memutuskan|A2
+ru|V:menang|A2
+ru|V:mencetak|A2
+ru|V:mendiskusikan|A2
+ru|V:menebak|A2
+ru|V:mengganti|A2
+ru|V:mengembalikan|A2
+ru|V:mengumpulkan|A2
+ru|V:menawarkan|A2
+ru|V:menyimpan|A2
+ru|V:merayakan|A2
+ru|V:merawat|A2
+ru|V:merebus|A2
+ru|V:meminjam|A2
+ru|V:meminjamkan|A2
+ru|V:pindah rumah|A2
+ru|V:tumbuh|A2
+ru|V:terjadi|A2
+ru|V:menggantung|A2
+ru|V:menuangkan|A2
+ru|V:mengangkat|A2
+ru|V:bertambah|A2
+ru|V:memperhatikan|A2
+ru|V:mengantar|A2
+ru|V:mencatat|A2
+ru|V:menambah|A2
+ru|V:berolahraga|A2
+ru|V:parkir|A2
+ru|V:menginap|A2
+ru|A:aneh|A2
+ru|A:berguna|A2
+ru|A:berawan|A2
+ru|A:cerah|A2
+ru|A:istimewa|A2
+ru|A:kering|A2
+ru|A:malas|A2
+ru|A:modern|A2
+ru|A:nyaman|A2
+ru|A:perlu|A2
+ru|A:populer|A2
+ru|A:rusak|A2
+ru|A:segar|A2
+ru|A:sejuk|A2
+ru|A:takut|A2
+ru|A:umum|A2
+ru|A:normal|A2
+ru|A:kesepian|A2
+ru|A:pahit|A2
+ru|A:ketat|A2
+ru|A:imut|A2
+ru|O:akhirnya|A2
+ru|O:belum|A2
+ru|O:hampir|A2
+ru|O:di mana-mana|A2
+ru|O:sekali|A2
+ru|O:baru saja|A2
+ru|O:sayangnya|A2
+ru|O:di seberang|A2
+ru|O:kira-kira|A2
+ru|O:pertama-tama|A2
+ru|O:tepat|A2
+ru|O:sendiri|A2
+ru|O:melawan|A2
+ru|O:satu sama lain|A2
+ru|N:bantuan|A2
+ru|V:melanjutkan|A2
+ru|N:nasihat|A2
+ru|O:lama|A2
+ru|A:satu-satunya|A2
+ru|N:pendidikan|A2
+ru|O:untuk apa|A2
+ru|O:barangkali|A2
+ru|N:area|A2
+ru|A:biasa|A2
+ru|A:serupa|A2
+ru|N:alam|A2
+ru|N:kebebasan|A2
+ru|N:bahan makanan|A2
+ru|N:kesusastraan|A2
+ru|A:khusus|A2
+ru|V:cocok|A2
+ru|V:berhasil|A2
+ru|A:senior|A2
+ru|A:junior|A2
+ru|N:pembaca|A2
+ru|O:dengan tenang|A2
+ru|V:berbeda|A2
+ru|N:iklan|A2
+ru|N:siaran|A2
+ru|N:masa kanak-kanak|A2
+ru|A:tipis|A2
+ru|N:manfaat|A2
+ru|N:puisi|A2
+ru|A:aktif|A2
+ru|V:tersenyum|A2
+ru|N:lorong|A2
+ru|N:kontes|A2
+ru|N:lomba|A2
+ru|V:mengubah|A2
+ru|O:milik siapa|A2
+ru|N:aroma|A2
+ru|N:peragaan~ pameran|A2
+ru|N:permintaan|A2
+ru|N:rasa|A2
+ru|N:panggilan telepon|A2
+ru|O:dengan jujur|A2
+ru|A:jujur~ lurus|A2
+ru|N:selang~ jarak|A2
+ru|A:gembira|A2
+ru|N:potong|A2
+ru|A:jauh|A2
+ru|N:gaji|A2
+ru|N:penonton|A2
+ru|A:sangat baik|A2
+ru|N:penjelasan~ komentar|A2
+ru|V:melempar|A2
+ru|N:cuti|A2
+ru|N:setelan|A2
+ru|N:gerbong|A2
+ru|N:ekor|A2
+ru|A:tidak menyenangkan|A2
+ru|O:tidak mungkin|A2
+ru|V:membelanjakan|A2
+ru|N:balon|A2
+ru|N:stasiun kereta|A2
+ru|V:menyarankan|A2
+ru|A:tidak dikenal|A2
+ru|O:tidak di mana-mana|A2
+ru|N:mawar|A2
+ru|N:tren~ mode|A2
+ru|V:mencari tahu|A2
+ru|O:di sebelah kiri|A2
+ru|O:di sebelah kanan|A2
+ru|O:hal yang sama|A2
+ru|V:bergegas|A2
+ru|N:surat keterangan|A2
+ru|V:mengobati|A2
+ru|V:bercanda|A2
+ru|N:karpet|A2
+ru|V:berkurang|A2
+ru|V:jatuh sakit|A2
+ru|N:pil|A2
+ru|V:berjalan kaki|A2
+ru|V:mengizinkan|A2
+ru|V:membesarkan|A2
+ru|V:melarang|A2
+ru|N:tamasya|A2
+ru|V:memarahi|A2
+ru|N:garasi|A2
+ru|N:potongan harga|A2
+ru|V:berteman|A2
+ru|V:berpamitan|A2
+ru|N:bulu|A2
+ru|N:jadwal pelajaran|A2
+ru|O:di luar negeri|A2
+ru|N:nafsu makan|A2
+ru|V:menyetrika|A2
+ru|V:menyikat|A2
+ru|V:minta maaf|A2
+ru|V:berbelok|A2
+ru|N:badai petir|A2
+ru|V:terbiasa|A2
+ru|N:persimpangan|A2
+ru|N:ucapan selamat|A2
+ru|N:krim|A2
+ru|N:anak kucing|A2
+ru|A:mengantuk|A2
+ru|N:catur|A2
+ru|V:mengoreksi|A2
+ru|N:hidangan pembuka|A2
+ru|N:struk|A2
+ru|N:tirai|A2
+ru|N:tata bahasa|A2
+ru|N:kios|A2
+ru|V:terlambat|A2
+ru|N:oleh-oleh|A2
+ru|N:tempat wisata|A2
+ru|V:batuk|A2
+ru|A:asam|A2
+ru|V:menggoreng|A2
+ru|N:salon rambut|A2
+ru|N:kartun|A2
+ru|V:kedinginan|A2
+ru|N:gym|A2
+ru|N:pilek|A2
+ru|N:penggorengan|A2
+ru|N:melon|A2
+ru|N:makanan laut|A2
+ru|O:kemarin lusa|A2
+ru|N:rel kereta|A2
+ru|N:taman kanak-kanak|A2
+ru|V:berbelanja|A2
+ru|V:menikah|A2
+ru|N:tisu toilet|A2
+ru|N:kotak pos|A2
+ru|N:prangko|A2
+ru|N:anggota keluarga|A2
+ru|N:rambu lalu lintas|A2
+ru|V:merasakan|A2
+ru|A:medis|A2
+ru|V:menyerahkan|A2
+ru|V:memasang~ memakai|A2
+ru|O:pulang|A2
+ru|N:anak anjing|A2
+ru|N:jeruk mandarin|A2
+ru|O:dengan ceria|A2
+ru|V:sadar|A2
+ru|O:selanjutnya|A2
+ru|V:mengendarai|A2
+ru|N:cucian|A2
+ru|A:rindu~ kangen|A2
+tr|N:awal|A2
+tr|N:alat|A2
+tr|N:arti|A2
+tr|N:acara|A2
+tr|N:aturan|A2
+tr|N:budaya|A2
+tr|N:derajat|A2
+tr|N:es|A2
+tr|N:hasil|A2
+tr|N:handuk|A2
+tr|N:hewan peliharaan|A2
+tr|N:ide|A2
+tr|N:ilmu pengetahuan|A2
+tr|N:istirahat|A2
+tr|N:jamur|A2
+tr|N:janji temu|A2
+tr|N:kalender|A2
+tr|N:kebiasaan|A2
+tr|N:kecelakaan|A2
+tr|N:kegiatan|A2
+tr|N:kesehatan|A2
+tr|N:keberuntungan|A2
+tr|N:kebahagiaan|A2
+tr|N:langkah|A2
+tr|N:luar negeri|A2
+tr|N:mesin cuci|A2
+tr|N:musisi|A2
+tr|N:pabrik|A2
+tr|N:pekerja|A2
+tr|N:pemandangan|A2
+tr|N:penyakit|A2
+tr|N:pendapat|A2
+tr|N:pengalaman|A2
+tr|N:perabotan|A2
+tr|N:perasaan|A2
+tr|N:pertunjukan|A2
+tr|N:pusat perbelanjaan|A2
+tr|N:program|A2
+tr|N:rapat|A2
+tr|N:rencana|A2
+tr|N:rumput|A2
+tr|N:sakit kepala|A2
+tr|N:seni|A2
+tr|N:seragam|A2
+tr|N:situs web|A2
+tr|N:suhu|A2
+tr|N:sisi|A2
+tr|N:tanah|A2
+tr|N:tanda|A2
+tr|N:tim|A2
+tr|N:topik|A2
+tr|N:tugas|A2
+tr|N:undangan|A2
+tr|N:tujuan|A2
+tr|N:berita|A2
+tr|N:bos|A2
+tr|N:bukit|A2
+tr|N:cincin|A2
+tr|N:gunting|A2
+tr|N:liburan musim panas|A2
+tr|N:masyarakat|A2
+tr|N:kunjungan|A2
+tr|N:lapangan olahraga|A2
+tr|N:panci|A2
+tr|N:badai|A2
+tr|N:kacamata hitam|A2
+tr|N:biaya|A2
+tr|N:bagian|A2
+tr|N:obral|A2
+tr|N:tempat kerja|A2
+tr|N:tempat tinggal|A2
+tr|N:pegawai|A2
+tr|N:tahun baru|A2
+tr|N:ac|A2
+tr|N:kepala sekolah|A2
+tr|N:loket|A2
+tr|N:tisu|A2
+tr|N:kosmetik|A2
+tr|N:alat musik|A2
+tr|N:tas tangan|A2
+tr|N:kue kering|A2
+tr|N:cahaya|A2
+tr|V:berbohong|A2
+tr|V:berdoa|A2
+tr|V:berhasil|A2
+tr|V:berlatih|A2
+tr|V:bermimpi|A2
+tr|V:bernapas|A2
+tr|V:berteriak|A2
+tr|V:berubah|A2
+tr|V:jatuh|A2
+tr|V:melompat|A2
+tr|V:memperbaiki|A2
+tr|V:membangun|A2
+tr|V:membangunkan|A2
+tr|V:memberitahu|A2
+tr|V:memegang|A2
+tr|V:memotret|A2
+tr|V:memutuskan|A2
+tr|V:menang|A2
+tr|V:mendiskusikan|A2
+tr|V:menebak|A2
+tr|V:mengisi|A2
+tr|V:mengembalikan|A2
+tr|V:mengubah|A2
+tr|V:mengumpulkan|A2
+tr|V:menikmati|A2
+tr|V:meninggal|A2
+tr|V:menjemput|A2
+tr|V:menawarkan|A2
+tr|V:menyentuh|A2
+tr|V:menyewa|A2
+tr|V:menyiapkan|A2
+tr|V:menyimpan|A2
+tr|V:menyelamatkan|A2
+tr|V:merayakan|A2
+tr|V:merebus|A2
+tr|V:merapikan|A2
+tr|V:meminjam|A2
+tr|V:meminjamkan|A2
+tr|V:pindah rumah|A2
+tr|V:setuju|A2
+tr|V:tumbuh|A2
+tr|V:terjadi|A2
+tr|V:menggantung|A2
+tr|V:menekan|A2
+tr|V:menandatangani|A2
+tr|V:menuangkan|A2
+tr|V:mengangkat|A2
+tr|V:terburu-buru|A2
+tr|V:berbagi|A2
+tr|V:memperhatikan|A2
+tr|V:mengantar|A2
+tr|V:mencatat|A2
+tr|V:menambah|A2
+tr|V:parkir|A2
+tr|A:aneh|A2
+tr|A:berguna|A2
+tr|A:gugup|A2
+tr|A:hamil|A2
+tr|A:hati-hati|A2
+tr|A:istimewa|A2
+tr|A:kering|A2
+tr|A:lembut|A2
+tr|A:malas|A2
+tr|A:matang|B1
+tr|A:modern|A2
+tr|A:mungkin|A2
+tr|A:mustahil|A2
+tr|A:nyaman|A2
+tr|A:perlu|A2
+tr|A:populer|A2
+tr|A:rusak|A2
+tr|A:sopan|A2
+tr|A:tampan|A2
+tr|A:terkejut|A2
+tr|A:umum|B1
+tr|A:terjaga|A2
+tr|A:imut|A2
+tr|O:akhirnya|A2
+tr|O:belum|A2
+tr|O:hampir|A2
+tr|O:namun|A2
+tr|O:di mana-mana|A2
+tr|O:segalanya|A2
+tr|O:sebenarnya|A2
+tr|O:sekali|A2
+tr|O:baru saja|A2
+tr|O:sayangnya|A2
+tr|O:di seberang|A2
+tr|O:saat ini|A2
+tr|O:kira-kira|A2
+tr|O:tepat|A2
+tr|O:seperti|A2
+tr|O:sendiri|A2
+tr|O:melawan|A2
+tr|O:satu sama lain|A2
+tr|O:tetap|A2
+tr|V:bersepeda|A2
+tr|N:permintaan maaf|A2
+tr|V:mencukur|A2
+tr|N:hamburger|A2
+tr|N:trotoar|A2
+tr|V:menyerahkan|A2
+tr|V:turun salju|A2
+tr|V:kelihatan|A2
+tr|V:milik|A2
+tr|V:mencapai|A2
+tr|V:menangkap|A2
+tr|V:mengaduk|A2
+tr|V:menjahit|A2
+tr|V:menyetrika|A2
+tr|V:memukul|A2
+tr|V:cocok|A2
+tr|V:merekam|A2
+tr|V:berpisah|A2
+tr|V:melepas|A2
+tr|V:merasakan|A2
+tr|V:bercanda|A2
+tr|V:berlanjut|A2
+tr|V:mempercayai|B1
+tr|V:menggambarkan|A2
+tr|O:bahkan|A2
+tr|O:dua kali|A2
+tr|O:kembali|A2
+tr|O:sungguh|A2
+tr|O:setiap tahun|A2
+tr|O:sedikit demi sedikit|A2
+tr|O:sepenuhnya|A2
+tr|O:mungkin besar|B1
+tr|O:sebentar lagi|A2
+tr|O:pada saat yang sama|A2
+tr|O:selain|A2
+tr|O:di samping|A2
+tr|O:agak|A2
+tr|O:keduanya|A2
+tr|A:bersemangat|A2
+tr|A:gembira|A2
+tr|A:sangat baik|A2
+tr|A:berantakan|A2
+tr|A:mengerikan|A2
+tr|A:ingin tahu|A2
+tr|A:harian|A2
+tr|N:tengah|A2
+tr|N:persimpangan|A2
+tr|N:bola voli|A2
+tr|N:kelahiran|A2
+tr|N:buku pelajaran|A2
+tr|N:tata bahasa|A2
+tr|N:sakit perut|A2
+tr|N:sakit gigi|A2
+tr|N:sma|A2
+tr|N:pom bensin|B1
+tr|N:seperempat|A2
+tr|N:potongan|A2
+tr|N:jalan tol|A2
+tr|N:lalat|A2
+tr|N:kekuatan|A2
+tr|N:bayangan|A2
+tr|N:rempah|A2
+tr|N:perak|B1
+tr|N:penonton|A2
+tr|N:kartun|A2
+tr|N:terjemahan|A2
+tr|N:keran|A2
+tr|N:siang hari|A2
+tr|N:sikat|A2
+tl|N:akhir|A2
+tl|N:alasan|A2
+tl|N:alat|A2
+tl|N:arti|A2
+tl|N:acara|A2
+tl|N:aturan|A2
+tl|N:budaya|A2
+tl|N:daftar|A2
+tl|N:derajat|A2
+tl|N:es|A2
+tl|N:hasil|A2
+tl|N:hewan peliharaan|A2
+tl|N:ide|A2
+tl|N:ilmu pengetahuan|A2
+tl|N:istirahat|A2
+tl|N:jamur|A2
+tl|N:janji temu|A2
+tl|N:kalender|A2
+tl|N:kebiasaan|A2
+tl|N:kecelakaan|A2
+tl|N:kegiatan|A2
+tl|N:kesehatan|A2
+tl|N:keberuntungan|A2
+tl|N:kebahagiaan|A2
+tl|N:langkah|A2
+tl|N:lalu lintas|A2
+tl|N:listrik|A2
+tl|N:luar negeri|A2
+tl|N:mangkuk|A2
+tl|N:masa depan|A2
+tl|N:mesin cuci|A2
+tl|N:musisi|A2
+tl|N:pabrik|A2
+tl|N:pekerja|A2
+tl|N:pelanggan|A2
+tl|N:pemandangan|A2
+tl|N:pendapat|A2
+tl|N:pengalaman|A2
+tl|N:perabotan|A2
+tl|N:perasaan|A2
+tl|N:pertunjukan|A2
+tl|N:pusat perbelanjaan|A2
+tl|N:program|A2
+tl|N:rapat|A2
+tl|N:rencana|A2
+tl|N:rumput|A2
+tl|N:sabun|A2
+tl|N:sampah|A2
+tl|N:sakit kepala|A2
+tl|N:seni|A2
+tl|N:seragam|A2
+tl|N:situs web|A2
+tl|N:suhu|A2
+tl|N:sisi|A2
+tl|N:tanah|A2
+tl|N:tanda|A2
+tl|N:tim|A2
+tl|N:topik|A2
+tl|N:tugas|A2
+tl|N:undangan|A2
+tl|N:remaja|A2
+tl|N:tujuan|A2
+tl|N:berita|A2
+tl|N:bos|A2
+tl|N:bukit|A2
+tl|N:cincin|A2
+tl|N:gunting|A2
+tl|N:liburan musim panas|A2
+tl|N:mata pelajaran|A2
+tl|N:masyarakat|A2
+tl|N:kunjungan|A2
+tl|N:lapangan olahraga|A2
+tl|N:panci|A2
+tl|N:badai|A2
+tl|N:biaya|A2
+tl|N:bagian|A2
+tl|N:obral|A2
+tl|N:tempat kerja|A2
+tl|N:pegawai|A2
+tl|N:tahun baru|A2
+tl|N:ac|A2
+tl|N:salam|A2
+tl|N:kepala sekolah|A2
+tl|N:rumah tangga|A2
+tl|N:loket|A2
+tl|N:tisu|A2
+tl|N:kosmetik|A2
+tl|N:alat musik|A2
+tl|N:bersepeda|A2
+tl|N:tas tangan|A2
+tl|N:kue kering|A2
+tl|V:berbohong|A2
+tl|V:berdoa|A2
+tl|V:berhasil|A2
+tl|V:berharap|A2
+tl|V:berlatih|A2
+tl|V:bergerak|A2
+tl|V:bermimpi|A2
+tl|V:bernapas|A2
+tl|V:berteriak|A2
+tl|V:berubah|A2
+tl|V:jatuh|A2
+tl|V:ikut serta|A2
+tl|V:melompat|A2
+tl|V:memperbaiki|A2
+tl|V:membangun|A2
+tl|V:membangunkan|A2
+tl|V:memberitahu|A2
+tl|V:memegang|A2
+tl|V:memotong|A2
+tl|V:memutuskan|A2
+tl|V:menabung|A2
+tl|V:menang|A2
+tl|V:mencetak|A2
+tl|V:mendiskusikan|A2
+tl|V:menebak|A2
+tl|V:mengisi|A2
+tl|V:mengganti|A2
+tl|V:mengubah|A2
+tl|V:mengumpulkan|A2
+tl|V:menikmati|A2
+tl|V:meninggal|A2
+tl|V:menjemput|A2
+tl|V:menawarkan|A2
+tl|V:menyewa|A2
+tl|V:menyiapkan|A2
+tl|V:menyimpan|A2
+tl|V:menyelamatkan|A2
+tl|V:merayakan|A2
+tl|V:merawat|A2
+tl|V:merebus|A2
+tl|V:merapikan|A2
+tl|V:meminjam|A2
+tl|V:meminjamkan|A2
+tl|V:meminta|A2
+tl|V:pindah rumah|A2
+tl|V:tumbuh|A2
+tl|V:terjadi|A2
+tl|V:mendaki|A2
+tl|V:menggantung|A2
+tl|V:menekan|B1
+tl|V:menandatangani|A2
+tl|V:mengangkat|A2
+tl|V:bertambah|A2
+tl|V:terburu-buru|A2
+tl|V:berbagi|A2
+tl|V:memperhatikan|A2
+tl|V:mengantar|A2
+tl|V:mencatat|A2
+tl|V:menambah|A2
+tl|V:berolahraga|A2
+tl|V:parkir|A2
+tl|V:menginap|A2
+tl|A:aneh|A2
+tl|A:asing|A2
+tl|A:berguna|A2
+tl|A:berawan|A2
+tl|A:cerah|A2
+tl|A:gugup|A2
+tl|A:hamil|A2
+tl|A:hati-hati|A2
+tl|A:istimewa|A2
+tl|A:kering|A2
+tl|A:lembut|A2
+tl|A:malas|A2
+tl|A:matang|B1
+tl|A:modern|A2
+tl|A:mungkin|A2
+tl|A:mustahil|A2
+tl|A:membosankan|A2
+tl|A:nyaman|A2
+tl|A:perlu|A2
+tl|A:puas|A2
+tl|A:rusak|A2
+tl|A:segar|A2
+tl|A:sejuk|A2
+tl|A:sopan|A2
+tl|A:tampan|A2
+tl|A:terkejut|A2
+tl|A:normal|A2
+tl|A:luar biasa|A2
+tl|A:pahit|A2
+tl|A:ketat|A2
+tl|A:terjaga|A2
+tl|A:imut|A2
+tl|O:akhirnya|A2
+tl|O:belum|A2
+tl|O:hampir|A2
+tl|O:namun|A2
+tl|O:di mana-mana|A2
+tl|O:segalanya|A2
+tl|O:sebenarnya|A2
+tl|O:baru saja|A2
+tl|O:sayangnya|A2
+tl|O:di seberang|A2
+tl|O:menuju|A2
+tl|O:saat ini|A2
+tl|O:tepat|A2
+tl|O:seperti|A2
+tl|O:melawan|A2
+tl|O:satu sama lain|A2
+tl|N:awal|A2
+tl|N:cahaya|A2
+tl|N:mi|A2
+tl|N:tengah|A2
+tl|N:perahu|A2
+tl|N:roti kecil|A2
+tl|N:persimpangan|A2
+tl|N:keran|A2
+tl|N:nelayan|A2
+tl|N:sinar matahari|A2
+tl|N:guntur|A2
+tl|N:ladang|A2
+tl|N:anak anjing|A2
+tl|N:anak kucing|A2
+tl|N:gorden|A2
+tl|N:lalat|A2
+tl|N:nilai|A2
+tl|N:potongan|A2
+tl|N:saputangan|A2
+tl|N:tahu|A2
+tl|N:artikel|A2
+tl|N:komik|A2
+tl|N:mangga|A2
+tl|N:perayaan|A2
+tl|N:pelafalan|A2
+tl|N:sapu|A2
+tl|N:dagu|A2
+tl|N:perguruan tinggi|A2
+tl|N:sakit perut|A2
+tl|N:sakit gigi|A2
+tl|N:saudara kandung|A2
+tl|N:sma|A2
+tl|N:kekuatan|A2
+tl|N:ekor|A2
+tl|N:kain|A2
+tl|N:penonton|A2
+tl|N:pom bensin|B1
+tl|V:mengembalikan|A2
+tl|V:memotret|A2
+tl|V:mendaftar|A2
+tl|V:setuju|A2
+tl|V:menunggang|A2
+tl|V:bersepeda|A2
+tl|V:menangkap|A2
+tl|V:ada|A2
+tl|V:bangun tidur|A2
+tl|V:membiarkan|A2
+tl|V:mendapatkan|A2
+tl|V:mengaduk|A2
+tl|V:menyerahkan|A2
+tl|V:menyetrika|A2
+tl|V:menggambarkan|A2
+tl|V:menunjuk|A2
+tl|V:berbelok|A2
+tl|V:berpisah|A2
+tl|V:merasakan|A2
+tl|V:berlanjut|A2
+tl|V:mempercayai|A2
+tl|V:memarahi|A2
+tl|V:mengeluarkan|A2
+tl|V:menuang|B1
+tl|V:berjalan santai|A2
+tl|A:mati|A2
+tl|A:haus|A2
+tl|A:berangin|A2
+tl|A:bersemangat|A2
+tl|A:mengantuk|A2
+tl|A:hebat|A2
+tl|A:menakutkan|A2
+tl|A:palsu|A2
+tl|A:berantakan|A2
+tl|A:tipis|A2
+tl|A:harian|A2
+tl|O:apa pun|A2
+tl|O:siapa pun|A2
+tl|O:di samping|A2
+tl|O:daripada|A2
+tl|O:sekali|A2
+tl|O:dua kali|A2
+tl|O:sungguh|A2
+tl|O:sebentar|A2
+tl|O:sedikit demi sedikit|A2
+tl|O:setiap tahun|A2
+tl|O:masing-masing|A2
+tl|O:agak|A2
+tl|O:kira-kira|A2
+tl|O:selain|A2
+tl|O:mungkin besar|A2
+tl|O:pada saat yang sama|A2
+tl|O:sebentar lagi|A2
+tl|O:suatu saat|A2
+pt|N:akhir|A2
+pt|N:awal|A2
+pt|N:alasan|A2
+pt|N:alat|A2
+pt|N:arti|A2
+pt|N:acara|A2
+pt|N:aturan|A2
+pt|N:budaya|A2
+pt|N:daftar|A2
+pt|N:derajat|A2
+pt|N:es|A2
+pt|N:hasil|A2
+pt|N:handuk|A2
+pt|N:hewan peliharaan|A2
+pt|N:ide|A2
+pt|N:ilmu pengetahuan|A2
+pt|N:istirahat|A2
+pt|N:jamur|A2
+pt|N:janji temu|A2
+pt|N:kalender|A2
+pt|N:kebiasaan|A2
+pt|N:kecelakaan|A2
+pt|N:kegiatan|A2
+pt|N:kesehatan|A2
+pt|N:keberuntungan|A2
+pt|N:kebahagiaan|A2
+pt|N:langkah|A2
+pt|N:lalu lintas|A2
+pt|N:listrik|A2
+pt|N:luar negeri|A2
+pt|N:mangkuk|A2
+pt|N:masa depan|A2
+pt|N:mesin cuci|A2
+pt|N:musisi|A2
+pt|N:pabrik|A2
+pt|N:pekerja|A2
+pt|N:pelanggan|A2
+pt|N:pemandangan|A2
+pt|N:penyakit|A2
+pt|N:pendapat|A2
+pt|N:pengalaman|A2
+pt|N:perabotan|A2
+pt|N:perasaan|A2
+pt|N:pertunjukan|A2
+pt|N:pusat perbelanjaan|A2
+pt|N:program|A2
+pt|N:rapat|A2
+pt|N:rencana|A2
+pt|N:rokok|A2
+pt|N:rumput|A2
+pt|N:sabun|A2
+pt|N:sampah|A2
+pt|N:sakit kepala|A2
+pt|N:seni|A2
+pt|N:seragam|A2
+pt|N:situs web|A2
+pt|N:suhu|A2
+pt|N:sisi|A2
+pt|N:tanah|A2
+pt|N:tanda|A2
+pt|N:tim|A2
+pt|N:topik|A2
+pt|N:tugas|A2
+pt|N:undangan|A2
+pt|N:remaja|A2
+pt|N:tujuan|A2
+pt|N:berita|A2
+pt|N:bos|A2
+pt|N:bukit|A2
+pt|N:cincin|A2
+pt|N:gunting|A2
+pt|N:liburan musim panas|A2
+pt|N:mata pelajaran|A2
+pt|N:masyarakat|A2
+pt|N:lapangan olahraga|A2
+pt|N:panci|A2
+pt|N:badai|A2
+pt|N:kacamata hitam|A2
+pt|N:biaya|A2
+pt|N:bagian|A2
+pt|N:obral|A2
+pt|N:tempat kerja|A2
+pt|N:tempat tinggal|A2
+pt|N:pegawai|A2
+pt|N:tahun baru|A2
+pt|N:bumi|A2
+pt|N:ac|A2
+pt|N:salam|A2
+pt|N:kepala sekolah|A2
+pt|N:loket|A2
+pt|N:tisu|A2
+pt|N:kosmetik|A2
+pt|N:alat musik|A2
+pt|N:bersepeda|A2
+pt|N:cahaya|A2
+pt|V:berbohong|A2
+pt|V:berdoa|A2
+pt|V:berharap|A2
+pt|V:berlatih|A2
+pt|V:bergerak|A2
+pt|V:bermimpi|A2
+pt|V:bernapas|A2
+pt|V:berteriak|A2
+pt|V:berubah|A2
+pt|V:jatuh|A2
+pt|V:ikut serta|A2
+pt|V:melompat|A2
+pt|V:memperbaiki|A2
+pt|V:membangun|A2
+pt|V:membangunkan|A2
+pt|V:memberitahu|A2
+pt|V:memegang|A2
+pt|V:memotong|A2
+pt|V:memotret|A2
+pt|V:memutuskan|A2
+pt|V:menabung|A2
+pt|V:menang|A2
+pt|V:mencetak|A2
+pt|V:mendaftar|A2
+pt|V:mendiskusikan|A2
+pt|V:menebak|A2
+pt|V:mengisi|A2
+pt|V:mengganti|A2
+pt|V:mengembalikan|A2
+pt|V:mengubah|A2
+pt|V:mengumpulkan|A2
+pt|V:menikmati|A2
+pt|V:meninggal|A2
+pt|V:menjemput|A2
+pt|V:menawarkan|A2
+pt|V:menyentuh|A2
+pt|V:menyewa|A2
+pt|V:menyiapkan|A2
+pt|V:menyimpan|A2
+pt|V:menyelamatkan|A2
+pt|V:merayakan|A2
+pt|V:merawat|A2
+pt|V:merebus|A2
+pt|V:merapikan|A2
+pt|V:meminjam|A2
+pt|V:meminjamkan|A2
+pt|V:pindah rumah|A2
+pt|V:tumbuh|A2
+pt|V:terjadi|A2
+pt|V:menggantung|A2
+pt|V:menekan|B1
+pt|V:menandatangani|A2
+pt|V:menuangkan|A2
+pt|V:mengangkat|A2
+pt|V:bertambah|A2
+pt|V:berbagi|A2
+pt|V:memperhatikan|A2
+pt|V:mengantar|A2
+pt|V:mencatat|A2
+pt|V:menambah|A2
+pt|V:berolahraga|A2
+pt|V:parkir|A2
+pt|V:menginap|A2
+pt|A:aneh|A2
+pt|A:asing|A2
+pt|A:berguna|A2
+pt|A:berawan|A2
+pt|A:cerah|A2
+pt|A:gugup|A2
+pt|A:hamil|A2
+pt|A:hati-hati|A2
+pt|A:istimewa|A2
+pt|A:kering|A2
+pt|A:lembut|A2
+pt|A:malas|A2
+pt|A:matang|B1
+pt|A:modern|A2
+pt|A:mungkin|A2
+pt|A:mustahil|A2
+pt|A:membosankan|A2
+pt|A:nyaman|A2
+pt|A:perlu|A2
+pt|A:populer|A2
+pt|A:puas|A2
+pt|A:rusak|A2
+pt|A:segar|A2
+pt|A:sopan|A2
+pt|A:terkejut|A2
+pt|A:umum|A2
+pt|A:normal|A2
+pt|A:pahit|A2
+pt|A:ketat|A2
+pt|A:terjaga|A2
+pt|A:imut|A2
+pt|O:akhirnya|A2
+pt|O:belum|A2
+pt|O:hampir|A2
+pt|O:namun|A2
+pt|O:di mana-mana|A2
+pt|O:segalanya|A2
+pt|O:sebenarnya|A2
+pt|O:sekali|A2
+pt|O:baru saja|A2
+pt|O:sayangnya|A2
+pt|O:di seberang|A2
+pt|O:menuju|A2
+pt|O:saat ini|A2
+pt|O:kira-kira|A2
+pt|O:tepat|A2
+pt|O:sendiri|A2
+pt|O:melawan|A2
+pt|O:satu sama lain|A2
+pt|O:tetap|A2
+pt|N:bola voli|A2
+pt|N:hamburger|A2
+pt|N:mawar|A2
+pt|N:perahu|A2
+pt|N:tengah|A2
+pt|N:tes|A2
+pt|N:ladang|A2
+pt|N:potong|A2
+pt|N:balon|A2
+pt|N:baris|A2
+pt|N:cangkir besar|A2
+pt|N:gorden|A2
+pt|N:ham|A2
+pt|N:kabar|A2
+pt|N:kasir|A2
+pt|N:kelahiran|A2
+pt|N:kipas|A2
+pt|N:nilai|A2
+pt|N:penghapus|A2
+pt|N:potongan|A2
+pt|N:steak|A2
+pt|N:krim|A2
+pt|N:daging babi|A2
+pt|N:tata bahasa|A2
+pt|N:kartun|A2
+pt|N:mangga|A2
+pt|N:pelafalan|A2
+pt|N:sapu|A2
+pt|N:blus|A2
+pt|N:kastil|A2
+pt|N:lemari pakaian|A2
+pt|N:piyama|A2
+pt|N:sma|A2
+pt|N:kekuatan|A2
+pt|N:ekor|A2
+pt|N:karakter|B1
+pt|N:penata rambut|A2
+pt|N:pom bensin|B1
+pt|N:selada|A2
+pt|N:tisu toilet|A2
+pt|N:perguruan tinggi|A2
+pt|N:terjemahan|A2
+pt|N:penonton|A2
+pt|N:kura-kura|A2
+pt|O:apa pun|A2
+pt|O:di samping|A2
+pt|O:daripada|A2
+pt|O:dua kali|A2
+pt|O:keduanya|A2
+pt|O:sungguh|A2
+pt|O:bahkan|A2
+pt|O:sebentar|A2
+pt|O:sedikit demi sedikit|A2
+pt|O:siapa pun|A2
+pt|O:masing-masing|A2
+pt|O:selain|A2
+pt|O:sekitar|A2
+pt|O:mungkin besar|B1
+pt|O:pada saat yang sama|A2
+pt|O:sebentar lagi|A2
+pt|O:suatu saat|A2
+pt|O:setiap tahun|A2
+pt|V:kelihatan|A2
+pt|V:bersepeda|A2
+pt|V:ada|A2
+pt|V:berarti|A2
+pt|V:makan siang|A2
+pt|V:mengaduk|A2
+pt|V:menyetrika|A2
+pt|V:memukul|A2
+pt|V:menggambarkan|A2
+pt|V:berbelok|A2
+pt|V:cocok|A2
+pt|V:menempel|A2
+pt|V:mengetik|A2
+pt|V:merekam|A2
+pt|V:merasakan|A2
+pt|V:melepas|A2
+pt|V:berlanjut|A2
+pt|V:hilang|A2
+pt|V:mempercayai|A2
+pt|V:patah|A2
+pt|V:menyerahkan|A2
+pt|V:peduli|B1
+pt|A:bersemangat|A2
+pt|A:gembira|A2
+pt|A:hebat|A2
+pt|A:sangat baik|A2
+pt|A:pintar|A2
+pt|A:tipis|A2
+pt|A:mengerikan|A2
+pt|A:palsu|A2
+pt|A:tersayang|A2
+pt|A:ingin tahu|A2
+pt|A:menakutkan|B1
+ar|N:akhir|A2
+ar|N:awal|A2
+ar|N:alasan|A2
+ar|N:alat|A2
+ar|N:arti|A2
+ar|N:acara|A2
+ar|N:aturan|A2
+ar|N:budaya|A2
+ar|N:daftar|A2
+ar|N:derajat|A2
+ar|N:hasil|A2
+ar|N:handuk|A2
+ar|N:hewan peliharaan|A2
+ar|N:ide|A2
+ar|N:ilmu pengetahuan|A2
+ar|N:istirahat|A2
+ar|N:jamur|A2
+ar|N:janji temu|A2
+ar|N:kalender|A2
+ar|N:kebiasaan|A2
+ar|N:kecelakaan|A2
+ar|N:kegiatan|A2
+ar|N:kesehatan|A2
+ar|N:keberuntungan|A2
+ar|N:kebahagiaan|A2
+ar|N:lalu lintas|A2
+ar|N:listrik|A2
+ar|N:luar negeri|A2
+ar|N:mangkuk|A2
+ar|N:masa depan|A2
+ar|N:mesin cuci|A2
+ar|N:musisi|A2
+ar|N:pabrik|A2
+ar|N:pekerja|A2
+ar|N:pelanggan|A2
+ar|N:pemandangan|A2
+ar|N:penyakit|A2
+ar|N:pendapat|A2
+ar|N:pengalaman|A2
+ar|N:perabotan|A2
+ar|N:perasaan|A2
+ar|N:pertunjukan|A2
+ar|N:pusat perbelanjaan|A2
+ar|N:program|A2
+ar|N:rapat|A2
+ar|N:rencana|A2
+ar|N:rokok|A2
+ar|N:rumput|A2
+ar|N:sabun|A2
+ar|N:sampah|A2
+ar|N:sakit kepala|A2
+ar|N:seni|A2
+ar|N:situs web|A2
+ar|N:sisi|A2
+ar|N:tanah|A2
+ar|N:tanda|A2
+ar|N:tim|A2
+ar|N:topik|A2
+ar|N:tugas|A2
+ar|N:undangan|A2
+ar|N:remaja|A2
+ar|N:tujuan|A2
+ar|N:berita|A2
+ar|N:bos|A2
+ar|N:bukit|A2
+ar|N:cincin|A2
+ar|N:gunting|A2
+ar|N:liburan musim panas|A2
+ar|N:mata pelajaran|A2
+ar|N:masyarakat|A2
+ar|N:kunjungan|A2
+ar|N:lapangan olahraga|A2
+ar|N:panci|A2
+ar|N:badai|A2
+ar|N:bagian|A2
+ar|N:obral|A2
+ar|N:tempat kerja|A2
+ar|N:pegawai|A2
+ar|N:tahun baru|A2
+ar|N:bumi|A2
+ar|N:kepala sekolah|A2
+ar|N:tisu|A2
+ar|N:bersepeda|A2
+ar|N:tas tangan|A2
+ar|N:kue kering|A2
+ar|N:cahaya|A2
+ar|N:tes|A2
+ar|N:usul|A2
+ar|N:pos|A2
+ar|N:lingkungan hidup|A2
+ar|N:biji|A2
+ar|N:pelatihan|A2
+ar|N:tanda tangan|A2
+ar|N:sepertiga|A2
+ar|N:keindahan|A2
+ar|N:mutu|A2
+ar|N:suhu|A2
+ar|N:ladang|A2
+ar|N:ahli|A2
+ar|N:garis|A2
+ar|N:dolar|A2
+ar|N:ayam jantan|A2
+ar|N:dagu|A2
+ar|N:aroma|A2
+ar|N:gaji|A2
+ar|N:biaya|A2
+ar|N:keramaian|A2
+ar|N:keselamatan|A2
+ar|N:tokoh|A2
+ar|N:petugas polisi|A2
+ar|N:catur|A2
+ar|N:bentuk|A2
+ar|N:lilin|A2
+ar|N:kedokteran|A2
+ar|N:permintaan|A2
+ar|N:gedung|A2
+ar|N:manfaat|A2
+ar|N:masa|A2
+ar|N:kesempatan|A2
+ar|N:paragraf|A2
+ar|N:pai|A2
+ar|N:abad|A2
+ar|N:jurusan|A2
+ar|N:mimpi buruk|A2
+ar|N:ceri|A2
+ar|N:nama panggilan|A2
+ar|N:pelatih|A2
+ar|N:kipas|A2
+ar|N:lomba|A2
+ar|N:tingkat|A2
+ar|N:drama|A2
+ar|N:serial|A2
+ar|N:wawancara|A2
+ar|N:penggorengan|A2
+ar|N:timbangan|A2
+ar|N:tamasya|A2
+ar|N:bulan sabit|A2
+ar|N:santapan|A2
+ar|N:janji|A2
+ar|N:euro|A2
+ar|N:cucu perempuan|A2
+ar|N:ilmu teknik|A2
+ar|N:rubah|A2
+ar|N:tukang daging|A2
+ar|N:es|A2
+ar|N:potong|A2
+ar|N:masjid|A2
+ar|N:karpet|A2
+ar|N:blus|A2
+ar|N:udang|A2
+ar|N:nona|A2
+ar|N:biola|A2
+ar|N:dokumen|A2
+ar|N:tempat tinggal|A2
+ar|V:berbohong|A2
+ar|V:berdoa|A2
+ar|V:berhasil|A2
+ar|V:berharap|A2
+ar|V:berlatih|A2
+ar|V:bergerak|A2
+ar|V:bermimpi|A2
+ar|V:berubah|A2
+ar|V:jatuh|A2
+ar|V:ikut serta|A2
+ar|V:melompat|A2
+ar|V:memperbaiki|A2
+ar|V:membangun|A2
+ar|V:membangunkan|A2
+ar|V:memberitahu|A2
+ar|V:memotong|A2
+ar|V:memotret|A2
+ar|V:memutuskan|A2
+ar|V:menang|A2
+ar|V:mencetak|A2
+ar|V:mendaftar|A2
+ar|V:mendiskusikan|A2
+ar|V:menebak|A2
+ar|V:mengisi|A2
+ar|V:mengganti|A2
+ar|V:mengembalikan|A2
+ar|V:mengubah|A2
+ar|V:mengumpulkan|A2
+ar|V:meninggal|A2
+ar|V:menjemput|A2
+ar|V:menawarkan|A2
+ar|V:menyentuh|A2
+ar|V:menyewa|A2
+ar|V:menyiapkan|A2
+ar|V:merayakan|A2
+ar|V:merawat|A2
+ar|V:merebus|A2
+ar|V:merapikan|A2
+ar|V:meminjam|A2
+ar|V:meminjamkan|A2
+ar|V:pindah rumah|A2
+ar|V:tumbuh|A2
+ar|V:terjadi|A2
+ar|V:menggantung|A2
+ar|V:menandatangani|A2
+ar|V:tampak|A2
+ar|V:mengangkat|A2
+ar|V:bertambah|A2
+ar|V:terburu-buru|A2
+ar|V:memperhatikan|A2
+ar|V:mengantar|A2
+ar|V:mencatat|A2
+ar|V:menambah|A2
+ar|V:berolahraga|A2
+ar|V:parkir|A2
+ar|V:menginap|A2
+ar|V:berlanjut|A2
+ar|V:tersenyum|A2
+ar|V:setuju|A2
+ar|V:lulus|A2
+ar|V:ragu|A2
+ar|V:berkomunikasi|A2
+ar|V:hadir|A2
+ar|V:menyebut|A2
+ar|V:khawatir|A2
+ar|V:mengamati|A2
+ar|V:menyalin|A2
+ar|V:cocok|A2
+ar|V:menikmati|A2
+ar|V:merasakan|A2
+ar|V:terbit|A2
+ar|A:aneh|A2
+ar|A:berguna|A2
+ar|A:berawan|A2
+ar|A:cerah|A2
+ar|A:gugup|A2
+ar|A:hamil|A2
+ar|A:hati-hati|A2
+ar|A:istimewa|A2
+ar|A:kering|A2
+ar|A:lembut|A2
+ar|A:malas|A2
+ar|A:modern|A2
+ar|A:mungkin|A2
+ar|A:mustahil|A2
+ar|A:nyaman|A2
+ar|A:perlu|A2
+ar|A:populer|A2
+ar|A:puas|A2
+ar|A:rusak|A2
+ar|A:segar|A2
+ar|A:takut|A2
+ar|A:tampan|A2
+ar|A:umum|A2
+ar|A:normal|A2
+ar|A:kesepian|A2
+ar|A:pahit|A2
+ar|A:terjaga|A2
+ar|A:imut|A2
+ar|A:lembap|A2
+ar|A:tahunan|A2
+ar|A:hening|A2
+ar|A:tidak hadir|A2
+ar|A:murah hati|A2
+ar|A:langsung|A2
+ar|A:pasti|A2
+ar|A:seru|A2
+ar|A:berhasil|A2
+ar|A:jarang|A2
+ar|A:aktif|A2
+ar|A:terluka|A2
+ar|A:yang akan datang|A2
+ar|A:maju|A2
+ar|A:capek|A2
+ar|O:akhirnya|A2
+ar|O:belum|A2
+ar|O:hampir|A2
+ar|O:namun|A2
+ar|O:di mana-mana|A2
+ar|O:segalanya|A2
+ar|O:sekali|A2
+ar|O:baru saja|A2
+ar|O:sayangnya|A2
+ar|O:di seberang|A2
+ar|O:saat ini|A2
+ar|O:kira-kira|A2
+ar|O:pertama-tama|A2
+ar|O:tepat|A2
+ar|O:seperti|A2
+ar|O:sendiri|A2
+ar|O:melawan|A2
+ar|O:kebanyakan|A2
+ar|O:ketujuh|A2
+ar|O:kedelapan|A2
+ar|O:kesembilan|A2
+ar|O:kesepuluh|A2
+ar|O:sungguh|A2
+ar|O:tentu saja|A2
+ar|O:seringkali|A2
+ar|O:sekitar|A2
+ko|V:menghafal|TOPIK 2
+ru|V:menghafal|A2
+tr|V:menghafal|A2
+tl|V:menghafal|A2
+pt|V:menghafal|A2
+ar|V:menghafal|A2
+fr|N:sepupu perempuan|A2
+fr|N:sahabat pena|A2
+fr|N:kepribadian|A2
+fr|N:kualitas|A2
+fr|N:cacat|A2
+fr|A:dinamis|A2
+fr|A:dermawan|A2
+fr|A:banyak bicara|A2
+fr|A:pemalu|A2
+fr|A:fisik|A2
+fr|N:blus|A2
+fr|N:topi kasket|A2
+fr|N:perhiasan|A2
+fr|N:baju renang|A2
+fr|N:ukuran sepatu|A2
+fr|N:objek|A2
+fr|A:sehari-hari|A2
+fr|N:ponsel pintar|A2
+fr|N:paket|A2
+fr|N:prangko|A2
+fr|N:papan ketik|A2
+fr|N:layar|A2
+fr|V:mengunduh|A2
+fr|N:berkas|A2
+fr|N:ikon|A2
+fr|N:pembawa acara|A2
+fr|N:instruktur|A2
+fr|N:atlet|A2
+fr|N:seniman|A2
+fr|N:sutradara|A2
+fr|N:laki-laki~ anak laki-laki|A2
+fr|N:pelayan wanita|A2
+fr|N:pemadam kebakaran|A2
+fr|N:tukang pos|A2
+fr|N:pencuri|A2
+fr|N:koridor|A2
+fr|N:teras|A2
+fr|N:perapian|A2
+fr|N:garasi|A2
+fr|N:kursi berlengan|A2
+fr|N:pemilik|A2
+fr|N:transportasi|A2
+fr|N:trem|A2
+fr|N:sopir|A2
+fr|N:landasan pacu|A2
+fr|N:halte|A2
+fr|N:penumpang|A2
+fr|N:garis|A2
+fr|N:rute|A2
+fr|N:atm|A2
+fr|N:langganan|A2
+fr|N:jalur|A2
+fr|N:peron|A2
+fr|N:kondektur|A2
+fr|N:kedatangan|A2
+fr|N:keberangkatan|A2
+fr|N:keterlambatan|A2
+fr|N:transit|A2
+fr|N:reservasi|A2
+fr|N:penerbangan|A2
+fr|N:kartu naik pesawat|A2
+fr|N:pramugari|A2
+fr|V:memesan tempat|A2
+fr|N:blok rumah susun|A2
+fr|N:membaca|A2
+fr|N:tulisan tangan|A2
+fr|N:novel|A2
+fr|N:blog|A2
+fr|N:serial|A2
+fr|N:siaran|A2
+fr|N:kandidat|A2
+fr|N:komedi|A2
+fr|A:romantis|A2
+fr|A:bersejarah|A2
+fr|N:tari|A2
+fr|N:biola|A2
+fr|N:seruling|A2
+fr|N:drum|A2
+fr|N:senam|A2
+fr|N:karate|A2
+fr|V:panjat tebing|A2
+fr|N:pertandingan|A2
+fr|N:kompetisi|A2
+fr|N:stadion|A2
+fr|N:gedung olahraga|A2
+fr|N:ilmu komputer|A2
+fr|N:video|A2
+fr|A:budaya|A2
+fr|V:menarik minat|A2
+fr|V:mengagumi|A2
+fr|N:resepsi|A2
+fr|N:galeri|A2
+fr|N:monumen|A2
+fr|N:patung|A2
+fr|N:pembelian|A2
+fr|N:kue pastri|A2
+fr|N:toko daging|A2
+fr|N:toko kelontong|A2
+fr|N:ruang ganti|A2
+fr|N:meja kasir|A2
+fr|N:label|A2
+fr|N:diskon|A2
+fr|N:penawaran|A2
+fr|V:menukar|A2
+fr|V:mengembalikan uang|A2
+fr|N:uang tunai|A2
+fr|N:mata uang|A2
+fr|N:smp|A2
+fr|N:waktu istirahat|A2
+fr|N:tahun ajaran|A2
+fr|N:geografi|A2
+fr|N:sastra|A2
+fr|N:biologi|A2
+fr|N:presentasi|A2
+fr|N:tes|A2
+fr|N:spidol|A2
+fr|V:mengulang pelajaran|A2
+fr|V:menanyai|A2
+fr|N:piknik|A2
+fr|N:hidangan utama|A2
+fr|A:utama|A2
+fr|N:sereal|A2
+fr|N:rasa|A2
+fr|A:asin|A2
+fr|A:pedas|A2
+fr|A:menjijikkan|A2
+fr|V:mencicipi|A2
+fr|N:seharian|A2
+fr|N:pedesaan|A2
+fr|N:pesisir|A2
+fr|N:payung pantai|A2
+fr|N:kenangan|A2
+fr|V:berkemah|A2
+fr|V:berjemur|A2
+fr|N:darmawisata|A2
+fr|N:lilin|A2
+fr|N:kejutan|A2
+fr|N:setelan jas|A2
+fr|N:kostum|A2
+fr|N:suasana|A2
+fr|V:bersenang-senang|A2
+fr|V:menghias|A2
+fr|V:menghadiahkan|A2
+fr|V:mengurus|A2
+fr|N:kura-kura|A2
+fr|N:sangkar|A2
+fr|N:akuarium|A2
+fr|N:peternakan|A2
+fr|N:ayam betina|A2
+fr|V:menyapa|A2
+fr|N:tenggorokan|A2
+fr|N:bentuk|A2
+fr|A:hilang|A2
+fr|V:menunjuk|A2
+fr|A:terletak|A2
+fr|N:wilayah|A2
+fr|N:iklim|A2
+fr|A:bulat|A2
+fr|A:persegi|A2
+fr|N:besi|A2
+fr|N:di dalam|A2
+fr|A:khas|A2
+fr|N:tarif|A2
+fr|V:bosan|A2
+fr|A:lebih baik|A2
+fr|O:lebih buruk|A2
+fr|N:mimpi|A2
+fr|N:mimpi buruk|A2
+fr|N:kegembiraan|A2
+fr|N:harapan|A2
+fr|O:sayang sekali|A2
+fr|V:mengonfirmasi|A2
+fr|V:menemukan kembali|A2
+fr|A:langsung|A2
+fr|N:durasi|A2
+fr|V:berlangsung|A2
+fr|N:jadwal|A2
+fr|N:kesepakatan|A2
+fr|V:bersikeras|A2
+fr|V:menetapkan|A2
+fr|V:memaafkan|A2
+fr|V:menolak|A2
+fr|A:tersedia|A2
+fr|V:mengucapkan selamat|A2
+fr|O:selamat|A2
+fr|V:menelepon balik|A2
+fr|V:menyarankan|A2
+fr|O:mutlak|A2
+fr|V:takut|A2
+fr|A:khawatir|A2
+fr|N:rasa sakit|A2
+fr|N:resep|A2
+fr|N:bahan masakan|A2
+fr|N:printer|A2
+fr|N:faktur|A2
+fr|N:wawancara kerja|A2
+fr|N:iklan|A2
+fr|N:ambulans|A2
+fr|N:kantor polisi|A2
+fr|N:keadaan darurat|A2
+fr|N:flu|A2
+fr|V:batuk|A2
+fr|N:alam|A2
+fr|N:kebisingan|A2
+fr|N:kecepatan|A2
+fr|A:sempurna|A2
+fr|A:vegetarian|A2
+fr|N:langit-langit|A2
+fr|V:melukis|A2
+es|N:pendengaran|A2
+es|N:geraham|A2
+es|N:tenggorokan|A2
+es|A:botak|A2
+es|A:halus|A2
+es|A:keriting|A2
+es|V:menyisir rambut|A2
+es|V:bercukur|A2
+es|V:berjalan-jalan|A2
+es|N:kepribadian|A2
+es|A:optimis|A2
+es|A:pendiam|A2
+es|A:dermawan|A2
+es|A:egois|A2
+es|A:toleran|A2
+es|A:khawatir|A2
+es|V:benci|A2
+es|N:mimpi|A2
+es|V:terasa sakit|A2
+es|N:ketakutan|A2
+es|N:kode area|A2
+es|V:bercerai|A2
+es|N:agenda|A2
+es|N:tas kerja|A2
+es|N:kembar|A2
+es|N:mitra|A2
+es|V:memberi hadiah|A2
+es|A:vegetarian|A2
+es|N:kaleng|A2
+es|N:peterseli|A2
+es|N:mayones|A2
+es|N:salmon|A2
+es|N:sarden|A2
+es|N:tuna|A2
+es|N:udang|A2
+es|N:sereal|A2
+es|N:daging anak sapi|A2
+es|N:daging domba|A2
+es|N:fillet|A2
+es|N:vanila|A2
+es|N:krim|A2
+es|N:resep|A2
+es|N:camilan|A2
+es|N:balet|A2
+es|N:pendaftaran|A2
+es|N:ijazah|A2
+es|N:sertifikat|A2
+es|V:lulus|A2
+es|V:tidak lulus|A2
+es|V:melengkapi|A2
+es|N:karangan|A2
+es|V:menghafal|A2
+es|N:rumus|A2
+es|V:mengulang pelajaran|A2
+es|N:printer|A2
+es|N:mesin fotokopi|A2
+es|N:bisnis|A2
+es|N:salon rambut|A2
+es|N:ruang kerja|A2
+es|N:setelan|A2
+es|N:produk|A2
+es|N:faktur|A2
+es|V:mengirimkan|A2
+es|N:daftar riwayat hidup|A2
+es|N:pensiunan|A2
+es|N:darmawisata|A2
+es|N:piala|A2
+es|N:opera|A2
+es|N:musikal|A2
+es|V:memesan tempat|A2
+es|N:gym|A2
+es|V:menunggang|A2
+es|N:mendaki|A2
+es|V:membalas|A2
+es|N:panggilan telepon|A2
+es|N:catatan|A2
+es|N:wawancara|A2
+es|N:iklan|A2
+es|N:pembawa acara|A2
+es|N:forum|A2
+es|N:diskusi|A2
+es|N:obrolan|A2
+es|N:virus|A2
+es|V:menjelajah|A2
+es|N:jaringan|A2
+es|N:penginapan|A2
+es|V:berganti pakaian|A2
+es|N:koridor|A2
+es|N:atap|A2
+es|N:pemilik|A2
+es|A:listrik|A2
+es|N:gas|A2
+es|N:mesin cuci piring|A2
+es|N:microwave|A2
+es|N:keamanan|A2
+es|N:ambulans|A2
+es|N:kantor polisi|A2
+es|N:bantuan|A2
+es|N:darurat|A2
+es|N:gawat darurat|A2
+es|N:kios|A2
+es|N:toko daging|A2
+es|N:tukang daging|A2
+es|N:biro perjalanan|A2
+es|N:piyama|A2
+es|N:bra|A2
+es|N:stoking|A2
+es|N:baju renang|A2
+es|N:bikini|A2
+es|N:ruang ganti|A2
+es|N:lusin|A2
+es|N:gram|A2
+es|V:menimbang|A2
+es|N:uang tunai|A2
+es|N:flu|A2
+es|N:alergi|A2
+es|N:batuk|A2
+es|N:obat-obatan|A2
+es|N:bak mandi|A2
+es|N:sampo|A2
+es|N:gel rambut|A2
+es|N:deodoran|A2
+es|N:parfum|A2
+es|V:menyikat gigi|A2
+es|V:membongkar koper|A2
+es|V:berkonsultasi|A2
+es|N:pemandu|A2
+es|N:penerbangan|A2
+es|N:reservasi|A2
+es|N:denah|A2
+es|N:pesepeda|A2
+es|N:pramugari|A2
+es|N:perbaikan|A2
+es|N:pemeliharaan|A2
+es|N:montir|A2
+es|N:teknologi|A2
+es|N:ilmuwan|A2
+es|N:laptop|A2
+es|V:chat|A2
+es|N:komunitas|A2
+es|N:perilaku|A2
+es|N:pendidikan|A2
+es|N:pangeran|A2
+es|N:putri|A2
+es|N:balai kota|A2
+es|N:hakim|A2
+es|N:perdamaian|A2
+es|N:seniman|A2
+es|N:fotografi|A2
+es|N:sastra|A2
+es|N:novel|A2
+es|N:puisi|A2
+es|N:karya|A2
+es|N:lukisan|A2
+es|N:biola|A2
+es|N:arsitek|A2
+es|N:pelukis|A2
+es|N:patung|A2
+es|N:istana|A2
+es|N:kastil|A2
+es|V:melukis|A2
+es|N:fotografer|A2
+es|N:natal|A2
+es|N:wilayah|A2
+es|N:gurun|A2
+es|N:bagian dalam|A2
+es|N:penduduk|A2
+es|N:lingkungan sekitar|A2
+es|N:pejalan kaki|A2
+es|A:industri|A2
+es|A:kuno|A2
+es|N:alam|A2
+es|N:bunga aster|A2
+es|N:pinus|A2
+es|N:zaitun|A2
+es|N:buket bunga|A2
+es|A:mirip|A2
+es|A:khas|A2
+es|N:bahan|A2
+es|A:kemungkinan besar|A2
+es|A:tidak dapat dipercaya|A2
+es|N:kebutuhan|A2
+es|N:kewajiban|A2
+es|N:jumlah|A2
+es|N:paket|A2
+es|N:batang|A2
+es|A:sedang|A2
+es|N:jarak|A2
+es|N:sentimeter|A2
+es|N:kecepatan|A2
+es|N:permukaan|A2
+es|A:persegi|A2
+es|N:kapasitas|A2
+es|O:ke atas|A2
+es|O:ke depan|A2
+es|N:transportasi|A2
+es|N:tiket sekali jalan|A2
+es|V:berputar|A2
+es|N:urutan|A2
+es|N:asal|A2
+es|V:berakhir|A2
+es|V:berlangsung|A2
+es|N:frekuensi|A2
+es|N:perubahan|A2
+es|A:bulat|A2
+es|N:logam|A2
+es|N:kebisingan|A2
+es|N:rasa|A2
+es|A:lebih baik|A2
+es|O:lebih buruk|A2
+es|N:kebersihan|A2
+es|A:mengesankan|A2
+es|V:bernilai|A2
+es|N:kualitas|A2
+es|A:sempurna|A2
+es|N:minat|A2
+es|V:tertarik|A2
+es|V:peduli|A2
+es|N:penggunaan|A2
+es|N:ungkapan|A2
+es|A:satu-satunya|A2
+es|N:komunikasi|A2
+es|N:gejala|A2
+es|N:konsultasi|A2
+es|N:ekonomi|A2
+es|N:industri|A2
+es|N:perdagangan|A2
+es|N:konstruksi|A2
+es|N:hukum|A2
+es|N:keadilan|A2
+es|N:arsitektur|A2
+es|N:filsafat|A2
+es|N:geografi|A2
+es|N:senam|A2
+es|V:mengunduh|A2
+es|N:layar|A2
+es|N:papan ketik|A2
+es|N:penumpang|A2
+es|N:stadion|A2
+es|A:pedas|A2
+es|A:asin|A2
+es|N:kejutan|A2
+pt|N:tenggorokan|A2
+pt|N:kembar|A2
+pt|N:anggota|A2
+pt|N:ketakutan|A2
+pt|N:kepribadian|A2
+pt|N:mayones|A2
+pt|N:salmon|A2
+pt|N:tuna|A2
+pt|N:udang|A2
+pt|N:sereal|A2
+pt|N:resep|A2
+pt|N:pendaftaran|A2
+pt|N:ijazah|A2
+pt|N:sertifikat|A2
+pt|N:karangan|A2
+pt|N:printer|A2
+pt|N:setelan jas|A2
+pt|N:produk|A2
+pt|N:gym|A2
+pt|N:wawancara|A2
+pt|N:iklan|A2
+pt|N:diskusi|A2
+pt|N:jaringan|A2
+pt|N:koridor|A2
+pt|N:langit-langit|A2
+pt|N:pemilik|A2
+pt|N:mesin cuci piring|A2
+pt|N:microwave|A2
+pt|N:ambulans|A2
+pt|N:darurat|A2
+pt|N:kantor polisi|A2
+pt|N:tukang daging|A2
+pt|N:toko daging|A2
+pt|N:baju renang|A2
+pt|N:bikini|A2
+pt|N:ruang ganti|A2
+pt|N:gram|A2
+pt|N:flu|A2
+pt|N:alergi|A2
+pt|N:batuk|A2
+pt|N:igd|A2
+pt|N:bak mandi|A2
+pt|N:sampo|A2
+pt|N:parfum|A2
+pt|N:deodoran|A2
+pt|N:pemandu|A2
+pt|N:penerbangan|A2
+pt|N:reservasi|A2
+pt|N:pesepeda|A2
+pt|N:pramugari|A2
+pt|N:perbaikan|A2
+pt|N:montir|A2
+pt|N:ilmuwan|A2
+pt|N:teknologi|A2
+pt|N:laptop|A2
+pt|N:ilmu komputer|A2
+pt|N:pendidikan|A2
+pt|N:seniman|A2
+pt|N:fotografi|A2
+pt|N:fotografer|A2
+pt|N:novel|A2
+pt|N:puisi|A2
+pt|N:lukisan|A2
+pt|N:biola|A2
+pt|N:arsitek|A2
+pt|N:wilayah|A2
+pt|N:penghuni|A2
+pt|N:lingkungan sekitar|A2
+pt|N:alam|A2
+pt|N:bahan|A2
+pt|N:jumlah|A2
+pt|N:paket|A2
+pt|N:jarak|A2
+pt|N:sentimeter|A2
+pt|N:kecepatan|A2
+pt|N:transportasi|A2
+pt|N:pulang pergi|A2
+pt|N:urutan|A2
+pt|N:kebisingan|A2
+pt|N:rasa|A2
+pt|N:kualitas|A2
+pt|N:minat|A2
+pt|N:komunikasi|A2
+pt|N:gejala|A2
+pt|N:kebenaran|A2
+pt|N:catur|A2
+pt|N:senam|A2
+pt|N:perhiasan|A2
+pt|N:papan ketik|A2
+pt|N:layar|A2
+pt|N:berkas|A2
+pt|N:pelayan wanita|A2
+pt|N:tukang pos|A2
+pt|N:teras|A2
+pt|N:penumpang|A2
+pt|N:peron|A2
+pt|N:kedatangan|A2
+pt|N:keberangkatan|A2
+pt|N:keterlambatan|A2
+pt|N:membaca|A2
+pt|N:komedi|A2
+pt|N:tarian|A2
+pt|N:kompetisi|A2
+pt|N:stadion|A2
+pt|N:video|A2
+pt|N:diskon|A2
+pt|N:toko kelontong|A2
+pt|N:presentasi|A2
+pt|N:pesisir|A2
+pt|N:suvenir|A2
+pt|N:lilin|A2
+pt|N:kejutan|A2
+pt|N:kostum|A2
+pt|N:akuarium|A2
+pt|N:peternakan|A2
+pt|N:bentuk|A2
+pt|N:mimpi|A2
+pt|N:mimpi buruk|A2
+pt|N:kegembiraan|A2
+pt|N:harapan|A2
+pt|A:botak|A2
+pt|A:keriting|A2
+pt|A:optimis|A2
+pt|A:dermawan|A2
+pt|A:egois|A2
+pt|A:khawatir|A2
+pt|A:vegetarian|A2
+pt|A:listrik|A2
+pt|A:kuno|A2
+pt|A:mirip|A2
+pt|A:khas|A2
+pt|A:luar biasa|A2
+pt|A:sempurna|A2
+pt|A:unik|A2
+pt|A:bulat|A2
+pt|A:lebih baik|A2
+pt|O:lebih buruk|A2
+pt|A:banyak bicara|A2
+pt|A:romantis|A2
+pt|A:asin|A2
+pt|A:pedas|A2
+pt|A:menjijikkan|A2
+pt|A:hilang|A2
+pt|A:langsung|A2
+pt|A:tersedia|A2
+pt|O:selamat|A2
+pt|V:menyisir rambut|A2
+pt|V:bercukur|A2
+pt|V:bercerai|A2
+pt|V:berpisah|A2
+pt|V:lulus|A2
+pt|V:tidak lulus|A2
+pt|V:memesan tempat|A2
+pt|V:menimbang|A2
+pt|V:berganti pakaian|A2
+pt|V:berkonsultasi|A2
+pt|V:bercakap|A2
+pt|V:melukis|A2
+pt|V:berlangsung|A2
+pt|V:mengukur|A2
+pt|V:mengunduh|A2
+pt|V:mengagumi|A2
+pt|V:mencicipi|A2
+pt|V:berkemah|A2
+pt|V:berjemur|A2
+pt|V:bersenang-senang|A2
+pt|V:menghias|A2
+pt|V:menyapa|A2
+pt|V:mengonfirmasi|A2
+pt|V:menolak|A2
+pt|V:menasihati|A2
+pt|V:tersesat|A2
+tr|N:senam|A2
+tr|A:botak|A2
+tr|A:keriting|A2
+tr|V:menyisir rambut|A2
+tr|V:berjalan-jalan|A2
+tr|N:jenis kelamin|A2
+tr|N:karakter|A2
+tr|A:optimis|A2
+tr|A:murah hati|A2
+tr|A:egois|A2
+tr|A:toleran|A2
+tr|A:khawatir|A2
+tr|N:tidur|A2
+tr|V:takut|A2
+tr|V:bercerai|A2
+tr|N:buku agenda|A2
+tr|N:tas kerja|A2
+tr|N:kembar|A2
+tr|V:memberi hadiah|A2
+tr|A:vegetarian|A2
+tr|N:peterseli|A2
+tr|N:mayones|A2
+tr|N:salmon|A2
+tr|N:sarden|A2
+tr|N:tuna|A2
+tr|N:udang|A2
+tr|N:sereal jagung|A2
+tr|N:daging domba|A2
+tr|N:vanila|A2
+tr|N:krim|A2
+tr|N:resep|A2
+tr|N:bahan|A2
+tr|N:balet|A2
+tr|N:pendaftaran|A2
+tr|N:ijazah|A2
+tr|N:sertifikat|A2
+tr|V:lulus ujian|A2
+tr|V:tidak lulus|A2
+tr|V:melengkapi|A2
+tr|N:karangan|A2
+tr|N:printer|A2
+tr|N:mesin fotokopi|A2
+tr|N:produk|A2
+tr|N:faktur|A2
+tr|N:pensiunan|A2
+tr|N:tamasya|A2
+tr|N:opera|A2
+tr|V:reservasi|A2
+tr|N:reservasi|A2
+tr|N:gym|A2
+tr|N:mendaki|A2
+tr|N:wawancara kerja|A2
+tr|N:iklan|A2
+tr|N:pembawa acara|A2
+tr|N:virus|A2
+tr|N:jaringan|A2
+tr|V:berganti pakaian|A2
+tr|N:koridor|A2
+tr|N:langit-langit|A2
+tr|N:pemilik rumah|A2
+tr|N:gas|A2
+tr|N:mesin pencuci piring|A2
+tr|N:microwave|A2
+tr|N:darurat|A2
+tr|N:kios|A2
+tr|N:toko daging|A2
+tr|N:piyama|A2
+tr|N:baju renang|A2
+tr|N:lusin|A2
+tr|N:gram|A2
+tr|V:menimbang|A2
+tr|N:uang tunai|A2
+tr|N:flu|A2
+tr|N:alergi|A2
+tr|N:batuk|A2
+tr|N:gawat darurat|A2
+tr|N:bak mandi|A2
+tr|V:menyikat gigi|A2
+tr|N:pemandu|A2
+tr|N:penerbangan|A2
+tr|N:pramugari|A2
+tr|N:montir|A2
+tr|N:teknologi|A2
+tr|N:ilmuwan|A2
+tr|N:laptop|A2
+tr|N:perilaku|A2
+tr|N:pendidikan|A2
+tr|N:seniman|A2
+tr|N:novel|A2
+tr|N:puisi|A2
+tr|N:lukisan|A2
+tr|N:biola|A2
+tr|N:arsitek|A2
+tr|N:patung|A2
+tr|N:istana|A2
+tr|N:kastel|A2
+tr|N:gurun|A2
+tr|N:alam|A2
+tr|N:jarak|A2
+tr|N:kecepatan|A2
+tr|V:berlangsung|A2
+tr|N:kebisingan|A2
+tr|N:rasa|A2
+tr|A:lebih baik|A2
+tr|N:kualitas|A2
+tr|N:papan ketik|A2
+tr|N:layar|A2
+tr|V:mengunduh|A2
+tr|N:berkas|A2
+tr|N:pencuri|A2
+tr|N:penumpang|A2
+tr|N:peron|A2
+tr|V:transit|A2
+tr|N:pertandingan|A2
+tr|N:kompetisi|A2
+tr|A:asin|A2
+tr|N:suvenir|A2
+tr|V:berkemah|A2
+tr|N:lilin|A2
+tr|N:kejutan|A2
+tr|V:bersenang-senang|A2
+tr|N:bentuk|A2
+tr|N:mimpi|A2
+tr|N:harapan|A2
+tr|V:menolak|A2
+tr|V:memaafkan|A2
+tr|V:mengingatkan|A2
+tr|O:selamat|A2
+tr|O:pasti|A2
+tl|N:tenggorokan|A2
+tl|N:geraham|A2
+tl|A:botak|A2
+tl|A:keriting|A2
+tl|V:menyisir|A2
+tl|V:bercukur|A2
+tl|N:mimpi|A2
+tl|N:impian|A2
+tl|A:takut|A2
+tl|V:khawatir|A2
+tl|A:dermawan|A2
+tl|A:egois|A2
+tl|A:cerewet|A2
+tl|N:kualitas|A2
+tl|N:kepribadian|A2
+tl|N:kembar|A2
+tl|N:anggota|A2
+tl|V:memberi hadiah|A2
+tl|N:udang|A2
+tl|N:resep|A2
+tl|N:bahan makanan|A2
+tl|V:lulus|A2
+tl|V:tidak lulus|A2
+tl|V:melengkapi|A2
+tl|V:mengulang pelajaran|A2
+tl|N:penjaga|A2
+tl|N:atlet|A2
+tl|N:sutradara|A2
+tl|N:tukang pos|A2
+tl|N:pencuri|A2
+tl|N:koridor|A2
+tl|N:langit-langit|A2
+tl|N:pemilik|A2
+tl|N:transportasi|A2
+tl|N:penumpang|A2
+tl|N:garis|A2
+tl|N:asal|A2
+tl|N:kedatangan|A2
+tl|N:keberangkatan|A2
+tl|N:reservasi|A2
+tl|N:penerbangan|A2
+tl|N:membaca|A2
+tl|N:novel|A2
+tl|A:bersejarah|A2
+tl|N:tarian|A2
+tl|N:biola|A2
+tl|N:pertandingan|A2
+tl|N:kompetisi|A2
+tl|V:mengagumi|A2
+tl|N:hukum|A2
+tl|N:keadilan|A2
+tl|N:diskon|A2
+tl|N:tawaran|A2
+tl|V:menukar|A2
+tl|N:piknik|A2
+tl|N:rasa|A2
+tl|A:asin|A2
+tl|A:pedas|A2
+tl|A:menjijikkan|A2
+tl|N:pedesaan|A2
+tl|N:pesisir|A2
+tl|N:oleh-oleh|A2
+tl|N:darmawisata|A2
+tl|N:lilin|A2
+tl|N:kejutan|A2
+tl|V:menghias|A2
+tl|N:kura-kura|A2
+tl|N:sangkar|A2
+tl|V:menyapa|A2
+tl|N:bentuk|A2
+tl|V:tersesat|A2
+tl|N:wilayah|A2
+tl|N:iklim|A2
+tl|A:bulat|A2
+tl|N:persegi|A2
+tl|N:besi|A2
+tl|A:lebih baik|A2
+tl|O:lebih buruk|A2
+tl|N:sukacita|A2
+tl|N:harapan|A2
+tl|N:permintaan|A2
+tl|O:sayang sekali|A2
+tl|V:mengonfirmasi|A2
+tl|V:berlangsung|A2
+tl|N:kesepakatan|A2
+tl|V:memaafkan|A2
+tl|V:menolak|A2
+tl|O:selamat|A2
+tl|V:mengingatkan|A2
+tl|V:menasihati|A2
+tl|N:bisnis|A2
+tl|N:produk|A2
+tl|N:kuitansi|A2
+tl|N:panggilan telepon|A2
+tl|N:catatan|A2
+tl|N:wawancara|A2
+tl|N:iklan|A2
+tl|N:diskusi|A2
+tl|N:keadaan|A2
+tl|N:ambulans|A2
+tl|N:kantor polisi|A2
+tl|N:darurat|A2
+tl|N:lusin|A2
+tl|N:gram|A2
+tl|V:menimbang|A2
+tl|N:flu|A2
+tl|N:batuk|A2
+tl|N:alergi|A2
+tl|N:sampo|A2
+tl|N:parfum|A2
+tl|V:berkonsultasi|A2
+tl|N:pemandu|A2
+tl|N:montir|A2
+tl|N:ilmuwan|A2
+tl|N:teknologi|A2
+tl|N:perilaku|A2
+tl|N:pendidikan|A2
+tl|N:putri|A2
+tl|N:istana|A2
+tl|N:hakim|A2
+tl|N:puisi|A2
+tl|N:arsitek|A2
+tl|N:pelukis|A2
+tl|V:melukis|A2
+tl|N:gurun|A2
+tl|A:kuno|A2
+tl|N:alam|A2
+tl|A:mirip|A2
+tl|N:kebutuhan|A2
+tl|N:kewajiban|A2
+tl|N:jumlah|A2
+tl|N:paket|A2
+tl|A:sedang|A2
+tl|N:jarak|A2
+tl|N:kecepatan|A2
+tl|N:permukaan|A2
+tl|N:frekuensi|A2
+tl|V:berputar|A2
+tl|N:perubahan|A2
+tl|N:kebisingan|A2
+tl|N:kebersihan|A2
+tl|A:sempurna|A2
+tl|N:gejala|A2
+tl|V:mencuci muka|A2

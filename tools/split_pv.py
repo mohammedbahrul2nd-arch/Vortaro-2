@@ -32,7 +32,7 @@ def parse():
             if len(it['rows'])!=5: errs.append('%s / %s: %d kalimat (harus 5)'%(b['t'],it['t'],len(it['rows'])))
     return P,errs
 P,errs=parse()
-dp=os.path.join(ROOT,'docs','js','data.js');S=open(dp,encoding='utf8').read().split('\n')
+dp=os.path.join(ROOT,'tools','data_src','data.js');S=open(dp,encoding='utf8').read().split('\n')
 l0=S[0];i0=l0.find('"G":[')+4;G,i1=json.JSONDecoder().raw_decode(l0,i0)
 l6=S[6];j0=l6.find('"G":{')+4;TG,j1=json.JSONDecoder().raw_decode(l6,j0)
 assert ser(G)==l0[i0:i1] and ser(TG)==l6[j0:j1],'serialisasi tidak identik'

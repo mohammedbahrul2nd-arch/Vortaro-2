@@ -5,7 +5,7 @@ Duplikat = entri ja level N3 yang teks Jepangnya (NFKC, tanpa spasi) sama persis
 (boleh beda konsep). Yang dihapus selalu entri N3; entri N4/N5 tidak disentuh.
 
 Keluaran:
-  docs/js/data.js        entri N3 duplikat dihapus; konsep yang jadi kosong dibuang; indeks entri ja bergeser
+  tools/data_src/data.js        entri N3 duplikat dihapus; konsep yang jadi kosong dibuang; indeks entri ja bergeser
   docs/js/gsk-ja-N3.js   kunci kalimat bawaan ikut dipetakan (kalimat entri yang dihapus dipindah ke kartu N4/N5-nya)
   docs/js/dedup-n3.js    tabel pemetaan kunci kartu LAMA -> BARU + fungsi migrasi progres pengguna (ddMig)
 Sekali jalan: bila docs/js/dedup-n3.js sudah ada, skrip berhenti (pemetaan harus dihitung dari data LAMA).
@@ -16,7 +16,7 @@ DRY='--dry' in sys.argv
 JS=os.path.join(ROOT,'docs','js')
 OUT=os.path.join(JS,'dedup-n3.js')
 if os.path.exists(OUT) and not DRY: sys.exit('dedup-n3.js sudah ada: migrasi sudah pernah dibuat (hapus manual hanya bila ingin mengulang dari data lama).')
-dp=os.path.join(JS,'data.js');s=open(dp,encoding='utf-8').read()
+dp=os.path.join(JS,'..','..','tools','data_src','data.js');s=open(dp,encoding='utf-8').read()
 i0=s.find('"C":[')+4;C,i1=json.JSONDecoder().raw_decode(s,i0)
 nz=lambda t:re.sub(r'\s+','',unicodedata.normalize('NFKC',t).strip())
 key=lambda n,j:C[n][0]+'@ja'+('~%d'%j if j>0 else '')

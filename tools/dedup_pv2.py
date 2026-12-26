@@ -4,13 +4,13 @@
 Daftar judul diambil dari blok BARU saja (bagian sesudah penanda «7.130.0» di tools/split_en/pv_B1.txt), bukan tabel lama.
 Entri kosakata Inggris yang teksnya sama dengan verba sebuah blok dihapus; progresnya dipindah ke kartu grammar yang dipertahankan.
 Verba bermakna banyak: kartu dipilih lewat kecocokan kata arti (id konsep «V:arti» / arti Indonesia entri) dengan label makna; bila tak ada yang cocok -> kartu makna pertama.
-Keluaran: docs/js/data.js (entri dihapus; indeks entri jamak bergeser), docs/js/dedup-pv2.js (tabel + ddqMig; penanda S.o.dd6), tools/dedup_pv2_laporan.csv.
+Keluaran: tools/data_src/data.js (entri dihapus; indeks entri jamak bergeser), docs/js/dedup-pv2.js (tabel + ddqMig; penanda S.o.dd6), tools/dedup_pv2_laporan.csv.
 Sekali jalan: bila dedup-pv2.js sudah ada, berhenti. Pakai: python3 -I tools/dedup_pv2.py [--dry]"""
 import json,re,sys,os,csv
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));DRY='--dry' in sys.argv
 JS=os.path.join(ROOT,'docs','js');OUT=os.path.join(JS,'dedup-pv2.js')
 if os.path.exists(OUT) and not DRY: sys.exit('dedup-pv2.js sudah ada: migrasi sudah dibuat.')
-dp=os.path.join(JS,'data.js');s=open(dp,encoding='utf-8').read()
+dp=os.path.join(JS,'..','..','tools','data_src','data.js');s=open(dp,encoding='utf-8').read()
 i0=s.find('"C":[')+4;C,i1=json.JSONDecoder().raw_decode(s,i0)
 assert json.dumps(C,separators=(',',':'),ensure_ascii=False)==s[i0:i1],'serialisasi C tidak identik'
 KM=json.load(open(os.path.join(ROOT,'tools','split_en','pv_keys.json'),encoding='utf8'))

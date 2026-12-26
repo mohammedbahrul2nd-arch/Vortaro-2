@@ -7,7 +7,7 @@ Pakai: python3 tools/split_apply.py [--dry]"""
 import json,re,os,sys,glob
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));DRY='--dry' in sys.argv
 ser=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
-dp=os.path.join(ROOT,'docs','js','data.js');S=open(dp,encoding='utf8').read().split('\n')
+dp=os.path.join(ROOT,'tools','data_src','data.js');S=open(dp,encoding='utf8').read().split('\n')
 l0=S[0];i0=l0.find('"G":[')+4;G,i1=json.JSONDecoder().raw_decode(l0,i0)
 l6=S[6];j0=l6.find('"G":{')+4;TG,j1=json.JSONDecoder().raw_decode(l6,j0)
 assert ser(G)==l0[i0:i1] and ser(TG)==l6[j0:j1],'serialisasi tidak identik'

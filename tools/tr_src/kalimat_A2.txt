@@ -1,0 +1,534 @@
+# Kalimat kartu grammar tr A2. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu.
+# Diolah tools/gsb_tanda.py -> gsb_src (jangan edit hasilnya).
+#0
+*Ali İstanbul'a [taşın]{mış}.|{Katanya} Ali [pindah] ke Istanbul.
+*Dün çok yağmur [yağ]{mış}.|{Katanya} kemarin [hujan] deras.
+*Aa, kar [yağ]{mış}!|Wah, {ternyata} [turun] salju!
+Komşumuz yeni bir araba [al]{mış}.|{Katanya} tetangga kami [membeli] mobil baru.
+Anahtarımı evde [unut]{muşum}.|{Ternyata} kunci saya [tertinggal] di rumah.
+Ayşe geçen hafta [evlen]{miş}.|{Katanya} Ayşe [menikah] minggu lalu.
+Film çok [beğenil]{miş}.|{Katanya} filmnya sangat [disukai].
+Bebek sonunda [uyu]{muş}.|{Ternyata} bayinya akhirnya [tidur].
+Dedem gençken çok [gez]{miş}.|{Katanya} waktu muda Kakek banyak [bepergian].
+Otobüs çoktan [git]{miş}.|{Ternyata} busnya sudah lama [pergi].
+Çocuklar bütün pastayı [ye]{miş}.|{Ternyata} anak-anak [memakan] semua kuenya.
+Müdür bugün işe [gelme]{miş}.|{Katanya} direktur [tidak datang] kerja hari ini.
+Siz de o okulda [oku]{muşsunuz}.|{Katanya} Anda juga [bersekolah] di sekolah itu.
+Bir zamanlar burada bir köy [var]{mış}.|{Konon} dulu di sini [ada] sebuah desa.
+Sınavı [kazan]{mışım}!|{Ternyata} saya [lulus] ujian!
+Kedi pencereden [kaç]{mış}.|{Ternyata} kucingnya [kabur] lewat jendela.
+Toplantı saat üçte [bit]{miş}.|{Katanya} rapatnya [selesai] pukul tiga.
+Annem gençliğinde şarkı [söyle]{rmiş}.|{Katanya} waktu muda Ibu suka [menyanyi].
+#1
+*Ali dün [hasta]{ymış}.|{Katanya} Ali kemarin [sakit].
+*Bu film çok [güzel]{miş}.|{Katanya} film ini sangat [bagus].
+*Annesi [doktor]{muş}.|{Katanya} ibunya [dokter].
+Yeni öğretmen çok [genç]{miş}.|{Katanya} guru baru itu sangat [muda].
+Çocuklar bütün gün [evde]{ymiş}.|{Katanya} anak-anak seharian [di rumah].
+Bu ev eskiden [okul]{muş}.|{Katanya} dulu rumah ini [sekolah].
+Biletler çok [pahalı]{ymış}.|{Ternyata} tiketnya sangat [mahal].
+Kapı [açık]{mış}.|{Ternyata} pintunya [terbuka].
+Meğer sen [haklı]{ymışsın}.|{Ternyata} kamu yang [benar].
+Sınav çok [zor]{muş}.|{Katanya} ujiannya sangat [sulit].
+Onların evi denize [yakın]{mış}.|{Katanya} rumah mereka [dekat] dengan laut.
+Dedesi ünlü bir [yazar]{mış}.|{Katanya} kakeknya [penulis] terkenal.
+Su çok [soğuk]{muş}.|{Ternyata} airnya sangat [dingin].
+Bugün banka [kapalı]{ymış}.|{Ternyata} hari ini bank [tutup].
+Arkadaşın çok [yorgun]{muş}.|{Katanya} temanmu sangat [lelah].
+O gün hava çok [sıcak]{mış}.|{Katanya} hari itu cuacanya sangat [panas].
+Ben çocukken çok [yaramaz]{mışım}.|{Katanya} waktu kecil saya sangat [nakal].
+Otel hiç [temiz] {değilmiş}.|{Katanya} hotelnya sama sekali {tidak} [bersih].
+#2
+*Ben et [ye]{mem}.|Saya {tidak} [makan] daging.
+*O sigara [iç]{mez}.|Dia {tidak} [merokok].
+*Kahveye şeker [koy]{mayız}.|Kami {tidak} [menaruh] gula di kopi.
+Babam hiç geç [kalk]{maz}.|Ayah {tidak} pernah [bangun] siang.
+Bu otobüs burada [dur]{maz}.|Bus ini {tidak} [berhenti] di sini.
+Çocuklar sebze [sev]{mez}.|Anak-anak {tidak} [suka] sayur.
+Ben gece geç [yat]{mam}.|Saya {tidak} [tidur] larut malam.
+Neden hiç spor [yap]{mazsın}?|Mengapa kamu {tidak} pernah [berolahraga]?
+Biz pazar günleri [çalış]{mayız}.|Kami {tidak} [bekerja] hari Minggu.
+Kedim balık [ye]{mez}.|Kucing saya {tidak} [makan] ikan.
+Bu dükkân kredi kartı [kabul et]{mez}.|Toko ini {tidak} [menerima] kartu kredit.
+Annem araba [kullan]{maz}.|Ibu {tidak} [menyetir] mobil.
+Burada yazın yağmur [yağ]{maz}.|Di sini musim panas {tidak} [hujan].
+Onlar bizi [ara]{mazlar}.|Mereka {tidak} pernah [menelepon] kami.
+Ben yalan [söyle]{mem}.|Saya {tidak} [berbohong].
+Siz tatlı [ye]{mez misiniz}?|Apakah Anda {tidak} [makan] makanan manis?
+Kardeşim erken [uyu]{maz}.|Adik saya {tidak} [tidur] cepat.
+Bu saat hiç [bozul]{maz}.|Jam ini {tidak} pernah [rusak].
+#3
+*Şimdi [git]{meliyim}.|Sekarang saya {harus} [pergi].
+*Daha çok su [iç]{melisin}.|Kamu {harus} [minum] lebih banyak air.
+*Sınav için [çalış]{malıyız}.|Kami {harus} [belajar] untuk ujian.
+Doktora [git]{melisin}.|Kamu {harus} [pergi] ke dokter.
+Bu ilacı her gün [al]{malısınız}.|Anda {harus} [minum] obat ini setiap hari.
+Yarın erken [kalk]{malıyım}.|Besok saya {harus} [bangun] pagi.
+Çocuklar erken [yat]{malı}.|Anak-anak {harus} [tidur] lebih awal.
+Trafikte dikkatli [ol]{malıyız}.|Kita {harus} [hati-hati] di jalan raya.
+Bu kitabı mutlaka [oku]{malısın}.|Kamu {harus} [membaca] buku ini.
+Pasaportunuzu [göster]{melisiniz}.|Anda {harus} [memperlihatkan] paspor.
+Öğrenciler derse [gel]{meli}.|Para siswa {harus} [datang] ke kelas.
+Artık sigarayı [bırak]{malısın}.|Kamu {harus} [berhenti] merokok sekarang.
+Akşam yemeğini ben [yap]{malıyım}.|Saya {harus} [membuat] makan malam.
+Kapıyı [kapat]{malıyız}.|Kita {harus} [menutup] pintu.
+Bugün annemi [ara]{malıyım}.|Hari ini saya {harus} [menelepon] Ibu.
+Burada sessiz [ol]{malısınız}.|Di sini Anda {harus} [tenang].
+Bileti önceden [al]{malıyız}.|Kita {harus} [membeli] tiket lebih dulu.
+Çok fazla şeker [yeme]{melisin}.|Kamu {harus} [tidak makan] terlalu banyak gula.
+#4
+*Keşke yarın [gel]{sen}.|{Andai} besok kamu [datang].
+*Keşke daha çok zamanım [ol]{sa}.|{Andai} saya [punya] lebih banyak waktu.
+*Bir tatile [çık]{sak}!|{Andai} kita bisa [pergi] berlibur!
+Keşke kar [yağ]{sa}.|{Andai} [turun] salju.
+Keşke Türkçeyi iyi [konuş]{sam}.|{Andai} saya [berbicara] bahasa Turki dengan baik.
+Keşke sen de bizimle [gel]{sen}.|{Andai} kamu juga [ikut] dengan kami.
+Akşam sinemaya [git]{sek mi}?|{Bagaimana kalau} nanti malam kita [pergi] ke bioskop?
+Keşke evimiz denize yakın [ol]{sa}.|{Andai} rumah kami [ada] dekat laut.
+Biraz [dinlen]{sen} iyi olur.|{Kalau} kamu [istirahat] sebentar, itu bagus.
+Keşke bir kedim [ol]{sa}.|{Andai} saya [punya] kucing.
+Keşke babam erken [dön]{se}.|{Andai} Ayah cepat [pulang].
+Bir kahve [iç]{sek mi}?|{Bagaimana kalau} kita [minum] kopi?
+Keşke sınav kolay [ol]{sa}.|{Andai} ujiannya [jadi] mudah.
+Keşke onlar da bizi [ara]{salar}.|{Andai} mereka juga [menelepon] kami.
+Bana biraz yardım [et]{sen}.|{Andai} kamu [membantu] saya sedikit.
+Keşke daha erken [kalk]{sak}.|{Andai} kita [bangun] lebih pagi.
+Pencereyi [aç]{sam mı}?|{Bagaimana kalau} saya [buka] jendelanya?
+Keşke bugün pazar [ol]{sa}.|{Andai} hari ini [adalah] hari Minggu.
+#5
+*Türkçe [konuş]{abilirim}.|Saya {bisa} [berbicara] bahasa Turki.
+*Buraya [otur]{abilir miyim}?|{Boleh} saya [duduk] di sini?
+*Yarın yağmur [yağ]{abilir}.|Besok {bisa} [hujan].
+Kız kardeşim çok iyi [yüz]{ebilir}.|Adik perempuan saya {bisa} [berenang] dengan baik.
+Bana tuzu [uzat]{abilir misin}?|{Bisakah} kamu [mengoper] garam kepada saya?
+Bu soruyu [cevapla]{yabilirim}.|Saya {bisa} [menjawab] pertanyaan ini.
+Akşam bize [gel]{ebilirsiniz}.|Kalian {boleh} [datang] ke rumah kami nanti malam.
+Lütfen pencereyi [aç]{abilir misiniz}?|{Bisakah} Anda [membuka] jendela, tolong?
+Çocuklar bahçede [oyna]{yabilir}.|Anak-anak {boleh} [bermain] di kebun.
+Bileti internetten [al]{abilirsin}.|Kamu {bisa} [membeli] tiket lewat internet.
+Buradan denizi [gör]{ebiliriz}.|Dari sini kita {bisa} [melihat] laut.
+Size bir soru [sor]{abilir miyim}?|{Boleh} saya [mengajukan] pertanyaan kepada Anda?
+Babam her şeyi [tamir ed]{ebilir}.|Ayah {bisa} [memperbaiki] semuanya.
+Yarın geç [kal]{abilirim}.|Besok saya {bisa} [terlambat].
+Burada fotoğraf [çek]{ebilirsiniz}.|Di sini Anda {boleh} [memotret].
+Bu kitabı bir günde [oku]{yabilirim}.|Saya {bisa} [membaca] buku ini dalam sehari.
+Bana [yardım ed]{ebilir misin}?|{Bisakah} kamu [membantu] saya?
+Otobüsle bir saatte [var]{abiliriz}.|Dengan bus kita {bisa} [sampai] dalam satu jam.
+#6
+*Bugün [gel]{emem}.|Hari ini saya {tidak bisa} [datang].
+*Dün gece [uyu]{yamadım}.|Tadi malam saya {tidak bisa} [tidur].
+*Seni [duy]{amıyorum}.|Saya {tidak bisa} [mendengarmu].
+Anahtarımı [bul]{amıyorum}.|Saya {tidak bisa} [menemukan] kunci saya.
+Bu kapıyı [aç]{amıyoruz}.|Kami {tidak bisa} [membuka] pintu ini.
+Otobüse [yetiş]{emedik}.|Kami {tidak bisa} [mengejar] bus.
+Kardeşim henüz [oku]{yamıyor}.|Adik saya belum {bisa} [membaca].
+Bu çantayı [taşı]{yamam}.|Saya {tidak bisa} [membawa] tas ini.
+Sınavı [bitir]{emedim}.|Saya {tidak bisa} [menyelesaikan] ujiannya.
+Burada araba [park ed]{emezsiniz}.|Di sini Anda {tidak boleh} [memarkir] mobil.
+Onun adını [hatırla]{yamıyorum}.|Saya {tidak bisa} [mengingat] namanya.
+Dedem hızlı [yürü]{yemez}.|Kakek {tidak bisa} [berjalan] cepat.
+Yağmur yüzünden dışarı [çık]{amadık}.|Kami {tidak bisa} [keluar] karena hujan.
+Bu kadar yemeği [ye]{yemem}.|Saya {tidak bisa} [makan] sebanyak ini.
+Doktor bugün [gel]{emiyor}.|Dokter {tidak bisa} [datang] hari ini.
+Telefonum bozuk, seni [ara]{yamam}.|Telepon saya rusak, saya {tidak bisa} [meneleponmu].
+Bu yazıyı [gör]{emiyorum}.|Saya {tidak bisa} [melihat] tulisan ini.
+Müzeye bugün [gir]{emezsiniz}.|Hari ini Anda {tidak bisa} [masuk] museum.
+#7
+*Eve [gid]{ip} uyudum.|Saya [pulang] {lalu} tidur.
+*Kitabı [al]{ıp} çıktı.|Dia [mengambil] buku {lalu} keluar.
+*[Otur]{up} konuştuk.|Kami [duduk] {lalu} mengobrol.
+Markete [gid]{ip} süt aldım.|Saya [pergi] ke swalayan {lalu} membeli susu.
+Ellerini [yıka]{yıp} sofraya oturdu.|Dia [mencuci] tangan {lalu} duduk di meja makan.
+Telefonu [kapat]{ıp} kitap okudum.|Saya [mematikan] telepon {lalu} membaca buku.
+Kahvaltı [yap]{ıp} işe gidiyorum.|Saya [sarapan] {lalu} pergi bekerja.
+Çocuk [düş]{üp} ağladı.|Anak itu [jatuh] {lalu} menangis.
+Kapıyı [aç]{ıp} içeri girdi.|Dia [membuka] pintu {lalu} masuk.
+Mektubu [yaz]{ıp} postaneye götürdüm.|Saya [menulis] surat {lalu} membawanya ke kantor pos.
+Ödevimi [bitir]{ip} parka gideceğim.|Saya akan [menyelesaikan] PR {lalu} ke taman.
+Bizi [gör]{üp} gülümsedi.|Dia [melihat] kami {lalu} tersenyum.
+Otobüsten [in]{ip} yürüdük.|Kami [turun] dari bus {lalu} berjalan.
+Yemeği [ısıt]{ıp} yedik.|Kami [memanaskan] makanan {lalu} makan.
+Ceketini [giy]{ip} dışarı çıktı.|Dia [memakai] jaket {lalu} keluar.
+Haberi [oku]{yup} çok şaşırdım.|Saya [membaca] berita itu {lalu} sangat terkejut.
+Biraz [dinlen]{ip} devam edelim.|Mari [istirahat] sebentar {lalu} lanjut.
+Hesabı [öde]{yip} kalktık.|Kami [membayar] {lalu} pergi.
+#8
+*Okula [yürü]{yerek} gidiyorum.|Saya pergi ke sekolah {dengan} [berjalan kaki].
+*Çocuk [ağla]{yarak} geldi.|Anak itu datang {sambil} [menangis].
+*Türkçeyi [dinle]{yerek} öğrendim.|Saya belajar bahasa Turki {dengan} [mendengarkan].
+[Gül]{erek} cevap verdi.|Dia menjawab {sambil} [tertawa].
+Müzik [dinle]{yerek} çalışıyorum.|Saya bekerja {sambil} [mendengarkan] musik.
+[Koş]{arak} otobüse yetiştim.|Saya mengejar bus {dengan} [berlari].
+Televizyon [izle]{yerek} yemek yiyorlar.|Mereka makan {sambil} [menonton] TV.
+Sözlüğe [bak]{arak} okuyorum.|Saya membaca {sambil} [melihat] kamus.
+El [salla]{yarak} bizi uğurladı.|Dia melepas kami {sambil} [melambaikan] tangan.
+Çok [çalış]{arak} sınavı kazandı.|Dia lulus ujian {dengan} [belajar] keras.
+Şarkı [söyle]{yerek} yemek yapıyor.|Dia memasak {sambil} [menyanyi].
+Harita [kullan]{arak} oteli bulduk.|Kami menemukan hotel {dengan} [memakai] peta.
+Sessizce [otur]{arak} bekledi.|Dia menunggu {sambil} [duduk] diam.
+[Düşün]{erek} konuş.|Berbicaralah {sambil} [berpikir].
+Bisiklete [bin]{erek} işe gidiyor.|Dia ke kantor {dengan} [naik] sepeda.
+Kitap [oku]{yarak} dinleniyorum.|Saya beristirahat {sambil} [membaca] buku.
+Film [izle]{yerek} dil öğreniyor.|Dia belajar bahasa {dengan} [menonton] film.
+Ödevi internetten [araştır]{arak} yaptım.|Saya mengerjakan PR {dengan} [mencari] di internet.
+#9
+*Kahvaltı [yap]{madan} çıktım.|Saya keluar {tanpa} [sarapan].
+*Bana [sor]{madan} gitti.|Dia pergi {tanpa} [bertanya] kepada saya.
+*Hiç [konuş]{madan} oturduk.|Kami duduk {tanpa} [berbicara].
+Kapıyı [çal]{madan} içeri girme.|Jangan masuk {tanpa} [mengetuk] pintu.
+Sözlüğe [bak]{madan} okuyabilirim.|Saya bisa membaca {tanpa} [melihat] kamus.
+Bütün gün [dinlen]{meden} çalıştı.|Dia bekerja seharian {tanpa} [istirahat].
+Ellerini [yıka]{madan} yemek yeme.|Jangan makan {tanpa} [mencuci] tangan.
+[Düşün]{meden} cevap verdi.|Dia menjawab {tanpa} [berpikir].
+Şemsiye [al]{madan} çıktık ve ıslandık.|Kami keluar {tanpa} [membawa] payung dan basah.
+Kimseyi [uyandır]{madan} evden ayrıldı.|Dia meninggalkan rumah {tanpa} [membangunkan] siapa pun.
+Hesabı [öde]{meden} çıkamazsınız.|Anda tidak bisa keluar {tanpa} [membayar].
+Otobüs [dur]{madan} geçti.|Busnya lewat {tanpa} [berhenti].
+Ceketimi [giy]{meden} dışarı çıkmam.|Saya tidak keluar {tanpa} [memakai] jaket.
+[Uyu]{madan} sabaha kadar çalıştı.|Dia bekerja sampai pagi {tanpa} [tidur].
+Mektubu [oku]{madan} yırttı.|Dia merobek surat itu {tanpa} [membacanya].
+Arkadaşını [bekle]{meden} başladı.|Dia mulai {tanpa} [menunggu] temannya.
+Işığı [aç]{madan} odaya girdi.|Dia masuk kamar {tanpa} [menyalakan] lampu.
+[Bil]{meden} yanlış trene bindim.|Saya naik kereta yang salah {tanpa} [tahu].
+#10
+*Çocuklar {koşa koşa} [geldi].|Anak-anak [datang] {sambil berlari-lari}.
+*Dedem bize {güle güle} [anlattı].|Kakek [bercerita] kepada kami {sambil tertawa-tawa}.
+*{Ağlaya ağlaya} [anlattı].|Dia [bercerita] {sambil terus menangis}.
+Dün akşam eve {yürüye yürüye} [gittik].|Tadi malam kami [pulang] {dengan terus berjalan}.
+Yolu {sora sora} [bulduk].|Kami [menemukan] jalannya {dengan bertanya-tanya}.
+Dersi {yaza yaza} [öğrendim].|Saya [mempelajari] pelajarannya {dengan terus menulis}.
+Küçük kedi {zıplaya zıplaya} [kaçtı].|Kucing kecil itu [kabur] {sambil melompat-lompat}.
+Yemeği {seve seve} [yedi].|Dia [makan] {dengan senang hati}.
+Küçük çocuk {bağıra bağıra} [ağladı].|Anak kecil itu [menangis] {sambil berteriak-teriak}.
+Parkta {konuşa konuşa} [yürüdük].|Kami [berjalan] di taman {sambil mengobrol}.
+Merdiveni {dinlene dinlene} [çıktı].|Dia [menaiki] tangga {sambil sebentar-sebentar istirahat}.
+Kelimeleri {tekrar ede ede} [ezberledim].|Saya [menghafal] kata-kata {dengan terus mengulang}.
+Size {seve seve} [yardım ederim].|Saya [membantu] Anda {dengan senang hati}.
+Çocuk şarkıyı {dinleye dinleye} [öğrendi].|Anak itu [mempelajari] lagu {dengan terus mendengarkan}.
+Kitabı {güle güle} [okudum].|Saya [membaca] buku itu {sambil tertawa-tawa}.
+Mektubu {ağlaya ağlaya} [yazdı].|Dia [menulis] surat {sambil terus menangis}.
+Ormanda şarkı {söyleye söyleye} [gezdik].|Kami [menjelajah] hutan {sambil terus menyanyi}.
+Pazarda {baka baka} [dolaştık].|Kami [berkeliling] pasar {sambil melihat-lihat}.
+#11
+*Kapıda [bekle]{yen} [adam] babam.|[Pria] {yang} [menunggu] di pintu itu ayah saya.
+*Türkçe [bil]{en} bir [arkadaşım] var.|Saya punya [teman] {yang} [bisa] bahasa Turki.
+*Burada [çalış]{an} [kadın] çok nazik.|[Wanita] {yang} [bekerja] di sini sangat ramah.
+Parkta [oyna]{yan} [çocuklar] çok mutlu.|[Anak-anak] {yang} [bermain] di taman sangat bahagia.
+Sigara [iç]{en} [insanlar] dışarı çıksın.|[Orang-orang] {yang} [merokok] silakan keluar.
+Dün [gel]{en} [misafir] kimdi?|Siapa [tamu] {yang} [datang] kemarin?
+Bu şarkıyı [söyle]{yen} [kız] kim?|Siapa [gadis] {yang} [menyanyikan] lagu ini?
+İstanbul'a [gid]{en} [otobüs] saat onda.|[Bus] {yang} [menuju] Istanbul pukul sepuluh.
+Et [yeme]{yen} [arkadaşlarım] var.|Saya punya [teman-teman] {yang} [tidak makan] daging.
+Köşede [dur]{an} [araba] bizim.|[Mobil] {yang} [berhenti] di sudut itu milik kami.
+Çok [çalış]{an} [öğrenciler] sınavı kazandı.|[Siswa] {yang} [belajar] keras lulus ujian.
+Bana [yardım ed]{en} [polise] teşekkür ettim.|Saya berterima kasih kepada [polisi] {yang} [membantu] saya.
+Geç [kal]{an} [öğrenci] özür diledi.|[Siswa] {yang} [terlambat] itu minta maaf.
+Kitap [oku]{yan} [kadın] annem.|[Wanita] {yang} [membaca] buku itu ibu saya.
+Yan evde [otur]{an} [aile] çok sessiz.|[Keluarga] {yang} [tinggal] di sebelah sangat tenang.
+Erken [kalk]{an} [insan] çok iş yapar.|[Orang] {yang} [bangun] pagi mengerjakan banyak hal.
+Pencereden [bak]{an} [kedi] bizim.|[Kucing] {yang} [melihat] dari jendela itu milik kami.
+Dün [bozul]{an} [telefonu] tamir ettim.|Saya memperbaiki [telepon] {yang} [rusak] kemarin.
+#12
+*Film [başla]{mak üzere}.|Filmnya {hampir} [mulai].
+*Evden [çık]{mak üzereyim}.|Saya {hampir} [keluar] rumah.
+*Tekrar [görüş]{mek üzere}!|{Sampai} [bertemu] lagi!
+Uçak [kalk]{mak üzere}.|Pesawatnya {hampir} [berangkat].
+Yemek [bit]{mek üzere}.|Makanannya {hampir} [habis].
+Yağmur [yağ]{mak üzere}.|{Hampir} [hujan].
+İkinci ders [bit]{mek üzereydi}.|Pelajaran kedua {hampir} [selesai].
+Telefonumun şarjı [bit]{mek üzere}.|Baterai telepon saya {hampir} [habis].
+Bebek [uyu]{mak üzere}, sessiz ol.|Bayinya {hampir} [tidur], tenanglah.
+Mağaza [kapan]{mak üzere}.|Tokonya {hampir} [tutup].
+Ben de tam seni [ara]{mak üzereydim}.|Saya juga baru {hampir} [meneleponmu].
+Doktorla [konuş]{mak üzere} hastaneye gitti.|Dia pergi ke rumah sakit {untuk} [berbicara] dengan dokter.
+Ankara treni [gel]{mek üzere}.|Kereta Ankara {hampir} [datang].
+Yarın [oku]{mak üzere} kitabı aldım.|Saya mengambil buku itu {untuk} [dibaca] besok.
+Güneş [bat]{mak üzere}.|Matahari {hampir} [terbenam].
+Çocuk [ağla]{mak üzere}.|Anak itu {hampir} [menangis].
+Kardeşim liseyi [bitir]{mek üzere}.|Adik saya {hampir} [menyelesaikan] SMA.
+Toplantı [başla]{mak üzere}, acele et.|Rapatnya {hampir} [mulai], cepatlah.
+#13
+*Çocuğun [uyu]{ması için} ışığı kapattım.|Saya mematikan lampu {supaya} anak itu [tidur].
+*Herkesin [anla]{ması için} yavaş konuşuyor.|Dia berbicara pelan {supaya} semua orang [mengerti].
+*Senin [gel]{men için} bekledim.|Saya menunggu {supaya} kamu [datang].
+Babamın [duy]{ması için} yüksek sesle konuştum.|Saya berbicara keras {supaya} Ayah [mendengar].
+Çiçeklerin [büyü]{mesi için} su veriyorum.|Saya memberi air {supaya} bunga-bunga [tumbuh].
+Öğrencilerin [öğren]{mesi için} çok uğraşıyor.|Dia berusaha keras {supaya} para siswa [belajar].
+Senin [iyileş]{men için} dua ettik.|Kami berdoa {supaya} kamu [sembuh].
+Odanın [ısın]{ması için} pencereyi kapattım.|Saya menutup jendela {supaya} kamarnya [hangat].
+Kardeşimin [gül]{mesi için} şaka yaptım.|Saya melucu {supaya} adik [tertawa].
+Bizim [yetiş]{memiz için} taksi çağırdı.|Dia memanggil taksi {supaya} kami [sempat].
+Misafirlerin [otur]{ması için} sandalye getirdik.|Kami membawa kursi {supaya} para tamu [duduk].
+Annemin [dinlen]{mesi için} yemeği ben yaptım.|Saya yang memasak {supaya} Ibu [beristirahat].
+Bebeğin [uyanma]{ması için} sessiz olun.|Tenanglah {supaya} bayi [tidak bangun].
+Oğlumun [oku]{ması için} kitap aldım.|Saya membeli buku {supaya} anak saya [membaca].
+Yemeğin [pişme]{si için} yarım saat bekleyin.|Tunggu setengah jam {supaya} makanannya [matang].
+Onun beni [ara]{ması için} numaramı yazdım.|Saya menulis nomor saya {supaya} dia [menelepon] saya.
+Herkesin [gör]{mesi için} fotoğrafı duvara astık.|Kami menggantung foto di dinding {supaya} semua orang [melihat].
+Köpeğin [kaçma]{ması için} kapıyı kapat.|Tutup pintu {supaya} anjingnya [tidak kabur].
+#14
+*{Hem} [çay] {hem} kahve içerim.|Saya minum {baik} [teh] {maupun} kopi.
+*O {hem} [güzel] {hem de} akıllı.|Dia [cantik] {sekaligus} pintar.
+*{Hem} [çalışıyor] {hem} okuyor.|Dia [bekerja] {sekaligus} kuliah.
+Bu telefon {hem} [ucuz] {hem} iyi.|Telepon ini [murah] {sekaligus} bagus.
+{Hem} [annem] {hem} babam öğretmen.|{Baik} [ibu] {maupun} ayah saya guru.
+{Hem} [Türkçe] {hem} Almanca biliyor.|Dia bisa {baik} [bahasa Turki] {maupun} Jerman.
+{Hem} [yemek yedik] {hem de} sohbet ettik.|Kami [makan] {sekaligus} mengobrol.
+Bu ev {hem} [büyük] {hem} ferah.|Rumah ini [besar] {sekaligus} lega.
+{Hem} [bugün] {hem} yarın çalışıyorum.|Saya bekerja {baik} [hari ini] {maupun} besok.
+{Hem} [müzik dinliyorum] {hem} yürüyorum.|Saya [mendengarkan musik] {sekaligus} berjalan.
+Kedim {hem} [et] {hem} balık yer.|Kucing saya makan {baik} [daging] {maupun} ikan.
+{Hem} [yorgunum] {hem} açım.|Saya [lelah] {sekaligus} lapar.
+Bu kitap {hem} [kolay] {hem de} eğlenceli.|Buku ini [mudah] {sekaligus} menyenangkan.
+{Hem} [otobüs] {hem} metro buradan geçer.|{Baik} [bus] {maupun} metro lewat sini.
+Kardeşim {hem} [gitar] {hem} piyano çalar.|Adik saya memainkan {baik} [gitar] {maupun} piano.
+{Hem} [kışın] {hem} yazın yüzüyoruz.|Kami berenang {baik} di [musim dingin] {maupun} musim panas.
+Hava {hem} [soğuk] {hem} rüzgârlı.|Cuacanya [dingin] {sekaligus} berangin.
+{Hem} [güldük] {hem} ağladık.|Kami [tertawa] {sekaligus} menangis.
+#15
+*{Ne} [çay] {ne} kahve içerim.|Saya {tidak} minum [teh] {maupun} kopi.
+*Hava {ne} [sıcak] {ne} soğuk.|Cuacanya {tidak} [panas] {dan tidak} dingin.
+*{Ne} [aradı] {ne de} yazdı.|Dia {tidak} [menelepon] {dan tidak} menulis.
+Evde {ne} [ekmek] {ne} süt var.|Di rumah {tidak} ada [roti] {maupun} susu.
+{Ne} [param] {ne} zamanım var.|Saya {tidak} punya [uang] {maupun} waktu.
+Bu film {ne} [iyi] {ne} kötü.|Film ini {tidak} [bagus] {dan tidak} buruk.
+{Ne} [Ali] {ne} Ayşe geldi.|{Tidak} ada yang datang, [Ali] {maupun} Ayşe.
+Kardeşim {ne} [et] {ne} balık yer.|Adik saya {tidak} makan [daging] {maupun} ikan.
+{Ne} [bugün] {ne} yarın boşum.|Saya {tidak} senggang [hari ini] {maupun} besok.
+Odada {ne} [masa] {ne} sandalye vardı.|Di kamar {tidak} ada [meja] {maupun} kursi.
+Dün {ne} [yedim] {ne} içtim.|Kemarin saya {tidak} [makan] {dan tidak} minum.
+O {ne} [genç] {ne} yaşlı.|Dia {tidak} [muda] {dan tidak} tua.
+{Ne} [otobüs] {ne} taksi bulduk.|Kami {tidak} menemukan [bus] {maupun} taksi.
+Köyde {ne} [banka] {ne} postane var.|Di desa {tidak} ada [bank] {maupun} kantor pos.
+{Ne} [güldü] {ne} konuştu.|Dia {tidak} [tertawa] {dan tidak} berbicara.
+Çanta {ne} [ağır] {ne} hafif.|Tasnya {tidak} [berat] {dan tidak} ringan.
+Bize {ne} [adres] {ne} telefon verdi.|Dia {tidak} memberi kami [alamat] {maupun} telepon.
+{Ne} [annem] {ne} babam sigara içer.|{Tidak} ada yang merokok, [ibu] {maupun} ayah saya.
+#16
+*{Ya} [bugün] {ya da} yarın gelirim.|Saya datang {kalau tidak} [hari ini] {ya} besok.
+*[Çay] {veya} kahve alabilirsiniz.|Anda boleh mengambil [teh] {atau} kopi.
+*Çay mı istersin, {yoksa} [kahve] mi?|Kamu mau teh {atau} [kopi]?
+Tatilde {ya} [denize] {ya da} dağa gideriz.|Saat liburan kami ke [laut] {atau} ke gunung.
+Beni [cumartesi] {veya} pazar ara.|Telepon saya [Sabtu] {atau} Minggu.
+{Ya} [otobüsle] {ya da} trenle gideceğiz.|Kami akan pergi {kalau tidak} [naik bus] {ya} naik kereta.
+Kahvaltıda [peynir] {veya} yumurta yerim.|Saat sarapan saya makan [keju] {atau} telur.
+{Ya} [evde] {ya da} okuldadır.|Dia {kalau tidak} [di rumah] {ya} di sekolah.
+[Mektup] {veya} e-posta gönderin.|Kirimlah [surat] {atau} email.
+{Ya} [sen] {ya da} ben yanlış anladık.|{Kalau tidak} [kamu] {ya} saya yang salah paham.
+Bugün mü gidiyorsun, {yoksa} [yarın] mı?|Kamu pergi hari ini {atau} [besok]?
+Akşamları [kitap okurum] {veya} film izlerim.|Malam hari saya [membaca buku] {atau} menonton film.
+{Ya} [ucuz] {ya da} iyi bir otel olsun.|Hotelnya {kalau tidak} yang [murah] {ya} yang bagus.
+[Kırmızı] {veya} mavi bir elbise istiyorum.|Saya ingin gaun [merah] {atau} biru.
+{Ya} [şimdi] {ya da} hiç.|{Kalau tidak} [sekarang] {ya} tidak sama sekali.
+Sorunuzu [Türkçe] {veya} İngilizce sorabilirsiniz.|Anda boleh bertanya dalam bahasa [Turki] {atau} Inggris.
+{Ya} [doktor] {ya da} öğretmen olacağım.|Saya akan menjadi {kalau tidak} [dokter] {ya} guru.
+Yaşlı mı, {yoksa} [genç] mi?|Dia tua {atau} [muda]?
+#17
+*O [annesi] {gibi} güzel.|Dia cantik {seperti} [ibunya].
+*Sen de [benim] {gibi} düşünüyorsun.|Kamu juga berpikir {seperti} [saya].
+*[Çocuk] {gibi} güldü.|Dia tertawa {seperti} [anak kecil].
+Deniz [ayna] {gibi} parlıyor.|Laut berkilau {seperti} [cermin].
+Türkçeyi [Türk] {gibi} konuşuyor.|Dia berbicara bahasa Turki {seperti} [orang Turki].
+Bu ekmek [taş] {gibi} sert.|Roti ini keras {seperti} [batu].
+[Baban] {gibi} çalışkansın.|Kamu rajin {seperti} [ayahmu].
+Hava [yaz] {gibi} sıcak.|Cuacanya panas {seperti} [musim panas].
+Burada kendimi [evim] {gibi} hissediyorum.|Di sini saya merasa {seperti} di [rumah sendiri].
+Elleri [buz] {gibi} soğuk.|Tangannya dingin {seperti} [es].
+[Senin] {gibi} bir arkadaşım yok.|Saya tidak punya teman {seperti} [kamu].
+Çocuk [kuş] {gibi} hafif.|Anak itu ringan {seperti} [burung].
+O [öğretmen] {gibi} anlatıyor.|Dia menjelaskan {seperti} [guru].
+Kardeşim [balık] {gibi} yüzüyor.|Adik saya berenang {seperti} [ikan].
+[Elma] {gibi} meyveleri severim.|Saya suka buah {seperti} [apel].
+Kar [pamuk] {gibi} beyaz.|Salju putih {seperti} [kapas].
+[Bunun] {gibi} bir çanta arıyorum.|Saya mencari tas {seperti} [ini].
+Kahve [bal] {gibi} tatlı olmuş.|Kopinya manis {seperti} [madu].
+#18
+*Ben [Ali] {kadar} uzunum.|Saya {setinggi} [Ali].
+*Saat [beşe] {kadar} çalışıyorum.|Saya bekerja {sampai} pukul [lima].
+*[İstasyona] {kadar} yürüdük.|Kami berjalan {sampai} [stasiun].
+Bu oda [salon] {kadar} büyük.|Kamar ini {sebesar} [ruang tamu].
+[Akşama] {kadar} seni bekledim.|Saya menunggumu {sampai} [malam].
+Kimse [senin] {kadar} iyi değil.|Tidak ada yang {sebaik} [kamu].
+[Pazartesiye] {kadar} ödevi bitir.|Selesaikan PR {sebelum} [hari Senin].
+Kız kardeşim [benim] {kadar} yiyor.|Adik saya makan {sebanyak} [saya].
+Dükkân [ona] {kadar} açık.|Tokonya buka {sampai} pukul [sepuluh].
+Bu telefon [bilgisayar] {kadar} pahalı.|Telepon ini {semahal} [komputer].
+[Ankara'ya] {kadar} trenle gittik.|Kami naik kereta {sampai} [Ankara].
+Bugün [dün] {kadar} soğuk değil.|Hari ini tidak {sedingin} [kemarin].
+[Sabaha] {kadar} dans ettik.|Kami menari {sampai} [pagi].
+Oğlum [babası] {kadar} uzun.|Anak saya {setinggi} [ayahnya].
+[Yaza] {kadar} burada kalacağım.|Saya akan tinggal di sini {sampai} [musim panas].
+Kitabı [sonuna] {kadar} okudum.|Saya membaca bukunya {sampai} [selesai].
+Köy buradan [on kilometre] {kadar} uzak.|Desanya {kira-kira} [sepuluh kilometer] dari sini.
+[Otele] {kadar} taksiye bindik.|Kami naik taksi {sampai} [hotel].
+#19
+*{Bence} bu film çok [güzel].|{Menurut saya} film ini sangat [bagus].
+*{Sence} hangisi daha [iyi]?|{Menurutmu} mana yang lebih [baik]?
+*[Doktora] {göre} dinlenmelisin.|{Menurut} [dokter], kamu harus istirahat.
+{Bence} Türkçe [zor] değil.|{Menurut saya} bahasa Turki tidak [sulit].
+[Habere] {göre} yarın kar yağacak.|{Menurut} [berita], besok turun salju.
+{Sizce} bu elbise [pahalı] mı?|{Menurut Anda} gaun ini [mahal]?
+[Babama] {göre} bu araba çok eski.|{Menurut} [ayah saya], mobil ini terlalu tua.
+{Bizce} en [güzel] mevsim ilkbahar.|{Menurut kami} musim paling [indah] adalah musim semi.
+[Haritaya] {göre} müze burada.|{Menurut} [peta], museumnya di sini.
+{Bence} erken [çıkmalıyız].|{Menurut saya} kita harus [berangkat] lebih awal.
+[Öğretmene] {göre} sınav kolaydı.|{Menurut} [guru], ujiannya mudah.
+{Sence} [yağmur] yağacak mı?|{Menurutmu} apakah akan [hujan]?
+[Bana] {göre} para mutluluk değildir.|{Menurut} [saya] uang bukan kebahagiaan.
+{Bence} sen [haklısın].|{Menurut saya} kamu [benar].
+[Programa] {göre} tren saat dokuzda.|{Menurut} [jadwal], keretanya pukul sembilan.
+{Sizce} hangi [otel] daha rahat?|{Menurut Anda} [hotel] mana yang lebih nyaman?
+[Ayşe'ye] {göre} bu lokanta çok iyi.|{Menurut} [Ayşe], restoran ini sangat bagus.
+{Bence} bu renk sana [yakışıyor].|{Menurut saya} warna ini [cocok] untukmu.
+#20
+*Meyveleri severim, {mesela} [elmayı].|Saya suka buah, {misalnya} [apel].
+*Büyük şehirler, {örneğin} [İstanbul], kalabalıktır.|Kota besar, {misalnya} [Istanbul], ramai.
+*Spor yap, {mesela} [yüz].|Berolahragalah, {misalnya} [berenang].
+Bazı hayvanlar, {örneğin} [ayılar], kışın uyur.|Beberapa hewan, {misalnya} [beruang], tidur di musim dingin.
+Akşam bir şey yapalım, {mesela} [sinemaya] gidelim.|Mari lakukan sesuatu nanti malam, {misalnya} ke [bioskop].
+Sağlıklı şeyler ye, {örneğin} [sebze].|Makanlah yang sehat, {misalnya} [sayur].
+Çok dil biliyor, {mesela} [Arapça] ve Rusça.|Dia bisa banyak bahasa, {misalnya} [Arab] dan Rusia.
+{Mesela} [yarın] buluşabiliriz.|{Misalnya} kita bisa bertemu [besok].
+Bazı işler zordur, {örneğin} [doktorluk].|Beberapa pekerjaan sulit, {misalnya} [dokter].
+Küçük bir hediye al, {mesela} [çiçek].|Belilah hadiah kecil, {misalnya} [bunga].
+Türk yemekleri, {örneğin} [kebap], çok ünlü.|Masakan Turki, {misalnya} [kebab], sangat terkenal.
+Boş zamanımda, {mesela} [pazar günleri], yürürüm.|Di waktu luang, {misalnya} [hari Minggu], saya berjalan-jalan.
+Bir hobi bul, {mesela} [resim] yap.|Carilah hobi, {misalnya} [melukis].
+Sıcak ülkelerde, {örneğin} [Mısır'da], az yağmur yağar.|Di negara panas, {misalnya} di [Mesir], jarang hujan.
+Evde yardım et, {mesela} [bulaşıkları] yıka.|Bantulah di rumah, {misalnya} mencuci [piring].
+Bazı günler, {örneğin} [bugün], çok yoruluyorum.|Beberapa hari, {misalnya} [hari ini], saya sangat lelah.
+Eski bir şehir seç, {mesela} [Roma'yı].|Pilihlah kota tua, {misalnya} [Roma].
+Renkli giy, {mesela} [kırmızı].|Pakailah yang berwarna, {misalnya} [merah].
+#21
+*{Sadece} [Türkçe] {değil}, Arapça da biliyor.|Dia bisa {bukan hanya} [bahasa Turki], tetapi juga Arab.
+*Bu otel ucuz, {ayrıca} çok [temiz].|Hotel ini murah, {selain itu} sangat [bersih].
+*O doktor, {aynı zamanda} [yazar].|Dia dokter, {sekaligus} [penulis].
+{Sadece} [çocuklar] {değil}, büyükler de geldi.|{Bukan hanya} [anak-anak], orang dewasa juga datang.
+Yemek güzeldi, {ayrıca} [müzik] vardı.|Makanannya enak, {selain itu} ada [musik].
+Ev küçük, {ayrıca} [eski].|Rumahnya kecil, {selain itu} [tua].
+{Sadece} [bugün] {değil}, yarın da kapalıyız.|{Bukan hanya} [hari ini], besok juga kami tutup.
+Annem öğretmen, {aynı zamanda} [ressam].|Ibu saya guru, {sekaligus} [pelukis].
+Bu kitap kolay, {ayrıca} [eğlenceli].|Buku ini mudah, {selain itu} [menyenangkan].
+{Sadece} [süt] {değil}, ekmek de aldım.|Saya membeli {bukan hanya} [susu], tetapi juga roti.
+Telefonum {aynı zamanda} benim [kameram].|Telepon saya {sekaligus} [kamera] saya.
+Hava soğuk, {ayrıca} [rüzgârlı].|Cuacanya dingin, {selain itu} [berangin].
+{Sadece} [ben] {değil}, herkes yoruldu.|{Bukan hanya} [saya], semua orang lelah.
+Burası lokanta, {aynı zamanda} [müze].|Tempat ini restoran, {sekaligus} [museum].
+Çok çalışıyor, {ayrıca} [spor] yapıyor.|Dia bekerja keras, {selain itu} [berolahraga].
+{Sadece} [yazın] {değil}, kışın da yüzerim.|Saya berenang {bukan hanya} di [musim panas], tetapi juga musim dingin.
+Kardeşim öğrenci, {aynı zamanda} [garson].|Adik saya pelajar, {sekaligus} [pelayan].
+Bilet pahalı, {ayrıca} [yer] yok.|Tiketnya mahal, {selain itu} tidak ada [tempat].
+#22
+*Bu çanta benim, o [çanta] {seninki}.|Tas ini milikku, [tas] itu {milikmu}.
+*Benim [evim] küçük, {onlarınki} büyük.|[Rumah] saya kecil, {punya mereka} besar.
+*Senin [telefonun] yeni, {benimki} eski.|[Teleponmu] baru, {punyaku} tua.
+Bu kalem [Ali'nin], {benimki} mavi.|Pena ini milik [Ali], {punyaku} biru.
+Bizim [araba] siyah, {sizinki} ne renk?|[Mobil] kami hitam, {punya kalian} warna apa?
+Senin [çayın] soğudu, {benimki} hâlâ sıcak.|[Tehmu] sudah dingin, {punyaku} masih panas.
+Bu [ceket] {onunki}.|[Jaket] ini {miliknya}.
+Benim [kardeşim] uzun, {seninki} kısa.|[Adikku] tinggi, {adikmu} pendek.
+Bizim [bahçe] küçük, {komşununki} büyük.|[Kebun] kami kecil, {punya tetangga} besar.
+Bu [bavul] {seninki} mi?|Apakah [koper] ini {milikmu}?
+Senin [saçın] kısa, {Ayşe'ninki} uzun.|[Rambutmu] pendek, {rambut Ayşe} panjang.
+Benim [odam] sıcak, {seninki} nasıl?|[Kamarku] panas, {kamarmu} bagaimana?
+Onların [köpeği] sakin, {bizimki} yaramaz.|[Anjing] mereka tenang, {anjing kami} nakal.
+Masadaki [gözlük] {babamınki}.|[Kacamata] di meja itu {milik ayah saya}.
+Senin [işin] kolay, {benimki} zor.|[Pekerjaanmu] mudah, {pekerjaanku} sulit.
+Benim [kahvem] sade, {onunki} şekerli.|[Kopi] saya pahit, {punyanya} manis.
+Sizin [okul] yakın, {bizimki} uzak.|[Sekolah] kalian dekat, {punya kami} jauh.
+Benim [cevabım] yanlış, {seninki} doğru.|[Jawabanku] salah, {jawabanmu} benar.
+#23
+*{Yavaş yavaş} [konuş].|[Berbicaralah] {pelan-pelan}.
+*Bahçede {renk renk} [çiçekler] var.|Di kebun ada [bunga] {berwarna-warni}.
+*{Zaman zaman} [sinemaya] gideriz.|{Sewaktu-waktu} kami ke [bioskop].
+Kapıyı {yavaş yavaş} [açtı].|Dia [membuka] pintu {pelan-pelan}.
+Pazarda {çeşit çeşit} [peynir] var.|Di pasar ada {bermacam-macam} [keju].
+Çocuklar {güzel güzel} [oynuyor].|Anak-anak [bermain] {dengan baik}.
+Bana {uzun uzun} [baktı].|Dia [menatap] saya {lama-lama}.
+{Ara sıra} [dedemi] ararım.|{Sekali-sekali} saya menelepon [kakek].
+Bu kahveyi {sıcak sıcak} [iç].|[Minumlah] kopi ini {panas-panas}.
+Soruları {tek tek} [cevapladı].|Dia [menjawab] pertanyaan {satu per satu}.
+{Sık sık} [hasta] oluyor.|Dia {sering-sering} [sakit].
+Dersi {adım adım} [anlattı].|Dia [menjelaskan] pelajaran {selangkah demi selangkah}.
+Yağmur {damla damla} [yağıyor].|Hujan [turun] {setetes demi setetes}.
+Şehri {sokak sokak} [gezdik].|Kami [menjelajahi] kota {jalan demi jalan}.
+{Erken erken} [nereye] gidiyorsun?|{Pagi-pagi} begini kamu mau [ke mana]?
+Eve {hızlı hızlı} [yürüdüm].|Saya [berjalan] pulang {cepat-cepat}.
+Dolapta {kutu kutu} [çikolata] var.|Di lemari ada [cokelat] {berkotak-kotak}.
+Bebek {tatlı tatlı} [gülüyor].|Bayinya [tertawa] {manis-manis}.
+#24
+*{Kesinlikle} [haklısın].|Kamu {pasti} [benar].
+*Bu müzeyi {mutlaka} [gör].|Kamu {wajib} [melihat] museum ini.
+*{Belki} yarın [gelirim].|{Mungkin} besok saya [datang].
+Bize {mutlaka} [uğrayın].|Kalian {harus} [mampir] ke rumah kami.
+Bu ilaç {kesinlikle} [zararlı] değil.|Obat ini {pasti} tidak [berbahaya].
+{Belki} o da bizi [arıyor].|{Mungkin} dia juga [mencari] kita.
+Sınavdan önce {mutlaka} [uyumalısın].|Sebelum ujian kamu {harus} [tidur].
+{Galiba} anahtarımı [kaybettim].|{Sepertinya} kunci saya [hilang].
+Oraya {kesinlikle} yalnız [gitme].|{Pokoknya} jangan [pergi] ke sana sendirian.
+{Belki} kar [yağar].|{Mungkin} [turun] salju.
+Her sabah {mutlaka} kahve [içerim].|Setiap pagi saya {pasti} [minum] kopi.
+{Galiba} otobüs [gelmeyecek].|{Sepertinya} busnya [tidak akan datang].
+Bu matematik sorusu {kesinlikle} [zor].|Soal matematika ini {pasti} [sulit].
+{Belki} telefonu [kapalı].|{Mungkin} teleponnya [mati].
+Yola çıkmadan önce {mutlaka} beni [ara].|Sebelum berangkat {jangan lupa} [telepon] saya.
+Bugün {kesinlikle} [dinleneceğim].|Hari ini saya {pasti} [beristirahat].
+{Belki} bu yıl [evlenirler].|{Mungkin} tahun ini mereka [menikah].
+{Galiba} seni bir yerde [gördüm].|{Sepertinya} saya pernah [melihatmu] di suatu tempat.
+#25
+*Bu [elbiseyi] çok {beğendim}.|Saya sangat {menyukai} [gaun] ini.
+*[Çayı] kahveye {tercih ederim}.|Saya {lebih suka} [teh] daripada kopi.
+*Hangi [rengi] {seçtin}?|[Warna] mana yang kamu {pilih}?
+Yeni [evimizi] {beğendin mi}?|Apakah kamu {suka} [rumah] baru kami?
+Tatil için [denizi] {tercih ediyoruz}.|Untuk liburan kami {lebih suka} [laut].
+Menüden [balığı] {seçtim}.|Saya {memilih} [ikan] dari menu.
+Bu [filmi] hiç {beğenmedim}.|Saya sama sekali {tidak menyukai} [film] ini.
+Kardeşim mavi [bisikleti] {seçti}.|Adik saya {memilih} [sepeda] biru.
+Büyük şehirde [metroyu] {tercih ederim}.|Di kota besar saya {lebih suka} [metro].
+Annem [hediyeni] çok {beğendi}.|Ibu sangat {menyukai} [hadiahmu].
+Hangi [bölümü] {seçeceksin}?|[Jurusan] mana yang akan kamu {pilih}?
+[Sessizliği] müziğe {tercih eder}.|Dia {lebih suka} [ketenangan] daripada musik.
+Öğretmen [ödevimi] {beğendi}.|Guru {menyukai} [PR saya].
+Başkan olarak [Ali'yi] {seçtik}.|Kami {memilih} [Ali] sebagai ketua.
+Sen de bu [şarkıyı] {beğeniyor musun}?|Apakah kamu juga {suka} [lagu] ini?
+Kışın [sıcak ülkeleri] {tercih ediyorlar}.|Di musim dingin mereka {lebih suka} [negara panas].
+Doğru [cevabı] {seçin}.|{Pilihlah} [jawaban] yang benar.
+Yeni [saçını] çok {beğendik}.|Kami sangat {menyukai} [rambut] barumu.
+#26
+*«Nerelisin?» {diye} [sordu].|«Kamu dari mana?» [tanyanya].
+*«Bilmiyorum» {diye} [cevap verdim].|«Tidak tahu,» [jawab] saya.
+*Annem «Yemek hazır» {dedi}.|Ibu {berkata}, «Makanan sudah siap».
+«Saat kaç?» {diye} [sordum].|«Jam berapa?» [tanya] saya.
+Çocuk «Anne!» {diye} [bağırdı].|«Ibu!» [teriak] anak itu.
+Doktor «Çok su için» {dedi}.|Dokter {berkata}, «Minumlah banyak air».
+«Evet» {diye} [cevap verdi].|«Ya,» [jawabnya].
+Öğretmen «Kitapları açın» {dedi}.|Guru {berkata}, «Bukalah buku».
+«Neden geç kaldın?» {diye} [sordular].|«Mengapa kamu terlambat?» [tanya] mereka.
+Ali «Yarın gelirim» {dedi}.|Ali {berkata}, «Besok saya datang».
+«Kimse var mı?» {diye} [seslendi].|«Ada orang?» [panggilnya].
+Garson «Ne alırsınız?» {diye} [sordu].|«Mau pesan apa?» [tanya] pelayan.
+Babam «Dikkat et» {dedi}.|Ayah {berkata}, «Hati-hati».
+«Çok güzel!» {diye} [düşündüm].|«Bagus sekali!» [pikir] saya.
+Arkadaşım «Üzülme» {dedi}.|Teman saya {berkata}, «Jangan sedih».
+«Yardım edin!» {diye} [bağırdık].|«Tolong!» [teriak] kami.
+Kız «Adım Elif» {dedi}.|Gadis itu {berkata}, «Nama saya Elif».
+«Otobüs geldi mi?» {diye} [sordu].|«Busnya sudah datang?» [tanyanya].
+#27
+*{Az önce} seni [aradım].|{Baru saja} saya [meneleponmu].
+*{Birazdan} [çıkacağız].|{Sebentar lagi} kami [berangkat].
+*Otobüs {henüz} [gelmedi].|Busnya {belum} [datang].
+{Demin} kapı [çaldı].|{Baru saja} bel pintu [berbunyi].
+{Yakında} [taşınacağız].|{Tidak lama lagi} kami akan [pindah].
+Film {çoktan} [başladı].|Filmnya {sudah lama} [mulai].
+{Artık} sigara [içmiyorum].|Saya {sudah tidak} [merokok] lagi.
+{Birazdan} yağmur [yağacak].|{Sebentar lagi} akan [hujan].
+{Az önce} yemek [yedik].|{Baru saja} kami [makan].
+Kardeşim {henüz} [uyanmadı].|Adik saya {belum} [bangun].
+{Yakında} okul [açılacak].|{Tidak lama lagi} sekolah [dibuka].
+Misafirler {çoktan} [gitti].|Para tamu {sudah lama} [pergi].
+{Demin} [buradaydı], şimdi yok.|{Tadi} dia [di sini], sekarang tidak ada.
+{Birazdan} seni [ararım].|{Sebentar lagi} saya [telepon] kamu.
+{Artık} Türkçe [anlıyorum].|{Sekarang} saya sudah [mengerti] bahasa Turki.
+{Az önce} tren [kalktı].|{Baru saja} keretanya [berangkat].
+Ödevimi {henüz} [bitirmedim].|Saya {belum} [menyelesaikan] PR.
+{Yakında} yaz [gelecek].|{Tidak lama lagi} musim panas [tiba].

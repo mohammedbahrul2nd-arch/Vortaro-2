@@ -1,0 +1,43 @@
+# Konsep yang TIDAK ada di data bahasa lama (data_src/data.js), dibuat untuk bahasa baru. Kolom: kunci|jenis|judul. Kunci tidak boleh diubah setelah rilis (= ID kartu).
+# Ditambahkan ke akhir D.C oleh data-<kode>.js (tools/konsep_baru.py), jadi berkas bahasa lama tidak berubah. Sebelum menambah, cari dulu: python3 tools/cek_level_kata.py cari <kata>
+O:bukan|O|Bukan / Tidak (penyangkal)
+O:sedangkan|O|Sedangkan / Dan (membandingkan)
+O:ini adalah|O|Ini adalah / Itu adalah
+O:benda ini|O|Ini (menunjuk benda)
+O:benda itu|O|Itu (menunjuk benda)
+O:benda di sana|O|Itu (di sana, jauh)
+O:dia perempuan|O|Dia (perempuan)
+O:mereka perempuan|O|Mereka (perempuan)
+O:kamu perempuan|O|Kamu (perempuan)
+O:miliknya laki-laki|O|Miliknya (laki-laki)
+O:ini feminin|O|Ini (untuk kata feminin)
+O:dari seseorang|O|Dari (seseorang)
+O:di rumah seseorang|O|Di rumah / tempat (seseorang)
+O:di permukaan|O|Di atas (menempel di permukaan)
+O:perlu|O|Perlu / Harus
+O:tidak boleh|O|Tidak boleh / Dilarang
+O:tidak mau|O|Tidak mau / Tidak suka
+O:halo di telepon|O|Halo (di telepon)
+O:minta tolong|O|Tolong (permintaan sopan)
+O:kami saja|O|Kami (lawan bicara tidak ikut)
+O:penanda jamak|O|Para / -an (penanda jamak)
+O:si nama orang|O|Si (di depan nama orang)
+O:ya sopan|O|Ya (sopan)
+O:wahai|O|Wahai / Hai (memanggil orang)
+O:aku|O|Aku (akrab)
+O:yang seperti apa|O|Yang seperti apa / Yang bagaimana
+O:tanggal berapa|O|Tanggal berapa / Berapa hari
+N:hal atau benda|N|Hal / Benda (yang …)
+N:adik|N|Adik
+N:nama hari|N|Hari (dalam seminggu)
+N:kimchi|N|Kimchi
+N:won|N|Won (uang Korea)
+N:rubel|N|Rubel (uang Rusia)
+N:lira|N|Lira (uang Turki)
+N:peso|N|Peso (uang)
+N:real|N|Real (uang Brasil)
+N:turki|N|Turki
+N:bahasa korea|N|Bahasa Korea
+N:bahasa rusia|N|Bahasa Rusia
+N:bahasa arab|N|Bahasa Arab
+N:orang indonesia|N|Orang Indonesia

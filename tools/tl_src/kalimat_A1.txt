@@ -1,0 +1,629 @@
+# Kalimat kartu grammar Tagalog A1. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu (hanya sorotan).
+# Kolom: kalimat | arti. Diolah tools/gsb_tanda.py -> gsb_src/tl_A1.txt (jangan edit hasilnya).
+#0
+*{Guro} [si Ana].|[Ana] {guru}.
+*{Malaki} [ang bahay].|[Rumahnya] {besar}.
+*{Estudyante} [ako].|[Saya] {pelajar}.
+{Doktor} [ang kapatid ko].|[Saudara saya] {dokter}.
+{Maliit} [ang kuwarto ko].|[Kamar saya] {kecil}.
+{Pilipino} [ang kaibigan ko].|[Teman saya] {orang Filipina}.
+{Masarap} [ang pagkain] dito.|[Makanan] di sini {enak}.
+{Nars} [ang asawa ni Ben].|[Istri Ben] {perawat}.
+{Malamig} [ang tubig].|[Airnya] {dingin}.
+{Tumawa} [ang mga bata].|[Anak-anak] {tertawa}.
+{Mabait} [ang guro namin].|[Guru kami] {baik hati}.
+{Lunes} [ang unang klase].|[Kelas pertama] {hari Senin}.
+{Bukas} [ang kaarawan ko].|[Ulang tahun saya] {besok}.
+{Umiyak} [ang sanggol] kagabi.|Tadi malam [bayinya] {menangis}.
+{Pula} [ang kotse ni Tatay].|[Mobil Ayah] {merah}.
+{Mahirap} [ang tanong] na ito.|[Pertanyaan] ini {sulit}.
+{Bago} [ang telepono ni Maria].|[Telepon Maria] {baru}.
+{Mataas} [ang gusaling iyon].|[Gedung itu] {tinggi}.
+#1
+*Mabait {si} [Maria].|[Maria] baik hati.
+*Bago {ang mga} [libro].|[Buku-bukunya] baru.
+*Nasa bahay {sina} [Ana at Ben].|[Ana dan Ben] ada di rumah.
+Masarap {ang} [kape].|[Kopinya] enak.
+Natutulog {si} [Lola].|[Nenek] sedang tidur.
+Mahal {ang mga} [sapatos].|[Sepatu-sepatunya] mahal.
+Dumating {sina} [Pedro at Jose].|[Pedro dan Jose] datang.
+Sarado {ang} [bangko] ngayon.|[Banknya] tutup sekarang.
+Matangkad {si} [Carlo].|[Carlo] tinggi.
+Nasa kusina {ang} [pusa].|[Kucingnya] ada di dapur.
+Kumakanta {ang mga} [estudyante].|[Para siswa] sedang menyanyi.
+Abogado {si} [Tita Rosa].|[Bibi Rosa] pengacara.
+Mainit {ang} [sabaw].|[Kuahnya] panas.
+Naglalaro {sina} [Lito at Nena].|[Lito dan Nena] sedang bermain.
+Mabilis {ang} [tren].|[Keretanya] cepat.
+Matamis {ang mga} [prutas].|[Buah-buahannya] manis.
+Umalis {si} [Kuya] kanina.|Tadi [Kakak] pergi.
+Maganda {ang} [damit] mo.|[Baju]mu bagus.
+#2
+*[Bahay] {ni} [Pedro] ito.|Ini [rumah Pedro].
+*Kumain ang bata {ng} [mangga].|Anak itu makan [mangga].
+*Kulay {ng} [langit] ang asul.|Biru adalah warna [langit].
+Bumili si Nanay {ng} [gulay].|Ibu membeli [sayur].
+Nasaan ang susi {ng} [kotse]?|Di mana kunci [mobilnya]?
+Doktor ang tatay {ni} [Liza].|Ayah [Liza] dokter.
+Uminom ako {ng} [gatas].|Saya minum [susu].
+Pula ang pinto {ng} [bahay].|Pintu [rumah itu] merah.
+Bago ang bag {ni} [Marco].|Tas [Marco] baru.
+Nagbabasa siya {ng} [diyaryo].|Dia sedang membaca [koran].
+Malaki ang bahay {nina} [Ana at Ben].|Rumah [Ana dan Ben] besar.
+Ano ang pangalan {ng} [aso] mo?|Siapa nama [anjing]mu?
+Masarap ang luto {ni} [Lola].|Masakan [Nenek] enak.
+Kumuha ka {ng} [baso].|Ambillah [gelas].
+Siya ang guro {ng mga} [bata].|Dia guru [anak-anak itu].
+Nagsusulat ako {ng} [liham].|Saya sedang menulis [surat].
+Malapit ang opisina {ni} [Tatay].|Kantor [Ayah] dekat.
+Gusto ko ang kulay {ng} [damit] mo.|Saya suka warna [baju]mu.
+#3
+*Pupunta ako {sa} [palengke].|Saya akan pergi {ke} [pasar].
+*Ibigay mo ito {kay} [Ana].|Berikan ini {kepada} [Ana].
+*May klase ako {sa} [Lunes].|Saya ada kelas [hari Senin].
+Nakatira kami {sa} [Maynila].|Kami tinggal {di} [Manila].
+Nagtatrabaho siya {sa} [ospital].|Dia bekerja {di} [rumah sakit].
+Tumawag ako {kay} [Tatay].|Saya menelepon [Ayah].
+Galing ako {sa} [paaralan].|Saya datang {dari} [sekolah].
+Aalis kami {sa} [Sabado].|Kami akan berangkat [hari Sabtu].
+Naglalaro ang mga bata {sa} [parke].|Anak-anak bermain {di} [taman].
+Sumulat siya {kay} [Maria].|Dia menulis {kepada} [Maria].
+Natulog ako {sa} [sopa].|Saya tidur {di} [sofa].
+Pumunta tayo {kina} [Lolo].|Ayo pergi {ke} [rumah Kakek].
+Bumili kami ng isda {sa} [tindahan].|Kami membeli ikan {di} [toko].
+Sasakay ako {sa} [bus].|Saya akan naik [bus].
+Magtanong ka {kay} [Ginang Cruz].|Bertanyalah {kepada} [Ibu Cruz].
+May piyesta {sa} [Mayo].|Ada pesta {pada} bulan [Mei].
+Umupo siya {sa} [silya].|Dia duduk {di} [kursi].
+Uuwi si Ben {sa} [Cebu].|Ben akan pulang {ke} [Cebu].
+#4
+*{Nasa} [mesa] ang susi.|Kuncinya {ada di} [meja].
+*{Nasa} [opisina] si Tatay.|Ayah {ada di} [kantor].
+*{Nasaan} [ka]?|[Kamu] {di mana}?
+{Nasa} [ref] ang gatas.|Susunya {ada di} [kulkas].
+{Nasa} [labas] ang aso.|Anjingnya {ada di} [luar].
+{Nasa} [paaralan] ang mga bata.|Anak-anak {ada di} [sekolah].
+{Na kay} [Liza] ang libro mo.|Bukumu {ada pada} [Liza].
+{Nasaan} ang [banyo]?|{Di mana} [kamar mandi]?
+{Nasa} [itaas] ang kuwarto ko.|Kamar saya {ada di} [atas].
+{Nasa} [ospital] si Lola.|Nenek {ada di} [rumah sakit].
+{Nasa} [ilalim] ng kama ang sapatos.|Sepatunya {ada di} [bawah] tempat tidur.
+{Nasa} [kanto] ang botika.|Apoteknya {ada di} [sudut jalan].
+{Nasa} [Davao] ang pamilya niya.|Keluarganya {ada di} [Davao].
+{Nasa} [bulsa] ko ang pera.|Uangnya {ada di} [saku] saya.
+{Nasaan} ang mga [kaibigan] mo?|{Di mana} [teman-teman]mu?
+{Nasa} [loob] ng bag ang telepono.|Teleponnya {ada di} [dalam] tas.
+{Nasa} [bus] na kami.|Kami sudah {ada di} [bus].
+{Nasa} [tabi] ng bangko ang hotel.|Hotelnya {ada di} [sebelah] bank.
+#5
+*[Maganda]{ng} [umaga] po.|[Selamat pagi].
+*May [malinis] {na} [damit] ako.|Saya punya [baju bersih].
+*[Dalawa]{ng} [bata] ang naglalaro.|[Dua anak] sedang bermain.
+Gusto ko ng [mainit] {na} [kape].|Saya mau [kopi panas].
+May [malaki]{ng} [aso] si Ben.|Ben punya [anjing besar].
+Bumili siya ng [pula]{ng} [bag].|Dia membeli [tas merah].
+[Malamig] {na} [tubig], po.|[Air dingin], tolong.
+[Mabait] {na} [guro] si Ana.|Ana [guru yang baik hati].
+Nakatira ako sa [maliit] {na} [bahay].|Saya tinggal di [rumah kecil].
+Kumain kami ng [masarap] {na} [isda].|Kami makan [ikan yang enak].
+May [bago]{ng} [kotse] sila.|Mereka punya [mobil baru].
+[Tatlo]{ng} [itlog] ang binili ko.|Saya membeli [tiga telur].
+Siya ay [matalino]{ng} [estudyante].|Dia [siswa yang pintar].
+Ito ay [mahirap] {na} [trabaho].|Ini [pekerjaan sulit].
+Gusto niya ng [matamis] {na} [mangga].|Dia mau [mangga manis].
+[Apat] {na} [araw] kami roon.|Kami di sana [empat hari].
+[Masaya]{ng} [kaarawan] sa iyo!|[Selamat ulang tahun] untukmu!
+Nakakita ako ng [puti]{ng} [ibon].|Saya melihat [burung putih].
+#6
+*[Ako] {ay} [taga-Indonesia].|[Saya] [berasal dari Indonesia].
+*[Ang nanay ko] {ay} [nars].|[Ibu saya] [perawat].
+*[Siya] {ay} [mabait].|[Dia] [baik hati].
+[Ang dagat] {ay} [malalim].|[Lautnya] [dalam].
+[Ang pangalan ko] {ay} [Dewi].|[Nama saya] [Dewi].
+[Si Carlo] {ay} [doktor].|[Carlo] [dokter].
+[Kami] {ay} [magkaibigan].|[Kami] [berteman].
+[Ang bahay nila] {ay} [luma].|[Rumah mereka] [tua].
+[Ang mga bata] {ay} [naglalaro].|[Anak-anak] [sedang bermain].
+[Ang kape] {ay} [mapait].|[Kopinya] [pahit].
+[Si Lola] {ay} [natutulog].|[Nenek] [sedang tidur].
+[Ang bagong guro] {ay} [bata pa].|[Guru baru itu] [masih muda].
+[Ang sagot mo] {ay} [tama].|[Jawabanmu] [benar].
+[Sila] {ay} [galing sa Cebu].|[Mereka] [datang dari Cebu].
+[Ang klase] {ay} [nagsimula na].|[Kelasnya] [sudah mulai].
+[Ang telepono ko] {ay} [sira].|[Telepon saya] [rusak].
+[Ikaw] {ay} [mahusay kumanta].|[Kamu] [pandai menyanyi].
+[Ang bus] {ay} [dumating na].|[Busnya] [sudah datang].
+#7
+*Masaya ang {mga} [bata].|[Anak-anak] itu gembira.
+*{Tatlong} [aso] ang nasa labas.|{Tiga} [anjing] ada di luar.
+*Darating siya ng {mga} [alas-tres].|Dia akan datang {sekitar} [pukul tiga].
+Bago ang {mga} [silya].|[Kursi-kursinya] baru.
+Bumili ako ng {mga} [bulaklak].|Saya membeli [bunga-bunga].
+Nasa mesa ang {mga} [plato].|[Piring-piringnya] ada di meja.
+Mababait ang {mga} [kapitbahay] ko.|[Tetangga-tetangga] saya baik hati.
+Umalis kami ng {mga} [alas-otso].|Kami berangkat {sekitar} [pukul delapan].
+Matataas ang {mga} [gusali] rito.|[Gedung-gedung] di sini tinggi.
+Nagtuturo siya sa {mga} [bata].|Dia mengajar [anak-anak].
+Nasaan ang {mga} [susi] ko?|Di mana [kunci-kunci] saya?
+Mahal ang {mga} [tiket].|[Tiket-tiketnya] mahal.
+Kumakain ng isda ang {mga} [pusa].|[Kucing-kucing] makan ikan.
+Hinihintay ko ang {mga} [kaibigan] ko.|Saya menunggu [teman-teman] saya.
+May {mga} [libro] sa kahon.|Ada [buku-buku] di dalam kotak.
+Kinanta nila ang {mga} [lumang awit].|Mereka menyanyikan [lagu-lagu lama].
+Maiingay ang {mga} [aso] kagabi.|Tadi malam [anjing-anjing] berisik.
+Sarado ang {mga} [tindahan] ngayon.|[Toko-toko] tutup hari ini.
+#8
+*[Pagod] {ako}.|{Saya} [lelah].
+*[Estudyante] {ka} ba?|Apakah {kamu} [pelajar]?
+*[Pupunta] {tayo} sa Maynila.|{Kita} akan [pergi] ke Manila.
+[Masaya] {ako} ngayon.|{Saya} [senang] hari ini.
+[Kumakain] {sila} ng tanghalian.|{Mereka} sedang [makan] siang.
+[Guro] {siya} sa Quezon City.|{Dia} [guru] di Quezon City.
+[Nag-aaral] {kami} ng Tagalog.|{Kami} [belajar] bahasa Tagalog.
+{Ikaw} ang [kaibigan] ko.|{Kamu} [teman] saya.
+[Umalis] {sila} kaninang umaga.|{Mereka} [pergi] tadi pagi.
+[Maglakad] {tayo} sa parke.|Ayo {kita} [berjalan] di taman.
+[Taga-Jakarta] {kami}.|{Kami} [dari Jakarta].
+[Gutom] na {siya}.|{Dia} sudah [lapar].
+[Pilipino] po ba {kayo}?|Apakah {Anda} [orang Filipina]?
+[Matulog] {ka} na.|[Tidurlah] {kamu} sekarang.
+[Magkapatid] {sila}.|{Mereka} [bersaudara].
+[Naghihintay] {ako} ng bus.|{Saya} sedang [menunggu] bus.
+[Sumasayaw] {siya} nang mabuti.|{Dia} [menari] dengan baik.
+[Handa] na ba {kayo}?|Apakah {kalian} sudah [siap]?
+#9
+*Nasaan ang [bag] {mo}?|Di mana [tas]{mu}?
+*[Kapatid] {ko} siya.|Dia [saudara] {saya}.
+*[Kinain] {niya} ang tinapay.|{Dia} [memakan] roti itu.
+Maganda ang [bahay] {ninyo}.|[Rumah] {kalian} bagus.
+[Binasa] {ko} ang libro.|{Saya} [membaca] buku itu.
+Nasa Cebu ang [pamilya] {nila}.|[Keluarga] {mereka} ada di Cebu.
+Mahal {ko} ang [nanay ko].|{Saya} sayang [ibu saya].
+Bukas ang [klase] {namin}.|[Kelas] {kami} besok.
+Ano ang [trabaho] {mo}?|Apa [pekerjaan]{mu}?
+[Nakita] {nila} ang pelikula.|{Mereka} sudah [melihat] filmnya.
+Bago ang [telepono] {niya}.|[Telepon]{nya} baru.
+[Binili] {namin} ang kotse.|{Kami} [membeli] mobil itu.
+Malayo ang [paaralan] {natin}.|[Sekolah] {kita} jauh.
+[Kilala] {mo} ba si Liza?|Apakah {kamu} [kenal] Liza?
+Masarap ang [luto] {mo}.|[Masakan]{mu} enak.
+[Isinulat] {niya} ang pangalan.|{Dia} [menulis] nama itu.
+May sakit ang [aso] {ko}.|[Anjing] {saya} sakit.
+[Kunin] {ninyo} ang mga bag.|[Ambil] tas-tas itu, {kalian}.
+#10
+*{Akin} ang [librong] ito.|[Buku] ini {milik saya}.
+*[Sumama] ka {sa akin}.|[Ikutlah] {dengan saya}.
+*Para {sa iyo} ang [regalo].|[Hadiahnya] {untukmu}.
+{Iyo} ba ang [payong] na ito?|Apakah [payung] ini {milikmu}?
+[Tumawag] siya {sa akin} kagabi.|Tadi malam dia [menelepon] {saya}.
+[Ibigay] mo ito {sa kaniya}.|[Berikan] ini {kepadanya}.
+{Kanila} ang [malaking bahay].|[Rumah besar itu] {milik mereka}.
+[Pumunta] kayo {sa amin} bukas.|[Datanglah] {ke rumah kami} besok.
+Para {sa inyo} ang [pagkain].|[Makanannya] {untuk kalian}.
+[Nagtanong] ako {sa kaniya}.|Saya [bertanya] {kepadanya}.
+{Atin} ang [mesang] iyon.|[Meja] itu {milik kita}.
+[Sumulat] ka {sa akin} palagi.|[Menulislah] selalu {kepada saya}.
+{Kaniya} ang [itim na bag].|[Tas hitam itu] {miliknya}.
+[Tinuro] niya ito {sa atin}.|Dia [mengajarkan] ini {kepada kita}.
+[Maghihintay] ako {sa iyo}.|Saya akan [menunggu]{mu}.
+Hindi {akin} ang [perang] ito.|[Uang] ini bukan {milik saya}.
+[Sasama] kami {sa kanila}.|Kami akan [ikut] {dengan mereka}.
+{Amin} ang [asong] puti.|[Anjing] putih itu {milik kami}.
+#11
+*[Ano] {ito}?|[Apa] {ini}?
+*{Nandito} ang [susi].|[Kuncinya] {ada di sini}.
+*{Doon} siya [nakatira].|Dia [tinggal] {di sana}.
+Bago ang [bahay] na {ito}.|[Rumah] {ini} baru.
+Kaibigan ko ang [babaeng] {iyon}.|[Wanita] {itu} teman saya.
+[Umupo] ka {dito}.|[Duduklah] {di sini}.
+{Nandoon} ang [istasyon].|[Stasiunnya] {ada di sana}.
+Magkano ang [isdang] {iyan}?|Berapa harga [ikan] {itu}?
+[Kumain] kami {roon} kahapon.|Kemarin kami [makan] {di sana}.
+{Ito} ang [asawa ko].|{Ini} [suami saya].
+{Nandiyan} ba si [Kuya Ben]?|Apakah [Kak Ben] {ada di situ}?
+{Dito} ako [nagtatrabaho].|Saya [bekerja] {di sini}.
+Kanino ang [kotseng] {iyon}?|Milik siapa [mobil] {itu}?
+{Iyan} ang [upuan mo].|{Itu} [tempat dudukmu].
+[Maghintay] ka {riyan}.|[Tunggulah] {di situ}.
+Mahal ang [relong] {ito}.|[Jam tangan] {ini} mahal.
+{Nandito} na ang [mga bisita].|[Para tamu] sudah {ada di sini}.
+{Iyon} ang [paaralan namin].|{Itu} [sekolah kami].
+#12
+*{May} [dalawang anak] siya.|Dia {punya} [dua anak].
+*{Mayroon} ka bang [lapis]?|Kamu {punya} [pensil]?
+*{Wala} akong [pera].|Saya {tidak punya} [uang].
+{May} [bisita] kami ngayon.|Hari ini kami {ada} [tamu].
+{Walang} [tubig] sa banyo.|{Tidak ada} [air] di kamar mandi.
+{May} [aso] ang kapitbahay ko.|Tetangga saya {punya} [anjing].
+{Mayroon} akong [tanong].|Saya {punya} [pertanyaan].
+{Wala} siyang [trabaho].|Dia {tidak punya} [pekerjaan].
+{May} [bangko] ba rito?|Apakah {ada} [bank] di sini?
+{Mayroon} silang [bagong kotse].|Mereka {punya} [mobil baru].
+{Walang} [klase] bukas.|Besok {tidak ada} [kelas].
+{May} [gatas] pa sa ref.|Masih {ada} [susu] di kulkas.
+{Wala} kaming [oras] ngayon.|Kami {tidak punya} [waktu] sekarang.
+{May} [sakit] si Lolo.|Kakek [sakit].
+{Mayroon} ba kayong [kuwarto]?|Apakah Anda {punya} [kamar]?
+{Walang} [asukal] ang kape ko.|Kopi saya {tidak ada} [gulanya].
+{May} [parke] sa tabi ng ilog.|{Ada} [taman] di tepi sungai.
+{Wala} akong [kapatid].|Saya {tidak punya} [saudara].
+#13
+*{Hindi} ako [marunong] lumangoy.|Saya {tidak} [bisa] berenang.
+*{Hindi} [mahal] ang isda.|Ikannya {tidak} [mahal].
+*{Hindi} siya [doktor].|Dia {bukan} [dokter].
+{Hindi} ako [umiinom] ng kape.|Saya {tidak} [minum] kopi.
+{Hindi} [malaki] ang kusina.|Dapurnya {tidak} [besar].
+{Hindi} kami [taga-Maynila].|Kami {bukan} [dari Manila].
+{Hindi} [dumating] ang bus.|Busnya {tidak} [datang].
+{Hindi} ko [alam] ang sagot.|Saya {tidak} [tahu] jawabannya.
+{Hindi} [mainit] ngayong araw.|Hari ini {tidak} [panas].
+{Hindi} siya [kumakain] ng karne.|Dia {tidak} [makan] daging.
+{Hindi} [akin] ang bag na ito.|Tas ini {bukan} [milik saya].
+{Hindi} sila [nagtatrabaho] tuwing Linggo.|Mereka {tidak} [bekerja] setiap Minggu.
+{Hindi} [malayo] ang hotel.|Hotelnya {tidak} [jauh].
+{Hindi} ko [nakita] si Ana.|Saya {tidak} [melihat] Ana.
+{Hindi} [estudyante] si Carlo.|Carlo {bukan} [pelajar].
+{Hindi} ka ba [pagod]?|Kamu {tidak} [lelah]?
+{Hindi} [bago] ang sapatos niya.|Sepatunya {tidak} [baru].
+{Hindi} namin [naiintindihan] ito.|Kami {tidak} [mengerti] ini.
+#14
+*{Huwag kang} [umiyak].|{Jangan} [menangis].
+*{Huwag po kayong} [manigarilyo] rito.|Mohon {jangan} [merokok] di sini.
+*{Huwag mong} [kalimutan] ang payong.|{Jangan} [lupa] payungnya.
+{Huwag kang} [tumakbo] sa kalsada.|{Jangan} [lari] di jalan.
+{Huwag mong} [buksan] ang bintana.|{Jangan} [buka] jendelanya.
+{Huwag kayong} [maingay] sa klase.|{Jangan} [berisik] di kelas.
+{Huwag kang} [mahuli] bukas.|{Jangan} [terlambat] besok.
+{Huwag mong} [inumin] ang tubig na iyan.|{Jangan} [minum] air itu.
+{Huwag po kayong} [umupo] sa basang silya.|Mohon {jangan} [duduk] di kursi yang basah.
+{Huwag kang} [matakot] sa aso.|{Jangan} [takut] kepada anjing.
+{Huwag mong} [kainin] ang keyk ko.|{Jangan} [makan] kue saya.
+{Huwag kayong} [umalis] nang maaga.|{Jangan} [pergi] terlalu awal.
+{Huwag mong} [hawakan] ang mainit na kaldero.|{Jangan} [pegang] panci yang panas.
+{Huwag kang} [mag-alala] sa akin.|{Jangan} [khawatir] tentang saya.
+{Huwag kayong} [lumangoy] sa ilog.|{Jangan} [berenang] di sungai.
+{Huwag mong} [isara] ang pinto.|{Jangan} [tutup] pintunya.
+{Huwag kang} [matulog] sa sahig.|{Jangan} [tidur] di lantai.
+{Huwag mong} [sabihin] ito kay Ben.|{Jangan} [katakan] ini kepada Ben.
+#15
+*{Gusto ko} ng [kape].|Saya {mau} [kopi].
+*{Gusto mo} bang [kumain]?|Kamu {mau} [makan]?
+*{Ayaw niyang} [umalis].|Dia {tidak mau} [pergi].
+{Gusto ko} ng [malamig na tubig].|Saya {mau} [air dingin].
+{Gusto niyang} [matulog] nang maaga.|Dia {mau} [tidur] lebih awal.
+{Ayaw ko} ng [maanghang] na pagkain.|Saya {tidak suka} makanan [pedas].
+{Gusto naming} [pumunta] sa dagat.|Kami {mau} [pergi] ke laut.
+{Gusto mo} ba ng [tsaa]?|Kamu {mau} [teh]?
+{Ayaw niya} ng [gulay at isda].|Dia {tidak suka} [sayur dan ikan].
+{Gusto kong} [matuto] ng Tagalog.|Saya {mau} [belajar] bahasa Tagalog.
+{Gusto nilang} [bumili] ng bahay.|Mereka {mau} [membeli] rumah.
+{Ayaw kong} [magluto] ngayon.|Saya {tidak mau} [memasak] sekarang.
+{Gusto ni} Ana ng [pulang damit].|Ana {mau} [baju merah].
+{Ayaw nilang} [maghintay] nang matagal.|Mereka {tidak mau} [menunggu] lama.
+{Gusto kong} [manood] ng pelikula.|Saya {mau} [menonton] film.
+{Gusto niya} ng [malalaking aso].|Dia {suka} [anjing besar].
+{Ayaw mong} [sumama] sa amin?|Kamu {tidak mau} [ikut] dengan kami?
+{Gusto naming} [umupo] sa labas.|Kami {mau} [duduk] di luar.
+#16
+*{Kailangan} kong [umuwi].|Saya {harus} [pulang].
+*{Dapat} kang [magpahinga].|Kamu {seharusnya} [beristirahat].
+*{Puwede} ba akong [pumasok]?|{Boleh}kah saya [masuk]?
+{Kailangan} kong [mag-aral] ngayon.|Saya {harus} [belajar] sekarang.
+{Puwede} kang [umupo] rito.|Kamu {boleh} [duduk] di sini.
+{Dapat} kang [uminom] ng gamot.|Kamu {seharusnya} [minum] obat.
+{Kailangan} naming [bumili] ng bigas.|Kami {perlu} [membeli] beras.
+{Puwede} ba tayong [magkita] bukas?|{Bisa}kah kita [bertemu] besok?
+{Dapat} tayong [umalis] nang maaga.|Kita {seharusnya} [berangkat] lebih awal.
+{Kailangan} niyang [magtrabaho] sa Sabado.|Dia {harus} [bekerja] hari Sabtu.
+{Puwede} ka bang [tumulong] sa akin?|{Bisa}kah kamu [membantu] saya?
+{Kailangan} ko ng [bagong sapatos].|Saya {perlu} [sepatu baru].
+{Dapat} silang [matulog] na.|Mereka {seharusnya} sudah [tidur].
+{Puwede} po ba akong [magtanong]?|{Boleh}kah saya [bertanya]?
+{Kailangan} mong [linisin] ang kuwarto.|Kamu {harus} [membersihkan] kamar.
+Hindi {puwedeng} [manigarilyo] rito.|Tidak {boleh} [merokok] di sini.
+{Kailangan} natin ng [tulong].|Kita {perlu} [bantuan].
+{Dapat} kayong [mag-ingat] sa daan.|Kalian {seharusnya} [berhati-hati] di jalan.
+#17
+*[K]{um}[ain] na ako.|Saya {sudah} [makan].
+*[K]{uma}[kain] ako ngayon.|Saya {sedang} [makan].
+*{Ka}[kain] ako mamaya.|Saya {akan} [makan] nanti.
+{Nag}[luto] si Nanay ng adobo kahapon.|Kemarin Ibu [memasak] adobo.
+{Naglu}[luto] siya ng hapunan ngayon.|Dia {sedang} [memasak] makan malam sekarang.
+{Maglu}[luto] ako ng isda mamaya.|Nanti saya {akan} [memasak] ikan.
+[B]{um}[ili] ako ng gatas kanina.|Tadi saya [membeli] susu.
+{Bi}[bili] kami ng kotse sa Mayo.|Kami {akan} [membeli] mobil bulan Mei.
+[D]{um}[ating] si Ben kagabi.|Ben [datang] tadi malam.
+{Da}[rating] ang tren mamaya.|Keretanya {akan} [datang] nanti.
+{Umu}[ulan] sa labas ngayon.|Di luar {sedang} [hujan] sekarang.
+{U}[ulan] yata bukas.|Sepertinya besok {akan} [hujan].
+{Nagla}[laro] ang mga bata ngayon.|Anak-anak {sedang} [bermain] sekarang.
+{Magla}[laro] kami ng bola bukas.|Besok kami {akan} [bermain] bola.
+{Na}[tulog] ako nang maaga kagabi.|Tadi malam saya [tidur] lebih awal.
+{Natu}[tulog] pa si Tatay.|Ayah masih [tidur].
+{A}[alis] sila sa Biyernes.|Mereka {akan} [berangkat] hari Jumat.
+{Nag-a}[aral] ang kapatid ko ngayon.|Saudara saya {sedang} [belajar] sekarang.
+#18
+*[B]{um}[ili] ako ng tinapay.|Saya [membeli] roti.
+*{Um}[alis] siya kahapon.|Dia [pergi] kemarin.
+*{Umi}[inom] kami ng tubig.|Kami {sedang} [minum] air.
+[S]{um}[ulat] ako ng tula.|Saya [menulis] puisi.
+[K]{uma}[kanta] si Liza sa banyo.|Liza {sedang} [menyanyi] di kamar mandi.
+[P]{um}[unta] kami sa simbahan.|Kami [pergi] ke gereja.
+{Um}[upo] ang matanda sa parke.|Orang tua itu [duduk] di taman.
+[T]{uma}[takbo] ang aso sa kalsada.|Anjingnya {sedang} [berlari] di jalan.
+[B]{um}[asa] siya ng dalawang libro.|Dia [membaca] dua buku.
+[K]{um}[uha] ako ng plato.|Saya [mengambil] piring.
+[L]{uma}[langoy] ang mga bata sa ilog.|Anak-anak {sedang} [berenang] di sungai.
+{Um}[inom] siya ng gamot kanina.|Tadi dia [minum] obat.
+[S]{um}[akay] kami ng dyip.|Kami [naik] jip.
+[T]{um}[awag] ang doktor kahapon.|Dokternya [menelepon] kemarin.
+[P]{um}[asok] ang pusa sa bahay.|Kucingnya [masuk] ke rumah.
+{Umi}[iyak] ang sanggol ngayon.|Bayinya {sedang} [menangis] sekarang.
+[T]{um}[ulong] kami kay Lola.|Kami [membantu] Nenek.
+[K]{um}[ain] sila ng pansit.|Mereka [makan] bihun goreng.
+#19
+*{Naglu}[luto] si Nanay.|Ibu {sedang} [memasak].
+*{Mag-a}[aral] ako bukas.|Besok saya {akan} [belajar].
+*{Nag}[linis] kami ng bahay.|Kami [membersihkan] rumah.
+{Nagta}[trabaho] si Kuya sa bangko.|Kakak [bekerja] di bank.
+{Nag}[laba] ako ng mga damit.|Saya [mencuci] baju.
+{Maglu}[luto] si Tatay sa Linggo.|Ayah {akan} [memasak] hari Minggu.
+{Nagba}[basa] siya ng nobela.|Dia {sedang} [membaca] novel.
+{Nag}[dala] sila ng pagkain.|Mereka [membawa] makanan.
+{Nagsa}[salita] ka ba ng Tagalog?|Apakah kamu [berbicara] bahasa Tagalog?
+{Nag}[bayad] na ako sa kahera.|Saya sudah [membayar] ke kasir.
+{Magba}[bakasyon] kami sa Bali.|Kami {akan} [berlibur] di Bali.
+{Naghi}[hintay] ako sa labas.|Saya {sedang} [menunggu] di luar.
+{Nag-}[usap] kami ni Ana kagabi.|Tadi malam saya dan Ana [mengobrol].
+{Nagtu}[turo] siya ng Ingles.|Dia [mengajar] bahasa Inggris.
+{Nag-}[almusal] ka na ba?|Apakah kamu sudah [sarapan]?
+{Magta}[tanong] ako sa guro.|Saya {akan} [bertanya] kepada guru.
+{Nagbi}[bihis] ang mga bata.|Anak-anak {sedang} [berpakaian].
+{Nag}[tanim] si Lolo ng puno.|Kakek [menanam] pohon.
+#20
+*{Natu}[tulog] ang sanggol.|Bayinya {sedang} [tidur].
+*{Na}[kita] ko siya sa palengke.|Saya [melihatnya] di pasar.
+*{Mali}[ligo] muna ako.|Saya [mandi] dulu.
+{Na}[ligo] ako kaninang umaga.|Tadi pagi saya [mandi].
+{Nano}[nood] kami ng telebisyon.|Kami {sedang} [menonton] televisi.
+{Naki}[kita] mo ba ang bundok?|Apakah kamu [melihat] gunungnya?
+{Matu}[tulog] na ang mga bata.|Anak-anak {akan} [tidur] sekarang.
+{Na}[nood] siya ng laro kagabi.|Tadi malam dia [menonton] pertandingan.
+{Na}[alala] ko ang pangalan niya.|Saya [ingat] namanya.
+{Ma}[tulog] ka nang walong oras.|[Tidur]lah delapan jam.
+{Maki}[kita] natin sila bukas.|Besok kita {akan} [bertemu] mereka.
+{Nali}[ligo] si Ben ngayon.|Ben {sedang} [mandi] sekarang.
+{Na}[kinig] kami sa radyo.|Kami [mendengarkan] radio.
+{Na}[tulog] ka ba nang mabuti?|Apakah kamu [tidur] nyenyak?
+{Na}[rinig] ko ang balita.|Saya [mendengar] beritanya.
+{Mano}[nood] tayo ng sine sa Sabado.|Kita {akan} [menonton] film di bioskop hari Sabtu.
+{Na}[kita] nila ang nawawalang aso.|Mereka [menemukan] anjing yang hilang.
+{Naki}[kinig] siya ng musika.|Dia {sedang} [mendengarkan] musik.
+#21
+*[K]{in}[ain] ko ang mangga.|Mangga itu saya [makan].
+*[B]{in}[uksan] niya ang pinto.|Dia [membuka] pintu itu.
+*{I}[b]{in}[igay] ni Ana ang libro.|Ana [memberikan] buku itu.
+[B]{in}[ili] ko ang pulang bag.|Tas merah itu saya [beli].
+[B]{in}[asa] niya ang sulat.|Surat itu dia [baca].
+{In}[inom] ng bata ang gatas.|Susu itu [diminum] anak itu.
+[S]{in}[ulat] ni Rizal ang nobela.|Novel itu [ditulis] Rizal.
+[H]{in}[ugas]{an} ko ang mga plato.|Piring-piring itu saya [cuci].
+[T]{in}[awag]{an} niya ang doktor.|Dokter itu dia [telepon].
+[N]{i}[luto] ni Lola ang isda.|Ikan itu [dimasak] Nenek.
+{I}[s]{in}[ara] ko ang bintana.|Jendela itu saya [tutup].
+[K]{in}[uha] nila ang susi.|Kunci itu mereka [ambil].
+[N]{i}[linis] namin ang kusina.|Dapur itu kami [bersihkan].
+{I}[t]{in}[apon] niya ang basura.|Sampah itu dia [buang].
+[G]{in}[amit] ko ang telepono mo.|Teleponmu saya [pakai].
+[H]{in}[anap] namin ang aso.|Anjing itu kami [cari].
+[T]{in}[ulung]{an} ko si Nanay.|Ibu saya [bantu].
+[B]{in}[ayar]{an} ni Tatay ang utang.|Utang itu [dibayar] Ayah.
+#22
+*[Umupo] {po kayo}.|{Silakan} [duduk].
+*{Paki}[bukas] ang bintana.|{Tolong} [buka] jendelanya.
+*[Kunin] {mo} ang bag.|[Ambil] tasnya.
+[Isara] {mo} ang pinto.|[Tutup] pintunya.
+{Paki}[abot] ang asin.|{Tolong} [ambilkan] garamnya.
+[Pumasok] {po kayo} sa loob.|{Silakan} [masuk] ke dalam.
+{Paki}[hintay] ako sa labas.|{Tolong} [tunggu] saya di luar.
+[Basahin] {ninyo} ang tanong.|[Baca]lah pertanyaannya, {kalian}.
+[Kumain] {ka} ng prutas.|[Makan]lah buah.
+{Paki}[sulat] ang pangalan mo rito.|{Tolong} [tulis] namamu di sini.
+[Inumin] {mo} ang gamot.|[Minum] obatnya.
+[Tumayo] {kayo}, mga bata.|[Berdiri]lah {kalian}, Anak-anak.
+{Paki}[ulit] ang sinabi mo.|{Tolong} [ulangi] ucapanmu.
+[Linisin] {mo} ang mesa.|[Bersihkan] mejanya.
+{Paki}[tawag] si Kuya Ben.|{Tolong} [panggil] Kak Ben.
+[Maghugas] {ka} ng kamay.|[Cuci]lah tangan.
+{Paki}[dala] ang mga libro rito.|{Tolong} [bawa] buku-buku itu ke sini.
+[Sabihin] {mo} ang totoo.|[Katakan] yang sebenarnya.
+#23
+*[Gutom] ka {ba}?|Kamu [lapar]?
+*[Guro] {ba} siya?|{Apakah} dia [guru]?
+*[Malayo] {ba} ang ospital?|{Apakah} rumah sakitnya [jauh]?
+[Pagod] ka {ba} ngayon?|{Apakah} kamu [lelah] hari ini?
+[Mahal] {ba} ang sapatos na ito?|{Apakah} sepatu ini [mahal]?
+[Taga-Maynila] {ba} sila?|{Apakah} mereka [dari Manila]?
+[Kumain] ka na {ba}?|{Apakah} kamu sudah [makan]?
+[Bukas] {ba} ang tindahan?|{Apakah} tokonya [buka]?
+[May asawa] ka na {ba}?|{Apakah} kamu sudah [menikah]?
+[Naiintindihan] mo {ba} ako?|{Apakah} kamu [mengerti] saya?
+[Kapatid] mo {ba} si Ana?|{Apakah} Ana [saudaramu]?
+[Umuulan] {ba} sa labas?|{Apakah} di luar [hujan]?
+[Pupunta] {ba} kayo sa kasal?|{Apakah} kalian akan [pergi] ke pernikahan itu?
+[Mainit] {ba} ang sabaw?|{Apakah} kuahnya [panas]?
+[Tama] {ba} ang sagot ko?|{Apakah} jawaban saya [benar]?
+[Nakita] mo {ba} ang susi ko?|{Apakah} kamu [melihat] kunci saya?
+[Estudyante] {ba} si Marco?|{Apakah} Marco [pelajar]?
+[Libre] {ba} ang silyang ito?|{Apakah} kursi ini [kosong]?
+#24
+*{Ano} ang [pangalan] mo?|{Siapa} [nama]mu?
+*{Saan} ka [nakatira]?|Kamu [tinggal] {di mana}?
+*{Magkano} [ito]?|[Ini] {berapa harganya}?
+{Sino} ang [guro] ninyo?|{Siapa} [guru] kalian?
+{Kailan} ang [kaarawan] mo?|{Kapan} [ulang tahun]mu?
+{Bakit} ka [umiiyak]?|{Mengapa} kamu [menangis]?
+{Ilan} ang [anak] ninyo?|{Berapa} [anak] kalian?
+{Paano} ka [pumunta] rito?|{Bagaimana} kamu [datang] ke sini?
+{Nasaan} ang [istasyon] ng tren?|{Di mana} [stasiun] kereta?
+{Ano} ang [ginagawa] mo?|{Apa} yang kamu [lakukan]?
+{Magkano} ang [tiket] sa bus?|{Berapa harga} [tiket] busnya?
+{Kailan} siya [darating]?|{Kapan} dia akan [datang]?
+{Sino} ang [kumain] ng keyk?|{Siapa} yang [makan] kuenya?
+{Saan} kayo [nagtatrabaho]?|{Di mana} kalian [bekerja]?
+{Bakit} [sarado] ang bangko?|{Mengapa} banknya [tutup]?
+{Paano} [lutuin] ang adobo?|{Bagaimana} cara [memasak] adobo?
+{Ilang} [araw] ka sa Cebu?|{Berapa} [hari] kamu di Cebu?
+{Kanino} ang [payong] na ito?|{Milik siapa} [payung] ini?
+#25
+*[Tapos] {na} ang klase.|Kelasnya {sudah} [selesai].
+*{Hindi pa} ako [kumakain].|Saya {belum} [makan].
+*[Bata] {pa} siya.|Dia {masih} [kecil].
+[Umalis] {na} ang bus.|Busnya {sudah} [berangkat].
+[Natutulog] {pa} si Ana.|Ana {masih} [tidur].
+{Hindi pa} [bukas] ang tindahan.|Tokonya {belum} [buka].
+[Gabi] {na}, umuwi tayo.|{Sudah} [malam], ayo pulang.
+{Hindi na} ako [naninigarilyo].|Saya {tidak} [merokok] {lagi}.
+[Mainit] {pa} ang kape.|Kopinya {masih} [panas].
+[Matanda] {na} ang aso namin.|Anjing kami {sudah} [tua].
+{Hindi pa} [dumarating] si Tatay.|Ayah {belum} [datang].
+Gusto mo {pa} ba ng [kanin]?|Kamu mau [nasi] {lagi}?
+[Nabasa] ko {na} ang libro.|Saya {sudah} [membaca] bukunya.
+{Hindi na} siya [nakatira] rito.|Dia {tidak} [tinggal] di sini {lagi}.
+[Umuulan] {pa} sa labas.|Di luar {masih} [hujan].
+[Handa] {na} ang hapunan.|Makan malam {sudah} [siap].
+{Hindi pa} kami [pagod].|Kami {belum} [lelah].
+[Nag-aaral] {pa} ang kapatid ko.|Saudara saya {masih} [bersekolah].
+#26
+*[Salamat] {po}.|[Terima kasih].
+*[Kumusta] {po} {kayo}?|[Apa kabar] {Anda}?
+*{Opo}, taga-Jakarta {po} ako.|{Ya}, saya dari Jakarta.
+[Magandang gabi] {po} sa inyo.|[Selamat malam] untuk Anda.
+[Magkano] {po} ang mangga?|[Berapa harga] mangganya?
+{Opo}, [naiintindihan] ko.|{Ya}, saya [mengerti].
+[Nasaan] {po} ang banyo?|[Di mana] kamar mandinya?
+[Tuloy] {po} kayo sa bahay.|[Silakan masuk] ke rumah.
+[Pasensiya] na {po}, Lola.|[Maaf], Nek.
+[Guro] {po} ako sa Bandung.|Saya [guru] di Bandung.
+{Hindi po}, [estudyante] ako.|{Bukan}, saya [pelajar].
+[Kumain] na {po} ba kayo?|Apakah Anda sudah [makan]?
+[Ano] {po} ang pangalan ninyo?|[Siapa] nama Anda?
+{Opo}, [darating] siya bukas.|{Ya}, dia akan [datang] besok.
+[Dalawang tiket] {po} sa Baguio.|[Dua tiket] ke Baguio.
+[Maraming salamat] {po}, Tita.|[Terima kasih banyak], Bibi.
+[Maupo] {po} muna {kayo} rito.|Silakan [duduk] dulu di sini.
+{Hindi po} [ako] ang doktor.|{Bukan} [saya] dokternya.
+#27
+*[Pupunta] {rin} ako.|Saya {juga} akan [pergi].
+*[Tubig] {lang} ang iinumin ko.|Saya {hanya} akan minum [air].
+*[Magpahinga] ka {muna}.|[Istirahatlah] {dulu}.
+[Masarap] {din} ang manok.|Ayamnya {juga} [enak].
+[Isa] {lang} ang anak nila.|Anak mereka {hanya} [satu].
+[Kumain] {muna} tayo.|Ayo kita [makan] {dulu}.
+[Guro] {rin} ang asawa niya.|Istrinya {juga} [guru].
+[Maghintay] ka {muna} rito.|[Tunggulah] {dulu} di sini.
+[Limang minuto] {lang} ang lakad.|Jalan kaki {hanya} [lima menit].
+[Mahal] {din} ang hotel na iyon.|Hotel itu {juga} [mahal].
+[Kaibigan] ko {lang} si Marco.|Marco {hanya} [teman] saya.
+[Magbihis] {muna} kayo.|[Berpakaianlah] {dulu} kalian.
+[Gusto] ko {rin} ng sorbetes.|Saya {juga} [mau] es krim.
+[Kape] {lang} po, salamat.|[Kopi] {saja}, terima kasih.
+[Maghugas] ka {muna} ng kamay.|[Cuci] tangan {dulu}.
+[Pagod] {din} ang mga bata.|Anak-anak {juga} [lelah].
+[Dito] {lang} ako sa bahay.|Saya [di sini] {saja}, di rumah.
+[Tumawag] {din} si Liza kagabi.|Tadi malam Liza {juga} [menelepon].
+#28
+*Pagod ako {pero} [masaya].|Saya lelah {tetapi} [senang].
+*Hindi siya pumasok {dahil} [may sakit] siya.|Dia tidak masuk {karena} [sakit].
+*Umuulan, {kaya} [nasa bahay] kami.|Hujan, {jadi} kami [di rumah].
+Bumili ako ng tinapay {at} [gatas].|Saya membeli roti {dan} [susu].
+Kape {o} [tsaa] ang gusto mo?|Kamu mau kopi {atau} [teh]?
+Maliit {pero} [maganda] ang bahay.|Rumahnya kecil {tetapi} [bagus].
+Masaya ako {dahil} [narito] ka.|Saya senang {karena} kamu [di sini].
+Hindi ako sasama {kasi} [pagod] ako.|Saya tidak ikut {karena} [lelah].
+Wala akong pera, {kaya} hindi ako [bumili].|Saya tidak punya uang, {jadi} tidak [membeli].
+Sasama ako {kung} [libre] ako bukas.|Saya akan ikut {jika} [luang] besok.
+Kumanta {at} [sumayaw] sila.|Mereka menyanyi {dan} [menari].
+Lunes {o} [Martes] ang alis namin.|Kami berangkat hari Senin {atau} [Selasa].
+Mahal {pero} [masarap] ang pagkain dito.|Makanan di sini mahal {tetapi} [enak].
+Umuwi siya {kasi} [gabi] na.|Dia pulang {karena} sudah [malam].
+Magdala ka ng payong {kung} [umuulan].|Bawalah payung {jika} [hujan].
+Gutom ako, {kaya} [kumain] ako.|Saya lapar, {jadi} saya [makan].
+Si Nanay {at} [si Tatay] ay guro.|Ibu {dan} [Ayah] guru.
+Hindi kami lumabas {dahil} [mainit].|Kami tidak keluar {karena} [panas].
+#29
+*{Ma}[init] ang kape.|Kopinya [panas].
+*{Bago} ang [sapatos ko].|[Sepatu saya] {baru}.
+*{Ma}[tamis] ang mangga.|Mangganya [manis].
+{Ma}[ganda] ang bulaklak na ito.|Bunga ini [indah].
+{Ma}[lamig] sa Baguio ngayon.|Di Baguio sekarang [dingin].
+{Ma}[bilis] tumakbo ang aso.|Anjing itu berlari [cepat].
+{Ma}[haba] ang buhok ni Liza.|Rambut Liza [panjang].
+{Ma}[sarap] ang adobo ni Lola.|Adobo buatan Nenek [enak].
+{Ma}[baho] ang basura.|Sampahnya [bau].
+{Ma}[dumi] ang sapatos mo.|Sepatumu [kotor].
+{Ma}[bigat] ang maleta ko.|Koper saya [berat].
+{Ma}[linis] ang kuwarto ng hotel.|Kamar hotelnya [bersih].
+{Ma}[asim] ang kalamansi.|Jeruk kalamansi itu [asam].
+{Ma}[talino] ang anak ni Ben.|Anak Ben [pintar].
+{Ma}[lakas] ang ulan kagabi.|Tadi malam hujannya [deras].
+{Ma}[dilim] na sa labas.|Di luar sudah [gelap].
+{Ma}[alat] ang tubig sa dagat.|Air laut [asin].
+{Ma}[saya] ang piyesta sa bayan.|Pesta di kota itu [meriah].
+#30
+*{Mas} [matangkad] si Ben {kaysa} kay Ana.|Ben {lebih} [tinggi] {daripada} Ana.
+*Ito ang {pinaka}[murang] bag.|Ini tas yang {paling} [murah].
+*{Napaka}[ganda] ng dagat.|Lautnya [indah] {sekali}.
+{Mas} [mahal] ang isda {kaysa} sa manok.|Ikan {lebih} [mahal] {daripada} ayam.
+Siya ang {pinaka}[matalino] sa klase.|Dia yang {paling} [pintar] di kelas.
+{Napaka}[init] ngayong araw.|Hari ini [panas] {sekali}.
+{Mas} [gusto] ko ang tsaa kaysa sa kape.|Saya {lebih} [suka] teh daripada kopi.
+Ito ang {pinaka}[malaking] kuwarto.|Ini kamar yang {paling} [besar].
+{Napaka}[bait] ng nanay mo.|Ibumu [baik hati] {sekali}.
+{Mas} [mabilis] ang tren {kaysa} sa bus.|Kereta {lebih} [cepat] {daripada} bus.
+Sino ang {pinaka}[bata] sa inyo?|Siapa yang {paling} [muda] di antara kalian?
+{Napaka}[mahal] ng hotel na ito.|Hotel ini [mahal] {sekali}.
+{Mas} [malamig] ngayon {kaysa} kahapon.|Hari ini {lebih} [dingin] {daripada} kemarin.
+Mayon ang {pinaka}[magandang] bulkan.|Mayon gunung api yang {paling} [indah].
+{Napaka}[sarap] ng luto mo.|Masakanmu [enak] {sekali}.
+{Mas} [luma] ang bahay namin {kaysa} sa inyo.|Rumah kami {lebih} [tua] {daripada} rumah kalian.
+Ito ang {pinaka}[mahabang] ilog dito.|Ini sungai yang {paling} [panjang] di sini.
+{Napaka}[tamis] ng keyk na ito.|Kue ini [manis] {sekali}.
+#31
+*{Alas-}[dos] na.|Sudah {pukul} [dua].
+*{Limampung} [piso] ang isda.|Ikannya {lima puluh} [peso].
+*May {tatlong} [kapatid] ako.|Saya punya {tiga} [saudara].
+Magsisimula ang klase nang {alas-}[otso].|Kelas mulai {pukul} [delapan].
+Bumili ako ng {anim} na [itlog].|Saya membeli {enam} [telur].
+{Dalawampung} [piso] ang tinapay.|Rotinya {dua puluh} [peso].
+Gumigising ako nang {alas-}[sais].|Saya bangun {pukul} [enam].
+May {limang} [silya] sa kusina.|Ada {lima} [kursi] di dapur.
+{Sampung} [taon] na ako rito.|Saya sudah {sepuluh} [tahun] di sini.
+{Isang daang} [piso] po ang manok.|Ayamnya {seratus} [peso].
+Aalis ang bus nang {ala-}[una].|Busnya berangkat {pukul} [satu].
+{Pitong} [araw] ang isang linggo.|Satu minggu {tujuh} [hari].
+Kumain siya ng {apat} na [saging].|Dia makan {empat} [pisang].
+Matutulog kami nang {alas-}[diyes].|Kami akan tidur {pukul} [sepuluh].
+{Walong} [estudyante] ang dumating.|{Delapan} [siswa] datang.
+{Dalawang} [kape] po, salamat.|{Dua} [kopi], terima kasih.
+Magkikita tayo nang {alas-}[singko].|Kita bertemu {pukul} [lima].
+May {siyam} na [kuwarto] ang bahay.|Rumah itu punya {sembilan} [kamar].
+#32
+*Dumating siya {noong} [Lunes].|Dia datang [hari Senin] {lalu}.
+*{Tuwing} [Linggo], nagsisimba kami.|{Setiap} [Minggu] kami ke gereja.
+*[Aalis] ako {bukas}.|Saya [berangkat] {besok}.
+Ikinasal sila {noong} [Mayo].|Mereka menikah bulan [Mei] {lalu}.
+Naglalaba si Nanay {tuwing} [Sabado].|Ibu mencuci {setiap} [hari Sabtu].
+[Nagluto] ako ng isda {kahapon}.|{Kemarin} saya [memasak] ikan.
+Uuwi siya {sa} [Disyembre].|Dia akan pulang bulan [Desember] {nanti}.
+[Nag-aaral] ako {ngayon}.|{Sekarang} saya [sedang belajar].
+Nasa Cebu kami {noong} [isang taon].|[Tahun] {lalu} kami di Cebu.
+Umiinom ako ng kape {tuwing} [umaga].|Saya minum kopi {setiap} [pagi].
+May pagsusulit kami {sa} [Miyerkoles].|Kami ada ujian [hari Rabu] {nanti}.
+[Pupunta] kami sa dagat {bukas}.|{Besok} kami akan [pergi] ke laut.
+Bata pa ako {noong} [2005].|{Pada} tahun [2005] saya masih kecil.
+{Tuwing} [gabi], nagbabasa siya.|{Setiap} [malam] dia membaca.
+[Umulan] nang malakas {kahapon}.|{Kemarin} [hujan] deras.
+Magkikita kami {sa} [susunod na linggo].|Kami akan bertemu [minggu depan].
+[Umalis] ang tren {kanina}.|Keretanya [berangkat] {tadi}.
+Bumibisita kami kay Lola {tuwing} [Pasko].|Kami mengunjungi Nenek {setiap} [Natal].

@@ -6,7 +6,7 @@ di level berbeda. Entri di level TERENDAH dipertahankan; semua entri di level le
 Duplikat di level yang sama tidak disentuh. Konsep (baris Indonesia) hanya dibuang bila sudah tak punya entri di bahasa mana pun.
 
 Keluaran:
-  docs/js/data.js        entri duplikat dihapus; indeks entri jamak bergeser
+  tools/data_src/data.js        entri duplikat dihapus; indeks entri jamak bergeser
   docs/js/gsk-ja-N3.js   kunci kalimat bawaan ikut dipetakan
   docs/js/dedup-lv.js    tabel pemetaan kunci kartu LAMA -> BARU + fungsi migrasi progres pengguna (ddlMig)
   tools/dedup_lv_laporan.csv  daftar entri yang dihapus beserta entri yang dipertahankan
@@ -19,7 +19,7 @@ OUT=os.path.join(JS,'dedup-lv.js')
 if os.path.exists(OUT) and not DRY: sys.exit('dedup-lv.js sudah ada: migrasi sudah pernah dibuat (hapus manual hanya bila ingin mengulang dari data lama).')
 ORD={'zh':['HSK 1','HSK 2','HSK 3','HSK 4','HSK 5','HSK 6','HSK 7-9'],'ja':['N5','N4','N3','N2','N1'],
      'de':['A1','A2','B1','B2','C1','C2'],'nl':['A1','A2','B1','B2','C1','C2'],'en':['A1','A2','B1','B2','C1','C2'],'eo':['A1','A2','B1','B2','C1','C2']}
-dp=os.path.join(JS,'data.js');s=open(dp,encoding='utf-8').read()
+dp=os.path.join(JS,'..','..','tools','data_src','data.js');s=open(dp,encoding='utf-8').read()
 i0=s.find('"C":[')+4;C,i1=json.JSONDecoder().raw_decode(s,i0)
 def nz(l,t):
     t=unicodedata.normalize('NFKC',t).strip()

@@ -1,0 +1,70 @@
+# Kosakata dasar tambahan (di luar 863 konsep awal), level terendah. Kolom sama dengan *_kosakata.txt.
+N:timur|silangan|Sumisikat ang araw sa silangan.|Matahari terbit di timur.|
+N:barat|kanluran|Lumulubog ang araw sa kanluran.|Matahari terbenam di barat.|
+A:manis|matamis|Matamis ang tsaang ito.|Teh ini manis.|
+N:hobi|libangan|Libangan ko ang pagbabasa.|Hobi saya membaca.|
+N:kartu pos|postkard|Nagsusulat ako ng postkard.|Saya menulis kartu pos.|
+O:lagi|ulit|Pakisabi ulit.|Tolong ulangi sekali lagi.|
+O:biasanya|karaniwan|Karaniwan, alas-sais ako bumabangon.|Biasanya saya bangun pukul enam.|
+O:nanti|mamaya|Darating ako mamaya.|Saya datang nanti.|
+O:setiap hari|araw-araw|Nag-aaral ako araw-araw.|Saya belajar setiap hari.|
+N:bola|bola|Naglalaro ng bola ang bata.|Anak itu bermain bola.|
+V:merokok|manigarilyo|Hindi siya naninigarilyo.|Dia tidak merokok.|
+V:memperkenalkan|ipakilala|Ipinapakilala ko ang kaibigan ko.|Saya memperkenalkan teman saya.|
+V:lahir|ipanganak|Ipinanganak ako sa Jakarta.|Saya lahir di Jakarta.|
+N:ibu kota|kabisera|Paris ang kabisera ng Pransiya.|Paris adalah ibu kota Prancis.|
+A:lajang|walang asawa|Walang asawa ang kuya ko.|Kakak saya masih lajang.|
+N:yogurt|yogurt|Kumakain ako ng yogurt.|Saya makan yogurt.|
+N:majalah|magasin|Nagbabasa ng magasin si Nanay.|Ibu membaca majalah.|
+N:huruf|titik|May limang titik ang salitang ito.|Kata ini punya lima huruf.|
+N:teks|teksto|Basahin mo ang tekstong ito.|Bacalah teks ini.|
+N:papan tulis|pisara|Nagsusulat ang guro sa pisara.|Guru menulis di papan tulis.|
+N:rekan kerja|katrabaho|Katrabaho ko siya.|Dia rekan kerja saya.|
+N:teater|teatro|Pupunta kami sa teatro.|Kami pergi ke teater.|
+N:kebun binatang|zoo|Nasa zoo ang mga bata.|Anak-anak ada di kebun binatang.|
+O:lusa|sa makalawa|Linggo sa makalawa.|Lusa hari Minggu.|
+N:bangunan|gusali|Napakataas ng gusaling ito.|Bangunan ini sangat tinggi.|
+N:pesan|mensahe|Nagsusulat ako ng mensahe.|Saya menulis pesan.|
+N:informasi|impormasyon|Mahalaga ang impormasyong ito.|Informasi ini penting.|
+N:formulir|porma|Punan ang pormang ito.|Isilah formulir ini.|
+O:paling|pinaka-|Siya ang pinakamatangkad sa klase.|Dia anak paling tinggi di kelas.|awalan pada kata sifat
+N:latihan|pagsasanay|Madali ang pagsasanay na ito.|Latihan ini mudah.|
+N:contoh|halimbawa|Sumulat ka ng isang halimbawa.|Tulislah satu contoh.|
+N:ukuran|sukat|Masyadong maliit ang sukat na ito.|Ukuran ini terlalu kecil.|
+O:sendirian|mag-isa|Nakatira akong mag-isa.|Saya tinggal sendirian.|
+N:kilogram|kilo|Isang kilong mansanas nga po.|Tolong satu kilogram apel.|
+N:liter|litro|Bumibili ako ng isang litrong gatas.|Saya membeli satu liter susu.|
+N:meter|metro|Isang metro ang haba ng mesa.|Meja ini panjangnya satu meter.|
+N:kilometer|kilometro|Dalawang kilometro ang layo.|Jaraknya dua kilometer.|
+O:tentang|tungkol sa|Nag-uusap kami tungkol sa pelikula.|Kami berbicara tentang film.|
+N:sejarah|kasaysayan|Nag-aaral ako ng kasaysayan.|Saya belajar sejarah.|
+N:matematika|matematika|Gusto ko ang matematika.|Saya suka matematika.|
+N:bagasi|bagahe|Nasaan ang bagahe ko?|Di mana bagasi saya?|
+O:dari mana|taga-saan|Taga-saan ka?|Kamu dari mana?|
+A:gratis|libre|Libre ang tiket na ito.|Tiket ini gratis.|
+N:bahasa inggris|Ingles|Nagsasalita ako ng Ingles.|Saya berbicara bahasa Inggris.|
+N:indonesia|Indonesia|Nakatira ako sa Indonesia.|Saya tinggal di Indonesia.|
+N:kali|beses|Dalawang beses akong nagkakape sa isang araw.|Saya minum kopi dua kali sehari.|
+N:kelompok|grupo|Maliit ang grupo namin.|Kelompok kami kecil.|
+N:kewarganegaraan|nasyonalidad|Ano ang nasyonalidad mo?|Apa kewarganegaraan Anda?|
+N:jurnalis|mamamahayag|Mamamahayag ang tatay ko.|Ayah saya jurnalis.|
+N:roti lapis|sandwich|Kumakain ako ng sandwich.|Saya makan roti lapis.|
+N:bola basket|basketbol|Naglalaro kami ng basketbol.|Kami bermain bola basket.|
+N:percakapan|usapan|Makinig sa usapan.|Dengarkan percakapan ini.|
+N:tahun lalu|noong isang taon|Nasa Bali ako noong isang taon.|Tahun lalu saya di Bali.|
+N:tahun depan|sa isang taon|Pupunta ako sa Hapon sa isang taon.|Tahun depan saya pergi ke Jepang.|
+N:toko buku|tindahan ng libro|Malapit sa istasyon ang tindahan ng libro.|Toko buku itu dekat stasiun.|
+N:ruang kelas|silid-aralan|Malaki ang silid-aralan.|Ruang kelas ini besar.|
+N:balkon|balkonahe|May balkonahe ang apartment.|Apartemen ini punya balkon.|
+N:pizza|pizza|Kumakain kami ng pizza.|Kami makan pizza.|
+N:kakak laki-laki|kuya|Estudyante ang kuya ko.|Kakak laki-laki saya mahasiswa.|
+N:kakak perempuan|ate|Guro ang ate ko.|Kakak perempuan saya guru.|
+N:adik laki-laki|nakababatang kapatid na lalaki|Sampung taong gulang ang nakababatang kapatid kong lalaki.|Adik laki-laki saya sepuluh tahun.|
+N:adik perempuan|nakababatang kapatid na babae|May nakababatang kapatid akong babae.|Saya punya adik perempuan.|
+N:ranjang|kama|Natutulog ang pusa sa kama.|Kucing tidur di ranjang.|
+A:lama|luma|Luma na ang bahay na iyon.|Rumah itu sudah lama.|
+N:minggu lalu|noong isang linggo|Umulan noong isang linggo.|Minggu lalu hujan.|
+O:malam ini|mamayang gabi|Nasa bahay ako mamayang gabi.|Malam ini saya di rumah.|
+N:tempat parkir|paradahan|Nasaan ang paradahan?|Di mana tempat parkir?|
+N:hari libur|araw na walang pasok|Bukas ay araw na walang pasok.|Besok hari libur.|
+N:kesalahan|pagkakamali|May isang pagkakamali rito.|Ada satu kesalahan di sini.|

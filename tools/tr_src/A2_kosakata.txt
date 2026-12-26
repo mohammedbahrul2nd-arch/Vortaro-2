@@ -1,0 +1,554 @@
+# Kosakata A2 (dan beberapa kata A1 yang terlewat). Kolom sama dengan A1_kosakata.txt. Level tiap kata di tools/level_baru.txt.
+N:awal|başlangıç|Bu hikâyenin başlangıcı çok güzel.|Awal cerita ini sangat bagus.|başlangıç awal; başlamak mulai
+N:alat|alet|Bu alet mutfakta çok yararlı.|Alat ini sangat berguna di dapur.|
+N:arti|anlam|Bu kelimenin anlamı ne?|Apa arti kata ini?|anlam arti; anlamak mengerti
+N:acara|etkinlik|Etkinlik saat dokuzda başlıyor.|Acaranya mulai pukul sembilan.|
+N:aturan|kural|Oyunun kuralları çok kolay.|Aturan permainannya sangat mudah.|
+N:budaya|kültür|Türk kültürünü merak ediyorum.|Saya penasaran dengan budaya Turki.|
+N:daftar|liste|Adım listede yok.|Nama saya tidak ada di daftar.|
+N:derajat|derece|Bugün hava otuz derece.|Hari ini suhu udara tiga puluh derajat.|juga berarti tingkat atau peringkat
+N:es|buz|Bardağa biraz buz koydum.|Saya memasukkan sedikit es ke gelas.|buz es batu; dondurma es krim
+N:hasil|sonuç|Sınav sonuçları yarın belli olacak.|Hasil ujian akan diketahui besok.|
+N:handuk|havlu|Temiz havlular dolapta.|Handuk bersih ada di lemari.|
+N:hewan peliharaan|evcil hayvan|Evcil hayvanın var mı?|Apakah kamu punya hewan peliharaan?|
+N:ide|fikir|Bu çok iyi bir fikir.|Ini ide yang sangat bagus.|kawan palsu: fikir kata benda, pikir düşünmek
+N:ilmu pengetahuan|bilim|Oğlum bilim kitapları okuyor.|Anak laki-laki saya membaca buku-buku ilmu pengetahuan.|
+N:istirahat|mola|On dakika mola verelim.|Mari kita istirahat sepuluh menit.|mola vermek = mengambil jeda
+N:jamur|mantar|Çorbada mantar var mı?|Apakah ada jamur di dalam sup itu?|
+N:janji temu|randevu|Yarın doktordan randevum var.|Besok saya ada janji temu dengan dokter.|randevu almak = membuat janji temu
+N:kalender|takvim|Takvim mutfak duvarında.|Kalendernya ada di dinding dapur.|
+N:kebiasaan|alışkanlık|Erken kalkmak iyi bir alışkanlık.|Bangun pagi adalah kebiasaan yang baik.|
+N:kecelakaan|kaza|Caddede bir kaza oldu.|Terjadi kecelakaan di jalan raya.|kaza geçirmek = mengalami kecelakaan
+N:kegiatan|faaliyet|Okulda birçok faaliyet var.|Ada banyak kegiatan di sekolah.|mirip etkinlik; faaliyet lebih resmi
+N:kesehatan|sağlık|Spor sağlık için çok önemli.|Olahraga sangat penting untuk kesehatan.|sağlık kesehatan; sağlıklı sehat
+N:keberuntungan|şans|Bugün hiç şansım yok.|Hari ini saya sama sekali tidak beruntung.|İyi şanslar! = Semoga berhasil!
+N:kebahagiaan|mutluluk|Size mutluluklar dilerim.|Saya mendoakan kebahagiaan untuk Anda.|dari mutlu, bahagia
+N:langkah|adım|Bebek ilk adımını attı.|Bayi itu melakukan langkah pertamanya.|adım juga berarti nama saya
+N:lalu lintas|trafik|Bu sabah trafik çok yoğun.|Pagi ini lalu lintas sangat padat.|
+N:listrik|elektrik|Köyde iki saat elektrik yoktu.|Di desa tidak ada listrik selama dua jam.|
+N:luar negeri|yurt dışı|Ablam yurt dışında çalışıyor.|Kakak perempuan saya bekerja di luar negeri.|lawan: yurt içi
+N:masa depan|gelecek|Gelecek için para biriktiriyoruz.|Kami menabung untuk masa depan.|gelecek hafta = minggu depan
+N:mesin cuci|çamaşır makinesi|Çamaşır makinesi yine bozuldu.|Mesin cucinya rusak lagi.|çamaşır = cucian
+N:musisi|müzisyen|Komşumuz ünlü bir müzisyen.|Tetangga kami musisi terkenal.|
+N:pabrik|fabrika|Babam bir fabrikada çalışıyor.|Ayah saya bekerja di sebuah pabrik.|
+N:pekerja|işçi|İşçiler öğlen dinleniyor.|Para pekerja beristirahat pada siang hari.|terutama buruh atau pekerja kasar
+N:pelanggan|müşteri|Müşteriler kapıda bekliyor.|Para pelanggan menunggu di pintu.|
+N:pemandangan|manzara|Balkondan manzara harika.|Pemandangan dari balkon luar biasa.|
+N:penyakit|hastalık|Bu hastalık çocuklarda yaygın.|Penyakit ini umum pada anak-anak.|hasta sakit; hastalık penyakit
+N:pendapat|görüş|Bu konuda görüşünüz ne?|Apa pendapat Anda tentang hal ini?|dari görmek, melihat
+N:pengalaman|deneyim|Bu işte deneyimim yok.|Saya tidak punya pengalaman dalam pekerjaan ini.|
+N:perabotan|mobilya|Yeni ev için mobilya aldık.|Kami membeli perabotan untuk rumah baru.|
+N:perasaan|duygu|Duygularını bana anlattı.|Dia menceritakan perasaannya kepada saya.|
+N:pertunjukan|gösteri|Gösteri bu akşam sekizde başlıyor.|Pertunjukannya mulai pukul delapan malam ini.|
+N:pusat perbelanjaan|alışveriş merkezi|Alışveriş merkezi saat onda açılıyor.|Pusat perbelanjaan itu buka pukul sepuluh.|sering disingkat AVM
+N:program|program|Bu programı her hafta izliyorum.|Saya menonton program ini setiap minggu.|
+N:rapat|toplantı|Toplantı pazartesi günü olacak.|Rapatnya akan diadakan hari Senin.|
+N:rencana|plan|Hafta sonu için planın var mı?|Apakah kamu punya rencana untuk akhir pekan?|
+N:rumput|çimen|Çocuklar çimenlerin üstünde oturuyor.|Anak-anak duduk di atas rumput.|
+N:sabun|sabun|Ellerini sabunla yıka.|Cuci tanganmu dengan sabun.|
+N:sampah|çöp|Dün akşam çöpü dışarı çıkardım.|Tadi malam saya membawa sampah ke luar.|
+N:sakit kepala|baş ağrısı|Baş ağrısı için ilaç aldım.|Saya minum obat untuk sakit kepala.|Başım ağrıyor = Kepala saya sakit
+N:seni|sanat|Ablam üniversitede sanat okuyor.|Kakak perempuan saya kuliah seni di universitas.|
+N:seragam|üniforma|Hemşireler beyaz üniforma giyiyor.|Para perawat memakai seragam putih.|
+N:situs web|site|Bu siteden kitap alıyorum.|Saya membeli buku dari situs web ini.|site juga berarti kompleks perumahan
+N:suhu|sıcaklık|Gece sıcaklık çok düştü.|Suhunya turun banyak pada malam hari.|sıcak panas; sıcaklık suhu
+N:sisi|taraf|Eczane yolun sağ tarafında.|Apotek ada di sisi kanan jalan.|
+N:tanah|toprak|Yağmurdan sonra toprak ıslak.|Tanahnya basah setelah hujan.|
+N:tanda|işaret|Kapıdaki işareti gördün mü?|Apakah kamu melihat tanda di pintu?|
+N:tim|takım|Bizim takım maçı kazandı.|Tim kami memenangkan pertandingan itu.|takım elbise = setelan jas
+N:topik|konu|Bugünkü dersin konusu ne?|Apa topik pelajaran hari ini?|
+N:tugas|görev|Bu görev benim için zor.|Tugas ini sulit bagi saya.|görev tugas atau kewajiban; ödev PR
+N:undangan|davet|Davetiniz için teşekkür ederim.|Terima kasih atas undangan Anda.|davetiye = kartu undangan
+N:tujuan|amaç|Bu kursun amacı ne?|Apa tujuan kursus ini?|amaç maksud; bukan tempat tujuan
+N:berita|haber|Sana iyi bir haberim var.|Saya punya berita baik untukmu.|jamak haberler = siaran berita
+N:bos|patron|Patronum bugün ofiste değil.|Bos saya tidak ada di kantor hari ini.|
+N:bukit|tepe|Tepede eski bir ev var.|Ada rumah tua di atas bukit.|tepe bukit atau puncak; dağ gunung
+N:cincin|yüzük|Annemin yüzüğü altından.|Cincin ibu saya terbuat dari emas.|
+N:gunting|makas|Kâğıdı makasla kesiyorum.|Saya memotong kertas dengan gunting.|
+N:liburan musim panas|yaz tatili|Yaz tatilinde Antalya'ya gideceğiz.|Kami akan pergi ke Antalya pada liburan musim panas.|
+N:masyarakat|toplum|Toplum hızla değişiyor.|Masyarakat berubah dengan cepat.|
+N:kunjungan|ziyaret|Ziyaretiniz bizi çok mutlu etti.|Kunjungan Anda membuat kami sangat bahagia.|ziyaret etmek = mengunjungi
+N:lapangan olahraga|spor sahası|Okulun büyük bir spor sahası var.|Sekolah itu punya lapangan olahraga yang besar.|
+N:panci|tencere|Tencere çok sıcak, dikkat et!|Pancinya sangat panas, hati-hati!|
+N:badai|fırtına|Dün gece büyük bir fırtına vardı.|Tadi malam ada badai besar.|
+N:kacamata hitam|güneş gözlüğü|Plajda güneş gözlüğü takıyorum.|Saya memakai kacamata hitam di pantai.|kacamata dipakai: takmak, bukan giymek
+N:biaya|ücret|Kursun ücreti çok yüksek.|Biaya kursusnya sangat tinggi.|ücret juga berarti upah
+N:bagian|bölüm|Kitabın ilk bölümünü okudum.|Saya sudah membaca bagian pertama buku itu.|juga bab, episode, atau jurusan kuliah
+N:obral|indirim|Bu mağazada büyük indirim var.|Ada obral besar di toko ini.|indirim diskon atau obral
+N:tempat kerja|iş yeri|İş yerim eve çok yakın.|Tempat kerja saya sangat dekat dari rumah.|
+N:tempat tinggal|konut|Bu bölgede yeni konutlar var.|Ada tempat tinggal baru di daerah ini.|kata resmi; sehari-hari pakai ev
+N:pegawai|memur|Memur pasaportuma baktı.|Pegawai itu memeriksa paspor saya.|terutama pegawai negeri
+N:tahun baru|yeni yıl|Yeni yılınız kutlu olsun!|Selamat Tahun Baru!|
+N:ac|klima|Lütfen klimayı açar mısın?|Bisakah kamu menyalakan AC?|
+N:kepala sekolah|okul müdürü|Okul müdürü velilerle konuşuyor.|Kepala sekolah berbicara dengan para orang tua murid.|müdür saja berarti kepala, direktur, manajer
+N:loket|gişe|Biletleri gişeden aldık.|Kami membeli tiketnya di loket.|
+N:tisu|kâğıt mendil|Çantamda kâğıt mendil var.|Ada tisu di tas saya.|mendil saja bisa berarti saputangan
+N:kosmetik|makyaj malzemesi|Makyaj malzemelerim bu çantada.|Kosmetik saya ada di tas ini.|makyaj yapmak = berdandan
+N:alat musik|müzik aleti|Hangi müzik aletini çalıyorsun?|Alat musik apa yang kamu mainkan?|memainkan alat musik: çalmak
+N:tas tangan|el çantası|Annem yeni bir el çantası aldı.|Ibu saya membeli tas tangan baru.|
+N:kue kering|kurabiye|Büyükannem çok güzel kurabiye yapar.|Nenek saya membuat kue kering yang sangat enak.|
+N:cahaya|ışık|Bu odada ışık çok az.|Cahaya di kamar ini sangat kurang.|ışık juga berarti lampu
+V:berbohong|yalan söylemek|Bana neden yalan söyledin?|Mengapa kamu berbohong kepadaku?|
+V:berdoa|dua etmek|Annem her gece dua ediyor.|Ibu saya berdoa setiap malam.|namaz kılmak = salat
+V:berhasil|başarmak|Çok çalıştı ve sonunda başardı.|Dia bekerja keras dan akhirnya berhasil.|
+V:berlatih|antrenman yapmak|Takım her sabah antrenman yapıyor.|Tim itu berlatih setiap pagi.|khusus latihan olahraga
+V:bermimpi|rüya görmek|Dün gece garip bir rüya gördüm.|Tadi malam saya bermimpi aneh.|harfiah: melihat mimpi
+V:bernapas|nefes almak|Derin nefes alın, lütfen.|Tolong tarik napas dalam-dalam.|
+V:berteriak|bağırmak|Lütfen çocuklara bağırma.|Tolong jangan berteriak kepada anak-anak.|orangnya memakai -e/-a
+V:berubah|değişmek|Bu şehir çok değişti.|Kota ini sudah banyak berubah.|değişmek berubah; değiştirmek mengubah
+V:jatuh|düşmek|Çocuk bisikletten düştü.|Anak itu jatuh dari sepeda.|
+V:melompat|zıplamak|Çocuklar yatakta zıplıyor.|Anak-anak melompat-lompat di tempat tidur.|
+V:memperbaiki|tamir etmek|Babam arabayı tamir ediyor.|Ayah saya sedang memperbaiki mobil.|untuk barang yang rusak
+V:membangun|inşa etmek|Buraya yeni bir köprü inşa ediyorlar.|Mereka sedang membangun jembatan baru di sini.|
+V:membangunkan|uyandırmak|Beni saat altıda uyandır, lütfen.|Tolong bangunkan saya pukul enam.|uyanmak bangun; uyandırmak membangunkan
+V:memberitahu|haber vermek|Gelmeden önce bana haber ver.|Beri tahu saya sebelum kamu datang.|orangnya memakai -e/-a
+V:memegang|tutmak|Kız annesinin elini tutuyor.|Anak perempuan itu memegang tangan ibunya.|
+V:memotong|kesmek|Ekmeği bıçakla kes.|Potong rotinya dengan pisau.|
+V:memotret|fotoğraf çekmek|Burada fotoğraf çekebilir miyim?|Bolehkah saya memotret di sini?|çekmek juga berarti menarik
+V:memutuskan|karar vermek|Henüz karar vermedik.|Kami belum memutuskan.|
+V:menang|kazanmak|Dünkü maçı kim kazandı?|Siapa yang menang dalam pertandingan kemarin?|para kazanmak = mendapat uang
+V:mendiskusikan|tartışmak|Bu konuyu yarın tartışacağız.|Kami akan mendiskusikan topik ini besok.|juga berarti bertengkar mulut
+V:menebak|tahmin etmek|Yaşımı tahmin et!|Tebak umurku!|
+V:mengisi|doldurmak|Lütfen bu formu doldurun.|Silakan isi formulir ini.|
+V:mengembalikan|geri vermek|Kitabı yarın geri vereceğim.|Saya akan mengembalikan buku itu besok.|
+V:mengubah|değiştirmek|Dün planımızı değiştirdik.|Kemarin kami mengubah rencana kami.|juga berarti mengganti
+V:mengumpulkan|toplamak|Çocuklar bahçede çiçek topluyor.|Anak-anak mengumpulkan bunga di kebun.|
+V:menikmati|tadını çıkarmak|Tatilin tadını çıkarın!|Nikmatilah liburannya!|yang dinikmati memakai -in/-ın
+V:meninggal|ölmek|Dedem geçen yıl öldü.|Kakek saya meninggal tahun lalu.|lebih halus: vefat etmek
+V:menjemput|karşılamak|Bizi havaalanında karşıladılar.|Mereka menjemput kami di bandara.|menyambut orang yang tiba
+V:menawarkan|teklif etmek|Bana yeni bir iş teklif ettiler.|Mereka menawarkan pekerjaan baru kepada saya.|
+V:menyentuh|dokunmak|Lütfen resimlere dokunmayın.|Mohon jangan menyentuh lukisan.|yang disentuh memakai -e/-a
+V:menyewa|kiralamak|Tatilde araba kiraladık.|Kami menyewa mobil saat liburan.|
+V:menyiapkan|hazırlamak|Babam kahvaltı hazırlıyor.|Ayah saya sedang menyiapkan sarapan.|
+V:menyimpan|saklamak|Eski mektupları bir kutuda saklıyorum.|Saya menyimpan surat-surat lama di sebuah kotak.|juga berarti menyembunyikan
+V:menyelamatkan|kurtarmak|Doktor hastanın hayatını kurtardı.|Dokter menyelamatkan nyawa pasien itu.|
+V:merayakan|kutlamak|Doğum gününü evde kutladık.|Kami merayakan ulang tahunnya di rumah.|
+V:merawat|bakmak|Hasta annesine bakıyor.|Dia merawat ibunya yang sakit.|-e bakmak juga berarti melihat ke
+V:merebus|kaynatmak|Çay için su kaynatıyorum.|Saya merebus air untuk teh.|kaynatmak air; haşlamak telur atau sayur
+V:merapikan|ortalığı toplamak|Misafir gelmeden ortalığı topladık.|Kami merapikan rumah sebelum tamu datang.|
+V:meminjam|ödünç almak|Kütüphaneden iki kitap ödünç aldım.|Saya meminjam dua buku dari perpustakaan.|ödünç almak meminjam; ödünç vermek meminjamkan
+V:meminjamkan|ödünç vermek|Bana kalemini ödünç verir misin?|Maukah kamu meminjamkan penamu kepadaku?|
+V:pindah rumah|taşınmak|Gelecek ay yeni eve taşınıyoruz.|Bulan depan kami pindah ke rumah baru.|taşımak membawa; taşınmak pindah rumah
+V:setuju|aynı fikirde olmak|Seninle aynı fikirdeyim.|Saya setuju denganmu.|dipakai dengan ile atau -le/-la
+V:tumbuh|büyümek|Çocuklar çok hızlı büyüyor.|Anak-anak tumbuh sangat cepat.|
+V:terjadi|meydana gelmek|Kaza sabah erken meydana geldi.|Kecelakaan itu terjadi pagi-pagi sekali.|agak resmi; sehari-hari olmak
+V:menggantung|asmak|Ceketini buraya as.|Gantungkan jaketmu di sini.|
+V:menekan|basmak|Kırmızı düğmeye basın.|Tekan tombol merah.|yang ditekan memakai -e/-a
+V:menandatangani|imzalamak|Lütfen burayı imzalayın.|Tolong tanda tangani di sini.|imza = tanda tangan
+V:menuangkan|dökmek|Yağı yavaşça tencereye dök.|Tuangkan minyak perlahan-lahan ke panci.|juga berarti menumpahkan
+V:mengangkat|kaldırmak|Bu kutuyu kaldıramıyorum.|Saya tidak bisa mengangkat kotak ini.|
+V:terburu-buru|acele etmek|Acele et, tren kalkıyor!|Cepat, keretanya mau berangkat!|Acele etme! = Jangan terburu-buru!
+V:berbagi|paylaşmak|Odamı kız kardeşimle paylaşıyorum.|Saya berbagi kamar dengan saudara perempuan saya.|
+V:memperhatikan|dikkat etmek|Öğretmenin sözlerine dikkat edin.|Perhatikan kata-kata guru.|Dikkat et! juga berarti Hati-hati!
+V:mengantar|götürmek|Babam beni okula götürüyor.|Ayah mengantar saya ke sekolah.|götürmek membawa ke sana; getirmek membawa ke sini
+V:mencatat|not almak|Derste her zaman not alırım.|Saya selalu mencatat di kelas.|
+V:menambah|eklemek|Çorbaya biraz tuz ekle.|Tambahkan sedikit garam ke sup.|
+V:berolahraga|spor yapmak|Haftada üç kez spor yapıyorum.|Saya berolahraga tiga kali seminggu.|
+V:parkir|park etmek|Buraya park etmek yasak.|Dilarang parkir di sini.|
+V:menginap|kalmak|Üç gece otelde kaldık.|Kami menginap tiga malam di hotel.|juga berarti tetap tinggal atau tersisa
+A:aneh|tuhaf|Dün tuhaf bir şey oldu.|Kemarin terjadi sesuatu yang aneh.|sama dengan garip
+A:berguna|yararlı|Bu sözlük çok yararlı.|Kamus ini sangat berguna.|sama dengan faydalı
+A:berawan|bulutlu|Yarın hava bulutlu olacak.|Besok cuacanya akan berawan.|bulut awan; bulutlu berawan
+A:cerah|güneşli|Güneşli günlerde parka gideriz.|Pada hari-hari cerah kami pergi ke taman.|
+A:gugup|gergin|Sınavdan önce çok gergindim.|Saya sangat gugup sebelum ujian.|gergin tegang atau gugup
+A:hamil|hamile|Hamile bir kadına yer verdim.|Saya memberikan tempat duduk kepada seorang ibu hamil.|
+A:hati-hati|dikkatli|Babam çok dikkatli bir şoför.|Ayah saya pengemudi yang sangat hati-hati.|
+A:istimewa|özel|Bugün bizim için özel bir gün.|Hari ini hari yang istimewa bagi kami.|juga berarti pribadi atau swasta
+A:kering|kuru|Çamaşırlar henüz kuru değil.|Cuciannya belum kering.|lawan: ıslak
+A:lembut|yumuşak|Bu yastık çok yumuşak.|Bantal ini sangat lembut.|lembut atau empuk; lawan: sert
+A:malas|tembel|Kedim çok tembel, hep uyuyor.|Kucing saya sangat malas, selalu tidur.|lawan: çalışkan
+A:matang|olgun|Olgun muzlar daha tatlı.|Pisang yang matang lebih manis.|untuk buah atau orang; masakan matang pişmiş
+A:modern|modern|Şehirde modern binalar var.|Ada gedung-gedung modern di kota.|
+A:mungkin|mümkün|Kartla ödemek mümkün mü?|Apakah mungkin membayar dengan kartu?|mümkün bisa terjadi; belki barangkali
+A:mustahil|imkânsız|Onu bugün bitirmek imkânsız.|Mustahil menyelesaikannya hari ini.|lawan: mümkün
+A:nyaman|rahat|Yeni ayakkabılarım çok rahat.|Sepatu baru saya sangat nyaman.|
+A:perlu|gerekli|Vize için gerekli belgeler neler?|Dokumen apa saja yang perlu untuk visa?|
+A:populer|popüler|Futbol burada çok popüler.|Sepak bola sangat populer di sini.|
+A:rusak|bozuk|Asansör bozuk, merdiveni kullanın.|Liftnya rusak, gunakan tangga.|bozuk para = uang receh
+A:segar|taze|Pazardan taze balık aldım.|Saya membeli ikan segar di pasar.|untuk makanan; lawan: bayat
+A:sejuk|serin|Akşamları hava serin oluyor.|Pada malam hari udaranya menjadi sejuk.|serin sejuk; soğuk dingin
+A:sopan|kibar|Garson bize karşı çok kibardı.|Pelayan itu sangat sopan kepada kami.|
+A:tampan|yakışıklı|Dayım gençken çok yakışıklıydı.|Paman saya sangat tampan ketika muda.|untuk pria; wanita güzel
+A:terkejut|şaşkın|Haberi duyunca çok şaşkındı.|Dia sangat terkejut ketika mendengar kabar itu.|terkejut bercampur bingung
+A:umum|yaygın|Bu isim Türkiye'de çok yaygın.|Nama ini sangat umum di Turki.|umum = banyak ditemui
+A:normal|normal|Bu mevsimde yağmur normal.|Hujan itu normal pada musim ini.|
+A:pahit|acı|Şekersiz kahve çok acı.|Kopi tanpa gula sangat pahit.|acı berarti pahit dan juga pedas
+A:terjaga|uyanık|Bebek gece yarısı hâlâ uyanıktı.|Bayi itu masih terjaga pada tengah malam.|
+A:imut|sevimli|Ne sevimli bir köpek!|Imut sekali anjing itu!|
+O:akhirnya|sonunda|Sonunda evi bulduk.|Akhirnya kami menemukan rumah itu.|
+O:belum|henüz|Otobüs henüz gelmedi.|Busnya belum datang.|dengan kata kerja negatif = belum
+O:hampir|neredeyse|Yemek neredeyse hazır.|Makanannya hampir siap.|
+O:namun|ancak|Ev güzel, ancak çok pahalı.|Rumahnya bagus, namun sangat mahal.|juga berarti hanya; lebih resmi dari ama
+O:di mana-mana|her yerde|Anahtarımı her yerde aradım.|Saya sudah mencari kunci saya di mana-mana.|
+O:segalanya|her şey|Her şey için teşekkürler.|Terima kasih untuk segalanya.|selalu ditulis dua kata
+O:sebenarnya|aslında|Aslında ben kahve sevmem.|Sebenarnya saya tidak suka kopi.|
+O:sekali|bir kez|Ankara'ya sadece bir kez gittim.|Saya hanya sekali pergi ke Ankara.|kez = kere = kali
+O:baru saja|az önce|Annem az önce telefon etti.|Ibu saya baru saja menelepon.|
+O:sayangnya|maalesef|Maalesef yarın gelemem.|Sayangnya besok saya tidak bisa datang.|
+O:di seberang|karşısında|Banka, okulun karşısında.|Bank itu ada di seberang sekolah.|didahului kata berakhiran -in/-ın
+O:saat ini|şu anda|Şu anda toplantıdayım.|Saat ini saya sedang rapat.|
+O:kira-kira|yaklaşık|Yol yaklaşık iki saat sürüyor.|Perjalanannya memakan waktu kira-kira dua jam.|diletakkan sebelum angka
+O:pertama-tama|önce|Önce ellerinizi yıkayın.|Pertama-tama, cucilah tangan Anda.|juga berarti yang lalu: iki gün önce
+O:tepat|tam|Film tam sekizde başlıyor.|Filmnya mulai tepat pukul delapan.|
+O:seperti|gibi|Oğlum babası gibi gülüyor.|Anak laki-laki saya tertawa seperti ayahnya.|diletakkan sesudah kata benda
+O:sendiri|kendi başına|Oğlum ödevini kendi başına yaptı.|Anak laki-laki saya mengerjakan PR-nya sendiri.|bentuk untuk saya: kendi başıma
+O:melawan|karşı|Yarın güçlü bir takıma karşı oynuyoruz.|Besok kami bermain melawan tim yang kuat.|didahului akhiran -e/-a
+O:satu sama lain|birbirini|Onlar birbirini çok seviyor.|Mereka sangat menyayangi satu sama lain.|bentuk lain: birbirine, birbiriyle
+O:tetap|yine de|Hava soğuk, yine de yürüyeceğim.|Udaranya dingin, tetapi saya tetap akan berjalan kaki.|
+V:bersepeda|bisiklet sürmek|Parkta bisiklet sürüyoruz.|Kami bersepeda di taman.|juga: bisiklete binmek
+V:menunggang|binmek|Köyde ata bindik.|Kami menunggang kuda di desa.|-e binmek juga naik bus atau taksi
+A:pintar|akıllı|Kızınız çok akıllı.|Putri Anda sangat pintar.|akıllı telefon = ponsel pintar
+N:blus|bluz|Etekle beyaz bir bluz giydi.|Dia memakai blus putih dengan rok.|
+N:tukang cukur|berber|Berber saçımı çok kısa kesti.|Tukang cukur memotong rambut saya sangat pendek.|berber untuk pria; kuaför salon rambut
+N:penata rambut|kuaför|Cumartesi günü kuaföre gidiyorum.|Hari Sabtu saya pergi ke penata rambut.|
+N:rak buku|kitaplık|Kitaplıkta boş yer kalmadı.|Tidak ada lagi tempat kosong di rak buku.|kitaplık rak buku; kitapçı toko buku
+N:kasir|kasa|Lütfen kasada ödeyin.|Silakan bayar di kasir.|kasa tempatnya; orangnya kasiyer
+N:aula|salon|Düğün büyük bir salonda olacak.|Pernikahannya akan diadakan di aula besar.|juga berarti ruang tamu
+N:baris|sıra|Biz en ön sırada oturduk.|Kami duduk di baris paling depan.|juga berarti giliran atau antrean
+N:gorden|perde|Perdeleri aç, oda karanlık.|Buka gordennya, kamarnya gelap.|
+N:pos|posta|Paketi posta ile gönderdim.|Saya mengirim paket itu lewat pos.|posta pos; postane kantor pos
+A:berkabut|sisli|Bu sabah hava çok sisli.|Pagi ini udaranya sangat berkabut.|sis kabut; sisli berkabut
+A:berangin|rüzgârlı|Sahil bugün çok rüzgârlı.|Hari ini pantai sangat berangin.|
+A:laki-laki|erkek|İki erkek çocuğu var.|Dia punya dua anak laki-laki.|erkek jenis kelamin; adam pria dewasa
+V:bangun tidur|uyanmak|Bu sabah geç uyandım.|Pagi ini saya bangun tidur terlambat.|uyanmak membuka mata; kalkmak bangkit dari ranjang
+V:berarti|demek|Bu kelime Türkçede ne demek?|Apa arti kata ini dalam bahasa Turki?|juga berarti berkata
+V:menyukai|beğenmek|Yeni saçını çok beğendim.|Saya sangat menyukai rambut barumu.|suka karena menilai bagus; sevmek menyayangi
+N:dagu|çene|Çenesinde küçük bir yara var.|Ada luka kecil di dagunya.|juga berarti rahang
+N:pena|kalem|Kaleminizi alabilir miyim?|Bolehkah saya meminjam pena Anda?|sebutan umum alat tulis; kurşun kalem pensil
+N:kantin|kantin|Öğlen kantinde sandviç yedik.|Siang tadi kami makan roti lapis di kantin.|
+N:titik|nokta|Cümlenin sonuna nokta koyun.|Bubuhkan titik di akhir kalimat.|
+N:nilai|not|Matematikten iyi bir not aldım.|Saya mendapat nilai bagus dalam matematika.|not nilai atau catatan
+N:permintaan maaf|özür|Senden bir özür bekliyorum.|Saya menunggu permintaan maaf darimu.|özür dilemek = meminta maaf
+N:saudara kandung|kardeş|Kaç kardeşin var?|Berapa saudara kandungmu?|bisa laki-laki atau perempuan
+A:sedikit|az|Bugün yolda az araba var.|Hari ini ada sedikit mobil di jalan.|az jumlahnya kecil; biraz agak banyak
+N:bagian dalam|iç|Evin içi çok sıcak.|Bagian dalam rumah itu sangat panas.|lawan: dış
+V:hilang|kaybolmak|Çantam otobüste kayboldu.|Tas saya hilang di bus.|juga berarti tersesat
+V:mencukur|tıraş olmak|Babam her sabah tıraş oluyor.|Ayah saya bercukur setiap pagi.|mencukur diri sendiri
+N:hamburger|hamburger|Bir hamburger ve bir ayran istiyorum.|Saya mau satu hamburger dan ayran.|
+N:pasien|hasta|Doktor yeni hastayla konuşuyor.|Dokter sedang berbicara dengan pasien baru.|sebagai kata sifat berarti sakit
+N:barang|eşya|Eşyalarımı bavula koydum.|Saya memasukkan barang-barang saya ke koper.|
+O:pernah|hiç|Hiç Türk kahvesi içtin mi?|Apakah kamu pernah minum kopi Turki?|dalam pertanyaan pernah; dengan negatif sama sekali tidak
+N:dada|göğüs|Göğsümde bir ağrı var.|Ada rasa sakit di dada saya.|göğüs menjadi göğsüm: ü hilang
+N:pelabuhan|liman|Gemi akşam limana geldi.|Kapal itu tiba di pelabuhan pada petang hari.|bukan angka lima; lima = beş
+N:trotoar|kaldırım|Kaldırımda yürü, caddede değil.|Berjalanlah di trotoar, bukan di jalan raya.|
+N:masjid|cami|İstanbul'da çok güzel camiler var.|Ada masjid-masjid yang sangat indah di Istanbul.|
+N:setelan jas|takım elbise|Düğünde siyah takım elbise giydi.|Dia memakai setelan jas hitam di pernikahan itu.|
+A:tidak bahagia|mutsuz|O şehirde çok mutsuzdum.|Saya sangat tidak bahagia di kota itu.|akhiran -suz = tanpa
+N:cara|yol|Türkçe öğrenmenin en iyi yolu konuşmak.|Cara terbaik belajar bahasa Turki adalah berbicara.|arti utamanya jalan
+N:kursi berlengan|koltuk|Dedem koltukta uyuyor.|Kakek saya tidur di kursi berlengan.|juga kursi di pesawat atau bioskop
+V:menyerahkan|teslim etmek|Ödevimi dün teslim ettim.|Saya menyerahkan pekerjaan rumah saya kemarin.|
+V:turun salju|kar yağmak|Ankara'da her kış kar yağar.|Di Ankara turun salju setiap musim dingin.|
+V:kelihatan|görünmek|Bugün yorgun görünüyorsun.|Hari ini kamu kelihatan lelah.|
+V:milik|ait olmak|Bu ev amcama ait.|Rumah ini milik paman saya.|pemiliknya memakai -e/-a
+V:mencapai|ulaşmak|İki saatte köye ulaştık.|Kami mencapai desa itu dalam dua jam.|tujuannya memakai -e/-a
+V:menangkap|yakalamak|Kedi küçük bir fare yakaladı.|Kucing itu menangkap seekor tikus kecil.|
+V:mengaduk|karıştırmak|Çorbayı yavaşça karıştırın.|Aduk supnya perlahan-lahan.|juga berarti mencampur
+V:menjahit|dikmek|Büyükannem bana bir elbise dikti.|Nenek menjahit sebuah gaun untuk saya.|juga berarti menanam pohon
+V:menyetrika|ütülemek|Her sabah gömleğimi ütülüyorum.|Setiap pagi saya menyetrika kemeja saya.|ütü = setrika
+V:memukul|vurmak|Çocuk topa sopayla vurdu.|Anak itu memukul bola dengan tongkat.|sasarannya memakai -e/-a
+V:cocok|uymak|Bu saat bana uyuyor.|Jam ini cocok untuk saya.|jangan tertukar dengan uyumak, tidur
+V:merekam|kaydetmek|Konuşmayı telefonuma kaydettim.|Saya merekam percakapan itu di ponsel saya.|juga berarti menyimpan berkas
+V:berpisah|ayrılmak|İstasyonda arkadaşlarımdan ayrıldım.|Saya berpisah dengan teman-teman saya di stasiun.|yang ditinggalkan memakai -den/-dan
+V:melepas|çıkarmak|Lütfen ayakkabılarınızı çıkarın.|Silakan lepas sepatu Anda.|juga berarti mengeluarkan
+V:merasakan|hissetmek|Kendimi bugün iyi hissediyorum.|Hari ini saya merasa baik.|kendini hissetmek = merasa diri
+V:bercanda|şaka yapmak|Kızma, sadece şaka yaptım.|Jangan marah, saya cuma bercanda.|
+V:berlanjut|devam etmek|Toplantı öğleden sonra devam edecek.|Rapatnya akan berlanjut sesudah tengah hari.|-e devam etmek = melanjutkan
+V:mempercayai|güvenmek|Sana her zaman güveniyorum.|Saya selalu mempercayaimu.|orangnya memakai -e/-a
+V:menggambarkan|tarif etmek|Bana evinizi tarif eder misin?|Bisakah kamu menggambarkan rumahmu kepadaku?|juga menjelaskan jalan: yol tarif etmek
+O:bahkan|bile|Pazar günü bile çalışıyor.|Dia bekerja bahkan pada hari Minggu.|diletakkan sesudah kata yang ditekankan
+O:dua kali|iki kez|Bu filmi iki kez izledim.|Saya sudah menonton film ini dua kali.|
+O:kembali|geri|Yarın geri geleceğim.|Saya akan datang kembali besok.|
+O:sungguh|gerçekten|Bu pasta gerçekten çok lezzetli.|Kue ini sungguh lezat.|
+O:setiap tahun|her yıl|Her yıl denize gideriz.|Setiap tahun kami pergi ke laut.|
+O:sedikit demi sedikit|yavaş yavaş|Yavaş yavaş Türkçe öğreniyorum.|Sedikit demi sedikit saya belajar bahasa Turki.|harfiah: pelan-pelan
+O:sepenuhnya|tamamen|Bu konuda tamamen haklısın.|Dalam hal ini kamu sepenuhnya benar.|
+O:mungkin besar|muhtemelen|Yarın muhtemelen kar yağacak.|Besok kemungkinan besar akan turun salju.|lebih yakin daripada belki
+O:sebentar lagi|birazdan|Birazdan yemek yiyeceğiz.|Sebentar lagi kami akan makan.|
+O:pada saat yang sama|aynı anda|İkimiz aynı anda konuştuk.|Kami berdua berbicara pada saat yang sama.|
+O:selain|dışında|Pazar dışında her gün açığız.|Kami buka setiap hari selain hari Minggu.|-in dışında juga berarti di luar
+O:di samping|yanında|Fırın, eczanenin yanında.|Toko roti itu ada di samping apotek.|didahului kata berakhiran -in/-ın
+O:agak|oldukça|Sınav oldukça zordu.|Ujiannya cukup sulit.|lebih kuat daripada biraz
+O:keduanya|ikisi de|İkisi de İzmir'de yaşıyor.|Keduanya tinggal di Izmir.|
+A:bersemangat|heyecanlı|Çocuklar gezi için çok heyecanlı.|Anak-anak sangat bersemangat untuk tamasya itu.|juga berarti deg-degan atau seru
+A:gembira|neşeli|Öğretmenimiz her zaman neşeli.|Guru kami selalu gembira.|
+A:sangat baik|mükemmel|Türkçen gerçekten mükemmel!|Bahasa Turkimu benar-benar sangat baik!|juga berarti sempurna
+A:berantakan|dağınık|Odan yine çok dağınık.|Kamarmu berantakan sekali lagi.|
+A:mengerikan|korkunç|Dün korkunç bir film izledik.|Kemarin kami menonton film yang mengerikan.|
+A:ingin tahu|meraklı|Meraklı çocuklar çok soru sorar.|Anak-anak yang ingin tahu banyak bertanya.|
+A:harian|günlük|Günlük işlerimi sabah yapıyorum.|Saya mengerjakan pekerjaan harian saya pada pagi hari.|sebagai kata benda: buku harian
+N:tengah|orta|Masa odanın ortasında.|Mejanya ada di tengah ruangan.|
+N:persimpangan|kavşak|Kavşakta sola dönün.|Beloklah ke kiri di persimpangan.|
+N:bola voli|voleybol|Okulda voleybol oynuyoruz.|Kami bermain bola voli di sekolah.|
+N:kelahiran|doğum|Doğum yeriniz neresi?|Di mana tempat kelahiran Anda?|doğum günü = hari ulang tahun
+N:buku pelajaran|ders kitabı|Ders kitabını evde unuttum.|Buku pelajaran saya tertinggal di rumah.|
+N:penghapus|silgi|Silgini kullanabilir miyim?|Bolehkah saya memakai penghapusmu?|silmek menghapus; silgi alatnya
+N:tata bahasa|dil bilgisi|Bugün dil bilgisi çalışıyoruz.|Hari ini kami belajar tata bahasa.|
+N:sakit perut|karın ağrısı|Dünden beri karın ağrım var.|Saya sakit perut sejak kemarin.|
+N:sakit gigi|diş ağrısı|Diş ağrısı yüzünden uyuyamadım.|Saya tidak bisa tidur karena sakit gigi.|
+N:sma|lise|Ablam lisede okuyor.|Kakak perempuan saya bersekolah di SMA.|ortaokul SMP; lise SMA
+N:pom bensin|benzin istasyonu|En yakın benzin istasyonu nerede?|Di mana pom bensin terdekat?|
+N:seperempat|çeyrek|Saat ikiyi çeyrek geçiyor.|Sekarang pukul dua lewat seperempat.|15 menit; juga seperempat bagian
+N:potongan|parça|Bir parça ekmek ister misin?|Kamu mau sepotong roti?|
+N:jalan tol|otoyol|Otoyolda hızlı gidebilirsiniz.|Anda bisa melaju cepat di jalan tol.|
+N:lalat|sinek|Mutfakta bir sinek uçuyor.|Seekor lalat terbang di dapur.|sivrisinek = nyamuk
+N:kekuatan|güç|Bugün hiç gücüm yok.|Hari ini saya sama sekali tidak punya kekuatan.|güç tenaga; güçlü kuat
+N:bayangan|gölge|Ağacın gölgesinde oturduk.|Kami duduk di bawah bayangan pohon.|juga berarti tempat teduh
+N:rempah|baharat|Bu yemekte çok baharat var.|Ada banyak rempah dalam masakan ini.|
+N:perak|gümüş|Bana gümüş bir kolye aldı.|Dia membelikan saya kalung perak.|
+N:penonton|seyirci|Seyirciler şarkıcıyı alkışladı.|Para penonton bertepuk tangan untuk penyanyi itu.|
+N:kartun|çizgi film|Çocuklar çizgi film izliyor.|Anak-anak sedang menonton kartun.|çizgi film di layar; çizgi roman komik
+N:terjemahan|çeviri|Bu çeviride bir hata var.|Ada satu kesalahan dalam terjemahan ini.|çevirmek menerjemahkan; çeviri terjemahan
+N:keran|musluk|Musluğu kapatmayı unutma.|Jangan lupa menutup keran.|
+N:siang hari|gündüz|Bebek gündüz iki saat uyuyor.|Bayi itu tidur dua jam pada siang hari.|lawan: gece
+N:sikat|fırça|Bu fırçayla ayakkabılarımı temizliyorum.|Saya membersihkan sepatu saya dengan sikat ini.|diş fırçası = sikat gigi
+V:menghafal|ezberlemek|Kelimeleri ezberliyorum.|Saya menghafal kata-kata.|
+A:mendesak|acil|Acil bir işim var.|Saya ada urusan mendesak.|
+N:alfabet|alfabe|Türk alfabesinde yirmi dokuz harf var.|Dalam alfabet Turki ada dua puluh sembilan huruf.|
+N:dahi|alın|Çocuğun alnı çok sıcak.|Dahi anak itu panas sekali.|vokal kedua hilang: alın → alnı
+V:berbelanja|alışveriş yapmak|Cumartesi günü alışveriş yapıyoruz.|Kami berbelanja pada hari Sabtu.|alışveriş belanja (kata benda)
+N:ambulans|ambulans|Ambulans beş dakikada geldi.|Ambulans datang dalam lima menit.|
+N:blok apartemen|apartman|Bu apartmanda on daire var.|Di gedung apartemen ini ada sepuluh unit.|apartman gedungnya; daire satu unit di dalamnya
+N:jeda|ara|Dersler arasında kısa bir ara var.|Ada jeda singkat di antara pelajaran.|ara vermek = mengambil jeda
+N:belakang|arka|Otobüsün arkası boş.|Bagian belakang bus itu kosong.|lawan: ön
+N:depan|ön|Evin önü çok güzel.|Bagian depan rumah itu sangat indah.|lawan: arka
+N:samping|yan|Sağ yanımda Ayşe oturuyor.|Di samping kanan saya duduk Ayşe.|yan oda = kamar sebelah
+N:bagian bawah|alt|Bardağın altı ıslak.|Bagian bawah gelas itu basah.|lawan: üst
+N:gantungan baju|askı|Dolapta boş askı yok.|Tidak ada gantungan baju kosong di lemari.|
+N:kaus singlet|atlet|Gömleğin altına atlet giyiyorum.|Saya memakai kaus singlet di bawah kemeja.|bisa juga berarti atlet lari
+N:euro|avro|Bu çanta elli avro.|Tas ini lima puluh euro.|dalam percakapan sering juga euro
+O:ke bawah|aşağı|Çocuk merdivenden aşağı iniyor.|Anak itu turun ke bawah lewat tangga.|lawan: yukarı
+O:ke atas|yukarı|Lütfen yukarı çıkın.|Silakan naik ke atas.|lawan: aşağı
+N:pak|bay|Bay Kaya burada mı?|Apakah Pak Kaya ada di sini?|Bay + nama keluarga; bey di belakang nama depan
+N:bu|bayan|Bayan Demir bugün gelmiyor.|Bu Demir tidak datang hari ini.|Bayan + nama keluarga; hanım di belakang nama depan
+N:hari raya|bayram|Bayramda dedemi ziyaret ediyoruz.|Pada hari raya kami mengunjungi kakek.|İyi bayramlar! = Selamat hari raya!
+O:sebagian|bazı|Bazı öğrenciler bugün gelmedi.|Sebagian siswa tidak datang hari ini.|kata bendanya jamak: bazı öğrenciler
+N:pinggang|bel|Belim çok ağrıyor.|Pinggang saya sakit sekali.|
+N:pergelangan tangan|bilek|Saati sol bileğime takıyorum.|Saya memakai jam di pergelangan tangan kiri.|ayak bileği = pergelangan kaki
+N:tinggi badan|boy|Senin boyun kaç?|Berapa tinggi badanmu?|
+N:tenggorokan|boğaz|Sabahtan beri boğazım ağrıyor.|Tenggorokan saya sakit sejak pagi.|juga berarti selat, misalnya Selat Bosporus
+N:ginjal|böbrek|İnsanın iki böbreği var.|Manusia punya dua ginjal.|
+N:pasta gigi|diş macunu|Diş macunu bitti.|Pasta giginya habis.|
+N:dolar|dolar|Cebimde yirmi dolar var.|Di saku saya ada dua puluh dolar.|
+N:halte|durak|Bir sonraki durakta iniyorum.|Saya turun di halte berikutnya.|otobüs durağı = halte bus
+N:mata uang asing|döviz|Döviz almak istiyorum.|Saya ingin membeli mata uang asing.|döviz bürosu = tempat penukaran uang
+O:awal|erken|Yarın erken kalkıyorum.|Besok saya bangun lebih awal.|lawan: geç
+N:ibu rumah tangga|ev hanımı|Annem ev hanımı.|Ibu saya ibu rumah tangga.|
+V:menumbuk|ezmek|Patatesleri çatalla eziyorum.|Saya melumatkan kentang dengan garpu.|menekan sampai lumat atau gepeng
+O:tapi|fakat|Ev güzel fakat çok küçük.|Rumahnya bagus, tapi kecil sekali.|sama dengan ama, tetapi lebih resmi
+N:kata kerja|fiil|Bu cümlede fiil hangisi?|Yang mana kata kerja dalam kalimat ini?|
+A:berbadai|fırtınalı|Bugün hava çok fırtınalı.|Hari ini cuacanya sangat berbadai.|fırtına badai
+N:garasi|garaj|Babamın arabası garajda.|Mobil Ayah ada di garasi.|
+N:masa lalu|geçmiş|Geçmişi düşünmek istemiyorum.|Saya tidak mau memikirkan masa lalu.|lawan: gelecek
+N:dosen|hoca|Hocamız dersi çok iyi anlatıyor.|Dosen kami menerangkan pelajaran dengan sangat baik.|hocam = panggilan sopan untuk guru atau dosen
+N:stasiun pemadam kebakaran|itfaiye|İtfaiye okulun yanında.|Stasiun pemadam kebakaran ada di sebelah sekolah.|juga nama dinasnya; orangnya itfaiyeci
+N:pengusaha|iş adamı|Amcam zengin bir iş adamı.|Paman saya pengusaha kaya.|perempuan: iş kadını; netral: iş insanı
+A:ramai|kalabalık|Metro sabahları çok kalabalık.|Kereta bawah tanah sangat ramai pada pagi hari.|
+N:kantor polisi|karakol|Karakol bu caddede mi?|Apakah kantor polisi ada di jalan ini?|
+N:aprikot|kayısı|Kayısı yazın çok ucuz.|Aprikot sangat murah pada musim panas.|
+N:kebab|kebap|Bu kebap biraz acı.|Kebab ini agak pedas.|
+O:orang|kişi|Masada dört kişi var.|Ada empat orang di meja itu.|dipakai sesudah angka, tanpa -ler
+N:cola|kola|Bir kola lütfen.|Tolong satu cola.|
+N:sen|kuruş|Bir lira yüz kuruştur.|Satu lira sama dengan seratus sen.|kuruş = seperseratus lira
+N:bakso|köfte|Köfteyi pilavla yiyoruz.|Kami makan bola daging dengan nasi.|daging giling berbumbu, biasanya dipanggang atau digoreng
+N:pangsit|mantı|Annem çok güzel mantı yapıyor.|Ibu saya membuat pangsit yang sangat enak.|pangsit kecil isi daging, disajikan dengan yogurt
+N:lingkungan sekitar|mahalle|Bizim mahalle çok sessiz.|Lingkungan sekitar kami sangat tenang.|
+N:toko sayur|manav|Manavdan domates ve elma aldım.|Saya membeli tomat dan apel di toko sayur.|menjual sayur dan buah; juga sebutan penjualnya
+N:minimarket|market|Köşedeki marketten süt aldım.|Saya membeli susu di minimarket di pojok jalan.|
+N:miliar|milyar|Dünyada sekiz milyar insan var.|Ada delapan miliar orang di dunia.|jangan tertukar: milyon juta, milyar miliar
+N:jaket musim dingin|mont|Hava soğuk, montunu giy.|Udaranya dingin, pakailah jaket musim dinginmu.|mont tebal untuk luar rumah; ceket jas atau jaket biasa
+O:ke mana|nereye|Akşam nereye gidiyorsun?|Kamu mau pergi ke mana nanti malam?|nerede di mana; nereden dari mana
+N:terminal bus|otogar|Otogara nasıl gidebilirim?|Bagaimana cara saya pergi ke terminal bus?|untuk bus antarkota
+N:terminal|terminal|Otobüs terminalden kalkıyor.|Busnya berangkat dari terminal.|
+N:penginapan|pansiyon|Deniz kenarında bir pansiyonda kaldık.|Kami menginap di sebuah penginapan di tepi laut.|lebih kecil dan lebih murah daripada otel
+N:bilangan|sayı|Üç sevdiğim bir sayı.|Tiga adalah bilangan yang saya suka.|sayı bilangan; rakam angka 0–9; numara nomor
+N:meja kopi|sehpa|Kahveler sehpanın üstünde.|Kopinya ada di atas meja kopi.|meja rendah di ruang tamu
+V:mengelap|silmek|Yemekten sonra masayı siliyorum.|Saya mengelap meja sesudah makan.|juga berarti menghapus
+N:gang|sokak|Evimiz dar bir sokakta.|Rumah kami ada di gang yang sempit.|sokak jalan kecil; cadde jalan besar
+V:melepas pakaian|soyunmak|Çocuk banyoda soyunuyor.|Anak itu melepas pakaiannya di kamar mandi.|lawan: giyinmek
+V:diam|susmak|Neden susuyorsun, Ali?|Mengapa kamu diam saja, Ali?|tidak berbicara
+O:butir|tane|Üç tane yumurta aldım.|Saya membeli tiga butir telur.|kata bantu bilangan untuk hampir semua benda
+V:mengulangi|tekrar etmek|Soruyu tekrar eder misiniz?|Bisakah Anda mengulangi pertanyaannya?|sama dengan tekrarlamak
+N:waktu istirahat|teneffüs|Çocuklar teneffüste bahçede oynuyor.|Anak-anak bermain di halaman saat waktu istirahat.|khusus di sekolah; di tempat lain mola
+A:kenyang|tok|Ben tokum, teşekkür ederim.|Saya sudah kenyang, terima kasih.|lawan: aç
+N:roti panggang isi|tost|Kahvaltıda peynirli tost yedim.|Saya makan roti panggang isi keju untuk sarapan.|
+N:trem|tramvay|Tramvay durağı çok yakın.|Halte tremnya dekat sekali.|
+N:wadah garam|tuzluk|Tuzluğu verir misin?|Bisa tolong ambilkan wadah garamnya?|dari tuz, garam
+N:kuku|tırnak|Tırnakların çok uzun.|Kukumu panjang sekali.|
+N:feri|vapur|Vapurla Kadıköy’e geçiyoruz.|Kami menyeberang ke Kadıköy naik feri.|kapal penumpang; gemi kapal pada umumnya
+N:video|video|Telefonla kısa bir video çektim.|Saya merekam video pendek dengan ponsel.|video çekmek = merekam video
+A:hujan|yağmurlu|Yarın hava yağmurlu olacak.|Besok cuacanya akan hujan.|yağmur hujan (kata benda)
+N:keponakan|yeğen|Yeğenim üç yaşında.|Keponakan saya berumur tiga tahun.|untuk laki-laki maupun perempuan; sepupu = kuzen
+N:asrama|yurt|Üniversitede yurtta kalıyorum.|Saya tinggal di asrama selama kuliah.|juga berarti tanah air
+N:zaitun|zeytin|Kahvaltıda zeytin yiyoruz.|Kami makan zaitun saat sarapan.|
+A:berlawanan|zıt|Siyah ve beyaz zıt renklerdir.|Hitam dan putih adalah warna yang berlawanan.|zıt anlamlı kelime = lawan kata
+V:meminta maaf|özür dilemek|Arkadaşımdan özür diledim.|Saya meminta maaf kepada teman saya.|orangnya memakai akhiran -den/-dan
+N:setrika|ütü|Ütü çok sıcak, dikkat et!|Setrikanya panas sekali, hati-hati!|ütü yapmak = menyetrika
+N:sampo|şampuan|Yeni şampuan banyoda.|Sampo yang baru ada di kamar mandi.|
+N:pemadam kebakaran|itfaiyeci|İtfaiyeciler yangını söndürdü.|Para petugas pemadam kebakaran memadamkan api itu.|itfaiye dinasnya
+N:kode|kod|Kapının kodunu unuttum.|Saya lupa kode pintunya.|
+A:pemalu|utangaç|Oğlum biraz utangaç.|Anak laki-laki saya agak pemalu.|
+A:mudah bergaul|girişken|Yeni öğrenci çok girişken.|Siswa baru itu sangat mudah bergaul.|lawan: utangaç
+N:janda|dul|Komşumuz dul, iki çocuğu var.|Tetangga kami janda, anaknya dua.|untuk perempuan dan laki-laki
+V:membuat fotokopi|fotokopi çekmek|Pasaportumun fotokopisini çektim.|Saya membuat fotokopi paspor saya.|
+N:sopir taksi|taksi şoförü|Taksi şoförü yolu biliyor.|Sopir taksi itu tahu jalannya.|
+N:pariwisata|turizm|Antalya’da turizm çok önemli.|Pariwisata sangat penting di Antalya.|
+V:bermain ski|kayak yapmak|Kışın dağda kayak yapıyoruz.|Pada musim dingin kami bermain ski di gunung.|
+N:senam|jimnastik|Kızım haftada iki gün jimnastik yapıyor.|Anak perempuan saya berlatih senam dua hari seminggu.|
+N:prangko|pul|Zarfa pul yapıştırdım.|Saya menempelkan prangko pada amplop.|
+N:uang kertas|kâğıt para|Makine kâğıt para almıyor.|Mesinnya tidak menerima uang kertas.|bozuk para = uang koin
+N:pameran|sergi|Müzede yeni bir sergi var.|Ada pameran baru di museum.|
+N:monumen|anıt|Meydanda büyük bir anıt var.|Ada monumen besar di alun-alun.|
+N:nyamuk|sivrisinek|Gece sivrisinekler beni ısırdı.|Semalam nyamuk menggigit saya.|sinek lalat
+N:jadwal pelajaran|ders programı|Yeni ders programını gördün mü?|Sudahkah kamu melihat jadwal pelajaran yang baru?|
+V:mencuri|çalmak|Biri bisikletimi çaldı.|Seseorang mencuri sepeda saya.|juga memainkan alat musik: gitar çalmak
+N:bantuan|yardım|Yardımın için teşekkürler.|Terima kasih atas bantuanmu.|yardım etmek = membantu
+N:luka|yara|Dizimdeki yara iyileşti.|Luka di lutut saya sudah sembuh.|
+A:botak|kel|Dedem kel ama sakalı var.|Kakek saya botak, tetapi berjenggot.|
+A:keriting|kıvırcık|Kardeşimin saçları kıvırcık.|Rambut adik saya keriting.|kıvırcık salata = selada keriting
+V:menyisir rambut|saçını taramak|Her sabah saçımı tarıyorum.|Saya menyisir rambut setiap pagi.|akhiran saç mengikuti orangnya: saçımı, saçını
+V:berjalan-jalan|dolaşmak|Parkta biraz dolaştık.|Kami berjalan-jalan sebentar di taman.|
+N:jenis kelamin|cinsiyet|Forma cinsiyetinizi yazın.|Tulislah jenis kelamin Anda di formulir.|
+N:karakter|karakter|Babamın güçlü bir karakteri var.|Ayah saya punya karakter yang kuat.|
+A:optimis|iyimser|Gelecek için iyimserim.|Saya optimis tentang masa depan.|lawan: kötümser
+A:murah hati|cömert|Teyzem çok cömert bir insan.|Bibi saya orang yang sangat murah hati.|
+A:egois|bencil|Bencil olma, çikolatanı paylaş!|Jangan egois, bagilah cokelatmu!|
+A:toleran|hoşgörülü|Öğretmenimiz sabırlı ve hoşgörülü.|Guru kami sabar dan toleran.|
+A:khawatir|endişeli|Annem sınavım için endişeli.|Ibu khawatir tentang ujian saya.|
+N:tidur|uyku|Uyku çocuklar için çok önemli.|Tidur sangat penting bagi anak-anak.|Uykum var = Saya mengantuk
+V:takut|korkmak|Kız kardeşim köpeklerden korkuyor.|Saudara perempuan saya takut pada anjing.|yang ditakuti memakai akhiran -den/-dan
+V:bercerai|boşanmak|Komşularımız geçen yıl boşandı.|Tetangga kami bercerai tahun lalu.|lawan: evlenmek
+N:buku agenda|ajanda|Toplantıyı ajandama yazdım.|Saya mencatat rapat itu di buku agenda saya.|
+N:tas kerja|evrak çantası|Babam evrak çantasını ofiste unutmuş.|Tas kerja Ayah ternyata tertinggal di kantor.|
+N:kembar|ikiz|Bu iki çocuk ikiz.|Kedua anak ini kembar.|
+V:memberi hadiah|hediye etmek|Arkadaşıma bir kitap hediye ettim.|Saya menghadiahkan sebuah buku kepada teman saya.|
+A:vegetarian|vejetaryen|Ablam vejetaryen, et yemiyor.|Kakak perempuan saya vegetarian, dia tidak makan daging.|
+N:peterseli|maydanoz|Salataya biraz maydanoz ekledim.|Saya menambahkan sedikit peterseli ke salad.|
+N:mayones|mayonez|Sandviçe mayonez koyma lütfen.|Tolong jangan beri mayones di sandwich.|
+N:salmon|somon|Akşam yemeğinde somon var.|Ada salmon untuk makan malam.|
+N:sarden|sardalya|Pazardan bir kilo sardalya aldık.|Kami membeli satu kilo sarden di pasar.|
+N:tuna|ton balığı|Makarnaya ton balığı koydum.|Saya memasukkan tuna ke pasta.|
+N:udang|karides|Kuzenim karides yiyemiyor.|Sepupu saya tidak bisa makan udang.|
+N:sereal jagung|mısır gevreği|Sabahları sütle mısır gevreği yiyorum.|Setiap pagi saya makan sereal jagung dengan susu.|
+N:daging domba|kuzu eti|Kuzu etini fırında pişirdik.|Kami memanggang daging domba di oven.|kuzu anak domba; koyun domba
+N:vanila|vanilya|Dondurmam vanilyalı olsun.|Saya mau es krim rasa vanila.|vanilyalı = rasa vanila
+N:krim|krema|Pastanın kreması çok hafif.|Krim kue itu sangat ringan.|juga krim untuk kulit: el kremi
+N:resep|tarif|Bu çorbanın tarifi çok kolay.|Resep sup ini sangat mudah.|resep dokter = reçete
+N:bahan|malzeme|Kek için bütün malzemeler hazır.|Semua bahan untuk kue sudah siap.|
+N:balet|bale|Kızım bale dersine gidiyor.|Anak perempuan saya ikut les balet.|
+N:pendaftaran|kayıt|Kurs kayıtları pazartesi başlıyor.|Pendaftaran kursus dimulai hari Senin.|kayıt olmak = mendaftar
+N:ijazah|diploma|Diplomasını duvara astı.|Dia menggantung ijazahnya di dinding.|
+N:sertifikat|sertifika|Kursun sonunda sertifika aldım.|Saya mendapat sertifikat di akhir kursus.|
+V:lulus ujian|sınavı geçmek|Bütün arkadaşlarım sınavı geçti.|Semua teman saya lulus ujian.|
+V:tidak lulus|başarısız olmak|Sınavda başarısız oldum.|Saya tidak lulus ujian.|lawan: başarılı olmak
+V:melengkapi|tamamlamak|Cümleleri doğru kelimelerle tamamlayın.|Lengkapilah kalimat dengan kata yang tepat.|
+N:karangan|kompozisyon|Tatil hakkında kompozisyon yazdık.|Kami menulis karangan tentang liburan.|
+N:printer|yazıcı|Yazıcıda kâğıt kalmadı.|Kertas di printer sudah habis.|dari yazmak, menulis
+N:mesin fotokopi|fotokopi makinesi|Fotokopi makinesi ikinci katta.|Mesin fotokopinya ada di lantai dua.|
+N:produk|ürün|Bu ürün artık satılmıyor.|Produk ini sudah tidak dijual lagi.|
+N:faktur|fatura|Faturayı e-postayla gönderir misiniz?|Bisakah Anda mengirimkan fakturnya lewat email?|faktur atau tagihan; di restoran hesap
+N:pensiunan|emekli|Dedem emekli bir öğretmen.|Kakek saya pensiunan guru.|emekli olmak = pensiun
+N:tamasya|gezi|Okul gezisi çok eğlenceliydi.|Tamasya sekolah itu menyenangkan sekali.|dari gezmek
+N:opera|opera|Hiç operaya gittin mi?|Pernahkah kamu menonton opera?|
+V:reservasi|yer ayırtmak|Restoranda iki kişilik yer ayırttım.|Saya memesan tempat untuk dua orang di restoran.|sama dengan rezervasyon yapmak
+N:reservasi|rezervasyon|Rezervasyonumu iptal etmek istiyorum.|Saya ingin membatalkan reservasi saya.|rezervasyon yapmak = membuat reservasi
+N:gym|spor salonu|İşten sonra spor salonuna gidiyorum.|Saya pergi ke gym sepulang kerja.|
+N:mendaki|doğa yürüyüşü|Pazar günü doğa yürüyüşü yapacağız.|Kami akan mendaki pada hari Minggu.|berjalan kaki di alam, tidak harus ke puncak
+N:wawancara kerja|iş görüşmesi|Yarın önemli bir iş görüşmem var.|Besok saya ada wawancara kerja yang penting.|
+N:iklan|reklam|Televizyonda çok fazla reklam var.|Ada terlalu banyak iklan di televisi.|
+N:pembawa acara|sunucu|Programın sunucusu çok komik.|Pembawa acara program itu sangat lucu.|
+N:virus|virüs|Bilgisayarıma virüs girdi.|Komputer saya kena virus.|
+N:jaringan|ağ|Evdeki kablosuz ağ çok yavaş.|Jaringan nirkabel di rumah sangat lambat.|juga berarti jaring
+V:berganti pakaian|üstünü değiştirmek|Eve gelince üstümü değiştirdim.|Saya berganti pakaian setelah tiba di rumah.|akhiran üst mengikuti orangnya: üstümü, üstünü
+N:koridor|koridor|Tuvalet koridorun sonunda.|Toilet ada di ujung koridor.|
+N:langit-langit|tavan|Bu odanın tavanı çok yüksek.|Langit-langit kamar ini sangat tinggi.|bagian dalam; atap luar = çatı
+N:pemilik rumah|ev sahibi|Ev sahibi kirayı artırdı.|Pemilik rumah menaikkan sewa.|juga berarti tuan rumah
+N:gas|gaz|Mutfakta gaz kokusu var.|Ada bau gas di dapur.|
+N:mesin pencuci piring|bulaşık makinesi|Bulaşık makinesi çalışıyor.|Mesin pencuci piring sedang menyala.|bulaşık = piring kotor
+N:microwave|mikrodalga|Sütü mikrodalgada ısıttım.|Saya menghangatkan susu di microwave.|lengkapnya mikrodalga fırın
+N:darurat|acil durum|Acil durumda bu numarayı arayın.|Dalam keadaan darurat, hubungi nomor ini.|
+N:kios|büfe|Büfeden su ve sakız aldım.|Saya membeli air dan permen karet di kios.|juga berarti prasmanan
+N:toko daging|kasap|Eti köşedeki kasaptan alıyoruz.|Kami membeli daging di toko daging di pojok jalan.|juga berarti tukang daging
+N:piyama|pijama|Çocuk pijamasını giydi.|Anak itu memakai piyamanya.|
+N:baju renang|mayo|Mayonu çantana koydun mu?|Sudahkah kamu memasukkan baju renangmu ke tas?|
+N:lusin|düzine|Bir düzine yumurta lazım.|Kita perlu selusin telur.|
+N:gram|gram|İki yüz gram peynir lütfen.|Tolong keju dua ratus gram.|
+V:menimbang|tartmak|Satıcı elmaları tarttı.|Penjual itu menimbang apel.|
+N:uang tunai|nakit|Yanımda hiç nakit yok.|Saya sama sekali tidak membawa uang tunai.|nakit ödemek = membayar tunai
+N:flu|grip|Grip oldum, evde dinleniyorum.|Saya kena flu, jadi beristirahat di rumah.|grip olmak = kena flu
+N:alergi|alerji|Kedi tüyüne alerjim var.|Saya alergi terhadap bulu kucing.|
+N:batuk|öksürük|Bu ilaç öksürüğe iyi geliyor.|Obat ini baik untuk batuk.|öksürmek = batuk (kata kerja)
+N:gawat darurat|acil servis|Onu hemen acil servise götürdük.|Kami segera membawanya ke unit gawat darurat.|
+N:bak mandi|küvet|Banyoda küvet yok, duş var.|Di kamar mandi tidak ada bak mandi, adanya pancuran.|
+V:menyikat gigi|dişlerini fırçalamak|Yatmadan önce dişlerimi fırçalıyorum.|Saya menyikat gigi sebelum tidur.|akhiran diş mengikuti orangnya: dişlerimi, dişlerini
+N:pemandu|rehber|Rehber bize şehri gezdirdi.|Pemandu itu mengajak kami berkeliling kota.|
+N:penerbangan|uçuş|Uçuş yaklaşık üç saat sürüyor.|Penerbangannya memakan waktu sekitar tiga jam.|dari uçmak, terbang
+N:pramugari|hostes|Hostes bize su getirdi.|Pramugari itu membawakan kami air.|
+N:montir|tamirci|Arabayı tamirciye götürdüm.|Saya membawa mobil ke montir.|tukang reparasi pada umumnya
+N:teknologi|teknoloji|Teknoloji çok hızlı gelişiyor.|Teknologi berkembang sangat cepat.|
+N:ilmuwan|bilim insanı|Küçükken bilim insanı olmak istiyordum.|Waktu kecil saya ingin menjadi ilmuwan.|
+N:laptop|dizüstü bilgisayar|Dizüstü bilgisayarımı kafede unuttum.|Laptop saya tertinggal di kafe.|
+N:perilaku|davranış|Bu davranış hiç doğru değil.|Perilaku ini sama sekali tidak benar.|
+N:pendidikan|eğitim|Eğitim herkes için önemli.|Pendidikan penting bagi semua orang.|
+N:seniman|sanatçı|Bu sanatçının resimlerini çok seviyorum.|Saya sangat suka lukisan seniman ini.|bisa juga berarti artis atau penyanyi
+N:novel|roman|Bu romanı iki günde bitirdim.|Saya menamatkan novel ini dalam dua hari.|kawan palsu: roman bukan kisah cinta
+N:puisi|şiir|Öğretmen bize bir şiir okudu.|Guru membacakan sebuah puisi untuk kami.|
+N:lukisan|tablo|Duvardaki tablo çok eski.|Lukisan di dinding itu sangat tua.|
+N:biola|keman|Ablam çok iyi keman çalıyor.|Kakak perempuan saya pandai bermain biola.|
+N:arsitek|mimar|Bu evi ünlü bir mimar tasarladı.|Rumah ini dirancang seorang arsitek terkenal.|
+N:patung|heykel|Parkta taş bir heykel var.|Di taman ada patung batu.|
+N:istana|saray|Bu saray yıllar önce müze oldu.|Istana ini menjadi museum bertahun-tahun lalu.|
+N:kastel|kale|Tepede eski bir kale var.|Di atas bukit ada kastel tua.|juga berarti gawang
+N:gurun|çöl|Çölde geceler soğuk olur.|Malam di gurun biasanya dingin.|jangan tertukar dengan göl, danau
+N:alam|doğa|Hafta sonları doğada olmayı seviyorum.|Saya suka berada di alam pada akhir pekan.|
+N:jarak|mesafe|İki şehir arasındaki mesafe kısa.|Jarak antara kedua kota itu dekat.|
+N:kecepatan|hız|Hızımız saatte doksan kilometre.|Kecepatan kami sembilan puluh kilometer per jam.|hızlı = cepat
+V:berlangsung|sürmek|Film iki saat sürdü.|Filmnya berlangsung dua jam.|juga berarti mengendarai
+N:kebisingan|gürültü|Sokaktaki gürültü beni uyandırdı.|Kebisingan di jalan membangunkan saya.|
+N:rasa|tat|Bu çorbanın tadı çok güzel.|Rasa sup ini enak sekali.|t menjadi d sebelum vokal: tadı
+A:lebih baik|daha iyi|Bugün kendimi daha iyi hissediyorum.|Hari ini saya merasa lebih baik.|lawan: daha kötü
+N:kualitas|kalite|Bu ayakkabıların kalitesi çok iyi.|Kualitas sepatu ini sangat bagus.|
+N:papan ketik|klavye|Klavyenin iki tuşu çalışmıyor.|Dua tombol papan ketik itu tidak berfungsi.|
+N:layar|ekran|Telefonumun ekranı kırıldı.|Layar ponsel saya pecah.|
+V:mengunduh|indirmek|Bu uygulamayı dün indirdim.|Saya mengunduh aplikasi ini kemarin.|juga berarti menurunkan
+N:berkas|dosya|Dosyayı sana e-postayla gönderdim.|Saya sudah mengirim berkasnya kepadamu lewat email.|
+N:pencuri|hırsız|Polis hırsızı yakaladı.|Polisi menangkap pencuri itu.|
+N:penumpang|yolcu|Yolcular otobüse biniyor.|Para penumpang sedang naik ke bus.|dari yol, jalan
+N:peron|peron|Tren ikinci perondan kalkıyor.|Keretanya berangkat dari peron dua.|
+V:transit|aktarma yapmak|Bir sonraki istasyonda aktarma yapacağız.|Kami akan pindah kereta di stasiun berikutnya.|untuk semua kendaraan umum
+N:pertandingan|maç|Bu akşam önemli bir maç var.|Malam ini ada pertandingan penting.|
+N:kompetisi|yarışma|Yarışmada birinci oldum.|Saya juara pertama dalam kompetisi itu.|
+A:asin|tuzlu|Çorba biraz tuzlu olmuş.|Supnya agak asin.|dari tuz, garam
+N:suvenir|hediyelik eşya|Turistler hediyelik eşya alıyor.|Para turis membeli suvenir.|
+V:berkemah|kamp yapmak|Yazın göl kenarında kamp yaptık.|Pada musim panas kami berkemah di tepi danau.|
+N:lilin|mum|Pastada on mum var.|Ada sepuluh lilin di kue itu.|
+N:kejutan|sürpriz|Sana küçük bir sürprizim var.|Saya punya kejutan kecil untukmu.|
+V:bersenang-senang|eğlenmek|Partide çok eğlendik.|Kami bersenang-senang di pesta itu.|
+N:bentuk|şekil|Bu masanın şekli çok ilginç.|Bentuk meja ini sangat menarik.|vokal kedua hilang: şekil → şekli
+N:mimpi|rüya|Dün gece garip bir rüya gördüm.|Tadi malam saya mendapat mimpi aneh.|rüya görmek = bermimpi
+N:harapan|umut|Umudumu hiç kaybetmedim.|Saya tidak pernah kehilangan harapan.|t menjadi d sebelum vokal: umut → umudu
+V:menolak|reddetmek|Bu teklifi reddettim.|Saya menolak tawaran ini.|lawan: kabul etmek
+V:memaafkan|affetmek|Beni affeder misin?|Maukah kamu memaafkan saya?|
+V:mengingatkan|hatırlatmak|Bana toplantıyı hatırlatır mısın?|Bisakah kamu mengingatkan saya tentang rapat itu?|hatırlamak = ingat
+O:selamat|tebrikler|Tebrikler, sınavı kazandın!|Selamat, kamu lulus ujian!|untuk memuji keberhasilan
+O:pasti|kesinlikle|Yarın kesinlikle geleceğim.|Besok saya pasti datang.|
+N:janggut|sakal|Dedemin beyaz sakalı var.|Kakek berjanggut putih.|bıyık = kumis
+O:lebih|daha|Bu ev daha büyük.|Rumah ini lebih besar.|-den daha = lebih … daripada
+O:minta tolong|lütfen|Bir çay, lütfen.|Tolong, satu teh.|
+O:bukan|değil|Bu benim çantam değil.|Ini bukan tas saya.|Untuk benda dan sifat; verba memakai -me/-ma
+O:apakah?|mi|Ali evde mi?|Apakah Ali di rumah?|mı, mi, mu, mü mengikuti vokal sebelumnya
+O:benda itu|şu|Şu çanta çok güzel.|Tas itu bagus sekali.|Sambil menunjuk; bu = ini
+O:seperti ini|böyle|Böyle bir ev istiyorum.|Saya ingin rumah seperti ini.|
+O:berapa banyak|ne kadar|Günde ne kadar su içiyorsun?|Berapa banyak air yang kamu minum sehari?|Juga menanyakan harga: Bu ne kadar?
+O:apa kabar?|nasılsın|Merhaba, nasılsın?|Halo, apa kabar?|Sopan: nasılsınız
+O:nama saya|benim adım|Benim adım Ayşe.|Nama saya Ayşe.|
+O:berapa umur|kaç yaşında|Baban kaç yaşında?|Berapa umur ayahmu?|
+O:jam berapa|saat kaç|Şimdi saat kaç?|Jam berapa sekarang?|
+O:sampai besok|yarın görüşürüz|Yarın görüşürüz, Ali!|Sampai besok, Ali!|
+O:dah|görüşürüz|Tamam, görüşürüz!|Oke, dah!|
+O:halo di telepon|alo|Alo, kimsiniz?|Halo, ini siapa?|
+O:sini|buraya|Buraya gel!|Kemarilah!|burada = di sini (diam)
+O:inilah|işte|İşte benim evim.|Inilah rumah saya.|
+N:turki|Türkiye|Türkiye çok güzel bir ülke.|Turki negara yang sangat indah.|
+N:bahasa turki|Türkçe|Türkçe öğreniyorum.|Saya belajar bahasa Turki.|
+N:lira|lira|Bu ekmek on lira.|Roti ini sepuluh lira.|Setelah angka tidak memakai -lar
+N:orang indonesia|Endonezyalı|Arkadaşım Endonezyalı.|Teman saya orang Indonesia.|

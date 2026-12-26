@@ -1,0 +1,71 @@
+# Kosakata dasar tambahan (di luar 863 konsep awal), level terendah. Kolom sama dengan *_kosakata.txt.
+N:timur|doğu|Güneş doğudan doğar.|Matahari terbit di timur.|
+N:barat|batı|Güneş batıda batar.|Matahari terbenam di barat.|
+A:manis|tatlı|Bu çay tatlı.|Teh ini manis.|
+N:hobi|hobi|Hobim kitap okumak.|Hobi saya membaca.|
+N:kartu pos|kartpostal|Bir kartpostal yazıyorum.|Saya menulis kartu pos.|
+O:lagi|tekrar|Lütfen tekrar söyleyin.|Tolong ulangi sekali lagi.|
+O:biasanya|genellikle|Genellikle altıda kalkarım.|Biasanya saya bangun pukul enam.|
+O:silakan|buyurun|Buyurun, girin.|Silakan masuk.|
+O:setiap hari|her gün|Her gün ders çalışıyorum.|Saya belajar setiap hari.|
+N:bola|top|Çocuk top oynuyor.|Anak itu bermain bola.|
+V:merokok|sigara içmek|O sigara içmiyor.|Dia tidak merokok.|
+V:lahir|doğmak|Cakarta’da doğdum.|Saya lahir di Jakarta.|
+N:ibu kota|başkent|Paris, Fransa’nın başkentidir.|Paris adalah ibu kota Prancis.|
+A:lajang|bekâr|Abim bekâr.|Kakak saya masih lajang.|
+N:yogurt|yoğurt|Yoğurt yiyorum.|Saya makan yogurt.|
+N:majalah|dergi|Annem dergi okuyor.|Ibu membaca majalah.|
+N:huruf|harf|Bu kelimede beş harf var.|Kata ini punya lima huruf.|
+N:teks|metin|Bu metni okuyun.|Bacalah teks ini.|
+N:papan tulis|yazı tahtası|Öğretmen yazı tahtasına yazıyor.|Guru menulis di papan tulis.|
+N:rekan kerja|iş arkadaşı|O benim iş arkadaşım.|Dia rekan kerja saya.|
+N:teater|tiyatro|Tiyatroya gidiyoruz.|Kami pergi ke teater.|
+N:kebun binatang|hayvanat bahçesi|Çocuklar hayvanat bahçesinde.|Anak-anak ada di kebun binatang.|
+O:lusa|öbür gün|Öbür gün pazar.|Lusa hari Minggu.|
+N:bangunan|bina|Bu bina çok yüksek.|Bangunan ini sangat tinggi.|
+N:pesan|mesaj|Mesaj yazıyorum.|Saya menulis pesan.|
+N:informasi|bilgi|Bu bilgi önemli.|Informasi ini penting.|
+N:formulir|form|Bu formu doldurun.|Isilah formulir ini.|
+O:paling|en|O, sınıfın en uzunu.|Dia anak paling tinggi di kelas.|en + kata sifat
+N:latihan|alıştırma|Bu alıştırma kolay.|Latihan ini mudah.|
+N:contoh|örnek|Bir örnek yazın.|Tulislah satu contoh.|
+N:ukuran|beden|Bu beden çok küçük.|Ukuran ini terlalu kecil.|
+O:sendirian|yalnız|Yalnız yaşıyorum.|Saya tinggal sendirian.|
+N:kilogram|kilo|Bir kilo elma, lütfen.|Tolong satu kilogram apel.|
+N:liter|litre|Bir litre süt alıyorum.|Saya membeli satu liter susu.|
+N:meter|metre|Masa bir metre.|Meja ini panjangnya satu meter.|
+N:kilometer|kilometre|İki kilometre uzakta.|Jaraknya dua kilometer.|
+O:tentang|hakkında|Film hakkında konuşuyoruz.|Kami berbicara tentang film.|
+N:sejarah|tarih dersi|Tarih dersini seviyorum.|Saya suka pelajaran sejarah.|
+N:matematika|matematik|Matematiği seviyorum.|Saya suka matematika.|
+N:bagasi|bagaj|Bagajım nerede?|Di mana bagasi saya?|
+N:tempat duduk|oturacak yer|Oturacak yer var mı?|Apakah ada tempat duduk?|
+O:dari mana|nereden|Nereden geliyorsun?|Kamu dari mana?|
+A:gratis|ücretsiz|Bu bilet ücretsiz.|Tiket ini gratis.|
+N:bahasa inggris|İngilizce|İngilizce konuşuyorum.|Saya berbicara bahasa Inggris.|
+N:indonesia|Endonezya|Endonezya’da yaşıyorum.|Saya tinggal di Indonesia.|
+N:kali|kere|Günde iki kere kahve içiyorum.|Saya minum kopi dua kali sehari.|
+N:kelompok|grup|Grubumuz küçük.|Kelompok kami kecil.|
+N:kewarganegaraan|uyruk|Uyruğunuz nedir?|Apa kewarganegaraan Anda?|
+N:jurnalis|gazeteci|Babam gazeteci.|Ayah saya jurnalis.|
+N:roti lapis|sandviç|Sandviç yiyorum.|Saya makan roti lapis.|
+N:angka|rakam|Beş rakamını yazın.|Tulislah angka lima.|
+N:bahasa asing|yabancı dil|İki yabancı dil konuşuyor.|Dia berbicara dua bahasa asing.|
+N:bola basket|basketbol|Basketbol oynuyoruz.|Kami bermain bola basket.|
+N:percakapan|diyalog|Diyaloğu dinleyin.|Dengarkan percakapan ini.|
+N:tahun lalu|geçen yıl|Geçen yıl Bali’deydim.|Tahun lalu saya di Bali.|
+N:tahun depan|gelecek yıl|Gelecek yıl Japonya’ya gideceğim.|Tahun depan saya pergi ke Jepang.|
+N:toko buku|kitapçı|Kitapçı istasyona yakın.|Toko buku itu dekat stasiun.|
+N:ruang kelas|derslik|Bu derslik büyük.|Ruang kelas ini besar.|
+N:balkon|balkon|Dairenin balkonu var.|Apartemen ini punya balkon.|
+N:pizza|pizza|Pizza yiyoruz.|Kami makan pizza.|
+N:kakak laki-laki|abi|Abim öğrenci.|Kakak laki-laki saya mahasiswa.|
+N:kakak perempuan|abla|Ablam öğretmen.|Kakak perempuan saya guru.|
+N:ranjang|yatak|Kedi yatakta uyuyor.|Kucing tidur di ranjang.|
+A:lama|eski|O ev eski.|Rumah itu sudah lama.|
+N:minggu lalu|geçen hafta|Geçen hafta yağmur yağdı.|Minggu lalu hujan.|
+O:malam ini|bu akşam|Bu akşam evdeyim.|Malam ini saya di rumah.|
+N:tempat parkir|otopark|Otopark nerede?|Di mana tempat parkir?|
+N:pusat kota|şehir merkezi|Şehir merkezinde oturuyorum.|Saya tinggal di pusat kota.|
+N:hari libur|tatil günü|Yarın tatil günü.|Besok hari libur.|
+N:kesalahan|hata|Burada bir hata var.|Ada satu kesalahan di sini.|

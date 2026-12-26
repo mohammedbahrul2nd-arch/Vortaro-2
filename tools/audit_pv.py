@@ -4,7 +4,7 @@ Heuristik: hitung pasangan «verba + partikel» (kamus VERBS x PART) pada judul 
 Keluaran: daftar kartu (level, indeks, judul, jumlah phrasal verb berbeda, contoh). Pakai: python3 -I tools/audit_pv.py [bhs] [minimum=3]"""
 import json,re,sys,os,collections
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));L=sys.argv[1] if len(sys.argv)>1 else 'en';MIN=int(sys.argv[2]) if len(sys.argv)>2 else 3
-l0=open(os.path.join(R,'docs/js/data.js'),encoding='utf8').read().split('\n')[0]
+l0=open(os.path.join(R,'tools/data_src/data.js'),encoding='utf8').read().split('\n')[0]
 G=json.JSONDecoder().raw_decode(l0,l0.find('"G":[')+4)[0]
 PART='up|down|on|off|out|in|over|away|back|about|around|along|through|across|into|by|apart|ahead|together|aside|forward|after|with|for|to|of'
 V='give|take|get|put|look|come|go|run|break|turn|pick|bring|make|set|call|carry|check|cut|fall|find|hold|keep|let|pass|pull|show|stand|throw|wake|work|work|figure|hang|drop|fill|log|sign|try|wear|wind|move|pipe|shut|step|play|nod|kick|lay|count|catch|drag|die|rely|deal|end|face|hand|help|join|knock|lock|mix|point|read|rule|run|sort|speak|stick|switch|tear|think|use|wash|watch|write|back|blow|burn|clean|clear|cheer|calm|cross|dress|eat|fit|grow|head|hold|keep|kick|line|mess|open|pay|pick|rip|sell|send|settle|shake|slow|speed|stay|stop|sum|team|tidy|touch|track|warm|wipe|wrap'

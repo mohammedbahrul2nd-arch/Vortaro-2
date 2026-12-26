@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gabungkan kosakata N3 (tools/gsk_src/kosakata_N3_gabungan_clean.csv) ke docs/js/data.js (D.C, bahasa ja, level N3)
+"""Gabungkan kosakata N3 (tools/gsk_src/kosakata_N3_gabungan_clean.csv) ke tools/data_src/data.js (D.C, bahasa ja, level N3)
 dan tulis KALIMAT BAWAAN kosakata ke docs/js/gsk-ja-N3.js (GSK, kunci kartu = <konsep>@ja[~indeks]).
 Aturan: tanpa duplikasi (dicek dari teks Jepangnya saja); bila entri sudah ada di database, kalimat bawaan CSV dipasang pada entri itu
 (entri yang punya kalimat bawaan yang dipakai), tidak ada entri baru. Idempoten: dijalankan ulang tidak menambah entri.
@@ -8,7 +8,7 @@ import csv,re,json,sys,os,unicodedata,collections
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRY='--dry' in sys.argv
 rows=list(csv.reader(open(os.path.join(ROOT,'tools','gsk_src','kosakata_N3_gabungan_clean.csv'),encoding='utf-8-sig')))[1:]
-dp=os.path.join(ROOT,'docs','js','data.js');s=open(dp,encoding='utf-8').read()
+dp=os.path.join(ROOT,'tools','data_src','data.js');s=open(dp,encoding='utf-8').read()
 i0=s.find('"C":[')+4;C,i1=json.JSONDecoder().raw_decode(s,i0)
 def nz(t): return re.sub(r'\s+','',unicodedata.normalize('NFKC',t).strip())
 def forms(t):

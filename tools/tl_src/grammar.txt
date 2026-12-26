@@ -1,0 +1,244 @@
+@ A1
+# 1. Penanda & Susunan Kalimat
+= Predikat dulu: Guro si Ana|fn.syntax|Urutan dasar: predikat + topik. Tidak ada kata «adalah».|predikat + ang / si + N|Susunan dengan ay (Si Ana ay guro) lebih resmi.|nomina=Guro si Ana; sifat=Maganda ang bahay; kata kerja=Kumain ang bata
+Guro si Ana.~Ana guru.
+Malaki ang bahay.~Rumahnya besar.
+Estudyante ako.~Saya pelajar.
+= ang dan si: penanda topik|fn.particle|ang untuk benda atau orang umum; si untuk nama orang. Jamak: ang mga, sina.|ang + N · si + nama|Salah: *ang Maria*. Benar: si Maria.|umum=ang / ang mga; nama=si / sina
+Mabait si Maria.~Maria baik hati.
+Bago ang mga libro.~Buku-bukunya baru.
+Nasa bahay sina Ana at Ben.~Ana dan Ben ada di rumah.
+= ng dan ni: milik, pelaku, objek|fn.particle|Penanda bukan topik: pemilik, pelaku verba fokus objek, atau objek umum. ng dibaca «nang».|N + ng + N · N + ni + nama|Jangan tertukar dengan nang (ketika, secara).|umum=ng / ng mga; nama=ni / nina
+Bahay ni Pedro ito.~Ini rumah Pedro.
+Kumain ang bata ng mangga.~Anak itu makan mangga.
+Kulay ng langit ang asul.~Biru adalah warna langit.
+= sa dan kay: di, ke, dari, kepada|fn.place|sa untuk tempat, arah, atau waktu; kay untuk orang bernama.|sa + N · kay + nama|Asal yang jelas: galing sa.|tempat=sa bahay; nama=kay / kina; waktu=sa Lunes
+Pupunta ako sa palengke.~Saya akan pergi ke pasar.
+Ibigay mo ito kay Ana.~Berikan ini kepada Ana.
+May klase ako sa Lunes.~Saya ada kelas hari Senin.
+= nasa: berada di|fn.place|Predikat letak. Untuk orang: na kay.|nasa + N + ang / si + N|sa = keterangan tempat; nasa = predikat «berada di».|tempat=nasa mesa; orang=na kay Ana; tanya=nasaan
+Nasa mesa ang susi.~Kuncinya ada di meja.
+Nasa opisina si Tatay.~Ayah ada di kantor.
+Nasaan ka?~Kamu di mana?
+= Penghubung -ng / na|fn.syntax|Menghubungkan sifat, angka, atau penjelas dengan nomina. Vokal/n + -ng, konsonan lain + na.|A + ng / na + N|Urutannya boleh dibalik: bahay na malaki.|vokal=magandang bahay; akhiran n=hanging malamig; konsonan=malinis na damit
+Magandang umaga po.~Selamat pagi.
+May malinis na damit ako.~Saya punya baju bersih.
+Dalawang bata ang naglalaro.~Dua anak sedang bermain.
+= ay: susunan terbalik|fn.syntax|Menaruh topik di depan; lebih resmi atau tulis. Sesudah vokal bisa disingkat ’y.|topik + ay + predikat|Artinya sama dengan susunan biasa.|biasa=Maganda ang dagat; dengan ay=Ang dagat ay maganda
+Ako ay taga-Indonesia.~Saya berasal dari Indonesia.
+Ang nanay ko ay nars.~Ibu saya perawat.
+Siya ay mabait.~Dia baik hati.
+= mga: jamak|fn.number|Ditaruh sebelum nomina, dibaca «manga». Tidak wajib sesudah angka.|mga + N|Dengan waktu berarti «sekitar»: mga alas-tres.|topik=ang mga bata; bukan topik=ng mga bata; tempat=sa mga bata
+Masaya ang mga bata.~Anak-anak itu gembira.
+Tatlong aso ang nasa labas.~Tiga anjing ada di luar.
+Darating siya ng mga alas-tres.~Dia akan datang sekitar pukul tiga.
+# 2. Kata Ganti
+= Kata ganti ang: ako, ka, siya|fn.pronoun|Topik kalimat. ka dipakai sesudah predikat, ikaw di depan. tayo = kita, kami = kami.|predikat + ako / ka / siya …|Salah: *Ka ay guro*. Benar: Ikaw ay guro.|saya=ako; kamu=ikaw / ka; dia=siya; kita=tayo; kami=kami; kalian=kayo; mereka=sila
+Pagod ako.~Saya lelah.
+Estudyante ka ba?~Apakah kamu pelajar?
+Pupunta tayo sa Maynila.~Kita akan pergi ke Manila.
+= Kata ganti ng: ko, mo, niya|fn.possession|Pemilik atau pelaku verba fokus objek; ditaruh sesudah kata.|N + ko / mo / niya|Untuk menekankan di depan pakai akin, iyo: ang aking bahay.|saya=ko; kamu=mo; dia=niya; kita=natin; kami=namin; kalian=ninyo; mereka=nila
+Nasaan ang bag mo?~Di mana tasmu?
+Kapatid ko siya.~Dia saudara saya.
+Kinain niya ang tinapay.~Dia memakan roti itu.
+= Kata ganti sa: akin, iyo, kaniya|fn.pronoun|Arah, penerima, atau kepunyaan.|sa + akin / iyo / kaniya|Berdiri sendiri = milik: Akin ito.|saya=akin; kamu=iyo; dia=kaniya; kita=atin; kami=amin; kalian=inyo; mereka=kanila
+Akin ang librong ito.~Buku ini milik saya.
+Sumama ka sa akin.~Ikutlah dengan saya.
+Para sa iyo ang regalo.~Hadiahnya untukmu.
+= ito, iyan, iyon; dito, diyan, doon|fn.pronoun|Dekat pembicara, dekat lawan bicara, jauh dari keduanya.|ito / iyan / iyon + ang + N|Sesudah vokal atau y menjadi rito, riyan, roon.|benda=ito, iyan, iyon; tempat=dito, diyan, doon; letak=nandito, nandiyan, nandoon
+Ano ito?~Apa ini?
+Nandito ang susi.~Kuncinya ada di sini.
+Doon siya nakatira.~Dia tinggal di sana.
+# 3. Ada, Ingin & Kalimat Negatif
+= may, mayroon, wala: punya, ada|fn.exist|may langsung diikuti nomina; mayroon + -ng/partikel; wala = tidak ada/tidak punya.|may + N · mayroon(g) + N · wala(ng) + N|Salah: *may ako kotse*. Benar: May kotse ako / Mayroon akong kotse.|punya=May kotse ako; mayroon=Mayroon akong kotse; tidak=Wala akong kotse
+May dalawang anak siya.~Dia punya dua anak.
+Mayroon ka bang lapis?~Kamu punya pensil?
+Wala akong pera.~Saya tidak punya uang.
+= hindi: tidak, bukan|fn.neg|Menyangkal kata kerja, sifat, dan nomina; ditaruh di awal, kata ganti pendek mengikutinya.|hindi + (kata ganti) + predikat|Untuk «tidak ada» pakai wala, untuk larangan huwag.|kata kerja=Hindi ako kumakain ng isda; sifat=Hindi mahal; nomina=Hindi siya guro
+Hindi ako marunong lumangoy.~Saya tidak bisa berenang.
+Hindi mahal ang isda.~Ikannya tidak mahal.
+Hindi siya doktor.~Dia bukan dokter.
+= huwag: jangan|fn.command|Larangan, diikuti -ng dan bentuk dasar kata kerja.|huwag + kang / kayong + V dasar|Sopan: Huwag po kayong …|satu orang=Huwag kang umiyak; jamak/sopan=Huwag po kayong maingay
+Huwag kang umiyak.~Jangan menangis.
+Huwag po kayong manigarilyo rito.~Mohon jangan merokok di sini.
+Huwag mong kalimutan ang payong.~Jangan lupa payungnya.
+= gusto, ayaw: suka, tidak mau|fn.desire|Pelaku memakai ko/mo/niya. Diikuti nomina atau kata kerja dasar + -ng.|gusto + ko(ng) + N / V|Salah: *Gusto ako*. Benar: Gusto ko.|suka=Gusto ko ng kape; ingin=Gusto kong matulog; tidak mau=Ayaw ko
+Gusto ko ng kape.~Saya mau kopi.
+Gusto mo bang kumain?~Kamu mau makan?
+Ayaw niyang umalis.~Dia tidak mau pergi.
+= kailangan, dapat, puwede|fn.oblig|kailangan = perlu/harus, dapat = seharusnya, puwede = boleh/bisa.|kailangan + kong + V · puwede + ba + V|kailangan memakai ko/mo; dapat dan puwede dengan verba fokus pelaku memakai ako/ka.|perlu=Kailangan kong umalis; seharusnya=Dapat kang magpahinga; boleh=Puwede ba akong pumasok?
+Kailangan kong umuwi.~Saya harus pulang.
+Dapat kang magpahinga.~Kamu seharusnya beristirahat.
+Puwede ba akong pumasok?~Bolehkah saya masuk?
+# 4. Kata Kerja
+= Aspek: selesai, berlangsung, akan|fn.aspect|Kata kerja berubah menurut aspek, bukan kala. Pengulangan suku pertama = belum selesai.|selesai · berlangsung · akan|Bentuk dasar dipakai untuk perintah dan sesudah gusto, kailangan.|-um-=kumain, kumakain, kakain; mag-=nagluto, nagluluto, magluluto; -in=kinain, kinakain, kakainin
+Kumain na ako.~Saya sudah makan.
+Kumakain ako ngayon.~Saya sedang makan.
+Kakain ako mamaya.~Saya akan makan nanti.
+= Verba -um-|fn.verbform|Fokus pelaku. Disisipkan sesudah konsonan pertama; di depan bila akar berawal vokal.|-um- + akar + ang / kata ganti ang|Objeknya memakai ng, bukan ang.|kain=kumain; alis=umalis; bili=bumili; inom=uminom
+Bumili ako ng tinapay.~Saya membeli roti.
+Umalis siya kahapon.~Dia pergi kemarin.
+Umiinom kami ng tubig.~Kami sedang minum air.
+= Verba mag-|fn.verbform|Fokus pelaku. Selesai nag-, berlangsung nag- + pengulangan, akan mag- + pengulangan.|mag- + akar|Kadang beda arti: bumili = membeli, magbili = menjual.|dasar=magluto; selesai=nagluto; berlangsung=nagluluto; akan=magluluto
+Nagluluto si Nanay.~Ibu sedang memasak.
+Mag-aaral ako bukas.~Besok saya akan belajar.
+Naglinis kami ng bahay.~Kami membersihkan rumah.
+= Verba ma-: natulog, nakita|fn.verbform|Keadaan atau tindakan seperti tidur, mandi, dan menonton; juga «dapat melihat».|ma- + akar|matulog, maligo, manood memakai ako; makita, maalala memakai ko.|matulog=natulog, natutulog, matutulog; makita=nakita, nakikita, makikita
+Natutulog ang sanggol.~Bayinya sedang tidur.
+Nakita ko siya sa palengke.~Saya melihatnya di pasar.
+Maliligo muna ako.~Saya mandi dulu.
+= Verba -in, i-, -an: fokus objek|fn.voice|Objek tertentu menjadi topik (ang); pelaku memakai ng/ko/ni.|V-in / i-V / V-an + pelaku ng + objek ang|Kumain ako ng isda = makan ikan (umum); Kinain ko ang isda = memakan ikan itu.|-in=kinain, kinakain, kakainin; i-=ibinigay, ibinibigay, ibibigay; -an=binuksan, binubuksan, bubuksan
+Kinain ko ang mangga.~Mangga itu saya makan.
+Binuksan niya ang pinto.~Dia membuka pintu itu.
+Ibinigay ni Ana ang libro.~Ana memberikan buku itu.
+= Perintah dan paki-|fn.request|Perintah memakai bentuk dasar + ka/kayo atau mo. paki- membuat permintaan halus.|V dasar + ka / mo · paki- + akar|Tambahkan po untuk sopan.|fokus pelaku=Umupo ka; fokus objek=Buksan mo ang pinto; halus=Pakibukas ang pinto
+Umupo po kayo.~Silakan duduk.
+Pakibukas ang bintana.~Tolong buka jendelanya.
+Kunin mo ang bag.~Ambil tasnya.
+# 5. Partikel, Pertanyaan & Kesopanan
+= ba: pertanyaan ya/tidak|fn.question|Ditaruh sesudah kata pertama; ka dan mo mendahului ba, kata ganti panjang mengikutinya.|kata pertama + (ka / mo) + ba …?|Salah: *Ba gutom ka?* Benar: Gutom ka ba?|dengan ka=Gutom ka ba?; dengan siya=Guro ba siya?
+Gutom ka ba?~Kamu lapar?
+Guro ba siya?~Apakah dia guru?
+Malayo ba ang ospital?~Apakah rumah sakitnya jauh?
+= Kata tanya: ano, sino, saan, kailan|fn.question|Kata tanya di awal, diikuti ang atau kata kerja.|kata tanya + ang + …?|saan = di/ke mana (kegiatan), nasaan = di mana (letak benda).|apa=ano; siapa=sino; di mana=saan / nasaan; kapan=kailan; mengapa=bakit; bagaimana=paano; berapa=ilan / magkano
+Ano ang pangalan mo?~Siapa namamu?
+Saan ka nakatira?~Kamu tinggal di mana?
+Magkano ito?~Ini berapa harganya?
+= na, pa: sudah, masih|fn.aspect|na = sudah/sekarang; pa = masih/lagi. hindi pa = belum; hindi na = tidak lagi.|predikat + na / pa|Sesudah ka, ko, mo; sebelum siya, tayo, sila.|sudah=Kumain na ako; masih=Bata pa siya; belum=Hindi pa; tidak lagi=Hindi na
+Tapos na ang klase.~Kelasnya sudah selesai.
+Hindi pa ako kumakain.~Saya belum makan.
+Bata pa siya.~Dia masih kecil.
+= po, opo: bentuk sopan|fn.honorific|Dipakai kepada orang yang lebih tua atau baru dikenal; ka diganti kayo.|… + po · Opo = ya (sopan)|Tidak dipakai kepada orang yang lebih muda.|ya=Oo → Opo; terima kasih=Salamat po; Anda=kayo, ninyo
+Salamat po.~Terima kasih.
+Kumusta po kayo?~Apa kabar Anda?
+Opo, taga-Jakarta po ako.~Ya, saya dari Jakarta.
+= rin/din, lang, muna|fn.particle|rin/din = juga (rin sesudah vokal, w, y); lang = hanya; muna = dulu.|kata pertama + partikel|Letaknya sesudah kata pertama, bukan di akhir.|juga=ako rin, masarap din; hanya=isa lang; dulu=kain muna
+Pupunta rin ako.~Saya juga akan pergi.
+Tubig lang ang iinumin ko.~Saya hanya akan minum air.
+Magpahinga ka muna.~Istirahatlah dulu.
+= Kata hubung: at, pero, o, dahil, kasi|fn.contrast|at = dan; pero = tetapi; o = atau; dahil/kasi = karena; kaya = jadi; kung = jika.|kalimat + kata hubung + kalimat|kasi lebih santai daripada dahil.|dan=at; tetapi=pero; atau=o; karena=dahil, kasi; jadi=kaya; jika=kung
+Pagod ako pero masaya.~Saya lelah tetapi senang.
+Hindi siya pumasok dahil may sakit siya.~Dia tidak masuk karena sakit.
+Umuulan, kaya nasa bahay kami.~Hujan, jadi kami di rumah.
+# 6. Sifat, Angka & Waktu
+= Kata sifat ma-|fn.adjective|Banyak sifat dibentuk dengan ma- + akar benda. Ada juga tanpa ma-: pangit, bago.|ma- + akar|Jamak boleh mengulang suku: magaganda.|cantik=ganda → maganda; panas=init → mainit; mahal=mahal (tanpa ma-)
+Mainit ang kape.~Kopinya panas.
+Bago ang sapatos ko.~Sepatu saya baru.
+Matamis ang mangga.~Mangganya manis.
+= Tingkat: mas, pinaka-, napaka-|fn.compare|mas … kaysa = lebih … daripada; pinaka- = paling; napaka- = sangat.|mas + A + kaysa sa / kay · pinaka-A · napaka-A|Dengan napaka-, pelaku memakai ng: Napakaganda ng dagat.|lebih=mas malaki; paling=pinakamalaki; sangat=napakalaki
+Mas matangkad si Ben kaysa kay Ana.~Ben lebih tinggi daripada Ana.
+Ito ang pinakamurang bag.~Ini tas yang paling murah.
+Napakaganda ng dagat.~Lautnya indah sekali.
+= Angka, harga, dan jam|fn.number|Angka Tagalog untuk menghitung; angka Spanyol untuk jam dan sering untuk harga.|angka + ng / na + N · alas- + jam|Pukul satu: ala-una.|1–5=isa, dalawa, tatlo, apat, lima; 6–10=anim, pito, walo, siyam, sampu; jam=ala-una, alas-dos, alas-tres
+Alas-dos na.~Sudah pukul dua.
+Limampung piso ang isda.~Ikannya lima puluh peso.
+May tatlong kapatid ako.~Saya punya tiga saudara.
+= Waktu: kahapon, noong, sa, tuwing|fn.time|noong untuk lampau, sa untuk yang akan datang, tuwing untuk kebiasaan.|noong / sa / tuwing + waktu|kahapon, ngayon, bukas tidak memakai preposisi.|lampau=noong Lunes; akan datang=sa Lunes; kebiasaan=tuwing Lunes
+Dumating siya noong Lunes.~Dia datang hari Senin lalu.
+Tuwing Linggo, nagsisimba kami.~Setiap Minggu kami ke gereja.
+Aalis ako bukas.~Saya berangkat besok.
+@ A2
+# 7. Menyambung Kalimat
+= bago dan pagkatapos: sebelum, sesudah|fn.time|Mengurutkan dua kegiatan.|bago + V (akan / dasar) · pagkatapos + kalimat / ng + N|Sesudah bago verbanya berbentuk dasar: bago kumain.|sebelum=bago matulog, bago mag-alas-otso; sesudah=pagkatapos kumain, pagkatapos ng klase
+Maghugas ka ng kamay bago kumain.~Cuci tangan sebelum makan.
+Pagkatapos ng klase, umuwi ako.~Sesudah kelas, saya pulang.
+Nagbabasa ako bago matulog.~Saya membaca sebelum tidur.
+= kung: kalau, jika, apakah|fn.cond|Syarat, dan «apakah» dalam pertanyaan tak langsung.|kung + kalimat|Untuk kebiasaan atau hal yang pasti terjadi pakai kapag.|syarat=kung gusto mo; pertanyaan tak langsung=hindi ko alam kung
+Kung gusto mo, sumama ka.~Kalau kamu mau, ikutlah.
+Hindi ko alam kung totoo iyan.~Saya tidak tahu apakah itu benar.
+Kung umulan, sa bahay lang kami.~Kalau hujan, kami di rumah saja.
+= kapag / pag: apabila, setiap kali|fn.time|Kejadian yang pasti atau berulang.|kapag (pag) + kalimat|Pag adalah bentuk singkat percakapan.|setiap kali=kapag umuulan; nanti kalau=pagdating mo, pag tapos na
+Kapag umuulan, bumabaha rito.~Setiap kali hujan, di sini banjir.
+Tumawag ka pag dumating ka na.~Telepon kalau kamu sudah tiba.
+Kapag Linggo, nagluluto si Nanay.~Setiap Minggu, Ibu memasak.
+= habang: sambil, selama|fn.time|Dua kegiatan berlangsung bersamaan.|habang + verba berlangsung|Verbanya memakai aspek berlangsung.|sambil=habang kumakain; selama=habang natutulog
+Kumakanta siya habang naliligo.~Dia bernyanyi sambil mandi.
+Habang natutulog ang bata, naglilinis ako.~Selama anak itu tidur, saya bersih-bersih.
+Huwag kang magsalita habang kumakain.~Jangan berbicara sambil makan.
+= nang: ketika, dengan, terus-menerus|fn.manner|Menyambung verba dengan caranya, atau berarti «ketika» untuk kejadian lampau.|V + nang + sifat · nang + V selesai|Beda dari ng, penanda objek dan pemilik: kumain ng isda / kumain nang mabilis.|cara=tumakbo nang mabilis; ketika=nang dumating siya; terus-menerus=kain nang kain
+Tumakbo siya nang mabilis.~Dia berlari dengan cepat.
+Nang dumating ako, tulog na sila.~Ketika saya tiba, mereka sudah tidur.
+Kain nang kain ang bata.~Anak itu makan terus.
+= kaya: jadi, makanya|fn.cause|Menyebut akibat.|sebab, kaya + akibat|dahil dan kasi menyebut sebab; kaya menyebut akibat.|akibat=kaya; sebab=dahil, kasi
+Umuulan, kaya nagdala ako ng payong.~Hujan, jadi saya membawa payung.
+May sakit siya, kaya hindi siya pumasok.~Dia sakit, makanya tidak masuk.
+Mahal ang isda, kaya manok na lang.~Ikannya mahal, jadi ayam saja.
+= kahit: walaupun|fn.contrast|Hal yang bertentangan dengan harapan.|kahit (na) + kalimat · kahit + kata tanya|kahit sino = siapa pun; kahit saan = di mana pun.|walaupun=kahit umuulan; siapa pun=kahit sino; kapan pun=kahit kailan
+Pumasok siya kahit may sakit.~Dia masuk walaupun sakit.
+Kahit umuulan, naglalaro sila.~Walaupun hujan, mereka bermain.
+Kumain ka ng kahit ano.~Makanlah apa pun.
+= para: supaya, untuk|fn.purpose|Tujuan tindakan, atau penerima.|para + V dasar · para sa / kay + penerima|para sa benda atau orang umum, para kay nama orang.|tujuan=para matuto; untuk benda=para sa bahay; untuk orang=para kay Ana
+Nag-aaral ako para matuto.~Saya belajar supaya bisa.
+Ito ay para sa iyo.~Ini untuk kamu.
+Bumili ako ng bulaklak para kay Ana.~Saya membeli bunga untuk Ana.
+# 8. Bentuk Verba
+= maka- / makapag-: berhasil, sempat|fn.ability|Mampu, sempat, atau kebetulan melakukan.|maka- + akar (-um-) · makapag- + akar (mag-)|Pelakunya ber-ang. Selesai: naka-, nakapag-. Berlangsung: nakaka-, nakakapag-.|makan=makakain, nakakain; belajar=makapag-aral, nakapag-aral; tidur=makatulog, nakatulog
+Hindi ako nakatulog kagabi.~Tadi malam saya tidak bisa tidur.
+Nakapag-aral siya sa Maynila.~Dia sempat kuliah di Manila.
+Sana makapunta ka sa party.~Semoga kamu bisa datang ke pesta.
+= ma- / na-: bisa, tak sengaja (fokus objek)|fn.ability|Seperti maka-, tetapi yang ber-ang adalah objeknya.|na- + akar + ko / ni + ang + objek|Pelakunya memakai bentuk ng: ko, mo, niya.|selesai=nabasa ko; berlangsung=nababasa ko; akan=mababasa ko
+Nabasa ko na ang libro.~Saya sudah selesai membaca bukunya.
+Hindi ko marinig ang guro.~Saya tidak bisa mendengar guru.
+Nakita mo ba ang susi ko?~Apakah kamu melihat kunci saya?
+= Aspek akan: kakain, mag-aaral|fn.aspect|Kegiatan yang belum mulai. Suku kata pertama akar diulang.|-um- → KV + akar · mag- → mag- + KV + akar · -in → KV + akar + -in|Bentuk -um- kehilangan -um-: kumain → kakain.|makan=kakain; belajar=mag-aaral; membeli=bibili, bibilhin; tidur=matutulog
+Kakain ako mamaya.~Saya akan makan nanti.
+Mag-aaral kami bukas.~Besok kami akan belajar.
+Bibilhin ko ang damit.~Saya akan membeli bajunya.
+= Fokus penerima: ibili mo ako, bigyan mo siya|fn.giving|Orang yang diuntungkan atau diberi menjadi topik ang.|i- + akar + pelaku ng + penerima ang · -an|Beda dari para sa: Bumili ako ng tinapay para sa kaniya.|membelikan=ibili, ibinili; memasakkan=ipagluto; memberi=bigyan, binigyan
+Ibili mo ako ng tinapay.~Belikan saya roti.
+Binigyan niya ako ng regalo.~Dia memberi saya hadiah.
+Ipagluto mo ang bata.~Masakkan anak itu makanan.
+= magpa-: minta dilakukan|fn.voice|Meminta orang lain melakukan sesuatu untuk kita.|magpa- + akar|Orang yang melakukan memakai sa / kay.|potong rambut=magpagupit, nagpagupit; berobat=magpagamot; difoto=magpakuha ng litrato
+Nagpagupit ako kahapon.~Kemarin saya minta dipotong rambut.
+Magpatulong ka sa guro.~Mintalah bantuan kepada guru.
+Nagpakuha kami ng litrato.~Kami minta difoto.
+= magka- / magkaroon: mendapat, terkena|fn.change|Mulai mempunyai, mengalami, atau terkena.|magkaroon ng + N · magka- + akar|Untuk penyakit: nagkasakit, nagkasipon.|mendapat=nagkaroon ng trabaho; terkena=nagkasakit; akan=magkakaroon
+Nagkaroon siya ng trabaho.~Dia mendapat pekerjaan.
+Nagkasakit ang bata.~Anak itu jatuh sakit.
+Magkakaroon tayo ng pulong bukas.~Besok kita akan ada rapat.
+= naka-: keadaan, pakaian yang dipakai|fn.aspect|Posisi tubuh atau apa yang dikenakan.|naka- + akar posisi / pakaian / warna|Tekanan kata membedakannya dari naka- «berhasil».|posisi=nakaupo, nakatayo, nakahiga; pakaian=nakasalamin, nakasapatos; warna=nakapula
+Nakaupo si Lolo sa labas.~Kakek sedang duduk di luar.
+Nakasalamin ang guro.~Guru itu memakai kacamata.
+Nakapula siya ngayon.~Hari ini dia berpakaian merah.
+= paki-: tolong|fn.request|Permintaan sopan. Benda yang diminta ber-ang.|paki- + akar + (mo / ninyo) + ang + N|Tambahkan po untuk orang yang dihormati.|ambilkan=pakikuha; berikan=pakibigay, pakiabot; tutup=pakisara
+Pakikuha ang libro.~Tolong ambilkan bukunya.
+Pakibigay ito kay Ana.~Tolong berikan ini kepada Ana.
+Pakisara po ang pinto.~Tolong tutup pintunya, Pak.
+= Larangan dan izin: bawal, puwede, maaari|fn.permit|Meminta izin dan menyatakan larangan umum.|bawal + V dasar · puwede / maaari + ba + -ng + V|maaari lebih resmi daripada puwede.|dilarang=bawal pumasok; boleh=puwede kang umupo; resmi=maaari po ba
+Bawal manigarilyo rito.~Dilarang merokok di sini.
+Puwede ba akong umupo?~Bolehkah saya duduk?
+Maaari po bang magtanong?~Bolehkah saya bertanya, Pak?
+# 9. Pembentukan Kata
+= mag- + keluarga: mag-ama, magkapatid|fn.wordform|Dua orang yang punya hubungan.|mag- + N tua · magka- + N setara|Untuk lebih dari dua: mag-aama, magkakapatid.|ayah dan anak=mag-ama; suami istri=mag-asawa; bersaudara=magkapatid; berteman=magkaibigan
+Mag-asawa sina Ana at Ben.~Ana dan Ben suami istri.
+Magkapatid kami.~Kami bersaudara.
+Magkaibigan sila mula pagkabata.~Mereka berteman sejak kecil.
+= taga-: orang dari, petugas|fn.wordform|Asal daerah atau tugas seseorang.|taga- + tempat / akar verba|Pakai tanda hubung sebelum nama tempat: taga-Cebu.|asal=taga-Maynila, tagarito; tugas=tagaluto, tagalinis
+Taga-Cebu si Ana.~Ana orang Cebu.
+Tagasaan ka?~Kamu orang mana?
+Siya ang tagaluto sa bahay.~Dialah yang bertugas memasak di rumah.
+= pang-: alat, untuk keperluan|fn.wordform|Benda atau hal yang digunakan untuk sesuatu.|pang- / pam- / pan- + akar|pam- sebelum b dan p; pan- sebelum d, l, r, s, t.|harian=pang-araw-araw; mandi=pampaligo; musim dingin=panlamig; pembersih=panlinis
+Ito ang damit na pang-araw-araw ko.~Ini baju untuk sehari-hari saya.
+Kailangan ko ng panlamig.~Saya perlu baju untuk cuaca dingin.
+Nasaan ang pambukas ng bote?~Di mana alat pembuka botol?
+= -an: tempat|fn.wordform|Tempat kegiatan atau tempat banyak benda.|akar + -an / -han · ka- + akar + -an|Tekanan kata bisa berubah.|makan=kainan; belajar=paaralan; belanja=pamilihan, tindahan; tidur=tulugan
+Malinis ang kainan na ito.~Tempat makan ini bersih.
+Nasa paaralan ang mga bata.~Anak-anak ada di tempat belajar.
+Malaki ang tulugan nila.~Tempat tidur mereka besar.
+= pala-: suka, sering|fn.wordform|Kebiasaan yang menjadi sifat orang.|pala- + akar|Untuk orang, bukan untuk benda.|suka senyum=palangiti; ramah=palakaibigan; suka membaca=palabasa
+Palangiti si Ana.~Ana suka tersenyum.
+Palabasa ang kapatid ko.~Adik saya suka membaca.
+Palakaibigan ang mga tao rito.~Orang di sini suka berteman.
+# 10. Perbandingan & Partikel
+= kasing- / magkasing-: sama …|fn.compare|Dua hal setara.|kasing- + akar sifat + ng / ni · magkasing- + akar + kayong / silang dua|kasin- sebelum d, l, r, s, t; kasim- sebelum b, p.|setinggi=kasintangkad, kasintaas; sebaya=magkasing-edad; secantik=kasingganda
+Kasintaas ko si Ben.~Ben setinggi saya.
+Magkasing-edad kami.~Kami sebaya.
+Kasingganda ka ng nanay mo.~Kamu secantik ibumu.
+= yata, pala, nga: sepertinya, ternyata, memang|fn.particle|Partikel sikap pembicara, ditaruh sesudah kata pertama.|kata pertama + yata / pala / nga|yata = dugaan; pala = baru tahu; nga = penegasan.|sepertinya=yata; ternyata=pala; memang=nga
+Uulan yata.~Sepertinya akan hujan.
+Ikaw pala!~Ternyata kamu!
+Oo nga.~Ya, memang.
+= sana dan sayang: semoga, sayangnya|fn.desire|Harapan dan penyesalan ringan.|sana + V akan / dasar · sana + V selesai (sesal) · sayang|sana ditaruh di depan atau sesudah kata pertama.|semoga=sana manalo; seharusnya=sana pumunta ako; sayangnya=sayang
+Sana manalo tayo.~Semoga kita menang.
+Sayang, hindi ka nakapunta.~Sayang, kamu tidak bisa datang.
+Sana nag-aral ako kagabi.~Seharusnya saya belajar tadi malam.

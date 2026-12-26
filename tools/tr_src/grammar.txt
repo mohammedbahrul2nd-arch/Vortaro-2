@@ -1,0 +1,261 @@
+@ A1
+# 1. Bunyi & Akhiran Dasar
+= Harmoni vokal: -ler/-lar, -i/-ı/-u/-ü|fn.sound|Vokal akhiran mengikuti vokal terakhir kata. Dua bentuk (e/a) atau empat bentuk (i/ı/u/ü).|e, i, ö, ü → e · a, ı, o, u → a|Beberapa kata serapan menyimpang: saat → saatler.|e, i=i (evi); a, ı=ı (kapıyı); ö, ü=ü (gözü); o, u=u (okulu)
+Evler büyük.~Rumah-rumahnya besar.
+Okullar kapalı.~Sekolah-sekolah tutup.
+Kitabı masada.~Bukunya ada di meja.
+= Perubahan konsonan: kitap → kitabı|fn.sound|p, ç, t, k di akhir kata banyak suku menjadi b, c, d, ğ sebelum akhiran vokal.|p→b · ç→c · t→d · k→ğ|Kata satu suku umumnya tetap: top → topu, saç → saçı.|p → b=kitap → kitabı; ç → c=ağaç → ağacı; t → d=kanat → kanadı; k → ğ=çocuk → çocuğu
+Kitabım çantada.~Buku saya ada di tas.
+Çocuğu gördüm.~Saya melihat anak itu.
+Ağacın altında oturuyoruz.~Kami duduk di bawah pohon.
+= Jamak: -ler / -lar|fn.number|Ditambahkan pada nomina. Tidak dipakai sesudah angka.|N + ler / lar|Salah: *üç kitaplar*. Benar: üç kitap.|e, i, ö, ü=evler, günler; a, ı, o, u=kitaplar, kuşlar; sesudah angka=beş gün
+Çocuklar parkta oynuyor.~Anak-anak bermain di taman.
+Bu kitaplar yeni.~Buku-buku ini baru.
+Üç kardeşim var.~Saya punya tiga saudara.
+# 2. Kalimat Nominal
+= «Adalah»: -im, -sin, -iz, -siniz|fn.copula|Akhiran orang pada nomina atau sifat. Orang ketiga tanpa akhiran.|N/A + akhiran orang|Sesudah vokal ada -y-: iyi → iyiyim.|ben=öğrenciyim; sen=öğrencisin; o=öğrenci; biz=öğrenciyiz; siz=öğrencisiniz; onlar=öğrenci(ler)
+Ben öğretmenim.~Saya guru.
+Siz çok naziksiniz.~Anda sangat ramah.
+Hava güzel.~Cuacanya bagus.
+= değil: bukan, tidak|fn.neg|Menyangkal nomina dan sifat. Akhiran orang menempel pada değil.|N/A + değil + akhiran orang|Salah: *Ben değil öğrenciyim*. Benar: Ben öğrenci değilim.|ben=değilim; sen=değilsin; o=değil; biz=değiliz; siz=değilsiniz; onlar=değil(ler)
+Ben doktor değilim.~Saya bukan dokter.
+Bu çanta pahalı değil.~Tas ini tidak mahal.
+Yorgun değiliz.~Kami tidak lelah.
+= mi / mı / mu / mü: pertanyaan|fn.question|Partikel tanya ya/tidak, ditulis terpisah dan mengikuti harmoni vokal. Akhiran orang menempel padanya.|… + mi? · … + mi + akhiran orang?|Salah: *Geliyormusun?* Benar: Geliyor musun?|nomina=Öğrenci misin?; kini=Geliyor musun?; lampau=Geldin mi?
+Bu senin çantan mı?~Ini tasmu?
+Türkçe biliyor musun?~Kamu bisa bahasa Turki?
+Kahve içtiniz mi?~Anda sudah minum kopi?
+= var / yok: ada / tidak ada|fn.exist|Keberadaan dan kepemilikan (nomina + akhiran milik + var/yok).|N + var / yok · N-milik + var / yok|Salah: *Ben bir araba var*. Benar: Arabam var.|ada=su var; tidak ada=su yok; punya=arabam var; tidak punya=param yok
+Evde ekmek yok.~Di rumah tidak ada roti.
+İki kedim var.~Saya punya dua kucing.
+Burada banka var mı?~Apakah ada bank di sini?
+= bu, şu, o; burası, orası|fn.pronoun|bu dekat, şu yang ditunjuk, o jauh atau sudah disebut. Tempat: burası, şurası, orası.|bu / şu / o + N · burası + N|Di depan nomina jamak tetap bu: bu kitaplar.|benda=bu, şu, o; jamak=bunlar, şunlar, onlar; tempat=burası, orası; di sini/sana=burada, orada
+Bu ne?~Apa ini?
+Bunlar benim kitaplarım.~Ini buku-buku saya.
+Burası bizim okulumuz.~Ini sekolah kami.
+# 3. Kasus
+= Akusatif -(y)i: objek tertentu|fn.case|Objek yang tertentu memakai -i/-ı/-u/-ü; objek umum tanpa akhiran.|N + (y)i + V|Kitap okuyorum = membaca buku (umum); kitabı okuyorum = membaca buku itu.|konsonan=evi, okulu; vokal=arabayı; kata ganti=beni, seni, onu
+Bu filmi seviyorum.~Saya suka film ini.
+Kapıyı aç!~Buka pintunya!
+Seni bekliyorum.~Saya menunggumu.
+= Datif -(y)e / -(y)a: ke, kepada|fn.case|Arah atau penerima.|N + (y)e / (y)a|Beberapa verba menuntut datif: başlamak, binmek, bakmak, yardım etmek.|konsonan=eve, okula; vokal=arabaya; kata ganti=bana, sana, ona
+Okula gidiyorum.~Saya pergi ke sekolah.
+Bana su ver.~Beri saya air.
+Otobüse biniyoruz.~Kami naik bus.
+= Lokatif -de / -da: di|fn.case|Letak benda atau kegiatan. Sesudah f, s, t, k, ç, ş, h, p menjadi -te/-ta.|N + de / da / te / ta|de/da terpisah = «juga»: ben de.|lunak=evde, okulda; keras=sokakta, işte; waktu=saat beşte
+Annem evde.~Ibu saya di rumah.
+Ankara’da oturuyorum.~Saya tinggal di Ankara.
+Toplantı saat beşte.~Rapatnya pukul lima.
+= Ablatif -den / -dan: dari|fn.case|Asal, sebab, atau bahan. Sesudah konsonan keras -ten/-tan.|N + den / dan / ten / tan|Verba dengan ablatif: hoşlanmak, korkmak.|lunak=evden, okuldan; keras=işten, uçaktan; dari … sampai …=sabahtan akşama kadar
+İşten geliyorum.~Saya datang dari kantor.
+Köpeklerden korkuyorum.~Saya takut anjing.
+Evden okula kadar yürüyorum.~Saya berjalan dari rumah sampai sekolah.
+= Milik: benim evim, senin evin|fn.possession|Pemilik memakai genitif (-in) dan benda memakai akhiran milik. Kata ganti pemilik boleh dihilangkan.|(benim) + N + im|Orang ketiga sesudah vokal -si: arabası.|ben=evim; sen=evin; o=evi / arabası; biz=evimiz; siz=eviniz; onlar=evleri
+Benim adım Ayşe.~Nama saya Ayşe.
+Kardeşin nerede?~Di mana saudaramu?
+Onun arabası kırmızı.~Mobilnya merah.
+= Frasa nomina: evin kapısı, elma suyu|fn.syntax|Tertentu: N-in + N-i (pintu rumah itu). Jenis: N + N-i (jus apel).|N + (n)in + N + (s)i · N + N + (s)i|su tidak teratur: suyu, suyun.|tertentu=Ali’nin evi; jenis=okul çantası, elma suyu
+Ali’nin evi büyük.~Rumah Ali besar.
+Bir elma suyu, lütfen.~Satu jus apel, tolong.
+Evin kapısı açık.~Pintu rumah itu terbuka.
+# 4. Kala Kata Kerja
+= Şimdiki zaman -iyor: sedang|fn.tense|Kegiatan sekarang dan rencana dekat. e/a di akhir akar menyempit: anla- → anlıyor.|akar + (i)yor + akhiran orang|Negatif: -miyor. gitmek → gidiyor.|ben=geliyorum; sen=geliyorsun; o=geliyor; biz=geliyoruz; siz=geliyorsunuz; onlar=geliyorlar
+Ne yapıyorsun?~Kamu sedang apa?
+Türkçe öğreniyorum.~Saya sedang belajar bahasa Turki.
+Seni anlamıyorum.~Saya tidak memahamimu.
+= Geniş zaman -r: kebiasaan|fn.tense|Kebiasaan, fakta umum, tawaran, dan permintaan sopan.|akar + (i/e)r + akhiran orang|Negatif: -mem, -mezsin, -mez, -meyiz, -mezsiniz, -mezler.|ben=içerim; sen=içersin; o=içer; biz=içeriz; siz=içersiniz; onlar=içerler
+Her sabah çay içerim.~Setiap pagi saya minum teh.
+Çay ister misiniz?~Anda mau teh?
+Et yemem.~Saya tidak makan daging.
+= Lampau -di: sudah|fn.tense|Kejadian lampau yang diketahui langsung. Sesudah konsonan keras -ti.|akar + di / ti + akhiran orang|Negatif: -medi (gelmedim).|ben=geldim; sen=geldin; o=geldi; biz=geldik; siz=geldiniz; onlar=geldiler
+Dün sinemaya gittim.~Kemarin saya pergi ke bioskop.
+Yemek yedin mi?~Sudah makan?
+Onu görmedik.~Kami tidak melihatnya.
+= idi: hastaydım, evdeydim|fn.tense|Lampau untuk nomina, sifat, var/yok, dan lokatif.|N/A + (y)di + akhiran orang|Negatif: değildim.|ben=evdeydim; sen=evdeydin; o=evdeydi; biz=evdeydik; siz=evdeydiniz; ada=vardı / yoktu
+Dün hastaydım.~Kemarin saya sakit.
+Hava çok sıcaktı.~Cuacanya panas sekali.
+Param yoktu.~Saya tidak punya uang waktu itu.
+= Gelecek zaman -ecek: akan|fn.tense|Rencana atau perkiraan. k menjadi ğ pada ben dan biz.|akar + (y)ecek / (y)acak + akhiran orang|Negatif: -meyecek. gitmek → gidecek.|ben=geleceğim; sen=geleceksin; o=gelecek; biz=geleceğiz; siz=geleceksiniz; onlar=gelecekler
+Yarın İzmir’e gideceğim.~Besok saya akan pergi ke İzmir.
+Akşam yağmur yağacak.~Malam ini akan hujan.
+Ne alacaksınız?~Anda akan membeli apa?
+= Perintah: gel, gelin, gelme|fn.command|Kepada «sen» cukup akar kata; sopan/jamak + (y)in. Larangan: -me/-ma.|akar · akar + (y)in · akar + me|Lebih halus dengan lütfen atau bentuk -r misiniz?|akrab=gel, bak; sopan=gelin, bakın; larangan=gelme, bakmayın
+Buraya gel!~Ke sini!
+Lütfen oturun.~Silakan duduk.
+Geç kalma!~Jangan terlambat!
+= İstek -eyim, -elim: biar saya, ayo|fn.volition|-(y)eyim = biar saya; -(y)elim = ayo kita. Dengan mi untuk menawarkan.|akar + (y)eyim / (y)elim|gitmek → gideyim, gidelim.|saya=yapayım; kita=yapalım; tanya=yapalım mı?
+Hadi gidelim!~Ayo pergi!
+Ne içelim?~Kita minum apa?
+Kapıyı açayım mı?~Perlu saya buka pintunya?
+# 5. Verba + Verba & Kemampuan
+= -mek istemek: ingin|fn.desire|Infinitif + istemek yang dikonjugasi.|akar + mek / mak + istiyorum|Nomina tertentu memakai akusatif: Bunu istiyorum.|ben=gitmek istiyorum; negatif=gitmek istemiyorum; tanya=gitmek istiyor musun?
+Türkiye’ye gitmek istiyorum.~Saya ingin pergi ke Turki.
+Ne yemek istiyorsun?~Kamu ingin makan apa?
+Bugün çalışmak istemiyorum.~Hari ini saya tidak ingin bekerja.
+= -meyi sevmek, -mekten hoşlanmak: suka|fn.preference|Kegiatan yang disukai: -meyi/-mayı sevmek atau -mekten/-maktan hoşlanmak.|akar + meyi / mayı + sevmek|Salah: *yüzmek seviyorum*. Benar: yüzmeyi seviyorum.|sevmek=okumayı seviyorum; hoşlanmak=okumaktan hoşlanıyorum
+Kitap okumayı seviyorum.~Saya suka membaca buku.
+Yüzmekten hoşlanır mısın?~Kamu suka berenang?
+Yemek yapmayı sevmiyorum.~Saya tidak suka memasak.
+= -mek için, için: untuk|fn.purpose|Tujuan (akar + mek için) atau penerima (N için).|akar + mek için · N + için|Kata ganti memakai genitif: benim için, senin için.|tujuan=öğrenmek için; penerima=annem için, senin için
+Türkçe öğrenmek için geldim.~Saya datang untuk belajar bahasa Turki.
+Bu hediye senin için.~Hadiah ini untukmu.
+Kahvaltı için ekmek aldım.~Saya membeli roti untuk sarapan.
+= -meden önce, -dikten sonra|fn.time|Sebelum = -meden önce; sesudah = -dikten sonra. Dengan nomina: -den önce / -den sonra.|akar + meden önce · akar + dikten sonra|Dengan nomina memakai ablatif: dersten sonra.|sebelum=yemeden önce; sesudah=yedikten sonra; nomina=dersten önce / sonra
+Yatmadan önce kitap okurum.~Saya membaca buku sebelum tidur.
+Yemek yedikten sonra çay içtik.~Setelah makan kami minum teh.
+Dersten sonra eve gidiyorum.~Setelah pelajaran saya pulang.
+# 6. Penghubung, Perbandingan & Kata Turunan
+= ile / -(y)le: dengan, naik|fn.manner|Bersama, alat, atau kendaraan. Bisa terpisah (ile) atau menempel.|N + ile · N + (y)le / (y)la|Kata ganti memakai genitif: benimle, seninle.|bersama=arkadaşımla; kendaraan=otobüsle; alat=kalemle; vokal=arabayla
+Okula otobüsle gidiyorum.~Saya ke sekolah naik bus.
+Arkadaşımla konuştum.~Saya berbicara dengan teman saya.
+Benimle gelir misin?~Kamu mau ikut denganku?
+= Perbandingan: -den daha, en|fn.compare|Lebih = N-den daha + sifat; paling = en + sifat.|N + den (daha) + A · en + A|Sifatnya sendiri tidak berubah.|lebih=benden daha uzun; paling=en uzun; kurang=daha az
+Ali benden daha uzun.~Ali lebih tinggi daripada saya.
+En sevdiğim renk mavi.~Warna kesukaan saya biru.
+Bu ev diğerinden daha ucuz.~Rumah ini lebih murah daripada yang lain.
+= -li / -siz: dengan / tanpa|fn.wordform|-li membentuk sifat «ber-, dengan»; -siz «tanpa». Empat bentuk vokal.|N + li / lı / lu / lü · N + siz / sız / suz / süz|Asal tempat juga -li: İstanbullu.|dengan=sütlü, şekerli; tanpa=sütsüz, şekersiz; asal=Endonezyalı
+Sütlü kahve istiyorum.~Saya mau kopi susu.
+Şekersiz çay, lütfen.~Teh tanpa gula, tolong.
+Ben Endonezyalıyım.~Saya orang Indonesia.
+= Sifat -ki: masadaki, yarınki|fn.wordform|Mengubah keterangan tempat atau waktu menjadi penjelas nomina.|lokatif + ki + N · waktu + ki + N|bugün dan dün memakai -kü: bugünkü, dünkü.|tempat=masadaki kitap; waktu=yarınki ders; khusus=bugünkü, dünkü
+Masadaki kitap kimin?~Buku yang di meja milik siapa?
+Yarınki ders saat onda.~Pelajaran besok pukul sepuluh.
+Bahçedeki çocuk benim kardeşim.~Anak yang di kebun itu adik saya.
+= Kata hubung: ve, ama, çünkü, bu yüzden|fn.contrast|ve = dan; ama/fakat = tetapi; çünkü = karena (di awal klausa alasan); bu yüzden = jadi.|kalimat + kata hubung + kalimat|Niçin/Neden …? dijawab dengan Çünkü …|dan=ve; tetapi=ama, fakat; karena=çünkü; jadi=bu yüzden; atau=veya, ya da
+Gelmedim çünkü hastaydım.~Saya tidak datang karena sakit.
+Küçük ama güzel bir ev.~Rumah yang kecil tetapi bagus.
+Yağmur yağıyor, bu yüzden evdeyiz.~Hujan, jadi kami di rumah.
+# 7. Angka, Waktu & Kata Tanya
+= Angka dan urutan: bir, birinci|fn.number|Puluhan + satuan tanpa «dan»: yirmi beş. Urutan: -inci (empat bentuk).|angka + N · angka + inci|Nomina sesudah angka tetap tunggal.|1–5=bir, iki, üç, dört, beş; 6–10=altı, yedi, sekiz, dokuz, on; urutan=birinci, ikinci, üçüncü
+Yirmi beş yaşındayım.~Umur saya dua puluh lima tahun.
+Birinci katta oturuyoruz.~Kami tinggal di lantai satu.
+İki çay lütfen.~Dua teh, tolong.
+= Jam: Saat kaç?|fn.time|Tepat: saat üç. Lewat: üçü beş geçiyor. Kurang: üçe beş var. Setengah: üç buçuk.|jam-akusatif + menit + geçiyor · jam-datif + menit + var|Pada pukul: saat üçte.|tepat=saat üç; lewat=üçü on geçiyor; kurang=üçe on var; setengah=üç buçuk; pada=saat üçte
+Saat kaç?~Jam berapa?
+Saat üçü on geçiyor.~Sekarang pukul tiga lewat sepuluh.
+Dört buçukta buluşalım.~Ayo bertemu pukul setengah lima.
+= Kata tanya: ne, kim, nerede, ne zaman|fn.question|Kata tanya menempati posisi jawabannya; mi tidak dipakai.|… + kata tanya + V?|nerede = di mana, nereye = ke mana, nereden = dari mana.|apa=ne; siapa=kim; di mana=nerede; ke mana=nereye; kapan=ne zaman; mengapa=neden, niçin; bagaimana=nasıl; berapa=kaç, ne kadar
+Nereye gidiyorsun?~Kamu pergi ke mana?
+Bu ne kadar?~Ini berapa harganya?
+Ne zaman geleceksin?~Kapan kamu akan datang?
+= Kekerapan & waktu: her zaman, bazen, -den beri|fn.time|Keterangan kekerapan ditaruh sebelum kata kerja. -den beri = sejak.|kekerapan + V · N + den beri|hiç selalu dengan bentuk negatif.|selalu=her zaman; sering=sık sık; kadang=bazen; tidak pernah=hiç; sejak=pazartesiden beri
+Bazen yürüyüş yaparım.~Kadang-kadang saya berjalan-jalan.
+Hiç kahve içmem.~Saya tidak pernah minum kopi.
+İki yıldan beri burada yaşıyorum.~Saya tinggal di sini sejak dua tahun lalu.
+@ A2
+# 6. Kala & Modus Lanjutan
+= Duyulan geçmiş -miş: konon, ternyata|fn.hearsay|Kejadian yang didengar dari orang lain atau baru disadari.|akar + miş / mış / muş / müş + akhiran orang|Menyaksikan sendiri memakai -di: geldi. Mendengar kabar: gelmiş.|ben=gelmişim; sen=gelmişsin; o=gelmiş; biz=gelmişiz; siz=gelmişsiniz; onlar=gelmişler; negatif=gelmemiş
+Ali İstanbul'a taşınmış.~Katanya Ali pindah ke Istanbul.
+Dün çok yağmur yağmış.~Katanya kemarin hujan deras.
+Aa, kar yağmış!~Wah, ternyata turun salju!
+= İmiş: hastaymış, evdeymiş|fn.hearsay|«Katanya / ternyata» untuk nomina dan kata sifat.|N / A + (y)miş + akhiran orang|Negatif: hasta değilmiş.|vokal=hastaymış; konsonan=güzelmiş; tempat=evdeymiş; negatif=değilmiş
+Ali dün hastaymış.~Katanya Ali kemarin sakit.
+Bu film çok güzelmiş.~Katanya film ini sangat bagus.
+Annesi doktormuş.~Katanya ibunya dokter.
+= Geniş zaman negatif: -mez / -maz|fn.neg|Tidak biasa, tidak mau, atau tidak pernah melakukan sesuatu.|akar + me / ma + z + akhiran orang|Orang pertama tanpa z: gelmem, gelmeyiz.|ben=gitmem; sen=gitmezsin; o=gitmez; biz=gitmeyiz; siz=gitmezsiniz; onlar=gitmezler
+Ben et yemem.~Saya tidak makan daging.
+O sigara içmez.~Dia tidak merokok.
+Kahveye şeker koymayız.~Kami tidak menaruh gula di kopi.
+= Gereklilik -meli / -malı: harus|fn.oblig|Kewajiban atau saran kuat dari pembicara.|akar + meli / malı + akhiran orang|Sering bersama mutlaka, kesinlikle. Lebih netral: -mek zorunda, -mek lazım.|ben=gitmeliyim; sen=gitmelisin; o=gitmeli; biz=gitmeliyiz; siz=gitmelisiniz; negatif=gitmemelisin
+Şimdi gitmeliyim.~Sekarang saya harus pergi.
+Daha çok su içmelisin.~Kamu harus minum lebih banyak air.
+Sınav için çalışmalıyız.~Kami harus belajar untuk ujian.
+= Dilek-şart -se / -sa: andai|fn.desire|Harapan atau andaian; sering dengan keşke atau bir.|akar + se / sa + m, n, -, k, niz, ler|«Bagaimana kalau kita …»: Gitsek mi?|ben=gelsem; sen=gelsen; o=gelse; biz=gelsek; siz=gelseniz; onlar=gelseler
+Keşke yarın gelsen.~Andai besok kamu datang.
+Keşke daha çok zamanım olsa.~Andai saya punya lebih banyak waktu.
+Bir tatile çıksak!~Andai kita bisa pergi berlibur!
+= Yeterlik -ebil / -abil: bisa, boleh|fn.ability|Kemampuan, kemungkinan, izin, dan permintaan sopan.|akar + (y)ebil / (y)abil + kala + orang|Selalu ditulis bersambung: gelebilirim.|ben=gelebilirim; sen=gelebilirsin; o=gelebilir; biz=gelebiliriz; tanya=gelebilir miyim?
+Türkçe konuşabilirim.~Saya bisa berbicara bahasa Turki.
+Buraya oturabilir miyim?~Boleh saya duduk di sini?
+Yarın yağmur yağabilir.~Besok bisa hujan.
+= Yeterlik negatif -eme / -ama: tidak bisa|fn.ability|Ketidakmampuan atau larangan halus.|akar + (y)eme / (y)ama + kala + orang|Beda: gelmem = saya tidak datang; gelemem = saya tidak bisa datang.|kini=gelemiyorum; umum=gelemem; lampau=gelemedim; tanya=gelemez misin?
+Bugün gelemem.~Hari ini saya tidak bisa datang.
+Dün gece uyuyamadım.~Tadi malam saya tidak bisa tidur.
+Seni duyamıyorum.~Saya tidak bisa mendengarmu.
+# 7. Kata Kerja yang Menyambung Kalimat
+= -ip / -ıp / -up / -üp: lalu|fn.time|Menyambung dua kegiatan berurutan dengan pelaku yang sama.|akar + (y)ip + V kedua|Kala dan orang hanya ditulis pada verba terakhir.|konsonan=gidip, alıp, görüp; vokal=okuyup, yürüyüp
+Eve gidip uyudum.~Saya pulang lalu tidur.
+Kitabı alıp çıktı.~Dia mengambil buku lalu keluar.
+Oturup konuştuk.~Kami duduk lalu mengobrol.
+= -erek / -arak: sambil, dengan|fn.manner|Menyatakan cara atau kegiatan yang menyertai.|akar + (y)erek / (y)arak + V|Menjawab nasıl? (bagaimana).|konsonan=gülerek, koşarak; vokal=yürüyerek, okuyarak
+Okula yürüyerek gidiyorum.~Saya pergi ke sekolah dengan berjalan kaki.
+Çocuk ağlayarak geldi.~Anak itu datang sambil menangis.
+Türkçeyi dinleyerek öğrendim.~Saya belajar bahasa Turki dengan mendengarkan.
+= -meden / -madan: tanpa|fn.manner|Melakukan sesuatu tanpa kegiatan lain.|akar + meden / madan + V|Dengan önce berarti «sebelum»: gitmeden önce.|e, i, ö, ü=gitmeden, görmeden; a, ı, o, u=bakmadan, sormadan
+Kahvaltı yapmadan çıktım.~Saya keluar tanpa sarapan.
+Bana sormadan gitti.~Dia pergi tanpa bertanya kepada saya.
+Hiç konuşmadan oturduk.~Kami duduk tanpa berbicara.
+= -e … -e / -a … -a: sambil terus|fn.manner|Kegiatan berulang yang menjadi cara melakukan sesuatu.|akar + (y)e/a + akar + (y)e/a + V|Kedua verba diulang sama persis.|gülmek=güle güle; koşmak=koşa koşa; ağlamak=ağlaya ağlaya
+Çocuklar koşa koşa geldi.~Anak-anak datang sambil berlari-lari.
+Dedem bize güle güle anlattı.~Kakek bercerita kepada kami sambil tertawa-tawa.
+Ağlaya ağlaya anlattı.~Dia bercerita sambil terus menangis.
+= Sıfat-fiil -en / -an: yang|fn.clause|Anak kalimat «yang» bila nominanya adalah pelaku. Ditaruh di depan nomina.|akar + (y)en / (y)an + N|Tidak ada kata «yang» terpisah dan tidak ada akhiran orang.|konsonan=gelen, yapan; vokal=okuyan, bekleyen; negatif=gelmeyen
+Kapıda bekleyen adam babam.~Pria yang menunggu di pintu itu ayah saya.
+Türkçe bilen bir arkadaşım var.~Saya punya teman yang bisa bahasa Turki.
+Burada çalışan kadın çok nazik.~Wanita yang bekerja di sini sangat ramah.
+= -mek üzere: hampir; dengan maksud|fn.aspect|Sesuatu yang hampir terjadi, atau tujuan yang resmi.|akar + mek / mak + üzere|Dengan nomina kendaraan: Uçak kalkmak üzere.|hampir=çıkmak üzereyim; tujuan=görüşmek üzere
+Film başlamak üzere.~Filmnya hampir mulai.
+Evden çıkmak üzereyim.~Saya hampir keluar rumah.
+Tekrar görüşmek üzere!~Sampai bertemu lagi!
+= -mesi için / -mem için: supaya (orang lain)|fn.purpose|Tujuan bila pelakunya berbeda. Pelaku yang sama memakai -mek için.|akar + me / ma + akhiran milik + için|Pelaku berakhiran milik: çocuğun uyuması için.|ben=gelmem için; sen=gelmen için; o=gelmesi için; biz=gelmemiz için; onlar=gelmeleri için
+Çocuğun uyuması için ışığı kapattım.~Saya mematikan lampu supaya anak itu tidur.
+Herkesin anlaması için yavaş konuşuyor.~Dia berbicara pelan supaya semua orang mengerti.
+Senin gelmen için bekledim.~Saya menunggu supaya kamu datang.
+# 8. Kata Penghubung & Pembanding
+= hem … hem (de): baik … maupun|fn.addition|Dua hal berlaku sekaligus.|hem + A + hem (de) + B|Kedua unsur harus sejenis.|benda=hem çay hem kahve; verba=hem çalışıyor hem okuyor
+Hem çay hem kahve içerim.~Saya minum baik teh maupun kopi.
+O hem güzel hem de akıllı.~Dia cantik sekaligus pintar.
+Hem çalışıyor hem okuyor.~Dia bekerja sekaligus kuliah.
+= ne … ne (de): tidak … dan tidak|fn.neg|Menyangkal dua hal sekaligus. Verbanya tetap positif.|ne + A + ne (de) + B + V positif|Salah: *Ne çay ne kahve içmem*. Benar: … içerim.|benda=ne çay ne kahve; sifat=ne sıcak ne soğuk
+Ne çay ne kahve içerim.~Saya tidak minum teh maupun kopi.
+Hava ne sıcak ne soğuk.~Cuacanya tidak panas dan tidak dingin.
+Ne aradı ne de yazdı.~Dia tidak menelepon dan tidak menulis.
+= ya … ya (da), veya: atau|fn.alternative|ya … ya da = kalau bukan ini, itu; veya = pilihan biasa; belki = mungkin.|ya + A + ya da + B · A + veya + B|Dalam pertanyaan pilihan pakai yoksa: Çay mı yoksa kahve mi?|tegas=ya bugün ya yarın; biasa=çay veya kahve; tanya=yoksa
+Ya bugün ya da yarın gelirim.~Saya datang kalau tidak hari ini ya besok.
+Çay veya kahve alabilirsiniz.~Anda boleh mengambil teh atau kopi.
+Çay mı istersin, yoksa kahve mi?~Kamu mau teh atau kopi?
+= gibi: seperti|fn.compare|Menyamakan sifat atau cara.|N + gibi|Kata ganti berakhiran genitif: benim gibi, senin gibi.|benda=su gibi; orang=benim gibi; cara=çocuk gibi
+O annesi gibi güzel.~Dia cantik seperti ibunya.
+Sen de benim gibi düşünüyorsun.~Kamu juga berpikir seperti saya.
+Çocuk gibi güldü.~Dia tertawa seperti anak kecil.
+= kadar: sebesar, sampai|fn.compare|N kadar = setara; -e kadar = sampai.|N + kadar · N-e / -a + kadar|Kata ganti berakhiran genitif: benim kadar.|setara=Ali kadar uzun; sampai=akşama kadar; jumlah=iki saat kadar
+Ben Ali kadar uzunum.~Saya setinggi Ali.
+Saat beşe kadar çalışıyorum.~Saya bekerja sampai pukul lima.
+İstasyona kadar yürüdük.~Kami berjalan sampai stasiun.
+= -ce / -ca, -e göre: menurut|fn.topic|Menyatakan pendapat atau sumber.|kata ganti + ce / ca · N-e / -a + göre|bence = bana göre. Untuk nama orang pakai göre: Ali'ye göre.|ben=bence; sen=sence; biz=bizce; siz=sizce; orang=Ali'ye göre
+Bence bu film çok güzel.~Menurut saya film ini sangat bagus.
+Sence hangisi daha iyi?~Menurutmu mana yang lebih baik?
+Doktora göre dinlenmelisin.~Menurut dokter, kamu harus istirahat.
+= mesela, örneğin: misalnya|fn.explain|Memberi contoh. Keduanya sama artinya; örneğin lebih resmi.|mesela / örneğin + contoh|Contoh juga bisa memakai gibi: elma gibi meyveler.|lisan=mesela; tulis=örneğin
+Meyveleri severim, mesela elmayı.~Saya suka buah, misalnya apel.
+Büyük şehirler, örneğin İstanbul, kalabalıktır.~Kota besar, misalnya Istanbul, ramai.
+Spor yap, mesela yüz.~Berolahragalah, misalnya berenang.
+= sadece … değil, ayrıca, aynı zamanda: bukan hanya, juga|fn.addition|Menambahkan keterangan kedua.|sadece A değil, B de · ayrıca + kalimat|sadece saja berarti «hanya».|hanya=sadece; bukan hanya=sadece … değil; selain itu=ayrıca; sekaligus=aynı zamanda
+Sadece Türkçe değil, Arapça da biliyor.~Dia bisa bukan hanya bahasa Turki, tetapi juga Arab.
+Bu otel ucuz, ayrıca çok temiz.~Hotel ini murah, selain itu sangat bersih.
+O doktor, aynı zamanda yazar.~Dia dokter, sekaligus penulis.
+# 9. Pilihan Kata & Kalimat
+= benimki, seninki: milikku, milikmu|fn.possession|Menggantikan nomina yang dimiliki. -ki menempel pada genitif.|genitif + ki|Jamak: benimkiler. Akusatif: benimkini.|ben=benimki; sen=seninki; o=onunki; biz=bizimki; siz=sizinki; orang=Ali'ninki
+Bu çanta benim, o çanta seninki.~Tas ini milikku, tas itu milikmu.
+Benim evim küçük, onlarınki büyük.~Rumah saya kecil, punya mereka besar.
+Senin telefonun yeni, benimki eski.~Teleponmu baru, punyaku tua.
+= İkileme: yavaş yavaş, güzel güzel|fn.wordform|Kata diulang untuk menyatakan cara, banyaknya, atau penegasan.|kata + kata yang sama|Pengulangan dengan m-: kitap mitap = buku dan semacamnya.|cara=yavaş yavaş; banyak=çeşit çeşit; waktu=ara sıra, zaman zaman
+Yavaş yavaş konuş.~Berbicaralah pelan-pelan.
+Bahçede renk renk çiçekler var.~Di kebun ada bunga berwarna-warni.
+Zaman zaman sinemaya gideriz.~Sewaktu-waktu kami ke bioskop.
+= kesinlikle, mutlaka, belki: pasti, harus, mungkin|fn.guess|Tingkat kepastian pembicara.|keterangan + kalimat|kesinlikle juga untuk larangan: Kesinlikle olmaz!|pasti=kesinlikle; jangan lupa=mutlaka; mungkin=belki, galiba
+Kesinlikle haklısın.~Kamu pasti benar.
+Bu müzeyi mutlaka gör.~Kamu wajib melihat museum ini.
+Belki yarın gelirim.~Mungkin besok saya datang.
+= -i beğenmek, tercih etmek, seçmek|fn.preference|Verba selera dan pilihan memakai akusatif -(y)i.|N-i / -ı / -u / -ü + beğenmek / tercih etmek / seçmek|Daripada: -i -e tercih etmek: çayı kahveye tercih ederim.|suka=beğeniyorum; lebih suka=tercih ederim; memilih=seçtim
+Bu elbiseyi çok beğendim.~Saya sangat menyukai gaun ini.
+Çayı kahveye tercih ederim.~Saya lebih suka teh daripada kopi.
+Hangi rengi seçtin?~Warna mana yang kamu pilih?
+= diye sordu, dedi: kutipan langsung|fn.clause|Mengutip ucapan. diye ditaruh sesudah kutipan bila verbanya bukan demek.|«…» diye + sormak / cevap vermek · «…» dedi|demek tidak memakai diye: «Gel» dedi.|bertanya=diye sordu; menjawab=diye cevap verdi; berkata=dedi; berteriak=diye bağırdı
+«Nerelisin?» diye sordu.~«Kamu dari mana?» tanyanya.
+«Bilmiyorum» diye cevap verdim.~«Tidak tahu,» jawab saya.
+Annem «Yemek hazır» dedi.~Ibu berkata, «Makanan sudah siap».
+= şimdi, demin, az önce, birazdan: keterangan waktu|fn.time|Menunjukkan seberapa dekat kejadian dengan saat ini; menentukan kala verba.|keterangan waktu + kala yang cocok|az önce dan demin + -di; birazdan dan yakında + -ecek.|baru saja=az önce, demin; sebentar lagi=birazdan; segera=yakında; sudah=artık, çoktan; belum=henüz
+Az önce seni aradım.~Baru saja saya meneleponmu.
+Birazdan çıkacağız.~Sebentar lagi kami berangkat.
+Otobüs henüz gelmedi.~Busnya belum datang.
