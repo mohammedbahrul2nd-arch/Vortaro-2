@@ -1,0 +1,343 @@
+# Kosakata A2 (dan beberapa kata A1 yang terlewat). Kolom sama dengan A1_kosakata.txt. Level tiap kata di tools/level_baru.txt.
+N:awal|нача́ло|Мне нравится начало этой истории.|Saya suka awal cerita ini.|
+N:alat|инструме́нт|Этот инструмент очень полезный.|Alat ini sangat berguna.|juga berarti alat musik
+N:arti|значе́ние|Какое значение у этого слова?|Apa arti kata ini?|
+N:acara|мероприя́тие|Мероприятие начинается в девять часов.|Acaranya mulai pukul sembilan.|kata resmi untuk acara terorganisasi
+N:aturan|пра́вило|Это правило очень простое.|Aturan ini sangat sederhana.|
+N:budaya|культу́ра|Я изучаю русскую культуру.|Saya mempelajari budaya Rusia.|
+N:daftar|спи́сок|Моего имени нет в списке.|Nama saya tidak ada di daftar.|
+N:derajat|гра́дус|Сегодня тридцать градусов тепла.|Hari ini suhunya tiga puluh derajat.|
+N:es|лёд|Я пью сок со льдом.|Saya minum jus dengan es.|vokal ё hilang: льда, со льдом
+N:hasil|результа́т|Врач знает результат анализа.|Dokter tahu hasil tesnya.|
+N:hewan peliharaan|дома́шнее живо́тное|У тебя есть домашнее животное?|Apakah kamu punya hewan peliharaan?|
+N:ide|иде́я|Это очень хорошая идея!|Itu ide yang sangat bagus!|
+N:ilmu pengetahuan|нау́ка|Мой дядя работает в науке.|Paman saya bekerja di bidang ilmu pengetahuan.|
+N:istirahat|о́тдых|После работы нужен отдых.|Setelah bekerja perlu istirahat.|kata bendanya; kata kerjanya отдыхать
+N:jamur|гриб|Осенью мы собираем грибы.|Pada musim gugur kami mengumpulkan jamur.|
+N:janji temu|встре́ча|У меня встреча в три часа.|Saya ada janji temu pukul tiga.|
+N:kalender|календа́рь|Календарь висит на стене.|Kalendernya tergantung di dinding.|
+N:kebiasaan|привы́чка|Читать утром — хорошая привычка.|Membaca pada pagi hari adalah kebiasaan yang baik.|
+N:kecelakaan|ава́рия|На дороге случилась авария.|Terjadi kecelakaan di jalan.|
+N:kesehatan|здоро́вье|Спорт полезен для здоровья.|Olahraga bermanfaat bagi kesehatan.|
+N:keberuntungan|уда́ча|Желаю вам удачи!|Semoga Anda beruntung!|желать удачи = mendoakan semoga berhasil
+N:kebahagiaan|сча́стье|Желаю тебе счастья и здоровья!|Semoga kamu bahagia dan sehat!|сч dibaca щ
+N:langkah|шаг|Ребёнок сделал первый шаг.|Anak itu membuat langkah pertamanya.|
+N:mangkuk|ми́ска|Салат лежит в большой миске.|Saladnya ada di mangkuk besar.|
+N:masa depan|бу́дущее|Мы часто говорим о будущем.|Kami sering berbicara tentang masa depan.|kata sifat yang dipakai sebagai kata benda
+N:mesin cuci|стира́льная маши́на|Стиральная машина стоит в ванной.|Mesin cucinya ada di kamar mandi.|
+N:pelanggan|клие́нт|Клиент ждёт в офисе.|Pelanggannya menunggu di kantor.|
+N:pemandangan|вид|Из окна красивый вид на море.|Dari jendela terlihat pemandangan laut yang indah.|вид на + akusatif
+N:penyakit|боле́знь|Это очень опасная болезнь.|Itu penyakit yang sangat berbahaya.|
+N:pengalaman|о́пыт|У нашего врача большой опыт.|Dokter kami punya banyak pengalaman.|
+N:perasaan|чу́вство|Любовь — сильное чувство.|Cinta adalah perasaan yang kuat.|в pertama tidak dibaca
+N:pertunjukan|представле́ние|Представление в цирке начинается в шесть.|Pertunjukan di sirkus mulai pukul enam.|
+N:pusat perbelanjaan|торго́вый центр|Я покупаю одежду в торговом центре.|Saya membeli pakaian di pusat perbelanjaan.|
+N:program|програ́мма|Это очень удобная программа.|Ini program yang sangat praktis.|
+N:rencana|план|Какие у тебя планы на выходные?|Apa rencanamu untuk akhir pekan?|план на + akusatif
+N:rumput|трава́|Дети сидят на траве.|Anak-anak duduk di atas rumput.|
+N:sampah|му́сор|Выброси мусор, пожалуйста.|Tolong buang sampahnya.|selalu tunggal
+N:seni|иску́сство|Моя сестра любит современное искусство.|Saudara perempuan saya suka seni modern.|
+N:seragam|фо́рма|В нашей школе ученики носят форму.|Di sekolah kami para murid memakai seragam.|juga berarti bentuk
+N:situs web|сайт|Я прочитал новость на сайте.|Saya membaca berita itu di situs web.|
+N:sisi|сторона́|Аптека на другой стороне улицы.|Apotek ada di sisi lain jalan.|
+N:tanah|земля́|После дождя земля мокрая.|Setelah hujan, tanahnya basah.|
+N:topik|те́ма|Сегодня мы обсуждаем важную тему.|Hari ini kami membahas topik penting.|
+N:undangan|приглаше́ние|Спасибо за приглашение!|Terima kasih atas undangannya!|
+N:remaja|подро́сток|Этот подросток любит музыку.|Remaja itu suka musik.|
+N:tujuan|цель|Моя цель — говорить по-русски.|Tujuan saya adalah bisa berbahasa Rusia.|
+N:berita|но́вость|У меня хорошая новость!|Saya punya berita baik!|siaran berita = новости
+N:bos|нача́льник|Мой начальник сейчас занят.|Bos saya sedang sibuk.|
+N:cincin|кольцо́|Она носит золотое кольцо.|Dia memakai cincin emas.|
+N:liburan musim panas|ле́тние кани́кулы|Летние каникулы начинаются в июне.|Liburan musim panas mulai bulan Juni.|каникулы untuk pelajar; cuti kerja = отпуск
+N:mata pelajaran|предме́т|Мой любимый предмет — история.|Mata pelajaran favorit saya sejarah.|juga berarti benda
+N:lapangan olahraga|спорти́вная площа́дка|Дети играют на спортивной площадке.|Anak-anak bermain di lapangan olahraga.|
+N:panci|кастрю́ля|Осторожно, кастрюля горячая!|Hati-hati, pancinya panas!|
+N:obral|распрода́жа|Я купила это платье на распродаже.|Saya membeli gaun ini saat obral.|
+N:bumi|плане́та Земля́|Наша планета Земля круглая.|Planet Bumi kita bulat.|Земля huruf besar = Bumi; земля = tanah
+N:ac|кондиционе́р|Включите кондиционер, пожалуйста.|Tolong nyalakan AC.|
+N:bersepeda|езда́ на велосипе́де|Езда на велосипеде полезна для здоровья.|Bersepeda baik untuk kesehatan.|kata benda; kata kerjanya ездить на велосипеде
+N:tas tangan|су́мочка|Телефон лежит в моей сумочке.|Ponselnya ada di tas tangan saya.|bentuk kecil dari сумка
+V:berharap|наде́яться|Я надеюсь, что ты придёшь.|Saya berharap kamu datang.|надеяться на + akusatif
+V:berlatih|тренирова́ться|Футболисты тренируются каждый день.|Para pemain sepak bola berlatih setiap hari.|latihan olahraga
+V:bergerak|дви́гаться|Машины двигаются очень медленно.|Mobil-mobil bergerak sangat lambat.|
+V:bermimpi|мечта́ть|Она мечтает о большом доме.|Dia memimpikan rumah besar.|cita-cita; mimpi saat tidur = видеть сон
+V:bernapas|дыша́ть|Дышите глубоко, пожалуйста.|Tolong bernapas dalam-dalam.|
+V:berteriak|крича́ть|Не кричи, ребёнок спит!|Jangan berteriak, bayinya sedang tidur!|
+V:ikut serta|уча́ствовать|Мой друг участвует в конкурсе.|Teman saya ikut serta dalam kontes.|участвовать в + preposisional
+V:melompat|пры́гать|Дети прыгают и смеются.|Anak-anak melompat dan tertawa.|
+V:memperbaiki|чини́ть|Папа чинит старый велосипед.|Ayah memperbaiki sepeda tua.|untuk benda; kesalahan = исправлять
+V:membangun|стро́ить|Здесь строят новую школу.|Di sini sedang dibangun sekolah baru.|
+V:membangunkan|буди́ть|Мама будит меня в семь часов.|Ibu membangunkan saya pukul tujuh.|bangun sendiri = просыпаться
+V:memberitahu|сообща́ть|Он всегда сообщает нам новости.|Dia selalu memberitahukan berita kepada kami.|сообщать + datif
+V:memegang|держа́ть|Девочка держит маму за руку.|Anak perempuan itu memegang tangan ibunya.|
+V:memotong|ре́зать|Я режу хлеб этим ножом.|Saya memotong roti dengan pisau ini.|
+V:memotret|фотографи́ровать|Туристы фотографируют старую церковь.|Para turis memotret gereja tua.|
+V:memutuskan|реша́ть|Я сам решаю, что делать.|Saya sendiri yang memutuskan harus berbuat apa.|juga berarti memecahkan soal
+V:menang|выи́грывать|Наша команда часто выигрывает.|Tim kami sering menang.|
+V:mencetak|печа́тать|Этот принтер печатает очень быстро.|Printer ini mencetak sangat cepat.|juga mengetik
+V:mendiskusikan|обсужда́ть|Мы обсуждаем новый план.|Kami mendiskusikan rencana baru.|tanpa preposisi
+V:menebak|уга́дывать|Он всегда угадывает правильный ответ.|Dia selalu berhasil menebak jawaban yang benar.|
+V:mengganti|заменя́ть|Мастер заменяет старую лампу.|Tukang itu mengganti lampu lama.|
+V:mengembalikan|возвраща́ть|Я всегда возвращаю книги вовремя.|Saya selalu mengembalikan buku tepat waktu.|kembali sendiri = возвращаться
+V:mengumpulkan|собира́ть|Мой брат собирает старые монеты.|Saudara laki-laki saya mengumpulkan koin kuno.|
+V:menawarkan|предлага́ть|Официант предлагает нам чай.|Pelayan menawarkan teh kepada kami.|предлагать + datif
+V:menyimpan|храни́ть|Мы храним молоко в холодильнике.|Kami menyimpan susu di kulkas.|
+V:merayakan|пра́здновать|Мы празднуем день рождения дома.|Kami merayakan ulang tahun di rumah.|д tidak dibaca
+V:merawat|уха́живать|Она ухаживает за больной бабушкой.|Dia merawat neneknya yang sakit.|ухаживать за + instrumental
+V:merebus|вари́ть|Я варю яйца на завтрак.|Saya merebus telur untuk sarapan.|memasak dengan air
+V:meminjam|брать взаймы́|Он часто берёт деньги взаймы.|Dia sering meminjam uang.|untuk uang; meminjam buku = брать
+V:meminjamkan|ода́лживать|Я не одалживаю деньги незнакомым людям.|Saya tidak meminjamkan uang kepada orang tak dikenal.|
+V:pindah rumah|переезжа́ть|Завтра мы переезжаем в новый дом.|Besok kami pindah ke rumah baru.|
+V:tumbuh|расти́|В нашем саду растут цветы.|Bunga tumbuh di kebun kami.|
+V:terjadi|происходи́ть|Что здесь происходит?|Apa yang sedang terjadi di sini?|
+V:menggantung|ве́шать|Папа вешает картину на стену.|Ayah menggantung lukisan di dinding.|
+V:menuangkan|налива́ть|Мама наливает чай в чашки.|Ibu menuangkan teh ke cangkir.|
+V:mengangkat|поднима́ть|Ученик поднимает руку.|Murid itu mengangkat tangan.|naik sendiri = подниматься
+V:bertambah|увели́чиваться|Число туристов увеличивается каждый год.|Jumlah turis bertambah setiap tahun.|
+V:memperhatikan|замеча́ть|Она всегда замечает мелочи.|Dia selalu memperhatikan hal-hal kecil.|melihat dan menyadari sesuatu
+V:mengantar|доставля́ть|Этот магазин доставляет продукты домой.|Toko ini mengantar bahan makanan ke rumah.|untuk barang
+V:mencatat|запи́сывать|Студенты записывают новые слова.|Para mahasiswa mencatat kata-kata baru.|
+V:menambah|добавля́ть|Я не добавляю сахар в кофе.|Saya tidak menambahkan gula ke kopi.|
+V:berolahraga|занима́ться спо́ртом|Я занимаюсь спортом три раза в неделю.|Saya berolahraga tiga kali seminggu.|заниматься + instrumental
+V:parkir|паркова́ться|Здесь нельзя парковаться.|Di sini dilarang parkir.|
+V:menginap|ночева́ть|Сегодня я ночую у друга.|Malam ini saya menginap di rumah teman.|
+A:aneh|стра́нный|Я слышу странный звук.|Saya mendengar suara aneh.|
+A:berguna|поле́зный|Спасибо за полезный совет.|Terima kasih atas nasihat yang berguna.|untuk makanan: menyehatkan
+A:berawan|о́блачный|Завтра будет облачный день.|Besok akan berawan.|
+A:cerah|со́лнечный|Сегодня тёплый солнечный день.|Hari ini hangat dan cerah.|л di sini dibaca, tidak seperti pada солнце
+A:istimewa|осо́бенный|Сегодня особенный день для нас.|Hari ini hari istimewa bagi kami.|
+A:kering|сухо́й|Дай мне сухое полотенце.|Beri saya handuk kering.|lawannya мокрый
+A:malas|лени́вый|Наш кот толстый и ленивый.|Kucing kami gemuk dan malas.|
+A:modern|совреме́нный|Они живут в современном доме.|Mereka tinggal di rumah modern.|
+A:nyaman|удо́бный|Это кресло очень удобное.|Kursi berlengan ini sangat nyaman.|
+A:perlu|необходи́мый|Возьмите все необходимые документы.|Bawalah semua dokumen yang diperlukan.|
+A:populer|популя́рный|Это самая популярная песня года.|Ini lagu paling populer tahun ini.|
+A:rusak|сло́манный|В углу стоит сломанный стул.|Di sudut ada kursi rusak.|
+A:segar|све́жий|На рынке всегда свежие фрукты.|Di pasar selalu ada buah segar.|
+A:sejuk|прохла́дный|Вечером дует прохладный ветер.|Pada petang hari angin sejuk bertiup.|
+A:takut|испу́ганный|Испуганный ребёнок громко плачет.|Anak yang ketakutan itu menangis keras.|saya takut = я боюсь
+A:umum|о́бщий|У нас общая кухня.|Dapur kami dipakai bersama.|umum atau milik bersama
+A:normal|норма́льный|У тебя нормальная температура.|Suhu tubuhmu normal.|
+A:kesepian|одино́кий|Он старый и одинокий человек.|Dia orang tua yang kesepian.|
+A:pahit|го́рький|Это лекарство очень горькое.|Obat ini sangat pahit.|
+A:ketat|те́сный|Мне не нравятся эти тесные туфли.|Saya tidak suka sepatu yang sempit ini.|pakaian atau ruang yang sempit
+A:imut|ми́лый|Какой милый котёнок!|Imut sekali anak kucing itu!|juga ramah, menyenangkan
+O:akhirnya|наконе́ц|Наконец мы дома!|Akhirnya kita sampai di rumah!|
+O:belum|ещё не|Я ещё не обедал.|Saya belum makan siang.|diikuti kata kerja
+O:hampir|почти́|Мы почти готовы.|Kami hampir siap.|
+O:di mana-mana|везде́|Здесь везде цветы.|Di sini ada bunga di mana-mana.|
+O:sekali|оди́н раз|Я был там только один раз.|Saya baru sekali ke sana.|
+O:baru saja|то́лько что|Поезд только что ушёл.|Keretanya baru saja berangkat.|что dibaca што
+O:sayangnya|к сожале́нию|К сожалению, я не могу прийти.|Sayangnya, saya tidak bisa datang.|
+O:di seberang|напро́тив|Банк находится напротив школы.|Bank terletak di seberang sekolah.|напротив + genitif
+O:kira-kira|приме́рно|Урок длится примерно час.|Pelajarannya berlangsung kira-kira satu jam.|
+O:pertama-tama|снача́ла|Сначала помой руки.|Pertama-tama, cucilah tanganmu.|
+O:tepat|то́чно|Фильм начинается точно в семь.|Filmnya mulai tepat pukul tujuh.|
+O:sendiri|сам|Он сам готовит ужин.|Dia memasak makan malam sendiri.|сам, сама, само, сами
+O:melawan|про́тив|Сегодня мы играем против сильной команды.|Hari ini kami bermain melawan tim kuat.|против + genitif
+O:satu sama lain|друг дру́га|Они хорошо знают друг друга.|Mereka saling mengenal dengan baik.|hanya kata kedua yang berubah: друг другу
+N:bantuan|по́мощь|Мне нужна ваша помощь.|Saya membutuhkan bantuan Anda.|
+V:melanjutkan|продолжа́ть|После обеда мы продолжаем работу.|Setelah makan siang kami melanjutkan pekerjaan.|
+N:nasihat|сове́т|Врач дал мне хороший совет.|Dokter memberi saya nasihat yang baik.|
+O:lama|давно́|Я давно живу в этом городе.|Saya sudah lama tinggal di kota ini.|sejak lama sampai kini; durasi = долго
+A:satu-satunya|еди́нственный|Это единственная аптека в деревне.|Ini satu-satunya apotek di desa.|
+N:pendidikan|образова́ние|Образование важно для всех детей.|Pendidikan penting bagi semua anak.|
+O:untuk apa|заче́м|Зачем тебе три телефона?|Untuk apa kamu punya tiga ponsel?|menanyakan tujuan; sebab = почему
+O:barangkali|наве́рное|Наверное, она уже дома.|Barangkali dia sudah di rumah.|
+N:area|райо́н|Мы живём в тихом районе.|Kami tinggal di area yang tenang.|
+A:biasa|обы́чный|Сегодня обычный рабочий день.|Hari ini hari kerja biasa.|
+A:serupa|похо́жий|У нас похожие куртки.|Jaket kita serupa.|похож на + akusatif = mirip dengan
+N:alam|приро́да|Летом мы отдыхаем на природе.|Pada musim panas kami bersantai di alam terbuka.|
+N:kebebasan|свобо́да|Птицы любят свободу.|Burung menyukai kebebasan.|
+N:bahan makanan|проду́кты|Я покупаю продукты на рынке.|Saya membeli bahan makanan di pasar.|
+N:kesusastraan|литерату́ра|Она преподаёт русскую литературу.|Dia mengajar kesusastraan Rusia.|
+A:khusus|специа́льный|Для этого нужен специальный ключ.|Untuk ini diperlukan kunci khusus.|
+V:cocok|подходи́ть|Этот цвет тебе очень подходит.|Warna ini sangat cocok untukmu.|+ datif; juga mendekati
+V:berhasil|получа́ться|У тебя всё получается!|Kamu berhasil dalam segala hal!|у + genitif; hasilnya yang jadi subjek
+A:senior|ста́рший|Мой старший брат — врач.|Kakak laki-laki saya dokter.|lebih tua atau lebih senior
+A:junior|мла́дший|Моя младшая сестра ещё школьница.|Adik perempuan saya masih pelajar.|lebih muda; lawannya старший
+N:pembaca|чита́тель|Читатели любят этого писателя.|Para pembaca menyukai penulis itu.|
+O:dengan tenang|споко́йно|Он спокойно ответил на вопрос.|Dia menjawab pertanyaan itu dengan tenang.|
+V:berbeda|отлича́ться|Наши культуры сильно отличаются.|Budaya kita sangat berbeda.|отличаться от + genitif
+N:iklan|рекла́ма|По телевизору много рекламы.|Di televisi ada banyak iklan.|
+N:siaran|переда́ча|Это моя любимая передача.|Ini acara siaran favorit saya.|acara TV atau radio
+N:masa kanak-kanak|де́тство|В детстве я жил в деревне.|Pada masa kanak-kanak saya tinggal di desa.|
+A:tipis|то́нкий|Это очень тонкая бумага.|Ini kertas yang sangat tipis.|lawannya толстый
+N:manfaat|по́льза|От этой книги много пользы.|Buku ini banyak manfaatnya.|
+N:puisi|стихи́|Она пишет красивые стихи.|Dia menulis puisi yang indah.|biasanya jamak
+A:aktif|акти́вный|Мой дедушка очень активный человек.|Kakek saya orang yang sangat aktif.|
+V:tersenyum|улыба́ться|На фотографии все улыбаются.|Di foto semua orang tersenyum.|
+N:lorong|коридо́р|Туалет в конце коридора.|Toilet ada di ujung lorong.|
+N:kontes|ко́нкурс|Она выиграла конкурс песни.|Dia memenangkan kontes lagu.|
+N:lomba|соревнова́ние|Завтра в бассейне соревнования.|Besok ada lomba di kolam renang.|khusus olahraga, sering jamak
+V:mengubah|меня́ть|Не меняй наш план!|Jangan mengubah rencana kita!|juga menukar
+O:milik siapa|чей|Чей это телефон?|Milik siapa ponsel ini?|чей, чья, чьё, чьи menurut gender benda
+N:aroma|за́пах|Мне нравится запах кофе.|Saya suka aroma kopi.|bisa sedap atau tidak sedap
+N:peragaan~ pameran|вы́ставка|В музее открылась новая выставка.|Pameran baru telah dibuka di museum.|на выставке, bukan в
+N:permintaan|про́сьба|У меня к вам просьба.|Saya punya permintaan kepada Anda.|сь dibaca зь
+N:rasa|вкус|Мне нравится вкус этого супа.|Saya suka rasa sup ini.|juga berarti selera
+N:panggilan telepon|звоно́к|Я жду важный звонок.|Saya menunggu panggilan telepon penting.|juga bunyi bel
+O:dengan jujur|че́стно|Скажи честно, тебе нравится?|Katakan dengan jujur, kamu suka?|т tidak dibaca
+A:jujur~ lurus|че́стный|Мой друг честный человек.|Teman saya orang yang jujur.|т tidak dibaca
+N:selang~ jarak|расстоя́ние|Расстояние между домами небольшое.|Jarak antara rumah-rumah itu tidak jauh.|
+A:gembira|весёлый|Сегодня она очень весёлая.|Hari ini dia sangat gembira.|lawannya грустный
+N:potong|кусо́к|Я съел два куска торта.|Saya makan dua potong kue.|
+A:jauh|далёкий|Он приехал из далёкой страны.|Dia datang dari negeri yang jauh.|
+N:gaji|зарпла́та|У неё хорошая зарплата.|Gajinya bagus.|
+N:penonton|зри́тель|Зрители громко смеются.|Para penonton tertawa keras.|
+A:sangat baik|отли́чный|Это отличный ресторан!|Ini restoran yang sangat bagus!|
+N:penjelasan~ komentar|объясне́ние|Спасибо за понятное объяснение.|Terima kasih atas penjelasan yang jelas.|
+V:melempar|броса́ть|Мальчик бросает мяч собаке.|Anak laki-laki itu melempar bola kepada anjing.|juga berhenti dari kebiasaan
+N:cuti|о́тпуск|В июле у меня отпуск.|Bulan Juli saya cuti.|untuk pekerja; pelajar = каникулы
+N:setelan|костю́м|Он купил чёрный костюм.|Dia membeli setelan hitam.|
+N:gerbong|ваго́н|Наше место в третьем вагоне.|Tempat duduk kita di gerbong ketiga.|
+N:ekor|хвост|У лисы длинный хвост.|Rubah punya ekor panjang.|
+A:tidak menyenangkan|неприя́тный|У нас был неприятный разговор.|Kami terlibat percakapan yang tidak menyenangkan.|
+O:tidak mungkin|не мо́жет быть|Не может быть! Это правда?|Tidak mungkin! Apakah itu benar?|seruan tidak percaya
+V:membelanjakan|тра́тить|Я трачу много денег на книги.|Saya membelanjakan banyak uang untuk buku.|тратить на + akusatif
+N:balon|шар|Девочка держит красный воздушный шар.|Anak perempuan itu memegang balon merah.|lengkapnya воздушный шар; шар = bola, bulatan
+N:stasiun kereta|вокза́л|Такси едет на вокзал.|Taksi itu menuju stasiun kereta.|stasiun besar; stasiun metro = станция
+V:menyarankan|сове́товать|Я советую вам этот фильм.|Saya menyarankan film ini kepada Anda.|советовать + datif
+A:tidak dikenal|незнако́мый|Мне звонил незнакомый человек.|Orang tak dikenal menelepon saya.|
+O:tidak di mana-mana|нигде́|Я нигде не могу найти ключи.|Saya tidak bisa menemukan kunci di mana pun.|kata kerjanya tetap memakai не
+N:mawar|ро́за|Он подарил ей белые розы.|Dia memberinya mawar putih.|
+N:tren~ mode|мо́да|Её интересует мода.|Dia tertarik pada mode.|
+V:mencari tahu|узнава́ть|Я узнаю новости из интернета.|Saya mengetahui berita dari internet.|juga mengenali orang
+O:di sebelah kiri|сле́ва|Слева вы видите музей.|Di sebelah kiri Anda melihat museum.|letak; arah = налево
+O:di sebelah kanan|спра́ва|Лифт находится справа.|Lift ada di sebelah kanan.|letak; arah = направо
+O:hal yang sama|то же са́мое|Он всегда говорит то же самое.|Dia selalu mengatakan hal yang sama.|
+V:bergegas|торопи́ться|Мы торопимся на поезд.|Kami bergegas mengejar kereta.|
+N:surat keterangan|спра́вка|Мне нужна справка от врача.|Saya butuh surat keterangan dokter.|
+V:mengobati|лечи́ть|Этот врач лечит детей.|Dokter ini mengobati anak-anak.|
+V:bercanda|шути́ть|Мой папа любит шутить.|Ayah saya suka bercanda.|
+N:karpet|ковёр|Кошка спит на ковре.|Kucing tidur di atas karpet.|
+V:berkurang|уменьша́ться|Число учеников уменьшается.|Jumlah murid berkurang.|lawannya увеличиваться
+V:jatuh sakit|заболе́ть|Она заболела и не пришла.|Dia jatuh sakit dan tidak datang.|perfektif; sedang sakit = болеть
+N:pil|табле́тка|Принимайте одну таблетку в день.|Minumlah satu pil sehari.|minum obat = принимать
+V:berjalan kaki|идти́ пешко́м|Я иду на работу пешком.|Saya berjalan kaki ke kantor.|
+V:mengizinkan|разреша́ть|Мама разрешает мне гулять вечером.|Ibu mengizinkan saya jalan-jalan malam hari.|разрешать + datif
+V:membesarkan|воспи́тывать|Она одна воспитывает двоих детей.|Dia membesarkan dua anak seorang diri.|
+V:melarang|запреща́ть|Врач запрещает мне есть сладкое.|Dokter melarang saya makan makanan manis.|запрещать + datif
+N:tamasya|экску́рсия|Завтра у нас экскурсия по городу.|Besok kami tamasya keliling kota.|wisata dengan pemandu
+V:memarahi|руга́ть|Не ругай его, он маленький.|Jangan memarahinya, dia masih kecil.|
+N:garasi|гара́ж|Машина стоит в гараже.|Mobilnya ada di garasi.|
+N:potongan harga|ски́дка|На эти туфли скидка двадцать процентов.|Ada potongan harga dua puluh persen untuk sepatu ini.|
+V:berteman|дружи́ть|Мы дружим с первого класса.|Kami berteman sejak kelas satu.|дружить с + instrumental
+V:berpamitan|проща́ться|Гости прощаются и уходят.|Para tamu berpamitan lalu pergi.|прощаться с + instrumental
+N:bulu|шерсть|У этой собаки мягкая шерсть.|Bulu anjing ini lembut.|bulu hewan atau wol; bulu burung = перо
+N:jadwal pelajaran|расписа́ние|Расписание уроков висит у двери.|Jadwal pelajaran tergantung di dekat pintu.|juga jadwal kereta dan bus
+O:di luar negeri|за грани́цей|Мой брат учится за границей.|Saudara laki-laki saya kuliah di luar negeri.|ke luar negeri = за границу
+N:nafsu makan|аппети́т|У ребёнка нет аппетита.|Anak itu tidak punya nafsu makan.|Приятного аппетита! = selamat makan
+V:menyetrika|гла́дить|Я глажу рубашку перед работой.|Saya menyetrika kemeja sebelum bekerja.|juga membelai
+V:menyikat|чи́стить|Я чищу зубы утром и вечером.|Saya menyikat gigi pagi dan malam.|juga membersihkan, mengupas
+V:minta maaf|извиня́ться|Он всегда извиняется за ошибки.|Dia selalu minta maaf atas kesalahannya.|извиняться за + akusatif
+V:berbelok|повора́чивать|Здесь автобус поворачивает направо.|Di sini bus berbelok ke kanan.|
+N:badai petir|гроза́|Ночью была сильная гроза.|Tadi malam ada badai petir yang hebat.|
+V:terbiasa|привыка́ть|Я медленно привыкаю к холоду.|Saya perlahan-lahan terbiasa dengan hawa dingin.|привыкать к + datif
+N:persimpangan|перекрёсток|На перекрёстке идите прямо.|Di persimpangan, jalanlah lurus.|
+N:ucapan selamat|поздравле́ние|Спасибо за поздравления!|Terima kasih atas ucapan selamatnya!|
+N:krim|крем|Этот крем для рук.|Krim ini untuk tangan.|krim kulit atau kue; krim susu = сливки
+N:anak kucing|котёнок|Котёнок пьёт молоко.|Anak kucing itu minum susu.|jamak котята
+A:mengantuk|со́нный|Утром я всегда сонный.|Pagi hari saya selalu mengantuk.|
+N:catur|ша́хматы|Дедушка учит меня играть в шахматы.|Kakek mengajari saya bermain catur.|selalu jamak
+V:mengoreksi|исправля́ть|Учитель исправляет наши ошибки.|Guru mengoreksi kesalahan kami.|
+N:hidangan pembuka|заку́ска|На столе стоят холодные закуски.|Di meja ada hidangan pembuka dingin.|
+N:struk|чек|Возьмите ваш чек, пожалуйста.|Silakan ambil struk Anda.|
+N:tirai|занаве́ска|На кухне висят белые занавески.|Di dapur tergantung tirai putih.|
+N:tata bahasa|грамма́тика|Русская грамматика очень трудная.|Tata bahasa Rusia sangat sulit.|
+N:kios|кио́ск|Газеты продают в киоске.|Koran dijual di kios.|
+V:terlambat|опа́здывать|Извините, я опаздываю на урок.|Maaf, saya terlambat masuk kelas.|опаздывать на + akusatif
+N:oleh-oleh|сувени́р|Я купил сувениры для друзей.|Saya membeli oleh-oleh untuk teman-teman.|
+N:tempat wisata|достопримеча́тельность|В Москве много достопримечательностей.|Di Moskwa ada banyak tempat wisata.|
+V:batuk|ка́шлять|Он кашляет уже неделю.|Dia sudah batuk selama seminggu.|
+A:asam|ки́слый|Лимон очень кислый.|Lemon sangat asam.|
+V:menggoreng|жа́рить|Мама жарит рыбу на обед.|Ibu menggoreng ikan untuk makan siang.|
+N:salon rambut|парикма́херская|Парикмахерская открывается в девять часов.|Salon rambut itu buka pukul sembilan.|berubah seperti kata sifat
+N:kartun|мультфи́льм|Дети смотрят мультфильм.|Anak-anak menonton kartun.|
+V:kedinginan|замерза́ть|Я всегда замерзаю зимой.|Saya selalu kedinginan pada musim dingin.|juga membeku
+N:gym|спортза́л|Я хожу в спортзал после работы.|Saya pergi ke gym sepulang kerja.|
+N:pilek|на́сморк|У меня насморк и кашель.|Saya pilek dan batuk.|
+N:penggorengan|сковорода́|Масло уже в сковороде.|Minyaknya sudah ada di penggorengan.|
+N:melon|ды́ня|Эта дыня очень сладкая.|Melon ini sangat manis.|
+N:makanan laut|морепроду́кты|Я не ем морепродукты.|Saya tidak makan makanan laut.|
+O:kemarin lusa|позавчера́|Мы вернулись позавчера.|Kami kembali kemarin lusa.|
+N:rel kereta|желе́зная доро́га|Не играйте у железной дороги!|Jangan bermain di dekat rel kereta!|
+N:taman kanak-kanak|де́тский сад|Моя дочь ходит в детский сад.|Putri saya bersekolah di taman kanak-kanak.|
+V:berbelanja|ходи́ть по магази́нам|Они любят ходить по магазинам.|Mereka suka berbelanja.|
+V:menikah|выходи́ть за́муж|Моя сестра выходит замуж летом.|Saudara perempuan saya menikah musim panas ini.|untuk perempuan; laki-laki = жениться
+N:tisu toilet|туале́тная бума́га|Нам нужно купить туалетную бумагу.|Kita perlu membeli tisu toilet.|
+N:kotak pos|почто́вый я́щик|В почтовом ящике лежит письмо.|Di kotak pos ada surat.|
+N:prangko|почто́вая ма́рка|Дедушка собирает почтовые марки.|Kakek mengumpulkan prangko.|
+N:anggota keluarga|член семьи́|Собака для нас — член семьи.|Bagi kami anjing itu anggota keluarga.|
+N:rambu lalu lintas|доро́жный знак|Водитель не заметил дорожный знак.|Pengemudi itu tidak melihat rambu lalu lintas.|
+V:merasakan|чу́вствовать|Я не чувствую вкуса.|Saya tidak bisa merasakan rasa makanan.|чувствовать себя = merasa badan; в pertama tidak dibaca
+A:medis|медици́нский|Вам нужна медицинская помощь?|Apakah Anda butuh bantuan medis?|
+V:menyerahkan|отдава́ть|Ученики отдают тетради учителю.|Para murid menyerahkan buku tulis kepada guru.|
+V:memasang~ memakai|надева́ть|Надевай шапку, на улице холодно!|Pakai topimu, di luar dingin!|gerakan mengenakan; носить = memakai sehari-hari
+O:pulang|домо́й|Пора идти домой.|Sudah waktunya pulang.|arah; letak di rumah = дома
+N:anak anjing|щено́к|Щенок играет с мячом.|Anak anjing itu bermain bola.|
+N:jeruk mandarin|мандари́н|Зимой мы едим мандарины.|Pada musim dingin kami makan jeruk mandarin.|
+O:dengan ceria|ве́село|Дети весело играют во дворе.|Anak-anak bermain dengan ceria di halaman.|
+V:sadar|просыпа́ться|Я просыпаюсь в шесть часов.|Saya terbangun pukul enam.|membuka mata; bangkit dari ranjang = вставать
+O:selanjutnya|да́льше|Что мы делаем дальше?|Apa yang kita lakukan selanjutnya?|juga lebih jauh
+V:mengendarai|е́здить|Он ездит на старом велосипеде.|Dia mengendarai sepeda tua.|на + preposisional kendaraan; berulang atau pulang pergi
+N:cucian|бельё|Чистое бельё лежит в шкафу.|Cucian bersih ada di lemari.|juga pakaian dalam dan seprai
+A:rindu~ kangen|скуча́ть|Я очень скучаю по дому.|Saya sangat rindu rumah.|kata kerja; скучать по + datif
+N:akhir|коне́ц|Конец фильма очень грустный.|Akhir film itu sangat sedih.|lawannya начало
+N:handuk|полоте́нце|Чистое полотенце лежит в ванной.|Handuk bersih ada di kamar mandi.|
+N:listrik|электри́чество|Вчера дома не было электричества.|Kemarin tidak ada listrik di rumah.|
+N:musisi|музыка́нт|Этот музыкант играет на гитаре.|Musisi itu bermain gitar.|
+N:perabotan|ме́бель|Мы купили новую мебель.|Kami membeli perabotan baru.|selalu tunggal
+N:sabun|мы́ло|Мой руки с мылом.|Cucilah tanganmu dengan sabun.|
+N:sakit kepala|головна́я боль|У неё сильная головная боль.|Dia sakit kepala parah.|sehari-hari: у меня болит голова
+N:tanda|знак|Посмотри на этот знак.|Lihatlah tanda itu.|
+N:tim|кома́нда|Наша команда играет сегодня вечером.|Tim kami bertanding malam ini.|kawan palsu: bukan komandan
+N:tugas|зада́ние|Учитель дал нам трудное задание.|Guru memberi kami tugas yang sulit.|
+N:bagian|часть|Последняя часть книги самая интересная.|Bagian terakhir buku itu paling menarik.|
+N:loket|ка́сса|Билеты продают в кассе.|Tiket dijual di loket.|juga kasir di toko
+N:cahaya|свет|В этой комнате слабый свет.|Cahaya di kamar ini lemah.|
+V:jatuh|па́дать|Осенью листья падают на землю.|Pada musim gugur daun-daun jatuh ke tanah.|
+V:mengisi|заполня́ть|Гости заполняют анкету в гостинице.|Para tamu mengisi formulir di hotel.|
+V:meninggal|умира́ть|В конце книги герой умирает.|Di akhir buku tokoh utamanya meninggal.|
+V:menyewa|снима́ть|Они снимают квартиру в центре.|Mereka menyewa apartemen di pusat kota.|juga melepas, memotret
+V:meminta|проси́ть|Ребёнок просит новую игрушку.|Anak itu meminta mainan baru.|bertanya = спрашивать
+V:menandatangani|подпи́сывать|Директор подписывает важные документы.|Direktur menandatangani dokumen penting.|
+A:asing|иностра́нный|Она знает два иностранных языка.|Dia menguasai dua bahasa asing.|orangnya = иностранец
+A:lembut|мя́гкий|У меня мягкая подушка.|Bantal saya empuk.|г dibaca х
+A:sopan|ве́жливый|Ваш сын очень вежливый мальчик.|Putra Anda anak yang sangat sopan.|
+O:saat ini|сейча́с|Я сейчас работаю дома.|Saat ini saya bekerja di rumah.|
+V:merusak|лома́ть|Мой сын часто ломает игрушки.|Anak saya sering merusak mainan.|
+V:berakhir|конча́ться|Урок кончается в два часа.|Pelajaran berakhir pukul dua.|
+O:dengan keras|гро́мко|Не говорите так громко!|Jangan berbicara sekeras itu!|
+V:berjalan-jalan|гуля́ть|По вечерам мы гуляем в парке.|Setiap malam kami berjalan-jalan di taman.|
+V:menghafal|учи́ть наизу́сть|Дети учат стихи наизусть.|Anak-anak menghafal puisi.|
+O:bukan|не|Я не врач.|Saya bukan dokter.|не = tidak/bukan di depan kata; нет = jawaban «tidak»
+O:sedangkan|а|Я студент, а он врач.|Saya mahasiswa, sedangkan dia dokter.|а membandingkan; но = tetapi
+O:ini adalah|э́то|Это мой брат.|Ini saudara laki-laki saya.|Tidak berubah bentuk; этот = ini (menerangkan benda)
+O:benda itu|тот|Мне нравится тот дом.|Saya suka rumah itu.|f. та, n. то, jamak те
+O:dia perempuan|она́|Она работает в школе.|Dia bekerja di sekolah.|
+O:ia|оно́|Вот письмо. Оно от мамы.|Ini surat. Surat itu dari ibu.|Untuk kata benda netral
+O:inilah|вот|Вот мой паспорт.|Ini paspor saya.|Saat menyerahkan atau memperlihatkan sesuatu
+O:di dekat|у|Он стоит у окна.|Dia berdiri di dekat jendela.|у меня есть = saya punya
+O:dari seseorang|от|Это подарок от друга.|Ini hadiah dari teman.|от + orang; из + tempat
+O:miliknya laki-laki|его́|Это его машина.|Ini mobilnya.|его = milik laki-laki; её = milik perempuan
+O:milik kalian|ваш|Это ваш чемодан?|Apakah ini koper kalian?|Juga «milik Anda»
+O:seperti ini|тако́й|Я хочу такой телефон.|Saya ingin telepon seperti ini.|
+O:perlu|на́до|Мне надо работать.|Saya perlu bekerja.|Orangnya dalam datif: мне, тебе
+O:tidak boleh|нельзя́|Здесь нельзя курить.|Di sini tidak boleh merokok.|Lawannya: можно
+O:ke mana|куда́|Куда ты идёшь?|Kamu pergi ke mana?|где = di mana
+O:sini|сюда́|Идите сюда!|Kemarilah!|здесь = di sini (diam)
+O:dah|пока́|Пока, до завтра!|Dah, sampai besok!|Kepada teman; formal: до свидания
+O:apa kabar?|как дела́|Привет, как дела?|Hai, apa kabar?|
+O:nama saya|меня́ зову́т|Меня зовут Анна.|Nama saya Anna.|
+O:berapa umur|ско́лько лет|Сколько лет твоему брату?|Berapa umur saudara laki-lakimu?|Orangnya dalam datif
+O:jam berapa|кото́рый час|Извините, который час?|Maaf, jam berapa sekarang?|
+O:sampai besok|до за́втра|До завтра, Анна!|Sampai besok, Anna!|
+O:di sebelah|ря́дом|Магазин рядом с домом.|Toko itu di sebelah rumah.|рядом с + instrumental
+O:awal|ра́но|Я встаю рано.|Saya bangun pagi-pagi.|Lawannya: поздно
+A:sedikit|ма́ло|У меня мало времени.|Waktu saya sedikit.|Lawannya: много
+O:halo di telepon|алло́|Алло, кто это?|Halo, ini siapa?|
+N:rusia|Росси́я|Она живёт в России.|Dia tinggal di Rusia.|
+N:bahasa rusia|ру́сский язы́к|Я изучаю русский язык.|Saya belajar bahasa Rusia.|
+N:rubel|рубль|Хлеб стоит сорок рублей.|Roti itu harganya empat puluh rubel.|
+N:orang indonesia|индонези́ец|Мой друг — индонезиец.|Teman saya orang Indonesia.|Perempuan: индонезийка

@@ -1,0 +1,175 @@
+1|amar|Eu amo a minha família.|أَحَبَّ|أُحِبُّ عَائِلَتِي.
+2|oito|Tenho oito maçãs.|ثَمَانِيَة|عِنْدِي ثَمَانِي تُفَّاحَاتٍ.
+3|o pai|Meu pai trabalha no banco.|أَب|أَبِي يَعْمَلُ فِي البَنْكِ.
+4|branco|Há uma xícara branca na mesa.|أَبْيَض|عَلَى الطَّاوِلَةِ فِنْجَانٌ أَبْيَضُ.
+5|cem|A escola tem cem alunos.|مِئَة|فِي المَدْرَسَةِ مِئَةُ طَالِبٍ.|Di sekolah ada seratus murid.
+6|a turma|Há vinte alunos na nossa turma.|صَفّ|فِي صَفِّنَا عِشْرُونَ طَالِبًا.
+7|meio|Comi meia maçã.|نِصْف|أَكَلْتُ نِصْفَ تُفَّاحَةٍ.
+8|ajudar|Eu ajudo o meu amigo.|سَاعَدَ|أُسَاعِدُ صَدِيقِي.
+9|a bolsa|Minha bolsa está muito pesada.|حَقِيبَة|حَقِيبَتِي ثَقِيلَةٌ جِدًّا.
+10|o copo|Um copo de água, por favor.|كُوب|كُوبَ مَاءٍ، مِنْ فَضْلِكَ.
+11|o norte|A nossa cidade fica no norte.|شَمَال|مَدِينَتُنَا فِي الشَّمَالِ.
+12|errado|Esta resposta está errada.|خَطَأ|هَذَا الجَوَابُ خَطَأٌ.
+13|de nada|Obrigado. De nada.|عَفْوًا|شُكْرًا. عَفْوًا.
+14|não|Não, eu não sou estudante.|لَا|لَا، لَسْتُ طَالِبًا.
+15|o prato|Este prato é muito gostoso.|طَبَق|هَذَا الطَّبَقُ لَذِيذٌ جِدًّا.
+16|o chá|Eu bebo chá quente.|شَاي|أَشْرَبُ شَايًا سَاخِنًا.
+17|ruim|Hoje o tempo está ruim.|سَيِّئ|الجَوُّ سَيِّئٌ اليَوْمَ.
+18|muitas vezes|Eu vejo filmes muitas vezes.|كَثِيرًا|أُشَاهِدُ الأَفْلَامَ كَثِيرًا.
+19|comer|Nós comemos às sete horas.|أَكَلَ|نَأْكُلُ فِي السَّاعَةِ السَّابِعَةِ.
+20|sair|Saio de casa às oito.|خَرَجَ|أَخْرُجُ مِنَ البَيْتِ فِي الثَّامِنَةِ.
+21|vestir|Estou vestindo uma camisa nova.|لَبِسَ|أَلْبَسُ قَمِيصًا جَدِيدًا.
+22|de|Eu venho da Indonésia.|مِنْ|أَنَا مِنْ إِنْدُونِيسِيَا.
+23|telefonar|À noite eu telefono para a minha mãe.|اِتَّصَلَ|فِي المَسَاءِ أَتَّصِلُ بِأُمِّي.
+24|abrir|Abra a janela, por favor.|فَتَحَ|اِفْتَحِ النَّافِذَةَ، مِنْ فَضْلِكَ.
+25|grande|Esta casa é muito grande.|كَبِير|هَذَا البَيْتُ كَبِيرٌ جِدًّا.
+26|a universidade|Minha irmã mais velha estuda na universidade.|جَامِعَة|أُخْتِي الكَبِيرَةُ تَدْرُسُ فِي الجَامِعَةِ.
+27|chegar|O trem chega às cinco.|وَصَلَ|يَصِلُ القِطَارُ فِي الخَامِسَةِ.
+28|esperar|Estou esperando o ônibus.|اِنْتَظَرَ|أَنْتَظِرُ الحَافِلَةَ.
+29|o lugar|Este é um lugar tranquilo.|مَكَان|هَذَا مَكَانٌ هَادِئٌ.
+30|o mapa|Estou olhando o mapa.|خَرِيطَة|أَنْظُرُ إِلَى الخَرِيطَةِ.
+31|o telefone|Onde está o meu telefone?|هَاتِف|أَيْنَ هَاتِفِي؟
+32|o computador|Eu trabalho no computador.|حَاسُوب|أَعْمَلُ عَلَى الحَاسُوبِ.
+33|a televisão|À noite nós vemos televisão.|تِلْفَاز|فِي المَسَاءِ نُشَاهِدُ التِّلْفَازَ.
+34|o filme|Este filme é muito bom.|فِيلْم|هَذَا الفِيلْمُ جَيِّدٌ جِدًّا.
+35|o cinema|Vamos nos encontrar em frente ao cinema.|سِينَمَا|لِنَلْتَقِ أَمَامَ السِّينَمَا.
+36|todos|Todos os alunos já chegaram.|كُلّ|وَصَلَ كُلُّ الطُّلَّابِ.
+37|ler|Eu leio um livro.|قَرَأَ|أَقْرَأُ كِتَابًا.
+38|certo|A sua resposta está certa.|صَحِيح|جَوَابُكَ صَحِيحٌ.
+39|desculpe|Desculpe, estou atrasado.|آسِف|آسِف، تَأَخَّرْتُ.
+40|quantos|Quantos irmãos você tem?|كَمْ|كَمْ أَخًا لَكَ؟
+41|o menino|Meu menino tem cinco anos.|اِبْن|اِبْنِي عُمْرُهُ خَمْسُ سَنَوَاتٍ.
+42|dois|Tenho dois irmãos.|اِثْنَان|لِي أَخَوَانِ اثْنَانِ.
+43|o arroz|Ontem à noite comemos arroz.|أَرُزّ|أَكَلْنَا الأَرُزَّ لَيْلَةَ أَمْسِ.
+44|o restaurante|Este restaurante é barato.|مَطْعَم|هَذَا المَطْعَمُ رَخِيصٌ.
+45|o quarto|Meu quarto é pequeno.|غُرْفَة|غُرْفَتِي صَغِيرَةٌ.
+46|a casa|No fim de semana fico em casa.|بَيْت|أَنَا فِي البَيْتِ فِي عُطْلَةِ الأُسْبُوعِ.
+47|colocar|Coloco o livro na mesa.|وَضَعَ|أَضَعُ الكِتَابَ عَلَى الطَّاوِلَةِ.
+48|voar|Os pássaros voam no céu.|طَارَ|تَطِيرُ الطُّيُورُ فِي السَّمَاءِ.
+49|muito|O tempo está muito bom.|جِدًّا|الجَوُّ جَمِيلٌ جِدًّا.
+50|o minuto|Espere cinco minutos.|دَقِيقَة|اِنْتَظِرْ خَمْسَ دَقَائِقَ.
+51|o vento|Hoje o vento está forte.|رِيح|الرِّيحُ قَوِيَّةٌ اليَوْمَ.
+52|limpo|O quarto está muito limpo.|نَظِيف|الغُرْفَةُ نَظِيفَةٌ جِدًّا.
+53|fazer|O que você está fazendo?|فَعَلَ|مَاذَا تَفْعَلُ؟
+54|alto|Esta montanha é muito alta.|عَالٍ|هَذَا الجَبَلُ عَالٍ جِدًّا.
+55|a música|Eu gosto desta música.|أُغْنِيَة|أُحِبُّ هَذِهِ الأُغْنِيَةَ.
+56|dar|Dou um livro ao meu amigo.|أَعْطَى|أُعْطِي صَدِيقِي كِتَابًا.
+57|com|Vim com um amigo.|مَعَ|جِئْتُ مَعَ صَدِيقِي.
+58|o trabalho|Hoje tenho muito trabalho.|عَمَل|عِنْدِي عَمَلٌ كَثِيرٌ اليَوْمَ.
+59|fechar|Feche a porta.|أَغْلَقَ|أَغْلِقِ البَابَ.
+60|caro|Este relógio é muito caro.|غَالٍ|هَذِهِ السَّاعَةُ غَالِيَةٌ جِدًّا.
+61|o país|De que país você é?|بَلَد|مِنْ أَيِّ بَلَدٍ أَنْتَ؟
+62|ainda|Ele ainda está dormindo.|مَا زَالَ|مَا زَالَ نَائِمًا.
+63|a criança|A criança brinca no parque.|طِفْل|الطِّفْلُ يَلْعَبُ فِي الحَدِيقَةِ.
+64|bom|Este é um livro muito bom.|جَيِّد|هَذَا كِتَابٌ جَيِّدٌ جِدًّا.
+65|gostoso|A sopa está muito gostosa.|لَذِيذ|الحَسَاءُ لَذِيذٌ جِدًّا.
+66|o número|Qual é o seu número de telefone?|رَقْم|مَا رَقْمُ هَاتِفِكَ؟
+67|beber|Eu bebo muita água.|شَرِبَ|أَشْرَبُ مَاءً كَثِيرًا.
+68|e|Eu leio e escrevo.|وَ|أَنَا أَقْرَأُ وَأَكْتُبُ.
+69|a flor|Esta flor é muito bonita.|زَهْرَة|هَذِهِ الزَّهْرَةُ جَمِيلَةٌ جِدًّا.
+70|a palavra|Não conheço esta palavra.|كَلِمَة|لَا أَعْرِفُ هَذِهِ الكَلِمَةَ.
+71|voltar|À noite eu volto para casa.|رَجَعَ|أَرْجِعُ إِلَى البَيْتِ مَسَاءً.
+72|responder|Eu respondo à pergunta.|أَجَابَ|أُجِيبُ عَنِ السُّؤَالِ.
+73|poder|Eu posso ajudar você.|اِسْتَطَاعَ|أَسْتَطِيعُ أَنْ أُسَاعِدَكَ.
+74|o aeroporto|Vamos ao aeroporto de táxi.|مَطَار|نَذْهَبُ إِلَى المَطَارِ بِسَيَّارَةِ الأُجْرَةِ.
+75|o ovo|Como ovo no café da manhã.|بَيْضَة|آكُلُ بَيْضَةً فِي الفَطُورِ.
+76|lembrar|Eu lembro este nome.|تَذَكَّرَ|أَتَذَكَّرُ هَذَا الِاسْمَ.
+77|ver|Eu vejo o mar.|رَأَى|أَرَى البَحْرَ.
+78|ensinar|Minha mãe ensina inglês.|عَلَّمَ|أُمِّي تُعَلِّمُ اللُّغَةَ الإِنْجِلِيزِيَّةَ.
+79|entrar|O professor entra na sala.|دَخَلَ|يَدْخُلُ المُعَلِّمُ الصَّفَّ.
+80|nove|Agora são nove horas.|تِسْعَة|السَّاعَةُ الآنَ التَّاسِعَةُ.
+81|pensar|Eu penso em você.|فَكَّرَ|أُفَكِّرُ فِيكَ.|Saya memikirkanmu.
+82|a prova|Amanhã tenho uma prova.|اِمْتِحَان|عِنْدِي اِمْتِحَانٌ غَدًا.
+83|a aula|A aula começa às oito.|دَرْس|يَبْدَأُ الدَّرْسُ فِي الثَّامِنَةِ.
+84|a boca|Abra a boca.|فَم|اِفْتَحْ فَمَكَ.
+85|rápido|Ele fala muito rápido.|سَرِيع|هُوَ سَرِيعُ الكَلَامِ جِدًّا.
+86|vir|Meu amigo vem à nossa casa.|جَاءَ|يَجِيءُ صَدِيقِي إِلَى بَيْتِنَا.
+87|velho|Um senhor velho está sentado.|مُسِنّ|رَجُلٌ مُسِنٌّ جَالِسٌ.
+88|o professor|O nosso professor é muito bom.|مُعَلِّم|مُعَلِّمُنَا طَيِّبٌ جِدًّا.
+89|cansado|Hoje estou muito cansado.|مُتْعَب|أَنَا مُتْعَبٌ جِدًّا اليَوْمَ.
+90|frio|No inverno faz frio.|بَارِد|الجَوُّ بَارِدٌ فِي الشِّتَاءِ.
+91|zero|A temperatura é de zero grau.|صِفْر|دَرَجَةُ الحَرَارَةِ صِفْر.
+92|seis|Há seis cadeiras no quarto.|سِتَّة|فِي الغُرْفَةِ سِتَّةُ كَرَاسِيَّ.
+93|o andar|Moramos no terceiro andar.|طَابَق|نَسْكُنُ فِي الطَّابَقِ الثَّالِثِ.
+94|a rota|A rota deste ônibus é longa.|طَرِيق|طَرِيقُ هَذِهِ الحَافِلَةِ طَوِيلٌ.
+95|a mãe|Minha mãe é médica.|أُمّ|أُمِّي طَبِيبَةٌ.
+96|a rua|A rua está muito movimentada.|شَارِع|الشَّارِعُ مُزْدَحِمٌ جِدًّا.
+97|logo|Eu venho logo.|حَالًا|سَآتِي حَالًا.
+98|comprar|Eu compro frutas no mercado.|اِشْتَرَى|أَشْتَرِي الفَاكِهَةَ مِنَ السُّوقِ.
+99|lento|A internet está muito lenta.|بَطِيء|الإِنْتَرْنِت بَطِيءٌ جِدًّا.
+100|ocupado|Agora estou ocupado.|مَشْغُول|أَنَا مَشْغُولٌ الآنَ.
+101|não foi nada|Não se preocupe, não foi nada.|لَا بَأْسَ|لَا تَقْلَقْ، لَا بَأْسَ.
+102|a porta|A porta está aberta.|بَاب|البَابُ مَفْتُوحٌ.
+103|o pão|Eu compro pão fresco.|خُبْز|أَشْتَرِي خُبْزًا طَازَجًا.
+104|o nome|Qual é o seu nome?|اِسْم|مَا اسْمُكَ؟
+105|pegar|Eu pego o meu guarda-chuva.|أَخَذَ|آخُذُ مِظَلَّتِي.
+106|então|Então, até amanhã.|إِذَنْ|إِذَنْ، إِلَى الغَدِ.
+107|lá|A minha casa é lá.|هُنَاكَ|بَيْتِي هُنَاكَ.
+108|o leite|Eu bebo um copo de leite.|حَلِيب|أَشْرَبُ كُوبَ حَلِيبٍ.
+109|a avó|A minha avó mora na vila.|جَدَّة|جَدَّتِي تَسْكُنُ فِي القَرْيَةِ.
+110|o namorado|O meu namorado é alto.|حَبِيب|حَبِيبِي طَوِيلٌ.
+111|o homem|Quem é este homem?|رَجُل|مَنْ هَذَا الرَّجُلُ؟
+112|o sul|No verão vamos para o sul.|جَنُوب|نَذْهَبُ إِلَى الجَنُوبِ فِي الصَّيْفِ.
+113|difícil|Esta questão é muito difícil.|صَعْب|هَذَا السُّؤَالُ صَعْبٌ جِدًّا.
+114|você|Onde você está?|أَنْتَ|أَيْنَ أَنْتَ؟
+115|vocês|Vocês são estudantes?|أَنْتُمْ|هَلْ أَنْتُمْ طُلَّابٌ؟
+116|o ano|Morei lá um ano.|سَنَة|سَكَنْتُ هُنَاكَ سَنَةً وَاحِدَةً.
+117|o senhor|Prazer em conhecer o senhor.|حَضْرَتُكَ|تَشَرَّفْتُ بِمَعْرِفَةِ حَضْرَتِكَ.
+118|a filha|A filha deles vai à escola.|اِبْنَة|اِبْنَتُهُمْ تَذْهَبُ إِلَى المَدْرَسَةِ.
+119|a namorada|A minha namorada é médica.|حَبِيبَة|حَبِيبَتِي طَبِيبَةٌ.
+120|a mulher|Esta mulher é a nossa médica.|اِمْرَأَة|هَذِهِ المَرْأَةُ طَبِيبَتُنَا.
+121|correr|De manhã eu corro no parque.|رَكَضَ|أَرْكُضُ فِي الحَدِيقَةِ صَبَاحًا.
+122|o amigo|O meu amigo mora em Jacarta.|صَدِيق|صَدِيقِي يَسْكُنُ فِي جَاكَرْتَا.|Teman saya tinggal di Jakarta.
+123|a passagem|Duas passagens, por favor.|تَذْكَرَة|تَذْكَرَتَيْنِ، مِنْ فَضْلِكَ.
+124|sete|Eu acordo às sete.|سَبْعَة|أَسْتَيْقِظُ فِي السَّابِعَةِ.
+125|acordar|Eu acordo cedo.|اِسْتَيْقَظَ|أَسْتَيْقِظُ مُبَكِّرًا.
+126|o carro|O carro do meu pai é preto.|سَيَّارَة|سَيَّارَةُ أَبِي سَوْدَاءُ.
+127|o dinheiro|Não tenho dinheiro.|نُقُود|لَيْسَ عِنْدِي نُقُودٌ.
+128|a carteira|Eu perdi a carteira.|مِحْفَظَة|ضَاعَتْ مِحْفَظَتِي.
+129|ir|Eu vou à escola.|ذَهَبَ|أَذْهَبُ إِلَى المَدْرَسَةِ.
+130|quente|Hoje está muito quente.|حَارّ|الجَوُّ حَارٌّ جِدًّا اليَوْمَ.
+131|a pessoa|Ele é uma boa pessoa.|شَخْص|هُوَ شَخْصٌ طَيِّبٌ.
+132|o dia|Hoje é um dia bonito.|يَوْم|اليَوْمُ يَوْمٌ جَمِيلٌ.
+133|a data|Qual é a data de hoje?|تَارِيخ|مَا تَارِيخُ اليَوْمِ؟
+134|a carne|Eu não como carne.|لَحْم|لَا آكُلُ اللَّحْمَ.
+135|três|Temos três gatos.|ثَلَاثَة|عِنْدَنَا ثَلَاثُ قِطَطٍ.
+136|a montanha|No fim de semana vamos à montanha.|جَبَل|نَذْهَبُ إِلَى الجَبَلِ فِي عُطْلَةِ الأُسْبُوعِ.
+137|a loja|Esta loja fecha cedo.|مَتْجَر|يُغْلَقُ هَذَا المَتْجَرُ مُبَكِّرًا.
+138|o corpo|O esporte faz bem ao corpo.|جِسْم|الرِّيَاضَةُ مُفِيدَةٌ لِلْجِسْمِ.
+139|bravo|Por que você está bravo?|غَاضِب|لِمَاذَا أَنْتَ غَاضِبٌ؟
+140|dez|Há dez pessoas no grupo.|عَشَرَة|فِي المَجْمُوعَةِ عَشَرَةُ أَشْخَاصٍ.
+141|o tempo|Não tenho tempo.|وَقْت|لَيْسَ عِنْدِي وَقْتٌ.
+142|experimentar|Eu experimento um prato novo.|جَرَّبَ|أُجَرِّبُ طَعَامًا جَدِيدًا.
+143|ser|Eu quero ser médico.|أَصْبَحَ|أُرِيدُ أَنْ أُصْبِحَ طَبِيبًا.
+144|a mão|Lavo as mãos antes de comer.|يَد|أَغْسِلُ يَدَيَّ قَبْلَ الأَكْلِ.
+145|o celular|O meu celular está em casa.|جَوَّال|جَوَّالِي فِي البَيْتِ.
+146|o livro|De quem é este livro?|كِتَاب|لِمَنْ هَذَا الكِتَابُ؟
+147|a árvore|Há uma árvore em frente à casa.|شَجَرَة|أَمَامَ البَيْتِ شَجَرَةٌ.
+148|a água|Uma água, por favor.|مَاء|مَاءً، مِنْ فَضْلِكَ.
+149|a fruta|Eu como fruta muitas vezes.|فَاكِهَة|آكُلُ الفَاكِهَةَ كَثِيرًا.
+150|dormir|Ontem eu dormi dez horas.|نَامَ|نِمْتُ عَشْرَ سَاعَاتٍ أَمْسِ.
+151|falar|Fale devagar, por favor.|تَكَلَّمَ|تَكَلَّمْ بِبُطْءٍ، مِنْ فَضْلِكَ.
+152|quatro|Há quatro janelas na sala.|أَرْبَعَة|فِي الصَّفِّ أَرْبَعُ نَوَافِذَ.
+153|ele|Ele é meu irmão.|هُوَ|هُوَ أَخِي.
+154|eles|Eles jogam futebol.|هُمْ|هُمْ يَلْعَبُونَ كُرَةَ القَدَمِ.
+155|demais|Esta jaqueta é grande demais.|أَكْثَرَ مِنَ اللَّازِمِ|هَذِهِ السُّتْرَةُ كَبِيرَةٌ أَكْثَرَ مِنَ اللَّازِمِ.
+156|o clima|Como está o clima hoje?|طَقْس|كَيْفَ الطَّقْسُ اليَوْمَ؟
+157|ouvir|Eu ouço música.|سَمِعَ|أَسْمَعُ المُوسِيقَى.
+158|o colega|Ele é o meu colega de turma.|زَمِيل|هُوَ زَمِيلِي فِي الصَّفِّ.
+159|a biblioteca|Eu estudo na biblioteca.|مَكْتَبَة|أَدْرُسُ فِي المَكْتَبَةِ.
+160|brincar|As crianças brincam no quintal.|لَعِبَ|يَلْعَبُ الأَطْفَالُ فِي الفِنَاءِ.
+161|o jantar|O jantar é às sete.|عَشَاء|العَشَاءُ فِي السَّابِعَةِ.
+162|esquecer|Eu esqueci a minha senha.|نَسِيَ|نَسِيتُ كَلِمَةَ المُرُورِ.
+163|perguntar|Eu pergunto o caminho.|سَأَلَ|أَسْأَلُ عَنِ الطَّرِيقِ.
+164|eu|Eu sou indonésio.|أَنَا|أَنَا إِنْدُونِيسِيٌّ.
+165|nós|Nós somos amigos.|نَحْنُ|نَحْنُ أَصْدِقَاءُ.
+166|cinco|Eu compro cinco livros.|خَمْسَة|أَشْتَرِي خَمْسَةَ كُتُبٍ.
+167|o almoço|O almoço é ao meio-dia.|غَدَاء|الغَدَاءُ فِي الثَّانِيَةَ عَشْرَةَ.
+168|lavar|Eu lavo os pratos.|غَسَلَ|أَغْسِلُ الأَطْبَاقَ.
+169|o banheiro|Onde fica o banheiro?|حَمَّام|أَيْنَ الحَمَّامُ؟
+170|chover|Lá fora está chovendo.|أَمْطَرَ|تُمْطِرُ فِي الخَارِجِ.
+171|senhor|O senhor Ahmad é o nosso diretor.|السَّيِّد|السَّيِّدُ أَحْمَدُ مُدِيرُنَا.|Pak Ahmad direktur kami.
+172|querer|Quero ir ao Brasil.|أَرَادَ|أُرِيدُ أَنْ أَذْهَبَ إِلَى مِصْرَ.|Saya ingin pergi ke luar negeri.
+173|pequeno|Este sapato é pequeno.|صَغِير|هَذَا الحِذَاءُ صَغِيرٌ.
+174|a hora|Estudo três horas.|سَاعَة|أَدْرُسُ ثَلَاثَ سَاعَاتٍ.
+175|rir|As crianças riem.|ضَحِكَ|يَضْحَكُ الأَطْفَالُ.

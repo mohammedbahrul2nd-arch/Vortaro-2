@@ -1,0 +1,477 @@
+# Kalimat kartu grammar pt A2. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu.
+# Diolah tools/gsb_tanda.py -> gsb_src (jangan edit hasilnya).
+#0
+*Eu {era} [criança] em 2005.|Tahun 2005 saya {masih} [anak-anak].
+*Nós {tínhamos} um [cachorro].|{Dulu} kami {punya} [anjing].
+*Ela sempre {vinha} de [ônibus].|{Dulu} dia selalu {datang} naik [bus].
+Meu avô {era} [médico].|Kakek saya {dulu} [dokter].
+A casa {tinha} três [quartos].|Rumah itu {dulu punya} tiga [kamar].
+Aos domingos a gente {ia} à [praia].|{Dulu} setiap Minggu kami {pergi} ke [pantai].
+Eles {eram} muito [amigos].|{Dulu} mereka [berteman] akrab.
+Eu não {tinha} [dinheiro] naquela época.|Waktu itu saya {tidak punya} [uang].
+A cidade {era} mais [tranquila].|{Dulu} kotanya lebih [tenang].
+Meu pai {ia} ao [trabalho] a pé.|{Dulu} ayah saya {pergi} [bekerja] jalan kaki.
+Vocês {tinham} [aula] de manhã?|{Dulu} kalian {ada} [kelas] pagi?
+A comida {era} muito [boa].|Makanannya {dulu} sangat [enak].
+Os turistas {vinham} da [Argentina].|{Dulu} para turis {datang} dari [Argentina].
+Quando eu {tinha} dez [anos], morava em Recife.|Waktu [umur] saya {masih} sepuluh, saya tinggal di Recife.
+Minha avó {punha} [flores] na mesa.|{Dulu} nenek saya {menaruh} [bunga] di meja.
+{Era} [tarde] e chovia.|{Waktu itu} sudah [larut] dan hujan.
+Nós {íamos} ao [cinema] toda semana.|{Dulu} setiap minggu kami {pergi} ke [bioskop].
+O hotel {tinha} [piscina].|Hotel itu {dulu punya} [kolam renang].
+#1
+*Eu [dormia] quando você {ligou}.|Saya [sedang tidur] ketika kamu {menelepon}.
+*[Chovia] quando nós {saímos}.|[Sedang hujan] ketika kami {keluar}.
+*Ontem eu {fui} ao [cinema].|Kemarin saya {pergi} ke [bioskop].
+Ela [lia] quando o telefone {tocou}.|Dia [sedang membaca] ketika telepon {berbunyi}.
+Nós [jantávamos] quando ele {chegou}.|Kami [sedang makan malam] ketika dia {tiba}.
+Eu [andava] na rua e {vi} a Ana.|Saya [sedang berjalan] di jalan dan {melihat} Ana.
+Eles [moravam] aqui quando a escola {abriu}.|Mereka [tinggal] di sini ketika sekolah {dibuka}.
+Eu [cozinhava] quando a luz {acabou}.|Saya [sedang memasak] ketika listrik {padam}.
+As crianças [brincavam] e {começou} a chover.|Anak-anak [sedang bermain] dan hujan {mulai} turun.
+Quando {acordei}, [fazia] sol.|Ketika saya {bangun}, [hari cerah].
+Ele [dirigia] quando {perdeu} a chave.|Dia [sedang menyetir] ketika {kehilangan} kunci.
+Nós [esperávamos] o ônibus quando {choveu}.|Kami [sedang menunggu] bus ketika {hujan turun}.
+Ela [trabalhava] no banco e {conheceu} o marido.|Dia [bekerja] di bank dan {berkenalan} dengan suaminya.
+Eu [estava] em casa quando você {passou}.|Saya [ada] di rumah ketika kamu {lewat}.
+O bebê [dormia], mas {acordou} com o barulho.|Bayinya [sedang tidur], tetapi {terbangun} karena bising.
+Quando o trem {partiu}, nós [conversávamos].|Ketika kereta {berangkat}, kami [sedang mengobrol].
+A gente [passeava] no parque quando {encontrou} o João.|Kami [sedang berjalan-jalan] di taman ketika {bertemu} João.
+Eu [estudava] quando a visita {chegou}.|Saya [sedang belajar] ketika tamu {datang}.
+#2
+*Eu {estava} [estudando].|Waktu itu saya {sedang} [belajar].
+*Eles {estavam} [dormindo].|Waktu itu mereka {sedang} [tidur].
+*O que você {estava} [fazendo]?|Kamu {sedang} [melakukan] apa waktu itu?
+Ela {estava} [tomando] banho.|Waktu itu dia {sedang} [mandi].
+Nós {estávamos} [vendo] o jogo.|Waktu itu kami {sedang} [menonton] pertandingan.
+Às oito eu {estava} [jantando].|Pukul delapan saya {sedang} [makan malam].
+As crianças {estavam} [correndo] no parque.|Anak-anak {sedang} [berlari] di taman.
+Você {estava} [falando] com quem?|Waktu itu kamu {sedang} [berbicara] dengan siapa?
+Meu irmão {estava} [consertando] o carro.|Kakak saya {sedang} [memperbaiki] mobil waktu itu.
+{Estava} [chovendo] muito ontem à noite.|Tadi malam {sedang} [hujan] deras.
+Os alunos {estavam} [escrevendo].|Waktu itu para siswa {sedang} [menulis].
+Eu {estava} [esperando] o ônibus na chuva.|Waktu itu saya {sedang} [menunggu] bus di bawah hujan.
+Minha mãe {estava} [fazendo] um bolo.|Waktu itu Ibu {sedang} [membuat] kue.
+Vocês {estavam} [ouvindo] música?|Waktu itu kalian {sedang} [mendengarkan] musik?
+A Maria {estava} [lendo] na cama.|Waktu itu Maria {sedang} [membaca] di tempat tidur.
+O gato {estava} [olhando] pela janela.|Waktu itu kucing {sedang} [melihat] lewat jendela.
+Nós {estávamos} [voltando] para casa.|Waktu itu kami {sedang} [pulang] ke rumah.
+Ele {estava} [procurando] os óculos.|Waktu itu dia {sedang} [mencari] kacamata.
+#3
+*Eu {queria} um [café], por favor.|Saya {mau} [kopi], tolong.
+*Você {podia} [fechar] a porta?|{Bisakah} kamu [menutup] pintu?
+*Eu {gostaria de} [falar] com o gerente.|Saya {ingin} [berbicara] dengan manajer.
+Eu {queria} [reservar] uma mesa.|Saya {mau} [memesan] meja.
+Você {poderia} [repetir]?|{Bisakah} Anda [mengulang]?
+Nós {queríamos} dois [ingressos].|Kami {mau} dua [tiket masuk].
+O senhor {podia} me [ajudar]?|{Bisakah} Bapak [membantu] saya?
+{Gostaria de} [experimentar] esta camisa.|Saya {ingin} [mencoba] kemeja ini.
+Eu {queria} [saber] o preço.|Saya {ingin} [tahu] harganya.
+Vocês {poderiam} [esperar] um pouco?|{Bisakah} kalian [menunggu] sebentar?
+A senhora {gostaria de} [sentar]?|Apakah Ibu {ingin} [duduk]?
+Eu {queria} [trocar] dinheiro.|Saya {mau} [menukar] uang.
+Você {podia} [falar] mais devagar?|{Bisakah} kamu [berbicara] lebih pelan?
+{Gostaríamos de} [ver] o cardápio de sobremesas.|Kami {ingin} [melihat] menu hidangan penutup.
+Eu {queria} [marcar] uma consulta.|Saya {mau} [membuat janji] dengan dokter.
+Você {poderia} [tirar] uma foto?|{Bisakah} Anda [mengambil] foto?
+Eu {queria} um quarto com [banheiro].|Saya {mau} kamar dengan [kamar mandi].
+A gente {gostaria de} [pagar] a conta.|Kami {ingin} [membayar] tagihan.
+#4
+*Quando cheguei, o filme {já tinha} [começado].|Ketika saya tiba, filmnya {sudah} [mulai].
+*Eu {nunca tinha} [visto] o mar.|Saya {belum pernah} [melihat] laut waktu itu.
+*Ela {já tinha} [saído].|Waktu itu dia {sudah} [pergi].
+Nós {já tínhamos} [comido] quando ele ligou.|Kami {sudah} [makan] ketika dia menelepon.
+O trem {já tinha} [partido].|Waktu itu keretanya {sudah} [berangkat].
+Eles {tinham} [esquecido] a chave.|Waktu itu mereka {sudah} [lupa] kuncinya.
+Eu {ainda não tinha} [terminado] a prova.|Waktu itu saya {belum} [menyelesaikan] ujian.
+A loja {já tinha} [fechado].|Waktu itu tokonya {sudah} [tutup].
+Você {já tinha} [estado] no Brasil?|Apakah kamu {sudah} pernah [ke] Brasil waktu itu?
+Meu pai {tinha} [comprado] pão.|Ayah {sudah} [membeli] roti waktu itu.
+Quando acordei, a chuva {tinha} [parado].|Ketika saya bangun, hujannya {sudah} [berhenti].
+Ela {nunca tinha} [viajado] sozinha.|Dia {belum pernah} [bepergian] sendirian waktu itu.
+Nós {tínhamos} [guardado] o dinheiro.|Waktu itu kami {sudah} [menyimpan] uangnya.
+O médico {já tinha} [ido] embora.|Waktu itu dokternya {sudah} [pergi].
+Eu {tinha} [perdido] o passaporte.|Waktu itu paspor saya {sudah} [hilang].
+Vocês {já tinham} [lido] esse livro?|Apakah kalian {sudah} [membaca] buku itu waktu itu?
+As visitas {ainda não tinham} [chegado].|Waktu itu tamunya {belum} [tiba].
+Ele {já tinha} [dormido] duas horas.|Waktu itu dia {sudah} [tidur] dua jam.
+#5
+*A [porta] está {aberta}.|[Pintunya] {terbuka}.
+*O [jantar] está {feito}.|[Makan malamnya] {sudah jadi}.
+*A [loja] está {fechada} hoje.|[Tokonya] {tutup} hari ini.
+As [janelas] estão {abertas}.|[Jendelanya] {terbuka}.
+O [carro] está {quebrado}.|[Mobilnya] {rusak}.
+A [carta] está {escrita} em português.|[Suratnya] {tertulis} dalam bahasa Portugis.
+Os [quartos] estão {ocupados}.|[Kamar-kamarnya] {terisi}.
+O [bolo] já está {cortado}.|[Kuenya] sudah {terpotong}.
+A [mesa] está {posta}.|[Mejanya] sudah {ditata}.
+O [museu] está {fechado} às segundas.|[Museumnya] {tutup} setiap Senin.
+Meus [sapatos] estão {molhados}.|[Sepatu] saya {basah}.
+O [banheiro] está {limpo}.|[Kamar mandinya] {bersih}.
+As [contas] estão {pagas}.|[Tagihannya] {sudah dibayar}.
+O [ingresso] está {incluído} no preço.|[Tiket masuknya] {termasuk} dalam harga.
+A [televisão] está {ligada}.|[Televisinya] {menyala}.
+Os [bancos] estão {abertos} agora.|[Bank] sekarang {buka}.
+O [vidro] está {quebrado}, cuidado!|[Kacanya] {pecah}, hati-hati!
+A [reunião] está {marcada} para as três.|[Rapatnya] {dijadwalkan} pukul tiga.
+#6
+*{Não} [fale] alto.|{Jangan} [berbicara] keras-keras.
+*{Não} [coma] isso.|{Jangan} [makan] itu.
+*{Não} [vá] embora.|{Jangan} [pergi].
+{Não} [abra] a janela.|{Jangan} [buka] jendela.
+{Não} [esqueça] o guarda-chuva.|{Jangan} [lupa] payungnya.
+{Não} [corram] na escola.|{Jangan} [berlari] di sekolah.
+{Não} [faça] barulho.|{Jangan} [membuat] berisik.
+{Não} [beba] essa água.|{Jangan} [minum] air itu.
+{Não} [fume] aqui.|{Jangan} [merokok] di sini.
+{Não} [toque] no quadro.|{Jangan} [menyentuh] lukisannya.
+{Não} [tenha] medo.|{Jangan} [takut].
+{Não} [diga] nada.|{Jangan} [berkata] apa-apa.
+{Não} [chegue] tarde.|{Jangan} [datang] terlambat.
+{Não} [use] o celular na aula.|{Jangan} [memakai] ponsel di kelas.
+{Não} [deixe] a porta aberta.|{Jangan} [membiarkan] pintu terbuka.
+{Não} [compre] mais pão.|{Jangan} [membeli] roti lagi.
+{Não} [entrem] sem bater.|{Jangan} [masuk] tanpa mengetuk.
+{Não} [se preocupe], está tudo bem.|{Jangan} [khawatir], semuanya baik-baik saja.
+#7
+*Ela {deve} [estar] em casa.|Dia {pasti} [ada] di rumah.
+*Hoje {pode} [chover].|Hari ini {mungkin} [hujan].
+*Você {deve} [estar] cansado.|Kamu {pasti} [lelah].
+O ônibus {deve} [chegar] logo.|Busnya {pasti} segera [tiba].
+Isso {pode} [ser] perigoso.|Itu {mungkin} [berbahaya].
+Eles {devem} [ter] uns trinta anos.|Umur mereka {kira-kira} [sekitar] tiga puluh.
+A chave {pode} [estar] na bolsa.|Kuncinya {mungkin} [ada] di tas.
+Amanhã {deve} [fazer] sol.|Besok {kemungkinan besar} [cerah].
+Esse restaurante {deve} [ser] caro.|Restoran itu {pasti} [mahal].
+O voo {pode} [atrasar].|Penerbangannya {mungkin} [terlambat].
+O João {deve} [saber] a resposta.|João {pasti} [tahu] jawabannya.
+A loja {pode} [estar] fechada.|Tokonya {mungkin} [sudah] tutup.
+Vocês {devem} [conhecer] essa música.|Kalian {pasti} [kenal] lagu itu.
+A prova {pode} [ser] difícil.|Ujiannya {mungkin} [sulit].
+Ele {deve} [morar] perto daqui.|Dia {pasti} [tinggal] dekat sini.
+Sua mãe {deve} [ter] saudade.|Ibumu {pasti} [rindu].
+Eu {posso} [chegar] atrasado.|Saya {mungkin} [datang] terlambat.
+Essa blusa {deve} [ficar] bem em você.|Blus itu {pasti} [cocok] untukmu.
+#8
+*Eu {ando} [trabalhando] muito.|{Akhir-akhir ini} saya banyak [bekerja].
+*Ela {anda} [dormindo] mal.|{Akhir-akhir ini} dia [tidur] kurang nyenyak.
+*O que você {anda} [fazendo]?|{Belakangan ini} kamu [melakukan] apa?
+Nós {andamos} [comendo] fora.|{Akhir-akhir ini} kami sering [makan] di luar.
+Eles {andam} [viajando] bastante.|{Akhir-akhir ini} mereka banyak [bepergian].
+Meu filho {anda} [estudando] mais.|{Akhir-akhir ini} anak saya lebih banyak [belajar].
+Eu {ando} [pensando] em você.|{Akhir-akhir ini} saya [memikirkanmu].
+O carro {anda} [fazendo] barulho.|{Akhir-akhir ini} mobilnya [berbunyi].
+Você {anda} [chegando] tarde.|{Akhir-akhir ini} kamu [datang] terlambat.
+Ela {anda} [procurando] emprego.|{Akhir-akhir ini} dia [mencari] pekerjaan.
+As crianças {andam} [brigando] muito.|{Akhir-akhir ini} anak-anak sering [bertengkar].
+Eu {ando} [ouvindo] música brasileira.|{Akhir-akhir ini} saya [mendengarkan] musik Brasil.
+Meu avô {anda} [esquecendo] as coisas.|{Akhir-akhir ini} Kakek sering [lupa].
+A gente {anda} [gastando] demais.|{Akhir-akhir ini} kami [menghabiskan] uang terlalu banyak.
+O tempo {anda} [mudando] rápido.|{Akhir-akhir ini} cuaca cepat [berubah].
+Vocês {andam} [vendo] essa série?|{Belakangan ini} kalian [menonton] serial itu?
+Minha irmã {anda} [cozinhando] em casa.|{Akhir-akhir ini} kakak saya [memasak] di rumah.
+Eu {ando} [bebendo] mais água.|{Akhir-akhir ini} saya lebih banyak [minum] air.
+#9
+*Ele {me} [viu] na rua.|Dia [melihat] {saya} di jalan.
+*Eu vou [comprá]{-lo}.|Saya akan [membeli]{nya}.
+*Ela {nos} [convidou] para a festa.|Dia [mengundang] {kami} ke pesta.
+Eu {te} [amo].|Saya [mencintai]{mu}.
+Você pode {me} [ajudar]?|Bisakah kamu [membantu] {saya}?
+O filme é bom, quero [vê]{-lo}.|Filmnya bagus, saya ingin [menonton]{nya}.
+Meus pais {me} [visitaram] ontem.|Orang tua saya [mengunjungi] {saya} kemarin.
+A mala é pesada, vou [levá]{-la}.|Kopernya berat, saya akan [membawa]{nya}.
+Eu {te} [espero] na porta.|Saya [menunggu]{mu} di pintu.
+O professor {nos} [conhece].|Guru [mengenal] {kami}.
+Os livros? Vou [lê]{-los} depois.|Bukunya? Akan saya [baca] {itu} nanti.
+Ninguém {me} [entende].|Tidak ada yang [mengerti] {saya}.
+Ela {o} [encontrou] no mercado.|Dia [bertemu] dengan{nya} di pasar.
+Preciso da chave, mas não consigo [achá]{-la}.|Saya perlu kunci, tetapi tidak bisa [menemukan]{nya}.
+Ele {a} [chamou] para dançar.|Dia [mengajak]{nya} menari.
+Meu tio {nos} [levou] ao aeroporto.|Paman [mengantar] {kami} ke bandara.
+Eu {os} [conheço] há anos.|Saya [mengenal] {mereka} bertahun-tahun.
+A senhora pode {me} [ouvir]?|Apakah Ibu bisa [mendengar] {saya}?
+#10
+*Ela {me} [deu] um presente.|Dia [memberi] {saya} hadiah.
+*Eu [disse] a verdade {para ele}.|Saya [mengatakan] yang sebenarnya {kepadanya}.
+*Posso {lhe} [fazer] uma pergunta?|Boleh saya [mengajukan] pertanyaan {kepada Anda}?
+Meu avô {nos} [contou] uma história.|Kakek [menceritakan] kisah {kepada kami}.
+Eu vou [mandar] a foto {para você}.|Saya akan [mengirim] fotonya {kepadamu}.
+Você {me} [empresta] a caneta?|Kamu bisa [meminjamkan] pena {kepada saya}?
+Ele {lhe} [ofereceu] um café.|Dia [menawarkan] kopi {kepadanya}.
+Nós [compramos] flores {para ela}.|Kami [membeli] bunga {untuknya}.
+Minha amiga {me} [escreveu] ontem.|Teman saya [menulis] {kepada saya} kemarin.
+[Explique] o problema {para mim}.|[Jelaskan] masalahnya {kepada saya}.
+O garçom {nos} [trouxe] o cardápio.|Pelayan [membawakan] {kami} menu.
+Eu {te} [mostro] a cidade amanhã.|Besok saya [tunjukkan] kota ini {kepadamu}.
+Ela [ensina] inglês {para eles}.|Dia [mengajar] bahasa Inggris {kepada mereka}.
+O médico {me} [receitou] um remédio.|Dokter [meresepkan] obat {untuk saya}.
+Já [respondi] {para vocês}.|Saya sudah [menjawab] {kepada kalian}.
+Meu pai {me} [pediu] ajuda.|Ayah [meminta] bantuan {kepada saya}.
+Quem {lhe} [vendeu] este carro?|Siapa yang [menjual] mobil ini {kepada Anda}?
+Eu [fiz] um bolo {para você}.|Saya [membuat] kue {untukmu}.
+#11
+*Este [presente] é {para mim}?|[Hadiah] ini {untuk saya}?
+*Você quer [ir] {comigo}?|Kamu mau [pergi] {dengan saya}?
+*Eu [penso] muito {em você}.|Saya sering [memikirkan] {kamu}.
+Ela [mora] {conosco}.|Dia [tinggal] {bersama kami}.
+Não vá [embora] {sem mim}.|Jangan [pergi] {tanpa saya}.
+Quero [conversar] {com ele}.|Saya ingin [mengobrol] {dengannya}.
+O bebê [gosta] {de mim}.|Bayinya [suka] {pada saya}.
+Meu irmão [trabalha] {comigo}.|Kakak saya [bekerja] {bersama saya}.
+Eles [falaram] {de nós}.|Mereka [membicarakan] {kami}.
+Tenho uma [carta] {para ela}.|Saya punya [surat] {untuknya}.
+A [mesa] {perto de mim} está livre.|[Meja] {di dekat saya} kosong.
+Ninguém [confia] {nele}.|Tidak ada yang [percaya] {kepadanya}.
+O cachorro [dorme] {comigo}.|Anjingnya [tidur] {bersama saya}.
+Venha [jantar] {conosco}.|Mari [makan malam] {bersama kami}.
+Eu [preciso] {de você}.|Saya [membutuhkan] {kamu}.
+Para {mim}, o [português] é fácil.|{Bagi saya} [bahasa Portugis] mudah.
+Ela [dançou] {com ele} a noite toda.|Dia [menari] {dengannya} sepanjang malam.
+Isso [depende] {de vocês}.|Itu [tergantung] {pada kalian}.
+#12
+*O [livro] {que} comprei é bom.|[Buku] {yang} saya beli bagus.
+*A [cidade] {onde} moro é pequena.|[Kota] {tempat} saya tinggal kecil.
+*A [mulher] {com quem} falei é médica.|[Wanita] {yang} saya ajak bicara dokter.
+O [homem] {que} está ali é meu tio.|[Pria] {yang} ada di sana paman saya.
+Esta é a [escola] {onde} estudei.|Ini [sekolah] {tempat} saya belajar dulu.
+Gosto das [músicas] {que} ele canta.|Saya suka [lagu-lagu] {yang} dia nyanyikan.
+O [restaurante] {onde} jantamos fechou.|[Restoran] {tempat} kami makan malam sudah tutup.
+Tenho um [amigo] {que} fala japonês.|Saya punya [teman] {yang} bisa bahasa Jepang.
+A [praia] {onde} nadamos é linda.|[Pantai] {tempat} kami berenang indah.
+Perdi a [caneta] {que} você me deu.|Saya kehilangan [pena] {yang} kamu berikan.
+O [bolo] {que} minha mãe faz é ótimo.|[Kue] {yang} dibuat ibu saya enak sekali.
+Os [amigos] {com quem} viajei são de Natal.|[Teman-teman] {yang} bepergian dengan saya berasal dari Natal.
+O [hotel] {onde} ficamos tinha piscina.|[Hotel] {tempat} kami menginap punya kolam renang.
+As [pessoas] {que} trabalham aqui são gentis.|[Orang-orang] {yang} bekerja di sini ramah.
+A [casa] {que} tem jardim é nossa.|[Rumah] {yang} punya kebun itu milik kami.
+O [ônibus] {que} vai ao centro é o 12.|[Bus] {yang} ke pusat kota nomor 12.
+Vi o [filme] {que} você recomendou.|Saya menonton [film] {yang} kamu sarankan.
+O [bairro] {onde} ela mora é calmo.|[Lingkungan] {tempat} dia tinggal tenang.
+#13
+*{Alguém} [ligou] para você.|{Seseorang} [menelepon] kamu.
+*Não tenho {nenhum} [problema].|Saya {tidak punya} [masalah] {apa pun}.
+*{Tudo} [está] pronto.|{Semuanya} [sudah] siap.
+Tenho {alguns} [amigos] no Rio.|Saya punya {beberapa} [teman] di Rio.
+{Cada} [aluno] tem um livro.|{Setiap} [siswa] punya satu buku.
+Há {algum} [banco] aqui perto?|Apakah ada {salah satu} [bank] di dekat sini?
+{Todos} os [dias] eu corro.|{Setiap} [hari] saya berlari.
+Ele comeu {tudo} [sozinho].|Dia makan {semuanya} [sendirian].
+{Nenhuma} [loja] está aberta.|{Tidak satu pun} [toko] yang buka.
+Você quer comer {alguma} [coisa]?|Kamu mau makan {sesuatu} [apa]?
+{Algumas} [pessoas] não gostam de peixe.|{Beberapa} [orang] tidak suka ikan.
+Tem {alguém} em [casa]?|Apakah ada {orang} di [rumah]?
+{Cada} [quarto] tem um banheiro.|{Setiap} [kamar] punya kamar mandi.
+{Todas} as [janelas] estão fechadas.|{Semua} [jendela] tertutup.
+Não vi {nenhum} [táxi].|Saya tidak melihat {satu pun} [taksi].
+Minha avó sabe {tudo} sobre [plantas].|Nenek tahu {semuanya} tentang [tanaman].
+{Alguém} [esqueceu] o casaco aqui.|{Seseorang} [lupa] mantelnya di sini.
+Comprei {alguns} [presentes] para as crianças.|Saya membeli {beberapa} [hadiah] untuk anak-anak.
+#14
+*Ela é {a mais} [alta] {da} turma.|Dia {paling} [tinggi] {di} kelas.
+*Este é {o melhor} [restaurante] da cidade.|Ini [restoran] {terbaik} di kota.
+*São Paulo é {a maior} [cidade] do Brasil.|São Paulo [kota] {terbesar} di Brasil.
+Janeiro é o mês {mais} [quente] {do} ano.|Januari bulan {paling} [panas] {dalam} setahun.
+Ele é {o mais} [novo] {da} família.|Dia {paling} [muda] {di} keluarga.
+Foi {o pior} [dia] da minha vida.|Itu [hari] {terburuk} dalam hidup saya.
+Este é o hotel {mais} [barato] {da} rua.|Ini hotel {paling} [murah] {di} jalan ini.
+Qual é {o menor} [quarto]?|Mana [kamar] yang {terkecil}?
+O Amazonas é {o maior} [rio] do país.|Amazon [sungai] {terbesar} di negara ini.
+Minha avó faz {o melhor} [bolo] do mundo.|Nenek membuat [kue] {terbaik} di dunia.
+Esta é a parte {mais} [difícil] {da} prova.|Ini bagian {paling} [sulit] {dari} ujian.
+Meu irmão mais velho é {o mais} [forte] {de} todos.|Kakak saya {paling} [kuat] {di antara} semuanya.
+É {a pior} [música] do disco.|Itu [lagu] {terburuk} di album ini.
+Este é {o menor} [carro] da loja.|Ini [mobil] {terkecil} di toko ini.
+Este bairro é {o mais} [antigo] {da} cidade.|Lingkungan ini {paling} [tua] {di} kota.
+Ela comprou o vestido {menos} [caro] {da} loja.|Dia membeli gaun yang {paling tidak} [mahal] {di} toko.
+Aquela é {a maior} [igreja] da região.|Itu [gereja] {terbesar} di daerah ini.
+Ontem foi o dia {mais} [frio] {do} inverno.|Kemarin hari {paling} [dingin] {di} musim dingin.
+#15
+*Ele é {tão} [alto] {quanto} o pai.|Dia {se}[tinggi] ayahnya.
+*Eu tenho {tantos} [livros] {quanto} você.|[Buku] saya {sebanyak} bukumu.
+*Ela [trabalha] {tanto quanto} eu.|Dia [bekerja] {sebanyak} saya.
+Este filme é {tão} [bom] {quanto} o outro.|Film ini {sama} [bagusnya] {dengan} yang lain.
+Hoje está {tão} [quente] {quanto} ontem.|Hari ini {sama} [panasnya] {dengan} kemarin.
+O ônibus é {tão} [rápido] {quanto} o metrô.|Bus {sama} [cepatnya] {dengan} metro.
+Você [come] {tanto quanto} seu irmão.|Kamu [makan] {sebanyak} kakakmu.
+Minha casa é {tão} [grande] {quanto} a sua.|Rumah saya {sama} [besarnya] {dengan} rumahmu.
+Ela tem {tantas} [amigas] {quanto} a irmã.|[Teman] perempuannya {sebanyak} teman kakaknya.
+Inglês é {tão} [difícil] {quanto} português.|Bahasa Inggris {sama} [sulitnya] {dengan} Portugis.
+Eu [viajo] {tanto quanto} meus pais.|Saya [bepergian] {sesering} orang tua saya.
+O café é {tão} [caro] {quanto} o chá.|Kopi {sama} [mahalnya] {dengan} teh.
+Hoje temos {tanta} [chuva] {quanto} ontem.|Hari ini [hujannya] {sebanyak} kemarin.
+A Ana é {tão} [simpática] {quanto} a mãe.|Ana {sama} [ramahnya] {dengan} ibunya.
+Este sofá é {tão} [confortável] {quanto} a cama.|Sofa ini {sama} [nyamannya] {dengan} tempat tidur.
+Meu filho [dorme] {tanto quanto} o gato.|Anak saya [tidur] {selama} kucing.
+Esta rua é {tão} [longa] {quanto} a avenida.|Jalan ini {sama} [panjangnya] {dengan} jalan raya itu.
+Nós temos {tantos} [problemas] {quanto} vocês.|[Masalah] kami {sebanyak} masalah kalian.
+#16
+*Ela [fala] {claramente}.|Dia [berbicara] {dengan jelas}.
+*{Infelizmente}, não [posso] ir.|{Sayangnya}, saya tidak [bisa] pergi.
+*Eu {geralmente} [acordo] às seis.|{Biasanya} saya [bangun] pukul enam.
+Ele [respondeu] {rapidamente}.|Dia [menjawab] {dengan cepat}.
+{Felizmente}, ninguém se [machucou].|{Untungnya}, tidak ada yang [terluka].
+O avô [caminha] {lentamente}.|Kakek [berjalan] {dengan pelan}.
+{Finalmente}, [chegamos] em casa.|{Akhirnya}, kami [tiba] di rumah.
+Você pode [achar] o hotel {facilmente}.|Kamu bisa [menemukan] hotelnya {dengan mudah}.
+Ela [dorme] {tranquilamente} no sofá da sala.|Dia [tidur] {dengan tenang} di sofa ruang tamu.
+Nós {normalmente} [almoçamos] ao meio-dia.|{Biasanya} kami [makan siang] pukul dua belas.
+Ele [dirige] {perigosamente} na cidade.|Dia [menyetir] {dengan berbahaya} di kota.
+O bebê [sorriu] {docemente}.|Bayinya [tersenyum] {dengan manis}.
+{Provavelmente} vai [chover] amanhã.|{Kemungkinan besar} akan [hujan] besok.
+[Leia] o texto {atentamente} em casa.|[Bacalah] teksnya {dengan teliti} di rumah.
+O preço [subiu] {novamente}.|Harganya [naik] {lagi}.
+{Raramente} [como] doce em casa.|Saya {jarang} [makan] makanan manis di rumah.
+Ela [explicou] tudo {calmamente}.|Dia [menjelaskan] semuanya {dengan tenang}.
+Eu [concordo] {totalmente} com você.|Saya {sepenuhnya} [setuju] denganmu.
+#17
+*Eu {já} [almocei].|Saya {sudah} [makan siang].
+*Ela {ainda} [mora] aqui.|Dia {masih} [tinggal] di sini.
+*O trem {ainda não} [chegou].|Keretanya {belum} [tiba].
+Você {já} [foi] à Bahia?|Apakah kamu {sudah} pernah [ke] Bahia?
+Meu filho {ainda} [dorme].|Anak saya {masih} [tidur].
+Eu {ainda não} [terminei].|Saya {belum} [selesai].
+Eles {não} [trabalham] {mais} aqui.|Mereka {tidak} [bekerja] di sini {lagi}.
+A loja {já} [abriu].|Tokonya {sudah} [buka].
+{Ainda} [está] chovendo.|{Masih} [sedang] hujan.
+Nós {ainda não} [compramos] os ingressos.|Kami {belum} [membeli] tiketnya.
+Você {já} [viu] esse filme?|Apakah kamu {sudah} [menonton] film itu?
+Eu {não} [fumo] {mais} em casa.|Saya {tidak} [merokok] {lagi} di rumah.
+Minha avó {ainda} [dirige].|Nenek {masih} [menyetir].
+O jantar {já} [está] na mesa.|Makan malam {sudah} [ada] di meja.
+Ele {ainda não} [sabe] ler.|Dia {belum} [bisa] membaca.
+{Já} [são] dez horas.|{Sudah} [pukul] sepuluh.
+Ela {não} [estuda] {mais} inglês.|Dia {tidak} [belajar] bahasa Inggris {lagi}.
+Vocês {ainda} [têm] mesas livres?|Apakah kalian {masih} [punya] meja kosong?
+#18
+*[Acho] {que} vai chover.|Saya [rasa] {bahwa} akan hujan.
+*Ela [disse] {que} está doente.|Dia [berkata] {bahwa} dia sakit.
+*Eu [sei] {que} você tem razão.|Saya [tahu] {bahwa} kamu benar.
+Eles [acham] {que} o hotel é caro.|Mereka [rasa] {bahwa} hotelnya mahal.
+Meu pai [falou] {que} chega às oito.|Ayah [berkata] {bahwa} dia tiba pukul delapan.
+[Penso] {que} é uma boa ideia.|Saya [pikir] {bahwa} itu ide bagus.
+Você [sabia] {que} ela casou?|Apakah kamu [tahu] {bahwa} dia sudah menikah?
+O médico [disse] {que} não é grave.|Dokter [berkata] {bahwa} tidak parah.
+[Acho] {que} perdi a carteira.|Saya [rasa] {bahwa} dompet saya hilang.
+Ele [respondeu] {que} não podia.|Dia [menjawab] {bahwa} dia tidak bisa.
+Nós [achamos] {que} você canta bem.|Kami [rasa] {bahwa} kamu menyanyi dengan baik.
+Ela [contou] {que} viajou sozinha.|Dia [bercerita] {bahwa} dia bepergian sendirian.
+Todos [sabem] {que} ele mente.|Semua orang [tahu] {bahwa} dia berbohong.
+Eu [vi] {que} a porta estava aberta.|Saya [melihat] {bahwa} pintunya terbuka.
+A professora [explicou] {que} não há aula.|Guru [menjelaskan] {bahwa} tidak ada kelas.
+[Lembrei] {que} hoje é feriado.|Saya [ingat] {bahwa} hari ini libur.
+Minha irmã [escreveu] {que} está feliz.|Kakak saya [menulis] {bahwa} dia bahagia.
+[Soube] {que} eles já foram embora.|Saya [dengar] {bahwa} mereka sudah pergi.
+#19
+*{Se} [chove], fico em casa.|{Kalau} [hujan], saya di rumah.
+*{Se} você [quer], podemos sair.|{Kalau} kamu [mau], kita bisa keluar.
+*{Se} [está] cansado, descanse.|{Kalau} [lelah], istirahatlah.
+{Se} ela não [vem], vamos sem ela.|{Kalau} dia tidak [datang], kita pergi tanpa dia.
+{Se} você [estuda], aprende.|{Kalau} kamu [belajar], kamu bisa.
+{Se} [tem] fome, coma alguma coisa.|{Kalau} [lapar], makanlah sesuatu.
+Me liga {se} você [precisa] de ajuda.|Telepon saya {kalau} kamu [perlu] bantuan.
+{Se} o ônibus [atrasa], pego um táxi.|{Kalau} bus [terlambat], saya naik taksi.
+{Se} [faz] sol, vamos à praia.|{Kalau} [cerah], kita ke pantai.
+{Se} você não [entende], pergunte.|{Kalau} kamu tidak [mengerti], bertanyalah.
+Fico feliz {se} você [vem].|Saya senang {kalau} kamu [datang].
+{Se} a loja [está] fechada, volto amanhã.|{Kalau} tokonya [tutup], saya kembali besok.
+{Se} [dói] muito, vá ao médico.|{Kalau} sangat [sakit], pergilah ke dokter.
+{Se} eles [ganham], fazemos uma festa.|{Kalau} mereka [menang], kita adakan pesta.
+{Se} [bebo] café à noite, não durmo.|{Kalau} saya [minum] kopi malam hari, saya tidak bisa tidur.
+Não compre {se} [é] muito caro.|Jangan membeli {kalau} [harganya] terlalu mahal.
+{Se} você [sai] cedo, chega a tempo.|{Kalau} kamu [berangkat] pagi, kamu sampai tepat waktu.
+{Se} [tenho] tempo, leio um livro.|{Kalau} [ada] waktu, saya membaca buku.
+#20
+*{Quando} [chego] em casa, tomo banho.|{Ketika} [tiba] di rumah, saya mandi.
+*Ela cozinha {enquanto} eu [limpo].|Dia memasak {sementara} saya [bersih-bersih].
+*{Enquanto} [esperava], li o jornal.|{Sementara} [menunggu], saya membaca koran.
+{Quando} [era] criança, tinha medo do escuro.|{Ketika} [masih] kecil, saya takut gelap.
+Não fale {enquanto} [come].|Jangan berbicara {sambil} [makan].
+Me avise {quando} o ônibus [chegar].|Beri tahu saya {ketika} busnya [tiba].
+{Enquanto} o bebê [dorme], eu trabalho.|{Sementara} bayi [tidur], saya bekerja.
+Fiquei feliz {quando} você [ligou].|Saya senang {ketika} kamu [menelepon].
+Ouço música {enquanto} [corro].|Saya mendengarkan musik {sambil} [berlari].
+{Quando} [viajo], tiro muitas fotos.|{Ketika} [bepergian], saya banyak memotret.
+Eles conversavam {enquanto} nós [jogávamos].|Mereka mengobrol {sementara} kami [bermain].
+Choveu {quando} [saímos] do teatro.|Hujan turun {ketika} kami [keluar] dari teater.
+{Enquanto} [estudo], bebo chá.|{Sambil} [belajar], saya minum teh.
+{Quando} [terminou] o jogo, fomos embora.|{Ketika} pertandingan [selesai], kami pergi.
+Minha mãe canta {enquanto} [cozinha].|Ibu bernyanyi {sambil} [memasak].
+{Quando} ele [entrou], todos riram.|{Ketika} dia [masuk], semua tertawa.
+{Enquanto} [morava] em Lisboa, aprendi a cozinhar.|{Selama} [tinggal] di Lisbon, saya belajar memasak.
+Eu acordo {quando} o sol [nasce].|Saya bangun {ketika} matahari [terbit].
+#21
+*Estava doente, {por isso} não [fui].|Saya sakit, {jadi} tidak [pergi].
+*{Como} [chovia], ficamos em casa.|{Karena} [hujan], kami di rumah.
+*Está tarde, {então} [vamos] embora.|Sudah malam, {jadi} [ayo] pulang.
+Não tenho carro, {por isso} [ando] de ônibus.|Saya tidak punya mobil, {jadi} [naik] bus.
+{Como} [estava] cansado, dormi cedo.|{Karena} [lelah], saya tidur cepat.
+A loja fechou, {então} [voltei] para casa.|Tokonya tutup, {jadi} saya [pulang].
+Ela estuda muito, {por isso} [tira] boas notas.|Dia rajin belajar, {jadi} [mendapat] nilai bagus.
+{Como} não [tinha] dinheiro, não comprei nada.|{Karena} tidak [punya] uang, saya tidak membeli apa-apa.
+O café está quente, {então} [espere].|Kopinya panas, {jadi} [tunggulah].
+Perdi o trem, {por isso} [cheguei] tarde.|Saya ketinggalan kereta, {jadi} [datang] terlambat.
+{Como} [é] feriado, os bancos não abrem.|{Karena} hari ini [libur], bank tidak buka.
+Gosto de praia, {por isso} [moro] aqui.|Saya suka pantai, {jadi} [tinggal] di sini.
+{Como} você não [ligou], fiquei preocupado.|{Karena} kamu tidak [menelepon], saya khawatir.
+Não entendi, {então} [perguntei] de novo.|Saya tidak mengerti, {jadi} [bertanya] lagi.
+{Como} [faz] frio, vou levar um casaco.|{Karena} [dingin], saya akan membawa mantel.
+O hotel era caro, {por isso} [mudamos].|Hotelnya mahal, {jadi} kami [pindah].
+Ele é meu amigo, {por isso} o [ajudei].|Dia teman saya, {jadi} saya [membantunya].
+{Como} [gosto] de flores, tenho um jardim.|{Karena} [suka] bunga, saya punya kebun.
+#22
+*Estudo {para} [passar] na prova.|Saya belajar {untuk} [lulus] ujian.
+*Saí {para} [comprar] pão.|Saya keluar {untuk} [membeli] roti.
+*Anotei {para} não [esquecer].|Saya mencatat {supaya} tidak [lupa].
+Ligo {para} [saber] o horário.|Saya menelepon {untuk} [mengetahui] jadwalnya.
+Eles vieram {para} [ajudar] a gente.|Mereka datang {untuk} [membantu] kami.
+{Para} [chegar] ao museu, pegue o metrô.|{Untuk} [sampai] ke museum, naiklah metro.
+Trouxe um livro {para} você [ler].|Saya membawa buku {untuk} kamu [baca].
+Economizo {para} [viajar] nas férias.|Saya menabung {untuk} [bepergian] saat liburan.
+Ela parou {para} [descansar].|Dia berhenti {untuk} [beristirahat].
+Uso óculos {para} [ler].|Saya memakai kacamata {untuk} [membaca].
+Abra a janela {para} [entrar] ar.|Buka jendela {supaya} udara [masuk].
+{Para} [fazer] o bolo, preciso de ovos.|{Untuk} [membuat] kue, saya perlu telur.
+Corremos {para} não [perder] o ônibus.|Kami berlari {supaya} tidak [ketinggalan] bus.
+Ele trabalha à noite {para} [pagar] a faculdade.|Dia bekerja malam {untuk} [membayar] kuliah.
+Fomos ao parque {para} as crianças [brincarem].|Kami ke taman {supaya} anak-anak [bermain].
+Preciso de tempo {para} [pensar].|Saya perlu waktu {untuk} [berpikir].
+Ela ligou a luz {para} [estudar].|Dia menyalakan lampu {untuk} [belajar].
+Pedi um táxi {para} [ir] ao aeroporto.|Saya memesan taksi {untuk} [pergi] ke bandara.
+#23
+*{De onde} você [é]?|Kamu [berasal] {dari mana}?
+*{Com quem} você [mora]?|Kamu [tinggal] {dengan siapa}?
+*{Para que} [serve] isto?|Ini [gunanya] {untuk apa}?
+{Para onde} vocês [vão] nas férias?|Kalian [pergi] {ke mana} saat liburan?
+{De quem} é este [celular]?|[Ponsel] ini {milik siapa}?
+{Sobre o que} vocês [falaram]?|Kalian [berbicara] {tentang apa}?
+{Para quem} você [comprou] as flores?|Kamu [membeli] bunga {untuk siapa}?
+{De que} você [gosta] mais?|Kamu paling [suka] {apa}?
+{Com quem} ela [viajou]?|Dia [bepergian] {dengan siapa}?
+{A que horas} [começa] o filme?|Filmnya [mulai] {pukul berapa}?
+{De onde} [vem] este café?|Kopi ini [berasal] {dari mana}?
+{Em que} rua você [mora]?|Kamu [tinggal] {di} jalan {apa}?
+{Com o que} você [trabalha]?|Kamu [bekerja] {di bidang apa}?
+{Para quem} é esta [carta]?|[Surat] ini {untuk siapa}?
+{Por onde} nós [passamos] ontem?|Kemarin kita [lewat] {mana}?
+{De que} cor é seu [carro]?|[Mobilmu] {berwarna apa}?
+{Em quem} você [confia]?|Kamu [percaya] {pada siapa}?
+{Com que} [frequência] você corre?|{Seberapa} [sering] kamu berlari?
+#24
+*Você é [brasileiro], {né}?|Kamu [orang Brasil], {kan}?
+*{Que} [lindo]!|{Betapa} [indahnya]!
+*Está [quente] hoje, {não é}?|Hari ini [panas], {bukan}?
+A prova foi [difícil], {né}?|Ujiannya [sulit], {kan}?
+{Que} [pena]!|{Betapa} [sayangnya]!
+{Que} [comida] boa!|[Makanannya] enak {sekali}!
+Eles [moram] perto, {né}?|Mereka [tinggal] dekat, {kan}?
+{Que} [calor]!|{Aduh}, [panasnya]!
+Você [fala] inglês, {não é}?|Kamu [berbicara] bahasa Inggris, {bukan}?
+{Que} [vista] maravilhosa!|[Pemandangannya] luar biasa {sekali}!
+O filme [começa] às oito, {né}?|Filmnya [mulai] pukul delapan, {kan}?
+{Que} [susto]!|{Aduh}, [kagetnya]!
+Ela é sua [irmã], {né}?|Dia [adikmu], {kan}?
+{Que} [frio] está hoje!|Hari ini [dingin] {sekali}!
+Nós já nos [conhecemos], {não é}?|Kita sudah saling [kenal], {bukan}?
+{Que} [cachorro] bonitinho!|[Anjingnya] lucu {sekali}!
+Hoje é [sexta], {né}?|Hari ini [Jumat], {kan}?
+{Que} [bom] ver você!|[Senang] {sekali} bertemu kamu!

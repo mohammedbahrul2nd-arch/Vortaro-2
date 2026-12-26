@@ -1,0 +1,705 @@
+# Kalimat kartu grammar Rusia A1. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu (hanya sorotan).
+# Kolom: kalimat | arti. Diolah tools/gsb_tanda.py -> gsb_src/ru_A1.txt (jangan edit hasilnya).
+#0
+*[Я] {студент}.|[Saya] {mahasiswa}.
+*[Москва] {— столица} России.|[Moskwa] {ibu kota} Rusia.
+*[Мой дом] {большой}.|[Rumah saya] {besar}.
+[Моя мама] {врач}.|[Ibu saya] {dokter}.
+[Анна] {учительница} в нашей школе.|[Anna] {guru} di sekolah kami.
+[Наш город] {красивый}.|[Kota kami] {indah}.
+[Мой брат] {инженер}.|[Kakak saya] {insinyur}.
+[Они] {студенты} из Индонезии.|[Mereka] {mahasiswa} dari Indonesia.
+[Этот суп] очень {вкусный}.|[Sup ini] sangat {enak}.
+[Мы] хорошие {друзья}.|[Kami] {teman} baik.
+[Иван] мой {сосед}.|[Ivan] {tetangga} saya.
+[Чай] очень {горячий}.|[Tehnya] sangat {panas}.
+[Мой старший брат] {музыкант}.|[Kakak laki-laki saya] {musisi}.
+[Байкал] {— озеро} в России.|[Baikal] {danau} di Rusia.
+[Ваша комната] {маленькая}.|[Kamar Anda] {kecil}.
+[Мария] моя {подруга}.|[Maria] {teman} saya.
+[Этот урок] {трудный}.|[Pelajaran ini] {sulit}.
+[Её молодой муж] {художник}.|[Suaminya yang muda] {pelukis}.
+#1
+*{Это} [моя сестра].|{Ini} [saudara perempuan saya].
+*{Вот} [ваш билет].|{Ini} [tiket Anda].
+*[Что] {это}?|[Apa] {ini}?
+{Это} [наша школа].|{Ini} [sekolah kami].
+{Вот} [мой паспорт].|{Ini} [paspor saya].
+[Кто] {это} на фотографии?|[Siapa] {ini} di foto?
+{Это} [не моя сумка].|{Ini} [bukan tas saya].
+{Вот} [остановка автобуса].|{Ini} [halte bus].
+{Это} [мои родители].|{Ini} [orang tua saya].
+{Это} [новый телефон]?|Apakah {ini} [ponsel baru]?
+{Вот} [ключ] от комнаты.|{Ini} [kunci] kamar.
+{Это} [Красная площадь].|{Ini} [Lapangan Merah].
+{Вот} [дом], где я живу.|{Inilah} [rumah] tempat saya tinggal.
+{Это} [подарок] для мамы.|{Ini} [hadiah] untuk Ibu.
+{Это} очень [хорошая книга].|{Ini} [buku yang] sangat [bagus].
+{Вот} [меню], пожалуйста.|{Ini} [menunya], silakan.
+{Это} [кофе] или чай?|{Ini} [kopi] atau teh?
+{Вот} и [наш поезд]!|{Ini dia} [kereta kami]!
+#2
+*{Стол} [новый].|{Mejanya} [baru].
+*[Книг]{а} интересная.|[Bukunya] menarik.
+*[Окн]{о} большое.|[Jendelanya] besar.
+[Мор]{е} сегодня холодное.|[Lautnya] dingin hari ini.
+[Машин]{а} стоит во дворе.|[Mobilnya] ada di halaman.
+[Музе]{й} сегодня открыт.|[Museumnya] buka hari ini.
+Моя [комнат]{а} светлая.|[Kamar] saya terang.
+Это [письм]{о} от Анны.|Ini [surat] dari Anna.
+Где [газет]{а}? Она на столе.|Di mana [korannya]? Ada di meja.
+Мой {чемодан} [тяжёлый].|{Koper} saya [berat].
+Наша [семь]{я} большая.|[Keluarga] kami besar.
+[Молок]{о} в холодильнике.|[Susunya] di kulkas.
+Эта [улиц]{а} очень длинная.|[Jalan] ini sangat panjang.
+Моё [пальт]{о} чёрное.|[Mantel] saya hitam.
+Где моя [ручк]{а}?|Di mana [pena] saya?
+[Трамва]{й} уже здесь.|[Tremnya] sudah di sini.
+Это красное [яблок]{о}.|Ini [apel] merah.
+[Школ]{а} находится в центре.|[Sekolahnya] terletak di pusat kota.
+#3
+*Это мои [друзь]{я}.|Ini [teman-teman] saya.
+*[Книг]{и} на столе.|[Buku-buku] ada di meja.
+*Там большие [окн]{а}.|Di sana ada [jendela-jendela] besar.
+[Студент]{ы} сидят в классе.|[Para mahasiswa] duduk di kelas.
+Эти [машин]{ы} очень дорогие.|[Mobil-mobil] ini sangat mahal.
+Мои [сестр]{ы} живут в Казани.|[Saudara-saudara perempuan] saya tinggal di Kazan.
+[Музе]{и} закрыты в понедельник.|[Museum-museum] tutup hari Senin.
+[Дет]{и} играют в парке.|[Anak-anak] bermain di taman.
+Где мои [ключ]{и}?|Di mana [kunci-kunci] saya?
+[Письм]{а} лежат на столе.|[Surat-suratnya] ada di meja.
+В саду красивые [цвет]{ы}.|Di kebun ada [bunga-bunga] indah.
+Эти [люд]{и} ждут автобус.|[Orang-orang] ini menunggu bus.
+Наши [сосед]{и} очень добрые.|[Tetangga-tetangga] kami sangat baik.
+[Магазин]{ы} открыты до девяти.|[Toko-toko] buka sampai pukul sembilan.
+Мне нужны [билет]{ы} на поезд.|Saya perlu [tiket-tiket] kereta.
+[Собак]{и} бегают во дворе.|[Anjing-anjing] berlari di halaman.
+Это старые [фотографи]{и}.|Ini [foto-foto] lama.
+[Врач]{и} работают ночью.|[Para dokter] bekerja malam hari.
+#4
+*{Ты} [студент]?|{Kamu} [mahasiswa]?
+*{Вы} [говорите] по-русски?|Apakah {Anda} [berbahasa] Rusia?
+*Где [книга]? {Она} на столе.|Di mana [bukunya]? Ada di meja.
+{Я} [живу] в Джакарте.|{Saya} [tinggal] di Jakarta.
+{Мы} [любим] чай.|{Kami} [suka] teh.
+{Он} [работает] в банке.|{Dia} [bekerja] di bank.
+{Они} [приехали] вчера вечером.|{Mereka} [datang] kemarin malam.
+{Ты} [знаешь] эту песню?|{Kamu} [tahu] lagu ini?
+{Она} [хорошо поёт].|{Dia} [menyanyi dengan bagus].
+Где [письмо]? {Оно} в сумке.|Di mana [suratnya]? Ada di tas.
+{Вы} [хотите] чай или кофе?|{Anda} [mau] teh atau kopi?
+{Я} не [понимаю] вопрос.|{Saya} tidak [mengerti] pertanyaannya.
+{Мы} [идём] домой.|{Kami} [pulang] ke rumah.
+Где [телефон]? {Он} на стуле.|Di mana [teleponnya]? Ada di kursi.
+{Они} [играют] в футбол.|{Mereka} [bermain] sepak bola.
+{Ты} сегодня [дома]?|{Kamu} [di rumah] hari ini?
+{Она} [изучает] русский язык.|{Dia} [belajar] bahasa Rusia.
+{Вы} [врач] или учитель?|{Anda} [dokter] atau guru?
+#5
+*Это {моя} [мама].|Ini [ibu] {saya}.
+*Где {ваш} [паспорт]?|Di mana [paspor] {Anda}?
+*{Её} [брат] врач.|[Saudara laki-laki]{nya} dokter.
+{Мой} [дедушка] живёт в деревне.|[Kakek] {saya} tinggal di desa.
+{Наша} [учительница] очень добрая.|[Guru] {kami} sangat baik.
+Как {твоя} [работа]?|Bagaimana [pekerjaan]{mu}?
+{Их} [квартира] на пятом этаже.|[Apartemen] {mereka} di lantai lima.
+Это {его} [машина].|Ini [mobil]{nya}.
+Где {мои} [очки]?|Di mana [kacamata] {saya}?
+{Ваше} [место] у окна.|[Tempat duduk] {Anda} di dekat jendela.
+{Наши} [дети] ходят в школу.|[Anak-anak] {kami} bersekolah.
+{Твой} [кофе] на столе.|[Kopi]{mu} ada di meja.
+{Моё} [имя] Дима.|[Nama] {saya} Dima.
+Это {её} [новое платье].|Ini [gaun baru]{nya}.
+{Ваша} [комната] номер семь.|[Kamar] {Anda} nomor tujuh.
+{Мои} [друзья] говорят по-английски.|[Teman-teman] {saya} berbahasa Inggris.
+{Наш} [поезд] уже здесь.|[Kereta] {kami} sudah di sini.
+{Его} [родители] живут в Москве.|[Orang tua]{nya} tinggal di Moskwa.
+#6
+*Это [нов]{ая} [машина].|Ini [mobil baru].
+*У нас [маленьк]{ая} [квартира].|[Apartemen] kami [kecil].
+*Какой [красив]{ый} [город]!|[Kota] yang [indah]!
+Это [син]{яя} [рубашка].|Ini [kemeja biru].
+Это [стар]{ое} [здание].|Ini [gedung tua].
+У меня [чёрн]{ая} [кошка].|Saya punya [kucing hitam].
+Здесь [вкусн]{ый} [хлеб].|Di sini [rotinya enak].
+Это [интересн]{ые} [книги].|Ini [buku-buku yang menarik].
+Сегодня [хорош]{ая} [погода].|Hari ini [cuacanya bagus].
+Москва [больш]{ой} [город].|Moskwa [kota besar].
+У неё [длинн]{ые} [волосы].|[Rambutnya panjang].
+Там [дешёв]{ый} [рынок].|Di sana ada [pasar yang murah].
+Это [трудн]{ый} [вопрос].|Ini [pertanyaan sulit].
+Наш сосед [добр]{ый} [человек].|Tetangga kami [orang yang baik].
+У него [бел]{ая} [собака].|Dia punya [anjing putih].
+Это [нов]{ое} [слово] для меня.|Ini [kata baru] bagi saya.
+Мои [нов]{ые} [туфли] красные.|[Sepatu baru] saya merah.
+Утром была [холодн]{ая} [вода].|Pagi tadi [airnya dingin].
+#7
+*Я {должен} [работать].|Saya (laki-laki) {harus} [bekerja].
+*[Она] сейчас {занята}.|[Dia] (perempuan) sekarang {sibuk}.
+*[Мы] очень {рады}.|[Kami] sangat {senang}.
+[Мой брат] сегодня {болен}.|[Kakak saya] {sakit} hari ini.
+[Я] {рад} вас видеть.|[Saya] (laki-laki) {senang} bertemu Anda.
+Мы {должны} [идти] домой.|Kami {harus} [pulang] ke rumah.
+[Она] {больна} и не работает.|[Dia] {sakit} dan tidak bekerja.
+[Директор] сейчас {занят}.|[Direkturnya] sedang {sibuk}.
+Анна {должна} [купить] молоко.|Anna {harus} [membeli] susu.
+[Магазин] сегодня {закрыт}.|[Tokonya] {tutup} hari ini.
+[Дети] {рады} подаркам.|[Anak-anak] {senang} dengan hadiahnya.
+Вы {должны} [отдыхать] больше.|Anda {harus} lebih banyak [beristirahat].
+[Мы] {готовы}, поехали!|[Kami] {siap}, ayo berangkat!
+[Это место] {свободно}?|Apakah [tempat ini] {kosong}?
+[Мама] очень {рада} письму.|[Ibu] sangat {senang} dengan suratnya.
+Студент {должен} [читать] много.|Mahasiswa {harus} banyak [membaca].
+[Окно] в комнате {открыто}.|[Jendela] di kamar {terbuka}.
+[Вы] завтра {заняты}?|Apakah [Anda] {sibuk} besok?
+#8
+*{Этот} [дом] старый.|[Rumah] {ini} tua.
+*{Эта} [книга] моя.|[Buku] {ini} milik saya.
+*Сколько стоят {эти} [яблоки]?|Berapa harga [apel-apel] {ini}?
+{Это} [пальто] очень тёплое.|[Mantel] {ini} sangat hangat.
+{Тот} [человек] мой учитель.|[Orang] {itu} guru saya.
+Мне нравится {эта} [песня].|Saya suka [lagu] {ini}.
+{Этот} [автобус] идёт в центр?|Apakah [bus] {ini} ke pusat kota?
+{Та} [гостиница] дорогая.|[Hotel] {itu} mahal.
+{Эти} [цветы] для тебя.|[Bunga-bunga] {ini} untukmu.
+Я знаю {это} [слово].|Saya tahu [kata] {ini}.
+Кто {та} [девушка] у окна?|Siapa [gadis] {itu} di dekat jendela?
+{Эта} [улица] очень тихая.|[Jalan] {ini} sangat tenang.
+{Те} [дома] очень высокие.|[Rumah-rumah] {itu} sangat tinggi.
+{Этот} [суп] холодный.|[Sup] {ini} dingin.
+{Эти} [студенты] из Китая.|[Mahasiswa-mahasiswa] {ini} dari Tiongkok.
+Чья {эта} [сумка]?|Milik siapa [tas] {ini}?
+{То} [кафе] лучше, чем наше.|[Kafe] {itu} lebih baik daripada kafe kami.
+{Этот} [фильм] я уже видел.|[Film] {ini} sudah saya tonton.
+#9
+*Я [чита]{ю} книгу.|Saya [membaca] buku.
+*Что ты [дела]{ешь}?|Kamu {sedang} [apa]?
+*Они [жив]{ут} в Москве.|Mereka [tinggal] di Moskwa.
+Мы [игра]{ем} в теннис.|Kami [bermain] tenis.
+Мама [работа]{ет} в больнице.|Ibu [bekerja] di rumah sakit.
+Вы [понима]{ете} меня?|Apakah Anda [mengerti] saya?
+Я [слуша]{ю} музыку.|Saya [mendengarkan] musik.
+Дети [гуля]{ют} в парке.|Anak-anak [berjalan-jalan] di taman.
+Ты [зна]{ешь} её адрес?|Kamu [tahu] alamatnya?
+Мы [жд]{ём} автобус.|Kami [menunggu] bus.
+Он [пиш]{ет} письмо другу.|Dia [menulis] surat kepada temannya.
+Я [пь]{ю} воду утром.|Saya [minum] air pagi hari.
+Они [изуча]{ют} английский язык.|Mereka [belajar] bahasa Inggris.
+Где вы [обеда]{ете}?|Di mana Anda [makan siang]?
+Анна хорошо [по]{ёт}.|Anna [menyanyi] dengan bagus.
+Ты [отдыха]{ешь} в субботу?|Kamu [beristirahat] hari Sabtu?
+Бабушка [покупа]{ет} овощи.|Nenek [membeli] sayur.
+Мы [завтрака]{ем} в восемь.|Kami [sarapan] pukul delapan.
+#10
+*Я [говор]{ю} по-русски.|Saya [berbahasa] Rusia.
+*Она [люб]{ит} музыку.|Dia [suka] musik.
+*Мы [смотр]{им} телевизор.|Kami [menonton] televisi.
+Вы [говор]{ите} очень быстро.|Anda [berbicara] sangat cepat.
+Папа [готов]{ит} ужин.|Ayah [memasak] makan malam.
+Дети ещё [сп]{ят}.|Anak-anak masih [tidur].
+Я [люб]{лю} мороженое.|Saya [suka] es krim.
+Ты хорошо [вид]{ишь}?|Apakah kamu [melihat] dengan jelas?
+Мы [сид]{им} у окна.|Kami [duduk] di dekat jendela.
+Они [смотр]{ят} новый фильм.|Mereka [menonton] film baru.
+Магазин [сто]{ит} на углу.|Tokonya [berdiri] di sudut jalan.
+Она [уч]{ит} новые слова.|Dia [menghafal] kata-kata baru.
+Почему ты [молч]{ишь}?|Mengapa kamu [diam]?
+Мои родители [стро]{ят} дом.|Orang tua saya [membangun] rumah.
+Мы часто [звон]{им} бабушке.|Kami sering [menelepon] Nenek.
+Книги [леж]{ат} на полу.|Buku-buku [terletak] di lantai.
+Вы [стро]{ите} новый дом?|Apakah Anda [membangun] rumah baru?
+Он [нос]{ит} очки.|Dia [memakai] kacamata.
+#11
+*Я [учу]{сь} в школе.|Saya [bersekolah].
+*Он [занимает]{ся} спортом.|Dia [berolahraga].
+*Урок [начинает]{ся} в девять.|Pelajaran [mulai] pukul sembilan.
+Магазин [открывает]{ся} в десять.|Tokonya [buka] pukul sepuluh.
+Мы [встречаем]{ся} у метро.|Kami [bertemu] di dekat metro.
+Как [называет]{ся} эта улица?|Apa [nama] jalan ini?
+Я [занимаю]{сь} музыкой.|Saya [belajar] musik.
+Моя сестра [учит]{ся} в университете.|Adik saya [kuliah] di universitas.
+Дети [купают]{ся} в реке.|Anak-anak [mandi] di sungai.
+Фильм [кончает]{ся} поздно.|Filmnya [selesai] larut malam.
+Они [улыбают]{ся} на фото.|Mereka [tersenyum] di foto.
+Я [мою]{сь} холодной водой.|Saya [membasuh diri] dengan air dingin.
+Ты часто [смеёшь]{ся}.|Kamu sering [tertawa].
+Где [находит]{ся} музей?|Di mana museum [terletak]?
+Мы [учим]{ся} вместе.|Kami [belajar] bersama.
+Брат [боит]{ся} собак.|Adik saya [takut] anjing.
+Вы [занимаете]{сь} танцами?|Apakah Anda [berlatih] menari?
+Я [одеваю]{сь} очень быстро.|Saya [berpakaian] sangat cepat.
+#12
+*Вчера я [чита]{л} книгу.|{Kemarin} saya (laki-laki) [membaca] buku.
+*Она [бы]{ла} дома.|Dia (perempuan) [ada] di rumah.
+*Мы [смотре]{ли} фильм.|Kami [menonton] film.
+Мама [купи]{ла} хлеб.|Ibu {sudah} [membeli] roti.
+Вчера [бы]{ло} холодно.|{Kemarin} udaranya dingin.
+Они [жи]{ли} в Берлине.|{Dulu} mereka [tinggal] di Berlin.
+Иван [работа]{л} весь день.|Ivan [bekerja] sepanjang hari.
+Что ты [дела]{ла} вчера, Анна?|Apa yang kamu [lakukan] {kemarin}, Anna?
+Мы [игра]{ли} в футбол.|Kami [bermain] sepak bola.
+Мой дедушка [бы]{л} врачом.|{Dulu} kakek saya [dokter].
+Сестра [написа]{ла} письмо.|Adik saya {sudah} [menulis] surat.
+Вы [виде]{ли} мои ключи?|Apakah Anda [melihat] kunci saya?
+Солнце [свети]{ло} весь день.|Matahari [bersinar] sepanjang hari.
+Летом мы [езди]{ли} на море.|Musim panas {lalu} kami [pergi] ke laut.
+Я [забы]{л} зонт дома.|Saya (laki-laki) [lupa] payung di rumah.
+Дети [е]{ли} кашу утром.|Tadi pagi anak-anak [makan] bubur.
+Она [изуча]{ла} японский язык.|{Dulu} dia [belajar] bahasa Jepang.
+Поезд [опозда]{л} на час.|Keretanya [terlambat] satu jam.
+#13
+*Завтра я {буду} [работать].|Besok saya {akan} [bekerja].
+*Что ты {будешь} [делать]?|Kamu {akan} [melakukan] apa?
+*Я {прочитаю} [эту книгу].|Saya {akan} membaca [buku ini] sampai selesai.
+Мы {будем} [ужинать] дома.|Kami {akan} [makan malam] di rumah.
+Она {будет} [учиться] в Москве.|Dia {akan} [belajar] di Moskwa.
+Вы {будете} [пить] чай?|Anda {akan} [minum] teh?
+Дети {будут} [играть] во дворе.|Anak-anak {akan} [bermain] di halaman.
+Завтра {будет} [дождь].|Besok {akan} [hujan].
+Я {куплю} [новый телефон].|Saya {akan membeli} [ponsel baru].
+Вечером мы {будем} [смотреть] фильм.|Nanti malam kami {akan} [menonton] film.
+Я {позвоню} [тебе] завтра.|Besok saya {akan menelepon}[mu].
+Ты {будешь} [отдыхать] летом?|Kamu {akan} [berlibur] musim panas nanti?
+Он {приедет} [в пятницу].|Dia {akan datang} [hari Jumat].
+Они {будут} [жить] в Казани.|Mereka {akan} [tinggal] di Kazan.
+Я не {буду} [курить].|Saya tidak {akan} [merokok].
+Мама вечером {приготовит} [рыбу].|Nanti malam Ibu {akan memasak} [ikan].
+Мы {будем} [ждать] вас у входа.|Kami {akan} [menunggu] Anda di pintu masuk.
+Что вы {будете} [заказывать]?|Anda {akan} [memesan] apa?
+#14
+*Я {писал} [письмо] весь вечер.|Saya {menulis} [surat] sepanjang malam.
+*Я {написал} [письмо].|[Surat] {sudah selesai} saya tulis.
+*Он каждый день {покупает} [хлеб].|Dia {membeli} [roti] setiap hari.
+Вчера я {купил} [билеты].|Kemarin saya {sudah membeli} [tiket].
+Мы долго {читали} [текст].|Kami lama {membaca} [teks] itu.
+Она уже {прочитала} [книгу].|Dia {sudah selesai membaca} [bukunya].
+Дети {делают} [уроки] каждый день.|Anak-anak {mengerjakan} [PR] setiap hari.
+Я {сделал} [домашнее задание].|Saya {sudah selesai mengerjakan} [PR].
+Мама {готовила} [обед] два часа.|Ibu {memasak} [makan siang] selama dua jam.
+Папа уже {приготовил} [ужин].|Ayah {sudah selesai memasak} [makan malam].
+Он часто {пьёт} [кофе].|Dia sering {minum} [kopi].
+Он {выпил} [весь сок].|Dia {menghabiskan} [semua jusnya].
+Я {учил} [новые слова] весь день.|Saya {menghafal} [kata-kata baru] sepanjang hari.
+Наконец я {выучил} [эти слова].|Akhirnya saya {hafal} [kata-kata ini].
+Мы {строили} [дом] три года.|Kami {membangun} [rumah] selama tiga tahun.
+Они {построили} [новую школу].|Mereka {sudah selesai membangun} [sekolah baru].
+Обычно я {встаю} [в семь].|Biasanya saya {bangun} [pukul tujuh].
+Сегодня я {встал} [в девять].|Hari ini saya {bangun} [pukul sembilan].
+#15
+*Я {иду} [в магазин].|Saya {sedang berjalan} [ke toko].
+*Каждый день я {хожу} [в школу].|Setiap hari saya {pergi} [ke sekolah].
+*Летом мы {поедем} [на море].|Musim panas nanti kami akan {pergi} [ke laut].
+Сейчас мы {едем} [в аэропорт].|Sekarang kami {sedang menuju} [bandara].
+Я часто {езжу} [в Сурабаю].|Saya sering {pergi} [ke Surabaya].
+Куда ты {идёшь} [так рано]?|Kamu {pergi} ke mana [sepagi ini]?
+Дети {идут} [домой].|Anak-anak {sedang berjalan} [pulang].
+Папа {ездит} [на работу] на машине.|Ayah {pergi} [bekerja] naik mobil.
+Мы любим {ходить} [в кино].|Kami suka {pergi} [ke bioskop].
+Вы {едете} [в центр]?|Apakah Anda {sedang menuju} [pusat kota]?
+Вчера она {ходила} [в театр].|Kemarin dia {pergi} [ke teater].
+Завтра я {пойду} [к врачу].|Besok saya akan {pergi} [ke dokter].
+Он {приехал} [из Лондона].|Dia {datang} [dari London].
+По субботам мы {ходим} [на рынок].|Setiap Sabtu kami {pergi} [ke pasar].
+Автобус {идёт} [до вокзала].|Bus ini {berjalan} [sampai stasiun].
+В прошлом году я {ездил} [в Китай].|Tahun lalu saya {pergi} [ke Tiongkok].
+Они {пришли} [поздно вечером].|Mereka {datang} [larut malam].
+Почему ты {едешь} [так быстро]?|Mengapa kamu {berkendara} [secepat ini]?
+#16
+*[Скаж]{ите}, пожалуйста, где метро?|{Permisi}, di mana stasiun metro?
+*[Чита]{йте} текст.|[Baca]{lah} teksnya.
+*{Не} [кур]{ите} здесь.|{Jangan} [merokok] di sini.
+[Слуша]{йте} внимательно!|[Dengarkan]{lah} baik-baik!
+[Открой]{те} окно, пожалуйста.|{Tolong} [buka] jendelanya.
+[Напиш]{ите} ваш адрес.|[Tulis]{lah} alamat Anda.
+Мама, [помог]{и} мне!|Ibu, {tolong} [bantu] saya!
+[Повтор]{ите}, пожалуйста, ещё раз.|{Tolong} [ulangi] sekali lagi.
+Не [говор]{и} так громко.|{Jangan} [berbicara] sekeras itu.
+[Дай]{те} мне меню, пожалуйста.|{Tolong} [beri] saya menunya.
+[Подожд]{ите} минуту.|{Tolong} [tunggu] sebentar.
+[Ид]{и} сюда, Маша!|[Kemari]{lah}, Masha!
+[Сад]{итесь}, пожалуйста.|{Silakan} [duduk].
+Не [забудь]{те} паспорт.|{Jangan} [lupa] paspornya.
+[Позвон]{и} мне вечером.|[Telepon] saya nanti malam.
+[Закрой]{те} дверь, холодно.|{Tolong} [tutup] pintunya, dingin.
+[Покаж]{ите} эту рубашку.|{Tolong} [tunjukkan] kemeja ini.
+[Ешь]{те} больше фруктов.|[Makan]{lah} lebih banyak buah.
+#17
+*Я {хочу} [спать].|Saya {ingin} [tidur].
+*Вы {можете} [помочь]?|{Bisa}kah Anda [membantu]?
+*Он не {может} [прийти].|Dia tidak {bisa} [datang].
+Мы {хотим} [купить] машину.|Kami {ingin} [membeli] mobil.
+Ты {можешь} [подождать] меня?|{Bisa}kah kamu [menunggu] saya?
+Она {хочет} [стать] врачом.|Dia {ingin} [menjadi] dokter.
+Я не {могу} [найти] ключи.|Saya tidak {bisa} [menemukan] kunci.
+Что вы {хотите} [заказать]?|Anda {ingin} [memesan] apa?
+Мы {можем} [поехать] завтра.|Kami {bisa} [berangkat] besok.
+Дети {хотят} [играть] на улице.|Anak-anak {ingin} [bermain] di luar.
+Я {могу} [говорить] по-немецки.|Saya {bisa} [berbicara] bahasa Jerman.
+Ты {хочешь} [пойти] в кино?|Kamu {ingin} [pergi] ke bioskop?
+Они не {могут} [спать] ночью.|Mereka tidak {bisa} [tidur] malam hari.
+Я {хочу} [изучать] русский язык.|Saya {ingin} [belajar] bahasa Rusia.
+Бабушка не {может} [читать] без очков.|Nenek tidak {bisa} [membaca] tanpa kacamata.
+Вы {хотите} [посмотреть] фото?|Anda {ingin} [melihat] foto?
+Ты {можешь} [взять] мой зонт.|Kamu {bisa} [mengambil] payung saya.
+Он {хочет} [жить] у моря.|Dia {ingin} [tinggal] di dekat laut.
+#18
+*{Можно} [войти]?|{Boleh} [masuk]?
+*Здесь {нельзя} [курить].|Di sini {tidak boleh} [merokok].
+*Мне {надо} [работать].|Saya {perlu} [bekerja].
+Здесь {можно} [фотографировать]?|{Boleh}kah [memotret] di sini?
+Вам {нужно} [отдохнуть].|Anda {perlu} [beristirahat].
+Мне {надо} [купить] лекарство.|Saya {perlu} [membeli] obat.
+Детям {нельзя} [пить] кофе.|Anak-anak {tidak boleh} [minum] kopi.
+{Можно} [открыть] окно?|{Boleh}kah [membuka] jendela?
+Нам {надо} [идти], уже поздно.|Kami {perlu} [pergi], sudah larut.
+В музее {нельзя} [говорить] громко.|Di museum {tidak boleh} [berbicara] keras.
+Тебе {нужно} [позвонить] маме.|Kamu {perlu} [menelepon] Ibu.
+Где {можно} [купить] билет?|Di mana {bisa} [membeli] tiket?
+{Нельзя} [опаздывать] на урок.|{Tidak boleh} [terlambat] masuk kelas.
+Мне {нужно} [поменять] деньги.|Saya {perlu} [menukar] uang.
+{Можно} [заплатить] картой?|{Boleh}kah [membayar] dengan kartu?
+Ему {надо} [учить] новые слова.|Dia {perlu} [menghafal] kata-kata baru.
+Сюда {нельзя} [входить].|{Tidak boleh} [masuk] ke sini.
+Вечером {можно} [погулять] в парке.|Malam hari {bisa} [berjalan-jalan] di taman.
+#19
+*Я читаю [газет]{у}.|Saya membaca [koran].
+*Он любит [брат]{а}.|Dia menyayangi [saudaranya].
+*Мы [покупаем] {хлеб}.|Kami [membeli] {roti}.
+Мама купила [рыб]{у}.|Ibu membeli [ikan].
+Я жду [сестр]{у}.|Saya menunggu [adik saya].
+Ты видел мою [сумк]{у}?|Kamu melihat [tas] saya?
+Мы смотрим [программ]{у}.|Kami menonton [acaranya].
+Я хорошо знаю [Иван]{а}.|Saya kenal baik [Ivan].
+Она пишет [книг]{у}.|Dia menulis [buku].
+Возьми [ручк]{у}, пожалуйста.|Tolong ambil [penanya].
+Он слушает [музык]{у} вечером.|Dia mendengarkan [musik] malam hari.
+Мы встретили [учител]{я}.|Kami bertemu [guru].
+Я люблю [Москв]{у}.|Saya cinta [Moskwa].
+Дети едят [каш]{у}.|Anak-anak makan [bubur].
+Папа моет [машин]{у}.|Ayah mencuci [mobil].
+Врач видит [студент]{а}.|Dokter melihat [mahasiswa] itu.
+Я пью [вод]{у} без газа.|Saya minum [air] tanpa soda.
+Анна любит свою [работ]{у}.|Anna suka [pekerjaannya].
+#20
+*Мы идём {в} [парк].|Kami pergi {ke} [taman].
+*Она едет {на} [работу].|Dia berangkat [kerja].
+*{Куда} ты [идёшь]?|Kamu [pergi] {ke mana}?
+Дети идут {в} [школу].|Anak-anak pergi {ke} [sekolah].
+Мы едем {на} [вокзал].|Kami pergi {ke} [stasiun].
+Я хочу поехать {в} [Россию].|Saya ingin pergi {ke} [Rusia].
+Она идёт {на} [урок].|Dia pergi {ke} [pelajaran].
+Поставь чашку {на} [стол].|Taruh cangkirnya {di} [meja].
+Летом они едут {в} [деревню].|Musim panas mereka pergi {ke} [desa].
+Мы идём {на} [концерт] сегодня.|Hari ini kami pergi {ke} [konser].
+Папа поехал {в} [банк].|Ayah pergi {ke} [bank].
+Когда ты едешь {в} [Лондон]?|Kapan kamu pergi {ke} [London]?
+Бабушка идёт {на} [рынок].|Nenek pergi {ke} [pasar].
+Положи книгу {в} [сумку].|Taruh bukunya {ke dalam} [tas].
+Пойдём {в} [кафе] после урока!|Ayo {ke} [kafe] setelah pelajaran!
+Автобус едет {на} [площадь].|Busnya pergi {ke} [alun-alun].
+Анна пошла {в} [аптеку].|Anna pergi {ke} [apotek].
+Завтра мы летим {в} [Казань].|Besok kami terbang {ke} [Kazan].
+#21
+*Я живу {в} [Москв]{е}.|Saya tinggal {di} [Moskwa].
+*Книга {на} [стол]{е}.|Buku ada {di atas} [meja].
+*Он работает {в} [школ]{е}.|Dia bekerja {di} [sekolah].
+Мой брат учится {в} [Лондон]{е}.|Kakak saya belajar {di} [London].
+Кошка спит {на} [диван]{е}.|Kucingnya tidur {di} [sofa].
+Мы были {в} [Росси]{и}.|Kami pernah {di} [Rusia].
+Телефон лежит {в} [сумк]{е}.|Teleponnya ada {di} [tas].
+Мама сейчас {на} [работ]{е}.|Ibu sekarang {di} [tempat kerja].
+Собаки бегают {в} [парк]{е}.|Anjing-anjing berlari {di} [taman].
+Мы встретились {на} [вокзал]{е}.|Kami bertemu {di} [stasiun].
+Мои родители живут {в} [деревн]{е}.|Orang tua saya tinggal {di} [desa].
+Молоко стоит {в} [холодильник]{е}.|Susunya ada {di} [kulkas].
+Они отдыхают {на} [мор]{е}.|Mereka berlibur {di} [laut].
+Она родилась {в} [Индонези]{и}.|Dia lahir {di} [Indonesia].
+Врач работает {в} [больниц]{е}.|Dokter bekerja {di} [rumah sakit].
+Наша квартира {на} пятом [этаж]{е}.|Apartemen kami {di} [lantai] lima.
+Люди стоят {на} [улиц]{е}.|Orang-orang berdiri {di} [jalan].
+Мы обедаем {в} [ресторан]{е}.|Kami makan siang {di} [restoran].
+#22
+*Мы говорим {о} [погод]{е}.|Kami berbicara {tentang} [cuaca].
+*Расскажите {о} [семь]{е}.|Ceritakan {tentang} [keluarga].
+*Я думаю {об} [отдых]{е}.|Saya memikirkan [liburan].
+Это книга {о} [Москв]{е}.|Ini buku {tentang} [Moskwa].
+Она часто думает {о} [работ]{е}.|Dia sering memikirkan [pekerjaan].
+Расскажи мне {о} [друг]{е}.|Ceritakan kepada saya {tentang} [temanmu].
+Они спорят {о} [футбол]{е}.|Mereka berdebat {tentang} [sepak bola].
+Фильм рассказывает {о} [любв]{и}.|Filmnya bercerita {tentang} [cinta].
+Мы говорили {об} [экзамен]{е}.|Kami berbicara {tentang} [ujian].
+Я читаю статью {о} [Росси]{и}.|Saya membaca artikel {tentang} [Rusia].
+Бабушка спрашивает {о} [здоровь]{е}.|Nenek bertanya {tentang} [kesehatan].
+Что ты знаешь {об} [этом городе]?|Apa yang kamu tahu {tentang} [kota ini]?
+Дети мечтают {о} [мор]{е}.|Anak-anak memimpikan [laut].
+Урок будет {о} [музык]{е}.|Pelajarannya {tentang} [musik].
+Он никогда не говорит {о} [себе].|Dia tidak pernah berbicara {tentang} [dirinya].
+Песня {о} [зим]{е} очень красивая.|Lagu {tentang} [musim dingin] itu sangat indah.
+Ты думаешь {обо} [мне]?|Apakah kamu memikirkan [saya]?
+Мы забыли {о} [билет]{е}.|Kami lupa {tentang} [tiketnya].
+#23
+*Это [книга] [брат]{а}.|Ini [buku saudara saya].
+*[Центр] [город]{а} красивый.|[Pusat kotanya] indah.
+*Она {из} [Индонези]{и}.|Dia {dari} [Indonesia].
+Где [машина] [пап]{ы}?|Di mana [mobil Ayah]?
+Это [номер] [телефон]{а} Анны.|Ini [nomor telepon] Anna.
+[Комната] [сестр]{ы} большая.|[Kamar adik saya] besar.
+Мой друг приехал {из} [Китая].|Teman saya datang {dari} [Tiongkok].
+Вот [план] [музе]{я}.|Ini [denah museum].
+[Дом] [бабушк]{и} в деревне.|[Rumah Nenek] di desa.
+Дайте [стакан] [вод]{ы}, пожалуйста.|Tolong [segelas air].
+[Имя] [учител]{я} Борис.|[Nama guru] itu Boris.
+Она врач {из} [Москв]{ы}.|Dia dokter {dari} [Moskwa].
+Это [фотография] [семь]{и}.|Ini [foto keluarga].
+Кафе {около} [вокзал]{а}.|Kafenya {di dekat} [stasiun].
+Конец [фильм]{а} очень грустный.|Akhir [film] itu sangat sedih.
+Чай {без} [сахар]{а}, пожалуйста.|Tolong teh {tanpa} [gula].
+Это [день] [рождени]{я} мамы.|Ini [hari ulang tahun] Ibu.
+[Столица] [Франци]{и} — Париж.|[Ibu kota Prancis] adalah Paris.
+#24
+*{У меня есть} [собака].|Saya {punya} [anjing].
+*{У него нет} [машин]ы.|Dia {tidak punya} [mobil].
+*{У вас есть} [вопросы]?|Apakah Anda {punya} [pertanyaan]?
+{У нас есть} [большой сад].|Kami {punya} [kebun besar].
+{У меня нет} [старшего брата].|Saya {tidak punya} [kakak laki-laki].
+{У тебя есть} [красная ручка]?|Kamu {punya} [pena merah]?
+{У неё есть} [старшая сестра].|Dia {punya} [kakak perempuan].
+{У них нет} [маленьких детей].|Mereka {tidak punya} [anak kecil].
+Сегодня {у нас нет} [урока].|Hari ini kami {tidak ada} [pelajaran].
+{У Ивана есть} [новый велосипед].|Ivan {punya} [sepeda baru].
+{У меня есть} [два билета].|Saya {punya} [dua tiket].
+Сейчас {у меня нет} [времени].|Sekarang saya {tidak punya} [waktu].
+{У вас есть} [свободный номер]?|Apakah Anda {punya} [kamar kosong]?
+{У бабушки есть} [очень старые часы].|Nenek {punya} [jam yang sangat tua].
+{У него есть} [интересная работа].|Dia {punya} [pekerjaan menarik].
+{У Анны нет} [телефона].|Anna {tidak punya} [telepon].
+{У них есть} [дом у моря].|Mereka {punya} [rumah di tepi laut].
+{У тебя нет} [синего зонта]?|Kamu {tidak punya} [payung biru]?
+#25
+*{Мне} [двадцать лет].|[Umur] {saya} [dua puluh tahun].
+*{Ей} [нравится] этот город.|{Dia} [suka] kota ini.
+*Я иду {к} [врач]{у}.|Saya pergi {ke} [dokter].
+{Мне} [нравится] русская музыка.|{Saya} [suka] musik Rusia.
+{Ему} [тридцать лет].|[Umur]{nya} [tiga puluh tahun].
+Я купил подарок [мам]{е}.|Saya membeli hadiah {untuk} [Ibu].
+{Вам} [нравится] эта книга?|Apakah {Anda} [suka] buku ini?
+Мы едем {к} [бабушк]{е}.|Kami pergi {ke} [rumah Nenek].
+Дай {мне} [воды], пожалуйста.|Tolong beri {saya} [air].
+[Брат]{у} [пять лет].|[Umur adik saya lima tahun].
+{Нам} [нравится] ваш дом.|{Kami} [suka] rumah Anda.
+Я звоню [друг]{у} каждый день.|Saya menelepon [teman saya] setiap hari.
+{Тебе} [нравятся] эти цветы?|{Kamu} [suka] bunga-bunga ini?
+Учитель помогает [студент]{у}.|Guru membantu [mahasiswa] itu.
+{Им} не [нравится] холодная погода.|{Mereka} tidak [suka] cuaca dingin.
+Сколько {ей} [лет]?|Berapa [umur]{nya}?
+Напиши письмо [сестр]{е}.|Tulislah surat {kepada} [adikmu].
+Приходи {к} [нам] в субботу.|Datanglah {ke} [rumah kami] hari Sabtu.
+#26
+*Я говорю {с} [брат]{ом}.|Saya berbicara {dengan} [saudara saya].
+*Он хочет быть [врач]{ом}.|Dia ingin menjadi [dokter].
+*Кофе {с} [молок]{ом}, пожалуйста.|Kopi {dengan} [susu], tolong.
+Я живу {с} [сестр]{ой}.|Saya tinggal {dengan} [adik saya].
+Она была [учительниц]{ей}.|Dulu dia [guru].
+Мы ходили в кино {с} [Анн]{ой}.|Kami pergi ke bioskop {dengan} [Anna].
+Чай {с} [лимон]{ом} очень вкусный.|Teh {dengan} [lemon] sangat enak.
+Мой сын хочет стать [инженер]{ом}.|Putra saya ingin menjadi [insinyur].
+Хочешь пойти {со} [мной]?|Kamu mau pergi {dengan}[ku]?
+Он занимается [музык]{ой}.|Dia menekuni [musik].
+Дети гуляют {с} [собак]{ой}.|Anak-anak berjalan-jalan {dengan} [anjing].
+Мама разговаривает {с} [врач]{ом}.|Ibu berbicara {dengan} [dokter].
+Я пишу [ручк]{ой}.|Saya menulis {dengan} [pena].
+Они обедают {с} [друг]{ом}.|Mereka makan siang {dengan} [teman].
+Хлеб {с} [сыр]{ом}, пожалуйста.|Tolong roti {dengan} [keju].
+Мы едим суп [ложк]{ой}.|Kami makan sup {dengan} [sendok].
+Кто этот человек {с} [газет]{ой}?|Siapa orang {dengan} [koran] itu?
+Вчера я был {с} [ними].|Kemarin saya {bersama} [mereka].
+#27
+*Я еду {на} [автобус]{е}.|Saya {naik} [bus].
+*Мы ездим на работу {на} [метро].|Kami pergi kerja {naik} [metro].
+*Она [ходит] в школу {пешком}.|Dia {berjalan kaki} ke sekolah.
+Папа едет домой {на} [машин]{е}.|Ayah pulang {naik} [mobil].
+Они едут в Казань {на} [поезд]{е}.|Mereka pergi ke Kazan {naik} [kereta].
+Я люблю ездить {на} [велосипед]{е}.|Saya suka {naik} [sepeda].
+До центра можно [дойти] {пешком}.|Ke pusat kota bisa [pergi] dengan {jalan kaki}.
+Мы летели в Москву {на} [самолёт]{е}.|Kami terbang ke Moskwa {naik} [pesawat].
+Бабушка едет {на} [такси].|Nenek {naik} [taksi].
+Студенты ездят {на} [трамва]{е}.|Para mahasiswa {naik} [trem].
+Утром я [хожу] на работу {пешком}.|Pagi hari saya [pergi] kerja {berjalan kaki}.
+Туристы плывут {на} [корабл]{е}.|Para turis berlayar {naik} [kapal].
+Ты приехал {на} [автобус]{е} или на такси?|Kamu datang {naik} [bus] atau taksi?
+Брат ездит {на} [мотоцикл]{е}.|Kakak saya {naik} [sepeda motor].
+Туда лучше ехать {на} [метро].|Ke sana lebih baik {naik} [metro].
+Мы [шли] домой {пешком}.|Kami [pulang] {berjalan kaki}.
+Врач приехал {на} [машин]{е}.|Dokternya datang {naik} [mobil].
+Летом мы ездим к морю {на} [поезд]{е}.|Musim panas kami pergi ke laut {naik} [kereta].
+#28
+*У меня {два} [брат]{а}.|Saya punya {dua} [saudara laki-laki].
+*Ему {двадцать один} [год].|Umurnya {dua puluh satu} [tahun].
+*Книга стоит {пять} [рубл]{ей}.|Bukunya {lima} [rubel].
+На столе {три} [книг]{и}.|Ada {tiga} [buku] di meja.
+Дайте {два} [билет]{а}, пожалуйста.|Tolong {dua} [tiket].
+Моей сестре {десять} [лет].|Umur adik saya {sepuluh} [tahun].
+В классе {пять} [студент]{ов}.|Ada {lima} [mahasiswa] di kelas.
+Я купил {четыре} [яблок]{а}.|Saya membeli {empat} [apel].
+У них {одна} [дочь].|Mereka punya {satu} [putri].
+Неделя — это {семь} [дн]{ей}.|Satu minggu itu {tujuh} [hari].
+У нас {две} [комнат]{ы}.|Kami punya {dua} [kamar].
+Я жил там {три} [год]{а}.|Saya tinggal di sana {tiga} [tahun].
+Билет стоит {сто} [рубл]{ей}.|Tiketnya {seratus} [rubel].
+В каждом году {двенадцать} [месяц]{ев}.|Setiap tahun ada {dua belas} [bulan].
+Она знает {четыре} [язык]{а}.|Dia menguasai {empat} [bahasa].
+Подождите {пять} [минут].|Tunggulah {lima} [menit].
+У меня только {один} [вопрос].|Saya hanya punya {satu} [pertanyaan].
+Мы заказали {две} [пицц]{ы}.|Kami memesan {dua} [pizza].
+#29
+*Сейчас [три] {часа}.|Sekarang {pukul} [tiga].
+*Урок {в} [десять] {часов}.|Pelajarannya {pukul} [sepuluh].
+*Я встаю {в} [семь] {часов} утра.|Saya bangun {pukul} [tujuh] pagi.
+Поезд уходит {в} [пять] {часов}.|Keretanya berangkat {pukul} [lima].
+Сейчас уже [два] {часа} дня.|Sekarang sudah {pukul} [dua] siang.
+Мы обедаем {в} [час].|Kami makan siang {pukul} [satu].
+Магазин открывается {в} [девять].|Tokonya buka {pukul} [sembilan].
+Сейчас [четыре] {часа}.|Sekarang {pukul} [empat].
+Фильм начинается {в} [восемь] {часов}.|Filmnya mulai {pukul} [delapan].
+Который {час}, скажите, [пожалуйста]?|[Permisi], {pukul} berapa sekarang?
+Я ложусь спать {в} [одиннадцать].|Saya tidur {pukul} [sebelas].
+Сейчас [шесть] {часов} вечера.|Sekarang {pukul} [enam] sore.
+Встретимся {в} [три] {часа} у метро.|Kita bertemu {pukul} [tiga] di dekat metro.
+Самолёт прилетает {в} [двенадцать].|Pesawatnya tiba {pukul} [dua belas].
+Уже [десять] {часов}, пора спать.|Sudah {pukul} [sepuluh], waktunya tidur.
+Банк закрывается {в} [шесть].|Banknya tutup {pukul} [enam].
+Ужин будет {в} [семь] {часов}.|Makan malam {pukul} [tujuh].
+Было [четыре] {часа} утра.|Waktu itu {pukul} [empat] pagi.
+#30
+*{В} [субботу] мы отдыхаем.|[Hari Sabtu] kami beristirahat.
+*[Утр]{ом} я пью кофе.|[Pagi hari] saya minum kopi.
+*[Лет]{ом} здесь жарко.|[Musim panas] di sini panas.
+{В} [понедельник] у нас урок.|[Hari Senin] kami ada pelajaran.
+[Вечер]{ом} мы смотрим телевизор.|[Malam hari] kami menonton televisi.
+[Зим]{ой} в Москве холодно.|[Musim dingin] di Moskwa dingin.
+Я родился {в} [ма]{е}.|Saya lahir {pada} bulan [Mei].
+{В} [пятницу] я иду в кино.|[Hari Jumat] saya pergi ke bioskop.
+[Ноч]{ью} был сильный дождь.|[Malam hari] hujan deras.
+Мы поедем туда {в} [июл]{е}.|Kami akan pergi ke sana {pada} bulan [Juli].
+[Весн]{ой} всё зелёное.|[Musim semi] semuanya hijau.
+Приходите {в} [среду] утром.|Datanglah [hari Rabu] pagi.
+[Дн]{ём} дети спят.|[Siang hari] anak-anak tidur.
+Каникулы начинаются {в} [январ]{е}.|Liburan mulai {pada} bulan [Januari].
+[Осен]{ью} часто идёт дождь.|[Musim gugur] sering hujan.
+{В} [воскресенье] музей закрыт.|[Hari Minggu] museumnya tutup.
+Врач работает [утр]{ом}.|Dokternya bekerja [pagi hari].
+Экзамен будет {во} [вторник].|Ujiannya [hari Selasa].
+#31
+*{Где} [вы живёте]?|{Di mana} [Anda tinggal]?
+*{Когда} [начинается] фильм?|{Kapan} filmnya [mulai]?
+*{Сколько} это [стоит]?|{Berapa} [harganya]?
+{Кто} [знает] ответ?|{Siapa} yang [tahu] jawabannya?
+{Что} ты [читаешь]?|{Apa} yang kamu [baca]?
+{Куда} [едет] этот автобус?|{Ke mana} bus ini [pergi]?
+{Почему} ты [грустный]?|{Mengapa} kamu [sedih]?
+{Как} [пройти] к музею?|{Bagaimana} cara [pergi] ke museum?
+{Откуда} [вы приехали]?|{Dari mana} [Anda datang]?
+{Сколько} [студентов] в группе?|{Berapa} [mahasiswa] di kelompok itu?
+{Где} [находится] аптека?|{Di mana} [letak] apotek?
+{Когда} [у тебя] день рождения?|{Kapan} ulang tahun[mu]?
+{Какой} [сегодня день]?|[Hari ini hari] {apa}?
+{Кто} [позвонил] утром?|{Siapa} yang [menelepon] tadi pagi?
+{Почему} магазин [закрыт]?|{Mengapa} tokonya [tutup]?
+{Что} вы [делаете] вечером?|{Apa} yang Anda [lakukan] malam hari?
+{Куда} [ты положил] ключи?|{Di mana} [kamu taruh] kuncinya?
+{Как} [себя чувствует] мама?|{Bagaimana} [keadaan] Ibu?
+#32
+*Я {не} [знаю].|Saya {tidak} [tahu].
+*Он {никогда не} [курит].|Dia {tidak pernah} [merokok].
+*{Нет}, это {не} [мой дом].|{Bukan}, ini {bukan} [rumah saya].
+Я {не} [ем] мясо.|Saya {tidak} [makan] daging.
+Сегодня {нет} [дождя].|Hari ini {tidak ada} [hujan].
+Она {ничего не} [сказала].|Dia {tidak} [mengatakan] {apa pun}.
+Мы {не} [работаем] в субботу.|Kami {tidak} [bekerja] hari Sabtu.
+{Никто не} [знает] его адрес.|{Tidak ada yang} [tahu] alamatnya.
+В доме {нет} [воды].|Di rumah {tidak ada} [air].
+Этот зонт {не} [мой].|Payung ini {bukan} milik [saya].
+Я {никогда не} [был] в Африке.|Saya {tidak pernah} [ke] Afrika.
+Он {не} [хочет] есть.|Dia {tidak} [mau] makan.
+Почему вы {не} [спите]?|Mengapa Anda {tidak} [tidur]?
+Я {ничего не} [понимаю].|Saya {tidak} [mengerti] {apa pun}.
+Здесь {нет} [свободных мест].|Di sini {tidak ada} [tempat kosong].
+Дети {не} [любят] лук.|Anak-anak {tidak} [suka] bawang.
+Мы {никогда не} [опаздываем].|Kami {tidak pernah} [terlambat].
+Чай {не} [горячий].|Tehnya {tidak} [panas].
+#33
+*Я студент, {а} [он врач].|Saya mahasiswa, {sedangkan} [dia dokter].
+*Я не иду, {потому что} [я болен].|Saya tidak pergi {karena} [saya sakit].
+*Идёт дождь, {поэтому} [мы дома].|Hujan, {jadi} [kami di rumah].
+Я купил хлеб {и} [сыр].|Saya membeli roti {dan} [keju].
+Квартира маленькая, {но} [уютная].|Apartemennya kecil, {tetapi} [nyaman].
+Ты будешь сок {или} [воду]?|Kamu mau jus {atau} [air]?
+Мама готовит, {а} [папа читает].|Ibu memasak, {sedangkan} [Ayah membaca].
+Я устал, {поэтому} [иду спать].|Saya lelah, {jadi} [pergi tidur].
+Он говорит быстро, {но} [понятно].|Dia berbicara cepat, {tetapi} [jelas].
+Мы пели {и} [танцевали].|Kami menyanyi {dan} [menari].
+Она рада, {потому что} завтра [праздник].|Dia senang {karena} besok [hari raya].
+Поедем на метро {или} [на такси]?|Kita naik metro {atau} [taksi]?
+Хочу купить машину, {но} [нет денег].|Saya mau membeli mobil, {tetapi} [tidak ada uang].
+Мой брат высокий, {а} [я низкий].|Kakak saya tinggi, {sedangkan} [saya pendek].
+Магазин закрыт, {поэтому} [нет молока].|Tokonya tutup, {jadi} [tidak ada susu].
+Я люблю зиму, {потому что} люблю [снег].|Saya suka musim dingin {karena} suka [salju].
+Здесь живут Анна {и} [Борис].|Di sini tinggal Anna {dan} [Boris].
+Суп вкусный, {но} [холодный].|Supnya enak, {tetapi} [dingin].
+#34
+*Я думаю, {что} [он дома].|Saya pikir [dia ada di rumah].
+*{Когда} [я дома], я читаю.|{Ketika} [di rumah], saya membaca.
+*Это мой [друг], {который} живёт в Москве.|Ini [teman] saya {yang} tinggal di Moskwa.
+Я знаю, {что} [ты прав].|Saya tahu {bahwa} [kamu benar].
+{Когда} [идёт дождь], я беру зонт.|{Ketika} [hujan], saya membawa payung.
+Вот [книга], {которую} я купил.|Ini [buku] {yang} saya beli.
+Она сказала, {что} [придёт завтра].|Dia berkata {bahwa} [akan datang besok].
+Я не знаю, {где} [мой телефон].|Saya tidak tahu {di mana} [telepon saya].
+[Девушка], {которая} поёт, моя сестра.|[Gadis] {yang} menyanyi itu adik saya.
+{Когда} [мне было пять лет], мы жили здесь.|{Ketika} [umur saya lima tahun], kami tinggal di sini.
+Мы рады, {что} [вы приехали].|Kami senang {bahwa} [Anda datang].
+Ты знаешь, {где} [живёт Анна]?|Kamu tahu {di mana} [Anna tinggal]?
+Мне нравится [дом], {который} стоит у реки.|Saya suka [rumah] {yang} ada di tepi sungai.
+Позвони мне, {когда} [будешь дома].|Telepon saya {ketika} [kamu di rumah].
+Папа думает, {что} [это дорого].|Ayah pikir {bahwa} [ini mahal].
+Где [письмо], {которое} пришло вчера?|Di mana [surat] {yang} datang kemarin?
+Скажите, {когда} [начинается урок]?|Tolong katakan {kapan} [pelajaran mulai]?
+Это [люди], {которые} мне помогли.|Ini [orang-orang] {yang} membantu saya.
+#35
+*{Меня зовут} [Анна].|{Nama saya} [Anna].
+*[Как] {вас зовут}?|[Siapa] {nama Anda}?
+*Я немного [говорю] {по-русски}.|Saya sedikit [berbahasa] {Rusia}.
+[Мою маму] {зовут} Ольга.|{Nama} [ibu saya] Olga.
+Ваша мама [говорит] {по-английски}?|Apakah ibu Anda [berbahasa] {Inggris}?
+Я уже год [изучаю] {русский язык}.|Saya sudah setahun [belajar] {bahasa Rusia}.
+{Его зовут} [Андрей Иванович].|{Namanya} [Andrei Ivanovich].
+Как [тебя] {зовут}, мальчик?|Siapa {nama}[mu], Nak?
+Она хорошо [говорит] {по-китайски}.|Dia [berbahasa] {Mandarin} dengan baik.
+[Мою собаку] {зовут} Шарик.|{Nama} [anjing saya] Sharik.
+{Японский язык} очень [трудный].|{Bahasa Jepang} sangat [sulit].
+Как это [будет] {по-русски}?|Apa ini dalam {bahasa Rusia}?
+{Её зовут} [Мария], она врач.|{Namanya} [Maria], dia dokter.
+Мы немного [читаем] {по-немецки}.|Kami sedikit [membaca] dalam {bahasa Jerman}.
+[Моего брата] {зовут} Саша.|{Nama} [adik saya] Sasha.
+Дети в школе [учат] {английский язык}.|Di sekolah anak-anak [belajar] {bahasa Inggris}.
+Он не [понимает] {по-русски}.|Dia tidak [mengerti] {bahasa Rusia}.
+[Как] {зовут} вашу учительницу?|[Siapa] {nama} guru Anda?
+#36
+*Сегодня [холодн]{о}.|Hari ini [dingin].
+*{Мне} [жарк]{о}.|{Saya} [kepanasan].
+*Вчера было [тепл]{о}.|Kemarin [hangat].
+Летом здесь очень [жарк]{о}.|Musim panas di sini sangat [panas].
+{Мне} [холодно], закрой окно.|{Saya} [kedinginan], tutup jendelanya.
+Детям [скучн]{о} дома.|Anak-anak [bosan] di rumah.
+В комнате [темн]{о}.|Di kamar [gelap].
+{Ему} [трудно] говорить.|{Dia} [sulit] berbicara.
+Сегодня в городе [тих]{о}.|Hari ini di kota [sepi].
+{Нам} очень [весело] вместе.|{Kami} sangat [gembira] bersama.
+Здесь [красив]{о} весной.|Di sini [indah] pada musim semi.
+{Ей} сегодня [грустно].|{Dia} [sedih] hari ini.
+На улице уже [светл]{о}.|Di luar sudah [terang].
+{Вам} [удобно] сидеть здесь?|Apakah {Anda} [nyaman] duduk di sini?
+Завтра будет [прохладн]{о}.|Besok akan [sejuk].
+{Мне} [интересно] читать эту книгу.|{Saya} [tertarik] membaca buku ini.
+В горах [опасн]{о} зимой.|Di gunung [berbahaya] pada musim dingin.
+{Тебе} не [страшно] одному?|{Kamu} tidak [takut] sendirian?

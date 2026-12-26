@@ -1,0 +1,528 @@
+# Kosakata A2 (dan beberapa kata A1 yang terlewat). Kolom sama dengan A1_kosakata.txt. Level tiap kata di tools/level_baru.txt.
+N:akhir|o fim|O fim do filme é triste.|Akhir film itu sedih.|
+N:awal|o começo|Gosto do começo desta história.|Saya suka awal cerita ini.|
+N:alasan|o motivo|Qual é o motivo da sua visita?|Apa alasan kunjungan Anda?|
+N:alat|a ferramenta|Preciso de uma ferramenta para a bicicleta.|Saya butuh alat untuk sepeda.|
+N:arti|o significado|Não sei o significado desta palavra.|Saya tidak tahu arti kata ini.|
+N:acara|o evento|O evento começa às nove horas.|Acaranya mulai pukul sembilan.|
+N:aturan|a regra|As regras do jogo são fáceis.|Aturan permainannya mudah.|
+N:budaya|a cultura|Quero conhecer a cultura do Brasil.|Saya ingin mengenal budaya Brasil.|
+N:daftar|a lista|Fiz uma lista de compras.|Saya membuat daftar belanja.|
+N:derajat|o grau|Hoje está fazendo trinta graus.|Hari ini suhunya tiga puluh derajat.|
+N:es|o gelo|Um suco sem gelo, por favor.|Tolong jus satu, tanpa es.|
+N:hasil|o resultado|O resultado da prova sai amanhã.|Hasil ujiannya keluar besok.|
+N:handuk|a toalha|A toalha está no banheiro.|Handuknya ada di kamar mandi.|
+N:hewan peliharaan|o animal de estimação|Você tem um animal de estimação?|Apakah kamu punya hewan peliharaan?|
+N:ide|a ideia|Que boa ideia!|Ide yang bagus!|
+N:ilmu pengetahuan|a ciência|Meu filho gosta muito de ciência.|Anak saya sangat suka ilmu pengetahuan.|
+N:istirahat|a pausa|Vamos fazer uma pausa de dez minutos.|Ayo kita istirahat sepuluh menit.|
+N:jamur|o cogumelo|Quero uma pizza de cogumelos.|Saya mau pizza jamur.|
+N:janji temu|o compromisso|Tenho um compromisso às três horas.|Saya ada janji temu pukul tiga.|Janji bertemu atau acara yang sudah terjadwal; janji untuk berbuat sesuatu = promessa.
+N:kalender|o calendário|O calendário está na parede.|Kalendernya ada di dinding.|
+N:kebiasaan|o hábito|Ler antes de dormir é um bom hábito.|Membaca sebelum tidur adalah kebiasaan yang baik.|
+N:kecelakaan|o acidente|Ontem houve um acidente nesta rua.|Kemarin ada kecelakaan di jalan ini.|
+N:kegiatan|a atividade|A escola tem muitas atividades à tarde.|Sekolah itu punya banyak kegiatan pada sore hari.|
+N:kesehatan|a saúde|Comer frutas faz bem à saúde.|Makan buah baik untuk kesehatan.|
+N:keberuntungan|a sorte|Hoje não tive sorte.|Hari ini saya tidak beruntung.|Boa sorte! = Semoga berhasil!
+N:kebahagiaan|a felicidade|O dinheiro não traz felicidade.|Uang tidak membawa kebahagiaan.|
+N:langkah|o passo|O bebê deu o primeiro passo.|Bayi itu mengambil langkah pertamanya.|Melangkah = dar um passo.
+N:lalu lintas|o trânsito|O trânsito está ruim hoje de manhã.|Lalu lintas padat pagi ini.|
+N:listrik|a eletricidade|A casa ficou sem eletricidade ontem.|Kemarin listrik di rumah itu padam.|Sehari-hari orang Brasil juga bilang a luz.
+N:luar negeri|o exterior|Minha tia mora no exterior.|Bibi saya tinggal di luar negeri.|
+N:mangkuk|a tigela|Coloque a sopa na tigela.|Taruh supnya di mangkuk.|
+N:masa depan|o futuro|Penso muito no futuro.|Saya banyak berpikir tentang masa depan.|
+N:mesin cuci|a máquina de lavar|A máquina de lavar não está funcionando.|Mesin cucinya tidak berfungsi.|
+N:musisi|o músico|O pai dela é músico.|Ayahnya musisi.|
+N:pabrik|a fábrica|Meu pai trabalha numa fábrica de sapatos.|Ayah saya bekerja di pabrik sepatu.|
+N:pekerja|o trabalhador|Os trabalhadores almoçam ao meio-dia.|Para pekerja makan siang pada tengah hari.|
+N:pelanggan|o cliente|O cliente pagou com cartão.|Pelanggan itu membayar dengan kartu.|
+N:pemandangan|a vista|A vista daqui é linda.|Pemandangan dari sini indah.|
+N:penyakit|a doença|O médico conhece bem essa doença.|Dokter itu mengenal baik penyakit tersebut.|
+N:pendapat|a opinião|Qual é a sua opinião?|Apa pendapat Anda?|
+N:pengalaman|a experiência|A viagem foi uma ótima experiência.|Perjalanan itu pengalaman yang luar biasa.|
+N:perabotan|o móvel|Compramos móveis novos para a sala.|Kami membeli perabot baru untuk ruang tamu.|
+N:perasaan|o sentimento|Ela não fala dos seus sentimentos.|Dia tidak membicarakan perasaannya.|
+N:pertunjukan|o espetáculo|O espetáculo começa às oito da noite.|Pertunjukannya mulai pukul delapan malam.|Untuk teater, tari, atau sirkus; konser musik = o show.
+N:pusat perbelanjaan|o shopping|No domingo vamos ao shopping.|Hari Minggu kami pergi ke pusat perbelanjaan.|
+N:program|o programa|Este programa de televisão é engraçado.|Program televisi ini lucu.|Kata berakhiran -a, tetapi maskulin.
+N:rapat|a reunião|A reunião é na segunda-feira.|Rapatnya hari Senin.|
+N:rencana|o plano|Você tem planos para o sábado?|Kamu punya rencana untuk hari Sabtu?|
+N:rokok|o cigarro|O cigarro faz mal à saúde.|Rokok tidak baik untuk kesehatan.|
+N:rumput|a grama|O cachorro dorme na grama.|Anjing itu tidur di rumput.|Feminin; satuan berat gram = o grama.
+N:sabun|o sabonete|Lave as mãos com sabonete.|Cucilah tangan dengan sabun.|Sabun mandi; sabun cuci = o sabão.
+N:sampah|o lixo|Você pode levar o lixo para fora?|Bisakah kamu membawa sampah ke luar?|
+N:sakit kepala|a dor de cabeça|Estou com dor de cabeça.|Saya sakit kepala.|Pakai estar com, tanpa artikel.
+N:seni|a arte|Ela estuda arte na universidade.|Dia belajar seni di universitas.|
+N:seragam|o uniforme|Os alunos usam uniforme azul.|Para murid memakai seragam biru.|
+N:situs web|o site|Comprei o livro neste site.|Saya membeli buku itu di situs web ini.|Diucapkan kira-kira sáiti.
+N:suhu|a temperatura|A temperatura vai cair à noite.|Suhu akan turun pada malam hari.|
+N:sisi|o lado|Minha casa fica do lado direito.|Rumah saya ada di sisi kanan.|
+N:tanah|a terra|A terra está molhada depois da chuva.|Tanahnya basah setelah hujan.|
+N:tanda|o sinal|Ele fez um sinal com a mão.|Dia memberi tanda dengan tangan.|Juga berarti lampu merah dalam percakapan.
+N:tim|a equipe|Nossa equipe ganhou o jogo.|Tim kami memenangkan pertandingan itu.|Tim sepak bola biasanya o time.
+N:topik|o assunto|Vamos mudar de assunto?|Bagaimana kalau kita ganti topik?|
+N:tugas|a tarefa|Já terminei todas as tarefas.|Saya sudah menyelesaikan semua tugas.|
+N:undangan|o convite|Muito obrigado pelo convite!|Terima kasih banyak atas undangannya!|
+N:remaja|o adolescente|Os adolescentes gostam desta música.|Para remaja suka lagu ini.|
+N:tujuan|o objetivo|Meu objetivo é falar bem português.|Tujuan saya adalah lancar berbahasa Portugis.|
+N:berita|a notícia|Li essa notícia no jornal.|Saya membaca berita itu di koran.|
+N:bos|o chefe|Meu chefe está de férias.|Bos saya sedang berlibur.|
+N:bukit|a colina|Há uma igreja velha na colina.|Ada gereja tua di bukit itu.|
+N:cincin|o anel|Este anel é de ouro.|Cincin ini dari emas.|
+N:gunting|a tesoura|Onde está a tesoura?|Di mana guntingnya?|Satu gunting = tunggal: uma tesoura.
+N:liburan musim panas|as férias de verão|As férias de verão começam em dezembro.|Liburan musim panas mulai bulan Desember.|Musim panas di Brasil: Desember sampai Maret.
+N:mata pelajaran|a matéria|Matemática é a minha matéria preferida.|Matematika adalah mata pelajaran favorit saya.|
+N:masyarakat|a sociedade|A sociedade muda muito rápido.|Masyarakat berubah sangat cepat.|
+N:lapangan olahraga|a quadra|As crianças jogam basquete na quadra.|Anak-anak bermain basket di lapangan.|Lapangan basket, voli, atau tenis; lapangan sepak bola = o campo.
+N:panci|a panela|Cuidado, a panela está quente!|Awas, pancinya panas!|
+N:badai|a tempestade|A tempestade derrubou duas árvores.|Badai itu merobohkan dua pohon.|
+N:kacamata hitam|os óculos de sol|Esqueci meus óculos de sol em casa.|Kacamata hitam saya tertinggal di rumah.|
+N:biaya|o custo|O custo de vida aqui é alto.|Biaya hidup di sini tinggi.|
+N:bagian|a parte|A última parte do livro é triste.|Bagian terakhir buku itu sedih.|
+N:obral|a liquidação|Esta loja está em liquidação.|Toko ini sedang obral.|
+N:lansia|o idoso|Este assento é para idosos.|Tempat duduk ini untuk lansia.|
+N:tempat kerja|o local de trabalho|Meu local de trabalho é longe.|Tempat kerja saya jauh.|
+N:tempat tinggal|a moradia|A moradia nesta cidade é cara.|Tempat tinggal di kota ini mahal.|
+N:pegawai|o funcionário|Ele é funcionário de um banco.|Dia pegawai bank.|
+N:tahun baru|o Ano Novo|Passamos o Ano Novo na praia.|Kami melewatkan Tahun Baru di pantai.|Ucapannya: Feliz Ano Novo!
+N:bumi|o planeta Terra|O planeta Terra é redondo.|Planet Bumi itu bulat.|Sering cukup a Terra, dengan huruf besar.
+N:ac|o ar-condicionado|Você pode ligar o ar-condicionado?|Bisakah kamu menyalakan AC?|
+N:salam|a saudação|“Bom dia” é uma saudação.|“Selamat pagi” adalah sebuah salam.|
+N:kepala sekolah|o diretor|O diretor da escola fala com os pais.|Kepala sekolah berbicara dengan para orang tua.|
+N:loket|a bilheteria|Compramos os ingressos na bilheteria.|Kami membeli tiket di loket.|
+N:tisu|o lenço de papel|Você tem um lenço de papel?|Apakah kamu punya tisu?|
+N:kosmetik|a maquiagem|Ela usa pouca maquiagem.|Dia memakai sedikit kosmetik.|
+N:alat musik|o instrumento|Você toca algum instrumento?|Apakah kamu memainkan alat musik?|
+N:bersepeda|o ciclismo|O ciclismo é um esporte popular aqui.|Bersepeda adalah olahraga populer di sini.|
+N:cahaya|a luz|A luz do sol entra pela janela.|Cahaya matahari masuk lewat jendela.|
+V:berbohong|mentir|Não minta para mim!|Jangan berbohong kepada saya!|Bentuk eu: minto.
+V:berdoa|rezar|Minha avó reza todas as noites.|Nenek saya berdoa setiap malam.|
+V:berhasil|conseguir|Consegui abrir a porta!|Saya berhasil membuka pintunya!|Langsung diikuti kata kerja dasar: conseguir fazer.
+V:berharap|esperar que|Espero que você goste do presente.|Saya harap kamu suka hadiahnya.|Setelah que dipakai bentuk subjuntivo.
+V:berlatih|treinar|A equipe treina três vezes por semana.|Tim itu berlatih tiga kali seminggu.|
+V:bergerak|mexer-se|Não se mexa, por favor!|Tolong jangan bergerak!|
+V:bermimpi|sonhar|Sonhei com você esta noite.|Saya memimpikan kamu semalam.|Pakai com: sonhar com alguém.
+V:bernapas|respirar|Respire devagar pelo nariz.|Bernapaslah pelan-pelan lewat hidung.|
+V:berteriak|gritar|Por que você está gritando?|Kenapa kamu berteriak?|
+V:berubah|mudar|O tempo mudou de repente.|Cuaca tiba-tiba berubah.|
+V:jatuh|cair|O menino caiu da bicicleta.|Anak laki-laki itu jatuh dari sepeda.|
+V:ikut serta|participar|Quero participar do concurso.|Saya ingin ikut serta dalam lomba itu.|Pakai de: participar de.
+V:melompat|pular|O gato pulou da janela.|Kucing itu melompat dari jendela.|
+V:memperbaiki|consertar|Meu tio consertou o rádio.|Paman saya memperbaiki radio itu.|Bukan concertar.
+V:membangun|construir|Eles vão construir uma ponte nova.|Mereka akan membangun jembatan baru.|
+V:membangunkan|despertar|O barulho despertou o bebê.|Suara bising itu membangunkan bayi.|Sehari-hari lebih sering acordar.
+V:memberitahu|avisar|Avise quando você chegar.|Beri tahu kalau kamu sudah sampai.|
+V:memegang|segurar|Segure a minha mão.|Pegang tangan saya.|
+V:memotong|cortar|Ele está cortando o bolo.|Dia sedang memotong kue.|
+V:memotret|fotografar|Ela gosta de fotografar pássaros.|Dia suka memotret burung.|Sehari-hari juga tirar foto.
+V:memutuskan|decidir|Decidimos ficar em casa.|Kami memutuskan untuk tinggal di rumah.|
+V:menabung|economizar|Estou economizando para uma viagem.|Saya sedang menabung untuk perjalanan.|
+V:menang|ganhar|Quem ganhou o jogo ontem?|Siapa yang menang dalam pertandingan kemarin?|Juga berarti mendapat hadiah atau gaji.
+V:mencetak|imprimir|Preciso imprimir este documento.|Saya perlu mencetak dokumen ini.|
+V:mendaftar|inscrever-se|Eu me inscrevi no curso de inglês.|Saya mendaftar di kursus bahasa Inggris.|
+V:mendiskusikan|discutir|Vamos discutir o plano amanhã.|Kita akan mendiskusikan rencana itu besok.|Bisa juga berarti bertengkar mulut.
+V:menebak|adivinhar|Adivinhe quem telefonou hoje!|Tebak siapa yang menelepon hari ini!|
+V:mengisi|preencher|Preencha este formulário, por favor.|Tolong isi formulir ini.|Untuk formulir; mengisi gelas atau botol = encher.
+V:mengganti|trocar|Preciso trocar a lâmpada da cozinha.|Saya perlu mengganti lampu dapur.|
+V:mengembalikan|devolver|Já devolvi os livros à biblioteca.|Saya sudah mengembalikan buku-buku itu ke perpustakaan.|
+V:mengubah|alterar|O hotel alterou a data da reserva.|Hotel itu mengubah tanggal reservasinya.|
+V:mengumpulkan|juntar|As crianças juntam folhas no parque.|Anak-anak mengumpulkan daun di taman.|
+V:menikmati|aproveitar|Aproveite bem as férias!|Nikmati liburanmu!|
+V:meninggal|morrer|O avô dela morreu no ano passado.|Kakeknya meninggal tahun lalu.|
+V:menjemput|buscar|Vou buscar meu filho na escola.|Saya akan menjemput anak saya di sekolah.|
+V:menawarkan|oferecer|Ela ofereceu café aos convidados.|Dia menawarkan kopi kepada para tamu.|
+V:menyentuh|tocar|Não toque no prato, está quente!|Jangan sentuh piringnya, panas!|Juga berarti memainkan alat musik.
+V:menyewa|alugar|Alugamos um carro no aeroporto.|Kami menyewa mobil di bandara.|
+V:menyiapkan|preparar|Meu marido está preparando o jantar.|Suami saya sedang menyiapkan makan malam.|
+V:menyimpan|guardar|Guarde o leite na geladeira.|Simpan susunya di kulkas.|
+V:menyelamatkan|salvar|O médico salvou a vida dele.|Dokter itu menyelamatkan nyawanya.|
+V:merayakan|comemorar|Vamos comemorar o seu aniversário!|Ayo kita rayakan ulang tahunmu!|
+V:merawat|cuidar|Ela cuida da mãe doente.|Dia merawat ibunya yang sakit.|Pakai de: cuidar de alguém.
+V:merebus|ferver|Ferva a água antes de beber.|Rebus airnya sebelum diminum.|
+V:merapikan|arrumar|Arrume o seu quarto agora!|Rapikan kamarmu sekarang!|
+V:meminjam|pegar emprestado|Posso pegar emprestado o seu lápis?|Boleh saya meminjam pensilmu?|Meminjamkan = emprestar.
+V:meminjamkan|emprestar|Você pode me emprestar uma caneta?|Bisakah kamu meminjami saya pulpen?|Orang yang memberi pinjaman; meminjam = pegar emprestado.
+V:pindah rumah|mudar-se|Eles se mudaram para São Paulo.|Mereka pindah rumah ke São Paulo.|
+V:tumbuh|crescer|As plantas crescem rápido no verão.|Tanaman tumbuh cepat pada musim panas.|
+V:terjadi|acontecer|O que aconteceu aqui?|Apa yang terjadi di sini?|
+V:menggantung|pendurar|Pendure o casaco atrás da porta.|Gantung mantelnya di belakang pintu.|
+V:menekan|apertar|Aperte este botão para abrir.|Tekan tombol ini untuk membuka.|
+V:menandatangani|assinar|Assine aqui, por favor.|Silakan tanda tangan di sini.|
+V:menuangkan|despejar|Despeje o leite na tigela.|Tuangkan susunya ke mangkuk.|
+V:mengangkat|levantar|Levante a mão para perguntar.|Angkat tangan untuk bertanya.|
+V:bertambah|aumentar|O número de turistas aumentou.|Jumlah turis bertambah.|
+V:berbagi|compartilhar|Eu compartilho o quarto com minha irmã.|Saya berbagi kamar dengan saudara perempuan saya.|
+V:memperhatikan|prestar atenção|Preste atenção na aula!|Perhatikan pelajarannya!|
+V:mengantar|levar|Eu levo meu filho à escola.|Saya mengantar anak saya ke sekolah.|Membawa pergi ke tempat lain; membawa ke sini = trazer.
+V:mencatat|anotar|Anote o meu endereço, por favor.|Tolong catat alamat saya.|
+V:menambah|acrescentar|Acrescente um pouco de sal.|Tambahkan sedikit garam.|
+V:berolahraga|fazer exercício|Faço exercício todas as manhãs.|Saya berolahraga setiap pagi.|
+V:parkir|estacionar|É proibido estacionar aqui.|Dilarang parkir di sini.|
+V:menginap|hospedar-se|Nós nos hospedamos num hotel barato.|Kami menginap di hotel murah.|
+A:aneh|estranho|Ouvi um som estranho ontem à noite.|Saya mendengar suara aneh tadi malam.|Kawan palsu: strange, bukan orang asing.
+A:asing|estrangeiro|Ele coleciona moedas estrangeiras.|Dia mengoleksi koin asing.|
+A:berguna|útil|Obrigada, este mapa é muito útil.|Terima kasih, peta ini sangat berguna.|
+A:berawan|nublado|O céu está nublado hoje.|Langit berawan hari ini.|
+A:cerah|ensolarado|Amanhã vai ser um dia ensolarado.|Besok akan menjadi hari yang cerah.|
+A:gugup|nervoso|Fico nervoso antes das provas.|Saya gugup sebelum ujian.|
+A:hamil|grávida|Minha tia está grávida.|Bibi saya sedang hamil.|
+A:hati-hati|cuidadoso|Meu avô é um motorista cuidadoso.|Kakek saya pengemudi yang hati-hati.|
+A:istimewa|especial|Hoje é um dia especial.|Hari ini hari yang istimewa.|
+A:kering|seco|As roupas já estão secas.|Pakaiannya sudah kering.|
+A:lembut|macio|Este travesseiro é muito macio.|Bantal ini sangat lembut.|Lembut atau empuk saat disentuh.
+A:malas|preguiçoso|Meu gato é gordo e preguiçoso.|Kucing saya gemuk dan malas.|
+A:matang|maduro|As bananas já estão maduras.|Pisangnya sudah matang.|Untuk buah; juga dewasa untuk orang.
+A:modern|moderno|A cozinha deles é moderna.|Dapur mereka modern.|
+A:mungkin|possível|É possível pagar com cartão?|Apakah mungkin membayar dengan kartu?|
+A:mustahil|impossível|Nada é impossível.|Tidak ada yang mustahil.|
+A:membosankan|chato|O filme foi longo e chato.|Film itu panjang dan membosankan.|Untuk orang: menyebalkan.
+A:nyaman|confortável|Este sofá é bem confortável.|Sofa ini cukup nyaman.|
+A:perlu|necessário|Não é necessário reservar.|Tidak perlu memesan tempat.|
+A:populer|popular|Este cantor é popular entre os jovens.|Penyanyi ini populer di kalangan anak muda.|
+A:puas|satisfeito|Os clientes estão satisfeitos.|Para pelanggan puas.|Setelah makan: kenyang.
+A:rusak|quebrado|O elevador está quebrado de novo.|Liftnya rusak lagi.|
+A:segar|fresco|Compro peixe fresco na feira.|Saya membeli ikan segar di pasar.|
+A:sopan|educado|Seus filhos são muito educados.|Anak-anak Anda sangat sopan.|Kawan palsu: biasanya sopan, bukan terpelajar.
+A:tampan|bonito|O namorado dela é bonito.|Pacarnya tampan.|
+A:terkejut|surpreso|Fiquei surpreso com o preço.|Saya terkejut dengan harganya.|
+A:umum|comum|Silva é um sobrenome comum no Brasil.|Silva adalah marga yang umum di Brasil.|
+A:normal|normal|A temperatura dele está normal.|Suhu tubuhnya normal.|
+A:pahit|amargo|Este remédio é muito amargo.|Obat ini sangat pahit.|
+A:ketat|apertado|Esta calça está muito apertada.|Celana ini terlalu ketat.|
+A:terjaga|acordado|O bebê ainda está acordado.|Bayinya masih terjaga.|
+A:imut|fofo|Que cachorrinho fofo!|Anjing kecil yang imut!|
+O:akhirnya|finalmente|O ônibus finalmente chegou.|Busnya akhirnya datang.|
+O:belum|ainda não|Ainda não almocei.|Saya belum makan siang.|
+O:hampir|quase|O jantar está quase pronto.|Makan malamnya hampir siap.|
+O:namun|no entanto|É caro; no entanto, vale a pena.|Harganya mahal; namun, itu sepadan.|Agak resmi; sehari-hari cukup mas.
+O:di mana-mana|em todo lugar|Procurei a chave em todo lugar.|Saya mencari kunci itu di mana-mana.|
+O:segalanya|tudo|Tudo mudou nesta cidade.|Segalanya berubah di kota ini.|Tidak berubah bentuk; todo dan todos mengikuti kata benda.
+O:sebenarnya|na verdade|Na verdade, não gosto de café.|Sebenarnya, saya tidak suka kopi.|
+O:sekali|uma vez|Vou ao cinema uma vez por mês.|Saya ke bioskop sekali sebulan.|
+O:baru saja|agora há pouco|Ela saiu agora há pouco.|Dia baru saja keluar.|
+O:sayangnya|infelizmente|Infelizmente, não posso ir à festa.|Sayangnya, saya tidak bisa datang ke pesta.|
+O:di seberang|do outro lado|O banco fica do outro lado da rua.|Bank itu ada di seberang jalan.|
+O:menuju|em direção a|Este trem vai em direção a Santos.|Kereta ini menuju Santos.|Bila bertemu artikel a, menjadi em direção à.
+O:saat ini|atualmente|Atualmente, moro com meus pais.|Saat ini saya tinggal bersama orang tua saya.|Kawan palsu: bukan actually.
+O:kira-kira|mais ou menos|A viagem dura mais ou menos duas horas.|Perjalanannya kira-kira dua jam.|Sebagai jawaban atas Tudo bem?: biasa saja.
+O:tepat|exatamente|São exatamente dez horas.|Sekarang tepat pukul sepuluh.|
+O:sendiri|por conta própria|Ele aprendeu inglês por conta própria.|Dia belajar bahasa Inggris sendiri.|Dengan usaha sendiri; seorang diri = sozinho.
+O:melawan|contra|O Brasil joga contra o Japão.|Brasil bermain melawan Jepang.|
+O:satu sama lain|um ao outro|Eles ajudam um ao outro.|Mereka membantu satu sama lain.|
+O:tetap|mesmo assim|Está chovendo, mas vou mesmo assim.|Hujan turun, tetapi saya tetap pergi.|
+N:bola voli|o vôlei|Jogamos vôlei na praia aos domingos.|Kami bermain voli di pantai setiap hari Minggu.|
+N:hamburger|o hambúrguer|Um hambúrguer com queijo, por favor.|Tolong hamburger satu, pakai keju.|
+N:mawar|a rosa|Ele comprou rosas para a esposa.|Dia membeli mawar untuk istrinya.|
+N:perahu|o barco|Fomos à ilha de barco.|Kami pergi ke pulau itu naik perahu.|
+N:tengah|o meio|Há uma mesa no meio da sala.|Ada meja di tengah ruang tamu.|
+N:tes|o teste|O professor vai dar um teste hoje.|Guru akan memberi tes hari ini.|
+N:ladang|o campo|Os agricultores trabalham no campo.|Para petani bekerja di ladang.|Juga berarti pedesaan atau lapangan sepak bola.
+N:potong|a fatia|Quero só uma fatia de bolo.|Saya mau satu potong kue saja.|
+N:balon|o balão|O balão vermelho voou para longe.|Balon merah itu terbang jauh.|
+N:baris|a fila|A fila do banco é longa.|Antrean di bank panjang.|Barisan antre; baris tulisan = a linha.
+N:cangkir besar|a caneca|Tomo café numa caneca grande.|Saya minum kopi dengan cangkir besar.|Biasanya bergagang dan lebih besar daripada a xícara.
+N:gorden|a cortina|Feche a cortina, por favor.|Tolong tutup gordennya.|
+N:ham|o presunto|Comi pão com queijo e presunto.|Saya makan roti dengan keju dan ham.|Daging babi; perhatikan bila memesan makanan.
+N:kabar|a novidade|Tem alguma novidade hoje?|Ada kabar baru hari ini?|
+N:kasir|o caixa|O caixa do supermercado é simpático.|Kasir supermarket itu ramah.|Bila orangnya perempuan: a caixa, sama dengan kata untuk kotak.
+N:kelahiran|o nascimento|Escreva a data de nascimento aqui.|Tulis tanggal lahir di sini.|
+N:kipas|o ventilador|Está quente, ligue o ventilador.|Panas, nyalakan kipas anginnya.|Kipas listrik; kipas tangan = o leque.
+N:nilai|a nota|Ela tirou uma nota boa na prova.|Dia mendapat nilai bagus dalam ujian.|Mendapat nilai = tirar uma nota.
+N:penghapus|a borracha|Você me empresta a borracha?|Bolehkah saya pinjam penghapusmu?|Juga berarti karet.
+N:potongan|o pedaço|Cortei a carne em pedaços pequenos.|Saya memotong daging menjadi potongan kecil.|
+N:steak|o bife|Ele pediu bife com batata frita.|Dia memesan steak dengan kentang goreng.|
+N:krim|o creme|Passe este creme nas mãos.|Oleskan krim ini di tangan.|
+N:daging babi|a carne de porco|Eu não como carne de porco.|Saya tidak makan daging babi.|
+N:tata bahasa|a gramática|A gramática portuguesa não é fácil.|Tata bahasa Portugis tidak mudah.|
+N:kartun|o desenho animado|As crianças assistem a um desenho animado.|Anak-anak menonton kartun.|
+N:mangga|a manga|Esta manga está muito doce.|Mangga ini manis sekali.|Juga berarti lengan baju.
+N:pelafalan|a pronúncia|A sua pronúncia é muito boa.|Pelafalanmu sangat bagus.|
+N:sapu|a vassoura|A vassoura está atrás da porta.|Sapunya ada di belakang pintu.|
+N:blus|a blusa|Ela está usando uma blusa branca.|Dia memakai blus putih.|
+N:kastil|o castelo|O rei morava neste castelo.|Raja itu dulu tinggal di kastil ini.|
+N:lemari pakaian|o guarda-roupa|As camisas estão no guarda-roupa.|Kemeja-kemeja itu ada di lemari pakaian.|
+N:piyama|o pijama|Fiquei de pijama o dia todo.|Saya memakai piyama sepanjang hari.|
+N:sma|o ensino médio|Meu primo terminou o ensino médio.|Sepupu saya sudah lulus SMA.|
+N:kekuatan|a força|Não tenho força para levantar isto.|Saya tidak punya kekuatan untuk mengangkat ini.|
+N:ekor|o rabo|O cachorro tem o rabo curto.|Anjing itu berekor pendek.|
+N:karakter|o personagem|O personagem principal é uma menina.|Karakter utamanya seorang anak perempuan.|Tokoh cerita; watak seseorang = o caráter.
+N:penata rambut|o cabeleireiro|O cabeleireiro cortou bem o meu cabelo.|Penata rambut itu memotong rambut saya dengan bagus.|
+N:pom bensin|o posto de gasolina|Vamos parar no posto de gasolina.|Ayo kita berhenti di pom bensin.|
+N:selada|a alface|Lave bem a alface.|Cuci seladanya baik-baik.|
+N:tisu toilet|o papel higiênico|O papel higiênico acabou.|Tisu toiletnya habis.|
+N:perguruan tinggi|a faculdade|Meu irmão está na faculdade.|Saudara laki-laki saya sedang kuliah di perguruan tinggi.|
+N:terjemahan|a tradução|A tradução deste texto está errada.|Terjemahan teks ini salah.|
+N:penonton|o público|O público gostou muito do espetáculo.|Penonton sangat menyukai pertunjukan itu.|
+N:kura-kura|a tartaruga|A tartaruga anda bem devagar.|Kura-kura berjalan sangat lambat.|
+O:apa pun|qualquer coisa|Ele come qualquer coisa.|Dia makan apa pun.|
+O:di samping|ao lado de|Ela mora ao lado de uma padaria.|Dia tinggal di samping toko roti.|
+O:daripada|do que|Você é mais alto do que eu.|Kamu lebih tinggi daripada saya.|
+O:dua kali|duas vezes|Já li este livro duas vezes.|Saya sudah membaca buku ini dua kali.|
+O:keduanya|os dois|Os dois são meus amigos.|Keduanya teman saya.|Bila semuanya perempuan: as duas.
+O:sungguh|realmente|Este lugar é realmente lindo.|Tempat ini sungguh indah.|
+O:bahkan|até mesmo|Até mesmo meu avô usa internet.|Bahkan kakek saya memakai internet.|
+O:sebentar|um momento|Espere um momento, por favor.|Tolong tunggu sebentar.|
+O:sedikit demi sedikit|aos poucos|Estou melhorando aos poucos.|Saya membaik sedikit demi sedikit.|
+O:siapa pun|qualquer pessoa|Qualquer pessoa pode entrar aqui.|Siapa pun boleh masuk ke sini.|
+O:masing-masing|cada um|Cada um paga a sua conta.|Masing-masing membayar tagihannya sendiri.|
+O:selain|além de|Além de inglês, ela fala francês.|Selain bahasa Inggris, dia bisa berbahasa Prancis.|
+O:sekitar|por volta de|Cheguei por volta de meio-dia.|Saya tiba sekitar tengah hari.|Dengan jam lain: por volta das seis.
+O:mungkin besar|provavelmente|Provavelmente vai chover à tarde.|Kemungkinan besar nanti sore hujan.|
+O:pada saat yang sama|ao mesmo tempo|Todos falaram ao mesmo tempo.|Semua orang berbicara pada saat yang sama.|
+O:sebentar lagi|daqui a pouco|O filme começa daqui a pouco.|Filmnya mulai sebentar lagi.|
+O:suatu saat|um dia|Um dia vou morar no Brasil.|Suatu saat saya akan tinggal di Brasil.|
+O:setiap tahun|todos os anos|Viajamos para a praia todos os anos.|Kami berlibur ke pantai setiap tahun.|
+V:kelihatan|parecer|Você parece cansado hoje.|Kamu kelihatan lelah hari ini.|
+V:bersepeda|andar de bicicleta|Minha filha aprendeu a andar de bicicleta.|Putri saya sudah bisa bersepeda.|
+V:ada|existir|Existem muitas línguas no mundo.|Ada banyak bahasa di dunia.|Mengikuti jumlah: existe um, existem muitos.
+V:berarti|significar|O que significa esta palavra?|Apa arti kata ini?|
+V:makan siang|almoçar|Hoje vou almoçar com um colega.|Hari ini saya akan makan siang dengan rekan.|
+V:mengaduk|misturar|Misture os ovos com o açúcar.|Aduk telur dengan gula.|
+V:menyetrika|passar roupa|Não gosto de passar roupa.|Saya tidak suka menyetrika.|
+V:memukul|bater|Ele bateu na mesa com a mão.|Dia memukul meja dengan tangan.|Bater na porta = mengetuk pintu.
+V:menggambarkan|descrever|Descreva a sua casa em português.|Gambarkan rumahmu dalam bahasa Portugis.|Dengan kata-kata; dengan pensil = desenhar.
+V:berbelok|virar|Vire à direita no semáforo.|Belok kanan di lampu lalu lintas.|
+V:cocok|combinar|Esta blusa combina com a saia.|Blus ini cocok dengan roknya.|Juga berarti membuat janji: combinado! = sepakat!
+V:menempel|colar|Vou colar a foto no caderno.|Saya akan menempel foto itu di buku tulis.|
+V:mengetik|digitar|Digite a sua senha, por favor.|Silakan ketik kata sandi Anda.|
+V:merekam|gravar|Gravei um vídeo da festa.|Saya merekam video pesta itu.|
+V:merasakan|sentir|Sinto uma dor no braço.|Saya merasakan sakit di lengan.|Dengan se untuk keadaan diri: eu me sinto bem.
+V:melepas|tirar|Tire os sapatos antes de entrar.|Lepaskan sepatu sebelum masuk.|Tirar uma foto = mengambil foto.
+V:berlanjut|continuar|A chuva continua até amanhã.|Hujan berlanjut sampai besok.|
+V:hilang|desaparecer|Meu gato desapareceu ontem.|Kucing saya hilang kemarin.|
+V:mempercayai|acreditar|Eu acredito em você.|Saya mempercayai kamu.|Pakai em: acreditar em.
+V:patah|quebrar|O galho quebrou com o vento.|Dahan itu patah karena angin.|
+V:menyerahkan|entregar|Entreguei a tarefa ao professor.|Saya menyerahkan tugas itu kepada guru.|
+V:peduli|importar-se|Ele não se importa com dinheiro.|Dia tidak peduli soal uang.|Pakai com: importar-se com.
+A:bersemangat|animado|As crianças estão animadas com a viagem.|Anak-anak bersemangat dengan perjalanan itu.|
+A:gembira|alegre|Ela é uma pessoa alegre.|Dia orang yang gembira.|
+A:hebat|ótimo|Você fez um ótimo trabalho!|Kerjamu hebat!|
+A:sangat baik|excelente|O serviço deste hotel é excelente.|Pelayanan hotel ini sangat baik.|
+A:pintar|esperto|Seu cachorro é muito esperto!|Anjingmu pintar sekali!|Pintar dalam arti cerdik; kawan palsu: bukan expert.
+A:tipis|fino|Este casaco é fino demais.|Mantel ini terlalu tipis.|
+A:mengerikan|terrível|Foi um acidente terrível.|Itu kecelakaan yang mengerikan.|
+A:palsu|falso|Este documento é falso.|Dokumen ini palsu.|
+A:tersayang|querido|Querida avó, feliz aniversário!|Nenek tersayang, selamat ulang tahun!|Pembuka surat; ikuti jenis kelamin penerima.
+A:ingin tahu|curioso|Os gatos são animais curiosos.|Kucing adalah hewan yang selalu ingin tahu.|
+A:menakutkan|assustador|O filme é assustador demais para mim.|Film itu terlalu menakutkan bagi saya.|
+V:menghafal|decorar|Eu decoro as palavras.|Saya menghafal kata-kata.|
+N:jadwal|o horário|Qual é o horário do ônibus?|Bagaimana jadwal busnya?|Untuk jam tertentu, pakai a hora.
+N:cuaca panas|o calor|Que calor! Abra a janela, por favor.|Panas sekali! Tolong buka jendelanya.|Kata benda; Estou com calor = saya kepanasan.
+N:jalan besar|a avenida|O banco fica nesta avenida.|Bank itu ada di jalan besar ini.|Disingkat Av. dalam alamat.
+N:kode|o código|Digite o código aqui, por favor.|Silakan ketik kodenya di sini.|
+N:duda|o viúvo|Meu avô é viúvo há dois anos.|Kakek saya sudah dua tahun menjadi duda.|Untuk perempuan: a viúva. Hanya bila pasangannya meninggal.
+N:taman bunga|o jardim|Minha avó plantou rosas no jardim.|Nenek saya menanam mawar di taman bunga.|Kebun sayur = a horta.
+N:pariwisata|o turismo|O turismo é importante para esta cidade.|Pariwisata penting bagi kota ini.|
+N:kembalian|o troco|Aqui está o seu troco.|Ini uang kembalian Anda.|Juga berarti uang kecil: Você tem troco?
+N:prangko|o selo|Preciso de um selo para esta carta.|Saya butuh prangko untuk surat ini.|
+N:pemadam kebakaran|o bombeiro|Os bombeiros chegaram rapidamente.|Petugas pemadam kebakaran datang dengan cepat.|
+N:bantuan|a ajuda|Obrigado pela sua ajuda!|Terima kasih atas bantuan Anda!|
+N:luka|a ferida|A ferida no joelho ainda dói.|Luka di lutut itu masih sakit.|
+N:tenggorokan|a garganta|Estou com dor de garganta.|Tenggorokan saya sakit.|
+N:kembar|o gêmeo|Pedro e Paulo são gêmeos.|Pedro dan Paulo kembar.|Biasanya dipakai dalam bentuk jamak.
+N:anggota|o membro|Os membros do clube pagam menos.|Anggota klub membayar lebih murah.|
+N:ketakutan|o medo|Meu filho tem medo de cachorro.|Anak saya takut anjing.|Takut = ter medo de atau estar com medo.
+N:kepribadian|a personalidade|Ela tem uma personalidade forte.|Dia punya kepribadian yang kuat.|
+N:mayones|a maionese|Quero o sanduíche sem maionese.|Saya mau roti lapisnya tanpa mayones.|
+N:salmon|o salmão|Hoje vamos comer salmão com arroz.|Hari ini kita makan salmon dengan nasi.|
+N:tuna|o atum|Você quer salada com atum?|Kamu mau salad dengan tuna?|
+N:udang|o camarão|Não posso comer camarão.|Saya tidak boleh makan udang.|
+N:sereal|o cereal|Como cereal com leite de manhã.|Saya makan sereal dengan susu di pagi hari.|
+N:resep|a receita|Esta receita é da minha mãe.|Resep ini dari ibu saya.|Juga berarti resep dokter.
+N:pendaftaran|a matrícula|A matrícula do curso é até sexta-feira.|Pendaftaran kursusnya sampai hari Jumat.|Untuk sekolah dan kursus; lomba atau acara = a inscrição.
+N:ijazah|o diploma|Ela recebeu o diploma ontem.|Dia menerima ijazahnya kemarin.|Berakhiran -a, tetapi maskulin.
+N:sertifikat|o certificado|No fim do curso, você recebe um certificado.|Di akhir kursus, kamu menerima sertifikat.|
+N:karangan|a redação|Escrevi uma redação sobre minha família.|Saya menulis karangan tentang keluarga saya.|Karangan sekolah.
+N:printer|a impressora|A impressora está sem papel.|Printernya kehabisan kertas.|
+N:setelan jas|o terno|Ele usa terno no trabalho.|Dia memakai setelan jas di tempat kerja.|
+N:produk|o produto|Este produto é muito bom.|Produk ini sangat bagus.|
+N:gym|a academia|Vou à academia três vezes por semana.|Saya pergi ke gym tiga kali seminggu.|Kawan palsu: bukan universitas atau kampus.
+N:wawancara|a entrevista|Amanhã tenho uma entrevista de emprego.|Besok saya ada wawancara kerja.|
+N:iklan|o anúncio|Vi seu anúncio na internet.|Saya melihat iklan Anda di internet.|
+N:diskusi|a discussão|A discussão sobre o livro foi interessante.|Diskusi tentang buku itu menarik.|Sering juga berarti pertengkaran.
+N:jaringan|a rede|A rede do hotel está lenta.|Jaringan di hotel itu lambat.|Juga berarti tempat tidur gantung.
+N:koridor|o corredor|O banheiro fica no fim do corredor.|Kamar mandinya ada di ujung koridor.|Juga berarti pelari.
+N:langit-langit|o teto|O teto do quarto é branco.|Langit-langit kamar itu putih.|Bagian luar atap rumah = o telhado.
+N:pemilik|o dono|O dono da loja é muito simpático.|Pemilik toko itu sangat ramah.|
+N:mesin cuci piring|a lava-louças|Os pratos sujos estão na lava-louças.|Piring kotornya ada di mesin cuci piring.|
+N:microwave|o micro-ondas|Esquente a sopa no micro-ondas.|Panaskan supnya di microwave.|
+N:ambulans|a ambulância|Chame uma ambulância, por favor!|Tolong panggil ambulans!|
+N:darurat|a emergência|Em caso de emergência, ligue para este número.|Dalam keadaan darurat, telepon nomor ini.|
+N:kantor polisi|a delegacia|Perdi meu passaporte e fui à delegacia.|Paspor saya hilang, jadi saya pergi ke kantor polisi.|
+N:tukang daging|o açougueiro|O açougueiro cortou a carne para mim.|Tukang daging memotong dagingnya untuk saya.|
+N:toko daging|o açougue|O açougue abre às oito horas.|Toko daging itu buka pukul delapan.|
+N:baju renang|o maiô|Vou levar meu maiô para a piscina.|Saya akan membawa baju renang ke kolam renang.|Untuk perempuan; celana renang laki-laki = a sunga.
+N:bikini|o biquíni|Ela comprou um biquíni azul.|Dia membeli bikini biru.|
+N:ruang ganti|o provador|Onde fica o provador?|Di mana ruang gantinya?|Tempat mencoba baju di toko.
+N:gram|o grama|Quero duzentos gramas de queijo.|Saya mau dua ratus gram keju.|Maskulin; a grama = rumput.
+N:flu|a gripe|Estou com gripe, vou ficar em casa.|Saya kena flu, saya akan di rumah saja.|
+N:alergi|a alergia|Tenho alergia a leite.|Saya alergi susu.|
+N:batuk|a tosse|Ele está com muita tosse.|Dia batuk parah.|
+N:igd|o pronto-socorro|Levaram o menino ao pronto-socorro.|Anak itu dibawa ke IGD.|
+N:bak mandi|a banheira|Meu apartamento não tem banheira.|Apartemen saya tidak punya bak mandi.|Bak untuk berendam; kamar mandi = o banheiro.
+N:sampo|o xampu|O xampu acabou.|Samponya habis.|
+N:parfum|o perfume|Gosto do cheiro deste perfume.|Saya suka bau parfum ini.|
+N:deodoran|o desodorante|Esqueci meu desodorante no hotel.|Deodoran saya tertinggal di hotel.|
+N:pemandu|o guia|O guia fala inglês e português.|Pemandu itu berbicara bahasa Inggris dan Portugis.|Pemandu perempuan: a guia.
+N:penerbangan|o voo|O voo sai às seis da manhã.|Penerbangannya berangkat pukul enam pagi.|Sekarang ditulis tanpa ^.
+N:reservasi|a reserva|Tenho uma reserva em nome de Ana.|Saya punya reservasi atas nama Ana.|
+N:pesepeda|o ciclista|Muitos ciclistas passam por aqui.|Banyak pesepeda lewat di sini.|Untuk laki-laki dan perempuan: o/a ciclista.
+N:pramugari|a comissária de bordo|A comissária de bordo trouxe água.|Pramugari membawakan air.|Pramugara = o comissário de bordo.
+N:perbaikan|o conserto|O conserto do carro foi caro.|Biaya perbaikan mobilnya mahal.|Bukan concerto (konser musik).
+N:montir|o mecânico|O mecânico consertou a moto.|Montir memperbaiki sepeda motor itu.|
+N:ilmuwan|o cientista|Meu sonho é ser cientista.|Impian saya adalah menjadi ilmuwan.|Untuk laki-laki dan perempuan: o/a cientista.
+N:teknologi|a tecnologia|A tecnologia muda muito rápido.|Teknologi berubah sangat cepat.|
+N:laptop|o notebook|Meu notebook é leve.|Laptop saya ringan.|Bukan buku tulis (o caderno).
+N:ilmu komputer|a informática|Meu primo estuda informática.|Sepupu saya belajar ilmu komputer.|
+N:pendidikan|a educação|A educação é importante para todos.|Pendidikan penting bagi semua orang.|Juga berarti sopan santun.
+N:seniman|o artista|Este artista é muito famoso no Brasil.|Seniman ini sangat terkenal di Brasil.|Untuk laki-laki dan perempuan: o/a artista.
+N:fotografi|a fotografia|Faço um curso de fotografia.|Saya ikut kursus fotografi.|
+N:fotografer|o fotógrafo|O fotógrafo chegou cedo à festa.|Fotografernya datang lebih awal ke pesta.|
+N:novel|o romance|Estou lendo um romance brasileiro.|Saya sedang membaca novel Brasil.|Kawan palsu: a novela = sinetron.
+N:puisi|a poesia|Meu avô gosta de poesia.|Kakek saya suka puisi.|Satu buah puisi = o poema.
+N:lukisan|a pintura|Há uma pintura antiga na parede.|Ada lukisan tua di dinding.|
+N:biola|o violino|Minha irmã toca violino.|Saudara perempuan saya bermain biola.|Bukan o violão (gitar).
+N:arsitek|o arquiteto|O arquiteto desenhou a nossa casa.|Arsitek itu merancang rumah kami.|
+N:wilayah|a região|Esta região é muito bonita.|Wilayah ini sangat indah.|
+N:penghuni|o morador|Os moradores do prédio são simpáticos.|Para penghuni gedung itu ramah.|
+N:lingkungan sekitar|o bairro|Moro num bairro tranquilo.|Saya tinggal di lingkungan yang tenang.|
+N:alam|a natureza|Adoro passear na natureza.|Saya suka sekali jalan-jalan di alam.|
+N:bahan|o material|A bolsa é de um material leve.|Tas itu terbuat dari bahan yang ringan.|Bahan makanan = o ingrediente.
+N:jumlah|a quantidade|A quantidade de açúcar está certa.|Jumlah gulanya sudah pas.|
+N:paket|o pacote|Chegou um pacote para você.|Ada paket datang untukmu.|
+N:jarak|a distância|Qual é a distância entre as duas cidades?|Berapa jarak antara kedua kota itu?|
+N:sentimeter|o centímetro|A mesa tem oitenta centímetros de altura.|Tinggi meja itu delapan puluh sentimeter.|
+N:kecepatan|a velocidade|A velocidade do trem é muito alta.|Kecepatan kereta itu sangat tinggi.|
+N:transportasi|o transporte|O transporte público é barato aqui.|Transportasi umum di sini murah.|
+N:pulang pergi|a ida e volta|Uma passagem de ida e volta, por favor.|Tolong satu tiket pulang pergi.|Sekali jalan = só ida.
+N:urutan|a ordem|Escreva os nomes em ordem alfabética.|Tulis nama-nama itu menurut urutan abjad.|Juga berarti perintah.
+N:kebisingan|o barulho|Não consigo dormir com esse barulho.|Saya tidak bisa tidur karena kebisingan itu.|
+N:rasa|o sabor|Que sabor de sorvete você quer?|Kamu mau es krim rasa apa?|
+N:kualitas|a qualidade|A roupa desta loja é de boa qualidade.|Pakaian di toko ini berkualitas bagus.|
+N:minat|o interesse|Ela tem interesse em música.|Dia berminat pada musik.|
+N:komunikasi|a comunicação|A comunicação entre nós é boa.|Komunikasi di antara kami baik.|
+N:gejala|o sintoma|A febre é um sintoma da gripe.|Demam adalah gejala flu.|
+N:kebenaran|a verdade|Por favor, diga a verdade.|Tolong katakan yang sebenarnya.|
+N:catur|o xadrez|Jogo xadrez com meu avô.|Saya bermain catur dengan kakek saya.|Juga berarti motif kotak-kotak.
+N:ktp|a carteira de identidade|Preciso ver sua carteira de identidade.|Saya perlu melihat KTP Anda.|Sering disebut RG.
+N:camilan|o lanche|As crianças comem um lanche às quatro.|Anak-anak makan camilan pukul empat.|Kawan palsu lunch: makan siang = o almoço.
+N:sopir taksi|o taxista|O taxista conhece bem a cidade.|Sopir taksi itu mengenal kota ini dengan baik.|Untuk laki-laki dan perempuan: o/a taxista.
+N:senam|a ginástica|Ela faz ginástica toda manhã.|Dia senam setiap pagi.|
+N:pelabuhan|o porto|O navio chegou ao porto.|Kapal itu tiba di pelabuhan.|
+N:garasi|a garagem|O carro está na garagem.|Mobilnya ada di garasi.|
+N:pameran|a exposição|A exposição termina no domingo.|Pamerannya berakhir hari Minggu.|
+N:nyamuk|o mosquito|Há muitos mosquitos perto do rio.|Ada banyak nyamuk di dekat sungai.|Sering juga disebut o pernilongo.
+N:perhiasan|a joia|Ela guarda as joias numa caixa.|Dia menyimpan perhiasannya di dalam kotak.|Sekarang ditulis tanpa aksen.
+N:papan ketik|o teclado|O teclado do computador está sujo.|Papan ketik komputer itu kotor.|
+N:layar|a tela|A tela do meu celular quebrou.|Layar ponsel saya pecah.|
+N:berkas|o arquivo|Envie o arquivo por e-mail.|Kirim berkasnya lewat surel.|
+N:pelayan wanita|a garçonete|A garçonete trouxe a conta.|Pelayan wanita itu membawakan tagihannya.|Pelayan laki-laki = o garçom.
+N:tukang pos|o carteiro|O carteiro passa de manhã.|Tukang pos lewat di pagi hari.|Beda satu huruf dengan a carteira (dompet).
+N:teras|o terraço|Jantamos no terraço do hotel.|Kami makan malam di teras hotel.|
+N:penumpang|o passageiro|Os passageiros esperam na estação.|Para penumpang menunggu di stasiun.|
+N:peron|a plataforma|O trem sai da plataforma dois.|Keretanya berangkat dari peron dua.|
+N:kedatangan|a chegada|A chegada do voo é às nove.|Kedatangan penerbangannya pukul sembilan.|
+N:keberangkatan|a partida|A hora da partida mudou.|Jam keberangkatannya berubah.|Juga berarti pertandingan.
+N:keterlambatan|o atraso|Desculpe o atraso!|Maaf atas keterlambatan saya!|
+N:membaca|a leitura|A leitura é meu passatempo favorito.|Membaca adalah hobi favorit saya.|
+N:komedi|a comédia|Vimos uma comédia no cinema.|Kami menonton komedi di bioskop.|
+N:tarian|a dança|O samba é uma dança brasileira.|Samba adalah tarian Brasil.|
+N:kompetisi|a competição|A competição começa no sábado.|Kompetisinya mulai hari Sabtu.|
+N:stadion|o estádio|O estádio estava cheio ontem.|Stadion itu penuh kemarin.|
+N:video|o vídeo|Ela me mandou um vídeo engraçado.|Dia mengirimi saya video lucu.|
+N:diskon|o desconto|Tem desconto para estudantes?|Ada diskon untuk pelajar?|
+N:toko kelontong|a mercearia|Comprei arroz na mercearia da esquina.|Saya membeli beras di toko kelontong di sudut jalan.|
+N:presentasi|a apresentação|Minha apresentação é amanhã.|Presentasi saya besok.|
+N:pesisir|o litoral|Passamos as férias no litoral.|Kami berlibur di pesisir.|
+N:suvenir|a lembrança|Comprei uma lembrança para minha mãe.|Saya membeli suvenir untuk ibu saya.|Juga berarti kenangan.
+N:lilin|a vela|Há dez velas no bolo.|Ada sepuluh lilin di kue itu.|Juga berarti layar perahu.
+N:kejutan|a surpresa|Tenho uma surpresa para você!|Saya punya kejutan untukmu!|
+N:kostum|a fantasia|Que fantasia você vai usar no carnaval?|Kamu akan memakai kostum apa saat karnaval?|Juga berarti khayalan.
+N:akuarium|o aquário|Tenho cinco peixes no aquário.|Saya punya lima ikan di akuarium.|
+N:peternakan|a fazenda|Meu tio tem vacas na fazenda.|Paman saya punya sapi di peternakannya.|Tanah luas untuk ternak atau tanaman.
+N:bentuk|a forma|O bolo tem forma de coração.|Kue itu berbentuk hati.|
+N:mimpi|o sonho|Tive um sonho estranho esta noite.|Saya bermimpi aneh semalam.|Juga berarti cita-cita.
+N:mimpi buruk|o pesadelo|Meu filho teve um pesadelo.|Anak saya bermimpi buruk.|
+N:kegembiraan|a alegria|As crianças pulam de alegria.|Anak-anak melompat kegirangan.|
+N:harapan|a esperança|Não perca a esperança!|Jangan putus harapan!|
+N:pasta gigi|a pasta de dente|Compre uma pasta de dente, por favor.|Tolong beli pasta gigi.|
+A:lunak|mole|O pão está mole.|Rotinya lunak.|Lembek saat ditekan; halus dan nyaman disentuh = macio.
+A:mengantuk|com sono|Estou com sono, vou dormir.|Saya mengantuk, saya mau tidur.|Dipakai dengan estar: estar com sono. Kata bendanya: o sono.
+A:botak|careca|Meu avô é careca.|Kakek saya botak.|
+A:keriting|cacheado|Ela tem cabelo cacheado.|Rambutnya keriting.|
+A:optimis|otimista|Minha mãe é sempre otimista.|Ibu saya selalu optimis.|
+A:dermawan|generoso|Ele é generoso com os amigos.|Dia dermawan kepada teman-temannya.|
+A:egois|egoísta|Não seja tão egoísta!|Jangan begitu egois!|
+A:khawatir|preocupado|Estou preocupado com a prova.|Saya khawatir soal ujian itu.|Dipakai dengan estar: estar preocupado com.
+A:vegetarian|vegetariano|Há um restaurante vegetariano aqui perto.|Ada restoran vegetarian di dekat sini.|
+A:listrik|elétrico|Meu vizinho tem um carro elétrico.|Tetangga saya punya mobil listrik.|
+A:kuno|antigo|Visitamos uma igreja antiga.|Kami mengunjungi gereja kuno.|Di depan kata benda berarti mantan atau yang dulu.
+A:mirip|parecido|As duas irmãs são muito parecidas.|Kedua saudara perempuan itu sangat mirip.|Pakai com: parecido com.
+A:khas|típico|A feijoada é um prato típico do Brasil.|Feijoada adalah hidangan khas Brasil.|
+A:luar biasa|incrível|A vista daqui é incrível!|Pemandangan dari sini luar biasa!|
+A:sempurna|perfeito|Seu português é quase perfeito.|Bahasa Portugismu hampir sempurna.|
+A:unik|único|Cada pessoa é única.|Setiap orang unik.|Di depan kata benda berarti satu-satunya.
+A:bulat|redondo|A mesa da cozinha é redonda.|Meja dapurnya bulat.|
+A:lebih baik|melhor|Este hotel é melhor que o outro.|Hotel ini lebih baik daripada yang lain.|Bukan mais bom. Dengan artikel berarti terbaik: o melhor.
+O:lebih buruk|pior|Hoje o trânsito está pior.|Hari ini lalu lintasnya lebih buruk.|Bukan mais ruim. Dengan artikel berarti terburuk: o pior.
+A:pemalu|tímido|Meu primo é tímido com as meninas.|Sepupu saya pemalu di depan anak perempuan.|
+A:dobel|duplo|Quero um café duplo.|Saya mau kopi dobel.|
+A:banyak bicara|falante|Minha vizinha é muito falante.|Tetangga saya banyak bicara.|
+A:romantis|romântico|Foi um jantar romântico.|Itu makan malam yang romantis.|
+A:asin|salgado|A sopa está muito salgada.|Supnya asin sekali.|
+A:pedas|picante|Este molho é picante.|Saus ini pedas.|
+A:menjijikkan|nojento|Que cheiro nojento!|Bau yang menjijikkan!|
+A:hilang|perdido|Encontrei meu livro perdido.|Saya menemukan buku saya yang hilang.|Estou perdido = saya tersesat.
+A:langsung|direto|Há um voo direto para Lisboa?|Apakah ada penerbangan langsung ke Lisboa?|
+A:tersedia|disponível|Temos um quarto disponível.|Kami punya satu kamar yang tersedia.|
+O:selamat|parabéns|Parabéns pelo novo emprego!|Selamat atas pekerjaan barunya!|Juga untuk ulang tahun.
+V:memandang|olhar|Ela olha para o mar.|Dia memandang laut.|Mengarahkan mata: olhar para; melihat = ver.
+V:turun salju|nevar|Não neva na minha cidade.|Di kota saya tidak turun salju.|Hanya dipakai dalam bentuk ele.
+V:mencuri|roubar|Alguém roubou minha bicicleta.|Seseorang mencuri sepeda saya.|
+V:menyisir rambut|pentear-se|Ela se penteia diante do espelho.|Dia menyisir rambut di depan cermin.|
+V:bercukur|barbear-se|Meu pai se barbeia todos os dias.|Ayah saya bercukur setiap hari.|Mencukur janggut atau kumis.
+V:bercerai|divorciar-se|Eles se divorciaram no ano passado.|Mereka bercerai tahun lalu.|
+V:berpisah|separar-se|Meus tios se separaram.|Paman dan bibi saya berpisah.|
+V:lulus|passar|Passei na prova de inglês!|Saya lulus ujian bahasa Inggris!|Pakai em: passar na prova. Juga berarti lewat.
+V:tidak lulus|reprovar|Ele reprovou em matemática.|Dia tidak lulus matematika.|
+V:memesan tempat|reservar|Reservei uma mesa para quatro pessoas.|Saya memesan tempat untuk empat orang.|
+V:menimbang|pesar|O vendedor pesou as maçãs.|Penjual itu menimbang apelnya.|Juga berarti berbobot: Peso sessenta quilos.
+V:berganti pakaian|trocar de roupa|Vou trocar de roupa e já volto.|Saya mau berganti pakaian dan segera kembali.|
+V:berkonsultasi|consultar|É melhor consultar um médico.|Sebaiknya berkonsultasi dengan dokter.|
+V:bercakap|conversar|Conversamos por duas horas.|Kami bercakap-cakap selama dua jam.|
+V:melukis|pintar|Minha tia pinta flores.|Bibi saya melukis bunga.|Juga berarti mengecat.
+V:berlangsung|durar|O filme dura duas horas.|Filmnya berlangsung dua jam.|
+V:mengukur|medir|O médico mediu minha temperatura.|Dokter mengukur suhu saya.|
+V:memahami|compreender|Não compreendo esta regra.|Saya tidak memahami aturan ini.|Lebih resmi daripada entender.
+V:mengunduh|baixar|Baixe o aplicativo no celular.|Unduh aplikasinya di ponsel.|Juga berarti menurunkan.
+V:mengagumi|admirar|Admiro muito minha professora.|Saya sangat mengagumi guru saya.|
+V:mencicipi|provar|Quer provar este bolo?|Mau mencicipi kue ini?|Juga untuk mencoba pakaian.
+V:berkemah|acampar|Vamos acampar perto do lago.|Kami akan berkemah di dekat danau.|
+V:berjemur|tomar sol|Gosto de tomar sol na praia.|Saya suka berjemur di pantai.|
+V:bersenang-senang|divertir-se|Nós nos divertimos muito na festa.|Kami sangat bersenang-senang di pesta itu.|
+V:menghias|enfeitar|Enfeitamos a sala com balões.|Kami menghias ruang tamu dengan balon.|
+V:menyapa|cumprimentar|Ele sempre cumprimenta os vizinhos.|Dia selalu menyapa para tetangga.|Bukan comprimento (panjang).
+V:mengonfirmasi|confirmar|Ligue para confirmar a reserva.|Telepon untuk mengonfirmasi reservasinya.|
+V:menolak|recusar|Ele recusou o convite.|Dia menolak undangan itu.|
+V:menasihati|aconselhar|O médico me aconselhou a descansar.|Dokter menasihati saya untuk beristirahat.|
+V:tersesat|perder-se|Eu me perdi no centro da cidade.|Saya tersesat di pusat kota.|
+A:sakit|doente|Minha filha está doente.|Anak perempuan saya sakit.|doer = terasa nyeri
+O:dia perempuan|ela|Ela é minha irmã.|Dia saudara perempuan saya.|
+O:mereka perempuan|elas|Elas moram aqui.|Mereka tinggal di sini.|
+O:benda itu|isso|O que é isso?|Itu apa?|Di depan kata benda: esse, essa
+O:benda di sana|aquele|Aquele prédio é um hotel.|Gedung di sana itu hotel.|f. aquela
+O:miliknya laki-laki|dele|O carro dele é novo.|Mobilnya baru.|dela = milik perempuan
+O:ke mana|para onde|Para onde você vai?|Kamu pergi ke mana?|
+O:milik siapa|de quem|De quem é esta bolsa?|Tas ini milik siapa?|
+O:awal|cedo|Eu acordo cedo.|Saya bangun pagi-pagi.|Lawannya: tarde
+O:apa kabar?|tudo bem|Oi, tudo bem?|Hai, apa kabar?|Jawabannya juga: Tudo bem!
+O:nama saya|meu nome é|Meu nome é Ana.|Nama saya Ana.|
+O:berapa umur|quantos anos|Quantos anos você tem?|Berapa umurmu?|
+O:jam berapa|que horas são|Por favor, que horas são?|Permisi, jam berapa sekarang?|
+O:sampai besok|até amanhã|Até amanhã, Pedro!|Sampai besok, Pedro!|
+O:dah|tchau|Tchau, até logo!|Dah, sampai jumpa!|
+O:halo di telepon|alô|Alô, quem fala?|Halo, ini siapa?|
+N:brasil|o Brasil|O Brasil é muito grande.|Brasil sangat besar.|
+N:bahasa portugis|o português|Eu estudo português.|Saya belajar bahasa Portugis.|
+N:real|o real|O café custa cinco reais.|Kopi itu harganya lima real.|
+N:orang indonesia|o indonésio|Meu amigo é indonésio.|Teman saya orang Indonesia.|Sebagai sifat tanpa artikel

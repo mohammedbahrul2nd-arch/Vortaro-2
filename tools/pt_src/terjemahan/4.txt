@@ -1,0 +1,175 @@
+521|a mala|Minha mala está muito pesada.|حَقِيبَةُ سَفَرٍ|حَقِيبَةُ سَفَرِي ثَقِيلَةٌ جِدًّا.
+522|o irmão|Tenho um irmão.|أَخ|لِي أَخٌ وَاحِدٌ.
+523|o dente|Estou com dor de dente.|سِنّ|سِنِّي تُؤْلِمُنِي.
+524|a escova de dentes|Esta é uma escova de dentes nova.|فُرْشَاةُ أَسْنَانٍ|هَذِهِ فُرْشَاةُ أَسْنَانٍ جَدِيدَةٌ.
+525|sério|Este é um assunto sério.|جِدِّيّ|هَذَا مَوْضُوعٌ جِدِّيٌّ.
+526|o sal|Pode me passar o sal?|مِلْح|هَلْ يُمْكِنُكَ أَنْ تُنَاوِلَنِي المِلْحَ؟
+527|os óculos|Eu uso óculos.|نَظَّارَة|أَلْبَسُ نَظَّارَةً.
+528|o correio|Vou ao correio.|مَكْتَبُ البَرِيدِ|أَذْهَبُ إِلَى مَكْتَبِ البَرِيدِ.
+529|o milho|Comemos milho cozido.|ذُرَة|أَكَلْنَا ذُرَةً مَسْلُوقَةً.
+530|o peso|Qual é o peso daquela mala?|وَزْن|مَا وَزْنُ تِلْكَ الحَقِيبَةِ؟
+531|o nariz|Meu nariz está entupido.|أَنْف|أَنْفِي مَسْدُودٌ.
+532|o bolo|A avó faz bolo.|كَعْكَة|تَصْنَعُ جَدَّتِي الكَعْكَ.|Nenek membuat kue.
+533|o biscoito|Há biscoitos para acompanhar o chá.|بَسْكَوِيت|هُنَاكَ بَسْكَوِيتٌ مَعَ الشَّايِ.
+534|o vidro|Esta porta é de vidro.|زُجَاج|هَذَا البَابُ مِنَ الزُّجَاجِ.
+535|o museu|No domingo vamos ao museu.|مَتْحَف|نَذْهَبُ إِلَى المَتْحَفِ يَوْمَ الأَحَدِ.
+536|nunca|Eu nunca fumo.|أَبَدًا|لَا أُدَخِّنُ أَبَدًا.
+537|prejudicial|O cigarro é prejudicial à saúde.|ضَارّ|التَّدْخِينُ ضَارٌّ بِالصِّحَّةِ.
+538|o refeitório|Almoçamos no refeitório.|مَقْصِف|نَأْكُلُ الغَدَاءَ فِي المَقْصِفِ.
+539|o garfo|Um garfo, por favor.|شَوْكَة|شَوْكَةً، مِنْ فَضْلِكَ.
+540|a cozinha|A mãe está na cozinha.|مَطْبَخ|أُمِّي فِي المَطْبَخِ.
+541|todo mundo|Olá, todo mundo!|الجَمِيع|مَرْحَبًا بِالجَمِيعِ!
+542|o elefante|A tromba do elefante é comprida.|فِيل|خُرْطُومُ الفِيلِ طَوِيلٌ.
+543|a orelha|Estou com dor de ouvido.|أُذُن|أُذُنِي تُؤْلِمُنِي.
+544|a caneta|Posso pegar a sua caneta emprestada?|قَلَمُ حِبْرٍ|هَلْ أَسْتَطِيعُ أَنْ أَسْتَعِيرَ قَلَمَكَ؟
+545|o piano|Meu irmão mais novo toca piano.|بِيَانُو|أَخِي الصَّغِيرُ يَعْزِفُ عَلَى البِيَانُو.
+546|em frente a|Vamos nos encontrar em frente à escola.|أَمَامَ|لِنَلْتَقِ أَمَامَ المَدْرَسَةِ.
+547|a chave|Não consigo achar a minha chave.|مِفْتَاح|لَا أَجِدُ مِفْتَاحِي.
+548|o armário|A roupa está no armário.|خِزَانَة|المَلَابِسُ فِي الخِزَانَةِ.
+549|o macaco|O macaco come banana.|قِرْد|يَأْكُلُ القِرْدُ المَوْزَ.
+550|a barba|O avô tem a barba branca.|لِحْيَة|لِجَدِّي لِحْيَةٌ بَيْضَاءُ.
+551|o tigre|O tigre é muito forte.|نَمِر|النَّمِرُ قَوِيٌّ جِدًّا.
+552|o ombro|Meu ombro está doendo.|كَتِف|كَتِفِي تُؤْلِمُنِي.
+553|poder (permissão)|Posso sentar aqui? Pode.|يُمْكِنُ|هَلْ يُمْكِنُنِي أَنْ أَجْلِسَ هُنَا؟ تَفَضَّلْ.
+554|a sala de estar|Estamos na sala.|غُرْفَةُ الجُلُوسِ|نَحْنُ فِي غُرْفَةِ الجُلُوسِ.
+555|a pera|Esta pera é muito doce.|كُمَّثْرَى|هَذِهِ الكُمَّثْرَى حُلْوَةٌ جِدًّا.
+556|o vizinho|O nosso vizinho é muito bom.|جَار|جَارُنَا طَيِّبٌ جِدًّا.
+557|a gravata|O pai usa gravata.|رَبْطَةُ عُنُقٍ|يَلْبَسُ أَبِي رَبْطَةَ عُنُقٍ.
+558|o segundo|Espere um segundo.|ثَانِيَة|اِنْتَظِرْ ثَانِيَةً.
+559|a cobra|Tenho medo de cobra.|ثُعْبَان|أَخَافُ مِنَ الثُّعْبَانِ.
+560|magro|Ele é alto e magro.|نَحِيف|هُوَ طَوِيلٌ وَنَحِيفٌ.
+561|o rato|Há um rato na casa.|فَأْر|فِي البَيْتِ فَأْرٌ.
+562|a batata|Nós fritamos batatas.|بَطَاطِس|نَقْلِي البَطَاطِسَ.
+563|o coelho|As orelhas do coelho são compridas.|أَرْنَب|أُذُنَا الأَرْنَبِ طَوِيلَتَانِ.
+564|o quarto de dormir|O quarto de dormir fica no segundo andar.|غُرْفَةُ النَّوْمِ|غُرْفَةُ النَّوْمِ فِي الطَّابَقِ الثَّانِي.
+565|o tomate|Eu corto o tomate.|طَمَاطِم|أَقْطَعُ الطَّمَاطِمَ.
+566|a salsicha|No café da manhã há salsicha.|سُجُقّ|فِي الفَطُورِ سُجُقٌّ.
+567|o urso|O urso dorme no inverno.|دُبّ|يَنَامُ الدُّبُّ فِي الشِّتَاءِ.
+568|o pato|O pato nada no lago.|بَطَّة|تَسْبَحُ البَطَّةُ فِي البُحَيْرَةِ.
+569|convidar|Eu convido o senhor à minha casa.|دَعَا|أَدْعُوكَ إِلَى بَيْتِي.
+570|está bem|Está bem, vamos.|حَسَنًا|حَسَنًا، هَيَّا بِنَا.
+571|a bebida|Que bebidas há?|مَشْرُوب|مَا المَشْرُوبَاتُ المَوْجُودَةُ؟
+572|a piscina|No hotel há uma piscina.|مَسْبَح|فِي الفُنْدُقِ مَسْبَحٌ.
+573|o badminton|Jogamos badminton.|الرِّيشَةُ الطَّائِرَةُ|نَلْعَبُ الرِّيشَةَ الطَّائِرَةَ.
+574|até|A loja fica aberta até as oito.|حَتَّى|المَتْجَرُ مَفْتُوحٌ حَتَّى الثَّامِنَةِ.
+575|roxo|A bolsa dele é roxa.|بَنَفْسَجِيّ|حَقِيبَتُهُ بَنَفْسَجِيَّةٌ.
+576|quer dizer que|Quer dizer que você não vem?|إِذًا|إِذًا لَنْ تَأْتِيَ؟
+577|a onda|Hoje as ondas estão grandes.|مَوْج|المَوْجُ عَالٍ اليَوْمَ.
+578|o chef|Ele trabalha como chef.|طَبَّاخ|يَعْمَلُ طَبَّاخًا.
+579|o casal|Eles são um casal que combina.|زَوْجَانِ|هُمَا زَوْجَانِ مُنْسَجِمَانِ.
+580|a ilha|Bali é uma ilha bonita.|جَزِيرَة|بَالِي جَزِيرَةٌ جَمِيلَةٌ.
+581|atravessar|Atravessamos a rua.|عَبَرَ|نَعْبُرُ الشَّارِعَ.
+582|o piloto|Meu tio é piloto.|طَيَّار|عَمِّي طَيَّارٌ.
+583|a geleia|Passo geleia no pão.|مُرَبَّى|أَدْهَنُ المُرَبَّى عَلَى الخُبْزِ.
+584|o amendoim|Tenho alergia a amendoim.|فُولٌ سُودَانِيّ|عِنْدِي حَسَاسِيَّةٌ مِنَ الفُولِ السُّودَانِيِّ.
+585|o molho|Coloque um pouco de molho.|صَلْصَة|أَضِفْ قَلِيلًا مِنَ الصَّلْصَةِ.
+586|a igreja|Há uma igreja antiga aqui perto.|كَنِيسَة|بِالقُرْبِ مِنْ هُنَا كَنِيسَةٌ قَدِيمَةٌ.
+587|o chinelo|Em casa eu uso chinelo.|صَنْدَل|أَلْبَسُ الصَّنْدَلَ فِي البَيْتِ.
+588|bater papo|Eu bato papo com um amigo.|تَحَدَّثَ|أَتَحَدَّثُ مَعَ صَدِيقِي.
+589|o líder|Ele é um bom líder.|قَائِد|هُوَ قَائِدٌ جَيِّدٌ.
+590|outro|Há outra cor?|آخَر|هَلْ هُنَاكَ لَوْنٌ آخَرُ؟
+591|a lama|Há lama no meu sapato.|وَحْل|عَلَى حِذَائِي وَحْلٌ.
+592|o lápis|Escreva a lápis.|قَلَمُ رَصَاصٍ|اُكْتُبْ بِقَلَمِ الرَّصَاصِ.
+593|a língua (órgão)|Queimei a língua.|لِسَان|اِحْتَرَقَ لِسَانِي.
+594|conhecer|Eu o conheço.|تَعَرَّفَ|أَنَا أَعْرِفُهُ.
+595|a batata frita|As crianças gostam de batata frita.|بَطَاطِسُ مَقْلِيَّة|يُحِبُّ الأَطْفَالُ البَطَاطِسَ المَقْلِيَّةَ.
+596|a dor|Sinto uma dor forte.|أَلَم|أَشْعُرُ بِأَلَمٍ شَدِيدٍ.
+597|o aluno|Ele é o meu melhor aluno.|تِلْمِيذ|هُوَ أَفْضَلُ تَلَامِيذِي.
+598|a rainha|A rainha mora no palácio.|مَلِكَة|تَسْكُنُ المَلِكَةُ فِي القَصْرِ.
+599|a cama|Eu durmo na cama do trem.|سَرِير|أَنَامُ عَلَى سَرِيرٍ فِي القِطَارِ.
+600|a gorjeta|Demos gorjeta ao garçom.|إِكْرَامِيَّة|أَعْطَيْنَا النَّادِلَ إِكْرَامِيَّةً.
+601|o sorriso|O sorriso dela é doce.|اِبْتِسَامَة|اِبْتِسَامَتُهَا حُلْوَةٌ.
+602|o coração|Meu coração bate rápido.|قَلْب|قَلْبِي يَدُقُّ بِسُرْعَةٍ.
+603|a horta|A avó trabalha na horta.|بُسْتَان|تَعْمَلُ جَدَّتِي فِي البُسْتَانِ.
+604|o galho|O pássaro pousa no galho.|غُصْن|يَقِفُ الطَّائِرُ عَلَى الغُصْنِ.
+605|o helicóptero|Há um helicóptero no céu.|مِرْوَحِيَّة|فِي السَّمَاءِ مِرْوَحِيَّةٌ.
+606|a manhã|De manhã eu acordo cedo.|صَبَاح|أَسْتَيْقِظُ مُبَكِّرًا فِي الصَّبَاحِ.
+607|para lá|Vá para lá.|إِلَى هُنَاكَ|اِذْهَبْ إِلَى هُنَاكَ.
+608|o apartamento|Alugamos um apartamento.|شَقَّة|نَسْتَأْجِرُ شَقَّةً.
+609|a bala|Dê uma bala à criança.|حَلْوَى|أَعْطِ الطِّفْلَ حَلْوَى.
+610|quando|Quando o senhor vem?|مَتَى|مَتَى تَأْتِي؟
+611|irritante|Aquele barulho é muito irritante.|مُزْعِج|ذَلِكَ الصَّوْتُ مُزْعِجٌ جِدًّا.
+612|a jaqueta|Ele tira a jaqueta.|سُتْرَة|يَخْلَعُ سُتْرَتَهُ.
+613|sim|Sim, claro.|نَعَمْ|نَعَمْ، طَبْعًا.
+614|o estrangeiro|Na escola há um aluno estrangeiro.|أَجْنَبِيّ|فِي المَدْرَسَةِ طَالِبٌ أَجْنَبِيٌّ.
+615|fazer compras|Nós fazemos compras.|تَسَوَّقَ|نَحْنُ نَتَسَوَّقُ.
+616|voltar para casa|O pai volta para casa às sete.|عَادَ|يَعُودُ أَبِي فِي السَّابِعَةِ.
+617|a xícara|Quer uma xícara de café?|فِنْجَان|هَلْ تُرِيدُ فِنْجَانَ قَهْوَةٍ؟
+618|engraçado|Este é um filme muito engraçado.|مُضْحِك|هَذَا فِيلْمٌ مُضْحِكٌ جِدًّا.
+619|o violão|Eu toco violão.|غِيتَار|أَعْزِفُ عَلَى الغِيتَارِ.
+620|a lanchonete|Vamos nos encontrar no café.|مَقْهَى|لِنَلْتَقِ فِي المَقْهَى.
+621|a carne bovina|A carne bovina é cara.|لَحْمُ البَقَرِ|لَحْمُ البَقَرِ غَالٍ.
+622|passear|À tarde nós passeamos.|تَنَزَّهَ|نَتَنَزَّهُ فِي المَسَاءِ.
+623|a pergunta|Tenho uma pergunta.|سُؤَال|عِنْدِي سُؤَالٌ.
+624|o fogão|Coloque a sopa no fogão.|مَوْقِد|ضَعِ الحَسَاءَ عَلَى المَوْقِدِ.
+625|a colher|A sopa se come com colher.|مِلْعَقَة|يُؤْكَلُ الحَسَاءُ بِالمِلْعَقَةِ.
+626|estreito|Esta rua é muito estreita.|ضَيِّق|هَذَا الطَّرِيقُ ضَيِّقٌ جِدًّا.
+627|mil|São mil.|أَلْف|هَذِهِ أَلْفُ رُوبِيَّةٍ.|Ini seribu rupiah.
+628|muitos|Na cidade há muitos parques.|كَثِير|فِي المَدِينَةِ حَدَائِقُ كَثِيرَةٌ.
+629|agradável|Passamos um dia agradável.|مُمْتِع|قَضَيْنَا يَوْمًا مُمْتِعًا.
+630|quem|Quem você está esperando?|مَنْ|مَنْ تَنْتَظِرُ؟
+631|alguém|Alguém bate à porta.|أَحَدٌ مَا|شَخْصٌ مَا يَطْرُقُ البَابَ.
+632|onde|Onde o senhor está agora?|أَيْنَ|أَيْنَ أَنْتَ الآنَ؟
+633|o que|O que é isto?|مَا|مَا هَذَا؟
+634|o caderno|Escrevo a palavra no caderno.|دَفْتَر|أَكْتُبُ الكَلِمَةَ فِي الدَّفْتَرِ.
+635|a manteiga|Passo manteiga no pão.|زُبْدَة|أَدْهَنُ الزُّبْدَةَ عَلَى الخُبْزِ.
+636|a metade (hora)|São duas e meia.|النِّصْف|السَّاعَةُ الثَّانِيَةُ وَالنِّصْفُ.
+637|a tarde|Vamos nos encontrar de tarde.|ظُهْر|لِنَلْتَقِ وَقْتَ الظُّهْرِ.
+638|o bolso|A chave está no meu bolso.|جَيْب|المِفْتَاحُ فِي جَيْبِي.
+639|o botão|Meu botão caiu.|زِرّ|سَقَطَ زِرِّي.
+640|reto|Siga reto.|مُسْتَقِيم|اِمْشِ عَلَى طُولٍ.
+641|chamar|A mãe chama as crianças.|نَادَى|تُنَادِي الأُمُّ الأَطْفَالَ.
+642|a viagem|A viagem foi agradável.|رِحْلَة|كَانَتِ الرِّحْلَةُ مُمْتِعَةً.
+643|o dentista|Vou ao dentista.|طَبِيبُ الأَسْنَانِ|أَذْهَبُ إِلَى طَبِيبِ الأَسْنَانِ.
+644|brilhar|As estrelas brilham.|لَمَعَ|تَلْمَعُ النُّجُومُ.
+645|a gaveta|A tesoura está na gaveta.|دُرْج|المِقَصُّ فِي الدُّرْجِ.
+646|o pescoço|Meu pescoço está doendo.|رَقَبَة|رَقَبَتِي تُؤْلِمُنِي.
+647|o algodão|Esta camisa é de algodão.|قُطْن|هَذَا القَمِيصُ مِنَ القُطْنِ.
+648|a febre|A criança está com febre alta.|حُمَّى|عِنْدَ الطِّفْلِ حُمَّى شَدِيدَةٌ.
+649|a boneca|A menina brinca de boneca.|دُمْيَة|تَلْعَبُ البِنْتُ بِالدُّمْيَةِ.
+650|dizer|Pode dizer o seu nome?|قَالَ|هَلْ يُمْكِنُ أَنْ تَقُولَ اسْمَكَ؟
+651|a salada|No almoço eu comi salada.|سَلَطَة|أَكَلْتُ السَّلَطَةَ فِي الغَدَاءِ.
+652|a natação|A natação faz bem à saúde.|سِبَاحَة|السِّبَاحَةُ مُفِيدَةٌ لِلصِّحَّةِ.
+653|o braço|O braço dele está quebrado.|ذِرَاع|ذِرَاعُهُ مَكْسُورَةٌ.
+654|por favor|Venha, por favor.|مِنْ فَضْلِكَ|تَعَالَ مِنْ فَضْلِكَ.
+655|o sorvete|Eu quero sorvete.|بُوظَة|أُرِيدُ بُوظَةً.
+656|seguinte|No dia seguinte ele partiu.|تَالٍ|غَادَرَ فِي اليَوْمِ التَّالِي.
+657|assar|A mãe assa um bolo.|خَبَزَ|تَخْبِزُ أُمِّي كَعْكَةً.
+658|o primo|Ele é meu primo.|اِبْنُ العَمِّ|هُوَ اِبْنُ عَمِّي.
+659|a moto|Ele vai ao trabalho de moto.|دَرَّاجَةٌ نَارِيَّة|يَذْهَبُ إِلَى العَمَلِ بِالدَّرَّاجَةِ النَّارِيَّةِ.
+660|bem-vindo|Bem-vindo à nossa casa!|أَهْلًا وَسَهْلًا|أَهْلًا وَسَهْلًا بِكُمْ فِي بَيْتِنَا!
+661|bom dia|Bom dia! Dormiu bem?|صَبَاحُ الخَيْرِ|صَبَاحُ الخَيْرِ! هَلْ نِمْتَ جَيِّدًا؟
+662|narrar|Ele narra a viagem.|حَكَى|يَحْكِي عَنْ رِحْلَتِهِ.
+663|o pente|Onde está o meu pente?|مُشْط|أَيْنَ مُشْطِي؟
+664|com licença|Com licença, posso passar?|عَنْ إِذْنِكَ|عَنْ إِذْنِكَ، هَلْ أَسْتَطِيعُ المُرُورَ؟
+665|agora|Agora vamos começar.|الآنَ|الآنَ لِنَبْدَأْ.
+666|boa tarde|Boa tarde, professor.|مَسَاءُ الخَيْرِ|مَسَاءُ الخَيْرِ يَا أُسْتَاذُ.
+667|boa noite|Boa noite, senhora.|تُصْبِحُ عَلَى خَيْرٍ|تُصْبِحِينَ عَلَى خَيْرٍ يَا سَيِّدَتِي.
+668|adeus|Adeus, até a próxima.|مَعَ السَّلَامَةِ|مَعَ السَّلَامَةِ، إِلَى اللِّقَاءِ.
+669|o suco|Eu bebo suco de laranja.|عَصِير|أَشْرَبُ عَصِيرَ البُرْتُقَالِ.
+670|o meio-dia|Ao meio-dia faz muito calor.|الظَّهِيرَة|الجَوُّ حَارٌّ جِدًّا وَقْتَ الظَّهِيرَةِ.
+671|a atriz|Ela é uma atriz famosa.|مُمَثِّلَة|هِيَ مُمَثِّلَةٌ مَشْهُورَةٌ.
+672|o semáforo|O semáforo está vermelho.|إِشَارَةُ المُرُورِ|إِشَارَةُ المُرُورِ حَمْرَاءُ.
+673|o sobrenome|Qual é o seu sobrenome?|اِسْمُ العَائِلَةِ|مَا اسْمُ عَائِلَتِكَ؟
+674|aí|O seu lugar é aí.|هُنَاكَ|مَكَانُكَ هُنَاكَ.
+675|mas|É caro, mas é bom.|لَكِنْ|إِنَّهُ غَالٍ لَكِنَّهُ جَيِّدٌ.
+676|o queijo|Comemos queijo no café da manhã.|جُبْن|نَأْكُلُ الجُبْنَ فِي الفَطُورِ.
+677|o sábado|No sábado não trabalho.|السَّبْت|لَا أَعْمَلُ يَوْمَ السَّبْتِ.
+678|o caminhão|Há um caminhão na estrada.|شَاحِنَة|فِي الطَّرِيقِ شَاحِنَةٌ.
+679|o vestido|Ela usa um vestido novo.|فُسْتَان|تَلْبَسُ فُسْتَانًا جَدِيدًا.
+680|algo|Quero dizer algo.|شَيْءٌ مَا|أُرِيدُ أَنْ أَقُولَ شَيْئًا.
+681|o arco-íris|Apareceu um arco-íris depois da chuva.|قَوْسُ قُزَحٍ|ظَهَرَ قَوْسُ قُزَحٍ بَعْدَ المَطَرِ.
+682|o colar|O colar dela é bonito.|عِقْد|عِقْدُهَا جَمِيلٌ.
+683|o ator|Você conhece este ator?|مُمَثِّل|هَلْ تَعْرِفُ هَذَا المُمَثِّلَ؟
+684|o balde|Encha o balde com água.|دَلْو|اِمْلَأِ الدَّلْوَ بِالمَاءِ.
+685|a bandeira|A bandeira está no prédio.|عَلَم|العَلَمُ مَرْفُوعٌ عَلَى المَبْنَى.
+686|vinte|Ele tem vinte anos.|عِشْرُون|عُمْرُهُ عِشْرُونَ سَنَةً.
+687|o cotovelo|Bati o cotovelo.|مِرْفَق|اِصْطَدَمَ مِرْفَقِي.
+688|a tinta|Precisa de tinta branca.|طِلَاء|نَحْتَاجُ إِلَى طِلَاءٍ أَبْيَضَ.
+689|a bengala|O avô anda com bengala.|عَصًا|يَمْشِي جَدِّي بِالعَصَا.
+690|a poeira|Há poeira na estante.|غُبَار|عَلَى الرَّفِّ غُبَارٌ.
+691|o neto|A avó ama muito o neto.|حَفِيد|تُحِبُّ الجَدَّةُ حَفِيدَهَا كَثِيرًا.
+692|o portão|O portão está fechado.|بَوَّابَة|البَوَّابَةُ مُغْلَقَةٌ.
+693|a cerca|A casa é rodeada por uma cerca.|سِيَاج|البَيْتُ مُحَاطٌ بِسِيَاجٍ.
+694|a laranja|A laranja está azeda.|بُرْتُقَالَة|البُرْتُقَالَةُ حَامِضَةٌ.
+695|depressa|Venha depressa.|بِسُرْعَة|تَعَالَ بِسُرْعَةٍ.

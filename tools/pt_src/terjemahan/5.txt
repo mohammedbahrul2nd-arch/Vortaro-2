@@ -1,0 +1,168 @@
+696|o banheiro|Ele está no banheiro.|حَمَّام|هُوَ فِي الحَمَّامِ.
+697|o primeiro nome|Escreva o nome e o sobrenome.|الاِسْمُ الأَوَّلُ|اُكْتُبِ الاِسْمَ الأَوَّلَ وَاسْمَ العَائِلَةِ.
+698|o aluguel|O aluguel está caro.|إِيجَار|إِيجَارُ البَيْتِ غَالٍ.
+699|a padaria|Compro pão na padaria.|مَخْبَز|أَشْتَرِي الخُبْزَ مِنَ المَخْبَزِ.
+700|a conta|A conta, por favor.|فَاتُورَة|الفَاتُورَةَ، مِنْ فَضْلِكَ.
+701|o curso|Faço um curso de português.|دَوْرَةٌ دِرَاسِيَّة|أَحْضُرُ دَوْرَةً فِي اللُّغَةِ العَرَبِيَّةِ.|Saya ikut kursus bahasa.
+702|a febre alta|A criança teve febre ontem à noite.|سُخُونَة|أَصَابَتِ الطِّفْلَ سُخُونَةٌ لَيْلَةَ أَمْسِ.
+703|a sede|Estou com muita sede.|عَطْشَان|أَنَا عَطْشَانُ جِدًّا.
+704|a fome|Estou com muita fome.|جَائِع|أَنَا جَائِعٌ جِدًّا.
+705|gostar|Eu gosto de música.|أَعْجَبَ|تُعْجِبُنِي المُوسِيقَى.
+706|conhecer alguém|Conhecemos os vizinhos.|تَعَارَفَ|تَعَارَفْنَا مَعَ الجِيرَانِ.
+707|valioso|Este quadro vale milhões.|ثَمِين|هَذِهِ اللَّوْحَةُ تُسَاوِي المَلَايِينَ.
+708|chamar-se|Como se chama esta rua?|سُمِّيَ|مَاذَا يُسَمَّى هَذَا الشَّارِعُ؟
+709|tomar café da manhã|Tomo café da manhã às sete.|فَطَرَ|أَفْطُرُ فِي السَّابِعَةِ.
+710|dirigir|O pai dirige bem.|قَادَ|أَبِي يَقُودُ السَّيَّارَةَ جَيِّدًا.
+711|precisar|Eu preciso de ajuda.|اِحْتَاجَ|أَحْتَاجُ إِلَى مُسَاعَدَةٍ.
+712|não ter|Eu não tenho carro.|لَيْسَ|لَيْسَ عِنْدِي سَيَّارَةٌ.
+713|nosso|A nossa escola é grande.|ـنَا|مَدْرَسَتُنَا كَبِيرَةٌ.
+714|o último|Este é o último ônibus.|أَخِير|هَذِهِ هِيَ الحَافِلَةُ الأَخِيرَةُ.
+715|fechado|A loja está fechada.|مُغْلَق|المَتْجَرُ مُغْلَقٌ.
+716|casar-se|Minha irmã mais velha vai se casar em breve.|تَزَوَّجَ|سَتَتَزَوَّجُ أُخْتِي الكَبِيرَةُ قَرِيبًا.
+717|com prazer|Ajudo com prazer.|بِكُلِّ سُرُورٍ|سَأُسَاعِدُكَ بِكُلِّ سُرُورٍ.
+718|ontem|Ontem choveu.|أَمْسِ|أَمْطَرَتْ أَمْسِ.
+719|hoje|Hoje é sexta-feira.|اليَوْمَ|اليَوْمَ يَوْمُ الجُمُعَةِ.
+720|atrás de|Atrás da casa há um jardim.|خَلْفَ|خَلْفَ البَيْتِ حَدِيقَةٌ.
+721|amanhã|Até amanhã.|غَدًا|أَرَاكَ غَدًا.
+722|através de|Passamos pelo parque.|عَبْرَ|مَرَرْنَا عَبْرَ الحَدِيقَةِ.
+723|sem|Café sem açúcar, por favor.|بِدُونِ|قَهْوَةٌ بِدُونِ سُكَّرٍ، مِنْ فَضْلِكَ.
+724|antes de|Trabalho antes de comer.|قَبْلَ|أَعْمَلُ قَبْلَ الأَكْلِ.
+725|o padeiro|O padeiro assa o pão.|خَبَّاز|يَخْبِزُ الخَبَّازُ الخُبْزَ.
+726|o garçom|Chamamos o garçom.|نَادِل|نَادَيْنَا النَّادِلَ.
+727|cinza|Hoje o céu está cinza.|رَمَادِيّ|السَّمَاءُ رَمَادِيَّةٌ اليَوْمَ.
+728|cor-de-rosa|A saia dela é cor-de-rosa.|وَرْدِيّ|تَنُّورَتُهَا وَرْدِيَّةٌ.
+729|janeiro|Em janeiro faz muito frio.|يَنَايِر|يَنَايِرُ بَارِدٌ جِدًّا.
+730|fevereiro|Fevereiro é um mês curto.|فِبْرَايِر|فِبْرَايِرُ شَهْرٌ قَصِيرٌ.
+731|março|A primavera começa em março.|مَارِس|يَبْدَأُ الرَّبِيعُ فِي مَارِسَ.
+732|abril|Em abril chove muito.|أَبْرِيل|تُمْطِرُ كَثِيرًا فِي أَبْرِيلَ.
+733|maio|Em maio tudo floresce.|مَايُو|فِي مَايُو يُزْهِرُ كُلُّ شَيْءٍ.
+734|junho|Em junho temos provas.|يُونْيُو|عِنْدَنَا اِمْتِحَانَاتٌ فِي يُونْيُو.
+735|julho|Em julho tiro férias.|يُولْيُو|آخُذُ عُطْلَةً فِي يُولْيُو.
+736|agosto|Agosto é muito quente.|أَغُسْطُس|أَغُسْطُسُ حَارٌّ جِدًّا.
+737|setembro|As aulas começam em setembro.|سِبْتَمْبِر|تَبْدَأُ الدِّرَاسَةُ فِي سِبْتَمْبِرَ.
+738|outubro|Em outubro o tempo é fresco.|أُكْتُوبَر|الجَوُّ لَطِيفٌ فِي أُكْتُوبَرَ.
+739|novembro|Em novembro costuma chover muito.|نُوفَمْبِر|تَكْثُرُ الأَمْطَارُ عَادَةً فِي نُوفَمْبِرَ.
+740|dezembro|Em dezembro pode nevar.|دِيسَمْبِر|قَدْ يَنْزِلُ الثَّلْجُ فِي دِيسَمْبِرَ.
+741|a segunda-feira|Na segunda-feira tenho muita coisa para fazer.|الاِثْنَيْنِ|عِنْدِي أَعْمَالٌ كَثِيرَةٌ يَوْمَ الاِثْنَيْنِ.
+742|a terça-feira|Na terça-feira há prova.|الثُّلَاثَاء|عِنْدَنَا اِمْتِحَانٌ يَوْمَ الثُّلَاثَاءِ.
+743|a quarta-feira|Na quarta-feira temos reunião.|الأَرْبِعَاء|عِنْدَنَا اِجْتِمَاعٌ يَوْمَ الأَرْبِعَاءِ.
+744|a quinta-feira|Na quinta à noite estou livre.|الخَمِيس|أَنَا مُتَفَرِّغٌ مَسَاءَ الخَمِيسِ.
+745|a sexta-feira|Na sexta-feira vamos ao cinema.|الجُمُعَة|نَذْهَبُ إِلَى السِّينَمَا يَوْمَ الجُمُعَةِ.
+746|segundo|Este é o segundo filho.|ثَانٍ|هَذَا وَلَدِي الثَّانِي.
+747|loiro|Uma menina de cabelo loiro.|أَشْقَر|بِنْتٌ شَقْرَاءُ الشَّعْرِ.
+748|a castanha|As castanhas fazem bem à saúde.|مُكَسَّرَات|المُكَسَّرَاتُ مُفِيدَةٌ لِلصِّحَّةِ.
+749|malvado|Ele é uma pessoa mal-intencionada.|شِرِّير|هُوَ رَجُلٌ شِرِّيرٌ.
+750|concordar|Eu concordo com o senhor.|وَافَقَ|أَنَا أُوَافِقُكَ.
+751|que|Eu sei que você está muito ocupado.|أَنَّ|أَعْرِفُ أَنَّكَ مَشْغُولٌ جِدًّا.
+752|o chuveiro|O chuveiro está quebrado.|دُشّ|الدُّشُّ مُعَطَّلٌ.
+753|inteligente|Uma criança muito inteligente.|ذَكِيّ|طِفْلٌ ذَكِيٌّ جِدًّا.
+754|a planta|Eu rego as plantas.|نَبَات|أَسْقِي النَّبَاتَاتِ.
+755|a prefeitura|A prefeitura fica na praça.|البَلَدِيَّة|مَبْنَى البَلَدِيَّةِ فِي المَيْدَانِ.
+756|a mochila|O turista leva uma mochila grande.|حَقِيبَةُ ظَهْرٍ|يَحْمِلُ السَّائِحُ حَقِيبَةَ ظَهْرٍ كَبِيرَةً.
+757|cantar|As crianças cantam.|غَنَّى|يُغَنِّي الأَطْفَالُ.
+758|desenhar|Minha filha desenha.|رَسَمَ|تَرْسُمُ اِبْنَتِي.
+759|o circo|Fomos ao circo.|سِيرْك|ذَهَبْنَا إِلَى السِّيرْكِ.
+760|o limão|O limão é muito azedo.|لَيْمُون|اللَّيْمُونُ حَامِضٌ جِدًّا.
+761|a lixeira|Jogue isto na lixeira.|سَلَّةُ المُهْمَلَاتِ|اِرْمِ هَذَا فِي سَلَّةِ المُهْمَلَاتِ.
+762|pronto|O jantar está pronto.|جَاهِز|العَشَاءُ جَاهِزٌ.
+763|a abelha|A abelha está na flor.|نَحْلَة|النَّحْلَةُ عَلَى الزَّهْرَةِ.
+764|marrom|Ele comprou sapatos marrons.|بُنِّيّ|اِشْتَرَى حِذَاءً بُنِّيًّا.
+765|primeiro|Veja a primeira questão.|أَوَّل|اُنْظُرْ إِلَى السُّؤَالِ الأَوَّلِ.
+766|o avião|Viemos de avião.|طَائِرَة|جِئْنَا بِالطَّائِرَةِ.
+767|bem|Descanse bem.|جَيِّدًا|اِسْتَرِحْ جَيِّدًا.
+768|o mel|Eu coloco mel no chá.|عَسَل|أَضَعُ العَسَلَ فِي الشَّايِ.
+769|a cenoura|O coelho come cenoura.|جَزَر|يَأْكُلُ الأَرْنَبُ الجَزَرَ.
+770|o travesseiro|O travesseiro é alto demais.|وِسَادَة|الوِسَادَةُ عَالِيَةٌ جِدًّا.
+771|escalar|O menino sobe na árvore.|تَسَلَّقَ|يَتَسَلَّقُ الوَلَدُ الشَّجَرَةَ.
+772|o joelho|Meu joelho está doendo.|رُكْبَة|رُكْبَتِي تُؤْلِمُنِي.
+773|a esquerda|O prédio à esquerda é a escola.|يَسَار|المَبْنَى عَلَى اليَسَارِ هُوَ المَدْرَسَةُ.
+774|o lábio|Os lábios dele estão secos.|شَفَة|شَفَتَاهُ جَافَّتَانِ.
+775|o leão|O leão é o rei da selva.|أَسَد|الأَسَدُ مَلِكُ الغَابَةِ.
+776|menos|Coma menos açúcar.|أَقَلّ|تَنَاوَلْ سُكَّرًا أَقَلَّ.
+777|a moeda|O senhor tem moedas?|قِطْعَةٌ نَقْدِيَّة|هَلْ عِنْدَكَ قِطَعٌ نَقْدِيَّةٌ؟
+778|depois de|Caminhamos depois de comer.|بَعْدَ|نَمْشِي بَعْدَ الأَكْلِ.
+779|a neblina|Hoje de manhã havia neblina.|ضَبَاب|كَانَ هُنَاكَ ضَبَابٌ هَذَا الصَّبَاحَ.
+780|igual|É igual ao meu celular.|مِثْلَ|إِنَّهُ مِثْلُ هَاتِفِي.
+781|ficar (localizar-se)|O museu fica no centro.|وَقَعَ|يَقَعُ المَتْحَفُ فِي المَرْكَزِ.
+782|durante|Não fale durante a aula.|خِلَالَ|لَا تَتَكَلَّمْ خِلَالَ الدَّرْسِ.
+783|o planeta|A Terra é o nosso planeta.|كَوْكَب|الأَرْضُ كَوْكَبُنَا.
+784|a bochecha|As bochechas da criança estão vermelhas.|خَدّ|خَدَّا الطِّفْلِ أَحْمَرَانِ.
+785|delicioso|Esta sobremesa está deliciosa.|لَذِيذ|هَذِهِ الحَلْوَى لَذِيذَةٌ جِدًّا.
+786|o pêssego|O pêssego está muito suculento.|خَوْخ|الخَوْخُ كَثِيرُ العُصَارَةِ.
+787|a perna|A perna da cadeira está quebrada.|رِجْل|رِجْلُ الكُرْسِيِّ مَكْسُورَةٌ.
+788|a cabra|A cabra come grama.|مَاعِز|يَأْكُلُ المَاعِزُ العُشْبَ.
+789|o sapo|Há um sapo no lago.|ضِفْدَع|فِي البِرْكَةِ ضِفْدَعٌ.
+790|a borboleta|A borboleta voa sobre as flores.|فَرَاشَة|تَطِيرُ الفَرَاشَةُ فَوْقَ الأَزْهَارِ.
+791|a formiga|A formiga é muito pequena.|نَمْلَة|النَّمْلَةُ صَغِيرَةٌ جِدًّا.
+792|o morango|Eu como morango.|فَرَاوِلَة|آكُلُ الفَرَاوِلَةَ.
+793|a cebola|A mãe corta a cebola.|بَصَل|تَقْطَعُ أُمِّي البَصَلَ.
+794|o abacaxi|Quero suco de abacaxi.|أَنَانَاس|أُرِيدُ عَصِيرَ الأَنَانَاسِ.
+795|a corda|A roupa está pendurada na corda.|حَبْل|الغَسِيلُ مُعَلَّقٌ عَلَى الحَبْلِ.
+796|a calça|Esta calça é comprida.|بَنْطَلُون|هَذَا البَنْطَلُونُ طَوِيلٌ.
+797|o fim da tarde|No fim da tarde nós caminhamos.|مَسَاء|نَمْشِي فِي المَسَاءِ.
+798|tarde|Já está tarde demais.|مُتَأَخِّر|الوَقْتُ مُتَأَخِّرٌ جِدًّا الآنَ.
+799|oi|Oi! Tudo bem?|أَهْلًا|أَهْلًا! كَيْفَ حَالُكَ؟
+800|devagar|Ande devagar.|بِبُطْءٍ|اِمْشِ بِبُطْءٍ.
+801|vestir-se|A criança se veste sozinha.|لَبِسَ|يَلْبَسُ الطِّفْلُ ثِيَابَهُ وَحْدَهُ.
+802|a cachoeira|Na montanha há uma cachoeira.|شَلَّال|فِي الجَبَلِ شَلَّالٌ.
+803|a aranha|Há uma aranha na parede.|عَنْكَبُوت|عَلَى الحَائِطِ عَنْكَبُوتٌ.
+804|a pimenta-do-reino|Coloque um pouco de pimenta-do-reino.|فُلْفُلٌ أَسْوَد|أَضِفْ قَلِيلًا مِنَ الفُلْفُلِ الأَسْوَدِ.
+805|o alho|Este prato leva muito alho.|ثُوم|فِي هَذَا الطَّعَامِ ثُومٌ كَثِيرٌ.
+806|o e-mail|Eu envio um e-mail.|بَرِيدٌ إِلِكْتْرُونِيّ|أُرْسِلُ بَرِيدًا إِلِكْتْرُونِيًّا.
+807|trinta|Tenho trinta anos.|ثَلَاثُون|عُمْرِي ثَلَاثُونَ سَنَةً.
+808|quarenta|O tio tem quarenta anos.|أَرْبَعُون|عُمْرُ عَمِّي أَرْبَعُونَ سَنَةً.
+809|cinquenta|Há cinquenta cadeiras aqui.|خَمْسُون|هُنَا خَمْسُونَ كُرْسِيًّا.
+810|sessenta|A avó tem sessenta anos.|سِتُّون|عُمْرُ جَدَّتِي سِتُّونَ سَنَةً.
+811|setenta|O avô tem setenta anos.|سَبْعُون|عُمْرُ جَدِّي سَبْعُونَ سَنَةً.
+812|oitenta|São oitenta reais.|ثَمَانُون|هَذِهِ ثَمَانُونَ رِيَالًا.|Ini delapan puluh riyal.
+813|noventa|A aula dura noventa minutos.|تِسْعُون|يَسْتَغْرِقُ الدَّرْسُ تِسْعِينَ دَقِيقَةً.
+814|a pimenta|Aquela pimenta é muito ardida.|فُلْفُلٌ حَارّ|ذَلِكَ الفُلْفُلُ حَارٌّ جِدًّا.
+815|perto|A escola é muito perto de casa.|قَرِيب|المَدْرَسَةُ قَرِيبَةٌ جِدًّا مِنَ البَيْتِ.
+816|a verdura|Coma mais verduras.|خُضْرَوَات|كُلْ خُضْرَوَاتٍ أَكْثَرَ.
+817|dela|Esta é a bolsa dela.|ـهَا|هَذِهِ حَقِيبَتُهَا.
+818|longe|O trabalho fica longe de casa.|بَعِيد|مَكَانُ العَمَلِ بَعِيدٌ عَنِ البَيْتِ.
+819|dezoito|Meu irmão mais novo tem dezoito anos.|ثَمَانِيَةَ عَشَرَ|عُمْرُ أَخِي الصَّغِيرِ ثَمَانِيَةَ عَشَرَ عَامًا.
+820|o ponto de ônibus|Espero no ponto de ônibus.|مَوْقِفُ الحَافِلَاتِ|أَنْتَظِرُ فِي مَوْقِفِ الحَافِلَاتِ.
+821|treze|Há treze meninas na turma.|ثَلَاثَةَ عَشَرَ|فِي الصَّفِّ ثَلَاثَ عَشْرَةَ بِنْتًا.
+822|onze|São onze horas.|أَحَدَ عَشَرَ|السَّاعَةُ الآنَ الحَادِيَةَ عَشْرَةَ.
+823|quanto tempo|Há quanto tempo o senhor mora aqui?|كَمْ مِنَ الوَقْتِ|مُنْذُ مَتَى تَسْكُنُ هُنَا؟
+824|o pepino|Eu corto o pepino.|خِيَار|أَقْطَعُ الخِيَارَ.
+825|o milhão|Um milhão de pessoas moram na cidade.|مِلْيُون|يَسْكُنُ مِلْيُونُ شَخْصٍ فِي تِلْكَ المَدِينَةِ.
+826|dezenove|Tenho dezenove anos.|تِسْعَةَ عَشَرَ|عُمْرِي تِسْعَةَ عَشَرَ عَامًا.
+827|doze|O almoço é ao meio-dia, às doze.|اِثْنَا عَشَرَ|الغَدَاءُ فِي السَّاعَةِ الثَّانِيَةَ عَشْرَةَ.
+828|quatorze|Minha irmã mais nova tem quatorze anos.|أَرْبَعَةَ عَشَرَ|عُمْرُ أُخْتِي الصَّغِيرَةِ أَرْبَعَةَ عَشَرَ عَامًا.
+829|quinze|Espere quinze minutos.|خَمْسَةَ عَشَرَ|اِنْتَظِرْ خَمْسَ عَشْرَةَ دَقِيقَةً.
+830|dezesseis|Ele tem dezesseis anos.|سِتَّةَ عَشَرَ|عُمْرُهُ سِتَّةَ عَشَرَ عَامًا.
+831|dezessete|Há dezessete livros aqui.|سَبْعَةَ عَشَرَ|هُنَا سَبْعَةَ عَشَرَ كِتَابًا.
+832|também não|Eu também não vou.|وَلَا ... أَيْضًا|وَأَنَا أَيْضًا لَنْ أَذْهَبَ.
+833|o macarrão|As crianças gostam de macarrão.|مَعْكَرُونَة|يُحِبُّ الأَطْفَالُ المَعْكَرُونَةَ.
+834|preferir|Eu prefiro chá.|فَضَّلَ|أُفَضِّلُ الشَّايَ.
+835|o cinto|Ele usa um cinto de couro.|حِزَام|يَلْبَسُ حِزَامًا جِلْدِيًّا.
+836|o suéter|Este suéter é quente.|كَنْزَة|هَذِهِ الكَنْزَةُ دَافِئَةٌ.
+837|meu|Esta é a minha casa.|ـِي|هَذَا بَيْتِي.
+838|seu (de você)|Onde está o seu livro?|ـكَ|أَيْنَ كِتَابُكَ؟
+839|deles|A casa deles é grande.|ـهُمْ|بَيْتُهُمْ كَبِيرٌ.
+840|ter|Cada pessoa tem direito ao descanso.|مَلَكَ|لِكُلِّ شَخْصٍ حَقٌّ فِي الرَّاحَةِ.
+841|amar|Eu amo música.|أَحَبَّ|أُحِبُّ المُوسِيقَى كَثِيرًا.|Saya sangat suka musik.
+842|terceiro|Esta é a nossa terceira aula.|ثَالِث|هَذَا دَرْسُنَا الثَّالِثُ.
+843|desculpe|Desculpe, a culpa foi minha.|آسِف|أَنَا آسِفٌ، هَذَا خَطَئِي.
+844|mais cedo|Venha mais cedo.|أَبْكَر|تَعَالَ مُبَكِّرًا.
+845|a pia|A louça suja está na pia.|حَوْض|الصُّحُونُ الوَسِخَةُ فِي الحَوْضِ.
+846|o refrigerante|Eu não bebo refrigerante.|صُودَا|لَا أَشْرَبُ الصُّودَا.
+847|a camiseta|Ele comprou uma camiseta.|تِي شِيرْت|اِشْتَرَى تِي شِيرْت.
+848|a calça jeans|Eu uso calça jeans com frequência.|جِينْز|أَلْبَسُ الجِينْزَ كَثِيرًا.
+849|a bota|No inverno eu uso botas.|جَزْمَة|أَلْبَسُ الجَزْمَةَ فِي الشِّتَاءِ.
+850|o polegar|Cortei o polegar.|إِبْهَام|جَرَحْتُ إِبْهَامِي.
+851|o vendedor|Pergunte ao vendedor.|بَائِع|اِسْأَلِ البَائِعَ.
+852|entediante|Este filme é muito entediante.|مُمِلّ|هَذَا الفِيلْمُ مُمِلٌّ جِدًّا.
+853|odiar|Eu odeio mentiras.|كَرِهَ|أَكْرَهُ الكَذِبَ.
+854|mais|Beba mais água.|أَكْثَر|اِشْرَبْ مَاءً أَكْثَرَ.
+855|o sobrinho|Meu sobrinho está na escola.|اِبْنُ الأَخِ|اِبْنُ أَخِي فِي المَدْرَسَةِ.
+856|a sobrinha|Minha sobrinha tem cinco anos.|اِبْنَةُ الأَخِ|عُمْرُ اِبْنَةِ أَخِي خَمْسُ سَنَوَاتٍ.
+857|o guardanapo|Pode me trazer um guardanapo?|مِنْدِيلُ المَائِدَةِ|هَلْ يُمْكِنُ أَنْ تُعْطِيَنِي مِنْدِيلًا؟
+858|saúde (brinde)|À sua saúde, saúde!|فِي صِحَّتِكَ|فِي صِحَّتِكَ!
+859|com certeza|Com certeza eu venho.|بِالتَّأْكِيدِ|سَآتِي بِالتَّأْكِيدِ.
+860|mal|Hoje estou me sentindo mal.|بِشَكْلٍ سَيِّئٍ|أَشْعُرُ أَنَّنِي لَسْتُ بِخَيْرٍ اليَوْمَ.
+861|a tortilha|Comemos tortilha recheada de carne.|خُبْزُ التُّورْتِيَا|أَكَلْنَا التُّورْتِيَا بِاللَّحْمِ.
+862|bloqueado|Eles abriram a estrada bloqueada.|مَسْدُود|فَتَحُوا الطَّرِيقَ المَسْدُودَ.
+863|adorar|Antigamente as pessoas adoravam o sol.|عَبَدَ|عَبَدَ القُدَمَاءُ الشَّمْسَ.

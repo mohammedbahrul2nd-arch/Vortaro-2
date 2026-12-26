@@ -1,0 +1,68 @@
+# Kosakata dasar tambahan (di luar 863 konsep awal), level terendah. Kolom sama dengan *_kosakata.txt.
+N:timur|o leste|O sol nasce no leste.|Matahari terbit di timur.|
+N:barat|o oeste|O sol se põe no oeste.|Matahari terbenam di barat.|
+A:manis|doce|Este chá está doce.|Teh ini manis.|
+N:hobi|o passatempo|Meu passatempo é ler.|Hobi saya membaca.|
+N:kartu pos|o cartão-postal|Escrevo um cartão-postal.|Saya menulis kartu pos.|
+O:lagi|de novo|Repita de novo, por favor.|Tolong ulangi sekali lagi.|
+O:biasanya|normalmente|Normalmente eu acordo às seis.|Biasanya saya bangun pukul enam.|
+O:nanti|mais tarde|Eu venho mais tarde.|Saya datang nanti.|
+O:setiap hari|todos os dias|Estudo todos os dias.|Saya belajar setiap hari.|
+N:bola|a bola|A criança joga bola.|Anak itu bermain bola.|
+V:merokok|fumar|Ele não fuma.|Dia tidak merokok.|
+V:memperkenalkan|apresentar|Eu apresento o meu amigo.|Saya memperkenalkan teman saya.|
+V:lahir|nascer|Eu nasci em Jacarta.|Saya lahir di Jakarta.|
+N:ibu kota|a capital|Paris é a capital da França.|Paris adalah ibu kota Prancis.|
+A:lajang|solteiro|Meu irmão é solteiro.|Kakak saya masih lajang.|
+N:yogurt|o iogurte|Eu como um iogurte.|Saya makan yogurt.|
+N:majalah|a revista|Minha mãe lê uma revista.|Ibu membaca majalah.|
+N:huruf|a letra|Esta palavra tem cinco letras.|Kata ini punya lima huruf.|
+N:teks|o texto|Leia este texto.|Bacalah teks ini.|
+N:papan tulis|o quadro|O professor escreve no quadro.|Guru menulis di papan tulis.|
+N:rekan kerja|o colega de trabalho|Ele é meu colega de trabalho.|Dia rekan kerja saya.|
+N:teater|o teatro|Vamos ao teatro.|Kami pergi ke teater.|
+N:kebun binatang|o zoológico|As crianças estão no zoológico.|Anak-anak ada di kebun binatang.|
+O:lusa|depois de amanhã|Depois de amanhã é domingo.|Lusa hari Minggu.|
+N:bangunan|o prédio|Este prédio é muito alto.|Bangunan ini sangat tinggi.|
+N:pesan|a mensagem|Escrevo uma mensagem.|Saya menulis pesan.|
+N:informasi|a informação|Esta informação é importante.|Informasi ini penting.|
+N:formulir|o formulário|Preencha este formulário.|Isilah formulir ini.|
+O:paling|o mais|Ele é o mais alto da turma.|Dia anak paling tinggi di kelas.|
+N:latihan|o exercício|Este exercício é fácil.|Latihan ini mudah.|
+N:contoh|o exemplo|Escreva um exemplo.|Tulislah satu contoh.|
+N:ukuran|o tamanho|Este tamanho é pequeno demais.|Ukuran ini terlalu kecil.|
+O:sendirian|sozinho|Eu moro sozinho.|Saya tinggal sendirian.|f. sozinha
+N:kilogram|o quilo|Um quilo de maçãs, por favor.|Tolong satu kilogram apel.|
+N:liter|o litro|Compro um litro de leite.|Saya membeli satu liter susu.|
+N:meter|o metro|A mesa tem um metro.|Meja ini panjangnya satu meter.|
+N:kilometer|o quilômetro|Fica a dois quilômetros.|Jaraknya dua kilometer.|
+O:tentang|sobre|Falamos sobre o filme.|Kami berbicara tentang film.|
+N:sejarah|a história|Estudo história.|Saya belajar sejarah.|a história = sejarah; juga berarti cerita
+N:matematika|a matemática|Eu gosto de matemática.|Saya suka matematika.|
+N:bagasi|a bagagem|Onde está a minha bagagem?|Di mana bagasi saya?|
+N:tempat duduk|o assento|Este assento está livre.|Tempat duduk ini kosong.|
+O:dari mana|de onde|De onde você é?|Kamu dari mana?|
+A:gratis|grátis|Este bilhete é grátis.|Tiket ini gratis.|
+N:bahasa inggris|o inglês|Eu falo inglês.|Saya berbicara bahasa Inggris.|
+N:indonesia|a Indonésia|Moro na Indonésia.|Saya tinggal di Indonesia.|
+N:kali|a vez|Tomo café duas vezes por dia.|Saya minum kopi dua kali sehari.|
+N:kelompok|o grupo|Nosso grupo é pequeno.|Kelompok kami kecil.|
+N:kewarganegaraan|a nacionalidade|Qual é a sua nacionalidade?|Apa kewarganegaraan Anda?|
+N:jurnalis|o jornalista|Meu pai é jornalista.|Ayah saya jurnalis.|
+N:roti lapis|o sanduíche|Eu como um sanduíche.|Saya makan roti lapis.|
+N:makanan penutup|a sobremesa|Quero uma sobremesa.|Saya mau makanan penutup.|
+N:bahasa asing|a língua estrangeira|Ela fala duas línguas estrangeiras.|Dia berbicara dua bahasa asing.|
+N:bola basket|o basquete|Jogamos basquete.|Kami bermain bola basket.|
+N:percakapan|a conversa|Escute a conversa.|Dengarkan percakapan ini.|
+N:tahun lalu|o ano passado|No ano passado, eu estive em Bali.|Tahun lalu saya di Bali.|
+N:tahun depan|o ano que vem|No ano que vem, vou ao Japão.|Tahun depan saya pergi ke Jepang.|
+N:toko buku|a livraria|A livraria fica perto da estação.|Toko buku itu dekat stasiun.|
+N:ruang kelas|a sala de aula|A sala de aula é grande.|Ruang kelas ini besar.|
+N:balkon|a varanda|O apartamento tem varanda.|Apartemen ini punya balkon.|
+N:pizza|a pizza|Nós comemos pizza.|Kami makan pizza.|
+N:minggu lalu|a semana passada|Choveu na semana passada.|Minggu lalu hujan.|
+O:malam ini|esta noite|Esta noite eu fico em casa.|Malam ini saya di rumah.|
+N:tempat parkir|o estacionamento|Onde fica o estacionamento?|Di mana tempat parkir?|
+N:pusat kota|o centro da cidade|Moro no centro da cidade.|Saya tinggal di pusat kota.|
+N:hari libur|o feriado|Amanhã é feriado.|Besok hari libur.|
+N:kesalahan|o erro|Há um erro aqui.|Ada satu kesalahan di sini.|

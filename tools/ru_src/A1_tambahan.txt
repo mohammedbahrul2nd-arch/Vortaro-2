@@ -1,0 +1,65 @@
+# Kosakata dasar tambahan (di luar 863 konsep awal), level terendah. Kolom sama dengan *_kosakata.txt.
+N:timur|восто́к|Солнце встаёт на востоке.|Matahari terbit di timur.|
+N:barat|за́пад|Солнце садится на западе.|Matahari terbenam di barat.|
+A:manis|сла́дкий|Этот чай сладкий.|Teh ini manis.|
+N:hobi|хо́бби|Моё хобби — чтение.|Hobi saya membaca.|
+N:kartu pos|откры́тка|Я пишу открытку.|Saya menulis kartu pos.|
+O:lagi|ещё раз|Повторите ещё раз, пожалуйста.|Tolong ulangi sekali lagi.|
+O:biasanya|обы́чно|Обычно я встаю в шесть часов.|Biasanya saya bangun pukul enam.|
+O:nanti|по́зже|Я приду позже.|Saya datang nanti.|
+O:setiap hari|ка́ждый день|Я занимаюсь каждый день.|Saya belajar setiap hari.|
+N:bola|мяч|Ребёнок играет в мяч.|Anak itu bermain bola.|
+V:merokok|кури́ть|Он не курит.|Dia tidak merokok.|
+V:lahir|роди́ться|Я родился в Джакарте.|Saya lahir di Jakarta.|
+N:ibu kota|столи́ца|Париж — столица Франции.|Paris adalah ibu kota Prancis.|
+N:yogurt|йо́гурт|Я ем йогурт.|Saya makan yogurt.|
+N:majalah|журна́л|Мама читает журнал.|Ibu membaca majalah.|
+N:huruf|бу́ква|В этом слове пять букв.|Kata ini punya lima huruf.|
+N:teks|текст|Прочитайте этот текст.|Bacalah teks ini.|
+N:papan tulis|доска́|Учитель пишет на доске.|Guru menulis di papan tulis.|
+N:rekan kerja|колле́га|Это мой коллега.|Dia rekan kerja saya.|
+N:teater|теа́тр|Мы идём в театр.|Kami pergi ke teater.|
+N:kebun binatang|зоопа́рк|Дети в зоопарке.|Anak-anak ada di kebun binatang.|
+O:lusa|послеза́втра|Послезавтра воскресенье.|Lusa hari Minggu.|
+N:bangunan|зда́ние|Это здание очень высокое.|Bangunan ini sangat tinggi.|
+N:pesan|сообще́ние|Я пишу сообщение.|Saya menulis pesan.|
+N:informasi|информа́ция|Это важная информация.|Informasi ini penting.|
+N:formulir|анке́та|Заполните эту анкету.|Isilah formulir ini.|
+O:paling|са́мый|Он самый высокий в классе.|Dia anak paling tinggi di kelas.|самый + kata sifat; ikut berubah menurut gender
+N:latihan|упражне́ние|Это упражнение лёгкое.|Latihan ini mudah.|
+N:contoh|приме́р|Напишите пример.|Tulislah satu contoh.|
+N:ukuran|разме́р|Этот размер слишком маленький.|Ukuran ini terlalu kecil.|
+N:kilogram|килогра́мм|Килограмм яблок, пожалуйста.|Tolong satu kilogram apel.|
+N:liter|литр|Я покупаю литр молока.|Saya membeli satu liter susu.|
+N:meter|метр|Длина стола — один метр.|Meja ini panjangnya satu meter.|
+N:kilometer|киломе́тр|Это в двух километрах отсюда.|Jaraknya dua kilometer.|
+O:tentang|о|Мы говорим о фильме.|Kami berbicara tentang film.|об di depan vokal; memakai kasus prepositif
+N:sejarah|исто́рия|Я изучаю историю.|Saya belajar sejarah.|
+N:matematika|матема́тика|Мне нравится математика.|Saya suka matematika.|
+N:bagasi|бага́ж|Где мой багаж?|Di mana bagasi saya?|
+O:dari mana|отку́да|Откуда ты?|Kamu dari mana?|
+A:gratis|беспла́тный|Это бесплатный билет.|Tiket ini gratis.|
+N:bahasa inggris|англи́йский язы́к|Я говорю по-английски.|Saya berbicara bahasa Inggris.|
+N:indonesia|Индоне́зия|Я живу в Индонезии.|Saya tinggal di Indonesia.|
+N:kali|раз|Я пью кофе два раза в день.|Saya minum kopi dua kali sehari.|два раза; пять раз
+N:kelompok|гру́ппа|Наша группа маленькая.|Kelompok kami kecil.|
+N:kewarganegaraan|гражда́нство|Какое у вас гражданство?|Apa kewarganegaraan Anda?|
+N:jurnalis|журнали́ст|Мой папа журналист.|Ayah saya jurnalis.|
+N:roti lapis|бутербро́д|Я ем бутерброд.|Saya makan roti lapis.|
+N:angka|ци́фра|Напишите цифру пять.|Tulislah angka lima.|
+N:makanan penutup|десе́рт|Я хочу десерт.|Saya mau makanan penutup.|
+N:bahasa asing|иностра́нный язы́к|Она знает два иностранных языка.|Dia berbicara dua bahasa asing.|
+N:bola basket|баскетбо́л|Мы играем в баскетбол.|Kami bermain bola basket.|
+N:percakapan|диало́г|Послушайте диалог.|Dengarkan percakapan ini.|
+N:tahun lalu|про́шлый год|В прошлом году я был на Бали.|Tahun lalu saya di Bali.|
+N:tahun depan|сле́дующий год|В следующем году я поеду в Японию.|Tahun depan saya pergi ke Jepang.|
+N:toko buku|кни́жный магази́н|Книжный магазин рядом со станцией.|Toko buku itu dekat stasiun.|
+N:ruang kelas|аудито́рия|Эта аудитория большая.|Ruang kelas ini besar.|
+N:balkon|балко́н|В квартире есть балкон.|Apartemen ini punya balkon.|
+N:pizza|пи́цца|Мы едим пиццу.|Kami makan pizza.|
+N:ranjang|крова́ть|Кошка спит на кровати.|Kucing tidur di ranjang.|
+N:minggu lalu|про́шлая неде́ля|На прошлой неделе шёл дождь.|Minggu lalu hujan.|
+O:malam ini|сего́дня ве́чером|Сегодня вечером я дома.|Malam ini saya di rumah.|
+N:pusat kota|центр го́рода|Я живу в центре города.|Saya tinggal di pusat kota.|
+N:hari libur|пра́здник|Завтра праздник.|Besok hari libur.|
+N:kesalahan|оши́бка|Здесь ошибка.|Ada satu kesalahan di sini.|
