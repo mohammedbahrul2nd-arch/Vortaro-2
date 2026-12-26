@@ -1,0 +1,438 @@
+# Kosakata TOPIK 2 (dan beberapa kata TOPIK 1 yang terlewat). Kolom sama dengan A1_kosakata.txt. Level tiap kata di tools/level_baru.txt.
+N:akhir|끝|이 영화는 끝이 슬퍼요.|Akhir film ini sedih.|
+N:awal|시작|이 이야기는 시작이 재미있어요.|Awal cerita ini menarik.|
+N:alasan|이유|늦은 이유가 뭐예요?|Apa alasan kamu terlambat?|
+N:arti|뜻|이 단어의 뜻이 뭐예요?|Apa arti kata ini?|
+N:acara|행사|행사는 아홉 시에 시작해요.|Acaranya mulai pukul sembilan.|
+N:aturan|규칙|이 게임은 규칙이 쉬워요.|Aturan permainan ini mudah.|
+N:budaya|문화|저는 한국 문화를 좋아해요.|Saya suka budaya Korea.|
+N:es|얼음|물에 얼음을 넣어 주세요.|Tolong masukkan es ke dalam air.|얼음 = es batu; es krim = 아이스크림
+N:hasil|결과|시험 결과가 아주 좋아요.|Hasil ujiannya sangat bagus.|
+N:handuk|수건|수건은 욕실에 있어요.|Handuknya ada di kamar mandi.|
+N:ide|생각|그거 좋은 생각이에요.|Itu ide yang bagus.|생각 juga berarti pikiran atau pendapat
+N:janji temu|약속|오늘 저녁에 약속이 있어요.|Malam ini saya ada janji temu.|juga berarti janji yang harus ditepati
+N:kalender|달력|벽에 달력이 있어요.|Ada kalender di dinding.|
+N:kebiasaan|습관|일찍 일어나는 것은 좋은 습관이에요.|Bangun pagi adalah kebiasaan yang baik.|
+N:kecelakaan|사고|어제 길에서 사고가 났어요.|Kemarin terjadi kecelakaan di jalan.|terjadi kecelakaan = 사고가 나다
+N:kesehatan|건강|운동은 건강에 좋아요.|Olahraga baik untuk kesehatan.|
+N:kebahagiaan|행복|가족은 저의 행복이에요.|Keluarga adalah kebahagiaan saya.|
+N:langkah|걸음|아기가 한 걸음 걸었어요.|Bayi itu berjalan satu langkah.|
+N:lalu lintas|교통|아침에는 교통이 복잡해요.|Lalu lintas padat pada pagi hari.|
+N:listrik|전기|갑자기 전기가 나갔어요.|Tiba-tiba listriknya padam.|
+N:luar negeri|외국|형은 외국에서 살아요.|Kakak laki-laki saya tinggal di luar negeri.|
+N:mangkuk|그릇|이 그릇에 국을 담으세요.|Tuangkan sup ke mangkuk ini.|그릇 = wadah makanan pada umumnya
+N:masa depan|미래|우리는 미래를 이야기했어요.|Kami berbicara tentang masa depan.|
+N:mesin cuci|세탁기|세탁기가 고장 났어요.|Mesin cucinya rusak.|
+N:musisi|음악가|그 음악가는 아주 유명해요.|Musisi itu sangat terkenal.|penyanyi = 가수
+N:pabrik|공장|아버지는 자동차 공장에서 일하세요.|Ayah saya bekerja di pabrik mobil.|
+N:pekerja|직원|이 가게는 직원이 세 명이에요.|Toko ini punya tiga pekerja.|직원 = pegawai suatu toko atau kantor
+N:pemandangan|경치|산 위에서 보는 경치가 아름다워요.|Pemandangan dari atas gunung indah.|경치 khusus pemandangan alam
+N:pengalaman|경험|이번 여행은 좋은 경험이었어요.|Perjalanan kali ini adalah pengalaman yang bagus.|
+N:perabotan|가구|새 집에 가구가 없어요.|Di rumah baru tidak ada perabotan.|
+N:perasaan|느낌|오늘은 느낌이 이상해요.|Hari ini perasaan saya aneh.|느낌 = kesan yang dirasakan; 기분 = suasana hati
+N:pusat perbelanjaan|백화점|어머니는 백화점에서 옷을 사셨어요.|Ibu membeli baju di pusat perbelanjaan.|백화점 = toserba besar seperti Sogo
+N:program|프로그램|이 프로그램은 아이들이 좋아해요.|Program ini disukai anak-anak.|
+N:rapat|회의|월요일마다 회의가 있어요.|Setiap Senin ada rapat.|
+N:rencana|계획|주말에 무슨 계획이 있어요?|Ada rencana apa akhir pekan ini?|
+N:sabun|비누|비누로 손을 씻으세요.|Cucilah tangan dengan sabun.|
+N:sampah|쓰레기|여기에 쓰레기를 버리지 마세요.|Jangan membuang sampah di sini.|
+N:sakit kepala|두통|어제부터 두통이 심해요.|Sejak kemarin sakit kepala saya parah.|sehari-hari lebih sering: 머리가 아프다
+N:seni|예술|언니는 대학에서 예술을 공부해요.|Kakak perempuan saya belajar seni di universitas.|
+N:suhu|온도|방 온도가 너무 낮아요.|Suhu kamar ini terlalu rendah.|suhu udara di luar = 기온
+N:sisi|쪽|은행은 길 왼쪽에 있어요.|Bank ada di sisi kiri jalan.|disambung: 오른쪽 kanan, 왼쪽 kiri, 이쪽 sebelah sini
+N:tanah|땅|비가 와서 땅이 젖었어요.|Tanahnya basah karena hujan.|
+N:tim|팀|어제 우리 팀이 이겼어요.|Kemarin tim kami menang.|
+N:undangan|초대|친구의 초대를 받았어요.|Saya menerima undangan dari teman.|kartu undangan = 초대장
+N:remaja|청소년|청소년들이 이 노래를 좋아해요.|Para remaja menyukai lagu ini.|
+N:tujuan|목적|여행 목적이 뭐예요?|Apa tujuan perjalanan Anda?|목적 = maksud; tempat tujuan = 목적지
+N:berita|뉴스|아버지는 매일 저녁 뉴스를 보세요.|Ayah menonton berita setiap malam.|뉴스 = berita media; 소식 = kabar
+N:bos|사장|우리 사장님은 아주 친절하세요.|Bos kami sangat ramah.|saat menyapa selalu pakai 님: 사장님
+N:cincin|반지|여자 친구에게 반지를 선물했어요.|Saya menghadiahkan cincin kepada pacar saya.|memakai cincin = 반지를 끼다
+N:gunting|가위|가위로 종이를 잘라요.|Saya memotong kertas dengan gunting.|
+N:liburan musim panas|여름 방학|여름 방학에 바다에 갈 거예요.|Saya akan pergi ke laut saat liburan musim panas.|방학 hanya untuk libur sekolah
+N:kunjungan|방문|우리 회사 방문을 환영합니다.|Kami menyambut kunjungan Anda ke perusahaan kami.|
+N:lapangan olahraga|운동장|아이들이 운동장에서 축구를 해요.|Anak-anak bermain sepak bola di lapangan olahraga.|
+N:panci|냄비|냄비에 물을 넣으세요.|Masukkan air ke dalam panci.|
+N:badai|태풍|내일 태풍이 올 거예요.|Besok badai akan datang.|태풍 = badai besar, topan
+N:bagian|부분|이 부분을 다시 읽어 주세요.|Tolong baca lagi bagian ini.|
+N:lansia|노인|공원에 노인들이 많아요.|Banyak lansia di taman.|saat menyapa pakai 할아버지 atau 할머니
+N:tempat kerja|직장|직장이 집에서 가까워요.|Tempat kerja saya dekat dari rumah.|
+N:pegawai|회사원|제 남편은 회사원이에요.|Suami saya pegawai perusahaan.|회사원 = pegawai perusahaan; pegawai negeri = 공무원
+N:tahun baru|새해|새해 복 많이 받으세요.|Selamat Tahun Baru.|ucapan tetap; harfiah «terimalah banyak berkah tahun baru»
+N:ac|에어컨|더워요. 에어컨을 켜 주세요.|Panas. Tolong nyalakan AC.|
+N:salam|인사|학생들이 선생님께 인사를 해요.|Para siswa memberi salam kepada guru.|
+N:pekerjaan rumah tangga|집안일|주말에는 집안일을 해요.|Akhir pekan saya mengerjakan pekerjaan rumah tangga.|PR sekolah = 숙제
+N:tisu|휴지|휴지 좀 주세요.|Tolong minta tisu.|juga berarti tisu toilet
+N:kosmetik|화장품|이 가게에서 화장품을 팔아요.|Toko ini menjual kosmetik.|
+N:alat musik|악기|어떤 악기를 배우고 싶어요?|Kamu ingin belajar alat musik apa?|
+V:berbohong|거짓말하다|친구에게 거짓말하지 마세요.|Jangan berbohong kepada teman.|
+V:berhasil|성공하다|이번에는 꼭 성공할 거예요.|Kali ini saya pasti akan berhasil.|
+V:berharap|바라다|가족의 건강을 바라요.|Saya berharap keluarga saya sehat.|bentuk baku 바라요; dalam percakapan sering 바래요
+V:berlatih|연습하다|매일 피아노를 연습해요.|Saya berlatih piano setiap hari.|
+V:bergerak|움직이다|사진을 찍을 때 움직이지 마세요.|Jangan bergerak saat difoto.|
+V:berubah|변하다|이 동네가 많이 변했어요.|Lingkungan ini banyak berubah.|
+V:jatuh|넘어지다|아이가 뛰다가 넘어졌어요.|Anak itu jatuh ketika berlari.|넘어지다 orang jatuh tersandung; 떨어지다 jatuh dari atas
+V:melompat|뛰다|아이들이 침대 위에서 뛰어요.|Anak-anak melompat di atas ranjang.|뛰다 juga berarti berlari
+V:memperbaiki|고치다|아버지가 의자를 고치셨어요.|Ayah memperbaiki kursi.|
+V:membangun|짓다|할아버지가 이 집을 지으셨어요.|Kakek yang membangun rumah ini.|ㅅ hilang: 짓다 → 지어요
+V:memberitahu|알리다|이 소식을 모두에게 알려 주세요.|Tolong beritahukan kabar ini kepada semua orang.|
+V:memegang|잡다|아이가 엄마 손을 잡았어요.|Anak itu memegang tangan ibunya.|juga berarti menangkap
+V:memotong|자르다|칼로 빵을 잘라요.|Saya memotong roti dengan pisau.|potong rambut = 머리를 자르다
+V:memotret|사진 찍다|저는 사진 찍는 것을 좋아해요.|Saya suka memotret.|lengkapnya 사진을 찍다
+V:memutuskan|결정하다|아직 시간을 결정하지 않았어요.|Saya belum memutuskan waktunya.|
+V:menabung|저금하다|매달 은행에 저금해요.|Saya menabung di bank setiap bulan.|
+V:menang|이기다|오늘 축구 경기에서 이겼어요.|Hari ini kami menang dalam pertandingan sepak bola.|lawannya: 지다 = kalah
+V:mendaftar|신청하다|한국어 수업을 신청했어요.|Saya mendaftar kelas bahasa Korea.|
+V:mengganti|바꾸다|어제 전화번호를 바꿨어요.|Kemarin saya mengganti nomor telepon.|juga berarti menukar
+V:mengembalikan|돌려주다|친구에게 책을 돌려줬어요.|Saya mengembalikan buku kepada teman.|
+V:mengumpulkan|모으다|동생은 우표를 모아요.|Adik saya mengumpulkan prangko.|
+V:menikmati|즐기다|우리는 휴가를 즐기고 있어요.|Kami sedang menikmati liburan.|
+V:meninggal|죽다|우리 고양이가 작년에 죽었어요.|Kucing kami mati tahun lalu.|untuk orang yang dihormati pakai 돌아가시다
+V:menganjurkan|권하다|의사가 운동을 권했어요.|Dokter menganjurkan olahraga.|juga berarti menawari, misalnya makanan
+V:menyentuh|만지다|그림을 만지지 마세요.|Jangan menyentuh lukisannya.|
+V:menyiapkan|준비하다|어머니가 저녁을 준비하세요.|Ibu menyiapkan makan malam.|
+V:menyelamatkan|구하다|소방관이 아이를 구했어요.|Petugas pemadam kebakaran menyelamatkan seorang anak.|juga berarti mencari kerja atau rumah: 집을 구하다
+V:mengucapkan selamat|축하하다|친구의 졸업을 축하했어요.|Saya mengucapkan selamat atas kelulusan teman.|생일 축하해요 = selamat ulang tahun
+V:merebus|끓이다|물을 끓여서 차를 마셔요.|Saya merebus air lalu minum teh.|끓이다 merebus; 끓다 mendidih
+V:merapikan|정리하다|자기 전에 책상을 정리해요.|Saya merapikan meja sebelum tidur.|
+V:meminjamkan|빌려주다|친구가 우산을 빌려줬어요.|Teman saya meminjamkan payung.|빌리다 = meminjam
+V:meminta|부탁하다|선배에게 도움을 부탁했어요.|Saya meminta bantuan kepada kakak kelas.|
+V:pindah rumah|이사하다|다음 달에 이사할 거예요.|Bulan depan saya akan pindah rumah.|
+V:tumbuh|자라다|나무가 빨리 자라요.|Pohonnya tumbuh dengan cepat.|
+V:mendaki|등산하다|주말마다 친구와 등산해요.|Setiap akhir pekan saya mendaki gunung dengan teman.|
+V:menggantung|걸다|옷을 여기에 걸어 주세요.|Tolong gantung bajunya di sini.|전화를 걸다 = menelepon
+V:menekan|누르다|이 버튼을 누르세요.|Tekan tombol ini.|
+V:tampak|보이다|창문에서 바다가 보여요.|Laut tampak dari jendela.|
+V:mengangkat|들다|질문이 있으면 손을 드세요.|Angkat tangan kalau ada pertanyaan.|juga berarti memegang atau menjinjing
+V:bertambah|늘다|한국어 실력이 많이 늘었어요.|Kemampuan bahasa Korea saya banyak bertambah.|lawannya: 줄다 = berkurang
+V:terburu-buru|서두르다|시간이 없어요. 서두르세요.|Tidak ada waktu. Cepatlah.|서두르세요 = ayo cepat, bergegaslah
+V:berbagi|나누다|동생과 빵을 나눠 먹었어요.|Saya berbagi roti dengan adik.|juga berarti membagi
+V:mengantar|배달하다|이 식당은 음식을 배달해요.|Restoran ini mengantar makanan.|khusus mengantar barang; mengantar orang = 데려다주다
+V:mencatat|적다|여기에 이름을 적으세요.|Catat nama Anda di sini.|적다 juga kata sifat: sedikit
+V:menambah|더하다|이에 삼을 더하면 오예요.|Dua ditambah tiga sama dengan lima.|
+V:berolahraga|운동하다|저는 아침마다 운동해요.|Saya berolahraga setiap pagi.|
+V:parkir|주차하다|여기에 주차하면 안 돼요.|Tidak boleh parkir di sini.|
+A:aneh|이상하다|냉장고에서 이상한 소리가 나요.|Ada suara aneh dari kulkas.|
+A:berawan|흐리다|오늘은 날씨가 흐려요.|Hari ini cuacanya berawan.|
+A:cerah|맑다|비가 그치고 하늘이 맑아요.|Hujan berhenti dan langit cerah.|
+A:gugup|긴장되다|시험 전에는 항상 긴장돼요.|Saya selalu gugup sebelum ujian.|
+A:istimewa|특별하다|오늘은 저에게 특별한 날이에요.|Hari ini hari istimewa bagi saya.|
+A:lembut|부드럽다|이 빵은 아주 부드러워요.|Roti ini sangat lembut.|
+A:malas|게으르다|제 동생은 좀 게을러요.|Adik saya agak malas.|
+A:matang|익다|고기가 다 익었어요.|Dagingnya sudah matang.|kata kerja; «sudah matang» = 익었어요
+A:membosankan|지루하다|그 영화는 길고 지루했어요.|Film itu panjang dan membosankan.|
+A:nyaman|편하다|이 신발은 정말 편해요.|Sepatu ini nyaman sekali.|
+A:populer|인기 있다|이 가수는 한국에서 인기 있어요.|Penyanyi ini populer di Korea.|lengkapnya 인기가 있다
+A:rusak|고장 나다|제 컴퓨터가 고장 났어요.|Komputer saya rusak.|untuk mesin; «sedang rusak» = 고장 났어요
+A:segar|신선하다|시장에서 신선한 생선을 샀어요.|Saya membeli ikan segar di pasar.|
+A:sejuk|시원하다|가을에는 바람이 시원해요.|Anginnya sejuk pada musim gugur.|
+A:takut|무섭다|저는 큰 개가 무서워요.|Saya takut anjing besar.|juga berarti menakutkan: 무서운 영화 = film seram
+A:tampan|잘생기다|그 배우는 정말 잘생겼어요.|Aktor itu tampan sekali.|selalu dalam bentuk lampau: 잘생겼어요
+A:terkejut|놀라다|큰 소리에 깜짝 놀랐어요.|Saya terkejut karena suara keras.|
+A:kesepian|외롭다|혼자 살아서 가끔 외로워요.|Saya kadang kesepian karena tinggal sendiri.|
+A:luar biasa|훌륭하다|그분은 훌륭한 선생님이에요.|Beliau guru yang luar biasa.|
+A:imut|귀엽다|이 강아지는 너무 귀여워요.|Anak anjing ini imut sekali.|
+O:akhirnya|드디어|드디어 시험이 끝났어요.|Akhirnya ujian selesai.|
+O:hampir|거의|숙제를 거의 다 했어요.|PR saya hampir selesai.|
+O:namun|그렇지만|비싸요. 그렇지만 맛있어요.|Mahal. Namun, enak.|
+O:di mana-mana|여기저기|방 여기저기에 옷이 있어요.|Di mana-mana di kamar ada baju.|
+O:sebenarnya|사실|사실 저는 커피를 안 좋아해요.|Sebenarnya saya tidak suka kopi.|
+O:sekali|한 번|일주일에 한 번 수영해요.|Saya berenang seminggu sekali.|
+O:baru saja|방금|친구가 방금 집에 갔어요.|Teman saya baru saja pulang.|
+O:di seberang|건너편|약국은 길 건너편에 있어요.|Apotek ada di seberang jalan.|
+O:saat ini|현재|현재 기온은 이십 도예요.|Suhu saat ini dua puluh derajat.|lebih formal daripada 지금
+O:karena itu|그러므로|건강은 중요해요. 그러므로 운동하세요.|Kesehatan itu penting. Karena itu, berolahragalah.|bahasa tulis; lisan pakai 그래서
+O:pertama-tama|먼저|먼저 손을 씻고 요리하세요.|Pertama-tama cucilah tangan, lalu memasak.|juga berarti duluan: 먼저 가세요
+O:sendiri|스스로|아이가 스스로 옷을 입어요.|Anak itu memakai baju sendiri.|스스로 = tanpa dibantu; 혼자 = sendirian
+O:melawan|대|오늘은 한국 대 일본 경기예요.|Hari ini pertandingan Korea melawan Jepang.|dipakai di antara nama dua tim
+O:satu sama lain|서로|우리는 서로 도와요.|Kami saling membantu satu sama lain.|
+N:nyamuk|모기|여름에는 모기가 많아요.|Banyak nyamuk pada musim panas.|
+N:cara|방법|김치를 만드는 방법을 알아요?|Kamu tahu cara membuat kimchi?|
+V:muncul|나오다|텔레비전에 제 친구가 나왔어요.|Teman saya muncul di televisi.|juga berarti keluar ke arah pembicara
+N:bagian dalam|속|가방 속에 뭐가 있어요?|Ada apa di bagian dalam tas?|속 lebih «tertutup» daripada 안
+O:agak|좀|이 옷은 좀 커요.|Baju ini agak besar.|juga melembutkan permintaan: 물 좀 주세요
+V:melewati|지나다|이 버스는 학교 앞을 지나요.|Bus ini melewati depan sekolah.|
+O:berbagai|여러|시장에서 여러 가지 과일을 팔아요.|Di pasar dijual berbagai macam buah.|diikuti kata benda: 여러 나라, 여러 번
+V:membuang|버리다|쓰레기는 어디에 버려요?|Sampah dibuang di mana?|
+N:jenis|종류|커피 종류가 아주 많아요.|Jenis kopinya sangat banyak.|
+O:omong-omong|그런데|그런데 지금 몇 시예요?|Omong-omong, sekarang jam berapa?|juga berarti tetapi
+N:hati|마음|그 친구는 마음이 따뜻해요.|Teman itu berhati hangat.|마음 = hati sebagai perasaan, bukan organ
+N:hubungan|관계|두 사람은 무슨 관계예요?|Apa hubungan kedua orang itu?|
+N:penampilan|모습|거울로 제 모습을 봤어요.|Saya melihat penampilan saya di cermin.|
+N:kali ini|이번|이번에는 제가 살게요.|Kali ini saya yang traktir.|이번 주 = minggu ini
+O:pertama kali|처음|한국 음식을 처음 먹었어요.|Saya makan makanan Korea untuk pertama kali.|
+N:waktu itu|그때|그때 저는 집에 없었어요.|Waktu itu saya tidak ada di rumah.|
+O:terutama|특히|과일을 좋아해요. 특히 사과를 좋아해요.|Saya suka buah, terutama apel.|
+N:isi|내용|이 책의 내용이 어려워요.|Isi buku ini sulit.|isi teks atau cerita, bukan isi wadah
+V:memasukkan|넣다|커피에 설탕을 넣었어요.|Saya memasukkan gula ke dalam kopi.|
+V:merasakan|느끼다|봄에는 따뜻한 바람을 느껴요.|Pada musim semi kita merasakan angin hangat.|
+N:tenaga|힘|배가 고파서 힘이 없어요.|Saya tidak punya tenaga karena lapar.|
+V:timbul|생기다|갑자기 문제가 생겼어요.|Tiba-tiba timbul masalah.|juga: 친구가 생겼어요 = jadi punya teman
+O:baru-baru ini|최근|최근에 새 차를 샀어요.|Baru-baru ini saya membeli mobil baru.|
+O:akhir-akhir ini|요즘|요즘 날씨가 아주 추워요.|Akhir-akhir ini cuacanya sangat dingin.|
+V:pergi ke sekolah|다니다|동생은 초등학교에 다녀요.|Adik saya bersekolah di SD.|다니다 = pergi rutin ke sekolah, kantor, atau les
+V:tersisa|남다|빵이 두 개 남았어요.|Tersisa dua roti.|
+V:terjatuh|떨어지다|컵이 바닥에 떨어졌어요.|Gelasnya terjatuh ke lantai.|dari atas ke bawah; 시험에 떨어지다 = gagal ujian
+O:begitu saja|그냥|선물이에요. 그냥 받으세요.|Ini hadiah. Terima begitu saja.|juga berarti cuma, tanpa alasan khusus
+O:sebentar lagi|곧|곧 기차가 도착해요.|Sebentar lagi keretanya tiba.|
+N:minat|관심|저는 한국 역사에 관심이 있어요.|Saya punya minat pada sejarah Korea.|berminat pada = 에 관심이 있다
+O:memang|역시|역시 어머니 음식이 제일 맛있어요.|Memang masakan Ibu yang paling enak.|untuk hal yang terbukti sesuai dugaan
+N:iklan|광고|텔레비전에 광고가 너무 많아요.|Iklan di televisi terlalu banyak.|
+V:meninggalkan|떠나다|내일 아침에 서울을 떠나요.|Besok pagi saya meninggalkan Seoul.|
+N:barisan|줄|가게 앞에 줄이 길어요.|Barisan di depan toko panjang.|antre = 줄을 서다; juga berarti tali
+N:alam|자연|저는 아름다운 자연을 좋아해요.|Saya suka alam yang indah.|
+N:sehari|하루|하루에 세 번 약을 드세요.|Minumlah obat tiga kali sehari.|
+N:profesor|교수|그 교수님은 역사를 가르치세요.|Profesor itu mengajar sejarah.|saat menyapa: 교수님
+V:berakhir|끝나다|회의가 세 시에 끝났어요.|Rapatnya berakhir pukul tiga.|
+A:memakan waktu|걸리다|버스로 한 시간 걸려요.|Naik bus memakan waktu satu jam.|juga: 감기에 걸리다 = kena flu
+V:mematuhi|지키다|교통 규칙을 꼭 지키세요.|Patuhilah peraturan lalu lintas.|juga berarti menepati janji: 약속을 지키다
+N:rasa|맛|이 과일은 맛이 이상해요.|Buah ini rasanya aneh.|
+O:kebanyakan|대부분|학생들은 대부분 버스를 타요.|Para siswa kebanyakan naik bus.|
+N:kepribadian|성격|언니는 성격이 아주 밝아요.|Kakak perempuan saya berkepribadian sangat ceria.|
+O:terus|계속|어제부터 비가 계속 와요.|Sejak kemarin hujan terus.|
+N:suasana|분위기|이 카페는 분위기가 좋아요.|Suasana kafe ini enak.|
+O:terlebih dahulu|우선|우선 이름을 쓰세요.|Tulislah nama terlebih dahulu.|
+N:samping|옆|은행 옆에 약국이 있어요.|Di samping bank ada apotek.|
+V:mengalir|흐르다|강물이 천천히 흘러요.|Air sungai mengalir perlahan.|르 berubah: 흘러요
+N:bentuk|모양|이 과자는 별 모양이에요.|Kue kering ini berbentuk bintang.|
+V:menaikkan|올리다|에어컨 온도를 좀 올려 주세요.|Tolong naikkan sedikit suhu AC.|
+O:tiba-tiba|갑자기|갑자기 비가 왔어요.|Tiba-tiba hujan turun.|
+A:mahir|잘하다|언니는 요리를 정말 잘해요.|Kakak perempuan saya mahir sekali memasak.|kata kerja: 한국어를 잘하다 = pandai berbahasa Korea
+N:arah|방향|지하철역은 어느 방향이에요?|Stasiun kereta bawah tanah ke arah mana?|
+N:lomba|대회|노래 대회에 나가고 싶어요.|Saya ingin ikut lomba menyanyi.|
+A:melelahkan|힘들다|이 일은 정말 힘들어요.|Pekerjaan ini melelahkan sekali.|juga berarti berat atau sulit dijalani
+V:berusaha|노력하다|더 열심히 노력할게요.|Saya akan berusaha lebih keras.|
+N:tingkat kelas|학년|동생은 초등학교 삼 학년이에요.|Adik saya di tingkat kelas tiga SD.|반 = kelas A, B; 학년 = tingkat
+N:suasana hati|기분|오늘은 기분이 아주 좋아요.|Hari ini suasana hati saya sangat baik.|
+N:mimpi|꿈|어젯밤에 이상한 꿈을 꿨어요.|Tadi malam saya bermimpi aneh.|juga berarti cita-cita
+V:memecahkan|풀다|이 문제를 같이 풀어요.|Ayo pecahkan soal ini bersama.|untuk soal atau masalah; memecahkan gelas = 깨다
+N:kampung halaman|고향|명절에 고향에 갈 거예요.|Saya akan pulang ke kampung halaman saat hari raya.|
+V:menghabiskan waktu|지내다|방학에 할머니 집에서 지냈어요.|Saya menghabiskan waktu di rumah Nenek saat liburan.|잘 지냈어요? = apa kabar selama ini?
+N:novel|소설|저는 자기 전에 소설을 읽어요.|Saya membaca novel sebelum tidur.|
+V:berkumpul|모이다|설날에 가족이 모두 모여요.|Seluruh keluarga berkumpul saat Tahun Baru Imlek.|
+O:dulu|옛날|옛날에 여기에 학교가 있었어요.|Dulu di sini ada sekolah.|
+V:melempar|던지다|아이가 공을 던져요.|Anak itu melempar bola.|
+O:kalau begitu|그러면|바빠요? 그러면 내일 만나요.|Sibuk? Kalau begitu, kita bertemu besok.|lisan sering disingkat 그럼
+N:bawah|밑|고양이가 의자 밑에서 자요.|Kucing tidur di bawah kursi.|
+O:sekitar|주변|학교 주변에 식당이 많아요.|Di sekitar sekolah banyak restoran.|
+O:giliran|차례|이제 제 차례예요.|Sekarang giliran saya.|
+V:naik ke atas|올라가다|삼 층까지 계단으로 올라가세요.|Naiklah ke lantai tiga lewat tangga.|lawannya: 내려가다 = turun
+N:pasien|환자|병원에 환자가 많아요.|Di rumah sakit banyak pasien.|
+N:beras|쌀|시장에서 쌀을 샀어요.|Saya membeli beras di pasar.|쌀 = beras mentah; 밥 = nasi
+V:menempelkan|붙이다|편지에 우표를 붙이세요.|Tempelkan prangko pada surat.|
+N:bantuan|도움|친구의 도움을 받았어요.|Saya mendapat bantuan dari teman.|
+O:sebentar|잠시|여기에서 잠시 기다려 주세요.|Tolong tunggu sebentar di sini.|
+N:pertandingan|경기|오늘 밤에 축구 경기가 있어요.|Malam ini ada pertandingan sepak bola.|
+N:bahan|재료|불고기 재료를 사러 가요.|Saya pergi membeli bahan bulgogi.|
+A:mirip|비슷하다|두 사람은 목소리가 비슷해요.|Suara kedua orang itu mirip.|mirip dengan = 와/과 비슷하다
+V:mirip|닮다|저는 아버지를 많이 닮았어요.|Saya sangat mirip ayah saya.|mirip rupa keluarga; umumnya dalam bentuk lampau 닮았어요
+A:parah|심하다|감기가 심해서 병원에 갔어요.|Flu saya parah, jadi saya ke rumah sakit.|
+N:kesempatan|기회|이건 아주 좋은 기회예요.|Ini kesempatan yang sangat bagus.|
+V:tidak suka|싫다|저는 추운 날씨가 싫어요.|Saya tidak suka cuaca dingin.|kata sifat, pakai 이/가; bentuk kata kerja: 싫어하다
+V:mengeluarkan|꺼내다|가방에서 책을 꺼냈어요.|Saya mengeluarkan buku dari tas.|
+V:menyampaikan|전하다|부모님께 안부를 전해 주세요.|Tolong sampaikan salam kepada orang tuamu.|
+O:tidak begitu|별로|오늘은 별로 안 추워요.|Hari ini tidak begitu dingin.|selalu dengan bentuk negatif: 별로 안 ...
+V:menentukan|정하다|우리는 약속 시간을 정했어요.|Kami sudah menentukan waktu janjian.|
+V:mengelap|닦다|수건으로 식탁을 닦으세요.|Laplah meja makan dengan handuk.|이를 닦다 = menggosok gigi
+N:air mata|눈물|영화를 보고 눈물이 났어요.|Air mata saya keluar setelah menonton film itu.|
+N:pemilik|주인|이 가방의 주인이 누구예요?|Siapa pemilik tas ini?|
+V:memberikan|드리다|할머니께 꽃을 드렸어요.|Saya memberikan bunga kepada Nenek.|bentuk hormat dari 주다
+N:kenangan|기억|그 여행은 좋은 기억이에요.|Perjalanan itu kenangan yang indah.|juga berarti ingatan
+V:terdengar|들리다|옆방에서 음악이 들려요.|Terdengar musik dari kamar sebelah.|
+V:memelihara|기르다|우리 집은 고양이를 길러요.|Keluarga kami memelihara kucing.|hewan: juga 키우다; 머리를 기르다 = memanjangkan rambut
+V:membesarkan|키우다|할머니가 저를 키우셨어요.|Nenek yang membesarkan saya.|juga berarti memelihara hewan
+V:mengurangi|줄이다|건강 때문에 커피를 줄였어요.|Saya mengurangi kopi demi kesehatan.|
+V:menginginkan|원하다|어떤 색깔을 원하세요?|Anda menginginkan warna apa?|
+N:pertemuan|모임|토요일에 친구들 모임이 있어요.|Hari Sabtu ada pertemuan dengan teman-teman.|
+V:berbelok|돌다|저 은행에서 오른쪽으로 도세요.|Beloklah ke kanan di bank itu.|juga berarti berputar
+V:memeluk|안다|아이가 엄마를 꼭 안았어요.|Anak itu memeluk erat ibunya.|
+N:penjelasan|설명|선생님의 설명이 쉬워요.|Penjelasan guru itu mudah dipahami.|
+A:cocok|어울리다|그 모자가 잘 어울려요.|Topi itu cocok untukmu.|untuk baju, warna, gaya
+V:bertengkar|싸우다|어제 동생하고 싸웠어요.|Kemarin saya bertengkar dengan adik.|
+N:fajar|새벽|우리는 새벽에 출발했어요.|Kami berangkat saat fajar.|sekitar pukul 1 sampai 6 pagi
+N:bau|냄새|부엌에서 좋은 냄새가 나요.|Ada bau enak dari dapur.|berbau = 냄새가 나다
+N:kabar|소식|친구한테서 좋은 소식을 들었어요.|Saya mendengar kabar baik dari teman.|
+N:pinggang|허리|오래 앉아서 허리가 아파요.|Pinggang saya sakit karena lama duduk.|
+V:melepas|벗다|여기에서 신발을 벗으세요.|Lepaslah sepatu di sini.|lawannya: 입다, 신다, 쓰다
+N:senior|선배|이분은 제 대학 선배예요.|Orang ini senior saya di universitas.|
+N:adik kelas|후배|후배에게 책을 빌려줬어요.|Saya meminjamkan buku kepada adik kelas.|juga berarti junior di tempat kerja
+V:khawatir|걱정하다|걱정하지 마세요. 괜찮아요.|Jangan khawatir. Tidak apa-apa.|
+O:semakin|점점|날씨가 점점 추워져요.|Cuaca semakin dingin.|
+O:kalau|만약|만약 비가 오면 집에 있을 거예요.|Kalau hujan, saya akan di rumah.|selalu bersama -(으)면
+O:sebelumnya|미리|표를 미리 사세요.|Belilah tiket sebelumnya.|
+V:bertiup|불다|바람이 많이 불어요.|Angin bertiup kencang.|juga berarti meniup
+V:menanam|심다|봄에 나무를 심었어요.|Kami menanam pohon pada musim semi.|
+V:macet|막히다|퇴근 시간에는 길이 막혀요.|Jalanan macet pada jam pulang kerja.|
+A:rumit|복잡하다|이 문제는 너무 복잡해요.|Soal ini terlalu rumit.|untuk tempat atau jalan: ramai, padat
+N:rahasia|비밀|이건 우리만의 비밀이에요.|Ini rahasia kita saja.|
+O:tadi|아까|아까 누가 전화했어요?|Siapa yang menelepon tadi?|
+V:menunjuk|가리키다|아이가 하늘을 가리켜요.|Anak itu menunjuk ke langit.|bukan 가르치다 = mengajar
+N:keringat|땀|운동해서 땀이 많이 났어요.|Keringat saya banyak karena berolahraga.|
+O:barangkali|혹시|혹시 한국 사람이에요?|Barangkali Anda orang Korea?|untuk bertanya dengan sopan
+V:menanyakan|물어보다|선생님께 숙제를 물어봤어요.|Saya menanyakan PR kepada guru.|
+N:stres|스트레스|일 때문에 스트레스를 받아요.|Saya stres karena pekerjaan.|dipakai dengan 받다: 스트레스를 받다
+N:judul|제목|이 노래 제목이 뭐예요?|Apa judul lagu ini?|
+N:kesalahan|실수|죄송합니다. 제 실수예요.|Maaf. Ini kesalahan saya.|
+V:memutus|끊다|전화를 끊지 마세요.|Jangan memutus sambungan teleponnya.|전화를 끊다 = menutup telepon
+V:sembuh|낫다|약을 먹고 감기가 나았어요.|Flu saya sembuh setelah minum obat.|juga berarti lebih baik; ㅅ hilang: 나아요
+V:menumis|볶다|고기와 야채를 같이 볶으세요.|Tumislah daging dan sayur bersama-sama.|
+O:sedikit demi sedikit|조금씩|매일 조금씩 연습하세요.|Berlatihlah sedikit demi sedikit setiap hari.|
+N:ibu rumah tangga|주부|어머니는 주부예요. 요리를 잘하세요.|Ibu saya ibu rumah tangga. Beliau pandai memasak.|
+V:mekar|피다|공원에 꽃이 많이 피었어요.|Banyak bunga mekar di taman.|
+V:kalah|지다|우리 팀이 한 점 차이로 졌어요.|Tim kami kalah selisih satu poin.|lawannya: 이기다 = menang
+A:penasaran|궁금하다|그 이야기의 끝이 궁금해요.|Saya penasaran dengan akhir cerita itu.|
+V:mencampur|섞다|밥과 야채를 잘 섞으세요.|Campurlah nasi dan sayur dengan baik.|
+N:urutan|순서|이름 순서대로 들어오세요.|Silakan masuk sesuai urutan nama.|
+V:mampir|들르다|집에 가기 전에 서점에 들렀어요.|Saya mampir ke toko buku sebelum pulang.|
+V:berjalan kaki|걸어가다|학교까지 걸어가요. 가까워요.|Saya berjalan kaki ke sekolah. Dekat.|
+A:berharga|소중하다|가족은 저에게 가장 소중해요.|Keluarga paling berharga bagi saya.|
+N:komik|만화|제 동생은 만화를 자주 읽어요.|Adik saya sering membaca komik.|juga berarti kartun
+V:teringat|생각나다|이 노래를 들으면 고향이 생각나요.|Saya teringat kampung halaman kalau mendengar lagu ini.|
+N:kosakata|단어|매일 새 단어를 열 개 외워요.|Saya menghafal sepuluh kosakata baru setiap hari.|단어 = kata, satuan kosakata
+V:menolong|도와주다|길에서 어떤 사람이 저를 도와줬어요.|Di jalan ada orang yang menolong saya.|
+V:berpisah|헤어지다|우리는 역 앞에서 헤어졌어요.|Kami berpisah di depan stasiun.|untuk pasangan berarti putus
+V:menghubungi|연락하다|도착하면 저에게 연락하세요.|Hubungi saya kalau sudah sampai.|
+V:terbangun|깨다|아기 소리에 잠이 깼어요.|Saya terbangun karena suara bayi.|juga berarti memecahkan gelas
+N:uang tunai|현금|현금이 없어요. 카드로 낼게요.|Saya tidak punya uang tunai. Saya bayar dengan kartu.|
+A:malu|부끄럽다|사람들 앞에서 노래하면 부끄러워요.|Saya malu kalau bernyanyi di depan orang.|
+V:iri|부럽다|한국어를 잘하는 친구가 부러워요.|Saya iri pada teman yang pandai bahasa Korea.|iri secara positif, bukan dengki
+O:dua hari|이틀|이틀 동안 호텔에 있었어요.|Saya di hotel selama dua hari.|
+A:mendesak|급하다|급한 일이 있어서 먼저 갈게요.|Ada urusan mendesak, jadi saya duluan.|
+N:nilai|성적|이번 학기 성적이 좋아요.|Nilai saya semester ini bagus.|성적 = nilai rapor; 점수 = skor
+N:kerabat|친척|추석에 친척들을 만나요.|Saya bertemu kerabat saat Chuseok.|
+V:mengupas|깎다|어머니가 사과를 깎아 주셨어요.|Ibu mengupaskan apel untuk saya.|juga berarti menawar: 깎아 주세요
+N:semester|학기|새 학기는 삼월에 시작해요.|Semester baru mulai bulan Maret.|
+N:sopir|운전사|아버지는 택시 운전사예요.|Ayah saya sopir taksi.|
+N:mie instan|라면|어젯밤에 라면을 끓여 먹었어요.|Tadi malam saya memasak mi instan.|di Korea 라면 = mi instan, bukan ramen Jepang
+N:cucian|빨래|오늘은 빨래가 너무 많아요.|Hari ini cuciannya banyak sekali.|mencuci baju = 빨래하다
+V:memungut|줍다|길에서 지갑을 주웠어요.|Saya memungut dompet di jalan.|
+V:berkurang|줄다|요즘 손님이 많이 줄었어요.|Akhir-akhir ini pelanggan banyak berkurang.|
+V:menghapus|지우다|칠판을 깨끗하게 지우세요.|Hapuslah papan tulis sampai bersih.|
+V:mendidih|끓다|물이 끓으면 라면을 넣으세요.|Masukkan mi instan kalau airnya mendidih.|
+V:melupakan|잊어버리다|친구 생일을 잊어버렸어요.|Saya melupakan ulang tahun teman.|
+V:memuji|칭찬하다|선생님이 저를 칭찬하셨어요.|Guru memuji saya.|
+A:kokoh|튼튼하다|이 책상은 아주 튼튼해요.|Meja ini sangat kokoh.|untuk tubuh berarti sehat dan kuat
+V:terluka|다치다|축구를 하다가 다리를 다쳤어요.|Kaki saya terluka saat bermain sepak bola.|
+A:akrab|친하다|저는 언니와 아주 친해요.|Saya sangat akrab dengan kakak perempuan saya.|
+V:berteman|사귀다|외국 친구를 많이 사귀고 싶어요.|Saya ingin berteman dengan banyak orang asing.|juga berarti berpacaran
+N:lauk|반찬|이 식당은 반찬이 많아요.|Restoran ini banyak lauknya.|
+V:melunasi|갚다|친구에게 빌린 돈을 갚았어요.|Saya melunasi uang yang saya pinjam dari teman.|
+A:tipis|얇다|이 옷은 얇아서 추워요.|Baju ini tipis, jadi dingin.|
+N:buku harian|일기|저는 매일 밤 일기를 써요.|Saya menulis buku harian setiap malam.|
+N:taman kanak-kanak|유치원|딸은 내년에 유치원에 가요.|Anak perempuan saya masuk taman kanak-kanak tahun depan.|
+N:jurusan|전공|대학교 전공이 뭐예요?|Apa jurusanmu di universitas?|
+N:gaji|월급|월급을 받으면 가방을 살 거예요.|Saya akan membeli tas kalau menerima gaji.|월급 = gaji bulanan
+N:poin|점수|시험 점수가 몇 점이에요?|Nilai ujiannya berapa poin?|
+V:melipat|접다|종이를 반으로 접으세요.|Lipatlah kertas menjadi dua.|
+V:terbiasa|익숙하다|이제 한국 생활에 익숙해요.|Sekarang saya sudah terbiasa dengan kehidupan di Korea.|dengan 에: ...에 익숙하다
+N:hari raya|명절|추석은 한국의 큰 명절이에요.|Chuseok adalah hari raya besar di Korea.|
+V:berganti pakaian|갈아입다|집에 오면 옷을 갈아입어요.|Saya berganti pakaian setelah sampai di rumah.|
+N:pesanan|주문|주문이 많아서 바빠요.|Kami sibuk karena banyak pesanan.|memesan = 주문하다
+N:sumpit|젓가락|젓가락으로 국수를 먹어요.|Saya makan mi dengan sumpit.|sendok = 숟가락
+N:mi|국수|점심에 따뜻한 국수를 먹었어요.|Saya makan mi hangat untuk makan siang.|
+N:asrama|기숙사|저는 학교 기숙사에서 살아요.|Saya tinggal di asrama sekolah.|
+N:keponakan|조카|조카에게 장난감을 사 줬어요.|Saya membelikan keponakan mainan.|
+A:keren|멋있다|그 배우는 정말 멋있어요.|Aktor itu keren sekali.|
+O:tadi malam|어젯밤|어젯밤에 잠을 잘 못 잤어요.|Tadi malam saya kurang tidur.|
+V:pulang kerja|퇴근하다|보통 여섯 시에 퇴근해요.|Biasanya saya pulang kerja pukul enam.|
+V:membatalkan|취소하다|호텔 예약을 취소했어요.|Saya membatalkan reservasi hotel.|
+N:reservasi|예약|예약을 하고 싶어요.|Saya ingin membuat reservasi.|
+V:mencuci piring|설거지하다|저녁을 먹고 설거지했어요.|Saya mencuci piring setelah makan malam.|
+N:diskon|할인|이 가게는 지금 할인을 해요.|Toko ini sekarang sedang ada diskon.|
+N:camilan|간식|아이들에게 간식을 줬어요.|Saya memberi anak-anak camilan.|
+V:pindah kendaraan|갈아타다|다음 역에서 이호선으로 갈아타세요.|Pindahlah ke jalur dua di stasiun berikutnya.|
+N:kipas angin|선풍기|더워서 선풍기를 켰어요.|Saya menyalakan kipas angin karena panas.|
+N:paket|택배|택배가 오늘 도착했어요.|Paketnya tiba hari ini.|
+N:jadwal pelajaran|시간표|새 학기 시간표를 받았어요.|Saya menerima jadwal pelajaran semester baru.|juga jadwal bus atau kereta
+A:asam|시다|이 귤은 너무 셔요.|Jeruk ini terlalu asam.|
+N:apoteker|약사|약사가 약을 설명해 줬어요.|Apoteker menjelaskan obatnya.|
+N:hari kerja|평일|평일에는 일찍 일어나요.|Pada hari kerja saya bangun pagi.|
+N:salon|미용실|미용실에서 머리를 잘랐어요.|Saya potong rambut di salon.|
+O:pasti|반드시|이번에는 반드시 이길 거예요.|Kali ini kami pasti akan menang.|dalam kalimat perintah berarti harus
+O:jauh lebih|훨씬|기차가 버스보다 훨씬 빨라요.|Kereta jauh lebih cepat daripada bus.|
+O:secara langsung|직접|콘서트에서 그 가수를 직접 봤어요.|Saya melihat penyanyi itu secara langsung di konser.|juga berarti dengan tangan sendiri: 직접 만들었어요
+A:rajin|부지런하다|우리 할머니는 아주 부지런하세요.|Nenek kami sangat rajin.|lawannya: 게으르다 = malas
+N:sekarang|지금|지금 어디에 있어요?|Sekarang kamu di mana?|
+O:lebih|더|이 가방이 더 비싸요.|Tas ini lebih mahal.|
+O:bersama-sama|같이|주말에 같이 영화를 봐요.|Ayo nonton film bersama-sama akhir pekan ini.|같이 lisan; 함께 sedikit lebih resmi
+N:mama|엄마|엄마는 지금 집에 있어요.|Mama sekarang ada di rumah.|엄마 akrab; 어머니 sopan
+N:papa|아빠|아빠와 공원에서 놀았어요.|Saya bermain dengan Papa di taman.|아빠 akrab; 아버지 sopan
+O:tidak tahu|모르다|저는 그 사람 이름을 몰라요.|Saya tidak tahu nama orang itu.|juga berarti tidak kenal; lawannya 알다
+V:mempelajari|배우다|저는 요즘 한국어를 배워요.|Akhir-akhir ini saya mempelajari bahasa Korea.|배우다 = mempelajari hal baru; 공부하다 = belajar, menekuni pelajaran
+O:benar-benar|정말|이 음식은 정말 맛있어요.|Makanan ini benar-benar enak.|
+O:berapa banyak|얼마나|하루에 물을 얼마나 마셔요?|Berapa banyak air yang kamu minum sehari?|얼마나 걸려요? = berapa lama?
+N:pagi hari|오전|오전 열 시에 만나요.|Kita bertemu pukul sepuluh pagi.|오전 = pukul 00.00–12.00
+N:sore hari|오후|오후 세 시에 수업이 끝나요.|Kelas selesai pukul tiga sore.|오후 = pukul 12.00–24.00
+N:nomor telepon|전화번호|전화번호가 몇 번이에요?|Berapa nomor teleponnya?|
+N:amerika|미국|제 친구는 미국에 살아요.|Teman saya tinggal di Amerika.|
+N:korea|한국|내년에 한국에 가고 싶어요.|Tahun depan saya ingin pergi ke Korea.|
+N:jepang|일본|일본에서 친구가 왔어요.|Teman saya datang dari Jepang.|
+N:tiongkok|중국|중국은 아주 큰 나라예요.|Tiongkok negara yang sangat besar.|
+N:inggris|영국|언니는 영국에서 공부해요.|Kakak perempuan saya belajar di Inggris.|negaranya; bahasa Inggris = 영어
+N:prancis|프랑스|프랑스는 빵이 유명해요.|Prancis terkenal dengan rotinya.|
+A:lapar|고프다|배가 고파요. 밥을 먹어요.|Saya lapar. Ayo makan.|selalu dengan 배 perut: 배가 고프다
+A:pedas|맵다|김치가 조금 매워요.|Kimchinya agak pedas.|ㅂ berubah: 매워요
+A:asin|짜다|이 국은 너무 짜요.|Sup ini terlalu asin.|
+A:tidak enak|맛없다|이 식당 음식은 맛없어요.|Makanan di restoran ini tidak enak.|lawannya: 맛있다
+V:membosankan|재미없다|이 책은 재미없어요. 읽지 마세요.|Buku ini membosankan. Jangan dibaca.|lawannya: 재미있다
+N:sma|고등학교|제 동생은 고등학교에 다녀요.|Adik saya bersekolah di SMA.|
+N:smp|중학교|중학교 때 이 친구를 만났어요.|Saya bertemu teman ini waktu SMP.|
+N:sekolah dasar|초등학교|초등학교는 우리 집 앞에 있어요.|Sekolah dasar itu ada di depan rumah kami.|
+N:mahasiswa|대학생|누나는 대학생이에요. 저는 고등학생이에요.|Kakak perempuan saya mahasiswa. Saya siswa SMA.|
+N:warna putih|흰색|저는 흰색 셔츠를 샀어요.|Saya membeli kemeja warna putih.|
+N:warna hitam|검은색|검은색 구두가 어디에 있어요?|Di mana sepatu warna hitam?|
+N:warna merah|빨간색|빨간색 우산이 제 것이에요.|Payung warna merah itu punya saya.|
+N:warna biru|파란색|저는 파란색을 제일 좋아해요.|Saya paling suka warna biru.|
+N:warna kuning|노란색|노란색 꽃이 정말 예뻐요.|Bunga warna kuning itu cantik sekali.|
+N:warna hijau|녹색|녹색 버스를 타세요.|Naiklah bus warna hijau.|sering juga: 초록색
+N:daging babi|돼지고기|저는 돼지고기를 안 먹어요.|Saya tidak makan daging babi.|
+N:daging ayam|닭고기|닭고기 일 킬로그램 주세요.|Tolong satu kilogram daging ayam.|
+N:teh hijau|녹차|식사 후에 녹차를 마셔요.|Saya minum teh hijau setelah makan.|
+N:perangko|우표|우체국에서 우표를 샀어요.|Saya membeli prangko di kantor pos.|
+N:jam dinding|시계|교실 벽에 시계가 있어요.|Ada jam dinding di tembok kelas.|시계 = jam sebagai benda; 시 = pukul
+N:flu|감기|감기에 걸려서 집에 있어요.|Saya di rumah karena kena flu.|kena flu = 감기에 걸리다
+N:batuk|기침|어제부터 기침을 해요.|Saya batuk sejak kemarin.|dipakai dengan 하다: 기침을 하다
+N:tante|아주머니|옆집 아주머니가 빵을 주셨어요.|Tante tetangga memberi saya roti.|untuk wanita paruh baya yang bukan keluarga
+N:bapak|아저씨|저 아저씨는 버스 기사예요.|Bapak itu sopir bus.|untuk pria paruh baya yang bukan keluarga
+N:halte|정류장|버스 정류장에서 기다리세요.|Tunggulah di halte bus.|
+N:bisbol|야구|우리는 야구를 보러 가요.|Kami pergi menonton bisbol.|
+N:natal|크리스마스|크리스마스에 가족을 만나요.|Saya bertemu keluarga pada hari Natal.|
+N:tahun ini|올해|올해 저는 스무 살이에요.|Tahun ini saya berumur dua puluh tahun.|
+N:bulan lalu|지난달|지난달에 한국에 왔어요.|Saya datang ke Korea bulan lalu.|
+O:kemarin lusa|그저께|그저께 친구를 만났어요.|Kemarin lusa saya bertemu teman.|
+O:setiap minggu|매주|매주 토요일에 수영을 해요.|Setiap minggu saya berenang pada hari Sabtu.|
+O:setiap bulan|매달|매달 할머니 집에 가요.|Saya ke rumah Nenek setiap bulan.|
+N:anak anjing|강아지|강아지가 우유를 마셔요.|Anak anjing itu minum susu.|강아지 anak anjing; 개 anjing
+N:minimarket|편의점|편의점에서 물을 샀어요.|Saya membeli air di minimarket.|
+V:tidak bisa|못|매워서 못 먹어요.|Saya tidak bisa memakannya karena pedas.|못 di depan kata kerja = tidak mampu; 안 = tidak
+N:tinggi badan|키|제 키는 백육십 센티미터예요.|Tinggi badan saya seratus enam puluh sentimeter.|orang tinggi = 키가 크다
+O:rajin|열심히|저는 매일 한국어를 열심히 공부해요.|Saya rajin belajar bahasa Korea setiap hari.|kata keterangan: giat, sungguh-sungguh
+V:menghafal|외우다|단어를 열 개 외웠어요.|Saya menghafal sepuluh kata.|
+O:bukan|아니다|저는 학생이 아니에요.|Saya bukan siswa.|Pola: N이/가 아니다
+N:hal atau benda|것|따뜻한 것을 마시고 싶어요.|Saya ingin minum yang hangat.|Selalu didahului keterangan; lisan: 거
+O:benda ini|이것|이것은 제 책이에요.|Ini buku saya.|Dekat pembicara; lisan: 이거
+O:benda itu|그것|그것은 뭐예요?|Itu apa?|Dekat lawan bicara; lisan: 그거
+O:benda di sana|저것|저것은 우리 학교예요.|Yang di sana itu sekolah kami.|Jauh dari keduanya; lisan: 저거
+O:aku|나|나는 커피를 좋아해.|Aku suka kopi.|Akrab; sopan: 저
+N:adik|동생|제 동생은 여섯 살이에요.|Adik saya berumur enam tahun.|남동생 laki-laki, 여동생 perempuan
+N:nama hari|요일|오늘은 무슨 요일이에요?|Hari ini hari apa?|
+O:tanggal berapa|며칠|오늘이 며칠이에요?|Hari ini tanggal berapa?|
+N:kimchi|김치|저는 매일 김치를 먹어요.|Saya makan kimchi setiap hari.|
+O:satu orang|한 명|학생이 한 명 있어요.|Ada satu orang siswa.|하나 menjadi 한 di depan kata satuan
+O:dua orang|두 명|친구 두 명이 와요.|Dua orang teman datang.|둘 menjadi 두 di depan kata satuan
+O:dua kali|두 번|하루에 두 번 이를 닦아요.|Saya menggosok gigi dua kali sehari.|
+O:apa?|뭐|지금 뭐 해요?|Sedang apa sekarang?|Bentuk lisan 무엇
+O:jenis apa|무슨|무슨 음식을 좋아해요?|Kamu suka makanan apa?|Selalu di depan kata benda
+O:yang seperti apa|어떤|어떤 영화를 좋아해요?|Kamu suka film yang seperti apa?|
+O:halo di telepon|여보세요|여보세요, 누구세요?|Halo, ini siapa?|
+O:sini|이쪽|이쪽으로 오세요.|Silakan ke sini.|
+O:tahun|살|저는 스무 살이에요.|Umur saya dua puluh tahun.|Khusus umur; didahului angka asli Korea
+O:pukul|시|지금 세 시예요.|Sekarang pukul tiga.|시간 = lamanya (jam)
+O:apa kabar?|잘 지냈어요|민수 씨, 잘 지냈어요?|Minsu, apa kabar?|Kepada orang yang lama tidak bertemu
+O:nama saya|제 이름은|제 이름은 지수예요.|Nama saya Jisu.|
+O:berapa umur|몇 살|동생은 몇 살이에요?|Adikmu umur berapa?|
+O:jam berapa|몇 시|지금 몇 시예요?|Jam berapa sekarang?|
+O:sampai besok|내일 봐요|지수 씨, 내일 봐요!|Jisu, sampai besok!|
+N:bahasa korea|한국어|저는 한국어를 공부해요.|Saya belajar bahasa Korea.|
+N:won|원|이 빵은 천 원이에요.|Roti ini harganya seribu won.|
+N:orang indonesia|인도네시아 사람|저는 인도네시아 사람이에요.|Saya orang Indonesia.|

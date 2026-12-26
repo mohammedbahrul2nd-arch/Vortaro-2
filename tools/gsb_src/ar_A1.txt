@@ -1,0 +1,513 @@
+// DIBUAT oleh tools/gsb_tanda.py dari tools/ar_src/kalimat_A1.txt; jangan edit manual.
+#0 [2warna]
+هَذَا وَلَدٌ صَغِيرٌ. | Ini anak kecil. | وَلَدٌ | anak // kecil | Hādhā waladun ṣaghīr. | وَلَدٌ // صَغِيرٌ
+الوَرْدَةُ حَمْرَاءُ وَجَمِيلَةٌ. | Mawarnya merah dan indah. | الوَرْدَةُ | Mawarnya // merah | Al-wardatu ḥamrāʾu wajamīla. | الوَرْدَةُ // حَمْرَاءُ
+عِنْدِي دَرَّاجَةٌ جَدِيدَةٌ. | Saya punya sepeda baru. | دَرَّاجَةٌ | sepeda // baru | ʿindī darrājatun jadīda. | دَرَّاجَةٌ // جَدِيدَةٌ
+الدَّارُ وَاسِعَةٌ وَجَمِيلَةٌ. | Rumahnya luas dan indah. | الدَّارُ | Rumahnya // luas | Ad-dāru wāsiʿatun wajamīla. | الدَّارُ // وَاسِعَةٌ
+هَذَا دَوَاءٌ مُرٌّ. | Ini obat pahit. | دَوَاءٌ | obat // pahit | Hādhā dawāʾun murr. | دَوَاءٌ // مُرٌّ
+الرَّجُلُ أَمَامَ البَابِ. | Pria itu di depan pintu. | الرَّجُلُ | Pria itu // di depan | Ar-rajulu amāma al-bāb. | الرَّجُلُ // أَمَامَ
+أَكَلْتُ مَوْزَةً وَاحِدَةً. | Saya makan satu pisang. | مَوْزَةً | satu // pisang | Akaltu mawzatan wāḥida. | مَوْزَةً // وَاحِدَةً
+الوَرَقُ فَوْقَ الطَّاوِلَةِ. | Kertasnya di atas meja. | الوَرَقُ | Kertasnya // di atas | Al-waraqu fawqa aṭ-ṭāwila. | الوَرَقُ // فَوْقَ
+هَذَا دَرْسٌ سَهْلٌ. | Ini pelajaran mudah. | دَرْسٌ | pelajaran // mudah | Hādhā darsun sahl. | دَرْسٌ // سَهْلٌ
+الزَّيْتُ فِي المَطْبَخِ. | Minyaknya di dapur. | الزَّيْتُ | Minyaknya // di | Az-zaytu fī al-maṭbakh. | الزَّيْتُ // فِي
+لَوْنُ الوَرْدِ أَبْيَضُ. | Warna mawar itu putih. | الوَرْدِ | mawar // putih | Lawnu al-wardi abyaḍ. | الوَرْدِ // أَبْيَضُ
+الأَرُزُّ لَذِيذٌ جِدًّا. | Nasinya sangat lezat. | الأَرُزُّ | Nasinya // lezat | Al-aruzzu ladhīdhun jiddan. | الأَرُزُّ // لَذِيذٌ
+اِشْتَرَيْتُ دَفْتَرًا صَغِيرًا. | Saya membeli buku tulis kecil. | دَفْتَرًا | buku tulis // kecil | Ishtaraytu daftaran ṣaghīran. | دَفْتَرًا // صَغِيرًا
+الرَّادْيُو قَدِيمٌ جِدًّا. | Radionya sangat tua. | الرَّادْيُو | Radionya // tua | Ar-rādyū qadīmun jiddan. | الرَّادْيُو // قَدِيمٌ
+هَذَا ذَهَبٌ غَالٍ. | Ini emas yang mahal. | ذَهَبٌ | emas // mahal | Hādhā dhahabun ghāl. | ذَهَبٌ // غَالٍ
+#1 [2warna]
+هَذَا قَلَمٌ أَزْرَقُ. | Ini pena biru. | قَلَمٌ | pena // biru | Hādhā qalamun azraq. | قَلَمٌ // أَزْرَقُ
+أَخِي مُهَنْدِسٌ فِي جَاكَرْتَا. | Kakak saya insinyur di Jakarta. | مُهَنْدِسٌ | insinyur // Kakak saya | Akhī muhandisun fī jākartā. | مُهَنْدِسٌ // أَخِي
+أَكَلْتُ خُبْزًا فِي الصَّبَاحِ. | Saya makan roti pada pagi hari. | خُبْزًا | roti // makan | Akaltu khubzan fī aṣ-ṣabāḥ. | خُبْزًا // أَكَلْتُ
+هِيَ مُعَلِّمَةٌ جَيِّدَةٌ. | Dia guru yang baik. | مُعَلِّمَةٌ | guru // baik | Hiya muʿallimatun jayyida. | مُعَلِّمَةٌ // جَيِّدَةٌ
+هُوَ مِنْ قَرْيَةٍ صَغِيرَةٍ. | Dia dari desa kecil. | قَرْيَةٍ | desa // kecil | Huwa min qaryatin ṣaghīra. | قَرْيَةٍ // صَغِيرَةٍ
+شَرِبَ الوَلَدُ حَلِيبًا. | Anak itu minum susu. | حَلِيبًا | susu // minum | Shariba al-waladu ḥalīban. | حَلِيبًا // شَرِبَ
+هَذِهِ قِطَّةٌ بَيْضَاءُ. | Ini kucing putih. | قِطَّةٌ | kucing // putih | Hādhihi qiṭṭatun bayḍāʾ. | قِطَّةٌ // بَيْضَاءُ
+أَسْكُنُ فِي شَقَّةٍ جَدِيدَةٍ. | Saya tinggal di apartemen baru. | شَقَّةٍ | apartemen // tinggal | Askunu fī shaqqatin jadīda. | شَقَّةٍ // أَسْكُنُ
+عِنْدَنَا ضَيْفٌ مُهِمٌّ اليَوْمَ. | Hari ini kami ada tamu penting. | ضَيْفٌ | tamu // kami ada | ʿindanā ḍayfun muhimmun al-yawm. | ضَيْفٌ // عِنْدَنَا
+عَلِيٌّ طَبِيبٌ مَشْهُورٌ. | Ali dokter terkenal. | طَبِيبٌ | dokter // Ali | ʿaliyyun ṭabībun mashhūr. | طَبِيبٌ // عَلِيٌّ
+اِشْتَرَتْ أُمِّي سَمَكًا. | Ibu saya membeli ikan. | سَمَكًا | ikan // membeli | Ishtarat ummī samakan. | سَمَكًا // اِشْتَرَتْ
+الجَوُّ بَارِدٌ جِدًّا اليَوْمَ. | Cuacanya sangat dingin hari ini. | جِدًّا | sangat // dingin | Al-jawwu bāridun jiddan al-yawm. | جِدًّا // بَارِدٌ
+هَذَا كُرْسِيٌّ مُرِيحٌ. | Ini kursi yang nyaman. | كُرْسِيٌّ | kursi // nyaman | Hādhā kursiyyun murīḥ. | كُرْسِيٌّ // مُرِيحٌ
+كَتَبَ المُدِيرُ رِسَالَةً. | Direktur itu menulis surat. | رِسَالَةً | surat // menulis | Kataba al-mudīru risāla. | رِسَالَةً // كَتَبَ
+ذَهَبْتُ إِلَى مَطْعَمٍ عَرَبِيٍّ. | Saya pergi ke restoran Arab. | مَطْعَمٍ | restoran // pergi | Dhahabtu ilā maṭʿamin ʿarabiyy. | مَطْعَمٍ // ذَهَبْتُ
+#2 [2warna]
+السَّمَاءُ زَرْقَاءُ اليَوْمَ. | Langit biru hari ini. | السَّمَاءُ | Langit // biru | As-samāʾu zarqāʾu al-yawm. | السَّمَاءُ // زَرْقَاءُ
+القَهْوَةُ سَاخِنَةٌ جِدًّا. | Kopinya sangat panas. | القَهْوَةُ | Kopinya // panas | Al-qahwatu sākhinatun jiddan. | القَهْوَةُ // سَاخِنَةٌ
+النَّافِذَةُ مَفْتُوحَةٌ الآنَ. | Jendelanya terbuka sekarang. | النَّافِذَةُ | Jendelanya // terbuka | An-nāfidhatu maftūḥatun al-ʾān. | النَّافِذَةُ // مَفْتُوحَةٌ
+البَحْرُ قَرِيبٌ مِنَ الفُنْدُقِ. | Laut dekat dari hotel. | البَحْرُ | Laut // dekat | Al-baḥru qarībun mina al-funduq. | البَحْرُ // قَرِيبٌ
+الصُّورَةُ عَلَى الجِدَارِ. | Gambarnya di dinding. | الصُّورَةُ | Gambarnya // di dinding | Aṣ-ṣūratu ʿalā al-jidār. | الصُّورَةُ // عَلَى الجِدَارِ
+الحَلِيبُ فِي الثَّلَّاجَةِ. | Susunya di kulkas. | الحَلِيبُ | Susunya // di kulkas | Al-ḥalību fī ath-thallāja. | الحَلِيبُ // فِي الثَّلَّاجَةِ
+التُّفَّاحُ أَحْمَرُ وَلَذِيذٌ. | Apelnya merah dan lezat. | التُّفَّاحُ | Apelnya // merah | At-tuffāḥu aḥmaru waladhīdh. | التُّفَّاحُ // أَحْمَرُ
+المِفْتَاحُ فِي الحَقِيبَةِ. | Kuncinya di tas. | المِفْتَاحُ | Kuncinya // di tas | Al-miftāḥu fī al-ḥaqība. | المِفْتَاحُ // فِي الحَقِيبَةِ
+الرِّسَالَةُ طَوِيلَةٌ جِدًّا. | Suratnya sangat panjang. | الرِّسَالَةُ | Suratnya // panjang | Ar-risālatu ṭawīlatun jiddan. | الرِّسَالَةُ // طَوِيلَةٌ
+الغُرْفَةُ نَظِيفَةٌ جِدًّا. | Kamarnya sangat bersih. | الغُرْفَةُ | Kamarnya // bersih | Al-ghurfatu naẓīfatun jiddan. | الغُرْفَةُ // نَظِيفَةٌ
+السُّوقُ بَعِيدٌ مِنْ هُنَا. | Pasarnya jauh dari sini. | السُّوقُ | Pasarnya // jauh | As-sūqu baʿīdun min hunā. | السُّوقُ // بَعِيدٌ
+الفُنْدُقُ كَبِيرٌ وَجَدِيدٌ. | Hotelnya besar dan baru. | الفُنْدُقُ | Hotelnya // besar | Al-funduqu kabīrun wajadīd. | الفُنْدُقُ // كَبِيرٌ
+الدَّرْسُ صَعْبٌ اليَوْمَ. | Pelajarannya sulit hari ini. | الدَّرْسُ | Pelajarannya // sulit | Ad-darsu ṣaʿbun al-yawm. | الدَّرْسُ // صَعْبٌ
+اللَّيْلُ طَوِيلٌ فِي الشِّتَاءِ. | Malam panjang pada musim dingin. | اللَّيْلُ | Malam // panjang | Al-laylu ṭawīlun fī ash-shitāʾ. | اللَّيْلُ // طَوِيلٌ
+العَائِلَةُ فِي الحَدِيقَةِ. | Keluarga itu di kebun. | العَائِلَةُ | Keluarga itu // di kebun | Al-ʿāʾilatu fī al-ḥadīqa. | العَائِلَةُ // فِي الحَدِيقَةِ
+#3 [2warna]
+أَيْنَ المَطْعَمُ مِنْ فَضْلِكَ؟ | Permisi, di mana restorannya? | المَطْعَمُ | restorannya // di mana | Ayna al-maṭʿamu min faḍlik? | المَطْعَمُ // أَيْنَ
+رَأَيْتُ كَلْبًا فِي الشَّارِعِ. | Saya melihat seekor anjing di jalan. | كَلْبًا | seekor anjing // melihat | Raʾaytu kalban fī ash-shāriʿ. | كَلْبًا // رَأَيْتُ
+الكَلْبُ كَبِيرٌ وَأَسْوَدُ. | Anjing itu besar dan hitam. | الكَلْبُ | Anjing itu // besar | Al-kalbu kabīrun waʾaswad. | الكَلْبُ // كَبِيرٌ
+أُرِيدُ قَلَمًا مِنْ فَضْلِكَ. | Tolong, saya mau sebuah pena. | قَلَمًا | sebuah pena // mau | Urīdu qalaman min faḍlik. | قَلَمًا // أُرِيدُ
+القَلَمُ عَلَى المَكْتَبِ. | Pena itu di atas meja kerja. | القَلَمُ | Pena itu // di atas meja kerja | Al-qalamu ʿalā al-maktab. | القَلَمُ // عَلَى المَكْتَبِ
+قَرَأْتُ قِصَّةً قَصِيرَةً. | Saya membaca sebuah cerita pendek. | قِصَّةً | sebuah cerita // membaca | Qaraʾtu qiṣṣatan qaṣīra. | قِصَّةً // قَرَأْتُ
+القِصَّةُ جَمِيلَةٌ جِدًّا. | Cerita itu sangat indah. | القِصَّةُ | Cerita itu // indah | Al-qiṣṣatu jamīlatun jiddan. | القِصَّةُ // جَمِيلَةٌ
+زُرْنَا مَتْحَفًا قَدِيمًا. | Kami mengunjungi sebuah museum tua. | مَتْحَفًا | sebuah museum // mengunjungi | Zurnā matḥafan qadīman. | مَتْحَفًا // زُرْنَا
+المَتْحَفُ مُغْلَقٌ اليَوْمَ. | Museum itu tutup hari ini. | المَتْحَفُ | Museum itu // tutup | Al-matḥafu mughlaqun al-yawm. | المَتْحَفُ // مُغْلَقٌ
+هَذِهِ هَدِيَّةٌ مِنْ صَدِيقِي. | Ini sebuah hadiah dari teman saya. | هَدِيَّةٌ | sebuah hadiah // dari teman saya | Hādhihi hadiyyatun min ṣadīqī. | هَدِيَّةٌ // مِنْ صَدِيقِي
+فَتَحْتُ الهَدِيَّةَ أَمْسِ. | Saya membuka hadiah itu kemarin. | الهَدِيَّةَ | hadiah itu // membuka | Fataḥtu al-hadiyyata ams. | الهَدِيَّةَ // فَتَحْتُ
+سَأَلَ طِفْلٌ سُؤَالًا. | Seorang anak bertanya. | طِفْلٌ | Seorang anak // bertanya | Saʾala ṭiflun suʾālan. | طِفْلٌ // سَأَلَ
+السُّؤَالُ سَهْلٌ جِدًّا. | Pertanyaan itu sangat mudah. | السُّؤَالُ | Pertanyaan itu // mudah | As-suʾālu sahlun jiddan. | السُّؤَالُ // سَهْلٌ
+فِي البَيْتِ غُرْفَةٌ صَغِيرَةٌ. | Di rumah itu ada sebuah kamar kecil. | غُرْفَةٌ | sebuah kamar // kecil | Fī al-bayti ghurfatun ṣaghīra. | غُرْفَةٌ // صَغِيرَةٌ
+الغُرْفَةُ فِيهَا سَرِيرٌ. | Di dalam kamar itu ada tempat tidur. | الغُرْفَةُ | kamar itu // Di dalam | Al-ghurfatu fīhā sarīr. | الغُرْفَةُ // فِيهَا
+#4 [2warna]
+أُمِّي طَبِيبَةٌ فِي المُسْتَشْفَى. | Ibu saya dokter di rumah sakit. | طَبِيبَةٌ | dokter // Ibu saya | Ummī ṭabībatun fī al-mustashfā. | طَبِيبَةٌ // أُمِّي
+أَبِي طَبِيبٌ أَيْضًا. | Ayah saya juga dokter. | طَبِيبٌ | dokter // Ayah saya | Abī ṭabībun ayḍan. | طَبِيبٌ // أَبِي
+الشَّمْسُ سَاطِعَةٌ اليَوْمَ. | Matahari cerah hari ini. | سَاطِعَةٌ | cerah // Matahari | Ash-shamsu sāṭiʿatun al-yawm. | سَاطِعَةٌ // الشَّمْسُ
+الحَقِيبَةُ ثَقِيلَةٌ جِدًّا. | Tasnya sangat berat. | ثَقِيلَةٌ | berat // Tasnya | Al-ḥaqībatu thaqīlatun jiddan. | ثَقِيلَةٌ // الحَقِيبَةُ
+الجَدُّ نَائِمٌ الآنَ. | Kakek sedang tidur sekarang. | نَائِمٌ | sedang tidur // Kakek | Al-jaddu nāʾimun al-ʾān. | نَائِمٌ // الجَدُّ
+الجَدَّةُ نَائِمَةٌ الآنَ. | Nenek sedang tidur sekarang. | نَائِمَةٌ | sedang tidur // Nenek | Al-jaddatu nāʾimatun al-ʾān. | نَائِمَةٌ // الجَدَّةُ
+الطَّاوِلَةُ نَظِيفَةٌ. | Mejanya bersih. | نَظِيفَةٌ | bersih // Mejanya | Aṭ-ṭāwilatu naẓīfa. | نَظِيفَةٌ // الطَّاوِلَةُ
+يَدِي بَارِدَةٌ جِدًّا. | Tangan saya sangat dingin. | بَارِدَةٌ | dingin // Tangan saya | Yadī bāridatun jiddan. | بَارِدَةٌ // يَدِي
+المَاءُ بَارِدٌ جِدًّا. | Airnya sangat dingin. | بَارِدٌ | dingin // Airnya | Al-māʾu bāridun jiddan. | بَارِدٌ // المَاءُ
+أُخْتُكَ ذَكِيَّةٌ جِدًّا. | Adik perempuanmu sangat pintar. | ذَكِيَّةٌ | pintar // Adik perempuanmu | Ukhtuka dhakiyyatun jiddan. | ذَكِيَّةٌ // أُخْتُكَ
+أَخُوكَ ذَكِيٌّ جِدًّا. | Adik laki-lakimu sangat pintar. | ذَكِيٌّ | pintar // Adik laki-lakimu | Akhūka dhakiyyun jiddan. | ذَكِيٌّ // أَخُوكَ
+المَدِينَةُ قَدِيمَةٌ وَجَمِيلَةٌ. | Kota itu tua dan indah. | قَدِيمَةٌ | tua // Kota itu | Al-madīnatu qadīmatun wajamīla. | قَدِيمَةٌ // المَدِينَةُ
+الشَّارِعُ طَوِيلٌ وَضَيِّقٌ. | Jalannya panjang dan sempit. | طَوِيلٌ | panjang // Jalannya | Ash-shāriʿu ṭawīlun waḍayyiq. | طَوِيلٌ // الشَّارِعُ
+زَوْجَتِي مُمَرِّضَةٌ. | Istri saya perawat. | مُمَرِّضَةٌ | perawat // Istri saya | Zawjatī mumarriḍa. | مُمَرِّضَةٌ // زَوْجَتِي
+جَارِي شُرْطِيٌّ مِنْ بَانْدُونْغ. | Tetangga saya polisi dari Bandung. | شُرْطِيٌّ | polisi // Tetangga saya | Jārī shurṭiyyun min bāndūngh. | شُرْطِيٌّ // جَارِي
+#5 [2warna]
+هَذَا طَعَامٌ لَذِيذٌ جِدًّا. | Ini makanan yang sangat lezat. | لَذِيذٌ | lezat // makanan | Hādhā ṭaʿāmun ladhīdhun jiddan. | لَذِيذٌ // طَعَامٌ
+القَمِيصُ الأَبْيَضُ نَظِيفٌ. | Kemeja putih itu bersih. | الأَبْيَضُ | putih // Kemeja | Al-qamīṣu al-abyaḍu naẓīf. | الأَبْيَضُ // القَمِيصُ
+هُوَ رَجُلٌ طَوِيلٌ وَقَوِيٌّ. | Dia pria tinggi dan kuat. | طَوِيلٌ | tinggi // pria | Huwa rajulun ṭawīlun waqawiyy. | طَوِيلٌ // رَجُلٌ
+أُحِبُّ القَهْوَةَ العَرَبِيَّةَ. | Saya suka kopi Arab. | العَرَبِيَّةَ | Arab // kopi | Uḥibbu al-qahwata al-ʿarabiyya. | العَرَبِيَّةَ // القَهْوَةَ
+هَذِهِ فِكْرَةٌ جَيِّدَةٌ. | Ini ide yang bagus. | جَيِّدَةٌ | bagus // ide | Hādhihi fikratun jayyida. | جَيِّدَةٌ // فِكْرَةٌ
+البِنْتُ الصَّغِيرَةُ نَائِمَةٌ. | Anak perempuan kecil itu tidur. | الصَّغِيرَةُ | kecil // Anak perempuan | Al-bintu aṣ-ṣaghīratu nāʾima. | الصَّغِيرَةُ // البِنْتُ
+سَكَنْتُ فِي بَيْتٍ قَدِيمٍ. | Saya tinggal di rumah tua. | قَدِيمٍ | tua // rumah | Sakantu fī baytin qadīm. | قَدِيمٍ // بَيْتٍ
+اِشْتَرَى أَبِي سَيَّارَةً جَدِيدَةً. | Ayah saya membeli mobil baru. | جَدِيدَةً | baru // mobil | Ishtarā abī sayyāratan jadīda. | جَدِيدَةً // سَيَّارَةً
+الطَّالِبُ المُجْتَهِدُ يَدْرُسُ كَثِيرًا. | Pelajar yang rajin itu banyak belajar. | المُجْتَهِدُ | rajin // Pelajar | Aṭ-ṭālibu al-mujtahidu yadrusu kathīran. | المُجْتَهِدُ // الطَّالِبُ
+قَرَأْتُ كِتَابًا مُفِيدًا. | Saya membaca buku yang bermanfaat. | مُفِيدًا | bermanfaat // buku | Qaraʾtu kitāban mufīdan. | مُفِيدًا // كِتَابًا
+هَذَا سُؤَالٌ صَعْبٌ جِدًّا. | Ini pertanyaan yang sangat sulit. | صَعْبٌ | sulit // pertanyaan | Hādhā suʾālun ṣaʿbun jiddan. | صَعْبٌ // سُؤَالٌ
+الحَقِيبَةُ السَّوْدَاءُ لِي. | Tas hitam itu milik saya. | السَّوْدَاءُ | hitam // Tas | Al-ḥaqībatu as-sawdāʾu lī. | السَّوْدَاءُ // الحَقِيبَةُ
+هِيَ مُدَرِّسَةٌ مَشْهُورَةٌ. | Dia guru yang terkenal. | مَشْهُورَةٌ | terkenal // guru | Hiya mudarrisatun mashhūra. | مَشْهُورَةٌ // مُدَرِّسَةٌ
+نَأْكُلُ فِي المَطْعَمِ الصَّغِيرِ. | Kami makan di restoran kecil itu. | الصَّغِيرِ | kecil // restoran | Naʾkulu fī al-maṭʿami aṣ-ṣaghīr. | الصَّغِيرِ // المَطْعَمِ
+فِي الحَدِيقَةِ شَجَرَةٌ كَبِيرَةٌ. | Di kebun ada pohon besar. | كَبِيرَةٌ | besar // pohon | Fī al-ḥadīqati shajaratun kabīra. | كَبِيرَةٌ // شَجَرَةٌ
+#6 [2warna]
+عِنْدِي سَيَّارَتَانِ جَدِيدَتَانِ. | Saya punya dua mobil baru. | سَيَّارَتَانِ | dua mobil // Saya punya | ʿindī sayyāratāni jadīdatān. | سَيَّارَتَانِ // عِنْدِي
+اِشْتَرَيْتُ قَلَمَيْنِ أَمْسِ. | Kemarin saya membeli dua pena. | قَلَمَيْنِ | dua pena // membeli | Ishtaraytu qalamayni ams. | قَلَمَيْنِ // اِشْتَرَيْتُ
+فِي الغُرْفَةِ نَافِذَتَانِ كَبِيرَتَانِ. | Di kamar ada dua jendela besar. | نَافِذَتَانِ | dua jendela // besar | Fī al-ghurfati nāfidhatāni kabīratān. | نَافِذَتَانِ // كَبِيرَتَانِ
+أَكَلَ الوَلَدُ مَوْزَتَيْنِ. | Anak itu makan dua pisang. | مَوْزَتَيْنِ | dua pisang // makan | Akala al-waladu mawzatayn. | مَوْزَتَيْنِ // أَكَلَ
+لَهَا أُخْتَانِ فِي مِصْرَ. | Dia punya dua saudara perempuan di Mesir. | أُخْتَانِ | dua saudara perempuan // Dia punya | Lahā ukhtāni fī miṣr. | أُخْتَانِ // لَهَا
+هُنَاكَ رَجُلَانِ أَمَامَ البَابِ. | Ada dua pria di depan pintu. | رَجُلَانِ | dua pria // di depan | Hunāka rajulāni amāma al-bāb. | رَجُلَانِ // أَمَامَ
+زُرْتُ مَدِينَتَيْنِ فِي الصَّيْفِ. | Saya mengunjungi dua kota pada musim panas. | مَدِينَتَيْنِ | dua kota // mengunjungi | Zurtu madīnatayni fī aṣ-ṣayf. | مَدِينَتَيْنِ // زُرْتُ
+اِنْتَظَرْتُ سَاعَتَيْنِ هُنَا. | Saya menunggu dua jam di sini. | سَاعَتَيْنِ | dua jam // menunggu | Intaẓartu sāʿatayni hunā. | سَاعَتَيْنِ // اِنْتَظَرْتُ
+هَاتَانِ طَالِبَتَانِ مُجْتَهِدَتَانِ. | Ini dua pelajar perempuan yang rajin. | طَالِبَتَانِ | dua pelajar // rajin | Hātāni ṭālibatāni mujtahidatān. | طَالِبَتَانِ // مُجْتَهِدَتَانِ
+كَتَبَتْ أُمِّي رِسَالَتَيْنِ. | Ibu saya menulis dua surat. | رِسَالَتَيْنِ | dua surat // menulis | Katabat ummī risālatayn. | رِسَالَتَيْنِ // كَتَبَتْ
+الوَلَدَانِ يَلْعَبَانِ فِي الحَدِيقَةِ. | Kedua anak itu bermain di kebun. | الوَلَدَانِ | Kedua anak itu // bermain | Al-waladāni yalʿabāni fī al-ḥadīqa. | الوَلَدَانِ // يَلْعَبَانِ
+أُرِيدُ تَذْكِرَتَيْنِ مِنْ فَضْلِكَ. | Tolong, saya mau dua tiket. | تَذْكِرَتَيْنِ | dua tiket // mau | Urīdu tadhkiratayni min faḍlik. | تَذْكِرَتَيْنِ // أُرِيدُ
+فِي الشَّارِعِ بَنْكَانِ وَمَطْعَمٌ. | Di jalan itu ada dua bank dan restoran. | بَنْكَانِ | dua bank // dan restoran | Fī ash-shāriʿi bankāni wamaṭʿam. | بَنْكَانِ // وَمَطْعَمٌ
+شَرِبْنَا كُوبَيْنِ مِنَ الشَّايِ. | Kami minum dua gelas teh. | كُوبَيْنِ | dua gelas // minum | Sharibnā kūbayni mina ash-shāy. | كُوبَيْنِ // شَرِبْنَا
+البَيْتَانِ قَرِيبَانِ مِنَ البَحْرِ. | Kedua rumah itu dekat dari laut. | البَيْتَانِ | Kedua rumah itu // dekat | Al-baytāni qarībāni mina al-baḥr. | البَيْتَانِ // قَرِيبَانِ
+#7 [2warna]
+البُيُوتُ هُنَا قَدِيمَةٌ. | Rumah-rumah di sini tua. | البُيُوتُ | Rumah-rumah // tua | Al-buyūtu hunā qadīma. | البُيُوتُ // قَدِيمَةٌ
+المُهَنْدِسُونَ فِي المَكْتَبِ الآنَ. | Para insinyur di kantor sekarang. | المُهَنْدِسُونَ | Para insinyur // di kantor | Al-muhandisūna fī al-maktabi al-ʾān. | المُهَنْدِسُونَ // فِي المَكْتَبِ
+السَّيَّارَاتُ كَثِيرَةٌ فِي الشَّارِعِ. | Mobil di jalan banyak. | السَّيَّارَاتُ | Mobil // banyak | As-sayyārātu kathīratun fī ash-shāriʿ. | السَّيَّارَاتُ // كَثِيرَةٌ
+هُنَّ مُعَلِّمَاتٌ فِي مَدْرَسَتِي. | Mereka guru-guru perempuan di sekolah saya. | مُعَلِّمَاتٌ | guru-guru // Mereka | Hunna muʿallimātun fī madrasatī. | مُعَلِّمَاتٌ // هُنَّ
+الرِّجَالُ يَعْمَلُونَ فِي المَصْنَعِ. | Para pria bekerja di pabrik. | الرِّجَالُ | Para pria // bekerja | Ar-rijālu yaʿmalūna fī al-maṣnaʿ. | الرِّجَالُ // يَعْمَلُونَ
+الأَبْوَابُ مُغْلَقَةٌ الآنَ. | Pintu-pintunya tertutup sekarang. | الأَبْوَابُ | Pintu-pintunya // tertutup | Al-abwābu mughlaqatun al-ʾān. | الأَبْوَابُ // مُغْلَقَةٌ
+اِشْتَرَيْتُ أَقْلَامًا جَدِيدَةً. | Saya membeli pena-pena baru. | أَقْلَامًا | pena-pena // membeli | Ishtaraytu aqlāman jadīda. | أَقْلَامًا // اِشْتَرَيْتُ
+اللَّاعِبُونَ تَعِبُونَ جِدًّا. | Para pemain sangat lelah. | اللَّاعِبُونَ | Para pemain // lelah | Al-lāʿibūna taʿibūna jiddan. | اللَّاعِبُونَ // تَعِبُونَ
+فِي الحَدِيقَةِ أَشْجَارٌ كَبِيرَةٌ. | Di kebun ada pohon-pohon besar. | أَشْجَارٌ | pohon-pohon // besar | Fī al-ḥadīqati ashjārun kabīra. | أَشْجَارٌ // كَبِيرَةٌ
+الطَّالِبَاتُ يَدْرُسْنَ فِي المَكْتَبَةِ. | Para pelajar perempuan belajar di perpustakaan. | الطَّالِبَاتُ | Para pelajar // belajar | Aṭ-ṭālibātu yadrusna fī al-maktaba. | الطَّالِبَاتُ // يَدْرُسْنَ
+هَؤُلَاءِ أَصْدِقَائِي مِنَ الجَامِعَةِ. | Ini teman-teman saya dari universitas. | أَصْدِقَائِي | teman-teman saya // Ini | Haʾulāʾi aṣdiqāʾī mina al-jāmiʿa. | أَصْدِقَائِي // هَؤُلَاءِ
+الدُّرُوسُ سَهْلَةٌ هَذَا الأُسْبُوعَ. | Pelajaran-pelajaran minggu ini mudah. | الدُّرُوسُ | Pelajaran-pelajaran // mudah | Ad-durūsu sahlatun hādhā al-usbūʿ. | الدُّرُوسُ // سَهْلَةٌ
+رَأَيْتُ المُسَافِرِينَ فِي المَطَارِ. | Saya melihat para penumpang di bandara. | المُسَافِرِينَ | para penumpang // melihat | Raʾaytu al-musāfirīna fī al-maṭār. | المُسَافِرِينَ // رَأَيْتُ
+الأَطْفَالُ يَشْرَبُونَ الحَلِيبَ. | Anak-anak minum susu. | الأَطْفَالُ | Anak-anak // minum | Al-aṭfālu yashrabūna al-ḥalīb. | الأَطْفَالُ // يَشْرَبُونَ
+الغُرَفُ نَظِيفَةٌ وَوَاسِعَةٌ. | Kamar-kamarnya bersih dan luas. | الغُرَفُ | Kamar-kamarnya // bersih | Al-ghurafu naẓīfatun wawāsiʿa. | الغُرَفُ // نَظِيفَةٌ
+#8 [2warna]
+صَدِيقِي سُورِيٌّ مِنْ دِمَشْقَ. | Teman saya orang Suriah dari Damaskus. | سُورِيٌّ | orang Suriah // Teman saya | Ṣadīqī sūriyyun min dimashq. | سُورِيٌّ // صَدِيقِي
+زَوْجَتُهُ لُبْنَانِيَّةٌ مِنْ بَيْرُوتَ. | Istrinya orang Lebanon dari Beirut. | لُبْنَانِيَّةٌ | orang Lebanon // Istrinya | Zawjatuhu lubnāniyyatun min bayrūt. | لُبْنَانِيَّةٌ // زَوْجَتُهُ
+هَلْ أَنْتَ مَغْرِبِيٌّ؟ | Apakah kamu orang Maroko? | مَغْرِبِيٌّ | orang Maroko // kamu | Hal anta maghribiyy? | مَغْرِبِيٌّ // أَنْتَ
+أُحِبُّ الطَّعَامَ الهِنْدِيَّ. | Saya suka makanan India. | الهِنْدِيَّ | India // makanan | Uḥibbu aṭ-ṭaʿāma al-hindiyy. | الهِنْدِيَّ // الطَّعَامَ
+المُدَرِّسُ أُرْدُنِّيٌّ. | Gurunya orang Yordania. | أُرْدُنِّيٌّ | orang Yordania // Gurunya | Al-mudarrisu urdunniyy. | أُرْدُنِّيٌّ // المُدَرِّسُ
+هَذِهِ سَيَّارَةٌ يَابَانِيَّةٌ. | Ini mobil Jepang. | يَابَانِيَّةٌ | Jepang // mobil | Hādhihi sayyāratun yābāniyya. | يَابَانِيَّةٌ // سَيَّارَةٌ
+نَحْنُ إِنْدُونِيسِيُّونَ مِنْ جَزِيرَةِ جَاوَةَ. | Kami orang Indonesia dari Pulau Jawa. | إِنْدُونِيسِيُّونَ | orang Indonesia // Kami | Naḥnu indūnīsiyyūna min jazīrati jāwa. | إِنْدُونِيسِيُّونَ // نَحْنُ
+أَكَلْنَا فِي مَطْعَمٍ تُرْكِيٍّ. | Kami makan di restoran Turki. | تُرْكِيٍّ | Turki // restoran | Akalnā fī maṭʿamin turkiyy. | تُرْكِيٍّ // مَطْعَمٍ
+هُمْ سُعُودِيُّونَ مِنْ جُدَّةَ. | Mereka orang Saudi dari Jeddah. | سُعُودِيُّونَ | orang Saudi // Mereka | Hum suʿūdiyyūna min judda. | سُعُودِيُّونَ // هُمْ
+هُوَ يَتَكَلَّمُ اللُّغَةَ الفَرَنْسِيَّةَ. | Dia berbicara bahasa Prancis. | الفَرَنْسِيَّةَ | Prancis // bahasa | Huwa yatakallamu al-lughata al-faransiyya. | الفَرَنْسِيَّةَ // اللُّغَةَ
+جَارَتِي صِينِيَّةٌ وَلَطِيفَةٌ. | Tetangga saya orang Tiongkok dan ramah. | صِينِيَّةٌ | orang Tiongkok // Tetangga saya | Jāratī ṣīniyyatun walaṭīfa. | صِينِيَّةٌ // جَارَتِي
+الطَّبِيبُ أَلْمَانِيٌّ. | Dokternya orang Jerman. | أَلْمَانِيٌّ | orang Jerman // Dokternya | Aṭ-ṭabību almāniyy. | أَلْمَانِيٌّ // الطَّبِيبُ
+سَمِعْتُ أُغْنِيَةً عَرَبِيَّةً. | Saya mendengar lagu Arab. | عَرَبِيَّةً | Arab // lagu | Samiʿtu ughniyatan ʿarabiyya. | عَرَبِيَّةً // أُغْنِيَةً
+هَلْ زَوْجَتُكَ مَالِيزِيَّةٌ؟ | Apakah istrimu orang Malaysia? | مَالِيزِيَّةٌ | orang Malaysia // istrimu | Hal zawjatuka mālīziyya? | مَالِيزِيَّةٌ // زَوْجَتُكَ
+شَاهَدْنَا فِيلْمًا كُورِيًّا. | Kami menonton film Korea. | كُورِيًّا | Korea // film | Shāhadnā fīlman kūriyyan. | كُورِيًّا // فِيلْمًا
+#9 [2warna]
+هُوَ مُدِيرُ المَدْرَسَةِ. | Dia kepala sekolah. | هُوَ | Dia // kepala | Huwa mudīru al-madrasa. | هُوَ // مُدِيرُ
+هِيَ فِي المَطْبَخِ الآنَ. | Dia di dapur sekarang. | هِيَ | Dia // di dapur | Hiya fī al-maṭbakhi al-ʾān. | هِيَ // فِي المَطْبَخِ
+هَلْ أَنْتَ جَائِعٌ؟ | Apakah kamu lapar? (laki-laki) | أَنْتَ | kamu // lapar | Hal anta jāʾiʿ? | أَنْتَ // جَائِعٌ
+هُمْ لَاعِبُونَ مَشْهُورُونَ. | Mereka pemain terkenal. | هُمْ | Mereka // pemain | Hum lāʿibūna mashhūrūn. | هُمْ // لَاعِبُونَ
+نَحْنُ طُلَّابٌ فِي الجَامِعَةِ. | Kami mahasiswa di universitas. | نَحْنُ | Kami // mahasiswa | Naḥnu ṭullābun fī al-jāmiʿa. | نَحْنُ // طُلَّابٌ
+أَنَا تَعِبٌ اليَوْمَ. | Saya lelah hari ini. | أَنَا | Saya // lelah | Anā taʿibun al-yawm. | أَنَا // تَعِبٌ
+مِنْ أَيْنَ أَنْتُمْ يَا شَبَابُ؟ | Kalian dari mana, Anak-anak muda? | أَنْتُمْ | Kalian // Anak-anak muda | Min ayna antum yā shabāb? | أَنْتُمْ // يَا شَبَابُ
+هِيَ خَالَتِي فَاطِمَةُ. | Dia bibi saya, Fatimah. | هِيَ | Dia // bibi saya | Hiya khālatī fāṭima. | هِيَ // خَالَتِي
+هُنَّ مُمَرِّضَاتٌ فِي المُسْتَشْفَى. | Mereka perawat di rumah sakit. | هُنَّ | Mereka // perawat | Hunna mumarriḍātun fī al-mustashfā. | هُنَّ // مُمَرِّضَاتٌ
+هُوَ رَجُلٌ كَرِيمٌ. | Dia pria yang dermawan. | هُوَ | Dia // pria | Huwa rajulun karīm. | هُوَ // رَجُلٌ
+مَنْ أَنْتَ يَا أَخِي؟ | Siapa kamu, Saudaraku? | أَنْتَ | kamu // Saudaraku | Man anta yā akhī? | أَنْتَ // يَا أَخِي
+أَنْتُمَا صَدِيقَانِ جَيِّدَانِ. | Kalian berdua teman yang baik. | أَنْتُمَا | Kalian berdua // teman | Antumā ṣadīqāni jayyidān. | أَنْتُمَا // صَدِيقَانِ
+نَحْنُ جَاهِزُونَ لِلسَّفَرِ. | Kami siap untuk perjalanan. | نَحْنُ | Kami // siap | Naḥnu jāhizūna lis-safar. | نَحْنُ // جَاهِزُونَ
+هُمَا أَخَوَانِ مِنْ تُونِسَ. | Mereka berdua bersaudara dari Tunisia. | هُمَا | Mereka berdua // bersaudara | Humā akhawāni min tūnis. | هُمَا // أَخَوَانِ
+أَنْتِ بِنْتٌ ذَكِيَّةٌ. | Kamu gadis yang pintar. | أَنْتِ | Kamu // gadis | Anti bintun dhakiyya. | أَنْتِ // بِنْتٌ
+#10 [2warna]
+هَذَا قَلَمِي الجَدِيدُ. | Ini pena saya yang baru. | قَلَمِي | pena saya // Ini | Hādhā qalamī al-jadīd. | قَلَمِي // هَذَا
+أَيْنَ حَقِيبَتُكِ يَا مَرْيَمُ؟ | Di mana tasmu, Maryam? | حَقِيبَتُكِ | tasmu // Di mana | Ayna ḥaqībatuki yā maryam? | حَقِيبَتُكِ // أَيْنَ
+أَبُوهُ طَبِيبٌ فِي القَاهِرَةِ. | Ayahnya dokter di Kairo. | أَبُوهُ | Ayahnya // dokter | Abūhu ṭabībun fī al-qāhira. | أَبُوهُ // طَبِيبٌ
+مَدْرَسَتُنَا كَبِيرَةٌ وَجَدِيدَةٌ. | Sekolah kami besar dan baru. | مَدْرَسَتُنَا | Sekolah kami // besar | Madrasatunā kabīratun wajadīda. | مَدْرَسَتُنَا // كَبِيرَةٌ
+هَلْ هَذَا هَاتِفُكَ؟ | Apakah ini teleponmu? | هَاتِفُكَ | teleponmu // Apakah ini | Hal hādhā hātifuk? | هَاتِفُكَ // هَلْ هَذَا
+عَائِلَتِي فِي سُورَابَايَا. | Keluarga saya di Surabaya. | عَائِلَتِي | Keluarga saya // di Surabaya | ʿāʾilatī fī sūrābāyā. | عَائِلَتِي // فِي سُورَابَايَا
+غُرْفَتُهُ صَغِيرَةٌ وَنَظِيفَةٌ. | Kamarnya kecil dan bersih. | غُرْفَتُهُ | Kamarnya // kecil | Ghurfatuhu ṣaghīratun wanaẓīfa. | غُرْفَتُهُ // صَغِيرَةٌ
+أُحِبُّ جَدَّتِي كَثِيرًا. | Saya sangat menyayangi nenek saya. | جَدَّتِي | nenek saya // menyayangi | Uḥibbu jaddatī kathīran. | جَدَّتِي // أُحِبُّ
+مُدَرِّسُنَا مِنَ العِرَاقِ. | Guru kami dari Irak. | مُدَرِّسُنَا | Guru kami // dari Irak | Mudarrisunā mina al-ʿirāq. | مُدَرِّسُنَا // مِنَ العِرَاقِ
+كَيْفَ أُمُّكَ اليَوْمَ؟ | Bagaimana ibumu hari ini? | أُمُّكَ | ibumu // Bagaimana | Kayfa ummuka al-yawm? | أُمُّكَ // كَيْفَ
+صَدِيقُهَا يَسْكُنُ هُنَا. | Temannya tinggal di sini. | صَدِيقُهَا | Temannya // tinggal | Ṣadīquhā yaskunu hunā. | صَدِيقُهَا // يَسْكُنُ
+بَيْتُهُمْ بَعِيدٌ مِنَ المَدِينَةِ. | Rumah mereka jauh dari kota. | بَيْتُهُمْ | Rumah mereka // jauh | Baytuhum baʿīdun mina al-madīna. | بَيْتُهُمْ // بَعِيدٌ
+أَيْنَ بَيْتُكُمْ الجَدِيدُ؟ | Di mana rumah kalian yang baru? | بَيْتُكُمْ | rumah kalian // Di mana | Ayna baytukum al-jadīd? | بَيْتُكُمْ // أَيْنَ
+عَمَلُكِ صَعْبٌ جِدًّا. | Pekerjaanmu sangat sulit. | عَمَلُكِ | Pekerjaanmu // sulit | ʿamaluki ṣaʿbun jiddan. | عَمَلُكِ // صَعْبٌ
+نَسِيتُ مِفْتَاحِي فِي البَيْتِ. | Saya lupa kunci saya di rumah. | مِفْتَاحِي | kunci saya // lupa | Nasītu miftāḥī fī al-bayt. | مِفْتَاحِي // نَسِيتُ
+#11 [2warna]
+هَذِهِ أُمِّي وَهَذَا أَخِي. | Ini ibu saya dan ini kakak saya. | هَذِهِ | Ini#1 // ibu saya | Hādhihi ummī wahadhā akhī. | هَذِهِ // أُمِّي
+ذَلِكَ الرَّجُلُ عَمِّي. | Pria itu paman saya. | ذَلِكَ | itu // Pria | Dhālika ar-rajulu ʿammī. | ذَلِكَ // الرَّجُلُ
+هَذِهِ الغُرْفَةُ بَارِدَةٌ. | Kamar ini dingin. | هَذِهِ | ini // Kamar | Hādhihi al-ghurfatu bārida. | هَذِهِ // الغُرْفَةُ
+تِلْكَ السَّيَّارَةُ غَالِيَةٌ. | Mobil itu mahal. | تِلْكَ | itu // Mobil | Tilka as-sayyāratu ghāliya. | تِلْكَ // السَّيَّارَةُ
+هَذَا الشَّايُ حُلْوٌ. | Teh ini manis. | هَذَا | ini // Teh | Hādhā ash-shāyu ḥulw. | هَذَا // الشَّايُ
+ذَلِكَ المَبْنَى قَدِيمٌ. | Gedung itu tua. | ذَلِكَ | itu // Gedung | Dhālika al-mabnā qadīm. | ذَلِكَ // المَبْنَى
+هَؤُلَاءِ الأَوْلَادُ إِخْوَتِي. | Anak-anak ini saudara-saudara saya. | هَؤُلَاءِ | ini // Anak-anak | Haʾulāʾi al-awlādu ikhwatī. | هَؤُلَاءِ // الأَوْلَادُ
+هَذِهِ الكُتُبُ لِلْمَكْتَبَةِ. | Buku-buku ini milik perpustakaan. | هَذِهِ | ini // Buku-buku | Hādhihi al-kutubu lil-maktaba. | هَذِهِ // الكُتُبُ
+مَنْ تِلْكَ المَرْأَةُ؟ | Siapa wanita itu? | تِلْكَ | itu // wanita | Man tilka al-marʾa? | تِلْكَ // المَرْأَةُ
+هَذَا فُنْدُقٌ رَخِيصٌ. | Ini hotel murah. | هَذَا | Ini // hotel | Hādhā funduqun rakhīṣ. | هَذَا // فُنْدُقٌ
+ذَلِكَ جَبَلٌ عَالٍ. | Itu gunung yang tinggi. | ذَلِكَ | Itu // gunung | Dhālika jabalun ʿāl. | ذَلِكَ // جَبَلٌ
+هَذِهِ صُورَةُ عَائِلَتِي. | Ini foto keluarga saya. | هَذِهِ | Ini // foto | Hādhihi ṣūratu ʿāʾilatī. | هَذِهِ // صُورَةُ
+أُولَئِكَ الرِّجَالُ مُهَنْدِسُونَ. | Pria-pria itu insinyur. | أُولَئِكَ | itu // Pria-pria | Ūlaʾika ar-rijālu muhandisūn. | أُولَئِكَ // الرِّجَالُ
+هَذَا الدَّرْسُ مُهِمٌّ جِدًّا. | Pelajaran ini sangat penting. | هَذَا | ini // Pelajaran | Hādhā ad-darsu muhimmun jiddan. | هَذَا // الدَّرْسُ
+هَلْ هَذِهِ حَقِيبَتُكَ؟ | Apakah ini tasmu? | هَذِهِ | ini // tasmu | Hal hādhihi ḥaqībatuk? | هَذِهِ // حَقِيبَتُكَ
+#12 [2warna]
+مُدِيرُ المَدْرَسَةِ مَشْغُولٌ. | Kepala sekolah sibuk. | مُدِيرُ | Kepala // sekolah | Mudīru al-madrasati mashghūl. | مُدِيرُ // المَدْرَسَةِ
+هَذَا بَيْتُ جَدِّي. | Ini rumah kakek saya. | بَيْتُ | rumah // kakek saya | Hādhā baytu jaddī. | بَيْتُ // جَدِّي
+مِفْتَاحُ الغُرْفَةِ مَعِي. | Kunci kamar ada pada saya. | مِفْتَاحُ | Kunci // kamar | Miftāḥu al-ghurfati maʿī. | مِفْتَاحُ // الغُرْفَةِ
+أُحِبُّ عَصِيرَ البُرْتُقَالِ. | Saya suka jus jeruk. | عَصِيرَ | jus // jeruk | Uḥibbu ʿaṣīra al-burtuqāl. | عَصِيرَ // البُرْتُقَالِ
+اِسْمُ المُدَرِّسِ خَالِدٌ. | Nama guru itu Khalid. | اِسْمُ | Nama // guru itu | Ismu al-mudarrisi khālid. | اِسْمُ // المُدَرِّسِ
+نَحْنُ فِي مَحَطَّةِ القِطَارِ. | Kami di stasiun kereta. | مَحَطَّةِ | stasiun // kereta | Naḥnu fī maḥaṭṭati al-qiṭār. | مَحَطَّةِ // القِطَارِ
+لَوْنُ السَّيَّارَةِ أَحْمَرُ. | Warna mobil itu merah. | لَوْنُ | Warna // mobil itu | Lawnu as-sayyārati aḥmar. | لَوْنُ // السَّيَّارَةِ
+هَذِهِ حَقِيبَةُ أُخْتِي. | Ini tas adik perempuan saya. | حَقِيبَةُ | tas // adik perempuan saya | Hādhihi ḥaqībatu ukhtī. | حَقِيبَةُ // أُخْتِي
+وَسَطُ المَدِينَةِ جَمِيلٌ. | Pusat kota indah. | وَسَطُ | Pusat // kota | Wasaṭu al-madīnati jamīl. | وَسَطُ // المَدِينَةِ
+قَرَأْتُ رِسَالَةَ صَدِيقِي. | Saya membaca surat teman saya. | رِسَالَةَ | surat // teman saya | Qaraʾtu risālata ṣadīqī. | رِسَالَةَ // صَدِيقِي
+زَوْجَةُ عُمَرَ طَبِيبَةٌ. | Istri Umar dokter. | زَوْجَةُ | Istri // Umar | Zawjatu ʿumara ṭabība. | زَوْجَةُ // عُمَرَ
+أَيْنَ مَوْقِفُ الحَافِلَةِ؟ | Di mana halte bus? | مَوْقِفُ | halte // bus | Ayna mawqifu al-ḥāfila? | مَوْقِفُ // الحَافِلَةِ
+أَوْلَادُ الجِيرَانِ يَلْعَبُونَ. | Anak-anak tetangga bermain. | أَوْلَادُ | Anak-anak // tetangga | Awlādu al-jīrāni yalʿabūn. | أَوْلَادُ // الجِيرَانِ
+سَاعَةُ أَبِي قَدِيمَةٌ جِدًّا. | Jam ayah saya sangat tua. | سَاعَةُ | Jam // ayah saya | Sāʿatu abī qadīmatun jiddan. | سَاعَةُ // أَبِي
+هُوَ طَالِبُ جَامِعَةٍ. | Dia mahasiswa universitas. | طَالِبُ | mahasiswa // universitas | Huwa ṭālibu jāmiʿa. | طَالِبُ // جَامِعَةٍ
+#13 [2warna]
+عِنْدَهُ كَلْبٌ كَبِيرٌ. | Dia punya anjing besar. | عِنْدَهُ | Dia punya // anjing | ʿindahu kalbun kabīr. | عِنْدَهُ // كَلْبٌ
+هَلْ عِنْدَكَ سُؤَالٌ؟ | Apakah kamu punya pertanyaan? | عِنْدَكَ | kamu punya // pertanyaan | Hal ʿindaka suʾāl? | عِنْدَكَ // سُؤَالٌ
+لَهَا بِنْتٌ صَغِيرَةٌ. | Dia punya anak perempuan kecil. | لَهَا | Dia punya // anak perempuan | Lahā bintun ṣaghīra. | لَهَا // بِنْتٌ
+مَعِي جَوَازُ السَّفَرِ. | Saya membawa paspor. | مَعِي | Saya membawa // paspor | Maʿī jawāzu as-safar. | مَعِي // جَوَازُ
+عِنْدَنَا دَرْسٌ غَدًا. | Kami ada pelajaran besok. | عِنْدَنَا | Kami ada // pelajaran | ʿindanā darsun ghadan. | عِنْدَنَا // دَرْسٌ
+لِي صَدِيقٌ مِنْ عُمَانَ. | Saya punya teman dari Oman. | لِي | Saya punya // teman | Lī ṣadīqun min ʿumān. | لِي // صَدِيقٌ
+عِنْدَهُمْ بَيْتٌ فِي القَرْيَةِ. | Mereka punya rumah di desa. | عِنْدَهُمْ | Mereka punya // rumah | ʿindahum baytun fī al-qarya. | عِنْدَهُمْ // بَيْتٌ
+هَلْ مَعَكِ مَاءٌ؟ | Apakah kamu membawa air? | مَعَكِ | kamu membawa // air | Hal maʿaki māʾ? | مَعَكِ // مَاءٌ
+عِنْدَهَا قِطَّةٌ سَوْدَاءُ. | Dia punya kucing hitam. | عِنْدَهَا | Dia punya // kucing | ʿindahā qiṭṭatun sawdāʾ. | عِنْدَهَا // قِطَّةٌ
+لَهُ اِبْنٌ فِي الجَامِعَةِ. | Dia punya putra di universitas. | لَهُ | Dia punya // putra | Lahu ibnun fī al-jāmiʿa. | لَهُ // اِبْنٌ
+عِنْدِي مَوْعِدٌ اليَوْمَ. | Saya punya janji hari ini. | عِنْدِي | Saya punya // janji | ʿindī mawʿidun al-yawm. | عِنْدِي // مَوْعِدٌ
+مَعَهُ مِظَلَّةٌ جَدِيدَةٌ. | Dia membawa payung baru. | مَعَهُ | Dia membawa // payung | Maʿahu miẓallatun jadīda. | مَعَهُ // مِظَلَّةٌ
+لَنَا مُدَرِّسٌ جَدِيدٌ. | Kami punya guru baru. | لَنَا | Kami punya // guru | Lanā mudarrisun jadīd. | لَنَا // مُدَرِّسٌ
+هَلْ عِنْدَكُمْ غُرْفَةٌ؟ | Apakah kalian punya kamar? | عِنْدَكُمْ | kalian punya // kamar | Hal ʿindakum ghurfa? | عِنْدَكُمْ // غُرْفَةٌ
+لَيْسَ مَعِي نُقُودٌ. | Saya tidak membawa uang. | مَعِي | Saya … membawa // uang | Laysa maʿī nuqūd. | مَعِي // نُقُودٌ
+#14 [2warna]
+المَاءُ سَاخِنٌ جِدًّا. | Airnya sangat panas. | سَاخِنٌ | panas // Airnya | Al-māʾu sākhinun jiddan. | سَاخِنٌ // المَاءُ
+عَمِّي فَلَّاحٌ فِي القَرْيَةِ. | Paman saya petani di desa. | فَلَّاحٌ | petani // Paman saya | ʿammī fallāḥun fī al-qarya. | فَلَّاحٌ // عَمِّي
+الطَّعَامُ اللَّذِيذُ عَلَى الطَّاوِلَةِ. | Makanan lezat itu di atas meja. | عَلَى الطَّاوِلَةِ | di atas meja // Makanan lezat itu | Aṭ-ṭaʿāmu al-ladhīdhu ʿalā aṭ-ṭāwila. | عَلَى الطَّاوِلَةِ // الطَّعَامُ اللَّذِيذُ
+الشَّارِعُ هَادِئٌ لَيْلًا. | Jalannya tenang pada malam hari. | هَادِئٌ | tenang // Jalannya | Ash-shāriʿu hādiʾun laylan. | هَادِئٌ // الشَّارِعُ
+الحَافِلَةُ مُزْدَحِمَةٌ اليَوْمَ. | Busnya penuh sesak hari ini. | مُزْدَحِمَةٌ | penuh sesak // Busnya | Al-ḥāfilatu muzdaḥimatun al-yawm. | مُزْدَحِمَةٌ // الحَافِلَةُ
+جَدِّي مَرِيضٌ مُنْذُ يَوْمَيْنِ. | Kakek saya sakit sejak dua hari lalu. | مَرِيضٌ | sakit // Kakek saya | Jaddī marīḍun mundhu yawmayn. | مَرِيضٌ // جَدِّي
+القَاهِرَةُ مَدِينَةٌ كَبِيرَةٌ. | Kairo kota besar. | مَدِينَةٌ | kota // Kairo | Al-qāhiratu madīnatun kabīra. | مَدِينَةٌ // القَاهِرَةُ
+الأَسْعَارُ رَخِيصَةٌ هُنَا. | Harga-harga di sini murah. | رَخِيصَةٌ | murah // Harga-harga | Al-asʿāru rakhīṣatun hunā. | رَخِيصَةٌ // الأَسْعَارُ
+فَرِيدٌ أَمَامَ المَكْتَبَةِ. | Farid di depan perpustakaan. | أَمَامَ | di depan // Farid | Farīdun amāma al-maktaba. | أَمَامَ // فَرِيدٌ
+المِفْتَاحُ تَحْتَ الكُرْسِيِّ. | Kuncinya di bawah kursi. | تَحْتَ | di bawah // Kuncinya | Al-miftāḥu taḥta al-kursiyy. | تَحْتَ // المِفْتَاحُ
+الفِيلْمُ طَوِيلٌ وَمُمِلٌّ. | Filmnya panjang dan membosankan. | طَوِيلٌ | panjang // Filmnya | Al-fīlmu ṭawīlun wamumill. | طَوِيلٌ // الفِيلْمُ
+زَيْنَبُ مُمَرِّضَةٌ مَاهِرَةٌ. | Zainab perawat yang terampil. | مُمَرِّضَةٌ | perawat // Zainab | Zaynabu mumarriḍatun māhira. | مُمَرِّضَةٌ // زَيْنَبُ
+البَنْكُ مُغْلَقٌ الآنَ. | Banknya tutup sekarang. | مُغْلَقٌ | tutup // Banknya | Al-banku mughlaqun al-ʾān. | مُغْلَقٌ // البَنْكُ
+هَذَا الدَّرْسُ مُهِمٌّ. | Pelajaran ini penting. | مُهِمٌّ | penting // Pelajaran ini | Hādhā ad-darsu muhimm. | مُهِمٌّ // هَذَا الدَّرْسُ
+الأَوْلَادُ سُعَدَاءُ اليَوْمَ. | Anak-anak gembira hari ini. | سُعَدَاءُ | gembira // Anak-anak | Al-awlādu suʿadāʾu al-yawm. | سُعَدَاءُ // الأَوْلَادُ
+#15 [2warna]
+دَرَسَ أَخِي فِي مِصْرَ. | Kakak saya belajar di Mesir. | دَرَسَ | belajar // Kakak saya | Darasa akhī fī miṣr. | دَرَسَ // أَخِي
+هَذِهِ مَدْرَسَةٌ قَدِيمَةٌ. | Ini sekolah tua. | مَدْرَسَةٌ | sekolah // tua | Hādhihi madrasatun qadīma. | مَدْرَسَةٌ // قَدِيمَةٌ
+المُدَرِّسُ يَشْرَحُ الدَّرْسَ. | Guru menjelaskan pelajaran. | المُدَرِّسُ | Guru // menjelaskan | Al-mudarrisu yashraḥu ad-dars. | المُدَرِّسُ // يَشْرَحُ
+طَبَخَتْ أُمِّي السَّمَكَ. | Ibu saya memasak ikan. | طَبَخَتْ | memasak // Ibu saya | Ṭabakhat ummī as-samak. | طَبَخَتْ // أُمِّي
+أُمِّي فِي المَطْبَخِ الآنَ. | Ibu saya di dapur sekarang. | المَطْبَخِ | dapur // di | Ummī fī al-maṭbakhi al-ʾān. | المَطْبَخِ // فِي
+لَعِبَ الأَطْفَالُ كُرَةَ القَدَمِ. | Anak-anak bermain sepak bola. | لَعِبَ | bermain // Anak-anak | Laʿiba al-aṭfālu kurata al-qadam. | لَعِبَ // الأَطْفَالُ
+المَلْعَبُ كَبِيرٌ وَجَدِيدٌ. | Lapangannya besar dan baru. | المَلْعَبُ | Lapangannya // besar | Al-malʿabu kabīrun wajadīd. | المَلْعَبُ // كَبِيرٌ
+عَمِلَ خَالِي فِي البَنْكِ. | Paman saya bekerja di bank. | عَمِلَ | bekerja // Paman saya | ʿamila khālī fī al-bank. | عَمِلَ // خَالِي
+هَذَا العَمَلُ صَعْبٌ. | Pekerjaan ini sulit. | العَمَلُ | Pekerjaan // sulit | Hādhā al-ʿamalu ṣaʿb. | العَمَلُ // صَعْبٌ
+جَلَسَ الضَّيْفُ عَلَى الكُرْسِيِّ. | Tamu itu duduk di kursi. | جَلَسَ | duduk // Tamu itu | Jalasa aḍ-ḍayfu ʿalā al-kursiyy. | جَلَسَ // الضَّيْفُ
+هُوَ كَاتِبٌ مَشْهُورٌ. | Dia penulis terkenal. | كَاتِبٌ | penulis // terkenal | Huwa kātibun mashhūr. | كَاتِبٌ // مَشْهُورٌ
+سَكَنَ عَلِيٌّ فِي دُبَيَّ. | Ali tinggal di Dubai. | سَكَنَ | tinggal // Ali | Sakana ʿaliyyun fī dubayy. | سَكَنَ // عَلِيٌّ
+المَسْكَنُ قَرِيبٌ مِنَ الجَامِعَةِ. | Tempat tinggalnya dekat dari universitas. | المَسْكَنُ | Tempat tinggalnya // dekat | Al-maskanu qarībun mina al-jāmiʿa. | المَسْكَنُ // قَرِيبٌ
+قَرَأَ الوَلَدُ قِرَاءَةً جَيِّدَةً. | Anak itu membaca dengan baik. | قِرَاءَةً | membaca // baik | Qaraʾa al-waladu qirāʾatan jayyida. | قِرَاءَةً // جَيِّدَةً
+سَافَرَ أَبِي إِلَى مَكَّةَ. | Ayah saya bepergian ke Makkah. | سَافَرَ | bepergian // Ayah saya | Sāfara abī ilā makka. | سَافَرَ // أَبِي
+#16 [2warna]
+شَرِبْتُ القَهْوَةَ فِي الصَّبَاحِ. | Saya minum kopi pada pagi hari. | شَرِبْتُ | minum // kopi | Sharibtu al-qahwata fī aṣ-ṣabāḥ. | شَرِبْتُ // القَهْوَةَ
+هَلْ فَهِمْتَ الدَّرْسَ؟ | Apakah kamu mengerti pelajarannya? | فَهِمْتَ | mengerti // pelajarannya | Hal fahimta ad-dars? | فَهِمْتَ // الدَّرْسَ
+وَصَلَ القِطَارُ مُتَأَخِّرًا. | Keretanya tiba terlambat. | وَصَلَ | tiba // Keretanya | Waṣala al-qiṭāru mutaʾakhkhiran. | وَصَلَ // القِطَارُ
+فَتَحَتْ سَلْمَى النَّافِذَةَ. | Salma membuka jendela. | فَتَحَتْ | membuka // Salma | Fataḥat salmā an-nāfidha. | فَتَحَتْ // سَلْمَى
+زُرْنَا جَدَّتَنَا أَمْسِ. | Kemarin kami mengunjungi nenek kami. | زُرْنَا | mengunjungi // nenek kami | Zurnā jaddatanā ams. | زُرْنَا // جَدَّتَنَا
+سَمِعْتُ الخَبَرَ فِي الرَّادْيُو. | Saya mendengar beritanya di radio. | سَمِعْتُ | mendengar // beritanya | Samiʿtu al-khabara fī ar-rādyū. | سَمِعْتُ // الخَبَرَ
+لَعِبُوا كُرَةَ القَدَمِ أَمْسِ. | Kemarin mereka bermain sepak bola. | لَعِبُوا | bermain // sepak bola | Laʿibū kurata al-qadami ams. | لَعِبُوا // كُرَةَ القَدَمِ
+مَاذَا فَعَلْتِ أَمْسِ؟ | Apa yang kamu lakukan kemarin? | فَعَلْتِ | lakukan // kemarin | Mādhā faʿalti ams? | فَعَلْتِ // أَمْسِ
+نَامَ الطِّفْلُ مُبَكِّرًا. | Anak itu tidur lebih awal. | نَامَ | tidur // Anak itu | Nāma aṭ-ṭiflu mubakkiran. | نَامَ // الطِّفْلُ
+غَسَلْتُ يَدَيَّ بِالصَّابُونِ. | Saya mencuci tangan dengan sabun. | غَسَلْتُ | mencuci // tangan | Ghasaltu yadayya biṣ-ṣābūn. | غَسَلْتُ // يَدَيَّ
+سَافَرْنَا إِلَى بَالِي فِي الصَّيْفِ. | Kami bepergian ke Bali pada musim panas. | سَافَرْنَا | bepergian // ke Bali | Sāfarnā ilā bālī fī aṣ-ṣayf. | سَافَرْنَا // إِلَى بَالِي
+مَتَى رَجَعْتُمْ إِلَى البَيْتِ؟ | Kapan kalian pulang ke rumah? | رَجَعْتُمْ | pulang // ke rumah | Matā rajaʿtum ilā al-bayt? | رَجَعْتُمْ // إِلَى البَيْتِ
+دَفَعَ أَبِي الحِسَابَ. | Ayah saya membayar tagihannya. | دَفَعَ | membayar // Ayah saya | Dafaʿa abī al-ḥisāb. | دَفَعَ // أَبِي
+وَجَدْتُ هَاتِفِي تَحْتَ السَّرِيرِ. | Saya menemukan telepon saya di bawah tempat tidur. | وَجَدْتُ | menemukan // telepon saya | Wajadtu hātifī taḥta as-sarīr. | وَجَدْتُ // هَاتِفِي
+بَاعَ جَارِي سَيَّارَتَهُ. | Tetangga saya menjual mobilnya. | بَاعَ | menjual // Tetangga saya | Bāʿa jārī sayyāratah. | بَاعَ // جَارِي
+#17 [2warna]
+أَسْكُنُ فِي جَاكَرْتَا. | Saya tinggal di Jakarta. | أَسْكُنُ | tinggal // di Jakarta | Askunu fī jākartā. | أَسْكُنُ // فِي جَاكَرْتَا
+نَأْكُلُ الأَرُزَّ كُلَّ يَوْمٍ. | Kami makan nasi setiap hari. | نَأْكُلُ | makan // nasi | Naʾkulu al-aruzza kulla yawm. | نَأْكُلُ // الأَرُزَّ
+تَطْبُخُ أُمِّي العَشَاءَ الآنَ. | Ibu saya sedang memasak makan malam sekarang. | تَطْبُخُ | sedang memasak // Ibu saya | Taṭbukhu ummī al-ʿashāʾa al-ʾān. | تَطْبُخُ // أُمِّي
+هَلْ تَعْرِفُ هَذَا الرَّجُلَ؟ | Apakah kamu kenal pria ini? | تَعْرِفُ | kenal // pria ini | Hal taʿrifu hādhā ar-rajul? | تَعْرِفُ // هَذَا الرَّجُلَ
+يَلْعَبُ الأَوْلَادُ فِي الشَّارِعِ. | Anak-anak bermain di jalan. | يَلْعَبُ | bermain // Anak-anak | Yalʿabu al-awlādu fī ash-shāriʿ. | يَلْعَبُ // الأَوْلَادُ
+أَدْرُسُ اللُّغَةَ الإِنْجِلِيزِيَّةَ. | Saya belajar bahasa Inggris. | أَدْرُسُ | belajar // bahasa | Adrusu al-lughata al-injilīziyya. | أَدْرُسُ // اللُّغَةَ
+نَذْهَبُ إِلَى المَسْجِدِ مَعًا. | Kami pergi ke masjid bersama. | نَذْهَبُ | pergi // ke masjid | Nadhhabu ilā al-masjidi maʿan. | نَذْهَبُ // إِلَى المَسْجِدِ
+أَيْنَ تَسْكُنِينَ يَا لَيْلَى؟ | Di mana kamu tinggal, Laila? | تَسْكُنِينَ | tinggal // Laila | Ayna taskunīna yā laylā? | تَسْكُنِينَ // يَا لَيْلَى
+يَقْرَأُ جَدِّي الجَرِيدَةَ. | Kakek saya membaca koran. | يَقْرَأُ | membaca // Kakek saya | Yaqraʾu jaddī al-jarīda. | يَقْرَأُ // جَدِّي
+هُمْ يَتَكَلَّمُونَ بِسُرْعَةٍ. | Mereka berbicara dengan cepat. | يَتَكَلَّمُونَ | berbicara // dengan cepat | Hum yatakallamūna bisurʿa. | يَتَكَلَّمُونَ // بِسُرْعَةٍ
+تَنَامُ القِطَّةُ عَلَى الأَرِيكَةِ. | Kucingnya tidur di sofa. | تَنَامُ | tidur // Kucingnya | Tanāmu al-qiṭṭatu ʿalā al-arīka. | تَنَامُ // القِطَّةُ
+أُحِبُّ المُوسِيقَى العَرَبِيَّةَ. | Saya suka musik Arab. | أُحِبُّ | suka // musik | Uḥibbu al-mūsīqā al-ʿarabiyya. | أُحِبُّ // المُوسِيقَى
+نَنْتَظِرُ الحَافِلَةَ هُنَا. | Kami menunggu bus di sini. | نَنْتَظِرُ | menunggu // bus | Nantaẓiru al-ḥāfilata hunā. | نَنْتَظِرُ // الحَافِلَةَ
+مَاذَا تَشْرَبُونَ يَا أَصْدِقَاءُ؟ | Kalian minum apa, Teman-teman? | تَشْرَبُونَ | minum // Teman-teman | Mādhā tashrabūna yā aṣdiqāʾ? | تَشْرَبُونَ // يَا أَصْدِقَاءُ
+يَفْتَحُ المَتْجَرُ فِي التَّاسِعَةِ. | Tokonya buka pukul sembilan. | يَفْتَحُ | buka // Tokonya | Yaftaḥu al-matjaru fī at-tāsiʿa. | يَفْتَحُ // المَتْجَرُ
+#18 [2warna]
+سَأَذْهَبُ إِلَى الطَّبِيبِ غَدًا. | Besok saya akan pergi ke dokter. | سَأَذْهَبُ | akan pergi // ke dokter | Saʾadhhabu ilā aṭ-ṭabībi ghadan. | سَأَذْهَبُ // إِلَى الطَّبِيبِ
+سَيَصِلُ القِطَارُ بَعْدَ قَلِيلٍ. | Keretanya akan tiba sebentar lagi. | سَيَصِلُ | akan tiba // Keretanya | Sayaṣilu al-qiṭāru baʿda qalīl. | سَيَصِلُ // القِطَارُ
+سَنَشْتَرِي سَيَّارَةً جَدِيدَةً. | Kami akan membeli mobil baru. | سَنَشْتَرِي | akan membeli // mobil | Sanashtarī sayyāratan jadīda. | سَنَشْتَرِي // سَيَّارَةً
+مَاذَا سَتَفْعَلُ فِي العُطْلَةِ؟ | Apa yang akan kamu lakukan saat liburan? | سَتَفْعَلُ | akan … lakukan // saat liburan | Mādhā satafʿalu fī al-ʿuṭla? | سَتَفْعَلُ // فِي العُطْلَةِ
+سَوْفَ أَدْرُسُ الطِّبَّ. | Saya akan belajar kedokteran. | سَوْفَ | akan // belajar | Sawfa adrusu aṭ-ṭibb. | سَوْفَ // أَدْرُسُ
+سَأَكْتُبُ لَكَ رِسَالَةً. | Saya akan menulis surat untukmu. | سَأَكْتُبُ | akan menulis // untukmu | Saʾaktubu laka risāla. | سَأَكْتُبُ // لَكَ
+سَتَطْبُخُ أُخْتِي السَّمَكَ. | Kakak saya akan memasak ikan. | سَتَطْبُخُ | akan memasak // Kakak saya | Sataṭbukhu ukhtī as-samak. | سَتَطْبُخُ // أُخْتِي
+سَوْفَ نُسَافِرُ إِلَى تُرْكِيَا. | Kami akan bepergian ke Turki. | سَوْفَ | akan // bepergian | Sawfa nusāfiru ilā turkiyā. | سَوْفَ // نُسَافِرُ
+سَيَبْدَأُ الدَّرْسُ فِي الثَّامِنَةِ. | Pelajaran akan mulai pukul delapan. | سَيَبْدَأُ | akan mulai // Pelajaran | Sayabdaʾu ad-darsu fī ath-thāmina. | سَيَبْدَأُ // الدَّرْسُ
+مَتَى سَتَأْتِي إِلَى الحَفْلَةِ؟ | Kapan kamu akan datang ke pesta? | سَتَأْتِي | akan datang // ke pesta | Matā sataʾtī ilā al-ḥafla? | سَتَأْتِي // إِلَى الحَفْلَةِ
+سَأَنَامُ مُبَكِّرًا اليَوْمَ. | Hari ini saya akan tidur lebih awal. | سَأَنَامُ | akan tidur // lebih awal | Saʾanāmu mubakkiran al-yawm. | سَأَنَامُ // مُبَكِّرًا
+سَيَلْعَبُونَ كُرَةَ السَّلَّةِ. | Mereka akan bermain bola basket. | سَيَلْعَبُونَ | akan bermain // bola basket | Sayalʿabūna kurata as-salla. | سَيَلْعَبُونَ // كُرَةَ السَّلَّةِ
+سَوْفَ يَتَّصِلُ بِي غَدًا. | Besok dia akan menelepon saya. | سَوْفَ | akan // menelepon | Sawfa yattaṣilu bī ghadan. | سَوْفَ // يَتَّصِلُ
+سَنَنْتَظِرُ أَمَامَ الفُنْدُقِ. | Kami akan menunggu di depan hotel. | سَنَنْتَظِرُ | akan menunggu // di depan hotel | Sanantaẓiru amāma al-funduq. | سَنَنْتَظِرُ // أَمَامَ الفُنْدُقِ
+سَأَشْرَبُ الشَّايَ مَعَكَ. | Saya akan minum teh bersamamu. | سَأَشْرَبُ | akan minum // teh | Saʾashrabu ash-shāya maʿak. | سَأَشْرَبُ // الشَّايَ
+#19 [2warna]
+شَرِبَتِ القِطَّةُ الحَلِيبَ. | Kucingnya minum susu. | شَرِبَتِ | minum // Kucingnya | Sharibati al-qiṭṭatu al-ḥalīb. | شَرِبَتِ // القِطَّةُ
+يَكْتُبُ المُدَرِّسُ الكَلِمَةَ. | Guru menulis kata itu. | يَكْتُبُ | menulis // Guru | Yaktubu al-mudarrisu al-kalima. | يَكْتُبُ // المُدَرِّسُ
+فَتَحَ الحَارِسُ البَابَ. | Penjaga itu membuka pintu. | فَتَحَ | membuka // Penjaga itu | Fataḥa al-ḥārisu al-bāb. | فَتَحَ // الحَارِسُ
+اِشْتَرَى خَالِدٌ هَاتِفًا. | Khalid membeli telepon. | اِشْتَرَى | membeli // Khalid | Ishtarā khālidun hātifan. | اِشْتَرَى // خَالِدٌ
+تُحِبُّ الأُمُّ أَوْلَادَهَا. | Ibu itu menyayangi anak-anaknya. | تُحِبُّ | menyayangi // Ibu itu | Tuḥibbu al-ummu awlādahā. | تُحِبُّ // الأُمُّ
+وَصَلَ المُسَافِرُونَ إِلَى المَطَارِ. | Para penumpang tiba di bandara. | وَصَلَ | tiba // Para penumpang | Waṣala al-musāfirūna ilā al-maṭār. | وَصَلَ // المُسَافِرُونَ
+يَغْسِلُ الرَّجُلُ سَيَّارَتَهُ. | Pria itu mencuci mobilnya. | يَغْسِلُ | mencuci // Pria itu | Yaghsilu ar-rajulu sayyāratah. | يَغْسِلُ // الرَّجُلُ
+كَسَرَ الطِّفْلُ الكُوبَ. | Anak kecil itu memecahkan gelas. | كَسَرَ | memecahkan // Anak kecil itu | Kasara aṭ-ṭiflu al-kūb. | كَسَرَ // الطِّفْلُ
+تَبِيعُ المَرْأَةُ الفَوَاكِهَ. | Wanita itu menjual buah-buahan. | تَبِيعُ | menjual // Wanita itu | Tabīʿu al-marʾatu al-fawākih. | تَبِيعُ // المَرْأَةُ
+خَرَجَ المُدِيرُ مِنَ المَكْتَبِ. | Direktur keluar dari kantor. | خَرَجَ | keluar // Direktur | Kharaja al-mudīru mina al-maktab. | خَرَجَ // المُدِيرُ
+يَأْكُلُ الأَرْنَبُ الجَزَرَ. | Kelinci itu makan wortel. | يَأْكُلُ | makan // Kelinci itu | Yaʾkulu al-arnabu al-jazar. | يَأْكُلُ // الأَرْنَبُ
+رَسَمَتْ هُدَى صُورَةً جَمِيلَةً. | Huda menggambar gambar yang indah. | رَسَمَتْ | menggambar // Huda | Rasamat hudā ṣūratan jamīla. | رَسَمَتْ // هُدَى
+نَسِيَ أَخِي مِظَلَّتَهُ. | Kakak saya lupa payungnya. | نَسِيَ | lupa // Kakak saya | Nasiya akhī miẓallatah. | نَسِيَ // أَخِي
+دَخَلَ الضُّيُوفُ البَيْتَ. | Para tamu masuk ke rumah. | دَخَلَ | masuk // Para tamu | Dakhala aḍ-ḍuyūfu al-bayt. | دَخَلَ // الضُّيُوفُ
+يَزُورُ السُّيَّاحُ المَتْحَفَ. | Para turis mengunjungi museum. | يَزُورُ | mengunjungi // Para turis | Yazūru as-suyyāḥu al-matḥaf. | يَزُورُ // السُّيَّاحُ
+#20 [2warna]
+اُكْتُبِ اسْمَكَ هُنَا. | Tulis namamu di sini. | اُكْتُبِ | Tulis // namamu | Uktubi asmaka hunā. | اُكْتُبِ // اسْمَكَ
+اِقْرَأِ الجُمْلَةَ مِنْ فَضْلِكَ. | Tolong baca kalimatnya. | اِقْرَأِ | baca // kalimatnya | Iqraʾi al-jumlata min faḍlik. | اِقْرَأِ // الجُمْلَةَ
+لَا تَلْعَبْ فِي الشَّارِعِ. | Jangan bermain di jalan. | لَا | Jangan // bermain | Lā talʿab fī ash-shāriʿ. | لَا // تَلْعَبْ
+اِشْرَبِ الدَّوَاءَ بَعْدَ الأَكْلِ. | Minum obatnya setelah makan. | اِشْرَبِ | Minum // obatnya | Ishrabi ad-dawāʾa baʿda al-akl. | اِشْرَبِ // الدَّوَاءَ
+اِسْمَعُوا جَيِّدًا يَا أَوْلَادُ. | Dengarkan baik-baik, Anak-anak. | اِسْمَعُوا | Dengarkan // baik-baik | Ismaʿū jayyidan yā awlād. | اِسْمَعُوا // جَيِّدًا
+لَا تَفْتَحِ النَّافِذَةَ. | Jangan buka jendelanya. | لَا | Jangan // buka | Lā taftaḥi an-nāfidha. | لَا // تَفْتَحِ
+اُدْخُلْ بِسُرْعَةٍ، الجَوُّ بَارِدٌ. | Masuk cepat, udaranya dingin. | اُدْخُلْ | Masuk // cepat | Udkhul bisurʿa, al-jawwu bārid. | اُدْخُلْ // بِسُرْعَةٍ
+اِغْسِلْ يَدَيْكَ قَبْلَ الأَكْلِ. | Cuci tanganmu sebelum makan. | اِغْسِلْ | Cuci // tanganmu | Ighsil yadayka qabla al-akl. | اِغْسِلْ // يَدَيْكَ
+لَا تَنْسَ جَوَازَ السَّفَرِ. | Jangan lupa paspornya. | لَا | Jangan // lupa | Lā tansa jawāza as-safar. | لَا // تَنْسَ
+اُنْظُرْ إِلَى السَّمَاءِ! | Lihat ke langit! | اُنْظُرْ | Lihat // ke langit | Unẓur ilā as-samāʾ! | اُنْظُرْ // إِلَى السَّمَاءِ
+كُلْ هَذِهِ التُّفَّاحَةَ. | Makan apel ini. | كُلْ | Makan // apel ini | Kul hādhihi at-tuffāḥa. | كُلْ // هَذِهِ التُّفَّاحَةَ
+اِجْلِسُوا عَلَى الكَرَاسِيِّ. | Duduk di kursi. | اِجْلِسُوا | Duduk // di kursi | Ijlisū ʿalā al-karāsiyy. | اِجْلِسُوا // عَلَى الكَرَاسِيِّ
+لَا تَتَكَلَّمْ فِي المَكْتَبَةِ. | Jangan berbicara di perpustakaan. | لَا | Jangan // berbicara | Lā tatakallam fī al-maktaba. | لَا // تَتَكَلَّمْ
+اِذْهَبِي إِلَى الطَّبِيبِ يَا أُمِّي. | Pergilah ke dokter, Bu. | اِذْهَبِي | Pergilah // ke dokter | Idhhabī ilā aṭ-ṭabībi yā ummī. | اِذْهَبِي // إِلَى الطَّبِيبِ
+أَغْلِقِ البَابَ مِنْ فَضْلِكَ. | Tolong tutup pintunya. | أَغْلِقِ | tutup // pintunya | Aghliqi al-bāba min faḍlik. | أَغْلِقِ // البَابَ
+#21 [2warna]
+أُرِيدُ أَنْ أَزُورَ مَكَّةَ. | Saya ingin mengunjungi Makkah. | أُرِيدُ أَنْ | ingin // mengunjungi | Urīdu an azūra makka. | أُرِيدُ أَنْ // أَزُورَ
+يَجِبُ أَنْ تَنَامَ الآنَ. | Kamu harus tidur sekarang. | يَجِبُ أَنْ | harus // tidur | Yajibu an tanāma al-ʾān. | يَجِبُ أَنْ // تَنَامَ
+يُمْكِنُنِي أَنْ أُسَاعِدَكَ اليَوْمَ. | Saya bisa membantumu hari ini. | يُمْكِنُنِي أَنْ | bisa // membantumu | Yumkinunī an usāʿidaka al-yawm. | يُمْكِنُنِي أَنْ // أُسَاعِدَكَ
+هَلْ تُرِيدُ أَنْ تَأْكُلَ مَعَنَا؟ | Apakah kamu ingin makan bersama kami? | تُرِيدُ أَنْ | ingin // makan | Hal turīdu an taʾkula maʿanā? | تُرِيدُ أَنْ // تَأْكُلَ
+يُرِيدُ أَنْ يَدْرُسَ الهَنْدَسَةَ. | Dia ingin belajar teknik. | يُرِيدُ أَنْ | ingin // belajar | Yurīdu an yadrusa al-handasa. | يُرِيدُ أَنْ // يَدْرُسَ
+يَجِبُ أَنْ نَذْهَبَ إِلَى المَطَارِ. | Kami harus pergi ke bandara. | يَجِبُ أَنْ | harus // pergi | Yajibu an nadhhaba ilā al-maṭār. | يَجِبُ أَنْ // نَذْهَبَ
+هَلْ يُمْكِنُكَ أَنْ تَفْتَحَ النَّافِذَةَ؟ | Bisakah kamu membuka jendela? | يُمْكِنُكَ أَنْ | Bisa // membuka | Hal yumkinuka an taftaḥa an-nāfidha? | يُمْكِنُكَ أَنْ // تَفْتَحَ
+نُرِيدُ أَنْ نَسْكُنَ فِي القَرْيَةِ. | Kami ingin tinggal di desa. | نُرِيدُ أَنْ | ingin // tinggal | Nurīdu an naskuna fī al-qarya. | نُرِيدُ أَنْ // نَسْكُنَ
+يَجِبُ أَنْ أَشْتَرِيَ الخُبْزَ. | Saya harus membeli roti. | يَجِبُ أَنْ | harus // membeli | Yajibu an ashtariya al-khubz. | يَجِبُ أَنْ // أَشْتَرِيَ
+تُرِيدُ أَنْ تَتَعَلَّمَ العَرَبِيَّةَ. | Dia ingin belajar bahasa Arab. | تُرِيدُ أَنْ | ingin // belajar | Turīdu an tataʿallama al-ʿarabiyya. | تُرِيدُ أَنْ // تَتَعَلَّمَ
+لَا أُرِيدُ أَنْ أَخْرُجَ اليَوْمَ. | Saya tidak ingin keluar hari ini. | أُرِيدُ أَنْ | ingin // keluar | Lā urīdu an akhruja al-yawm. | أُرِيدُ أَنْ // أَخْرُجَ
+يَجِبُ أَنْ يَزُورَ الطَّبِيبَ. | Dia harus mengunjungi dokter. | يَجِبُ أَنْ | harus // mengunjungi | Yajibu an yazūra aṭ-ṭabīb. | يَجِبُ أَنْ // يَزُورَ
+أُرِيدُ غُرْفَةً لِلَيْلَةٍ وَاحِدَةٍ. | Saya mau kamar untuk satu malam. | أُرِيدُ | mau // kamar | Urīdu ghurfatan lil-َylatin wāḥida. | أُرِيدُ // غُرْفَةً
+يُمْكِنُنَا أَنْ نَجْلِسَ تَحْتَ الشَّجَرَةِ. | Kita bisa duduk di bawah pohon. | يُمْكِنُنَا أَنْ | bisa // duduk | Yumkinunā an najlisa taḥta ash-shajara. | يُمْكِنُنَا أَنْ // نَجْلِسَ
+يَجِبُ أَنْ تَكْتُبَ الوَاجِبَ. | Kamu harus menulis PR. | يَجِبُ أَنْ | harus // menulis | Yajibu an taktuba al-wājib. | يَجِبُ أَنْ // تَكْتُبَ
+#22 [2warna]
+هَلْ أَنْتَ مِنَ اليَابَانِ؟ | Apakah kamu dari Jepang? | هَلْ | Apakah // kamu | Hal anta mina al-yābān? | هَلْ // أَنْتَ
+هَلِ الفُنْدُقُ قَرِيبٌ؟ | Apakah hotelnya dekat? | هَلِ | Apakah // hotelnya | Hali al-funduqu qarīb? | هَلِ // الفُنْدُقُ
+هَلْ تُحِبُّ السَّمَكَ؟ | Apakah kamu suka ikan? | هَلْ | Apakah // suka | Hal tuḥibbu as-samak? | هَلْ // تُحِبُّ
+هَلْ ذَهَبْتَ إِلَى السُّوقِ؟ | Apakah kamu pergi ke pasar? | هَلْ | Apakah // pergi | Hal dhahabta ilā as-sūq? | هَلْ // ذَهَبْتَ
+هَلْ هِيَ مُدَرِّسَةٌ؟ | Apakah dia guru? | هَلْ | Apakah // dia | Hal hiya mudarrisa? | هَلْ // هِيَ
+هَلِ الجَوُّ بَارِدٌ اليَوْمَ؟ | Apakah cuacanya dingin hari ini? | هَلِ | Apakah // cuacanya | Hali al-jawwu bāridun al-yawm? | هَلِ // الجَوُّ
+هَلْ تُرِيدُ شَايًا؟ | Apakah kamu mau teh? | هَلْ | Apakah // mau | Hal turīdu shāyan? | هَلْ // تُرِيدُ
+هَلْ وَصَلَتِ الحَافِلَةُ؟ | Apakah busnya sudah tiba? | هَلْ | Apakah // sudah tiba | Hal waṣalati al-ḥāfila? | هَلْ // وَصَلَتِ
+هَلْ أَخُوكَ مَرِيضٌ؟ | Apakah kakakmu sakit? | هَلْ | Apakah // kakakmu | Hal akhūka marīḍ? | هَلْ // أَخُوكَ
+هَلْ تَعْرِفِينَ الطَّرِيقَ؟ | Apakah kamu tahu jalannya? | هَلْ | Apakah // tahu | Hal taʿrifīna aṭ-ṭarīq? | هَلْ // تَعْرِفِينَ
+هَلِ الدَّرْسُ صَعْبٌ؟ | Apakah pelajarannya sulit? | هَلِ | Apakah // pelajarannya | Hali ad-darsu ṣaʿb? | هَلِ // الدَّرْسُ
+هَلْ قَرَأْتَ هَذَا الكِتَابَ؟ | Apakah kamu sudah membaca buku ini? | هَلْ | Apakah // sudah membaca | Hal qaraʾta hādhā al-kitāb? | هَلْ // قَرَأْتَ
+هَلْ يَعْمَلُ أَبُوكَ هُنَا؟ | Apakah ayahmu bekerja di sini? | هَلْ | Apakah // bekerja | Hal yaʿmalu abūka hunā? | هَلْ // يَعْمَلُ
+هَلْ أَنْتُمْ جَاهِزُونَ؟ | Apakah kalian siap? | هَلْ | Apakah // kalian | Hal antum jāhizūn? | هَلْ // أَنْتُمْ
+هَلْ فَهِمْتُمْ السُّؤَالَ؟ | Apakah kalian mengerti pertanyaannya? | هَلْ | Apakah // mengerti | Hal fahimtum as-suʾāl? | هَلْ // فَهِمْتُمْ
+#23 [2warna]
+أَيْنَ الحَمَّامُ مِنْ فَضْلِكَ؟ | Permisi, di mana kamar mandi? | أَيْنَ | di mana // kamar mandi | Ayna al-ḥammāmu min faḍlik? | أَيْنَ // الحَمَّامُ
+مَا لَوْنُ سَيَّارَتِكَ؟ | Apa warna mobilmu? | مَا | Apa // warna | Mā lawnu sayyāratik? | مَا // لَوْنُ
+مَاذَا تَأْكُلُ فِي الصَّبَاحِ؟ | Apa yang kamu makan pada pagi hari? | مَاذَا | Apa // makan | Mādhā taʾkulu fī aṣ-ṣabāḥ? | مَاذَا // تَأْكُلُ
+كَيْفَ حَالُكَ اليَوْمَ؟ | Bagaimana kabarmu hari ini? | كَيْفَ | Bagaimana // kabarmu | Kayfa ḥāluka al-yawm? | كَيْفَ // حَالُكَ
+لِمَاذَا تَبْكِي الطِّفْلَةُ؟ | Mengapa anak perempuan itu menangis? | لِمَاذَا | Mengapa // menangis | Limādhā tabkī aṭ-ṭifla? | لِمَاذَا // تَبْكِي
+مَنْ كَتَبَ هَذِهِ الرِّسَالَةَ؟ | Siapa yang menulis surat ini? | مَنْ | Siapa // menulis | Man kataba hādhihi ar-risāla? | مَنْ // كَتَبَ
+أَيْنَ تَعْمَلُ أُمُّكَ؟ | Di mana ibumu bekerja? | أَيْنَ | Di mana // bekerja | Ayna taʿmalu ummuk? | أَيْنَ // تَعْمَلُ
+مَتَى تُسَافِرُ إِلَى مِصْرَ؟ | Kapan kamu bepergian ke Mesir? | مَتَى | Kapan // bepergian | Matā tusāfiru ilā miṣr? | مَتَى // تُسَافِرُ
+كَمْ يَوْمًا سَتَبْقَى هُنَا؟ | Berapa hari kamu akan tinggal di sini? | كَمْ | Berapa // hari | Kam yawman satabqā hunā? | كَمْ // يَوْمًا
+كَيْفَ أَذْهَبُ إِلَى المَحَطَّةِ؟ | Bagaimana saya pergi ke stasiun? | كَيْفَ | Bagaimana // pergi | Kayfa adhhabu ilā al-maḥaṭṭa? | كَيْفَ // أَذْهَبُ
+لِمَاذَا تَأَخَّرْتَ اليَوْمَ؟ | Mengapa kamu terlambat hari ini? | لِمَاذَا | Mengapa // terlambat | Limādhā taʾakhkharta al-yawm? | لِمَاذَا // تَأَخَّرْتَ
+مَا اسْمُ هَذَا الشَّارِعِ؟ | Apa nama jalan ini? | مَا | Apa // nama | Mā asmu hādhā ash-shāriʿ? | مَا // اسْمُ
+مَنْ يُرِيدُ القَهْوَةَ؟ | Siapa yang mau kopi? | مَنْ | Siapa // mau | Man yurīdu al-qahwa? | مَنْ // يُرِيدُ
+كَمْ طَالِبًا فِي الفَصْلِ؟ | Berapa siswa di kelas? | كَمْ | Berapa // siswa | Kam ṭāliban fī al-faṣl? | كَمْ // طَالِبًا
+مَاذَا اِشْتَرَيْتَ مِنَ السُّوقِ؟ | Apa yang kamu beli dari pasar? | مَاذَا | Apa // beli | Mādhā ishtarayta mina as-sūq? | مَاذَا // اِشْتَرَيْتَ
+#24 [2warna]
+لَسْتُ جَائِعًا الآنَ. | Saya tidak lapar sekarang. | لَسْتُ | tidak // lapar | Lastu jāʾiʿan al-ʾān. | لَسْتُ // جَائِعًا
+الجَوُّ لَيْسَ بَارِدًا. | Cuacanya tidak dingin. | لَيْسَ | tidak // dingin | Al-jawwu laysa bāridan. | لَيْسَ // بَارِدًا
+السَّيَّارَةُ لَيْسَتْ جَدِيدَةً. | Mobilnya tidak baru. | لَيْسَتْ | tidak // baru | As-sayyāratu laysat jadīda. | لَيْسَتْ // جَدِيدَةً
+لَسْنَا مِنْ مِصْرَ. | Kami bukan dari Mesir. | لَسْنَا | bukan // dari Mesir | Lasnā min miṣr. | لَسْنَا // مِنْ مِصْرَ
+هُوَ لَيْسَ أَخِي الكَبِيرَ. | Dia bukan kakak saya. | لَيْسَ | bukan // kakak | Huwa laysa akhī al-kabīr. | لَيْسَ // أَخِي
+الدَّرْسُ لَيْسَ صَعْبًا اليَوْمَ. | Pelajarannya tidak sulit hari ini. | لَيْسَ | tidak // sulit | Ad-darsu laysa ṣaʿban al-yawm. | لَيْسَ // صَعْبًا
+هِيَ لَيْسَتْ فِي البَيْتِ. | Dia tidak ada di rumah. | لَيْسَتْ | tidak ada // di rumah | Hiya laysat fī al-bayt. | لَيْسَتْ // فِي البَيْتِ
+لَسْتَ مَرِيضًا يَا أَخِي. | Kamu tidak sakit, Saudaraku. | لَسْتَ | tidak // sakit | Lasta marīḍan yā akhī. | لَسْتَ // مَرِيضًا
+الطُّلَّابُ لَيْسُوا فِي الفَصْلِ. | Para siswa tidak ada di kelas. | لَيْسُوا | tidak ada // di kelas | Aṭ-ṭullābu laysū fī al-faṣl. | لَيْسُوا // فِي الفَصْلِ
+لَيْسَ هَذَا قَلَمِي. | Ini bukan pena saya. | لَيْسَ | bukan // Ini | Laysa hādhā qalamī. | لَيْسَ // هَذَا
+القَهْوَةُ لَيْسَتْ سَاخِنَةً. | Kopinya tidak panas. | لَيْسَتْ | tidak // panas | Al-qahwatu laysat sākhina. | لَيْسَتْ // سَاخِنَةً
+لَيْسَ مَعِي مِفْتَاحٌ. | Saya tidak membawa kunci. | لَيْسَ | tidak membawa // Saya | Laysa maʿī miftāḥ. | لَيْسَ // مَعِي
+الفُنْدُقُ لَيْسَ بَعِيدًا مِنْ هُنَا. | Hotelnya tidak jauh dari sini. | لَيْسَ | tidak // jauh | Al-funduqu laysa baʿīdan min hunā. | لَيْسَ // بَعِيدًا
+لَسْتِ وَحْدَكِ يَا سَارَةُ. | Kamu tidak sendirian, Sarah. | لَسْتِ | tidak // sendirian | Lasti waḥdaki yā sāra. | لَسْتِ // وَحْدَكِ
+هَذِهِ لَيْسَتْ حَقِيبَتِي. | Ini bukan tas saya. | لَيْسَتْ | bukan // tas saya | Hādhihi laysat ḥaqībatī. | لَيْسَتْ // حَقِيبَتِي
+#25 [2warna]
+لَا أُحِبُّ الشَّايَ البَارِدَ. | Saya tidak suka teh dingin. | لَا | tidak // suka | Lā uḥibbu ash-shāya al-bārid. | لَا // أُحِبُّ
+لَمْ أَفْهَمْ سُؤَالَكَ. | Saya tidak mengerti pertanyaanmu. | لَمْ | tidak // mengerti | Lam afham suʾālak. | لَمْ // أَفْهَمْ
+أَبِي لَا يَشْرَبُ القَهْوَةَ. | Ayah saya tidak minum kopi. | لَا | tidak // minum | Abī lā yashrabu al-qahwa. | لَا // يَشْرَبُ
+مَا رَأَيْتُ هَذَا الفِيلْمَ. | Saya belum menonton film ini. | مَا | belum // menonton | Mā raʾaytu hādhā al-fīlm. | مَا // رَأَيْتُ
+لَا نَعْمَلُ يَوْمَ الجُمُعَةِ. | Kami tidak bekerja hari Jumat. | لَا | tidak // bekerja | Lā naʿmalu yawma al-jumuʿa. | لَا // نَعْمَلُ
+لَمْ تَصِلِ الحَافِلَةُ بَعْدُ. | Busnya belum tiba. | لَمْ | belum // tiba | Lam taṣili al-ḥāfilatu baʿd. | لَمْ // تَصِلِ
+لَا يَتَكَلَّمُ الإِنْجِلِيزِيَّةَ. | Dia tidak berbicara bahasa Inggris. | لَا | tidak // berbicara | Lā yatakallamu al-injilīziyya. | لَا // يَتَكَلَّمُ
+مَا ذَهَبْنَا إِلَى المَدْرَسَةِ أَمْسِ. | Kemarin kami tidak pergi ke sekolah. | مَا | tidak // pergi | Mā dhahabnā ilā al-madrasati ams. | مَا // ذَهَبْنَا
+لَمْ نَأْكُلْ شَيْئًا اليَوْمَ. | Hari ini kami tidak makan apa pun. | لَمْ | tidak // makan | Lam naʾkul shayʾan al-yawm. | لَمْ // نَأْكُلْ
+لَا أَسْكُنُ فِي هَذِهِ المَدِينَةِ. | Saya tidak tinggal di kota ini. | لَا | tidak // tinggal | Lā askunu fī hādhihi al-madīna. | لَا // أَسْكُنُ
+لَمْ يَكْتُبِ الوَلَدُ الوَاجِبَ. | Anak itu tidak menulis PR-nya. | لَمْ | tidak // menulis | Lam yaktubi al-waladu al-wājib. | لَمْ // يَكْتُبِ
+مَا سَمِعْتُ الجَرَسَ. | Saya tidak mendengar bel. | مَا | tidak // mendengar | Mā samiʿtu al-jaras. | مَا // سَمِعْتُ
+أُخْتِي لَا تَأْكُلُ اللَّحْمَ. | Adik saya tidak makan daging. | لَا | tidak // makan | Ukhtī lā taʾkulu al-laḥm. | لَا // تَأْكُلُ
+لَمْ أَنَمْ جَيِّدًا أَمْسِ. | Kemarin saya tidak tidur nyenyak. | لَمْ | tidak // tidur | Lam anam jayyidan ams. | لَمْ // أَنَمْ
+لِمَاذَا لَا تَأْتِي مَعَنَا؟ | Mengapa kamu tidak ikut dengan kami? | لَا | tidak // ikut | Limādhā lā taʾtī maʿanā? | لَا // تَأْتِي
+#26 [2warna]
+الأَوْلَادُ فِي الحَدِيقَةِ. | Anak-anak di kebun. | فِي | di // kebun | Al-awlādu fī al-ḥadīqa. | فِي // الحَدِيقَةِ
+جَاءَتِ الرِّسَالَةُ مِنْ أَبِي. | Surat itu datang dari ayah saya. | مِنْ | dari // ayah saya | Jāʾati ar-risālatu min abī. | مِنْ // أَبِي
+سَافَرَ عَلِيٌّ إِلَى سُومَطْرَةَ. | Ali bepergian ke Sumatra. | إِلَى | ke // Sumatra | Sāfara ʿaliyyun ilā sūmaṭra. | إِلَى // سُومَطْرَةَ
+القِطَّةُ تَحْتَ السَّرِيرِ. | Kucingnya di bawah tempat tidur. | تَحْتَ | di bawah // tempat tidur | Al-qiṭṭatu taḥta as-sarīr. | تَحْتَ // السَّرِيرِ
+السَّيَّارَةُ أَمَامَ البَيْتِ. | Mobilnya di depan rumah. | أَمَامَ | di depan // rumah | As-sayyāratu amāma al-bayt. | أَمَامَ // البَيْتِ
+الصُّورَةُ فَوْقَ البَابِ. | Gambarnya di atas pintu. | فَوْقَ | di atas // pintu | Aṣ-ṣūratu fawqa al-bāb. | فَوْقَ // البَابِ
+خَرَجْتُ مِنَ المَكْتَبِ الآنَ. | Saya baru keluar dari kantor. | مِنَ | dari // kantor | Kharajtu mina al-maktabi al-ʾān. | مِنَ // المَكْتَبِ
+الحَلِيبُ فِي الكُوبِ. | Susunya di gelas. | فِي | di // gelas | Al-ḥalību fī al-kūb. | فِي // الكُوبِ
+أَجْلِسُ مَعَ أَصْدِقَائِي. | Saya duduk bersama teman-teman saya. | مَعَ | bersama // teman-teman saya | Ajlisu maʿa aṣdiqāʾī. | مَعَ // أَصْدِقَائِي
+وَضَعْتُ المِفْتَاحَ عَلَى الكُرْسِيِّ. | Saya menaruh kuncinya di atas kursi. | عَلَى | di atas // kursi | Waḍaʿtu al-miftāḥa ʿalā al-kursiyy. | عَلَى // الكُرْسِيِّ
+المَسْجِدُ بِجَانِبِ المَدْرَسَةِ. | Masjidnya di sebelah sekolah. | بِجَانِبِ | di sebelah // sekolah | Al-masjidu bijānibi al-madrasa. | بِجَانِبِ // المَدْرَسَةِ
+الحَدِيقَةُ خَلْفَ الفُنْدُقِ. | Tamannya di belakang hotel. | خَلْفَ | di belakang // hotel | Al-ḥadīqatu khalfa al-funduq. | خَلْفَ // الفُنْدُقِ
+رَجَعْتُ مِنَ السُّوقِ مُتَأَخِّرًا. | Saya pulang dari pasar terlambat. | مِنَ | dari // pasar | Rajaʿtu mina as-sūqi mutaʾakhkhiran. | مِنَ // السُّوقِ
+نَسْكُنُ فِي شَارِعٍ هَادِئٍ. | Kami tinggal di jalan yang tenang. | فِي | di // jalan | Naskunu fī shāriʿin hādiʾ. | فِي // شَارِعٍ
+البَنْكُ بَيْنَ المَطْعَمِ وَالصَّيْدَلِيَّةِ. | Banknya di antara restoran dan apotek. | بَيْنَ | di antara // restoran | Al-banku bayna al-maṭʿami wa-aṣ-ṣaydaliyya. | بَيْنَ // المَطْعَمِ
+#27 [2warna]
+هُنَاكَ رَجُلٌ عِنْدَ البَابِ. | Ada pria di pintu. | هُنَاكَ | Ada // pria | Hunāka rajulun ʿinda al-bāb. | هُنَاكَ // رَجُلٌ
+يُوجَدُ مَاءٌ فِي الثَّلَّاجَةِ. | Ada air di kulkas. | يُوجَدُ | Ada // air | Yūjadu māʾun fī ath-thallāja. | يُوجَدُ // مَاءٌ
+لَيْسَ هُنَاكَ دَرْسٌ اليَوْمَ. | Hari ini tidak ada pelajaran. | لَيْسَ هُنَاكَ | tidak ada // pelajaran | Laysa hunāka darsun al-yawm. | لَيْسَ هُنَاكَ // دَرْسٌ
+هُنَاكَ مُشْكِلَةٌ صَغِيرَةٌ. | Ada masalah kecil. | هُنَاكَ | Ada // masalah | Hunāka mushkilatun ṣaghīra. | هُنَاكَ // مُشْكِلَةٌ
+هَلْ تُوجَدُ صَيْدَلِيَّةٌ قَرِيبَةٌ؟ | Apakah ada apotek di dekat sini? | تُوجَدُ | ada // apotek | Hal tūjadu ṣaydaliyyatun qarība? | تُوجَدُ // صَيْدَلِيَّةٌ
+هُنَاكَ كُرْسِيٌّ فِي الزَّاوِيَةِ. | Ada kursi di sudut. | هُنَاكَ | Ada // kursi | Hunāka kursiyyun fī az-zāwiya. | هُنَاكَ // كُرْسِيٌّ
+لَا يُوجَدُ خُبْزٌ فِي المَطْبَخِ. | Tidak ada roti di dapur. | لَا يُوجَدُ | Tidak ada // roti | Lā yūjadu khubzun fī al-maṭbakh. | لَا يُوجَدُ // خُبْزٌ
+هُنَاكَ حَدِيقَةٌ خَلْفَ البَيْتِ. | Ada kebun di belakang rumah. | هُنَاكَ | Ada // kebun | Hunāka ḥadīqatun khalfa al-bayt. | هُنَاكَ // حَدِيقَةٌ
+لَيْسَ هُنَاكَ أَحَدٌ فِي المَكْتَبِ. | Tidak ada siapa pun di kantor. | لَيْسَ هُنَاكَ | Tidak ada // siapa pun | Laysa hunāka aḥadun fī al-maktab. | لَيْسَ هُنَاكَ // أَحَدٌ
+هُنَاكَ كُتُبٌ كَثِيرَةٌ هُنَا. | Ada banyak buku di sini. | هُنَاكَ | Ada // buku | Hunāka kutubun kathīratun hunā. | هُنَاكَ // كُتُبٌ
+يُوجَدُ فُنْدُقٌ أَمَامَ المَحَطَّةِ. | Ada hotel di depan stasiun. | يُوجَدُ | Ada // hotel | Yūjadu funduqun amāma al-maḥaṭṭa. | يُوجَدُ // فُنْدُقٌ
+هَلْ هُنَاكَ سُؤَالٌ آخَرُ؟ | Apakah ada pertanyaan lain? | هُنَاكَ | ada // pertanyaan | Hal hunāka suʾālun ʾākhar? | هُنَاكَ // سُؤَالٌ
+هُنَاكَ طَائِرٌ عَلَى الشَّجَرَةِ. | Ada burung di atas pohon. | هُنَاكَ | Ada // burung | Hunāka ṭāʾirun ʿalā ash-shajara. | هُنَاكَ // طَائِرٌ
+لَا تُوجَدُ حَافِلَةٌ فِي اللَّيْلِ. | Tidak ada bus pada malam hari. | لَا تُوجَدُ | Tidak ada // bus | Lā tūjadu ḥāfilatun fī al-layl. | لَا تُوجَدُ // حَافِلَةٌ
+هُنَاكَ سُوقٌ كُلَّ يَوْمِ سَبْتٍ. | Ada pasar setiap hari Sabtu. | هُنَاكَ | Ada // pasar | Hunāka sūqun kulla yawmi sabt. | هُنَاكَ // سُوقٌ
+#28 [2warna]
+فِي البَيْتِ خَمْسُ غُرَفٍ. | Di rumah ada lima kamar. | خَمْسُ | lima // kamar | Fī al-bayti khamsu ghuraf. | خَمْسُ // غُرَفٍ
+اِشْتَرَيْتُ أَرْبَعَةَ أَقْلَامٍ. | Saya membeli empat pena. | أَرْبَعَةَ | empat // pena | Ishtaraytu arbaʿata aqlām. | أَرْبَعَةَ // أَقْلَامٍ
+الأُسْبُوعُ سَبْعَةُ أَيَّامٍ. | Satu minggu tujuh hari. | سَبْعَةُ | tujuh // hari | Al-usbūʿu sabʿatu ayyām. | سَبْعَةُ // أَيَّامٍ
+عِنْدَهُمْ سِتَّةُ أَوْلَادٍ. | Mereka punya enam anak. | سِتَّةُ | enam // anak | ʿindahum sittatu awlād. | سِتَّةُ // أَوْلَادٍ
+اِنْتَظَرْتُ عَشْرَ دَقَائِقَ. | Saya menunggu sepuluh menit. | عَشْرَ | sepuluh // menit | Intaẓartu ʿashra daqāʾiq. | عَشْرَ // دَقَائِقَ
+فِي الشَّارِعِ ثَمَانِي سَيَّارَاتٍ. | Di jalan ada delapan mobil. | ثَمَانِي | delapan // mobil | Fī ash-shāriʿi thamānī sayyārāt. | ثَمَانِي // سَيَّارَاتٍ
+لَهُ ثَلَاثَةُ إِخْوَةٍ. | Dia punya tiga saudara laki-laki. | ثَلَاثَةُ | tiga // saudara laki-laki | Lahu thalāthatu ikhwa. | ثَلَاثَةُ // إِخْوَةٍ
+أَكَلْتُ تُفَّاحَةً وَاحِدَةً. | Saya makan satu apel. | وَاحِدَةً | satu // apel | Akaltu tuffāḥatan wāḥida. | وَاحِدَةً // تُفَّاحَةً
+سَافَرَ أَرْبَعَةُ أَصْدِقَاءَ مَعًا. | Empat teman bepergian bersama. | أَرْبَعَةُ | Empat // teman | Sāfara arbaʿatu aṣdiqāʾa maʿan. | أَرْبَعَةُ // أَصْدِقَاءَ
+هُنَاكَ تِسْعَةُ طُلَّابٍ فِي الفَصْلِ. | Ada sembilan siswa di kelas. | تِسْعَةُ | sembilan // siswa | Hunāka tisʿatu ṭullābin fī al-faṣl. | تِسْعَةُ // طُلَّابٍ
+زُرْتُ خَمْسَ مُدُنٍ هَذَا العَامَ. | Saya mengunjungi lima kota tahun ini. | خَمْسَ | lima // kota | Zurtu khamsa mudunin hādhā al-ʿām. | خَمْسَ // مُدُنٍ
+عُمْرُ البِنْتِ سِتُّ سَنَوَاتٍ. | Umur anak perempuan itu enam tahun. | سِتُّ | enam // tahun | ʿumru al-binti sittu sanawāt. | سِتُّ // سَنَوَاتٍ
+نَحْتَاجُ إِلَى عَشَرَةِ كَرَاسِيَّ. | Kami perlu sepuluh kursi. | عَشَرَةِ | sepuluh // kursi | Naḥtāju ilā ʿasharati karāsiyy. | عَشَرَةِ // كَرَاسِيَّ
+هُنَا بَابٌ وَاحِدٌ فَقَطْ. | Di sini hanya ada satu pintu. | وَاحِدٌ | satu // pintu | Hunā bābun wāḥidun faqaṭ. | وَاحِدٌ // بَابٌ
+كَتَبَتْ لَيْلَى سَبْعَ رَسَائِلَ. | Laila menulis tujuh surat. | سَبْعَ | tujuh // surat | Katabat laylā sabʿa rasāʾil. | سَبْعَ // رَسَائِلَ
+#29 [2warna]
+السَّاعَةُ الآنَ الثَّامِنَةُ. | Sekarang pukul delapan. | الثَّامِنَةُ | delapan // pukul | As-sāʿatu al-ʾāna ath-thāmina. | الثَّامِنَةُ // السَّاعَةُ
+يَبْدَأُ الدَّرْسُ فِي السَّاعَةِ التَّاسِعَةِ. | Pelajaran mulai pukul sembilan. | التَّاسِعَةِ | sembilan // pukul | Yabdaʾu ad-darsu fī as-sāʿati at-tāsiʿa. | التَّاسِعَةِ // السَّاعَةِ
+نَذْهَبُ إِلَى المَسْجِدِ يَوْمَ الجُمُعَةِ. | Kami pergi ke masjid hari Jumat. | يَوْمَ | hari // Jumat | Nadhhabu ilā al-masjidi yawma al-jumuʿa. | يَوْمَ // الجُمُعَةِ
+أَنَامُ فِي السَّاعَةِ العَاشِرَةِ. | Saya tidur pukul sepuluh. | العَاشِرَةِ | sepuluh // pukul | Anāmu fī as-sāʿati al-ʿāshira. | العَاشِرَةِ // السَّاعَةِ
+السُّوقُ مَفْتُوحٌ يَوْمَ السَّبْتِ. | Pasarnya buka hari Sabtu. | يَوْمَ | hari // Sabtu | As-sūqu maftūḥun yawma as-sabt. | يَوْمَ // السَّبْتِ
+السَّاعَةُ الآنَ الوَاحِدَةُ. | Sekarang pukul satu. | الوَاحِدَةُ | satu // pukul | As-sāʿatu al-ʾāna al-wāḥida. | الوَاحِدَةُ // السَّاعَةُ
+عِنْدِي مَوْعِدٌ يَوْمَ الثُّلَاثَاءِ. | Saya punya janji hari Selasa. | يَوْمَ | hari // Selasa | ʿindī mawʿidun yawma ath-thulāthāʾ. | يَوْمَ // الثُّلَاثَاءِ
+يَصِلُ القِطَارُ فِي السَّاعَةِ الرَّابِعَةِ. | Keretanya tiba pukul empat. | الرَّابِعَةِ | empat // pukul | Yaṣilu al-qiṭāru fī as-sāʿati ar-rābiʿa. | الرَّابِعَةِ // السَّاعَةِ
+سَنُسَافِرُ يَوْمَ الخَمِيسِ. | Kami akan bepergian hari Kamis. | يَوْمَ | hari // Kamis | Sanusāfiru yawma al-khamīs. | يَوْمَ // الخَمِيسِ
+آكُلُ الغَدَاءَ فِي السَّاعَةِ الثَّانِيَةِ. | Saya makan siang pukul dua. | الثَّانِيَةِ | dua // pukul | ʾākulu al-ghadāʾa fī as-sāʿati ath-thāniya. | الثَّانِيَةِ // السَّاعَةِ
+لَا دُرُوسَ يَوْمَ الاِثْنَيْنِ. | Tidak ada pelajaran hari Senin. | يَوْمَ | hari // Senin | Lā durūsa yawma al-ithnayn. | يَوْمَ // الاِثْنَيْنِ
+يَصِلُ أَبِي فِي السَّاعَةِ السَّابِعَةِ وَالرُّبْعِ. | Ayah saya tiba pukul tujuh lewat seperempat. | السَّابِعَةِ وَالرُّبْعِ | tujuh lewat seperempat // pukul | Yaṣilu abī fī as-sāʿati as-sābiʿati wa-ar-rubʿ. | السَّابِعَةِ وَالرُّبْعِ // السَّاعَةِ
+اليَوْمُ يَوْمُ الأَرْبِعَاءِ. | Hari ini hari Rabu. | يَوْمُ#2 | hari#2 // Rabu | Al-yawmu yawmu al-arbiʿāʾ. | يَوْمُ#2 // الأَرْبِعَاءِ
+يُغْلِقُ البَنْكُ فِي السَّاعَةِ الثَّالِثَةِ. | Banknya tutup pukul tiga. | الثَّالِثَةِ | tiga // pukul | Yughliqu al-banku fī as-sāʿati ath-thālitha. | الثَّالِثَةِ // السَّاعَةِ
+أَزُورُ جَدَّتِي يَوْمَ الأَحَدِ. | Saya mengunjungi nenek saya hari Minggu. | يَوْمَ | hari // Minggu | Azūru jaddatī yawma al-aḥad. | يَوْمَ // الأَحَدِ
+#30 [2warna]
+هَلْ تُرِيدُ شَايًا أَوْ عَصِيرًا؟ | Apakah kamu mau teh atau jus? | أَوْ | atau // jus | Hal turīdu shāyan aw ʿaṣīran? | أَوْ // عَصِيرًا
+أَنَا تَعِبٌ لَكِنْ سَعِيدٌ. | Saya lelah tetapi bahagia. | لَكِنْ | tetapi // bahagia | Anā taʿibun lākin saʿīd. | لَكِنْ // سَعِيدٌ
+أَكَلْتُ ثُمَّ نِمْتُ. | Saya makan lalu tidur. | ثُمَّ | lalu // tidur | Akaltu thumma nimt. | ثُمَّ // نِمْتُ
+أَحْمَدُ وَعَلِيٌّ صَدِيقَانِ. | Ahmad dan Ali berteman. | وَعَلِيٌّ | dan Ali // Ahmad | Aḥmadu waʿaliyyun ṣadīqān. | وَعَلِيٌّ // أَحْمَدُ
+أَدْرُسُ لِأَنَّ الاِمْتِحَانَ غَدًا. | Saya belajar karena ujiannya besok. | لِأَنَّ | karena // ujiannya | Adrusu liʾanna al-imtiḥāna ghadan. | لِأَنَّ // الاِمْتِحَانَ
+السَّيَّارَةُ قَدِيمَةٌ لَكِنْ سَرِيعَةٌ. | Mobilnya tua tetapi cepat. | لَكِنْ | tetapi // cepat | As-sayyāratu qadīmatun lākin sarīʿa. | لَكِنْ // سَرِيعَةٌ
+سَنُسَافِرُ غَدًا أَوْ بَعْدَ غَدٍ. | Kami akan berangkat besok atau lusa. | أَوْ | atau // lusa | Sanusāfiru ghadan aw baʿda ghad. | أَوْ // بَعْدَ غَدٍ
+غَسَلَ يَدَيْهِ ثُمَّ أَكَلَ. | Dia mencuci tangan lalu makan. | ثُمَّ | lalu // makan | Ghasala yadayhi thumma akal. | ثُمَّ // أَكَلَ
+هُوَ سَعِيدٌ لِأَنَّهُ نَجَحَ. | Dia bahagia karena lulus. | لِأَنَّهُ | karena // lulus | Huwa saʿīdun liʾannahu najaḥ. | لِأَنَّهُ // نَجَحَ
+اِشْتَرَيْتُ خُبْزًا وَجُبْنًا. | Saya membeli roti dan keju. | وَجُبْنًا | dan keju // roti | Ishtaraytu khubzan wajubnan. | وَجُبْنًا // خُبْزًا
+أَذْهَبُ بِالحَافِلَةِ أَوْ بِالقِطَارِ. | Saya pergi naik bus atau kereta. | أَوْ | atau // kereta | Adhhabu bil-ḥāfilati aw bil-qiṭār. | أَوْ // بِالقِطَارِ
+الدَّرْسُ طَوِيلٌ لَكِنْ مُفِيدٌ. | Pelajarannya panjang tetapi bermanfaat. | لَكِنْ | tetapi // bermanfaat | Ad-darsu ṭawīlun lākin mufīd. | لَكِنْ // مُفِيدٌ
+لَا أَخْرُجُ لِأَنَّ الجَوَّ بَارِدٌ. | Saya tidak keluar karena cuacanya dingin. | لِأَنَّ | karena // cuacanya | Lā akhruju liʾanna al-jawwa bārid. | لِأَنَّ // الجَوَّ
+دَخَلَ المُدَرِّسُ فَسَكَتَ الطُّلَّابُ. | Guru masuk, lalu para siswa diam. | فَسَكَتَ | lalu … diam // para siswa | Dakhala al-mudarrisu fasakata aṭ-ṭullāb. | فَسَكَتَ // الطُّلَّابُ
+شَرِبْنَا القَهْوَةَ ثُمَّ خَرَجْنَا. | Kami minum kopi lalu keluar. | ثُمَّ | lalu // keluar | Sharibnā al-qahwata thumma kharajnā. | ثُمَّ // خَرَجْنَا
+#31 [2warna]
+أُخْتِي أَصْغَرُ مِنْكَ. | Adik saya lebih muda darimu. | أَصْغَرُ | lebih muda // Adik saya | Ukhtī aṣgharu mink. | أَصْغَرُ // أُخْتِي
+هَذَا أَطْوَلُ شَارِعٍ فِي المَدِينَةِ. | Ini jalan terpanjang di kota. | أَطْوَلُ | terpanjang // jalan | Hādhā aṭwalu shāriʿin fī al-madīna. | أَطْوَلُ // شَارِعٍ
+اليَوْمُ أَبْرَدُ مِنْ أَمْسِ. | Hari ini lebih dingin daripada kemarin. | أَبْرَدُ | lebih dingin // Hari ini | Al-yawmu abradu min ams. | أَبْرَدُ // اليَوْمُ
+الشَّايُ أَرْخَصُ مِنَ القَهْوَةِ. | Teh lebih murah daripada kopi. | أَرْخَصُ | lebih murah // Teh | Ash-shāyu arkhaṣu mina al-qahwa. | أَرْخَصُ // الشَّايُ
+هُوَ أَحْسَنُ لَاعِبٍ فِي الفَرِيقِ. | Dia pemain terbaik di tim. | أَحْسَنُ | terbaik // pemain | Huwa aḥsanu lāʿibin fī al-farīq. | أَحْسَنُ // لَاعِبٍ
+بَيْتُكُمْ أَكْبَرُ مِنْ بَيْتِنَا. | Rumah kalian lebih besar daripada rumah kami. | أَكْبَرُ | lebih besar // Rumah kalian | Baytukum akbaru min baytinā. | أَكْبَرُ // بَيْتُكُمْ
+القَاهِرَةُ أَكْبَرُ مَدِينَةٍ فِي مِصْرَ. | Kairo kota terbesar di Mesir. | أَكْبَرُ | terbesar // kota | Al-qāhiratu akbaru madīnatin fī miṣr. | أَكْبَرُ // مَدِينَةٍ
+الطَّائِرَةُ أَسْرَعُ مِنَ السَّيَّارَةِ. | Pesawat lebih cepat daripada mobil. | أَسْرَعُ | lebih cepat // Pesawat | Aṭ-ṭāʾiratu asraʿu mina as-sayyāra. | أَسْرَعُ // الطَّائِرَةُ
+هَذِهِ أَقْدَمُ مَدْرَسَةٍ هُنَا. | Ini sekolah tertua di sini. | أَقْدَمُ | tertua // sekolah | Hādhihi aqdamu madrasatin hunā. | أَقْدَمُ // مَدْرَسَةٍ
+العَرَبِيَّةُ أَصْعَبُ مِنَ الإِنْجِلِيزِيَّةِ. | Bahasa Arab lebih sulit daripada bahasa Inggris. | أَصْعَبُ | lebih sulit // Bahasa Arab | Al-ʿarabiyyatu aṣʿabu mina al-injilīziyya. | أَصْعَبُ // العَرَبِيَّةُ
+مَا أَقْرَبُ مَحَطَّةٍ مِنْ هُنَا؟ | Apa stasiun terdekat dari sini? | أَقْرَبُ | terdekat // stasiun | Mā aqrabu maḥaṭṭatin min hunā? | أَقْرَبُ // مَحَطَّةٍ
+زَيْدٌ أَطْوَلُ مِنْ أَبِيهِ. | Zaid lebih tinggi daripada ayahnya. | أَطْوَلُ | lebih tinggi // Zaid | Zaydun aṭwalu min abīh. | أَطْوَلُ // زَيْدٌ
+هَذَا أَلَذُّ طَعَامٍ أَكَلْتُهُ. | Ini makanan terlezat yang pernah saya makan. | أَلَذُّ | terlezat // makanan | Hādhā aladhdhu ṭaʿāmin akaltuh. | أَلَذُّ // طَعَامٍ
+حَقِيبَتِي أَثْقَلُ مِنْ حَقِيبَتِكَ. | Tas saya lebih berat daripada tasmu. | أَثْقَلُ | lebih berat // Tas saya | Ḥaqībatī athqalu min ḥaqībatik. | أَثْقَلُ // حَقِيبَتِي
+هِيَ أَذْكَى طَالِبَةٍ فِي الفَصْلِ. | Dia siswa terpintar di kelas. | أَذْكَى | terpintar // siswa | Hiya adhkā ṭālibatin fī al-faṣl. | أَذْكَى // طَالِبَةٍ

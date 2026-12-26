@@ -123,3 +123,7 @@ sentir|siento,sientes,siente,sentimos,sienten|sentí,sentiste,sintió,sentimos,s
 invitar|invito,invitas,invita,invitamos,invitan|invité,invitaste,invitó,invitamos,invitaron|invitado
 quedarse|me quedo,te quedas,se queda,nos quedamos,se quedan|me quedé,te quedaste,se quedó,nos quedamos,se quedaron|quedado
 acostarse|me acuesto,te acuestas,se acuesta,nos acostamos,se acuestan|me acosté,te acostaste,se acostó,nos acostamos,se acostaron|acostado
+fumar|fumo,fumas,fuma,fumamos,fuman|fumé,fumaste,fumó,fumamos,fumaron|fumado
+presentar|presento,presentas,presenta,presentamos,presentan|presenté,presentaste,presentó,presentamos,presentaron|presentado
+nacer|nazco,naces,nace,nacemos,nacen|nací,naciste,nació,nacimos,nacieron|nacido
+volver a casa|vuelvo a casa,vuelves a casa,vuelve a casa,volvemos a casa,vuelven a casa|volví a casa,volviste a casa,volvió a casa,volvimos a casa,volvieron a casa|vuelto a casa

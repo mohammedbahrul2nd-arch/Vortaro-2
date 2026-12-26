@@ -1,0 +1,59 @@
+# Kalimat kartu grammar ko TOPIK 3. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu.
+# Diolah tools/gsb_tanda.py -> gsb_src (jangan edit hasilnya).
+#0
+*동생이 빵을 다 [먹어] {버렸어요}.|Adik [memakan] {habis} semua rotinya.
+*버스가 [가] {버렸어요}.|Busnya {terlanjur} [pergi].
+*약속을 [잊어]{버렸어요}.|Saya {terlanjur} [lupa] janjinya.
+숙제를 다 [끝내] {버렸어요}.|PR-nya sudah saya [selesaikan] {tuntas}.
+돈을 모두 [써] {버렸어요}.|Uangnya {habis} saya [pakai].
+너무 피곤해서 [자] {버렸어요}.|Karena sangat lelah, saya {malah} [tertidur].
+옛날 편지를 [버려] {버렸어요}.|Surat-surat lama {terlanjur} saya [buang].
+아이스크림이 [녹아] {버렸어요}.|Es krimnya {terlanjur} [meleleh].
+화가 나서 문을 [닫아] {버렸어요}.|Karena marah, saya [tutup] {saja} pintunya.
+비밀을 [말해] {버렸어요}.|Saya {terlanjur} [mengatakan] rahasianya.
+친구가 먼저 [떠나] {버렸어요}.|Teman saya {terlanjur} [berangkat] duluan.
+어제 컵을 [깨] {버렸어요}.|Kemarin gelasnya {terlanjur} saya [pecahkan].
+긴 머리를 [잘라] {버렸어요}.|Rambut panjangnya saya [potong] {habis}.
+휴대폰을 [잃어]{버렸어요}.|Ponsel saya {terlanjur} [hilang].
+사진을 모두 [지워] {버렸어요}.|Semua foto {terlanjur} saya [hapus].
+커피를 다 [마셔] {버렸어요}.|Kopinya {habis} saya [minum].
+표가 다 [팔려] {버렸어요}.|Tiketnya sudah [terjual] {habis}.
+일을 [그만둬] {버렸어요}.|Saya [berhenti] {saja} dari pekerjaan.
+#1
+*시험에 [늦]{으면 큰일이에요}.|{Gawat kalau} [terlambat] ujian.
+*여권을 [잃어버리]{면 큰일이에요}.|{Gawat kalau} paspor [hilang].
+*불을 안 [끄]{면 큰일 나요}.|{Bahaya kalau} apinya tidak [dimatikan].
+비행기를 [놓치]{면 큰일이에요}.|{Gawat kalau} [ketinggalan] pesawat.
+아이가 약을 [먹]{으면 큰일 나요}.|{Gawat kalau} anak [memakan] obat itu.
+비밀번호를 [잊어버리]{면 큰일이에요}.|{Gawat kalau} [lupa] kata sandi.
+여기에서 [넘어지]{면 큰일 나요}.|{Bahaya kalau} [jatuh] di sini.
+여행 가서 [아프]{면 큰일이에요}.|{Gawat kalau} [sakit] saat bepergian.
+사장님이 [아시]{면 큰일이에요}.|{Gawat kalau} direktur [tahu].
+아이들이 길에서 [뛰]{면 큰일 나요}.|{Bahaya kalau} anak-anak [berlari] di jalan.
+내일 아침에 비가 [오]{면 큰일이에요}.|{Gawat kalau} besok pagi [hujan].
+컴퓨터가 [고장 나]{면 큰일이에요}.|{Gawat kalau} komputernya [rusak].
+눈길에서 빨리 [운전하]{면 큰일 나요}.|{Bahaya kalau} [menyetir] cepat di jalan bersalju.
+오늘 회의 자료가 [없]{으면 큰일이에요}.|{Gawat kalau} bahan rapat hari ini [tidak ada].
+지갑을 집에 [두고 오]{면 큰일이에요}.|{Gawat kalau} dompet [tertinggal] di rumah.
+상한 음식을 [먹]{으면 큰일 나요}.|{Bahaya kalau} [makan] makanan basi.
+아기가 [감기에 걸리]{면 큰일이에요}.|{Gawat kalau} bayi [kena flu].
+시험 날짜를 [모르]{면 큰일이에요}.|{Gawat kalau} [tidak tahu] tanggal ujian.
+#2
+*이 [모자]가 민수 씨한테 잘 {어울려요}.|[Topi] ini {cocok} untuk Minsu.
+*[빨간색]이 잘 {어울리네요}.|[Warna merah] {cocok}, ya.
+*이 [신발]은 그 옷에 안 {어울려요}.|[Sepatu] ini {tidak cocok} dengan baju itu.
+[짧은 머리]가 잘 {어울려요}.|[Rambut pendek] {cocok} untukmu.
+이 [안경]이 저한테 {어울려요}?|Apakah [kacamata] ini {cocok} untuk saya?
+두 [사람]은 정말 잘 {어울려요}.|Kedua [orang] itu {serasi} sekali.
+검은 [구두]가 정장에 {어울려요}.|[Sepatu] hitam {cocok} dengan setelan jas.
+이 [커튼]은 방에 안 {어울려요}.|[Tirai] ini {tidak cocok} dengan kamarnya.
+[한복]이 어머니께 잘 {어울려요}.|[Hanbok] {cocok} untuk Ibu.
+[커피]와 케이크는 잘 {어울려요}.|[Kopi] dan kue {cocok}.
+저한테 {어울리는} [색]이 뭐예요?|[Warna] apa yang {cocok} untuk saya?
+이 [가방]은 치마에 잘 {어울려요}.|[Tas] ini {cocok} dengan rok.
+[긴 코트]가 키가 큰 사람에게 {어울려요}.|[Mantel panjang] {cocok} untuk orang tinggi.
+[목걸이]가 옷과 잘 {어울려요}.|[Kalung] itu {cocok} dengan bajunya.
+[노란색]은 저한테 안 {어울려요}.|[Warna kuning] {tidak cocok} untuk saya.
+이 [음악]은 겨울에 {어울려요}.|[Musik] ini {cocok} untuk musim dingin.
+[청바지]가 동생에게 잘 {어울려요}.|[Celana jin] {cocok} untuk adik.
+이 [그림]은 거실에 {어울려요}.|[Lukisan] ini {cocok} untuk ruang tamu.

@@ -1,0 +1,553 @@
+# Kalimat kartu grammar fr A2. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu.
+# Diolah tools/gsb_tanda.py -> gsb_src (jangan edit hasilnya).
+#0
+*Quand j’{étais} [petit], j’{habitais} à Lyon.|Waktu [kecil], {dulu} saya {tinggal} di Lyon.|kɑ̃ ʒe.tɛ pə.ti ʒa.bi.tɛ a ljɔ̃
+*Il {faisait} [froid].|{Waktu itu} cuacanya [dingin].|il fə.zɛ fʁwa
+*Nous {jouions} [dehors].|{Dulu} kami {bermain} [di luar].|nu ʒwjɔ̃ də.ɔʁ
+Avant, je {buvais} [du lait] le matin.|{Dulu} saya {minum} [susu] pagi hari.|a.vɑ̃ ʒə by.vɛ dy lɛ lə ma.tɛ̃
+Ma grand-mère {avait} [un chien].|{Dulu} nenek saya {punya} [anjing].|ma ɡʁɑ̃.mɛʁ a.vɛ ɛ̃ ʃjɛ̃
+La maison {était} [petite].|{Dulu} rumahnya [kecil].|la mɛ.zɔ̃ e.tɛ pə.tit
+Tu {aimais} [l’école] ?|{Dulu} kamu {suka} [sekolah]?|ty ɛ.mɛ le.kɔl
+Ils {travaillaient} [la nuit].|{Dulu} mereka {bekerja} [malam hari].|il tʁa.va.jɛ la nɥi
+Le dimanche, on {allait} [au marché].|{Dulu} setiap Minggu kami {pergi} [ke pasar].|lə di.mɑ̃ʃ ɔ̃.n‿a.lɛ o maʁ.ʃe
+Mon père {fumait} [beaucoup].|{Dulu} ayah saya [banyak] {merokok}.|mɔ̃ pɛʁ fy.mɛ bo.ku
+Il y {avait} [un cinéma] ici.|{Dulu} di sini {ada} [bioskop].|il ja.vɛ ɛ̃ si.ne.ma i.si
+Vous {habitiez} [à la campagne] ?|{Dulu} kalian {tinggal} [di desa]?|vu.z‿a.bi.tje a la kɑ̃.paɲ
+Elle {portait} [des lunettes].|{Dulu} dia {memakai} [kacamata].|ɛl pɔʁ.tɛ de ly.nɛt
+Nous {prenions} [le train] chaque jour.|{Dulu} kami {naik} [kereta] setiap hari.|nu pʁə.njɔ̃ lə tʁɛ̃ ʃak ʒuʁ
+Les enfants {dormaient} [ici].|{Dulu} anak-anak {tidur} [di sini].|le.z‿ɑ̃.fɑ̃ dɔʁ.mɛ i.si
+Je ne {parlais} pas [français].|{Dulu} saya tidak bisa {berbicara} [bahasa Prancis].|ʒə nə paʁ.lɛ pa fʁɑ̃.sɛ
+C’{était} [facile] pour moi.|{Waktu itu} [mudah] bagi saya.|se.tɛ fa.sil puʁ mwa
+Il {pleuvait} [souvent] en hiver.|{Dulu} di musim dingin [sering] {hujan}.|il plø.vɛ su.vɑ̃ ɑ̃.n‿i.vɛʁ
+#1
+*Je [dormais] quand tu {as appelé}.|Saya [sedang tidur] ketika kamu {menelepon}.|ʒə dɔʁ.mɛ kɑ̃ ty a a.ple
+*Il [pleuvait] quand nous {sommes sortis}.|[Sedang hujan] ketika kami {keluar}.|il plø.vɛ kɑ̃ nu sɔm sɔʁ.ti
+*Hier, je {suis allé} [au cinéma].|Kemarin saya {pergi} [ke bioskop].|jɛʁ ʒə sɥi.z‿a.le o si.ne.ma
+Elle [lisait] quand le téléphone {a sonné}.|Dia [sedang membaca] ketika telepon {berbunyi}.|ɛl li.zɛ kɑ̃ lə te.le.fɔn a sɔ.ne
+Je [marchais] et j’{ai vu} Paul.|Saya [sedang berjalan] dan {melihat} Paul.|ʒə maʁ.ʃɛ e ʒe vy pɔl
+Nous [mangions] quand il {est arrivé}.|Kami [sedang makan] ketika dia {tiba}.|nu mɑ̃.ʒjɔ̃ kɑ̃.t‿il ɛ.t‿a.ʁi.ve
+Il [faisait] beau, alors on {a mangé} dehors.|Cuacanya [cerah], jadi kami {makan} di luar.|il fə.zɛ bo a.lɔʁ ɔ̃.n‿a mɑ̃.ʒe də.ɔʁ
+Tu [étais] où quand je {suis rentré} ?|Kamu [ada] di mana ketika saya {pulang}?|ty e.tɛ u kɑ̃ ʒə sɥi ʁɑ̃.tʁe
+Le bébé [dormait], mais il {a pleuré}.|Bayinya [sedang tidur], tetapi dia {menangis}.|lə be.be dɔʁ.mɛ mɛ il a plø.ʁe
+J’[avais] faim, donc j’{ai acheté} du pain.|Saya [lapar], jadi saya {membeli} roti.|ʒa.vɛ fɛ̃ dɔ̃k ʒe aʃ.te dy pɛ̃
+Ils [habitaient] à Nice quand elle {est née}.|Mereka [tinggal] di Nice ketika dia {lahir}.|il.z‿a.bi.tɛ a nis kɑ̃.t‿ɛl ɛ ne
+Elle [était] malade, elle n’{est} pas {venue}.|Dia [sakit], jadi dia tidak {datang}.|ɛl e.tɛ ma.lad ɛl nɛ pa və.ny
+Je [regardais] la télé quand tu {as frappé}.|Saya [sedang menonton] TV ketika kamu {mengetuk}.|ʒə ʁə.ɡaʁ.dɛ la te.le kɑ̃ ty a fʁa.pe
+Quand je {suis entré}, tout le monde [parlait].|Ketika saya {masuk}, semua orang [sedang berbicara].|kɑ̃ ʒə sɥi ɑ̃.tʁe tu lə mɔ̃d paʁ.lɛ
+Nous [attendions] le bus quand il {a neigé}.|Kami [sedang menunggu] bus ketika {turun salju}.|nu.z‿a.tɑ̃.djɔ̃ lə bys kɑ̃.t‿il a nɛ.ʒe
+Il [conduisait] et il {a perdu} ses clés.|Dia [sedang menyetir] dan {kehilangan} kunci.|il kɔ̃.dɥi.zɛ e il a pɛʁ.dy se kle
+Les enfants [jouaient] quand la pluie {a commencé}.|Anak-anak [sedang bermain] ketika hujan {mulai}.|le.z‿ɑ̃.fɑ̃ ʒwɛ kɑ̃ la plɥi a kɔ.mɑ̃.se
+C’[était] tard, j’{ai pris} un taxi.|Waktu itu [sudah] larut, saya {naik} taksi.|se.tɛ taʁ ʒe pʁi ɛ̃ tak.si
+#2
+*Je {partirai} [demain].|[Besok] saya {akan berangkat}.|ʒə paʁ.ti.ʁe də.mɛ̃
+*Tu {seras} [content].|Kamu {akan} [senang].|ty sə.ʁa kɔ̃.tɑ̃
+*Il {fera} [beau] dimanche.|Hari Minggu {akan} [cerah].|il fə.ʁa bo di.mɑ̃ʃ
+Nous {visiterons} [le musée].|Kami {akan mengunjungi} [museum].|nu vi.zi.tʁɔ̃ lə my.ze
+Elle {arrivera} [à midi].|Dia {akan tiba} [pukul dua belas].|ɛl a.ʁi.vʁa a mi.di
+Je t’{appellerai} [ce soir].|[Nanti malam] saya {akan meneleponmu}.|ʒə ta.pɛl.ʁe sə swaʁ
+Vous {aurez} [une grande chambre].|Kalian {akan mendapat} [kamar besar].|vu.z‿o.ʁe yn ɡʁɑ̃d ʃɑ̃bʁ
+Ils {iront} [à la plage].|Mereka {akan pergi} [ke pantai].|il.z‿i.ʁɔ̃ a la plaʒ
+On {mangera} [au restaurant].|Kita {akan makan} [di restoran].|ɔ̃ mɑ̃ʒ.ʁa o ʁɛs.to.ʁɑ̃
+Tu {pourras} [dormir] ici.|Kamu {akan bisa} [tidur] di sini.|ty pu.ʁa dɔʁ.miʁ i.si
+Le train {partira} [à huit heures].|Keretanya {akan berangkat} [pukul delapan].|lə tʁɛ̃ paʁ.ti.ʁa a ɥit œʁ
+Je {ferai} [un gâteau].|Saya {akan membuat} [kue].|ʒə fə.ʁe ɛ̃ ɡa.to
+Nous {verrons} [la mer].|Kami {akan melihat} [laut].|nu vɛ.ʁɔ̃ la mɛʁ
+Elle {finira} [ses études] en juin.|Dia {akan menyelesaikan} [kuliahnya] bulan Juni.|ɛl fi.ni.ʁa se.z‿e.tyd ɑ̃ ʒɥɛ̃
+Il ne {viendra} pas [samedi].|[Hari Sabtu] dia tidak {akan datang}.|il nə vjɛ̃.dʁa pa sam.di
+Un jour, je {parlerai} [bien] français.|Suatu hari saya {akan berbicara} bahasa Prancis [dengan baik].|ɛ̃ ʒuʁ ʒə paʁ.lə.ʁe bjɛ̃ fʁɑ̃.sɛ
+Les magasins {seront} [fermés] lundi.|Hari Senin toko-toko {akan} [tutup].|le ma.ɡa.zɛ̃ sə.ʁɔ̃ fɛʁ.me lɛ̃.di
+Qui {gagnera} [le match] ?|Siapa yang {akan memenangkan} [pertandingan]?|ki ɡa.ɲə.ʁa lə matʃ
+#3
+*Je {voudrais} [un café], s’il vous plaît.|Saya {ingin} [kopi], tolong.|ʒə vu.dʁɛ ɛ̃ ka.fe sil vu plɛ
+*{Pourriez-vous} [répéter] ?|{Bisakah Anda} [mengulang]?|pu.ʁje vu ʁe.pe.te
+*Tu {devrais} [dormir].|Kamu {sebaiknya} [tidur].|ty də.vʁɛ dɔʁ.miʁ
+J’{aimerais} [réserver] une table.|Saya {ingin} [memesan] meja.|ʒɛm.ʁɛ ʁe.zɛʁ.ve yn tabl
+{Pourrais-tu} [fermer] la porte ?|{Bisakah kamu} [menutup] pintu?|pu.ʁɛ ty fɛʁ.me la pɔʁt
+Nous {voudrions} [deux billets].|Kami {ingin} [dua tiket].|nu vu.dʁi.ɔ̃ dø bi.jɛ
+Vous {devriez} [voir] un médecin.|Anda {sebaiknya} [menemui] dokter.|vu də.vʁi.e vwaʁ ɛ̃ me.də.sɛ̃
+Elle {aimerait} [vivre] à Paris.|Dia {ingin} [tinggal] di Paris.|ɛl ɛm.ʁɛ vivʁ a pa.ʁi
+{Pourriez-vous} m’[aider] ?|{Bisakah Anda} [membantu] saya?|pu.ʁje vu mɛ.de
+Je {voudrais} [payer], s’il vous plaît.|Saya {ingin} [membayar], tolong.|ʒə vu.dʁɛ pɛ.je sil vu plɛ
+Tu {pourrais} [parler] plus lentement ?|{Bisakah} kamu [berbicara] lebih pelan?|ty pu.ʁɛ paʁ.le ply lɑ̃t.mɑ̃
+On {devrait} [partir] maintenant.|Kita {sebaiknya} [berangkat] sekarang.|ɔ̃ də.vʁɛ paʁ.tiʁ mɛ̃t.nɑ̃
+J’{aimerais} [essayer] cette veste.|Saya {ingin} [mencoba] jaket ini.|ʒɛm.ʁɛ e.sɛ.je sɛt vɛst
+{Voudriez-vous} [du thé] ?|{Maukah Anda} [teh]?|vu.dʁi.e vu dy te
+Je {voudrais} [parler] au directeur.|Saya {ingin} [berbicara] dengan direktur.|ʒə vu.dʁɛ paʁ.le o di.ʁɛk.tœʁ
+Il {devrait} [manger] moins de sucre.|Dia {sebaiknya} [makan] lebih sedikit gula.|il də.vʁɛ mɑ̃.ʒe mwɛ̃ də sykʁ
+Nous {aimerions} [visiter] le château.|Kami {ingin} [mengunjungi] kastel.|nu.z‿ɛ.mə.ʁjɔ̃ vi.zi.te lə ʃa.to
+{Pourriez-vous} [attendre] un instant ?|{Bisakah Anda} [menunggu] sebentar?|pu.ʁje vu.z‿a.tɑ̃dʁ ɛ̃.n‿ɛ̃s.tɑ̃
+#4
+*Je {suis en train de} [manger].|Saya {sedang} [makan].|ʒə sɥi.z‿ɑ̃ tʁɛ̃ də mɑ̃.ʒe
+*Il {est en train de} [dormir].|Dia {sedang} [tidur].|il ɛ.t‿ɑ̃ tʁɛ̃ də dɔʁ.miʁ
+*Nous {sommes en train de} [travailler].|Kami {sedang} [bekerja].|nu sɔm ɑ̃ tʁɛ̃ də tʁa.va.je
+Elle {est en train de} [préparer] le dîner.|Dia {sedang} [menyiapkan] makan malam.|ɛl ɛ.t‿ɑ̃ tʁɛ̃ də pʁe.pa.ʁe lə di.ne
+Les enfants {sont en train de} [jouer] dehors.|Anak-anak {sedang} [bermain] di luar.|le.z‿ɑ̃.fɑ̃ sɔ̃.t‿ɑ̃ tʁɛ̃ də ʒwe də.ɔʁ
+Tu {es en train de} [lire] ce livre ?|Kamu {sedang} [membaca] buku ini?|ty ɛ ɑ̃ tʁɛ̃ də liʁ sə livʁ
+Je {suis en train de} [chercher] mes clés.|Saya {sedang} [mencari] kunci saya.|ʒə sɥi.z‿ɑ̃ tʁɛ̃ də ʃɛʁ.ʃe me kle
+Papa {est en train de} [laver] la voiture.|Ayah {sedang} [mencuci] mobil.|pa.pa ɛ.t‿ɑ̃ tʁɛ̃ də la.ve la vwa.tyʁ
+Vous {êtes en train de} [faire] une erreur.|Kalian {sedang} [membuat] kesalahan.|vu.z‿ɛt ɑ̃ tʁɛ̃ də fɛʁ yn ɛ.ʁœʁ
+On {est en train de} [regarder] un film.|Kami {sedang} [menonton] film.|ɔ̃.n‿ɛ.t‿ɑ̃ tʁɛ̃ də ʁə.ɡaʁ.de ɛ̃ film
+Marie {est en train de} [prendre] une douche.|Marie {sedang} [mandi].|ma.ʁi ɛ.t‿ɑ̃ tʁɛ̃ də pʁɑ̃dʁ yn duʃ
+Ils {sont en train de} [construire] une école.|Mereka {sedang} [membangun] sekolah.|il sɔ̃.t‿ɑ̃ tʁɛ̃ də kɔ̃s.tʁɥiʁ yn e.kɔl
+Je {suis en train de} [finir] mes devoirs.|Saya {sedang} [menyelesaikan] PR saya.|ʒə sɥi.z‿ɑ̃ tʁɛ̃ də fi.niʁ me də.vwaʁ
+Le chat {est en train de} [boire] du lait.|Kucingnya {sedang} [minum] susu.|lə ʃa ɛ.t‿ɑ̃ tʁɛ̃ də bwaʁ dy lɛ
+Nous {sommes en train de} [choisir] un hôtel.|Kami {sedang} [memilih] hotel.|nu sɔm ɑ̃ tʁɛ̃ də ʃwa.ziʁ ɛ̃.n‿o.tɛl
+Le professeur {est en train de} [parler] aux élèves.|Guru {sedang} [berbicara] kepada siswa.|lə pʁɔ.fɛ.sœʁ ɛ.t‿ɑ̃ tʁɛ̃ də paʁ.le o.z‿e.lɛv
+Elle {est en train de} [écrire] une lettre.|Dia {sedang} [menulis] surat.|ɛl ɛ.t‿ɑ̃ tʁɛ̃ də e.kʁiʁ yn lɛtʁ
+Mes parents {sont en train de} [cuisiner] ensemble.|Orang tua saya {sedang} [memasak] bersama.|me pa.ʁɑ̃ sɔ̃.t‿ɑ̃ tʁɛ̃ də kɥi.zi.ne ɑ̃.sɑ̃bl
+#5
+*Je {n’ai pas} [mangé].|Saya {tidak} [makan].|ʒə ne pa mɑ̃.ʒe
+*Elle a {déjà} [fini].|Dia {sudah} [selesai].|ɛl a de.ʒa fi.ni
+*Nous avons {bien} [dormi].|Kami [tidur] {nyenyak}.|nu.z‿a.vɔ̃ bjɛ̃ dɔʁ.mi
+Il {n’a pas} [compris] la question.|Dia {tidak} [mengerti] pertanyaannya.|il na pa kɔ̃.pʁi la kɛs.tjɔ̃
+Je {n’ai pas encore} [vu] ce film.|Saya {belum} [menonton] film ini.|ʒə ne pa.z‿ɑ̃.kɔʁ vy sə film
+Tu as {déjà} [visité] Rome ?|Kamu {sudah} pernah [mengunjungi] Roma?|ty a de.ʒa vi.zi.te ʁɔm
+Ils {n’ont pas} [acheté] de pain.|Mereka {tidak} [membeli] roti.|il nɔ̃ pa.z‿aʃ.te də pɛ̃
+Elle {n’est pas} [venue] hier.|Kemarin dia {tidak} [datang].|ɛl nɛ pa və.ny jɛʁ
+J’ai {beaucoup} [travaillé] cette semaine.|Minggu ini saya {banyak} [bekerja].|ʒe bo.ku tʁa.va.je sɛt sə.mɛn
+Nous {n’avons pas} [pris] le bus.|Kami {tidak} [naik] bus.|nu na.vɔ̃ pa pʁi lə bys
+Vous avez {bien} [mangé] ?|Kalian [makan] {dengan enak}?|vu.z‿a.ve bjɛ̃ mɑ̃.ʒe
+Il {n’a pas encore} [répondu] à ma lettre.|Dia {belum} [menjawab] surat saya.|il na pa.z‿ɑ̃.kɔʁ ʁe.pɔ̃.dy a ma lɛtʁ
+J’ai {mal} [dormi] cette nuit.|Tadi malam saya [tidur] {kurang nyenyak}.|ʒe mal dɔʁ.mi sɛt nɥi
+Le train {n’est pas} [parti].|Keretanya {tidak} [berangkat].|lə tʁɛ̃ nɛ pa paʁ.ti
+Tu {n’as pas} [fermé] la fenêtre.|Kamu {tidak} [menutup] jendela.|ty na pa fɛʁ.me la fə.nɛtʁ
+On a {trop} [mangé] ce soir.|Malam ini kami [makan] {terlalu banyak}.|ɔ̃.n‿a tʁo mɑ̃.ʒe sə swaʁ
+Elle a {déjà} [payé] la note.|Dia {sudah} [membayar] tagihan.|ɛl a de.ʒa pɛ.je la nɔt
+Mes amis {n’ont pas} [aimé] le concert.|Teman-teman saya {tidak} [menyukai] konsernya.|me.z‿a.mi nɔ̃ pa.z‿ɛ.me lə kɔ̃.sɛʁ
+#6
+*Je {me suis} [levé] à six heures.|{Saya} [bangun] pukul enam.|ʒə mə sɥi lə.ve a si.z‿œʁ
+*Elle {s’est} [couchée] tard.|{Dia} [tidur] larut.|ɛl sɛ ku.ʃe taʁ
+*Nous {nous sommes} [promenés].|{Kami} [berjalan-jalan].|nu nu sɔm pʁɔm.ne
+Tu {t’es} [lavé] les mains ?|{Kamu} sudah [mencuci] tangan?|ty tɛ la.ve le mɛ̃
+Ils {se sont} [mariés] en mai.|{Mereka} [menikah] bulan Mei.|il sə sɔ̃ ma.ʁje ɑ̃ mɛ
+Je {me suis} [trompé] de rue.|{Saya} [salah] jalan.|ʒə mə sɥi tʁɔ̃.pe də ʁy
+Il {s’est} [habillé] vite.|{Dia} [berpakaian] dengan cepat.|il sɛ.t‿a.bi.je vit
+Elles {se sont} [rencontrées] à l’école.|{Mereka} [bertemu] di sekolah.|ɛl sə sɔ̃ ʁɑ̃.kɔ̃.tʁe a le.kɔl
+Vous {vous êtes} bien [amusés] ?|{Kalian} [bersenang-senang]?|vu vu.z‿ɛt bjɛ̃.n‿a.my.ze
+Ma sœur {s’est} [réveillée] tôt.|{Kakak saya} [terbangun] pagi-pagi.|ma sœʁ sɛ ʁe.vɛ.je to
+On {s’est} [assis] au soleil.|{Kami} [duduk] di bawah matahari.|ɔ̃ sɛ.t‿a.si o sɔ.lɛj
+Je ne {me suis} pas [reposé].|{Saya} tidak [beristirahat].|ʒə nə mə sɥi pa ʁə.po.ze
+Le bus {s’est} [arrêté] ici.|{Busnya} [berhenti] di sini.|lə bys sɛ.t‿a.ʁɛ.te i.si
+Les enfants {se sont} [endormis].|{Anak-anak} [tertidur].|le.z‿ɑ̃.fɑ̃ sə sɔ̃.t‿ɑ̃.dɔʁ.mi
+Elle {s’est} [blessée] au pied.|{Dia} [terluka] di kaki.|ɛl sɛ blɛ.se o pje
+Nous {nous sommes} [perdus] en ville.|{Kami} [tersesat] di kota.|nu nu sɔm pɛʁ.dy ɑ̃ vil
+Tu {t’es} [brossé] les dents ?|{Kamu} sudah [menyikat] gigi?|ty tɛ bʁɔ.se le dɑ̃
+Mon père {s’est} [rasé] ce matin.|{Ayah saya} [bercukur] pagi ini.|mɔ̃ pɛʁ sɛ ʁa.ze sə ma.tɛ̃
+#7
+*[Elle] est {partie}.|[Dia] sudah {pergi}.|ɛl ɛ paʁ.ti
+*[Ils] sont {arrivés} hier.|[Mereka] {tiba} kemarin.|il sɔ̃.t‿a.ʁi.ve jɛʁ
+*[Mes sœurs] sont {venues}.|[Saudari-saudari saya] {datang}.|me sœʁ sɔ̃ və.ny
+[Marie] est {allée} au marché.|[Marie] {pergi} ke pasar.|ma.ʁi ɛ.t‿a.le o maʁ.ʃe
+[Mes parents] sont {restés} à la maison.|[Orang tua saya] {tinggal} di rumah.|me pa.ʁɑ̃ sɔ̃ ʁɛs.te a la mɛ.zɔ̃
+[La lettre] est {arrivée} ce matin.|[Suratnya] {tiba} pagi ini.|la lɛtʁ ɛ.t‿a.ʁi.ve sə ma.tɛ̃
+[Il] est {tombé} dans la rue.|[Dia] {jatuh} di jalan.|il ɛ tɔ̃.be dɑ̃ la ʁy
+[Les filles] sont {rentrées} à minuit.|[Gadis-gadis itu] {pulang} tengah malam.|le fij sɔ̃ ʁɑ̃.tʁe a mi.nɥi
+[Elle] est {née} en Belgique.|[Dia] {lahir} di Belgia.|ɛl ɛ ne ɑ̃ bɛl.ʒik
+[Nos amis] sont {partis} en vacances.|[Teman-teman kami] {pergi} berlibur.|no.z‿a.mi sɔ̃ paʁ.ti ɑ̃ va.kɑ̃s
+[Ma tante] est {montée} dans le train.|[Bibi saya] {naik} ke kereta.|ma tɑ̃t ɛ mɔ̃.te dɑ̃ lə tʁɛ̃
+[Les feuilles] sont {tombées}.|[Daun-daunnya] {jatuh}.|le fœj sɔ̃ tɔ̃.be
+[Le chat] est {sorti} par la fenêtre.|[Kucingnya] {keluar} lewat jendela.|lə ʃa ɛ sɔʁ.ti paʁ la fə.nɛtʁ
+[Anna et Léa] sont {devenues} amies.|[Anna dan Léa] {menjadi} teman.|a.na e le.a sɔ̃ də.və.ny a.mi
+[La neige] est {tombée} cette nuit.|[Salju] {turun} tadi malam.|la nɛʒ ɛ tɔ̃.be sɛt nɥi
+[Mon frère] est {revenu} de Chine.|[Kakak saya] {kembali} dari Tiongkok.|mɔ̃ fʁɛʁ ɛ ʁəv.ny də ʃin
+[Les invités] sont {entrés} dans le salon.|[Para tamu] {masuk} ke ruang tamu.|le.z‿ɛ̃.vi.te sɔ̃.t‿ɑ̃.tʁe dɑ̃ lə sa.lɔ̃
+[Ma fille] est {descendue} du bus.|[Putri saya] {turun} dari bus.|ma fij ɛ dɛ.sɑ̃.dy dy bys
+#8
+*Ce film ? Je {l’}[aime].|Film ini? Saya [suka] {itu}.|sə film ʒə lɛm
+*Paul ? Je {le} [connais].|Paul? Saya [kenal] {dia}.|pɔl ʒə lə kɔ.nɛ
+*Les clés ? Je {les} [cherche].|Kuncinya? Saya [mencari]{nya}.|le kle ʒə le ʃɛʁʃ
+Ta mère est là, je {la} [vois].|Ibumu ada di sana, saya [melihat]{nya}.|ta mɛʁ ɛ la ʒə la vwa
+Ce pain est bon, je {le} [prends].|Roti ini enak, saya [ambil] {ini}.|sə pɛ̃ ɛ bɔ̃ ʒə lə pʁɑ̃
+Il {me} [comprend] bien.|Dia [mengerti] {saya} dengan baik.|il mə kɔ̃.pʁɑ̃ bjɛ̃
+Je {t’}[attends] devant la gare.|Saya [menunggu]{mu} di depan stasiun.|ʒə ta.tɑ̃ də.vɑ̃ la ɡaʁ
+Mes voisins {nous} [invitent] souvent.|Tetangga sering [mengundang] {kami}.|me vwa.zɛ̃ nu.z‿ɛ̃.vit su.vɑ̃
+Ces chaussures, je vais {les} [acheter].|Sepatu ini, akan saya [beli] {itu}.|se ʃo.syʁ ʒə vɛ le.z‿aʃ.te
+Elle a un chat et elle {l’}[adore].|Dia punya kucing dan dia [menyayangi]{nya}.|ɛl a ɛ̃ ʃa e ɛl la.dɔʁ
+Je {vous} [remercie], madame.|Saya [berterima kasih] kepada {Anda}, Bu.|ʒə vu ʁə.mɛʁ.si ma.dam
+Cette chanson, tu {la} [chantes] bien.|Lagu ini, kamu [menyanyikan]{nya} dengan bagus.|sɛt ʃɑ̃.sɔ̃ ty la ʃɑ̃t bjɛ̃
+Ce café ? Je {le} [bois] sans sucre.|Kopinya? Saya [minum] {itu} tanpa gula.|sə ka.fe ʒə lə bwa sɑ̃ sykʁ
+Tu {m’}[aides] à porter ce sac ?|Kamu bisa [membantu] {saya} membawa tas ini?|ty mɛd a pɔʁ.te sə sak
+Mes amis ? Je {les} [retrouve] ce soir.|Teman-teman saya? Saya [menemui] {mereka} nanti malam.|me.z‿a.mi ʒə le ʁə.tʁuv sə swaʁ
+Le professeur {nous} [écoute].|Guru [mendengarkan] {kami}.|lə pʁɔ.fɛ.sœʁ nu.z‿e.kut
+Cette robe est jolie, je {la} [veux].|Gaun ini cantik, saya [mau] {itu}.|sɛt ʁɔb ɛ ʒɔ.li ʒə la vø
+Mon bus arrive, je {le} [vois] déjà.|Busnya datang, saya sudah [melihat]{nya}.|mɔ̃ bys a.ʁiv ʒə lə vwa de.ʒa
+#9
+*Je {lui} [téléphone] ce soir.|Nanti malam saya [menelepon] {dia}.|ʒə lɥi te.le.fɔn sə swaʁ
+*Je {leur} [écris] souvent.|Saya sering [menulis] {kepada mereka}.|ʒə lœʁ e.kʁi su.vɑ̃
+*Tu {me} [donnes] ton numéro ?|Kamu [memberi] {saya} nomormu?|ty mə dɔn tɔ̃ ny.me.ʁo
+Elle {lui} [offre] des fleurs.|Dia [menghadiahkan] bunga {kepadanya}.|ɛl lɥi ɔfʁ de flœʁ
+Nous {leur} [parlons] en anglais.|Kami [berbicara] bahasa Inggris {dengan mereka}.|nu lœʁ paʁ.lɔ̃ ɑ̃.n‿ɑ̃.ɡlɛ
+Il {nous} [raconte] une histoire.|Dia [menceritakan] kisah {kepada kami}.|il nu ʁa.kɔ̃t yn is.twaʁ
+Je {te} [prête] mon vélo.|Saya [meminjamkan] sepeda saya {kepadamu}.|ʒə tə pʁɛt mɔ̃ ve.lo
+Mon grand-père est seul, je {lui} [rends] visite.|Kakek sendirian, saya [mengunjungi] {dia}.|mɔ̃ ɡʁɑ̃.pɛʁ ɛ sœl ʒə lɥi ʁɑ̃ vi.zit
+Le serveur {vous} [apporte] la carte.|Pelayan [membawakan] {Anda} menu.|lə sɛʁ.vœʁ vu.z‿a.pɔʁt la kaʁt
+Les enfants ont faim, je {leur} [prépare] un repas.|Anak-anak lapar, saya [menyiapkan] makanan {untuk mereka}.|le.z‿ɑ̃.fɑ̃ ɔ̃ fɛ̃ ʒə lœʁ pʁe.paʁ ɛ̃ ʁə.pa
+Tu {lui} [demandes] son adresse ?|Kamu [menanyakan] alamatnya {kepadanya}?|ty lɥi də.mɑ̃d sɔ̃.n‿a.dʁɛs
+Ma mère {m’}[achète] un manteau.|Ibu [membelikan] {saya} mantel.|ma mɛʁ ma.ʃɛt ɛ̃ mɑ̃.to
+Le médecin {lui} [donne] un médicament.|Dokter [memberi] obat {kepadanya}.|lə me.də.sɛ̃ lɥi dɔn ɛ̃ me.di.ka.mɑ̃
+Je {leur} [montre] la ville.|Saya [menunjukkan] kota ini {kepada mereka}.|ʒə lœʁ mɔ̃tʁ la vil
+Vous {me} [dites] la vérité ?|Anda [mengatakan] yang sebenarnya {kepada saya}?|vu mə dit la ve.ʁi.te
+Elle ne {leur} [répond] pas.|Dia tidak [menjawab] {mereka}.|ɛl nə lœʁ ʁe.pɔ̃ pa
+Paul {nous} [envoie] une photo.|Paul [mengirim] foto {kepada kami}.|pɔl nu.z‿ɑ̃.vwa yn fɔ.to
+On {lui} [souhaite] un bon voyage.|Kami [mengucapkan] selamat jalan {kepadanya}.|ɔ̃ lɥi su.ɛt ɛ̃ bɔ̃ vwa.jaʒ
+#10
+*J’{y} [vais] demain.|Besok saya [pergi] {ke sana}.|ʒi vɛ də.mɛ̃
+*J’{en} [ai] deux.|Saya [punya] dua {buah}.|ʒɑ̃ e dø
+*Tu {en} [veux] ?|Kamu [mau] {itu}?|ty ɑ̃ vø
+Le musée ? Nous {y} [allons] à pied.|Museumnya? Kami [pergi] {ke sana} jalan kaki.|lə my.ze nu.z‿i a.lɔ̃ a pje
+Du café ? J’{en} [bois] tous les jours.|Kopi? Saya [minum] {itu} setiap hari.|dy ka.fe ʒɑ̃ bwa tu le ʒuʁ
+Elle aime Paris, elle {y} [habite].|Dia suka Paris, dia [tinggal] {di sana}.|ɛl ɛm pa.ʁi ɛl i a.bit
+Des frères ? J’{en} [ai] trois.|Saudara laki-laki? Saya [punya] tiga {orang}.|de fʁɛʁ ʒɑ̃ e tʁwa
+Il n’{y} [va] jamais seul.|Dia tidak pernah [pergi] {ke sana} sendirian.|il ni va ʒa.mɛ sœl
+Il n’y a plus de lait, j’{en} [achète].|Susunya habis, saya [beli] {itu}.|il nja ply də lɛ ʒɑ̃ a.ʃɛt
+On {y} [mange] très bien.|[Makan] {di sana} enak sekali.|ɔ̃.n‿i mɑ̃ʒ tʁɛ bjɛ̃
+Des pommes ? Elle {en} [prend] un kilo.|Apel? Dia [ambil] {itu} sekilo.|de pɔm ɛl ɑ̃ pʁɑ̃ ɛ̃ ki.lo
+La piscine ? J’{y} [retourne] samedi.|Kolam renang? Saya [kembali] {ke sana} hari Sabtu.|la pi.sin ʒi ʁə.tuʁn sam.di
+Des questions ? Je n’{en} [ai] pas.|Pertanyaan? Saya tidak [punya] {itu}.|de kɛs.tjɔ̃ ʒə nɑ̃ e pa
+Ma clé est là, je l’{y} [laisse].|Kunci saya di sana, saya [tinggalkan] {di sana}.|ma kle ɛ la ʒə li lɛs
+Du fromage ? Nous {en} [mangeons] beaucoup.|Keju? Kami banyak [makan] {itu}.|dy fʁɔ.maʒ nu.z‿ɑ̃ mɑ̃.ʒɔ̃ bo.ku
+Vous connaissez Nice ? J’{y} [travaille].|Anda tahu Nice? Saya [bekerja] {di sana}.|vu kɔ.nɛ.se nis ʒi tʁa.vaj
+Des livres ? Il {en} [lit] beaucoup.|Buku? Dia banyak [membaca] {itu}.|de livʁ il ɑ̃ li bo.ku
+La banque ? Mon père {y} [travaille] encore.|Bank? Ayah saya masih [bekerja] {di sana}.|la bɑ̃k mɔ̃ pɛʁ i tʁa.vaj ɑ̃.kɔʁ
+#11
+*[L’homme] {qui} parle est mon oncle.|[Pria] {yang} berbicara itu paman saya.|lɔm ki paʁl ɛ mɔ̃.n‿ɔ̃kl
+*[Le livre] {que} je lis est long.|[Buku] {yang} saya baca panjang.|lə livʁ kə ʒə li ɛ lɔ̃
+*[Les gens] {qui} habitent ici sont gentils.|[Orang-orang] {yang} tinggal di sini baik hati.|le ʒɑ̃ ki a.bitt i.si sɔ̃ ʒɑ̃.ti
+C’est [une ville] {que} j’aime.|Itu [kota] {yang} saya sukai.|sɛ.t‿yn vil kə ʒɛm
+J’ai [un ami] {qui} joue du piano.|Saya punya [teman] {yang} bermain piano.|ʒe ɛ̃.n‿a.mi ki ʒu dy pja.no
+[Le gâteau] {que} tu as fait est bon.|[Kue] {yang} kamu buat enak.|lə ɡa.to kə ty a fɛ ɛ bɔ̃
+[La femme] {qui} attend est médecin.|[Wanita] {yang} menunggu itu dokter.|la fam ki a.tɑ̃ ɛ me.də.sɛ̃
+[Les photos] {que} vous prenez sont belles.|[Foto] {yang} Anda ambil bagus.|le fɔ.to kə vu pʁə.ne sɔ̃ bɛl
+Je cherche [un hôtel] {qui} n’est pas cher.|Saya mencari [hotel] {yang} tidak mahal.|ʒə ʃɛʁʃ ɛ̃.n‿o.tɛl ki nɛ pa ʃɛʁ
+[Le bus] {qui} va au centre est en retard.|[Bus] {yang} ke pusat kota terlambat.|lə bys ki va o sɑ̃tʁ ɛ.t‿ɑ̃ ʁə.taʁ
+C’est [le cadeau] {que} je préfère.|Itu [hadiah] {yang} paling saya sukai.|sɛ lə ka.do kə ʒə pʁe.fɛʁ
+[La voiture] {qui} est devant est à moi.|[Mobil] {yang} di depan milik saya.|la vwa.tyʁ ki ɛ də.vɑ̃ ɛ.t‿a mwa
+[Les amis] {que} j’invite sont italiens.|[Teman-teman] {yang} saya undang orang Italia.|le.z‿a.mi kə ʒɛ̃.vit sɔ̃.t‿i.ta.ljɛ̃
+Il a [un chien] {qui} dort tout le temps.|Dia punya [anjing] {yang} tidur terus.|il a ɛ̃ ʃjɛ̃ ki dɔʁ tu lə tɑ̃
+[La chanson] {que} nous écoutons est vieille.|[Lagu] {yang} kami dengar sudah lama.|la ʃɑ̃.sɔ̃ kə nu.z‿e.ku.tɔ̃ ɛ vjɛj
+Donne-moi [le stylo] {qui} est sur la table.|Beri saya [pena] {yang} ada di meja.|dɔn.mwa lə sti.lo ki ɛ syʁ la tabl
+[Le film] {que} j’ai vu était triste.|[Film] {yang} saya tonton sedih.|lə film kə ʒe vy e.tɛ tʁist
+Voici [le médecin] {qui} travaille ici.|Ini [dokter] {yang} bekerja di sini.|vwa.si lə me.də.sɛ̃ ki tʁa.vaj i.si
+#12
+*C’est [la ville] {où} je suis né.|Itu [kota] {tempat} saya lahir.|sɛ la vil u ʒə sɥi ne
+*Je me souviens [du jour] {où} il est parti.|Saya ingat [hari] {ketika} dia pergi.|ʒə mə su.vjɛ̃ dy ʒuʁ u il ɛ paʁ.ti
+*[Le café] {où} je travaille est petit.|[Kafe] {tempat} saya bekerja kecil.|lə ka.fe u ʒə tʁa.vaj ɛ pə.ti
+Voici [l’école] {où} j’ai étudié.|Ini [sekolah] {tempat} saya dulu belajar.|vwa.si le.kɔl u ʒe e.ty.dje
+[Le restaurant] {où} nous mangeons est cher.|[Restoran] {tempat} kami makan mahal.|lə ʁɛs.to.ʁɑ̃ u nu mɑ̃.ʒɔ̃ ɛ ʃɛʁ
+C’est [le pays] {où} vivent mes parents.|Itu [negara] {tempat} orang tua saya tinggal.|sɛ lə pɛ.i u viv me pa.ʁɑ̃
+[L’année] {où} je suis arrivé, il a neigé.|[Tahun] {ketika} saya tiba, turun salju.|la.ne u ʒə sɥi.z‿a.ʁi.ve il a nɛ.ʒe
+[La rue] {où} elle habite est calme.|[Jalan] {tempat} dia tinggal tenang.|la ʁy u ɛl a.bit ɛ kalm
+Je connais [un magasin] {où} tout est bon.|Saya tahu [toko] {tempat} semuanya bagus.|ʒə kɔ.nɛ ɛ̃ ma.ɡa.zɛ̃ u tu.t‿ɛ bɔ̃
+[Le parc] {où} les enfants jouent est grand.|[Taman] {tempat} anak-anak bermain luas.|lə paʁk u le.z‿ɑ̃.fɑ̃ ʒu ɛ ɡʁɑ̃
+Il fait froid [au moment] {où} on sort.|Cuacanya dingin pada [saat] {ketika} kami keluar.|il fɛ fʁwa o mɔ.mɑ̃ u ɔ̃ sɔʁ
+[L’hôtel] {où} vous dormez a une piscine.|[Hotel] {tempat} Anda menginap punya kolam renang.|lo.tɛl u vu dɔʁ.me a yn pi.sin
+C’est [le village] {où} mon père a grandi.|Itu [desa] {tempat} ayah saya dibesarkan.|sɛ lə vi.laʒ u mɔ̃ pɛʁ a ɡʁɑ̃.di
+[La plage] {où} nous allons est loin.|[Pantai] {tempat} tujuan kami jauh.|la plaʒ u nu.z‿a.lɔ̃ ɛ lwɛ̃
+[Le soir] {où} tu as appelé, je dormais.|[Malam] {ketika} kamu menelepon, saya tidur.|lə swaʁ u ty a a.ple ʒə dɔʁ.mɛ
+Je cherche [un endroit] {où} garer la voiture.|Saya mencari [lokasi] {tempat} memarkir mobil.|ʒə ʃɛʁʃ ɛ̃.n‿ɑ̃.dʁwa u ɡa.ʁe la vwa.tyʁ
+[La maison] {où} il vit est très vieille.|[Rumah] {tempat} dia tinggal sangat tua.|la mɛ.zɔ̃ u il vi ɛ tʁɛ vjɛj
+C’est [la semaine] {où} tout est fermé.|Itu [minggu] {ketika} semuanya tutup.|sɛ la sə.mɛn u tu.t‿ɛ fɛʁ.me
+#13
+*Je travaille {tous les} [jours].|Saya bekerja {setiap} [hari].|ʒə tʁa.vaj tu le ʒuʁ
+*{Chaque} [élève] a un livre.|{Setiap} [siswa] punya satu buku.|ʃak e.lɛv a ɛ̃ livʁ
+*J’ai {quelques} [amis] ici.|Saya punya {beberapa} [teman] di sini.|ʒe kɛl.kə.z‿a.mi i.si
+Il a plu {toute la} [nuit].|Hujan turun {sepanjang} [malam].|il a ply tut la nɥi
+J’ai visité {plusieurs} [pays].|Saya sudah mengunjungi {beberapa} [negara].|ʒe vi.zi.te ply.zjœʁ pɛ.i
+Elle a mangé {tout le} [gâteau].|Dia makan {seluruh} [kuenya].|ɛl a mɑ̃.ʒe tu lə ɡa.to
+{Chaque} [matin], je cours.|{Setiap} [pagi] saya berlari.|ʃak ma.tɛ̃ ʒə kuʁ
+{Toutes les} [chambres] ont une douche.|{Semua} [kamar] punya pancuran.|tut le ʃɑ̃bʁ ɔ̃.t‿yn duʃ
+Attendez {quelques} [minutes] ici.|Tunggu {beberapa} [menit] di sini.|a.tɑ̃.de kɛl.kə mi.nyt i.si
+{Tous les} [magasins] sont fermés.|{Semua} [toko] tutup.|tu le ma.ɡa.zɛ̃ sɔ̃ fɛʁ.me
+Il parle {plusieurs} [langues].|Dia berbicara {beberapa} [bahasa].|il paʁl ply.zjœʁ lɑ̃ɡ
+{Chaque} [chose] a sa place.|{Setiap} [barang] ada tempatnya.|ʃak ʃoz a sa plas
+Nous avons marché {toute la} [journée].|Kami berjalan {sepanjang} [hari].|nu.z‿a.vɔ̃ maʁ.ʃe tut la ʒuʁ.ne
+J’ai acheté {quelques} [fruits].|Saya membeli {beberapa} [buah].|ʒe aʃ.te kɛl.kə fʁɥi
+{Toute la} [famille] est là.|{Seluruh} [keluarga] ada di sini.|tut la fa.mij ɛ la
+Je l’ai appelé {plusieurs} [fois].|Saya sudah meneleponnya {beberapa} [kali].|ʒə le a.ple ply.zjœʁ fwa
+{Chaque} [été], ils vont à la mer.|{Setiap} [musim panas] mereka ke laut.|ʃak e.te il vɔ̃ a la mɛʁ
+Elle connaît {tous les} [voisins].|Dia kenal {semua} [tetangga].|ɛl kɔ.nɛ tu le vwa.zɛ̃
+#14
+*Je {ne} [fume] {plus}.|Saya {tidak} [merokok] {lagi}.|ʒə nə fym ply
+*Il {ne} [mange] {jamais} de viande.|Dia {tidak pernah} [makan] daging.|il nə mɑ̃ʒ ʒa.mɛ də vjɑ̃d
+*Elle {n’}[est] {pas encore} là.|Dia {belum} [ada] di sini.|ɛl nɛ pa.z‿ɑ̃.kɔʁ la
+Nous {n’}[avons] {plus} de pain.|Kami {tidak} [punya] roti {lagi}.|nu na.vɔ̃ ply də pɛ̃
+Tu {ne} [dis] {jamais} bonjour.|Kamu {tidak pernah} [mengucapkan] salam.|ty nə di ʒa.mɛ bɔ̃.ʒuʁ
+Je {ne} [suis] {pas encore} prêt.|Saya {belum} [siap].|ʒə nə sɥi pa.z‿ɑ̃.kɔʁ pʁɛ
+Ils {n’}[habitent] {plus} ici avec nous.|Mereka {tidak} [tinggal] di sini {lagi} bersama kami.|il na.bit ply.z‿i.si a.vɛk nu
+On {ne} [voyage] {jamais} en hiver.|Kami {tidak pernah} [bepergian] di musim dingin.|ɔ̃ nə vwa.jaʒ ʒa.mɛ ɑ̃.n‿i.vɛʁ
+Le bébé {ne} [marche] {pas encore}.|Bayinya {belum} [berjalan].|lə be.be nə maʁʃ pa.z‿ɑ̃.kɔʁ
+Elle {ne} [travaille] {plus} le samedi.|Dia {tidak} [bekerja] hari Sabtu {lagi}.|ɛl nə tʁa.vaj ply lə sam.di
+Mon père {ne} [boit] {jamais} de café.|Ayah saya {tidak pernah} [minum] kopi.|mɔ̃ pɛʁ nə bwa ʒa.mɛ də ka.fe
+Il {ne} [sait] {pas encore} lire.|Dia {belum} [bisa] membaca.|il nə sɛ pa.z‿ɑ̃.kɔʁ liʁ
+Ce soir, je {n’}[ai] {plus} faim.|Malam ini saya {tidak} [lapar] {lagi}.|sə swaʁ ʒə ne ply fɛ̃
+Vous {n’}[êtes] {jamais} en retard.|Anda {tidak pernah} [terlambat].|vu nɛt ʒa.mɛ ɑ̃ ʁə.taʁ
+Le magasin {n’}[est] {pas encore} ouvert ce matin.|Tokonya {belum} [buka] pagi ini.|lə ma.ɡa.zɛ̃ nɛ pa.z‿ɑ̃.kɔʁ u.vɛʁ sə ma.tɛ̃
+Tu {ne} [joues] {plus} au tennis ?|Kamu {tidak} [bermain] tenis {lagi}?|ty nə ʒu ply.z‿o te.nis
+Ma grand-mère {ne} [prend] {jamais} l’avion.|Nenek saya {tidak pernah} [naik] pesawat.|ma ɡʁɑ̃.mɛʁ nə pʁɑ̃ ʒa.mɛ la.vjɔ̃
+Il {ne} [pleut] {plus}.|Sudah {tidak} [hujan] {lagi}.|il nə plø ply
+#15
+*Je {ne} [vois] {rien}.|Saya {tidak} [melihat] {apa-apa}.|ʒə nə vwa ʁjɛ̃
+*Il {n’}[y a] {personne}.|{Tidak} [ada] {siapa-siapa}.|il nja pɛʁ.sɔn
+*{Personne} {ne} [répond].|{Tidak ada yang} [menjawab].|pɛʁ.sɔn nə ʁe.pɔ̃
+Elle {ne} [mange] {rien} le matin.|Pagi hari dia {tidak} [makan] {apa-apa}.|ɛl nə mɑ̃ʒ ʁjɛ̃ lə ma.tɛ̃
+Je {ne} [connais] {personne} à Paris.|Saya {tidak} [kenal] {siapa-siapa} di Paris.|ʒə nə kɔ.nɛ pɛʁ.sɔn a pa.ʁi
+{Rien} {n’}[est] facile au travail.|{Tidak ada yang} [mudah] di tempat kerja.|ʁjɛ̃ nɛ fa.sil o tʁa.vaj
+Tu {ne} [comprends] {rien}.|Kamu {tidak} [mengerti] {apa-apa}.|ty nə kɔ̃.pʁɑ̃ ʁjɛ̃
+Nous {n’}[attendons] {personne} ce soir.|Kami {tidak} [menunggu] {siapa-siapa} malam ini.|nu na.tɑ̃.dɔ̃ pɛʁ.sɔn sə swaʁ
+{Personne} {n’}[aime] attendre le bus.|{Tidak ada yang} [suka] menunggu bus.|pɛʁ.sɔn nɛm a.tɑ̃dʁ lə bys
+Il {ne} [dit] {rien} à sa mère.|Dia {tidak} [mengatakan] {apa-apa} kepada ibunya.|il nə di ʁjɛ̃ a sa mɛʁ
+La nuit, on {n’}[entend] {rien} ici.|Malam hari di sini {tidak} [terdengar] {apa-apa}.|la nɥi ɔ̃ nɑ̃.tɑ̃ ʁjɛ̃ i.si
+Elle {n’}[invite] {personne} chez elle.|Dia {tidak} [mengundang] {siapa-siapa} ke rumahnya.|ɛl nɛ̃.vit pɛʁ.sɔn ʃe.z‿ɛl
+{Rien} {ne} [change] ici.|{Tidak ada yang} [berubah] di sini.|ʁjɛ̃ nə ʃɑ̃ʒ i.si
+Je {n’}[achète] {rien} aujourd’hui.|Hari ini saya {tidak} [membeli] {apa-apa}.|ʒə na.ʃɛt ʁjɛ̃ o.ʒuʁ.dɥi
+{Personne} {ne} [travaille] le dimanche.|{Tidak ada yang} [bekerja] hari Minggu.|pɛʁ.sɔn nə tʁa.vaj lə di.mɑ̃ʃ
+Vous {ne} [faites] {rien} ce soir ?|Malam ini kalian {tidak} [melakukan] {apa-apa}?|vu nə fɛt ʁjɛ̃ sə swaʁ
+Je {ne} [parle] à {personne}.|Saya {tidak} [berbicara] dengan {siapa-siapa}.|ʒə nə paʁl a pɛʁ.sɔn
+Il {ne} [reste] {rien} dans le frigo.|{Tidak} [tersisa] {apa-apa} di kulkas.|il nə ʁɛst ʁjɛ̃ dɑ̃ lə fʁi.ɡo
+#16
+*Paul est {plus} [grand] {que} moi.|Paul {lebih} [tinggi] {daripada} saya.|pɔl ɛ ply ɡʁɑ̃ kə mwa
+*Ce sac est {moins} [cher] {que} l’autre.|Tas ini {kurang} [mahal] {daripada} yang lain.|sə sak ɛ mwɛ̃ ʃɛʁ kə lotʁ
+*Elle est {aussi} [rapide] {que} toi.|Dia {se}[cepat] kamu.|ɛl ɛ.t‿o.si ʁa.pid kə twa
+Le train est {plus} [rapide] {que} le bus.|Kereta {lebih} [cepat] {daripada} bus.|lə tʁɛ̃ ɛ ply ʁa.pid kə lə bys
+Cette rue est {moins} [calme] {que} la nôtre.|Jalan ini {kurang} [tenang] {daripada} jalan kami.|sɛt ʁy ɛ mwɛ̃ kalm kə la notʁ
+Ma sœur est {plus} [jeune] {que} moi.|Adik saya {lebih} [muda] {daripada} saya.|ma sœʁ ɛ ply ʒœn kə mwa
+Le film est {aussi} [long] {que} le livre.|Filmnya {sama} [panjangnya] {dengan} bukunya.|lə film ɛ.t‿o.si lɔ̃ kə lə livʁ
+L’hiver est {plus} [froid] {que} l’automne.|Musim dingin {lebih} [dingin] {daripada} musim gugur.|li.vɛʁ ɛ ply fʁwa kə lo.tɔn
+Tu parles {plus} [vite] {que} lui.|Kamu berbicara {lebih} [cepat] {daripada} dia.|ty paʁl ply vit kə lɥi
+Mon vélo est {moins} [vieux] {que} le tien.|Sepeda saya {kurang} [tua] {daripada} sepedamu.|mɔ̃ ve.lo ɛ mwɛ̃ vjø kə lə tjɛ̃
+Il est {aussi} [gentil] {que} son père.|Dia {se}[baik] ayahnya.|il ɛ.t‿o.si ʒɑ̃.ti kə sɔ̃ pɛʁ
+Les chats sont {plus} [petits] {que} les chiens.|Kucing {lebih} [kecil] {daripada} anjing.|le ʃa sɔ̃ ply pə.ti kə le ʃjɛ̃
+Lyon est {moins} [grand] {que} Paris.|Lyon {kurang} [besar] {daripada} Paris.|ljɔ̃ ɛ mwɛ̃ ɡʁɑ̃ kə pa.ʁi
+Je suis {aussi} [fatigué] {que} vous.|Saya {se}[lelah] Anda.|ʒə sɥi.z‿o.si fa.ti.ɡe kə vu
+Aujourd’hui il fait {plus} [chaud] {qu’}hier.|Hari ini {lebih} [panas] {daripada} kemarin.|o.ʒuʁ.dɥi il fɛ ply ʃo kjɛʁ
+Elle court {moins} [souvent] {que} moi.|Dia {kurang} [sering] berlari {daripada} saya.|ɛl kuʁ mwɛ̃ su.vɑ̃ kə mwa
+L’examen est {plus} [difficile] {que} l’exercice.|Ujiannya {lebih} [sulit] {daripada} latihannya.|lɛɡ.za.mɛ̃ ɛ ply di.fi.sil kə lɛɡ.zɛʁ.sis
+Cet hôtel est {aussi} [beau] {que} l’autre.|Hotel ini {sama} [indahnya] {dengan} yang lain.|sɛt o.tɛl ɛ.t‿o.si bo kə lotʁ
+#17
+*J’ai {plus de} [livres] {que} toi.|Saya punya {lebih banyak} [buku] {daripada} kamu.|ʒe ply də livʁ kə twa
+*Elle a {autant de} [travail] {que} moi.|[Pekerjaannya] {sebanyak} saya.|ɛl a o.tɑ̃ də tʁa.vaj kə mwa
+*Il [mange] {moins que} son frère.|Dia [makan] {lebih sedikit daripada} kakaknya.|il mɑ̃ʒ mwɛ̃ kə sɔ̃ fʁɛʁ
+Il y a {moins de} [bruit] {qu’}hier.|Ada {lebih sedikit} [suara] {daripada} kemarin.|il ja mwɛ̃ də bʁɥi kjɛʁ
+Tu [dors] {plus que} moi.|Kamu [tidur] {lebih banyak daripada} saya.|ty dɔʁ plys kə mwa
+Nous avons {autant de} [problèmes] {que} vous.|[Masalah] kami {sebanyak} masalah kalian.|nu.z‿a.vɔ̃ o.tɑ̃ də pʁɔ.blɛm kə vu
+Paris a {plus de} [musées] {que} Lyon.|Paris punya {lebih banyak} [museum] {daripada} Lyon.|pa.ʁi a ply də my.ze kə ljɔ̃
+Je [lis] {autant que} ma sœur.|Saya [membaca] {sebanyak} kakak saya.|ʒə li o.tɑ̃ kə ma sœʁ
+Elle boit {moins de} [café] {que} toi.|Dia minum {lebih sedikit} [kopi] {daripada} kamu.|ɛl bwa mwɛ̃ də ka.fe kə twa
+Il [travaille] {plus que} son chef.|Dia [bekerja] {lebih banyak daripada} bosnya.|il tʁa.vaj plys kə sɔ̃ ʃɛf
+J’ai {moins de} [temps] {que} mes amis.|Saya punya {lebih sedikit} [waktu] {daripada} teman-teman saya.|ʒe mwɛ̃ də tɑ̃ kə me.z‿a.mi
+Vous [voyagez] {autant que} nous.|Kalian [bepergian] {sebanyak} kami.|vu vwa.ja.ʒe o.tɑ̃ kə nu
+Il fait {plus de} [sport] {que} moi.|Dia melakukan {lebih banyak} [olahraga] {daripada} saya.|il fɛ ply də spɔʁ kə mwa
+Léa a {autant de} [chance] {que} Paul.|[Keberuntungan] Léa {sebanyak} Paul.|le.a a o.tɑ̃ də ʃɑ̃s kə pɔl
+Le chat [dort] {plus que} le chien.|Kucing [tidur] {lebih banyak daripada} anjing.|lə ʃa dɔʁ plys kə lə ʃjɛ̃
+Cette classe a {moins de} [chaises] {que} l’autre.|Kelas ini punya {lebih sedikit} [kursi] {daripada} yang lain.|sɛt klas a mwɛ̃ də ʃɛz kə lotʁ
+On [mange] {autant que} vous.|Kami [makan] {sebanyak} kalian.|ɔ̃ mɑ̃ʒ o.tɑ̃ kə vu
+Je mets {plus de} [sucre] {que} lui.|Saya memakai {lebih banyak} [gula] {daripada} dia.|ʒə mɛ ply də sykʁ kə lɥi
+#18
+*Ce pain est {meilleur} [que] l’autre.|Roti ini {lebih enak} [daripada] yang lain.|sə pɛ̃ ɛ mɛ.jœʁ kə lotʁ
+*Elle [chante] {mieux} que moi.|Dia [menyanyi] {lebih baik} daripada saya.|ɛl ʃɑ̃t mjø kə mwa
+*Tu [vas] {mieux} aujourd’hui ?|Hari ini [keadaanmu] {lebih baik}?|ty va mjø o.ʒuʁ.dɥi
+Il [parle] {mieux} anglais que son frère.|Dia [berbicara] bahasa Inggris {lebih baik} daripada kakaknya.|il paʁl mjø ɑ̃.ɡlɛ kə sɔ̃ fʁɛʁ
+La soupe est {meilleure} [que] la salade.|Supnya {lebih enak} [daripada] seladanya.|la sup ɛ mɛ.jœʁ kə la sa.lad
+Je [dors] {mieux} à la campagne.|Saya [tidur] {lebih nyenyak} di desa.|ʒə dɔʁ mjø a la kɑ̃.paɲ
+Mes notes sont {meilleures} [qu’]avant.|Nilai saya {lebih baik} [daripada] dulu.|me not sɔ̃ mɛ.jœʁ ka.vɑ̃
+On [voit] {mieux} d’ici.|Dari sini [terlihat] {lebih jelas}.|ɔ̃ vwa mjø di.si
+Ce restaurant est {meilleur} [que] l’ancien.|Restoran ini {lebih baik} [daripada] yang lama.|sə ʁɛs.to.ʁɑ̃ ɛ mɛ.jœʁ kə lɑ̃.sjɛ̃
+Tu [cuisines] {mieux} que ton père.|Kamu [memasak] {lebih baik} daripada ayahmu.|ty kɥi.zin mjø kə tɔ̃ pɛʁ
+Les fruits d’été sont {meilleurs} [que] les autres.|Buah musim panas {lebih enak} [daripada] yang lain.|le fʁɥi de.te sɔ̃ mɛ.jœʁ kə le.z‿otʁ
+Je [comprends] {mieux} maintenant.|Sekarang saya {lebih} [mengerti].|ʒə kɔ̃.pʁɑ̃ mjø mɛ̃t.nɑ̃
+Ton idée est {meilleure} [que] la mienne.|Idemu {lebih baik} [daripada] ide saya.|tɔ̃.n‿i.de ɛ mɛ.jœʁ kə la mjɛn
+Cette voiture [marche] {mieux} que l’autre.|Mobil ini [berjalan] {lebih baik} daripada yang lain.|sɛt vwa.tyʁ maʁʃ mjø kə lotʁ
+Le deuxième film est {meilleur} [que] le premier.|Film kedua {lebih bagus} [daripada] yang pertama.|lə dø.zjɛm film ɛ mɛ.jœʁ kə lə pʁə.mje
+Il [joue] {mieux} avec toi.|Dia [bermain] {lebih baik} bersamamu.|il ʒu mjø a.vɛk twa
+Ces gâteaux sont {meilleurs} [que] les miens.|Kue ini {lebih enak} [daripada] buatan saya.|se ɡa.to sɔ̃ mɛ.jœʁ kə le mjɛ̃
+Elle [travaille] {mieux} le matin.|Dia [bekerja] {lebih baik} pagi hari.|ɛl tʁa.vaj mjø lə ma.tɛ̃
+#19
+*C’est {le plus} [grand] musée du pays.|Itu museum {paling} [besar] di negara ini.|sɛ lə ply ɡʁɑ̃ my.ze dy pɛ.i
+*Elle est {la plus} [jeune] de la classe.|Dia {paling} [muda] di kelas.|ɛl ɛ la ply ʒœn də la klas
+*C’est {le meilleur} [café] de la ville.|Itu [kafe] {terbaik} di kota.|sɛ lə mɛ.jœʁ ka.fe də la vil
+Quel est l’hôtel {le moins} [cher] ?|Hotel mana yang {paling tidak} [mahal]?|kɛl ɛ lo.tɛl lə mwɛ̃ ʃɛʁ
+Ce sont {les plus} [belles] plages.|Itu pantai-pantai {paling} [indah].|sə sɔ̃ le ply bɛl plaʒ
+Paul est {le plus} [gentil] de tous.|Paul {paling} [baik] di antara semuanya.|pɔl ɛ lə ply ʒɑ̃.ti də tus
+C’est la rue {la plus} [longue] de Paris.|Itu jalan {paling} [panjang] di Paris.|sɛ la ʁy la ply lɔ̃ɡ də pa.ʁi
+Voici {la meilleure} [boulangerie] du quartier.|Ini [toko roti] {terbaik} di lingkungan ini.|vwa.si la mɛ.jœʁ bu.lɑ̃ʒ.ʁi dy kaʁ.tje
+Janvier est le mois {le plus} [froid].|Januari bulan {paling} [dingin].|ʒɑ̃.vje ɛ lə mwa lə ply fʁwa
+Tu es {ma meilleure} [amie].|Kamu [sahabat] {terbaik saya}.|ty ɛ ma mɛ.jœʁ a.mi
+C’est la question {la plus} [facile].|Itu pertanyaan {paling} [mudah].|sɛ la kɛs.tjɔ̃ la ply fa.sil
+Mon frère est {le plus} [fort].|Kakak saya {paling} [kuat].|mɔ̃ fʁɛʁ ɛ lə ply fɔʁ
+Ces chaises sont {les moins} [confortables].|Kursi-kursi ini {paling tidak} [nyaman].|se ʃɛz sɔ̃ le mwɛ̃ kɔ̃.fɔʁ.tabl
+C’est {le meilleur} [jour] de ma vie.|Itu [hari] {terbaik} dalam hidup saya.|sɛ lə mɛ.jœʁ ʒuʁ də ma vi
+Quelle est {la plus} [haute] montagne ?|Gunung mana yang {paling} [tinggi]?|kɛl ɛ la ply ot mɔ̃.taɲ
+Elle a choisi la robe {la plus} [simple].|Dia memilih gaun yang {paling} [sederhana].|ɛl a ʃwa.zi la ʁɔb la ply sɛ̃pl
+Ce sont {les meilleurs} [élèves] de l’école.|Mereka [siswa] {terbaik} di sekolah.|sə sɔ̃ le mɛ.jœʁ e.lɛv də le.kɔl
+Le vélo est le moyen {le plus} [pratique].|Sepeda alat yang {paling} [praktis].|lə ve.lo ɛ lə mwa.jɛ̃ lə ply pʁa.tik
+#20
+*J’habite ici {depuis} [deux ans].|Saya tinggal di sini {sudah} [dua tahun].|ʒa.bit i.si də.pɥi dø.z‿ɑ̃
+*Il pleut {depuis} [ce matin].|Hujan turun {sejak} [tadi pagi].|il plø də.pɥi sə ma.tɛ̃
+*Elle travaille {depuis} [lundi].|Dia bekerja {sejak} [Senin].|ɛl tʁa.vaj də.pɥi lɛ̃.di
+Je t’attends {depuis} [une heure].|Saya menunggumu {sudah} [satu jam].|ʒə ta.tɑ̃ də.pɥi yn œʁ
+Nous sommes amis {depuis} [l’école].|Kami berteman {sejak} [sekolah].|nu sɔm a.mi də.pɥi le.kɔl
+Il est malade {depuis} [trois jours].|Dia sakit {sudah} [tiga hari].|il ɛ ma.lad də.pɥi tʁwa ʒuʁ
+Tu apprends le français {depuis} [quand] ?|Kamu belajar bahasa Prancis {sejak} [kapan]?|ty a.pʁɑ̃ lə fʁɑ̃.sɛ də.pɥi kɑ̃
+Ils sont mariés {depuis} [dix ans].|Mereka menikah {sudah} [sepuluh tahun].|il sɔ̃ ma.ʁje də.pɥi di.z‿ɑ̃
+Le musée est fermé {depuis} [hier].|Museum tutup {sejak} [kemarin].|lə my.ze ɛ fɛʁ.me də.pɥi jɛʁ
+Je ne fume plus {depuis} [janvier].|Saya tidak merokok lagi {sejak} [Januari].|ʒə nə fym ply də.pɥi ʒɑ̃.vje
+Elle dort {depuis} [longtemps].|Dia tidur {sudah} [lama].|ɛl dɔʁ də.pɥi lɔ̃.tɑ̃
+On se connaît {depuis} [l’enfance].|Kami saling kenal {sejak} [kecil].|ɔ̃ sə kɔ.nɛ də.pɥi lɑ̃.fɑ̃s
+Mon père conduit {depuis} [trente ans].|Ayah saya menyetir {sudah} [tiga puluh tahun].|mɔ̃ pɛʁ kɔ̃.dɥi də.pɥi tʁɑ̃t ɑ̃
+Il neige {depuis} [deux jours].|Salju turun {sudah} [dua hari].|il nɛʒ də.pɥi dø ʒuʁ
+Je joue du piano {depuis} [mes six ans].|Saya bermain piano {sejak} [umur enam tahun].|ʒə ʒu dy pja.no də.pɥi me si.z‿ɑ̃
+Nous avons ce chat {depuis} [un mois].|Kami punya kucing ini {sudah} [sebulan].|nu.z‿a.vɔ̃ sə ʃa də.pɥi ɛ̃ mwa
+Vous êtes en France {depuis} [combien de temps] ?|Anda di Prancis {sudah} [berapa lama]?|vu.z‿ɛt ɑ̃ fʁɑ̃s də.pɥi kɔ̃.bjɛ̃ də tɑ̃
+Elle ne mange pas de viande {depuis} [2020].|Dia tidak makan daging {sejak} [2020].|ɛl nə mɑ̃ʒ pa də vjɑ̃d də.pɥi dø.mil.vɛ̃
+#21
+*Il est parti {il y a} [une heure].|Dia pergi [sejam] {yang lalu}.|il ɛ paʁ.ti il ja yn œʁ
+*Le train part {dans} [dix minutes].|Keretanya berangkat [sepuluh menit] {lagi}.|lə tʁɛ̃ paʁ dɑ̃ di mi.nyt
+*J’ai dormi {pendant} [huit heures].|Saya tidur {selama} [delapan jam].|ʒe dɔʁ.mi pɑ̃.dɑ̃ ɥit œʁ
+Je l’ai rencontré {il y a} [deux ans].|Saya bertemu dengannya [dua tahun] {yang lalu}.|ʒə le ʁɑ̃.kɔ̃.tʁe il ja dø.z‿ɑ̃
+Je reviens {dans} [cinq minutes].|Saya kembali [lima menit] {lagi}.|ʒə ʁə.vjɛ̃ dɑ̃ sɛ̃k mi.nyt
+Nous avons voyagé {pendant} [un mois].|Kami bepergian {selama} [sebulan].|nu.z‿a.vɔ̃ vwa.ja.ʒe pɑ̃.dɑ̃ ɛ̃ mwa
+J’ai lu ce livre {en} [deux jours].|Saya membaca buku ini {dalam} [dua hari].|ʒe ly sə livʁ ɑ̃ dø ʒuʁ
+Ils se sont mariés {il y a} [longtemps].|Mereka menikah [lama] {yang lalu}.|il sə sɔ̃ ma.ʁje il ja lɔ̃.tɑ̃
+Le film commence {dans} [une heure].|Filmnya mulai [satu jam] {lagi}.|lə film kɔ.mɑ̃s dɑ̃.z‿yn œʁ
+Il a plu {pendant} [toute la nuit].|Hujan turun {selama} [semalaman].|il a ply pɑ̃.dɑ̃ tut la nɥi
+On va à Paris {en} [trois heures].|Kami ke Paris {dalam} [tiga jam].|ɔ̃ va a pa.ʁi ɑ̃ tʁwa.z‿œʁ
+J’ai commencé {il y a} [une semaine].|Saya mulai [seminggu] {yang lalu}.|ʒe kɔ.mɑ̃.se il ja yn sə.mɛn
+Elle va accoucher {dans} [un mois].|Dia akan melahirkan [sebulan] {lagi}.|ɛl va a.ku.ʃe dɑ̃.z‿ɛ̃ mwa
+Ne parlez pas {pendant} [le film].|Jangan berbicara {selama} [film].|nə paʁ.le pa pɑ̃.dɑ̃ lə film
+Elle a fait ses devoirs {en} [vingt minutes].|Dia mengerjakan PR {dalam} [dua puluh menit].|ɛl a fɛ se də.vwaʁ ɑ̃ vɛ̃ mi.nyt
+Il est né {il y a} [trois mois].|Dia lahir [tiga bulan] {yang lalu}.|il ɛ ne il ja tʁwa mwa
+On se voit {dans} [deux semaines].|Kita bertemu [dua minggu] {lagi}.|ɔ̃ sə vwa dɑ̃ dø sə.mɛn
+J’ai attendu {pendant} [des heures].|Saya menunggu {selama} [berjam-jam].|ʒe a.tɑ̃.dy pɑ̃.dɑ̃ de.z‿œʁ
+#22
+*Je lis {avant de} [dormir].|Saya membaca {sebelum} [tidur].|ʒə li a.vɑ̃ də dɔʁ.miʁ
+*On se voit {après} [le travail].|Kita bertemu {sesudah} [kerja].|ɔ̃ sə vwa a.pʁɛ lə tʁa.vaj
+*Lave-toi les mains {avant} [le dîner].|Cuci tangan {sebelum} [makan malam].|lav.twa le mɛ̃ a.vɑ̃ lə di.ne
+Ferme la porte {avant de} [partir].|Tutup pintu {sebelum} [pergi].|fɛʁm la pɔʁt a.vɑ̃ də paʁ.tiʁ
+Nous jouons {après} [l’école].|Kami bermain {sesudah} [sekolah].|nu ʒwɔ̃ a.pʁɛ le.kɔl
+Réfléchis {avant de} [parler].|Berpikirlah {sebelum} [berbicara].|ʁe.fle.ʃi a.vɑ̃ də paʁ.le
+{Après} [le repas], il fait la vaisselle.|{Sesudah} [makan], dia mencuci piring.|a.pʁɛ lə ʁə.pa il fɛ la vɛ.sɛl
+Appelle-moi {avant} [midi].|Telepon saya {sebelum} [pukul dua belas].|a.pɛl.mwa a.vɑ̃ mi.di
+Elle boit un thé {avant de} [travailler].|Dia minum teh {sebelum} [bekerja].|ɛl bwa ɛ̃ te a.vɑ̃ də tʁa.va.je
+{Après} [la pluie], il fait beau.|{Sesudah} [hujan], cuacanya cerah.|a.pʁɛ la plɥi il fɛ bo
+Prends une douche {avant de} [sortir].|Mandilah {sebelum} [keluar].|pʁɑ̃ yn duʃ a.vɑ̃ də sɔʁ.tiʁ
+Il est fatigué {après} [le sport].|Dia lelah {sesudah} [olahraga].|il ɛ fa.ti.ɡe a.pʁɛ lə spɔʁ
+{Avant de} [manger], on dit bon appétit.|{Sebelum} [makan], orang mengucapkan selamat makan.|a.vɑ̃ də mɑ̃.ʒe ɔ̃ di bɔ̃ a.pe.ti
+Je rentre {après} [la réunion].|Saya pulang {sesudah} [rapat].|ʒə ʁɑ̃tʁ a.pʁɛ la ʁe.y.njɔ̃
+Achète les billets {avant} [samedi].|Beli tiketnya {sebelum} [Sabtu].|a.ʃɛt le bi.jɛ a.vɑ̃ sam.di
+Lisez la question {avant de} [répondre].|Bacalah pertanyaannya {sebelum} [menjawab].|li.ze la kɛs.tjɔ̃ a.vɑ̃ də ʁe.pɔ̃dʁ
+{Après} [les vacances], tout recommence.|{Sesudah} [liburan], semuanya mulai lagi.|a.pʁɛ le va.kɑ̃s tu ʁə.kɔ.mɑ̃s
+J’éteins la lumière {avant de} [fermer] les yeux.|Saya mematikan lampu {sebelum} [menutup] mata.|ʒe.tɛ̃ la ly.mjɛʁ a.vɑ̃ də fɛʁ.me le.z‿jø
+#23
+*Je suis en retard {à cause du} [bus].|Saya terlambat {gara-gara} [bus].|ʒə sɥi.z‿ɑ̃ ʁə.taʁ a koz dy bys
+*{Grâce à} [toi], j’ai réussi.|{Berkat} [kamu], saya berhasil.|ɡʁas a twa ʒe ʁe.y.si
+*Il pleut, {alors} je [reste] ici.|Hujan, {jadi} saya [tetap] di sini.|il plø a.lɔʁ ʒə ʁɛst i.si
+J’ai froid, {donc} je [ferme] la fenêtre.|Saya kedinginan, {jadi} saya [menutup] jendela.|ʒe fʁwa dɔ̃k ʒə fɛʁm la fə.nɛtʁ
+Le match est annulé {à cause de} [la pluie].|Pertandingan dibatalkan {gara-gara} [hujan].|lə matʃ ɛ.t‿a.ny.le a koz də la plɥi
+{Grâce à} [ce livre], j’apprends vite.|{Berkat} [buku ini], saya cepat belajar.|ɡʁas a sə livʁ ʒa.pʁɑ̃ vit
+Il est malade, {alors} il ne [vient] pas.|Dia sakit, {jadi} dia tidak [datang].|il ɛ ma.lad a.lɔʁ il nə vjɛ̃ pa
+Je n’ai pas dormi {à cause du} [bruit].|Saya tidak tidur {gara-gara} [suara bising].|ʒə ne pa dɔʁ.mi a koz dy bʁɥi
+C’est dimanche, {donc} on ne [travaille] pas.|Ini hari Minggu, {jadi} kami tidak [bekerja].|sɛ di.mɑ̃ʃ dɔ̃k ɔ̃ nə tʁa.vaj pa
+Elle a trouvé un travail {grâce à} [son ami].|Dia mendapat pekerjaan {berkat} [temannya].|ɛl a tʁu.ve ɛ̃ tʁa.vaj ɡʁas a sɔ̃.n‿a.mi
+J’avais faim, {alors} j’ai [mangé].|Saya lapar, {jadi} saya [makan].|ʒa.vɛ fɛ̃ a.lɔʁ ʒe mɑ̃.ʒe
+Nous sommes arrivés tard {à cause de} [la neige].|Kami tiba terlambat {gara-gara} [salju].|nu sɔm a.ʁi.ve taʁ a koz də la nɛʒ
+Le café est chaud, {donc} [attends] un peu.|Kopinya panas, {jadi} [tunggulah] sebentar.|lə ka.fe ɛ ʃo dɔ̃k a.tɑ̃ ɛ̃ pø
+{Grâce au} [médecin], elle va mieux.|{Berkat} [dokter], dia membaik.|ɡʁas o me.də.sɛ̃ ɛl va mjø
+Le magasin est fermé, {alors} on [rentre].|Tokonya tutup, {jadi} kami [pulang].|lə ma.ɡa.zɛ̃ ɛ fɛʁ.me a.lɔʁ ɔ̃ ʁɑ̃tʁ
+Il a perdu {à cause d’}[une erreur].|Dia kalah {gara-gara} [sebuah kesalahan].|il a pɛʁ.dy a koz dyn ɛ.ʁœʁ
+Tu es grand, {donc} tu [peux] m’aider.|Kamu tinggi, {jadi} kamu [bisa] membantu saya.|ty ɛ ɡʁɑ̃ dɔ̃k ty pø mɛ.de
+Je n’avais pas ton numéro, {alors} je suis [venu].|Saya tidak punya nomormu, {jadi} saya [datang].|ʒə na.vɛ pa tɔ̃ ny.me.ʁo a.lɔʁ ʒə sɥi və.ny
+#24
+*J’étudie {pour} [comprendre].|Saya belajar {untuk} [mengerti].|ʒe.ty.di puʁ kɔ̃.pʁɑ̃dʁ
+*Il court {pour} [être] en forme.|Dia berlari {supaya} [tetap] bugar.|il kuʁ puʁ ɛtʁ ɑ̃ fɔʁm
+*J’écris tout {pour ne pas} [oublier].|Saya menulis semuanya {supaya tidak} [lupa].|ʒe.kʁi tu puʁ nə pa.z‿u.bli.e
+Elle travaille {pour} [gagner] de l’argent.|Dia bekerja {untuk} [mendapat] uang.|ɛl tʁa.vaj puʁ ɡa.ɲe də laʁ.ʒɑ̃
+Je t’appelle {pour} [prendre] rendez-vous.|Saya meneleponmu {untuk} [membuat] janji.|ʒə ta.pɛl puʁ pʁɑ̃dʁ ʁɑ̃.de vu
+Nous partons tôt {pour} [éviter] les bouchons.|Kami berangkat pagi {untuk} [menghindari] macet.|nu paʁ.tɔ̃ to puʁ e.vi.te le bu.ʃɔ̃
+Il parle bas {pour ne pas} [réveiller] le bébé.|Dia berbicara pelan {supaya tidak} [membangunkan] bayi.|il paʁl ba puʁ nə pa ʁe.vɛ.je lə be.be
+J’ai besoin d’un stylo {pour} [écrire].|Saya perlu pena {untuk} [menulis].|ʒe bə.zwɛ̃ dɛ̃ sti.lo puʁ e.kʁiʁ
+{Pour} [aller] à la gare, tournez à droite.|{Untuk} [pergi] ke stasiun, beloklah ke kanan.|puʁ a.le a la ɡaʁ tuʁ.ne a dʁwat
+Ils économisent {pour} [acheter] une maison.|Mereka menabung {untuk} [membeli] rumah.|il.z‿e.kɔ.nɔ.miz puʁ aʃ.te yn mɛ.zɔ̃
+Mets un manteau {pour ne pas} [avoir] froid.|Pakailah mantel {supaya tidak} [kedinginan].|mɛ ɛ̃ mɑ̃.to puʁ nə pa.z‿a.vwaʁ fʁwa
+Elle est venue {pour} [voir] sa sœur.|Dia datang {untuk} [menemui] kakaknya.|ɛl ɛ və.ny puʁ vwaʁ sa sœʁ
+{Pour} [réussir], il faut travailler.|{Untuk} [berhasil], harus bekerja.|puʁ ʁe.y.siʁ il fo tʁa.va.je
+Je prends le métro {pour} [rentrer].|Saya naik metro {untuk} [pulang].|ʒə pʁɑ̃ lə me.tʁo puʁ ʁɑ̃.tʁe
+Marche vite {pour ne pas} [arriver] en retard.|Berjalanlah cepat {supaya tidak} [datang] terlambat.|maʁʃ vit puʁ nə pa.z‿a.ʁi.ve ɑ̃ ʁə.taʁ
+On va au parc {pour} [jouer].|Kami ke taman {untuk} [bermain].|ɔ̃ va o paʁk puʁ ʒwe
+Il ouvre la fenêtre {pour} [écouter] les oiseaux.|Dia membuka jendela {untuk} [mendengarkan] burung.|il uvʁ la fə.nɛtʁ puʁ e.ku.te le.z‿wa.zo
+J’achète des œufs {pour} [faire] un gâteau.|Saya membeli telur {untuk} [membuat] kue.|ʒa.ʃɛt de.z‿ø puʁ fɛʁ ɛ̃ ɡa.to
+#25
+*Il [parle] {lentement}.|Dia [berbicara] {dengan pelan}.|il paʁl lɑ̃t.mɑ̃
+*Je [dors] {bien}.|Saya [tidur] {nyenyak}.|ʒə dɔʁ bjɛ̃
+*Elle [répond] {poliment}.|Dia [menjawab] {dengan sopan}.|ɛl ʁe.pɔ̃ pɔ.li.mɑ̃
+[Fermez] la porte {doucement}.|[Tutup] pintunya {dengan pelan}.|fɛʁ.me la pɔʁt dus.mɑ̃
+{Normalement}, je [mange] à midi.|{Biasanya} saya [makan] pukul dua belas.|nɔʁ.mal.mɑ̃ ʒə mɑ̃ʒ a mi.di
+Il [conduit] {prudemment} la nuit.|Dia [menyetir] {dengan hati-hati} malam hari.|il kɔ̃.dɥi pʁy.da.mɑ̃ la nɥi
+{Heureusement}, le bus [arrive].|{Untungnya} busnya [datang].|ø.ʁøz.mɑ̃ lə bys a.ʁiv
+On [trouve] {facilement} l’hôtel.|Hotelnya [ditemukan] {dengan mudah}.|ɔ̃ tʁuv fa.sil.mɑ̃ lo.tɛl
+{Malheureusement}, il [pleut] aujourd’hui.|{Sayangnya} [hujan] hari ini.|ma.lø.ʁøz.mɑ̃ il plø o.ʒuʁ.dɥi
+Elle [chante] {vraiment} bien.|Dia {benar-benar} pandai [menyanyi].|ɛl ʃɑ̃t vʁɛ.mɑ̃ bjɛ̃
+Nous [voyageons] {rarement} en avion.|Kami {jarang} [bepergian] naik pesawat.|nu vwa.ja.ʒɔ̃ ʁaʁ.mɑ̃ ɑ̃.n‿a.vjɔ̃
+Il [marche] {rapidement} vers la gare.|Dia [berjalan] {dengan cepat} ke stasiun.|il maʁʃ ʁa.pid.mɑ̃ vɛʁ la ɡaʁ
+J’[attends] {seulement} mon frère.|Saya {hanya} [menunggu] kakak saya.|ʒa.tɑ̃ sœl.mɑ̃ mɔ̃ fʁɛʁ
+Tu [cours] très {vite} !|Kamu [berlari] {cepat} sekali!|ty kuʁ tʁɛ vit
+Elle [écoute] {attentivement} le professeur.|Dia [mendengarkan] guru {dengan saksama}.|ɛl e.kut a.tɑ̃.tiv.mɑ̃ lə pʁɔ.fɛ.sœʁ
+Je [vois] {mal} sans lunettes.|Tanpa kacamata saya [melihat] {kurang jelas}.|ʒə vwa mal sɑ̃ ly.nɛt
+Les enfants [jouent] {calmement}.|Anak-anak [bermain] {dengan tenang}.|le.z‿ɑ̃.fɑ̃ ʒu kal.mə.mɑ̃
+Il [vient] {probablement} demain.|Dia {kemungkinan} [datang] besok.|il vjɛ̃ pʁɔ.ba.blə.mɑ̃ də.mɛ̃
+#26
+*Je {commence à} [comprendre].|Saya {mulai} [mengerti].|ʒə kɔ.mɑ̃s a kɔ̃.pʁɑ̃dʁ
+*J’ai {oublié de} [fermer] la porte.|Saya {lupa} [menutup] pintu.|ʒe u.bli.e də fɛʁ.me la pɔʁt
+*Elle {apprend à} [nager].|Dia {belajar} [berenang].|ɛl a.pʁɑ̃ a na.ʒe
+Il {essaie de} [dormir].|Dia {mencoba} [tidur].|il e.sɛ də dɔʁ.miʁ
+Nous avons {fini de} [manger].|Kami {selesai} [makan].|nu.z‿a.vɔ̃ fi.ni də mɑ̃.ʒe
+Tu m’{aides à} [laver] la voiture ?|Kamu {membantu} saya [mencuci] mobil?|ty mɛd a la.ve la vwa.tyʁ
+{Arrête de} [crier], s’il te plaît.|Tolong {berhenti} [berteriak].|a.ʁɛt də kʁi.e sil tə plɛ
+Il {commence à} [pleuvoir].|{Mulai} [hujan].|il kɔ.mɑ̃s a plø.vwaʁ
+Elle a {décidé de} [partir].|Dia {memutuskan} [pergi].|ɛl a de.si.de də paʁ.tiʁ
+J’ai {réussi à} [ouvrir] la boîte.|Saya {berhasil} [membuka] kotaknya.|ʒe ʁe.y.si a u.vʁiʁ la bwat
+N’{oublie} pas {de} [prendre] ton parapluie.|Jangan {lupa} [membawa] payungmu.|nu.bli pa də pʁɑ̃dʁ tɔ̃ pa.ʁa.plɥi
+Mon fils {apprend à} [lire].|Anak saya {belajar} [membaca].|mɔ̃ fis a.pʁɑ̃ a liʁ
+Je vais {essayer de} [venir].|Saya akan {mencoba} [datang].|ʒə vɛ e.sɛ.je də və.niʁ
+Il a {arrêté de} [fumer].|Dia sudah {berhenti} [merokok].|il a a.ʁɛ.te də fy.me
+Vous {continuez à} [travailler] ici ?|Anda {terus} [bekerja] di sini?|vu kɔ̃.ti.nɥe a tʁa.va.je i.si
+Elle {rêve de} [visiter] le Japon.|Dia {bermimpi} [mengunjungi] Jepang.|ɛl ʁɛv də vi.zi.te lə ʒa.pɔ̃
+Mon ami m’{apprend à} [cuisiner].|Teman saya {mengajari} saya [memasak].|mɔ̃.n‿a.mi ma.pʁɑ̃ a kɥi.zi.ne
+On a {décidé de} [rester] à la maison.|Kami {memutuskan} [tinggal] di rumah.|ɔ̃.n‿a de.si.de də ʁɛs.te a la mɛ.zɔ̃
+#27
+*{Avez-vous} [une chambre] ?|{Apakah Anda punya} [kamar]?|a.ve vu yn ʃɑ̃bʁ
+*Où {habite-t-il} [maintenant] ?|Di mana {dia tinggal} [sekarang]?|u a.bit.t‿il mɛ̃t.nɑ̃
+*{Veux-tu} [du thé] ?|{Apakah kamu mau} [teh]?|vø ty dy te
+Quand {partez-vous} [en vacances] ?|Kapan {Anda pergi} [berlibur]?|kɑ̃ paʁ.te vu ɑ̃ va.kɑ̃s
+{Êtes-vous} [français] ou belge ?|{Apakah Anda} [orang Prancis] atau orang Belgia?|ɛt vu fʁɑ̃.sɛ u bɛlʒ
+Comment {allez-vous} [ce matin] ?|Bagaimana {kabar Anda} [pagi ini]?|kɔ.mɑ̃ a.le vu sə ma.tɛ̃
+{Parle-t-elle} [anglais] au travail ?|{Apakah dia berbicara} [bahasa Inggris] di tempat kerja?|paʁl.t‿ɛl ɑ̃.ɡlɛ o tʁa.vaj
+{As-tu} [un stylo] ?|{Apakah kamu punya} [pena]?|a ty ɛ̃ sti.lo
+Que {faites-vous} [ce soir] ?|Apa yang {kalian lakukan} [malam ini]?|kə fɛt vu sə swaʁ
+{Peut-on} [entrer] par ici ?|{Bolehkah kami} [masuk] lewat sini?|pø.t‿ɔ̃ ɑ̃.tʁe paʁ i.si
+Où {vas-tu} [si vite] ?|{Kamu pergi} ke mana [secepat itu]?|u va ty si vit
+{Aimez-vous} [la musique] ?|{Apakah Anda suka} [musik]?|ɛ.me vu la my.zik
+Quel âge {a-t-il} [cette année] ?|Berapa {umurnya} [tahun ini]?|kɛl aʒ a.t‿il sɛt a.ne
+{Pouvez-vous} [m’aider] ?|{Bisakah Anda} [membantu saya]?|pu.ve vu mɛ.de
+Pourquoi {pleures-tu} [encore] ?|Mengapa {kamu menangis} [lagi]?|puʁ.kwa plœʁ ty ɑ̃.kɔʁ
+{Connaissez-vous} [ce quartier] ?|{Apakah Anda tahu} [lingkungan ini]?|kɔ.nɛ.se vu sə kaʁ.tje
+Que {veut-elle} [manger] ?|{Dia mau} [makan] apa?|kə vø.t‿ɛl mɑ̃.ʒe
+{Est-il} [malade] aujourd’hui ?|{Apakah dia} [sakit] hari ini?|ɛ.t‿il ma.lad o.ʒuʁ.dɥi
+#28
+*C’est [une table] {en bois}.|Itu [meja] {kayu}.|sɛ.t‿yn tabl ɑ̃ bwa
+*Je voudrais [un verre] {d’eau}.|Saya ingin [segelas] {air}.|ʒə vu.dʁɛ ɛ̃ vɛʁ do
+*Où est ma [brosse] {à dents} ?|Di mana [sikat] {gigi} saya?|u ɛ ma bʁɔs a dɑ̃
+Elle porte [un pull] {en laine}.|Dia memakai [sweter] {wol}.|ɛl pɔʁt ɛ̃ pyl ɑ̃ lɛn
+Une [tasse] {de café}, s’il vous plaît.|[Secangkir] {kopi}, tolong.|yn tas də ka.fe sil vu plɛ
+J’aime [la glace] {au chocolat}.|Saya suka [es krim] {cokelat}.|ʒɛm la ɡlas o ʃɔ.kɔ.la
+Il a acheté [un sac] {en cuir}.|Dia membeli [tas] {kulit}.|il a aʃ.te ɛ̃ sak ɑ̃ kɥiʁ
+Prends [une bouteille] {de lait}.|Ambil [sebotol] {susu}.|pʁɑ̃ yn bu.tɛj də lɛ
+Il faut [une cuillère] {à soupe} de sucre.|Perlu satu [sendok] {makan} gula.|il fo yn kɥi.jɛʁ a sup də sykʁ
+C’est [une bague] {en or}.|Itu [cincin] {emas}.|sɛ.t‿yn baɡ ɑ̃.n‿ɔʁ
+J’ai [un cours] {de français}.|Saya ada [kelas] {bahasa Prancis}.|ʒe ɛ̃ kuʁ də fʁɑ̃.sɛ
+Nous prenons [une tarte] {aux pommes}.|Kami memesan [pai] {apel}.|nu pʁə.nɔ̃ yn taʁt o pɔm
+Voici [des verres] {en plastique}.|Ini [gelas-gelas] {plastik}.|vwa.si de vɛʁ ɑ̃ plas.tik
+Donne-moi [un morceau] {de pain}.|Beri saya [sepotong] {roti}.|dɔn.mwa ɛ̃ mɔʁ.so də pɛ̃
+Elle a [une machine] {à laver}.|Dia punya [mesin] {cuci}.|ɛl a yn ma.ʃin a la.ve
+C’est [une maison] {en pierre}.|Itu [rumah] {batu}.|sɛ.t‿yn mɛ.zɔ̃ ɑ̃ pjɛʁ
+Il boit [un jus] {d’orange}.|Dia minum [jus] {jeruk}.|il bwa ɛ̃ ʒy dɔ.ʁɑ̃ʒ
+J’ai perdu [mes lunettes] {de soleil}.|[Kacamata] {hitam} saya hilang.|ʒe pɛʁ.dy me ly.nɛt də sɔ.lɛj

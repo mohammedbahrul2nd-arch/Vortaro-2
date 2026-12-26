@@ -1,0 +1,401 @@
+// DIBUAT oleh tools/gsb_tanda.py dari tools/pt_src/kalimat_A2.txt; jangan edit manual.
+#0 [2warna]
+Meu avô era médico. | Kakek saya dulu dokter. | era | dulu // dokter |  | era // médico
+A casa tinha três quartos. | Rumah itu dulu punya tiga kamar. | tinha | dulu punya // kamar |  | tinha // quartos
+Aos domingos a gente ia à praia. | Dulu setiap Minggu kami pergi ke pantai. | ia#1 | Dulu … pergi // pantai |  | ia#1 // praia
+Eles eram muito amigos. | Dulu mereka berteman akrab. | eram | Dulu // berteman |  | eram // amigos
+Eu não tinha dinheiro naquela época. | Waktu itu saya tidak punya uang. | tinha | tidak punya // uang |  | tinha // dinheiro
+A cidade era mais tranquila. | Dulu kotanya lebih tenang. | era | Dulu // tenang |  | era // tranquila
+Meu pai ia ao trabalho a pé. | Dulu ayah saya pergi bekerja jalan kaki. | ia | Dulu … pergi // bekerja |  | ia // trabalho
+Vocês tinham aula de manhã? | Dulu kalian ada kelas pagi? | tinham | Dulu … ada // kelas |  | tinham // aula
+A comida era muito boa. | Makanannya dulu sangat enak. | era | dulu // enak |  | era // boa
+Os turistas vinham da Argentina. | Dulu para turis datang dari Argentina. | vinham | Dulu … datang // Argentina |  | vinham // Argentina
+Quando eu tinha dez anos, morava em Recife. | Waktu umur saya masih sepuluh, saya tinggal di Recife. | tinha | masih // umur |  | tinha // anos
+Minha avó punha flores na mesa. | Dulu nenek saya menaruh bunga di meja. | punha | Dulu … menaruh // bunga |  | punha // flores
+Era tarde e chovia. | Waktu itu sudah larut dan hujan. | Era | Waktu itu // larut |  | Era // tarde
+Nós íamos ao cinema toda semana. | Dulu setiap minggu kami pergi ke bioskop. | íamos | Dulu … pergi // bioskop |  | íamos // cinema
+O hotel tinha piscina. | Hotel itu dulu punya kolam renang. | tinha | dulu punya // kolam renang |  | tinha // piscina
+#1 [2warna]
+Ela lia quando o telefone tocou. | Dia sedang membaca ketika telepon berbunyi. | tocou | berbunyi // sedang membaca |  | tocou // lia
+Nós jantávamos quando ele chegou. | Kami sedang makan malam ketika dia tiba. | chegou | tiba // sedang makan malam |  | chegou // jantávamos
+Eu andava na rua e vi a Ana. | Saya sedang berjalan di jalan dan melihat Ana. | vi | melihat // sedang berjalan |  | vi // andava
+Eles moravam aqui quando a escola abriu. | Mereka tinggal di sini ketika sekolah dibuka. | abriu | dibuka // tinggal |  | abriu // moravam
+Eu cozinhava quando a luz acabou. | Saya sedang memasak ketika listrik padam. | acabou | padam // sedang memasak |  | acabou // cozinhava
+As crianças brincavam e começou a chover. | Anak-anak sedang bermain dan hujan mulai turun. | começou | mulai // sedang bermain |  | começou // brincavam
+Quando acordei, fazia sol. | Ketika saya bangun, hari cerah. | acordei | bangun // hari cerah |  | acordei // fazia
+Ele dirigia quando perdeu a chave. | Dia sedang menyetir ketika kehilangan kunci. | perdeu | kehilangan // sedang menyetir |  | perdeu // dirigia
+Nós esperávamos o ônibus quando choveu. | Kami sedang menunggu bus ketika hujan turun. | choveu | hujan turun // sedang menunggu |  | choveu // esperávamos
+Ela trabalhava no banco e conheceu o marido. | Dia bekerja di bank dan berkenalan dengan suaminya. | conheceu | berkenalan // bekerja |  | conheceu // trabalhava
+Eu estava em casa quando você passou. | Saya ada di rumah ketika kamu lewat. | passou | lewat // ada |  | passou // estava
+O bebê dormia, mas acordou com o barulho. | Bayinya sedang tidur, tetapi terbangun karena bising. | acordou | terbangun // sedang tidur |  | acordou // dormia
+Quando o trem partiu, nós conversávamos. | Ketika kereta berangkat, kami sedang mengobrol. | partiu | berangkat // sedang mengobrol |  | partiu // conversávamos
+A gente passeava no parque quando encontrou o João. | Kami sedang berjalan-jalan di taman ketika bertemu João. | encontrou | bertemu // sedang berjalan-jalan |  | encontrou // passeava
+Eu estudava quando a visita chegou. | Saya sedang belajar ketika tamu datang. | chegou | datang // sedang belajar |  | chegou // estudava
+#2 [2warna]
+Ela estava tomando banho. | Waktu itu dia sedang mandi. | estava | sedang // mandi |  | estava // tomando
+Nós estávamos vendo o jogo. | Waktu itu kami sedang menonton pertandingan. | estávamos | sedang // menonton |  | estávamos // vendo
+Às oito eu estava jantando. | Pukul delapan saya sedang makan malam. | estava | sedang // makan malam |  | estava // jantando
+As crianças estavam correndo no parque. | Anak-anak sedang berlari di taman. | estavam | sedang // berlari |  | estavam // correndo
+Você estava falando com quem? | Waktu itu kamu sedang berbicara dengan siapa? | estava | sedang // berbicara |  | estava // falando
+Meu irmão estava consertando o carro. | Kakak saya sedang memperbaiki mobil waktu itu. | estava | sedang // memperbaiki |  | estava // consertando
+Estava chovendo muito ontem à noite. | Tadi malam sedang hujan deras. | Estava | sedang // hujan |  | Estava // chovendo
+Os alunos estavam escrevendo. | Waktu itu para siswa sedang menulis. | estavam | sedang // menulis |  | estavam // escrevendo
+Eu estava esperando o ônibus na chuva. | Waktu itu saya sedang menunggu bus di bawah hujan. | estava | sedang // menunggu |  | estava // esperando
+Minha mãe estava fazendo um bolo. | Waktu itu Ibu sedang membuat kue. | estava | sedang // membuat |  | estava // fazendo
+Vocês estavam ouvindo música? | Waktu itu kalian sedang mendengarkan musik? | estavam | sedang // mendengarkan |  | estavam // ouvindo
+A Maria estava lendo na cama. | Waktu itu Maria sedang membaca di tempat tidur. | estava | sedang // membaca |  | estava // lendo
+O gato estava olhando pela janela. | Waktu itu kucing sedang melihat lewat jendela. | estava | sedang // melihat |  | estava // olhando
+Nós estávamos voltando para casa. | Waktu itu kami sedang pulang ke rumah. | estávamos | sedang // pulang |  | estávamos // voltando
+Ele estava procurando os óculos. | Waktu itu dia sedang mencari kacamata. | estava | sedang // mencari |  | estava // procurando
+#3 [2warna]
+Eu queria reservar uma mesa. | Saya mau memesan meja. | queria | mau // memesan |  | queria // reservar
+Você poderia repetir? | Bisakah Anda mengulang? | poderia | Bisakah // mengulang |  | poderia // repetir
+Nós queríamos dois ingressos. | Kami mau dua tiket masuk. | queríamos | mau // tiket masuk |  | queríamos // ingressos
+O senhor podia me ajudar? | Bisakah Bapak membantu saya? | podia | Bisakah // membantu |  | podia // ajudar
+Gostaria de experimentar esta camisa. | Saya ingin mencoba kemeja ini. | Gostaria de | ingin // mencoba |  | Gostaria de // experimentar
+Eu queria saber o preço. | Saya ingin tahu harganya. | queria | ingin // tahu |  | queria // saber
+Vocês poderiam esperar um pouco? | Bisakah kalian menunggu sebentar? | poderiam | Bisakah // menunggu |  | poderiam // esperar
+A senhora gostaria de sentar? | Apakah Ibu ingin duduk? | gostaria de | ingin // duduk |  | gostaria de // sentar
+Eu queria trocar dinheiro. | Saya mau menukar uang. | queria | mau // menukar |  | queria // trocar
+Você podia falar mais devagar? | Bisakah kamu berbicara lebih pelan? | podia | Bisakah // berbicara |  | podia // falar
+Gostaríamos de ver o cardápio de sobremesas. | Kami ingin melihat menu hidangan penutup. | Gostaríamos de | ingin // melihat |  | Gostaríamos de // ver
+Eu queria marcar uma consulta. | Saya mau membuat janji dengan dokter. | queria | mau // membuat janji |  | queria // marcar
+Você poderia tirar uma foto? | Bisakah Anda mengambil foto? | poderia | Bisakah // mengambil |  | poderia // tirar
+Eu queria um quarto com banheiro. | Saya mau kamar dengan kamar mandi. | queria | mau // kamar mandi |  | queria // banheiro
+A gente gostaria de pagar a conta. | Kami ingin membayar tagihan. | gostaria de | ingin // membayar |  | gostaria de // pagar
+#4 [2warna]
+Nós já tínhamos comido quando ele ligou. | Kami sudah makan ketika dia menelepon. | já tínhamos | sudah // makan |  | já tínhamos // comido
+O trem já tinha partido. | Waktu itu keretanya sudah berangkat. | já tinha | sudah // berangkat |  | já tinha // partido
+Eles tinham esquecido a chave. | Waktu itu mereka sudah lupa kuncinya. | tinham | sudah // lupa |  | tinham // esquecido
+Eu ainda não tinha terminado a prova. | Waktu itu saya belum menyelesaikan ujian. | ainda não tinha | belum // menyelesaikan |  | ainda não tinha // terminado
+A loja já tinha fechado. | Waktu itu tokonya sudah tutup. | já tinha | sudah // tutup |  | já tinha // fechado
+Você já tinha estado no Brasil? | Apakah kamu sudah pernah ke Brasil waktu itu? | já tinha | sudah // ke |  | já tinha // estado
+Meu pai tinha comprado pão. | Ayah sudah membeli roti waktu itu. | tinha | sudah // membeli |  | tinha // comprado
+Quando acordei, a chuva tinha parado. | Ketika saya bangun, hujannya sudah berhenti. | tinha | sudah // berhenti |  | tinha // parado
+Ela nunca tinha viajado sozinha. | Dia belum pernah bepergian sendirian waktu itu. | nunca tinha | belum pernah // bepergian |  | nunca tinha // viajado
+Nós tínhamos guardado o dinheiro. | Waktu itu kami sudah menyimpan uangnya. | tínhamos | sudah // menyimpan |  | tínhamos // guardado
+O médico já tinha ido embora. | Waktu itu dokternya sudah pergi. | já tinha | sudah // pergi |  | já tinha // ido
+Eu tinha perdido o passaporte. | Waktu itu paspor saya sudah hilang. | tinha | sudah // hilang |  | tinha // perdido
+Vocês já tinham lido esse livro? | Apakah kalian sudah membaca buku itu waktu itu? | já tinham | sudah // membaca |  | já tinham // lido
+As visitas ainda não tinham chegado. | Waktu itu tamunya belum tiba. | ainda não tinham | belum // tiba |  | ainda não tinham // chegado
+Ele já tinha dormido duas horas. | Waktu itu dia sudah tidur dua jam. | já tinha | sudah // tidur |  | já tinha // dormido
+#5 [2warna]
+As janelas estão abertas. | Jendelanya terbuka. | abertas | terbuka // Jendelanya |  | abertas // janelas
+O carro está quebrado. | Mobilnya rusak. | quebrado | rusak // Mobilnya |  | quebrado // carro
+A carta está escrita em português. | Suratnya tertulis dalam bahasa Portugis. | escrita | tertulis // Suratnya |  | escrita // carta
+Os quartos estão ocupados. | Kamar-kamarnya terisi. | ocupados | terisi // Kamar-kamarnya |  | ocupados // quartos
+O bolo já está cortado. | Kuenya sudah terpotong. | cortado | terpotong // Kuenya |  | cortado // bolo
+A mesa está posta. | Mejanya sudah ditata. | posta | ditata // Mejanya |  | posta // mesa
+O museu está fechado às segundas. | Museumnya tutup setiap Senin. | fechado | tutup // Museumnya |  | fechado // museu
+Meus sapatos estão molhados. | Sepatu saya basah. | molhados | basah // Sepatu |  | molhados // sapatos
+O banheiro está limpo. | Kamar mandinya bersih. | limpo | bersih // Kamar mandinya |  | limpo // banheiro
+As contas estão pagas. | Tagihannya sudah dibayar. | pagas | sudah dibayar // Tagihannya |  | pagas // contas
+O ingresso está incluído no preço. | Tiket masuknya termasuk dalam harga. | incluído | termasuk // Tiket masuknya |  | incluído // ingresso
+A televisão está ligada. | Televisinya menyala. | ligada | menyala // Televisinya |  | ligada // televisão
+Os bancos estão abertos agora. | Bank sekarang buka. | abertos | buka // Bank |  | abertos // bancos
+O vidro está quebrado, cuidado! | Kacanya pecah, hati-hati! | quebrado | pecah // Kacanya |  | quebrado // vidro
+A reunião está marcada para as três. | Rapatnya dijadwalkan pukul tiga. | marcada | dijadwalkan // Rapatnya |  | marcada // reunião
+#6 [2warna]
+Não abra a janela. | Jangan buka jendela. | Não | Jangan // buka |  | Não // abra
+Não esqueça o guarda-chuva. | Jangan lupa payungnya. | Não | Jangan // lupa |  | Não // esqueça
+Não corram na escola. | Jangan berlari di sekolah. | Não | Jangan // berlari |  | Não // corram
+Não faça barulho. | Jangan membuat berisik. | Não | Jangan // membuat |  | Não // faça
+Não beba essa água. | Jangan minum air itu. | Não | Jangan // minum |  | Não // beba
+Não fume aqui. | Jangan merokok di sini. | Não | Jangan // merokok |  | Não // fume
+Não toque no quadro. | Jangan menyentuh lukisannya. | Não | Jangan // menyentuh |  | Não // toque
+Não tenha medo. | Jangan takut. | Não | Jangan // takut |  | Não // tenha
+Não diga nada. | Jangan berkata apa-apa. | Não | Jangan // berkata |  | Não // diga
+Não chegue tarde. | Jangan datang terlambat. | Não | Jangan // datang |  | Não // chegue
+Não use o celular na aula. | Jangan memakai ponsel di kelas. | Não | Jangan // memakai |  | Não // use
+Não deixe a porta aberta. | Jangan membiarkan pintu terbuka. | Não | Jangan // membiarkan |  | Não // deixe
+Não compre mais pão. | Jangan membeli roti lagi. | Não | Jangan // membeli |  | Não // compre
+Não entrem sem bater. | Jangan masuk tanpa mengetuk. | Não | Jangan // masuk |  | Não // entrem
+Não se preocupe, está tudo bem. | Jangan khawatir, semuanya baik-baik saja. | Não | Jangan // khawatir |  | Não // se preocupe
+#7 [2warna]
+O ônibus deve chegar logo. | Busnya pasti segera tiba. | deve | pasti // tiba |  | deve // chegar
+Isso pode ser perigoso. | Itu mungkin berbahaya. | pode | mungkin // berbahaya |  | pode // ser
+Eles devem ter uns trinta anos. | Umur mereka kira-kira sekitar tiga puluh. | devem | kira-kira // sekitar |  | devem // ter
+A chave pode estar na bolsa. | Kuncinya mungkin ada di tas. | pode | mungkin // ada |  | pode // estar
+Amanhã deve fazer sol. | Besok kemungkinan besar cerah. | deve | kemungkinan besar // cerah |  | deve // fazer
+Esse restaurante deve ser caro. | Restoran itu pasti mahal. | deve | pasti // mahal |  | deve // ser
+O voo pode atrasar. | Penerbangannya mungkin terlambat. | pode | mungkin // terlambat |  | pode // atrasar
+O João deve saber a resposta. | João pasti tahu jawabannya. | deve | pasti // tahu |  | deve // saber
+A loja pode estar fechada. | Tokonya mungkin sudah tutup. | pode | mungkin // sudah |  | pode // estar
+Vocês devem conhecer essa música. | Kalian pasti kenal lagu itu. | devem | pasti // kenal |  | devem // conhecer
+A prova pode ser difícil. | Ujiannya mungkin sulit. | pode | mungkin // sulit |  | pode // ser
+Ele deve morar perto daqui. | Dia pasti tinggal dekat sini. | deve | pasti // tinggal |  | deve // morar
+Sua mãe deve ter saudade. | Ibumu pasti rindu. | deve | pasti // rindu |  | deve // ter
+Eu posso chegar atrasado. | Saya mungkin datang terlambat. | posso | mungkin // datang |  | posso // chegar
+Essa blusa deve ficar bem em você. | Blus itu pasti cocok untukmu. | deve | pasti // cocok |  | deve // ficar
+#8 [2warna]
+Nós andamos comendo fora. | Akhir-akhir ini kami sering makan di luar. | andamos | Akhir-akhir ini // makan |  | andamos // comendo
+Eles andam viajando bastante. | Akhir-akhir ini mereka banyak bepergian. | andam | Akhir-akhir ini // bepergian |  | andam // viajando
+Meu filho anda estudando mais. | Akhir-akhir ini anak saya lebih banyak belajar. | anda | Akhir-akhir ini // belajar |  | anda // estudando
+Eu ando pensando em você. | Akhir-akhir ini saya memikirkanmu. | ando#1 | Akhir-akhir ini // memikirkanmu |  | ando#1 // pensando
+O carro anda fazendo barulho. | Akhir-akhir ini mobilnya berbunyi. | anda | Akhir-akhir ini // berbunyi |  | anda // fazendo
+Você anda chegando tarde. | Akhir-akhir ini kamu datang terlambat. | anda | Akhir-akhir ini // datang |  | anda // chegando
+Ela anda procurando emprego. | Akhir-akhir ini dia mencari pekerjaan. | anda | Akhir-akhir ini // mencari |  | anda // procurando
+As crianças andam brigando muito. | Akhir-akhir ini anak-anak sering bertengkar. | andam | Akhir-akhir ini // bertengkar |  | andam // brigando
+Eu ando ouvindo música brasileira. | Akhir-akhir ini saya mendengarkan musik Brasil. | ando | Akhir-akhir ini // mendengarkan |  | ando // ouvindo
+Meu avô anda esquecendo as coisas. | Akhir-akhir ini Kakek sering lupa. | anda | Akhir-akhir ini // lupa |  | anda // esquecendo
+A gente anda gastando demais. | Akhir-akhir ini kami menghabiskan uang terlalu banyak. | anda | Akhir-akhir ini // menghabiskan |  | anda // gastando
+O tempo anda mudando rápido. | Akhir-akhir ini cuaca cepat berubah. | anda | Akhir-akhir ini // berubah |  | anda // mudando
+Vocês andam vendo essa série? | Belakangan ini kalian menonton serial itu? | andam | Belakangan ini // menonton |  | andam // vendo
+Minha irmã anda cozinhando em casa. | Akhir-akhir ini kakak saya memasak di rumah. | anda | Akhir-akhir ini // memasak |  | anda // cozinhando
+Eu ando bebendo mais água. | Akhir-akhir ini saya lebih banyak minum air. | ando | Akhir-akhir ini // minum |  | ando // bebendo
+#9 [2warna]
+Eu te amo. | Saya mencintaimu. | te | mu // mencintai |  | te // amo
+Você pode me ajudar? | Bisakah kamu membantu saya? | me | saya // membantu |  | me // ajudar
+O filme é bom, quero vê-lo. | Filmnya bagus, saya ingin menontonnya. | -lo | nya#2 // menonton |  | -lo // vê
+Meus pais me visitaram ontem. | Orang tua saya mengunjungi saya kemarin. | me#2 | saya#2 // mengunjungi |  | me#2 // visitaram
+A mala é pesada, vou levá-la. | Kopernya berat, saya akan membawanya. | -la | nya#2 // membawa |  | -la // levá
+Eu te espero na porta. | Saya menunggumu di pintu. | te | mu // menunggu |  | te // espero
+O professor nos conhece. | Guru mengenal kami. | nos | kami // mengenal |  | nos // conhece
+Os livros? Vou lê-los depois. | Bukunya? Akan saya baca itu nanti. | -los | itu // baca |  | -los // lê
+Ninguém me entende. | Tidak ada yang mengerti saya. | me | saya // mengerti |  | me // entende
+Ela o encontrou no mercado. | Dia bertemu dengannya di pasar. | o#1 | nya // bertemu |  | o#1 // encontrou
+Preciso da chave, mas não consigo achá-la. | Saya perlu kunci, tetapi tidak bisa menemukannya. | -la | nya // menemukan |  | -la // achá
+Ele a chamou para dançar. | Dia mengajaknya menari. | a#1 | nya // mengajak |  | a#1 // chamou
+Meu tio nos levou ao aeroporto. | Paman mengantar kami ke bandara. | nos | kami // mengantar |  | nos // levou
+Eu os conheço há anos. | Saya mengenal mereka bertahun-tahun. | os#1 | mereka // mengenal |  | os#1 // conheço
+A senhora pode me ouvir? | Apakah Ibu bisa mendengar saya? | me | saya // mendengar |  | me // ouvir
+#10 [2warna]
+Meu avô nos contou uma história. | Kakek menceritakan kisah kepada kami. | nos | kepada kami // menceritakan |  | nos // contou
+Eu vou mandar a foto para você. | Saya akan mengirim fotonya kepadamu. | para você | kepadamu // mengirim |  | para você // mandar
+Você me empresta a caneta? | Kamu bisa meminjamkan pena kepada saya? | me | kepada saya // meminjamkan |  | me // empresta
+Ele lhe ofereceu um café. | Dia menawarkan kopi kepadanya. | lhe | kepadanya // menawarkan |  | lhe // ofereceu
+Nós compramos flores para ela. | Kami membeli bunga untuknya. | para ela | untuknya // membeli |  | para ela // compramos
+Minha amiga me escreveu ontem. | Teman saya menulis kepada saya kemarin. | me | kepada saya // menulis |  | me // escreveu
+Explique o problema para mim. | Jelaskan masalahnya kepada saya. | para mim | kepada saya // Jelaskan |  | para mim // Explique
+O garçom nos trouxe o cardápio. | Pelayan membawakan kami menu. | nos | kami // membawakan |  | nos // trouxe
+Eu te mostro a cidade amanhã. | Besok saya tunjukkan kota ini kepadamu. | te | kepadamu // tunjukkan |  | te // mostro
+Ela ensina inglês para eles. | Dia mengajar bahasa Inggris kepada mereka. | para eles | kepada mereka // mengajar |  | para eles // ensina
+O médico me receitou um remédio. | Dokter meresepkan obat untuk saya. | me | untuk saya // meresepkan |  | me // receitou
+Já respondi para vocês. | Saya sudah menjawab kepada kalian. | para vocês | kepada kalian // menjawab |  | para vocês // respondi
+Meu pai me pediu ajuda. | Ayah meminta bantuan kepada saya. | me#2 | kepada saya // meminta |  | me#2 // pediu
+Quem lhe vendeu este carro? | Siapa yang menjual mobil ini kepada Anda? | lhe | kepada Anda // menjual |  | lhe // vendeu
+Eu fiz um bolo para você. | Saya membuat kue untukmu. | para você | untukmu // membuat |  | para você // fiz
+#11 [2warna]
+Ela mora conosco. | Dia tinggal bersama kami. | conosco | bersama kami // tinggal |  | conosco // mora
+Não vá embora sem mim. | Jangan pergi tanpa saya. | sem mim | tanpa saya // pergi |  | sem mim // embora
+Quero conversar com ele. | Saya ingin mengobrol dengannya. | com ele | dengannya // mengobrol |  | com ele // conversar
+O bebê gosta de mim. | Bayinya suka pada saya. | de mim | pada saya // suka |  | de mim // gosta
+Meu irmão trabalha comigo. | Kakak saya bekerja bersama saya. | comigo | bersama saya // bekerja |  | comigo // trabalha
+Eles falaram de nós. | Mereka membicarakan kami. | de nós | kami // membicarakan |  | de nós // falaram
+Tenho uma carta para ela. | Saya punya surat untuknya. | para ela | untuknya // surat |  | para ela // carta
+A mesa perto de mim está livre. | Meja di dekat saya kosong. | perto de mim | di dekat saya // Meja |  | perto de mim // mesa
+Ninguém confia nele. | Tidak ada yang percaya kepadanya. | nele | kepadanya // percaya |  | nele // confia
+O cachorro dorme comigo. | Anjingnya tidur bersama saya. | comigo | bersama saya // tidur |  | comigo // dorme
+Venha jantar conosco. | Mari makan malam bersama kami. | conosco | bersama kami // makan malam |  | conosco // jantar
+Eu preciso de você. | Saya membutuhkan kamu. | de você | kamu // membutuhkan |  | de você // preciso
+Para mim, o português é fácil. | Bagi saya bahasa Portugis mudah. | mim | Bagi saya // bahasa Portugis |  | mim // português
+Ela dançou com ele a noite toda. | Dia menari dengannya sepanjang malam. | com ele | dengannya // menari |  | com ele // dançou
+Isso depende de vocês. | Itu tergantung pada kalian. | de vocês | pada kalian // tergantung |  | de vocês // depende
+#12 [2warna]
+O homem que está ali é meu tio. | Pria yang ada di sana paman saya. | que | yang // Pria |  | que // homem
+Esta é a escola onde estudei. | Ini sekolah tempat saya belajar dulu. | onde | tempat // sekolah |  | onde // escola
+Gosto das músicas que ele canta. | Saya suka lagu-lagu yang dia nyanyikan. | que | yang // lagu-lagu |  | que // músicas
+O restaurante onde jantamos fechou. | Restoran tempat kami makan malam sudah tutup. | onde | tempat // Restoran |  | onde // restaurante
+Tenho um amigo que fala japonês. | Saya punya teman yang bisa bahasa Jepang. | que | yang // teman |  | que // amigo
+A praia onde nadamos é linda. | Pantai tempat kami berenang indah. | onde | tempat // Pantai |  | onde // praia
+Perdi a caneta que você me deu. | Saya kehilangan pena yang kamu berikan. | que | yang // pena |  | que // caneta
+O bolo que minha mãe faz é ótimo. | Kue yang dibuat ibu saya enak sekali. | que | yang // Kue |  | que // bolo
+Os amigos com quem viajei são de Natal. | Teman-teman yang bepergian dengan saya berasal dari Natal. | com quem | yang // Teman-teman |  | com quem // amigos
+O hotel onde ficamos tinha piscina. | Hotel tempat kami menginap punya kolam renang. | onde | tempat // Hotel |  | onde // hotel
+As pessoas que trabalham aqui são gentis. | Orang-orang yang bekerja di sini ramah. | que | yang // Orang-orang |  | que // pessoas
+A casa que tem jardim é nossa. | Rumah yang punya kebun itu milik kami. | que | yang // Rumah |  | que // casa
+O ônibus que vai ao centro é o 12. | Bus yang ke pusat kota nomor 12. | que | yang // Bus |  | que // ônibus
+Vi o filme que você recomendou. | Saya menonton film yang kamu sarankan. | que | yang // film |  | que // filme
+O bairro onde ela mora é calmo. | Lingkungan tempat dia tinggal tenang. | onde | tempat // Lingkungan |  | onde // bairro
+#13 [2warna]
+Tenho alguns amigos no Rio. | Saya punya beberapa teman di Rio. | alguns | beberapa // teman |  | alguns // amigos
+Cada aluno tem um livro. | Setiap siswa punya satu buku. | Cada | Setiap // siswa |  | Cada // aluno
+Há algum banco aqui perto? | Apakah ada salah satu bank di dekat sini? | algum | salah satu // bank |  | algum // banco
+Todos os dias eu corro. | Setiap hari saya berlari. | Todos | Setiap // hari |  | Todos // dias
+Ele comeu tudo sozinho. | Dia makan semuanya sendirian. | tudo | semuanya // sendirian |  | tudo // sozinho
+Nenhuma loja está aberta. | Tidak satu pun toko yang buka. | Nenhuma | Tidak satu pun // toko |  | Nenhuma // loja
+Você quer comer alguma coisa? | Kamu mau makan sesuatu apa? | alguma | sesuatu // apa |  | alguma // coisa
+Algumas pessoas não gostam de peixe. | Beberapa orang tidak suka ikan. | Algumas | Beberapa // orang |  | Algumas // pessoas
+Tem alguém em casa? | Apakah ada orang di rumah? | alguém | orang // rumah |  | alguém // casa
+Cada quarto tem um banheiro. | Setiap kamar punya kamar mandi. | Cada | Setiap // kamar#1 |  | Cada // quarto
+Todas as janelas estão fechadas. | Semua jendela tertutup. | Todas | Semua // jendela |  | Todas // janelas
+Não vi nenhum táxi. | Saya tidak melihat satu pun taksi. | nenhum | satu pun // taksi |  | nenhum // táxi
+Minha avó sabe tudo sobre plantas. | Nenek tahu semuanya tentang tanaman. | tudo | semuanya // tanaman |  | tudo // plantas
+Alguém esqueceu o casaco aqui. | Seseorang lupa mantelnya di sini. | Alguém | Seseorang // lupa |  | Alguém // esqueceu
+Comprei alguns presentes para as crianças. | Saya membeli beberapa hadiah untuk anak-anak. | alguns | beberapa // hadiah |  | alguns // presentes
+#14 [2warna]
+Janeiro é o mês mais quente do ano. | Januari bulan paling panas dalam setahun. | mais … do | paling … dalam // panas |  | mais … do // quente
+Ele é o mais novo da família. | Dia paling muda di keluarga. | o mais … da | paling … di // muda |  | o mais … da // novo
+Foi o pior dia da minha vida. | Itu hari terburuk dalam hidup saya. | o pior | terburuk // hari |  | o pior // dia
+Este é o hotel mais barato da rua. | Ini hotel paling murah di jalan ini. | mais … da | paling … di // murah |  | mais … da // barato
+Qual é o menor quarto? | Mana kamar yang terkecil? | o menor | terkecil // kamar |  | o menor // quarto
+O Amazonas é o maior rio do país. | Amazon sungai terbesar di negara ini. | o maior | terbesar // sungai |  | o maior // rio
+Minha avó faz o melhor bolo do mundo. | Nenek membuat kue terbaik di dunia. | o melhor | terbaik // kue |  | o melhor // bolo
+Esta é a parte mais difícil da prova. | Ini bagian paling sulit dari ujian. | mais … da | paling … dari // sulit |  | mais … da // difícil
+Meu irmão mais velho é o mais forte de todos. | Kakak saya paling kuat di antara semuanya. | o mais#2 … de | paling … di antara // kuat |  | o mais#2 … de // forte
+É a pior música do disco. | Itu lagu terburuk di album ini. | a pior | terburuk // lagu |  | a pior // música
+Este é o menor carro da loja. | Ini mobil terkecil di toko ini. | o menor | terkecil // mobil |  | o menor // carro
+Este bairro é o mais antigo da cidade. | Lingkungan ini paling tua di kota. | o mais … da#1 | paling … di // tua |  | o mais … da#1 // antigo
+Ela comprou o vestido menos caro da loja. | Dia membeli gaun yang paling tidak mahal di toko. | menos … da | paling tidak … di // mahal |  | menos … da // caro
+Aquela é a maior igreja da região. | Itu gereja terbesar di daerah ini. | a maior | terbesar // gereja |  | a maior // igreja
+Ontem foi o dia mais frio do inverno. | Kemarin hari paling dingin di musim dingin. | mais … do | paling … di // dingin#1 |  | mais … do // frio
+#15 [2warna]
+Este filme é tão bom quanto o outro. | Film ini sama bagusnya dengan yang lain. | tão … quanto | sama … dengan // bagusnya |  | tão … quanto // bom
+Hoje está tão quente quanto ontem. | Hari ini sama panasnya dengan kemarin. | tão … quanto | sama … dengan // panasnya |  | tão … quanto // quente
+O ônibus é tão rápido quanto o metrô. | Bus sama cepatnya dengan metro. | tão … quanto | sama … dengan // cepatnya |  | tão … quanto // rápido
+Você come tanto quanto seu irmão. | Kamu makan sebanyak kakakmu. | tanto quanto | sebanyak // makan |  | tanto quanto // come
+Minha casa é tão grande quanto a sua. | Rumah saya sama besarnya dengan rumahmu. | tão … quanto | sama … dengan // besarnya |  | tão … quanto // grande
+Ela tem tantas amigas quanto a irmã. | Teman perempuannya sebanyak teman kakaknya. | tantas … quanto | sebanyak // Teman#1 |  | tantas … quanto // amigas
+Inglês é tão difícil quanto português. | Bahasa Inggris sama sulitnya dengan Portugis. | tão … quanto | sama … dengan // sulitnya |  | tão … quanto // difícil
+Eu viajo tanto quanto meus pais. | Saya bepergian sesering orang tua saya. | tanto quanto | sesering // bepergian |  | tanto quanto // viajo
+O café é tão caro quanto o chá. | Kopi sama mahalnya dengan teh. | tão … quanto | sama … dengan // mahalnya |  | tão … quanto // caro
+Hoje temos tanta chuva quanto ontem. | Hari ini hujannya sebanyak kemarin. | tanta … quanto | sebanyak // hujannya |  | tanta … quanto // chuva
+A Ana é tão simpática quanto a mãe. | Ana sama ramahnya dengan ibunya. | tão … quanto | sama … dengan // ramahnya |  | tão … quanto // simpática
+Este sofá é tão confortável quanto a cama. | Sofa ini sama nyamannya dengan tempat tidur. | tão … quanto | sama … dengan // nyamannya |  | tão … quanto // confortável
+Meu filho dorme tanto quanto o gato. | Anak saya tidur selama kucing. | tanto quanto | selama // tidur |  | tanto quanto // dorme
+Esta rua é tão longa quanto a avenida. | Jalan ini sama panjangnya dengan jalan raya itu. | tão … quanto | sama … dengan // panjangnya |  | tão … quanto // longa
+Nós temos tantos problemas quanto vocês. | Masalah kami sebanyak masalah kalian. | tantos … quanto | sebanyak // Masalah#1 |  | tantos … quanto // problemas
+#16 [2warna]
+Ele respondeu rapidamente. | Dia menjawab dengan cepat. | rapidamente | dengan cepat // menjawab |  | rapidamente // respondeu
+Felizmente, ninguém se machucou. | Untungnya, tidak ada yang terluka. | Felizmente | Untungnya // terluka |  | Felizmente // machucou
+O avô caminha lentamente. | Kakek berjalan dengan pelan. | lentamente | dengan pelan // berjalan |  | lentamente // caminha
+Finalmente, chegamos em casa. | Akhirnya, kami tiba di rumah. | Finalmente | Akhirnya // tiba |  | Finalmente // chegamos
+Você pode achar o hotel facilmente. | Kamu bisa menemukan hotelnya dengan mudah. | facilmente | dengan mudah // menemukan |  | facilmente // achar
+Ela dorme tranquilamente no sofá da sala. | Dia tidur dengan tenang di sofa ruang tamu. | tranquilamente | dengan tenang // tidur |  | tranquilamente // dorme
+Nós normalmente almoçamos ao meio-dia. | Biasanya kami makan siang pukul dua belas. | normalmente | Biasanya // makan siang |  | normalmente // almoçamos
+Ele dirige perigosamente na cidade. | Dia menyetir dengan berbahaya di kota. | perigosamente | dengan berbahaya // menyetir |  | perigosamente // dirige
+O bebê sorriu docemente. | Bayinya tersenyum dengan manis. | docemente | dengan manis // tersenyum |  | docemente // sorriu
+Provavelmente vai chover amanhã. | Kemungkinan besar akan hujan besok. | Provavelmente | Kemungkinan besar // hujan |  | Provavelmente // chover
+Leia o texto atentamente em casa. | Bacalah teksnya dengan teliti di rumah. | atentamente | dengan teliti // Bacalah |  | atentamente // Leia
+O preço subiu novamente. | Harganya naik lagi. | novamente | lagi // naik |  | novamente // subiu
+Raramente como doce em casa. | Saya jarang makan makanan manis di rumah. | Raramente | jarang // makan |  | Raramente // como
+Ela explicou tudo calmamente. | Dia menjelaskan semuanya dengan tenang. | calmamente | dengan tenang // menjelaskan |  | calmamente // explicou
+Eu concordo totalmente com você. | Saya sepenuhnya setuju denganmu. | totalmente | sepenuhnya // setuju |  | totalmente // concordo
+#17 [2warna]
+Você já foi à Bahia? | Apakah kamu sudah pernah ke Bahia? | já | sudah // ke |  | já // foi
+Meu filho ainda dorme. | Anak saya masih tidur. | ainda | masih // tidur |  | ainda // dorme
+Eu ainda não terminei. | Saya belum selesai. | ainda não | belum // selesai |  | ainda não // terminei
+Eles não trabalham mais aqui. | Mereka tidak bekerja di sini lagi. | não … mais | tidak … lagi // bekerja |  | não … mais // trabalham
+A loja já abriu. | Tokonya sudah buka. | já | sudah // buka |  | já // abriu
+Ainda está chovendo. | Masih sedang hujan. | Ainda | Masih // sedang |  | Ainda // está
+Nós ainda não compramos os ingressos. | Kami belum membeli tiketnya. | ainda não | belum // membeli |  | ainda não // compramos
+Você já viu esse filme? | Apakah kamu sudah menonton film itu? | já | sudah // menonton |  | já // viu
+Eu não fumo mais em casa. | Saya tidak merokok lagi di rumah. | não … mais | tidak … lagi // merokok |  | não … mais // fumo
+Minha avó ainda dirige. | Nenek masih menyetir. | ainda | masih // menyetir |  | ainda // dirige
+O jantar já está na mesa. | Makan malam sudah ada di meja. | já | sudah // ada |  | já // está
+Ele ainda não sabe ler. | Dia belum bisa membaca. | ainda não | belum // bisa |  | ainda não // sabe
+Já são dez horas. | Sudah pukul sepuluh. | Já | Sudah // pukul |  | Já // são
+Ela não estuda mais inglês. | Dia tidak belajar bahasa Inggris lagi. | não … mais | tidak … lagi // belajar |  | não … mais // estuda
+Vocês ainda têm mesas livres? | Apakah kalian masih punya meja kosong? | ainda | masih // punya |  | ainda // têm
+#18 [2warna]
+Eles acham que o hotel é caro. | Mereka rasa bahwa hotelnya mahal. | que | bahwa // rasa |  | que // acham
+Meu pai falou que chega às oito. | Ayah berkata bahwa dia tiba pukul delapan. | que | bahwa // berkata |  | que // falou
+Penso que é uma boa ideia. | Saya pikir bahwa itu ide bagus. | que | bahwa // pikir |  | que // Penso
+Você sabia que ela casou? | Apakah kamu tahu bahwa dia sudah menikah? | que | bahwa // tahu |  | que // sabia
+O médico disse que não é grave. | Dokter berkata bahwa tidak parah. | que | bahwa // berkata |  | que // disse
+Acho que perdi a carteira. | Saya rasa bahwa dompet saya hilang. | que | bahwa // rasa |  | que // Acho
+Ele respondeu que não podia. | Dia menjawab bahwa dia tidak bisa. | que | bahwa // menjawab |  | que // respondeu
+Nós achamos que você canta bem. | Kami rasa bahwa kamu menyanyi dengan baik. | que | bahwa // rasa |  | que // achamos
+Ela contou que viajou sozinha. | Dia bercerita bahwa dia bepergian sendirian. | que | bahwa // bercerita |  | que // contou
+Todos sabem que ele mente. | Semua orang tahu bahwa dia berbohong. | que | bahwa // tahu |  | que // sabem
+Eu vi que a porta estava aberta. | Saya melihat bahwa pintunya terbuka. | que | bahwa // melihat |  | que // vi
+A professora explicou que não há aula. | Guru menjelaskan bahwa tidak ada kelas. | que | bahwa // menjelaskan |  | que // explicou
+Lembrei que hoje é feriado. | Saya ingat bahwa hari ini libur. | que | bahwa // ingat |  | que // Lembrei
+Minha irmã escreveu que está feliz. | Kakak saya menulis bahwa dia bahagia. | que | bahwa // menulis |  | que // escreveu
+Soube que eles já foram embora. | Saya dengar bahwa mereka sudah pergi. | que | bahwa // dengar |  | que // Soube
+#19 [2warna]
+Se ela não vem, vamos sem ela. | Kalau dia tidak datang, kita pergi tanpa dia. | Se#1 | Kalau // datang |  | Se#1 // vem
+Se você estuda, aprende. | Kalau kamu belajar, kamu bisa. | Se | Kalau // belajar |  | Se // estuda
+Se tem fome, coma alguma coisa. | Kalau lapar, makanlah sesuatu. | Se | Kalau // lapar |  | Se // tem
+Me liga se você precisa de ajuda. | Telepon saya kalau kamu perlu bantuan. | se | kalau // perlu |  | se // precisa
+Se o ônibus atrasa, pego um táxi. | Kalau bus terlambat, saya naik taksi. | Se | Kalau // terlambat |  | Se // atrasa
+Se faz sol, vamos à praia. | Kalau cerah, kita ke pantai. | Se | Kalau // cerah |  | Se // faz
+Se você não entende, pergunte. | Kalau kamu tidak mengerti, bertanyalah. | Se | Kalau // mengerti |  | Se // entende
+Fico feliz se você vem. | Saya senang kalau kamu datang. | se | kalau // datang |  | se // vem
+Se a loja está fechada, volto amanhã. | Kalau tokonya tutup, saya kembali besok. | Se | Kalau // tutup |  | Se // está
+Se dói muito, vá ao médico. | Kalau sangat sakit, pergilah ke dokter. | Se | Kalau // sakit |  | Se // dói
+Se eles ganham, fazemos uma festa. | Kalau mereka menang, kita adakan pesta. | Se | Kalau // menang |  | Se // ganham
+Se bebo café à noite, não durmo. | Kalau saya minum kopi malam hari, saya tidak bisa tidur. | Se | Kalau // minum |  | Se // bebo
+Não compre se é muito caro. | Jangan membeli kalau harganya terlalu mahal. | se | kalau // harganya |  | se // é
+Se você sai cedo, chega a tempo. | Kalau kamu berangkat pagi, kamu sampai tepat waktu. | Se | Kalau // berangkat |  | Se // sai
+Se tenho tempo, leio um livro. | Kalau ada waktu, saya membaca buku. | Se | Kalau // ada |  | Se // tenho
+#20 [2warna]
+Quando era criança, tinha medo do escuro. | Ketika masih kecil, saya takut gelap. | Quando | Ketika // masih |  | Quando // era
+Não fale enquanto come. | Jangan berbicara sambil makan. | enquanto | sambil // makan |  | enquanto // come
+Me avise quando o ônibus chegar. | Beri tahu saya ketika busnya tiba. | quando | ketika // tiba |  | quando // chegar
+Enquanto o bebê dorme, eu trabalho. | Sementara bayi tidur, saya bekerja. | Enquanto | Sementara // tidur |  | Enquanto // dorme
+Fiquei feliz quando você ligou. | Saya senang ketika kamu menelepon. | quando | ketika // menelepon |  | quando // ligou
+Ouço música enquanto corro. | Saya mendengarkan musik sambil berlari. | enquanto | sambil // berlari |  | enquanto // corro
+Quando viajo, tiro muitas fotos. | Ketika bepergian, saya banyak memotret. | Quando | Ketika // bepergian |  | Quando // viajo
+Eles conversavam enquanto nós jogávamos. | Mereka mengobrol sementara kami bermain. | enquanto | sementara // bermain |  | enquanto // jogávamos
+Choveu quando saímos do teatro. | Hujan turun ketika kami keluar dari teater. | quando | ketika // keluar |  | quando // saímos
+Enquanto estudo, bebo chá. | Sambil belajar, saya minum teh. | Enquanto | Sambil // belajar |  | Enquanto // estudo
+Quando terminou o jogo, fomos embora. | Ketika pertandingan selesai, kami pergi. | Quando | Ketika // selesai |  | Quando // terminou
+Minha mãe canta enquanto cozinha. | Ibu bernyanyi sambil memasak. | enquanto | sambil // memasak |  | enquanto // cozinha
+Quando ele entrou, todos riram. | Ketika dia masuk, semua tertawa. | Quando | Ketika // masuk |  | Quando // entrou
+Enquanto morava em Lisboa, aprendi a cozinhar. | Selama tinggal di Lisbon, saya belajar memasak. | Enquanto | Selama // tinggal |  | Enquanto // morava
+Eu acordo quando o sol nasce. | Saya bangun ketika matahari terbit. | quando | ketika // terbit |  | quando // nasce
+#21 [2warna]
+Não tenho carro, por isso ando de ônibus. | Saya tidak punya mobil, jadi naik bus. | por isso | jadi // naik |  | por isso // ando
+Como estava cansado, dormi cedo. | Karena lelah, saya tidur cepat. | Como | Karena // lelah |  | Como // estava
+A loja fechou, então voltei para casa. | Tokonya tutup, jadi saya pulang. | então | jadi // pulang |  | então // voltei
+Ela estuda muito, por isso tira boas notas. | Dia rajin belajar, jadi mendapat nilai bagus. | por isso | jadi // mendapat |  | por isso // tira
+Como não tinha dinheiro, não comprei nada. | Karena tidak punya uang, saya tidak membeli apa-apa. | Como | Karena // punya |  | Como // tinha
+O café está quente, então espere. | Kopinya panas, jadi tunggulah. | então | jadi // tunggulah |  | então // espere
+Perdi o trem, por isso cheguei tarde. | Saya ketinggalan kereta, jadi datang terlambat. | por isso | jadi // datang |  | por isso // cheguei
+Como é feriado, os bancos não abrem. | Karena hari ini libur, bank tidak buka. | Como | Karena // libur |  | Como // é
+Gosto de praia, por isso moro aqui. | Saya suka pantai, jadi tinggal di sini. | por isso | jadi // tinggal |  | por isso // moro
+Como você não ligou, fiquei preocupado. | Karena kamu tidak menelepon, saya khawatir. | Como | Karena // menelepon |  | Como // ligou
+Não entendi, então perguntei de novo. | Saya tidak mengerti, jadi bertanya lagi. | então | jadi // bertanya |  | então // perguntei
+Como faz frio, vou levar um casaco. | Karena dingin, saya akan membawa mantel. | Como | Karena // dingin |  | Como // faz
+O hotel era caro, por isso mudamos. | Hotelnya mahal, jadi kami pindah. | por isso | jadi // pindah |  | por isso // mudamos
+Ele é meu amigo, por isso o ajudei. | Dia teman saya, jadi saya membantunya. | por isso | jadi // membantunya |  | por isso // ajudei
+Como gosto de flores, tenho um jardim. | Karena suka bunga, saya punya kebun. | Como | Karena // suka |  | Como // gosto
+#22 [2warna]
+Ligo para saber o horário. | Saya menelepon untuk mengetahui jadwalnya. | para | untuk // mengetahui |  | para // saber
+Eles vieram para ajudar a gente. | Mereka datang untuk membantu kami. | para | untuk // membantu |  | para // ajudar
+Para chegar ao museu, pegue o metrô. | Untuk sampai ke museum, naiklah metro. | Para | Untuk // sampai |  | Para // chegar
+Trouxe um livro para você ler. | Saya membawa buku untuk kamu baca. | para | untuk // baca |  | para // ler
+Economizo para viajar nas férias. | Saya menabung untuk bepergian saat liburan. | para | untuk // bepergian |  | para // viajar
+Ela parou para descansar. | Dia berhenti untuk beristirahat. | para | untuk // beristirahat |  | para // descansar
+Uso óculos para ler. | Saya memakai kacamata untuk membaca. | para | untuk // membaca |  | para // ler
+Abra a janela para entrar ar. | Buka jendela supaya udara masuk. | para | supaya // masuk |  | para // entrar
+Para fazer o bolo, preciso de ovos. | Untuk membuat kue, saya perlu telur. | Para | Untuk // membuat |  | Para // fazer
+Corremos para não perder o ônibus. | Kami berlari supaya tidak ketinggalan bus. | para | supaya // ketinggalan |  | para // perder
+Ele trabalha à noite para pagar a faculdade. | Dia bekerja malam untuk membayar kuliah. | para | untuk // membayar |  | para // pagar
+Fomos ao parque para as crianças brincarem. | Kami ke taman supaya anak-anak bermain. | para | supaya // bermain |  | para // brincarem
+Preciso de tempo para pensar. | Saya perlu waktu untuk berpikir. | para | untuk // berpikir |  | para // pensar
+Ela ligou a luz para estudar. | Dia menyalakan lampu untuk belajar. | para | untuk // belajar |  | para // estudar
+Pedi um táxi para ir ao aeroporto. | Saya memesan taksi untuk pergi ke bandara. | para | untuk // pergi |  | para // ir
+#23 [2warna]
+Para onde vocês vão nas férias? | Kalian pergi ke mana saat liburan? | Para onde | ke mana // pergi |  | Para onde // vão
+De quem é este celular? | Ponsel ini milik siapa? | De quem | milik siapa // Ponsel |  | De quem // celular
+Sobre o que vocês falaram? | Kalian berbicara tentang apa? | Sobre o que | tentang apa // berbicara |  | Sobre o que // falaram
+Para quem você comprou as flores? | Kamu membeli bunga untuk siapa? | Para quem | untuk siapa // membeli |  | Para quem // comprou
+De que você gosta mais? | Kamu paling suka apa? | De que | apa // suka |  | De que // gosta
+Com quem ela viajou? | Dia bepergian dengan siapa? | Com quem | dengan siapa // bepergian |  | Com quem // viajou
+A que horas começa o filme? | Filmnya mulai pukul berapa? | A que horas | pukul berapa // mulai |  | A que horas // começa
+De onde vem este café? | Kopi ini berasal dari mana? | De onde | dari mana // berasal |  | De onde // vem
+Em que rua você mora? | Kamu tinggal di jalan apa? | Em que | di … apa // tinggal |  | Em que // mora
+Com o que você trabalha? | Kamu bekerja di bidang apa? | Com o que | di bidang apa // bekerja |  | Com o que // trabalha
+Para quem é esta carta? | Surat ini untuk siapa? | Para quem | untuk siapa // Surat |  | Para quem // carta
+Por onde nós passamos ontem? | Kemarin kita lewat mana? | Por onde | mana // lewat |  | Por onde // passamos
+De que cor é seu carro? | Mobilmu berwarna apa? | De que | berwarna apa // Mobilmu |  | De que // carro
+Em quem você confia? | Kamu percaya pada siapa? | Em quem | pada siapa // percaya |  | Em quem // confia
+Com que frequência você corre? | Seberapa sering kamu berlari? | Com que | Seberapa // sering |  | Com que // frequência
+#24 [2warna]
+A prova foi difícil, né? | Ujiannya sulit, kan? | né | kan // sulit |  | né // difícil
+Que pena! | Betapa sayangnya! | Que | Betapa // sayangnya |  | Que // pena
+Que comida boa! | Makanannya enak sekali! | Que | sekali // Makanannya |  | Que // comida
+Eles moram perto, né? | Mereka tinggal dekat, kan? | né | kan // tinggal |  | né // moram
+Que calor! | Aduh, panasnya! | Que | Aduh // panasnya |  | Que // calor
+Você fala inglês, não é? | Kamu berbicara bahasa Inggris, bukan? | não é | bukan // berbicara |  | não é // fala
+Que vista maravilhosa! | Pemandangannya luar biasa sekali! | Que | sekali // Pemandangannya |  | Que // vista
+O filme começa às oito, né? | Filmnya mulai pukul delapan, kan? | né | kan // mulai |  | né // começa
+Que susto! | Aduh, kagetnya! | Que | Aduh // kagetnya |  | Que // susto
+Ela é sua irmã, né? | Dia adikmu, kan? | né | kan // adikmu |  | né // irmã
+Que frio está hoje! | Hari ini dingin sekali! | Que | sekali // dingin |  | Que // frio
+Nós já nos conhecemos, não é? | Kita sudah saling kenal, bukan? | não é | bukan // kenal |  | não é // conhecemos
+Que cachorro bonitinho! | Anjingnya lucu sekali! | Que | sekali // Anjingnya |  | Que // cachorro
+Hoje é sexta, né? | Hari ini Jumat, kan? | né | kan // Jumat |  | né // sexta
+Que bom ver você! | Senang sekali bertemu kamu! | Que | sekali // Senang |  | Que // bom

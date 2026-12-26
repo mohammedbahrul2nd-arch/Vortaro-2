@@ -1,0 +1,593 @@
+// DIBUAT oleh tools/gsb_tanda.py dari tools/ru_src/kalimat_A1.txt; jangan edit manual.
+#0 [2warna]
+Моя мама врач. | Ibu saya dokter. | врач | dokter // Ibu saya | Moya mama vrach. | врач // Моя мама
+Анна учительница в нашей школе. | Anna guru di sekolah kami. | учительница | guru // Anna | Anna uchitel’nitsa v nashey shkole. | учительница // Анна
+Наш город красивый. | Kota kami indah. | красивый | indah // Kota kami | Nash gorod krasivyy. | красивый // Наш город
+Мой брат инженер. | Kakak saya insinyur. | инженер | insinyur // Kakak saya | Moy brat inzhener. | инженер // Мой брат
+Они студенты из Индонезии. | Mereka mahasiswa dari Indonesia. | студенты | mahasiswa // Mereka | Oni studenty iz Indonezii. | студенты // Они
+Этот суп очень вкусный. | Sup ini sangat enak. | вкусный | enak // Sup ini | Etot sup ochen’ vkusnyy. | вкусный // Этот суп
+Мы хорошие друзья. | Kami teman baik. | друзья | teman // Kami | My khoroshiye druz’ya. | друзья // Мы
+Иван мой сосед. | Ivan tetangga saya. | сосед | tetangga // Ivan | Ivan moy sosed. | сосед // Иван
+Чай очень горячий. | Tehnya sangat panas. | горячий | panas // Tehnya | Chay ochen’ goryachiy. | горячий // Чай
+Мой старший брат музыкант. | Kakak laki-laki saya musisi. | музыкант | musisi // Kakak laki-laki saya | Moy starshiy brat muzykant. | музыкант // Мой старший брат
+Байкал — озеро в России. | Baikal danau di Rusia. | — озеро | danau // Baikal | Baykal — ozero v Rossii. | — озеро // Байкал
+Ваша комната маленькая. | Kamar Anda kecil. | маленькая | kecil // Kamar Anda | Vasha komnata malen’kaya. | маленькая // Ваша комната
+Мария моя подруга. | Maria teman saya. | подруга | teman // Maria | Mariya moya podruga. | подруга // Мария
+Этот урок трудный. | Pelajaran ini sulit. | трудный | sulit // Pelajaran ini | Etot urok trudnyy. | трудный // Этот урок
+Её молодой муж художник. | Suaminya yang muda pelukis. | художник | pelukis // Suaminya yang muda | Yeyo molodoy muzh khudozhnik. | художник // Её молодой муж
+#1 [2warna]
+Это наша школа. | Ini sekolah kami. | Это | Ini // sekolah kami | Eto nasha shkola. | Это // наша школа
+Вот мой паспорт. | Ini paspor saya. | Вот | Ini // paspor saya | Vot moy pasport. | Вот // мой паспорт
+Кто это на фотографии? | Siapa ini di foto? | это | ini // Siapa | Kto eto na fotografii? | это // Кто
+Это не моя сумка. | Ini bukan tas saya. | Это | Ini // bukan tas saya | Eto ne moya sumka. | Это // не моя сумка
+Вот остановка автобуса. | Ini halte bus. | Вот | Ini // halte bus | Vot ostanovka avtobusa. | Вот // остановка автобуса
+Это мои родители. | Ini orang tua saya. | Это | Ini // orang tua saya | Eto moi roditeli. | Это // мои родители
+Это новый телефон? | Apakah ini ponsel baru? | Это | ini // ponsel baru | Eto novyy telefon? | Это // новый телефон
+Вот ключ от комнаты. | Ini kunci kamar. | Вот | Ini // kunci | Vot klyuch ot komnaty. | Вот // ключ
+Это Красная площадь. | Ini Lapangan Merah. | Это | Ini // Lapangan Merah | Eto Krasnaya ploshchad’. | Это // Красная площадь
+Вот дом, где я живу. | Inilah rumah tempat saya tinggal. | Вот | Inilah // rumah | Vot dom, gde ya zhivu. | Вот // дом
+Это подарок для мамы. | Ini hadiah untuk Ibu. | Это | Ini // hadiah | Eto podarok dlya mamy. | Это // подарок
+Это очень хорошая книга. | Ini buku yang sangat bagus. | Это | Ini // buku yang … bagus | Eto ochen’ khoroshaya kniga. | Это // хорошая книга
+Вот меню, пожалуйста. | Ini menunya, silakan. | Вот | Ini // menunya | Vot menyu, pozhaluysta. | Вот // меню
+Это кофе или чай? | Ini kopi atau teh? | Это | Ini // kopi | Eto kofe ili chay? | Это // кофе
+Вот и наш поезд! | Ini dia kereta kami! | Вот | Ini dia // kereta kami | Vot i nash poyezd! | Вот // наш поезд
+#2 [2warna]
+Море сегодня холодное. | Lautnya dingin hari ini. | е#1 | - // Lautnya | More segodnya kholodnoye. | е#1 // Мор
+Машина стоит во дворе. | Mobilnya ada di halaman. | а#2 | - // Mobilnya | Mashina stoit vo dvore. | а#2 // Машин
+Музей сегодня открыт. | Museumnya buka hari ini. | й | - // Museumnya | Muzey segodnya otkryt. | й // Музе
+Моя комната светлая. | Kamar saya terang. | а#2 | - // Kamar | Moya komnata svetlaya. | а#2 // комнат
+Это письмо от Анны. | Ini surat dari Anna. | о#2 | - // surat | Eto pis’mo ot Anny. | о#2 // письм
+Где газета? Она на столе. | Di mana korannya? Ada di meja. | а#2 | - // korannya | Gde gazeta? Ona na stole. | а#2 // газет
+Мой чемодан тяжёлый. | Koper saya berat. | чемодан | Koper // berat | Moy chemodan tyazhyolyy. | чемодан // тяжёлый
+Наша семья большая. | Keluarga kami besar. | я#1 | - // Keluarga | Nasha sem’ya bol’shaya. | я#1 // семь
+Молоко в холодильнике. | Susunya di kulkas. | о#3 | - // Susunya | Moloko v kholodil’nike. | о#3 // Молок
+Эта улица очень длинная. | Jalan ini sangat panjang. | а#2 | - // Jalan | Eta ulitsa ochen’ dlinnaya. | а#2 // улиц
+Моё пальто чёрное. | Mantel saya hitam. | о#2 | - // Mantel | Moyo pal’to chyornoye. | о#2 // пальт
+Где моя ручка? | Di mana pena saya? | а | - // pena | Gde moya ruchka? | а // ручк
+Трамвай уже здесь. | Tremnya sudah di sini. | й | - // Tremnya | Tramvay uzhe zdes’. | й // Трамва
+Это красное яблоко. | Ini apel merah. | о#4 | - // apel | Eto krasnoye yabloko. | о#4 // яблок
+Школа находится в центре. | Sekolahnya terletak di pusat kota. | а#1 | - // Sekolahnya | Shkola nakhoditsya v tsentre. | а#1 // Школ
+#3 [2warna]
+Студенты сидят в классе. | Para mahasiswa duduk di kelas. | ы | - // Para mahasiswa | Studenty sidyat v klasse. | ы // Студент
+Эти машины очень дорогие. | Mobil-mobil ini sangat mahal. | ы | - // Mobil-mobil | Eti mashiny ochen’ dorogiye. | ы // машин
+Мои сестры живут в Казани. | Saudara-saudara perempuan saya tinggal di Kazan. | ы | - // Saudara-saudara perempuan | Moi sestry zhivut v Kazani. | ы // сестр
+Музеи закрыты в понедельник. | Museum-museum tutup hari Senin. | и#1 | - // Museum-museum | Muzei zakryty v ponedel’nik. | и#1 // Музе
+Дети играют в парке. | Anak-anak bermain di taman. | и#1 | - // Anak-anak | Deti igrayut v parke. | и#1 // Дет
+Где мои ключи? | Di mana kunci-kunci saya? | и#2 | - // kunci-kunci | Gde moi klyuchi? | и#2 // ключ
+Письма лежат на столе. | Surat-suratnya ada di meja. | а#1 | - // Surat-suratnya | Pis’ma lezhat na stole. | а#1 // Письм
+В саду красивые цветы. | Di kebun ada bunga-bunga indah. | ы#2 | - // bunga-bunga | V sadu krasivyye tsvety. | ы#2 // цвет
+Эти люди ждут автобус. | Orang-orang ini menunggu bus. | и#2 | - // Orang-orang | Eti lyudi zhdut avtobus. | и#2 // люд
+Наши соседи очень добрые. | Tetangga-tetangga kami sangat baik. | и#2 | - // Tetangga-tetangga | Nashi sosedi ochen’ dobryye. | и#2 // сосед
+Магазины открыты до девяти. | Toko-toko buka sampai pukul sembilan. | ы#1 | - // Toko-toko | Magaziny otkryty do devyati. | ы#1 // Магазин
+Мне нужны билеты на поезд. | Saya perlu tiket-tiket kereta. | ы#2 | - // tiket-tiket | Mne nuzhny bilety na poyezd. | ы#2 // билет
+Собаки бегают во дворе. | Anjing-anjing berlari di halaman. | и | - // Anjing-anjing | Sobaki begayut vo dvore. | и // Собак
+Это старые фотографии. | Ini foto-foto lama. | и#2 | - // foto-foto | Eto staryye fotografii. | и#2 // фотографи
+Врачи работают ночью. | Para dokter bekerja malam hari. | и | - // Para dokter | Vrachi rabotayut noch’yu. | и // Врач
+#4 [2warna]
+Я живу в Джакарте. | Saya tinggal di Jakarta. | Я | Saya // tinggal | Ya zhivu v Dzhakarte. | Я // живу
+Мы любим чай. | Kami suka teh. | Мы | Kami // suka | My lyubim chay. | Мы // любим
+Он работает в банке. | Dia bekerja di bank. | Он | Dia // bekerja | On rabotayet v banke. | Он // работает
+Они приехали вчера вечером. | Mereka datang kemarin malam. | Они | Mereka // datang | Oni priyekhali vchera vecherom. | Они // приехали
+Ты знаешь эту песню? | Kamu tahu lagu ini? | Ты | Kamu // tahu | Ty znayesh’ etu pesnyu? | Ты // знаешь
+Она хорошо поёт. | Dia menyanyi dengan bagus. | Она | Dia // menyanyi dengan bagus | Ona khorosho poyot. | Она // хорошо поёт
+Где письмо? Оно в сумке. | Di mana suratnya? Ada di tas. | Оно | - // suratnya | Gde pis’mo? Ono v sumke. | Оно // письмо
+Вы хотите чай или кофе? | Anda mau teh atau kopi? | Вы | Anda // mau | Vy khotite chay ili kofe? | Вы // хотите
+Я не понимаю вопрос. | Saya tidak mengerti pertanyaannya. | Я | Saya // mengerti | Ya ne ponimayu vopros. | Я // понимаю
+Мы идём домой. | Kami pulang ke rumah. | Мы | Kami // pulang | My idyom domoy. | Мы // идём
+Где телефон? Он на стуле. | Di mana teleponnya? Ada di kursi. | Он#2 | - // teleponnya | Gde telefon? On na stule. | Он#2 // телефон
+Они играют в футбол. | Mereka bermain sepak bola. | Они | Mereka // bermain | Oni igrayut v futbol. | Они // играют
+Ты сегодня дома? | Kamu di rumah hari ini? | Ты | Kamu // di rumah | Ty segodnya doma? | Ты // дома
+Она изучает русский язык. | Dia belajar bahasa Rusia. | Она | Dia // belajar | Ona izuchayet russkiy yazyk. | Она // изучает
+Вы врач или учитель? | Anda dokter atau guru? | Вы | Anda // dokter | Vy vrach ili uchitel’? | Вы // врач
+#5 [2warna]
+Мой дедушка живёт в деревне. | Kakek saya tinggal di desa. | Мой | saya // Kakek | Moy dedushka zhivyot v derevne. | Мой // дедушка
+Наша учительница очень добрая. | Guru kami sangat baik. | Наша | kami // Guru | Nasha uchitel’nitsa ochen’ dobraya. | Наша // учительница
+Как твоя работа? | Bagaimana pekerjaanmu? | твоя | mu // pekerjaan | Kak tvoya rabota? | твоя // работа
+Их квартира на пятом этаже. | Apartemen mereka di lantai lima. | Их | mereka // Apartemen | Ikh kvartira na pyatom etazhe. | Их // квартира
+Это его машина. | Ini mobilnya. | его | nya // mobil | Eto yego mashina. | его // машина
+Где мои очки? | Di mana kacamata saya? | мои | saya // kacamata | Gde moi ochki? | мои // очки
+Ваше место у окна. | Tempat duduk Anda di dekat jendela. | Ваше | Anda // Tempat duduk | Vashe mesto u okna. | Ваше // место
+Наши дети ходят в школу. | Anak-anak kami bersekolah. | Наши | kami // Anak-anak | Nashi deti khodyat v shkolu. | Наши // дети
+Твой кофе на столе. | Kopimu ada di meja. | Твой | mu // Kopi | Tvoy kofe na stole. | Твой // кофе
+Моё имя Дима. | Nama saya Dima. | Моё | saya // Nama | Moyo imya Dima. | Моё // имя
+Это её новое платье. | Ini gaun barunya. | её | nya // gaun baru | Eto yeyo novoye plat’ye. | её // новое платье
+Ваша комната номер семь. | Kamar Anda nomor tujuh. | Ваша | Anda // Kamar | Vasha komnata nomer sem’. | Ваша // комната
+Мои друзья говорят по-английски. | Teman-teman saya berbahasa Inggris. | Мои | saya // Teman-teman | Moi druz’ya govoryat po-angliyski. | Мои // друзья
+Наш поезд уже здесь. | Kereta kami sudah di sini. | Наш | kami // Kereta | Nash poyezd uzhe zdes’. | Наш // поезд
+Его родители живут в Москве. | Orang tuanya tinggal di Moskwa. | Его | nya // Orang tua | Yego roditeli zhivut v Moskve. | Его // родители
+#6 [2warna]
+Это синяя рубашка. | Ini kemeja biru. | яя | - // kemeja biru | Eto sinyaya rubashka. | яя // син … рубашка
+Это старое здание. | Ini gedung tua. | ое | - // gedung tua | Eto staroye zdaniye. | ое // стар … здание
+У меня чёрная кошка. | Saya punya kucing hitam. | ая | - // kucing hitam | U menya chyornaya koshka. | ая // чёрн … кошка
+Здесь вкусный хлеб. | Di sini rotinya enak. | ый | - // rotinya enak | Zdes’ vkusnyy khleb. | ый // вкусн … хлеб
+Это интересные книги. | Ini buku-buku yang menarik. | ые | - // buku-buku yang menarik | Eto interesnyye knigi. | ые // интересн … книги
+Сегодня хорошая погода. | Hari ini cuacanya bagus. | ая | - // cuacanya bagus | Segodnya khoroshaya pogoda. | ая // хорош … погода
+Москва большой город. | Moskwa kota besar. | ой | - // kota besar | Moskva bol’shoy gorod. | ой // больш … город
+У неё длинные волосы. | Rambutnya panjang. | ые | - // Rambutnya panjang | U neyo dlinnyye volosy. | ые // длинн … волосы
+Там дешёвый рынок. | Di sana ada pasar yang murah. | ый | - // pasar yang murah | Tam deshyovyy rynok. | ый // дешёв … рынок
+Это трудный вопрос. | Ini pertanyaan sulit. | ый | - // pertanyaan sulit | Eto trudnyy vopros. | ый // трудн … вопрос
+Наш сосед добрый человек. | Tetangga kami orang yang baik. | ый | - // orang yang baik | Nash sosed dobryy chelovek. | ый // добр … человек
+У него белая собака. | Dia punya anjing putih. | ая | - // anjing putih | U nego belaya sobaka. | ая // бел … собака
+Это новое слово для меня. | Ini kata baru bagi saya. | ое | - // kata baru | Eto novoye slovo dlya menya. | ое // нов … слово
+Мои новые туфли красные. | Sepatu baru saya merah. | ые#1 | - // Sepatu baru | Moi novyye tufli krasnyye. | ые#1 // нов … туфли
+Утром была холодная вода. | Pagi tadi airnya dingin. | ая | - // airnya dingin | Utrom byla kholodnaya voda. | ая // холодн … вода
+#7 [2warna]
+Мой брат сегодня болен. | Kakak saya sakit hari ini. | болен | sakit // Kakak saya | Moy brat segodnya bolen. | болен // Мой брат
+Я рад вас видеть. | Saya (laki-laki) senang bertemu Anda. | рад | senang // Saya | Ya rad vas videt’. | рад // Я
+Мы должны идти домой. | Kami harus pulang ke rumah. | должны | harus // pulang | My dolzhny idti domoy. | должны // идти
+Она больна и не работает. | Dia sakit dan tidak bekerja. | больна | sakit // Dia | Ona bol’na i ne rabotayet. | больна // Она
+Директор сейчас занят. | Direkturnya sedang sibuk. | занят | sibuk // Direkturnya | Direktor seychas zanyat. | занят // Директор
+Анна должна купить молоко. | Anna harus membeli susu. | должна | harus // membeli | Anna dolzhna kupit’ moloko. | должна // купить
+Магазин сегодня закрыт. | Tokonya tutup hari ini. | закрыт | tutup // Tokonya | Magazin segodnya zakryt. | закрыт // Магазин
+Дети рады подаркам. | Anak-anak senang dengan hadiahnya. | рады | senang // Anak-anak | Deti rady podarkam. | рады // Дети
+Вы должны отдыхать больше. | Anda harus lebih banyak beristirahat. | должны | harus // beristirahat | Vy dolzhny otdykhat’ bol’she. | должны // отдыхать
+Мы готовы, поехали! | Kami siap, ayo berangkat! | готовы | siap // Kami | My gotovy, poyekhali! | готовы // Мы
+Это место свободно? | Apakah tempat ini kosong? | свободно | kosong // tempat ini | Eto mesto svobodno? | свободно // Это место
+Мама очень рада письму. | Ibu sangat senang dengan suratnya. | рада | senang // Ibu | Mama ochen’ rada pis’mu. | рада // Мама
+Студент должен читать много. | Mahasiswa harus banyak membaca. | должен | harus // membaca | Student dolzhen chitat’ mnogo. | должен // читать
+Окно в комнате открыто. | Jendela di kamar terbuka. | открыто | terbuka // Jendela | Okno v komnate otkryto. | открыто // Окно
+Вы завтра заняты? | Apakah Anda sibuk besok? | заняты | sibuk // Anda | Vy zavtra zanyaty? | заняты // Вы
+#8 [2warna]
+Это пальто очень тёплое. | Mantel ini sangat hangat. | Это | ini // Mantel | Eto pal’to ochen’ tyoploye. | Это // пальто
+Тот человек мой учитель. | Orang itu guru saya. | Тот | itu // Orang | Tot chelovek moy uchitel’. | Тот // человек
+Мне нравится эта песня. | Saya suka lagu ini. | эта | ini // lagu | Mne nravitsya eta pesnya. | эта // песня
+Этот автобус идёт в центр? | Apakah bus ini ke pusat kota? | Этот | ini // bus | Etot avtobus idyot v tsentr? | Этот // автобус
+Та гостиница дорогая. | Hotel itu mahal. | Та | itu // Hotel | Ta gostinitsa dorogaya. | Та // гостиница
+Эти цветы для тебя. | Bunga-bunga ini untukmu. | Эти | ini // Bunga-bunga | Eti tsvety dlya tebya. | Эти // цветы
+Я знаю это слово. | Saya tahu kata ini. | это | ini // kata | Ya znayu eto slovo. | это // слово
+Кто та девушка у окна? | Siapa gadis itu di dekat jendela? | та | itu // gadis | Kto ta devushka u okna? | та // девушка
+Эта улица очень тихая. | Jalan ini sangat tenang. | Эта | ini // Jalan | Eta ulitsa ochen’ tikhaya. | Эта // улица
+Те дома очень высокие. | Rumah-rumah itu sangat tinggi. | Те | itu // Rumah-rumah | Te doma ochen’ vysokiye. | Те // дома
+Этот суп холодный. | Sup ini dingin. | Этот | ini // Sup | Etot sup kholodnyy. | Этот // суп
+Эти студенты из Китая. | Mahasiswa-mahasiswa ini dari Tiongkok. | Эти | ini // Mahasiswa-mahasiswa | Eti studenty iz Kitaya. | Эти // студенты
+Чья эта сумка? | Milik siapa tas ini? | эта | ini // tas | Ch’ya eta sumka? | эта // сумка
+То кафе лучше, чем наше. | Kafe itu lebih baik daripada kafe kami. | То | itu // Kafe#1 | To kafe luchshe, chem nashe. | То // кафе
+Этот фильм я уже видел. | Film ini sudah saya tonton. | Этот | ini // Film | Etot fil’m ya uzhe videl. | Этот // фильм
+#9 [2warna]
+Мы играем в теннис. | Kami bermain tenis. | ем | - // bermain | My igrayem v tennis. | ем // игра
+Мама работает в больнице. | Ibu bekerja di rumah sakit. | ет | - // bekerja | Mama rabotayet v bol’nitse. | ет // работа
+Вы понимаете меня? | Apakah Anda mengerti saya? | ете | - // mengerti | Vy ponimayete menya? | ете // понима
+Я слушаю музыку. | Saya mendengarkan musik. | ю | - // mendengarkan | Ya slushayu muzyku. | ю // слуша
+Дети гуляют в парке. | Anak-anak berjalan-jalan di taman. | ют | - // berjalan-jalan | Deti gulyayut v parke. | ют // гуля
+Ты знаешь её адрес? | Kamu tahu alamatnya? | ешь | - // tahu | Ty znayesh’ yeyo adres? | ешь // зна
+Мы ждём автобус. | Kami menunggu bus. | ём | - // menunggu | My zhdyom avtobus. | ём // жд
+Он пишет письмо другу. | Dia menulis surat kepada temannya. | ет | - // menulis | On pishet pis’mo drugu. | ет // пиш
+Я пью воду утром. | Saya minum air pagi hari. | ю | - // minum | Ya p’yu vodu utrom. | ю // пь
+Они изучают английский язык. | Mereka belajar bahasa Inggris. | ют | - // belajar | Oni izuchayut angliyskiy yazyk. | ют // изуча
+Где вы обедаете? | Di mana Anda makan siang? | ете | - // makan siang | Gde vy obedayete? | ете // обеда
+Анна хорошо поёт. | Anna menyanyi dengan bagus. | ёт | - // menyanyi | Anna khorosho poyot. | ёт // по
+Ты отдыхаешь в субботу? | Kamu beristirahat hari Sabtu? | ешь | - // beristirahat | Ty otdykhayesh’ v subbotu? | ешь // отдыха
+Бабушка покупает овощи. | Nenek membeli sayur. | ет | - // membeli | Babushka pokupayet ovoshchi. | ет // покупа
+Мы завтракаем в восемь. | Kami sarapan pukul delapan. | ем#1 | - // sarapan | My zavtrakayem v vosem’. | ем#1 // завтрака
+#10 [2warna]
+Вы говорите очень быстро. | Anda berbicara sangat cepat. | ите | - // berbicara | Vy govorite ochen’ bystro. | ите // говор
+Папа готовит ужин. | Ayah memasak makan malam. | ит | - // memasak | Papa gotovit uzhin. | ит // готов
+Дети ещё спят. | Anak-anak masih tidur. | ят | - // tidur | Deti yeshchyo spyat. | ят // сп
+Я люблю мороженое. | Saya suka es krim. | лю#2 | - // suka | Ya lyublyu morozhenoye. | лю#2 // люб
+Ты хорошо видишь? | Apakah kamu melihat dengan jelas? | ишь | - // melihat | Ty khorosho vidish’? | ишь // вид
+Мы сидим у окна. | Kami duduk di dekat jendela. | им | - // duduk | My sidim u okna. | им // сид
+Они смотрят новый фильм. | Mereka menonton film baru. | ят | - // menonton | Oni smotryat novyy fil’m. | ят // смотр
+Магазин стоит на углу. | Tokonya berdiri di sudut jalan. | ит | - // berdiri | Magazin stoit na uglu. | ит // сто
+Она учит новые слова. | Dia menghafal kata-kata baru. | ит | - // menghafal | Ona uchit novyye slova. | ит // уч
+Почему ты молчишь? | Mengapa kamu diam? | ишь | - // diam | Pochemu ty molchish’? | ишь // молч
+Мои родители строят дом. | Orang tua saya membangun rumah. | ят | - // membangun | Moi roditeli stroyat dom. | ят // стро
+Мы часто звоним бабушке. | Kami sering menelepon Nenek. | им | - // menelepon | My chasto zvonim babushke. | им // звон
+Книги лежат на полу. | Buku-buku terletak di lantai. | ат | - // terletak | Knigi lezhat na polu. | ат // леж
+Вы строите новый дом? | Apakah Anda membangun rumah baru? | ите | - // membangun | Vy stroite novyy dom? | ите // стро
+Он носит очки. | Dia memakai kacamata. | ит | - // memakai | On nosit ochki. | ит // нос
+#11 [2warna]
+Магазин открывается в десять. | Tokonya buka pukul sepuluh. | ся#1 | - // buka | Magazin otkryvayetsya v desyat’. | ся#1 // открывает
+Мы встречаемся у метро. | Kami bertemu di dekat metro. | ся | - // bertemu | My vstrechayemsya u metro. | ся // встречаем
+Как называется эта улица? | Apa nama jalan ini? | ся | - // nama | Kak nazyvayetsya eta ulitsa? | ся // называет
+Я занимаюсь музыкой. | Saya belajar musik. | сь | - // belajar | Ya zanimayus’ muzykoy. | сь // занимаю
+Моя сестра учится в университете. | Adik saya kuliah di universitas. | ся | - // kuliah | Moya sestra uchitsya v universitete. | ся // учит
+Дети купаются в реке. | Anak-anak mandi di sungai. | ся | - // mandi | Deti kupayutsya v reke. | ся // купают
+Фильм кончается поздно. | Filmnya selesai larut malam. | ся | - // selesai | Fil’m konchayetsya pozdno. | ся // кончает
+Они улыбаются на фото. | Mereka tersenyum di foto. | ся | - // tersenyum | Oni ulybayutsya na foto. | ся // улыбают
+Я моюсь холодной водой. | Saya membasuh diri dengan air dingin. | сь | - // membasuh diri | Ya moyus’ kholodnoy vodoy. | сь // мою
+Ты часто смеёшься. | Kamu sering tertawa. | ся | - // tertawa | Ty chasto smeyosh’sya. | ся // смеёшь
+Где находится музей? | Di mana museum terletak? | ся | - // terletak | Gde nakhoditsya muzey? | ся // находит
+Мы учимся вместе. | Kami belajar bersama. | ся | - // belajar | My uchimsya vmeste. | ся // учим
+Брат боится собак. | Adik saya takut anjing. | ся | - // takut | Brat boitsya sobak. | ся // боит
+Вы занимаетесь танцами? | Apakah Anda berlatih menari? | сь | - // berlatih | Vy zanimayetes’ tantsami? | сь // занимаете
+Я одеваюсь очень быстро. | Saya berpakaian sangat cepat. | сь | - // berpakaian | Ya odevayus’ ochen’ bystro. | сь // одеваю
+#12 [2warna]
+Мама купила хлеб. | Ibu sudah membeli roti. | ла | sudah // membeli | Mama kupila khleb. | ла // купи
+Вчера было холодно. | Kemarin udaranya dingin. | ло#1 | Kemarin | Vchera bylo kholodno. | ло#1 // бы
+Они жили в Берлине. | Dulu mereka tinggal di Berlin. | ли#1 | Dulu // tinggal | Oni zhili v Berline. | ли#1 // жи
+Иван работал весь день. | Ivan bekerja sepanjang hari. | л | - // bekerja | Ivan rabotal ves’ den’. | л // работа
+Что ты делала вчера, Анна? | Apa yang kamu lakukan kemarin, Anna? | ла#2 | kemarin // lakukan | Chto ty delala vchera, Anna? | ла#2 // дела
+Мы играли в футбол. | Kami bermain sepak bola. | ли | - // bermain | My igrali v futbol. | ли // игра
+Мой дедушка был врачом. | Dulu kakek saya dokter. | л | Dulu // dokter | Moy dedushka byl vrachom. | л // бы
+Сестра написала письмо. | Adik saya sudah menulis surat. | ла | sudah // menulis | Sestra napisala pis’mo. | ла // написа
+Вы видели мои ключи? | Apakah Anda melihat kunci saya? | ли | - // melihat | Vy videli moi klyuchi? | ли // виде
+Солнце светило весь день. | Matahari bersinar sepanjang hari. | ло | - // bersinar | Solntse svetilo ves’ den’. | ло // свети
+Летом мы ездили на море. | Musim panas lalu kami pergi ke laut. | ли | lalu // pergi | Letom my yezdili na more. | ли // езди
+Я забыл зонт дома. | Saya (laki-laki) lupa payung di rumah. | л | - // lupa | Ya zabyl zont doma. | л // забы
+Дети ели кашу утром. | Tadi pagi anak-anak makan bubur. | ли | - // makan | Deti yeli kashu utrom. | ли // е#2
+Она изучала японский язык. | Dulu dia belajar bahasa Jepang. | ла | Dulu // belajar | Ona izuchala yaponskiy yazyk. | ла // изуча
+Поезд опоздал на час. | Keretanya terlambat satu jam. | л | - // terlambat | Poyezd opozdal na chas. | л // опозда
+#13 [2warna]
+Мы будем ужинать дома. | Kami akan makan malam di rumah. | будем | akan // makan malam | My budem uzhinat’ doma. | будем // ужинать
+Она будет учиться в Москве. | Dia akan belajar di Moskwa. | будет | akan // belajar | Ona budet uchit’sya v Moskve. | будет // учиться
+Вы будете пить чай? | Anda akan minum teh? | будете | akan // minum | Vy budete pit’ chay? | будете // пить
+Дети будут играть во дворе. | Anak-anak akan bermain di halaman. | будут | akan // bermain | Deti budut igrat’ vo dvore. | будут // играть
+Завтра будет дождь. | Besok akan hujan. | будет | akan // hujan | Zavtra budet dozhd’. | будет // дождь
+Я куплю новый телефон. | Saya akan membeli ponsel baru. | куплю | akan membeli // ponsel baru | Ya kuplyu novyy telefon. | куплю // новый телефон
+Вечером мы будем смотреть фильм. | Nanti malam kami akan menonton film. | будем | akan // menonton | Vecherom my budem smotret’ fil’m. | будем // смотреть
+Я позвоню тебе завтра. | Besok saya akan meneleponmu. | позвоню | akan menelepon // mu | Ya pozvonyu tebe zavtra. | позвоню // тебе
+Ты будешь отдыхать летом? | Kamu akan berlibur musim panas nanti? | будешь | akan // berlibur | Ty budesh’ otdykhat’ letom? | будешь // отдыхать
+Он приедет в пятницу. | Dia akan datang hari Jumat. | приедет | akan datang // hari Jumat | On priyedet v pyatnitsu. | приедет // в пятницу
+Они будут жить в Казани. | Mereka akan tinggal di Kazan. | будут | akan // tinggal | Oni budut zhit’ v Kazani. | будут // жить
+Я не буду курить. | Saya tidak akan merokok. | буду | akan // merokok | Ya ne budu kurit’. | буду // курить
+Мама вечером приготовит рыбу. | Nanti malam Ibu akan memasak ikan. | приготовит | akan memasak // ikan | Mama vecherom prigotovit rybu. | приготовит // рыбу
+Мы будем ждать вас у входа. | Kami akan menunggu Anda di pintu masuk. | будем | akan // menunggu | My budem zhdat’ vas u vkhoda. | будем // ждать
+Что вы будете заказывать? | Anda akan memesan apa? | будете | akan // memesan | Chto vy budete zakazyvat’? | будете // заказывать
+#14 [2warna]
+Вчера я купил билеты. | Kemarin saya sudah membeli tiket. | купил | sudah membeli // tiket | Vchera ya kupil bilety. | купил // билеты
+Мы долго читали текст. | Kami lama membaca teks itu. | читали | membaca // teks | My dolgo chitali tekst. | читали // текст
+Она уже прочитала книгу. | Dia sudah selesai membaca bukunya. | прочитала | sudah selesai membaca // bukunya | Ona uzhe prochitala knigu. | прочитала // книгу
+Дети делают уроки каждый день. | Anak-anak mengerjakan PR setiap hari. | делают | mengerjakan // PR | Deti delayut uroki kazhdyy den’. | делают // уроки
+Я сделал домашнее задание. | Saya sudah selesai mengerjakan PR. | сделал | sudah selesai mengerjakan // PR | Ya sdelal domashneye zadaniye. | сделал // домашнее задание
+Мама готовила обед два часа. | Ibu memasak makan siang selama dua jam. | готовила | memasak // makan siang | Mama gotovila obed dva chasa. | готовила // обед
+Папа уже приготовил ужин. | Ayah sudah selesai memasak makan malam. | приготовил | sudah selesai memasak // makan malam | Papa uzhe prigotovil uzhin. | приготовил // ужин
+Он часто пьёт кофе. | Dia sering minum kopi. | пьёт | minum // kopi | On chasto p’yot kofe. | пьёт // кофе
+Он выпил весь сок. | Dia menghabiskan semua jusnya. | выпил | menghabiskan // semua jusnya | On vypil ves’ sok. | выпил // весь сок
+Я учил новые слова весь день. | Saya menghafal kata-kata baru sepanjang hari. | учил | menghafal // kata-kata baru | Ya uchil novyye slova ves’ den’. | учил // новые слова
+Наконец я выучил эти слова. | Akhirnya saya hafal kata-kata ini. | выучил | hafal // kata-kata ini | Nakonets ya vyuchil eti slova. | выучил // эти слова
+Мы строили дом три года. | Kami membangun rumah selama tiga tahun. | строили | membangun // rumah | My stroili dom tri goda. | строили // дом
+Они построили новую школу. | Mereka sudah selesai membangun sekolah baru. | построили | sudah selesai membangun // sekolah baru | Oni postroili novuyu shkolu. | построили // новую школу
+Обычно я встаю в семь. | Biasanya saya bangun pukul tujuh. | встаю | bangun // pukul tujuh | Obychno ya vstayu v sem’. | встаю // в семь
+Сегодня я встал в девять. | Hari ini saya bangun pukul sembilan. | встал | bangun // pukul sembilan | Segodnya ya vstal v devyat’. | встал // в девять
+#15 [2warna]
+Сейчас мы едем в аэропорт. | Sekarang kami sedang menuju bandara. | едем | sedang menuju // bandara | Seychas my yedem v aeroport. | едем // в аэропорт
+Я часто езжу в Сурабаю. | Saya sering pergi ke Surabaya. | езжу | pergi // ke Surabaya | Ya chasto yezzhu v Surabayu. | езжу // в Сурабаю
+Куда ты идёшь так рано? | Kamu pergi ke mana sepagi ini? | идёшь | pergi // sepagi ini | Kuda ty idyosh’ tak rano? | идёшь // так рано
+Дети идут домой. | Anak-anak sedang berjalan pulang. | идут | sedang berjalan // pulang | Deti idut domoy. | идут // домой
+Папа ездит на работу на машине. | Ayah pergi bekerja naik mobil. | ездит | pergi // bekerja | Papa yezdit na rabotu na mashine. | ездит // на работу
+Мы любим ходить в кино. | Kami suka pergi ke bioskop. | ходить | pergi // ke bioskop | My lyubim khodit’ v kino. | ходить // в кино
+Вы едете в центр? | Apakah Anda sedang menuju pusat kota? | едете | sedang menuju // pusat kota | Vy yedete v tsentr? | едете // в центр
+Вчера она ходила в театр. | Kemarin dia pergi ke teater. | ходила | pergi // ke teater | Vchera ona khodila v teatr. | ходила // в театр
+Завтра я пойду к врачу. | Besok saya akan pergi ke dokter. | пойду | pergi // ke dokter | Zavtra ya poydu k vrachu. | пойду // к врачу
+Он приехал из Лондона. | Dia datang dari London. | приехал | datang // dari London | On priyekhal iz Londona. | приехал // из Лондона
+По субботам мы ходим на рынок. | Setiap Sabtu kami pergi ke pasar. | ходим | pergi // ke pasar | Po subbotam my khodim na rynok. | ходим // на рынок
+Автобус идёт до вокзала. | Bus ini berjalan sampai stasiun. | идёт | berjalan // sampai stasiun | Avtobus idyot do vokzala. | идёт // до вокзала
+В прошлом году я ездил в Китай. | Tahun lalu saya pergi ke Tiongkok. | ездил | pergi // ke Tiongkok | V proshlom godu ya yezdil v Kitay. | ездил // в Китай
+Они пришли поздно вечером. | Mereka datang larut malam. | пришли | datang // larut malam | Oni prishli pozdno vecherom. | пришли // поздно вечером
+Почему ты едешь так быстро? | Mengapa kamu berkendara secepat ini? | едешь | berkendara // secepat ini | Pochemu ty yedesh’ tak bystro? | едешь // так быстро
+#16 [2warna]
+Слушайте внимательно! | Dengarkanlah baik-baik! | йте | lah // Dengarkan | Slushayte vnimatel’no! | йте // Слуша
+Откройте окно, пожалуйста. | Tolong buka jendelanya. | те | Tolong // buka | Otkroyte okno, pozhaluysta. | те // Открой
+Напишите ваш адрес. | Tulislah alamat Anda. | ите | lah // Tulis | Napishite vash adres. | ите // Напиш
+Мама, помоги мне! | Ibu, tolong bantu saya! | и | tolong // bantu | Mama, pomogi mne! | и // помог
+Повторите, пожалуйста, ещё раз. | Tolong ulangi sekali lagi. | ите | Tolong // ulangi | Povtorite, pozhaluysta, yeshchyo raz. | ите // Повтор
+Не говори так громко. | Jangan berbicara sekeras itu. | и | Jangan // berbicara | Ne govori tak gromko. | и // говор
+Дайте мне меню, пожалуйста. | Tolong beri saya menunya. | те | Tolong // beri | Dayte mne menyu, pozhaluysta. | те // Дай
+Подождите минуту. | Tolong tunggu sebentar. | ите | Tolong // tunggu | Podozhdite minutu. | ите // Подожд
+Иди сюда, Маша! | Kemarilah, Masha! | и#2 | lah // Kemari | Idi syuda, Masha! | и#2 // Ид
+Садитесь, пожалуйста. | Silakan duduk. | итесь | Silakan // duduk | Sadites’, pozhaluysta. | итесь // Сад
+Не забудьте паспорт. | Jangan lupa paspornya. | те | Jangan // lupa | Ne zabud’te pasport. | те // забудь
+Позвони мне вечером. | Telepon saya nanti malam. | и | - // Telepon | Pozvoni mne vecherom. | и // Позвон
+Закройте дверь, холодно. | Tolong tutup pintunya, dingin. | те | Tolong // tutup | Zakroyte dver’, kholodno. | те // Закрой
+Покажите эту рубашку. | Tolong tunjukkan kemeja ini. | ите | Tolong // tunjukkan | Pokazhite etu rubashku. | ите // Покаж
+Ешьте больше фруктов. | Makanlah lebih banyak buah. | те | lah // Makan | Yesh’te bol’she fruktov. | те // Ешь
+#17 [2warna]
+Мы хотим купить машину. | Kami ingin membeli mobil. | хотим | ingin // membeli | My khotim kupit’ mashinu. | хотим // купить
+Ты можешь подождать меня? | Bisakah kamu menunggu saya? | можешь | Bisa // menunggu | Ty mozhesh’ podozhdat’ menya? | можешь // подождать
+Она хочет стать врачом. | Dia ingin menjadi dokter. | хочет | ingin // menjadi | Ona khochet stat’ vrachom. | хочет // стать
+Я не могу найти ключи. | Saya tidak bisa menemukan kunci. | могу | bisa // menemukan | Ya ne mogu nayti klyuchi. | могу // найти
+Что вы хотите заказать? | Anda ingin memesan apa? | хотите | ingin // memesan | Chto vy khotite zakazat’? | хотите // заказать
+Мы можем поехать завтра. | Kami bisa berangkat besok. | можем | bisa // berangkat | My mozhem poyekhat’ zavtra. | можем // поехать
+Дети хотят играть на улице. | Anak-anak ingin bermain di luar. | хотят | ingin // bermain | Deti khotyat igrat’ na ulitse. | хотят // играть
+Я могу говорить по-немецки. | Saya bisa berbicara bahasa Jerman. | могу | bisa // berbicara | Ya mogu govorit’ po-nemetski. | могу // говорить
+Ты хочешь пойти в кино? | Kamu ingin pergi ke bioskop? | хочешь | ingin // pergi | Ty khochesh’ poyti v kino? | хочешь // пойти
+Они не могут спать ночью. | Mereka tidak bisa tidur malam hari. | могут | bisa // tidur | Oni ne mogut spat’ noch’yu. | могут // спать
+Я хочу изучать русский язык. | Saya ingin belajar bahasa Rusia. | хочу | ingin // belajar | Ya khochu izuchat’ russkiy yazyk. | хочу // изучать
+Бабушка не может читать без очков. | Nenek tidak bisa membaca tanpa kacamata. | может | bisa // membaca | Babushka ne mozhet chitat’ bez ochkov. | может // читать
+Вы хотите посмотреть фото? | Anda ingin melihat foto? | хотите | ingin // melihat | Vy khotite posmotret’ foto? | хотите // посмотреть
+Ты можешь взять мой зонт. | Kamu bisa mengambil payung saya. | можешь | bisa // mengambil | Ty mozhesh’ vzyat’ moy zont. | можешь // взять
+Он хочет жить у моря. | Dia ingin tinggal di dekat laut. | хочет | ingin // tinggal | On khochet zhit’ u morya. | хочет // жить
+#18 [2warna]
+Здесь можно фотографировать? | Bolehkah memotret di sini? | можно | Boleh // memotret | Zdes’ mozhno fotografirovat’? | можно // фотографировать
+Вам нужно отдохнуть. | Anda perlu beristirahat. | нужно | perlu // beristirahat | Vam nuzhno otdokhnut’. | нужно // отдохнуть
+Мне надо купить лекарство. | Saya perlu membeli obat. | надо | perlu // membeli | Mne nado kupit’ lekarstvo. | надо // купить
+Детям нельзя пить кофе. | Anak-anak tidak boleh minum kopi. | нельзя | tidak boleh // minum | Detyam nel’zya pit’ kofe. | нельзя // пить
+Можно открыть окно? | Bolehkah membuka jendela? | Можно | Boleh // membuka | Mozhno otkryt’ okno? | Можно // открыть
+Нам надо идти, уже поздно. | Kami perlu pergi, sudah larut. | надо | perlu // pergi | Nam nado idti, uzhe pozdno. | надо // идти
+В музее нельзя говорить громко. | Di museum tidak boleh berbicara keras. | нельзя | tidak boleh // berbicara | V muzeye nel’zya govorit’ gromko. | нельзя // говорить
+Тебе нужно позвонить маме. | Kamu perlu menelepon Ibu. | нужно | perlu // menelepon | Tebe nuzhno pozvonit’ mame. | нужно // позвонить
+Где можно купить билет? | Di mana bisa membeli tiket? | можно | bisa // membeli | Gde mozhno kupit’ bilet? | можно // купить
+Нельзя опаздывать на урок. | Tidak boleh terlambat masuk kelas. | Нельзя | Tidak boleh // terlambat | Nel’zya opazdyvat’ na urok. | Нельзя // опаздывать
+Мне нужно поменять деньги. | Saya perlu menukar uang. | нужно | perlu // menukar | Mne nuzhno pomenyat’ den’gi. | нужно // поменять
+Можно заплатить картой? | Bolehkah membayar dengan kartu? | Можно | Boleh // membayar | Mozhno zaplatit’ kartoy? | Можно // заплатить
+Ему надо учить новые слова. | Dia perlu menghafal kata-kata baru. | надо | perlu // menghafal | Yemu nado uchit’ novyye slova. | надо // учить
+Сюда нельзя входить. | Tidak boleh masuk ke sini. | нельзя | Tidak boleh // masuk | Syuda nel’zya vkhodit’. | нельзя // входить
+Вечером можно погулять в парке. | Malam hari bisa berjalan-jalan di taman. | можно | bisa // berjalan-jalan | Vecherom mozhno pogulyat’ v parke. | можно // погулять
+#19 [2warna]
+Мама купила рыбу. | Ibu membeli ikan. | у#2 | - // ikan | Mama kupila rybu. | у#2 // рыб
+Я жду сестру. | Saya menunggu adik saya. | у#2 | - // adik saya | Ya zhdu sestru. | у#2 // сестр
+Ты видел мою сумку? | Kamu melihat tas saya? | у#2 | - // tas | Ty videl moyu sumku? | у#2 // сумк
+Мы смотрим программу. | Kami menonton acaranya. | у | - // acaranya | My smotrim programmu. | у // программ
+Я хорошо знаю Ивана. | Saya kenal baik Ivan. | а#3 | - // Ivan | Ya khorosho znayu Ivana. | а#3 // Иван
+Она пишет книгу. | Dia menulis buku. | у | - // buku | Ona pishet knigu. | у // книг
+Возьми ручку, пожалуйста. | Tolong ambil penanya. | у#2 | - // penanya | Voz’mi ruchku, pozhaluysta. | у#2 // ручк
+Он слушает музыку вечером. | Dia mendengarkan musik malam hari. | у#3 | - // musik | On slushayet muzyku vecherom. | у#3 // музык
+Мы встретили учителя. | Kami bertemu guru. | я | - // guru | My vstretili uchitelya. | я // учител
+Я люблю Москву. | Saya cinta Moskwa. | у | - // Moskwa | Ya lyublyu Moskvu. | у // Москв
+Дети едят кашу. | Anak-anak makan bubur. | у | - // bubur | Deti yedyat kashu. | у // каш
+Папа моет машину. | Ayah mencuci mobil. | у | - // mobil | Papa moyet mashinu. | у // машин
+Врач видит студента. | Dokter melihat mahasiswa itu. | а#2 | - // mahasiswa | Vrach vidit studenta. | а#2 // студент
+Я пью воду без газа. | Saya minum air tanpa soda. | у | - // air | Ya p’yu vodu bez gaza. | у // вод
+Анна любит свою работу. | Anna suka pekerjaannya. | у | - // pekerjaannya | Anna lyubit svoyu rabotu. | у // работ
+#20 [2warna]
+Дети идут в школу. | Anak-anak pergi ke sekolah. | в | ke // sekolah | Deti idut v shkolu. | в // школу
+Мы едем на вокзал. | Kami pergi ke stasiun. | на | ke // stasiun | My yedem na vokzal. | на // вокзал
+Я хочу поехать в Россию. | Saya ingin pergi ke Rusia. | в | ke // Rusia | Ya khochu poyekhat’ v Rossiyu. | в // Россию
+Она идёт на урок. | Dia pergi ke pelajaran. | на#2 | ke // pelajaran | Ona idyot na urok. | на#2 // урок
+Поставь чашку на стол. | Taruh cangkirnya di meja. | на | di // meja | Postav’ chashku na stol. | на // стол
+Летом они едут в деревню. | Musim panas mereka pergi ke desa. | в#1 | ke // desa | Letom oni yedut v derevnyu. | в#1 // деревню
+Мы идём на концерт сегодня. | Hari ini kami pergi ke konser. | на | ke // konser | My idyom na kontsert segodnya. | на // концерт
+Папа поехал в банк. | Ayah pergi ke bank. | в | ke // bank | Papa poyekhal v bank. | в // банк
+Когда ты едешь в Лондон? | Kapan kamu pergi ke London? | в | ke // London | Kogda ty yedesh’ v London? | в // Лондон
+Бабушка идёт на рынок. | Nenek pergi ke pasar. | на | ke // pasar | Babushka idyot na rynok. | на // рынок
+Положи книгу в сумку. | Taruh bukunya ke dalam tas. | в | ke dalam // tas | Polozhi knigu v sumku. | в // сумку
+Пойдём в кафе после урока! | Ayo ke kafe setelah pelajaran! | в | ke // kafe | Poydyom v kafe posle uroka! | в // кафе
+Автобус едет на площадь. | Busnya pergi ke alun-alun. | на | ke // alun-alun | Avtobus yedet na ploshchad’. | на // площадь
+Анна пошла в аптеку. | Anna pergi ke apotek. | в | ke // apotek | Anna poshla v apteku. | в // аптеку
+Завтра мы летим в Казань. | Besok kami terbang ke Kazan. | в#2 | ke // Kazan | Zavtra my letim v Kazan’. | в#2 // Казань
+#21 [2warna]
+Мой брат учится в Лондоне. | Kakak saya belajar di London. | в … е | di // London | Moy brat uchitsya v Londone. | в … е // Лондон
+Кошка спит на диване. | Kucingnya tidur di sofa. | на … е | di // sofa | Koshka spit na divane. | на … е // диван
+Мы были в России. | Kami pernah di Rusia. | в … и#3 | di // Rusia | My byli v Rossii. | в … и#3 // Росси
+Телефон лежит в сумке. | Teleponnya ada di tas. | в … е#4 | di // tas | Telefon lezhit v sumke. | в … е#4 // сумк
+Мама сейчас на работе. | Ibu sekarang di tempat kerja. | на … е#2 | di // tempat kerja | Mama seychas na rabote. | на … е#2 // работ
+Собаки бегают в парке. | Anjing-anjing berlari di taman. | в … е#2 | di // taman | Sobaki begayut v parke. | в … е#2 // парк
+Мы встретились на вокзале. | Kami bertemu di stasiun. | на … е#2 | di // stasiun | My vstretilis’ na vokzale. | на … е#2 // вокзал
+Мои родители живут в деревне. | Orang tua saya tinggal di desa. | в#2 … е#4 | di // desa | Moi roditeli zhivut v derevne. | в#2 … е#4 // деревн
+Молоко стоит в холодильнике. | Susunya ada di kulkas. | в … е | di // kulkas | Moloko stoit v kholodil’nike. | в … е // холодильник
+Они отдыхают на море. | Mereka berlibur di laut. | на … е | di // laut | Oni otdykhayut na more. | на … е // мор
+Она родилась в Индонезии. | Dia lahir di Indonesia. | в … и#4 | di // Indonesia | Ona rodilas’ v Indonezii. | в … и#4 // Индонези
+Врач работает в больнице. | Dokter bekerja di rumah sakit. | в#2 … е#2 | di // rumah sakit | Vrach rabotayet v bol’nitse. | в#2 … е#2 // больниц
+Наша квартира на пятом этаже. | Apartemen kami di lantai lima. | на#2 … е | di // lantai | Nasha kvartira na pyatom etazhe. | на#2 … е // этаж
+Люди стоят на улице. | Orang-orang berdiri di jalan. | на … е | di // jalan | Lyudi stoyat na ulitse. | на … е // улиц
+Мы обедаем в ресторане. | Kami makan siang di restoran. | в … е#4 | di // restoran | My obedayem v restorane. | в … е#4 // ресторан
+#22 [2warna]
+Это книга о Москве. | Ini buku tentang Moskwa. | о#2 … е | tentang // Moskwa | Eto kniga o Moskve. | о#2 … е // Москв
+Она часто думает о работе. | Dia sering memikirkan pekerjaan. | о#3 … е#2 | - // pekerjaan | Ona chasto dumayet o rabote. | о#3 … е#2 // работ
+Расскажи мне о друге. | Ceritakan kepada saya tentang temanmu. | о … е#2 | tentang // temanmu | Rasskazhi mne o druge. | о … е#2 // друг
+Они спорят о футболе. | Mereka berdebat tentang sepak bola. | о#3 … е | tentang // sepak bola | Oni sporyat o futbole. | о#3 … е // футбол
+Фильм рассказывает о любви. | Filmnya bercerita tentang cinta. | о … и#2 | tentang // cinta | Fil’m rasskazyvayet o lyubvi. | о … и#2 // любв
+Мы говорили об экзамене. | Kami berbicara tentang ujian. | об … е#2 | tentang // ujian | My govorili ob ekzamene. | об … е#2 // экзамен
+Я читаю статью о России. | Saya membaca artikel tentang Rusia. | о#1 … и#3 | tentang // Rusia | Ya chitayu stat’yu o Rossii. | о#1 … и#3 // Росси
+Бабушка спрашивает о здоровье. | Nenek bertanya tentang kesehatan. | о#1 … е#2 | tentang // kesehatan | Babushka sprashivayet o zdorov’ye. | о#1 … е#2 // здоровь
+Что ты знаешь об этом городе? | Apa yang kamu tahu tentang kota ini? | об | tentang // kota ini | Chto ty znayesh’ ob etom gorode? | об // этом городе
+Дети мечтают о море. | Anak-anak memimpikan laut. | о#1 … е#3 | - // laut | Deti mechtayut o more. | о#1 … е#3 // мор
+Урок будет о музыке. | Pelajarannya tentang musik. | о#2 … е#2 | tentang // musik | Urok budet o muzyke. | о#2 … е#2 // музык
+Он никогда не говорит о себе. | Dia tidak pernah berbicara tentang dirinya. | о#5 | tentang // dirinya | On nikogda ne govorit o sebe. | о#5 // себе
+Песня о зиме очень красивая. | Lagu tentang musim dingin itu sangat indah. | о#1 … е#2 | tentang // musim dingin | Pesnya o zime ochen’ krasivaya. | о#1 … е#2 // зим
+Ты думаешь обо мне? | Apakah kamu memikirkan saya? | обо | - // saya | Ty dumayesh’ obo mne? | обо // мне
+Мы забыли о билете. | Kami lupa tentang tiketnya. | о … е#2 | tentang // tiketnya | My zabyli o bilete. | о … е#2 // билет
+#23 [2warna]
+Где машина папы? | Di mana mobil Ayah? | ы | - // mobil Ayah | Gde mashina papy? | ы // машина … пап
+Это номер телефона Анны. | Ini nomor telepon Anna. | а#1 | - // nomor telepon | Eto nomer telefona Anny. | а#1 // номер … телефон
+Комната сестры большая. | Kamar adik saya besar. | ы | - // Kamar adik saya | Komnata sestry bol’shaya. | ы // Комната … сестр
+Мой друг приехал из Китая. | Teman saya datang dari Tiongkok. | из | dari // Tiongkok | Moy drug priyekhal iz Kitaya. | из // Китая
+Вот план музея. | Ini denah museum. | я | - // denah museum | Vot plan muzeya. | я // план … музе
+Дом бабушки в деревне. | Rumah Nenek di desa. | и | - // Rumah Nenek | Dom babushki v derevne. | и // Дом … бабушк
+Дайте стакан воды, пожалуйста. | Tolong segelas air. | ы | - // segelas air | Dayte stakan vody, pozhaluysta. | ы // стакан … вод
+Имя учителя Борис. | Nama guru itu Boris. | я#2 | - // Nama guru | Imya uchitelya Boris. | я#2 // Имя … учител
+Она врач из Москвы. | Dia dokter dari Moskwa. | из … ы | dari // Moskwa | Ona vrach iz Moskvy. | из … ы // Москв
+Это фотография семьи. | Ini foto keluarga. | и#2 | - // foto keluarga | Eto fotografiya sem’i. | и#2 // фотография … семь
+Кафе около вокзала. | Kafenya di dekat stasiun. | около … а#3 | di dekat // stasiun | Kafe okolo vokzala. | около … а#3 // вокзал
+Конец фильма очень грустный. | Akhir film itu sangat sedih. | а | - // film | Konets fil’ma ochen’ grustnyy. | а // фильм
+Чай без сахара, пожалуйста. | Tolong teh tanpa gula. | без … а#4 | tanpa // gula | Chay bez sakhara, pozhaluysta. | без … а#4 // сахар
+Это день рождения мамы. | Ini hari ulang tahun Ibu. | я | - // hari ulang tahun | Eto den’ rozhdeniya mamy. | я // день … рождени
+Столица Франции — Париж. | Ibu kota Prancis adalah Paris. | и#3 | - // Ibu kota Prancis | Stolitsa Frantsii — Parizh. | и#3 // Столица … Франци
+#24 [2warna]
+У нас есть большой сад. | Kami punya kebun besar. | У нас есть | punya // kebun besar | U nas yest’ bol’shoy sad. | У нас есть // большой сад
+У меня нет старшего брата. | Saya tidak punya kakak laki-laki. | У меня нет | tidak punya // kakak laki-laki | U menya net starshego brata. | У меня нет // старшего брата
+У тебя есть красная ручка? | Kamu punya pena merah? | У тебя есть | punya // pena merah | U tebya yest’ krasnaya ruchka? | У тебя есть // красная ручка
+У неё есть старшая сестра. | Dia punya kakak perempuan. | У неё есть | punya // kakak perempuan | U neyo yest’ starshaya sestra. | У неё есть // старшая сестра
+У них нет маленьких детей. | Mereka tidak punya anak kecil. | У них нет | tidak punya // anak kecil | U nikh net malen’kikh detey. | У них нет // маленьких детей
+Сегодня у нас нет урока. | Hari ini kami tidak ada pelajaran. | у нас нет | tidak ada // pelajaran | Segodnya u nas net uroka. | у нас нет // урока
+У Ивана есть новый велосипед. | Ivan punya sepeda baru. | У Ивана есть | punya // sepeda baru | U Ivana yest’ novyy velosiped. | У Ивана есть // новый велосипед
+У меня есть два билета. | Saya punya dua tiket. | У меня есть | punya // dua tiket | U menya yest’ dva bileta. | У меня есть // два билета
+Сейчас у меня нет времени. | Sekarang saya tidak punya waktu. | у меня нет | tidak punya // waktu | Seychas u menya net vremeni. | у меня нет // времени
+У вас есть свободный номер? | Apakah Anda punya kamar kosong? | У вас есть | punya // kamar kosong | U vas yest’ svobodnyy nomer? | У вас есть // свободный номер
+У бабушки есть очень старые часы. | Nenek punya jam yang sangat tua. | У бабушки есть | punya // jam yang sangat tua | U babushki yest’ ochen’ staryye chasy. | У бабушки есть // очень старые часы
+У него есть интересная работа. | Dia punya pekerjaan menarik. | У него есть | punya // pekerjaan menarik | U nego yest’ interesnaya rabota. | У него есть // интересная работа
+У Анны нет телефона. | Anna tidak punya telepon. | У Анны нет | tidak punya // telepon | U Anny net telefona. | У Анны нет // телефона
+У них есть дом у моря. | Mereka punya rumah di tepi laut. | У них есть | punya // rumah di tepi laut | U nikh yest’ dom u morya. | У них есть // дом у моря
+У тебя нет синего зонта? | Kamu tidak punya payung biru? | У тебя нет | tidak punya // payung biru | U tebya net sinego zonta? | У тебя нет // синего зонта
+#25 [2warna]
+Мне нравится русская музыка. | Saya suka musik Rusia. | Мне | Saya // suka | Mne nravitsya russkaya muzyka. | Мне // нравится
+Ему тридцать лет. | Umurnya tiga puluh tahun. | Ему | nya // Umur … tiga puluh tahun | Yemu tridtsat’ let. | Ему // тридцать лет
+Я купил подарок маме. | Saya membeli hadiah untuk Ibu. | е | untuk // Ibu | Ya kupil podarok mame. | е // мам
+Вам нравится эта книга? | Apakah Anda suka buku ini? | Вам | Anda // suka | Vam nravitsya eta kniga? | Вам // нравится
+Мы едем к бабушке. | Kami pergi ke rumah Nenek. | к#1 … е#3 | ke // rumah Nenek | My yedem k babushke. | к#1 … е#3 // бабушк
+Дай мне воды, пожалуйста. | Tolong beri saya air. | мне | saya // air | Day mne vody, pozhaluysta. | мне // воды
+Брату пять лет. | Umur adik saya lima tahun. | у | - // Umur adik saya lima tahun | Bratu pyat’ let. | у // Брат … пять лет
+Нам нравится ваш дом. | Kami suka rumah Anda. | Нам | Kami // suka | Nam nravitsya vash dom. | Нам // нравится
+Я звоню другу каждый день. | Saya menelepon teman saya setiap hari. | у#2 | - // teman saya | Ya zvonyu drugu kazhdyy den’. | у#2 // друг
+Тебе нравятся эти цветы? | Kamu suka bunga-bunga ini? | Тебе | Kamu // suka | Tebe nravyatsya eti tsvety? | Тебе // нравятся
+Учитель помогает студенту. | Guru membantu mahasiswa itu. | у#3 | - // mahasiswa | Uchitel’ pomogayet studentu. | у#3 // студент
+Им не нравится холодная погода. | Mereka tidak suka cuaca dingin. | Им | Mereka // suka | Im ne nravitsya kholodnaya pogoda. | Им // нравится
+Сколько ей лет? | Berapa umurnya? | ей | nya // umur | Skol’ko yey let? | ей // лет
+Напиши письмо сестре. | Tulislah surat kepada adikmu. | е#2 | kepada // adikmu | Napishi pis’mo sestre. | е#2 // сестр
+Приходи к нам в субботу. | Datanglah ke rumah kami hari Sabtu. | к | ke // rumah kami | Prikhodi k nam v subbotu. | к // нам
+#26 [2warna]
+Я живу с сестрой. | Saya tinggal dengan adik saya. | с#1 … ой | dengan // adik saya | Ya zhivu s sestroy. | с#1 … ой // сестр
+Она была учительницей. | Dulu dia guru. | ей | - // guru | Ona byla uchitel’nitsey. | ей // учительниц
+Мы ходили в кино с Анной. | Kami pergi ke bioskop dengan Anna. | с … ой | dengan // Anna | My khodili v kino s Annoy. | с … ой // Анн
+Чай с лимоном очень вкусный. | Teh dengan lemon sangat enak. | с#1 … ом | dengan // lemon | Chay s limonom ochen’ vkusnyy. | с#1 … ом // лимон
+Мой сын хочет стать инженером. | Putra saya ingin menjadi insinyur. | ом | - // insinyur | Moy syn khochet stat’ inzhenerom. | ом // инженер
+Хочешь пойти со мной? | Kamu mau pergi denganku? | со | dengan // ku | Khochesh’ poyti so mnoy? | со // мной
+Он занимается музыкой. | Dia menekuni musik. | ой | - // musik | On zanimayetsya muzykoy. | ой // музык
+Дети гуляют с собакой. | Anak-anak berjalan-jalan dengan anjing. | с#1 … ой | dengan // anjing | Deti gulyayut s sobakoy. | с#1 … ой // собак
+Мама разговаривает с врачом. | Ibu berbicara dengan dokter. | с … ом | dengan // dokter | Mama razgovarivayet s vrachom. | с … ом // врач
+Я пишу ручкой. | Saya menulis dengan pena. | ой | dengan // pena | Ya pishu ruchkoy. | ой // ручк
+Они обедают с другом. | Mereka makan siang dengan teman. | с … ом | dengan // teman | Oni obedayut s drugom. | с … ом // друг
+Хлеб с сыром, пожалуйста. | Tolong roti dengan keju. | с#1 … ом | dengan // keju | Khleb s syrom, pozhaluysta. | с#1 … ом // сыр
+Мы едим суп ложкой. | Kami makan sup dengan sendok. | ой | dengan // sendok | My yedim sup lozhkoy. | ой // ложк
+Кто этот человек с газетой? | Siapa orang dengan koran itu? | с … ой | dengan // koran | Kto etot chelovek s gazetoy? | с … ой // газет
+Вчера я был с ними. | Kemarin saya bersama mereka. | с | bersama // mereka | Vchera ya byl s nimi. | с // ними
+#27 [2warna]
+Папа едет домой на машине. | Ayah pulang naik mobil. | на … е#3 | naik // mobil | Papa yedet domoy na mashine. | на … е#3 // машин
+Они едут в Казань на поезде. | Mereka pergi ke Kazan naik kereta. | на … е#3 | naik // kereta | Oni yedut v Kazan’ na poyezde. | на … е#3 // поезд
+Я люблю ездить на велосипеде. | Saya suka naik sepeda. | на … е#4 | naik // sepeda | Ya lyublyu yezdit’ na velosipede. | на … е#4 // велосипед
+До центра можно дойти пешком. | Ke pusat kota bisa pergi dengan jalan kaki. | пешком | jalan kaki // pergi | Do tsentra mozhno doyti peshkom. | пешком // дойти
+Мы летели в Москву на самолёте. | Kami terbang ke Moskwa naik pesawat. | на … е#3 | naik // pesawat | My leteli v Moskvu na samolyote. | на … е#3 // самолёт
+Бабушка едет на такси. | Nenek naik taksi. | на | naik // taksi | Babushka yedet na taksi. | на // такси
+Студенты ездят на трамвае. | Para mahasiswa naik trem. | на … е#3 | naik // trem | Studenty yezdyat na tramvaye. | на … е#3 // трамва
+Утром я хожу на работу пешком. | Pagi hari saya pergi kerja berjalan kaki. | пешком | berjalan kaki // pergi | Utrom ya khozhu na rabotu peshkom. | пешком // хожу
+Туристы плывут на корабле. | Para turis berlayar naik kapal. | на … е | naik // kapal | Turisty plyvut na korable. | на … е // корабл
+Ты приехал на автобусе или на такси? | Kamu datang naik bus atau taksi? | на#1 … е#2 | naik // bus | Ty priyekhal na avtobuse ili na taksi? | на#1 … е#2 // автобус
+Брат ездит на мотоцикле. | Kakak saya naik sepeda motor. | на … е#2 | naik // sepeda motor | Brat yezdit na mototsikle. | на … е#2 // мотоцикл
+Туда лучше ехать на метро. | Ke sana lebih baik naik metro. | на | naik // metro | Tuda luchshe yekhat’ na metro. | на // метро
+Мы шли домой пешком. | Kami pulang berjalan kaki. | пешком | berjalan kaki // pulang | My shli domoy peshkom. | пешком // шли
+Врач приехал на машине. | Dokternya datang naik mobil. | на … е#2 | naik // mobil | Vrach priyekhal na mashine. | на … е#2 // машин
+Летом мы ездим к морю на поезде. | Musim panas kami pergi ke laut naik kereta. | на … е#4 | naik // kereta | Letom my yezdim k moryu na poyezde. | на … е#4 // поезд
+#28 [2warna]
+На столе три книги. | Ada tiga buku di meja. | три … и#3 | tiga // buku | Na stole tri knigi. | три … и#3 // книг
+Дайте два билета, пожалуйста. | Tolong dua tiket. | два … а#3 | dua // tiket | Dayte dva bileta, pozhaluysta. | два … а#3 // билет
+Моей сестре десять лет. | Umur adik saya sepuluh tahun. | десять | sepuluh // tahun | Moyey sestre desyat’ let. | десять // лет
+В классе пять студентов. | Ada lima mahasiswa di kelas. | пять … ов | lima // mahasiswa | V klasse pyat’ studentov. | пять … ов // студент
+Я купил четыре яблока. | Saya membeli empat apel. | четыре … а | empat // apel | Ya kupil chetyre yabloka. | четыре … а // яблок
+У них одна дочь. | Mereka punya satu putri. | одна | satu // putri | U nikh odna doch’. | одна // дочь
+Неделя — это семь дней. | Satu minggu itu tujuh hari. | семь … ей | tujuh // hari | Nedelya — eto sem’ dney. | семь … ей // дн
+У нас две комнаты. | Kami punya dua kamar. | две … ы | dua // kamar | U nas dve komnaty. | две … ы // комнат
+Я жил там три года. | Saya tinggal di sana tiga tahun. | три … а#2 | tiga // tahun | Ya zhil tam tri goda. | три … а#2 // год
+Билет стоит сто рублей. | Tiketnya seratus rubel. | сто#2 … ей | seratus // rubel | Bilet stoit sto rubley. | сто#2 … ей // рубл
+В каждом году двенадцать месяцев. | Setiap tahun ada dua belas bulan. | двенадцать … ев | dua belas // bulan | V kazhdom godu dvenadtsat’ mesyatsev. | двенадцать … ев // месяц
+Она знает четыре языка. | Dia menguasai empat bahasa. | четыре … а#3 | empat // bahasa | Ona znayet chetyre yazyka. | четыре … а#3 // язык
+Подождите пять минут. | Tunggulah lima menit. | пять | lima // menit | Podozhdite pyat’ minut. | пять // минут
+У меня только один вопрос. | Saya hanya punya satu pertanyaan. | один | satu // pertanyaan | U menya tol’ko odin vopros. | один // вопрос
+Мы заказали две пиццы. | Kami memesan dua pizza. | две … ы#2 | dua // pizza | My zakazali dve pitstsy. | две … ы#2 // пицц
+#29 [2warna]
+Поезд уходит в пять часов. | Keretanya berangkat pukul lima. | в#1 … часов | pukul // lima | Poyezd ukhodit v pyat’ chasov. | в#1 … часов // пять
+Сейчас уже два часа дня. | Sekarang sudah pukul dua siang. | часа | pukul // dua | Seychas uzhe dva chasa dnya. | часа // два
+Мы обедаем в час. | Kami makan siang pukul satu. | в | pukul // satu | My obedayem v chas. | в // час
+Магазин открывается в девять. | Tokonya buka pukul sembilan. | в#2 | pukul // sembilan | Magazin otkryvayetsya v devyat’. | в#2 // девять
+Сейчас четыре часа. | Sekarang pukul empat. | часа | pukul // empat | Seychas chetyre chasa. | часа // четыре
+Фильм начинается в восемь часов. | Filmnya mulai pukul delapan. | в#1 … часов | pukul // delapan | Fil’m nachinayetsya v vosem’ chasov. | в#1 … часов // восемь
+Который час, скажите, пожалуйста? | Permisi, pukul berapa sekarang? | час | pukul // Permisi | Kotoryy chas, skazhite, pozhaluysta? | час // пожалуйста
+Я ложусь спать в одиннадцать. | Saya tidur pukul sebelas. | в | pukul // sebelas | Ya lozhus’ spat’ v odinnadtsat’. | в // одиннадцать
+Сейчас шесть часов вечера. | Sekarang pukul enam sore. | часов | pukul // enam | Seychas shest’ chasov vechera. | часов // шесть
+Встретимся в три часа у метро. | Kita bertemu pukul tiga di dekat metro. | в#2 … часа | pukul // tiga | Vstretimsya v tri chasa u metro. | в#2 … часа // три
+Самолёт прилетает в двенадцать. | Pesawatnya tiba pukul dua belas. | в#1 | pukul // dua belas | Samolyot priletayet v dvenadtsat’. | в#1 // двенадцать
+Уже десять часов, пора спать. | Sudah pukul sepuluh, waktunya tidur. | часов | pukul // sepuluh | Uzhe desyat’ chasov, pora spat’. | часов // десять
+Банк закрывается в шесть. | Banknya tutup pukul enam. | в#2 | pukul // enam | Bank zakryvayetsya v shest’. | в#2 // шесть
+Ужин будет в семь часов. | Makan malam pukul tujuh. | в#1 … часов | pukul // tujuh | Uzhin budet v sem’ chasov. | в#1 … часов // семь
+Было четыре часа утра. | Waktu itu pukul empat pagi. | часа | pukul // empat | Bylo chetyre chasa utra. | часа // четыре
+#30 [2warna]
+В понедельник у нас урок. | Hari Senin kami ada pelajaran. | В | - // Hari Senin | V ponedel’nik u nas urok. | В // понедельник
+Вечером мы смотрим телевизор. | Malam hari kami menonton televisi. | ом | - // Malam hari | Vecherom my smotrim televizor. | ом // Вечер
+Зимой в Москве холодно. | Musim dingin di Moskwa dingin. | ой | - // Musim dingin | Zimoy v Moskve kholodno. | ой // Зим
+Я родился в мае. | Saya lahir pada bulan Mei. | в … е | pada // Mei | Ya rodilsya v maye. | в … е // ма
+В пятницу я иду в кино. | Hari Jumat saya pergi ke bioskop. | В#1 | - // Hari Jumat | V pyatnitsu ya idu v kino. | В#1 // пятницу
+Ночью был сильный дождь. | Malam hari hujan deras. | ью | - // Malam hari | Noch’yu byl sil’nyy dozhd’. | ью // Ноч
+Мы поедем туда в июле. | Kami akan pergi ke sana pada bulan Juli. | в … е#3 | pada // Juli | My poyedem tuda v iyule. | в … е#3 // июл
+Весной всё зелёное. | Musim semi semuanya hijau. | ой | - // Musim semi | Vesnoy vsyo zelyonoye. | ой // Весн
+Приходите в среду утром. | Datanglah hari Rabu pagi. | в | - // hari Rabu | Prikhodite v sredu utrom. | в // среду
+Днём дети спят. | Siang hari anak-anak tidur. | ём | - // Siang hari | Dnyom deti spyat. | ём // Дн
+Каникулы начинаются в январе. | Liburan mulai pada bulan Januari. | в#1 … е | pada // Januari | Kanikuly nachinayutsya v yanvare. | в#1 … е // январ
+Осенью часто идёт дождь. | Musim gugur sering hujan. | ью | - // Musim gugur | Osen’yu chasto idyot dozhd’. | ью // Осен
+В воскресенье музей закрыт. | Hari Minggu museumnya tutup. | В#1 | - // Hari Minggu | V voskresen’ye muzey zakryt. | В#1 // воскресенье
+Врач работает утром. | Dokternya bekerja pagi hari. | ом | - // pagi hari | Vrach rabotayet utrom. | ом // утр
+Экзамен будет во вторник. | Ujiannya hari Selasa. | во | - // hari Selasa | Ekzamen budet vo vtornik. | во // вторник
+#31 [2warna]
+Кто знает ответ? | Siapa yang tahu jawabannya? | Кто | Siapa // tahu | Kto znayet otvet? | Кто // знает
+Что ты читаешь? | Apa yang kamu baca? | Что | Apa // baca | Chto ty chitayesh’? | Что // читаешь
+Куда едет этот автобус? | Ke mana bus ini pergi? | Куда | Ke mana // pergi | Kuda yedet etot avtobus? | Куда // едет
+Почему ты грустный? | Mengapa kamu sedih? | Почему | Mengapa // sedih | Pochemu ty grustnyy? | Почему // грустный
+Как пройти к музею? | Bagaimana cara pergi ke museum? | Как | Bagaimana // pergi | Kak proyti k muzeyu? | Как // пройти
+Откуда вы приехали? | Dari mana Anda datang? | Откуда | Dari mana // Anda datang | Otkuda vy priyekhali? | Откуда // вы приехали
+Сколько студентов в группе? | Berapa mahasiswa di kelompok itu? | Сколько | Berapa // mahasiswa | Skol’ko studentov v gruppe? | Сколько // студентов
+Где находится аптека? | Di mana letak apotek? | Где | Di mana // letak | Gde nakhoditsya apteka? | Где // находится
+Когда у тебя день рождения? | Kapan ulang tahunmu? | Когда | Kapan // mu | Kogda u tebya den’ rozhdeniya? | Когда // у тебя
+Какой сегодня день? | Hari ini hari apa? | Какой | apa // Hari ini hari | Kakoy segodnya den’? | Какой // сегодня день
+Кто позвонил утром? | Siapa yang menelepon tadi pagi? | Кто | Siapa // menelepon | Kto pozvonil utrom? | Кто // позвонил
+Почему магазин закрыт? | Mengapa tokonya tutup? | Почему | Mengapa // tutup | Pochemu magazin zakryt? | Почему // закрыт
+Что вы делаете вечером? | Apa yang Anda lakukan malam hari? | Что | Apa // lakukan | Chto vy delayete vecherom? | Что // делаете
+Куда ты положил ключи? | Di mana kamu taruh kuncinya? | Куда | Di mana // kamu taruh | Kuda ty polozhil klyuchi? | Куда // ты положил
+Как себя чувствует мама? | Bagaimana keadaan Ibu? | Как | Bagaimana // keadaan | Kak sebya chuvstvuyet mama? | Как // себя чувствует
+#32 [2warna]
+Я не ем мясо. | Saya tidak makan daging. | не | tidak // makan | Ya ne yem myaso. | не // ем
+Сегодня нет дождя. | Hari ini tidak ada hujan. | нет | tidak ada // hujan | Segodnya net dozhdya. | нет // дождя
+Она ничего не сказала. | Dia tidak mengatakan apa pun. | ничего не | tidak … apa pun // mengatakan | Ona nichego ne skazala. | ничего не // сказала
+Мы не работаем в субботу. | Kami tidak bekerja hari Sabtu. | не | tidak // bekerja | My ne rabotayem v subbotu. | не // работаем
+Никто не знает его адрес. | Tidak ada yang tahu alamatnya. | Никто не | Tidak ada yang // tahu | Nikto ne znayet yego adres. | Никто не // знает
+В доме нет воды. | Di rumah tidak ada air. | нет | tidak ada // air | V dome net vody. | нет // воды
+Этот зонт не мой. | Payung ini bukan milik saya. | не | bukan // saya | Etot zont ne moy. | не // мой
+Я никогда не был в Африке. | Saya tidak pernah ke Afrika. | никогда не | tidak pernah // ke | Ya nikogda ne byl v Afrike. | никогда не // был
+Он не хочет есть. | Dia tidak mau makan. | не | tidak // mau | On ne khochet yest’. | не // хочет
+Почему вы не спите? | Mengapa Anda tidak tidur? | не | tidak // tidur | Pochemu vy ne spite? | не // спите
+Я ничего не понимаю. | Saya tidak mengerti apa pun. | ничего не | tidak … apa pun // mengerti | Ya nichego ne ponimayu. | ничего не // понимаю
+Здесь нет свободных мест. | Di sini tidak ada tempat kosong. | нет | tidak ada // tempat kosong | Zdes’ net svobodnykh mest. | нет // свободных мест
+Дети не любят лук. | Anak-anak tidak suka bawang. | не | tidak // suka | Deti ne lyubyat luk. | не // любят
+Мы никогда не опаздываем. | Kami tidak pernah terlambat. | никогда не | tidak pernah // terlambat | My nikogda ne opazdyvayem. | никогда не // опаздываем
+Чай не горячий. | Tehnya tidak panas. | не | tidak // panas | Chay ne goryachiy. | не // горячий
+#33 [2warna]
+Я купил хлеб и сыр. | Saya membeli roti dan keju. | и#2 | dan // keju | Ya kupil khleb i syr. | и#2 // сыр
+Квартира маленькая, но уютная. | Apartemennya kecil, tetapi nyaman. | но | tetapi // nyaman | Kvartira malen’kaya, no uyutnaya. | но // уютная
+Ты будешь сок или воду? | Kamu mau jus atau air? | или | atau // air | Ty budesh’ sok ili vodu? | или // воду
+Мама готовит, а папа читает. | Ibu memasak, sedangkan Ayah membaca. | а#3 | sedangkan // Ayah membaca | Mama gotovit, a papa chitayet. | а#3 // папа читает
+Я устал, поэтому иду спать. | Saya lelah, jadi pergi tidur. | поэтому | jadi // pergi tidur | Ya ustal, poetomu idu spat’. | поэтому // иду спать
+Он говорит быстро, но понятно. | Dia berbicara cepat, tetapi jelas. | но#1 | tetapi // jelas | On govorit bystro, no ponyatno. | но#1 // понятно
+Мы пели и танцевали. | Kami menyanyi dan menari. | и#2 | dan // menari | My peli i tantsevali. | и#2 // танцевали
+Она рада, потому что завтра праздник. | Dia senang karena besok hari raya. | потому что | karena // hari raya | Ona rada, potomu chto zavtra prazdnik. | потому что // праздник
+Поедем на метро или на такси? | Kita naik metro atau taksi? | или | atau // taksi | Poyedem na metro ili na taksi? | или // на такси
+Хочу купить машину, но нет денег. | Saya mau membeli mobil, tetapi tidak ada uang. | но | tetapi // tidak ada uang | Khochu kupit’ mashinu, no net deneg. | но // нет денег
+Мой брат высокий, а я низкий. | Kakak saya tinggi, sedangkan saya pendek. | а#2 | sedangkan // saya pendek | Moy brat vysokiy, a ya nizkiy. | а#2 // я низкий
+Магазин закрыт, поэтому нет молока. | Tokonya tutup, jadi tidak ada susu. | поэтому | jadi // tidak ada susu | Magazin zakryt, poetomu net moloka. | поэтому // нет молока
+Я люблю зиму, потому что люблю снег. | Saya suka musim dingin karena suka salju. | потому что | karena // salju | Ya lyublyu zimu, potomu chto lyublyu sneg. | потому что // снег
+Здесь живут Анна и Борис. | Di sini tinggal Anna dan Boris. | и#2 | dan // Boris | Zdes’ zhivut Anna i Boris. | и#2 // Борис
+Суп вкусный, но холодный. | Supnya enak, tetapi dingin. | но | tetapi // dingin | Sup vkusnyy, no kholodnyy. | но // холодный
+#34 [2warna]
+Я знаю, что ты прав. | Saya tahu bahwa kamu benar. | что | bahwa // kamu benar | Ya znayu, chto ty prav. | что // ты прав
+Когда идёт дождь, я беру зонт. | Ketika hujan, saya membawa payung. | Когда | Ketika // hujan | Kogda idyot dozhd’, ya beru zont. | Когда // идёт дождь
+Вот книга, которую я купил. | Ini buku yang saya beli. | которую | yang // buku | Vot kniga, kotoruyu ya kupil. | которую // книга
+Она сказала, что придёт завтра. | Dia berkata bahwa akan datang besok. | что | bahwa // akan datang besok | Ona skazala, chto pridyot zavtra. | что // придёт завтра
+Я не знаю, где мой телефон. | Saya tidak tahu di mana telepon saya. | где | di mana // telepon saya | Ya ne znayu, gde moy telefon. | где // мой телефон
+Девушка, которая поёт, моя сестра. | Gadis yang menyanyi itu adik saya. | которая | yang // Gadis | Devushka, kotoraya poyot, moya sestra. | которая // Девушка
+Когда мне было пять лет, мы жили здесь. | Ketika umur saya lima tahun, kami tinggal di sini. | Когда | Ketika // umur saya lima tahun | Kogda mne bylo pyat’ let, my zhili zdes’. | Когда // мне было пять лет
+Мы рады, что вы приехали. | Kami senang bahwa Anda datang. | что | bahwa // Anda datang | My rady, chto vy priyekhali. | что // вы приехали
+Ты знаешь, где живёт Анна? | Kamu tahu di mana Anna tinggal? | где | di mana // Anna tinggal | Ty znayesh’, gde zhivyot Anna? | где // живёт Анна
+Мне нравится дом, который стоит у реки. | Saya suka rumah yang ada di tepi sungai. | который | yang // rumah | Mne nravitsya dom, kotoryy stoit u reki. | который // дом
+Позвони мне, когда будешь дома. | Telepon saya ketika kamu di rumah. | когда | ketika // kamu di rumah | Pozvoni mne, kogda budesh’ doma. | когда // будешь дома
+Папа думает, что это дорого. | Ayah pikir bahwa ini mahal. | что | bahwa // ini mahal | Papa dumayet, chto eto dorogo. | что // это дорого
+Где письмо, которое пришло вчера? | Di mana surat yang datang kemarin? | которое | yang // surat | Gde pis’mo, kotoroye prishlo vchera? | которое // письмо
+Скажите, когда начинается урок? | Tolong katakan kapan pelajaran mulai? | когда | kapan // pelajaran mulai | Skazhite, kogda nachinayetsya urok? | когда // начинается урок
+Это люди, которые мне помогли. | Ini orang-orang yang membantu saya. | которые | yang // orang-orang | Eto lyudi, kotoryye mne pomogli. | которые // люди
+#35 [2warna]
+Мою маму зовут Ольга. | Nama ibu saya Olga. | зовут | Nama // ibu saya | Moyu mamu zovut Ol’ga. | зовут // Мою маму
+Ваша мама говорит по-английски? | Apakah ibu Anda berbahasa Inggris? | по-английски | Inggris // berbahasa | Vasha mama govorit po-angliyski? | по-английски // говорит
+Я уже год изучаю русский язык. | Saya sudah setahun belajar bahasa Rusia. | русский язык | bahasa Rusia // belajar | Ya uzhe god izuchayu russkiy yazyk. | русский язык // изучаю
+Его зовут Андрей Иванович. | Namanya Andrei Ivanovich. | Его зовут | Namanya // Andrei Ivanovich | Yego zovut Andrey Ivanovich. | Его зовут // Андрей Иванович
+Как тебя зовут, мальчик? | Siapa namamu, Nak? | зовут | nama // mu | Kak tebya zovut, mal’chik? | зовут // тебя
+Она хорошо говорит по-китайски. | Dia berbahasa Mandarin dengan baik. | по-китайски | Mandarin // berbahasa | Ona khorosho govorit po-kitayski. | по-китайски // говорит
+Мою собаку зовут Шарик. | Nama anjing saya Sharik. | зовут | Nama // anjing saya | Moyu sobaku zovut Sharik. | зовут // Мою собаку
+Японский язык очень трудный. | Bahasa Jepang sangat sulit. | Японский язык | Bahasa Jepang // sulit | Yaponskiy yazyk ochen’ trudnyy. | Японский язык // трудный
+Как это будет по-русски? | Apa ini dalam bahasa Rusia? | по-русски | bahasa Rusia | Kak eto budet po-russki? | по-русски // будет
+Её зовут Мария, она врач. | Namanya Maria, dia dokter. | Её зовут | Namanya // Maria | Yeyo zovut Mariya, ona vrach. | Её зовут // Мария
+Мы немного читаем по-немецки. | Kami sedikit membaca dalam bahasa Jerman. | по-немецки | bahasa Jerman // membaca | My nemnogo chitayem po-nemetski. | по-немецки // читаем
+Моего брата зовут Саша. | Nama adik saya Sasha. | зовут | Nama // adik saya | Moyego brata zovut Sasha. | зовут // Моего брата
+Дети в школе учат английский язык. | Di sekolah anak-anak belajar bahasa Inggris. | английский язык | bahasa Inggris // belajar | Deti v shkole uchat angliyskiy yazyk. | английский язык // учат
+Он не понимает по-русски. | Dia tidak mengerti bahasa Rusia. | по-русски | bahasa Rusia // mengerti | On ne ponimayet po-russki. | по-русски // понимает
+Как зовут вашу учительницу? | Siapa nama guru Anda? | зовут | nama // Siapa | Kak zovut vashu uchitel’nitsu? | зовут // Как
+#36 [2warna]
+Летом здесь очень жарко. | Musim panas di sini sangat panas. | о#3 | - // panas#2 | Letom zdes’ ochen’ zharko. | о#3 // жарк
+Мне холодно, закрой окно. | Saya kedinginan, tutup jendelanya. | Мне | Saya // kedinginan | Mne kholodno, zakroy okno. | Мне // холодно
+Детям скучно дома. | Anak-anak bosan di rumah. | о#1 | - // bosan | Detyam skuchno doma. | о#1 // скучн
+В комнате темно. | Di kamar gelap. | о#2 | - // gelap | V komnate temno. | о#2 // темн
+Ему трудно говорить. | Dia sulit berbicara. | Ему | Dia // sulit | Yemu trudno govorit’. | Ему // трудно
+Сегодня в городе тихо. | Hari ini di kota sepi. | о#4 | - // sepi | Segodnya v gorode tikho. | о#4 // тих
+Нам очень весело вместе. | Kami sangat gembira bersama. | Нам | Kami // gembira | Nam ochen’ veselo vmeste. | Нам // весело
+Здесь красиво весной. | Di sini indah pada musim semi. | о#1 | - // indah | Zdes’ krasivo vesnoy. | о#1 // красив
+Ей сегодня грустно. | Dia sedih hari ini. | Ей | Dia // sedih | Yey segodnya grustno. | Ей // грустно
+На улице уже светло. | Di luar sudah terang. | о | - // terang | Na ulitse uzhe svetlo. | о // светл
+Вам удобно сидеть здесь? | Apakah Anda nyaman duduk di sini? | Вам | Anda // nyaman | Vam udobno sidet’ zdes’? | Вам // удобно
+Завтра будет прохладно. | Besok akan sejuk. | о#2 | - // sejuk | Zavtra budet prokhladno. | о#2 // прохладн
+Мне интересно читать эту книгу. | Saya tertarik membaca buku ini. | Мне | Saya // tertarik | Mne interesno chitat’ etu knigu. | Мне // интересно
+В горах опасно зимой. | Di gunung berbahaya pada musim dingin. | о#3 | - // berbahaya | V gorakh opasno zimoy. | о#3 // опасн
+Тебе не страшно одному? | Kamu tidak takut sendirian? | Тебе | Kamu // takut | Tebe ne strashno odnomu? | Тебе // страшно

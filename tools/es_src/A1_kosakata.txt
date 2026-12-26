@@ -858,3 +858,76 @@ O:selama|durante||Duermo durante el viaje.|Saya tidur selama perjalanan.||
 O:juta|el millón||La ciudad tiene un millón de habitantes.|Kota itu berpenduduk satu juta.||
 N:lada|la pimienta||Pásame la pimienta, por favor.|Tolong berikan ladanya.||
 N:kaos oblong|la playera||Llevo una playera blanca.|Saya memakai kaus putih.|Khas Meksiko; Spanyol: camiseta.|
+N:timur|el este||El sol sale por el este.|Matahari terbit di timur.||
+N:barat|el oeste||El sol se mete por el oeste.|Matahari terbenam di barat.||
+A:manis|dulce||Este té está dulce.|Teh ini manis.||
+N:hobi|el pasatiempo||Mi pasatiempo es leer.|Hobi saya membaca.||
+N:kartu pos|la postal||Escribo una postal.|Saya menulis kartu pos.||
+O:lagi|otra vez||Repita otra vez, por favor.|Tolong ulangi sekali lagi.||
+O:biasanya|normalmente||Normalmente me levanto a las seis.|Biasanya saya bangun pukul enam.||
+O:nanti|más tarde||Vengo más tarde.|Saya datang nanti.||
+O:setiap hari|todos los días||Estudio todos los días.|Saya belajar setiap hari.||
+N:bola|la pelota||El niño juega con la pelota.|Anak itu bermain bola.||
+V:merokok|fumar||Él no fuma.|Dia tidak merokok.||
+V:memperkenalkan|presentar||Presento a mi amigo.|Saya memperkenalkan teman saya.||
+V:lahir|nacer||Nací en Yakarta.|Saya lahir di Jakarta.||
+N:ibu kota|la capital||París es la capital de Francia.|Paris adalah ibu kota Prancis.||
+A:lajang|soltero||Mi hermano es soltero.|Kakak saya masih lajang.||
+N:yogurt|el yogur||Como un yogur.|Saya makan yogurt.||
+N:majalah|la revista||Mi mamá lee una revista.|Ibu membaca majalah.||
+N:huruf|la letra||Esta palabra tiene cinco letras.|Kata ini punya lima huruf.||
+N:teks|el texto||Lea este texto.|Bacalah teks ini.||
+N:papan tulis|el pizarrón||El maestro escribe en el pizarrón.|Guru menulis di papan tulis.|Di Spanyol: la pizarra.|
+N:rekan kerja|el colega||Él es mi colega.|Dia rekan kerja saya.||
+N:teater|el teatro||Vamos al teatro.|Kami pergi ke teater.||
+N:kebun binatang|el zoológico||Los niños están en el zoológico.|Anak-anak ada di kebun binatang.||
+O:lusa|pasado mañana||Pasado mañana es domingo.|Lusa hari Minggu.||
+N:bangunan|el edificio||Este edificio es muy alto.|Bangunan ini sangat tinggi.||
+N:pesan|el mensaje||Escribo un mensaje.|Saya menulis pesan.||
+N:informasi|la información||Esta información es importante.|Informasi ini penting.||
+N:formulir|el formulario||Llene este formulario.|Isilah formulir ini.||
+O:paling|el más||Es el más alto de la clase.|Dia anak paling tinggi di kelas.||
+N:latihan|el ejercicio||Este ejercicio es fácil.|Latihan ini mudah.||
+N:contoh|el ejemplo||Escriba un ejemplo.|Tulislah satu contoh.||
+N:ukuran|la talla||Esta talla es muy chica.|Ukuran ini terlalu kecil.||
+O:sendirian|solo/sola||Vivo solo.|Saya tinggal sendirian.|solo untuk laki-laki, sola untuk perempuan; solo juga berarti hanya|
+N:kilogram|el kilo||Un kilo de manzanas, por favor.|Tolong satu kilogram apel.||
+N:liter|el litro||Compro un litro de leche.|Saya membeli satu liter susu.||
+N:meter|el metro (medida)||La mesa mide un metro.|Meja ini panjangnya satu meter.|el metro = meter; juga berarti kereta bawah tanah|
+N:kilometer|el kilómetro||Está a dos kilómetros.|Jaraknya dua kilometer.||
+O:tentang|acerca de||Hablamos acerca de la película.|Kami berbicara tentang film.||
+N:sejarah|la historia||Estudio historia.|Saya belajar sejarah.|la historia = sejarah; juga berarti cerita|
+N:matematika|las matemáticas||Me gustan las matemáticas.|Saya suka matematika.||
+N:bagasi|el equipaje||¿Dónde está mi equipaje?|Di mana bagasi saya?||
+N:tempat duduk|el asiento||Este asiento está libre.|Tempat duduk ini kosong.||
+O:dari mana|de dónde||¿De dónde eres?|Kamu dari mana?||
+A:gratis|gratis||Este boleto es gratis.|Tiket ini gratis.||
+N:bahasa inggris|el inglés||Hablo inglés.|Saya berbicara bahasa Inggris.||
+N:indonesia|Indonesia||Vivo en Indonesia.|Saya tinggal di Indonesia.||
+N:kali|la vez||Tomo café dos veces al día.|Saya minum kopi dua kali sehari.||
+N:kelompok|el grupo||Nuestro grupo es pequeño.|Kelompok kami kecil.||
+N:kewarganegaraan|la nacionalidad||¿Cuál es su nacionalidad?|Apa kewarganegaraan Anda?||
+N:jurnalis|el periodista||Mi papá es periodista.|Ayah saya jurnalis.||
+N:roti lapis|el sándwich||Como un sándwich.|Saya makan roti lapis.||
+N:makanan penutup|el postre||Quiero un postre.|Saya mau makanan penutup.||
+N:bahasa asing|el idioma extranjero||Habla dos idiomas extranjeros.|Dia berbicara dua bahasa asing.||
+N:bola basket|el básquetbol||Jugamos básquetbol.|Kami bermain bola basket.||
+N:percakapan|la conversación||Escuche la conversación.|Dengarkan percakapan ini.||
+N:tahun lalu|el año pasado||El año pasado estuve en Bali.|Tahun lalu saya di Bali.||
+N:tahun depan|el próximo año||El próximo año voy a Japón.|Tahun depan saya pergi ke Jepang.||
+N:toko buku|la librería||La librería está cerca de la estación.|Toko buku itu dekat stasiun.||
+N:ruang kelas|el salón de clases||El salón de clases es grande.|Ruang kelas ini besar.|Di Spanyol: el aula.|
+N:balkon|el balcón||El departamento tiene balcón.|Apartemen ini punya balkon.||
+N:pizza|la pizza||Comemos pizza.|Kami makan pizza.||
+N:minggu lalu|la semana pasada||Llovió la semana pasada.|Minggu lalu hujan.||
+O:malam ini|esta noche||Esta noche estoy en casa.|Malam ini saya di rumah.||
+N:tempat parkir|el estacionamiento||¿Dónde está el estacionamiento?|Di mana tempat parkir?|Di Spanyol: el aparcamiento.|
+N:pusat kota|el centro de la ciudad||Vivo en el centro de la ciudad.|Saya tinggal di pusat kota.||
+N:hari libur|el día feriado||Mañana es día feriado.|Besok hari libur.||
+N:kesalahan|el error||Hay un error aquí.|Ada satu kesalahan di sini.||
+N:profesi|la profesión||¿Cuál es su profesión?|Apa profesi Anda?||
+N:detik|el segundo||Espera un segundo.|Tunggu satu detik.||
+N:celana pendek|los shorts||Uso shorts cuando hace calor.|Saya memakai celana pendek saat cuaca panas.|Di Spanyol: los pantalones cortos.|
+N:jin|los jeans||Ella usa jeans.|Dia memakai celana jin.||
+O:setuju|de acuerdo||De acuerdo, vamos.|Setuju, kita pergi.||
+V:pulang|volver a casa||Vuelvo a casa a las seis.|Saya pulang pukul enam.||

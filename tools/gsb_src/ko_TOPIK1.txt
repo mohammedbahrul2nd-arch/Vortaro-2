@@ -1,0 +1,577 @@
+// DIBUAT oleh tools/gsb_tanda.py dari tools/ko_src/kalimat_TOPIK1.txt; jangan edit manual.
+#0 [2warna]
+제 동생은 회사원이에요. | Adik saya karyawan. | 이에요 | - // karyawan | Je dongsaengeun hoesawonieyo. | 이에요 // 회사원
+우리 어머니는 의사예요. | Ibu saya dokter. | 예요 | - // dokter | Uri eomeonineun uisayeyo. | 예요 // 의사
+여기는 우리 학교예요. | Di sini sekolah kami. | 예요 | - // sekolah | Yeogineun uri hakgyoyeyo. | 예요 // 학교
+그 사람은 제 친구예요. | Orang itu teman saya. | 예요 | - // teman | Geu sarameun je chinguyeyo. | 예요 // 친구
+이것은 한국 음식이에요. | Ini makanan Korea. | 이에요 | - // makanan | Igeoseun hanguk eumsigieyo. | 이에요 // 음식
+제 이름은 사라예요. | Nama saya Sarah. | 예요 | - // Sarah | Je ireumeun sarayeyo. | 예요 // 사라
+내일은 제 생일이에요. | Besok ulang tahun saya. | 이에요 | - // ulang tahun | Naeireun je saengirieyo. | 이에요 // 생일
+저 건물은 병원이에요. | Gedung itu rumah sakit. | 이에요 | - // rumah sakit | Jeo geonmureun byeongwonieyo. | 이에요 // 병원
+제 취미는 수영이에요. | Hobi saya renang. | 이에요 | - // renang | Je chwimineun suyeongieyo. | 이에요 // 수영
+민수 씨는 선생님이에요? | Apakah Minsu guru? | 이에요 | - // guru | Minsu ssineun seonsaengnimieyo? | 이에요 // 선생님
+이건 제 휴대폰이에요. | Ini ponsel saya. | 이에요 | - // ponsel | Igeon je hyudaeponieyo. | 이에요 // 휴대폰
+저 가수는 한국 사람이에요. | Penyanyi itu orang Korea. | 이에요 | - // orang | Jeo gasuneun hanguk saramieyo. | 이에요 // 사람
+여기가 우리 집이에요. | Di sini rumah kami. | 이에요 | - // rumah | Yeogiga uri jibieyo. | 이에요 // 집
+지금은 점심 시간이에요. | Sekarang waktu makan siang. | 이에요 | - // waktu | Jigeumeun jeomsim siganieyo. | 이에요 // 시간
+이 가방은 선물이에요. | Tas ini hadiah. | 이에요 | - // hadiah | I gabangeun seonmurieyo. | 이에요 // 선물
+#1 [2warna]
+제 이름은 김민수입니다. | Nama saya Kim Minsu. | 입니다 | - // Kim Minsu | Je ireumeun gimminsuimnida. | 입니다 // 김민수
+저는 인도네시아 사람입니다. | Saya orang Indonesia. | 입니다 | - // orang | Jeoneun indonesia saramimnida. | 입니다 // 사람
+이분은 우리 선생님입니다. | Beliau guru kami. | 입니다 | - // guru | Ibuneun uri seonsaengnimimnida. | 입니다 // 선생님
+오늘은 토요일입니다. | Hari ini hari Sabtu. | 입니다 | - // hari Sabtu | Oneureun toyoirimnida. | 입니다 // 토요일
+다음 역은 시청입니다. | Stasiun berikutnya Balai Kota. | 입니다 | - // Balai Kota | Daeum yeogeun sicheongimnida. | 입니다 // 시청
+제 직업은 간호사입니다. | Pekerjaan saya perawat. | 입니다 | - // perawat | Je jigeobeun ganhosaimnida. | 입니다 // 간호사
+이곳은 도서관입니다. | Tempat ini perpustakaan. | 입니다 | - // perpustakaan | Igoseun doseogwanimnida. | 입니다 // 도서관
+이것은 무슨 책입니까? | Ini buku apa? | 입니까 | - // buku | Igeoseun museun chaegimnikka? | 입니까 // 책
+저분은 변호사입니까? | Apakah beliau pengacara? | 입니까 | Apakah // pengacara | Jeobuneun byeonhosaimnikka? | 입니까 // 변호사
+회의는 내일입니다. | Rapatnya besok. | 입니다 | - // besok | Hoeuineun naeirimnida. | 입니다 // 내일
+저는 대학교 학생입니다. | Saya mahasiswa. | 입니다 | - // mahasiswa | Jeoneun daehakgyo haksaengimnida. | 입니다 // 학생
+이것은 제 여권입니다. | Ini paspor saya. | 입니다 | - // paspor | Igeoseun je yeogwonimnida. | 입니다 // 여권
+여기는 화장실입니까? | Apakah di sini toilet? | 입니까 | Apakah // toilet | Yeogineun hwajangsirimnikka? | 입니까 // 화장실
+오늘은 제 생일입니다. | Hari ini ulang tahun saya. | 입니다 | - // ulang tahun | Oneureun je saengirimnida. | 입니다 // 생일
+제 고향은 부산입니다. | Kampung halaman saya Busan. | 입니다 | - // Busan | Je gohyangeun busanimnida. | 입니다 // 부산
+#2 [2warna]
+제 동생은 대학생이 아니에요. | Adik saya bukan mahasiswa. | 이 아니에요 | bukan // mahasiswa | Je dongsaengeun daehaksaengi anieyo. | 이 아니에요 // 대학생
+그분은 우리 선생님이 아니에요. | Beliau bukan guru kami. | 이 아니에요 | bukan // guru | Geubuneun uri seonsaengnimi anieyo. | 이 아니에요 // 선생님
+저는 한국 사람이 아니에요. | Saya bukan orang Korea. | 이 아니에요 | bukan // orang | Jeoneun hanguk sarami anieyo. | 이 아니에요 // 사람
+이것은 제 휴대폰이 아니에요. | Ini bukan ponsel saya. | 이 아니에요 | bukan // ponsel | Igeoseun je hyudaeponi anieyo. | 이 아니에요 // 휴대폰
+여기는 은행이 아니에요. | Di sini bukan bank. | 이 아니에요 | bukan // bank | Yeogineun eunhaengi anieyo. | 이 아니에요 // 은행
+저 사람은 제 남자 친구가 아니에요. | Orang itu bukan pacar saya. | 가 아니에요 | bukan // pacar | Jeo sarameun je namja chinguga anieyo. | 가 아니에요 // 남자 친구
+그것은 커피가 아니에요. | Itu bukan kopi. | 가 아니에요 | bukan // kopi | Geugeoseun keopiga anieyo. | 가 아니에요 // 커피
+오늘은 제 생일이 아니에요. | Hari ini bukan ulang tahun saya. | 이 아니에요 | bukan // ulang tahun | Oneureun je saengiri anieyo. | 이 아니에요 // 생일
+민수 씨는 가수가 아니에요. | Minsu bukan penyanyi. | 가 아니에요 | bukan // penyanyi | Minsu ssineun gasuga anieyo. | 가 아니에요 // 가수
+이 건물은 학교가 아니에요. | Gedung ini bukan sekolah. | 가 아니에요 | bukan // sekolah | I geonmureun hakgyoga anieyo. | 가 아니에요 // 학교
+우리는 가족이 아닙니다. | Kami bukan keluarga. | 이 아닙니다 | bukan // keluarga | Urineun gajogi animnida. | 이 아닙니다 // 가족
+저는 회사원이 아닙니다. | Saya bukan karyawan. | 이 아닙니다 | bukan // karyawan | Jeoneun hoesawoni animnida. | 이 아닙니다 // 회사원
+이건 소고기로 만든 음식이 아니에요. | Ini bukan makanan dari daging sapi. | 이 아니에요 | bukan // makanan | Igeon sogogiro mandeun eumsigi anieyo. | 이 아니에요 // 음식
+그 영화는 한국 영화가 아니에요. | Film itu bukan film Korea. | 가 아니에요 | bukan // film#2 | Geu yeonghwaneun hanguk yeonghwaga anieyo. | 가 아니에요 // 영화#2
+내일은 휴일이 아니에요. | Besok bukan hari libur. | 이 아니에요 | bukan // hari libur | Naeireun hyuiri anieyo. | 이 아니에요 // 휴일
+#3 [2warna]
+저는 한국 친구가 있어요. | Saya punya teman Korea. | 있어요 | punya // teman | Jeoneun hanguk chinguga isseoyo. | 있어요 // 친구
+지금 돈이 하나도 없어요. | Sekarang saya tidak punya uang sama sekali. | 없어요 | tidak punya // uang | Jigeum doni hanado eopseoyo. | 없어요 // 돈
+오늘 약속이 있어요? | Hari ini ada janji? | 있어요 | ada // janji | Oneul yaksogi isseoyo? | 있어요 // 약속
+저는 자동차가 없어요. | Saya tidak punya mobil. | 없어요 | tidak punya // mobil | Jeoneun jadongchaga eopseoyo. | 없어요 // 자동차
+내일 중요한 시험이 있어요. | Besok ada ujian penting. | 있어요 | ada // ujian | Naeil jungyohan siheomi isseoyo. | 있어요 // 시험
+냉장고에 우유가 없어요. | Di kulkas tidak ada susu. | 없어요 | tidak ada // susu | Naengjanggoe uyuga eopseoyo. | 없어요 // 우유
+언니는 아이가 두 명 있어요. | Kakak punya dua anak. | 있어요 | punya // anak | Eonnineun aiga du myeong isseoyo. | 있어요 // 아이
+여기 화장실이 있어요? | Di sini ada toilet? | 있어요 | ada // toilet | Yeogi hwajangsiri isseoyo? | 있어요 // 화장실
+주말에는 수업이 없어요. | Akhir pekan tidak ada pelajaran. | 없어요 | tidak ada // pelajaran | Jumareneun sueobi eopseoyo. | 없어요 // 수업
+우리 집에 고양이가 있어요. | Di rumah kami ada kucing. | 있어요 | ada // kucing | Uri jibe goyangiga isseoyo. | 있어요 // 고양이
+저는 우산이 없어요. | Saya tidak punya payung. | 없어요 | tidak punya // payung | Jeoneun usani eopseoyo. | 없어요 // 우산
+지금 시간이 있어요? | Sekarang ada waktu? | 있어요 | ada // waktu | Jigeum sigani isseoyo? | 있어요 // 시간
+오후에 회의가 있습니다. | Siang nanti ada rapat. | 있습니다 | ada // rapat | Ohue hoeuiga itseumnida. | 있습니다 // 회의
+교실에 학생이 없습니다. | Di kelas tidak ada siswa. | 없습니다 | tidak ada // siswa | Gyosire haksaengi eopseumnida. | 없습니다 // 학생
+저는 형제가 없어요. | Saya tidak punya saudara. | 없어요 | tidak punya // saudara | Jeoneun hyeongjega eopseoyo. | 없어요 // 형제
+#4 [2warna]
+고양이가 의자 아래에 있어요. | Kucing ada di bawah kursi. | 아래에 있어요 | ada di bawah // kursi | Goyangiga uija araee isseoyo. | 아래에 있어요 // 의자
+약국은 학교 앞에 있어요. | Apotek ada di depan sekolah. | 앞에 있어요 | ada di depan // sekolah | Yakgugeun hakgyo ape isseoyo. | 앞에 있어요 // 학교
+휴대폰이 가방 안에 있어요. | Ponselnya ada di dalam tas. | 안에 있어요 | ada di dalam // tas | Hyudaeponi gabang ane isseoyo. | 안에 있어요 // 가방
+주차장은 건물 뒤에 있어요. | Tempat parkir ada di belakang gedung. | 뒤에 있어요 | ada di belakang // gedung | Juchajangeun geonmul dwie isseoyo. | 뒤에 있어요 // 건물
+아버지는 지금 회사에 있어요. | Ayah sekarang ada di kantor. | 에 있어요 | ada di // kantor | Abeojineun jigeum hoesae isseoyo. | 에 있어요 // 회사
+제 여권이 방에 없어요. | Paspor saya tidak ada di kamar. | 에 없어요 | tidak ada di // kamar | Je yeogwoni bange eopseoyo. | 에 없어요 // 방
+화장실은 이 층에 있어요. | Toilet ada di lantai dua. | 에 있어요 | ada di // lantai | Hwajangsireun i cheunge isseoyo. | 에 있어요 // 층
+자동차 열쇠가 책 밑에 있어요. | Kunci mobilnya ada di bawah buku. | 밑에 있어요 | ada di bawah // buku | Jadongcha yeolsoega chaek mite isseoyo. | 밑에 있어요 // 책
+우체국은 은행 옆에 있어요? | Apakah kantor pos ada di sebelah bank? | 옆에 있어요 | ada di sebelah // bank | Uchegugeun eunhaeng yeope isseoyo? | 옆에 있어요 // 은행
+동생은 학교에 없어요. | Adik saya tidak ada di sekolah. | 에 없어요 | tidak ada di // sekolah | Dongsaengeun hakgyoe eopseoyo. | 에 없어요 // 학교
+우유는 냉장고 안에 있어요. | Susunya ada di dalam kulkas. | 안에 있어요 | ada di dalam // kulkas | Uyuneun naengjanggo ane isseoyo. | 안에 있어요 // 냉장고
+버스 정류장은 호텔 앞에 있어요. | Halte bus ada di depan hotel. | 앞에 있어요 | ada di depan // hotel | Beoseu jeongnyujangeun hotel ape isseoyo. | 앞에 있어요 // 호텔
+선생님은 교실에 있어요. | Guru ada di kelas. | 에 있어요 | ada di // kelas | Seonsaengnimeun gyosire isseoyo. | 에 있어요 // 교실
+사진이 벽에 있어요. | Fotonya ada di dinding. | 에 있어요 | ada di // dinding | Sajini byeoge isseoyo. | 에 있어요 // 벽
+식당은 병원 뒤에 있어요. | Restoran ada di belakang rumah sakit. | 뒤에 있어요 | ada di belakang // rumah sakit | Sikdangeun byeongwon dwie isseoyo. | 뒤에 있어요 // 병원
+#5 [2warna]
+저는 매일 아침에 운동해요. | Saya berolahraga setiap pagi. | 는 | - // Saya | Jeoneun maeil achime undonghaeyo. | 는 // 저
+오늘은 날씨가 아주 좋아요. | Hari ini cuacanya sangat bagus. | 은 | - // Hari ini | Oneureun nalssiga aju joayo. | 은 // 오늘
+우리 집은 학교에서 가까워요. | Rumah kami dekat dari sekolah. | 은 | - // Rumah kami | Uri jibeun hakgyoeseo gakkawoyo. | 은 // 우리 집
+언니는 은행에서 일해요. | Kakak bekerja di bank. | 는 | - // Kakak | Eonnineun eunhaengeseo ilhaeyo. | 는 // 언니
+이 책은 정말 재미있어요. | Buku ini sangat menarik. | 은 | - // Buku ini | I chaegeun jeongmal jaemiisseoyo. | 은 // 이 책
+아버지는 신문을 읽어요. | Ayah membaca koran. | 는 | - // Ayah | Abeojineun sinmuneul ilgeoyo. | 는 // 아버지
+내일은 시간이 있어요? | Besok ada waktu? | 은 | - // Besok | Naeireun sigani isseoyo? | 은 // 내일
+제 친구는 한국어를 잘해요. | Teman saya pandai bahasa Korea. | 는 | - // Teman saya | Je chinguneun hangugeoreul jalhaeyo. | 는 // 제 친구
+서울은 사람이 많아요. | Seoul banyak orangnya. | 은 | - // Seoul | Seoureun sarami manayo. | 은 // 서울
+이 식당은 음식이 맛있어요. | Restoran ini makanannya enak. | 은 | - // Restoran ini | I sikdangeun eumsigi masisseoyo. | 은 // 이 식당
+저녁은 집에서 먹어요. | Makan malam saya makan di rumah. | 은 | - // Makan malam | Jeonyeogeun jibeseo meogeoyo. | 은 // 저녁
+민수 씨는 어디에 살아요? | Minsu tinggal di mana? | 는 | - // Minsu | Minsu ssineun eodie sarayo? | 는 // 민수 씨
+겨울은 너무 추워요. | Musim dingin terlalu dingin. | 은 | - // Musim dingin | Gyeoureun neomu chuwoyo. | 은 // 겨울
+선생님은 지금 바빠요. | Guru sekarang sibuk. | 은 | - // Guru | Seonsaengnimeun jigeum bappayo. | 은 // 선생님
+주말은 가족하고 보내요. | Akhir pekan saya habiskan dengan keluarga. | 은 | - // Akhir pekan | Jumareun gajokago bonaeyo. | 은 // 주말
+#6 [2warna]
+버스가 아직 안 왔어요. | Busnya belum datang. | 가 | - // Busnya | Beoseuga ajik an wasseoyo. | 가 // 버스
+어제 눈이 많이 왔어요. | Kemarin salju turun banyak. | 이#1 | - // salju | Eoje nuni mani wasseoyo. | 이#1 // 눈
+이 식당은 값이 싸요. | Restoran ini harganya murah. | 이#2 | - // harganya | I sikdangeun gapsi ssayo. | 이#2 // 값
+머리가 너무 아파요. | Kepala saya sangat sakit. | 가 | - // Kepala | Meoriga neomu apayo. | 가 // 머리
+동생이 방에서 자요. | Adik saya tidur di kamar. | 이 | - // Adik saya | Dongsaengi bangeseo jayo. | 이 // 동생
+제가 전화했어요. | Saya yang menelepon. | 가 | - // Saya | Jega jeonhwahaesseoyo. | 가 // 제
+저는 과일이 좋아요. | Saya suka buah. | 이 | - // buah | Jeoneun gwairi joayo. | 이 // 과일
+친구가 저를 도와줘요. | Teman membantu saya. | 가 | - // Teman | Chinguga jeoreul dowajwoyo. | 가 // 친구
+오늘은 바람이 불어요. | Hari ini angin bertiup. | 이 | - // angin | Oneureun barami bureoyo. | 이 // 바람
+한국어가 어려워요? | Apakah bahasa Korea sulit? | 가 | - // bahasa Korea | Hangugeoga eoryeowoyo? | 가 // 한국어
+아이들이 공원에서 놀아요. | Anak-anak bermain di taman. | 이#2 | - // Anak-anak | Aideuri gongwoneseo norayo. | 이#2 // 아이들
+이 가방은 색이 예뻐요. | Tas ini warnanya cantik. | 이#2 | - // warnanya | I gabangeun saegi yeppeoyo. | 이#2 // 색
+수업이 아홉 시에 시작해요. | Pelajaran mulai pukul sembilan. | 이 | - // Pelajaran | Sueobi ahop sie sijakaeyo. | 이 // 수업
+우리 집은 방이 두 개예요. | Rumah kami kamarnya dua. | 이 | - // kamarnya | Uri jibeun bangi du gaeyeyo. | 이 // 방
+기차가 곧 출발해요. | Keretanya segera berangkat. | 가 | - // Keretanya | Gichaga got chulbalhaeyo. | 가 // 기차
+#7 [2warna]
+언니가 빵을 만들어요. | Kakak membuat roti. | 을 | - // roti | Eonniga ppangeul mandeureoyo. | 을 // 빵
+저는 주말에 영화를 봐요. | Saya menonton film pada akhir pekan. | 를 | - // film | Jeoneun jumare yeonghwareul bwayo. | 를 // 영화
+어제 친구를 만났어요. | Kemarin saya bertemu teman. | 를 | - // teman | Eoje chingureul mannasseoyo. | 를 // 친구
+매일 물을 많이 마셔요. | Setiap hari saya banyak minum air. | 을 | - // air | Maeil mureul mani masyeoyo. | 을 // 물
+시장에서 과일을 사요. | Saya membeli buah di pasar. | 을 | - // buah | Sijangeseo gwaireul sayo. | 을 // 과일
+아버지가 신문을 읽어요. | Ayah membaca koran. | 을 | - // koran | Abeojiga sinmuneul ilgeoyo. | 을 // 신문
+저는 음악을 좋아해요. | Saya suka musik. | 을 | - // musik | Jeoneun eumageul joahaeyo. | 을 // 음악
+동생이 숙제를 해요. | Adik saya mengerjakan PR. | 를 | - // PR | Dongsaengi sukjereul haeyo. | 를 // 숙제
+창문을 닫아 주세요. | Tolong tutup jendelanya. | 을 | - // jendelanya | Changmuneul dada juseyo. | 을 // 창문
+어머니께 편지를 써요. | Saya menulis surat untuk Ibu. | 를 | - // surat | Eomeonikke pyeonjireul sseoyo. | 를 // 편지
+저녁에 텔레비전을 봐요. | Malam hari saya menonton televisi. | 을 | - // televisi | Jeonyeoge tellebijeoneul bwayo. | 을 // 텔레비전
+사진을 찍어 주세요. | Tolong ambilkan foto. | 을 | - // foto | Sajineul jjigeo juseyo. | 을 // 사진
+여기에 이름을 쓰세요. | Tulislah nama di sini. | 을 | - // nama | Yeogie ireumeul sseuseyo. | 을 // 이름
+학교 앞에서 버스를 타요. | Saya naik bus di depan sekolah. | 를 | - // bus | Hakgyo apeseo beoseureul tayo. | 를 // 버스
+공원에서 자전거를 타요. | Saya naik sepeda di taman. | 를 | - // sepeda | Gongwoneseo jajeongeoreul tayo. | 를 // 자전거
+#8 [2warna]
+주말에 시장에 가요. | Akhir pekan saya pergi ke pasar. | 에#2 | ke // pasar | Jumare sijange gayo. | 에#2 // 시장
+수업은 아홉 시에 시작해요. | Pelajaran mulai pukul sembilan. | 에 | - // pukul sembilan | Sueobeun ahop sie sijakaeyo. | 에 // 아홉 시
+아침에 커피를 마셔요. | Saya minum kopi pada pagi hari. | 에 | pada // pagi hari | Achime keopireul masyeoyo. | 에 // 아침
+어제 병원에 갔어요. | Kemarin saya pergi ke rumah sakit. | 에 | ke // rumah sakit | Eoje byeongwone gasseoyo. | 에 // 병원
+여름에 바다가 좋아요. | Pada musim panas laut menyenangkan. | 에 | Pada // musim panas | Yeoreume badaga joayo. | 에 // 여름
+친구가 우리 집에 왔어요. | Teman datang ke rumah kami. | 에 | ke // rumah | Chinguga uri jibe wasseoyo. | 에 // 집
+저는 월요일에 바빠요. | Saya sibuk pada hari Senin. | 에 | pada // hari Senin | Jeoneun woryoire bappayo. | 에 // 월요일
+몇 시에 자요? | Pukul berapa kamu tidur? | 에 | - // Pukul berapa | Myeot sie jayo? | 에 // 몇 시
+내년에 한국에 가요. | Tahun depan saya pergi ke Korea. | 에#2 | ke // Korea | Naenyeone hanguge gayo. | 에#2 // 한국
+밤에 비가 왔어요. | Hujan turun pada malam hari. | 에 | pada // malam hari | Bame biga wasseoyo. | 에 // 밤
+우리는 공항에 도착했어요. | Kami sudah tiba di bandara. | 에 | di // bandara | Urineun gonghange dochakaesseoyo. | 에 // 공항
+생일에 케이크를 먹어요. | Kami makan kue pada hari ulang tahun. | 에 | pada // hari ulang tahun | Saengire keikeureul meogeoyo. | 에 // 생일
+지금 회사에 가요? | Sekarang kamu pergi ke kantor? | 에 | ke // kantor | Jigeum hoesae gayo? | 에 // 회사
+열두 시에 점심을 먹어요. | Saya makan siang pukul dua belas. | 에 | - // pukul dua belas | Yeoldu sie jeomsimeul meogeoyo. | 에 // 열두 시
+저는 칠월에 태어났어요. | Saya lahir pada bulan Juli. | 에 | pada // bulan Juli | Jeoneun chirwore taeeonasseoyo. | 에 // 칠월
+#9 [2warna]
+언니는 학교에서 영어를 가르쳐요. | Kakak mengajar bahasa Inggris di sekolah. | 에서 | di // sekolah | Eonnineun hakgyoeseo yeongeoreul gareuchyeoyo. | 에서 // 학교
+아이들이 바다에서 수영해요. | Anak-anak berenang di laut. | 에서 | di // laut | Aideuri badaeseo suyeonghaeyo. | 에서 // 바다
+저는 집에서 영화를 봐요. | Saya menonton film di rumah. | 에서 | di // rumah | Jeoneun jibeseo yeonghwareul bwayo. | 에서 // 집
+시장에서 과일을 샀어요. | Saya membeli buah di pasar. | 에서 | di // pasar | Sijangeseo gwaireul sasseoyo. | 에서 // 시장
+어디에서 왔어요? | Kamu datang dari mana? | 에서 | dari // mana | Eodieseo wasseoyo? | 에서 // 어디
+우리는 학교에서 만났어요. | Kami bertemu di sekolah. | 에서 | di // sekolah | Urineun hakgyoeseo mannasseoyo. | 에서 // 학교
+카페에서 친구를 기다려요. | Saya menunggu teman di kafe. | 에서 | di // kafe | Kapeeseo chingureul gidaryeoyo. | 에서 // 카페
+수영장에서 수영해요. | Saya berenang di kolam renang. | 에서 | di // kolam renang | Suyeongjangeseo suyeonghaeyo. | 에서 // 수영장
+어머니가 부엌에서 요리해요. | Ibu memasak di dapur. | 에서 | di // dapur | Eomeoniga bueokeseo yorihaeyo. | 에서 // 부엌
+역에서 표를 사세요. | Belilah tiket di stasiun. | 에서 | di // stasiun | Yeogeseo pyoreul saseyo. | 에서 // 역
+서울에서 기차를 탔어요. | Saya naik kereta di Seoul. | 에서 | di // Seoul | Seoureseo gichareul tasseoyo. | 에서 // 서울
+동생은 방에서 자요. | Adik saya tidur di kamar. | 에서 | di // kamar | Dongsaengeun bangeseo jayo. | 에서 // 방
+호텔에서 아침을 먹어요. | Saya sarapan di hotel. | 에서 | di // hotel | Hotereseo achimeul meogeoyo. | 에서 // 호텔
+어제 병원에서 전화가 왔어요. | Kemarin ada telepon dari rumah sakit. | 에서 | dari // rumah sakit | Eoje byeongwoneseo jeonhwaga wasseoyo. | 에서 // 병원
+저는 대학교에서 한국어를 배워요. | Saya belajar bahasa Korea di universitas. | 에서 | di // universitas | Jeoneun daehakgyoeseo hangugeoreul baewoyo. | 에서 // 대학교
+#10 [2warna]
+언니도 한국어를 배워요. | Kakak juga belajar bahasa Korea. | 도 | juga // Kakak | Eonnido hangugeoreul baewoyo. | 도 // 언니
+저는 차도 좋아해요. | Saya juga suka teh. | 도 | juga // teh | Jeoneun chado joahaeyo. | 도 // 차
+내일도 비가 와요. | Besok juga hujan. | 도 | juga // Besok | Naeildo biga wayo. | 도 // 내일
+민수 씨도 같이 가요? | Apakah Minsu juga ikut? | 도 | juga // Minsu | Minsu ssido gachi gayo? | 도 // 민수 씨
+이 가방도 비싸요. | Tas ini juga mahal. | 도 | juga // Tas ini | I gabangdo bissayo. | 도 // 이 가방
+시장에서 과일도 샀어요. | Di pasar saya juga membeli buah. | 도 | juga // buah | Sijangeseo gwaildo sasseoyo. | 도 // 과일
+오늘도 아주 바빠요. | Hari ini juga sangat sibuk. | 도 | juga // Hari ini | Oneuldo aju bappayo. | 도 // 오늘
+어머니도 커피를 마셔요. | Ibu juga minum kopi. | 도 | juga // Ibu | Eomeonido keopireul masyeoyo. | 도 // 어머니
+저는 영어도 할 수 있어요. | Saya juga bisa bahasa Inggris. | 도 | juga // bahasa Inggris | Jeoneun yeongeodo hal su isseoyo. | 도 // 영어
+우리도 그 영화를 봤어요. | Kami juga sudah menonton film itu. | 도 | juga // Kami | Urido geu yeonghwareul bwasseoyo. | 도 // 우리
+주말에 도서관에도 가요. | Akhir pekan saya juga pergi ke perpustakaan. | 도#2 | juga // perpustakaan | Jumare doseogwanedo gayo. | 도#2 // 도서관에
+물도 한 잔 주세요. | Tolong segelas air juga. | 도 | juga // air | Muldo han jan juseyo. | 도 // 물
+제 친구도 서울에 살아요. | Teman saya juga tinggal di Seoul. | 도 | juga // Teman saya | Je chingudo seoure sarayo. | 도 // 제 친구
+이 식당은 김치도 맛있어요. | Di restoran ini kimchi juga enak. | 도 | juga // kimchi | I sikdangeun gimchido masisseoyo. | 도 // 김치
+아버지도 집에 계세요. | Ayah juga ada di rumah. | 도 | juga // Ayah | Abeojido jibe gyeseyo. | 도 // 아버지
+#11 [2warna]
+저는 아침에 과일만 먹어요. | Pagi hari saya hanya makan buah. | 만 | hanya // buah | Jeoneun achime gwailman meogeoyo. | 만 // 과일
+오늘만 시간이 있어요. | Hanya hari ini ada waktu. | 만 | Hanya // hari ini | Oneulman sigani isseoyo. | 만 // 오늘
+교실에 선생님만 있어요. | Di kelas hanya ada guru. | 만 | hanya // guru | Gyosire seonsaengnimman isseoyo. | 만 // 선생님
+십 분만 기다려 주세요. | Tolong tunggu sepuluh menit saja. | 만 | saja // sepuluh menit | Sip bunman gidaryeo juseyo. | 만 // 십 분
+저는 한국 음악만 들어요. | Saya hanya mendengarkan musik Korea. | 만 | hanya // musik Korea | Jeoneun hanguk eumangman deureoyo. | 만 // 한국 음악
+저만 한국어를 몰라요. | Hanya saya yang tidak tahu bahasa Korea. | 만 | Hanya // saya | Jeoman hangugeoreul mollayo. | 만 // 저
+이 가게는 커피만 팔아요. | Toko ini hanya menjual kopi. | 만 | hanya // kopi | I gageneun keopiman parayo. | 만 // 커피
+주말만 쉬어요. | Saya libur hanya akhir pekan. | 만 | hanya // akhir pekan | Jumalman swieoyo. | 만 // 주말
+지갑에 카드만 있어요. | Di dompet hanya ada kartu. | 만 | hanya // kartu | Jigabe kadeuman isseoyo. | 만 // 카드
+언니만 운전할 수 있어요. | Hanya kakak yang bisa menyetir. | 만 | Hanya // kakak | Eonniman unjeonhal su isseoyo. | 만 // 언니
+한 번만 말해 주세요. | Tolong katakan sekali saja. | 만 | saja // sekali | Han beonman malhae juseyo. | 만 // 한 번
+동생은 고기만 좋아해요. | Adik saya hanya suka daging. | 만 | hanya // daging | Dongsaengeun gogiman joahaeyo. | 만 // 고기
+시장에서 빵만 샀어요. | Di pasar saya hanya membeli roti. | 만 | hanya // roti | Sijangeseo ppangman sasseoyo. | 만 // 빵
+이름만 쓰세요. | Tulislah nama saja. | 만 | saja // nama | Ireumman sseuseyo. | 만 // 이름
+저는 집에서만 공부해요. | Saya hanya belajar di rumah. | 만 | hanya // di rumah | Jeoneun jibeseoman gongbuhaeyo. | 만 // 집에서
+#12 [2warna]
+어머니하고 시장에 가요. | Saya pergi ke pasar dengan Ibu. | 하고 | dengan // Ibu | Eomeonihago sijange gayo. | 하고 // 어머니
+저는 커피하고 차를 좋아해요. | Saya suka kopi dan teh. | 하고 | dan // kopi … teh | Jeoneun keopihago chareul joahaeyo. | 하고 // 커피 … 차
+토요일과 일요일에 쉬어요. | Saya libur Sabtu dan Minggu. | 과 | dan // Sabtu … Minggu | Toyoilgwa iryoire swieoyo. | 과 // 토요일 … 일요일
+동생하고 같이 살아요. | Saya tinggal bersama adik saya. | 하고 | - // adik saya | Dongsaenghago gachi sarayo. | 하고 // 동생
+가방에 책과 연필이 있어요. | Di dalam tas ada buku dan pensil. | 과 | dan // buku … pensil | Gabange chaekgwa yeonpiri isseoyo. | 과 // 책 … 연필
+선생님과 이야기했어요. | Saya berbicara dengan guru. | 과 | dengan // guru | Seonsaengnimgwa iyagihaesseoyo. | 과 // 선생님
+김치하고 밥을 먹어요. | Saya makan kimchi dan nasi. | 하고 | dan // kimchi … nasi | Gimchihago babeul meogeoyo. | 하고 // 김치 … 밥
+언니와 같이 요리해요. | Saya memasak bersama kakak. | 와 | - // kakak | Eonniwa gachi yorihaeyo. | 와 // 언니
+서울과 부산은 큰 도시예요. | Seoul dan Busan kota besar. | 과 | dan // Seoul … Busan | Seoulgwa busaneun keun dosiyeyo. | 과 // 서울 … 부산
+누구하고 여행을 가요? | Kamu bepergian dengan siapa? | 하고 | dengan // siapa | Nuguhago yeohaengeul gayo? | 하고 // 누구
+아버지와 어머니는 의사예요. | Ayah dan ibu saya dokter. | 와 | dan // Ayah … ibu | Abeojiwa eomeonineun uisayeyo. | 와 // 아버지 … 어머니
+방에 침대와 책상이 있어요. | Di kamar ada tempat tidur dan meja. | 와 | dan // tempat tidur … meja | Bange chimdaewa chaeksangi isseoyo. | 와 // 침대 … 책상
+민수 씨하고 점심을 먹었어요. | Saya makan siang dengan Minsu. | 하고 | dengan // Minsu | Minsu ssihago jeomsimeul meogeosseoyo. | 하고 // 민수 씨
+치마하고 바지를 샀어요. | Saya membeli rok dan celana. | 하고 | dan // rok … celana | Chimahago bajireul sasseoyo. | 하고 // 치마 … 바지
+가족과 함께 저녁을 먹어요. | Saya makan malam bersama keluarga. | 과 | - // keluarga | Gajokgwa hamkke jeonyeogeul meogeoyo. | 과 // 가족
+#13 [2warna]
+제 휴대폰이 어디에 있어요? | Di mana ponsel saya? | 제 | saya // ponsel | Je hyudaeponi eodie isseoyo? | 제 // 휴대폰
+선생님의 가방은 커요. | Tas guru besar. | 의 | - // Tas | Seonsaengnimui gabangeun keoyo. | 의 // 가방
+내 방은 아주 작아요. | Kamar saya sangat kecil. | 내 | saya // Kamar | Nae bangeun aju jagayo. | 내 // 방
+이것은 동생의 신발이에요. | Ini sepatu adik saya. | 의 | - // sepatu | Igeoseun dongsaengui sinbarieyo. | 의 // 신발
+제 생일은 유월이에요. | Ulang tahun saya bulan Juni. | 제 | saya // Ulang tahun | Je saengireun yuworieyo. | 제 // 생일
+한국의 겨울은 추워요. | Musim dingin Korea dingin. | 의 | - // Musim dingin | Hangugui gyeoureun chuwoyo. | 의 // 겨울
+그 사람의 이름을 몰라요. | Saya tidak tahu nama orang itu. | 의 | - // nama | Geu saramui ireumeul mollayo. | 의 // 이름
+제 친구를 소개해요. | Saya memperkenalkan teman saya. | 제 | saya#2 // teman | Je chingureul sogaehaeyo. | 제 // 친구
+어머니의 직업은 간호사예요. | Pekerjaan ibu saya perawat. | 의 | - // Pekerjaan | Eomeoniui jigeobeun ganhosayeyo. | 의 // 직업
+이 회사의 전화번호가 뭐예요? | Berapa nomor telepon perusahaan ini? | 의 | - // nomor telepon | I hoesaui jeonhwabeonhoga mwoyeyo? | 의 // 전화번호
+제 고향은 자카르타예요. | Kampung halaman saya Jakarta. | 제 | saya // Kampung halaman | Je gohyangeun jakareutayeyo. | 제 // 고향
+내 우산이 없어요. | Payung saya tidak ada. | 내 | saya // Payung | Nae usani eopseoyo. | 내 // 우산
+이 책의 값은 만 원이에요. | Harga buku ini sepuluh ribu won. | 의 | - // Harga | I chaegui gapseun man wonieyo. | 의 // 값
+제 남편은 회사원이에요. | Suami saya karyawan. | 제 | saya // Suami | Je nampyeoneun hoesawonieyo. | 제 // 남편
+아버지의 자동차는 검은색이에요. | Mobil Ayah berwarna hitam. | 의 | - // Mobil | Abeojiui jadongchaneun geomeunsaegieyo. | 의 // 자동차
+#14 [2warna]
+한 시부터 두 시까지 점심시간이에요. | Waktu makan siang dari pukul satu sampai pukul dua. | 부터 … 까지 | dari … sampai // pukul satu … pukul dua | Han sibuteo du sikkaji jeomsimsiganieyo. | 부터 … 까지 // 한 시 … 두 시
+서울에서 부산까지 기차로 가요. | Saya naik kereta dari Seoul ke Busan. | 에서 … 까지 | dari … ke // Seoul … Busan | Seoureseo busankkaji gicharo gayo. | 에서 … 까지 // 서울 … 부산
+아침부터 저녁까지 바빠요. | Saya sibuk dari pagi sampai malam. | 부터 … 까지 | dari … sampai // pagi … malam | Achimbuteo jeonyeokkkaji bappayo. | 부터 … 까지 // 아침 … 저녁
+여기에서 역까지 멀어요? | Apakah jauh dari sini ke stasiun? | 에서 … 까지 | dari … ke // sini … stasiun | Yeogieseo yeokkkaji meoreoyo? | 에서 … 까지 // 여기 … 역
+칠월부터 팔월까지 방학이에요. | Liburan sekolah dari Juli sampai Agustus. | 부터 … 까지 | dari … sampai // Juli … Agustus | Chirwolbuteo parwolkkaji banghagieyo. | 부터 … 까지 // 칠월 … 팔월
+집에서 회사까지 삼십 분 걸려요. | Dari rumah ke kantor makan waktu tiga puluh menit. | 에서 … 까지 | Dari … ke // rumah … kantor | Jibeseo hoesakkaji samsip bun geollyeoyo. | 에서 … 까지 // 집 … 회사
+어제부터 오늘까지 비가 왔어요. | Hujan turun dari kemarin sampai hari ini. | 부터 … 까지 | dari … sampai // kemarin … hari ini | Eojebuteo oneulkkaji biga wasseoyo. | 부터 … 까지 // 어제 … 오늘
+공항에서 호텔까지 택시를 탔어요. | Saya naik taksi dari bandara ke hotel. | 에서 … 까지 | dari … ke // bandara … hotel | Gonghangeseo hotelkkaji taeksireul tasseoyo. | 에서 … 까지 // 공항 … 호텔
+열 시부터 열한 시까지 운동해요. | Saya berolahraga dari pukul sepuluh sampai pukul sebelas. | 부터 … 까지 | dari … sampai // pukul sepuluh … pukul sebelas | Yeol sibuteo yeolhan sikkaji undonghaeyo. | 부터 … 까지 // 열 시 … 열한 시
+일 층에서 오 층까지 걸었어요. | Saya berjalan dari lantai satu sampai lantai lima. | 에서 … 까지 | dari … sampai // lantai satu … lantai lima | Il cheungeseo o cheungkkaji georeosseoyo. | 에서 … 까지 // 일 층 … 오 층
+화요일부터 목요일까지 여행해요. | Saya bepergian dari Selasa sampai Kamis. | 부터 … 까지 | dari … sampai // Selasa … Kamis | Hwayoilbuteo mogyoilkkaji yeohaenghaeyo. | 부터 … 까지 // 화요일 … 목요일
+학교에서 도서관까지 가까워요. | Dekat dari sekolah ke perpustakaan. | 에서 … 까지 | dari … ke // sekolah … perpustakaan | Hakgyoeseo doseogwankkaji gakkawoyo. | 에서 … 까지 // 학교 … 도서관
+은행은 아홉 시부터 네 시까지 해요. | Bank buka dari pukul sembilan sampai pukul empat. | 부터 … 까지 | dari … sampai // pukul sembilan … pukul empat | Eunhaengeun ahop sibuteo ne sikkaji haeyo. | 부터 … 까지 // 아홉 시 … 네 시
+오늘부터 내일까지 쉬어요. | Saya libur dari hari ini sampai besok. | 부터 … 까지 | dari … sampai // hari ini … besok | Oneulbuteo naeilkkaji swieoyo. | 부터 … 까지 // 오늘 … 내일
+인도네시아에서 한국까지 일곱 시간 걸려요. | Dari Indonesia ke Korea makan waktu tujuh jam. | 에서 … 까지 | Dari … ke // Indonesia … Korea | Indonesiaeseo hangukkkaji ilgop sigan geollyeoyo. | 에서 … 까지 // 인도네시아 … 한국
+#15 [2warna]
+저는 아침에 신문을 읽어요. | Saya membaca koran pada pagi hari. | 어요 | - // membaca | Jeoneun achime sinmuneul ilgeoyo. | 어요 // 읽
+언니는 서울에 살아요. | Kakak tinggal di Seoul. | 아요 | - // tinggal | Eonnineun seoure sarayo. | 아요 // 살
+우리는 한국어를 공부해요. | Kami belajar bahasa Korea. | 해요 | - // belajar | Urineun hangugeoreul gongbuhaeyo. | 해요 // 공부
+이 김치는 정말 맛있어요. | Kimchi ini sangat enak. | 어요 | - // enak | I gimchineun jeongmal masisseoyo. | 어요 // 맛있
+동생이 물을 마셔요. | Adik saya minum air. | 셔요 | - // minum | Dongsaengi mureul masyeoyo. | 셔요 // 마
+저는 버스를 기다려요. | Saya menunggu bus. | 려요 | - // menunggu | Jeoneun beoseureul gidaryeoyo. | 려요 // 기다
+동생이 친구하고 놀아요. | Adik saya bermain dengan teman. | 아요 | - // bermain | Dongsaengi chinguhago norayo. | 아요 // 놀
+오늘은 날씨가 좋아요. | Hari ini cuacanya bagus. | 아요 | - // bagus | Oneureun nalssiga joayo. | 아요 // 좋
+아버지가 저녁을 요리해요. | Ayah memasak makan malam. | 해요 | - // memasak | Abeojiga jeonyeogeul yorihaeyo. | 해요 // 요리
+저는 이 노래를 좋아해요. | Saya suka lagu ini. | 해요 | - // suka | Jeoneun i noraereul joahaeyo. | 해요 // 좋아
+민수 씨가 문을 닫아요. | Minsu menutup pintu. | 아요 | - // menutup | Minsu ssiga muneul dadayo. | 아요 // 닫
+한국 친구가 많아요. | Teman Korea saya banyak. | 아요 | - // banyak | Hanguk chinguga manayo. | 아요 // 많
+저는 회사에서 일해요. | Saya bekerja di kantor. | 해요 | - // bekerja | Jeoneun hoesaeseo ilhaeyo. | 해요 // 일
+우리는 의자에 앉아요. | Kami duduk di kursi. | 아요 | - // duduk | Urineun uijae anjayo. | 아요 // 앉
+우리는 영화를 봐요. | Kami menonton film. | 봐요 | menonton | Urineun yeonghwareul bwayo. | 봐요
+#16 [2warna]
+저는 은행에서 일합니다. | Saya bekerja di bank. | 니다 | - // bekerja | Jeoneun eunhaengeseo ilhamnida. | 니다 // 일합
+아버지는 신문을 읽습니다. | Ayah membaca koran. | 습니다 | - // membaca | Abeojineun sinmuneul ikseumnida. | 습니다 // 읽
+우리는 한국어를 배웁니다. | Kami belajar bahasa Korea. | 니다 | - // belajar | Urineun hangugeoreul baeumnida. | 니다 // 배웁
+오늘은 날씨가 좋습니다. | Hari ini cuacanya bagus. | 습니다 | - // bagus | Oneureun nalssiga jotseumnida. | 습니다 // 좋
+부산 기차가 곧 출발합니다. | Kereta ke Busan segera berangkat. | 니다 | - // berangkat | Busan gichaga got chulbalhamnida. | 니다 // 출발합
+무엇을 먹습니까? | Anda makan apa? | 습니까 | - // makan | Mueoseul meokseumnikka? | 습니까 // 먹
+이 영화는 재미있습니다. | Film ini menarik. | 습니다 | - // menarik | I yeonghwaneun jaemiitseumnida. | 습니다 // 재미있
+저는 커피를 마십니다. | Saya minum kopi. | 니다 | - // minum | Jeoneun keopireul masimnida. | 니다 // 마십
+학생들이 많이 있습니다. | Ada banyak siswa. | 습니다 | - // Ada | Haksaengdeuri mani itseumnida. | 습니다 // 있
+내일 부산에 갑니다. | Besok saya pergi ke Busan. | 니다 | - // pergi | Naeil busane gamnida. | 니다 // 갑
+어느 나라에서 왔습니까? | Anda datang dari negara mana? | 습니까 | - // datang | Eoneu naraeseo watseumnikka? | 습니까 // 왔
+저는 매일 아침에 운동합니다. | Saya berolahraga setiap pagi. | 니다 | - // berolahraga | Jeoneun maeil achime undonghamnida. | 니다 // 운동합
+방이 아주 작습니다. | Kamarnya sangat kecil. | 습니다 | - // kecil | Bangi aju jakseumnida. | 습니다 // 작
+도와주셔서 감사합니다. | Terima kasih atas bantuan Anda. | 니다 | - // Terima kasih | Dowajusyeoseo gamsahamnida. | 니다 // 감사합
+지금 비가 옵니다. | Sekarang hujan turun. | 니다 | - // turun | Jigeum biga omnida. | 니다 // 옵
+#17 [2warna]
+저는 고기를 안 먹어요. | Saya tidak makan daging. | 안 | tidak // makan | Jeoneun gogireul an meogeoyo. | 안 // 먹어요
+오늘은 안 추워요. | Hari ini tidak dingin. | 안 | tidak // dingin | Oneureun an chuwoyo. | 안 // 추워요
+동생은 숙제를 안 했어요. | Adik saya tidak mengerjakan PR. | 안 | tidak // mengerjakan | Dongsaengeun sukjereul an haesseoyo. | 안 // 했어요
+민수 씨는 아직 안 왔어요. | Minsu belum datang. | 안 | belum // datang | Minsu ssineun ajik an wasseoyo. | 안 // 왔어요
+저는 텔레비전을 안 봐요. | Saya tidak menonton televisi. | 안 | tidak // menonton | Jeoneun tellebijeoneul an bwayo. | 안 // 봐요
+이 가방은 안 무거워요. | Tas ini tidak berat. | 안 | tidak // berat | I gabangeun an mugeowoyo. | 안 // 무거워요
+주말에는 일 안 해요. | Akhir pekan saya tidak bekerja. | 안 | tidak // bekerja | Jumareneun il an haeyo. | 안 // 해요
+어제 잠을 안 잤어요. | Kemarin saya tidak tidur. | 안 | tidak // tidur | Eoje jameul an jasseoyo. | 안 // 잤어요
+한국어가 안 어려워요? | Bahasa Korea tidak sulit? | 안 | tidak // sulit | Hangugeoga an eoryeowoyo? | 안 // 어려워요
+오늘은 버스를 안 타요. | Hari ini saya tidak naik bus. | 안 | tidak // naik | Oneureun beoseureul an tayo. | 안 // 타요
+저는 담배를 안 피워요. | Saya tidak merokok. | 안 | tidak // merokok | Jeoneun dambaereul an piwoyo. | 안 // 피워요
+언니는 안 바빠요. | Kakak tidak sibuk. | 안 | tidak // sibuk | Eonnineun an bappayo. | 안 // 바빠요
+아직 점심을 안 먹었어요. | Saya belum makan siang. | 안 | belum // makan | Ajik jeomsimeul an meogeosseoyo. | 안 // 먹었어요
+이 식당은 안 맛있어요. | Restoran ini tidak enak. | 안 | tidak // enak | I sikdangeun an masisseoyo. | 안 // 맛있어요
+왜 전화를 안 받아요? | Mengapa kamu tidak mengangkat telepon? | 안 | tidak // mengangkat | Wae jeonhwareul an badayo? | 안 // 받아요
+#18 [2warna]
+저는 그 사람을 좋아하지 않아요. | Saya tidak suka orang itu. | 지 않아요 | tidak // suka | Jeoneun geu sarameul joahaji anayo. | 지 않아요 // 좋아하
+이 신발은 별로 비싸지 않아요. | Sepatu ini tidak begitu mahal. | 지 않아요 | tidak // mahal | I sinbareun byeollo bissaji anayo. | 지 않아요 // 비싸
+오늘은 회사에 가지 않아요. | Hari ini saya tidak pergi ke kantor. | 지 않아요 | tidak // pergi | Oneureun hoesae gaji anayo. | 지 않아요 // 가
+어제는 비가 오지 않았어요. | Kemarin tidak turun hujan. | 지 않았어요 | tidak // turun | Eojeneun biga oji anasseoyo. | 지 않았어요 // 오
+집에서 역이 멀지 않아요. | Stasiun tidak jauh dari rumah. | 지 않아요 | tidak // jauh | Jibeseo yeogi meolji anayo. | 지 않아요 // 멀
+저는 술을 마시지 않아요. | Saya tidak minum alkohol. | 지 않아요 | tidak // minum | Jeoneun sureul masiji anayo. | 지 않아요 // 마시
+이 문제는 어렵지 않아요. | Soal ini tidak sulit. | 지 않아요 | tidak // sulit | I munjeneun eoryeopji anayo. | 지 않아요 // 어렵
+아버지는 운전하지 않아요. | Ayah tidak menyetir. | 지 않아요 | tidak // menyetir | Abeojineun unjeonhaji anayo. | 지 않아요 // 운전하
+이 방은 크지 않아요. | Kamar ini tidak besar. | 지 않아요 | tidak // besar | I bangeun keuji anayo. | 지 않아요 // 크
+동생은 학교에 가지 않았어요. | Adik saya tidak pergi ke sekolah. | 지 않았어요 | tidak // pergi | Dongsaengeun hakgyoe gaji anasseoyo. | 지 않았어요 // 가
+저는 설탕을 넣지 않아요. | Saya tidak memasukkan gula. | 지 않아요 | tidak // memasukkan | Jeoneun seoltangeul neochi anayo. | 지 않아요 // 넣
+이 음식은 맵지 않아요? | Makanan ini tidak pedas? | 지 않아요 | tidak // pedas | I eumsigeun maepji anayo? | 지 않아요 // 맵
+요즘은 바쁘지 않습니다. | Belakangan ini saya tidak sibuk. | 지 않습니다 | tidak // sibuk | Yojeumeun bappeuji anseumnida. | 지 않습니다 // 바쁘
+저는 거짓말을 하지 않아요. | Saya tidak berbohong. | 지 않아요 | tidak // berbohong | Jeoneun geojinmareul haji anayo. | 지 않아요 // 하
+이 옷은 예쁘지 않아요. | Baju ini tidak cantik. | 지 않아요 | tidak // cantik | I oseun yeppeuji anayo. | 지 않아요 // 예쁘
+#19 [2warna]
+저는 매운 음식을 못 먹어요. | Saya tidak bisa makan makanan pedas. | 못 | tidak bisa // makan | Jeoneun maeun eumsigeul mot meogeoyo. | 못 // 먹어요
+어제 잠을 못 잤어요. | Kemarin saya tidak bisa tidur. | 못 | tidak bisa // tidur | Eoje jameul mot jasseoyo. | 못 // 잤어요
+언니는 운전을 못 해요. | Kakak tidak bisa menyetir. | 못 | tidak bisa // menyetir | Eonnineun unjeoneul mot haeyo. | 못 // 해요
+오늘은 친구를 못 만나요. | Hari ini saya tidak bisa bertemu teman. | 못 | tidak bisa // bertemu | Oneureun chingureul mot mannayo. | 못 // 만나요
+시끄러워서 못 들었어요. | Saya tidak bisa mendengar karena berisik. | 못 | tidak bisa // mendengar | Sikkeureowoseo mot deureosseoyo. | 못 // 들었어요
+배가 아파서 먹지 못해요. | Saya tidak bisa makan karena sakit perut. | 지 못해요 | tidak bisa // makan | Baega apaseo meokji mothaeyo. | 지 못해요 // 먹
+저는 피아노를 못 쳐요. | Saya tidak bisa bermain piano. | 못 | tidak bisa // bermain | Jeoneun pianoreul mot chyeoyo. | 못 // 쳐요
+표가 없어서 못 들어가요. | Saya tidak bisa masuk karena tidak ada tiket. | 못 | tidak bisa // masuk | Pyoga eopseoseo mot deureogayo. | 못 // 들어가요
+저는 한국어를 잘 못 해요. | Saya tidak begitu bisa berbahasa Korea. | 못 | tidak begitu bisa // berbahasa | Jeoneun hangugeoreul jal mot haeyo. | 못 // 해요
+눈이 와서 학교에 가지 못했어요. | Saya tidak bisa pergi ke sekolah karena salju. | 지 못했어요 | tidak bisa // pergi | Nuni waseo hakgyoe gaji mothaesseoyo. | 지 못했어요 // 가
+시간이 없어서 영화를 못 봤어요. | Saya tidak bisa menonton film karena tidak ada waktu. | 못 | tidak bisa // menonton | Sigani eopseoseo yeonghwareul mot bwasseoyo. | 못 // 봤어요
+아기는 아직 못 걸어요. | Bayi itu belum bisa berjalan. | 못 | bisa // berjalan | Agineun ajik mot georeoyo. | 못 // 걸어요
+어두워서 책을 읽지 못해요. | Saya tidak bisa membaca buku karena gelap. | 지 못해요 | tidak bisa // membaca | Eoduwoseo chaegeul ikji mothaeyo. | 지 못해요 // 읽
+저는 자전거를 못 타요. | Saya tidak bisa naik sepeda. | 못 | tidak bisa // naik | Jeoneun jajeongeoreul mot tayo. | 못 // 타요
+미안해요, 내일은 못 와요. | Maaf, besok saya tidak bisa datang. | 못 | tidak bisa // datang | Mianhaeyo, naeireun mot wayo. | 못 // 와요
+#20 [2warna]
+지난달에 선생님을 만났어요. | Bulan lalu saya bertemu guru. | 났어요 | - // bertemu | Jinandare seonsaengnimeul mannasseoyo. | 났어요 // 만
+지난주에 부산에 갔어요. | Minggu lalu saya pergi ke Busan. | 갔어요 | pergi | Jinanjue busane gasseoyo. | 갔어요
+저는 이 책을 다 읽었어요. | Saya sudah membaca habis buku ini. | 었어요 | sudah // membaca | Jeoneun i chaegeul da ilgeosseoyo. | 었어요 // 읽
+동생이 우유를 다 마셨어요. | Adik saya sudah minum habis susunya. | 셨어요 | sudah // minum | Dongsaengi uyureul da masyeosseoyo. | 셨어요 // 마
+작년에 한국어를 배웠어요. | Tahun lalu saya belajar bahasa Korea. | 웠어요 | - // belajar | Jangnyeone hangugeoreul baewosseoyo. | 웠어요 // 배
+어제는 날씨가 좋았어요. | Kemarin cuacanya bagus. | 았어요 | - // bagus | Eojeneun nalssiga joasseoyo. | 았어요 // 좋
+몇 시에 일어났어요? | Pukul berapa kamu bangun? | 났어요 | - // bangun | Myeot sie ireonasseoyo? | 났어요 // 일어
+백화점에서 옷을 샀어요. | Saya membeli baju di toserba. | 샀어요 | membeli | Baekwajeomeseo oseul sasseoyo. | 샀어요
+어머니에게 전화했어요. | Saya sudah menelepon Ibu. | 했어요 | sudah // menelepon | Eomeoniege jeonhwahaesseoyo. | 했어요 // 전화
+저는 서울에서 살았어요. | Dulu saya tinggal di Seoul. | 았어요 | - // tinggal | Jeoneun seoureseo sarasseoyo. | 았어요 // 살
+수업이 벌써 끝났어요. | Pelajarannya sudah selesai. | 났어요 | sudah // selesai | Sueobi beolsseo kkeunnasseoyo. | 났어요 // 끝
+어제 많이 걸었어요. | Kemarin saya banyak berjalan. | 었어요 | - // berjalan | Eoje mani georeosseoyo. | 었어요 // 걸
+버스가 왔어요. | Busnya sudah datang. | 왔어요 | sudah datang | Beoseuga wasseoyo. | 왔어요
+주말에 집에서 쉬었어요. | Akhir pekan saya beristirahat di rumah. | 었어요 | - // beristirahat | Jumare jibeseo swieosseoyo. | 었어요 // 쉬
+어렸을 때 키가 작았어요. | Waktu kecil badan saya pendek. | 았어요 | - // pendek | Eoryeosseul ttae kiga jagasseoyo. | 았어요 // 작
+#21 [2warna]
+내년에 한국에 갈 거예요. | Tahun depan saya akan pergi ke Korea. | 거예요 | akan // pergi | Naenyeone hanguge gal geoyeyo. | 거예요 // 갈
+오늘은 집에서 쉴 거예요. | Hari ini saya akan beristirahat di rumah. | 거예요 | akan // beristirahat | Oneureun jibeseo swil geoyeyo. | 거예요 // 쉴
+저녁에 김밥을 먹을 거예요. | Malam ini saya akan makan gimbap. | 을 거예요 | akan // makan | Jeonyeoge gimbabeul meogeul geoyeyo. | 을 거예요 // 먹
+내일 아침 몇 시에 일어날 거예요? | Besok pagi kamu akan bangun pukul berapa? | 거예요 | akan // bangun | Naeil achim myeot sie ireonal geoyeyo? | 거예요 // 일어날
+이번 주말에 방을 청소할 거예요. | Akhir pekan ini saya akan membersihkan kamar. | 거예요 | akan // membersihkan | Ibeon jumare bangeul cheongsohal geoyeyo. | 거예요 // 청소할
+저는 의사가 될 거예요. | Saya akan menjadi dokter. | 거예요 | akan // menjadi | Jeoneun uisaga doel geoyeyo. | 거예요 // 될
+이 영화는 재미있을 거예요. | Film ini mungkin menarik. | 을 거예요 | mungkin // menarik | I yeonghwaneun jaemiisseul geoyeyo. | 을 거예요 // 재미있
+생일에 뭐 할 거예요? | Saat ulang tahun kamu akan melakukan apa? | 거예요 | akan // melakukan | Saengire mwo hal geoyeyo? | 거예요 // 할
+다음 주에 시험을 볼 거예요. | Minggu depan saya akan ikut ujian. | 거예요 | akan // ikut | Daeum jue siheomeul bol geoyeyo. | 거예요 // 볼
+오후에 어머니에게 전화할 거예요. | Siang nanti saya akan menelepon Ibu. | 거예요 | akan // menelepon | Ohue eomeoniege jeonhwahal geoyeyo. | 거예요 // 전화할
+우리는 서울에서 살 거예요. | Kami akan tinggal di Seoul. | 거예요 | akan // tinggal | Urineun seoureseo sal geoyeyo. | 거예요 // 살
+저는 버스를 탈 거예요. | Saya akan naik bus. | 거예요 | akan // naik | Jeoneun beoseureul tal geoyeyo. | 거예요 // 탈
+내일은 날씨가 좋을 거예요. | Besok cuacanya mungkin bagus. | 을 거예요 | mungkin // bagus | Naeireun nalssiga joeul geoyeyo. | 을 거예요 // 좋
+친구에게 선물을 줄 거예요. | Saya akan memberi hadiah kepada teman. | 거예요 | akan // memberi | Chinguege seonmureul jul geoyeyo. | 거예요 // 줄
+오늘 밤에 영화를 볼 거예요. | Malam ini saya akan menonton film. | 거예요 | akan // menonton | Oneul bame yeonghwareul bol geoyeyo. | 거예요 // 볼
+#22 [2warna]
+저는 책을 읽고 동생은 자요. | Saya membaca buku dan adik saya tidur. | 고 | dan // membaca | Jeoneun chaegeul ikgo dongsaengeun jayo. | 고 // 읽
+언니는 예쁘고 친절해요. | Kakak saya cantik dan ramah. | 고 | dan // cantik | Eonnineun yeppeugo chinjeolhaeyo. | 고 // 예쁘
+이를 닦고 자요. | Saya menggosok gigi lalu tidur. | 고 | lalu // menggosok | Ireul dakgo jayo. | 고 // 닦
+이 방은 넓고 깨끗해요. | Kamar ini luas dan bersih. | 고 | dan // luas | I bangeun neolgo kkaekkeuthaeyo. | 고 // 넓
+친구를 만나고 집에 왔어요. | Saya bertemu teman lalu pulang. | 고 | lalu // bertemu | Chingureul mannago jibe wasseoyo. | 고 // 만나
+오늘은 춥고 바람이 불어요. | Hari ini dingin dan berangin. | 고 | dan // dingin | Oneureun chupgo barami bureoyo. | 고 // 춥
+저녁을 먹고 텔레비전을 봐요. | Saya makan malam lalu menonton televisi. | 고 | lalu // makan | Jeonyeogeul meokgo tellebijeoneul bwayo. | 고 // 먹
+이 가방은 작고 가벼워요. | Tas ini kecil dan ringan. | 고 | dan // kecil | I gabangeun jakgo gabyeowoyo. | 고 // 작
+아침에 운동하고 회사에 가요. | Pagi hari saya berolahraga lalu pergi ke kantor. | 고 | lalu // berolahraga | Achime undonghago hoesae gayo. | 고 // 운동하
+형은 키가 크고 저는 작아요. | Kakak saya tinggi dan saya pendek. | 고 | dan // tinggi | Hyeongeun kiga keugo jeoneun jagayo. | 고 // 크
+손을 씻고 밥을 드세요. | Cucilah tangan lalu makanlah. | 고 | lalu // Cucilah | Soneul ssitgo babeul deuseyo. | 고 // 씻
+영화를 보고 커피를 마셨어요. | Kami menonton film lalu minum kopi. | 고 | lalu // menonton | Yeonghwareul bogo keopireul masyeosseoyo. | 고 // 보
+이 책은 쉽고 재미있어요. | Buku ini mudah dan menarik. | 고 | dan // mudah | I chaegeun swipgo jaemiisseoyo. | 고 // 쉽
+창문을 닫고 나갔어요. | Saya menutup jendela lalu keluar. | 고 | lalu // menutup | Changmuneul datgo nagasseoyo. | 고 // 닫
+여기는 여름에 덥고 겨울에 추워요. | Di sini musim panasnya terik dan musim dinginnya dingin. | 고 | dan // terik | Yeogineun yeoreume deopgo gyeoure chuwoyo. | 고 // 덥
+#23 [2warna]
+이 집은 작지만 예뻐요. | Rumah ini kecil tetapi cantik. | 지만 | tetapi // kecil | I jibeun jakjiman yeppeoyo. | 지만 // 작
+저는 고기를 먹지만 동생은 안 먹어요. | Saya makan daging tetapi adik saya tidak. | 지만 | tetapi // makan | Jeoneun gogireul meokjiman dongsaengeun an meogeoyo. | 지만 // 먹#1
+김치는 맵지만 맛있어요. | Kimchi pedas tetapi enak. | 지만 | tetapi // pedas | Gimchineun maepjiman masisseoyo. | 지만 // 맵
+오늘은 바쁘지만 내일은 괜찮아요. | Hari ini saya sibuk tetapi besok tidak apa-apa. | 지만 | tetapi // sibuk | Oneureun bappeujiman naeireun gwaenchanayo. | 지만 // 바쁘
+피곤하지만 운동했어요. | Saya lelah tetapi berolahraga. | 지만 | tetapi // lelah | Pigonhajiman undonghaesseoyo. | 지만 // 피곤하
+비가 오지만 나갈 거예요. | Hujan turun tetapi saya akan keluar. | 지만 | tetapi // turun | Biga ojiman nagal geoyeyo. | 지만 // 오
+전화를 했지만 안 받았어요. | Saya menelepon tetapi tidak diangkat. | 지만 | tetapi // menelepon | Jeonhwareul haetjiman an badasseoyo. | 지만 // 했
+이 신발은 예쁘지만 불편해요. | Sepatu ini cantik tetapi tidak nyaman. | 지만 | tetapi // cantik | I sinbareun yeppeujiman bulpyeonhaeyo. | 지만 // 예쁘
+버스는 싸지만 느려요. | Bus murah tetapi lambat. | 지만 | tetapi // murah | Beoseuneun ssajiman neuryeoyo. | 지만 // 싸
+형은 키가 크지만 저는 작아요. | Kakak saya tinggi tetapi saya pendek. | 지만 | tetapi // tinggi | Hyeongeun kiga keujiman jeoneun jagayo. | 지만 // 크
+저는 영어를 배웠지만 잘 못해요. | Saya pernah belajar bahasa Inggris tetapi tidak begitu bisa. | 지만 | tetapi // belajar | Jeoneun yeongeoreul baewotjiman jal mothaeyo. | 지만 // 배웠
+겨울이 좋지만 너무 추워요. | Musim dingin menyenangkan tetapi terlalu dingin. | 지만 | tetapi // menyenangkan | Gyeouri jochiman neomu chuwoyo. | 지만 // 좋
+미안하지만 내일은 바빠요. | Maaf, tetapi besok saya sibuk. | 지만 | tetapi // Maaf | Mianhajiman naeireun bappayo. | 지만 // 미안하
+그 가게는 멀지만 물건이 좋아요. | Toko itu jauh tetapi barangnya bagus. | 지만 | tetapi // jauh | Geu gageneun meoljiman mulgeoni joayo. | 지만 // 멀
+돈은 없지만 행복해요. | Saya tidak punya uang tetapi bahagia. | 지만 | tetapi // tidak punya | Doneun eopjiman haengbokaeyo. | 지만 // 없
+#24 [2warna]
+바빠서 전화를 못 했어요. | Saya tidak bisa menelepon karena sibuk. | 빠서 | karena // sibuk | Bappaseo jeonhwareul mot haesseoyo. | 빠서 // 바
+비가 와서 집에 있어요. | Saya di rumah karena hujan. | 와서 | karena // hujan | Biga waseo jibe isseoyo. | 와서 // 비
+시장에 가서 과일을 샀어요. | Saya pergi ke pasar lalu membeli buah. | 서 | lalu // pergi | Sijange gaseo gwaireul sasseoyo. | 서 // 가
+음식이 맛있어서 많이 먹었어요. | Saya makan banyak karena makanannya enak. | 어서 | karena // enak | Eumsigi masisseoseo mani meogeosseoyo. | 어서 // 맛있
+피곤해서 일찍 잤어요. | Saya tidur lebih awal karena lelah. | 해서 | karena // lelah | Pigonhaeseo iljjik jasseoyo. | 해서 // 피곤
+시간이 없어서 택시를 탔어요. | Saya naik taksi karena tidak ada waktu. | 어서 | karena // tidak ada | Sigani eopseoseo taeksireul tasseoyo. | 어서 // 없
+날씨가 좋아서 공원에 갔어요. | Saya pergi ke taman karena cuacanya bagus. | 아서 | karena // bagus | Nalssiga joaseo gongwone gasseoyo. | 아서 // 좋
+아침에 일어나서 물을 마셔요. | Pagi hari saya bangun lalu minum air. | 서 | lalu // bangun | Achime ireonaseo mureul masyeoyo. | 서 // 일어나
+추워서 창문을 닫았어요. | Saya menutup jendela karena dingin. | 워서 | karena // dingin | Chuwoseo changmuneul dadasseoyo. | 워서 // 추
+도서관에 가서 공부해요. | Saya pergi ke perpustakaan lalu belajar. | 서#2 | lalu // pergi | Doseogwane gaseo gongbuhaeyo. | 서#2 // 가
+길이 막혀서 늦었어요. | Saya terlambat karena jalannya macet. | 혀서 | karena // macet | Giri makyeoseo neujeosseoyo. | 혀서 // 막
+이 옷은 비싸서 안 샀어요. | Baju ini tidak saya beli karena mahal. | 서 | karena // mahal | I oseun bissaseo an sasseoyo. | 서 // 비싸
+의자에 앉아서 책을 읽어요. | Saya duduk di kursi lalu membaca buku. | 아서 | lalu // duduk | Uijae anjaseo chaegeul ilgeoyo. | 아서 // 앉
+배고파서 빵을 먹었어요. | Saya makan roti karena lapar. | 파서 | karena // lapar | Baegopaseo ppangeul meogeosseoyo. | 파서 // 배고
+초대해 주셔서 감사합니다. | Terima kasih karena sudah mengundang. | 주셔서 | karena | Chodaehae jusyeoseo gamsahamnida. | 주셔서
+#25 [2warna]
+돈이 있으면 여행을 가요. | Kalau ada uang, saya bepergian. | 으면 | Kalau // ada | Doni isseumyeon yeohaengeul gayo. | 으면 // 있
+머리가 아프면 약을 드세요. | Kalau kepala sakit, minumlah obat. | 면 | Kalau // sakit | Meoriga apeumyeon yageul deuseyo. | 면 // 아프
+날씨가 좋으면 산에 가요. | Kalau cuacanya bagus, saya pergi ke gunung. | 으면 | Kalau // bagus | Nalssiga joeumyeon sane gayo. | 으면 // 좋
+집에 도착하면 전화하세요. | Kalau sudah tiba di rumah, teleponlah. | 면 | Kalau // tiba | Jibe dochakamyeon jeonhwahaseyo. | 면 // 도착하
+이 옷이 비싸면 안 사요. | Kalau baju ini mahal, saya tidak beli. | 면 | Kalau // mahal | I osi bissamyeon an sayo. | 면 // 비싸
+질문이 있으면 말하세요. | Kalau ada pertanyaan, katakanlah. | 으면 | Kalau // ada | Jilmuni isseumyeon malhaseyo. | 으면 // 있
+봄이 오면 꽃이 피어요. | Kalau musim semi datang, bunga mekar. | 면 | Kalau // datang | Bomi omyeon kkochi pieoyo. | 면 // 오
+배고프면 빵을 먹어요. | Kalau lapar, saya makan roti. | 면 | Kalau // lapar | Baegopeumyeon ppangeul meogeoyo. | 면 // 배고프
+버스가 안 오면 택시를 타요. | Kalau bus tidak datang, saya naik taksi. | 면 | Kalau // datang | Beoseuga an omyeon taeksireul tayo. | 면 // 오
+약을 먹으면 괜찮아요. | Kalau minum obat, akan membaik. | 으면 | Kalau // minum | Yageul meogeumyeon gwaenchanayo. | 으면 // 먹
+추우면 창문을 닫으세요. | Kalau dingin, tutuplah jendelanya. | 면 | Kalau // dingin | Chuumyeon changmuneul dadeuseyo. | 면 // 추우
+수업이 끝나면 뭐 해요? | Kalau pelajaran selesai, kamu melakukan apa? | 면 | Kalau // selesai | Sueobi kkeunnamyeon mwo haeyo? | 면 // 끝나
+오른쪽으로 가면 은행이 있어요. | Kalau pergi ke kanan, ada bank. | 면 | Kalau // pergi | Oreunjjogeuro gamyeon eunhaengi isseoyo. | 면 // 가
+모르면 선생님께 물어보세요. | Kalau tidak tahu, tanyakan kepada guru. | 면 | Kalau // tidak tahu | Moreumyeon seonsaengnimkke mureoboseyo. | 면 // 모르
+시간이 없으면 내일 만나요. | Kalau tidak ada waktu, kita bertemu besok. | 으면 | Kalau // tidak ada | Sigani eopseumyeon naeil mannayo. | 으면 // 없
+#26 [2warna]
+저는 의사가 되고 싶어요. | Saya ingin menjadi dokter. | 고 싶어요 | ingin // menjadi | Jeoneun uisaga doego sipeoyo. | 고 싶어요 // 되
+주말에 집에서 쉬고 싶어요. | Akhir pekan saya ingin beristirahat di rumah. | 고 싶어요 | ingin // beristirahat | Jumare jibeseo swigo sipeoyo. | 고 싶어요 // 쉬
+새 휴대폰을 사고 싶어요. | Saya ingin membeli ponsel baru. | 고 싶어요 | ingin // membeli | Sae hyudaeponeul sago sipeoyo. | 고 싶어요 // 사
+한국어를 잘 하고 싶어요. | Saya ingin pandai berbahasa Korea. | 고 싶어요 | ingin // berbahasa | Hangugeoreul jal hago sipeoyo. | 고 싶어요 // 하
+부모님이 많이 보고 싶어요. | Saya sangat ingin bertemu orang tua. | 고 싶어요 | ingin // bertemu | Bumonimi mani bogo sipeoyo. | 고 싶어요 // 보
+오늘은 일찍 자고 싶어요. | Hari ini saya ingin tidur lebih awal. | 고 싶어요 | ingin // tidur | Oneureun iljjik jago sipeoyo. | 고 싶어요 // 자
+어디에 살고 싶어요? | Kamu ingin tinggal di mana? | 고 싶어요 | ingin // tinggal | Eodie salgo sipeoyo? | 고 싶어요 // 살
+바다에서 수영하고 싶어요. | Saya ingin berenang di laut. | 고 싶어요 | ingin // berenang | Badaeseo suyeonghago sipeoyo. | 고 싶어요 // 수영하
+이 음악을 듣고 싶어요. | Saya ingin mendengarkan musik ini. | 고 싶어요 | ingin // mendengarkan | I eumageul deutgo sipeoyo. | 고 싶어요 // 듣
+그 이야기는 지금 말하고 싶지 않아요. | Sekarang saya tidak ingin membicarakan cerita itu. | 고 싶지 않아요 | tidak ingin // membicarakan | Geu iyagineun jigeum malhago sipji anayo. | 고 싶지 않아요 // 말하
+생일에 뭐 받고 싶어요? | Saat ulang tahun kamu ingin menerima apa? | 고 싶어요 | ingin // menerima | Saengire mwo batgo sipeoyo? | 고 싶어요 // 받
+저는 요리를 배우고 싶어요. | Saya ingin belajar memasak. | 고 싶어요 | ingin // belajar | Jeoneun yorireul baeugo sipeoyo. | 고 싶어요 // 배우
+여름에 여행을 가고 싶어요. | Musim panas saya ingin pergi berlibur. | 고 싶어요 | ingin // pergi | Yeoreume yeohaengeul gago sipeoyo. | 고 싶어요 // 가
+친구를 만나고 싶어요. | Saya ingin bertemu teman. | 고 싶어요 | ingin // bertemu | Chingureul mannago sipeoyo. | 고 싶어요 // 만나
+오늘은 회사에서 일하고 싶지 않아요. | Hari ini saya tidak ingin bekerja di kantor. | 고 싶지 않아요 | tidak ingin // bekerja | Oneureun hoesaeseo ilhago sipji anayo. | 고 싶지 않아요 // 일하
+#27 [2warna]
+저는 한글을 읽을 수 있어요. | Saya bisa membaca Hangul. | 을 수 있어요 | bisa // membaca | Jeoneun hangeureul ilgeul su isseoyo. | 을 수 있어요 // 읽
+동생은 자전거를 탈 수 있어요. | Adik saya bisa naik sepeda. | 수 있어요 | bisa // naik | Dongsaengeun jajeongeoreul tal su isseoyo. | 수 있어요 // 탈
+내일 아침에 일찍 올 수 있어요? | Besok pagi bisa datang lebih awal? | 수 있어요 | bisa // datang | Naeil achime iljjik ol su isseoyo? | 수 있어요 // 올
+저는 매운 음식을 먹을 수 없어요. | Saya tidak bisa makan makanan pedas. | 을 수 없어요 | tidak bisa // makan | Jeoneun maeun eumsigeul meogeul su eopseoyo. | 을 수 없어요 // 먹
+여기에서 이 카드를 사용할 수 있어요? | Apakah kartu ini bisa dipakai di sini? | 수 있어요 | bisa // dipakai | Yeogieseo i kadeureul sayonghal su isseoyo? | 수 있어요 // 사용할
+언니는 피아노를 칠 수 있어요. | Kakak bisa bermain piano. | 수 있어요 | bisa // bermain | Eonnineun pianoreul chil su isseoyo. | 수 있어요 // 칠
+우리가 여기에 앉을 수 있어요? | Apakah kami bisa duduk di sini? | 을 수 있어요 | bisa // duduk | Uriga yeogie anjeul su isseoyo? | 을 수 있어요 // 앉
+너무 어두워서 볼 수 없어요. | Saya tidak bisa melihat karena terlalu gelap. | 수 없어요 | tidak bisa // melihat | Neomu eoduwoseo bol su eopseoyo. | 수 없어요 // 볼
+저는 맛있는 김치를 만들 수 있어요. | Saya bisa membuat kimchi yang enak. | 수 있어요 | bisa // membuat | Jeoneun masinneun gimchireul mandeul su isseoyo. | 수 있어요 // 만들
+지금 어머니에게 전화할 수 있어요? | Sekarang bisa menelepon Ibu? | 수 있어요 | bisa // menelepon | Jigeum eomeoniege jeonhwahal su isseoyo? | 수 있어요 // 전화할
+열쇠가 없어서 문을 열 수 없어요. | Saya tidak bisa membuka pintu karena tidak ada kunci. | 수 없어요 | tidak bisa // membuka | Yeolsoega eopseoseo muneul yeol su eopseoyo. | 수 없어요 // 열#2
+버스로 공항에 갈 수 있어요. | Kita bisa pergi ke bandara naik bus. | 수 있어요 | bisa // pergi | Beoseuro gonghange gal su isseoyo. | 수 있어요 // 갈
+제가 숙제를 조금 도와줄 수 있어요. | Saya bisa sedikit membantu PR. | 수 있어요 | bisa // membantu | Jega sukjereul jogeum dowajul su isseoyo. | 수 있어요 // 도와줄
+날씨가 추워서 오늘은 수영할 수 없어요. | Hari ini tidak bisa berenang karena cuacanya dingin. | 수 없어요 | tidak bisa // berenang | Nalssiga chuwoseo oneureun suyeonghal su eopseoyo. | 수 없어요 // 수영할
+내일은 선생님을 만날 수 있어요. | Besok saya bisa bertemu guru. | 수 있어요 | bisa // bertemu | Naeireun seonsaengnimeul mannal su isseoyo. | 수 있어요 // 만날
+#28 [2warna]
+오른쪽으로 가세요. | Silakan pergi ke kanan. | 세요 | Silakan // pergi | Oreunjjogeuro gaseyo. | 세요 // 가
+종이에 주소를 쓰세요. | Silakan tulis alamat di kertas. | 세요 | Silakan // tulis | Jongie jusoreul sseuseyo. | 세요 // 쓰
+이 책을 읽으세요. | Silakan baca buku ini. | 으세요 | Silakan // baca | I chaegeul ilgeuseyo. | 으세요 // 읽
+잠깐만 기다리세요. | Silakan tunggu sebentar. | 세요 | Silakan // tunggu | Jamkkanman gidariseyo. | 세요 // 기다리
+집에서 푹 쉬세요. | Silakan beristirahat di rumah. | 세요 | Silakan // beristirahat | Jibeseo puk swiseyo. | 세요 // 쉬
+창문을 닫으세요. | Silakan tutup jendelanya. | 으세요 | Silakan // tutup | Changmuneul dadeuseyo. | 으세요 // 닫
+내일 아홉 시에 오세요. | Silakan datang besok pukul sembilan. | 세요 | Silakan // datang | Naeil ahop sie oseyo. | 세요 // 오
+이 버스를 타세요. | Silakan naik bus ini. | 세요 | Silakan // naik | I beoseureul taseyo. | 세요 // 타
+할머니, 안녕히 주무세요. | Nenek, selamat tidur. | 주무세요 | selamat tidur | Halmeoni, annyeonghi jumuseyo. | 주무세요
+약을 하루에 세 번 드세요. | Silakan minum obat tiga kali sehari. | 드세요 | Silakan minum | Yageul harue se beon deuseyo. | 드세요
+여기에서 신발을 벗으세요. | Silakan lepas sepatu di sini. | 으세요 | Silakan // lepas | Yeogieseo sinbareul beoseuseyo. | 으세요 // 벗
+문을 여세요. | Silakan buka pintunya. | 세요 | Silakan // buka | Muneul yeoseyo. | 세요 // 여
+따뜻한 옷을 입으세요. | Silakan pakai baju hangat. | 으세요 | Silakan // pakai | Ttatteuthan oseul ibeuseyo. | 으세요 // 입
+선생님께 물어보세요. | Silakan tanyakan kepada guru. | 세요 | Silakan // tanyakan | Seonsaengnimkke mureoboseyo. | 세요 // 물어보
+다음 역에서 내리세요. | Silakan turun di stasiun berikutnya. | 세요 | Silakan // turun | Daeum yeogeseo naeriseyo. | 세요 // 내리
+#29 [2warna]
+따뜻한 물 좀 주세요. | Tolong air hangat. | 주세요 | Tolong // air | Ttatteuthan mul jom juseyo. | 주세요 // 물
+천천히 말해 주세요. | Tolong bicara pelan-pelan. | 주세요 | Tolong // bicara | Cheoncheonhi malhae juseyo. | 주세요 // 말해
+우리 사진을 찍어 주세요. | Tolong ambilkan foto kami. | 주세요 | Tolong // ambilkan | Uri sajineul jjigeo juseyo. | 주세요 // 찍어
+이거 두 개 주세요. | Tolong dua yang ini. | 주세요 | Tolong // yang ini | Igeo du gae juseyo. | 주세요 // 이거
+잠깐만 기다려 주세요. | Tolong tunggu sebentar. | 주세요 | Tolong // tunggu | Jamkkanman gidaryeo juseyo. | 주세요 // 기다려
+메뉴 좀 주세요. | Tolong menunya. | 주세요 | Tolong // menunya | Menyu jom juseyo. | 주세요 // 메뉴
+창문을 열어 주세요. | Tolong buka jendelanya. | 주세요 | Tolong // buka | Changmuneul yeoreo juseyo. | 주세요 // 열어
+길을 가르쳐 주세요. | Tolong tunjukkan jalannya. | 주세요 | Tolong // tunjukkan | Gireul gareuchyeo juseyo. | 주세요 // 가르쳐
+여기에 이름을 써 주세요. | Tolong tulis nama di sini. | 주세요 | Tolong // tulis | Yeogie ireumeul sseo juseyo. | 주세요 // 써
+내일 전화해 주세요. | Tolong telepon besok. | 주세요 | Tolong // telepon | Naeil jeonhwahae juseyo. | 주세요 // 전화해
+사과 다섯 개 주세요. | Tolong lima buah apel. | 주세요 | Tolong // apel | Sagwa daseot gae juseyo. | 주세요 // 사과
+문을 닫아 주세요. | Tolong tutup pintunya. | 주세요 | Tolong // tutup | Muneul dada juseyo. | 주세요 // 닫아
+공항으로 가 주세요. | Tolong pergi ke bandara. | 주세요 | Tolong // pergi | Gonghangeuro ga juseyo. | 주세요 // 가
+한국어를 가르쳐 주세요. | Tolong ajari saya bahasa Korea. | 주세요 | Tolong // ajari | Hangugeoreul gareuchyeo juseyo. | 주세요 // 가르쳐
+영수증 좀 주세요. | Tolong kuitansinya. | 주세요 | Tolong // kuitansinya | Yeongsujeung jom juseyo. | 주세요 // 영수증
+#30 [2warna]
+고양이가 세 마리 있어요. | Ada tiga ekor kucing. | 세 | tiga // ekor | Goyangiga se mari isseoyo. | 세 // 마리
+커피 한 잔 마셨어요. | Saya minum satu cangkir kopi. | 한 | satu // cangkir | Keopi han jan masyeosseoyo. | 한 // 잔
+제 동생은 열 살이에요. | Adik saya berumur sepuluh tahun. | 열 | sepuluh // tahun | Je dongsaengeun yeol sarieyo. | 열 // 살
+책을 다섯 권 읽었어요. | Saya membaca lima buku. | 다섯 | lima | Chaegeul daseot gwon ilgeosseoyo. | 다섯 // 권
+지금 여덟 시예요. | Sekarang pukul delapan. | 여덟 | delapan // pukul | Jigeum yeodeol siyeyo. | 여덟 // 시
+우리 가족은 여섯 명이에요. | Keluarga kami enam orang. | 여섯 | enam // orang | Uri gajogeun yeoseot myeongieyo. | 여섯 // 명
+물 두 병 주세요. | Tolong dua botol air. | 두 | dua // botol | Mul du byeong juseyo. | 두 // 병
+어머니는 쉰 살이에요. | Ibu saya berumur lima puluh tahun. | 쉰 | lima puluh // tahun | Eomeonineun swin sarieyo. | 쉰 // 살
+의자가 일곱 개 있어요. | Ada tujuh kursi. | 일곱 | tujuh | Uijaga ilgop gae isseoyo. | 일곱 // 개
+하루에 세 번 먹어요. | Saya makan tiga kali sehari. | 세 | tiga // kali | Harue se beon meogeoyo. | 세 // 번
+아침 아홉 시에 만나요. | Kita bertemu pukul sembilan pagi. | 아홉 | sembilan // pukul | Achim ahop sie mannayo. | 아홉 // 시
+빵 하나하고 우유 주세요. | Tolong satu roti dan susu. | 하나 | satu | Ppang hanahago uyu juseyo. | 하나
+저는 서른 살이에요. | Saya berumur tiga puluh tahun. | 서른 | tiga puluh // tahun | Jeoneun seoreun sarieyo. | 서른 // 살
+개 한 마리가 와요. | Seekor anjing datang. | 한 | Seekor | Gae han mariga wayo. | 한 // 마리
+맥주 네 병을 샀어요. | Saya membeli empat botol bir. | 네 | empat // botol | Maekju ne byeongeul sasseoyo. | 네 // 병
+#31 [2warna]
+제 생일은 칠월이에요. | Ulang tahun saya bulan Juli. | 칠 | Juli // bulan | Je saengireun chirworieyo. | 칠 // 월
+이 책은 만 원이에요. | Buku ini sepuluh ribu won. | 만 | sepuluh ribu // won | I chaegeun man wonieyo. | 만 // 원
+수업은 오십 분이에요. | Pelajarannya lima puluh menit. | 오십 | lima puluh // menit | Sueobeun osip bunieyo. | 오십 // 분
+우리 집은 십 층이에요. | Rumah kami di lantai sepuluh. | 십 | sepuluh // lantai | Uri jibeun sip cheungieyo. | 십 // 층
+버스 삼십 번을 타세요. | Naiklah bus nomor tiga puluh. | 삼십 | tiga puluh // nomor | Beoseu samsip beoneul taseyo. | 삼십 // 번
+내일은 이십 일이에요. | Besok tanggal dua puluh. | 이십 | dua puluh // tanggal | Naeireun isip irieyo. | 이십 // 일#2
+커피는 사천 원이에요. | Kopinya empat ribu won. | 사천 | empat ribu // won | Keopineun sacheon wonieyo. | 사천 // 원
+십 분만 기다리세요. | Tunggulah sepuluh menit saja. | 십 | sepuluh // menit | Sip bunman gidariseyo. | 십 // 분
+한국에서 일 년 살았어요. | Saya tinggal di Korea satu tahun. | 일 | satu // tahun | Hangugeseo il nyeon sarasseoyo. | 일 // 년
+사무실은 육 층에 있어요. | Kantornya di lantai enam. | 육 | enam // lantai | Samusireun yuk cheunge isseoyo. | 육 // 층
+시험은 구월에 있어요. | Ujiannya bulan September. | 구 | September // bulan | Siheomeun guwore isseoyo. | 구 // 월
+이 가방은 오만 원이에요. | Tas ini lima puluh ribu won. | 오만 | lima puluh ribu // won | I gabangeun oman wonieyo. | 오만 // 원
+저는 이 학년이에요. | Saya kelas dua. | 이#1 | dua // kelas | Jeoneun i hangnyeonieyo. | 이#1 // 학년
+크리스마스는 십이월이에요. | Natal bulan Desember. | 십이 | Desember // bulan | Keuriseumaseuneun sibiworieyo. | 십이 // 월
+교실은 삼 층에 있어요. | Ruang kelasnya di lantai tiga. | 삼 | tiga // lantai | Gyosireun sam cheunge isseoyo. | 삼 // 층
+#32 [2warna]
+사과 다섯 개를 샀어요. | Saya membeli lima buah apel. | 개 | buah // lima | Sagwa daseot gaereul sasseoyo. | 개 // 다섯
+교실에 학생이 열 명 있어요. | Di kelas ada sepuluh orang siswa. | 명 | orang // sepuluh | Gyosire haksaengi yeol myeong isseoyo. | 명 // 열
+커피 두 잔 주세요. | Tolong dua cangkir kopi. | 잔 | cangkir // dua | Keopi du jan juseyo. | 잔 // 두
+우리 집에 개가 한 마리 있어요. | Di rumah kami ada satu ekor anjing. | 마리 | ekor // satu | Uri jibe gaega han mari isseoyo. | 마리 // 한
+물 세 병을 마셨어요. | Saya minum tiga botol air. | 병 | botol // tiga | Mul se byeongeul masyeosseoyo. | 병 // 세
+도서관에서 책 네 권을 빌렸어요. | Saya meminjam empat buku di perpustakaan. | 권 | - // empat | Doseogwaneseo chaek ne gwoneul billyeosseoyo. | 권 // 네
+손님이 몇 분 오세요? | Berapa orang tamu yang datang? | 분 | orang // Berapa | Sonnimi myeot bun oseyo? | 분 // 몇
+계란 여섯 개 주세요. | Tolong enam butir telur. | 개 | butir // enam | Gyeran yeoseot gae juseyo. | 개 // 여섯
+표 두 장 주세요. | Tolong dua lembar tiket. | 장 | lembar // dua | Pyo du jang juseyo. | 장 // 두
+차 한 잔 드세요. | Silakan minum satu cangkir teh. | 잔 | cangkir // satu | Cha han jan deuseyo. | 잔 // 한
+친구가 세 명 왔어요. | Teman saya datang tiga orang. | 명 | orang // tiga | Chinguga se myeong wasseoyo. | 명 // 세
+생선 두 마리를 샀어요. | Saya membeli dua ekor ikan. | 마리 | ekor // dua | Saengseon du marireul sasseoyo. | 마리 // 두
+사진을 한 장 찍어요. | Saya mengambil satu lembar foto. | 장 | lembar // satu | Sajineul han jang jjigeoyo. | 장 // 한
+의자가 네 개 있어요. | Ada empat buah kursi. | 개 | buah // empat | Uijaga ne gae isseoyo. | 개 // 네
+우유 한 병하고 빵 주세요. | Tolong satu botol susu dan roti. | 병 | botol // satu | Uyu han byeonghago ppang juseyo. | 병 // 한
+#33 [2warna]
+지금 몇 시예요? | Sekarang pukul berapa? | 시 | pukul // berapa | Jigeum myeot siyeyo? | 시 // 몇
+저는 여섯 시에 일어나요. | Saya bangun pukul enam. | 시 | pukul // enam | Jeoneun yeoseot sie ireonayo. | 시 // 여섯
+기차는 두 시 이십 분에 출발해요. | Kereta berangkat pukul dua lewat dua puluh menit. | 시 … 분 | pukul … menit // dua#1 … dua puluh | Gichaneun du si isip bune chulbalhaeyo. | 시 … 분 // 두 … 이십
+점심은 열두 시 반에 먹어요. | Saya makan siang pukul setengah satu. | 시 … 반 | pukul … setengah // satu | Jeomsimeun yeoldu si bane meogeoyo. | 시 … 반 // 열두
+회의는 오후 네 시에 있어요. | Rapatnya pukul empat sore. | 오후 … 시 | pukul … sore // empat | Hoeuineun ohu ne sie isseoyo. | 오후 … 시 // 네
+영화는 일곱 시에 시작해요. | Filmnya mulai pukul tujuh. | 시#1 | pukul // tujuh | Yeonghwaneun ilgop sie sijakaeyo. | 시#1 // 일곱
+열한 시 오 분이에요. | Sekarang pukul sebelas lewat lima menit. | 시 … 분 | pukul … menit // sebelas … lima | Yeolhan si o bunieyo. | 시 … 분 // 열한 … 오
+은행은 다섯 시에 문을 닫아요. | Bank tutup pukul lima. | 시 | pukul // lima | Eunhaengeun daseot sie muneul dadayo. | 시 // 다섯
+어제 열 시 반에 잤어요. | Kemarin saya tidur pukul setengah sebelas. | 시 … 반 | pukul … setengah // sebelas | Eoje yeol si bane jasseoyo. | 시 … 반 // 열
+버스가 여덟 시 삼십 분에 와요. | Bus datang pukul delapan lewat tiga puluh menit. | 시 … 분 | pukul … menit // delapan … tiga puluh | Beoseuga yeodeol si samsip bune wayo. | 시 … 분 // 여덟 … 삼십
+오후 한 시에 전화하세요. | Teleponlah pukul satu siang. | 오후 … 시 | pukul … siang // satu | Ohu han sie jeonhwahaseyo. | 오후 … 시 // 한
+우리는 세 시에 만날 거예요. | Kita akan bertemu pukul tiga. | 시 | pukul // tiga | Urineun se sie mannal geoyeyo. | 시 // 세
+지금 아홉 시 십오 분이에요. | Sekarang pukul sembilan lewat lima belas menit. | 시 … 분 | pukul … menit // sembilan … lima belas | Jigeum ahop si sibo bunieyo. | 시 … 분 // 아홉 … 십오
+가게는 오전 열 시에 열어요. | Tokonya buka pukul sepuluh pagi. | 오전 … 시 | pukul … pagi // sepuluh | Gageneun ojeon yeol sie yeoreoyo. | 오전 … 시 // 열#1
+다섯 시 반에 저녁을 먹어요. | Saya makan malam pukul setengah enam. | 시 … 반 | pukul … setengah // enam | Daseot si bane jeonyeogeul meogeoyo. | 시 … 반 // 다섯
+#34 [2warna]
+저 사람은 누구예요? | Siapa orang itu? | 누구 | Siapa | Jeo sarameun nuguyeyo? | 누구
+생일이 언제예요? | Kapan ulang tahunmu? | 언제 | Kapan | Saengiri eonjeyeyo? | 언제
+왜 한국어를 배워요? | Mengapa kamu belajar bahasa Korea? | 왜 | Mengapa | Wae hangugeoreul baewoyo? | 왜
+주말에 뭐 했어요? | Akhir pekan kamu melakukan apa? | 뭐 | apa | Jumare mwo haesseoyo? | 뭐
+어디에서 살아요? | Kamu tinggal di mana? | 어디 | di mana | Eodieseo sarayo? | 어디
+공항에 어떻게 가요? | Bagaimana cara pergi ke bandara? | 어떻게 | Bagaimana | Gonghange eotteoke gayo? | 어떻게
+누가 문을 열었어요? | Siapa yang membuka pintu? | 누가 | Siapa | Nuga muneul yeoreosseoyo? | 누가
+가족이 몇 명이에요? | Keluargamu berapa orang? | 몇 | berapa | Gajogi myeot myeongieyo? | 몇
+무슨 음식을 좋아해요? | Kamu suka makanan apa? | 무슨 | apa | Museun eumsigeul joahaeyo? | 무슨
+언제 집에 가요? | Kapan kamu pulang? | 언제 | Kapan | Eonje jibe gayo? | 언제
+왜 안 먹어요? | Mengapa kamu tidak makan? | 왜 | Mengapa | Wae an meogeoyo? | 왜
+이 신발은 얼마예요? | Berapa harga sepatu ini? | 얼마 | Berapa | I sinbareun eolmayeyo? | 얼마
+내일 누구를 만나요? | Besok kamu bertemu siapa? | 누구 | siapa | Naeil nugureul mannayo? | 누구
+어느 나라 사람이에요? | Kamu orang negara mana? | 어느 | mana | Eoneu nara saramieyo? | 어느
+어제 시험이 어땠어요? | Bagaimana ujian kemarin? | 어땠어요 | Bagaimana | Eoje siheomi eottaesseoyo? | 어땠어요
+#35 [2warna]
+이 가방은 얼마예요? | Berapa harga tas ini? | 이 | ini // tas | I gabangeun eolmayeyo? | 이 // 가방
+저 집은 아주 커요. | Rumah itu sangat besar. | 저 | itu // Rumah | Jeo jibeun aju keoyo. | 저 // 집
+그 영화를 봤어요? | Sudah menonton film itu? | 그 | itu // film | Geu yeonghwareul bwasseoyo? | 그 // 영화
+이거 한국 음식이에요? | Apakah ini makanan Korea? | 이거 | ini | Igeo hanguk eumsigieyo? | 이거
+여기에서 기다리세요. | Tunggulah di sini. | 여기 | sini | Yeogieseo gidariseyo. | 여기
+저기에 은행이 있어요. | Di sana ada bank. | 저기 | sana | Jeogie eunhaengi isseoyo. | 저기
+그 학생은 인도네시아에서 왔어요. | Siswa itu datang dari Indonesia. | 그 | itu // Siswa | Geu haksaengeun indonesiaeseo wasseoyo. | 그 // 학생
+이 옷을 입어 보세요. | Cobalah baju ini. | 이 | ini // baju | I oseul ibeo boseyo. | 이 // 옷
+저 식당은 비싸요. | Restoran itu mahal. | 저 | itu // Restoran | Jeo sikdangeun bissayo. | 저 // 식당
+거기에 누가 있어요? | Siapa yang ada di situ? | 거기 | situ | Geogie nuga isseoyo? | 거기
+이 버스가 공항에 가요? | Apakah bus ini ke bandara? | 이 | ini // bus | I beoseuga gonghange gayo? | 이 // 버스
+저것은 제 자동차예요. | Itu mobil saya. | 저것 | Itu | Jeogeoseun je jadongchayeyo. | 저것
+그 이야기는 재미없어요. | Cerita itu tidak menarik. | 그 | itu // Cerita | Geu iyagineun jaemieopseoyo. | 그 // 이야기
+이 노래를 좋아해요. | Saya suka lagu ini. | 이 | ini // lagu | I noraereul joahaeyo. | 이 // 노래
+그것은 무엇이에요? | Itu apa? | 그것 | Itu | Geugeoseun mueosieyo? | 그것

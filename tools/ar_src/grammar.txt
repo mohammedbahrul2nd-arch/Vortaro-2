@@ -1,0 +1,272 @@
+@ A1
+# 1. Huruf & Bunyi
+= Huruf bersambung dan enam huruf pemutus|fn.writing|Ditulis dari kanan ke kiri. ا د ذ ر ز و tidak menyambung ke huruf sesudahnya.|awal – tengah – akhir|Sesudah huruf pemutus, huruf berikutnya memakai bentuk awal.|pemutus=ا د ذ ر ز و; contoh=بـ ـبـ ـب; tidak menyambung=دار
+هَذَا كِتَابٌ.~Ini buku.
+هَذِهِ دَارٌ.~Ini rumah.
+البَابُ كَبِيرٌ.~Pintunya besar.
+= Harakat, sukun, syaddah, dan tanwin|fn.sound|Vokal pendek a, i, u; sukun = tanpa vokal; syaddah = konsonan ganda; tanwin = -un, -an, -in untuk nomina tak tentu.|konsonan + harakat|Teks biasa umumnya tanpa harakat.|vokal=بَ بِ بُ; panjang=بَا بِي بُو; ganda=بّ; tanwin=كِتَابٌ، كِتَابًا، كِتَابٍ
+أَنَا طَالِبٌ.~Saya pelajar.
+مُحَمَّدٌ مُدَرِّسٌ.~Muhammad guru.
+شُكْرًا.~Terima kasih.
+= Huruf matahari dan bulan: اَلشَّمْس، اَلْقَمَر|fn.sound|Sebelum huruf matahari bunyi l pada ال melebur dan huruf pertama digandakan; sebelum huruf bulan tetap dibaca.|ال + huruf matahari / bulan|Tulisannya tetap ال; yang berubah hanya bunyinya.|matahari=ت ث د ذ ر ز س ش ص ض ط ظ ل ن; bulan=ا ب ج ح خ ع غ ف ق ك م ه و ي
+الشَّمْسُ جَمِيلَةٌ.~Matahari indah.
+القَمَرُ جَمِيلٌ.~Bulan indah.
+الطَّالِبُ فِي البَيْتِ.~Pelajar itu di rumah.
+# 2. Nomina & Sifat
+= Tentu dan tak tentu: كِتَابٌ، الكِتَابُ|fn.article|ال membuat nomina tertentu dan tanwin hilang. Tidak ada kata khusus untuk «sebuah».|N + tanwin · ال + N|Salah: *الكِتَابٌ*. Benar: الكِتَابُ.|tak tentu=كِتَابٌ; tentu=الكِتَابُ
+هَذَا بَيْتٌ.~Ini sebuah rumah.
+البَيْتُ كَبِيرٌ.~Rumah itu besar.
+أَيْنَ الكِتَابُ؟~Di mana buku itu?
+= Gender: مُذَكَّر dan مُؤَنَّث|fn.noun|Umumnya nomina berakhiran ة feminin. Sebagian feminin tanpa ة: شَمْس، أُمّ، يَد.|N + ة = feminin|خَلِيفَة berakhiran ة tetapi maskulin.|maskulin=طَالِب; feminin=طَالِبَة; tanpa ة=أُمّ، بِنْت، شَمْس
+هُوَ طَالِبٌ.~Dia pelajar (laki-laki).
+هِيَ طَالِبَةٌ.~Dia pelajar (perempuan).
+السَّيَّارَةُ جَدِيدَةٌ.~Mobil itu baru.
+= Kesesuaian sifat: بَيْتٌ كَبِيرٌ، البَيْتُ الكَبِيرُ|fn.adjective|Sifat sesudah nomina dan mengikuti gender, jumlah, ketertentuan, serta kasusnya.|N + A (sama bentuk)|البَيْتُ كَبِيرٌ = rumah itu besar (kalimat); البَيْتُ الكَبِيرُ = rumah besar itu (frasa).|tak tentu=بَيْتٌ كَبِيرٌ; tentu=البَيْتُ الكَبِيرُ; feminin=سَيَّارَةٌ كَبِيرَةٌ
+هَذِهِ مَدِينَةٌ جَمِيلَةٌ.~Ini kota yang indah.
+البَيْتُ الجَدِيدُ كَبِيرٌ.~Rumah baru itu besar.
+عِنْدِي سَيَّارَةٌ صَغِيرَةٌ.~Saya punya mobil kecil.
+= Dual: كِتَابَانِ، كِتَابَيْنِ|fn.number|Dua benda memakai akhiran -āni (subjek) atau -ayni (kasus lain).|N + انِ / يْنِ|ة menjadi ت: سَيَّارَة → سَيَّارَتَانِ.|subjek=كِتَابَانِ; kasus lain=كِتَابَيْنِ; feminin=سَيَّارَتَانِ
+هَذَانِ كِتَابَانِ.~Ini dua buku.
+لِي أَخَوَانِ.~Saya punya dua saudara laki-laki.
+قَرَأْتُ كِتَابَيْنِ.~Saya membaca dua buku.
+= Jamak teratur dan jamak taksir|fn.number|Orang maskulin -ūna/-īna; feminin -āt; banyak nomina memakai jamak taksir yang harus dihafal.|N + ونَ · N + ات · perubahan pola|Jamak benda dianggap feminin tunggal: الكُتُبُ جَدِيدَةٌ.|maskulin=مُدَرِّسُونَ / مُدَرِّسِينَ; feminin=مُدَرِّسَات; taksir=كُتُب، بُيُوت، أَوْلَاد
+هُمْ مُدَرِّسُونَ.~Mereka guru.
+الكُتُبُ جَدِيدَةٌ.~Buku-buku itu baru.
+الأَوْلَادُ فِي المَدْرَسَةِ.~Anak-anak ada di sekolah.
+= Nisbah: إِنْدُونِيسِيّ، عَرَبِيّ|fn.wordform|Akhiran -iyy (f. -iyya) membentuk sifat asal, kebangsaan, atau hubungan.|N + يّ / يَّة|ال dan ة dibuang: السُّودَان → سُودَانِيّ.|maskulin=مِصْرِيّ; feminin=مِصْرِيَّة; jamak=مِصْرِيُّونَ; bahasa=اللُّغَةُ العَرَبِيَّةُ
+أَنَا إِنْدُونِيسِيٌّ.~Saya orang Indonesia.
+هِيَ مِصْرِيَّةٌ.~Dia orang Mesir (perempuan).
+أَدْرُسُ اللُّغَةَ العَرَبِيَّةَ.~Saya belajar bahasa Arab.
+# 3. Kata Ganti & Kepemilikan
+= Kata ganti: أَنَا، أَنْتَ، هُوَ|fn.pronoun|Kata ganti terpisah; «kamu» dan «dia» membedakan gender. Ada bentuk dual أَنْتُمَا، هُمَا.|kata ganti + predikat|Dengan verba biasanya dihilangkan.|saya, kami=أَنَا، نَحْنُ; kamu (lk/pr)=أَنْتَ، أَنْتِ; dia (lk/pr)=هُوَ، هِيَ; kalian (lk/pr)=أَنْتُمْ، أَنْتُنَّ; mereka (lk/pr)=هُمْ، هُنَّ
+أَنَا مِنْ إِنْدُونِيسِيَا.~Saya dari Indonesia.
+هَلْ أَنْتِ طَبِيبَةٌ؟~Apakah kamu dokter? (perempuan)
+نَحْنُ أَصْدِقَاءُ.~Kami berteman.
+= Akhiran milik: كِتَابِي، كِتَابُكَ|fn.possession|Kata ganti menempel pada nomina; nomina menjadi tertentu tanpa ال.|N + ي / كَ / كِ / هُ / هَا / نَا|Salah: *الكِتَابِي*. ة menjadi ت: سَيَّارَتِي.|saya=كِتَابِي; kamu (lk/pr)=كِتَابُكَ، كِتَابُكِ; dia (lk/pr)=كِتَابُهُ، كِتَابُهَا; kami=كِتَابُنَا; kalian, mereka=كِتَابُكُمْ، كِتَابُهُمْ
+اِسْمِي أَحْمَدُ.~Nama saya Ahmad.
+مَا اسْمُكَ؟~Siapa namamu?
+بَيْتُهَا قَرِيبٌ.~Rumahnya dekat.
+= Kata tunjuk: هَذَا، هَذِهِ، ذَلِكَ، تِلْكَ|fn.pronoun|هَذَا / هَذِهِ = ini (lk/pr); ذَلِكَ / تِلْكَ = itu (lk/pr). Untuk jamak benda pakai هَذِهِ.|هَذَا + N · هَذَا + ال + N|هَذَا كِتَابٌ = ini buku; هَذَا الكِتَابُ = buku ini.|ini=هَذَا، هَذِهِ; itu=ذَلِكَ، تِلْكَ; orang jamak=هَؤُلَاءِ، أُولَئِكَ
+هَذَا أَبِي.~Ini ayah saya.
+هَذَا الكِتَابُ جَدِيدٌ.~Buku ini baru.
+تِلْكَ مَدْرَسَةٌ.~Itu sekolah.
+= Idafah: كِتَابُ الطَّالِبِ|fn.possession|Dua nomina berurutan = «N milik N». Yang pertama tanpa ال dan tanpa tanwin; yang kedua genitif.|N1 (tanpa ال) + N2 genitif|Salah: *الكِتَابُ الطَّالِبِ*. Benar: كِتَابُ الطَّالِبِ.|tertentu=بَابُ البَيْتِ; umum=بَابُ بَيْتٍ; nama=بَيْتُ أَحْمَدَ
+هَذَا كِتَابُ الطَّالِبِ.~Ini buku pelajar itu.
+بَابُ البَيْتِ مَفْتُوحٌ.~Pintu rumah itu terbuka.
+أَيْنَ سَيَّارَةُ أَحْمَدَ؟~Di mana mobil Ahmad?
+= عِنْدِي، لِي، مَعِي: punya|fn.possession|Tidak ada verba «punya»: preposisi + kata ganti. عِنْدَ umum, لِـ keluarga/milik, مَعَ yang sedang dibawa.|عِنْدَ / لِـ / مَعَ + kata ganti + N|Negatif: لَيْسَ عِنْدِي.|saya=عِنْدِي، لِي، مَعِي; kamu=عِنْدَكَ، لَكَ، مَعَكَ; dia=عِنْدَهُ، لَهُ، مَعَهُ
+عِنْدِي سَيَّارَةٌ.~Saya punya mobil.
+لِي أُخْتٌ.~Saya punya saudara perempuan.
+هَلْ مَعَكَ قَلَمٌ؟~Apakah kamu membawa pena?
+# 4. Kalimat & Kata Kerja
+= Kalimat nominal: البَيْتُ كَبِيرٌ|fn.copula|Subjek tertentu + predikat, tanpa kata «adalah» dalam kala kini.|mubtada (tentu) + khabar (tak tentu)|Predikat sifat mengikuti gender subjek.|sifat=الجَوُّ جَمِيلٌ; nomina=أَحْمَدُ طَبِيبٌ; tempat=الكِتَابُ عَلَى الطَّاوِلَةِ
+الجَوُّ جَمِيلٌ.~Cuacanya bagus.
+أُخْتِي طَالِبَةٌ.~Saudara perempuan saya pelajar.
+المَدْرَسَةُ قَرِيبَةٌ.~Sekolahnya dekat.
+= Akar dan bentuk kamus: ك ت ب|fn.wordform|Kebanyakan kata berasal dari tiga huruf akar. Kamus mencantumkan bentuk lampau «dia (lk)».|akar + pola|Kata dicari dari akarnya, bukan dari imbuhannya.|akar=ك ت ب; dia menulis=كَتَبَ; buku=كِتَاب; kantor=مَكْتَب; perpustakaan=مَكْتَبَة
+كَتَبَ الطَّالِبُ الدَّرْسَ.~Pelajar itu menulis pelajaran.
+الكِتَابُ فِي المَكْتَبَةِ.~Buku itu ada di perpustakaan.
+أَبِي فِي المَكْتَبِ.~Ayah saya di kantor.
+= Lampau (الماضي): كَتَبْتُ|fn.tense|Akhiran menunjukkan pelaku.|akar lampau + akhiran|Sebelum subjek nyata verba tetap tunggal: كَتَبَ الطُّلَّابُ.|saya, kami=كَتَبْتُ، كَتَبْنَا; kamu (lk/pr)=كَتَبْتَ، كَتَبْتِ; dia (lk/pr)=كَتَبَ، كَتَبَتْ; kalian, mereka=كَتَبْتُمْ، كَتَبُوا
+كَتَبْتُ رِسَالَةً.~Saya menulis surat.
+ذَهَبَتْ أُمِّي إِلَى السُّوقِ.~Ibu saya pergi ke pasar.
+أَكَلْنَا فِي المَطْعَمِ.~Kami makan di restoran.
+= Kini (المضارع): أَكْتُبُ، يَكْتُبُ|fn.tense|Awalan (dan akhiran) menunjukkan pelaku. Untuk kegiatan sekarang dan kebiasaan.|أَ / تَـ / يَـ / نَـ + akar|Vokal tengah tiap verba harus dihafal: يَكْتُبُ، يَجْلِسُ، يَذْهَبُ.|saya, kami=أَكْتُبُ، نَكْتُبُ; kamu (lk/pr)=تَكْتُبُ، تَكْتُبِينَ; dia (lk/pr)=يَكْتُبُ، تَكْتُبُ; kalian, mereka=تَكْتُبُونَ، يَكْتُبُونَ
+أَشْرَبُ القَهْوَةَ كُلَّ صَبَاحٍ.~Saya minum kopi setiap pagi.
+يَعْمَلُ أَبِي فِي البَنْكِ.~Ayah saya bekerja di bank.
+مَاذَا تَفْعَلُ؟~Kamu sedang apa?
+= Masa depan: سَـ dan سَوْفَ|fn.tense|سَـ (menempel) atau سَوْفَ (terpisah) + bentuk kini.|سَـ / سَوْفَ + muḍāriʿ|Negatif: لَنْ + muḍāriʿ manṣūb (لَنْ أَذْهَبَ).|menempel=سَأَذْهَبُ; terpisah=سَوْفَ أَذْهَبُ
+سَأُسَافِرُ غَدًا.~Besok saya akan bepergian.
+سَنَأْكُلُ فِي البَيْتِ.~Kami akan makan di rumah.
+سَوْفَ يَزُورُ جَدَّهُ.~Dia akan mengunjungi kakeknya.
+= Kalimat verbal: verba dulu|fn.syntax|Urutan khas: verba + pelaku + objek. Pelaku marfūʿ (-u), objek manṣūb (-a).|V + pelaku + objek|Verba di depan pelaku jamak tetap tunggal, hanya menyesuaikan gender.|pelaku=الوَلَدُ; objek=التُّفَّاحَةَ; jamak=ذَهَبَ الطُّلَّابُ
+أَكَلَ الوَلَدُ التُّفَّاحَةَ.~Anak itu makan apel.
+قَرَأَتِ البِنْتُ الكِتَابَ.~Anak perempuan itu membaca buku.
+ذَهَبَ الطُّلَّابُ إِلَى المَدْرَسَةِ.~Para pelajar pergi ke sekolah.
+= Perintah: اُكْتُبْ، اِجْلِسْ|fn.command|Dari bentuk kini «kamu»: buang awalan, tambah alif bila perlu. Larangan: لَا + majzūm.|اِفْعَلْ / اُفْعُلْ · لَا تَفْعَلْ|Kepada perempuan + ي: اُكْتُبِي; jamak + وا: اُكْتُبُوا.|laki-laki=اُكْتُبْ; perempuan=اُكْتُبِي; jamak=اُكْتُبُوا; larangan=لَا تَكْتُبْ
+اِجْلِسْ هُنَا، مِنْ فَضْلِكَ.~Duduk di sini, tolong.
+اِفْتَحِي البَابَ.~Buka pintunya. (kepada perempuan)
+لَا تَذْهَبْ!~Jangan pergi!
+= أُرِيدُ، يُمْكِنُ، يَجِبُ + أَنْ|fn.desire|Ingin, bisa, harus diikuti أَنْ + bentuk kini manṣūb (akhir -a).|أُرِيدُ / يُمْكِنُنِي / يَجِبُ + أَنْ + V|Dengan nomina langsung: أُرِيدُ قَهْوَةً.|ingin=أُرِيدُ أَنْ أَذْهَبَ; bisa=يُمْكِنُنِي أَنْ أَذْهَبَ; harus=يَجِبُ أَنْ أَذْهَبَ
+أُرِيدُ أَنْ أَشْرَبَ المَاءَ.~Saya ingin minum air.
+يَجِبُ أَنْ أَعْمَلَ اليَوْمَ.~Hari ini saya harus bekerja.
+أُرِيدُ قَهْوَةً، مِنْ فَضْلِكَ.~Saya mau kopi, tolong.
+# 5. Pertanyaan & Negasi
+= هَلْ dan أَ: apakah|fn.question|Pertanyaan ya/tidak ditaruh di awal tanpa mengubah urutan.|هَلْ + kalimat؟ · أَ + kalimat؟|Jawab: نَعَمْ (ya) / لَا (tidak).|umum=هَلْ أَنْتَ طَالِبٌ؟; pendek=أَأَنْتَ طَالِبٌ؟
+هَلْ تَتَكَلَّمُ العَرَبِيَّةَ؟~Apakah kamu berbahasa Arab?
+هَلْ هَذَا بَيْتُكَ؟~Apakah ini rumahmu?
+هَلْ عِنْدَكَ وَقْتٌ؟~Apakah kamu punya waktu?
+= Kata tanya: مَنْ، مَا، أَيْنَ، مَتَى|fn.question|Kata tanya di awal. مَا untuk nomina, مَاذَا untuk verba. كَمْ + nomina tunggal manṣūb.|kata tanya + …؟|Salah: *كَمْ كُتُبٍ*. Benar: كَمْ كِتَابًا.|siapa=مَنْ; apa=مَا، مَاذَا; di mana=أَيْنَ; kapan=مَتَى; bagaimana=كَيْفَ; mengapa=لِمَاذَا; berapa=كَمْ
+مَنْ هَذَا؟~Siapa ini?
+مَتَى تَبْدَأُ الدُّرُوسُ؟~Kapan pelajaran mulai?
+كَمْ كِتَابًا عِنْدَكَ؟~Berapa buku yang kamu punya?
+= لَيْسَ: bukan (kalimat nominal)|fn.neg|Menyangkal kalimat nominal dan berubah menurut subjek. Predikatnya manṣūb atau بِـ + genitif.|لَيْسَ + S + predikat manṣūb|Salah: *لَا أَنَا طَالِبٌ*. Benar: لَسْتُ طَالِبًا.|saya, kami=لَسْتُ، لَسْنَا; kamu (lk/pr)=لَسْتَ، لَسْتِ; dia (lk/pr)=لَيْسَ، لَيْسَتْ; mereka=لَيْسُوا
+لَسْتُ طَبِيبًا.~Saya bukan dokter.
+البَيْتُ لَيْسَ كَبِيرًا.~Rumah itu tidak besar.
+لَيْسَ عِنْدِي وَقْتٌ.~Saya tidak punya waktu.
+= لَا، مَا، لَمْ: tidak (verba)|fn.neg|لَا untuk kini; مَا + lampau atau لَمْ + majzūm untuk «tidak/belum» di masa lampau.|لَا + kini · مَا + lampau · لَمْ + majzūm|لَمْ + bentuk kini tetapi artinya lampau.|kini=لَا أَعْرِفُ; lampau=مَا ذَهَبْتُ; lampau tulis=لَمْ أَذْهَبْ
+لَا أَعْرِفُ.~Saya tidak tahu.
+مَا أَكَلْتُ اليَوْمَ.~Saya tidak makan hari ini.
+لَمْ يَذْهَبْ إِلَى العَمَلِ.~Dia tidak pergi bekerja.
+# 6. Preposisi, Angka & Penghubung
+= Preposisi + genitif: فِي، عَلَى، مِنْ، إِلَى|fn.place|Nomina sesudah preposisi memakai kasrah (-i). لِـ dan بِـ menempel.|preposisi + N genitif|لِـ + ال menjadi لِلـ: لِلْبَيْتِ.|di=فِي; di atas=عَلَى، فَوْقَ; dari=مِنْ; ke=إِلَى; dengan alat=بِـ; untuk=لِـ; di bawah, depan=تَحْتَ، أَمَامَ
+الكِتَابُ عَلَى الطَّاوِلَةِ.~Buku itu di atas meja.
+أَذْهَبُ إِلَى العَمَلِ بِالحَافِلَةِ.~Saya pergi kerja naik bus.
+هَذِهِ الهَدِيَّةُ لَكَ.~Hadiah ini untukmu.
+= هُنَاكَ: ada|fn.exist|هُنَاكَ (atau يُوجَدُ) + nomina tak tentu menyatakan keberadaan. Negatif: لَيْسَ هُنَاكَ.|هُنَاكَ + N tak tentu|هُنَاكَ sendiri juga berarti «di sana».|ada=هُنَاكَ مَطْعَمٌ; tidak ada=لَيْسَ هُنَاكَ مَطْعَمٌ; formal=يُوجَدُ / لَا يُوجَدُ
+هُنَاكَ مَطْعَمٌ قَرِيبٌ.~Ada restoran di dekat sini.
+هَلْ هُنَاكَ بَنْكٌ هُنَا؟~Apakah ada bank di sini?
+لَيْسَ هُنَاكَ وَقْتٌ.~Tidak ada waktu.
+= Angka 1–10|fn.number|1 dan 2 mengikuti nomina seperti sifat; 3–10 berlawanan gender dengan nominanya, diikuti jamak genitif.|angka (3–10) + N jamak genitif|Salah: *ثَلَاثُ كُتُبٍ*. Benar: ثَلَاثَةُ كُتُبٍ (كِتَاب maskulin).|1–5=وَاحِد، اِثْنَان، ثَلَاثَة، أَرْبَعَة، خَمْسَة; 6–10=سِتَّة، سَبْعَة، ثَمَانِيَة، تِسْعَة، عَشَرَة; maskulin=ثَلَاثَةُ كُتُبٍ; feminin=ثَلَاثُ سَيَّارَاتٍ
+عِنْدِي ثَلَاثَةُ كُتُبٍ.~Saya punya tiga buku.
+لِي ثَلَاثُ أَخَوَاتٍ.~Saya punya tiga saudara perempuan.
+أُرِيدُ كِتَابًا وَاحِدًا.~Saya mau satu buku.
+= Jam dan hari: السَّاعَةُ الثَّالِثَةُ، يَوْمُ الأَحَدِ|fn.time|Jam memakai angka urutan feminin (kecuali pukul satu: الوَاحِدَةُ). «Pada pukul» فِي السَّاعَةِ. Hari: يَوْمَ + nama hari.|السَّاعَةُ + urutan · يَوْمَ + hari|Setengah = وَالنِّصْفُ, seperempat = وَالرُّبْعُ.|tanya=كَمِ السَّاعَةُ؟; tepat=السَّاعَةُ الثَّالِثَةُ; setengah=السَّاعَةُ الثَّالِثَةُ وَالنِّصْفُ; hari=يَوْمَ الأَحَدِ
+كَمِ السَّاعَةُ الآنَ؟~Jam berapa sekarang?
+السَّاعَةُ الخَامِسَةُ وَالنِّصْفُ.~Pukul setengah enam.
+أَعْمَلُ يَوْمَ الأَحَدِ.~Saya bekerja hari Minggu.
+= Kata hubung: وَ، فَـ، لَكِنْ، أَوْ، لِأَنَّ|fn.contrast|وَ dan فَـ menempel pada kata berikutnya. لِأَنَّ (karena) diikuti nomina atau kata ganti: لِأَنِّي، لِأَنَّهُ.|kalimat + kata hubung + kalimat|Salah: *لِأَنَّ أَنَا مَرِيضٌ*. Benar: لِأَنِّي مَرِيضٌ.|dan=وَ; lalu, maka=فَـ، ثُمَّ; tetapi=لَكِنْ; atau=أَوْ; karena=لِأَنَّ
+أُحِبُّ الشَّايَ وَالقَهْوَةَ.~Saya suka teh dan kopi.
+البَيْتُ صَغِيرٌ لَكِنْ جَمِيلٌ.~Rumahnya kecil tetapi indah.
+لَمْ أَذْهَبْ لِأَنِّي مَرِيضٌ.~Saya tidak pergi karena sakit.
+= Lebih dan paling: أَكْبَرُ مِنْ، الأَكْبَرُ|fn.compare|Pola أَفْعَلُ + مِنْ = lebih … daripada; أَفْعَلُ + nomina tunggal genitif = paling.|أَفْعَلُ + مِنْ + N · أَفْعَلُ + N|Bentuk أَفْعَلُ + مِنْ tidak berubah menurut gender.|lebih=أَكْبَرُ مِنْ; paling=أَكْبَرُ مَدِينَةٍ; lainnya=أَصْغَر، أَجْمَل، أَحْسَن
+أَخِي أَكْبَرُ مِنِّي.~Kakak saya lebih tua dari saya.
+هَذَا أَجْمَلُ بَيْتٍ.~Ini rumah yang paling indah.
+القِطَارُ أَسْرَعُ مِنَ الحَافِلَةِ.~Kereta lebih cepat daripada bus.
+@ A2
+# 6. Nomina, Sifat & Kasus
+= Jamak benda = feminin tunggal: الكُتُبُ جَدِيدَةٌ|fn.adjective|Jamak yang bukan manusia diperlakukan sebagai feminin tunggal: sifat, kata tunjuk, dan verbanya.|jamak benda + sifat ـَة / هَذِهِ / verba feminin|Manusia tetap jamak: طُلَّابٌ جُدُدٌ. Salah: الكُتُبُ جُدُدٌ.|sifat=كُتُبٌ جَدِيدَةٌ; tunjuk=هَذِهِ الكُتُبُ; verba=وَصَلَتِ الكُتُبُ
+الكُتُبُ جَدِيدَةٌ.~Buku-bukunya baru.
+هَذِهِ البُيُوتُ كَبِيرَةٌ.~Rumah-rumah ini besar.
+عِنْدِي أَقْلَامٌ كَثِيرَةٌ.~Saya punya banyak pena.
+= غَيْرُ + sifat: tidak, bukan|fn.neg|Menyangkal kata sifat. Kata sifat sesudahnya selalu genitif.|غَيْرُ + sifat (genitif)|Sifatnya tetap mengikuti gender: غَيْرُ مُفِيدَةٍ.|maskulin=غَيْرُ مُمْكِنٍ; feminin=غَيْرُ صَحِيحَةٍ
+هَذَا غَيْرُ مُمْكِنٍ.~Ini tidak mungkin.
+هَذِهِ الإِجَابَةُ غَيْرُ صَحِيحَةٍ.~Jawaban ini tidak benar.
+الطَّعَامُ غَيْرُ صِحِّيٍّ.~Makanannya tidak sehat.
+= Warna: أَحْمَرُ، حَمْرَاءُ|fn.adjdecl|Warna berpola أَفْعَلُ untuk maskulin dan فَعْلَاءُ untuk feminin, tanpa tanwin.|أَحْمَرُ → حَمْرَاءُ|Warna dari nama benda memakai ـِيّ: بُنِّيّ، بُرْتُقَالِيّ.|merah=أَحْمَرُ، حَمْرَاءُ; biru=أَزْرَقُ، زَرْقَاءُ; hijau=أَخْضَرُ، خَضْرَاءُ; putih=أَبْيَضُ، بَيْضَاءُ; hitam=أَسْوَدُ، سَوْدَاءُ; kuning=أَصْفَرُ، صَفْرَاءُ
+عِنْدِي سَيَّارَةٌ حَمْرَاءُ.~Saya punya mobil merah.
+القَمِيصُ أَزْرَقُ.~Kemejanya biru.
+هَذِهِ الوَرْدَةُ بَيْضَاءُ.~Mawar ini putih.
+= هَؤُلَاءِ، أُولَئِكَ: mereka ini, mereka itu|fn.pronoun|Kata tunjuk jamak khusus untuk manusia, sama bagi laki-laki dan perempuan.|هَؤُلَاءِ / أُولَئِكَ + ال + jamak manusia|Untuk benda jamak pakai هَذِهِ dan تِلْكَ.|dekat=هَؤُلَاءِ; jauh=أُولَئِكَ
+هَؤُلَاءِ طُلَّابٌ جُدُدٌ.~Mereka ini siswa baru.
+أُولَئِكَ الرِّجَالُ أَطِبَّاءُ.~Pria-pria itu dokter.
+مَنْ هَؤُلَاءِ النَّاسُ؟~Siapa orang-orang ini?
+= Tiga kasus: ـُ، ـَ، ـِ|fn.case|Akhir nomina menunjukkan kedudukannya: subjek (raf‘), objek (nasb), sesudah preposisi atau pemilik (jarr).|subjek ـُ / ـٌ · objek ـَ / ـً ا · sesudah preposisi ـِ / ـٍ|Dalam percakapan akhiran ini jarang dibaca, tetapi diuji dalam bacaan berharakat.|subjek=الطَّالِبُ; objek=الطَّالِبَ; sesudah preposisi=الطَّالِبِ
+الوَلَدُ يَقْرَأُ.~Anak itu membaca.
+رَأَيْتُ الوَلَدَ.~Saya melihat anak itu.
+تَكَلَّمْتُ مَعَ الوَلَدِ.~Saya berbicara dengan anak itu.
+= أَمَامَ، خَلْفَ، بَيْنَ، فَوْقَ، تَحْتَ|fn.place|Keterangan tempat; nomina sesudahnya genitif.|keterangan tempat + nomina genitif|Kata ganti menempel: أَمَامِي، خَلْفَهُ، بَيْنَنَا.|depan=أَمَامَ; belakang=خَلْفَ، وَرَاءَ; antara=بَيْنَ; atas=فَوْقَ; bawah=تَحْتَ; samping=بِجَانِبِ
+السَّيَّارَةُ أَمَامَ البَيْتِ.~Mobilnya di depan rumah.
+القِطَّةُ تَحْتَ الطَّاوِلَةِ.~Kucingnya di bawah meja.
+البَنْكُ بَيْنَ المَدْرَسَةِ وَالمَسْجِدِ.~Banknya di antara sekolah dan masjid.
+# 7. Kata Kerja
+= Objek menempel: ـنِي، ـكَ، ـهُ، ـهَا|fn.pronoun|Kata ganti objek ditulis menempel di akhir verba.|verba + ـنِي / ـكَ / ـكِ / ـهُ / ـهَا / ـنَا / ـهُمْ|«Saya» memakai ـنِي, bukan ـِي: سَاعَدَنِي.|saya=رَآنِي; kamu=أُحِبُّكَ; dia=أَعْرِفُهُ; dia (pr)=زُرْتُهَا; kami=دَعَانَا; mereka=سَأَلْتُهُمْ
+أَنَا أَعْرِفُهُ جَيِّدًا.~Saya mengenalnya dengan baik.
+هَلْ تَفْهَمُنِي الآنَ؟~Apakah kamu mengerti saya sekarang?
+زُرْتُهَا أَمْسِ.~Saya mengunjunginya kemarin.
+= Verba berongga: قَالَ، زَارَ، نَامَ|fn.verbform|Akar tengahnya و atau ي. Alif panjang memendek bila akhirannya konsonan.|قَالَ → قُلْتُ · يَقُولُ|Vokal pendeknya berbeda: قُلْتُ، زُرْتُ، نِمْتُ، بِعْتُ.|berkata=قَالَ، قُلْتُ، يَقُولُ; mengunjungi=زَارَ، زُرْتُ، يَزُورُ; tidur=نَامَ، نِمْتُ، يَنَامُ; menjual=بَاعَ، بِعْتُ، يَبِيعُ
+قُلْتُ الحَقِيقَةَ.~Saya mengatakan yang sebenarnya.
+زُرْنَا المَتْحَفَ.~Kami mengunjungi museum.
+يَنَامُ الطِّفْلُ الآنَ.~Anak itu sekarang tidur.
+= Verba lemah di akhir: مَشَى، نَسِيَ، رَأَى|fn.verbform|Akar akhirnya و atau ي, sehingga alif berubah menjadi ي sebelum akhiran.|مَشَى → مَشَيْتُ · يَمْشِي|رَأَى punya bentuk kini khusus: يَرَى.|berjalan=مَشَى، مَشَيْتُ، يَمْشِي; lupa=نَسِيَ، نَسِيتُ، يَنْسَى; melihat=رَأَى، رَأَيْتُ، يَرَى; membeli=اِشْتَرَى، اِشْتَرَيْتُ، يَشْتَرِي
+مَشَيْتُ إِلَى المَدْرَسَةِ.~Saya berjalan ke sekolah.
+نَسِيتُ اسْمَهُ.~Saya lupa namanya.
+يَرَى الطَّبِيبُ المَرِيضَ.~Dokter melihat pasien.
+= Verba ganda: أَحَبَّ، مَرَّ، ظَنَّ|fn.verbform|Dua huruf akar terakhir sama. Bila akhirannya konsonan, huruf gandanya terurai.|مَرَّ → مَرَرْتُ · يَمُرُّ|أُحِبُّ (saya suka) paling sering dipakai.|suka=أَحَبَّ، أَحْبَبْتُ، يُحِبُّ; lewat=مَرَّ، مَرَرْتُ، يَمُرُّ; mengira=ظَنَّ، ظَنَنْتُ، يَظُنُّ; siap=أَعَدَّ، أَعْدَدْتُ، يُعِدُّ
+أُحِبُّ الشَّايَ.~Saya suka teh.
+مَرَرْتُ أَمَامَ بَيْتِكَ أَمْسِ.~Kemarin saya lewat di depan rumahmu.
+أَظُنُّ أَنَّهُ مَرِيضٌ.~Saya kira dia sakit.
+= لَنْ + verba: tidak akan|fn.neg|Menyangkal masa depan. Verbanya berakhiran ـَ (mansub).|لَنْ + المضارع ـَ|Tidak dipakai bersama سَـ. Salah: لَنْ سَأَذْهَبَ.|saya=لَنْ أَذْهَبَ; kamu=لَنْ تَذْهَبَ; dia=لَنْ يَذْهَبَ; mereka=لَنْ يَذْهَبُوا
+لَنْ أَذْهَبَ غَدًا.~Besok saya tidak akan pergi.
+لَنْ يَتَأَخَّرَ القِطَارُ.~Keretanya tidak akan terlambat.
+لَنْ نَنْسَى هَذَا اليَوْمَ.~Kami tidak akan melupakan hari ini.
+= لَا + jussif: jangan|fn.command|Larangan kepada lawan bicara. Verbanya berakhir sukun.|لَا + المضارع ـْ|Perempuan: لَا تَنْسَيْ، لَا تَذْهَبِي. Jamak: لَا تَذْهَبُوا.|laki-laki=لَا تَذْهَبْ; perempuan=لَا تَذْهَبِي; jamak=لَا تَذْهَبُوا
+لَا تَذْهَبْ وَحْدَكَ.~Jangan pergi sendirian.
+لَا تَفْتَحِي البَابَ.~Jangan buka pintunya.
+لَا تَتَكَلَّمُوا الآنَ.~Jangan berbicara sekarang.
+= لِـ، كَيْ، حَتَّى + verba: supaya|fn.purpose|Menyatakan tujuan. Verba sesudahnya mansub (ـَ).|لِـ / كَيْ / لِكَيْ / حَتَّى + المضارع ـَ|لِـ menempel pada verbanya: لِأَتَعَلَّمَ.|untuk=لِأَدْرُسَ; supaya=كَيْ أَفْهَمَ; agar=حَتَّى أَنْجَحَ
+أَدْرُسُ كَيْ أَنْجَحَ.~Saya belajar supaya lulus.
+ذَهَبْتُ إِلَى السُّوقِ لِأَشْتَرِيَ الخُبْزَ.~Saya pergi ke pasar untuk membeli roti.
+تَكَلَّمْ بِبُطْءٍ حَتَّى أَفْهَمَ.~Berbicaralah pelan supaya saya mengerti.
+= Masdar: السِّبَاحَةُ، القِرَاءَةُ|fn.nominal|Nomina dari kata kerja, seperti «membaca, berenang» sebagai benda.|verba → masdar (dihafal)|Bisa menggantikan أَنْ + verba: أُرِيدُ السَّفَرَ = أُرِيدُ أَنْ أُسَافِرَ.|membaca=القِرَاءَةُ; menulis=الكِتَابَةُ; berenang=السِّبَاحَةُ; bepergian=السَّفَرُ; belajar=الدِّرَاسَةُ
+أُحِبُّ القِرَاءَةَ.~Saya suka membaca.
+السِّبَاحَةُ مُفِيدَةٌ.~Berenang bermanfaat.
+أُرِيدُ السَّفَرَ إِلَى مِصْرَ.~Saya ingin bepergian ke Mesir.
+= Pasif: كُتِبَ، يُكْتَبُ|fn.voice|Pelaku tidak disebut. Lampau berpola ـُـِـ, kini berpola يُـَـ.|كَتَبَ → كُتِبَ · يَكْتُبُ → يُكْتَبُ|Objeknya menjadi subjek dan berakhiran ـُ: كُتِبَتِ الرِّسَالَةُ.|ditulis=كُتِبَ، يُكْتَبُ; dibuka=فُتِحَ، يُفْتَحُ; dijual=بِيعَ، يُبَاعُ; dilahirkan=وُلِدَ
+كُتِبَتِ الرِّسَالَةُ.~Suratnya ditulis.
+يُفْتَحُ البَابُ فِي الثَّامِنَةِ.~Pintunya dibuka pukul delapan.
+وُلِدْتُ فِي جَاكَرْتَا.~Saya dilahirkan di Jakarta.
+= Pelaku: كَاتِبٌ، مُعَلِّمٌ|fn.participle|Nomina atau sifat untuk orang yang melakukan sesuatu.|akar dasar → فَاعِل · verba lain → مُـ ـِـ|Bisa berarti «sedang»: أَنَا ذَاهِبٌ = saya sedang pergi.|penulis=كَاتِبٌ; pemain=لَاعِبٌ; pekerja=عَامِلٌ; guru=مُعَلِّمٌ; musafir=مُسَافِرٌ
+أَبِي كَاتِبٌ مَشْهُورٌ.~Ayah saya penulis terkenal.
+هُوَ لَاعِبٌ جَيِّدٌ.~Dia pemain yang bagus.
+أَنَا ذَاهِبٌ إِلَى العَمَلِ.~Saya sedang pergi ke tempat kerja.
+= Yang dikenai: مَكْسُورٌ، مَفْتُوحٌ|fn.participle|Sifat untuk benda yang dikenai tindakan, seperti awalan «ter-».|akar dasar → مَفْعُول · verba lain → مُـ ـَـ|Mengikuti gender: النَّافِذَةُ مَكْسُورَةٌ.|pecah=مَكْسُورٌ; terbuka=مَفْتُوحٌ; ada=مَوْجُودٌ; terkenal=مَشْهُورٌ; dilarang=مَمْنُوعٌ
+الكَأْسُ مَكْسُورَةٌ.~Gelasnya pecah.
+البَابُ مَفْتُوحٌ.~Pintunya terbuka.
+هَلِ المُدِيرُ مَوْجُودٌ؟~Apakah direktur ada?
+# 8. Menyambung Kalimat
+= الَّذِي، الَّتِي، الَّذِينَ: yang|fn.clause|Menghubungkan nomina tertentu dengan keterangannya, mengikuti gender dan jumlah.|nomina ber-ال + الَّذِي / الَّتِي / الَّذِينَ + kalimat|Untuk nomina tak tentu tidak dipakai: عِنْدِي صَدِيقٌ يَسْكُنُ هُنَا.|maskulin=الَّذِي; feminin dan benda jamak=الَّتِي; jamak manusia=الَّذِينَ
+الرَّجُلُ الَّذِي يَعْمَلُ هُنَا عَمِّي.~Pria yang bekerja di sini paman saya.
+أَيْنَ الحَقِيبَةُ الَّتِي اِشْتَرَيْتُهَا؟~Di mana tas yang saya beli?
+الطُّلَّابُ الَّذِينَ نَجَحُوا سُعَدَاءُ.~Siswa yang lulus bahagia.
+= إِذَا: jika|fn.cond|Syarat yang mungkin terjadi. Verba syaratnya berbentuk lampau walau artinya kini atau nanti.|إِذَا + الماضي، (فَـ) + akibat|Akibat berupa perintah atau masa depan diawali فَـ.|akibat biasa=إِذَا دَرَسْتَ نَجَحْتَ; perintah=إِذَا تَعِبْتَ فَاسْتَرِحْ
+إِذَا دَرَسْتَ فَسَتَنْجَحُ.~Jika kamu belajar, kamu akan lulus.
+إِذَا نَزَلَ المَطَرُ فَسَأَبْقَى فِي البَيْتِ.~Jika turun hujan, saya akan tetap di rumah.
+إِذَا تَعِبْتَ فَاسْتَرِحْ.~Jika lelah, beristirahatlah.
+= إِنَّ، أَنَّ، لَكِنَّ|fn.clause|إِنَّ menegaskan awal kalimat, أَنَّ = bahwa, لَكِنَّ = tetapi. Subjek sesudahnya berakhiran ـَ.|إِنَّ / أَنَّ / لَكِنَّ + nomina ـَ atau kata ganti menempel|Sesudah قَالَ pakai إِنَّ; sesudah عَرَفَ dan ظَنَّ pakai أَنَّ.|penegas=إِنَّ البَيْتَ; bahwa=أَنَّهُ; tetapi=لَكِنَّهُ، لَكِنَّنِي
+إِنَّ الجَوَّ جَمِيلٌ اليَوْمَ.~Sungguh, cuaca hari ini bagus.
+أَعْرِفُ أَنَّ الاِمْتِحَانَ صَعْبٌ.~Saya tahu bahwa ujiannya sulit.
+البَيْتُ صَغِيرٌ لَكِنَّهُ جَمِيلٌ.~Rumahnya kecil tetapi indah.
+= كَانَ + sifat: dulu, waktu itu|fn.tense|Memindahkan kalimat nominal ke masa lampau. Predikatnya berakhiran ـً ا (mansub).|كَانَ + subjek ـُ + predikat ـً ا|لَيْسَ, أَصْبَحَ, dan كَانَ bekerja dengan cara yang sama.|saya=كُنْتُ; kamu=كُنْتَ; dia=كَانَ، كَانَتْ; kami=كُنَّا; mereka=كَانُوا
+كَانَ الجَوُّ بَارِدًا.~Waktu itu cuacanya dingin.
+كُنْتُ مَرِيضًا أَمْسِ.~Kemarin saya sakit.
+كَانَتِ الرِّحْلَةُ مُمْتِعَةً.~Perjalanannya waktu itu menyenangkan.
+= ثُمَّ: kemudian|fn.time|Urutan kegiatan dengan jeda. فَـ berarti «lalu langsung».|V1 + ثُمَّ + V2|Kedua verba memakai kala yang sama.|kemudian=ثُمَّ; lalu langsung=فَـ; akhirnya=أَخِيرًا
+أَكَلْتُ ثُمَّ نِمْتُ.~Saya makan kemudian tidur.
+اِذْهَبْ إِلَى اليَمِينِ ثُمَّ اِنْعَطِفْ.~Pergilah ke kanan kemudian belok.
+أَدْرُسُ ثُمَّ أَلْعَبُ.~Saya belajar kemudian bermain.
+= قَبْلَ أَنْ، بَعْدَ أَنْ: sebelum, sesudah|fn.time|Dengan nomina langsung; dengan verba memakai أَنْ (atau مَا).|قَبْلَ أَنْ + المضارع ـَ · بَعْدَ أَنْ + الماضي|Untuk yang belum terjadi: بَعْدَ أَنْ + المضارع ـَ. Dengan nomina: قَبْلَ النَّوْمِ.|sebelum=قَبْلَ أَنْ أَنَامَ، قَبْلَ النَّوْمِ; sesudah=بَعْدَ أَنْ أَكَلْتُ، بَعْدَ الأَكْلِ
+أَقْرَأُ قَبْلَ أَنْ أَنَامَ.~Saya membaca sebelum tidur.
+نَلْعَبُ بَعْدَ المَدْرَسَةِ.~Kami bermain sesudah sekolah.
+خَرَجْتُ بَعْدَ أَنْ أَكَلْتُ.~Saya keluar sesudah makan.
+= مُنْذُ: sejak|fn.time|Titik mulai atau lamanya waktu sampai sekarang.|مُنْذُ + waktu (genitif)|Bila masih berlangsung, verbanya berbentuk kini: أَسْكُنُ هُنَا مُنْذُ سَنَةٍ.|lamanya=مُنْذُ سَنَةٍ; titik mulai=مُنْذُ أَمْسِ، مُنْذُ الصَّبَاحِ
+أَسْكُنُ هُنَا مُنْذُ سَنَةٍ.~Saya tinggal di sini sejak setahun lalu.
+هُوَ مَرِيضٌ مُنْذُ أَمْسِ.~Dia sakit sejak kemarin.
+لَمْ أَرَهُ مُنْذُ شَهْرٍ.~Saya tidak melihatnya sejak sebulan lalu.
+= لِذَلِكَ: oleh karena itu|fn.cause|Menyambung sebab dengan akibatnya.|sebab، لِذَلِكَ + akibat|لِأَنَّ menyebut sebab; لِذَلِكَ menyebut akibat.|akibat=لِذَلِكَ; sebab=لِأَنَّ
+أَنَا مَرِيضٌ، لِذَلِكَ لَنْ أَعْمَلَ.~Saya sakit, karena itu tidak akan bekerja.
+الجَوُّ بَارِدٌ، لِذَلِكَ لَبِسْتُ المِعْطَفَ.~Cuacanya dingin, karena itu saya memakai mantel.
+نَسِيتُ المِفْتَاحَ، لِذَلِكَ رَجَعْتُ.~Saya lupa kunci, karena itu kembali.
+= إِلَّا: kecuali, hanya|fn.exclusion|Mengecualikan. Dalam kalimat negatif berarti «hanya».|كُلّ … إِلَّا + N · لَا / لَمْ / لَيْسَ … إِلَّا|Dengan jam: الثَّالِثَةُ إِلَّا رُبْعًا = pukul tiga kurang seperempat.|kecuali=كُلَّ يَوْمٍ إِلَّا الجُمُعَةَ; hanya=لَيْسَ عِنْدِي إِلَّا; kurang=إِلَّا رُبْعًا
+أَعْمَلُ كُلَّ يَوْمٍ إِلَّا الجُمُعَةَ.~Saya bekerja setiap hari kecuali Jumat.
+حَضَرَ الطُّلَّابُ إِلَّا أَحْمَدَ.~Para siswa hadir kecuali Ahmad.
+السَّاعَةُ الثَّالِثَةُ إِلَّا رُبْعًا.~Pukul tiga kurang seperempat.
+= أَمَّا … فَـ: sedangkan|fn.contrast|Mempertentangkan topik kedua dengan yang pertama.|أَمَّا + topik + فَـ + keterangan|فَـ wajib dan menempel pada kata sesudahnya.|pola=أَمَّا أَنَا فَأُحِبُّ; topik benda=أَمَّا البَيْتُ فَهُوَ
+أَخِي طَوِيلٌ، أَمَّا أَنَا فَقَصِيرٌ.~Kakak saya tinggi, sedangkan saya pendek.
+هُوَ يُحِبُّ الشَّايَ، أَمَّا هِيَ فَتُحِبُّ القَهْوَةَ.~Dia (lk) suka teh, sedangkan dia (pr) suka kopi.
+البَيْتُ قَدِيمٌ، أَمَّا الحَدِيقَةُ فَجَمِيلَةٌ.~Rumahnya tua, sedangkan kebunnya indah.
+= حَيْثُ: tempat di mana|fn.place|Menerangkan tempat dengan sebuah kalimat.|tempat + حَيْثُ + kalimat|Untuk bertanya pakai أَيْنَ.|keterangan=حَيْثُ أَعْمَلُ; asal=مِنْ حَيْثُ
+هَذِهِ المَدِينَةُ حَيْثُ وُلِدْتُ.~Ini kota tempat saya lahir.
+ذَهَبْنَا إِلَى المَطْعَمِ حَيْثُ يَعْمَلُ أَخِي.~Kami pergi ke restoran tempat kakak saya bekerja.
+اِجْلِسْ حَيْثُ تُرِيدُ.~Duduklah di mana kamu mau.
+# 9. Angka, Cara & Pertanyaan
+= Angka 11 ke atas + tunggal|fn.number|Benda sesudah 11–99 berbentuk tunggal dan berakhiran ـً ا.|11–99 + nomina tunggal ـً ا|Angka 3–10 memakai jamak genitif: خَمْسَةُ كُتُبٍ. Ratusan + tunggal genitif: مِائَةُ كِتَابٍ.|11=أَحَدَ عَشَرَ كِتَابًا; 20=عِشْرُونَ يَوْمًا; 100=مِائَةُ كِتَابٍ
+عِنْدِي عِشْرُونَ كِتَابًا.~Saya punya dua puluh buku.
+فِي الصَّفِّ ثَلَاثُونَ طَالِبًا.~Di kelas ada tiga puluh siswa.
+عُمْرِي خَمْسَةٌ وَعِشْرُونَ عَامًا.~Umur saya dua puluh lima tahun.
+= Urutan: الأَوَّلُ، الثَّانِي، الثَّالِثُ|fn.number|Bilangan urutan mengikuti pola فَاعِل dan gender nominanya.|nomina ber-ال + urutan ber-ال|«Pertama» khusus: الأَوَّلُ، الأُولَى.|1=الأَوَّلُ، الأُولَى; 2=الثَّانِي، الثَّانِيَةُ; 3=الثَّالِثُ، الثَّالِثَةُ; 5=الخَامِسُ، الخَامِسَةُ; 10=العَاشِرُ، العَاشِرَةُ
+هَذَا الدَّرْسُ الأَوَّلُ.~Ini pelajaran pertama.
+أَسْكُنُ فِي الطَّابِقِ الثَّالِثِ.~Saya tinggal di lantai tiga.
+هَذِهِ المَرَّةُ الثَّانِيَةُ.~Ini kali kedua.
+= بِسُرْعَةٍ، جَيِّدًا، دَائِمًا: cara dan kekerapan|fn.adverb|Keterangan dibentuk dengan بِـ + nomina atau sifat berakhiran ـً ا.|بِـ + nomina ـٍ · sifat ـً ا|Ditaruh sesudah verba.|cepat=بِسُرْعَةٍ; pelan=بِبُطْءٍ; mudah=بِسُهُولَةٍ; baik=جَيِّدًا; selalu=دَائِمًا; kadang=أَحْيَانًا
+يَتَكَلَّمُ بِسُرْعَةٍ.~Dia berbicara dengan cepat.
+فَهِمْتُ الدَّرْسَ جَيِّدًا.~Saya memahami pelajarannya dengan baik.
+دَائِمًا أَشْرَبُ المَاءَ.~Saya selalu minum air.
+= أَيّ: yang mana|fn.question|Menanyakan pilihan. Nomina sesudahnya tunggal genitif.|أَيُّ / أَيَّةُ + nomina ـٍ|Harakat أَيّ mengikuti kasus: أَيَّ كِتَابٍ تَقْرَأُ؟ فِي أَيِّ مَدِينَةٍ؟|subjek=أَيُّ; objek=أَيَّ; sesudah preposisi=أَيِّ
+أَيَّ كِتَابٍ تَقْرَأُ؟~Buku yang mana yang kamu baca?
+فِي أَيِّ مَدِينَةٍ تَسْكُنُ؟~Kamu tinggal di kota mana?
+أَيُّ لَوْنٍ أَجْمَلُ؟~Warna mana yang lebih bagus?
+= كَمْ + tunggal: berapa banyak|fn.question|Menanyakan jumlah. Nominanya tunggal dan berakhiran ـً ا.|كَمْ + nomina tunggal ـً ا|Harga: بِكَمْ هَذَا؟ (Berapa harganya?)|jumlah=كَمْ كِتَابًا; harga=بِكَمْ; jam=كَمِ السَّاعَةُ
+كَمْ كِتَابًا عِنْدَكَ؟~Kamu punya berapa buku?
+كَمْ أَخًا لَكَ؟~Kamu punya berapa saudara laki-laki?
+بِكَمْ هَذَا القَمِيصُ؟~Berapa harga kemeja ini?

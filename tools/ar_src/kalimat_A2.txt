@@ -1,0 +1,629 @@
+# Kalimat kartu grammar ar A2. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu.
+# Diolah tools/gsb_tanda.py -> gsb_src (jangan edit hasilnya).
+#0
+*[الكُتُبُ] {جَدِيدَةٌ}.|[Buku-bukunya] {baru}.
+*{هَذِهِ} [البُيُوتُ] كَبِيرَةٌ.|[Rumah-rumah] {ini} besar.
+*عِنْدِي [أَقْلَامٌ] {كَثِيرَةٌ}.|Saya punya {banyak} [pena].
+[الشَّوَارِعُ] {نَظِيفَةٌ} فِي هَذِهِ المَدِينَةِ.|[Jalan-jalan] di kota ini {bersih}.
+فِي المَدِينَةِ [مَطَاعِمُ] {جَيِّدَةٌ}.|Di kota itu ada [restoran-restoran] {bagus}.
+[السَّيَّارَاتُ] {سَرِيعَةٌ} فِي هَذَا الشَّارِعِ.|[Mobil-mobil] di jalan ini {cepat}.
+{هَذِهِ} [الأَسْئِلَةُ] سَهْلَةٌ.|[Pertanyaan-pertanyaan] {ini} mudah.
+اِشْتَرَيْتُ [مَلَابِسَ] {جَمِيلَةً}.|Saya membeli [pakaian] {bagus}.
+[الدُّرُوسُ] {صَعْبَةٌ} هَذَا الأُسْبُوعَ.|[Pelajarannya] {sulit} minggu ini.
+رَأَيْنَا [جِبَالًا] {عَالِيَةً}.|Kami melihat [gunung-gunung] {tinggi}.
+{تِلْكَ} [الأَشْجَارُ] قَدِيمَةٌ.|[Pohon-pohon] {itu} tua.
+[الأَبْوَابُ] {مَفْتُوحَةٌ} الآنَ.|[Pintu-pintunya] {terbuka} sekarang.
+أُحِبُّ [القِصَصَ] {القَصِيرَةَ}.|Saya suka [cerita] {pendek}.
+[الفَوَاكِهُ] {رَخِيصَةٌ} فِي السُّوقِ.|[Buah-buahan] {murah} di pasar.
+هَذِهِ [صُوَرٌ] {قَدِيمَةٌ} لِجَدِّي.|Ini [foto-foto] {lama} kakek saya.
+[الغُرَفُ] {وَاسِعَةٌ} فِي هَذَا الفُنْدُقِ.|[Kamar-kamar] di hotel ini {luas}.
+زُرْنَا [مُدُنًا] {كَثِيرَةً}.|Kami mengunjungi {banyak} [kota].
+[الكِلَابُ] {نَائِمَةٌ} تَحْتَ الشَّجَرَةِ.|[Anjing-anjing] {tidur} di bawah pohon.
+#1
+*هَذَا {غَيْرُ} [مُمْكِنٍ].|Ini {tidak} [mungkin].
+*هَذِهِ الإِجَابَةُ {غَيْرُ} [صَحِيحَةٍ].|Jawaban ini {tidak} [benar].
+*الطَّعَامُ {غَيْرُ} [صِحِّيٍّ].|Makanannya {tidak} [sehat].
+المَاءُ هُنَا {غَيْرُ} [نَظِيفٍ].|Air di sini {tidak} [bersih].
+هَذَا الكُرْسِيُّ {غَيْرُ} [مُرِيحٍ].|Kursi ini {tidak} [nyaman].
+المُدِيرُ {غَيْرُ} [مَوْجُودٍ] الآنَ.|Direktur sekarang {tidak} [ada].
+هَذِهِ المَعْلُومَاتُ {غَيْرُ} [مُهِمَّةٍ].|Informasi ini {tidak} [penting].
+الدَّرْسُ {غَيْرُ} [وَاضِحٍ].|Pelajarannya {tidak} [jelas].
+السِّعْرُ {غَيْرُ} [مُنَاسِبٍ].|Harganya {tidak} [cocok].
+التَّدْخِينُ {غَيْرُ} [مَسْمُوحٍ] هُنَا.|Merokok {tidak} [diizinkan] di sini.
+الجَوُّ {غَيْرُ} [بَارِدٍ] اليَوْمَ.|Cuaca hari ini {tidak} [dingin].
+هَذَا الكِتَابُ {غَيْرُ} [مُفِيدٍ].|Buku ini {tidak} [berguna].
+هِيَ {غَيْرُ} [مَشْغُولَةٍ] مَسَاءً.|Dia {tidak} [sibuk] malam hari.
+الطَّرِيقُ {غَيْرُ} [طَوِيلٍ].|Jalannya {tidak} [panjang].
+هَذِهِ السَّيَّارَةُ {غَيْرُ} [جَدِيدَةٍ].|Mobil ini {tidak} [baru].
+الاِمْتِحَانُ {غَيْرُ} [صَعْبٍ].|Ujiannya {tidak} [sulit].
+الجَوَابُ {غَيْرُ} [مَعْرُوفٍ].|Jawabannya {tidak} [diketahui].
+البَابُ {غَيْرُ} [مُغْلَقٍ].|Pintunya {tidak} [tertutup].
+#2
+*عِنْدِي [سَيَّارَةٌ] {حَمْرَاءُ}.|Saya punya [mobil] {merah}.
+*[القَمِيصُ] {أَزْرَقُ}.|[Kemejanya] {biru}.
+*هَذِهِ [الوَرْدَةُ] {بَيْضَاءُ}.|[Mawar] ini {putih}.
+[السَّمَاءُ] {زَرْقَاءُ} اليَوْمَ.|[Langit] hari ini {biru}.
+[قِطَّتِي] {سَوْدَاءُ} وَصَغِيرَةٌ.|[Kucing saya] {hitam} dan kecil.
+أُرِيدُ [قَلَمًا] {أَحْمَرَ}.|Saya ingin [pena] {merah}.
+[الشَّجَرَةُ] {خَضْرَاءُ} فِي الرَّبِيعِ.|[Pohonnya] {hijau} di musim semi.
+لَبِسَتْ [فُسْتَانًا] {أَصْفَرَ}.|Dia memakai [gaun] {kuning}.
+[البَيْتُ] {أَبْيَضُ} وَكَبِيرٌ.|[Rumahnya] {putih} dan besar.
+هَذَا [الحِذَاءُ] {بُنِّيٌّ}.|[Sepatu] ini {cokelat}.
+اِشْتَرَى أَبِي [حَقِيبَةً] {سَوْدَاءَ}.|Ayah membeli [tas] {hitam}.
+[البَابُ] {أَخْضَرُ} وَالنَّافِذَةُ بَيْضَاءُ.|[Pintunya] {hijau} dan jendelanya putih.
+[المَوْزُ] {أَصْفَرُ} وَالتُّفَّاحُ أَحْمَرُ.|[Pisang] {kuning} dan apel merah.
+رَكِبْنَا [حَافِلَةً] {زَرْقَاءَ}.|Kami naik [bus] {biru}.
+[شَعْرُهَا] {أَسْوَدُ} وَطَوِيلٌ.|[Rambutnya] {hitam} dan panjang.
+[القَهْوَةُ] {سَوْدَاءُ} بِلَا حَلِيبٍ.|[Kopinya] {hitam} tanpa susu.
+هَذِهِ [السَّتَائِرُ] {بُرْتُقَالِيَّةٌ}.|[Tirai] ini {oranye}.
+[الثَّلْجُ] {أَبْيَضُ} عَلَى الجَبَلِ.|[Salju] {putih} di atas gunung.
+#3
+*{هَؤُلَاءِ} [طُلَّابٌ] جُدُدٌ.|{Mereka ini} [siswa] baru.
+*{أُولَئِكَ} [الرِّجَالُ] أَطِبَّاءُ.|[Pria-pria] {itu} dokter.
+*مَنْ {هَؤُلَاءِ} [النَّاسُ]؟|Siapa [orang-orang] {ini}?
+{هَؤُلَاءِ} [أَصْدِقَائِي] مِنَ المَدْرَسَةِ.|{Mereka ini} [teman-teman saya] dari sekolah.
+{أُولَئِكَ} [البَنَاتُ] مِنْ إِنْدُونِيسِيَا.|[Gadis-gadis] {itu} dari Indonesia.
+{هَؤُلَاءِ} [الأَوْلَادُ] يَلْعَبُونَ كُرَةَ القَدَمِ.|[Anak-anak] {ini} bermain sepak bola.
+{أُولَئِكَ} [المُعَلِّمُونَ] مَشْهُورُونَ.|[Guru-guru] {itu} terkenal.
+هَلْ تَعْرِفُ {هَؤُلَاءِ} [الطُّلَّابَ]؟|Apakah kamu mengenal [siswa-siswa] {ini}?
+{هَؤُلَاءِ} [النِّسَاءُ] يَعْمَلْنَ هُنَا.|[Wanita-wanita] {ini} bekerja di sini.
+{أُولَئِكَ} [النَّاسُ] يَنْتَظِرُونَ الحَافِلَةَ.|[Orang-orang] {itu} menunggu bus.
+{هَؤُلَاءِ} [إِخْوَتِي] وَأَخَوَاتِي.|{Mereka ini} [saudara laki-laki] dan perempuan saya.
+{أُولَئِكَ} [العُمَّالُ] مُتْعَبُونَ.|[Pekerja-pekerja] {itu} lelah.
+سَاعَدْتُ {هَؤُلَاءِ} [الأَطْفَالَ].|Saya membantu [anak-anak] {ini}.
+{هَؤُلَاءِ} [السُّيَّاحُ] مِنَ اليَابَانِ.|[Turis-turis] {ini} dari Jepang.
+{أُولَئِكَ} [جِيرَانُنَا] الجُدُدُ.|{Mereka itu} [tetangga] baru kami.
+{هَؤُلَاءِ} [اللَّاعِبُونَ] مِنْ فَرِيقِنَا.|[Pemain-pemain] {ini} dari tim kami.
+تَكَلَّمْتُ مَعَ {أُولَئِكَ} [الرِّجَالِ].|Saya berbicara dengan [pria-pria] {itu}.
+{هَؤُلَاءِ} [ضُيُوفٌ] مِنْ مِصْرَ.|{Mereka ini} [tamu] dari Mesir.
+#4
+*{الوَلَدُ} [يَقْرَأُ].|{Anak itu} [membaca].
+*[رَأَيْتُ] {الوَلَدَ}.|Saya [melihat] {anak itu}.
+*[تَكَلَّمْتُ] مَعَ {الوَلَدِ}.|Saya [berbicara] dengan {anak itu}.
+{المُعَلِّمُ} [يَشْرَحُ] الدَّرْسَ.|{Guru} [menjelaskan] pelajaran.
+[سَأَلْتُ] {المُعَلِّمَ} عَنِ الاِمْتِحَانِ.|Saya [bertanya] kepada {guru} tentang ujian.
+[أَخَذْتُ] الكِتَابَ مِنَ {المُعَلِّمِ}.|Saya [mengambil] buku dari {guru}.
+[اِشْتَرَتْ] أُمِّي {الخُبْزَ}.|Ibu [membeli] {roti}.
+{الخُبْزُ} [لَذِيذٌ] وَسَاخِنٌ.|{Rotinya} [lezat] dan panas.
+[ذَهَبَ] أَخِي إِلَى {السُّوقِ}.|Kakak saya [pergi] ke {pasar}.
+{السُّوقُ} [مُزْدَحِمٌ] اليَوْمَ.|{Pasarnya} [ramai] hari ini.
+[نَظَّفْنَا] {الغُرْفَةَ} صَبَاحًا.|Kami [membersihkan] {kamar} pagi-pagi.
+[جَلَسْنَا] فِي {الغُرْفَةِ} الكَبِيرَةِ.|Kami [duduk] di {kamar} yang besar.
+{الطَّبِيبُ} [يَعْمَلُ] فِي المُسْتَشْفَى.|{Dokter} [bekerja] di rumah sakit.
+[زَارَ] المَرِيضُ {الطَّبِيبَ}.|Pasien [mengunjungi] {dokter}.
+[كَتَبْتُ] {رِسَالَةً} إِلَى صَدِيقِي.|Saya [menulis] {surat} kepada teman saya.
+[وَصَلَتْ] {رِسَالَةٌ} مِنْ أُخْتِي.|[Tiba] {sepucuk surat} dari kakak saya.
+[شَرِبَ] الطِّفْلُ {الحَلِيبَ}.|Anak itu [minum] {susu}.
+{البِنْتُ} [تُسَاعِدُ] أُمَّهَا.|{Gadis itu} [membantu] ibunya.
+#5
+*السَّيَّارَةُ {أَمَامَ} [البَيْتِ].|Mobilnya {di depan} [rumah].
+*القِطَّةُ {تَحْتَ} [الطَّاوِلَةِ].|Kucingnya {di bawah} [meja].
+*البَنْكُ {بَيْنَ} [المَدْرَسَةِ] وَالمَسْجِدِ.|Banknya {di antara} [sekolah] dan masjid.
+الحَدِيقَةُ {خَلْفَ} [البَيْتِ].|Kebunnya {di belakang} [rumah].
+الصُّورَةُ {فَوْقَ} [السَّرِيرِ].|Fotonya {di atas} [tempat tidur].
+جَلَسْتُ {بِجَانِبِ} [النَّافِذَةِ].|Saya duduk {di samping} [jendela].
+الحِذَاءُ {تَحْتَ} [الكُرْسِيِّ].|Sepatunya {di bawah} [kursi].
+المَطْعَمُ {أَمَامَ} [المَحَطَّةِ].|Restorannya {di depan} [stasiun].
+وَقَفَ الوَلَدُ {وَرَاءَ} [البَابِ].|Anak itu berdiri {di belakang} [pintu].
+الطَّائِرَةُ {فَوْقَ} [البَحْرِ].|Pesawatnya {di atas} [laut].
+الصَّيْدَلِيَّةُ {بِجَانِبِ} [المُسْتَشْفَى].|Apoteknya {di samping} [rumah sakit].
+النَّهْرُ {بَيْنَ} [الجَبَلَيْنِ].|Sungainya {di antara} [dua gunung].
+نَامَ الكَلْبُ {تَحْتَ} [الشَّجَرَةِ].|Anjingnya tidur {di bawah} [pohon].
+اِنْتَظَرْتُكَ {أَمَامَ} [المَكْتَبَةِ].|Saya menunggumu {di depan} [perpustakaan].
+المِفْتَاحُ {خَلْفَ} [الصُّورَةِ].|Kuncinya {di belakang} [foto].
+الكُتُبُ {فَوْقَ} [المَكْتَبِ].|Buku-bukunya {di atas} [meja kerja].
+يَسْكُنُ عَمِّي {بِجَانِبِ} [السُّوقِ].|Paman saya tinggal {di samping} [pasar].
+مَرَرْنَا {بَيْنَ} [الأَشْجَارِ].|Kami lewat {di antara} [pohon-pohon].
+#6
+*أَنَا {أَعْرِفُهُ} [جَيِّدًا].|Saya {mengenalnya} [dengan baik].
+*هَلْ {تَفْهَمُنِي} [الآنَ]؟|Apakah kamu {mengerti saya} [sekarang]?
+*{زُرْتُهَا} [أَمْسِ].|Saya {mengunjunginya} [kemarin].
+هَذَا كِتَابٌ جَيِّدٌ، {قَرَأْتُهُ} [أَمْسِ].|Buku ini bagus, saya {membacanya} [kemarin].
+{سَاعَدَنِي} [أَخِي] فِي الوَاجِبِ.|[Kakak saya] {membantu saya} mengerjakan PR.
+{أَنْتَظِرُكَ} أَمَامَ [البَابِ].|Saya {menunggumu} di depan [pintu].
+أَيْنَ المِفْتَاحُ؟ {وَضَعْتُهُ} [هُنَا].|Di mana kuncinya? Saya {menaruhnya} [di sini].
+{دَعَانَا} [جَارُنَا] إِلَى العَشَاءِ.|[Tetangga kami] {mengundang kami} makan malam.
+هَؤُلَاءِ أَصْدِقَائِي، {أُحِبُّهُمْ} [كَثِيرًا].|Mereka teman-teman saya, saya {menyayangi mereka} [sekali].
+{سَأَلَتْنِي} [المُعَلِّمَةُ] عَنِ اسْمِي.|[Guru] {bertanya kepada saya} tentang nama saya.
+{أُحِبُّكِ} يَا [أُمِّي].|Saya {menyayangimu}, [Ibu].
+القَهْوَةُ سَاخِنَةٌ، لَا {أَشْرَبُهَا} [الآنَ].|Kopinya panas, saya tidak {meminumnya} [sekarang].
+{رَأَيْتُكَ} فِي [السُّوقِ].|Saya {melihatmu} di [pasar].
+{يَعْرِفُنَا} [المُدِيرُ] جَيِّدًا.|[Direktur] {mengenal kami} dengan baik.
+كَتَبَ رِسَالَةً {وَأَرْسَلَهَا} [اليَوْمَ].|Dia menulis surat {dan mengirimnya} [hari ini].
+هَلْ {تَسْمَعُنِي} [جَيِّدًا]؟|Apakah kamu {mendengar saya} [dengan baik]?
+{شَكَرْتُهُ} عَلَى [الهَدِيَّةِ].|Saya {berterima kasih kepadanya} atas [hadiahnya].
+الأَوْلَادُ فِي الحَدِيقَةِ، {سَأُنَادِيهِمْ} [الآنَ].|Anak-anak di kebun, saya {akan memanggil mereka} [sekarang].
+#7
+*{قُلْتُ} [الحَقِيقَةَ].|Saya {mengatakan} [yang sebenarnya].
+*{زُرْنَا} [المَتْحَفَ].|Kami {mengunjungi} [museum].
+*{يَنَامُ} [الطِّفْلُ] الآنَ.|[Anak itu] sekarang {tidur}.
+{قَالَ} [أَبِي] إِنَّهُ مَشْغُولٌ.|[Ayah saya] {berkata} bahwa dia sibuk.
+{نِمْتُ} [ثَمَانِيَ] سَاعَاتٍ.|Saya {tidur} [delapan] jam.
+{نَزُورُ} [جَدَّتِي] كُلَّ أُسْبُوعٍ.|Kami {mengunjungi} [nenek saya] setiap minggu.
+{بَاعَ} عَمِّي [سَيَّارَتَهُ].|Paman saya {menjual} [mobilnya].
+مَاذَا {قُلْتَ} [لِلْمُدِيرِ]؟|Apa yang kamu {katakan} [kepada direktur]?
+{يَبِيعُ} التَّاجِرُ [الفَوَاكِهَ].|Pedagang itu {menjual} [buah-buahan].
+{عَادَتْ} [أُمِّي] مِنَ العَمَلِ.|[Ibu saya] {pulang} dari tempat kerja.
+{تَقُولُ} [المُعَلِّمَةُ] الكَلِمَةَ بِبُطْءٍ.|[Guru] {mengucapkan} kata itu dengan pelan.
+{قُمْتُ} مِنَ [النَّوْمِ] مُبَكِّرًا.|Saya {bangun} dari [tidur] pagi-pagi.
+{زَارَتْنِي} [خَالَتِي] يَوْمَ الجُمُعَةِ.|[Bibi saya] {mengunjungi saya} hari Jumat.
+{أَعُودُ} إِلَى [البَيْتِ] فِي الخَامِسَةِ.|Saya {pulang} ke [rumah] pukul lima.
+{بِعْنَا} [البَيْتَ] القَدِيمَ.|Kami {menjual} [rumah] lama.
+{قَالُوا} لِي [كُلَّ] شَيْءٍ.|Mereka {mengatakan} [segala] hal kepada saya.
+{نَامَتِ} [البِنْتُ] فِي السَّيَّارَةِ.|[Gadis itu] {tidur} di mobil.
+{أَزُورُ} [صَدِيقِي] فِي المُسْتَشْفَى.|Saya {mengunjungi} [teman saya] di rumah sakit.
+#8
+*{مَشَيْتُ} إِلَى [المَدْرَسَةِ].|Saya {berjalan} ke [sekolah].
+*{نَسِيتُ} [اسْمَهُ].|Saya {lupa} [namanya].
+*{يَرَى} الطَّبِيبُ [المَرِيضَ].|Dokter {melihat} [pasien].
+{اِشْتَرَى} أَبِي [هَاتِفًا] جَدِيدًا.|Ayah {membeli} [telepon] baru.
+{رَأَيْنَا} [فِيلًا] فِي الحَدِيقَةِ.|Kami {melihat} [gajah] di kebun binatang.
+{نَسِيَتْ} أُخْتِي [حَقِيبَتَهَا].|Adik saya {lupa} [tasnya].
+{نَمْشِي} فِي [الحَدِيقَةِ] كُلَّ مَسَاءٍ.|Kami {berjalan} di [taman] setiap sore.
+مَاذَا {اِشْتَرَيْتَ} مِنَ [السُّوقِ]؟|Kamu {membeli} apa dari [pasar]?
+{بَكَى} [الطِّفْلُ] طَوَالَ اللَّيْلِ.|[Anak itu] {menangis} sepanjang malam.
+لَا {أَنْسَى} هَذَا [اليَوْمَ].|Saya tidak {melupakan} [hari] ini.
+هَلْ {تَرَى} ذَلِكَ [الجَبَلَ]؟|Apakah kamu {melihat} [gunung] itu?
+{أَعْطَيْتُ} أَخِي [كِتَابًا].|Saya {memberi} kakak saya [buku].
+{تَشْتَرِي} أُمِّي [الخُضَارَ] صَبَاحًا.|Ibu {membeli} [sayur] pagi hari.
+{اِنْتَهَى} [الدَّرْسُ] فِي الوَاحِدَةِ.|[Pelajarannya] {selesai} pukul satu.
+{مَشَى} [جَدِّي] سَاعَةً كَامِلَةً.|[Kakek saya] {berjalan} satu jam penuh.
+{بَنَى} العُمَّالُ [جِسْرًا].|Para pekerja {membangun} [jembatan].
+{رَأَيْتُ} [صَدِيقَتِي] فِي المَطَارِ.|Saya {melihat} [teman saya] di bandara.
+{نَسِينَا} [المِظَلَّةَ] فِي البَيْتِ.|Kami {lupa} [payung] di rumah.
+#9
+*{أُحِبُّ} [الشَّايَ].|Saya {suka} [teh].
+*{مَرَرْتُ} أَمَامَ [بَيْتِكَ] أَمْسِ.|Kemarin saya {lewat} di depan [rumahmu].
+*{أَظُنُّ} أَنَّهُ [مَرِيضٌ].|Saya {kira} dia [sakit].
+{يُحِبُّ} أَخِي [السِّبَاحَةَ].|Kakak saya {suka} [berenang].
+{أَعَدَّتْ} أُمِّي [العَشَاءَ].|Ibu {menyiapkan} [makan malam].
+{نُحِبُّ} [بِلَادَنَا] كَثِيرًا.|Kami sangat {mencintai} [negara kami].
+هَلْ {تُحِبِّينَ} [المُوسِيقَى]؟|Apakah kamu {suka} [musik]?
+{مَرَّ} [الوَقْتُ] بِسُرْعَةٍ.|[Waktu] {berlalu} dengan cepat.
+{ظَنَنْتُ} أَنَّكَ [فِي البَيْتِ].|Saya {kira} kamu [di rumah].
+{أَحْبَبْتُ} هَذَا [الفِيلْمَ].|Saya {menyukai} [film] ini.
+{تَمُرُّ} [الحَافِلَةُ] مِنْ هُنَا.|[Bus] {lewat} dari sini.
+{يُعِدُّ} الطَّبَّاخُ [الطَّعَامَ].|Koki {menyiapkan} [makanan].
+مَاذَا {تَظُنُّ} [أَنْتَ]؟|Bagaimana {pendapat} [kamu]?
+{رَدَّ} أَحْمَدُ عَلَى [الرِّسَالَةِ].|Ahmad {membalas} [pesan] itu.
+{مَرَرْنَا} قُرْبَ [البَحْرِ].|Kami {lewat} di dekat [laut].
+لَا {أُحِبُّ} [الجَوَّ] البَارِدَ.|Saya tidak {suka} [cuaca] dingin.
+{تُحِبُّ} القِطَّةُ [السَّمَكَ].|Kucing {suka} [ikan].
+{أَعْدَدْتُ} [حَقِيبَتِي] لِلسَّفَرِ.|Saya {menyiapkan} [koper saya] untuk perjalanan.
+#10
+*{لَنْ} [أَذْهَبَ] غَدًا.|Besok saya {tidak akan} [pergi].
+*{لَنْ} [يَتَأَخَّرَ] القِطَارُ.|Keretanya {tidak akan} [terlambat].
+*{لَنْ} [نَنْسَى] هَذَا اليَوْمَ.|Kami {tidak akan} [melupakan] hari ini.
+{لَنْ} [أَشْرَبَ] القَهْوَةَ لَيْلًا.|Saya {tidak akan} [minum] kopi malam hari.
+{لَنْ} [تَنْجَحَ] بِدُونِ عَمَلٍ.|Kamu {tidak akan} [berhasil] tanpa bekerja.
+{لَنْ} [يَنَامَ] الطِّفْلُ الآنَ.|Anak itu {tidak akan} [tidur] sekarang.
+{لَنْ} [نَأْكُلَ] فِي المَطْعَمِ اليَوْمَ.|Hari ini kami {tidak akan} [makan] di restoran.
+{لَنْ} [أَبِيعَ] بَيْتِي.|Saya {tidak akan} [menjual] rumah saya.
+{لَنْ} [تُسَافِرَ] أُخْتِي هَذَا العَامَ.|Tahun ini kakak saya {tidak akan} [bepergian].
+{لَنْ} [يَحْضُرَ] المُدِيرُ الاِجْتِمَاعَ.|Direktur {tidak akan} [menghadiri] rapat.
+{لَنْ} [أَتْرُكَكَ] وَحْدَكَ.|Saya {tidak akan} [meninggalkanmu] sendirian.
+{لَنْ} [يَفْهَمُوا] هَذَا الدَّرْسَ.|Mereka {tidak akan} [mengerti] pelajaran ini.
+{لَنْ} [يَنْزِلَ] المَطَرُ غَدًا.|Besok {tidak akan} [turun] hujan.
+{لَنْ} [أُدَخِّنَ] مَرَّةً أُخْرَى.|Saya {tidak akan} [merokok] lagi.
+{لَنْ} [نَعُودَ] قَبْلَ المَسَاءِ.|Kami {tidak akan} [kembali] sebelum malam.
+{لَنْ} [تَفْتَحَ] المَكْتَبَةُ يَوْمَ الجُمُعَةِ.|Perpustakaan {tidak akan} [buka] hari Jumat.
+{لَنْ} [أَقُولَ] شَيْئًا.|Saya {tidak akan} [mengatakan] apa-apa.
+{لَنْ} [يَلْعَبَ] فَرِيقُنَا الأُسْبُوعَ القَادِمَ.|Tim kami {tidak akan} [bermain] minggu depan.
+#11
+*{لَا} [تَذْهَبْ] وَحْدَكَ.|{Jangan} [pergi] sendirian.
+*{لَا} [تَفْتَحِي] البَابَ.|{Jangan} [buka] pintunya.
+*{لَا} [تَتَكَلَّمُوا] الآنَ.|{Jangan} [berbicara] sekarang.
+{لَا} [تَشْرَبْ] هَذَا المَاءَ.|{Jangan} [minum] air ini.
+{لَا} [تَنْسَ] مَوْعِدَ الطَّبِيبِ.|{Jangan} [lupa] janji dengan dokter.
+{لَا} [تَلْعَبْ] فِي الشَّارِعِ.|{Jangan} [bermain] di jalan.
+{لَا} [تَأْكُلِي] كَثِيرًا مِنَ الحَلْوَى.|{Jangan} [makan] terlalu banyak manisan.
+{لَا} [تَكْتُبْ] عَلَى الجِدَارِ.|{Jangan} [menulis] di dinding.
+{لَا} [تَجْلِسُوا] هُنَا.|{Jangan} [duduk] di sini.
+{لَا} [تَخَفْ] مِنَ الكَلْبِ.|{Jangan} [takut] pada anjing itu.
+{لَا} [تَتَأَخَّرْ] عَنِ العَمَلِ.|{Jangan} [terlambat] bekerja.
+{لَا} [تَسْتَعْمِلْ] هَاتِفِي.|{Jangan} [memakai] telepon saya.
+{لَا} [تَرْكُضُوا] فِي المَدْرَسَةِ.|{Jangan} [berlari] di sekolah.
+{لَا} [تَغْضَبْ] مِنْ أَخِيكَ.|{Jangan} [marah] kepada adikmu.
+{لَا} [تُدَخِّنْ] فِي السَّيَّارَةِ.|{Jangan} [merokok] di mobil.
+{لَا} [تَتْرُكِي] النَّافِذَةَ مَفْتُوحَةً.|{Jangan} [biarkan] jendela terbuka.
+{لَا} [تَقُلْ] ذَلِكَ.|{Jangan} [berkata] begitu.
+{لَا} [تَلْمِسْ] هَذِهِ اللَّوْحَةَ.|{Jangan} [menyentuh] lukisan ini.
+#12
+*أَدْرُسُ {كَيْ} [أَنْجَحَ].|Saya belajar {supaya} [lulus].
+*ذَهَبْتُ إِلَى السُّوقِ {لِأَشْتَرِيَ} [الخُبْزَ].|Saya pergi ke pasar {untuk membeli} [roti].
+*تَكَلَّمْ بِبُطْءٍ {حَتَّى} [أَفْهَمَ].|Berbicaralah pelan {supaya} saya [mengerti].
+أَسْتَيْقِظُ مُبَكِّرًا {كَيْ} [أَرْكَبَ] القِطَارَ.|Saya bangun pagi {supaya} bisa [naik] kereta.
+جِئْتُ إِلَى هُنَا {لِأَتَعَلَّمَ} [العَرَبِيَّةَ].|Saya datang ke sini {untuk belajar} [bahasa Arab].
+اِفْتَحِ النَّافِذَةَ {حَتَّى} [يَدْخُلَ] الهَوَاءُ.|Buka jendela {supaya} udara [masuk].
+نَعْمَلُ {كَيْ} [نَعِيشَ].|Kami bekerja {supaya} bisa [hidup].
+وَقَفَ الوَلَدُ {لِيَرَى} [القِطَارَ].|Anak itu berdiri {untuk melihat} [kereta].
+خُذِ الدَّوَاءَ {حَتَّى} [تَصِحَّ].|Minumlah obat {supaya} kamu [sehat].
+كَتَبْتُ العُنْوَانَ {كَيْ} لَا [أَنْسَى].|Saya menulis alamatnya {supaya} tidak [lupa].
+اِتَّصَلْتُ بِهِ {لِأَسْأَلَهُ} عَنِ [المَوْعِدِ].|Saya meneleponnya {untuk menanyakan} [janji].
+نُمَارِسُ الرِّيَاضَةَ {كَيْ} [نَبْقَى] أَصِحَّاءَ.|Kami berolahraga {supaya} [tetap] sehat.
+اِجْلِسْ هُنَا {حَتَّى} [تَسْتَرِيحَ].|Duduklah di sini {supaya} kamu [beristirahat].
+سَافَرَ {لِيَزُورَ} [أُسْرَتَهُ].|Dia bepergian {untuk mengunjungi} [keluarganya].
+أُوَفِّرُ المَالَ {كَيْ} [أَشْتَرِيَ] سَيَّارَةً.|Saya menabung {supaya} bisa [membeli] mobil.
+أَطْفِئِ النُّورَ {حَتَّى} [يَنَامَ] الطِّفْلُ.|Matikan lampu {supaya} anak itu [tidur].
+دَخَلْنَا المَطْعَمَ {لِنَأْكُلَ} [الغَدَاءَ].|Kami masuk restoran {untuk makan} [siang].
+رَكَضْتُ {كَيْ} لَا [أَتَأَخَّرَ].|Saya berlari {supaya} tidak [terlambat].
+#13
+*[أُحِبُّ] {القِرَاءَةَ}.|Saya [suka] {membaca}.
+*{السِّبَاحَةُ} [مُفِيدَةٌ].|{Berenang} [bermanfaat].
+*[أُرِيدُ] {السَّفَرَ} إِلَى مِصْرَ.|Saya [ingin] {bepergian} ke Mesir.
+{التَّدْخِينُ} [مَمْنُوعٌ] هُنَا.|{Merokok} [dilarang] di sini.
+هِوَايَتِي [المُفَضَّلَةُ] {الرَّسْمُ}.|Hobi [favorit] saya {melukis}.
+{المَشْيُ} [جَيِّدٌ] لِلصِّحَّةِ.|{Berjalan} [baik] untuk kesehatan.
+[بَدَأَ] {العَمَلُ} فِي الثَّامِنَةِ.|{Pekerjaan} [dimulai] pukul delapan.
+{الكِتَابَةُ} بِالعَرَبِيَّةِ [صَعْبَةٌ].|{Menulis} dalam bahasa Arab [sulit].
+[تُحِبُّ] أُخْتِي {الطَّبْخَ}.|Kakak saya [suka] {memasak}.
+{النَّوْمُ} مُبَكِّرًا [مُهِمٌّ].|{Tidur} lebih awal [penting].
+[أَنْهَى] أَخِي {دِرَاسَتَهُ}.|Kakak saya [menyelesaikan] {kuliahnya}.
+{اللَّعِبُ} فِي الشَّارِعِ [خَطِيرٌ].|{Bermain} di jalan [berbahaya].
+[أَكْرَهُ] {الاِنْتِظَارَ} الطَّوِيلَ.|Saya [benci] {menunggu} lama.
+{الرَّكْضُ} [صَعْبٌ] فِي الصَّيْفِ.|{Berlari} [sulit] di musim panas.
+[نُرِيدُ] {الجُلُوسَ} قُرْبَ النَّافِذَةِ.|Kami [ingin] {duduk} dekat jendela.
+{الاِسْتِمَاعُ} إِلَى المُوسِيقَى [مُمْتِعٌ].|{Mendengarkan} musik [menyenangkan].
+[تَعَلَّمْتُ] {قِيَادَةَ} السَّيَّارَةِ.|Saya [belajar] {menyetir} mobil.
+{السُّؤَالُ} [أَسْهَلُ] مِنَ الجَوَابِ.|{Bertanya} [lebih mudah] daripada menjawab.
+#14
+*{كُتِبَتِ} [الرِّسَالَةُ].|[Suratnya] {ditulis}.
+*{يُفْتَحُ} [البَابُ] فِي الثَّامِنَةِ.|[Pintunya] {dibuka} pukul delapan.
+*{وُلِدْتُ} فِي [جَاكَرْتَا].|Saya {dilahirkan} di [Jakarta].
+{سُرِقَتْ} [سَيَّارَتُهُ] أَمْسِ.|[Mobilnya] {dicuri} kemarin.
+{تُسْتَعْمَلُ} [هَذِهِ الكَلِمَةُ] كَثِيرًا.|[Kata ini] sering {dipakai}.
+{بُنِيَ} [المَسْجِدُ] قَبْلَ مِائَةِ سَنَةٍ.|[Masjidnya] {dibangun} seratus tahun lalu.
+{يُبَاعُ} [الخُبْزُ] فِي هَذَا المَتْجَرِ.|[Roti] {dijual} di toko ini.
+{فُتِحَتِ} [النَّوَافِذُ] صَبَاحًا.|[Jendela-jendela] {dibuka} pagi hari.
+{يُشْرَبُ} [الشَّايُ] سَاخِنًا.|[Teh] {diminum} panas-panas.
+{وُلِدَ} [أَخِي] فِي الشِّتَاءِ.|[Adik saya] {dilahirkan} di musim dingin.
+{أُغْلِقَ} [المَتْجَرُ] مُبَكِّرًا.|[Tokonya] {ditutup} lebih awal.
+{تُكْتَبُ} [العَرَبِيَّةُ] مِنَ اليَمِينِ.|[Bahasa Arab] {ditulis} dari kanan.
+{سُئِلَ} [الطَّالِبُ] عَنِ اسْمِهِ.|[Siswa itu] {ditanya} tentang namanya.
+{أُكِلَتِ} [الكَعْكَةُ] كُلُّهَا.|[Kuenya] {dimakan} semua.
+{يُطْبَخُ} [الأَرُزُّ] مَعَ الدَّجَاجِ.|[Nasinya] {dimasak} dengan ayam.
+{وُضِعَ} [الكِتَابُ] عَلَى الرَّفِّ.|[Bukunya] {ditaruh} di rak.
+{غُسِلَتِ} [المَلَابِسُ] أَمْسِ.|[Pakaiannya] {dicuci} kemarin.
+{يُعْرَفُ} [هَذَا الرَّجُلُ] فِي المَدِينَةِ.|[Pria ini] {dikenal} di kota.
+#15
+*أَبِي {كَاتِبٌ} [مَشْهُورٌ].|Ayah saya {penulis} [terkenal].
+*هُوَ {لَاعِبٌ} [جَيِّدٌ].|Dia {pemain} yang [bagus].
+*أَنَا {ذَاهِبٌ} إِلَى [العَمَلِ].|Saya {sedang pergi} ke [tempat kerja].
+[الطِّفْلُ] {نَائِمٌ} فِي غُرْفَتِهِ.|[Anak itu] {sedang tidur} di kamarnya.
+هَذَا {السَّائِقُ} [مَاهِرٌ].|{Sopir} ini [mahir].
+{المُسَافِرُونَ} فِي [المَطَارِ] الآنَ.|{Para penumpang} ada di [bandara] sekarang.
+[جَدِّي] {جَالِسٌ} فِي الحَدِيقَةِ.|[Kakek saya] {sedang duduk} di kebun.
+يُسَاعِدُ {البَائِعُ} [الزَّبُونَ].|{Penjual} membantu [pembeli].
+[هِيَ] {طَالِبَةٌ} فِي الجَامِعَةِ.|[Dia] {mahasiswi} di universitas.
+{القَارِئُ} [يُحِبُّ] هَذِهِ القِصَّةَ.|{Pembaca} [menyukai] cerita ini.
+[نَحْنُ] {جَاهِزُونَ} لِلسَّفَرِ.|[Kami] {siap} bepergian.
+{العَامِلُ} [يُصْلِحُ] الطَّرِيقَ.|{Pekerja} [memperbaiki] jalan.
+[أُخْتِي] {مُمَرِّضَةٌ} فِي المُسْتَشْفَى.|[Kakak saya] {perawat} di rumah sakit.
+{الرَّاكِبُ} [نَزَلَ] مِنَ الحَافِلَةِ.|{Penumpangnya} [turun] dari bus.
+[المُدِيرُ] {قَادِمٌ} الآنَ.|[Direktur] {sedang datang} sekarang.
+[القِطَارُ] {وَاقِفٌ} فِي المَحَطَّةِ.|[Keretanya] {sedang berhenti} di stasiun.
+{المُسْتَمِعُونَ} [كَثِيرُونَ] اليَوْمَ.|{Pendengarnya} [banyak] hari ini.
+أَنَا {فَاهِمٌ} [الدَّرْسَ].|Saya {paham} [pelajarannya].
+#16
+*[الكَأْسُ] {مَكْسُورَةٌ}.|[Gelasnya] {pecah}.
+*[البَابُ] {مَفْتُوحٌ}.|[Pintunya] {terbuka}.
+*هَلِ [المُدِيرُ] {مَوْجُودٌ}؟|Apakah [direktur] {ada}?
+[الدُّخُولُ] {مَمْنُوعٌ} مِنْ هُنَا.|[Masuk] dari sini {dilarang}.
+هَذَا [المُغَنِّي] {مَشْهُورٌ} جِدًّا.|[Penyanyi] ini sangat {terkenal}.
+[الطَّاوِلَةُ] {مَحْجُوزَةٌ} لَنَا.|[Mejanya] {dipesan} untuk kami.
+وَجَدْتُ [رِسَالَةً] {مَكْتُوبَةً} بِالعَرَبِيَّةِ.|Saya menemukan [surat] {tertulis} dalam bahasa Arab.
+[المَتْجَرُ] {مُغْلَقٌ} يَوْمَ الأَحَدِ.|[Tokonya] {tutup} hari Minggu.
+[أَنَا] {مَشْغُولٌ} هَذَا المَسَاءَ.|[Saya] {sibuk} malam ini.
+[هَاتِفِي] {مَفْقُودٌ} مُنْذُ أَمْسِ.|[Telepon saya] {hilang} sejak kemarin.
+[المَلَابِسُ] {مَغْسُولَةٌ} وَنَظِيفَةٌ.|[Pakaiannya] sudah {dicuci} dan bersih.
+أُحِبُّ [البَيْضَ] {المَسْلُوقَ}.|Saya suka [telur] {rebus}.
+[الأَبُ] {مَسْرُورٌ} بِابْنِهِ.|[Ayah] {senang} dengan anaknya.
+[الطَّرِيقُ] {مَعْرُوفٌ} لِلْجَمِيعِ.|[Jalannya] {diketahui} semua orang.
+[الفُطُورُ] {مَوْجُودٌ} عَلَى الطَّاوِلَةِ.|[Sarapannya] {ada} di atas meja.
+شَرِبْنَا [المَاءَ] {المُثَلَّجَ}.|Kami minum [air] {es}.
+[الكَلِمَةُ] {مَفْهُومَةٌ} الآنَ.|[Katanya] sekarang {dimengerti}.
+[التَّصْوِيرُ] {مَسْمُوحٌ} فِي المَتْحَفِ.|[Memotret] {diizinkan} di museum.
+#17
+*[الرَّجُلُ] {الَّذِي} يَعْمَلُ هُنَا عَمِّي.|[Pria] {yang} bekerja di sini paman saya.
+*أَيْنَ [الحَقِيبَةُ] {الَّتِي} اِشْتَرَيْتُهَا؟|Di mana [tas] {yang} saya beli?
+*[الطُّلَّابُ] {الَّذِينَ} نَجَحُوا سُعَدَاءُ.|[Siswa] {yang} lulus bahagia.
+هَذَا [الكِتَابُ] {الَّذِي} قَرَأْتُهُ أَمْسِ.|Ini [buku] {yang} saya baca kemarin.
+[المَرْأَةُ] {الَّتِي} تَجْلِسُ هُنَاكَ أُمِّي.|[Wanita] {yang} duduk di sana ibu saya.
+أُحِبُّ [الطَّعَامَ] {الَّذِي} تَطْبُخُهُ جَدَّتِي.|Saya suka [makanan] {yang} dimasak nenek saya.
+[السَّيَّارَةُ] {الَّتِي} أَمَامَ البَيْتِ جَدِيدَةٌ.|[Mobil] {yang} di depan rumah itu baru.
+[النَّاسُ] {الَّذِينَ} يَسْكُنُونَ هُنَا طَيِّبُونَ.|[Orang-orang] {yang} tinggal di sini baik hati.
+[الفِيلْمُ] {الَّذِي} شَاهَدْنَاهُ كَانَ طَوِيلًا.|[Film] {yang} kami tonton panjang.
+هَذِهِ [المَدْرَسَةُ] {الَّتِي} دَرَسْتُ فِيهَا.|Ini [sekolah] {yang} dulu tempat saya belajar.
+[الوَلَدُ] {الَّذِي} يَبْكِي أَخِي.|[Anak] {yang} menangis itu adik saya.
+[الصُّوَرُ] {الَّتِي} أَرْسَلْتَهَا جَمِيلَةٌ.|[Foto-foto] {yang} kamu kirim bagus.
+شَكَرْتُ [الأَصْدِقَاءَ] {الَّذِينَ} سَاعَدُونِي.|Saya berterima kasih kepada [teman-teman] {yang} membantu saya.
+[القِطَارُ] {الَّذِي} يَذْهَبُ إِلَى هُنَاكَ سَرِيعٌ.|[Kereta] {yang} pergi ke sana cepat.
+[المَدِينَةُ] {الَّتِي} زُرْنَاهَا قَدِيمَةٌ.|[Kota] {yang} kami kunjungi tua.
+هَلْ تَعْرِفُ [البِنْتَ] {الَّتِي} تُغَنِّي؟|Apakah kamu kenal [gadis] {yang} menyanyi itu?
+[القَلَمُ] {الَّذِي} مَعَكَ لِي.|[Pena] {yang} ada padamu milik saya.
+[العُمَّالُ] {الَّذِينَ} بَنَوُا الجِسْرَ مَاهِرُونَ.|[Pekerja] {yang} membangun jembatan itu mahir.
+#18
+*{إِذَا} [دَرَسْتَ] فَسَتَنْجَحُ.|{Jika} kamu [belajar], kamu akan lulus.
+*{إِذَا} [نَزَلَ] المَطَرُ فَسَأَبْقَى فِي البَيْتِ.|{Jika} [turun] hujan, saya akan tetap di rumah.
+*{إِذَا} [تَعِبْتَ] فَاسْتَرِحْ.|{Jika} [lelah], beristirahatlah.
+{إِذَا} [وَصَلْتَ] فَاتَّصِلْ بِي.|{Jika} kamu [tiba], teleponlah saya.
+{إِذَا} [كُنْتَ] جَائِعًا فَكُلْ.|{Jika} kamu [sedang] lapar, makanlah.
+سَأُسَاعِدُكَ {إِذَا} [أَرَدْتَ].|Saya akan membantumu {jika} kamu [mau].
+{إِذَا} [ذَهَبْتَ] إِلَى السُّوقِ فَاشْتَرِ الخُبْزَ.|{Jika} kamu [pergi] ke pasar, belilah roti.
+{إِذَا} [تَأَخَّرَ] القِطَارُ فَسَنَرْكَبُ الحَافِلَةَ.|{Jika} kereta [terlambat], kami akan naik bus.
+{إِذَا} [مَرِضْتَ] فَاذْهَبْ إِلَى الطَّبِيبِ.|{Jika} kamu [sakit], pergilah ke dokter.
+{إِذَا} [كَانَ] الجَوُّ جَمِيلًا فَسَنَخْرُجُ.|{Jika} cuacanya [memang] bagus, kami akan keluar.
+سَأَشْتَرِي هَذَا القَمِيصَ {إِذَا} [كَانَ] رَخِيصًا.|Saya akan membeli kemeja ini {jika} [harganya] murah.
+{إِذَا} [سَأَلَكَ] المُعَلِّمُ فَأَجِبْ.|{Jika} guru [bertanya] kepadamu, jawablah.
+{إِذَا} [لَمْ تَفْهَمْ] فَاسْأَلْنِي.|{Jika} kamu [tidak mengerti], tanyalah saya.
+{إِذَا} [جَاءَ] الضُّيُوفُ فَافْتَحِ البَابَ.|{Jika} tamu [datang], bukalah pintu.
+{إِذَا} [شَعَرْتَ] بِالبَرْدِ فَالْبَسْ مِعْطَفَكَ.|{Jika} kamu [merasa] dingin, pakailah mantelmu.
+سَأَفْرَحُ {إِذَا} [زُرْتَنَا].|Saya akan senang {jika} kamu [mengunjungi kami].
+{إِذَا} [اِنْتَهَى] الدَّرْسُ فَسَنَلْعَبُ.|{Jika} pelajarannya [selesai], kami akan bermain.
+{إِذَا} [نَسِيتَ] المِفْتَاحَ فَاتَّصِلْ بِأُمِّكَ.|{Jika} kamu [lupa] kuncinya, teleponlah ibumu.
+#19
+*{إِنَّ} [الجَوَّ] جَمِيلٌ اليَوْمَ.|{Sungguh}, [cuaca] hari ini bagus.
+*أَعْرِفُ {أَنَّ} [الاِمْتِحَانَ] صَعْبٌ.|Saya tahu {bahwa} [ujiannya] sulit.
+*البَيْتُ صَغِيرٌ {لَكِنَّهُ} [جَمِيلٌ].|Rumahnya kecil {tetapi} [indah].
+{إِنَّ} [أَخِي] طَبِيبٌ مَاهِرٌ.|{Sungguh}, [kakak saya] dokter yang mahir.
+سَمِعْتُ {أَنَّ} [المُدِيرَ] مُسَافِرٌ.|Saya dengar {bahwa} [direktur] sedang bepergian.
+أُرِيدُ أَنْ أَذْهَبَ {لَكِنَّنِي} [مَشْغُولٌ].|Saya ingin pergi {tetapi} saya [sibuk].
+{إِنَّ} [العَرَبِيَّةَ] لُغَةٌ جَمِيلَةٌ.|{Sungguh}, [bahasa Arab] bahasa yang indah.
+هَلْ تَعْرِفُ {أَنَّ} [المَتْجَرَ] مُغْلَقٌ؟|Apakah kamu tahu {bahwa} [tokonya] tutup?
+السَّيَّارَةُ قَدِيمَةٌ {لَكِنَّهَا} [سَرِيعَةٌ].|Mobilnya tua {tetapi} [cepat].
+{إِنَّ} [الطَّعَامَ] لَذِيذٌ جِدًّا.|{Sungguh}, [makanannya] lezat sekali.
+قَالَ أَبِي {إِنَّ} [الرِّحْلَةَ] طَوِيلَةٌ.|Ayah berkata {bahwa} [perjalanannya] panjang.
+أَظُنُّ {أَنَّ} [القِطَارَ] تَأَخَّرَ.|Saya kira {bahwa} [keretanya] terlambat.
+هُوَ غَنِيٌّ {لَكِنَّهُ} [بَخِيلٌ].|Dia kaya {tetapi} [pelit].
+{إِنَّ} [الصِّحَّةَ] أَهَمُّ مِنَ المَالِ.|{Sungguh}, [kesehatan] lebih penting daripada uang.
+أَنَا مُتْعَبٌ {لَكِنَّنِي} [سَعِيدٌ].|Saya lelah {tetapi} [bahagia].
+يَقُولُ النَّاسُ {إِنَّ} [الشِّتَاءَ] قَادِمٌ.|Orang-orang berkata {bahwa} [musim dingin] akan datang.
+الدَّرْسُ صَعْبٌ {لَكِنَّهُ} [مُفِيدٌ].|Pelajarannya sulit {tetapi} [bermanfaat].
+نَعْرِفُ {أَنَّ} [الوَقْتَ] قَصِيرٌ.|Kami tahu {bahwa} [waktunya] singkat.
+#20
+*{كَانَ} [الجَوُّ] بَارِدًا.|{Waktu itu} [cuacanya] dingin.
+*{كُنْتُ} [مَرِيضًا] أَمْسِ.|{Kemarin} saya [sakit].
+*{كَانَتِ} [الرِّحْلَةُ] مُمْتِعَةً.|[Perjalanannya] {waktu itu} menyenangkan.
+{كَانَ} [أَبِي] مُعَلِّمًا.|{Dulu} [ayah saya] guru.
+{كُنَّا} [أَصْدِقَاءَ] فِي المَدْرَسَةِ.|{Dulu} kami [berteman] di sekolah.
+{كَانَ} [البَيْتُ] صَغِيرًا.|{Dulu} [rumahnya] kecil.
+أَيْنَ {كُنْتَ} [أَمْسِ]؟|[Kemarin] kamu {ada} di mana?
+{كَانَتْ} [أُمِّي] مَشْغُولَةً.|{Waktu itu} [ibu saya] sibuk.
+{كَانَ} [الاِمْتِحَانُ] سَهْلًا.|[Ujiannya] {waktu itu} mudah.
+{كَانُوا} [سُعَدَاءَ] بِالهَدِيَّةِ.|{Waktu itu} mereka [senang] dengan hadiahnya.
+{كَانَ} [المَطْعَمُ] مُغْلَقًا.|[Restorannya] {waktu itu} tutup.
+{كَانَتِ} [المَدِينَةُ] هَادِئَةً.|{Dulu} [kotanya] tenang.
+{كُنْتُ} [طِفْلًا] هَادِئًا.|{Dulu} saya [anak] yang tenang.
+{كَانَ} [السِّعْرُ] مُنَاسِبًا.|[Harganya] {waktu itu} cocok.
+{كَانَ} [جَدِّي] رَجُلًا قَوِيًّا.|{Dulu} [kakek saya] pria yang kuat.
+{كَانَتِ} [الغُرْفَةُ] نَظِيفَةً.|[Kamarnya] {waktu itu} bersih.
+{كُنَّا} [فِي المَكْتَبَةِ] صَبَاحًا.|Tadi pagi kami {ada} [di perpustakaan].
+{كَانَ} [الطَّرِيقُ] طَوِيلًا وَصَعْبًا.|[Jalannya] {waktu itu} panjang dan sulit.
+#21
+*أَكَلْتُ {ثُمَّ} [نِمْتُ].|Saya makan {kemudian} [tidur].
+*اِذْهَبْ إِلَى اليَمِينِ {ثُمَّ} [اِنْعَطِفْ].|Pergilah ke kanan {kemudian} [belok].
+*أَدْرُسُ {ثُمَّ} [أَلْعَبُ].|Saya belajar {kemudian} [bermain].
+غَسَلَ يَدَيْهِ {ثُمَّ} [أَكَلَ].|Dia mencuci tangan {kemudian} [makan].
+زُرْنَا المَتْحَفَ {ثُمَّ} [رَجَعْنَا].|Kami mengunjungi museum {kemudian} [pulang].
+قَرَأَتِ الرِّسَالَةَ {ثُمَّ} [بَكَتْ].|Dia membaca surat itu {kemudian} [menangis].
+أَشْرَبُ القَهْوَةَ {ثُمَّ} [أَخْرُجُ].|Saya minum kopi {kemudian} [keluar].
+فَتَحَ البَابَ {ثُمَّ} [دَخَلَ].|Dia membuka pintu {kemudian} [masuk].
+رَكِبْنَا الحَافِلَةَ {ثُمَّ} [القِطَارَ].|Kami naik bus {kemudian} [kereta].
+اِكْتُبِ اسْمَكَ {ثُمَّ} [عُنْوَانَكَ].|Tulislah namamu {kemudian} [alamatmu].
+فَكَّرَ قَلِيلًا {ثُمَّ} [أَجَابَ].|Dia berpikir sebentar {kemudian} [menjawab].
+سَافَرَ إِلَى مِصْرَ {ثُمَّ} إِلَى [تُونِسَ].|Dia bepergian ke Mesir {kemudian} ke [Tunisia].
+نَظَّفَتِ البَيْتَ {ثُمَّ} [طَبَخَتْ].|Dia membersihkan rumah {kemudian} [memasak].
+دَرَسَ الطِّبَّ {ثُمَّ} [عَمِلَ] فِي المُسْتَشْفَى.|Dia kuliah kedokteran {kemudian} [bekerja] di rumah sakit.
+اِسْمَعِ السُّؤَالَ {ثُمَّ} [اِخْتَرِ] الجَوَابَ.|Dengarkan soalnya {kemudian} [pilih] jawabannya.
+مَشَيْنَا سَاعَةً {ثُمَّ} [جَلَسْنَا].|Kami berjalan satu jam {kemudian} [duduk].
+لَبِسَ مَلَابِسَهُ {ثُمَّ} [أَفْطَرَ].|Dia berpakaian {kemudian} [sarapan].
+سَأُنْهِي عَمَلِي {ثُمَّ} [أَتَّصِلُ] بِكَ.|Saya akan menyelesaikan pekerjaan {kemudian} [meneleponmu].
+#22
+*أَقْرَأُ {قَبْلَ أَنْ} [أَنَامَ].|Saya membaca {sebelum} [tidur].
+*نَلْعَبُ {بَعْدَ} [المَدْرَسَةِ].|Kami bermain {sesudah} [sekolah].
+*خَرَجْتُ {بَعْدَ أَنْ} [أَكَلْتُ].|Saya keluar {sesudah} [makan].
+اِغْسِلْ يَدَيْكَ {قَبْلَ} [الأَكْلِ].|Cucilah tangan {sebelum} [makan].
+أَزُورُ جَدِّي {بَعْدَ} [العَمَلِ].|Saya mengunjungi kakek {sesudah} [bekerja].
+وَصَلْنَا {قَبْلَ أَنْ} [يَبْدَأَ] الفِيلْمُ.|Kami tiba {sebelum} filmnya [mulai].
+نَامَ الطِّفْلُ {بَعْدَ أَنْ} [شَرِبَ] الحَلِيبَ.|Anak itu tidur {sesudah} [minum] susu.
+أَشْرَبُ الشَّايَ {قَبْلَ} [العَمَلِ].|Saya minum teh {sebelum} [bekerja].
+اِتَّصِلْ بِي {قَبْلَ أَنْ} [تَخْرُجَ].|Telepon saya {sebelum} kamu [keluar].
+سَنَخْرُجُ {بَعْدَ} [الظُّهْرِ].|Kami akan keluar {sesudah} [siang].
+رَجَعَ {بَعْدَ أَنْ} [أَخَذَ] الدَّوَاءَ.|Dia pulang {sesudah} [mengambil] obat.
+فَكِّرْ {قَبْلَ أَنْ} [تَتَكَلَّمَ].|Berpikirlah {sebelum} [berbicara].
+سَافَرُوا {بَعْدَ} [العِيدِ].|Mereka bepergian {sesudah} [hari raya].
+أَغْلِقِ النَّافِذَةَ {قَبْلَ أَنْ} [يَنْزِلَ] المَطَرُ.|Tutup jendela {sebelum} hujan [turun].
+شَعَرْتُ بِالتَّعَبِ {بَعْدَ} [الرِّيَاضَةِ].|Saya merasa lelah {sesudah} [olahraga].
+سَأَتَزَوَّجُ {بَعْدَ أَنْ} [أُنْهِيَ] دِرَاسَتِي.|Saya akan menikah {sesudah} [menyelesaikan] kuliah.
+تَنَاوَلْنَا العَشَاءَ {قَبْلَ} [الفِيلْمِ].|Kami makan malam {sebelum} [film].
+رَاجِعِ الدُّرُوسَ {قَبْلَ} [الاِمْتِحَانِ].|Ulangi pelajaran {sebelum} [ujian].
+#23
+*أَسْكُنُ هُنَا {مُنْذُ} [سَنَةٍ].|Saya tinggal di sini {sejak} [setahun] lalu.
+*هُوَ مَرِيضٌ {مُنْذُ} [أَمْسِ].|Dia sakit {sejak} [kemarin].
+*لَمْ أَرَهُ {مُنْذُ} [شَهْرٍ].|Saya tidak melihatnya {sejak} [sebulan] lalu.
+أَدْرُسُ العَرَبِيَّةَ {مُنْذُ} [سَنَتَيْنِ].|Saya belajar bahasa Arab {sejak} [dua tahun] lalu.
+يَنْزِلُ المَطَرُ {مُنْذُ} [الصَّبَاحِ].|Hujan turun {sejak} [pagi].
+نَعْرِفُ بَعْضَنَا {مُنْذُ} [الطُّفُولَةِ].|Kami saling kenal {sejak} [kecil].
+يَعْمَلُ أَبِي هُنَا {مُنْذُ} [عَشْرِ] سَنَوَاتٍ.|Ayah bekerja di sini {sejak} [sepuluh] tahun lalu.
+أَنْتَظِرُكَ {مُنْذُ} [سَاعَةٍ].|Saya menunggumu {sejak} [satu jam] lalu.
+المَتْجَرُ مُغْلَقٌ {مُنْذُ} [أُسْبُوعٍ].|Tokonya tutup {sejak} [seminggu] lalu.
+لَمْ نَأْكُلْ شَيْئًا {مُنْذُ} [الظُّهْرِ].|Kami belum makan apa-apa {sejak} [siang].
+تَزَوَّجَا {مُنْذُ} [ثَلَاثِ] سَنَوَاتٍ.|Mereka berdua menikah {sejak} [tiga] tahun lalu.
+أُحِبُّ القِرَاءَةَ {مُنْذُ} [صِغَرِي].|Saya suka membaca {sejak} [kecil].
+لَمْ تَتَّصِلْ بِنَا {مُنْذُ} [يَوْمِ الجُمُعَةِ].|Dia belum menelepon kami {sejak} [hari Jumat].
+الجَوُّ حَارٌّ {مُنْذُ} [بِدَايَةِ] الشَّهْرِ.|Cuacanya panas {sejak} [awal] bulan.
+يَلْعَبُ أَخِي الكُرَةَ {مُنْذُ} [سَاعَتَيْنِ].|Adik saya bermain bola {sejak} [dua jam] lalu.
+هَاتِفِي لَا يَعْمَلُ {مُنْذُ} [اللَّيْلَةِ] المَاضِيَةِ.|Telepon saya tidak berfungsi {sejak} [malam] kemarin.
+تُدَرِّسُ هَذِهِ المُعَلِّمَةُ {مُنْذُ} [زَمَنٍ] طَوِيلٍ.|Guru ini mengajar {sejak} [lama] sekali.
+لَمْ أُدَخِّنْ {مُنْذُ} [العَامِ] المَاضِي.|Saya tidak merokok {sejak} [tahun] lalu.
+#24
+*أَنَا مَرِيضٌ، {لِذَلِكَ} لَنْ [أَعْمَلَ].|Saya sakit, {karena itu} tidak akan [bekerja].
+*الجَوُّ بَارِدٌ، {لِذَلِكَ} [لَبِسْتُ] المِعْطَفَ.|Cuacanya dingin, {karena itu} saya [memakai] mantel.
+*نَسِيتُ المِفْتَاحَ، {لِذَلِكَ} [رَجَعْتُ].|Saya lupa kunci, {karena itu} [kembali].
+هُوَ مُتْعَبٌ، {لِذَلِكَ} [نَامَ] مُبَكِّرًا.|Dia lelah, {karena itu} [tidur] lebih awal.
+القِطَارُ مُتَأَخِّرٌ، {لِذَلِكَ} [رَكِبْنَا] الحَافِلَةَ.|Keretanya terlambat, {karena itu} kami [naik] bus.
+الدَّرْسُ صَعْبٌ، {لِذَلِكَ} [أَدْرُسُ] كَثِيرًا.|Pelajarannya sulit, {karena itu} saya banyak [belajar].
+البَيْتُ بَعِيدٌ، {لِذَلِكَ} [أَحْتَاجُ] إِلَى سَيَّارَةٍ.|Rumahnya jauh, {karena itu} saya [perlu] mobil.
+كُنْتُ جَائِعًا، {لِذَلِكَ} [أَكَلْتُ] كَثِيرًا.|Saya lapar, {karena itu} [makan] banyak.
+المَتْجَرُ مُغْلَقٌ، {لِذَلِكَ} لَمْ [أَشْتَرِ] شَيْئًا.|Tokonya tutup, {karena itu} saya tidak [membeli] apa-apa.
+تُحِبُّ الأَطْفَالَ، {لِذَلِكَ} [أَصْبَحَتْ] مُعَلِّمَةً.|Dia suka anak-anak, {karena itu} [menjadi] guru.
+اليَوْمُ عُطْلَةٌ، {لِذَلِكَ} [نَحْنُ] فِي البَيْتِ.|Hari ini libur, {karena itu} [kami] di rumah.
+الفُنْدُقُ غَالٍ، {لِذَلِكَ} [بَحَثْنَا] عَنْ آخَرَ.|Hotelnya mahal, {karena itu} kami [mencari] yang lain.
+لَا أَفْهَمُ، {لِذَلِكَ} [سَأَلْتُ] المُعَلِّمَ.|Saya tidak mengerti, {karena itu} [bertanya] kepada guru.
+الغُرْفَةُ حَارَّةٌ، {لِذَلِكَ} [فَتَحْتُ] النَّافِذَةَ.|Kamarnya panas, {karena itu} saya [membuka] jendela.
+هَاتِفِي قَدِيمٌ، {لِذَلِكَ} [أُرِيدُ] هَاتِفًا جَدِيدًا.|Telepon saya tua, {karena itu} saya [ingin] yang baru.
+الطَّرِيقُ مُزْدَحِمٌ، {لِذَلِكَ} [تَأَخَّرْنَا].|Jalannya macet, {karena itu} kami [terlambat].
+عِنْدِي اِمْتِحَانٌ، {لِذَلِكَ} لَنْ [أَخْرُجَ].|Saya ada ujian, {karena itu} tidak akan [keluar].
+السَّمَكُ طَازَجٌ، {لِذَلِكَ} [هُوَ] لَذِيذٌ.|Ikannya segar, {karena itu} [ia] lezat.
+#25
+*أَعْمَلُ كُلَّ يَوْمٍ {إِلَّا} [الجُمُعَةَ].|Saya bekerja setiap hari {kecuali} [Jumat].
+*حَضَرَ الطُّلَّابُ {إِلَّا} [أَحْمَدَ].|Para siswa hadir {kecuali} [Ahmad].
+*السَّاعَةُ الثَّالِثَةُ {إِلَّا} [رُبْعًا].|Pukul tiga {kurang} [seperempat].
+أُحِبُّ كُلَّ الفَوَاكِهِ {إِلَّا} [المَوْزَ].|Saya suka semua buah {kecuali} [pisang].
+قَرَأْتُ الكِتَابَ {إِلَّا} [صَفْحَةً] وَاحِدَةً.|Saya membaca bukunya {kecuali} satu [halaman].
+لَيْسَ مَعِي {إِلَّا} [عَشَرَةُ] دَنَانِيرَ.|Saya {hanya} membawa [sepuluh] dinar.
+السَّاعَةُ الآنَ الثَّامِنَةُ {إِلَّا} [خَمْسَ] دَقَائِقَ.|Sekarang pukul delapan {kurang} [lima] menit.
+زُرْنَا كُلَّ المُدُنِ {إِلَّا} [وَاحِدَةً].|Kami mengunjungi semua kota {kecuali} [satu].
+لَا يَعْرِفُ الجَوَابَ {إِلَّا} [المُعَلِّمُ].|{Hanya} [guru] yang tahu jawabannya.
+نَامَ الجَمِيعُ {إِلَّا} [أُمِّي].|Semua tidur {kecuali} [ibu saya].
+المَكْتَبَةُ مَفْتُوحَةٌ {إِلَّا} يَوْمَ [الأَحَدِ].|Perpustakaan buka {kecuali} hari [Minggu].
+لَمْ أَشْرَبْ {إِلَّا} [المَاءَ].|Saya {hanya} minum [air].
+أَكَلْنَا كُلَّ شَيْءٍ {إِلَّا} [السَّمَكَ].|Kami makan semuanya {kecuali} [ikan].
+وَصَلْتُ السَّاعَةَ التَّاسِعَةَ {إِلَّا} [ثُلْثًا].|Saya tiba pukul sembilan {kurang} [dua puluh menit].
+كُلُّ الأَبْوَابِ مُغْلَقَةٌ {إِلَّا} [هَذَا البَابَ].|Semua pintu tertutup {kecuali} [pintu ini].
+لَا يُحِبُّ أَخِي {إِلَّا} [كُرَةَ القَدَمِ].|Adik saya {hanya} suka [sepak bola].
+كُلُّ أَصْدِقَائِي هُنَا {إِلَّا} [سَامِي].|Semua teman saya di sini {kecuali} [Sami].
+لَمْ يَبْقَ {إِلَّا} [يَوْمٌ] وَاحِدٌ.|{Hanya} tersisa satu [hari].
+#26
+*أَخِي طَوِيلٌ، {أَمَّا} [أَنَا] {فَقَصِيرٌ}.|Kakak saya tinggi, {sedangkan} [saya] {pendek}.
+*هُوَ يُحِبُّ الشَّايَ، {أَمَّا} [هِيَ] {فَتُحِبُّ} القَهْوَةَ.|Dia (lk) suka teh, {sedangkan} [dia] (pr) {suka} kopi.
+*البَيْتُ قَدِيمٌ، {أَمَّا} [الحَدِيقَةُ] {فَجَمِيلَةٌ}.|Rumahnya tua, {sedangkan} [kebunnya] {indah}.
+أَبِي طَبِيبٌ، {أَمَّا} [أُمِّي] {فَمُعَلِّمَةٌ}.|Ayah saya dokter, {sedangkan} [ibu saya] {guru}.
+الصَّيْفُ حَارٌّ، {أَمَّا} [الشِّتَاءُ] {فَبَارِدٌ}.|Musim panas panas, {sedangkan} [musim dingin] {dingin}.
+السَّيَّارَةُ غَالِيَةٌ، {أَمَّا} [الدَّرَّاجَةُ] {فَرَخِيصَةٌ}.|Mobil mahal, {sedangkan} [sepeda] {murah}.
+سَافَرَ الأَبُ، {أَمَّا} [الأُمُّ] {فَبَقِيَتْ}.|Ayah bepergian, {sedangkan} [ibu] {tinggal}.
+الدَّرْسُ الأَوَّلُ سَهْلٌ، {أَمَّا} [الثَّانِي] {فَصَعْبٌ}.|Pelajaran pertama mudah, {sedangkan} [yang kedua] {sulit}.
+أُخْتِي تَدْرُسُ، {أَمَّا} [أَخِي] {فَيَعْمَلُ}.|Kakak perempuan saya kuliah, {sedangkan} [kakak laki-laki saya] {bekerja}.
+القَاهِرَةُ كَبِيرَةٌ، {أَمَّا} [قَرْيَتِي] {فَصَغِيرَةٌ}.|Kairo besar, {sedangkan} [desa saya] {kecil}.
+القَمِيصُ أَبْيَضُ، {أَمَّا} [الحِذَاءُ] {فَأَسْوَدُ}.|Kemejanya putih, {sedangkan} [sepatunya] {hitam}.
+أَحْمَدُ يَلْعَبُ، {أَمَّا} [سَامِي] {فَيَقْرَأُ}.|Ahmad bermain, {sedangkan} [Sami] {membaca}.
+الغُرْفَةُ نَظِيفَةٌ، {أَمَّا} [المَطْبَخُ] {فَوَسِخٌ}.|Kamarnya bersih, {sedangkan} [dapurnya] {kotor}.
+اليَوْمَ أَعْمَلُ، {أَمَّا} [غَدًا] {فَأَسْتَرِيحُ}.|Hari ini saya bekerja, {sedangkan} [besok] {beristirahat}.
+الحَلِيبُ بَارِدٌ، {أَمَّا} [القَهْوَةُ] {فَسَاخِنَةٌ}.|Susunya dingin, {sedangkan} [kopinya] {panas}.
+الكِتَابُ لِي، {أَمَّا} [القَلَمُ] {فَلَكَ}.|Buku ini milik saya, {sedangkan} [penanya] {milikmu}.
+جَدِّي يَنَامُ مُبَكِّرًا، {أَمَّا} [نَحْنُ] {فَنَسْهَرُ}.|Kakek tidur cepat, {sedangkan} [kami] {begadang}.
+الفِيلْمُ طَوِيلٌ، {أَمَّا} [القِصَّةُ] {فَقَصِيرَةٌ}.|Filmnya panjang, {sedangkan} [ceritanya] {pendek}.
+#27
+*هَذِهِ [المَدِينَةُ] {حَيْثُ} وُلِدْتُ.|Ini [kota] {tempat} saya lahir.
+*ذَهَبْنَا إِلَى [المَطْعَمِ] {حَيْثُ} يَعْمَلُ أَخِي.|Kami pergi ke [restoran] {tempat} kakak saya bekerja.
+*اِجْلِسْ {حَيْثُ} [تُرِيدُ].|Duduklah {di mana} kamu [mau].
+زُرْتُ [القَرْيَةَ] {حَيْثُ} يَسْكُنُ جَدِّي.|Saya mengunjungi [desa] {tempat} kakek saya tinggal.
+اِنْتَظِرْنِي فِي [المَحَطَّةِ] {حَيْثُ} اِلْتَقَيْنَا.|Tunggulah saya di [stasiun] {tempat} kita bertemu.
+نَلْعَبُ فِي [الحَدِيقَةِ] {حَيْثُ} الأَشْجَارُ كَثِيرَةٌ.|Kami bermain di [taman] {tempat} banyak pohon.
+أُحِبُّ [البَحْرَ] {حَيْثُ} الهَوَاءُ نَقِيٌّ.|Saya suka [laut] {tempat} udaranya bersih.
+هَذَا [المَكْتَبُ] {حَيْثُ} أَعْمَلُ.|Ini [kantor] {tempat} saya bekerja.
+سَافَرَ إِلَى [مِصْرَ] {حَيْثُ} دَرَسَ العَرَبِيَّةَ.|Dia pergi ke [Mesir] {tempat} dia belajar bahasa Arab.
+ضَعِ الكِتَابَ {حَيْثُ} [كَانَ].|Taruh bukunya {di tempat} [semula].
+وَقَفْنَا فِي [الشَّارِعِ] {حَيْثُ} الحَافِلَةُ.|Kami berdiri di [jalan] {tempat} bus itu berada.
+هُنَاكَ [مَقْهًى] {حَيْثُ} نَشْرَبُ القَهْوَةَ.|Ada [kafe] {tempat} kami minum kopi.
+عُدْتُ إِلَى [المَدْرَسَةِ] {حَيْثُ} نَسِيتُ كِتَابِي.|Saya kembali ke [sekolah] {tempat} buku saya tertinggal.
+هَذِهِ [الغُرْفَةُ] {حَيْثُ} يَنَامُ الأَطْفَالُ.|Ini [kamar] {tempat} anak-anak tidur.
+نَجْلِسُ {حَيْثُ} [الظِّلُّ] بَارِدٌ.|Kami duduk {di tempat} yang [teduh] dan sejuk.
+سَنُسَافِرُ إِلَى [جَزِيرَةٍ] {حَيْثُ} الشَّاطِئُ جَمِيلٌ.|Kami akan pergi ke [pulau] {tempat} pantainya indah.
+دَخَلَ [السُّوقَ] {حَيْثُ} تُبَاعُ الخُضَارُ.|Dia masuk ke [pasar] {tempat} sayur dijual.
+مَشَيْتُ إِلَى [الجِسْرِ] {حَيْثُ} رَأَيْتُكَ.|Saya berjalan ke [jembatan] {tempat} saya melihatmu.
+#28
+*عِنْدِي {عِشْرُونَ} [كِتَابًا].|Saya punya {dua puluh} [buku].
+*فِي الصَّفِّ {ثَلَاثُونَ} [طَالِبًا].|Di kelas ada {tiga puluh} [siswa].
+*عُمْرِي {خَمْسَةٌ وَعِشْرُونَ} [عَامًا].|Umur saya {dua puluh lima} [tahun].
+فِي السَّنَةِ {اِثْنَا عَشَرَ} [شَهْرًا].|Dalam setahun ada {dua belas} [bulan].
+سَافَرْنَا {أَحَدَ عَشَرَ} [يَوْمًا].|Kami bepergian {sebelas} [hari].
+اِشْتَرَيْتُ {خَمْسِينَ} [قَلَمًا].|Saya membeli {lima puluh} [pena].
+فِي الفُنْدُقِ {أَرْبَعُونَ} [غُرْفَةً].|Di hotel ada {empat puluh} [kamar].
+اِنْتَظَرْتُ {عِشْرِينَ} [دَقِيقَةً].|Saya menunggu {dua puluh} [menit].
+عُمْرُ جَدِّي {سَبْعُونَ} [عَامًا].|Umur kakek saya {tujuh puluh} [tahun].
+قَرَأْتُ {مِائَةَ} [صَفْحَةٍ].|Saya membaca {seratus} [halaman].
+فِي اليَوْمِ {أَرْبَعٌ وَعِشْرُونَ} [سَاعَةً].|Dalam sehari ada {dua puluh empat} [jam].
+فِي الحَافِلَةِ {خَمْسَةَ عَشَرَ} [رَاكِبًا].|Di bus ada {lima belas} [penumpang].
+كَتَبَ {ثَلَاثَ عَشْرَةَ} [رِسَالَةً].|Dia menulis {tiga belas} [surat].
+فِي الشَّهْرِ {ثَلَاثُونَ} [يَوْمًا].|Dalam sebulan ada {tiga puluh} [hari].
+حَضَرَ الحَفْلَ {سِتُّونَ} [ضَيْفًا].|{Enam puluh} [tamu] menghadiri pesta.
+فِي المَكْتَبَةِ {أَلْفُ} [كِتَابٍ].|Di perpustakaan ada {seribu} [buku].
+لَعِبَ الفَرِيقُ {عِشْرِينَ} [مُبَارَاةً].|Tim itu bermain {dua puluh} [pertandingan].
+دَفَعْتُ {ثَمَانِينَ} [رِيَالًا].|Saya membayar {delapan puluh} [riyal].
+#29
+*هَذَا [الدَّرْسُ] {الأَوَّلُ}.|Ini [pelajaran] {pertama}.
+*أَسْكُنُ فِي [الطَّابِقِ] {الثَّالِثِ}.|Saya tinggal di [lantai] {tiga}.
+*هَذِهِ [المَرَّةُ] {الثَّانِيَةُ}.|Ini [kali] {kedua}.
+[السُّؤَالُ] {الخَامِسُ} صَعْبٌ.|[Soal] {kelima} sulit.
+وَصَلَ فِي [اليَوْمِ] {العَاشِرِ}.|Dia tiba pada [hari] {kesepuluh}.
+اِقْرَأِ [الصَّفْحَةَ] {الأُولَى}.|Bacalah [halaman] {pertama}.
+أَخِي فِي [الصَّفِّ] {السَّادِسِ}.|Adik saya di [kelas] {enam}.
+فَازَ فَرِيقُنَا فِي [المُبَارَاةِ] {الرَّابِعَةِ}.|Tim kami menang di [pertandingan] {keempat}.
+مَكْتَبُهُ فِي [الطَّابِقِ] {السَّابِعِ}.|Kantornya di [lantai] {tujuh}.
+هَذَا [الأُسْبُوعُ] {الثَّانِي} مِنَ الشَّهْرِ.|Ini [minggu] {kedua} bulan ini.
+سَكَنْتُ فِي [البَيْتِ] {الثَّانِي}.|Saya tinggal di [rumah] {kedua}.
+بَدَأَتِ [السَّنَةُ] {الثَّالِثَةُ}.|[Tahun] {ketiga} dimulai.
+كَانَ [الاِمْتِحَانُ] {الأَوَّلُ} سَهْلًا.|[Ujian] {pertama} mudah.
+اِنْزِلْ فِي [المَحَطَّةِ] {التَّاسِعَةِ}.|Turunlah di [stasiun] {kesembilan}.
+هِيَ [البِنْتُ] {الثَّامِنَةُ} فِي القَائِمَةِ.|Dia [gadis] {kedelapan} di daftar.
+قَرَأْتُ [الكِتَابَ] {الثَّالِثَ}.|Saya membaca [buku] {ketiga}.
+خُذِ [الشَّارِعَ] {الثَّانِيَ} عَلَى اليَمِينِ.|Ambillah [jalan] {kedua} di sebelah kanan.
+أُحِبُّ [الأُغْنِيَةَ] {الأُولَى}.|Saya suka [lagu] {pertama}.
+#30
+*[يَتَكَلَّمُ] {بِسُرْعَةٍ}.|Dia [berbicara] {dengan cepat}.
+*[فَهِمْتُ] الدَّرْسَ {جَيِّدًا}.|Saya [memahami] pelajarannya {dengan baik}.
+*{دَائِمًا} [أَشْرَبُ] المَاءَ.|Saya {selalu} [minum] air.
+[اِفْتَحِ] البَابَ {بِهُدُوءٍ}.|[Bukalah] pintunya {dengan tenang}.
+[وَجَدْنَا] البَيْتَ {بِسُهُولَةٍ}.|Kami [menemukan] rumahnya {dengan mudah}.
+{أَحْيَانًا} [نَأْكُلُ] فِي المَطْعَمِ.|{Kadang-kadang} kami [makan] di restoran.
+[تَمْشِي] جَدَّتِي {بِبُطْءٍ}.|Nenek saya [berjalan] {dengan pelan}.
+[اِسْتَقْبَلَنَا] {بِفَرَحٍ}.|Dia [menyambut kami] {dengan gembira}.
+[أَقْرَأُ] {كَثِيرًا} فِي العُطْلَةِ.|Saya {banyak} [membaca] saat liburan.
+[تَكْتُبُ] أُخْتِي {بِسُرْعَةٍ}.|Kakak saya [menulis] {dengan cepat}.
+{عَادَةً} [أَسْتَيْقِظُ] فِي السَّادِسَةِ.|{Biasanya} saya [bangun] pukul enam.
+[حَمَلَ] الصُّنْدُوقَ {بِصُعُوبَةٍ}.|Dia [mengangkat] kotak itu {dengan susah payah}.
+[سَافَرْنَا] {كَثِيرًا} هَذَا العَامَ.|Tahun ini kami {banyak} [bepergian].
+[يَعْمَلُ] أَبِي {بِجِدٍّ}.|Ayah saya [bekerja] {dengan giat}.
+{قَرِيبًا} [سَنَعُودُ] إِلَى الوَطَنِ.|{Sebentar lagi} kami [akan pulang] ke tanah air.
+[نِمْتُ] {قَلِيلًا} أَمْسِ.|Kemarin saya [tidur] {sedikit}.
+[تُغَنِّي] هَذِهِ البِنْتُ {جَيِّدًا}.|Gadis ini [menyanyi] {dengan baik}.
+{طَبْعًا} [أَعْرِفُ] الجَوَابَ.|{Tentu} saya [tahu] jawabannya.
+#31
+*{أَيَّ} [كِتَابٍ] تَقْرَأُ؟|[Buku] {yang mana} yang kamu baca?
+*فِي {أَيِّ} [مَدِينَةٍ] تَسْكُنُ؟|Kamu tinggal di [kota] {mana}?
+*{أَيُّ} [لَوْنٍ] أَجْمَلُ؟|[Warna] {mana} yang lebih bagus?
+مِنْ {أَيِّ} [بَلَدٍ] أَنْتَ؟|Kamu dari [negara] {mana}?
+{أَيَّ} [فِيلْمٍ] شَاهَدْتَ؟|[Film] {apa} yang kamu tonton?
+فِي {أَيِّ} [سَاعَةٍ] يَبْدَأُ الدَّرْسُ؟|Pada [jam] {berapa} pelajaran dimulai?
+{أَيُّ} [سَيَّارَةٍ] لَكَ؟|[Mobil] {yang mana} milikmu?
+{أَيَّ} [طَعَامٍ] تُحِبُّ؟|[Makanan] {apa} yang kamu suka?
+فِي {أَيِّ} [شَارِعٍ] الفُنْدُقُ؟|Hotelnya di [jalan] {mana}?
+{أَيَّ} [يَوْمٍ] سَتُسَافِرُ؟|[Hari] {apa} kamu akan bepergian?
+{أَيُّ} [طَالِبٍ] يَعْرِفُ الجَوَابَ؟|[Siswa] {mana} yang tahu jawabannya?
+مِنْ {أَيِّ} [بَابٍ] نَدْخُلُ؟|Kita masuk dari [pintu] {mana}?
+{أَيَّ} [لُغَةٍ] تَتَكَلَّمُ؟|[Bahasa] {apa} yang kamu pakai?
+فِي {أَيِّ} [طَابِقٍ] تَعْمَلُ؟|Kamu bekerja di [lantai] {berapa}?
+{أَيُّ} [قَمِيصٍ] أَرْخَصُ؟|[Kemeja] {mana} yang lebih murah?
+{أَيَّ} [حَافِلَةٍ] نَرْكَبُ؟|Kita naik [bus] {yang mana}?
+فِي {أَيِّ} [مَدْرَسَةٍ] دَرَسْتَ؟|Kamu belajar di [sekolah] {mana}?
+{أَيَّ} [هَدِيَّةٍ] اِخْتَرْتَ؟|[Hadiah] {mana} yang kamu pilih?
+#32
+*{كَمْ} [كِتَابًا] عِنْدَكَ؟|Kamu punya {berapa} [buku]?
+*{كَمْ} [أَخًا] لَكَ؟|Kamu punya {berapa} [saudara laki-laki]?
+*{بِكَمْ} هَذَا [القَمِيصُ]؟|{Berapa harga} [kemeja] ini?
+{كَمْ} [طَالِبًا] فِي الصَّفِّ؟|Ada {berapa} [siswa] di kelas?
+{كَمْ} [يَوْمًا] سَتَبْقَى هُنَا؟|{Berapa} [hari] kamu akan tinggal di sini?
+{كَمْ} [غُرْفَةً] فِي البَيْتِ؟|Ada {berapa} [kamar] di rumah itu?
+{بِكَمْ} [تَذْكِرَةُ] القِطَارِ؟|{Berapa harga} [tiket] kereta?
+{كَمْ} [سَاعَةً] تَنَامُ؟|{Berapa} [jam] kamu tidur?
+{كَمْ} [لُغَةً] تَتَكَلَّمُ؟|{Berapa} [bahasa] yang kamu kuasai?
+{كَمْ} [مَرَّةً] زُرْتَ مِصْرَ؟|{Berapa} [kali] kamu mengunjungi Mesir?
+{كَمْ} [شَخْصًا] حَضَرَ الحَفْلَ؟|{Berapa} [orang] yang menghadiri pesta?
+{كَمْ} [فِنْجَانًا] شَرِبْتَ؟|{Berapa} [cangkir] yang kamu minum?
+{بِكَمْ} [كِيلُو] التُّفَّاحِ؟|{Berapa harga} [sekilo] apel?
+{كَمْ} [طِفْلًا] عِنْدَهُمْ؟|Mereka punya {berapa} [anak]?
+{كَمْ} [سَنَةً] دَرَسْتَ العَرَبِيَّةَ؟|{Berapa} [tahun] kamu belajar bahasa Arab?
+{كَمْ} [دَقِيقَةً] نَنْتَظِرُ؟|{Berapa} [menit] kita menunggu?
+{كَمْ} [سَيَّارَةً] أَمَامَ البَيْتِ؟|Ada {berapa} [mobil] di depan rumah?
+{كَمْ} [صَفْحَةً] قَرَأْتَ اليَوْمَ؟|{Berapa} [halaman] yang kamu baca hari ini?

@@ -1,0 +1,449 @@
+// DIBUAT oleh tools/gsb_tanda.py dari tools/tr_src/kalimat_A2.txt; jangan edit manual.
+#0 [2warna]
+Komşumuz yeni bir araba almış. | Katanya tetangga kami membeli mobil baru. | mış | Katanya // membeli |  | mış // al
+Anahtarımı evde unutmuşum. | Ternyata kunci saya tertinggal di rumah. | muşum | Ternyata // tertinggal |  | muşum // unut
+Ayşe geçen hafta evlenmiş. | Katanya Ayşe menikah minggu lalu. | miş | Katanya // menikah |  | miş // evlen
+Film çok beğenilmiş. | Katanya filmnya sangat disukai. | miş | Katanya // disukai |  | miş // beğenil
+Bebek sonunda uyumuş. | Ternyata bayinya akhirnya tidur. | muş | Ternyata // tidur |  | muş // uyu
+Dedem gençken çok gezmiş. | Katanya waktu muda Kakek banyak bepergian. | miş | Katanya // bepergian |  | miş // gez
+Otobüs çoktan gitmiş. | Ternyata busnya sudah lama pergi. | miş | Ternyata // pergi |  | miş // git
+Çocuklar bütün pastayı yemiş. | Ternyata anak-anak memakan semua kuenya. | miş | Ternyata // memakan |  | miş // ye
+Müdür bugün işe gelmemiş. | Katanya direktur tidak datang kerja hari ini. | miş | Katanya // tidak datang |  | miş // gelme
+Siz de o okulda okumuşsunuz. | Katanya Anda juga bersekolah di sekolah itu. | muşsunuz | Katanya // bersekolah |  | muşsunuz // oku#2
+Bir zamanlar burada bir köy varmış. | Konon dulu di sini ada sebuah desa. | mış | Konon // ada |  | mış // var
+Sınavı kazanmışım! | Ternyata saya lulus ujian! | mışım | Ternyata // lulus |  | mışım // kazan
+Kedi pencereden kaçmış. | Ternyata kucingnya kabur lewat jendela. | mış | Ternyata // kabur |  | mış // kaç
+Toplantı saat üçte bitmiş. | Katanya rapatnya selesai pukul tiga. | miş | Katanya // selesai |  | miş // bit
+Annem gençliğinde şarkı söylermiş. | Katanya waktu muda Ibu suka menyanyi. | rmiş | Katanya // menyanyi |  | rmiş // söyle
+#1 [2warna]
+Yeni öğretmen çok gençmiş. | Katanya guru baru itu sangat muda. | miş | Katanya // muda |  | miş // genç
+Çocuklar bütün gün evdeymiş. | Katanya anak-anak seharian di rumah. | ymiş | Katanya // di rumah |  | ymiş // evde
+Bu ev eskiden okulmuş. | Katanya dulu rumah ini sekolah. | muş | Katanya // sekolah |  | muş // okul
+Biletler çok pahalıymış. | Ternyata tiketnya sangat mahal. | ymış | Ternyata // mahal |  | ymış // pahalı
+Kapı açıkmış. | Ternyata pintunya terbuka. | mış | Ternyata // terbuka |  | mış // açık
+Meğer sen haklıymışsın. | Ternyata kamu yang benar. | ymışsın | Ternyata // benar |  | ymışsın // haklı
+Sınav çok zormuş. | Katanya ujiannya sangat sulit. | muş | Katanya // sulit |  | muş // zor
+Onların evi denize yakınmış. | Katanya rumah mereka dekat dengan laut. | mış | Katanya // dekat |  | mış // yakın
+Dedesi ünlü bir yazarmış. | Katanya kakeknya penulis terkenal. | mış | Katanya // penulis |  | mış // yazar
+Su çok soğukmuş. | Ternyata airnya sangat dingin. | muş | Ternyata // dingin |  | muş // soğuk
+Bugün banka kapalıymış. | Ternyata hari ini bank tutup. | ymış | Ternyata // tutup |  | ymış // kapalı
+Arkadaşın çok yorgunmuş. | Katanya temanmu sangat lelah. | muş | Katanya // lelah |  | muş // yorgun
+O gün hava çok sıcakmış. | Katanya hari itu cuacanya sangat panas. | mış | Katanya // panas |  | mış // sıcak
+Ben çocukken çok yaramazmışım. | Katanya waktu kecil saya sangat nakal. | mışım | Katanya // nakal |  | mışım // yaramaz
+Otel hiç temiz değilmiş. | Katanya hotelnya sama sekali tidak bersih. | değilmiş | Katanya … tidak // bersih |  | değilmiş // temiz
+#2 [2warna]
+Babam hiç geç kalkmaz. | Ayah tidak pernah bangun siang. | maz | tidak // bangun |  | maz // kalk
+Bu otobüs burada durmaz. | Bus ini tidak berhenti di sini. | maz | tidak // berhenti |  | maz // dur
+Çocuklar sebze sevmez. | Anak-anak tidak suka sayur. | mez | tidak // suka |  | mez // sev
+Ben gece geç yatmam. | Saya tidak tidur larut malam. | mam | tidak // tidur |  | mam // yat
+Neden hiç spor yapmazsın? | Mengapa kamu tidak pernah berolahraga? | mazsın | tidak // berolahraga |  | mazsın // yap
+Biz pazar günleri çalışmayız. | Kami tidak bekerja hari Minggu. | mayız | tidak // bekerja |  | mayız // çalış
+Kedim balık yemez. | Kucing saya tidak makan ikan. | mez | tidak // makan |  | mez // ye
+Bu dükkân kredi kartı kabul etmez. | Toko ini tidak menerima kartu kredit. | mez | tidak // menerima |  | mez // kabul et
+Annem araba kullanmaz. | Ibu tidak menyetir mobil. | maz | tidak // menyetir |  | maz // kullan
+Burada yazın yağmur yağmaz. | Di sini musim panas tidak hujan. | maz | tidak // hujan |  | maz // yağ#2
+Onlar bizi aramazlar. | Mereka tidak pernah menelepon kami. | mazlar | tidak // menelepon |  | mazlar // ara
+Ben yalan söylemem. | Saya tidak berbohong. | mem | tidak // berbohong |  | mem // söyle
+Siz tatlı yemez misiniz? | Apakah Anda tidak makan makanan manis? | mez misiniz | tidak // makan |  | mez misiniz // ye
+Kardeşim erken uyumaz. | Adik saya tidak tidur cepat. | maz | tidak // tidur |  | maz // uyu
+Bu saat hiç bozulmaz. | Jam ini tidak pernah rusak. | maz | tidak // rusak |  | maz // bozul
+#3 [2warna]
+Doktora gitmelisin. | Kamu harus pergi ke dokter. | melisin | harus // pergi |  | melisin // git
+Bu ilacı her gün almalısınız. | Anda harus minum obat ini setiap hari. | malısınız | harus // minum |  | malısınız // al#1
+Yarın erken kalkmalıyım. | Besok saya harus bangun pagi. | malıyım | harus // bangun |  | malıyım // kalk
+Çocuklar erken yatmalı. | Anak-anak harus tidur lebih awal. | malı | harus // tidur |  | malı // yat
+Trafikte dikkatli olmalıyız. | Kita harus hati-hati di jalan raya. | malıyız | harus // hati-hati |  | malıyız // ol
+Bu kitabı mutlaka okumalısın. | Kamu harus membaca buku ini. | malısın | harus // membaca |  | malısın // oku
+Pasaportunuzu göstermelisiniz. | Anda harus memperlihatkan paspor. | melisiniz | harus // memperlihatkan |  | melisiniz // göster
+Öğrenciler derse gelmeli. | Para siswa harus datang ke kelas. | meli | harus // datang |  | meli // gel
+Artık sigarayı bırakmalısın. | Kamu harus berhenti merokok sekarang. | malısın | harus // berhenti |  | malısın // bırak
+Akşam yemeğini ben yapmalıyım. | Saya harus membuat makan malam. | malıyım | harus // membuat |  | malıyım // yap
+Kapıyı kapatmalıyız. | Kita harus menutup pintu. | malıyız | harus // menutup |  | malıyız // kapat
+Bugün annemi aramalıyım. | Hari ini saya harus menelepon Ibu. | malıyım | harus // menelepon |  | malıyım // ara
+Burada sessiz olmalısınız. | Di sini Anda harus tenang. | malısınız | harus // tenang |  | malısınız // ol
+Bileti önceden almalıyız. | Kita harus membeli tiket lebih dulu. | malıyız | harus // membeli |  | malıyız // al#1
+Çok fazla şeker yememelisin. | Kamu harus tidak makan terlalu banyak gula. | melisin | harus // tidak makan |  | melisin // yeme
+#4 [2warna]
+Keşke kar yağsa. | Andai turun salju. | sa | Andai // turun |  | sa // yağ
+Keşke Türkçeyi iyi konuşsam. | Andai saya berbicara bahasa Turki dengan baik. | sam | Andai // berbicara |  | sam // konuş
+Keşke sen de bizimle gelsen. | Andai kamu juga ikut dengan kami. | sen#2 | Andai // ikut |  | sen#2 // gel
+Akşam sinemaya gitsek mi? | Bagaimana kalau nanti malam kita pergi ke bioskop? | sek mi | Bagaimana kalau // pergi |  | sek mi // git
+Keşke evimiz denize yakın olsa. | Andai rumah kami ada dekat laut. | sa | Andai // ada |  | sa // ol
+Biraz dinlensen iyi olur. | Kalau kamu istirahat sebentar, itu bagus. | sen | Kalau // istirahat |  | sen // dinlen
+Keşke bir kedim olsa. | Andai saya punya kucing. | sa | Andai // punya |  | sa // ol
+Keşke babam erken dönse. | Andai Ayah cepat pulang. | se | Andai // pulang |  | se // dön
+Bir kahve içsek mi? | Bagaimana kalau kita minum kopi? | sek mi | Bagaimana kalau // minum |  | sek mi // iç
+Keşke sınav kolay olsa. | Andai ujiannya jadi mudah. | sa | Andai // jadi |  | sa // ol#2
+Keşke onlar da bizi arasalar. | Andai mereka juga menelepon kami. | salar | Andai // menelepon |  | salar // ara
+Bana biraz yardım etsen. | Andai kamu membantu saya sedikit. | sen | Andai // membantu |  | sen // et
+Keşke daha erken kalksak. | Andai kita bangun lebih pagi. | sak | Andai // bangun |  | sak // kalk
+Pencereyi açsam mı? | Bagaimana kalau saya buka jendelanya? | sam mı | Bagaimana kalau // buka |  | sam mı // aç
+Keşke bugün pazar olsa. | Andai hari ini adalah hari Minggu. | sa | Andai // adalah |  | sa // ol
+#5 [2warna]
+Kız kardeşim çok iyi yüzebilir. | Adik perempuan saya bisa berenang dengan baik. | ebilir | bisa // berenang |  | ebilir // yüz
+Bana tuzu uzatabilir misin? | Bisakah kamu mengoper garam kepada saya? | abilir misin | Bisakah // mengoper |  | abilir misin // uzat
+Bu soruyu cevaplayabilirim. | Saya bisa menjawab pertanyaan ini. | yabilirim | bisa // menjawab |  | yabilirim // cevapla
+Akşam bize gelebilirsiniz. | Kalian boleh datang ke rumah kami nanti malam. | ebilirsiniz | boleh // datang |  | ebilirsiniz // gel
+Lütfen pencereyi açabilir misiniz? | Bisakah Anda membuka jendela, tolong? | abilir misiniz | Bisakah // membuka |  | abilir misiniz // aç
+Çocuklar bahçede oynayabilir. | Anak-anak boleh bermain di kebun. | yabilir | boleh // bermain |  | yabilir // oyna
+Bileti internetten alabilirsin. | Kamu bisa membeli tiket lewat internet. | abilirsin | bisa // membeli |  | abilirsin // al
+Buradan denizi görebiliriz. | Dari sini kita bisa melihat laut. | ebiliriz | bisa // melihat |  | ebiliriz // gör
+Size bir soru sorabilir miyim? | Boleh saya mengajukan pertanyaan kepada Anda? | abilir miyim | Boleh // mengajukan |  | abilir miyim // sor#2
+Babam her şeyi tamir edebilir. | Ayah bisa memperbaiki semuanya. | ebilir | bisa // memperbaiki |  | ebilir // tamir ed
+Yarın geç kalabilirim. | Besok saya bisa terlambat. | abilirim | bisa // terlambat |  | abilirim // kal
+Burada fotoğraf çekebilirsiniz. | Di sini Anda boleh memotret. | ebilirsiniz | boleh // memotret |  | ebilirsiniz // çek
+Bu kitabı bir günde okuyabilirim. | Saya bisa membaca buku ini dalam sehari. | yabilirim | bisa // membaca |  | yabilirim // oku
+Bana yardım edebilir misin? | Bisakah kamu membantu saya? | ebilir misin | Bisakah // membantu |  | ebilir misin // yardım ed
+Otobüsle bir saatte varabiliriz. | Dengan bus kita bisa sampai dalam satu jam. | abiliriz | bisa // sampai |  | abiliriz // var
+#6 [2warna]
+Anahtarımı bulamıyorum. | Saya tidak bisa menemukan kunci saya. | amıyorum | tidak bisa // menemukan |  | amıyorum // bul
+Bu kapıyı açamıyoruz. | Kami tidak bisa membuka pintu ini. | amıyoruz | tidak bisa // membuka |  | amıyoruz // aç
+Otobüse yetişemedik. | Kami tidak bisa mengejar bus. | emedik | tidak bisa // mengejar |  | emedik // yetiş
+Kardeşim henüz okuyamıyor. | Adik saya belum bisa membaca. | yamıyor | bisa // membaca |  | yamıyor // oku
+Bu çantayı taşıyamam. | Saya tidak bisa membawa tas ini. | yamam | tidak bisa // membawa |  | yamam // taşı
+Sınavı bitiremedim. | Saya tidak bisa menyelesaikan ujiannya. | emedim | tidak bisa // menyelesaikan |  | emedim // bitir
+Burada araba park edemezsiniz. | Di sini Anda tidak boleh memarkir mobil. | emezsiniz | tidak boleh // memarkir |  | emezsiniz // park ed
+Onun adını hatırlayamıyorum. | Saya tidak bisa mengingat namanya. | yamıyorum | tidak bisa // mengingat |  | yamıyorum // hatırla
+Dedem hızlı yürüyemez. | Kakek tidak bisa berjalan cepat. | yemez | tidak bisa // berjalan |  | yemez // yürü
+Yağmur yüzünden dışarı çıkamadık. | Kami tidak bisa keluar karena hujan. | amadık | tidak bisa // keluar |  | amadık // çık
+Bu kadar yemeği yeyemem. | Saya tidak bisa makan sebanyak ini. | yemem | tidak bisa // makan |  | yemem // ye#2
+Doktor bugün gelemiyor. | Dokter tidak bisa datang hari ini. | emiyor | tidak bisa // datang |  | emiyor // gel
+Telefonum bozuk, seni arayamam. | Telepon saya rusak, saya tidak bisa meneleponmu. | yamam | tidak bisa // meneleponmu |  | yamam // ara
+Bu yazıyı göremiyorum. | Saya tidak bisa melihat tulisan ini. | emiyorum | tidak bisa // melihat |  | emiyorum // gör
+Müzeye bugün giremezsiniz. | Hari ini Anda tidak bisa masuk museum. | emezsiniz | tidak bisa // masuk |  | emezsiniz // gir
+#7 [2warna]
+Markete gidip süt aldım. | Saya pergi ke swalayan lalu membeli susu. | ip | lalu // pergi |  | ip // gid
+Ellerini yıkayıp sofraya oturdu. | Dia mencuci tangan lalu duduk di meja makan. | yıp | lalu // mencuci |  | yıp // yıka
+Telefonu kapatıp kitap okudum. | Saya mematikan telepon lalu membaca buku. | ıp | lalu // mematikan |  | ıp // kapat
+Kahvaltı yapıp işe gidiyorum. | Saya sarapan lalu pergi bekerja. | ıp | lalu // sarapan |  | ıp // yap
+Çocuk düşüp ağladı. | Anak itu jatuh lalu menangis. | üp | lalu // jatuh |  | üp // düş
+Kapıyı açıp içeri girdi. | Dia membuka pintu lalu masuk. | ıp | lalu // membuka |  | ıp // aç
+Mektubu yazıp postaneye götürdüm. | Saya menulis surat lalu membawanya ke kantor pos. | ıp | lalu // menulis |  | ıp // yaz
+Ödevimi bitirip parka gideceğim. | Saya akan menyelesaikan PR lalu ke taman. | ip | lalu // menyelesaikan |  | ip // bitir
+Bizi görüp gülümsedi. | Dia melihat kami lalu tersenyum. | üp | lalu // melihat |  | üp // gör
+Otobüsten inip yürüdük. | Kami turun dari bus lalu berjalan. | ip | lalu // turun |  | ip // in
+Yemeği ısıtıp yedik. | Kami memanaskan makanan lalu makan. | ıp | lalu // memanaskan |  | ıp // ısıt
+Ceketini giyip dışarı çıktı. | Dia memakai jaket lalu keluar. | ip | lalu // memakai |  | ip // giy
+Haberi okuyup çok şaşırdım. | Saya membaca berita itu lalu sangat terkejut. | yup | lalu // membaca |  | yup // oku
+Biraz dinlenip devam edelim. | Mari istirahat sebentar lalu lanjut. | ip | lalu // istirahat |  | ip // dinlen
+Hesabı ödeyip kalktık. | Kami membayar lalu pergi. | yip | lalu // membayar |  | yip // öde
+#8 [2warna]
+Gülerek cevap verdi. | Dia menjawab sambil tertawa. | erek | sambil // tertawa |  | erek // Gül
+Müzik dinleyerek çalışıyorum. | Saya bekerja sambil mendengarkan musik. | yerek | sambil // mendengarkan |  | yerek // dinle
+Koşarak otobüse yetiştim. | Saya mengejar bus dengan berlari. | arak | dengan // berlari |  | arak // Koş
+Televizyon izleyerek yemek yiyorlar. | Mereka makan sambil menonton TV. | yerek | sambil // menonton |  | yerek // izle
+Sözlüğe bakarak okuyorum. | Saya membaca sambil melihat kamus. | arak | sambil // melihat |  | arak // bak
+El sallayarak bizi uğurladı. | Dia melepas kami sambil melambaikan tangan. | yarak | sambil // melambaikan |  | yarak // salla
+Çok çalışarak sınavı kazandı. | Dia lulus ujian dengan belajar keras. | arak | dengan // belajar |  | arak // çalış
+Şarkı söyleyerek yemek yapıyor. | Dia memasak sambil menyanyi. | yerek | sambil // menyanyi |  | yerek // söyle
+Harita kullanarak oteli bulduk. | Kami menemukan hotel dengan memakai peta. | arak | dengan // memakai |  | arak // kullan
+Sessizce oturarak bekledi. | Dia menunggu sambil duduk diam. | arak | sambil // duduk |  | arak // otur
+Düşünerek konuş. | Berbicaralah sambil berpikir. | erek | sambil // berpikir |  | erek // Düşün
+Bisiklete binerek işe gidiyor. | Dia ke kantor dengan naik sepeda. | erek | dengan // naik |  | erek // bin
+Kitap okuyarak dinleniyorum. | Saya beristirahat sambil membaca buku. | yarak | sambil // membaca |  | yarak // oku
+Film izleyerek dil öğreniyor. | Dia belajar bahasa dengan menonton film. | yerek | dengan // menonton |  | yerek // izle
+Ödevi internetten araştırarak yaptım. | Saya mengerjakan PR dengan mencari di internet. | arak | dengan // mencari |  | arak // araştır
+#9 [2warna]
+Kapıyı çalmadan içeri girme. | Jangan masuk tanpa mengetuk pintu. | madan | tanpa // mengetuk |  | madan // çal
+Sözlüğe bakmadan okuyabilirim. | Saya bisa membaca tanpa melihat kamus. | madan | tanpa // melihat |  | madan // bak
+Bütün gün dinlenmeden çalıştı. | Dia bekerja seharian tanpa istirahat. | meden | tanpa // istirahat |  | meden // dinlen
+Ellerini yıkamadan yemek yeme. | Jangan makan tanpa mencuci tangan. | madan | tanpa // mencuci |  | madan // yıka
+Düşünmeden cevap verdi. | Dia menjawab tanpa berpikir. | meden | tanpa // berpikir |  | meden // Düşün
+Şemsiye almadan çıktık ve ıslandık. | Kami keluar tanpa membawa payung dan basah. | madan | tanpa // membawa |  | madan // al
+Kimseyi uyandırmadan evden ayrıldı. | Dia meninggalkan rumah tanpa membangunkan siapa pun. | madan | tanpa // membangunkan |  | madan // uyandır
+Hesabı ödemeden çıkamazsınız. | Anda tidak bisa keluar tanpa membayar. | meden | tanpa // membayar |  | meden // öde
+Otobüs durmadan geçti. | Busnya lewat tanpa berhenti. | madan | tanpa // berhenti |  | madan // dur
+Ceketimi giymeden dışarı çıkmam. | Saya tidak keluar tanpa memakai jaket. | meden | tanpa // memakai |  | meden // giy
+Uyumadan sabaha kadar çalıştı. | Dia bekerja sampai pagi tanpa tidur. | madan | tanpa // tidur |  | madan // Uyu
+Mektubu okumadan yırttı. | Dia merobek surat itu tanpa membacanya. | madan | tanpa // membacanya |  | madan // oku
+Arkadaşını beklemeden başladı. | Dia mulai tanpa menunggu temannya. | meden | tanpa // menunggu |  | meden // bekle
+Işığı açmadan odaya girdi. | Dia masuk kamar tanpa menyalakan lampu. | madan | tanpa // menyalakan |  | madan // aç
+Bilmeden yanlış trene bindim. | Saya naik kereta yang salah tanpa tahu. | meden | tanpa // tahu |  | meden // Bil
+#10 [2warna]
+Dün akşam eve yürüye yürüye gittik. | Tadi malam kami pulang dengan terus berjalan. | yürüye yürüye | dengan terus berjalan // pulang |  | yürüye yürüye // gittik
+Yolu sora sora bulduk. | Kami menemukan jalannya dengan bertanya-tanya. | sora sora | dengan bertanya-tanya // menemukan |  | sora sora // bulduk
+Dersi yaza yaza öğrendim. | Saya mempelajari pelajarannya dengan terus menulis. | yaza yaza | dengan terus menulis // mempelajari |  | yaza yaza // öğrendim
+Küçük kedi zıplaya zıplaya kaçtı. | Kucing kecil itu kabur sambil melompat-lompat. | zıplaya zıplaya | sambil melompat-lompat // kabur |  | zıplaya zıplaya // kaçtı
+Yemeği seve seve yedi. | Dia makan dengan senang hati. | seve seve | dengan senang hati // makan |  | seve seve // yedi
+Küçük çocuk bağıra bağıra ağladı. | Anak kecil itu menangis sambil berteriak-teriak. | bağıra bağıra | sambil berteriak-teriak // menangis |  | bağıra bağıra // ağladı
+Parkta konuşa konuşa yürüdük. | Kami berjalan di taman sambil mengobrol. | konuşa konuşa | sambil mengobrol // berjalan |  | konuşa konuşa // yürüdük
+Merdiveni dinlene dinlene çıktı. | Dia menaiki tangga sambil sebentar-sebentar istirahat. | dinlene dinlene | sambil sebentar-sebentar istirahat // menaiki |  | dinlene dinlene // çıktı
+Kelimeleri tekrar ede ede ezberledim. | Saya menghafal kata-kata dengan terus mengulang. | tekrar ede ede | dengan terus mengulang // menghafal |  | tekrar ede ede // ezberledim
+Size seve seve yardım ederim. | Saya membantu Anda dengan senang hati. | seve seve | dengan senang hati // membantu |  | seve seve // yardım ederim
+Çocuk şarkıyı dinleye dinleye öğrendi. | Anak itu mempelajari lagu dengan terus mendengarkan. | dinleye dinleye | dengan terus mendengarkan // mempelajari |  | dinleye dinleye // öğrendi
+Kitabı güle güle okudum. | Saya membaca buku itu sambil tertawa-tawa. | güle güle | sambil tertawa-tawa // membaca |  | güle güle // okudum
+Mektubu ağlaya ağlaya yazdı. | Dia menulis surat sambil terus menangis. | ağlaya ağlaya | sambil terus menangis // menulis |  | ağlaya ağlaya // yazdı
+Ormanda şarkı söyleye söyleye gezdik. | Kami menjelajah hutan sambil terus menyanyi. | söyleye söyleye | sambil terus menyanyi // menjelajah |  | söyleye söyleye // gezdik
+Pazarda baka baka dolaştık. | Kami berkeliling pasar sambil melihat-lihat. | baka baka | sambil melihat-lihat // berkeliling |  | baka baka // dolaştık
+#11 [2warna]
+Parkta oynayan çocuklar çok mutlu. | Anak-anak yang bermain di taman sangat bahagia. | yan | yang // Anak-anak … bermain |  | yan // oyna … çocuklar
+Sigara içen insanlar dışarı çıksın. | Orang-orang yang merokok silakan keluar. | en | yang // Orang-orang … merokok |  | en // iç … insanlar
+Dün gelen misafir kimdi? | Siapa tamu yang datang kemarin? | en | yang // tamu … datang |  | en // gel … misafir
+Bu şarkıyı söyleyen kız kim? | Siapa gadis yang menyanyikan lagu ini? | yen | yang // gadis … menyanyikan |  | yen // söyle … kız
+İstanbul'a giden otobüs saat onda. | Bus yang menuju Istanbul pukul sepuluh. | en | yang // Bus … menuju |  | en // gid … otobüs
+Et yemeyen arkadaşlarım var. | Saya punya teman-teman yang tidak makan daging. | yen | yang // teman-teman … tidak makan |  | yen // yeme … arkadaşlarım
+Köşede duran araba bizim. | Mobil yang berhenti di sudut itu milik kami. | an | yang // Mobil … berhenti |  | an // dur … araba
+Çok çalışan öğrenciler sınavı kazandı. | Siswa yang belajar keras lulus ujian. | an#1 | yang // Siswa … belajar |  | an#1 // çalış … öğrenciler
+Bana yardım eden polise teşekkür ettim. | Saya berterima kasih kepada polisi yang membantu saya. | en | yang // polisi … membantu |  | en // yardım ed … polise
+Geç kalan öğrenci özür diledi. | Siswa yang terlambat itu minta maaf. | an | yang // Siswa … terlambat |  | an // kal … öğrenci
+Kitap okuyan kadın annem. | Wanita yang membaca buku itu ibu saya. | yan | yang // Wanita … membaca |  | yan // oku … kadın
+Yan evde oturan aile çok sessiz. | Keluarga yang tinggal di sebelah sangat tenang. | an#2 | yang // Keluarga … tinggal |  | an#2 // otur … aile
+Erken kalkan insan çok iş yapar. | Orang yang bangun pagi mengerjakan banyak hal. | an#1 | yang // Orang … bangun |  | an#1 // kalk … insan
+Pencereden bakan kedi bizim. | Kucing yang melihat dari jendela itu milik kami. | an | yang // Kucing … melihat |  | an // bak … kedi
+Dün bozulan telefonu tamir ettim. | Saya memperbaiki telepon yang rusak kemarin. | an | yang // telepon … rusak |  | an // bozul … telefonu
+#12 [2warna]
+Uçak kalkmak üzere. | Pesawatnya hampir berangkat. | mak üzere | hampir // berangkat |  | mak üzere // kalk
+Yemek bitmek üzere. | Makanannya hampir habis. | mek üzere | hampir // habis |  | mek üzere // bit
+Yağmur yağmak üzere. | Hampir hujan. | mak üzere | Hampir // hujan |  | mak üzere // yağ#2
+İkinci ders bitmek üzereydi. | Pelajaran kedua hampir selesai. | mek üzereydi | hampir // selesai |  | mek üzereydi // bit
+Telefonumun şarjı bitmek üzere. | Baterai telepon saya hampir habis. | mek üzere | hampir // habis |  | mek üzere // bit
+Bebek uyumak üzere, sessiz ol. | Bayinya hampir tidur, tenanglah. | mak üzere | hampir // tidur |  | mak üzere // uyu
+Mağaza kapanmak üzere. | Tokonya hampir tutup. | mak üzere | hampir // tutup |  | mak üzere // kapan
+Ben de tam seni aramak üzereydim. | Saya juga baru hampir meneleponmu. | mak üzereydim | hampir // meneleponmu |  | mak üzereydim // ara
+Doktorla konuşmak üzere hastaneye gitti. | Dia pergi ke rumah sakit untuk berbicara dengan dokter. | mak üzere | untuk // berbicara |  | mak üzere // konuş
+Ankara treni gelmek üzere. | Kereta Ankara hampir datang. | mek üzere | hampir // datang |  | mek üzere // gel
+Yarın okumak üzere kitabı aldım. | Saya mengambil buku itu untuk dibaca besok. | mak üzere | untuk // dibaca |  | mak üzere // oku
+Güneş batmak üzere. | Matahari hampir terbenam. | mak üzere | hampir // terbenam |  | mak üzere // bat
+Çocuk ağlamak üzere. | Anak itu hampir menangis. | mak üzere | hampir // menangis |  | mak üzere // ağla
+Kardeşim liseyi bitirmek üzere. | Adik saya hampir menyelesaikan SMA. | mek üzere | hampir // menyelesaikan |  | mek üzere // bitir
+Toplantı başlamak üzere, acele et. | Rapatnya hampir mulai, cepatlah. | mak üzere | hampir // mulai |  | mak üzere // başla
+#13 [2warna]
+Babamın duyması için yüksek sesle konuştum. | Saya berbicara keras supaya Ayah mendengar. | ması için | supaya // mendengar |  | ması için // duy
+Çiçeklerin büyümesi için su veriyorum. | Saya memberi air supaya bunga-bunga tumbuh. | mesi için | supaya // tumbuh |  | mesi için // büyü
+Öğrencilerin öğrenmesi için çok uğraşıyor. | Dia berusaha keras supaya para siswa belajar. | mesi için | supaya // belajar |  | mesi için // öğren#2
+Senin iyileşmen için dua ettik. | Kami berdoa supaya kamu sembuh. | men için | supaya // sembuh |  | men için // iyileş
+Odanın ısınması için pencereyi kapattım. | Saya menutup jendela supaya kamarnya hangat. | ması için | supaya // hangat |  | ması için // ısın
+Kardeşimin gülmesi için şaka yaptım. | Saya melucu supaya adik tertawa. | mesi için | supaya // tertawa |  | mesi için // gül
+Bizim yetişmemiz için taksi çağırdı. | Dia memanggil taksi supaya kami sempat. | memiz için | supaya // sempat |  | memiz için // yetiş
+Misafirlerin oturması için sandalye getirdik. | Kami membawa kursi supaya para tamu duduk. | ması için | supaya // duduk |  | ması için // otur
+Annemin dinlenmesi için yemeği ben yaptım. | Saya yang memasak supaya Ibu beristirahat. | mesi için | supaya // beristirahat |  | mesi için // dinlen
+Bebeğin uyanmaması için sessiz olun. | Tenanglah supaya bayi tidak bangun. | ması için | supaya // tidak bangun |  | ması için // uyanma
+Oğlumun okuması için kitap aldım. | Saya membeli buku supaya anak saya membaca. | ması için | supaya // membaca |  | ması için // oku
+Yemeğin pişmesi için yarım saat bekleyin. | Tunggu setengah jam supaya makanannya matang. | si için | supaya // matang |  | si için // pişme
+Onun beni araması için numaramı yazdım. | Saya menulis nomor saya supaya dia menelepon saya. | ması için | supaya // menelepon |  | ması için // ara#1
+Herkesin görmesi için fotoğrafı duvara astık. | Kami menggantung foto di dinding supaya semua orang melihat. | mesi için | supaya // melihat |  | mesi için // gör
+Köpeğin kaçmaması için kapıyı kapat. | Tutup pintu supaya anjingnya tidak kabur. | ması için | supaya // tidak kabur |  | ması için // kaçma
+#14 [2warna]
+Bu telefon hem ucuz hem iyi. | Telepon ini murah sekaligus bagus. | hem#1 … hem#2 | sekaligus // murah |  | hem#1 … hem#2 // ucuz
+Hem annem hem babam öğretmen. | Baik ibu maupun ayah saya guru. | Hem#1 … hem#2 | Baik … maupun // ibu |  | Hem#1 … hem#2 // annem
+Hem Türkçe hem Almanca biliyor. | Dia bisa baik bahasa Turki maupun Jerman. | Hem#1 … hem#2 | baik … maupun // bahasa Turki |  | Hem#1 … hem#2 // Türkçe
+Hem yemek yedik hem de sohbet ettik. | Kami makan sekaligus mengobrol. | Hem#1 … hem de | sekaligus // makan |  | Hem#1 … hem de // yemek yedik
+Bu ev hem büyük hem ferah. | Rumah ini besar sekaligus lega. | hem#1 … hem#2 | sekaligus // besar |  | hem#1 … hem#2 // büyük
+Hem bugün hem yarın çalışıyorum. | Saya bekerja baik hari ini maupun besok. | Hem#1 … hem#2 | baik … maupun // hari ini |  | Hem#1 … hem#2 // bugün
+Hem müzik dinliyorum hem yürüyorum. | Saya mendengarkan musik sekaligus berjalan. | Hem#1 … hem#2 | sekaligus // mendengarkan musik |  | Hem#1 … hem#2 // müzik dinliyorum
+Kedim hem et hem balık yer. | Kucing saya makan baik daging maupun ikan. | hem#1 … hem#2 | baik … maupun // daging |  | hem#1 … hem#2 // et
+Hem yorgunum hem açım. | Saya lelah sekaligus lapar. | Hem#1 … hem#2 | sekaligus // lelah |  | Hem#1 … hem#2 // yorgunum
+Bu kitap hem kolay hem de eğlenceli. | Buku ini mudah sekaligus menyenangkan. | hem#1 … hem de | sekaligus // mudah |  | hem#1 … hem de // kolay
+Hem otobüs hem metro buradan geçer. | Baik bus maupun metro lewat sini. | Hem#1 … hem#2 | Baik … maupun // bus |  | Hem#1 … hem#2 // otobüs
+Kardeşim hem gitar hem piyano çalar. | Adik saya memainkan baik gitar maupun piano. | hem#1 … hem#2 | baik … maupun // gitar |  | hem#1 … hem#2 // gitar
+Hem kışın hem yazın yüzüyoruz. | Kami berenang baik di musim dingin maupun musim panas. | Hem#1 … hem#2 | baik … maupun // musim dingin |  | Hem#1 … hem#2 // kışın
+Hava hem soğuk hem rüzgârlı. | Cuacanya dingin sekaligus berangin. | hem#1 … hem#2 | sekaligus // dingin |  | hem#1 … hem#2 // soğuk
+Hem güldük hem ağladık. | Kami tertawa sekaligus menangis. | Hem#1 … hem#2 | sekaligus // tertawa |  | Hem#1 … hem#2 // güldük
+#15 [2warna]
+Evde ne ekmek ne süt var. | Di rumah tidak ada roti maupun susu. | ne#1 … ne#2 | tidak … maupun // roti |  | ne#1 … ne#2 // ekmek
+Ne param ne zamanım var. | Saya tidak punya uang maupun waktu. | Ne#1 … ne#2 | tidak … maupun // uang |  | Ne#1 … ne#2 // param
+Bu film ne iyi ne kötü. | Film ini tidak bagus dan tidak buruk. | ne#1 … ne#2 | tidak#1 … dan tidak // bagus |  | ne#1 … ne#2 // iyi
+Ne Ali ne Ayşe geldi. | Tidak ada yang datang, Ali maupun Ayşe. | Ne#1 … ne#2 | Tidak … maupun // Ali |  | Ne#1 … ne#2 // Ali
+Kardeşim ne et ne balık yer. | Adik saya tidak makan daging maupun ikan. | ne#1 … ne#2 | tidak … maupun // daging |  | ne#1 … ne#2 // et
+Ne bugün ne yarın boşum. | Saya tidak senggang hari ini maupun besok. | Ne#1 … ne#2 | tidak … maupun // hari ini |  | Ne#1 … ne#2 // bugün
+Odada ne masa ne sandalye vardı. | Di kamar tidak ada meja maupun kursi. | ne#1 … ne#2 | tidak … maupun // meja |  | ne#1 … ne#2 // masa
+Dün ne yedim ne içtim. | Kemarin saya tidak makan dan tidak minum. | ne#1 … ne#2 | tidak#1 … dan tidak // makan |  | ne#1 … ne#2 // yedim
+O ne genç ne yaşlı. | Dia tidak muda dan tidak tua. | ne#1 … ne#2 | tidak#1 … dan tidak // muda |  | ne#1 … ne#2 // genç
+Ne otobüs ne taksi bulduk. | Kami tidak menemukan bus maupun taksi. | Ne#1 … ne#2 | tidak … maupun // bus |  | Ne#1 … ne#2 // otobüs
+Köyde ne banka ne postane var. | Di desa tidak ada bank maupun kantor pos. | ne#1 … ne#2 | tidak … maupun // bank |  | ne#1 … ne#2 // banka
+Ne güldü ne konuştu. | Dia tidak tertawa dan tidak berbicara. | Ne#1 … ne#2 | tidak#1 … dan tidak // tertawa |  | Ne#1 … ne#2 // güldü
+Çanta ne ağır ne hafif. | Tasnya tidak berat dan tidak ringan. | ne#1 … ne#2 | tidak#1 … dan tidak // berat |  | ne#1 … ne#2 // ağır
+Bize ne adres ne telefon verdi. | Dia tidak memberi kami alamat maupun telepon. | ne#1 … ne#2 | tidak … maupun // alamat |  | ne#1 … ne#2 // adres
+Ne annem ne babam sigara içer. | Tidak ada yang merokok, ibu maupun ayah saya. | Ne#1 … ne#3 | Tidak … maupun // ibu |  | Ne#1 … ne#3 // annem
+#16 [2warna]
+Tatilde ya denize ya da dağa gideriz. | Saat liburan kami ke laut atau ke gunung. | ya#1 … ya da | atau // laut |  | ya#1 … ya da // denize
+Beni cumartesi veya pazar ara. | Telepon saya Sabtu atau Minggu. | veya | atau // Sabtu |  | veya // cumartesi
+Ya otobüsle ya da trenle gideceğiz. | Kami akan pergi kalau tidak naik bus ya naik kereta. | Ya#1 … ya da | kalau tidak … ya // naik bus |  | Ya#1 … ya da // otobüsle
+Kahvaltıda peynir veya yumurta yerim. | Saat sarapan saya makan keju atau telur. | veya | atau // keju |  | veya // peynir
+Ya evde ya da okuldadır. | Dia kalau tidak di rumah ya di sekolah. | Ya#1 … ya da | kalau tidak … ya // di rumah |  | Ya#1 … ya da // evde
+Mektup veya e-posta gönderin. | Kirimlah surat atau email. | veya | atau // surat |  | veya // Mektup
+Ya sen ya da ben yanlış anladık. | Kalau tidak kamu ya saya yang salah paham. | Ya#1 … ya da | Kalau tidak … ya // kamu |  | Ya#1 … ya da // sen
+Bugün mü gidiyorsun, yoksa yarın mı? | Kamu pergi hari ini atau besok? | yoksa | atau // besok |  | yoksa // yarın
+Akşamları kitap okurum veya film izlerim. | Malam hari saya membaca buku atau menonton film. | veya | atau // membaca buku |  | veya // kitap okurum
+Ya ucuz ya da iyi bir otel olsun. | Hotelnya kalau tidak yang murah ya yang bagus. | Ya#1 … ya da | kalau tidak … ya // murah |  | Ya#1 … ya da // ucuz
+Kırmızı veya mavi bir elbise istiyorum. | Saya ingin gaun merah atau biru. | veya | atau // merah |  | veya // Kırmızı
+Ya şimdi ya da hiç. | Kalau tidak sekarang ya tidak sama sekali. | Ya#1 … ya da | Kalau tidak … ya // sekarang |  | Ya#1 … ya da // şimdi
+Sorunuzu Türkçe veya İngilizce sorabilirsiniz. | Anda boleh bertanya dalam bahasa Turki atau Inggris. | veya | atau // Turki |  | veya // Türkçe
+Ya doktor ya da öğretmen olacağım. | Saya akan menjadi kalau tidak dokter ya guru. | Ya#1 … ya da | kalau tidak … ya // dokter |  | Ya#1 … ya da // doktor
+Yaşlı mı, yoksa genç mi? | Dia tua atau muda? | yoksa | atau // muda |  | yoksa // genç
+#17 [2warna]
+Deniz ayna gibi parlıyor. | Laut berkilau seperti cermin. | gibi | seperti // cermin |  | gibi // ayna
+Türkçeyi Türk gibi konuşuyor. | Dia berbicara bahasa Turki seperti orang Turki. | gibi | seperti // orang Turki |  | gibi // Türk#2
+Bu ekmek taş gibi sert. | Roti ini keras seperti batu. | gibi | seperti // batu |  | gibi // taş
+Baban gibi çalışkansın. | Kamu rajin seperti ayahmu. | gibi | seperti // ayahmu |  | gibi // Baban
+Hava yaz gibi sıcak. | Cuacanya panas seperti musim panas. | gibi | seperti // musim panas |  | gibi // yaz
+Burada kendimi evim gibi hissediyorum. | Di sini saya merasa seperti di rumah sendiri. | gibi | seperti // rumah sendiri |  | gibi // evim
+Elleri buz gibi soğuk. | Tangannya dingin seperti es. | gibi | seperti // es |  | gibi // buz
+Senin gibi bir arkadaşım yok. | Saya tidak punya teman seperti kamu. | gibi | seperti // kamu |  | gibi // Senin
+Çocuk kuş gibi hafif. | Anak itu ringan seperti burung. | gibi | seperti // burung |  | gibi // kuş
+O öğretmen gibi anlatıyor. | Dia menjelaskan seperti guru. | gibi | seperti // guru |  | gibi // öğretmen
+Kardeşim balık gibi yüzüyor. | Adik saya berenang seperti ikan. | gibi | seperti // ikan |  | gibi // balık
+Elma gibi meyveleri severim. | Saya suka buah seperti apel. | gibi | seperti // apel |  | gibi // Elma
+Kar pamuk gibi beyaz. | Salju putih seperti kapas. | gibi | seperti // kapas |  | gibi // pamuk
+Bunun gibi bir çanta arıyorum. | Saya mencari tas seperti ini. | gibi | seperti // ini |  | gibi // Bunun
+Kahve bal gibi tatlı olmuş. | Kopinya manis seperti madu. | gibi | seperti // madu |  | gibi // bal
+#18 [2warna]
+Bu oda salon kadar büyük. | Kamar ini sebesar ruang tamu. | kadar | sebesar // ruang tamu |  | kadar // salon
+Akşama kadar seni bekledim. | Saya menunggumu sampai malam. | kadar | sampai // malam |  | kadar // Akşama
+Kimse senin kadar iyi değil. | Tidak ada yang sebaik kamu. | kadar | sebaik // kamu |  | kadar // senin
+Pazartesiye kadar ödevi bitir. | Selesaikan PR sebelum hari Senin. | kadar | sebelum // hari Senin |  | kadar // Pazartesiye
+Kız kardeşim benim kadar yiyor. | Adik saya makan sebanyak saya. | kadar | sebanyak // saya#2 |  | kadar // benim
+Dükkân ona kadar açık. | Tokonya buka sampai pukul sepuluh. | kadar | sampai // sepuluh |  | kadar // ona
+Bu telefon bilgisayar kadar pahalı. | Telepon ini semahal komputer. | kadar | semahal // komputer |  | kadar // bilgisayar
+Ankara'ya kadar trenle gittik. | Kami naik kereta sampai Ankara. | kadar | sampai // Ankara |  | kadar // Ankara'ya
+Bugün dün kadar soğuk değil. | Hari ini tidak sedingin kemarin. | kadar | sedingin // kemarin |  | kadar // dün
+Sabaha kadar dans ettik. | Kami menari sampai pagi. | kadar | sampai // pagi |  | kadar // Sabaha
+Oğlum babası kadar uzun. | Anak saya setinggi ayahnya. | kadar | setinggi // ayahnya |  | kadar // babası
+Yaza kadar burada kalacağım. | Saya akan tinggal di sini sampai musim panas. | kadar | sampai // musim panas |  | kadar // Yaza
+Kitabı sonuna kadar okudum. | Saya membaca bukunya sampai selesai. | kadar | sampai // selesai |  | kadar // sonuna
+Köy buradan on kilometre kadar uzak. | Desanya kira-kira sepuluh kilometer dari sini. | kadar | kira-kira // sepuluh kilometer |  | kadar // on kilometre
+Otele kadar taksiye bindik. | Kami naik taksi sampai hotel. | kadar | sampai // hotel |  | kadar // Otele
+#19 [2warna]
+Bence Türkçe zor değil. | Menurut saya bahasa Turki tidak sulit. | Bence | Menurut saya // sulit |  | Bence // zor
+Habere göre yarın kar yağacak. | Menurut berita, besok turun salju. | göre | Menurut // berita |  | göre // Habere
+Sizce bu elbise pahalı mı? | Menurut Anda gaun ini mahal? | Sizce | Menurut Anda // mahal |  | Sizce // pahalı
+Babama göre bu araba çok eski. | Menurut ayah saya, mobil ini terlalu tua. | göre | Menurut // ayah saya |  | göre // Babama
+Bizce en güzel mevsim ilkbahar. | Menurut kami musim paling indah adalah musim semi. | Bizce | Menurut kami // indah |  | Bizce // güzel
+Haritaya göre müze burada. | Menurut peta, museumnya di sini. | göre | Menurut // peta |  | göre // Haritaya
+Bence erken çıkmalıyız. | Menurut saya kita harus berangkat lebih awal. | Bence | Menurut saya // berangkat |  | Bence // çıkmalıyız
+Öğretmene göre sınav kolaydı. | Menurut guru, ujiannya mudah. | göre | Menurut // guru |  | göre // Öğretmene
+Sence yağmur yağacak mı? | Menurutmu apakah akan hujan? | Sence | Menurutmu // hujan |  | Sence // yağmur
+Bana göre para mutluluk değildir. | Menurut saya uang bukan kebahagiaan. | göre | Menurut // saya |  | göre // Bana
+Bence sen haklısın. | Menurut saya kamu benar. | Bence | Menurut saya // benar |  | Bence // haklısın
+Programa göre tren saat dokuzda. | Menurut jadwal, keretanya pukul sembilan. | göre | Menurut // jadwal |  | göre // Programa
+Sizce hangi otel daha rahat? | Menurut Anda hotel mana yang lebih nyaman? | Sizce | Menurut Anda // hotel |  | Sizce // otel
+Ayşe'ye göre bu lokanta çok iyi. | Menurut Ayşe, restoran ini sangat bagus. | göre | Menurut // Ayşe |  | göre // Ayşe'ye
+Bence bu renk sana yakışıyor. | Menurut saya warna ini cocok untukmu. | Bence | Menurut saya // cocok |  | Bence // yakışıyor
+#20 [2warna]
+Bazı hayvanlar, örneğin ayılar, kışın uyur. | Beberapa hewan, misalnya beruang, tidur di musim dingin. | örneğin | misalnya // beruang |  | örneğin // ayılar
+Akşam bir şey yapalım, mesela sinemaya gidelim. | Mari lakukan sesuatu nanti malam, misalnya ke bioskop. | mesela | misalnya // bioskop |  | mesela // sinemaya
+Sağlıklı şeyler ye, örneğin sebze. | Makanlah yang sehat, misalnya sayur. | örneğin | misalnya // sayur |  | örneğin // sebze
+Çok dil biliyor, mesela Arapça ve Rusça. | Dia bisa banyak bahasa, misalnya Arab dan Rusia. | mesela | misalnya // Arab |  | mesela // Arapça
+Mesela yarın buluşabiliriz. | Misalnya kita bisa bertemu besok. | Mesela | Misalnya // besok |  | Mesela // yarın
+Bazı işler zordur, örneğin doktorluk. | Beberapa pekerjaan sulit, misalnya dokter. | örneğin | misalnya // dokter |  | örneğin // doktorluk
+Küçük bir hediye al, mesela çiçek. | Belilah hadiah kecil, misalnya bunga. | mesela | misalnya // bunga |  | mesela // çiçek
+Türk yemekleri, örneğin kebap, çok ünlü. | Masakan Turki, misalnya kebab, sangat terkenal. | örneğin | misalnya // kebab |  | örneğin // kebap
+Boş zamanımda, mesela pazar günleri, yürürüm. | Di waktu luang, misalnya hari Minggu, saya berjalan-jalan. | mesela | misalnya // hari Minggu |  | mesela // pazar günleri
+Bir hobi bul, mesela resim yap. | Carilah hobi, misalnya melukis. | mesela | misalnya // melukis |  | mesela // resim
+Sıcak ülkelerde, örneğin Mısır'da, az yağmur yağar. | Di negara panas, misalnya di Mesir, jarang hujan. | örneğin | misalnya // Mesir |  | örneğin // Mısır'da
+Evde yardım et, mesela bulaşıkları yıka. | Bantulah di rumah, misalnya mencuci piring. | mesela | misalnya // piring |  | mesela // bulaşıkları
+Bazı günler, örneğin bugün, çok yoruluyorum. | Beberapa hari, misalnya hari ini, saya sangat lelah. | örneğin | misalnya // hari ini |  | örneğin // bugün
+Eski bir şehir seç, mesela Roma'yı. | Pilihlah kota tua, misalnya Roma. | mesela | misalnya // Roma |  | mesela // Roma'yı
+Renkli giy, mesela kırmızı. | Pakailah yang berwarna, misalnya merah. | mesela | misalnya // merah |  | mesela // kırmızı
+#21 [2warna]
+Sadece çocuklar değil, büyükler de geldi. | Bukan hanya anak-anak, orang dewasa juga datang. | Sadece … değil | Bukan hanya // anak-anak |  | Sadece … değil // çocuklar
+Yemek güzeldi, ayrıca müzik vardı. | Makanannya enak, selain itu ada musik. | ayrıca | selain itu // musik |  | ayrıca // müzik
+Ev küçük, ayrıca eski. | Rumahnya kecil, selain itu tua. | ayrıca | selain itu // tua |  | ayrıca // eski
+Sadece bugün değil, yarın da kapalıyız. | Bukan hanya hari ini, besok juga kami tutup. | Sadece … değil | Bukan hanya // hari ini |  | Sadece … değil // bugün
+Annem öğretmen, aynı zamanda ressam. | Ibu saya guru, sekaligus pelukis. | aynı zamanda | sekaligus // pelukis |  | aynı zamanda // ressam
+Bu kitap kolay, ayrıca eğlenceli. | Buku ini mudah, selain itu menyenangkan. | ayrıca | selain itu // menyenangkan |  | ayrıca // eğlenceli
+Sadece süt değil, ekmek de aldım. | Saya membeli bukan hanya susu, tetapi juga roti. | Sadece … değil | bukan hanya // susu |  | Sadece … değil // süt
+Telefonum aynı zamanda benim kameram. | Telepon saya sekaligus kamera saya. | aynı zamanda | sekaligus // kamera |  | aynı zamanda // kameram
+Hava soğuk, ayrıca rüzgârlı. | Cuacanya dingin, selain itu berangin. | ayrıca | selain itu // berangin |  | ayrıca // rüzgârlı
+Sadece ben değil, herkes yoruldu. | Bukan hanya saya, semua orang lelah. | Sadece … değil | Bukan hanya // saya |  | Sadece … değil // ben
+Burası lokanta, aynı zamanda müze. | Tempat ini restoran, sekaligus museum. | aynı zamanda | sekaligus // museum |  | aynı zamanda // müze
+Çok çalışıyor, ayrıca spor yapıyor. | Dia bekerja keras, selain itu berolahraga. | ayrıca | selain itu // berolahraga |  | ayrıca // spor
+Sadece yazın değil, kışın da yüzerim. | Saya berenang bukan hanya di musim panas, tetapi juga musim dingin. | Sadece … değil | bukan hanya // musim panas |  | Sadece … değil // yazın
+Kardeşim öğrenci, aynı zamanda garson. | Adik saya pelajar, sekaligus pelayan. | aynı zamanda | sekaligus // pelayan |  | aynı zamanda // garson
+Bilet pahalı, ayrıca yer yok. | Tiketnya mahal, selain itu tidak ada tempat. | ayrıca | selain itu // tempat |  | ayrıca // yer
+#22 [2warna]
+Bu kalem Ali'nin, benimki mavi. | Pena ini milik Ali, punyaku biru. | benimki | punyaku // Ali |  | benimki // Ali'nin
+Bizim araba siyah, sizinki ne renk? | Mobil kami hitam, punya kalian warna apa? | sizinki | punya kalian // Mobil |  | sizinki // araba
+Senin çayın soğudu, benimki hâlâ sıcak. | Tehmu sudah dingin, punyaku masih panas. | benimki | punyaku // Tehmu |  | benimki // çayın
+Bu ceket onunki. | Jaket ini miliknya. | onunki | miliknya // Jaket |  | onunki // ceket
+Benim kardeşim uzun, seninki kısa. | Adikku tinggi, adikmu pendek. | seninki | adikmu // Adikku |  | seninki // kardeşim
+Bizim bahçe küçük, komşununki büyük. | Kebun kami kecil, punya tetangga besar. | komşununki | punya tetangga // Kebun |  | komşununki // bahçe
+Bu bavul seninki mi? | Apakah koper ini milikmu? | seninki | milikmu // koper |  | seninki // bavul
+Senin saçın kısa, Ayşe'ninki uzun. | Rambutmu pendek, rambut Ayşe panjang. | Ayşe'ninki | rambut Ayşe // Rambutmu |  | Ayşe'ninki // saçın
+Benim odam sıcak, seninki nasıl? | Kamarku panas, kamarmu bagaimana? | seninki | kamarmu // Kamarku |  | seninki // odam
+Onların köpeği sakin, bizimki yaramaz. | Anjing mereka tenang, anjing kami nakal. | bizimki | anjing kami // Anjing#1 |  | bizimki // köpeği
+Masadaki gözlük babamınki. | Kacamata di meja itu milik ayah saya. | babamınki | milik ayah saya // Kacamata |  | babamınki // gözlük
+Senin işin kolay, benimki zor. | Pekerjaanmu mudah, pekerjaanku sulit. | benimki | pekerjaanku // Pekerjaanmu |  | benimki // işin
+Benim kahvem sade, onunki şekerli. | Kopi saya pahit, punyanya manis. | onunki | punyanya // Kopi |  | onunki // kahvem
+Sizin okul yakın, bizimki uzak. | Sekolah kalian dekat, punya kami jauh. | bizimki | punya kami // Sekolah |  | bizimki // okul
+Benim cevabım yanlış, seninki doğru. | Jawabanku salah, jawabanmu benar. | seninki | jawabanmu // Jawabanku |  | seninki // cevabım
+#23 [2warna]
+Kapıyı yavaş yavaş açtı. | Dia membuka pintu pelan-pelan. | yavaş yavaş | pelan-pelan // membuka |  | yavaş yavaş // açtı
+Pazarda çeşit çeşit peynir var. | Di pasar ada bermacam-macam keju. | çeşit çeşit | bermacam-macam // keju |  | çeşit çeşit // peynir
+Çocuklar güzel güzel oynuyor. | Anak-anak bermain dengan baik. | güzel güzel | dengan baik // bermain |  | güzel güzel // oynuyor
+Bana uzun uzun baktı. | Dia menatap saya lama-lama. | uzun uzun | lama-lama // menatap |  | uzun uzun // baktı
+Ara sıra dedemi ararım. | Sekali-sekali saya menelepon kakek. | Ara sıra | Sekali-sekali // kakek |  | Ara sıra // dedemi
+Bu kahveyi sıcak sıcak iç. | Minumlah kopi ini panas-panas. | sıcak sıcak | panas-panas // Minumlah |  | sıcak sıcak // iç
+Soruları tek tek cevapladı. | Dia menjawab pertanyaan satu per satu. | tek tek | satu per satu // menjawab |  | tek tek // cevapladı
+Sık sık hasta oluyor. | Dia sering-sering sakit. | Sık sık | sering-sering // sakit |  | Sık sık // hasta
+Dersi adım adım anlattı. | Dia menjelaskan pelajaran selangkah demi selangkah. | adım adım | selangkah demi selangkah // menjelaskan |  | adım adım // anlattı
+Yağmur damla damla yağıyor. | Hujan turun setetes demi setetes. | damla damla | setetes demi setetes // turun |  | damla damla // yağıyor
+Şehri sokak sokak gezdik. | Kami menjelajahi kota jalan demi jalan. | sokak sokak | jalan demi jalan // menjelajahi |  | sokak sokak // gezdik
+Erken erken nereye gidiyorsun? | Pagi-pagi begini kamu mau ke mana? | Erken erken | Pagi-pagi // ke mana |  | Erken erken // nereye
+Eve hızlı hızlı yürüdüm. | Saya berjalan pulang cepat-cepat. | hızlı hızlı | cepat-cepat // berjalan |  | hızlı hızlı // yürüdüm
+Dolapta kutu kutu çikolata var. | Di lemari ada cokelat berkotak-kotak. | kutu kutu | berkotak-kotak // cokelat |  | kutu kutu // çikolata
+Bebek tatlı tatlı gülüyor. | Bayinya tertawa manis-manis. | tatlı tatlı | manis-manis // tertawa |  | tatlı tatlı // gülüyor
+#24 [2warna]
+Bize mutlaka uğrayın. | Kalian harus mampir ke rumah kami. | mutlaka | harus // mampir |  | mutlaka // uğrayın
+Bu ilaç kesinlikle zararlı değil. | Obat ini pasti tidak berbahaya. | kesinlikle | pasti // berbahaya |  | kesinlikle // zararlı
+Belki o da bizi arıyor. | Mungkin dia juga mencari kita. | Belki | Mungkin // mencari |  | Belki // arıyor
+Sınavdan önce mutlaka uyumalısın. | Sebelum ujian kamu harus tidur. | mutlaka | harus // tidur |  | mutlaka // uyumalısın
+Galiba anahtarımı kaybettim. | Sepertinya kunci saya hilang. | Galiba | Sepertinya // hilang |  | Galiba // kaybettim
+Oraya kesinlikle yalnız gitme. | Pokoknya jangan pergi ke sana sendirian. | kesinlikle | Pokoknya // pergi |  | kesinlikle // gitme
+Belki kar yağar. | Mungkin turun salju. | Belki | Mungkin // turun |  | Belki // yağar
+Her sabah mutlaka kahve içerim. | Setiap pagi saya pasti minum kopi. | mutlaka | pasti // minum |  | mutlaka // içerim
+Galiba otobüs gelmeyecek. | Sepertinya busnya tidak akan datang. | Galiba | Sepertinya // tidak akan datang |  | Galiba // gelmeyecek
+Bu matematik sorusu kesinlikle zor. | Soal matematika ini pasti sulit. | kesinlikle | pasti // sulit |  | kesinlikle // zor
+Belki telefonu kapalı. | Mungkin teleponnya mati. | Belki | Mungkin // mati |  | Belki // kapalı
+Yola çıkmadan önce mutlaka beni ara. | Sebelum berangkat jangan lupa telepon saya. | mutlaka | jangan lupa // telepon |  | mutlaka // ara
+Bugün kesinlikle dinleneceğim. | Hari ini saya pasti beristirahat. | kesinlikle | pasti // beristirahat |  | kesinlikle // dinleneceğim
+Belki bu yıl evlenirler. | Mungkin tahun ini mereka menikah. | Belki | Mungkin // menikah |  | Belki // evlenirler
+Galiba seni bir yerde gördüm. | Sepertinya saya pernah melihatmu di suatu tempat. | Galiba | Sepertinya // melihatmu |  | Galiba // gördüm
+#25 [2warna]
+Yeni evimizi beğendin mi? | Apakah kamu suka rumah baru kami? | beğendin mi | suka // rumah |  | beğendin mi // evimizi
+Tatil için denizi tercih ediyoruz. | Untuk liburan kami lebih suka laut. | tercih ediyoruz | lebih suka // laut |  | tercih ediyoruz // denizi
+Menüden balığı seçtim. | Saya memilih ikan dari menu. | seçtim | memilih // ikan |  | seçtim // balığı
+Bu filmi hiç beğenmedim. | Saya sama sekali tidak menyukai film ini. | beğenmedim | tidak menyukai // film |  | beğenmedim // filmi
+Kardeşim mavi bisikleti seçti. | Adik saya memilih sepeda biru. | seçti | memilih // sepeda |  | seçti // bisikleti
+Büyük şehirde metroyu tercih ederim. | Di kota besar saya lebih suka metro. | tercih ederim | lebih suka // metro |  | tercih ederim // metroyu
+Annem hediyeni çok beğendi. | Ibu sangat menyukai hadiahmu. | beğendi | menyukai // hadiahmu |  | beğendi // hediyeni
+Hangi bölümü seçeceksin? | Jurusan mana yang akan kamu pilih? | seçeceksin | pilih // Jurusan |  | seçeceksin // bölümü
+Sessizliği müziğe tercih eder. | Dia lebih suka ketenangan daripada musik. | tercih eder | lebih suka // ketenangan |  | tercih eder // Sessizliği
+Öğretmen ödevimi beğendi. | Guru menyukai PR saya. | beğendi | menyukai // PR saya |  | beğendi // ödevimi
+Başkan olarak Ali'yi seçtik. | Kami memilih Ali sebagai ketua. | seçtik | memilih // Ali |  | seçtik // Ali'yi
+Sen de bu şarkıyı beğeniyor musun? | Apakah kamu juga suka lagu ini? | beğeniyor musun | suka // lagu |  | beğeniyor musun // şarkıyı
+Kışın sıcak ülkeleri tercih ediyorlar. | Di musim dingin mereka lebih suka negara panas. | tercih ediyorlar | lebih suka // negara panas |  | tercih ediyorlar // sıcak ülkeleri
+Doğru cevabı seçin. | Pilihlah jawaban yang benar. | seçin | Pilihlah // jawaban |  | seçin // cevabı
+Yeni saçını çok beğendik. | Kami sangat menyukai rambut barumu. | beğendik | menyukai // rambut |  | beğendik // saçını
+#26 [2warna]
+«Saat kaç?» diye sordum. | «Jam berapa?» tanya saya. | diye | - // tanya |  | diye // sordum
+Çocuk «Anne!» diye bağırdı. | «Ibu!» teriak anak itu. | diye | - // teriak |  | diye // bağırdı
+Doktor «Çok su için» dedi. | Dokter berkata, «Minumlah banyak air». | dedi | berkata |  | dedi
+«Evet» diye cevap verdi. | «Ya,» jawabnya. | diye | - // jawabnya |  | diye // cevap verdi
+Öğretmen «Kitapları açın» dedi. | Guru berkata, «Bukalah buku». | dedi | berkata |  | dedi
+«Neden geç kaldın?» diye sordular. | «Mengapa kamu terlambat?» tanya mereka. | diye | - // tanya |  | diye // sordular
+Ali «Yarın gelirim» dedi. | Ali berkata, «Besok saya datang». | dedi | berkata |  | dedi
+«Kimse var mı?» diye seslendi. | «Ada orang?» panggilnya. | diye | - // panggilnya |  | diye // seslendi
+Garson «Ne alırsınız?» diye sordu. | «Mau pesan apa?» tanya pelayan. | diye | - // tanya |  | diye // sordu
+Babam «Dikkat et» dedi. | Ayah berkata, «Hati-hati». | dedi | berkata |  | dedi
+«Çok güzel!» diye düşündüm. | «Bagus sekali!» pikir saya. | diye | - // pikir |  | diye // düşündüm
+Arkadaşım «Üzülme» dedi. | Teman saya berkata, «Jangan sedih». | dedi | berkata |  | dedi
+«Yardım edin!» diye bağırdık. | «Tolong!» teriak kami. | diye | - // teriak |  | diye // bağırdık
+Kız «Adım Elif» dedi. | Gadis itu berkata, «Nama saya Elif». | dedi | berkata |  | dedi
+«Otobüs geldi mi?» diye sordu. | «Busnya sudah datang?» tanyanya. | diye | - // tanyanya |  | diye // sordu
+#27 [2warna]
+Demin kapı çaldı. | Baru saja bel pintu berbunyi. | Demin | Baru saja // berbunyi |  | Demin // çaldı
+Yakında taşınacağız. | Tidak lama lagi kami akan pindah. | Yakında | Tidak lama lagi // pindah |  | Yakında // taşınacağız
+Film çoktan başladı. | Filmnya sudah lama mulai. | çoktan | sudah lama // mulai |  | çoktan // başladı
+Artık sigara içmiyorum. | Saya sudah tidak merokok lagi. | Artık | sudah tidak // merokok |  | Artık // içmiyorum
+Birazdan yağmur yağacak. | Sebentar lagi akan hujan. | Birazdan | Sebentar lagi // hujan |  | Birazdan // yağacak
+Az önce yemek yedik. | Baru saja kami makan. | Az önce | Baru saja // makan |  | Az önce // yedik
+Kardeşim henüz uyanmadı. | Adik saya belum bangun. | henüz | belum // bangun |  | henüz // uyanmadı
+Yakında okul açılacak. | Tidak lama lagi sekolah dibuka. | Yakında | Tidak lama lagi // dibuka |  | Yakında // açılacak
+Misafirler çoktan gitti. | Para tamu sudah lama pergi. | çoktan | sudah lama // pergi |  | çoktan // gitti
+Demin buradaydı, şimdi yok. | Tadi dia di sini, sekarang tidak ada. | Demin | Tadi // di sini |  | Demin // buradaydı
+Birazdan seni ararım. | Sebentar lagi saya telepon kamu. | Birazdan | Sebentar lagi // telepon |  | Birazdan // ararım
+Artık Türkçe anlıyorum. | Sekarang saya sudah mengerti bahasa Turki. | Artık | Sekarang // mengerti |  | Artık // anlıyorum
+Az önce tren kalktı. | Baru saja keretanya berangkat. | Az önce | Baru saja // berangkat |  | Az önce // kalktı
+Ödevimi henüz bitirmedim. | Saya belum menyelesaikan PR. | henüz | belum // menyelesaikan |  | henüz // bitirmedim
+Yakında yaz gelecek. | Tidak lama lagi musim panas tiba. | Yakında | Tidak lama lagi // tiba |  | Yakında // gelecek

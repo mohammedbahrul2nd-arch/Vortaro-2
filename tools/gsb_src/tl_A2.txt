@@ -1,0 +1,401 @@
+// DIBUAT oleh tools/gsb_tanda.py dari tools/tl_src/kalimat_A2.txt; jangan edit manual.
+#0 [2warna]
+Uminom ka ng tubig bago tumakbo. | Minumlah air sebelum berlari. | bago | sebelum // berlari |  | bago // tumakbo
+Pagkatapos kumain, naghugas siya ng plato. | Sesudah makan, dia mencuci piring. | Pagkatapos | Sesudah // makan |  | Pagkatapos // kumain
+Isara mo ang bintana bago umulan. | Tutup jendela sebelum hujan. | bago | sebelum // hujan |  | bago // umulan
+Pagkatapos ng trabaho, pagod si Tatay. | Sesudah kerja, Ayah lelah. | Pagkatapos | Sesudah // kerja |  | Pagkatapos // trabaho
+Magsipilyo ka bago matulog. | Gosok gigi sebelum tidur. | bago | sebelum // tidur |  | bago // matulog
+Tumawag ka muna bago pumunta rito. | Telepon dulu sebelum datang ke sini. | bago | sebelum // datang |  | bago // pumunta
+Pagkatapos ng ulan, lumabas ang araw. | Sesudah hujan, matahari muncul. | Pagkatapos | Sesudah // hujan |  | Pagkatapos // ulan
+Nag-aral ako bago ang eksamen. | Saya belajar sebelum ujian. | bago | sebelum // ujian |  | bago // eksamen
+Pagkatapos maligo, nagbihis siya. | Sesudah mandi, dia berpakaian. | Pagkatapos | Sesudah // mandi |  | Pagkatapos // maligo
+Patayin mo ang ilaw bago umalis. | Matikan lampu sebelum pergi. | bago | sebelum // pergi |  | bago // umalis
+Pagkatapos ng hapunan, nanood kami ng TV. | Sesudah makan malam, kami menonton TV. | Pagkatapos | Sesudah // makan malam |  | Pagkatapos // hapunan
+Magpahinga ka bago magtrabaho ulit. | Istirahatlah sebelum bekerja lagi. | bago | sebelum // bekerja |  | bago // magtrabaho
+Pagkatapos ng laro, uminom sila ng tubig. | Sesudah pertandingan, mereka minum air. | Pagkatapos | Sesudah // pertandingan |  | Pagkatapos // laro
+Dumating kami bago magsimula ang sine. | Kami tiba sebelum filmnya mulai. | bago | sebelum // mulai |  | bago // magsimula
+Pagkatapos ng bakasyon, balik-eskuwela na. | Sesudah liburan, kembali ke sekolah. | Pagkatapos | Sesudah // liburan |  | Pagkatapos // bakasyon
+#1 [2warna]
+Kung may tanong ka, magsabi ka. | Kalau ada pertanyaan, katakanlah. | Kung | Kalau // pertanyaan |  | Kung // tanong
+Tanungin mo kung bukas pa ang tindahan. | Tanyakan apakah tokonya masih buka. | kung | apakah // buka |  | kung // bukas
+Kung pagod ka na, magpahinga ka. | Kalau sudah lelah, istirahatlah. | Kung | Kalau // lelah |  | Kung // pagod
+Bibili ako kung mura ang isda. | Saya akan membeli kalau ikannya murah. | kung | kalau // murah |  | kung // mura
+Kung wala kang pera, uutang na lang tayo. | Kalau kamu tidak punya uang, kita berutang saja. | Kung | Kalau // uang |  | Kung // pera
+Tingnan mo kung tama ang sagot ko. | Lihatlah apakah jawaban saya benar. | kung | apakah // benar |  | kung // tama
+Kung masakit pa, pumunta ka sa doktor. | Kalau masih sakit, pergilah ke dokter. | Kung | Kalau // sakit |  | Kung // masakit
+Tutulong ako kung kailangan mo. | Saya akan membantu kalau kamu perlu. | kung | kalau // perlu |  | kung // kailangan
+Kung maaga kang darating, hintayin mo ako. | Kalau kamu datang awal, tunggu saya. | Kung | Kalau // awal |  | Kung // maaga
+Hindi ko alam kung darating siya. | Saya tidak tahu apakah dia akan datang. | kung | apakah // akan datang |  | kung // darating
+Kung malamig, isuot mo ang dyaket. | Kalau dingin, pakai jaketmu. | Kung | Kalau // dingin |  | Kung // malamig
+Sabihin mo kung ayaw mo. | Katakan kalau kamu tidak mau. | kung | kalau // tidak mau |  | kung // ayaw
+Kung libre ka sa Sabado, kain tayo. | Kalau kamu kosong hari Sabtu, ayo makan. | Kung | Kalau // kosong |  | Kung // libre
+Itanong natin kung may bakante pa. | Mari kita tanyakan apakah masih ada tempat kosong. | kung | apakah // kosong |  | kung // bakante
+Kung malayo, sasakay tayo ng dyip. | Kalau jauh, kita naik jip. | Kung | Kalau // jauh |  | Kung // malayo
+#2 [2warna]
+Masaya ako kapag kasama kita. | Saya senang setiap kali bersama kamu. | kapag | setiap kali // bersama |  | kapag // kasama
+Kapag gutom ang bata, umiiyak siya. | Setiap kali lapar, anak itu menangis. | Kapag | Setiap kali // lapar |  | Kapag // gutom
+Sumasakit ang ulo ko kapag mainit. | Kepala saya sakit setiap kali panas. | kapag | setiap kali // panas |  | kapag // mainit
+Pag tapos ka na, umuwi na tayo. | Kalau kamu sudah selesai, ayo pulang. | Pag | Kalau // selesai |  | Pag // tapos
+Kapag may bisita, naghahanda kami ng pagkain. | Setiap kali ada tamu, kami menyiapkan makanan. | Kapag | Setiap kali // tamu |  | Kapag // bisita
+Nagsasalamin ako kapag nagbabasa. | Saya berkacamata setiap kali membaca. | kapag | setiap kali // membaca |  | kapag // nagbabasa
+Kapag Pasko, umuuwi kami sa probinsiya. | Setiap Natal, kami pulang kampung. | Kapag | Setiap // Natal |  | Kapag // Pasko
+Pag pula ang ilaw, huminto ka. | Kalau lampunya merah, berhentilah. | Pag | Kalau // merah |  | Pag // pula
+Tahimik ang bahay kapag tulog ang mga bata. | Rumah sepi setiap kali anak-anak tidur. | kapag | setiap kali // tidur |  | kapag // tulog
+Kapag malungkot ako, nakikinig ako ng musika. | Setiap kali sedih, saya mendengarkan musik. | Kapag | Setiap kali // sedih |  | Kapag // malungkot
+Isara mo ang pinto pag lumabas ka. | Tutup pintunya kalau kamu keluar. | pag | kalau // keluar |  | pag // lumabas
+Kapag tag-init, pumupunta kami sa dagat. | Setiap musim panas, kami pergi ke laut. | Kapag | Setiap // musim panas |  | Kapag // tag-init
+Natatakot ang aso kapag kumukulog. | Anjingnya takut setiap kali ada guntur. | kapag | setiap kali // ada guntur |  | kapag // kumukulog
+Pag malaki na ako, magiging guro ako. | Kalau saya sudah besar, saya akan menjadi guru. | Pag | Kalau // besar |  | Pag // malaki
+Nahihilo siya kapag sumasakay ng bus. | Dia pusing setiap kali naik bus. | kapag | setiap kali // naik |  | kapag // sumasakay
+#3 [2warna]
+Nakikinig ako ng radyo habang nagluluto. | Saya mendengarkan radio sambil memasak. | habang | sambil // memasak |  | habang // nagluluto
+Habang naghihintay, nagbasa siya ng libro. | Sambil menunggu, dia membaca buku. | Habang | Sambil // menunggu |  | Habang // naghihintay
+Umiinom kami ng kape habang nag-uusap. | Kami minum kopi sambil mengobrol. | habang | sambil // mengobrol |  | habang // nag-uusap
+Habang umuulan, nasa loob kami ng bahay. | Selama hujan, kami di dalam rumah. | Habang | Selama // hujan |  | Habang // umuulan
+Huwag kang mag-text habang nagmamaneho. | Jangan mengetik pesan sambil menyetir. | habang | sambil // menyetir |  | habang // nagmamaneho
+Nanonood sila ng TV habang kumakain. | Mereka menonton TV sambil makan. | habang | sambil // makan |  | habang // kumakain
+Habang naglalakad ako, nakita ko si Ana. | Selagi berjalan, saya melihat Ana. | Habang | Selagi // berjalan |  | Habang // naglalakad
+Tumatawa siya habang nagkukuwento. | Dia tertawa sambil bercerita. | habang | sambil // bercerita |  | habang // nagkukuwento
+Habang bata ka pa, mag-aral ka. | Selagi masih muda, belajarlah. | Habang | Selagi // muda |  | Habang // bata
+Nagtatrabaho si Tatay habang nag-aaral kami. | Ayah bekerja sementara kami belajar. | habang | sementara // belajar |  | habang // nag-aaral
+Habang mainit ang sabaw, higupin mo na. | Selagi kuahnya panas, minumlah. | Habang | Selagi // panas |  | Habang // mainit
+Sumasayaw ang mga bata habang tumutugtog ang banda. | Anak-anak menari sementara band bermain. | habang | sementara // bermain |  | habang // tumutugtog
+Habang wala si Nanay, ako ang nagluluto. | Selama Ibu tidak ada, saya yang memasak. | Habang | Selama // tidak ada |  | Habang // wala
+Nakangiti siya habang nagtatrabaho. | Dia tersenyum sambil bekerja. | habang | sambil // bekerja |  | habang // nagtatrabaho
+Nag-aaral ako habang nagtatrabaho sa tindahan. | Saya kuliah sambil bekerja di toko. | habang | sambil // bekerja |  | habang // nagtatrabaho
+#4 [2warna]
+Magsalita ka nang malakas. | Berbicaralah dengan keras. | nang | dengan // Berbicaralah |  | nang // Magsalita
+Nang umulan, tumakbo kami. | Ketika hujan turun, kami berlari. | Nang | Ketika // hujan turun |  | Nang // umulan
+Natulog ako nang maaga kagabi. | Tadi malam saya tidur dengan lebih awal. | nang | dengan // tidur |  | nang // Natulog
+Tawa nang tawa ang magkaibigan. | Kedua teman itu tertawa terus. | nang | terus // tertawa |  | nang // Tawa#1 … tawa#2
+Nang bata pa ako, nakatira kami sa Cebu. | Ketika saya masih kecil, kami tinggal di Cebu. | Nang | Ketika // kecil |  | Nang // bata
+Magmaneho ka nang dahan-dahan. | Menyetirlah dengan pelan-pelan. | nang | dengan // Menyetirlah |  | nang // Magmaneho
+Naghintay kami nang dalawang oras. | Kami menunggu selama dua jam. | nang | selama // menunggu |  | nang // Naghintay
+Nang makita niya ako, ngumiti siya. | Ketika dia melihat saya, dia tersenyum. | Nang | Ketika // melihat |  | Nang // makita
+Nagtrabaho siya nang mabuti. | Dia bekerja dengan baik. | nang | dengan // bekerja |  | nang // Nagtrabaho
+Iyak nang iyak ang sanggol. | Bayi itu menangis terus. | nang | terus // menangis |  | nang // Iyak#1 … iyak#2
+Isara mo nang mabuti ang pinto. | Tutup pintunya dengan rapat. | nang | dengan // Tutup |  | nang // Isara
+Nang matapos ang klase, umuwi kami. | Ketika kelas selesai, kami pulang. | Nang | Ketika // selesai |  | Nang // matapos
+Sumagot siya nang tama. | Dia menjawab dengan benar. | nang | dengan // menjawab |  | nang // Sumagot
+Bumalik siya nang walang dala. | Dia kembali dengan tangan kosong. | nang | dengan // kembali |  | nang // Bumalik
+Nang magising ako, umaga na. | Ketika saya bangun, sudah pagi. | Nang | Ketika // bangun |  | Nang // magising
+#5 [2warna]
+Gabi na, kaya umuwi na tayo. | Sudah malam, jadi ayo pulang. | kaya | jadi // pulang |  | kaya // umuwi
+Trapik, kaya nahuli ako. | Macet, makanya saya terlambat. | kaya | makanya // terlambat |  | kaya // nahuli
+Pagod ako, kaya matutulog na ako. | Saya lelah, jadi saya akan tidur. | kaya | jadi // tidur |  | kaya // matutulog
+Walang kuryente, kaya madilim ang bahay. | Tidak ada listrik, makanya rumahnya gelap. | kaya | makanya // gelap |  | kaya // madilim
+Masarap ang luto mo, kaya naubos agad. | Masakanmu enak, makanya langsung habis. | kaya | makanya // habis |  | kaya // naubos
+Bukas ang eksamen, kaya nag-aaral ako. | Besok ujian, jadi saya belajar. | kaya | jadi // belajar |  | kaya // nag-aaral
+Mabait siya, kaya marami siyang kaibigan. | Dia baik, makanya banyak temannya. | kaya | makanya // temannya |  | kaya // kaibigan
+Naiwan ko ang susi, kaya bumalik ako. | Kunci saya tertinggal, jadi saya kembali. | kaya | jadi // kembali |  | kaya // bumalik
+Malayo ang bahay nila, kaya sumakay kami ng bus. | Rumah mereka jauh, jadi kami naik bus. | kaya | jadi // naik |  | kaya // sumakay
+Malamig, kaya magsuot ka ng dyaket. | Dingin, jadi pakailah jaket. | kaya | jadi // pakailah |  | kaya // magsuot
+Piyesta ngayon, kaya maraming tao. | Hari ini pesta rakyat, makanya banyak orang. | kaya | makanya // orang |  | kaya // tao
+Hindi ko naintindihan, kaya nagtanong ako. | Saya tidak mengerti, jadi saya bertanya. | kaya | jadi // bertanya |  | kaya // nagtanong
+Luma na ang sapatos ko, kaya bibili ako ng bago. | Sepatu saya sudah tua, jadi saya akan membeli yang baru. | kaya | jadi // membeli |  | kaya // bibili
+Maingay sa labas, kaya isinara ko ang bintana. | Di luar berisik, jadi saya menutup jendela. | kaya | jadi // menutup |  | kaya // isinara
+Nag-ipon siya, kaya may pera siya ngayon. | Dia menabung, makanya sekarang punya uang. | kaya | makanya // uang |  | kaya // pera
+#6 [2warna]
+Kahit mahal, binili niya. | Walaupun mahal, dia membelinya. | Kahit | Walaupun // mahal |  | Kahit // mahal
+Masaya sila kahit mahirap ang buhay. | Mereka bahagia walaupun hidupnya susah. | kahit | walaupun // susah |  | kahit // mahirap
+Tumawag ka kahit kailan. | Teleponlah kapan pun. | kahit | pun // kapan |  | kahit // kailan
+Kahit pagod, nagluto pa rin si Nanay. | Walaupun lelah, Ibu tetap memasak. | Kahit | Walaupun // lelah |  | Kahit // pagod
+Puwedeng sumali ang kahit sino. | Siapa pun boleh ikut. | kahit | pun // Siapa |  | kahit // sino
+Kahit bata pa siya, matalino na. | Walaupun masih kecil, dia sudah pintar. | Kahit | Walaupun // kecil |  | Kahit // bata
+Hindi siya nagalit kahit nahuli ako. | Dia tidak marah walaupun saya terlambat. | kahit | walaupun // terlambat |  | kahit // nahuli
+Umupo ka kahit saan. | Duduklah di mana pun. | kahit | pun // mana |  | kahit // saan
+Kahit malayo, dadalaw kami. | Walaupun jauh, kami akan berkunjung. | Kahit | Walaupun // jauh |  | Kahit // malayo
+Malinis ang bahay kahit maliit. | Rumahnya bersih walaupun kecil. | kahit | walaupun // kecil |  | kahit // maliit
+Kahit walang pera, tumutulong siya. | Walaupun tidak punya uang, dia membantu. | Kahit | Walaupun // tidak punya uang |  | Kahit // walang pera
+Naiintindihan ko kahit mabilis siyang magsalita. | Saya mengerti walaupun bicaranya cepat. | kahit | walaupun // cepat |  | kahit // mabilis
+Kahit Linggo, nagtatrabaho si Tatay. | Walaupun hari Minggu, Ayah bekerja. | Kahit | Walaupun // Minggu |  | Kahit // Linggo
+Hindi ako natatakot kahit madilim. | Saya tidak takut walaupun gelap. | kahit | walaupun // gelap |  | kahit // madilim
+Kahit luma, maganda pa ang kotse. | Walaupun tua, mobilnya masih bagus. | Kahit | Walaupun // tua |  | Kahit // luma
+#7 [2warna]
+Mag-ehersisyo ka para lumakas ka. | Berolahragalah supaya kamu kuat. | para | supaya // kuat |  | para // lumakas
+Nag-iipon kami para sa bahay. | Kami menabung untuk rumah. | para sa | untuk // rumah |  | para sa // bahay
+Gumising ako nang maaga para magluto. | Saya bangun pagi untuk memasak. | para | untuk // memasak |  | para // magluto
+May regalo ako para kay Lola. | Saya punya hadiah untuk Nenek. | para kay | untuk // Nenek |  | para kay // Lola
+Uminom ka ng gamot para gumaling ka. | Minumlah obat supaya kamu sembuh. | para | supaya // sembuh |  | para // gumaling
+Ang silid na ito ay para sa mga bisita. | Kamar ini untuk para tamu. | para sa | untuk // tamu |  | para sa // bisita
+Isulat mo para hindi mo makalimutan. | Tulislah supaya tidak lupa. | para | supaya // lupa |  | para // makalimutan
+Pumunta siya sa palengke para bumili ng gulay. | Dia ke pasar untuk membeli sayur. | para | untuk // membeli |  | para // bumili
+Magbukas ka ng ilaw para makakita tayo. | Nyalakan lampu supaya kita bisa melihat. | para | supaya // melihat |  | para // makakita
+Nagluto ako para sa pamilya. | Saya memasak untuk keluarga. | para sa | untuk // keluarga |  | para sa // pamilya
+Tumakbo kami para hindi mahuli. | Kami berlari supaya tidak terlambat. | para | supaya // terlambat |  | para // mahuli
+Ang gatas ay para sa sanggol. | Susunya untuk bayi. | para sa | untuk // bayi |  | para sa // sanggol
+Tinawagan ko siya para magtanong. | Saya meneleponnya untuk bertanya. | para | untuk // bertanya |  | para // magtanong
+Nagtatrabaho siya para sa mga anak niya. | Dia bekerja untuk anak-anaknya. | para sa | untuk // anak-anaknya |  | para sa // anak
+May sulat para kay Tatay. | Ada surat untuk Ayah. | para kay | untuk // Ayah |  | para kay // Tatay
+#8 [2warna]
+Hindi pa ako nakakain. | Saya belum sempat makan. | naka | sempat // makan |  | naka // kain
+Nakakalakad na ang bata. | Anak itu sudah bisa berjalan. | Nakaka | bisa // berjalan |  | Nakaka // lakad
+Nakapagluto ka na ba? | Apakah kamu sudah sempat memasak? | Nakapag | sempat // memasak |  | Nakapag // luto
+Hindi ako makahinga sa init. | Saya tidak bisa bernapas karena panas. | maka | bisa // bernapas |  | maka // hinga
+Nakasakay kami ng huling bus. | Kami sempat naik bus terakhir. | Naka | sempat // naik |  | Naka // sakay
+Hindi siya nakapagtrabaho dahil may sakit. | Dia tidak bisa bekerja karena sakit. | nakapag | bisa // bekerja |  | nakapag // trabaho
+Nakabili ako ng murang tiket. | Saya berhasil membeli tiket murah. | Naka | berhasil // membeli |  | Naka // bili
+Nakakapagsalita siya ng tatlong wika. | Dia bisa berbicara tiga bahasa. | Nakakapag | bisa // berbicara |  | Nakakapag // salita
+Hindi ako makapasok bukas. | Besok saya tidak bisa masuk. | maka | bisa // masuk |  | maka // pasok
+Nakatapos siya ng kolehiyo. | Dia berhasil lulus kuliah. | Naka | berhasil // lulus |  | Naka // tapos
+Nakapagpahinga kami kahapon. | Kemarin kami sempat beristirahat. | Nakapag | sempat // beristirahat |  | Nakapag // pahinga
+Hindi makaalis ang barko dahil sa bagyo. | Kapalnya tidak bisa berangkat karena badai. | maka | bisa // berangkat |  | maka // alis
+Nakainom ka na ba ng gamot? | Apakah kamu sudah sempat minum obat? | Naka | sempat // minum |  | Naka // inom
+Hindi ako nakapag-almusal. | Saya tidak sempat sarapan. | nakapag | sempat // sarapan |  | nakapag // almusal
+Nakalangoy siya hanggang sa isla. | Dia berhasil berenang sampai ke pulau. | Naka | berhasil // berenang |  | Naka // langoy
+#9 [2warna]
+Nabili ko ang sapatos na ito sa Baguio. | Saya membeli sepatu ini di Baguio. | Nabili | membeli // sepatu |  | Nabili // sapatos
+Hindi ko maintindihan ang tanong. | Saya tidak bisa mengerti pertanyaannya. | maintindihan | bisa mengerti // pertanyaannya |  | maintindihan // tanong
+Nakalimutan niya ang payong. | Dia lupa payungnya. | Nakalimutan | lupa // payungnya |  | Nakalimutan // payong
+Natapos ko na ang trabaho. | Saya sudah menyelesaikan pekerjaan. | Natapos | menyelesaikan // pekerjaan |  | Natapos // trabaho
+Hindi niya mabuksan ang bote. | Dia tidak bisa membuka botolnya. | mabuksan | bisa membuka // botolnya |  | mabuksan // bote
+Narinig ko ang balita kanina. | Tadi saya mendengar beritanya. | Narinig | mendengar // beritanya |  | Narinig // balita
+Naubos nila ang kanin. | Mereka menghabiskan nasinya. | Naubos | menghabiskan // nasinya |  | Naubos // kanin
+Hindi ko makita ang salamin ko. | Saya tidak bisa melihat kacamata saya. | makita | bisa melihat // kacamata |  | makita // salamin
+Nabasag niya ang baso. | Dia memecahkan gelas. | Nabasag | memecahkan // gelas |  | Nabasag // baso
+Naintindihan mo ba ang leksiyon? | Apakah kamu mengerti pelajarannya? | Naintindihan | mengerti // pelajarannya |  | Naintindihan // leksiyon
+Nakuha ko na ang sulat mo. | Saya sudah menerima suratmu. | Nakuha | menerima // suratmu |  | Nakuha // sulat
+Hindi namin mahanap ang bahay niya. | Kami tidak bisa menemukan rumahnya. | mahanap | bisa menemukan // rumahnya |  | mahanap // bahay
+Naiwan ko ang pitaka sa bahay. | Saya meninggalkan dompet di rumah. | Naiwan | meninggalkan // dompet |  | Naiwan // pitaka
+Naamoy ko ang kape. | Saya mencium bau kopi. | Naamoy | mencium bau // kopi |  | Naamoy // kape
+Nahawakan ng bata ang ibon. | Anak itu berhasil memegang burungnya. | Nahawakan | berhasil memegang // burungnya |  | Nahawakan // ibon
+#10 [2warna]
+Pupunta kami sa dagat sa Sabado. | Hari Sabtu kami akan pergi ke laut. | Pupunta | akan pergi // laut |  | Pupunta // dagat
+Magluluto si Nanay ng adobo. | Ibu akan memasak adobo. | Magluluto | akan memasak // adobo |  | Magluluto // adobo
+Tatawag ako mamayang gabi. | Saya akan menelepon nanti malam. | Tatawag | akan menelepon // nanti malam |  | Tatawag // mamayang gabi
+Aalis ang bus sa alas-otso. | Busnya akan berangkat pukul delapan. | Aalis | akan berangkat // Busnya |  | Aalis // bus
+Babasahin ko ang libro mo. | Saya akan membaca bukumu. | Babasahin | akan membaca // bukumu |  | Babasahin // libro
+Magtatrabaho siya sa Dubai sa Enero. | Dia akan bekerja di Dubai bulan Januari. | Magtatrabaho | akan bekerja // Dubai |  | Magtatrabaho // Dubai
+Uulan yata bukas. | Besok sepertinya akan hujan. | Uulan | akan hujan // Besok |  | Uulan // bukas
+Maglalaro sila ng basketbol. | Mereka akan bermain bola basket. | Maglalaro | akan bermain // bola basket |  | Maglalaro // basketbol
+Darating ang bisita sa Linggo. | Tamu akan datang hari Minggu. | Darating | akan datang // Tamu |  | Darating // bisita
+Susulat ako ng liham sa kaniya. | Saya akan menulis surat kepadanya. | Susulat | akan menulis // surat |  | Susulat // liham
+Lilinisin namin ang kuwarto. | Kami akan membersihkan kamar. | Lilinisin | akan membersihkan // kamar |  | Lilinisin // kuwarto
+Matutulog na ang mga bata. | Anak-anak akan tidur. | Matutulog | akan tidur // Anak-anak |  | Matutulog // bata
+Iinumin niya ang gamot. | Dia akan minum obatnya. | Iinumin | akan minum // obatnya |  | Iinumin // gamot
+Maliligo muna ako sa ilog. | Saya akan mandi dulu di sungai. | Maliligo | akan mandi // Saya |  | Maliligo // ako
+Magsisimula ang klase sa Hunyo. | Kelas akan dimulai bulan Juni. | Magsisimula | akan dimulai // Kelas |  | Magsisimula // klase
+#11 [2warna]
+Bigyan mo siya ng tubig. | Beri dia air. | Bigyan | Beri // dia |  | Bigyan // siya
+Ibinili ko si Nanay ng bulaklak. | Saya membelikan Ibu bunga. | Ibinili | membelikan // Ibu |  | Ibinili // Nanay
+Tinulungan nila kami kahapon. | Kemarin mereka membantu kami. | Tinulungan | membantu // kami |  | Tinulungan // kami
+Bibigyan kita ng susi. | Saya akan memberi kamu kunci. | Bibigyan | akan memberi // kunci |  | Bibigyan // susi
+Ipagtimpla mo si Tatay ng kape. | Buatkan Ayah kopi. | Ipagtimpla | Buatkan // Ayah |  | Ipagtimpla // Tatay
+Padalhan mo ako ng litrato. | Kirimi saya foto. | Padalhan | Kirimi // saya |  | Padalhan // ako
+Turuan mo ako ng Tagalog. | Ajari saya bahasa Tagalog. | Turuan | Ajari // saya |  | Turuan // ako
+Binigyan ng guro ng premyo ang estudyante. | Guru memberi siswa itu hadiah. | Binigyan | memberi // siswa itu |  | Binigyan // estudyante
+Ikuha mo ako ng upuan. | Ambilkan saya kursi. | Ikuha | Ambilkan // saya |  | Ikuha // ako
+Sinulatan ko ang kaibigan ko. | Saya menulis surat kepada teman saya. | Sinulatan | menulis surat kepada // teman |  | Sinulatan // kaibigan
+Tulungan mo ang lola. | Bantulah nenek itu. | Tulungan | Bantulah // nenek itu |  | Tulungan // lola
+Ibibili ko sila ng laruan. | Saya akan membelikan mereka mainan. | Ibibili | akan membelikan // mereka |  | Ibibili // sila
+Bayaran mo ang drayber. | Bayarlah sopirnya. | Bayaran | Bayarlah // sopirnya |  | Bayaran // drayber
+Pinahiram niya ako ng payong. | Dia meminjami saya payung. | Pinahiram | meminjami // saya |  | Pinahiram // ako
+Bigyan natin ng pagkain ang aso. | Mari kita beri anjing itu makanan. | Bigyan | beri // anjing itu |  | Bigyan // aso
+#12 [2warna]
+Magpapagupit ako sa Sabado. | Hari Sabtu saya akan minta dipotong rambut. | Magpapa | minta dipotong // rambut |  | Magpapa // gupit
+Nagpaluto siya ng pansit kay Nanay. | Dia minta Ibu memasak mi. | Nagpa | minta // memasak |  | Nagpa // luto
+Magpatingin ka sa doktor. | Mintalah diperiksa dokter. | Magpa | Mintalah // diperiksa |  | Magpa // tingin
+Nagpabili ako ng gatas kay Kuya. | Saya minta Kakak membeli susu. | Nagpa | minta // membeli |  | Nagpa // bili
+Nagpagawa sila ng bahay. | Mereka menyuruh membuat rumah. | Nagpa | menyuruh // membuat |  | Nagpa // gawa
+Magpamasahe tayo mamaya. | Nanti kita minta dipijat, ya. | Magpa | minta // dipijat |  | Magpa // masahe
+Nagpahatid siya sa istasyon. | Dia minta diantar ke stasiun. | Nagpa | minta // diantar |  | Nagpa // hatid
+Magpapalinis ako ng ngipin. | Saya akan minta gigi dibersihkan. | Magpapa | minta // dibersihkan |  | Magpapa // linis
+Nagpatahi si Ana ng damit. | Ana minta dijahitkan baju. | Nagpa | minta // dijahitkan |  | Nagpa // tahi
+Nagpasama ang bata sa palengke. | Anak itu minta ditemani ke pasar. | Nagpa | minta // ditemani |  | Nagpa // sama
+Magpaturo ka kay Ben. | Mintalah diajari Ben. | Magpa | Mintalah // diajari |  | Magpa // turo
+Nagpaayos kami ng bisikleta. | Kami minta sepeda diperbaiki. | Nagpa | minta // diperbaiki |  | Nagpa // ayos
+Nagpagising ako nang alas-singko. | Saya minta dibangunkan pukul lima. | Nagpa | minta // dibangunkan |  | Nagpa // gising
+Magpapasundo siya sa tatay niya. | Dia akan minta dijemput ayahnya. | Magpapa | minta // dijemput |  | Magpapa // sundo
+Nagpalaba kami ng kumot. | Kami menyuruh mencuci selimut. | Nagpa | menyuruh // mencuci |  | Nagpa // laba
+#13 [2warna]
+Nagkasipon ako dahil sa ulan. | Saya terkena pilek karena hujan. | Nagka | terkena // pilek |  | Nagka // sipon
+Nagkaroon ng sunog sa palengke. | Terjadi kebakaran di pasar. | Nagkaroon | Terjadi // kebakaran |  | Nagkaroon // sunog
+Nagkalagnat si Ben kagabi. | Tadi malam Ben terkena demam. | Nagka | terkena // demam |  | Nagka // lagnat
+Gusto kong magkaroon ng aso. | Saya ingin mempunyai anjing. | magkaroon | mempunyai // anjing |  | magkaroon // aso
+Nagkamali ako sa sagot. | Saya berbuat salah dalam jawaban. | Nagka | berbuat // salah |  | Nagka // mali
+Nagkaroon kami ng bagong kapitbahay. | Kami mendapat tetangga baru. | Nagkaroon | mendapat // baru |  | Nagkaroon // bagong
+Nagkapera siya sa pagtitinda. | Dia mendapat uang dari berjualan. | Nagka | mendapat // uang |  | Nagka // pera
+Magkakaroon ng bagyo sa Lunes. | Hari Senin akan ada badai. | Magkakaroon | akan ada // badai |  | Magkakaroon // bagyo
+Nagkaanak sila ng kambal. | Mereka mempunyai anak kembar. | Nagka | mempunyai // anak |  | Nagka // anak
+Nagkaroon ako ng maraming kaibigan rito. | Saya mendapat banyak teman di sini. | Nagkaroon | mendapat // teman |  | Nagkaroon // kaibigan
+Nagkaproblema kami sa kotse. | Kami mendapat masalah dengan mobil. | Nagka | mendapat // masalah |  | Nagka // problema
+Sana magkaroon ka ng oras. | Semoga kamu punya waktu. | magkaroon | punya // waktu |  | magkaroon // oras
+Nagkasugat ako sa kamay. | Tangan saya terkena luka. | Nagka | terkena // luka |  | Nagka // sugat
+Nagkaroon ng handaan sa kanila. | Diadakan pesta di rumah mereka. | Nagkaroon | Diadakan // pesta |  | Nagkaroon // handaan
+Nagkakilala sila sa eskuwela. | Mereka saling kenal di sekolah. | Nagka | saling // kenal |  | Nagka // kilala
+#14 [2warna]
+Nakatayo ang mga tao sa bus. | Orang-orang sedang berdiri di bus. | Naka | sedang // berdiri |  | Naka // tayo
+Nakahiga ang pusa sa sopa. | Kucingnya sedang berbaring di sofa. | Naka | sedang // berbaring |  | Naka // higa
+Nakasapatos ang bata sa loob. | Anak itu memakai sepatu di dalam. | Naka | memakai // sepatu |  | Naka // sapatos
+Nakabukas ang bintana. | Jendelanya dalam keadaan terbuka. | Naka | dalam keadaan // terbuka |  | Naka // bukas
+Nakasara pa ang tindahan. | Tokonya masih dalam keadaan tutup. | Naka | dalam keadaan // tutup |  | Naka // sara
+Nakasumbrero si Tatay sa bukid. | Ayah memakai topi di ladang. | Naka | memakai // topi |  | Naka // sumbrero
+Nakangiti siya sa litrato. | Dia sedang tersenyum di foto. | Naka | sedang // tersenyum |  | Naka // ngiti
+Nakaitim silang lahat. | Mereka semua berpakaian hitam. | Naka | berpakaian // hitam |  | Naka // itim
+Nakasulat ang pangalan ko rito. | Nama saya ada tertulis di sini. | Naka | ada // tertulis |  | Naka // sulat
+Nakasabit ang damit sa pinto. | Bajunya dalam keadaan tergantung di pintu. | Naka | dalam keadaan // tergantung |  | Naka // sabit
+Nakatsinelas lang ako. | Saya hanya memakai sandal. | Naka | memakai // sandal |  | Naka // tsinelas
+Nakaparada ang kotse sa kanto. | Mobilnya sedang terparkir di sudut jalan. | Naka | sedang // terparkir |  | Naka // parada
+Nakatira kami sa Quezon City. | Kami menetap tinggal di Quezon City. | Naka | menetap // tinggal |  | Naka // tira
+Nakauniporme ang mga estudyante. | Para siswa memakai seragam. | Naka | memakai // seragam |  | Naka // uniporme
+Nakabukas ang telebisyon buong gabi. | Televisinya dalam keadaan menyala semalaman. | Naka | dalam keadaan // menyala |  | Naka // bukas
+#15 [2warna]
+Pakiabot ang asin. | Tolong ulurkan garamnya. | Paki | Tolong // ulurkan |  | Paki // abot
+Pakiulit po ang tanong. | Tolong ulangi pertanyaannya, Bu. | Paki | Tolong // ulangi |  | Paki // ulit
+Pakibukas ng ilaw. | Tolong nyalakan lampu. | Paki | Tolong // nyalakan |  | Paki // bukas
+Pakibasa ang sulat na ito. | Tolong bacakan surat ini. | Paki | Tolong // bacakan |  | Paki // basa
+Pakilagay ang plato sa mesa. | Tolong taruh piringnya di meja. | Paki | Tolong // taruh |  | Paki // lagay
+Pakitawag si Kuya. | Tolong panggilkan Kakak. | Paki | Tolong // panggilkan |  | Paki // tawag
+Pakihugas ang mga baso. | Tolong cuci gelas-gelasnya. | Paki | Tolong // cuci |  | Paki // hugas
+Pakihintay po ako sandali. | Tolong tunggu saya sebentar. | Paki | Tolong // tunggu |  | Paki // hintay
+Pakisulat ang pangalan mo rito. | Tolong tulis namamu di sini. | Paki | Tolong // tulis |  | Paki // sulat
+Pakidala ang mga bag. | Tolong bawakan tas-tasnya. | Paki | Tolong // bawakan |  | Paki // dala
+Pakisabi sa kaniya na may klase. | Tolong katakan kepadanya bahwa ada kelas. | Paki | Tolong // katakan |  | Paki // sabi
+Pakituro po ang daan. | Tolong tunjukkan jalannya, Pak. | Paki | Tolong // tunjukkan |  | Paki // turo
+Pakipatay ng telebisyon. | Tolong matikan televisi. | Paki | Tolong // matikan |  | Paki // patay
+Pakilinis ang mesa. | Tolong bersihkan mejanya. | Paki | Tolong // bersihkan |  | Paki // linis
+Pakitingin kung tama ito. | Tolong lihat apakah ini benar. | Paki | Tolong // lihat |  | Paki // tingin
+#16 [2warna]
+Bawal magparada sa harap ng gate. | Dilarang parkir di depan gerbang. | Bawal | Dilarang // parkir |  | Bawal // magparada
+Puwede ka nang umuwi. | Kamu sudah boleh pulang. | Puwede | boleh // pulang |  | Puwede // umuwi
+Maaari ninyong gamitin ang telepon. | Kalian boleh memakai telepon. | Maaari | boleh // memakai |  | Maaari // gamitin
+Bawal maingay sa aklatan. | Dilarang berisik di perpustakaan. | Bawal | Dilarang // berisik |  | Bawal // maingay
+Puwede bang makita ang menu? | Bolehkah melihat menunya? | Puwede | Bolehkah // melihat |  | Puwede // makita
+Bawal kumain sa loob ng bus. | Dilarang makan di dalam bus. | Bawal | Dilarang // makan |  | Bawal // kumain
+Maaari po ba kayong maghintay? | Bisakah Bapak menunggu? | Maaari | Bisakah // menunggu |  | Maaari // maghintay
+Puwede kang sumama sa amin. | Kamu boleh ikut kami. | Puwede | boleh // ikut |  | Puwede // sumama
+Bawal ang aso rito. | Anjing dilarang di sini. | Bawal | dilarang // Anjing |  | Bawal // aso
+Puwede bang humiram ng bolpen? | Bolehkah meminjam bolpoin? | Puwede | Bolehkah // meminjam |  | Puwede // humiram
+Bawal tumawid dito. | Dilarang menyeberang di sini. | Bawal | Dilarang // menyeberang |  | Bawal // tumawid
+Maaari na tayong magsimula. | Kita sudah boleh mulai. | Maaari | boleh // mulai |  | Maaari // magsimula
+Puwede bang magbayad bukas? | Bolehkah membayar besok? | Puwede | Bolehkah // membayar |  | Puwede // magbayad
+Bawal pumasok ang mga bata. | Anak-anak dilarang masuk. | Bawal | dilarang // masuk |  | Bawal // pumasok
+Puwede mong kunin ang isa. | Kamu boleh mengambil satu. | Puwede | boleh // mengambil |  | Puwede // kunin
+#17 [2warna]
+Namasyal ang mag-ama sa parke. | Ayah dan anak itu berjalan-jalan di taman. | mag-ama | Ayah dan anak // taman |  | mag-ama // parke
+Nagluluto ang mag-ina sa kusina. | Ibu dan anak itu memasak di dapur. | mag-ina | Ibu dan anak // dapur |  | mag-ina // kusina
+Magkaklase tayo noon sa Cebu. | Dulu kita teman sekelas di Cebu. | Magkaklase | teman sekelas // kita |  | Magkaklase // tayo
+Magkapitbahay ang pamilya namin. | Keluarga kami bertetangga. | Magkapitbahay | bertetangga // Keluarga |  | Magkapitbahay // pamilya
+Kumakain ang mag-asawa sa restawran. | Suami istri itu makan di restoran. | mag-asawa | Suami istri // restoran |  | mag-asawa // restawran
+Magpinsan sila ni Maria. | Dia dan Maria sepupu. | Magpinsan | sepupu // Dia |  | Magpinsan // sila
+Nangingisda ang maglolo sa ilog. | Kakek dan cucu itu memancing di sungai. | maglolo | Kakek dan cucu // sungai |  | maglolo // ilog
+Magkasama kami sa trabaho. | Kami bersama-sama di tempat kerja. | Magkasama | bersama-sama // Kami |  | Magkasama // kami
+Tumatawa ang magkapatid sa kuwarto. | Kakak beradik itu tertawa di kamar. | magkapatid | Kakak beradik // kamar |  | magkapatid // kuwarto
+Magkaibigan ang aso at pusa namin. | Anjing dan kucing kami berteman. | Magkaibigan | berteman // Anjing |  | Magkaibigan // aso
+Mag-ina pala kayo! | Ternyata kalian ibu dan anak! | Mag-ina | ibu dan anak // kalian |  | Mag-ina // kayo
+Magkakapatid silang lima sa bahay. | Mereka berlima bersaudara di rumah itu. | Magkakapatid | bersaudara // berlima |  | Magkakapatid // lima
+Sabay umuwi ang magkaklase kong babae. | Dua teman sekelas perempuan saya pulang bersama. | magkaklase | teman sekelas // perempuan |  | magkaklase // babae
+Naghihintay ang mag-ama sa istasyon. | Ayah dan anak itu menunggu di stasiun. | mag-ama | Ayah dan anak // stasiun |  | mag-ama // istasyon
+Masaya ang mag-anak sa bagong bahay. | Sekeluarga itu bahagia di rumah baru. | mag-anak | Sekeluarga // rumah |  | mag-anak // bahay
+#18 [2warna]
+Taga-Indonesia kami. | Kami orang Indonesia. | Taga | orang // Indonesia |  | Taga // Indonesia
+Tagarito ka ba? | Apakah kamu orang sini? | Taga | orang // sini |  | Taga // rito
+Si Ben ang tagalinis ng opisina. | Ben petugas kebersihan kantor. | taga | petugas // kebersihan |  | taga // linis
+Taga-Davao ang nanay ko. | Ibu saya orang Davao. | Taga | orang // Davao |  | Taga // Davao
+Ako ang tagahugas ng plato. | Saya yang bertugas mencuci piring. | taga | yang bertugas // mencuci |  | taga // hugas
+Tagaprobinsiya ang asawa niya. | Istrinya orang daerah. | Taga | orang // daerah |  | Taga // probinsiya
+Siya ang tagabantay ng tindahan. | Dia petugas penjaga toko. | taga | petugas // penjaga |  | taga // bantay
+Hindi ako tagarito. | Saya bukan orang sini. | taga | orang // sini |  | taga // rito
+Taga-Hapon ang bagong guro. | Guru baru itu orang Jepang. | Taga | orang // Jepang |  | Taga // Hapon
+Si Kuya ang tagahatid sa amin. | Kakak yang bertugas mengantar kami. | taga | yang bertugas // mengantar |  | taga // hatid
+Tagalungsod ang mga pinsan ko. | Sepupu-sepupu saya orang kota. | Taga | orang // kota |  | Taga // lungsod
+Kailangan namin ng tagasalin. | Kami perlu petugas penerjemah. | taga | petugas // penerjemah |  | taga // salin
+Taga-Baguio ang gulay na ito. | Sayur ini berasal dari Baguio. | Taga | berasal dari // Baguio |  | Taga // Baguio
+Siya ang tagaturo ng Ingles. | Dia yang bertugas mengajar bahasa Inggris. | taga | yang bertugas // mengajar |  | taga // turo
+Tagakabilang bahay siya. | Dia orang rumah sebelah. | Taga | orang // sebelah |  | Taga // kabilang
+#19 [2warna]
+Bumili ako ng sabong panglaba. | Saya membeli sabun untuk mencuci. | pang | untuk // mencuci |  | pang // laba
+May tubig na pampaligo sa balde. | Ada air untuk mandi di ember. | pampa | untuk // mandi |  | pampa // ligo
+Ito ang sapatos kong pang-opisina. | Ini sepatu saya untuk kantor. | pang | untuk // kantor |  | pang // opisina
+Wala akong pambayad. | Saya tidak punya uang untuk membayar. | pam | untuk // membayar |  | pam // bayad
+Nasaan ang panlinis ng salamin? | Di mana alat pembersih kaca? | pan | alat // pembersih |  | pan // linis
+Panglalaki ang relong ito. | Jam tangan ini untuk pria. | Pang | untuk // pria |  | Pang // lalaki
+Pambata ang librong iyan. | Buku itu untuk anak-anak. | Pam | untuk // anak-anak |  | Pam // bata
+Bumili siya ng damit na pantulog. | Dia membeli baju untuk tidur. | pan | untuk // tidur |  | pan // tulog
+May pang-ulam ka na ba? | Apakah kamu sudah punya bahan untuk lauk? | pang | untuk // lauk |  | pang // ulam
+Pang-umaga ang klase ko. | Kelas saya untuk waktu pagi. | Pang | untuk // pagi |  | Pang // umaga
+Kulang ang pambaon ko. | Uang untuk bekal saya kurang. | pam | untuk // bekal |  | pam // baon
+Pangdalawahan ang mesang ito. | Meja ini untuk dua orang. | Pang | untuk // dua orang |  | Pang // dalawahan
+Nasaan ang panggupit? | Di mana alat potong? | pang | alat // potong |  | pang // gupit
+Pandagat ang tsinelas na ito. | Sandal ini untuk ke laut. | Pan | untuk // laut |  | Pan // dagat
+May pangregalo na ako kay Lola. | Saya sudah punya sesuatu untuk hadiah Nenek. | pang | untuk // hadiah |  | pang // regalo
+#20 [2warna]
+Pumunta kami sa pasyalan. | Kami pergi ke tempat wisata. | an | tempat // wisata |  | an // pasyal
+Nasa labahan ang sabon. | Sabunnya ada di tempat cuci. | an#1 | tempat // cuci |  | an#1 // labah
+Maraming libro sa aklatan. | Banyak buku di perpustakaan. | an | perpustakaan // buku |  | an // aklat
+Maingay sa inuman sa kanto. | Tempat minum di sudut jalan itu ramai. | an#1 | Tempat // minum |  | an#1 // inum
+Nagtatrabaho siya sa pagawaan. | Dia bekerja di tempat pembuatan barang. | an | tempat // pembuatan |  | an // pagawa
+Naglalaro sila sa palaruan. | Mereka bermain di tempat bermain. | an | tempat // bermain#2 |  | an // palaru
+Sarado ang tindahan ngayon. | Tempat jualan itu tutup hari ini. | han | Tempat // jualan |  | han // tinda
+Nasaan ang hintayan ng bus? | Di mana tempat menunggu bus? | an#3 | tempat // menunggu |  | an#3 // hintay
+Malapit ang sakayan ng dyip. | Tempat naik jip dekat. | an#2 | Tempat // naik |  | an#2 // sakay
+Nasa paliguan si Kuya. | Kakak ada di tempat mandi. | an | tempat // mandi |  | an // paligu
+Dito ang babaan ng bus. | Di sini tempat turun bus. | an#2 | tempat // turun |  | an#2 // baba
+Bukas ang pasukan. | Tempat masuk terbuka. | an#2 | Tempat // masuk |  | an#2 // pasuk
+Malawak ang maisan ni Lolo. | Kebun jagung Kakek luas. | an#2 | Kebun // jagung |  | an#2 // mais
+Puno ang paradahan. | Tempat parkir penuh. | han | Tempat // parkir |  | han // parada
+Nagkita kami sa sinehan. | Kami bertemu di gedung bioskop. | han | gedung // bioskop |  | han // sine
+#21 [2warna]
+Palabiro ang tatay niya. | Ayahnya suka bercanda. | Pala | suka // bercanda |  | Pala // biro
+Hindi ako palainom ng kape. | Saya tidak suka minum kopi. | pala | suka // minum |  | pala // inom
+Palatanong ang batang ito. | Anak ini suka bertanya. | Pala | suka // bertanya |  | Pala // tanong
+Palakain ng gulay si Lola. | Nenek suka makan sayur. | Pala | suka // makan |  | Pala // kain
+Palatawa ang guro namin. | Guru kami suka tertawa. | Pala | suka // tertawa |  | Pala // tawa
+Paladasal ang lola ko. | Nenek saya suka berdoa. | Pala | suka // berdoa |  | Pala // dasal
+Palaaway ang dalawang aso. | Kedua anjing itu suka berkelahi. | Pala | suka // berkelahi |  | Pala // away
+Palaisip siya. | Dia suka berpikir. | Pala | suka // berpikir |  | Pala // isip
+Hindi palasalita si Ben. | Ben tidak suka berbicara. | pala | suka // berbicara |  | pala // salita
+Palabigay ang kapitbahay namin. | Tetangga kami suka memberi. | Pala | suka // memberi |  | Pala // bigay
+Palaiyak ako noong bata. | Waktu kecil saya suka menangis. | Pala | suka // menangis |  | Pala // iyak
+Palaaral ang mga anak nila. | Anak-anak mereka suka belajar. | Pala | suka // belajar |  | Pala // aral
+Palakanta siya sa banyo. | Dia suka bernyanyi di kamar mandi. | Pala | suka // bernyanyi |  | Pala // kanta
+Palatulong si Kuya sa bahay. | Kakak suka membantu di rumah. | Pala | suka // membantu |  | Pala // tulong
+Palakuwento si Lolo. | Kakek suka bercerita. | Pala | suka // bercerita |  | Pala // kuwento
+#22 [2warna]
+Kasinlaki ng bola ang prutas. | Buah itu sebesar bola. | Kasin | se // besar |  | Kasin // laki
+Magkasintaas ang dalawang gusali. | Kedua gedung itu sama tingginya. | Magkasin | sama // tingginya |  | Magkasin // taas
+Kasing-init ngayon ng kahapon. | Hari ini sepanas kemarin. | Kasing | se // panas |  | Kasing // init
+Kasintalino niya ang ate niya. | Dia sepintar kakaknya. | Kasin | se // pintar |  | Kasin // talino
+Magkasinghaba ang mga lapis. | Pensil-pensil itu sama panjangnya. | Magkasing | sama // panjangnya |  | Magkasing // haba
+Kasinlamig ng yelo ang kamay mo. | Tanganmu sedingin es. | Kasin | se // dingin |  | Kasin // lamig
+Kasimbigat ng bato ang bag mo. | Tasmu seberat batu. | Kasim | se // berat |  | Kasim // bigat
+Magkasinlaki ang sapatos natin. | Sepatu kita sama besarnya. | Magkasin | sama // besarnya |  | Magkasin // laki
+Kasintamis ng asukal ang mangga. | Mangganya semanis gula. | Kasin | se // manis |  | Kasin // tamis
+Kasimbilis ng kotse ang motor niya. | Motornya secepat mobil. | Kasim | se // cepat |  | Kasim // bilis
+Magkasingganda ang magkapatid. | Kakak beradik itu sama cantiknya. | Magkasing | sama // cantiknya |  | Magkasing // ganda
+Kasingmahal ng bigas ang harina. | Tepung semahal beras. | Kasing | se // mahal |  | Kasing // mahal
+Kasinlakas niya ang kuya niya. | Dia sekuat kakaknya. | Kasin | se // kuat |  | Kasin // lakas
+Magkasinggaling silang magluto. | Mereka sama pandainya memasak. | Magkasing | sama // pandainya |  | Magkasing // galing
+Kasinluma ng bahay ang puno. | Pohon itu setua rumahnya. | Kasin | se // tua |  | Kasin // luma
+#23 [2warna]
+Tulog yata si Nanay. | Sepertinya Ibu tidur. | yata | Sepertinya // tidur |  | yata // Tulog
+Guro ka pala! | Ternyata kamu guru! | pala | Ternyata // guru |  | pala // Guro
+Masarap nga ang luto niya. | Masakannya memang enak. | nga | memang // enak |  | nga // Masarap
+May sakit yata ang aso. | Sepertinya anjingnya sakit. | yata | Sepertinya // sakit |  | yata // May sakit
+Bukas pala ang eksamen. | Ternyata ujiannya besok. | pala | Ternyata // besok |  | pala // Bukas
+Mahal nga rito. | Di sini memang mahal. | nga | memang // mahal |  | nga // Mahal
+Nawala yata ang susi ko. | Sepertinya kunci saya hilang. | yata | Sepertinya // hilang |  | yata // Nawala
+Dito ka pala nakatira. | Ternyata kamu tinggal di sini. | pala | Ternyata // di sini |  | pala // Dito
+Tama nga siya. | Dia memang benar. | nga | memang // benar |  | nga // Tama
+Sarado na yata ang bangko. | Sepertinya bank sudah tutup. | yata | Sepertinya // tutup |  | yata // Sarado
+Magkapatid pala kayo. | Ternyata kalian bersaudara. | pala | Ternyata // bersaudara |  | pala // Magkapatid
+Mainit nga ngayon. | Hari ini memang panas. | nga#1 | memang // panas |  | nga#1 // Mainit
+Galit yata siya sa akin. | Sepertinya dia marah kepada saya. | yata | Sepertinya // marah |  | yata // Galit
+Madali lang pala ito. | Ternyata ini mudah saja. | pala | Ternyata // mudah |  | pala // Madali
+Siya nga ang tumawag. | Memang dia yang menelepon. | nga | Memang // dia |  | nga // Siya
+#24 [2warna]
+Sana gumaling ka agad. | Semoga kamu cepat sembuh. | Sana | Semoga // sembuh |  | Sana // gumaling
+Sana hindi umulan bukas. | Semoga besok tidak hujan. | Sana | Semoga // hujan |  | Sana // umulan
+Sayang, ubos na ang tiket. | Sayang, tiketnya sudah habis. | Sayang | Sayang // habis |  | Sayang // ubos
+Sana magkita tayo ulit. | Semoga kita bertemu lagi. | Sana | Semoga // bertemu |  | Sana // magkita
+Sana magustuhan mo ang regalo. | Semoga kamu suka hadiahnya. | Sana | Semoga // suka |  | Sana // magustuhan
+Sayang, sarado ang museo ngayon. | Sayang, museumnya tutup hari ini. | Sayang | Sayang // tutup |  | Sayang // sarado
+Sana sinabi mo sa akin. | Seharusnya kamu mengatakannya kepada saya. | Sana | Seharusnya // mengatakannya |  | Sana // sinabi
+Sana pumasa siya sa eksamen. | Semoga dia lulus ujian. | Sana | Semoga // lulus |  | Sana // pumasa
+Sayang ang pagkain, ubusin mo. | Sayang makanannya, habiskanlah. | Sayang | Sayang // makanannya |  | Sayang // pagkain
+Sana ligtas ang biyahe ninyo. | Semoga perjalanan kalian selamat. | Sana | Semoga // selamat |  | Sana // ligtas
+Sana dumating na ang bus. | Semoga busnya segera datang. | Sana | Semoga // datang |  | Sana // dumating
+Sayang, natalo ang koponan natin. | Sayang, tim kita kalah. | Sayang | Sayang // kalah |  | Sayang // natalo
+Sana maaga tayong umalis kanina. | Seharusnya tadi kita berangkat lebih awal. | Sana | Seharusnya // lebih awal |  | Sana // maaga
+Sana masaya ka palagi. | Semoga kamu selalu bahagia. | Sana | Semoga // bahagia |  | Sana // masaya
+Sayang, malayo ang bahay mo. | Sayang, rumahmu jauh. | Sayang | Sayang // jauh |  | Sayang // malayo

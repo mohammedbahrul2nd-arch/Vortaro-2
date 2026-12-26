@@ -106,7 +106,7 @@ Il va au Japon.~il va o ʒa.pɔ̃~Dia pergi ke Jepang.
 Je vends ma voiture.~ʒə vɑ̃ ma vwa.tyʁ~Saya menjual mobil saya.
 Nous attendons le bus.~nu.z‿a.tɑ̃.dɔ̃ lə bys~Kami menunggu bus.
 Il répond vite.~il ʁe.pɔ̃ vit~Dia menjawab dengan cepat.
-= Kata kerja pronominal: se lever, s’appeler|fn.reflexive|Tindakan pada diri sendiri; kata ganti me, te, se, nous, vous mengikuti subjek.|S + me/te/se + V|Salah: *Je lève à sept heures*. Benar: Je me lève à sept heures.|je=me lève; tu=te lèves; il/elle=se lève; nous=nous levons; vous=vous levez; ils/elles=se lèvent
+= Kata kerja pronominal: se lever, s’appeler|fn.pronoun|Tindakan pada diri sendiri; kata ganti me, te, se, nous, vous mengikuti subjek.|S + me/te/se + V|Salah: *Je lève à sept heures*. Benar: Je me lève à sept heures.|je=me lève; tu=te lèves; il/elle=se lève; nous=nous levons; vous=vous levez; ils/elles=se lèvent
 Je me lève tôt.~ʒə mə lɛv to~Saya bangun pagi.
 Tu t’appelles comment ?~ty ta.pɛl kɔ.mɑ̃~Namamu siapa?
 Elle se couche tard.~ɛl sə kuʃ taʁ~Dia tidur larut.
@@ -114,7 +114,7 @@ Elle se couche tard.~ɛl sə kuʃ taʁ~Dia tidur larut.
 Je prends le métro.~ʒə pʁɑ̃ lə me.tʁo~Saya naik metro.
 Ils viennent demain.~il vjɛn də.mɛ̃~Mereka datang besok.
 Tu mets la table.~ty mɛ la tabl~Kamu menata meja.
-= Impératif: perintah dan ajakan|fn.imperative|Bentuk tu, nous, vous tanpa subjek. Pada kata kerja -er, bentuk tu tanpa -s.|V (tu / nous / vous) !|Salah: *Manges ta soupe*. Benar: Mange ta soupe.|tu=Écoute !; nous=Allons !; vous=Écoutez !; negatif=Ne pars pas !
+= Impératif: perintah dan ajakan|fn.command|Bentuk tu, nous, vous tanpa subjek. Pada kata kerja -er, bentuk tu tanpa -s.|V (tu / nous / vous) !|Salah: *Manges ta soupe*. Benar: Mange ta soupe.|tu=Écoute !; nous=Allons !; vous=Écoutez !; negatif=Ne pars pas !
 Écoutez bien.~e.ku.te bjɛ̃~Dengarkan baik-baik.
 Viens ici !~vjɛ̃.z‿i.si~Ke sini!
 Ne parle pas si vite.~nə paʁl pa si vit~Jangan bicara secepat itu.
@@ -128,7 +128,7 @@ Quel âge as-tu ?~kɛl ɑʒ a ty~Berapa umurmu?
 Quelle heure est-il ?~kɛl œʁ ɛ.t‿il~Jam berapa sekarang?
 Quels films aimez-vous ?~kɛl film ɛ.me vu~Film apa yang Anda suka?
 # 4. Urutan Kata, Pertanyaan & Negasi
-= Kata sambung: et, ou, mais, parce que|fn.conjunction|Menghubungkan kata atau kalimat. parce que menjadi parce qu’ sebelum vokal.|A + et / ou / mais / parce que + B|Salah: *ou* (atau) tertukar dengan *où* (di mana).|dan=et; atau=ou; tetapi=mais; karena=parce que
+= Kata sambung: et, ou, mais, parce que|fn.addition|Menghubungkan kata atau kalimat. parce que menjadi parce qu’ sebelum vokal.|A + et / ou / mais / parce que + B|Salah: *ou* (atau) tertukar dengan *où* (di mana).|dan=et; atau=ou; tetapi=mais; karena=parce que
 Un café ou un thé ?~ɛ̃ ka.fe u ɛ̃ te~Kopi atau teh?
 Je reste parce qu’il pleut.~ʒə ʁɛst paʁs kil plø~Saya tinggal karena hujan.
 C’est petit mais joli.~sɛ pə.ti mɛ ʒɔ.li~Kecil tetapi cantik.
@@ -146,3 +146,33 @@ Ici, on parle français.~i.si ɔ̃ paʁl fʁɑ̃.sɛ~Di sini orang berbicara bah
 Je viens de manger.~ʒə vjɛ̃ də mɑ̃.ʒe~Saya baru saja makan.
 Il vient d’arriver.~il vjɛ̃ da.ʁi.ve~Dia baru saja tiba.
 Nous venons de finir.~nu və.nɔ̃ də fi.niʁ~Kami baru saja selesai.
+# 1. Kata Kerja & Konjugasi Dasar
+= Passé composé dengan avoir|fn.tense|Kejadian lampau yang sudah selesai: avoir + participe passé. -er → -é, -ir → -i, -re → -u.|S + avoir + participe passé|Salah: *J’ai mangé pas*. Benar: Je n’ai pas mangé.|-er=parlé; -ir=fini; -re=vendu; tak teratur=fait, pris, vu, eu, été, mis
+J’ai mangé une pomme.~ʒe mɑ̃.ʒe yn pɔm~Saya sudah makan apel.
+Tu as fini ?~ty a fi.ni~Kamu sudah selesai?
+Nous avons vu un film.~nu.z‿a.vɔ̃ vy ɛ̃ film~Kami menonton film.
+= Passé composé dengan être|fn.tense|Verba gerak dan perubahan (aller, venir, partir, arriver, naître…) serta verba pronominal memakai être; participe mengikuti subjek.|S + être + participe passé (e/s)|Salah: *J’ai allé*. Benar: Je suis allé(e).|laki-laki=il est allé; perempuan=elle est allée; jamak=ils sont allés; pronominal=je me suis levé(e)
+Je suis allé au marché.~ʒə sɥi.z‿a.le o maʁ.ʃe~Saya pergi ke pasar.
+Elle est arrivée hier.~ɛl ɛ.t‿a.ʁi.ve jɛʁ~Dia tiba kemarin.
+Ils sont partis tôt.~il sɔ̃ paʁ.ti to~Mereka berangkat pagi-pagi.
+= partir, sortir, dormir|fn.tense|Verba -ir yang kehilangan konsonan akhir akar pada bentuk tunggal.|je pars · nous partons|Salah: *je dormis* untuk kala kini. Benar: je dors.|partir=je pars, il part, nous partons, ils partent; sortir=je sors, nous sortons; dormir=je dors, nous dormons
+Je dors huit heures.~ʒə dɔʁ ɥi.t‿œʁ~Saya tidur delapan jam.
+Le train part à midi.~lə tʁɛ̃ paʁ a mi.di~Keretanya berangkat pukul dua belas siang.
+Nous sortons ce soir.~nu sɔʁ.tɔ̃ sə swaʁ~Kami keluar malam ini.
+= aimer, adorer, préférer + infinitif|fn.preference|Menyatakan kesukaan pada kegiatan atau benda (artikel tentu).|aimer / adorer / préférer / détester + infinitif / le, la, les + N|Salah: *J’aime de lire*. Benar: J’aime lire.|suka=j’aime; sangat suka=j’adore; lebih suka=je préfère; benci=je déteste
+J’aime lire.~ʒɛm liʁ~Saya suka membaca.
+Elle adore danser.~ɛl a.dɔʁ dɑ̃.se~Dia sangat suka menari.
+Je préfère le thé.~ʒə pʁe.fɛʁ lə te~Saya lebih suka teh.
+= il faut + infinitif: harus|fn.oblig|Keharusan umum; hanya dengan il. Dengan nomina berarti «diperlukan».|il faut + infinitif / N|Salah: *je faut*. Untuk orang tertentu pakai devoir.|positif=il faut partir; negatif=il ne faut pas fumer; nomina=il faut du lait
+Il faut partir.~il fo paʁ.tiʁ~Harus berangkat.
+Il ne faut pas fumer ici.~il nə fo pa fy.me i.si~Tidak boleh merokok di sini.
+Il faut deux œufs.~il fo dø.z‿ø~Diperlukan dua telur.
+# 5. Angka, Waktu, & Tanggal
+= Angka: 21, 70, 80, 90|fn.number|et pada 21, 31, 41, 51, 61, 71; 70 = 60 + 10, 80 = 4 × 20, 90 = 80 + 10. Urutan: + -ième.|puluhan + (et) + satuan|quatre-vingts ber-s hanya bila tidak diikuti angka lain.|21=vingt et un; 70=soixante-dix; 80=quatre-vingts; 90=quatre-vingt-dix; urutan=premier, deuxième, troisième
+J’ai vingt et un ans.~ʒe vɛ̃.t‿e ɛ̃.n‿ɑ̃~Umur saya dua puluh satu tahun.
+Ça coûte soixante-dix euros.~sa kut swa.sɑ̃t.dis ø.ʁo~Harganya tujuh puluh euro.
+Il habite au troisième étage.~il a.bit o tʁwa.zjɛ.m‿e.taʒ~Dia tinggal di lantai tiga.
+= Kekerapan & waktu: toujours, souvent, jamais|fn.time|Keterangan kekerapan ditaruh sesudah verba; hier, aujourd’hui, demain di awal atau akhir.|S + V + toujours / souvent / parfois · ne … jamais|Salah: *Je jamais mange*. Benar: Je ne mange jamais.|selalu=toujours; sering=souvent; kadang=parfois; tidak pernah=ne … jamais
+Je mange souvent ici.~ʒə mɑ̃ʒ su.vɑ̃ i.si~Saya sering makan di sini.
+Il ne boit jamais de café.~il nə bwa ʒa.mɛ də ka.fe~Dia tidak pernah minum kopi.
+Demain, je travaille.~də.mɛ̃ ʒə tʁa.vaj~Besok saya bekerja.

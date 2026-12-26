@@ -7,16 +7,16 @@ Ustedes son muy amables.~Kalian sangat baik hati.
 Estoy en mi casa.~Saya ada di rumah saya.
 ¿Cómo estás hoy?~Apa kabarmu hari ini?
 El café está caliente.~Kopinya panas.
-= hay: ada|fn.existence|Menyatakan keberadaan sesuatu yang belum tertentu. Bentuknya sama untuk tunggal dan jamak.|hay + un/una/angka/nomina|Salah: *Hay el banco*. Benar: Ahí está el banco.|tunggal=hay un libro; jamak=hay dos libros; negatif=no hay
+= hay: ada|fn.exist|Menyatakan keberadaan sesuatu yang belum tertentu. Bentuknya sama untuk tunggal dan jamak.|hay + un/una/angka/nomina|Salah: *Hay el banco*. Benar: Ahí está el banco.|tunggal=hay un libro; jamak=hay dos libros; negatif=no hay
 Hay un banco aquí.~Ada bank di sini.
 Hay tres sillas.~Ada tiga kursi.
 ¿Hay leche en el refrigerador?~Apakah ada susu di kulkas?
 # 2. Nomina & Artikel
-= Artikel & gender: el, la, un, una|fn.determiner|Setiap nomina bergender maskulin (el, un) atau feminin (la, una).|artikel + nomina|Salah: *la problema*. Benar: el problema.|maskulin=el / un; feminin=la / una; jamak=los / las, unos / unas
+= Artikel & gender: el, la, un, una|fn.article|Setiap nomina bergender maskulin (el, un) atau feminin (la, una).|artikel + nomina|Salah: *la problema*. Benar: el problema.|maskulin=el / un; feminin=la / una; jamak=los / las, unos / unas
 El perro es negro.~Anjing itu hitam.
 La puerta está abierta.~Pintu itu terbuka.
 Tengo una hermana.~Saya punya satu saudara perempuan.
-= Jamak nomina: -s, -es, -ces|fn.plural|Akhiran vokal +s, konsonan +es, z menjadi -ces.|los/las + nomina jamak|Salah: *los lápizes*. Benar: los lápices.|vokal=libro → libros; konsonan=flor → flores; z=lápiz → lápices
+= Jamak nomina: -s, -es, -ces|fn.number|Akhiran vokal +s, konsonan +es, z menjadi -ces.|los/las + nomina jamak|Salah: *los lápizes*. Benar: los lápices.|vokal=libro → libros; konsonan=flor → flores; z=lápiz → lápices
 Los niños juegan mucho.~Anak-anak banyak bermain.
 Las flores son bonitas.~Bunga-bunga itu cantik.
 Necesito dos lápices.~Saya perlu dua pensil.
@@ -34,7 +34,7 @@ Ellos beben mucha agua.~Mereka minum banyak air.
 Me gusta el chocolate.~Saya suka cokelat.
 ¿Te gustan los gatos?~Apakah kamu suka kucing?
 Nos gusta bailar salsa.~Kami suka menari salsa.
-= Kalimat negatif dengan no|fn.negation|No diletakkan tepat sebelum kata kerja (atau sebelum kata ganti objek).|S + no + verba|Salah: *Yo tengo no*. Benar: No tengo.|dasar=no + verba; tidak pernah=nunca; juga tidak=tampoco
+= Kalimat negatif dengan no|fn.neg|No diletakkan tepat sebelum kata kerja (atau sebelum kata ganti objek).|S + no + verba|Salah: *Yo tengo no*. Benar: No tengo.|dasar=no + verba; tidak pernah=nunca; juga tidak=tampoco
 No tengo dinero hoy.~Saya tidak punya uang hari ini.
 Ella no come carne.~Dia tidak makan daging.
 No quiero salir.~Saya tidak mau keluar.
@@ -62,7 +62,7 @@ Quiero un vaso de agua.~Saya mau segelas air.
 ¿Puedes ayudarme?~Bisakah kamu membantu saya?
 Ella duerme ocho horas.~Dia tidur delapan jam.
 # 4. Pola Kalimat
-= Kata kerja refleksif dasar|fn.reflexive|Tindakan yang dilakukan pada diri sendiri, memakai me, te, se, nos sebelum kata kerja.|me/te/se/nos/se + kata kerja|Salah: *Yo levanto a las seis*. Benar: Me levanto a las seis.|yo=me levanto; tú=te levantas; él/ella/usted=se levanta; nosotros=nos levantamos; ellos/ustedes=se levantan
+= Kata kerja refleksif dasar|fn.pronoun|Tindakan yang dilakukan pada diri sendiri, memakai me, te, se, nos sebelum kata kerja.|me/te/se/nos/se + kata kerja|Salah: *Yo levanto a las seis*. Benar: Me levanto a las seis.|yo=me levanto; tú=te levantas; él/ella/usted=se levanta; nosotros=nos levantamos; ellos/ustedes=se levantan
 Me levanto a las seis.~Saya bangun pukul enam.
 ¿Cómo te llamas?~Siapa namamu?
 Los niños se bañan temprano.~Anak-anak mandi pagi-pagi.
@@ -77,11 +77,11 @@ Mi tío es cocinero.~Paman saya koki.
 Mi tío está en la cocina.~Paman saya ada di dapur.
 La nieve es fría.~Salju itu dingin.
 # 2. Nomina & Artikel
-= Kata ganti milik: mi, tu, su, nuestro|fn.possessive|Diletakkan sebelum nomina. Mi, tu, su mengikuti jumlah; nuestro juga mengikuti gender.|posesif + nomina|Salah: *mi padres*. Benar: mis padres.|saya=mi / mis; kamu=tu / tus; dia, Anda, mereka=su / sus; kami=nuestro / nuestra / nuestros / nuestras
+= Kata ganti milik: mi, tu, su, nuestro|fn.possession|Diletakkan sebelum nomina. Mi, tu, su mengikuti jumlah; nuestro juga mengikuti gender.|posesif + nomina|Salah: *mi padres*. Benar: mis padres.|saya=mi / mis; kamu=tu / tus; dia, Anda, mereka=su / sus; kami=nuestro / nuestra / nuestros / nuestras
 Mi nombre es Lucía.~Nama saya Lucía.
 ¿Cuál es tu número?~Berapa nomormu?
 Nuestros hijos están aquí.~Anak-anak kami ada di sini.
-= Kata tunjuk: este, ese, aquel|fn.demonstrative|Este untuk yang dekat, ese agak jauh, aquel jauh. Bentuknya mengikuti gender dan jumlah.|kata tunjuk + nomina|Salah: *esto libro*. Benar: este libro.|dekat=este / esta / estos / estas; agak jauh=ese / esa / esos / esas; jauh=aquel / aquella / aquellos / aquellas
+= Kata tunjuk: este, ese, aquel|fn.pronoun|Este untuk yang dekat, ese agak jauh, aquel jauh. Bentuknya mengikuti gender dan jumlah.|kata tunjuk + nomina|Salah: *esto libro*. Benar: este libro.|dekat=este / esta / estos / estas; agak jauh=ese / esa / esos / esas; jauh=aquel / aquella / aquellos / aquellas
 Este pan es fresco.~Roti ini segar.
 Esa bolsa es mía.~Tas itu punya saya.
 Aquel cerro es muy alto.~Bukit yang di sana itu sangat tinggi.
@@ -90,7 +90,7 @@ Aquel cerro es muy alto.~Bukit yang di sana itu sangat tinggi.
 ¿Qué hora es?~Jam berapa sekarang?
 Es la una y media.~Sekarang pukul setengah dua.
 Hoy hace mucho calor.~Hari ini panas sekali.
-= Preposisi tempat: en, sobre, debajo de|fn.location|Menyatakan letak benda, biasanya bersama estar.|estar + preposisi + tempat|Salah: *al lado el banco*. Benar: al lado del banco.|di=en; di atas=sobre / encima de; di bawah=debajo de; di sebelah=al lado de; dekat/jauh=cerca de / lejos de; depan/belakang=delante de / detrás de
+= Preposisi tempat: en, sobre, debajo de|fn.place|Menyatakan letak benda, biasanya bersama estar.|estar + preposisi + tempat|Salah: *al lado el banco*. Benar: al lado del banco.|di=en; di atas=sobre / encima de; di bawah=debajo de; di sebelah=al lado de; dekat/jauh=cerca de / lejos de; depan/belakang=delante de / detrás de
 El gato está debajo de la cama.~Kucing itu ada di bawah tempat tidur.
 La farmacia está al lado del banco.~Apotek itu di sebelah bank.
 Mi casa está cerca del mercado.~Rumah saya dekat pasar.
@@ -99,7 +99,7 @@ Mi casa está cerca del mercado.~Rumah saya dekat pasar.
 ¿Usted habla inglés?~Apakah Anda berbicara bahasa Inggris?
 Yo cocino y tú lavas.~Saya memasak dan kamu mencuci.
 Nosotras somos primas.~Kami bersepupu.
-= Gabungan al & del|fn.determiner|A + el menjadi al; de + el menjadi del. Tidak berlaku untuk la, los, las.|a + el = al; de + el = del|Salah: *Voy a el centro*. Benar: Voy al centro.|a + el=al; de + el=del; a + la=a la; de + la=de la
+= Gabungan al & del|fn.article|A + el menjadi al; de + el menjadi del. Tidak berlaku untuk la, los, las.|a + el = al; de + el = del|Salah: *Voy a el centro*. Benar: Voy al centro.|a + el=al; de + el=del; a + la=a la; de + la=de la
 Vamos al centro.~Kami pergi ke pusat kota.
 Es el carro del maestro.~Itu mobil Pak Guru.
 Regreso del trabajo a las siete.~Saya pulang dari kerja pukul tujuh.
@@ -108,12 +108,12 @@ Regreso del trabajo a las siete.~Saya pulang dari kerja pukul tujuh.
 Hago la tarea en la tarde.~Saya mengerjakan PR sore hari.
 Salgo de casa temprano.~Saya keluar rumah pagi-pagi.
 No sé su nombre.~Saya tidak tahu namanya.
-= saber vs conocer|fn.knowledge|Saber untuk fakta dan keterampilan; conocer untuk kenal orang atau tempat.|saber + fakta / infinitif; conocer + orang / tempat|Salah: *Sé a María*. Benar: Conozco a María.|fakta=Sé la verdad.; keterampilan=Sé nadar.; orang=Conozco a Luis.; tempat=Conozco Puebla.
+= saber vs conocer|fn.ability|Saber untuk fakta dan keterampilan; conocer untuk kenal orang atau tempat.|saber + fakta / infinitif; conocer + orang / tempat|Salah: *Sé a María*. Benar: Conozco a María.|fakta=Sé la verdad.; keterampilan=Sé nadar.; orang=Conozco a Luis.; tempat=Conozco Puebla.
 ¿Sabes dónde está?~Kamu tahu di mana itu?
 Conozco a tu primo.~Saya kenal sepupumu.
 Mi abuela sabe cocinar.~Nenek saya bisa memasak.
 # 4. Pola Kalimat
-= querer, poder, deber + infinitif|fn.modal|Kata kerja pertama dikonjugasi, kata kerja kedua tetap bentuk dasar.|quiero / puedo / debo + infinitif|Salah: *Quiero como*. Benar: Quiero comer.|mau=querer; bisa, boleh=poder; sebaiknya, harus=deber; harus=tener que
+= querer, poder, deber + infinitif|fn.ability|Kata kerja pertama dikonjugasi, kata kerja kedua tetap bentuk dasar.|quiero / puedo / debo + infinitif|Salah: *Quiero como*. Benar: Quiero comer.|mau=querer; bisa, boleh=poder; sebaiknya, harus=deber; harus=tener que
 Quiero aprender español.~Saya mau belajar bahasa Spanyol.
 ¿Puedo pasar?~Bolehkah saya masuk?
 Debes descansar más.~Kamu sebaiknya lebih banyak istirahat.
@@ -121,7 +121,7 @@ Debes descansar más.~Kamu sebaiknya lebih banyak istirahat.
 Estoy muy cansada.~Saya sangat lelah.
 Tengo muchos primos.~Saya punya banyak sepupu.
 Llueve mucho en julio.~Banyak turun hujan pada bulan Juli.
-= Kata sambung: y, o, pero, porque|fn.conjunction|Menghubungkan kata atau kalimat. Porque (sebab) berbeda dari por qué (mengapa).|A + y / o / pero / porque + B|Salah: *No voy por qué llueve*. Benar: porque llueve.|dan=y; atau=o; tetapi=pero; karena=porque
+= Kata sambung: y, o, pero, porque|fn.addition|Menghubungkan kata atau kalimat. Porque (sebab) berbeda dari por qué (mengapa).|A + y / o / pero / porque + B|Salah: *No voy por qué llueve*. Benar: porque llueve.|dan=y; atau=o; tetapi=pero; karena=porque
 ¿Quieres té o café?~Kamu mau teh atau kopi?
 Es pequeño pero cómodo.~Kecil tetapi nyaman.
 No salgo porque llueve.~Saya tidak keluar karena hujan.
@@ -136,7 +136,7 @@ Estoy comiendo.~Saya sedang makan.
 ¿Qué estás haciendo?~Kamu sedang apa?
 Los niños están jugando.~Anak-anak sedang bermain.
 # 4. Pola Kalimat
-= también dan tampoco|fn.agreement|También mengiyakan kalimat positif; tampoco mengiyakan kalimat negatif.|S + también / tampoco|Salah: *Yo también no*. Benar: Yo tampoco.|positif=también; negatif=tampoco; setuju=Yo también. / A mí también.
+= también dan tampoco|fn.addition|También mengiyakan kalimat positif; tampoco mengiyakan kalimat negatif.|S + también / tampoco|Salah: *Yo también no*. Benar: Yo tampoco.|positif=también; negatif=tampoco; setuju=Yo también. / A mí también.
 Yo también quiero café.~Saya juga mau kopi.
 Ella tampoco está aquí.~Dia juga tidak ada di sini.
 —No tengo hambre. —Yo tampoco.~—Saya tidak lapar. —Saya juga tidak.
@@ -146,7 +146,42 @@ Este regalo es para ti.~Hadiah ini untukmu.
 ¿Vienes conmigo?~Kamu ikut denganku?
 A mí me gusta el té.~Kalau saya, suka teh.
 # 4. Pola Kalimat
-= más … que, menos … que|fn.comparison|Membandingkan dua hal. Mejor (lebih baik) dan peor (lebih buruk) tidak memakai más.|más / menos + sifat + que|Salah: *más bueno* untuk mutu. Benar: mejor.|lebih=más … que; kurang=menos … que; sama=tan … como; lebih baik=mejor que
+= más … que, menos … que|fn.compare|Membandingkan dua hal. Mejor (lebih baik) dan peor (lebih buruk) tidak memakai más.|más / menos + sifat + que|Salah: *más bueno* untuk mutu. Benar: mejor.|lebih=más … que; kurang=menos … que; sama=tan … como; lebih baik=mejor que
 Luis es más alto que Ana.~Luis lebih tinggi daripada Ana.
 El bus es menos caro que el taxi.~Bus tidak semahal taksi.
 Mi casa es tan grande como tu casa.~Rumah saya sebesar rumahmu.
+# 4. Pola Kalimat
+= Objek langsung: lo, la, los, las|fn.pronoun|Mengganti benda atau orang yang sudah disebut; ditaruh sebelum verba yang dikonjugasi atau menempel pada infinitif.|lo / la / los / las + verba|Salah: *Compro lo*. Benar: Lo compro.|saya=me; kamu=te; dia, benda=lo / la; kami=nos; mereka, benda-benda=los / las
+¿El pan? Lo compro yo.~Rotinya? Saya yang membelinya.
+No la conozco.~Saya tidak mengenalnya (perempuan).
+Los libros los tiene Ana.~Buku-bukunya ada pada Ana.
+= para + infinitivo dan para + orang|fn.purpose|Tujuan (untuk melakukan) atau penerima.|para + infinitivo · para + orang|Salah: *por estudiar* untuk tujuan. Benar: para estudiar.|tujuan=para aprender; penerima=para mi mamá; bertanya=¿para qué?
+Estudio para aprender.~Saya belajar supaya pandai.
+Compro flores para mi mamá.~Saya membeli bunga untuk ibu saya.
+¿Para qué es esto?~Ini untuk apa?
+= creo que, pienso que; que = yang|fn.clause|Pendapat: creer/pensar que + presente. que juga berarti «yang» untuk orang dan benda.|creo que + kalimat · N + que + verba|que tidak boleh dihilangkan.|pendapat=creo que es caro; yang=el libro que leo
+Creo que es muy caro.~Saya pikir itu sangat mahal.
+El señor que habla es mi tío.~Bapak yang berbicara itu paman saya.
+Pienso que tienes razón.~Saya pikir kamu benar.
+# 2. Nomina & Artikel
+= Sifat kebangsaan: mexicano, inglés|fn.adjective|Berakhiran -o/-a berubah biasa; berakhiran konsonan + a untuk feminin. Ditulis huruf kecil.|ser + kebangsaan|Salah: *Soy Mexicano* (huruf besar).|-o=mexicano / mexicana; konsonan=inglés / inglesa; tetap=estadounidense
+Soy indonesia.~Saya orang Indonesia (perempuan).
+Mi maestro es mexicano.~Guru saya orang Meksiko.
+Ella es inglesa.~Dia orang Inggris.
+= Superlatif: -ísimo, muy|fn.degree|Menyatakan «sangat»: muy + sifat, atau sifat + -ísimo.|akar sifat + ísimo/a/os/as|Salah: *muy buenísimo*. Pilih salah satu.|bueno=buenísimo; caro=carísimo; rico=riquísimo
+La comida está riquísima.~Makanannya enak sekali.
+Este hotel es carísimo.~Hotel ini mahal sekali.
+Hoy estoy cansadísimo.~Hari ini saya capek sekali.
+= esto, eso, aquello; aquí, ahí, allí|fn.pronoun|Bentuk netral untuk hal yang belum disebut namanya; tidak pernah di depan nomina. Tempatnya aquí, ahí, allí (Meksiko juga acá, allá).|¿Qué es esto?|Salah: *esto libro*. Benar: este libro.|dekat=esto, aquí; agak jauh=eso, ahí; jauh=aquello, allí / allá
+¿Qué es esto?~Apa ini?
+Eso no me gusta.~Itu saya tidak suka.
+El baño está allá.~Kamar mandinya di sana.
+# 6. Waktu, Cuaca & Tempat
+= Angka dan urutan: veintiuno, primero|fn.number|16–29 satu kata; mulai 31 dengan y. uno → un sebelum maskulin; primero, tercero → primer, tercer.|angka + N · urutan + N|cien sendirian, ciento + angka: ciento dos.|16–29=dieciséis, veintidós; 31+=treinta y uno; urutan=primero, segundo, tercero … décimo
+Tengo veintiún años.~Umur saya dua puluh satu tahun.
+Vivo en el tercer piso.~Saya tinggal di lantai tiga.
+Cuesta ciento cincuenta pesos.~Harganya seratus lima puluh peso.
+= Kekerapan & waktu: siempre, a veces, nunca|fn.time|Kekerapan dan keterangan waktu; nunca di depan verba tanpa no.|siempre / a veces / nunca + verba · no + verba + nunca|Salah: *Nunca no como*. Benar: Nunca como / No como nunca.|selalu=siempre; kadang=a veces; tidak pernah=nunca; sekarang=ahora; kemarin/besok=ayer / mañana
+Siempre desayuno en casa.~Saya selalu sarapan di rumah.
+A veces camino al trabajo.~Kadang-kadang saya berjalan kaki ke kantor.
+Nunca tomo refresco.~Saya tidak pernah minum soda.

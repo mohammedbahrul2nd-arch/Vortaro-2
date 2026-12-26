@@ -1,0 +1,70 @@
+# Kosakata dasar tambahan (di luar 863 konsep awal), level terendah. Kolom sama dengan *_kosakata.txt.
+N:timur|동쪽|해는 동쪽에서 떠요.|Matahari terbit di timur.|
+N:barat|서쪽|해는 서쪽으로 져요.|Matahari terbenam di barat.|
+A:manis|달다|이 차는 달아요.|Teh ini manis.|
+N:hobi|취미|제 취미는 독서예요.|Hobi saya membaca.|
+N:kartu pos|엽서|저는 엽서를 써요.|Saya menulis kartu pos.|
+O:lagi|다시|다시 말해 주세요.|Tolong ulangi sekali lagi.|
+O:biasanya|보통|저는 보통 여섯 시에 일어나요.|Biasanya saya bangun pukul enam.|보통 = biasanya; juga berarti biasa
+O:nanti|나중에|나중에 올게요.|Saya datang nanti.|
+O:setiap hari|매일|저는 매일 공부해요.|Saya belajar setiap hari.|
+N:bola|공|아이가 공을 가지고 놀아요.|Anak itu bermain bola.|
+V:merokok|담배를 피우다|그 사람은 담배를 안 피워요.|Dia tidak merokok.|
+V:memperkenalkan|소개하다|제 친구를 소개해요.|Saya memperkenalkan teman saya.|
+V:lahir|태어나다|저는 자카르타에서 태어났어요.|Saya lahir di Jakarta.|
+N:ibu kota|수도|파리는 프랑스의 수도예요.|Paris adalah ibu kota Prancis.|
+N:yogurt|요구르트|저는 요구르트를 먹어요.|Saya makan yogurt.|
+N:majalah|잡지|어머니가 잡지를 읽어요.|Ibu membaca majalah.|
+N:huruf|글자|이 단어는 다섯 글자예요.|Kata ini punya lima huruf.|
+N:teks|글|이 글을 읽으세요.|Bacalah teks ini.|글 = tulisan/teks; 글자 = huruf
+N:papan tulis|칠판|선생님이 칠판에 써요.|Guru menulis di papan tulis.|
+N:teater|극장|우리는 극장에 가요.|Kami pergi ke teater.|
+N:kebun binatang|동물원|아이들이 동물원에 있어요.|Anak-anak ada di kebun binatang.|
+O:lusa|모레|모레는 일요일이에요.|Lusa hari Minggu.|
+N:bangunan|건물|이 건물은 아주 높아요.|Bangunan ini sangat tinggi.|
+N:pesan|메시지|저는 메시지를 써요.|Saya menulis pesan.|
+N:informasi|정보|이 정보는 중요해요.|Informasi ini penting.|
+N:formulir|신청서|이 신청서를 쓰세요.|Isilah formulir ini.|
+O:paling|제일|그 학생이 반에서 제일 커요.|Dia anak paling tinggi di kelas.|
+N:latihan|연습|이 연습은 쉬워요.|Latihan ini mudah.|
+N:contoh|예문|예문을 하나 쓰세요.|Tulislah satu contoh.|
+N:ukuran|사이즈|이 사이즈는 너무 작아요.|Ukuran ini terlalu kecil.|
+O:sendirian|혼자|저는 혼자 살아요.|Saya tinggal sendirian.|
+N:kilogram|킬로그램|사과 일 킬로그램 주세요.|Tolong satu kilogram apel.|
+N:liter|리터|우유 일 리터를 사요.|Saya membeli satu liter susu.|
+N:meter|미터|책상은 일 미터예요.|Meja ini panjangnya satu meter.|
+N:kilometer|킬로미터|여기에서 이 킬로미터예요.|Jaraknya dua kilometer.|
+N:sejarah|역사|저는 역사를 공부해요.|Saya belajar sejarah.|
+N:matematika|수학|저는 수학을 좋아해요.|Saya suka matematika.|
+N:bagasi|짐|제 짐이 어디에 있어요?|Di mana bagasi saya?|
+N:tempat duduk|자리|이 자리는 비어 있어요.|Tempat duduk ini kosong.|
+O:dari mana|어디에서|어디에서 왔어요?|Kamu dari mana?|
+A:gratis|무료|이 표는 무료예요.|Tiket ini gratis.|
+N:bahasa inggris|영어|저는 영어를 해요.|Saya berbicara bahasa Inggris.|
+N:indonesia|인도네시아|저는 인도네시아에 살아요.|Saya tinggal di Indonesia.|
+N:kali|번|하루에 두 번 커피를 마셔요.|Saya minum kopi dua kali sehari.|bilangan asli + 번: 한 번, 두 번
+N:kewarganegaraan|국적|국적이 어디예요?|Apa kewarganegaraan Anda?|
+N:jurnalis|기자|아버지는 기자예요.|Ayah saya jurnalis.|
+N:roti lapis|샌드위치|저는 샌드위치를 먹어요.|Saya makan roti lapis.|
+N:angka|숫자|숫자 오를 쓰세요.|Tulislah angka lima.|
+N:bahasa asing|외국어|그 사람은 외국어 두 개를 해요.|Dia berbicara dua bahasa asing.|
+N:bola basket|농구|우리는 농구를 해요.|Kami bermain bola basket.|
+N:percakapan|대화|대화를 들으세요.|Dengarkan percakapan ini.|
+N:tahun lalu|작년|작년에 발리에 있었어요.|Tahun lalu saya di Bali.|
+N:tahun depan|내년|내년에 일본에 가요.|Tahun depan saya pergi ke Jepang.|
+N:toko buku|서점|서점은 역 근처에 있어요.|Toko buku itu dekat stasiun.|
+N:ruang kelas|교실|교실이 커요.|Ruang kelas ini besar.|
+N:pizza|피자|우리는 피자를 먹어요.|Kami makan pizza.|
+N:kakak laki-laki|오빠|오빠는 대학생이에요.|Kakak laki-laki saya mahasiswa.|dipakai perempuan; laki-laki memakai 형
+N:kakak laki-laki|형|형은 대학생이에요.|Kakak laki-laki saya mahasiswa.|dipakai laki-laki; perempuan memakai 오빠
+N:kakak perempuan|언니|언니는 선생님이에요.|Kakak perempuan saya guru.|dipakai perempuan; laki-laki memakai 누나
+N:kakak perempuan|누나|누나는 선생님이에요.|Kakak perempuan saya guru.|dipakai laki-laki; perempuan memakai 언니
+N:adik laki-laki|남동생|남동생은 열 살이에요.|Adik laki-laki saya sepuluh tahun.|
+N:adik perempuan|여동생|저는 여동생이 있어요.|Saya punya adik perempuan.|
+N:ranjang|침대|고양이가 침대에서 자요.|Kucing tidur di ranjang.|
+A:lama|오래되다|그 집은 오래됐어요.|Rumah itu sudah lama.|
+N:minggu lalu|지난주|지난주에 비가 왔어요.|Minggu lalu hujan.|
+O:malam ini|오늘 밤|오늘 밤에 집에 있어요.|Malam ini saya di rumah.|
+N:tempat parkir|주차장|주차장이 어디에 있어요?|Di mana tempat parkir?|
+N:pusat kota|시내|저는 시내에 살아요.|Saya tinggal di pusat kota.|
+N:hari libur|휴일|내일은 휴일이에요.|Besok hari libur.|

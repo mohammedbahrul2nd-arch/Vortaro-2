@@ -1,0 +1,686 @@
+# Kalimat kartu grammar Korea TOPIK 1. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu (hanya sorotan).
+# Kolom: kalimat | arti. Diolah tools/gsb_tanda.py -> gsb_src/ko_TOPIK1.txt (jangan edit hasilnya).
+#0
+*저는 [학생]{이에요}.|Saya [siswa].
+*이거는 [커피]{예요}.|Ini [kopi].
+*오늘은 [월요일]{이에요}.|Hari ini [hari Senin].
+제 동생은 [회사원]{이에요}.|Adik saya [karyawan].
+우리 어머니는 [의사]{예요}.|Ibu saya [dokter].
+여기는 우리 [학교]{예요}.|Di sini [sekolah] kami.
+그 사람은 제 [친구]{예요}.|Orang itu [teman] saya.
+이것은 한국 [음식]{이에요}.|Ini [makanan] Korea.
+제 이름은 [사라]{예요}.|Nama saya [Sarah].
+내일은 제 [생일]{이에요}.|Besok [ulang tahun] saya.
+저 건물은 [병원]{이에요}.|Gedung itu [rumah sakit].
+제 취미는 [수영]{이에요}.|Hobi saya [renang].
+민수 씨는 [선생님]{이에요}?|Apakah Minsu [guru]?
+이건 제 [휴대폰]{이에요}.|Ini [ponsel] saya.
+저 가수는 한국 [사람]{이에요}.|Penyanyi itu [orang] Korea.
+여기가 우리 [집]{이에요}.|Di sini [rumah] kami.
+지금은 점심 [시간]{이에요}.|Sekarang [waktu] makan siang.
+이 가방은 [선물]{이에요}.|Tas ini [hadiah].
+#1
+*저는 [회사원]{입니다}.|Saya [karyawan].
+*여기는 [서울]{입니다}.|Di sini [Seoul].
+*[의사]{입니까}?|{Apakah} Anda [dokter]?
+제 이름은 [김민수]{입니다}.|Nama saya [Kim Minsu].
+저는 인도네시아 [사람]{입니다}.|Saya [orang] Indonesia.
+이분은 우리 [선생님]{입니다}.|Beliau [guru] kami.
+오늘은 [토요일]{입니다}.|Hari ini [hari Sabtu].
+다음 역은 [시청]{입니다}.|Stasiun berikutnya [Balai Kota].
+제 직업은 [간호사]{입니다}.|Pekerjaan saya [perawat].
+이곳은 [도서관]{입니다}.|Tempat ini [perpustakaan].
+이것은 무슨 [책]{입니까}?|Ini [buku] apa?
+저분은 [변호사]{입니까}?|{Apakah} beliau [pengacara]?
+회의는 [내일]{입니다}.|Rapatnya [besok].
+저는 대학교 [학생]{입니다}.|Saya [mahasiswa].
+이것은 제 [여권]{입니다}.|Ini [paspor] saya.
+여기는 [화장실]{입니까}?|{Apakah} di sini [toilet]?
+오늘은 제 [생일]{입니다}.|Hari ini [ulang tahun] saya.
+제 고향은 [부산]{입니다}.|Kampung halaman saya [Busan].
+#2
+*저는 [의사]{가 아니에요}.|Saya {bukan} [dokter].
+*이건 제 [가방]{이 아니에요}.|Ini {bukan} [tas] saya.
+*오늘은 [일요일]{이 아니에요}.|Hari ini {bukan} [hari Minggu].
+제 동생은 [대학생]{이 아니에요}.|Adik saya {bukan} [mahasiswa].
+그분은 우리 [선생님]{이 아니에요}.|Beliau {bukan} [guru] kami.
+저는 한국 [사람]{이 아니에요}.|Saya {bukan} [orang] Korea.
+이것은 제 [휴대폰]{이 아니에요}.|Ini {bukan} [ponsel] saya.
+여기는 [은행]{이 아니에요}.|Di sini {bukan} [bank].
+저 사람은 제 [남자 친구]{가 아니에요}.|Orang itu {bukan} [pacar] saya.
+그것은 [커피]{가 아니에요}.|Itu {bukan} [kopi].
+오늘은 제 [생일]{이 아니에요}.|Hari ini {bukan} [ulang tahun] saya.
+민수 씨는 [가수]{가 아니에요}.|Minsu {bukan} [penyanyi].
+이 건물은 [학교]{가 아니에요}.|Gedung ini {bukan} [sekolah].
+우리는 [가족]{이 아닙니다}.|Kami {bukan} [keluarga].
+저는 [회사원]{이 아닙니다}.|Saya {bukan} [karyawan].
+이건 소고기로 만든 [음식]{이 아니에요}.|Ini {bukan} [makanan] dari daging sapi.
+그 영화는 한국 [영화]{가 아니에요}.|Film itu {bukan} [film] Korea.
+내일은 [휴일]{이 아니에요}.|Besok {bukan} [hari libur].
+#3
+*저는 [동생]이 {있어요}.|Saya {punya} [adik].
+*[시간]이 {없어요}.|{Tidak ada} [waktu].
+*[질문]이 {있어요}?|{Ada} [pertanyaan]?
+저는 한국 [친구]가 {있어요}.|Saya {punya} [teman] Korea.
+지금 [돈]이 하나도 {없어요}.|Sekarang saya {tidak punya} [uang] sama sekali.
+오늘 [약속]이 {있어요}?|Hari ini {ada} [janji]?
+저는 [자동차]가 {없어요}.|Saya {tidak punya} [mobil].
+내일 중요한 [시험]이 {있어요}.|Besok {ada} [ujian] penting.
+냉장고에 [우유]가 {없어요}.|Di kulkas {tidak ada} [susu].
+언니는 [아이]가 두 명 {있어요}.|Kakak {punya} dua [anak].
+여기 [화장실]이 {있어요}?|Di sini {ada} [toilet]?
+주말에는 [수업]이 {없어요}.|Akhir pekan {tidak ada} [pelajaran].
+우리 집에 [고양이]가 {있어요}.|Di rumah kami {ada} [kucing].
+저는 [우산]이 {없어요}.|Saya {tidak punya} [payung].
+지금 [시간]이 {있어요}?|Sekarang {ada} [waktu]?
+오후에 [회의]가 {있습니다}.|Siang nanti {ada} [rapat].
+교실에 [학생]이 {없습니다}.|Di kelas {tidak ada} [siswa].
+저는 [형제]가 {없어요}.|Saya {tidak punya} [saudara].
+#4
+*책이 [책상] {위에 있어요}.|Bukunya {ada di atas} [meja].
+*은행은 [병원] {옆에 있어요}.|Bank {ada di sebelah} [rumah sakit].
+*어머니는 [집]{에 없어요}.|Ibu {tidak ada di} [rumah].
+고양이가 [의자] {아래에 있어요}.|Kucing {ada di bawah} [kursi].
+약국은 [학교] {앞에 있어요}.|Apotek {ada di depan} [sekolah].
+휴대폰이 [가방] {안에 있어요}.|Ponselnya {ada di dalam} [tas].
+주차장은 [건물] {뒤에 있어요}.|Tempat parkir {ada di belakang} [gedung].
+아버지는 지금 [회사]{에 있어요}.|Ayah sekarang {ada di} [kantor].
+제 여권이 [방]{에 없어요}.|Paspor saya {tidak ada di} [kamar].
+화장실은 이 [층]{에 있어요}.|Toilet {ada di} [lantai] dua.
+자동차 열쇠가 [책] {밑에 있어요}.|Kunci mobilnya {ada di bawah} [buku].
+우체국은 [은행] {옆에 있어요}?|Apakah kantor pos {ada di sebelah} [bank]?
+동생은 [학교]{에 없어요}.|Adik saya {tidak ada di} [sekolah].
+우유는 [냉장고] {안에 있어요}.|Susunya {ada di dalam} [kulkas].
+버스 정류장은 [호텔] {앞에 있어요}.|Halte bus {ada di depan} [hotel].
+선생님은 [교실]{에 있어요}.|Guru {ada di} [kelas].
+사진이 [벽]{에 있어요}.|Fotonya {ada di} [dinding].
+식당은 [병원] {뒤에 있어요}.|Restoran {ada di belakang} [rumah sakit].
+#5
+*[저]{는} 인도네시아 사람이에요.|[Saya] orang Indonesia.
+*[동생]{은} 키가 커요.|[Adik saya] tinggi.
+*[커피]{는} 좋아하지만 [차]{는} 안 좋아해요.|[Kopi] saya suka, tetapi [teh] tidak.
+[저]{는} 매일 아침에 운동해요.|[Saya] berolahraga setiap pagi.
+[오늘]{은} 날씨가 아주 좋아요.|[Hari ini] cuacanya sangat bagus.
+[우리 집]{은} 학교에서 가까워요.|[Rumah kami] dekat dari sekolah.
+[언니]{는} 은행에서 일해요.|[Kakak] bekerja di bank.
+[이 책]{은} 정말 재미있어요.|[Buku ini] sangat menarik.
+[아버지]{는} 신문을 읽어요.|[Ayah] membaca koran.
+[내일]{은} 시간이 있어요?|[Besok] ada waktu?
+[제 친구]{는} 한국어를 잘해요.|[Teman saya] pandai bahasa Korea.
+[서울]{은} 사람이 많아요.|[Seoul] banyak orangnya.
+[이 식당]{은} 음식이 맛있어요.|[Restoran ini] makanannya enak.
+[저녁]{은} 집에서 먹어요.|[Makan malam] saya makan di rumah.
+[민수 씨]{는} 어디에 살아요?|[Minsu] tinggal di mana?
+[겨울]{은} 너무 추워요.|[Musim dingin] terlalu dingin.
+[선생님]{은} 지금 바빠요.|[Guru] sekarang sibuk.
+[주말]{은} 가족하고 보내요.|[Akhir pekan] saya habiskan dengan keluarga.
+#6
+*[비]{가} 와요.|[Hujan] turun.
+*[누]{가} 왔어요?|[Siapa] yang datang?
+*[날씨]{가} 좋아요.|[Cuacanya] bagus.
+[버스]{가} 아직 안 왔어요.|[Busnya] belum datang.
+어제 [눈]{이} 많이 왔어요.|Kemarin [salju] turun banyak.
+이 식당은 [값]{이} 싸요.|Restoran ini [harganya] murah.
+[머리]{가} 너무 아파요.|[Kepala] saya sangat sakit.
+[동생]{이} 방에서 자요.|[Adik saya] tidur di kamar.
+[제]{가} 전화했어요.|[Saya] yang menelepon.
+저는 [과일]{이} 좋아요.|Saya suka [buah].
+[친구]{가} 저를 도와줘요.|[Teman] membantu saya.
+오늘은 [바람]{이} 불어요.|Hari ini [angin] bertiup.
+[한국어]{가} 어려워요?|Apakah [bahasa Korea] sulit?
+[아이들]{이} 공원에서 놀아요.|[Anak-anak] bermain di taman.
+이 가방은 [색]{이} 예뻐요.|Tas ini [warnanya] cantik.
+[수업]{이} 아홉 시에 시작해요.|[Pelajaran] mulai pukul sembilan.
+우리 집은 [방]{이} 두 개예요.|Rumah kami [kamarnya] dua.
+[기차]{가} 곧 출발해요.|[Keretanya] segera berangkat.
+#7
+*저는 [밥]{을} 먹어요.|Saya makan [nasi].
+*[커피]{를} 마셔요.|Saya minum [kopi].
+*[한국어]{를} 공부해요.|Saya belajar [bahasa Korea].
+언니가 [빵]{을} 만들어요.|Kakak membuat [roti].
+저는 주말에 [영화]{를} 봐요.|Saya menonton [film] pada akhir pekan.
+어제 [친구]{를} 만났어요.|Kemarin saya bertemu [teman].
+매일 [물]{을} 많이 마셔요.|Setiap hari saya banyak minum [air].
+시장에서 [과일]{을} 사요.|Saya membeli [buah] di pasar.
+아버지가 [신문]{을} 읽어요.|Ayah membaca [koran].
+저는 [음악]{을} 좋아해요.|Saya suka [musik].
+동생이 [숙제]{를} 해요.|Adik saya mengerjakan [PR].
+[창문]{을} 닫아 주세요.|Tolong tutup [jendelanya].
+어머니께 [편지]{를} 써요.|Saya menulis [surat] untuk Ibu.
+저녁에 [텔레비전]{을} 봐요.|Malam hari saya menonton [televisi].
+[사진]{을} 찍어 주세요.|Tolong ambilkan [foto].
+여기에 [이름]{을} 쓰세요.|Tulislah [nama] di sini.
+학교 앞에서 [버스]{를} 타요.|Saya naik [bus] di depan sekolah.
+공원에서 [자전거]{를} 타요.|Saya naik [sepeda] di taman.
+#8
+*[학교]{에} 가요.|Saya pergi {ke} [sekolah].
+*[일곱 시]{에} 일어나요.|Saya bangun [pukul tujuh].
+*[토요일]{에} 만나요.|Kita bertemu [hari Sabtu].
+주말에 [시장]{에} 가요.|Akhir pekan saya pergi {ke} [pasar].
+수업은 [아홉 시]{에} 시작해요.|Pelajaran mulai [pukul sembilan].
+[아침]{에} 커피를 마셔요.|Saya minum kopi {pada} [pagi hari].
+어제 [병원]{에} 갔어요.|Kemarin saya pergi {ke} [rumah sakit].
+[여름]{에} 바다가 좋아요.|{Pada} [musim panas] laut menyenangkan.
+친구가 우리 [집]{에} 왔어요.|Teman datang {ke} [rumah] kami.
+저는 [월요일]{에} 바빠요.|Saya sibuk {pada} [hari Senin].
+[몇 시]{에} 자요?|[Pukul berapa] kamu tidur?
+내년에 [한국]{에} 가요.|Tahun depan saya pergi {ke} [Korea].
+[밤]{에} 비가 왔어요.|Hujan turun {pada} [malam hari].
+우리는 [공항]{에} 도착했어요.|Kami sudah tiba {di} [bandara].
+[생일]{에} 케이크를 먹어요.|Kami makan kue {pada} [hari ulang tahun].
+지금 [회사]{에} 가요?|Sekarang kamu pergi {ke} [kantor]?
+[열두 시]{에} 점심을 먹어요.|Saya makan siang [pukul dua belas].
+저는 [칠월]{에} 태어났어요.|Saya lahir {pada} [bulan Juli].
+#9
+*[도서관]{에서} 공부해요.|Saya belajar {di} [perpustakaan].
+*[식당]{에서} 점심을 먹어요.|Saya makan siang {di} [restoran].
+*[인도네시아]{에서} 왔어요.|Saya datang {dari} [Indonesia].
+언니는 [학교]{에서} 영어를 가르쳐요.|Kakak mengajar bahasa Inggris {di} [sekolah].
+아이들이 [바다]{에서} 수영해요.|Anak-anak berenang {di} [laut].
+저는 [집]{에서} 영화를 봐요.|Saya menonton film {di} [rumah].
+[시장]{에서} 과일을 샀어요.|Saya membeli buah {di} [pasar].
+[어디]{에서} 왔어요?|Kamu datang {dari} [mana]?
+우리는 [학교]{에서} 만났어요.|Kami bertemu {di} [sekolah].
+[카페]{에서} 친구를 기다려요.|Saya menunggu teman {di} [kafe].
+[수영장]{에서} 수영해요.|Saya berenang {di} [kolam renang].
+어머니가 [부엌]{에서} 요리해요.|Ibu memasak {di} [dapur].
+[역]{에서} 표를 사세요.|Belilah tiket {di} [stasiun].
+[서울]{에서} 기차를 탔어요.|Saya naik kereta {di} [Seoul].
+동생은 [방]{에서} 자요.|Adik saya tidur {di} [kamar].
+[호텔]{에서} 아침을 먹어요.|Saya sarapan {di} [hotel].
+어제 [병원]{에서} 전화가 왔어요.|Kemarin ada telepon {dari} [rumah sakit].
+저는 [대학교]{에서} 한국어를 배워요.|Saya belajar bahasa Korea {di} [universitas].
+#10
+*[저]{도} 학생이에요.|[Saya] {juga} siswa.
+*[빵]{도} 먹어요.|Saya makan [roti] {juga}.
+*[동생]{도} 와요.|[Adik saya] {juga} datang.
+[언니]{도} 한국어를 배워요.|[Kakak] {juga} belajar bahasa Korea.
+저는 [차]{도} 좋아해요.|Saya {juga} suka [teh].
+[내일]{도} 비가 와요.|[Besok] {juga} hujan.
+[민수 씨]{도} 같이 가요?|Apakah [Minsu] {juga} ikut?
+[이 가방]{도} 비싸요.|[Tas ini] {juga} mahal.
+시장에서 [과일]{도} 샀어요.|Di pasar saya {juga} membeli [buah].
+[오늘]{도} 아주 바빠요.|[Hari ini] {juga} sangat sibuk.
+[어머니]{도} 커피를 마셔요.|[Ibu] {juga} minum kopi.
+저는 [영어]{도} 할 수 있어요.|Saya {juga} bisa [bahasa Inggris].
+[우리]{도} 그 영화를 봤어요.|[Kami] {juga} sudah menonton film itu.
+주말에 [도서관에]{도} 가요.|Akhir pekan saya {juga} pergi ke [perpustakaan].
+[물]{도} 한 잔 주세요.|Tolong segelas [air] {juga}.
+[제 친구]{도} 서울에 살아요.|[Teman saya] {juga} tinggal di Seoul.
+이 식당은 [김치]{도} 맛있어요.|Di restoran ini [kimchi] {juga} enak.
+[아버지]{도} 집에 계세요.|[Ayah] {juga} ada di rumah.
+#11
+*[물]{만} 마셔요.|Saya {hanya} minum [air].
+*[동생]{만} 집에 있어요.|{Hanya} [adik saya] yang ada di rumah.
+*[하나]{만} 주세요.|Tolong [satu] {saja}.
+저는 아침에 [과일]{만} 먹어요.|Pagi hari saya {hanya} makan [buah].
+[오늘]{만} 시간이 있어요.|{Hanya} [hari ini] ada waktu.
+교실에 [선생님]{만} 있어요.|Di kelas {hanya} ada [guru].
+[십 분]{만} 기다려 주세요.|Tolong tunggu [sepuluh menit] {saja}.
+저는 [한국 음악]{만} 들어요.|Saya {hanya} mendengarkan [musik Korea].
+[저]{만} 한국어를 몰라요.|{Hanya} [saya] yang tidak tahu bahasa Korea.
+이 가게는 [커피]{만} 팔아요.|Toko ini {hanya} menjual [kopi].
+[주말]{만} 쉬어요.|Saya libur {hanya} [akhir pekan].
+지갑에 [카드]{만} 있어요.|Di dompet {hanya} ada [kartu].
+[언니]{만} 운전할 수 있어요.|{Hanya} [kakak] yang bisa menyetir.
+[한 번]{만} 말해 주세요.|Tolong katakan [sekali] {saja}.
+동생은 [고기]{만} 좋아해요.|Adik saya {hanya} suka [daging].
+시장에서 [빵]{만} 샀어요.|Di pasar saya {hanya} membeli [roti].
+[이름]{만} 쓰세요.|Tulislah [nama] {saja}.
+저는 [집에서]{만} 공부해요.|Saya {hanya} belajar [di rumah].
+#12
+*[빵]{하고} [우유]를 사요.|Saya membeli [roti] {dan} [susu].
+*[친구]{하고} 영화를 봐요.|Saya menonton film {dengan} [teman].
+*[사과]{와} [바나나]가 있어요.|Ada [apel] {dan} [pisang].
+[어머니]{하고} 시장에 가요.|Saya pergi ke pasar {dengan} [Ibu].
+저는 [커피]{하고} [차]를 좋아해요.|Saya suka [kopi] {dan} [teh].
+[토요일]{과} [일요일]에 쉬어요.|Saya libur [Sabtu] {dan} [Minggu].
+[동생]{하고} 같이 살아요.|Saya tinggal bersama [adik saya].
+가방에 [책]{과} [연필]이 있어요.|Di dalam tas ada [buku] {dan} [pensil].
+[선생님]{과} 이야기했어요.|Saya berbicara {dengan} [guru].
+[김치]{하고} [밥]을 먹어요.|Saya makan [kimchi] {dan} [nasi].
+[언니]{와} 같이 요리해요.|Saya memasak bersama [kakak].
+[서울]{과} [부산]은 큰 도시예요.|[Seoul] {dan} [Busan] kota besar.
+[누구]{하고} 여행을 가요?|Kamu bepergian {dengan} [siapa]?
+[아버지]{와} [어머니]는 의사예요.|[Ayah] {dan} [ibu] saya dokter.
+방에 [침대]{와} [책상]이 있어요.|Di kamar ada [tempat tidur] {dan} [meja].
+[민수 씨]{하고} 점심을 먹었어요.|Saya makan siang {dengan} [Minsu].
+[치마]{하고} [바지]를 샀어요.|Saya membeli [rok] {dan} [celana].
+[가족]{과} 함께 저녁을 먹어요.|Saya makan malam bersama [keluarga].
+#13
+*이건 {제} [책]이에요.|Ini [buku] {saya}.
+*친구{의} [이름]은 민수예요.|[Nama] teman saya Minsu.
+*{언니} [가방]이 예뻐요.|[Tas] {kakak} saya cantik.
+{제} [휴대폰]이 어디에 있어요?|Di mana [ponsel] {saya}?
+선생님{의} [가방]은 커요.|[Tas] guru besar.
+{내} [방]은 아주 작아요.|[Kamar] {saya} sangat kecil.
+이것은 동생{의} [신발]이에요.|Ini [sepatu] adik saya.
+{제} [생일]은 유월이에요.|[Ulang tahun] {saya} bulan Juni.
+한국{의} [겨울]은 추워요.|[Musim dingin] Korea dingin.
+그 사람{의} [이름]을 몰라요.|Saya tidak tahu [nama] orang itu.
+{제} [친구]를 소개해요.|Saya memperkenalkan [teman] {saya}.
+어머니{의} [직업]은 간호사예요.|[Pekerjaan] ibu saya perawat.
+이 회사{의} [전화번호]가 뭐예요?|Berapa [nomor telepon] perusahaan ini?
+{제} [고향]은 자카르타예요.|[Kampung halaman] {saya} Jakarta.
+{내} [우산]이 없어요.|[Payung] {saya} tidak ada.
+이 책{의} [값]은 만 원이에요.|[Harga] buku ini sepuluh ribu won.
+{제} [남편]은 회사원이에요.|[Suami] {saya} karyawan.
+아버지{의} [자동차]는 검은색이에요.|[Mobil] Ayah berwarna hitam.
+#14
+*[아홉 시]{부터} [여섯 시]{까지} 일해요.|Saya bekerja {dari} [pukul sembilan] {sampai} [pukul enam].
+*[집]{에서} [학교]{까지} 걸어요.|Saya berjalan {dari} [rumah] {ke} [sekolah].
+*[월요일]{부터} [금요일]{까지} 수업이 있어요.|Ada pelajaran {dari} [Senin] {sampai} [Jumat].
+[한 시]{부터} [두 시]{까지} 점심시간이에요.|Waktu makan siang {dari} [pukul satu] {sampai} [pukul dua].
+[서울]{에서} [부산]{까지} 기차로 가요.|Saya naik kereta {dari} [Seoul] {ke} [Busan].
+[아침]{부터} [저녁]{까지} 바빠요.|Saya sibuk {dari} [pagi] {sampai} [malam].
+[여기]{에서} [역]{까지} 멀어요?|Apakah jauh {dari} [sini] {ke} [stasiun]?
+[칠월]{부터} [팔월]{까지} 방학이에요.|Liburan sekolah {dari} [Juli] {sampai} [Agustus].
+[집]{에서} [회사]{까지} 삼십 분 걸려요.|{Dari} [rumah] {ke} [kantor] makan waktu tiga puluh menit.
+[어제]{부터} [오늘]{까지} 비가 왔어요.|Hujan turun {dari} [kemarin] {sampai} [hari ini].
+[공항]{에서} [호텔]{까지} 택시를 탔어요.|Saya naik taksi {dari} [bandara] {ke} [hotel].
+[열 시]{부터} [열한 시]{까지} 운동해요.|Saya berolahraga {dari} [pukul sepuluh] {sampai} [pukul sebelas].
+[일 층]{에서} [오 층]{까지} 걸었어요.|Saya berjalan {dari} [lantai satu] {sampai} [lantai lima].
+[화요일]{부터} [목요일]{까지} 여행해요.|Saya bepergian {dari} [Selasa] {sampai} [Kamis].
+[학교]{에서} [도서관]{까지} 가까워요.|Dekat {dari} [sekolah] {ke} [perpustakaan].
+은행은 [아홉 시]{부터} [네 시]{까지} 해요.|Bank buka {dari} [pukul sembilan] {sampai} [pukul empat].
+[오늘]{부터} [내일]{까지} 쉬어요.|Saya libur {dari} [hari ini] {sampai} [besok].
+[인도네시아]{에서} [한국]{까지} 일곱 시간 걸려요.|{Dari} [Indonesia] {ke} [Korea] makan waktu tujuh jam.
+#15
+*저는 매일 [운동]{해요}.|Saya [berolahraga] setiap hari.
+*지금 뭐 [먹]{어요}?|Sedang [makan] apa?
+*친구가 {와요}.|Teman saya {datang}.
+저는 아침에 신문을 [읽]{어요}.|Saya [membaca] koran pada pagi hari.
+언니는 서울에 [살]{아요}.|Kakak [tinggal] di Seoul.
+우리는 한국어를 [공부]{해요}.|Kami [belajar] bahasa Korea.
+이 김치는 정말 [맛있]{어요}.|Kimchi ini sangat [enak].
+동생이 물을 [마]{셔요}.|Adik saya [minum] air.
+저는 버스를 [기다]{려요}.|Saya [menunggu] bus.
+동생이 친구하고 [놀]{아요}.|Adik saya [bermain] dengan teman.
+오늘은 날씨가 [좋]{아요}.|Hari ini cuacanya [bagus].
+아버지가 저녁을 [요리]{해요}.|Ayah [memasak] makan malam.
+저는 이 노래를 [좋아]{해요}.|Saya [suka] lagu ini.
+민수 씨가 문을 [닫]{아요}.|Minsu [menutup] pintu.
+한국 친구가 [많]{아요}.|Teman Korea saya [banyak].
+저는 회사에서 [일]{해요}.|Saya [bekerja] di kantor.
+우리는 의자에 [앉]{아요}.|Kami [duduk] di kursi.
+우리는 영화를 {봐요}.|Kami {menonton} film.
+#16
+*저는 서울에 [삽]{니다}.|Saya [tinggal] di Seoul.
+*회의를 [시작합]{니다}.|Rapat [dimulai].
+*어디에 [갑]{니까}?|Anda [pergi] ke mana?
+저는 은행에서 [일합]{니다}.|Saya [bekerja] di bank.
+아버지는 신문을 [읽]{습니다}.|Ayah [membaca] koran.
+우리는 한국어를 [배웁]{니다}.|Kami [belajar] bahasa Korea.
+오늘은 날씨가 [좋]{습니다}.|Hari ini cuacanya [bagus].
+부산 기차가 곧 [출발합]{니다}.|Kereta ke Busan segera [berangkat].
+무엇을 [먹]{습니까}?|Anda [makan] apa?
+이 영화는 [재미있]{습니다}.|Film ini [menarik].
+저는 커피를 [마십]{니다}.|Saya [minum] kopi.
+학생들이 많이 [있]{습니다}.|[Ada] banyak siswa.
+내일 부산에 [갑]{니다}.|Besok saya [pergi] ke Busan.
+어느 나라에서 [왔]{습니까}?|Anda [datang] dari negara mana?
+저는 매일 아침에 [운동합]{니다}.|Saya [berolahraga] setiap pagi.
+방이 아주 [작]{습니다}.|Kamarnya sangat [kecil].
+도와주셔서 [감사합]{니다}.|[Terima kasih] atas bantuan Anda.
+지금 비가 [옵]{니다}.|Sekarang hujan [turun].
+#17
+*오늘은 학교에 {안} [가요].|Hari ini saya {tidak} [pergi] ke sekolah.
+*이 옷은 {안} [비싸요].|Baju ini {tidak} [mahal].
+*저는 커피를 {안} [마셔요].|Saya {tidak} [minum] kopi.
+저는 고기를 {안} [먹어요].|Saya {tidak} [makan] daging.
+오늘은 {안} [추워요].|Hari ini {tidak} [dingin].
+동생은 숙제를 {안} [했어요].|Adik saya {tidak} [mengerjakan] PR.
+민수 씨는 아직 {안} [왔어요].|Minsu {belum} [datang].
+저는 텔레비전을 {안} [봐요].|Saya {tidak} [menonton] televisi.
+이 가방은 {안} [무거워요].|Tas ini {tidak} [berat].
+주말에는 일 {안} [해요].|Akhir pekan saya {tidak} [bekerja].
+어제 잠을 {안} [잤어요].|Kemarin saya {tidak} [tidur].
+한국어가 {안} [어려워요]?|Bahasa Korea {tidak} [sulit]?
+오늘은 버스를 {안} [타요].|Hari ini saya {tidak} [naik] bus.
+저는 담배를 {안} [피워요].|Saya {tidak} [merokok].
+언니는 {안} [바빠요].|Kakak {tidak} [sibuk].
+아직 점심을 {안} [먹었어요].|Saya {belum} [makan] siang.
+이 식당은 {안} [맛있어요].|Restoran ini {tidak} [enak].
+왜 전화를 {안} [받아요]?|Mengapa kamu {tidak} [mengangkat] telepon?
+#18
+*저는 고기를 [먹]{지 않아요}.|Saya {tidak} [makan] daging.
+*오늘은 [춥]{지 않아요}.|Hari ini {tidak} [dingin].
+*그 영화는 [재미있]{지 않아요}.|Film itu {tidak} [menarik].
+저는 그 사람을 [좋아하]{지 않아요}.|Saya {tidak} [suka] orang itu.
+이 신발은 별로 [비싸]{지 않아요}.|Sepatu ini {tidak} begitu [mahal].
+오늘은 회사에 [가]{지 않아요}.|Hari ini saya {tidak} [pergi] ke kantor.
+어제는 비가 [오]{지 않았어요}.|Kemarin {tidak} [turun] hujan.
+집에서 역이 [멀]{지 않아요}.|Stasiun {tidak} [jauh] dari rumah.
+저는 술을 [마시]{지 않아요}.|Saya {tidak} [minum] alkohol.
+이 문제는 [어렵]{지 않아요}.|Soal ini {tidak} [sulit].
+아버지는 [운전하]{지 않아요}.|Ayah {tidak} [menyetir].
+이 방은 [크]{지 않아요}.|Kamar ini {tidak} [besar].
+동생은 학교에 [가]{지 않았어요}.|Adik saya {tidak} [pergi] ke sekolah.
+저는 설탕을 [넣]{지 않아요}.|Saya {tidak} [memasukkan] gula.
+이 음식은 [맵]{지 않아요}?|Makanan ini {tidak} [pedas]?
+요즘은 [바쁘]{지 않습니다}.|Belakangan ini saya {tidak} [sibuk].
+저는 거짓말을 [하]{지 않아요}.|Saya {tidak} [berbohong].
+이 옷은 [예쁘]{지 않아요}.|Baju ini {tidak} [cantik].
+#19
+*저는 수영을 {못} [해요].|Saya {tidak bisa} [berenang].
+*바빠서 {못} [가요].|Saya {tidak bisa} [pergi] karena sibuk.
+*어제 숙제를 [하]{지 못했어요}.|Kemarin saya {tidak sempat} [mengerjakan] PR.
+저는 매운 음식을 {못} [먹어요].|Saya {tidak bisa} [makan] makanan pedas.
+어제 잠을 {못} [잤어요].|Kemarin saya {tidak bisa} [tidur].
+언니는 운전을 {못} [해요].|Kakak {tidak bisa} [menyetir].
+오늘은 친구를 {못} [만나요].|Hari ini saya {tidak bisa} [bertemu] teman.
+시끄러워서 {못} [들었어요].|Saya {tidak bisa} [mendengar] karena berisik.
+배가 아파서 [먹]{지 못해요}.|Saya {tidak bisa} [makan] karena sakit perut.
+저는 피아노를 {못} [쳐요].|Saya {tidak bisa} [bermain] piano.
+표가 없어서 {못} [들어가요].|Saya {tidak bisa} [masuk] karena tidak ada tiket.
+저는 한국어를 잘 {못} [해요].|Saya {tidak begitu bisa} [berbahasa] Korea.
+눈이 와서 학교에 [가]{지 못했어요}.|Saya {tidak bisa} [pergi] ke sekolah karena salju.
+시간이 없어서 영화를 {못} [봤어요].|Saya {tidak bisa} [menonton] film karena tidak ada waktu.
+아기는 아직 {못} [걸어요].|Bayi itu belum {bisa} [berjalan].
+어두워서 책을 [읽]{지 못해요}.|Saya {tidak bisa} [membaca] buku karena gelap.
+저는 자전거를 {못} [타요].|Saya {tidak bisa} [naik] sepeda.
+미안해요, 내일은 {못} [와요].|Maaf, besok saya {tidak bisa} [datang].
+#20
+*어제 영화를 {봤어요}.|Kemarin saya {menonton} film.
+*아침을 [먹]{었어요}?|{Sudah} [sarapan]?
+*주말에 [청소]{했어요}.|Akhir pekan saya [bersih-bersih].
+지난달에 선생님을 [만]{났어요}.|Bulan lalu saya [bertemu] guru.
+지난주에 부산에 {갔어요}.|Minggu lalu saya {pergi} ke Busan.
+저는 이 책을 다 [읽]{었어요}.|Saya {sudah} [membaca] habis buku ini.
+동생이 우유를 다 [마]{셨어요}.|Adik saya {sudah} [minum] habis susunya.
+작년에 한국어를 [배]{웠어요}.|Tahun lalu saya [belajar] bahasa Korea.
+어제는 날씨가 [좋]{았어요}.|Kemarin cuacanya [bagus].
+몇 시에 [일어]{났어요}?|Pukul berapa kamu [bangun]?
+백화점에서 옷을 {샀어요}.|Saya {membeli} baju di toserba.
+어머니에게 [전화]{했어요}.|Saya {sudah} [menelepon] Ibu.
+저는 서울에서 [살]{았어요}.|Dulu saya [tinggal] di Seoul.
+수업이 벌써 [끝]{났어요}.|Pelajarannya {sudah} [selesai].
+어제 많이 [걸]{었어요}.|Kemarin saya banyak [berjalan].
+버스가 {왔어요}.|Busnya {sudah datang}.
+주말에 집에서 [쉬]{었어요}.|Akhir pekan saya [beristirahat] di rumah.
+어렸을 때 키가 [작]{았어요}.|Waktu kecil badan saya [pendek].
+#21
+*내일 친구를 [만날] {거예요}.|Besok saya {akan} [bertemu] teman.
+*주말에 책을 [읽]{을 거예요}.|Akhir pekan saya {akan} [membaca] buku.
+*내일은 비가 [올] {거예요}.|Besok {mungkin} [hujan].
+내년에 한국에 [갈] {거예요}.|Tahun depan saya {akan} [pergi] ke Korea.
+오늘은 집에서 [쉴] {거예요}.|Hari ini saya {akan} [beristirahat] di rumah.
+저녁에 김밥을 [먹]{을 거예요}.|Malam ini saya {akan} [makan] gimbap.
+내일 아침 몇 시에 [일어날] {거예요}?|Besok pagi kamu {akan} [bangun] pukul berapa?
+이번 주말에 방을 [청소할] {거예요}.|Akhir pekan ini saya {akan} [membersihkan] kamar.
+저는 의사가 [될] {거예요}.|Saya {akan} [menjadi] dokter.
+이 영화는 [재미있]{을 거예요}.|Film ini {mungkin} [menarik].
+생일에 뭐 [할] {거예요}?|Saat ulang tahun kamu {akan} [melakukan] apa?
+다음 주에 시험을 [볼] {거예요}.|Minggu depan saya {akan} [ikut] ujian.
+오후에 어머니에게 [전화할] {거예요}.|Siang nanti saya {akan} [menelepon] Ibu.
+우리는 서울에서 [살] {거예요}.|Kami {akan} [tinggal] di Seoul.
+저는 버스를 [탈] {거예요}.|Saya {akan} [naik] bus.
+내일은 날씨가 [좋]{을 거예요}.|Besok cuacanya {mungkin} [bagus].
+친구에게 선물을 [줄] {거예요}.|Saya {akan} [memberi] hadiah kepada teman.
+오늘 밤에 영화를 [볼] {거예요}.|Malam ini saya {akan} [menonton] film.
+#22
+*저는 밥을 [먹]{고} 커피를 마셔요.|Saya [makan] {lalu} minum kopi.
+*이 식당은 [싸]{고} 맛있어요.|Restoran ini [murah] {dan} enak.
+*숙제를 [하]{고} 잤어요.|Saya [mengerjakan] PR {lalu} tidur.
+저는 책을 [읽]{고} 동생은 자요.|Saya [membaca] buku {dan} adik saya tidur.
+언니는 [예쁘]{고} 친절해요.|Kakak saya [cantik] {dan} ramah.
+이를 [닦]{고} 자요.|Saya [menggosok] gigi {lalu} tidur.
+이 방은 [넓]{고} 깨끗해요.|Kamar ini [luas] {dan} bersih.
+친구를 [만나]{고} 집에 왔어요.|Saya [bertemu] teman {lalu} pulang.
+오늘은 [춥]{고} 바람이 불어요.|Hari ini [dingin] {dan} berangin.
+저녁을 [먹]{고} 텔레비전을 봐요.|Saya [makan] malam {lalu} menonton televisi.
+이 가방은 [작]{고} 가벼워요.|Tas ini [kecil] {dan} ringan.
+아침에 [운동하]{고} 회사에 가요.|Pagi hari saya [berolahraga] {lalu} pergi ke kantor.
+형은 키가 [크]{고} 저는 작아요.|Kakak saya [tinggi] {dan} saya pendek.
+손을 [씻]{고} 밥을 드세요.|[Cucilah] tangan {lalu} makanlah.
+영화를 [보]{고} 커피를 마셨어요.|Kami [menonton] film {lalu} minum kopi.
+이 책은 [쉽]{고} 재미있어요.|Buku ini [mudah] {dan} menarik.
+창문을 [닫]{고} 나갔어요.|Saya [menutup] jendela {lalu} keluar.
+여기는 여름에 [덥]{고} 겨울에 추워요.|Di sini musim panasnya [terik] {dan} musim dinginnya dingin.
+#23
+*한국어는 [어렵]{지만} 재미있어요.|Bahasa Korea [sulit] {tetapi} menarik.
+*[비싸]{지만} 맛있어요.|[Mahal] {tetapi} enak.
+*많이 [먹었]{지만} 배고파요.|Saya sudah banyak [makan] {tetapi} lapar.
+이 집은 [작]{지만} 예뻐요.|Rumah ini [kecil] {tetapi} cantik.
+저는 고기를 [먹]{지만} 동생은 안 먹어요.|Saya [makan] daging {tetapi} adik saya tidak.
+김치는 [맵]{지만} 맛있어요.|Kimchi [pedas] {tetapi} enak.
+오늘은 [바쁘]{지만} 내일은 괜찮아요.|Hari ini saya [sibuk] {tetapi} besok tidak apa-apa.
+[피곤하]{지만} 운동했어요.|Saya [lelah] {tetapi} berolahraga.
+비가 [오]{지만} 나갈 거예요.|Hujan [turun] {tetapi} saya akan keluar.
+전화를 [했]{지만} 안 받았어요.|Saya [menelepon] {tetapi} tidak diangkat.
+이 신발은 [예쁘]{지만} 불편해요.|Sepatu ini [cantik] {tetapi} tidak nyaman.
+버스는 [싸]{지만} 느려요.|Bus [murah] {tetapi} lambat.
+형은 키가 [크]{지만} 저는 작아요.|Kakak saya [tinggi] {tetapi} saya pendek.
+저는 영어를 [배웠]{지만} 잘 못해요.|Saya pernah [belajar] bahasa Inggris {tetapi} tidak begitu bisa.
+겨울이 [좋]{지만} 너무 추워요.|Musim dingin [menyenangkan] {tetapi} terlalu dingin.
+[미안하]{지만} 내일은 바빠요.|[Maaf], {tetapi} besok saya sibuk.
+그 가게는 [멀]{지만} 물건이 좋아요.|Toko itu [jauh] {tetapi} barangnya bagus.
+돈은 [없]{지만} 행복해요.|Saya [tidak punya] uang {tetapi} bahagia.
+#24
+*배가 [아]{파서} 병원에 갔어요.|Saya pergi ke rumah sakit {karena} [sakit] perut.
+*[늦]{어서} 죄송합니다.|Maaf saya [terlambat].
+*친구를 [만나]{서} 영화를 봤어요.|Saya [bertemu] teman {lalu} menonton film.
+[바]{빠서} 전화를 못 했어요.|Saya tidak bisa menelepon {karena} [sibuk].
+[비]가 {와서} 집에 있어요.|Saya di rumah {karena} [hujan].
+시장에 [가]{서} 과일을 샀어요.|Saya [pergi] ke pasar {lalu} membeli buah.
+음식이 [맛있]{어서} 많이 먹었어요.|Saya makan banyak {karena} makanannya [enak].
+[피곤]{해서} 일찍 잤어요.|Saya tidur lebih awal {karena} [lelah].
+시간이 [없]{어서} 택시를 탔어요.|Saya naik taksi {karena} [tidak ada] waktu.
+날씨가 [좋]{아서} 공원에 갔어요.|Saya pergi ke taman {karena} cuacanya [bagus].
+아침에 [일어나]{서} 물을 마셔요.|Pagi hari saya [bangun] {lalu} minum air.
+[추]{워서} 창문을 닫았어요.|Saya menutup jendela {karena} [dingin].
+도서관에 [가]{서} 공부해요.|Saya [pergi] ke perpustakaan {lalu} belajar.
+길이 [막]{혀서} 늦었어요.|Saya terlambat {karena} jalannya [macet].
+이 옷은 [비싸]{서} 안 샀어요.|Baju ini tidak saya beli {karena} [mahal].
+의자에 [앉]{아서} 책을 읽어요.|Saya [duduk] di kursi {lalu} membaca buku.
+[배고]{파서} 빵을 먹었어요.|Saya makan roti {karena} [lapar].
+초대해 {주셔서} 감사합니다.|Terima kasih {karena} sudah mengundang.
+#25
+*시간이 [있]{으면} 오세요.|{Kalau} [ada] waktu, datanglah.
+*비가 [오]{면} 집에 있어요.|{Kalau} [hujan] saya di rumah.
+*[피곤하]{면} 쉬세요.|{Kalau} [lelah], istirahatlah.
+돈이 [있]{으면} 여행을 가요.|{Kalau} [ada] uang, saya bepergian.
+머리가 [아프]{면} 약을 드세요.|{Kalau} kepala [sakit], minumlah obat.
+날씨가 [좋]{으면} 산에 가요.|{Kalau} cuacanya [bagus], saya pergi ke gunung.
+집에 [도착하]{면} 전화하세요.|{Kalau} sudah [tiba] di rumah, teleponlah.
+이 옷이 [비싸]{면} 안 사요.|{Kalau} baju ini [mahal], saya tidak beli.
+질문이 [있]{으면} 말하세요.|{Kalau} [ada] pertanyaan, katakanlah.
+봄이 [오]{면} 꽃이 피어요.|{Kalau} musim semi [datang], bunga mekar.
+[배고프]{면} 빵을 먹어요.|{Kalau} [lapar], saya makan roti.
+버스가 안 [오]{면} 택시를 타요.|{Kalau} bus tidak [datang], saya naik taksi.
+약을 [먹]{으면} 괜찮아요.|{Kalau} [minum] obat, akan membaik.
+[추우]{면} 창문을 닫으세요.|{Kalau} [dingin], tutuplah jendelanya.
+수업이 [끝나]{면} 뭐 해요?|{Kalau} pelajaran [selesai], kamu melakukan apa?
+오른쪽으로 [가]{면} 은행이 있어요.|{Kalau} [pergi] ke kanan, ada bank.
+[모르]{면} 선생님께 물어보세요.|{Kalau} [tidak tahu], tanyakan kepada guru.
+시간이 [없]{으면} 내일 만나요.|{Kalau} [tidak ada] waktu, kita bertemu besok.
+#26
+*한국에 [가]{고 싶어요}.|Saya {ingin} [pergi] ke Korea.
+*물을 [마시]{고 싶어요}.|Saya {ingin} [minum] air.
+*뭐 [먹]{고 싶어요}?|{Mau} [makan] apa?
+저는 의사가 [되]{고 싶어요}.|Saya {ingin} [menjadi] dokter.
+주말에 집에서 [쉬]{고 싶어요}.|Akhir pekan saya {ingin} [beristirahat] di rumah.
+새 휴대폰을 [사]{고 싶어요}.|Saya {ingin} [membeli] ponsel baru.
+한국어를 잘 [하]{고 싶어요}.|Saya {ingin} pandai [berbahasa] Korea.
+부모님이 많이 [보]{고 싶어요}.|Saya sangat {ingin} [bertemu] orang tua.
+오늘은 일찍 [자]{고 싶어요}.|Hari ini saya {ingin} [tidur] lebih awal.
+어디에 [살]{고 싶어요}?|Kamu {ingin} [tinggal] di mana?
+바다에서 [수영하]{고 싶어요}.|Saya {ingin} [berenang] di laut.
+이 음악을 [듣]{고 싶어요}.|Saya {ingin} [mendengarkan] musik ini.
+그 이야기는 지금 [말하]{고 싶지 않아요}.|Sekarang saya {tidak ingin} [membicarakan] cerita itu.
+생일에 뭐 [받]{고 싶어요}?|Saat ulang tahun kamu {ingin} [menerima] apa?
+저는 요리를 [배우]{고 싶어요}.|Saya {ingin} [belajar] memasak.
+여름에 여행을 [가]{고 싶어요}.|Musim panas saya {ingin} [pergi] berlibur.
+친구를 [만나]{고 싶어요}.|Saya {ingin} [bertemu] teman.
+오늘은 회사에서 [일하]{고 싶지 않아요}.|Hari ini saya {tidak ingin} [bekerja] di kantor.
+#27
+*저는 한국어를 [할] {수 있어요}.|Saya {bisa} [berbahasa] Korea.
+*여기에서 사진을 [찍]{을 수 있어요}?|Apakah di sini {boleh} [memotret]?
+*오늘은 [갈] {수 없어요}.|Hari ini saya {tidak bisa} [pergi].
+저는 한글을 [읽]{을 수 있어요}.|Saya {bisa} [membaca] Hangul.
+동생은 자전거를 [탈] {수 있어요}.|Adik saya {bisa} [naik] sepeda.
+내일 아침에 일찍 [올] {수 있어요}?|Besok pagi {bisa} [datang] lebih awal?
+저는 매운 음식을 [먹]{을 수 없어요}.|Saya {tidak bisa} [makan] makanan pedas.
+여기에서 이 카드를 [사용할] {수 있어요}?|Apakah kartu ini {bisa} [dipakai] di sini?
+언니는 피아노를 [칠] {수 있어요}.|Kakak {bisa} [bermain] piano.
+우리가 여기에 [앉]{을 수 있어요}?|Apakah kami {bisa} [duduk] di sini?
+너무 어두워서 [볼] {수 없어요}.|Saya {tidak bisa} [melihat] karena terlalu gelap.
+저는 맛있는 김치를 [만들] {수 있어요}.|Saya {bisa} [membuat] kimchi yang enak.
+지금 어머니에게 [전화할] {수 있어요}?|Sekarang {bisa} [menelepon] Ibu?
+열쇠가 없어서 문을 [열] {수 없어요}.|Saya {tidak bisa} [membuka] pintu karena tidak ada kunci.
+버스로 공항에 [갈] {수 있어요}.|Kita {bisa} [pergi] ke bandara naik bus.
+제가 숙제를 조금 [도와줄] {수 있어요}.|Saya {bisa} sedikit [membantu] PR.
+날씨가 추워서 오늘은 [수영할] {수 없어요}.|Hari ini {tidak bisa} [berenang] karena cuacanya dingin.
+내일은 선생님을 [만날] {수 있어요}.|Besok saya {bisa} [bertemu] guru.
+#28
+*여기에 [앉]{으세요}.|{Silakan} [duduk] di sini.
+*천천히 [말하]{세요}.|[Bicaralah] pelan-pelan.
+*많이 {드세요}.|{Silakan makan} yang banyak.
+오른쪽으로 [가]{세요}.|{Silakan} [pergi] ke kanan.
+종이에 주소를 [쓰]{세요}.|{Silakan} [tulis] alamat di kertas.
+이 책을 [읽]{으세요}.|{Silakan} [baca] buku ini.
+잠깐만 [기다리]{세요}.|{Silakan} [tunggu] sebentar.
+집에서 푹 [쉬]{세요}.|{Silakan} [beristirahat] di rumah.
+창문을 [닫]{으세요}.|{Silakan} [tutup] jendelanya.
+내일 아홉 시에 [오]{세요}.|{Silakan} [datang] besok pukul sembilan.
+이 버스를 [타]{세요}.|{Silakan} [naik] bus ini.
+할머니, 안녕히 {주무세요}.|Nenek, {selamat tidur}.
+약을 하루에 세 번 {드세요}.|{Silakan minum} obat tiga kali sehari.
+여기에서 신발을 [벗]{으세요}.|{Silakan} [lepas] sepatu di sini.
+문을 [여]{세요}.|{Silakan} [buka] pintunya.
+따뜻한 옷을 [입]{으세요}.|{Silakan} [pakai] baju hangat.
+선생님께 [물어보]{세요}.|{Silakan} [tanyakan] kepada guru.
+다음 역에서 [내리]{세요}.|{Silakan} [turun] di stasiun berikutnya.
+#29
+*[커피] 한 잔 {주세요}.|{Tolong} secangkir [kopi].
+*[도와]{주세요}.|{Tolong} [bantu] saya.
+*다시 [말해] {주세요}.|{Tolong} [katakan] sekali lagi.
+따뜻한 [물] 좀 {주세요}.|{Tolong} [air] hangat.
+천천히 [말해] {주세요}.|{Tolong} [bicara] pelan-pelan.
+우리 사진을 [찍어] {주세요}.|{Tolong} [ambilkan] foto kami.
+[이거] 두 개 {주세요}.|{Tolong} dua [yang ini].
+잠깐만 [기다려] {주세요}.|{Tolong} [tunggu] sebentar.
+[메뉴] 좀 {주세요}.|{Tolong} [menunya].
+창문을 [열어] {주세요}.|{Tolong} [buka] jendelanya.
+길을 [가르쳐] {주세요}.|{Tolong} [tunjukkan] jalannya.
+여기에 이름을 [써] {주세요}.|{Tolong} [tulis] nama di sini.
+내일 [전화해] {주세요}.|{Tolong} [telepon] besok.
+[사과] 다섯 개 {주세요}.|{Tolong} lima buah [apel].
+문을 [닫아] {주세요}.|{Tolong} [tutup] pintunya.
+공항으로 [가] {주세요}.|{Tolong} [pergi] ke bandara.
+한국어를 [가르쳐] {주세요}.|{Tolong} [ajari] saya bahasa Korea.
+[영수증] 좀 {주세요}.|{Tolong} [kuitansinya].
+#30
+*사과 {두} [개] 주세요.|Tolong {dua} apel.
+*저는 {스무} [살]이에요.|Saya berumur {dua puluh} [tahun].
+*학생이 {네} [명] 있어요.|Ada {empat} siswa.
+고양이가 {세} [마리] 있어요.|Ada {tiga} [ekor] kucing.
+커피 {한} [잔] 마셨어요.|Saya minum {satu} [cangkir] kopi.
+제 동생은 {열} [살]이에요.|Adik saya berumur {sepuluh} [tahun].
+책을 {다섯} [권] 읽었어요.|Saya membaca {lima} buku.
+지금 {여덟} [시]예요.|Sekarang [pukul] {delapan}.
+우리 가족은 {여섯} [명]이에요.|Keluarga kami {enam} [orang].
+물 {두} [병] 주세요.|Tolong {dua} [botol] air.
+어머니는 {쉰} [살]이에요.|Ibu saya berumur {lima puluh} [tahun].
+의자가 {일곱} [개] 있어요.|Ada {tujuh} kursi.
+하루에 {세} [번] 먹어요.|Saya makan {tiga} [kali] sehari.
+아침 {아홉} [시]에 만나요.|Kita bertemu [pukul] {sembilan} pagi.
+빵 {하나}하고 우유 주세요.|Tolong {satu} roti dan susu.
+저는 {서른} [살]이에요.|Saya berumur {tiga puluh} [tahun].
+개 {한} [마리]가 와요.|{Seekor} anjing datang.
+맥주 {네} [병]을 샀어요.|Saya membeli {empat} [botol] bir.
+#31
+*오늘은 {오}[월] {삼} [일]이에요.|Hari ini tanggal {tiga} [Mei].
+*이 빵은 {이천} [원]이에요.|Roti ini {dua ribu} [won].
+*화장실은 {이} [층]에 있어요.|Toilet ada di [lantai] {dua}.
+제 생일은 {칠}[월]이에요.|Ulang tahun saya [bulan] {Juli}.
+이 책은 {만} [원]이에요.|Buku ini {sepuluh ribu} [won].
+수업은 {오십} [분]이에요.|Pelajarannya {lima puluh} [menit].
+우리 집은 {십} [층]이에요.|Rumah kami di [lantai] {sepuluh}.
+버스 {삼십} [번]을 타세요.|Naiklah bus [nomor] {tiga puluh}.
+내일은 {이십} [일]이에요.|Besok [tanggal] {dua puluh}.
+커피는 {사천} [원]이에요.|Kopinya {empat ribu} [won].
+{십} [분]만 기다리세요.|Tunggulah {sepuluh} [menit] saja.
+한국에서 {일} [년] 살았어요.|Saya tinggal di Korea {satu} [tahun].
+사무실은 {육} [층]에 있어요.|Kantornya di [lantai] {enam}.
+시험은 {구}[월]에 있어요.|Ujiannya [bulan] {September}.
+이 가방은 {오만} [원]이에요.|Tas ini {lima puluh ribu} [won].
+저는 {이} [학년]이에요.|Saya [kelas] {dua}.
+크리스마스는 {십이}[월]이에요.|Natal [bulan] {Desember}.
+교실은 {삼} [층]에 있어요.|Ruang kelasnya di [lantai] {tiga}.
+#32
+*책을 [세] {권} 샀어요.|Saya membeli [tiga] buku.
+*고양이가 [두] {마리} 있어요.|Ada [dua] {ekor} kucing.
+*맥주 [한] {병} 주세요.|Tolong [satu] {botol} bir.
+사과 [다섯] {개}를 샀어요.|Saya membeli [lima] {buah} apel.
+교실에 학생이 [열] {명} 있어요.|Di kelas ada [sepuluh] {orang} siswa.
+커피 [두] {잔} 주세요.|Tolong [dua] {cangkir} kopi.
+우리 집에 개가 [한] {마리} 있어요.|Di rumah kami ada [satu] {ekor} anjing.
+물 [세] {병}을 마셨어요.|Saya minum [tiga] {botol} air.
+도서관에서 책 [네] {권}을 빌렸어요.|Saya meminjam [empat] buku di perpustakaan.
+손님이 [몇] {분} 오세요?|[Berapa] {orang} tamu yang datang?
+계란 [여섯] {개} 주세요.|Tolong [enam] {butir} telur.
+표 [두] {장} 주세요.|Tolong [dua] {lembar} tiket.
+차 [한] {잔} 드세요.|Silakan minum [satu] {cangkir} teh.
+친구가 [세] {명} 왔어요.|Teman saya datang [tiga] {orang}.
+생선 [두] {마리}를 샀어요.|Saya membeli [dua] {ekor} ikan.
+사진을 [한] {장} 찍어요.|Saya mengambil [satu] {lembar} foto.
+의자가 [네] {개} 있어요.|Ada [empat] {buah} kursi.
+우유 [한] {병}하고 빵 주세요.|Tolong [satu] {botol} susu dan roti.
+#33
+*지금 [세] {시} [십] {분}이에요.|Sekarang {pukul} [tiga] lewat [sepuluh] {menit}.
+*[한] {시} {반}에 만나요.|Kita bertemu {pukul} {setengah} [dua].
+*수업은 {오전} [아홉] {시}에 시작해요.|Pelajaran mulai {pukul} [sembilan] {pagi}.
+지금 [몇] {시}예요?|Sekarang {pukul} [berapa]?
+저는 [여섯] {시}에 일어나요.|Saya bangun {pukul} [enam].
+기차는 [두] {시} [이십] {분}에 출발해요.|Kereta berangkat {pukul} [dua] lewat [dua puluh] {menit}.
+점심은 [열두] {시} {반}에 먹어요.|Saya makan siang {pukul} {setengah} [satu].
+회의는 {오후} [네] {시}에 있어요.|Rapatnya {pukul} [empat] {sore}.
+영화는 [일곱] {시}에 시작해요.|Filmnya mulai {pukul} [tujuh].
+[열한] {시} [오] {분}이에요.|Sekarang {pukul} [sebelas] lewat [lima] {menit}.
+은행은 [다섯] {시}에 문을 닫아요.|Bank tutup {pukul} [lima].
+어제 [열] {시} {반}에 잤어요.|Kemarin saya tidur {pukul} {setengah} [sebelas].
+버스가 [여덟] {시} [삼십] {분}에 와요.|Bus datang {pukul} [delapan] lewat [tiga puluh] {menit}.
+{오후} [한] {시}에 전화하세요.|Teleponlah {pukul} [satu] {siang}.
+우리는 [세] {시}에 만날 거예요.|Kita akan bertemu {pukul} [tiga].
+지금 [아홉] {시} [십오] {분}이에요.|Sekarang {pukul} [sembilan] lewat [lima belas] {menit}.
+가게는 {오전} [열] {시}에 열어요.|Tokonya buka {pukul} [sepuluh] {pagi}.
+[다섯] {시} {반}에 저녁을 먹어요.|Saya makan malam {pukul} {setengah} [enam].
+#34
+*이름이 {뭐}예요?|{Siapa} namamu?
+*화장실이 {어디}예요?|{Di mana} toiletnya?
+*이거 {얼마}예요?|Ini {berapa} harganya?
+저 사람은 {누구}예요?|{Siapa} orang itu?
+생일이 {언제}예요?|{Kapan} ulang tahunmu?
+{왜} 한국어를 배워요?|{Mengapa} kamu belajar bahasa Korea?
+주말에 {뭐} 했어요?|Akhir pekan kamu melakukan {apa}?
+{어디}에서 살아요?|Kamu tinggal {di mana}?
+공항에 {어떻게} 가요?|{Bagaimana} cara pergi ke bandara?
+{누가} 문을 열었어요?|{Siapa} yang membuka pintu?
+가족이 {몇} 명이에요?|Keluargamu {berapa} orang?
+{무슨} 음식을 좋아해요?|Kamu suka makanan {apa}?
+{언제} 집에 가요?|{Kapan} kamu pulang?
+{왜} 안 먹어요?|{Mengapa} kamu tidak makan?
+이 신발은 {얼마}예요?|{Berapa} harga sepatu ini?
+내일 {누구}를 만나요?|Besok kamu bertemu {siapa}?
+{어느} 나라 사람이에요?|Kamu orang negara {mana}?
+어제 시험이 {어땠어요}?|{Bagaimana} ujian kemarin?
+#35
+*{이} [책]은 재미있어요.|[Buku] {ini} menarik.
+*{저} [사람]은 누구예요?|Siapa [orang] {itu}?
+*{그거} 주세요.|Tolong yang {itu}.
+{이} [가방]은 얼마예요?|Berapa harga [tas] {ini}?
+{저} [집]은 아주 커요.|[Rumah] {itu} sangat besar.
+{그} [영화]를 봤어요?|Sudah menonton [film] {itu}?
+{이거} 한국 음식이에요?|Apakah {ini} makanan Korea?
+{여기}에서 기다리세요.|Tunggulah di {sini}.
+{저기}에 은행이 있어요.|Di {sana} ada bank.
+{그} [학생]은 인도네시아에서 왔어요.|[Siswa] {itu} datang dari Indonesia.
+{이} [옷]을 입어 보세요.|Cobalah [baju] {ini}.
+{저} [식당]은 비싸요.|[Restoran] {itu} mahal.
+{거기}에 누가 있어요?|Siapa yang ada di {situ}?
+{이} [버스]가 공항에 가요?|Apakah [bus] {ini} ke bandara?
+{저것}은 제 자동차예요.|{Itu} mobil saya.
+{그} [이야기]는 재미없어요.|[Cerita] {itu} tidak menarik.
+{이} [노래]를 좋아해요.|Saya suka [lagu] {ini}.
+{그것}은 무엇이에요?|{Itu} apa?
