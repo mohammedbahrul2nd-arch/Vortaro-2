@@ -4,7 +4,7 @@
    Sumber: (1) aturan otomatis (ejaan lain / hitungan angka), (2) clue tulis tangan tools/vclue_<bhs>.json, kunci «Arti Indonesia|kata».
    Pakai: node tools/vclue_build.js [bahasa …]   (tanpa argumen = semua bahasa yang punya berkas vclue_<bhs>.json / aturan)        */
 const fs=require('fs'),vm=require('vm'),path=require('path');
-const R=path.join(__dirname,'..');const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(R,'docs/js/data.js'),'utf8')+';this.X=D',c);const D=c.X;
+const R=path.join(__dirname,'..');const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(R,'tools/data_src/data.js'),'utf8')+';this.X=D',c);const D=c.X;
 const norm=s=>String(s).toLowerCase().replace(/\(.*?\)/g,'').replace(/[^a-z\s\/]/g,'').trim();
 const rom=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z]/g,'').replace(/([aiueo])\1+/g,'$1').replace(/ou/g,'o');
 const out={};let tot=0,auto=0,hand=0;

@@ -3,7 +3,7 @@
 Skor = kosinus tag fn.* (tag induk ikut, bobot IDF per bahasa) + kemiripan judul/arti + kedekatan level. Maks 5 tetangga, bahasa sama.
 Pakai: python3 tools/tx_tetangga.py [--tulis] [--uji]"""
 import json,re,math,sys,os
-P=os.path.join(os.path.dirname(__file__),'..','docs','js','data.js')
+P=os.path.join(os.path.dirname(__file__),'..','tools','data_src','data.js')
 t=open(P,encoding='utf8').read();i=t.find('const TX=');j=t.find('\n',i);line=t[i:j]
 TX=json.loads(line[len('const TX='):].rstrip(';'))
 # kartu D.G (id,lang,level,name,gloss) dibaca lewat node agar tak perlu mengurai data.js besar

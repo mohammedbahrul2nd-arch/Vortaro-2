@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm');
-const R='/home/claude/w/vortaro';const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(R+'/docs/js/data.js','utf8')+';this.X=D',c);const D=c.X;
+const R='/home/claude/w/vortaro';const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(R+'/tools/data_src/data.js','utf8')+';this.X=D',c);const D=c.X;
 vm.runInContext(fs.readFileSync(R+'/docs/js/vclue.js','utf8')+';this.V=VCX',c);const V=c.V.ja||{};
 const stop=new Set(['dan','atau','yang','di','ke','dari','untuk','dengan','secara','kata','benda','sifat','dalam','suatu','tidak','sudah','akan','lebih','sangat','sekali','umum','formal']);
 const tok=s=>String(s).toLowerCase().replace(/\(.*?\)|\[.*?\]/g,' ').split(/[^a-z]+/).filter(w=>w.length>3&&!stop.has(w));

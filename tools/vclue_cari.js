@@ -2,7 +2,7 @@
 /* Pencari kandidat clue kosakata. Pakai: node tools/vclue_cari.js <bahasa> [level]  — mis. de A1 */
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const R=path.join(__dirname,'..');const c={};vm.createContext(c);
-vm.runInContext(fs.readFileSync(R+'/docs/js/data.js','utf8')+';this.X=D',c);const D=c.X;
+vm.runInContext(fs.readFileSync(R+'/tools/data_src/data.js','utf8')+';this.X=D',c);const D=c.X;
 vm.runInContext(fs.readFileSync(R+'/docs/js/vclue.js','utf8')+';this.V=VCX',c);
 const L=process.argv[2]||'de',LV=process.argv[3]||null;const V=c.V[L]||{};
 let H={};try{H=JSON.parse(fs.readFileSync(path.join(__dirname,'vclue_'+L+'.json'),'utf8'))}catch(e){}
