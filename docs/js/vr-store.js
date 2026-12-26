@@ -109,7 +109,7 @@ function force(){V.forceNext=true}
 function backup(S,tag){if(V.mode!='idb')return Promise.resolve();let js;try{js=JSON.stringify(S)}catch(e){return Promise.resolve()}
  return busy=busy.then(()=>db().then(d=>new Promise((res,rej)=>{const t=d.transaction(ST,'readwrite'),st=t.objectStore(ST),q=st.get('bakmeta');
   q.onsuccess=()=>{const bm=q.result||{};st.put(js,'state_'+tag);bm[tag]={t:Date.now()};st.put(bm,'bakmeta')};t.oncomplete=()=>res();t.onerror=()=>rej(t.error)}))).catch(fail)}
-const BK=[['prev','Kemarin (cadangan harian)'],['prev2','Dua hari lalu'],['pre','Sebelum Hapus/Impor terakhir'],['undo','Sebelum pemulihan terakhir'],['dd3','Sebelum rapikan duplikat N3 (v7.111)'],['dd4','Sebelum rapikan duplikat lintas level (v7.125)'],['dd5','Sebelum rapikan duplikat phrasal verb (v7.129)'],['dd6','Sebelum rapikan duplikat phrasal verb gelombang 2 (v7.130)'],['dd7','Sebelum rapikan duplikat phrasal verb gelombang 3 (v7.131)']];
+const BK=[['prev','Kemarin (cadangan harian)'],['prev2','Dua hari lalu'],['pre','Sebelum Hapus/Impor terakhir'],['fix','Sebelum data rusak dibersihkan'],['undo','Sebelum pemulihan terakhir'],['dd3','Sebelum rapikan duplikat N3 (v7.111)'],['dd4','Sebelum rapikan duplikat lintas level (v7.125)'],['dd5','Sebelum rapikan duplikat phrasal verb (v7.129)'],['dd6','Sebelum rapikan duplikat phrasal verb gelombang 2 (v7.130)'],['dd7','Sebelum rapikan duplikat phrasal verb gelombang 3 (v7.131)']];
 async function backups(){if(V.mode!='idb')return[];const bm=(await rd('bakmeta'))||{},out=[];
  for(const[k,l]of BK){const s=await rd('state_'+k);if(typeof s!='string')continue;const o=parse(s);if(!o)continue;
   out.push({key:k,label:l,t:(bm[k]&&bm[k].t)||0,cards:Object.keys(o.srs||{}).length,bytes:s.length})}
@@ -128,6 +128,35 @@ Object.assign(V,{boot,save,flush,dropLegacy,estimate,force,backup:(S,t)=>backup(
 g.VRS=V;
 })(window);
 
+/* 8.12.97: buang entri berbentuk rusak (null / tipe salah) dari state atau berkas impor, agar tidak membuat aplikasi gagal dimuat.
+   Mengubah objek di tempat; mengembalikan jumlah yang dibuang/diperbaiki. */
+(function(g){
+const isO=v=>!!v&&typeof v=='object'&&!Array.isArray(v),isA=Array.isArray;
+g.vrClean=function(d){
+ let n=0;if(!isO(d))return 0;
+ const drop=(o,k)=>{delete o[k];n++};
+ const field=(o,k,ok)=>{if(o[k]!==undefined&&!ok(o[k]))drop(o,k)};
+ const values=(o,ok)=>{if(isO(o))for(const k of Object.keys(o))if(!ok(o[k]))drop(o,k)};
+ const list=(o,k,ok)=>{field(o,k,isA);if(o[k]){const a=o[k].filter(ok);if(a.length!==o[k].length){n+=o[k].length-a.length;o[k]=a}}};
+ /* tag per kalimat: posisi harus tetap, jadi yang rusak diganti 0 (= tanpa tag) */
+ const tags=a=>a.forEach((t,i)=>{if(isA(t)){const b=t.filter(isO);if(b.length!==t.length){a[i]=b;n++}}else if(t!==0&&t!==null){a[i]=0;n++}});
+ for(const k of['p','s','srs','lg','lgl','bx','nw','rd','gg','o','ses','sd','ggd','lt','ed','xcx','nvk'])field(d,k,isO);if(d.xp!=null)field(d,'xp',isO);
+ for(const k of['p','s'])values(d[k],v=>v!==null&&typeof v!='object');
+ for(const k of['srs','lgl','nw'])values(d[k],isO);
+ for(const k of['lg','bx'])values(d[k],isA);
+ for(const k of['f','gf'])list(d,k,x=>typeof x=='string');
+ if(d.o){for(const k of['ff','sp'])list(d.o,k,x=>x!==null);field(d.o,'hd',isO)}
+ if(d.ed)for(const k of['g','v']){field(d.ed,k,isO);values(d.ed[k],isO)}
+ if(d.lt){list(d.lt,'h',h=>isO(h)&&(isA(h.k)||isA(h.w)));for(const k of['g','d'])field(d.lt,k,isO)}
+ list(d,'xc',isO);
+ list(d,'lib',isO);
+ for(const t of d.lib||[]){list(t,'ps',p=>isO(p)&&isA(p.f));
+  for(const p of t.ps||[]){for(const k of['i','r'])field(p,k,v=>v===null||isA(v));field(p,'tg',isA);if(p.tg)tags(p.tg)}}
+ list(d,'sl',x=>isO(x)&&typeof x.f=='string');
+ for(const x of d.sl||[]){field(x,'tg',isA);if(x.tg){const b=x.tg.filter(isO);if(b.length!==x.tg.length){x.tg=b;n++}}}
+ return n};
+})(window);
+
 /* v7.29.1: layar pemulihan bila aplikasi gagal dimuat (alih-alih layar kosong) */
 (function(g){
 let shown=false;
@@ -135,11 +164,17 @@ g.vrFatal=function(e){
  if(shown)return;shown=true;
  const m=String(e&&(e.stack||e.message)||e||'galat tak dikenal').slice(0,600).replace(/[<>&]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
  const v=document.getElementById('v')||document.body;
- v.innerHTML='<div style="padding:20px;font:15px/1.5 system-ui,sans-serif;max-width:560px;margin:auto"><h2 style="margin:0 0 8px">Vortaro gagal dimuat</h2><p>Datamu <b>tidak dihapus</b>. Coba langkah ini berurutan:</p><p><button id=fx1 style="padding:10px 14px;margin:4px 0">1. Muat ulang</button><br><button id=fx2 style="padding:10px 14px;margin:4px 0">2. Bersihkan cache aplikasi &amp; muat ulang</button><br><button id=fx3 style="padding:10px 14px;margin:4px 0">3. Unduh cadangan data (JSON)</button></p><pre style="white-space:pre-wrap;font-size:12px;opacity:.7;background:#8881;padding:8px;border-radius:6px">'+m+'</pre></div>';
+ v.innerHTML='<div style="padding:20px;font:15px/1.5 system-ui,sans-serif;max-width:560px;margin:auto"><h2 style="margin:0 0 8px">Vortaro gagal dimuat</h2><p>Datamu <b>tidak dihapus</b>. Coba langkah ini berurutan:</p><p><button id=fx1 style="padding:10px 14px;margin:4px 0">1. Muat ulang</button><br><button id=fx2 style="padding:10px 14px;margin:4px 0">2. Bersihkan cache aplikasi &amp; muat ulang</button><br><button id=fx3 style="padding:10px 14px;margin:4px 0">3. Unduh cadangan data (JSON)</button></p><div id=fx4></div><pre style="white-space:pre-wrap;font-size:12px;opacity:.7;background:#8881;padding:8px;border-radius:6px">'+m+'</pre></div>';
  const $=i=>document.getElementById(i);
  $('fx1').onclick=()=>location.reload();
  $('fx2').onclick=async()=>{try{const rs=await navigator.serviceWorker.getRegistrations();for(const r of rs)await r.unregister()}catch(x){}try{for(const k of await caches.keys())await caches.delete(k)}catch(x){}location.reload()};
- $('fx3').onclick=()=>{try{const d=g.VRS&&VRS.initial&&Object.keys(VRS.initial).length?VRS.initial:JSON.parse(localStorage.getItem('vortaro_v1')||'{}');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'}));a.download='vortaro-cadangan.json';a.click()}catch(x){alert('Gagal: '+x.message)}}
+ $('fx3').onclick=()=>{try{const d=g.VRS&&VRS.initial&&Object.keys(VRS.initial).length?VRS.initial:JSON.parse(localStorage.getItem('vortaro_v1')||'{}');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'}));a.download='vortaro-cadangan.json';a.click()}catch(x){alert('Gagal: '+x.message)}};
+ /* 8.12.97: pulihkan salah satu cadangan otomatis */
+ if(g.VRS&&VRS.backups)VRS.backups().then(L=>{const box=$('fx4');if(!box||!L.length)return;box.innerHTML='<p style="margin:12px 0 4px">4. Pulihkan cadangan otomatis:</p>';
+  L.forEach(x=>{const b=document.createElement('button');b.style.cssText='display:block;padding:10px 14px;margin:4px 0;text-align:left';
+   b.textContent=x.label+(x.t?' · '+new Date(x.t).toLocaleString('id-ID'):'')+' · '+x.cards+' kartu';
+   b.onclick=()=>{if(confirm('Pulihkan cadangan ini? Data sekarang disimpan sebagai cadangan «Sebelum pemulihan terakhir».'))VRS.restore(VRS.initial,x.key).then(()=>location.reload()).catch(e=>alert('Gagal: '+(e&&e.message||e)))};
+   box.appendChild(b)})}).catch(()=>{});
 };
 /* tangkap galat yang membuat layar tetap kosong */
 g.addEventListener('error',ev=>{setTimeout(()=>{const v=document.getElementById('v');if(v&&!v.innerHTML.trim())g.vrFatal(ev.error||ev.message)},1500)});
