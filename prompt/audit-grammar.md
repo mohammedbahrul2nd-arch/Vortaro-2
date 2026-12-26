@@ -1,9 +1,11 @@
 # Audit sorotan (highlight) kartu grammar
 
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
 > **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI file prompt ini (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file ini.
 
 ## Aturan kerja
-Lampirkan zip terbaru, `node tests/jalankan.js` harus SEMUA LULUS. Free plan: bertahap, tanpa subagen, balasan singkat; tiap batch naikkan versi (`tools/rakit.py`), kirim zip + perbarui progres di file ini.
+Lampirkan zip terbaru, `node tests/jalankan.js` harus SEMUA LULUS. Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. Tiap batch naikkan versi (`tools/rakit.py`), kirim zip + perbarui progres di file ini.
 
 ## Masalah
 Kalimat dan arti sudah benar, tetapi sorotan asing/Indonesia tidak tepat. Perbaiki HANYA sorotan; jangan ubah kalimat atau arti (kalau menemukan salah, laporkan).

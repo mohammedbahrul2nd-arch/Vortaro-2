@@ -9,9 +9,10 @@ python3 tools/rakit.py "ringkasan perubahan"       # selesai: naik versi, CHANGE
 python3 tools/rakit.py "ringkasan" 7.119.0         # sama, dengan nomor versi tertentu
 ```
 `rakit` otomatis: menyamakan daftar berkas `sw.js` dengan `index.html` (kamu tidak perlu mengedit `sw.js`), membangun ulang
-`gamedata-gcl.js` dan `gsb-all.js`, menjalankan semua tes, menaikkan versi (`sw.js` + `gram.js`), menulis CHANGELOG, mengganti
-nama `PROMPT_LANJUTAN_*.md` ke versi baru (isinya tidak diubah), lalu membuat HTML tunggal dan ZIP. Bila ada yang gagal ia berhenti dan
+`gamedata-gcl.js` dan `gsb-*.js`, menjalankan semua tes, menaikkan versi (`sw.js` + `gram.js`), menulis CHANGELOG, lalu membuat HTML tunggal dan ZIP. Bila ada yang gagal ia berhenti dan
 menunjukkan baris yang salah.
+
+**Penting (sejak D1):** selalu rilis lewat `rakit.py`. Ia menulis sidik isi tiap berkas ke `sw.js`; bila berkas diubah manual tanpa itu, pengguna bisa tetap mendapat berkas lama.
 
 ## Peta berkas (docs/js, 25 berkas)
 | Berkas | Isi | Cara mengubah |
@@ -20,7 +21,7 @@ menunjukkan baris yang salah.
 | `gamedata-a.js` | data game bagian 1–6 | edit langsung (tiap bagian diberi penanda `/* ===== gamedataN.js ===== */`) |
 | `gamedata-b.js` | data game bagian 7–14 (mis. Kasus Jerman, Phrasal Verbs) | edit langsung |
 | `gamedata-gcl.js` | bank soal Grammar Cloze | **jangan edit**: ditulis `tools/gcl_build.py` dari `tools/gcl_src/*.txt` |
-| `gsb-all.js` | kalimat bawaan kartu grammar | **jangan edit**: ditulis `tools/gsb_build.py` dari `tools/gsb_src/*.txt` |
+| `gsb-<bahasa>.js`, `gsb-load.js` | kalimat bawaan kartu grammar, dimuat setelah aplikasi tampil | **jangan edit**: ditulis `tools/gsb_build.py` dari `tools/gsb_src/*.txt` |
 | `gsk-ja-N3.js` | kalimat bawaan kosakata N3 | ditulis `tools/gsk_apply.py` |
 | `games.js` `games2.js` `games3.js` `campur.js` `daftar.js` | mesin & tampilan game, hub, daftar | edit langsung |
 | `ai-class.js` `ai-cloze.js` `ai-gameq.js` | Kelas AI & Soal AI | edit langsung |
@@ -28,7 +29,7 @@ menunjukkan baris yang salah.
 | `app.js` `pustaka.js` `gram.js` `vr-*.js` `reminder.js` | inti aplikasi | edit langsung |
 
 ## Resep
-**Kalimat bawaan grammar (gsb):** tambahkan baris ke `tools/gsb_src/<bhs>_<level>.txt` (alur: `tools/gsb_next.py`, lihat `tools/prompt_tpl.md`) → `python3 tools/rakit.py --cek`.
+**Kalimat bawaan grammar (gsb):** tambahkan baris ke `tools/gsb_src/<bhs>_<level>.txt` (alur: `tools/gsb_next.py`, lihat `prompt/_template-kalimat-grammar.md`) → `python3 tools/rakit.py --cek`.
 **Soal Grammar Cloze:** tambahkan ke `tools/gcl_src/<bhs>_<level>.txt` → `rakit --cek` (otomatis membangun `gamedata-gcl.js`).
 **Game baru (berbasis registri, cara termudah):**
 1. Kartu hub: tambah satu objek `{id,ic,t,d,tag,lg}` di array `GXL` (`games2.js`, bagian atas).

@@ -1,5 +1,7 @@
 ## TUGAS AKTIF {{VER}} — KALIMAT BAWAAN (GSB) UNTUK SEMUA KARTU GRAMMAR
 
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
 > **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI prompt/kalimat-grammar.md (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file itu.
 
 
@@ -8,7 +10,7 @@
 > Fitur 8.5.0–8.5.1 (sudah selesai, jangan dikerjakan ulang): KARTU MIRIP grammar Jepang. app.js: jbSim (JB manual + JBX hasil pencarian), jbLearning (SRS t/i, kalau tidak chip st==1), jbBack hanya menampilkan yang SEDANG dipelajari + «Kartu mirip lainnya» terlipat + clue 💡 (JBC). Data docs/js/ja-beda2.js DIBUAT OTOMATIS oleh `node tools/jb_cari.js` (clue tulis tangan di tools/jb_clue.json, kunci pendek «N3|として||N3|について»); jangan edit ja-beda2.js langsung. Tes: tests/semua_tes.txt → test_jabeda2.js.
 > Fitur 8.0.0 (sudah selesai, jangan dikerjakan ulang): TEKS TERPADU. Reading + Listening digabung jadi «Teks» (docs/js/teks.js: indeks kata vtIndex, anotasi vtAnn, HTML garis bawah vtHtml, popup #vtp; pustaka.js: libKind r/d, tab Teks/Dialog/Kalimat, pemutar memakai vtHtml; ai-class.js: satu tab Teks). Kata kerja terpisah de/nl/en dikenali (tes tests/test_teks.js, browser tests/browser_teks.js, dev tools/teks_dev/). Item lama tanpa k / k=='l' otomatis menjadi Teks.
 > Fitur 7.109.0 (sudah selesai, jangan dikerjakan ulang): kosakata N3 dari CSV digabung ke database (tools/gsk_apply.py; 1.369 entri ja N3 baru, 1.138 konsep baru, tanpa duplikasi teks Jepang) + KALIMAT BAWAAN KOSAKATA (GSK, docs/js/gsk-ja-N3.js, 1.168 kartu, 11.703 kalimat tanpa terjemahan/sorotan tersimpan; diperlakukan seperti GSB di gram.js: gskRows/gskFull, blok «📘 Contoh kalimat», rumpang kosakata via gzvCands + rotasi gsrPick). Tes: tests/test_gsk.js, tests/test_gsk_cloze.js.
-Konteks: proyek PWA Vortaro (folder vortaro/, kode di docs/js, tes di tests/). Lampirkan vortaro-pwa-<versi terbaru>.zip, ekstrak, jalankan `node tests/jalankan.js` (semua tes ada di tests/semua_tes.txt; hanya yang GAGAL ditampilkan) (tidak boleh ada kata GAGAL). **Aku memakai Claude FREE PLAN**: kerjakan per batch kecil, JANGAN menjalankan banyak agen/subagen sekaligus (token tidak cukup), dan SETIAP SELESAI satu batch kirim zip + perbarui file prompt tugas ini SEBELUM token habis. Bila file belum selesai, kirim zip + prompt di bubble chat yang sama. **ATURAN FILE (permintaan pengguna, berlaku seterusnya): file hasil kerja SELALU harus bisa kuunduh kapan pun** — setelah setiap batch (dan bila token hampir habis, walau batch belum selesai) salin zip + file prompt yang diperbarui ke /mnt/user-data/outputs/ lalu panggil present_files supaya muncul kartu unduhan; jangan hanya menyebut path. Tujuannya: bila token habis, aku bisa membuka sesi chat baru, melampirkan zip + file prompt itu, dan pekerjaan lanjut terus tanpa kehilangan progres.
+Konteks: proyek PWA Vortaro (folder vortaro/, kode di docs/js, tes di tests/). Lampirkan vortaro-pwa-<versi terbaru>.zip, ekstrak, jalankan `node tests/jalankan.js` (semua tes ada di tests/semua_tes.txt; hanya yang GAGAL ditampilkan) (tidak boleh ada kata GAGAL). Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. **ATURAN FILE (permintaan pengguna, berlaku seterusnya): file hasil kerja SELALU harus bisa kuunduh kapan pun** — setelah setiap batch (dan bila token hampir habis, walau batch belum selesai) kirim zip + file prompt yang diperbarui sebagai file unduhan; jangan hanya menyebut path. Tujuannya: bila token habis, aku bisa membuka sesi chat baru, melampirkan zip + file prompt itu, dan pekerjaan lanjut terus tanpa kehilangan progres.
 
 Tujuan: tiap kartu grammar punya 15 kalimat bawaan dengan sorotan konsisten (asing + Indonesia). Kartu dengan 15 kalimat bawaan tidak mengambil contoh dari Pustaka lagi (sudah diimplementasikan di gram.js: GSB, GSBN, gsbRows, gsbFull, gmCollect). Mesin, generator, tes SUDAH SELESAI; sisanya hanya MENULIS ISI.
 URUTAN (keputusan pengguna): HSK 1–2 → Jerman A1–B1 → Jepang N5–N3 → Belanda A1–A2 → Esperanto A1–A2 → sisanya bebas. Kartu grammar PENGUCAPAN (nada, pinyin, huruf, lafal) dilewati, tidak dibuatkan kalimat.
@@ -19,7 +21,7 @@ Kartu <15 kalimat:
 {{PENDEK}}
 Untuk Jerman/Jepang/dst: lihat isi kartu lewat `V.D.G.filter(g=>g[1]==L&&g[2]==lv)` (g[4] judul, g[5] penjelasan, g[7] contoh, g[10] tabel); `tools/gsb_next.py <bhs> "<level>"` juga bekerja untuk semua bahasa.
 
-### ALUR HEMAT TOKEN (wajib; jangan menjalankan agen/subagen)
+### ALUR HEMAT TOKEN (tulis langsung, tanpa agen/subagen)
 1. `python3 tools/gsb_next.py zh "HSK 1" 10` → daftar ringkas 10 kartu berikutnya (otomatis mulai dari kartu belum selesai). Jangan membaca ulang berkas sumber/zip/CHANGELOG.
 2. Tulis SEMUA kalimat batch dengan SATU perintah `cat >> tools/gsb_src/<bhs>_<level>.txt <<'EOF' ...` (jangan Read/Edit berkas sumber besar).
 3. `python3 tools/gsb_build.py zh | grep -E "!|gsb-"` → perbaiki hanya baris galat (pesan «kalimat ganda = baris N» menunjuk sumber duplikat). Perbaiki banyak baris sekaligus dengan satu skrip python (ganti per nomor baris).
@@ -71,7 +73,7 @@ Contoh topik «sudah melakukan X» (terang / gelap):
 | Konjugasi kata kerja | akhiran (`e#1`, `st`, `t`) | akar (`wohn`) |
 | Kata bantu/modal | kata bantunya | kata kerja/sifat/benda utama |
 | Artikel, preposisi, partikel | artikel/preposisi/partikel | kata benda yang ditempeli |
-| Kata ganti, kata tanya, Ja/Nein, angka | kata itu | (tidak ada) |
+| Kata ganti, kata tanya, Ja/Nein, angka | kata itu | (tidak ada); bahasa baru: kata yang diterangkan (`berapa // tahun`, `siapa // nama`) |
 
 - Penanda tanpa padanan Indonesia: kolom 4 `- // kata isi` (mis. が, ている kebiasaan, konjugasi).
 - Potongan pendek yang muncul lebih dari sekali WAJIB `#n` (kemunculan ke-n): `か#1 … か#2`, `e#2`, `dingin#2`. Tanpa `#n` semua/yang pertama ikut tersorot.

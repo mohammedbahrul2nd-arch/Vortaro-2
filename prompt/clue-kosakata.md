@@ -1,14 +1,16 @@
 # Clue kosakata mirip (nl, de, ja)
 
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
 > **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI file prompt ini (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file ini.
 
-Lampirkan zip Vortaro terbaru, ekstrak, `node tests/jalankan.js` (harus SEMUA LULUS). Free plan: bertahap, tanpa subagen, balasan singkat; kirim zip + prompt yang diperbarui sebelum token habis. Nomor versi di bawah adalah catatan riwayat.
+Lampirkan zip Vortaro terbaru, ekstrak, `node tests/jalankan.js` (harus SEMUA LULUS). Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. Nomor versi di bawah adalah catatan riwayat.
 
 Berikutnya: de B2, nl B1, ja N3 (arti mirip) lalu N2.
 
 ## TUGAS AKTIF 8.6.40 — CLUE KOSAKATA MIRIP / RAWAN TERTUKAR: BAHASA BELANDA (nl) A1–A2
 
-**Aku memakai Claude FREE PLAN**: per batch kecil (±100–150 clue), JANGAN menjalankan agen/subagen, balasan singkat. SETIAP SELESAI satu batch (atau bila token hampir habis) naikkan versi, salin zip + file prompt yang diperbarui ke /mnt/user-data/outputs/ lalu `present_files`.
+Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. 
 Alat & pola sama seperti tugas de di bawah, tetapi bahasa `nl`: `node tools/vclue_cari.js nl A1|A2`; tulis dict «Arti|kata»→clue di python lalu `python3 tools/vclue_tambah.py nl batch.json`, `node tools/vclue_build.js`, `node tests/jalankan.js`. Kunci persis seperti hasil pencari; lewati yang bertanda `*` (sudah ber-clue). Catatan: file tools/vclue_nl.json baru dibuat di 8.6.33.
 ### Progres clue nl
 - A1 bagian 1–3 pencari TUNTAS (254 clue); sisa A1: sisiran kata A1 tanpa clue (kata tunggal jelas boleh dilewati). A2: bagian 1–2 pencari sudah dikerjakan (+187, daftar yang dilihat dipotong ±90 baris: jalankan ulang `node tools/vclue_cari.js nl A2 | grep -v '\*$'` dan kerjakan sisa bagian 2 yang belum berclue) lalu bagian 3 + sisiran A2.
@@ -21,7 +23,7 @@ Alat & pola sama seperti tugas de di bawah, tetapi bahasa `nl`: `node tools/vclu
 
 ## TUGAS AKTIF 8.6.32 — CLUE KOSAKATA MIRIP / RAWAN TERTUKAR: BAHASA JERMAN (de)
 
-**Aku memakai Claude FREE PLAN**: kerjakan per batch kecil (±100–150 clue), JANGAN menjalankan agen/subagen, balasan singkat. SETIAP SELESAI satu batch (dan bila token hampir habis) naikkan versi, salin zip + file prompt yang diperbarui ke /mnt/user-data/outputs/ lalu `present_files`. Progres dicatat di file prompt ini.
+Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. 
 
 Alat (SUDAH ADA di 8.6.22, jangan dibuat ulang):
 - `node tools/vclue_cari.js de <level>` → daftar kandidat (3 bagian: satu konsep >1 kata; glosa identik; glosa berbagi kata kunci); `*` = sudah punya clue.

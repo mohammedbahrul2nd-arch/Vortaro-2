@@ -1,0 +1,27 @@
+# ko3 — Korea: grammar TOPIK 1 + kalimat + soal rumpang
+
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
+> Baca dulu `bahasa-peta-infrastruktur.md`, `bahasa-sekali-jalan.md`, dan `bahasa-baru-dasar.md`. Jika belum tuntas, PERBARUI bagian Progres di file ini (jangan buat file prompt baru). Jika tuntas, hapus file ini.
+
+**Prasyarat:** ko1 selesai; ko2 minimal 300 kata.
+
+Tiap kartu selesai menurut `bahasa-sekali-jalan.md` §2–§3 (highlight dua tingkat + TX).
+
+## Pekerjaan
+Ikuti alur `bahasa-sekali-jalan.md` §2–§3. Level berikutnya: tambah kartu di `tools/ko_src/grammar.txt` (`@ LEVEL`), lalu `kalimat_rangka.py`.
+
+## Cakupan awal
+이에요/예요; 은/는, 이/가, 을/를; 있다/없다; 에, 에서; -아요/어요; -았/었-; 안, 못; -고 싶다; -(으)세요; -(으)ㄹ 거예요; -고; -아서/어서; bilangan dan kata bantu.
+
+## Selesai bila
+- Semua kartu lolos gsb_build, gcl_build, cek_2warna; sorotan dibaca ulang satu per satu dan dicek di browser.
+
+## Progres
+- SELESAI di 9.3.0, jangan ditulis ulang: TOPIK 2: 54 kartu (12 baru); TOPIK 3: 3 kartu pindahan dengan ID lama; tiap kartu 3 contoh + 15 kalimat dua warna. Daftar dan sumber: `DAFTAR-GRAMMAR-A2.md`.
+- Tabel konjugasi per kata sudah ada di kartu (`kjKo`, konjug.js): kartu grammar cukup menjelaskan pola, tidak perlu membuat daftar konjugasi per verba.
+- SELESAI, jangan ditulis ulang: TOPIK 1, 36 kartu, 15 kalimat per kartu, contoh kartu, semuanya dua warna (`tools/ko_src/grammar.txt`, `kalimat_TOPIK1.txt`).
+
+## Sisa
+- **Kalimat TOPIK 2 (45 kartu, kartunya sudah ada):** rangka siap di `tools/ko_src/draf_kalimat_TOPIK2.txt`; tinggal ditandai dan diisi.
+- Soal GCL, pasangan rawan tertukar (은/는 vs 이/가, 에 vs 에서, 안 vs 못, -고 vs -아서/어서), tinjauan penutur asli.

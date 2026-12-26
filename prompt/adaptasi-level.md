@@ -1,8 +1,10 @@
 # Adaptasi Level
 
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
 > **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI file prompt ini (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file ini.
 
-Lampirkan zip Vortaro terbaru, ekstrak, `node tests/jalankan.js` (harus SEMUA LULUS). Free plan: bertahap, tanpa subagen, balasan singkat; kirim zip + prompt yang diperbarui sebelum token habis. Nomor versi di bawah adalah catatan riwayat.
+Lampirkan zip Vortaro terbaru, ekstrak, `node tests/jalankan.js` (harus SEMUA LULUS). Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. Nomor versi di bawah adalah catatan riwayat.
 
 Hanya lewat `node tests/jalankan.js --ekstrak`, ubah tes, lalu `--pak`. Baca CHANGELOG 8.11.x dan docs/js/prompt/README.md.
 

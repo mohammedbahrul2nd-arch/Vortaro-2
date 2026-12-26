@@ -145,6 +145,8 @@ Pengingat bawaan (bagian 7) berjalan di dalam browser, sehingga **ketepatan wakt
 5. Pastikan folder `.github/workflows/reminder-ntfy.yml` ada di repositori (lihat bagian 3 langkah 4).
 6. Tes: tab **Actions** → *Pengingat harian (ntfy)* → **Run workflow**. Dalam hitungan detik, notifikasi masuk ke HP. Ketuk notifikasi → Vortaro terbuka di tab Kartu.
 
+**Lewati bila sudah selesai (opsional):** di Vortaro, isi *Topik ntfy* pada kartu 🔔 Pengingat hafalan dengan nama topik yang sama. Saat kartu hari ini habis, aplikasi mengirim **tanggal saja** ke `<topik>-selesai`, lalu pengingat terjadwal hari itu dilewati (tombol *Run workflow* tetap selalu mengirim). Server ntfy.sh melihat tanggal dan alamat IP-mu; siapa pun yang tahu nama topik bisa mengirim tanda palsu. ntfy.sh menyimpan pesan sekitar 12 jam, jadi bila selesai jauh sebelum jam pengingat, pengingat bisa tetap datang. Perbarui juga file workflow di repositorimu.
+
 **Mengubah jam:** buka `.github/workflows/reminder-ntfy.yml`, ubah baris `cron`. Jam di sana memakai **UTC**; WIB = UTC+7 (jadi 19:00 WIB = `0 12`). Format: `menit jam * * *`.
 
 Catatan: GitHub kadang menunda jadwal beberapa menit. Pada repositori publik, jadwal otomatis dijeda bila **60 hari tanpa aktivitas** repositori — cukup lakukan satu commit kecil atau tekan **Enable workflow** di tab Actions. Pesan ntfy bersifat umum (tidak tahu jumlah kartu); untuk jumlah kartu yang akurat, andalkan pengingat bawaan.

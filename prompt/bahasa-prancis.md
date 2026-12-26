@@ -1,5 +1,7 @@
 # Bahasa Prancis (fr)
 
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
 > **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI file prompt ini (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file ini.
 Baca dulu `bahasa-baru-dasar.md`. Varian: Prancis standar (fr-FR).
 
@@ -31,7 +33,11 @@ Baca dulu `bahasa-baru-dasar.md`. Varian: Prancis standar (fr-FR).
 - Kontraksi au/aux/du/des; partitif → de setelah negasi.
 - Kata kerja: tak teratur, ejaan berubah (manger, commencer, acheter), auxiliaire être + kesesuaian participe, refleksif.
 
+## Kosakata terbaru (8.12.165) — menggantikan angka lama di Progres
+A1 658, A2 713, B1 46. Sumber: `A1_*.txt` + `A2_*.txt` di `tools/fr_src` (keduanya dibaca `fr_build.py`). Acuan level dan sisa pekerjaan (FLELex): `kosakata-level.md`. Kartu grammar A2 belum ada.
+
 ## Progres (per 23-12-2026)
+- Tampilan tabel verba sudah jadi; isi tabel mengikuti DXF, jangan buat tampilan baru. Imperatif tidak perlu kolom.
 - Tahap A percobaan: 200 kata A1 sudah dibuat di `tools/fr_src/A1_*.txt` (Excel tinjauan: `python3 tools/fr_xlsx.py hasil.xlsx`). MENUNGGU persetujuan pemilik.
 - Belum: Tahap 0 (infrastruktur), impor ke `data-fr.js`, sisa kosakata per batch 150. IPA ditulis manual, belum diverifikasi alat.
 - v8.12.0: Tahap 0 DASAR selesai: D.L `fr`, `docs/js/data-fr.js` (buat ulang: `python3 tools/fr_build.py`), IPA kalimat di kartu, bentuk kata, TTS fr-FR, tes `test_bahasa_baru.js`.

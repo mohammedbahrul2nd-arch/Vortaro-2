@@ -4,7 +4,7 @@ const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+requi
 const noop=()=>{};let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE=String.raw`const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\d+$/,'')},ent=k=>{const m=/~(\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;`;
 const STUB="const aiRem=()=>false;function phAll(){return[]}const stx={merge(){}};const migKeys=()=>0,edApplyAll=()=>{},sMig=()=>{},ggSd=()=>({}),ddMig=()=>{};let fcQV=0,fcCur=null;";
-const src=['data.js','pustaka.js','gram.js','teks.js','kosabaru.js','adapt.js'].map(J);
+const src=['../../tools/data_src/data.js','pustaka.js','gram.js','teks.js','kosabaru.js','adapt.js'].map(J);
 const S={lt:{h:[],g:{},d:{}},o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{},lg:{},lgl:{},bx:{},nw:{},rd:{},ed:{g:{},v:{}},gg:{},sd:{d:-1,n:0,r:0,x:0,y:0},ses:{},f:[],gf:[],xc:[]};
 const els={};const mkEl=()=>({innerHTML:'',value:'',classList:{add:noop,remove:noop,toggle:noop,contains:()=>false},remove:noop,setAttribute:noop,click:noop,style:{},querySelectorAll:()=>[],scrollTop:0});
 const ctx={confirm:()=>true,alert:noop,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,CSS:{escape:s=>s},S,esc:s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),spk:()=>'',dtag:()=>'',

@@ -1,9 +1,15 @@
 # Bahasa Spanyol Meksiko (es)
 
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
 > **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI file prompt ini (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file ini.
 Baca dulu `bahasa-baru-dasar.md`. Kode `es`, suara dan ragam es-MX.
 
+## Kosakata terbaru (8.12.165) — menggantikan angka lama di Progres
+A1 751, A2 725, B1 53. Sumber: `A1_*.txt` + `A2_*.txt` di `tools/es_src` (keduanya dibaca `es_build.py`). Acuan: silabus Cervantes; kata Spanyol diganti padanan Meksiko, bedanya di clue. Lihat `kosakata-level.md`. Kartu grammar A2 baru 2.
+
 ## Progres
+- Tampilan tabel verba sudah jadi; imperatif tú/usted dibangkitkan `kjEs` (konjug.js), jangan ditulis di DXS.
 - v8.12.20: Tahap A percobaan: 100 kata A1 (`tools/es_src/A1_*.txt`, dibangun `python3 tools/es_build.py` → `docs/js/data-es.js`; Excel tinjauan: `python3 tools/es_xlsx.py hasil.xlsx`). Tahap 0 dasar: D.L `es`, bentuk kata (DXS), suara es-MX, tes. Disetujui.
 - v8.12.21: batch 2 (+150, total 250 kata A1); pemilik menyetujui lanjut. Tes `test_es` memastikan semua baris sumber terpasang (es_build melewati kunci yang tak ada di D.C tanpa pesan).
 - v8.12.22: batch 3 (+150, total 400 kata A1).
@@ -65,10 +71,3 @@ Selesai di v8.12.75. Sisa: uji tampilan manual di HP, game fr/es (di luar lingku
 ## LANJUTAN infrastruktur 2 (mulai v8.12.75)
 - [x] a–d selesai di v8.12.76.
 - [x] e. selesai di v8.12.77 (dari tabel DXF/DXS; imparfait/subjuntivo belum ada di tabel). Sisa: uji tampilan di HP.
-
-## Kosakata A2 (mulai v8.12.82)
-- [x] Batch 1: 64 kata baru (`tools/es_src/A2_*.txt`) + 27 kata dipindah A1→A2 (`A2_pindah.txt`; jangan hapus/pindahkan barisnya di A1_kosakata agar indeks SRS tetap). Menunggu tinjauan pemilik.
-- [x] Batch 2: +40 kata (total A2 131). Menunggu tinjauan pemilik.
-- [ ] Batch 3 dst (±150/batch): konsep D.C yang punya A2 di ≥3 bahasa tetapi belum punya `es`, lalu celah 1–2 bahasa. Tanpa duplikat kata terhadap A1+A2.
-- [ ] Setelah kosakata: grammar A2 (es_build masih hanya membaca A1_grammar).
-

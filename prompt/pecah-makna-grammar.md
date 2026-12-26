@@ -1,8 +1,10 @@
 # Pecah makna grammar (ja, phrasal verb en)
 
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
 > **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI file prompt ini (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file ini.
 
-Lampirkan zip Vortaro terbaru, ekstrak, `node tests/jalankan.js` (harus SEMUA LULUS). Free plan: bertahap, tanpa subagen, balasan singkat; kirim zip + prompt yang diperbarui sebelum token habis. Nomor versi di bawah adalah catatan riwayat.
+Lampirkan zip Vortaro terbaru, ekstrak, `node tests/jalankan.js` (harus SEMUA LULUS). Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. Nomor versi di bawah adalah catatan riwayat.
 
 **WAJIB (sorotan dua tingkat):** kalimat baru ditulis 6 kolom (lihat `_template-kalimat-grammar.md` «SOROTAN DUA TINGKAT»), termasuk di berkas `tools/split_ja/*.txt`. `split_ja.py` mempertahankan baris yang sudah diaudit bila kalimat dan kuncinya sama. Kalimat lama yang pindah makna/kunci: sorotan disesuaikan SAAT ITU JUGA. `split_pv.py` menulis ulang en: cek `git`/bandingkan file sebelum-sesudah agar sorotan tidak hilang. Setelahnya `python3 tools/cek_2warna.py`.
 

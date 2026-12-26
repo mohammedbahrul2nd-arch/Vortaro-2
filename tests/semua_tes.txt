@@ -1,3 +1,27 @@
+//#### test_a0.js
+/* 9.2.0 pelajaran A0 dan latihan menulis: isi lengkap, setiap huruf bisa ditulis, penilaian adil, alur selalu tuntas, jadwal tidak tersentuh. node tests/jalankan.js a0 */
+const fs=require('fs'),vm=require('vm'),path=require('path');const R=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8'),J=f=>R('docs/js/'+f);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;if(fail<25)console.log('GAGAL:',m)}};
+const S={o:{ff:['ja:N5']},srs:{x:{t:2}},lg:{}},ctx={S,console,Math,Map,Set,Object,Array,String,JSON,setTimeout(){},clearTimeout(){},esc:String,save(){},render(){},document:{addEventListener(){}}};vm.createContext(ctx);
+const src=R('tools/data_src/data.js')+'\n'+['fr','es','ko','ru','tr','tl','pt','ar'].map(l=>J('data-'+l+'.js')).join('\n')+'\nconst K={};D.C.forEach(c=>K[c[0]]=c);const GK={};'+['pemula.js','a0-isi.js','goresan.js','tulis.js','a0.js'].map(J).join('\n')+';this.X={HRF,GORES,tlGor,tlAda,tlNilai,tlRata,tlTeks,a0Kel,a0Antre,hrSaran,hrPerlu,set(L){hrL=L},mulai(L,k){hrL=L;a0Mulai(k,0)},campur(L){hrL=L;a0Campur()},Q:()=>hrQ,jawab(b){const s=hrQ.u[hrQ.i];if(hrQ.v!=null&&hrQ.op)a0Catat(s.x,b);if(!b)hrQ.u.push(Object.assign({},s,{ul:1}))},terus(){a0Terus()}}';
+vm.runInContext(src,ctx,{filename:'a0'});const X=ctx.X;
+ok(Object.keys(X.HRF).sort().join()=='ar,ja,ko,ru,zh','lima bahasa aksara non-Latin');
+const ja=X.HRF.ja.g.flatMap(g=>g[1].map(x=>x[0]));for(const c of 'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン')ok(ja.includes(c),'kana hilang '+c);
+for(const L in X.HRF)for(const g of X.HRF[L].g){ok(g[1].every(x=>x.length==6&&x.every(Boolean)),L+' tidak lengkap');ok(new Set(g[1].map(x=>x[1])).size==g[1].length,L+' '+g[0]+' bunyi kembar');for(const x of g[1])if(!/[a-zü]/i.test(x[0]))ok(X.tlAda(L,x[0]),L+' tanpa goresan '+x[0])}
+/* penilaian: goyangan tangan diterima, arah terbalik dan tempat salah ditolak */
+let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647,goyang=(T,a)=>{const dx=(rnd()-.5)*a,dy=(rnd()-.5)*a;return X.tlRata(T,18).map(p=>[p[0]+dx+(rnd()-.5)*4,p[1]+dy+(rnd()-.5)*4])};
+let t=0,g1=0,tb=0,gb=0,jauh=0,gj=0;const pj=P=>P.slice(1).reduce((s,p,i)=>s+Math.hypot(p[0]-P[i][0],p[1]-P[i][1]),0);
+for(const L in X.GORES)for(const h in X.GORES[L])for(const T of X.tlGor(L,h)){t++;if(X.tlNilai(goyang(T,8),T,1,false))g1++;if(X.tlNilai(goyang(T,20),T,1,true))g1++;const l=pj(T),tt=Math.hypot(T[0][0]-T[T.length-1][0],T[0][1]-T[T.length-1][1]);if(l>30&&tt>.6*l){tb++;if(!X.tlNilai(T.slice().reverse(),T,1,false))gb++}if(l>=9){jauh++;if(!X.tlNilai(T.map(p=>[p[0]+45,p[1]+30]),T,1,false))gj++}}
+ok(g1/t<.02,'goresan benar ditolak '+g1+'/'+t);ok(gb==0,'arah terbalik diterima '+gb+'/'+tb);ok(gj==0,'tempat salah diterima '+gj+'/'+jauh);
+/* hangul: semua suku kata tersusun di dalam papan */
+let luar=0;for(let c=44032;c<55204;c+=7){const g=X.tlGor('ko',String.fromCharCode(c));if(!g||!g.length||g.flat().some(p=>p[0]<-3||p[0]>106||p[1]<-3||p[1]>104||!isFinite(p[0])))luar++}ok(luar==0,'hangul keluar papan '+luar);
+ok(X.tlTeks('молоко́ (n)','ru')=='молоко'&&X.tlTeks('四/よん','ja')=='四','teks yang ditulis');
+/* alur: selalu tuntas walau sering salah, pilihan sah, progres tersimpan */
+const s0=JSON.stringify(S.srs);for(const L in X.HRF){X.set(L);const K1=X.a0Kel(L);ok(K1.length>=X.HRF[L].g.length+1,L+' kata pertama tidak ada');for(const g of K1){for(let r=0;r<3;r++){X.mulai(L,g.k);let q=X.Q(),i=0;while(q.i<q.u.length&&++i<200){const s=q.u[q.i];if(!['kenal','tulis'].includes(s.j)){ok(q.op.includes(q.v)&&new Set(q.op).size==q.op.length&&q.op.length>=3,L+' '+g.n+' pilihan '+s.j+' '+q.op);X.jawab(rnd()>.3)}X.terus()}ok(i<200,'tidak tuntas '+g.n)}ok(S.o.hrf[L][g.k]===1,'tidak tercatat '+L+g.k)}X.campur(L);ok(X.Q().u.length>=8,'latihan campur')}
+ok(JSON.stringify(S.srs)==s0,'jadwal berubah');
+/* yang sudah mahir tidak diganggu */
+S.o={ff:['ja:N3']};ok(X.hrSaran()=='','A0 disarankan ke pelajar N3');S.o={ff:['ja:N5']};ok(X.hrSaran().includes('A0'),'A0 tidak disarankan ke pemula');for(let i=0;i<45;i++)S.srs['N:'+i+'@ja']={t:2};ok(X.hrSaran()=='','A0 disarankan ke yang sudah hafal 45 kata');
+if(fail){console.log('gagal',fail,'dari',n);process.exit(1)}console.log('test_a0 OK',n,'pemeriksaan;',t,'goresan, ditolak padahal benar',g1);
+
 //#### test_adapt.js
 /* v8.7.0: 🎯 Adaptasi Level (adapt.js): pemindai %, prompt, uraian jawaban AI (teks + KOSAKATA BARU), simpan, naikkan lagi. node tests/jalankan.js adapt */
 const fs=require('fs'),vm=require('vm'),path=require('path');
@@ -5,7 +29,7 @@ const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+requi
 const noop=()=>{};let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE=String.raw`const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\d+$/,'')},ent=k=>{const m=/~(\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;`;
 const STUB="const aiRem=()=>false;function phAll(){return[]}const stx={merge(){}};const migKeys=()=>0,edApplyAll=()=>{},sMig=()=>{},ggSd=()=>({}),ddMig=()=>{};let fcQV=0,fcCur=null;";
-const src=['data.js','pustaka.js','gram.js','teks.js','kosabaru.js','adapt.js'].map(J);
+const src=['../../tools/data_src/data.js','pustaka.js','gram.js','teks.js','kosabaru.js','adapt.js'].map(J);
 const S={lt:{h:[],g:{},d:{}},o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{},lg:{},lgl:{},bx:{},nw:{},rd:{},ed:{g:{},v:{}},gg:{},sd:{d:-1,n:0,r:0,x:0,y:0},ses:{},f:[],gf:[],xc:[]};
 const els={};const mkEl=()=>({innerHTML:'',value:'',classList:{add:noop,remove:noop,toggle:noop,contains:()=>false},remove:noop,setAttribute:noop,click:noop,style:{},querySelectorAll:()=>[],scrollTop:0});
 const ctx={confirm:()=>true,alert:noop,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,CSS:{escape:s=>s},S,esc:s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),spk:()=>'',dtag:()=>'',
@@ -527,7 +551,7 @@ ok(X.adGCards('ja',I1.cards.slice(0,40).flatMap(k=>k.c.exs.slice(0,1)),12).every
 ok(X.adGIdx('de').cards.length>0&&X.adGScore('de','Wegen des Regens bleiben wir zu Hause.').length>=0,'adGIdx/adGScore tidak error di de');
 ok(X.adGram('ja',['彼は雨にもかかわらず出かけた。'],1).length>=1,'adGram ja tetap menandai pola N2 di target N4 (tak rusak oleh sidik jari)');
 /* 14. 8.11.3: taksonomi lengkap — tiap kartu D.G punya TX.G dan >=1 tetangga TX.N yang valid */
-try{const fs=require('fs'),path=require('path');const dp=path.join(__dirname,'..','docs','js','data.js');
+try{const fs=require('fs'),path=require('path');const dp=path.join(__dirname,'..','tools','data_src','data.js');
  if(fs.existsSync(dp)){const s=fs.readFileSync(dp,'utf8'),i=s.indexOf('const TX='),j=s.indexOf('\n',i),TXd=JSON.parse(s.slice(i+9,j).replace(/;\s*$/,''));
   {const f=fs.readFileSync(path.join(__dirname,'..','docs','js','data-fr.js'),'utf8'),m=f.match(/^var DXT=(.*);$/m);if(m){const x=JSON.parse(m[1]);Object.assign(TXd.G,x.G);Object.assign(TXd.N,x.N)}}
   const sh=g=>/^(eo|nl|en|fr)-/.test(g)?g:g.slice(3),ids=new Set(Object.values(TXd.G).map(v=>sh(v[0])));
@@ -603,7 +627,7 @@ const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+requi
 const noop=()=>{};let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE=String.raw`const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\d+$/,'')},ent=k=>{const m=/~(\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;`;
 const STUB="const aiRem=()=>false;function phAll(){return[]}const stx={merge(){}};const migKeys=()=>0,edApplyAll=()=>{},sMig=()=>{},ggSd=()=>({}),ddMig=()=>{};let fcQV=0,fcCur=null;";
-const src=['data.js','pustaka.js','gram.js','teks.js','kosabaru.js','adapt.js'].map(J);
+const src=['../../tools/data_src/data.js','pustaka.js','gram.js','teks.js','kosabaru.js','adapt.js'].map(J);
 const S={lt:{h:[],g:{},d:{}},o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{},lg:{},lgl:{},bx:{},nw:{},rd:{},ed:{g:{},v:{}},gg:{},sd:{d:-1,n:0,r:0,x:0,y:0},ses:{},f:[],gf:[],xc:[]};
 const els={};const mkEl=()=>({innerHTML:'',value:'',classList:{add:noop,remove:noop,toggle:noop,contains:()=>false},remove:noop,setAttribute:noop,click:noop,style:{},querySelectorAll:()=>[],scrollTop:0});
 const ctx={confirm:()=>true,alert:noop,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,CSS:{escape:s=>s},S,esc:s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),spk:()=>'',dtag:()=>'',
@@ -767,7 +791,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={GK,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={GK,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 
@@ -861,7 +885,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;const SI={w:{},s:{}};const LT=()=>({});\n;this.X={aiPoolV,aiPoolM,aiWordLine,aiLvOf,aiEntW,GK,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;const SI={w:{},s:{}};const LT=()=>({});\n;this.X={aiPoolV,aiPoolM,aiWordLine,aiLvOf,aiEntW,GK,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X,{K}=X;
 /* 7.66: label chip/judul Kelas AI memakai kata ENTRI (kunci ~N), bukan kata pertama kartu */
@@ -894,7 +918,7 @@ const ctx={confirm:()=>true,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,M
 vm.createContext(ctx);ctx.LT=()=>({});ctx.txT=()=>[];ctx.txFn=()=>[];ctx.txL=x=>x;ctx.txPri=()=>0;ctx.PRK={};ctx.PRR={};
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="let SI={w:{},g:{}};const KM={};const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\nthis.X={K,GK,aiGather,aiGatherLib,aiBuild,aiBuildAcc,aiBuildSent,aiBuildDialog,aiBuildText,aiLibBuild,aiO,AINAT,AIDEST,aiTabsHtml};',ctx)}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\nthis.X={K,GK,aiGather,aiGatherLib,aiBuild,aiBuildAcc,aiBuildSent,aiBuildDialog,aiBuildText,aiLibBuild,aiO,AINAT,AIDEST,aiTabsHtml};',ctx)}
 catch(e){console.log('MUAT GAGAL:',e.message);process.exit(2)}
 const X=ctx.X;
 const vk=Object.keys(X.K).find(id=>(X.K[id][3].de||[]).length);const kv=vk+'@de';
@@ -961,7 +985,7 @@ const ctx={confirm:()=>true,toast:m=>TS.push(m),libOpenId:'',console,Math,Date,J
 vm.createContext(ctx);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
 const STUB="const LT=n=>S.lt[n]||(S.lt[n]={}),GCAP=20;let SI={w:{},g:{}};const KM={},PRK={},PRR={},PRIL={},txT=()=>[],txFn=()=>[],txPri=()=>0,txL=x=>x,txNm=k=>k;";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+STUB+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={GK,K,aiGatherLib,aiLibBuild,aiSplit,aiFlat,aiGather,aiBuild,aiPasteCheck,aiPasteParse,aiPaste,aiCopy,aiLastPrompt:()=>aiLastPrompt,setCtx:v=>{aiCtx=v},gmPromptCards,libSaveR,AIP,ik};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+STUB+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={GK,K,aiGatherLib,aiLibBuild,aiSplit,aiFlat,aiGather,aiBuild,aiPasteCheck,aiPasteParse,aiPaste,aiCopy,aiLastPrompt:()=>aiLastPrompt,setCtx:v=>{aiCtx=v},gmPromptCards,libSaveR,AIP,ik};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,6).join(' | '));process.exit(2)}
 const X=ctx.X;
 const L='de';S.o={aiNew:1,aiLvs:{},ff:[],gff:[]};
@@ -1127,22 +1151,44 @@ console.log('test_backup_lama:',n,'cek,',bad,'gagal');process.exit(bad?1:0);
 const V=require('./load.js');let bad=0,n=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
 ok(V.D.L.some(l=>l[0]=='fr'),'fr terdaftar');
 const E=V.D.C.flatMap(c=>c[3].fr||[]);
-ok(E.length==815,'815 kosakata fr: '+E.length);
+const brs=(l,f)=>{const p='tools/'+l+'_src/'+f;return require('fs').existsSync(p)?require('fs').readFileSync(p,'utf8').split('\n').filter(x=>x&&x[0]!='#').length:0},jml=l=>brs(l,'A1_kosakata.txt')+brs(l,'A2_kosakata.txt');
+ok(E.length==jml('fr')&&E.length>=1203,'jumlah kosakata fr = sumber: '+E.length+' / '+jml('fr'));
 ok(new Set(E.map(e=>e[0])).size==E.length,'tanpa duplikat');
 for(const e of E)ok(/^\/.+\/$/.test(e[1])&&/^\/.+\/$/.test(e[5]||''),'IPA kata dan kalimat: '+e[0]);
 ok(V.D.L.some(l=>l[0]=='es'),'es terdaftar');
 const S=V.D.C.flatMap(c=>c[3].es||[]);
-ok(S.length==964,'964 kosakata es: '+S.length);ok(new Set(S.map(e=>e[0].toLowerCase())).size==S.length,'kata es tanpa duplikat');ok(S.filter(e=>e[3]=='A2').length==131,'131 kata es A2');
+ok(S.length==jml('es')&&S.length>=1244,'jumlah kosakata es = sumber: '+S.length+' / '+jml('es'));
 ok(new Set(S.map(e=>e[0])).size==S.length,'kata es tanpa duplikat');
-for(const e of S)ok(/\(.+\)$/.test(e[2])&&(e[3]=='A1'||e[3]=='A2'),'contoh dan level es: '+e[0]);
+for(const e of S)ok(/\(.+\)$/.test(e[2])&&V.D.L.find(l=>l[0]=='es')[4].includes(e[3]),'contoh dan level es: '+e[0]);
 console.log(bad?'GAGAL '+bad:'bahasa baru: '+n+' cek lulus');process.exit(bad?1:0);
+
+//#### test_beranda.js
+/* Rencana hari ini & kilas balik: benar hitungannya dan TIDAK mengubah progres. node tests/test_beranda.js */
+const fs=require('fs'),vm=require('vm'),path=require('path'),V=require('./load.js'),R=f=>fs.readFileSync(path.join(__dirname,'..','docs',f),'utf8');
+let n=0,bad=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+const GK={},K={};V.D.G.forEach(g=>GK[g[0]]=g);V.D.C.forEach(c=>K[c[0]]=c);const T=100;
+const S={o:{ff:['de:A1','ko:TOPIK 1'],deck:'v'},srs:{'O:halo@ko':{t:2,i:4,d:104},'O:ya@ko':{t:1,i:0,d:0}},p:{},lg:{100:[6,1],99:[3,0]},lgl:{100:{ko:[2,['O:halo@ko','O:ya@ko']]}},lib:[],gxd:{d:T,g:{tk_ko:{a:12,ok:9}}}};
+let q={L:[],Nw:[],nL:0,R:[],rL:0,ah:[]},simpan=0;
+const ctx={S,GK,K,D:V.D,LN:{ko:'Korea',de:'Jerman'},document:{addEventListener(){},activeElement:null},console:{error:e=>{bad++;console.log('GALAT',e)}},fcDay:()=>T,fcQ:()=>q,st:k=>S.p[k]|0,ik:(a,b)=>a+'@'+b,lang:k=>k.split('@')[1].replace(/~\d+$/,''),base:k=>k.split('@')[0],ent:()=>0,esc:s=>String(s),save:()=>simpan++,gxOrdered:()=>[{id:'gen',lg:'de',t:'Gender'},{id:'tk_ko',lg:'ko',t:'Tebak'}],Date,Math};
+vm.createContext(ctx);vm.runInContext(R('js/pemula.js')+R('js/sesi.js')+R('js/beranda.js')+';this.X={hiLangkah,hiRencana,hiKata,hiMinggu,hiMasukG,hiMasukD,hiTopik,hiTandai,hiPandu,hiGame,hiLgs}',ctx);const X=ctx.X,foto=()=>JSON.stringify([S.srs,S.p,S.lg,S.lgl,S.gxd]),a0=foto();
+let L=X.hiLangkah();ok(L.length==3&&L[0].ok&&L[1].ok&&!L[2].ok,'langkah: '+JSON.stringify(L));ok(X.hiGame().m.lg=='de','game mengikuti bahasa pertama');
+q={...q,L:[1],Nw:[1,2,3],nL:2};L=X.hiLangkah();ok(!L[0].ok&&/^3 kartu/.test(L[0].s),'sisa kartu '+L[0].s);
+const W=X.hiKata();ok(W.length==2&&W[0].sulit&&W[0].k=='O:ya@ko','kata sulit lebih dulu');ok((X.hiMinggu().match(/class="on/g)||[]).length==2,'dua hari aktif');
+ok(X.hiMasukG().includes('data-hi=topik')&&X.hiMasukD().includes('data-dl=go'),'halaman masuk');for(const l of ['zh','ja','de','nl','en','eo','fr','es','ko','ru','tr','tl','pt','ar'])ok(X.hiTopik(l).T.length>0&&X.hiTopik(l).nx,'topik '+l);
+X.hiRencana();ok(X.hiPandu()=='','petunjuk hilang sesudah 8 jawaban');ok(foto()==a0,'progres berubah');X.hiTandai();ok(simpan==1&&S.o.hi.d==T,'tanda grammar');X.hiTandai();ok(simpan==1,'simpan sekali saja');ok(X.hiLangkah()[2].ok,'grammar tercentang');ok(foto()==a0,'progres berubah (2)');
+S.o.ff=[];ok(X.hiMasukG()==''&&X.hiLgs()[0]=='ko','tanpa filter memakai bahasa yang dipelajari');S.lgl={};S.lg={};S.srs={};ok(X.hiLangkah().length>=1&&X.hiPandu()!='','pengguna baru tanpa data');X.hiRencana();
+ok(!/S\.(srs|p|lg|lgl)\[[^\]]*\]\s*=[^=]|delete S\./.test(R('js/beranda.js')),'beranda.js tidak boleh menulis progres');
+/* navigasi: setiap layar di render() terjangkau dari tepat satu menu, dan tidak ada layar yang hilang */
+{const A=R('js/app.js'),T=[...A.slice(A.indexOf('const T={hm:'),A.indexOf('if(!T[tab])')).matchAll(/(\w+):\['/g)].map(m=>m[1]).sort().join(),M=vm.runInContext("MNU.flatMap(m=>m[2]).sort().join()",ctx);ok(T==M,'layar '+T+' / menu '+M);ok(['fc','gm','gr','list','lib','stats','set'].every(t=>M.split(',').includes(t)),'layar lama masih ada');
+ ok(vm.runInContext("HIF.length",ctx)==8,'ubin alat');for(const f of ['fcDeckBar()','fcFilt()','lkBar()','todayNext()','vrPromo()','expBanner()'])ok((A+R('js/beranda.js')).split(f).length>(f=='vrPromo()'?1:2),'fitur tidak terpanggil: '+f)}
+console.log(bad?bad+' GAGAL dari '+n:n+' cek beranda lulus');process.exit(bad?1:0);
 
 //#### test_campur.js
 /* Uji Campur (campur.js): indeks per entri Indonesia, kesetaraan level, tampilan. node tests/test_campur.js */
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+require('./prompt_parts.js')(f);
 const ctx={console,document:{addEventListener(){}},window:{},render(){}};vm.createContext(ctx);
-vm.runInContext(J('data.js')+';this.D=D;',ctx);
+vm.runInContext(J('../../tools/data_src/data.js')+';this.D=D;',ctx);
 const M={exports:{}};ctx.module=M;vm.runInContext(J('campur.js'),ctx);const mx=M.exports;
 let ok=0,bad=0;const t=(c,m)=>{if(c)ok++;else{bad++;console.log('GAGAL:',m)}};
 const D=ctx.D;
@@ -1179,7 +1225,7 @@ const S={o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{}};const noop=()=>{};
 const ctx={console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,S,esc:s=>String(s),spk:()=>'',document:{addEventListener:noop,getElementById:()=>null,querySelector:()=>null,body:{}},window:{addEventListener:noop},navigator:{},localStorage:{getItem:()=>null,setItem:noop}};
 vm.createContext(ctx);
 const src=fs.readFileSync(path.join(__dirname,'test_vocabcloze.js'),'utf8'),PRE=eval(src.split('\n').find(l=>l.startsWith('const PRE=')).replace('const PRE=',''));
-vm.runInContext(J('data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={GZV,gzvIdSpan,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,GZP,K,GK,SEP,base,lang,idCands};',ctx,{filename:'b.js'});
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={GZV,gzvIdSpan,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,GZP,K,GK,SEP,base,lang,idCands};',ctx,{filename:'b.js'});
 const X=ctx.X;let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const sp=(t,g)=>{const r=X.gzvIdSpan(t,g);return r?t.slice(r[0][0],r[0][1]):null};
 ok(sp('Siswa laki-laki itu berlari lebih cepat daripada saya.','Berlari / Berlari-lari')=='berlari','berlari');
@@ -1238,7 +1284,7 @@ const GSK={};vm.runInNewContext(fs.readFileSync(path.join(dir,'gsk-ja-N3.js'),'u
 let bad=0,n=0;const F=m=>{bad++;if(bad<40)console.log('GAGAL',m)};const ok=(c,m)=>{n++;if(!c)F(m)};
 const eq=(a,b,m)=>ok(JSON.stringify(a)===JSON.stringify(b),m+' :: '+JSON.stringify(a)+' != '+JSON.stringify(b));
 const K={};V.D.C.forEach(c=>K[c[0]]=c);
-const ORD={zh:['HSK 1','HSK 2','HSK 3','HSK 4','HSK 5','HSK 6','HSK 7-9'],ja:['N5','N4','N3','N2','N1'],de:['A1','A2','B1','B2','C1','C2'],nl:['A1','A2','B1','B2','C1','C2'],en:['A1','A2','B1','B2','C1','C2'],eo:['A1','A2','B1','B2','C1','C2'],fr:['A1','A2','B1','B2','C1','C2'],es:['A1','A2','B1','B2','C1','C2']};
+const ORD={pt:['A1','A2','B1','B2','C1','C2'],ar:['A1','A2','B1','B2','C1','C2'],ko:['TOPIK 1','TOPIK 2','TOPIK 3','TOPIK 4','TOPIK 5','TOPIK 6'],ru:['A1','A2','B1','B2','C1','C2'],tr:['A1','A2','B1','B2','C1','C2'],tl:['A1','A2','B1','B2','C1','C2'],zh:['HSK 1','HSK 2','HSK 3','HSK 4','HSK 5','HSK 6','HSK 7-9'],ja:['N5','N4','N3','N2','N1'],de:['A1','A2','B1','B2','C1','C2'],nl:['A1','A2','B1','B2','C1','C2'],en:['A1','A2','B1','B2','C1','C2'],eo:['A1','A2','B1','B2','C1','C2'],fr:['A1','A2','B1','B2','C1','C2'],es:['A1','A2','B1','B2','C1','C2']};
 const nz=(l,t)=>{t=t.normalize('NFKC').trim();return l=='zh'||l=='ja'?t.replace(/\s+/g,''):t.replace(/\s+/g,' ')};
 const ent=k=>{const m=/^(.*?)@(\w+?)(?:~(\d+))?$/.exec(k);if(!m)return null;const c=K[m[1]];return c&&(c[3][m[2]]||[])[m[3]?+m[3]:0]};
 /* ---------- data ---------- */
@@ -1248,7 +1294,7 @@ for(const c of V.D.C)for(const l in c[3])for(const e of c[3][l]){ok(ORD[l]&&ORD[
 for(const l in lv)for(const w in lv[l])ok(lv[l][w].size==1,'kosakata sama di beberapa level '+l+' '+w+' '+[...lv[l][w]]);
 const srt=o=>Object.fromEntries(Object.entries(o).sort());
 eq(srt(cnt.zh),srt({'HSK 1':552,'HSK 2':885,'HSK 3':1137,'HSK 4':1293,'HSK 5':1414,'HSK 6':1482,'HSK 7-9':1684}),'zh per level');
-eq(srt(cnt.de),srt({A1:675,A2:716,B1:1841,B2:2271,C1:3542}),'de per level');
+eq(srt(cnt.de),srt({A1:674,A2:716,B1:1841,B2:2270,C1:3542}),'de per level');
 eq([cnt.ja.N5,cnt.ja.N4,cnt.ja.N3,cnt.ja.N2],[663,624,3785,1222],'ja per level');
 eq([Object.keys(DDL.mv).length,Object.keys(DDL.rn).length,Object.keys(DDL.cm).length],[752,102,494],'ukuran tabel');
 for(const[k,t]of Object.entries(DDL.mv)){ok(t.length>=1&&t.length<=2,'tujuan '+k);for(const x of t)ok(ent(x),'tujuan tak ada '+x);ok(!(k in DDL.rn),'dihapus & digeser '+k)}
@@ -1413,7 +1459,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 
@@ -1607,7 +1653,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 const {K}=X;let fails=0;const T=(c,m)=>{if(!c){fails++;console.log('GAGAL:',m)}};
@@ -1669,7 +1715,7 @@ ok(new Set(src.map(r=>r[0]+'|'+r[1])).size==src.length,'pasangan ganda');ok(new 
 const has=f=>new Set(R(f).map(r=>r[0])),n=has('nomina'),v=has('kerja'),a=has('sifat');
 for(const r of src){const p=r[0][0];if(p=='N')ok(n.has(r[1]),'nomina tanpa jamak: '+r[1]);if(p=='V'&&r[1]!='mucho gusto')ok(v.has(r[1]),'verba tanpa konjugasi: '+r[1]);if(p=='A'&&r[1]!='mal')ok(a.has(r[1]),'sifat tanpa bentuk: '+r[1])}
 for(const r of R('kerja'))ok(r[1].split(',').length==5&&r[2].split(',').length==5&&r[3],'konjugasi tidak lengkap: '+r[0]);
-const G=V.D.G.filter(g=>g[1]=='es');ok(G.length==33,'33 kartu grammar es: '+G.length);for(const g of G)ok(g[7].length==3&&g[7].every(e=>e.split('\n').length==2),'contoh kartu: '+g[4]);ok(V.D.GL.some(l=>l[0]=='es'),'GL es');
+const G=V.D.G.filter(g=>g[1]=='es');ok(G.length==71,'71 kartu grammar es: '+G.length);for(const g of G)ok(g[7].length==3&&g[7].every(e=>e.split('\n').length==2),'contoh kartu: '+g[4]);ok(V.D.GL.some(l=>l[0]=='es'),'GL es');
 console.log(bad?'GAGAL '+bad:'es A1: '+src.length+' kata lulus');process.exit(bad?1:0);
 
 //#### test_fccdel.js
@@ -1682,7 +1728,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={gmQRow,gmDelR,gmUntagR,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={gmQRow,gmDelR,gmUntagR,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 
@@ -1728,7 +1774,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmUntagAll,gmUntagRow,gmExBlock,gmCollect2:0,gmHasEx,gmDelCaches,D,gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmUntagAll,gmUntagRow,gmExBlock,gmCollect2:0,gmHasEx,gmDelCaches,D,gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 const {K,gmHasEx,gmVerFirst}=X;let A=null,B=null;
@@ -1803,6 +1849,35 @@ const src=R('pustaka.js'),a=src.indexOf('const LIBRO_SKIP'),b=src.indexOf('funct
 const f=new Function('libLow','libC1','DXF','DXS',src.slice(a,b)+'return libRoSets')(s=>s.toLowerCase(),s=>s,{n:{},v:{'avoir':'j’ai /e/; nous avons /a/'},a:{}},{n:{},v:{},a:{}});
 ok(f('la maison','N','fr')[0].has('maisons'),'maisons');ok(f('l’homme','N','fr')[0].has('homme'),'l’homme');ok(f('avoir','V','fr')[0].has('avons'),'avons');ok(f('el lápiz','N','es')[0].has('lápices'),'lápices');ok(f('la canción','N','es')[0].has('canciones'),'canciones');
 console.log(bad?'GAGAL':'LULUS');process.exit(bad?1:0);
+
+//#### test_game4.js
+/* Game bahasa baru (games4.js) + bentuk kata Pustaka (bentuk.js) + animasi pembuka. node tests/test_game4.js */
+const fs=require('fs'),vm=require('vm'),path=require('path'),V=require('./load.js'),R=f=>fs.readFileSync(path.join(__dirname,'..','docs',f),'utf8');
+let n=0,bad=0;const ok=(c,m)=>{n++;if(!c){bad++;if(bad<30)console.log('GAGAL',m)}};
+const S={gg:{},o:{}},GSB={},GXL=[],GXLG=[],GXX={},GK={};V.D.G.forEach(g=>GK[g[0]]=g);
+const ctx={S,GSB,GXL,GXLG,GXX,GK,D:V.D,document:{},esc:s=>String(s),gxShuf:a=>a.slice().sort(()=>Math.random()-.5),canSay:()=>false,vgNoVoice:()=>true,gxFinish(){},console};vm.createContext(ctx);
+const pj=R('js/pustaka.js'),a=pj.indexOf('const BTL=['),b=pj.indexOf('const LIBL=[');
+vm.runInContext(R('js/pemula.js')+R('js/konjug.js')+pj.slice(a,b)+R('js/bentuk.js')+R('js/games4.js')+';this.X={G4L,G4ATUR,G4ANG,g4Kal,g4Low,g4Set,skTok,btSets,btNorm}',ctx);const X=ctx.X;
+for(const L of X.G4L)vm.runInContext(R('js/gsb-'+L+'.js'),ctx);
+ok(GXL.length==32&&GXL.every(m=>GXX[m.id]),'32 game terdaftar');
+for(const L of X.G4L){const A=X.g4Kal(L);ok(A.length>=450,L+' kalimat '+A.length);ok(A.filter(r=>r.d.length).length>=A.length*.55,L+' soal lengkapi terlalu sedikit');
+ for(const r of A){ok(r.q.R.every(([i,j])=>r.f.slice(i,j)),L+' potongan '+r.f);ok(!r.d.some(x=>X.g4Set(L,x,r.s,r.f)),L+' pengecoh setara: '+r.f+' '+r.d)}
+ for(const s of['tk','lk','sk','ak']){const g=GXX[s+'_'+L],C=g.cells({modes:Object.keys(g.modes),lvs:[]});ok(C.length>=8,L+' '+s+' sel '+C.length);ok(new Set(C.map(c=>c.k)).size==C.length,L+' '+s+' kunci ganda');
+  for(const c of C){const q=g.make(c);ok(q,L+' '+s+' kosong '+c.k);if(!q)continue;if(s=='sk'){q.urut=X.skTok(q.fullTxt).reduce((u,w)=>(u.push(q.kata.findIndex((z,i)=>z==w&&!u.includes(i))),u),[]);ok(q.skor()==3,L+' susun '+q.fullTxt);continue}
+   const o=q.blanks[0].opts;ok(o.length>=2&&new Set(o).size==o.length&&o.includes(q.blanks[0].ok[0]),L+' '+s+' opsi '+o)}}}
+/* angka: sampel tetap; lengkapnya di tools/cek_angka.py */
+for(const [L,v,w,m] of [['ko',21,'스물하나','n'],['ko',2026,'이천이십육','s'],['ru',2345,'две тысячи триста сорок пять'],['tr',1999,'bin dokuz yüz doksan dokuz'],['pt',121,'cento e vinte e um'],['fr',91,'quatre-vingt-onze'],['fr',71,'soixante et onze'],['es',555,'quinientos cincuenta y cinco'],['tl',21,"dalawampu't isa"],['ar',25,'خَمْسَة وَعِشْرُون']])ok(X.G4ANG[L](v,m)==w,L+' '+v+' '+X.G4ANG[L](v,m));
+/* bentuk kata */
+for(const [L,w,p,y] of [['ko','가다','V','갔어요 가고 가면 갑니다 간'],['ko','먹다','V','먹었어요 먹으면 먹은 먹습니다 먹을'],['ko','학교','N','학교에 학교는 학교에서'],['ko','덥다','A','더워요 더운 덥고'],['tr','kitap','N','kitabı kitaplar kitabım kitapta'],['tr','ev','N','evde evim evi evden evimiz'],['tr','gitmek','V','gidiyorum gittim gideceğim gitmek git'],['ru','книга','N','книги книгу книге книгой'],['ru','новый','A','новая новое новые нового'],['pt','falar','V','falo fala falamos falei falou falando'],['ar','كِتَاب','N','الكتاب كتابي بالكتاب'],['tl','bahay','N','bahay']]){const s=X.btSets(w,p,L)[0];for(const f of y.split(' '))ok(s.has(X.btNorm(f,L)),L+' '+w+' tanpa '+f)}
+/* pembuka */
+{const h=R('index.html'),j=R('js/pembuka.js');ok(h.indexOf('id="pmb"')<h.indexOf('js/data-inti.js')&&h.indexOf('js/pembuka.js')<h.indexOf('js/data-inti.js'),'pembuka tampil sebelum data');ok(/penuh\?3000/.test(j)&&/prefers-reduced-motion/.test(j),'3 detik + hormati gerak minimal');
+ const kb=[...h.slice(h.indexOf('class="pmk"'),h.indexOf('class="pmh"')).matchAll(/<i lang="(\w\w)"[^>]*--w:(#\w+)/g)].map(m=>m[1]+m[2]).sort().join(),dl=V.D.L.map(l=>l[0]+l[2]).sort().join();ok(kb==dl,'kartu pembuka harus mewakili semua bahasa (tools/pembuka_buat.py): '+kb+' / '+dl);
+ const c=R('css/ui.css');for(const m of c.matchAll(/@keyframes pm\w+\{((?:[^{}]*\{[^{}]*\})+)\}/g))ok(!/(?:width|height|top|left|margin|filter)\s*:/.test(m[1]),'animasi pembuka hanya transform/opacity');
+ const pb=c.slice(c.indexOf('animasi pembuka (js/pembuka.js'),c.indexOf('@keyframes pmNafas'));for(const m of pb.matchAll(/animation:([^;}]+)/g))ok(!/,\s*pm[A-Z]/.test(m[1]),'pembuka: satu elemen satu animasi (dua animasi = tersendat): '+m[1]);
+ ok(!/@keyframes pmL\d+\{[^@]*transform/.test(pb)&&!/\.pmw[^{]*\{[^}]*(?:overflow|transform)/.test(pb),'huruf pembuka tidak boleh bergeser (dulu terseret ke tepi layar)');
+ ok(/#pmb:not\(\[class\]\) \.pmk/.test(c)&&/<div id="pmb" aria-hidden/.test(h),'logo tidak berkedip sebelum animasi');
+ ok(/pembukaUsai\(gsbMuat\)/.test(h)&&/classList\.remove\('jeda'\)/.test(j),'pekerjaan berat menunggu pembuka; animasi mulai setelah siap')}
+console.log(bad?bad+' GAGAL dari '+n:n+' cek game bahasa baru lulus');process.exit(bad?1:0);
 
 //#### test_gcl.js
 /* Uji Grammar Cloze (gcl_<lang>): node tests/test_gcl.js
@@ -1900,7 +1975,7 @@ const ctx={console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,pars
  esc:s=>String(s),ik:(a,b)=>a+'@'+b,fcCalc:()=>({t:2,d:0,i:1}),fcDay:t=>Math.floor(t/864e5),fcFmt:x=>''+x,fcFmtD:x=>''+x,fcInfo0:()=>'',
  dtag:()=>'',spk:()=>'',say:()=>{},buzz:()=>{},document:{},window:{},navigator:{},scrollTo:()=>{},confirm:()=>true};
 vm.createContext(ctx);
-vm.runInContext(J('data.js')+'\n'+J('games.js')+'\n'+J('gamedata-a.js')+'\n'+J('games2.js')+'\n;this.X={GXL,gxOrdered,gxMove,gxHub,ggView,ggAct,ggO,ggSd,ggQ,ggAll,S,get gxCur(){return gxCur}};',ctx,{filename:'b.js'});
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+J('games.js')+'\n'+J('gamedata-a.js')+'\n'+J('games2.js')+'\n;this.X={GXL,gxOrdered,gxMove,gxHub,ggView,ggAct,ggO,ggSd,ggQ,ggAll,S,get gxCur(){return gxCur}};',ctx,{filename:'b.js'});
 const X=ctx.X;let n=0;const ok=(c,m)=>{if(!c){console.error('GAGAL:',m);process.exit(1)}n++};
 const ids=()=>X.gxOrdered().map(m=>m.id);
 ok(X.GXL.some(m=>m.id=='gen')&&X.GXL.some(m=>m.id=='gnl'),'gen & gnl terdaftar');
@@ -1957,7 +2032,7 @@ console.log(`Contoh: ${T.length}; pool valid ${n}, dilewati ${sk}; soal Gen ${ma
    Galat lain (stub kurang) diabaikan; yang dilaporkan hanya 'has already been declared'. node tests/test_globals.js */
 const fs=require('fs'),path=require('path'),vm=require('vm');const dir=path.join(__dirname,'..','docs','js');
 const idx=fs.readFileSync(path.join(__dirname,'..','docs','index.html'),'utf8');
-const files=[...idx.matchAll(/<script src="js\/([^"]+)"/g)].map(m=>m[1]).filter(f=>f!='data.js').concat(['app.js']);
+const files=[...idx.matchAll(/<script src="js\/([^"]+)"/g)].map(m=>m[1]).concat(['app.js']);
 const noop=new Proxy(function(){},{get:(t,k)=>k==Symbol.toPrimitive?()=>'':noop,apply:()=>noop,construct:()=>noop,set:()=>true});
 const ctx=vm.createContext({console:{log(){},warn(){},error(){}},document:noop,window:noop,navigator:noop,localStorage:noop,indexedDB:noop,setTimeout:()=>0,setInterval:()=>0,clearTimeout(){},addEventListener(){},BroadcastChannel:function(){return noop},Notification:noop,matchMedia:()=>noop,requestAnimationFrame:()=>0,speechSynthesis:noop,location:noop});
 let bad=0;
@@ -1974,7 +2049,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={S,gmSpec,gmLv,gmRec,gmSupSib,D,gmGloss,gzvIdSpan,gmDelCaches,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={S,gmSpec,gmLv,gmRec,gmSupSib,D,gmGloss,gzvIdSpan,gmDelCaches,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).slice(0,300));process.exit(2)}
 const X=ctx.X;
 
@@ -1992,10 +2067,26 @@ ok(X.gzvIdSpan('Tempat kerja baru berjarak lima menit dari apartemenku.','Tempat
 ok(!!X.gzvIdSpan('Dia datang dari Jakarta.','Dari',true),'sorot Dari tetap jalan');
 console.log(fail?'test_gmfp: '+fail+' GAGAL':'test_gmfp lolos ('+T.length+' kasus)');process.exit(fail?1:0)
 
+//#### test_grammar_baru.js
+/* Kartu grammar bahasa baru: lengkap, tag taksonomi sah, ID & kalimat bawaan lama tidak bergeser. */
+const V=require('./load.js'),fs=require('fs'),vm=require('vm');let bad=0,n=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+const TX=vm.runInNewContext(fs.readFileSync('docs/js/data-tx.js','utf8')+';TX',{});
+const MIN={ko:81,ru:37,tr:34,tl:33,pt:34,ar:32,fr:46,es:41},ROM=['ko','ru','ar','fr'];
+for(const b in MIN){const G=V.D.G.filter(g=>g[1]==b),L=V.D.L.find(l=>l[0]==b)[4],GL=V.D.GL.find(l=>l[0]==b);
+ ok(GL,'GL '+b);ok(G.length>=MIN[b],b+' kartu '+G.length);ok(new Set(G.map(g=>g[0])).size==G.length,'ID ganda '+b);
+ for(const g of G){ok(L.includes(g[2])&&GL[3].includes(g[2]),'level '+g[0]);ok(g[4]&&g[5]&&g[6]&&g[7].length>=2&&g[9].length&&g[10].length,'kartu kurang '+g[0]);
+  for(const e of g[7]){const a=e.split('\n');ok(a.length==(ROM.includes(b)?3:2)&&a.every(Boolean),'contoh '+g[0]+' '+a[0]);if(b=='ko'||b=='ru'||b=='ar')ok(!/[\u0400-\u04ff\uac00-\ud7a3\u0600-\u06ff]/.test(a[1]),'romanisasi '+a[1])}}}
+for(const f of ['ko','ru','tr','tl','pt','ar','fr','es']){const s=fs.readFileSync('docs/js/data-'+f+'.js','utf8');for(const m of s.matchAll(/"(fn\.[a-z.]+) pri/g))ok(TX.T[m[1]],'tag tak ada '+f+' '+m[1])}
+/* dua kartu es pindah ke A2 dengan ID lama; kalimat bawaannya ikut */
+const GSB={};vm.runInNewContext(fs.readFileSync('docs/js/gsb-es.js','utf8'),{GSB,Object});
+for(const t of['estar + gerundio: sedang','más … que, menos … que']){const g=V.D.G.find(g=>g[0]=='g|es|A1|'+t);ok(g&&g[2]=='A2','pindah A2 '+t)}
+console.log(bad?'GAGAL '+bad:'grammar baru: '+n+' cek lulus');process.exit(bad?1:0);
+
 //#### test_gsb.js
 /* Uji kalimat bawaan kartu grammar (GSB): kartu ada, <=15 kalimat, kunci tepat sekali, sorotan Indonesia ada di arti, tanpa teks aneh. node tests/test_gsb.js */
 const fs=require('fs'),path=require('path'),vm=require('vm');const V=require('./load.js');
 const dir=path.join(__dirname,'..','docs','js');const GSB={};
+const LEKAT=JSON.parse(/const LEKAT=new Set\((\[.*?\])\)/.exec(fs.readFileSync(path.join(dir,'gram.js'),'utf8'))[1].replace(/'/g,'"')); /* satu sumber: gram.js */
 const files=fs.readdirSync(dir).filter(f=>/^gsb-.+\.js$/.test(f));
 for(const f of files)vm.runInNewContext(fs.readFileSync(path.join(dir,f),'utf8'),{GSB,Object});
 const gk={};V.D.G.forEach(g=>gk[g[0]]=g);let bad=0,n=0,full=0;const F=m=>{bad++;console.log('GAGAL',m)};
@@ -2003,10 +2094,12 @@ for(const k in GSB){const g=gk[k];if(!g){F('kartu tak ada '+k);continue}const L=
  if(a.length>15)F('>15 '+k);if(a.length==15)full++;const seen=new Set();
  for(const [f,r,i,s,d] of a){n++;const t=cj?f.replace(/\s+/g,''):f;
   if(seen.has(f))F('ganda '+f);seen.add(f);
-  if(!/[。！？.!?]$/.test(f))F('akhir '+f);
+  if(!/[。！？.!?؟]$/.test(f))F('akhir '+f);
   if(L=='zh'&&(!r||/\?/.test(r.replace(/[?]$/,''))))F('pinyin '+f+' '+r);
   if(L=='zh'&&/[A-Za-z]/.test(f))F('latin '+f);
-  let p=0;for(const x of s.split(/\s*…\s*/)){const j=t.indexOf(x);if(j<0||t.indexOf(x,j+1)>=0||j<p){F('kunci '+x+' di '+f);break}p=j+x.length}
+  /* ko: akhiran menempel; «x#n» = kemunculan ke-n */
+  const lk=LEKAT.includes(L);if(lk){if(!r&&/ko|ru|ar/.test(L))F('romanisasi '+f);if(!String(a.find(z=>z[0]==f)[5]||''))F('sorotan asing '+f);for(const x of s.split(/\s*…\s*/)){const m=/^(.*?)(?:#(\d+))?$/.exec(x),c=t.replace(/İ/g,'i').toLowerCase().split(m[1].replace(/İ/g,'i').toLowerCase()).length-1;if(c<(+m[2]||1)||(!m[2]&&c!=1))F('kunci '+x+' di '+f)}}
+  let p=0;for(const x of lk?[]:s.split(/\s*…\s*/)){/* fr/es: batas kata, sama dengan gzpFind */const bw=L=='fr'||L=='es'?[...t.matchAll(new RegExp('(?<![\\p{L}\\p{N}])'+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![\\p{L}\\p{N}])','gu'))].map(m=>m.index):null,j=bw?(bw.length==1?bw[0]:-1):t.indexOf(x);if(j<0||(!bw&&t.indexOf(x,j+1)>=0)||j<p){F('kunci '+x+' di '+f);break}p=j+x.length}
   if(d&&d!='-')for(const g of d.split('//').map(s=>s.trim()).filter(s=>s&&s!='-')){let q=0;const lo=i.toLowerCase();for(const x of g.replace(/#\d+/g,'').split(/\s*…\s*/)){const j=lo.indexOf(x.toLowerCase(),q);if(j<0){F('sorotan '+d+' di '+i);break}q=j+x.length}}
   if(/undefined|NaN|null|\[object/.test(f+r+i))F('teks aneh '+f)}}
 console.log(`${files.length} berkas, ${Object.keys(GSB).length} kartu (${full} penuh), ${n} kalimat`+(bad?`, ${bad} GAGAL`:' — lulus'));process.exit(bad?1:0);
@@ -2034,7 +2127,7 @@ const S={o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{}};const noop=()=>{};
 const ctx={confirm:()=>true,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,S,VRS:{save:noop},esc:s=>String(s),spk:()=>'',document:{addEventListener:noop,getElementById:()=>null,querySelector:()=>null,body:{}},window:{addEventListener:noop},navigator:{},localStorage:{getItem:()=>null,setItem:noop},setTimeout:noop,clearTimeout:noop};
 vm.createContext(ctx);
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('gsk-ja-N3.js')+'\nconst ik=(k,l)=>k+SEP+l;\n;this.X={GSK,gskFull,gskRows,gmCollect,gmExBlock,gzvCands,gzvPick,gzvFront,gzvBack,gsrInfo,gsrReset};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('gsk-ja-N3.js')+'\nconst ik=(k,l)=>k+SEP+l;\n;this.X={GSK,gskFull,gskRows,gmCollect,gmExBlock,gzvCands,gzvPick,gzvFront,gzvBack,gsrInfo,gsrReset};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;let bad=0;const F=m=>{bad++;if(bad<25)console.log('GAGAL',m)};
 const keys=Object.keys(X.GSK);let withC=0,tot=0,minC=1e9,blocks=0;
@@ -2134,7 +2227,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmHLS,gmTagId,gmTagSf,gmResolveTags,gmApplyTags,libFailHtml,gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmHLS,gmTagId,gmTagSf,gmResolveTags,gmApplyTags,libFailHtml,gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 const {GK}=X;const gk=Object.keys(GK).find(k=>GK[k][1]=='de');const title=GK[gk][4];
@@ -2190,7 +2283,7 @@ const fs=require('fs'),vm=require('vm'),path=require('path');
 const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+require('./prompt_parts.js')(f);
 let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const ctx={console,S:{o:{},srs:{},p:{}},st:k=>ctx.S.p[k]|0,FC_DONE:90,esc:s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))};vm.createContext(ctx);
-vm.runInContext(J('data.js')+'\n'+J('ja-beda.js')+'\nconst GK={};D.G.forEach(g=>GK[g[0]]=g);this.X={D,JB,GK};',ctx);
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+J('ja-beda.js')+'\nconst GK={};D.G.forEach(g=>GK[g[0]]=g);this.X={D,JB,GK};',ctx);
 const {D,JB,GK}=ctx.X;
 const app=J('app.js'),a=app.indexOf('const jbOn='),b=app.indexOf('function gzjFront(');
 ok(a>0&&b>a,'blok jb ada di app.js');
@@ -2224,7 +2317,7 @@ const fs=require('fs'),vm=require('vm'),path=require('path');
 const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+require('./prompt_parts.js')(f);
 let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const ctx={console,S:{o:{},srs:{},p:{}},st:k=>ctx.S.p[k]|0,FC_DONE:90,esc:s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))};vm.createContext(ctx);
-vm.runInContext(J('data.js')+'\n'+J('ja-beda.js')+'\n'+J('ja-beda2.js')+'\nconst GK={};D.G.forEach(g=>GK[g[0]]=g);this.X={D,JB,JBX,JBC,GK};',ctx);
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+J('ja-beda.js')+'\n'+J('ja-beda2.js')+'\nconst GK={};D.G.forEach(g=>GK[g[0]]=g);this.X={D,JB,JBX,JBC,GK};',ctx);
 const {D,JB,JBX,JBC,GK}=ctx.X,app=J('app.js'),a=app.indexOf('const jbOn='),b=app.indexOf('function gzjFront(');
 vm.runInContext(app.slice(a,b)+'\nthis.F={jbFront,jbBack,jbSim,jbLearning,jbHas};',ctx);const F=ctx.F,S=ctx.S;
 const ja=D.G.filter(g=>g[1]=='ja'),key=(x,y)=>x<y?x+'||'+y:y+'||'+x;
@@ -2430,6 +2523,43 @@ gxSetCur('kas');gxAct('ggxlv','A1');const a1=gxItems('kas');T(a1.length>0&&a1.le
 T(/ggxlv/.test(gxView('kas')),'tampilan kas punya level');
 console.log('test_kasus',n,'cek');
 
+//#### test_ketuk.js
+/* 9.0.0 ketuk kata: pemenggal, furigana, padanan arti Indonesia, dan ikon. node tests/jalankan.js ketuk */
+const fs=require('fs'),vm=require('vm'),path=require('path');const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+require('./prompt_parts.js')(f);
+let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
+const PRE=String.raw`const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\d+$/,'')},ent=k=>{const m=/~(\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;const esc=x=>String(x);function phAll(){return[]}`;
+const S={o:{},lib:[],sl:[],srs:{},p:{},ed:{g:{},v:{}}},ctx={S,console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,Float32Array,Intl,setTimeout,clearTimeout,localStorage:{getItem:()=>null},document:{addEventListener(){},querySelector:()=>null,querySelectorAll:()=>[],body:{classList:{toggle(){},add(){},remove(){}},dataset:{}},getElementById:()=>null},addEventListener(){},navigator:{}};ctx.window=ctx;vm.createContext(ctx);
+const src=J('../../tools/data_src/data.js')+'\n'+['fr','es','ko','ru','tr','tl','pt','ar'].map(l=>J('data-'+l+'.js')).join('\n')+'\n'+PRE+'\n'+['pustaka.js','bentuk.js','gram.js','teks.js','padan.js','furi.js','konjug.js','ketuk.js','sesi.js'].map(J).join('\n')+'\n;this.X={kkSeg,kkId,kkPadan,kkRuby,kkJa,kkFuri,kkTabel,ikon,IKS,PADAN};';
+vm.runInContext(src,ctx,{filename:'ketuk'});const X=ctx.X;
+const pas=(l,f,i)=>{const s=X.kkSeg(l,f),I=X.kkId(i),R=X.kkPadan(l,s,I);return Object.fromEntries(s.map((q,j)=>[q.s,R[j].map(z=>I[z].w).join(' ')]))};
+/* pemenggal: tidak tumpang tindih, urut, isi sama dengan teks */
+for(const [l,f] of [['ja','今日は月曜日ですから、学校へ行きました。'],['zh','我的同学是日本人。'],['de','Ich stehe um sieben Uhr auf.'],['ar','الحَافِلَةُ مُزْدَحِمَةٌ اليَوْمَ.'],['ko','제 동생은 회사원이에요.'],['tr','Süt buzdolabında.']]){let p=0,b=1;for(const q of X.kkSeg(l,f)){if(q.a<p||q.b<=q.a||f.slice(q.a,q.b)!=q.s)b=0;p=q.b}ok(b&&p,'pemenggal '+l)}
+ok(X.kkSeg('ar','الحَافِلَةُ مُزْدَحِمَةٌ').length==2,'kata Arab berharakat harus utuh');
+ok(JSON.stringify(X.kkRuby('取り込む','とりこむ'))=='[["取","と"],["り"],["込","こ"],["む"]]','furigana hanya di atas kanji');ok(X.kkRuby('今日','きょう')[0][1]=='きょう','furigana kata utuh');
+const j=X.kkSeg('ja','日本に来て、会社を辞めた。');ok(j.find(q=>q.s=='日本').y=='にほん'&&j.find(q=>q.s=='辞めた').y=='やめた'&&j.find(q=>q.s=='辞めた').key=='辞める','bacaan dan kata dasar Jepang');
+ok(X.kkId('Rumahnya di bukunya, punya buku.').map(x=>x.w).join()=='rumah,-nya,di,buku,-nya,punya,buku','akhiran Indonesia');
+/* padanan arti di tiap bahasa */
+for(const [l,f,i,w,a] of [['ja','弟もテニスをします。','Adik laki-laki saya juga bermain tenis.','弟','adik laki-laki'],['zh','老师站着讲课。','Guru mengajar sambil berdiri.','讲课','mengajar'],['de','Ich wohne hier.','Saya tinggal di sini.','hier','sini'],['nl','Hij is erg moe.','Dia sangat lelah.','moe','lelah'],['en','He works hard.','Dia bekerja keras.','works','bekerja'],['eo','La kato dormas.','Kucing itu tidur.','dormas','tidur'],['fr','Ma chambre est petite.','Kamar saya kecil.','chambre','kamar'],['es','El agua está muy caliente.','Airnya sangat panas.','caliente','panas'],['ko','아버지는 신문을 읽습니다.','Ayah membaca koran.','신문을','koran'],['ru','Моя мама врач.','Ibu saya dokter.','врач','dokter'],['tr','Kediler süt sever.','Kucing suka susu.','süt','susu'],['tl','Doktor ang kapatid ko.','Saudara saya dokter.','Doktor','dokter'],['pt','Ela vai estudar medicina.','Dia akan belajar kedokteran.','estudar','belajar'],['ar','هَذِهِ قِطَّةٌ بَيْضَاءُ.','Ini kucing putih.','قِطَّةٌ','kucing']])ok(pas(l,f,i)[w]==a,'padanan '+l+' '+w+' = '+JSON.stringify(pas(l,f,i)));
+for(const l of ['ja','zh','de','nl','en','eo','fr','es','ko','ru','tr','tl','pt','ar'])ok(X.kkTabel(l).size>500,'tabel padanan '+l);
+/* tidak menyentuh jadwal hafalan */
+ok(!/S\.srs\[[^\]]*\]\s*=[^=]|delete S\./.test(J('ketuk.js')+J('sesi.js')),'ketuk.js dan sesi.js tidak boleh menulis jadwal');
+for(const e of ['🃏','🎮','📖','🎧','🎓','🎯','🧬','🔎','🪨','🔒','🔔','💾','📊','🌐','🔬','❓','⚙️','✎','✨','🎨'])ok(/^<svg/.test(X.ikon(e)),'ikon '+e);
+console.log(fail?'GAGAL '+fail+'/'+n:'ketuk: '+n+' LULUS');process.exit(fail?1:0);
+
+//#### test_konjug_arab.js
+/* Konjugator Arab (kjAr) dan Portugis (kjPt): satu contoh tiap pola sulit */
+const fs=require('fs'),path=require('path'),vm=require('vm'),dir=path.join(__dirname,'..','docs','js');
+const K=vm.runInNewContext(fs.readFileSync(path.join(dir,'konjug.js'),'utf8')+';({kjAr,kjPt,kjKo,kjTr})',{});
+const DXA=vm.runInNewContext(fs.readFileSync(path.join(dir,'data-ar.js'),'utf8').split('D.L.push')[0]+';DXA',{});
+let bad=0;const N=x=>x.normalize('NFC'),eq=(a,b)=>{if(N(a)!==N(b)){bad++;console.log('GAGAL',a,'!=',b)}};
+const R=w=>K.kjAr(w,DXA.v[w]).r;/* urutan: أنا نحن أنتَ أنتِ أنتما أنتم أنتن هو هي هما هما(pr) هم هن */
+eq(R('كَتَبَ')[12][2],'يَكْتُبْنَ');eq(R('قَالَ')[0][1],'قُلْتُ');eq(R('قَالَ')[12][2],'يَقُلْنَ');eq(R('عَدَّ')[6][3],'اُعْدُدْنَ');eq(R('مَشَى')[11][1],'مَشَوْا');eq(R('سَكَنَ')[12][2],'يَسْكُنَّ');eq(R('غَنَّى')[5][2],'تُغَنُّونَ');eq(R('قَرَأَ')[11][2],'يَقْرَؤُونَ');
+for(const w in DXA.v){const r=R(w);if(r.length!=13||r.some(x=>x.join('').includes('undefined'))){bad++;console.log('GAGAL tabel',w)}}
+eq(K.kjPt('ficar').r[0][2],'fiquei');eq(K.kjPt('cair').r[0][1],'caio');eq(K.kjPt('mentir').r[0][1],'minto');eq(K.kjPt('construir').r[3][1],'constroem');
+{const k=w=>K.kjKo(w).r[0][1];eq(k('하얗다'),'하얘요');eq(k('빨갛다'),'빨개요');eq(k('노랗다'),'노래요');eq(k('까맣다'),'까매요');eq(k('피다'),'피어요');eq(k('시다'),'셔요');eq(k('좋다'),'좋아요');eq(k('넣다'),'넣어요');eq(k('어렵다'),'어려워요');eq(k('잘생기다'),'잘생겼어요');eq(K.kjKo('하얗다').r[2][1],'하얄 거예요')}
+eq(K.kjTr('kaydetmek').r[0][1],'kaydediyorum');eq(K.kjTr('gitmek').r[0][1],'gidiyorum');eq(K.kjPt('ir').r[3][1],'vão');
+console.log(bad?'ADA GAGAL '+bad:'test_konjug_arab lolos');process.exit(bad?1:0)
+
 //#### test_korpus.js
 /* 8.8.2 Tahap A: korpus uji Adaptasi Level (tests/korpus). Urutan wajar tingkat kesulitan + sanity pindai. Laporan lengkap: node tools/laporan_adapt.js */
 const path=require('path'),fs=require('fs');
@@ -2460,7 +2590,7 @@ const fs=require('fs'),vm=require('vm'),path=require('path'),assert=require('ass
 const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+require('./prompt_parts.js')(f);
 const S={o:{},p:{},lib:[],sl:[],xc:[]};const ctx={console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,Uint8Array,S,esc:s=>String(s),toast:()=>{},save:()=>{},document:{addEventListener(){}},window:{},navigator:{}};
 vm.createContext(ctx);
-vm.runInContext(J('data.js')+'\n'+J('kosabaru.js')+'\nthis.X={D,xcApply,xcAdd1,xcFind,xcLv,xcLevels,xcParse,xcMatch,xcStem,xcToks,xcP1,xcP2,xcCommit,K:null};',ctx);
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+J('kosabaru.js')+'\nthis.X={D,xcApply,xcAdd1,xcFind,xcLv,xcLevels,xcParse,xcMatch,xcStem,xcToks,xcP1,xcP2,xcCommit,K:null};',ctx);
 const X=ctx.X,D=X.D;
 const n0=D.C.length;
 assert.strictEqual(X.xcLv('zh','hsk3'),'HSK 3');assert.strictEqual(X.xcLv('en','b2'),'B2');assert.strictEqual(X.xcLv('en','Z9'),'');
@@ -2499,7 +2629,7 @@ const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+requi
 const noop=()=>{};let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;";
 const STUB="const aiRem=()=>false;function phAll(){return[]}const stx={merge(){}};const migKeys=()=>0,edApplyAll=()=>{},sMig=()=>{},ggSd=()=>({}),ddMig=()=>{};let fcQV=0,fcCur=null;";
-const src=['data.js',null,'pustaka.js','gram.js',null,'teks.js','kosabaru.js'].map(f=>f?J(f):null);
+const src=['../../tools/data_src/data.js',null,'pustaka.js','gram.js',null,'teks.js','kosabaru.js'].map(f=>f?J(f):null);
 function boot(){const S={lt:{h:[],g:{},d:{}},o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{},lg:{},lgl:{},bx:{},nw:{},rd:{},ed:{g:{},v:{}},gg:{},sd:{d:-1,n:0,r:0,x:0,y:0},ses:{},f:[],gf:[],xc:[]};
  const els={};const mkEl=()=>({innerHTML:'',classList:{add:noop,remove:noop,toggle:noop,contains:()=>false},remove:noop,setAttribute:noop,click:noop,style:{},querySelectorAll:()=>[],scrollTop:0});
  const ctx={confirm:()=>true,alert:noop,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,CSS:{escape:s=>s},S,esc:s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),spk:()=>'',dtag:()=>'',
@@ -2597,6 +2727,20 @@ ok(/Teks/.test(X.ltStatCard())&&/2 kalimat/.test(X.ltStatCard().replace(/<[^>]+>
 ok(X.ltO().ltMS==0&&X.ltO().ltRec==0,'Media Session & rekam suara default mati');
 console.log(fail?'ADA GAGAL '+fail:'ok '+n);process.exit(fail?1:0);
 
+//#### test_level_baru.js
+const V=require('./load.js'),fs=require('fs');let bad=0,n=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+/* Level kosakata bahasa baru: sumber tools/level_baru.txt; yang tak tercantum = level terendah. */
+const BR=['fr','es','pt','ru','tr','tl','ar','ko'],T={};
+for(const l of fs.readFileSync('tools/level_baru.txt','utf8').split('\n'))if(l&&l[0]!='#'){const p=l.split('|');T[p[0]+'|'+p[1]]=p[2]}
+for(const b of BR){const L=V.D.L.find(l=>l[0]==b)[4],low=L[0],cnt={},W={};
+ for(const c of V.D.C)for(const e of c[3][b]||[]){ok(L.includes(e[3]),'level tak terdaftar '+b+' '+e[0]+' '+e[3]);ok(e[3]==(T[b+'|'+c[0]]||low),'level beda dari sumber '+b+' '+c[0]);
+  ok(!W[e[0]]||W[e[0]]==e[3],'satu kata dua level '+b+' '+e[0]);W[e[0]]=e[3];cnt[e[3]]=(cnt[e[3]]||0)+1;ok(/\(.+\)$/.test(e[2]),'contoh tanpa arti '+b+' '+e[0])}
+ ok(cnt[low]>=500,'level terendah terlalu tipis '+b+' '+cnt[low]);ok(cnt[L[1]]>=400,'level kedua terlalu tipis '+b+' '+cnt[L[1]])}
+/* contoh patokan */
+const g=(b,k)=>(V.D.C.find(c=>c[0]==k)[3][b]||[[]])[0][3];
+ok(g('ru','V:memuja')!='A1','ru memuja');ok(g('ko','V:memuja')=='TOPIK 6','ko memuja');ok(g('ko','N:hobi')=='TOPIK 1','ko hobi');ok(g('fr','N:timur')=='A1','fr timur');ok(g('tr','N:hobi')=='A1','tr hobi');
+console.log(bad?'GAGAL '+bad:'level bahasa baru: '+n+' cek lulus');process.exit(bad?1:0);
+
 //#### test_levels.js
 /* Uji level seragam (v7.79): node tests/test_levels.js */
 const V=require('./load.js');
@@ -2633,7 +2777,7 @@ const S={o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{}};const noop=()=>{};
 const ctx={confirm:()=>true,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,S,esc:s=>String(s),spk:()=>'',document:{addEventListener:noop,getElementById:()=>null,querySelector:()=>null,body:{}},window:{addEventListener:noop},navigator:{},localStorage:{getItem:()=>null,setItem:noop},setTimeout:noop,clearTimeout:noop};
 vm.createContext(ctx);
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};";
-vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={aiLvCount,aiLvCountHtml,aiCoverage,aiGatherLib,aiLvAll,D,K};',ctx,{filename:'b.js'});
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={aiLvCount,aiLvCountHtml,aiCoverage,aiGatherLib,aiLvAll,D,K};',ctx,{filename:'b.js'});
 const X=ctx.X;let n=0;const ok=(c,m)=>{if(!c){console.error('GAGAL:',m);process.exit(1)}n++};
 const L='de',lvs=X.aiLvAll(L);ok(lvs.length>1,'level de ada');
 S.o={aiLvs:{},ff:[],gff:[]};
@@ -2713,6 +2857,60 @@ V.gxAct('ggxopen','num_zh');ok(!V.gxState().q,'ggxopen reset');
 /* hub memuat kartu num untuk semua bahasa */
 const hub=V.gxHub();ok(LG.every(l=>hub.includes('data-v=num_'+l)),'hub memuat semua num');ok(hub.includes('Jepang')&&hub.includes('Esperanto'),'kelompok ja & eo di hub');
 console.log(`test_num: ${n} cek lolos`);
+
+//#### test_nyaman.js
+/* 9.1.0 kenyamanan: bawaan tidak mengubah apa pun, pilihan tersimpan, progres tidak tersentuh, sesi singkat berhenti tepat. node tests/jalankan.js nyaman */
+const fs=require('fs'),vm=require('vm'),path=require('path');const J=f=>fs.readFileSync(path.join(__dirname,'..','docs',f),'utf8');
+let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
+function mk(simpan,mq){const at={},st=Object.assign({},simpan),ctx={console,Object,JSON,Set,Math,setTimeout(){},CSS:{escape:x=>x},matchMedia:q=>({matches:!!mq&&q.includes('contrast'),addEventListener(){}}),localStorage:{getItem:k=>k in st?st[k]:null,setItem:(k,v)=>{st[k]=String(v)}},document:{documentElement:{setAttribute:(k,v)=>at[k]=String(v),removeAttribute:k=>delete at[k]},addEventListener(){},body:{}},S:{o:{},srs:{a:{t:2,i:9}},lg:{}},save(){ctx.sv=(ctx.sv||0)+1}};vm.createContext(ctx);vm.runInContext(J('js/nyaman.js')+';this.X={get NY(){return NY},set(k,v){NY[k]=v;nyTulis()},nySelaras,nyDiam,NYI,NYD}',ctx);return{ctx,at,st,X:ctx.X}}
+let a=mk({});ok(!Object.keys(a.at).length,'bawaan memasang atribut: '+JSON.stringify(a.at));ok(!a.X.nyDiam(),'bawaan bisu');
+for(const k in a.X.NYD)ok(k=='uk'||a.X.NYI.some(g=>g[1].some(x=>x[0]==k)),'pilihan tanpa tombol '+k);
+const awal=JSON.stringify(a.ctx.S.srs);a.X.set('uk',3);a.X.set('kon',1);a.X.set('snyi',1);ok(a.at['data-ny-uk']=='3'&&a.at['data-ny-kon']=='1','atribut tidak terpasang');ok(a.X.nyDiam(),'tanpa suara tidak berlaku');ok(JSON.stringify(a.ctx.S.srs)==awal,'progres berubah');ok(a.ctx.S.o.ny.uk==3,'tidak ikut cadangan');
+const b=mk(a.st);ok(b.at['data-ny-uk']=='3','pilihan tidak diingat');a.X.set('uk',0);a.X.set('kon',0);ok(!a.at['data-ny-uk']&&!a.at['data-ny-kon'],'tidak bisa dimatikan');
+const c=mk({});c.ctx.S.o.ny={wrn:1};c.X.nySelaras();ok(c.at['data-ny-wrn']=='1','cadangan tidak dipulihkan');ok(mk({vr_ny:'{rusak'}).X.NY.uk===0,'data rusak menggagalkan muat');ok(mk({},1).at['data-ny-kon']=='1','kontras HP tidak diikuti');
+/* gaya khusus harus terkurung pilihannya */
+const css=J('css/nyaman.css');ok(/\.woff2\)/.test(css)&&!/base64/.test(css),'huruf harus berkas terpisah');const sw=J('sw.js');for(const f of['css/nyaman.css','font/nyaman.woff2','font/nyaman-ext.woff2'])ok(sw.includes("'"+f+"'"),'tidak ada di sw.js: '+f);
+/* sesi singkat */
+const sj=J('js/sesi.js'),p=sj.slice(sj.indexOf('let sesAa=0'),sj.indexOf('const sesiHabis')),q={S:{lg:{5:[30,20]}},fcDay:()=>5,Date,fcRevd:false};vm.createContext(q);vm.runInContext(p+';this.Y={cukup:()=>sesCukup(),mulai(n){sesS={n,m:sesHit()}}}',q);ok(!q.Y.cukup(),'berhenti tanpa diminta');q.Y.mulai(5);q.S.lg[5][0]=34;ok(!q.Y.cukup(),'berhenti terlalu cepat');q.S.lg[5][0]=35;ok(q.Y.cukup(),'tidak berhenti di 5');q.fcRevd=true;ok(!q.Y.cukup(),'berhenti saat jawaban terbuka');
+/* bahasa baru di Adaptasi: aturan khas, contoh bentuk, tanda tanya Arab, dan bentuk kata yang dulu lolos */
+{const ad=J('js/adapt.js'),v={};vm.createContext(v);vm.runInContext(ad.match(/function adSplit[^\n]+/)[0]+';this.f=adSplit',v);ok(v.f('هل تدرس؟ نعم.').length==2,'؟ tidak memenggal kalimat');for(const l of['fr','es','ko','ru','tr','tl','pt','ar']){ok(new RegExp('[{, \\n]'+l+":'").test(ad.slice(ad.indexOf('const AD_RAG'))),'aturan khas '+l);ok(ad.slice(ad.indexOf('Object.assign(AD_MINI')).includes('\n '+l+':{s:['),'contoh bentuk '+l)}
+ ok(J('js/pustaka.js').includes("libLow(L=='es'?t:"),'bentuk Spanyol él/ella … ellos hilang lagi');ok(/Apa pun|Saya ingin/.test(J('js/bantu.js')),'bantuan')}
+if(fail)process.exit(1);console.log('test_nyaman OK',n,'pemeriksaan');
+
+//#### test_pecah.js
+/* D3: berkas data hasil pecahan (urutan seperti index.html) harus sama persis dengan sumber */
+const fs=require('fs'),vm=require('vm'),path=require('path'),R=path.join(__dirname,'..');
+const rd=p=>fs.readFileSync(path.join(R,p),'utf8');
+const muat=fl=>{const c={};vm.createContext(c);for(const f of fl)vm.runInContext(rd(f),c,{filename:f});vm.runInContext('this.X=[D,DX,DXN,DXE,TX,SK,STN,PN].map(x=>JSON.stringify(x))',c);return c};
+const idx=[...rd('docs/index.html').matchAll(/<script src="js\/(data-(?:inti|tx|zh|ja|de|eo|nl|en|cek)\.js)"/g)].map(m=>'docs/js/'+m[1]);
+const a=muat(['tools/data_src/data.js']),b=muat(idx);let bad=0;const ok=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
+ok(idx.length==9,'index.html memuat 9 berkas data ('+idx.length+')');
+['D','DX','DXN','DXE','TX','SK','STN','PN'].forEach((n,i)=>ok(a.X[i]===b.X[i],n+' beda dari sumber (jalankan node tools/data_pecah.js)'));
+ok(b.DATA_OK==1,'DATA_OK tidak terpasang');
+const sw=rd('docs/sw.js');ok(idx.every(f=>sw.includes("'"+f.slice(5)+"'"))&&!sw.includes("'js/data.js'"),'SHELL sw.js tidak sesuai');
+/* satu bahasa hilang -> penjaga menolak */
+const c={};vm.createContext(c);for(const f of idx.filter(f=>!f.endsWith('data-ja.js')))vm.runInContext(rd(f),c);ok(!c.DATA_OK,'penjaga lolos tanpa data-ja');
+console.log(bad?bad+' GAGAL':'pecahan data identik dengan sumber');process.exit(bad?1:0);
+
+//#### test_pemula.js
+/* Ramah pemula: daftar kata penting valid, urutan kartu baru tidak menghilangkan/menggandakan kartu, bahasa lama tidak berubah, huruf lengkap. node tests/test_pemula.js */
+const fs=require('fs'),vm=require('vm'),path=require('path'),V=require('./load.js');
+const S={o:{ff:[],ord:'seq'}},GK={};V.D.G.forEach(g=>GK[g[0]]=g);
+const ctx={S,D:V.D,GK,document:{},Map,Set,Math,String,lang:k=>k.split('@')[1].replace(/~\d+$/,''),base:k=>k.split('@')[0],esc:s=>s};vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(path.join(__dirname,'..','docs','js','pemula.js'),'utf8')+';this.X={udUrut,UD_KATA,UD_BARU,HRF,aktifLg,lgDulu}',ctx);const X=ctx.X;let n=0,bad=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+const C=new Map(V.D.C.map(c=>[c[0],c]));
+X.UD_KATA.forEach(k=>ok(C.has(k)&&X.UD_BARU.some(l=>C.get(k)[3][l]),'kata penting tidak dikenal: '+k));ok(new Set(X.UD_KATA).size==X.UD_KATA.length,'kata penting ganda: '+X.UD_KATA.filter((k,i,a)=>a.indexOf(k)!=i));
+const pool=(L,lv)=>V.D.C.flatMap(c=>L.flatMap(l=>(c[3][l]||[]).map((e,i)=>[e,i]).filter(([e])=>!lv||e[3]==lv).map(([e,i])=>c[0]+'@'+l+(i?'~'+i:''))));
+for(const L of ['ko','ru','ar','es','fr','tr','tl','pt']){const P=pool([L],L=='ko'?'TOPIK 1':'A1'),U=X.udUrut(P);ok(U.length==P.length&&new Set(U).size==P.length,L+' kartu hilang/ganda');
+ for(const w of ['O:halo','O:terima kasih','O:saya'])if(P.includes(w+'@'+L))ok(U.indexOf(w+'@'+L)<20,L+' '+w+' terlalu jauh: '+U.indexOf(w+'@'+L))}
+for(const L of ['zh','ja','de','nl','en','eo']){const P=pool([L]);ok(X.udUrut(P).join()==P.join(),L+' (bahasa lama) urutannya berubah')}
+{const P=pool(['zh','ja','de','ko','ru']),U=X.udUrut(P);ok(U.length==P.length&&new Set(U).size==P.length,'campuran: kartu hilang/ganda');let t=0;for(let i=1;i<200;i++)for(let j=Math.max(0,i-8);j<i;j++)if(ctx.base(U[i])==ctx.base(U[j]))t++;ok(t<8,'konsep sama terlalu berdekatan: '+t)}
+S.o.ord='rand';const R=pool(['ko']);ok(X.udUrut(R)===R,'acak tidak boleh diubah');S.o.ord='seq';
+S.o.ff=['ko:TOPIK 1'];ok(X.lgDulu(V.D.L)[0][0]=='ko'&&X.lgDulu(V.D.L).length==V.D.L.length,'bahasa pilihan harus pertama');
+const hit={ko:21,ru:33,ar:28};for(const L in X.HRF)X.HRF[L].g.forEach(g=>g[1].forEach(x=>ok(x.length==6&&x.every(Boolean),L+' huruf tidak lengkap '+x[0])));
+ok(new Set(X.HRF.ru.g.flatMap(g=>g[1].map(x=>x[0]))).size==33,'huruf Kiril harus 33');ok(new Set(X.HRF.ar.g.flatMap(g=>g[1].map(x=>x[0])).filter(x=>x.length==1&&x!='ء')).size==28,'huruf Arab harus 28');
+for(const L in X.HRF)X.HRF[L].g.forEach(g=>{ok(new Set(g[1].map(x=>x[1])).size>=4,L+' '+g[0]+': pilihan kurang');ok(new Set(g[1].map(x=>x[1])).size==g[1].length,L+' '+g[0]+': bunyi kembar')});
+console.log(n+' cek pemula'+(bad?', '+bad+' GAGAL':' lulus'));process.exit(bad?1:0);
 
 //#### test_phrasal_split.js
 /* v7.129: pecah makna phrasal verb Inggris + dedup kosakata/grammar */
@@ -2853,7 +3051,7 @@ console.log('test_pv',n,'cek');
 //#### test_pv_kategori.js
 /* v7.130: kartu kategori «Phrasal verb dengan X» (B1 #151–158) dipecah per phrasal verb + makna; game phv terisi; dedup kosakata gelombang 2 (dd6) */
 const V=require('./load.js'),fs=require('fs'),path=require('path'),vm=require('vm');let n=0;const ok=(c,m)=>{if(!c){console.error('GAGAL:',m);process.exit(1)}n++};
-const G=V.D.G;const GSB={};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..','docs','js','gsb-all.js'),'utf8'),{GSB,Object});
+const G=V.D.G;const GSB={};for(const f of fs.readdirSync(path.join(__dirname,'..','docs','js')).filter(f=>/^gsb-(?!load)\w+\.js$/.test(f)))vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8'),{GSB,Object});
 const T=['come across（menemukan tak sengaja）','come across（tampak）','come up with（menemukan ide）','come down with（terkena penyakit）','get over（pulih）','get over（mengatasi）','get on（akur）','get away with（lolos）','get rid of（menyingkirkan）','get around to（sempat）','give in（mengalah）','give away（membagikan gratis）','give away（membocorkan）','give back（mengembalikan）','give out（membagikan）','look after（merawat）','look up（mencari informasi）','look up（membaik）','look forward to（menantikan）','look into（menyelidiki）','look up to（mengagumi）','break up（putus）','break up（bubar）','break into（membobol）','break out（pecah）','break out（kabur）','break even（impas）','put out（memadamkan）','put off（menunda）','put off（membuat tidak berminat）','put up with（menoleransi）','put on（mengenakan）','put on（menambah berat badan）','put away（menyimpan）','run into（bertemu tak sengaja）','run into（menabrak）','run into（mengalami masalah）','run out of（kehabisan）','run up（menumpuk）','run over（melindas）','take up（mulai menekuni）','take up（memakan ruang）','take after（mirip）','take over（mengambil alih）','take out（mengeluarkan）','take out（mengambil pinjaman）','take out（mengajak keluar）'];
 const B1=G.filter(g=>g[1]=='en'&&g[2]=='B1');
 T.forEach(t=>{const c=B1.filter(g=>g[4]==t);ok(c.length==1,'tepat satu kartu: '+t);ok(c[0][7].length==3,'3 contoh: '+t);const r=GSB[c[0][0]];ok(r&&r.length>=5,'min. 5 kalimat GSB: '+t+' ('+(r&&r.length)+')')});
@@ -2952,7 +3150,7 @@ const ctx={ik:(a,b)=>b+':'+a,confirm:()=>true,toast:m=>TS.push(m),libOpenId:'',c
 vm.createContext(ctx);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)};";
 const STUB="const LT=n=>S.lt[n]||(S.lt[n]={}),GCAP=20;let SI={w:{},g:{}};const KM={},PRK={},PRR={},PRIL={},txT=()=>[],txFn=()=>[],txPri=()=>0,txL=x=>x,txNm=k=>k;";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+STUB+'\n'+J('pustaka.js')+'\n;this.X={lpOpen,lpStop,lpBuild,rdO,rdHtml,rdMoreHtml,rdSentHtml,rdMins,rdSetRead,rdAct,rdStyle,libInfo,libInfoHtml,libFilter,getLP:()=>LP,setSort:v=>{libSort=v}};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+STUB+'\n'+J('pustaka.js')+'\n;this.X={lpOpen,lpStop,lpBuild,rdO,rdHtml,rdMoreHtml,rdSentHtml,rdMins,rdSetRead,rdAct,rdStyle,libInfo,libInfoHtml,libFilter,getLP:()=>LP,setSort:v=>{libSort=v}};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,6).join(' | '));process.exit(2)}
 const X=ctx.X;
 const mk=n=>({id:'r1',t:'Tes',L:'de',c:Date.now(),ps:Array.from({length:n},(_,k)=>({f:['A'+k+' eins.','B'+k+' zwei.','C'+k+' drei.','D'+k+' vier.'],i:['1','2','3','4'],r:['','','',''],a:1}))});
@@ -2975,6 +3173,38 @@ const it2=mk(40);it2.rp=30;X.lpOpen(it2,null,'b');const P2=X.getLP();X.rdHtml(P2
 const q=X.libInfo(mk(2));ok(q&&typeof q.tot=='number','libInfo mengembalikan hitungan');
 const ih=X.libInfoHtml({...mk(3),lp:6,rp:3},12);ok(/mnt/.test(ih)&&/🎧 50%/.test(ih)&&/📖 25%/.test(ih),'kartu daftar: waktu + progres dengar/baca');
 console.log('test_reader OK',n,'asersi');if(fail)process.exit(1);
+
+//#### test_rumpang2w.js
+/* soal rumpang + sorotan dua tingkat: «terang // gelap» tidak boleh menggagalkan pencarian jawaban */
+const fs=require('fs'),vm=require('vm'),path=require('path'),J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');
+const src=J('gram.js'),ctx={console,esc:s=>String(s),libOfKey:k=>k=='kx'?'ko':'ja'};vm.createContext(ctx);
+const ambil=(a,b)=>src.slice(src.indexOf(a),src.indexOf(b));
+const rx=fs.readdirSync(path.join(__dirname,'..','docs','js')).filter(f=>f.endsWith('.js')).map(J).join('\n');
+const baris=re=>(rx.match(re)||[''])[0];
+vm.runInContext([baris(/^(?:function rxLB|const rxLB).*$/m),baris(/^(?:function libEsc|const libEsc).*$/m),ambil('function gmHLPos','/* tag grammar untuk'),ambil('const gmTagSf','const gmTagId='),ambil('function gzpFind','function gzpCands'),ambil('const gzpSeg','/* samarkan'),ambil('function gzpFq','function gzpFront'),';this.X={gzpFq,gmHLS,gzpFind,gmTagKunci}'].join('\n'),ctx);
+const tg=[{t:'g',k:'x',s:'というのは',h:'というのは // PC'}];
+const p=ctx.X.gzpFind('「PC」というのはパソコンのことだ。',ctx.X.gmTagKunci(tg,'x'),'ja');
+const h=ctx.X.gmHLS('Yang disebut "PC" adalah komputer.',['yang disebut // PC'],'id');
+if(!p||p.t.slice(...p.sp[0])!=='というのは'||!/<mark>Yang disebut<\/mark>/.test(h)||!/sgl>PC</.test(h)){console.log('GAGAL',p,h);process.exit(1)}
+/* ko: akhiran di dalam kata, kemunculan ke-n */
+const kt=ctx.X.gmTagKunci([{t:'g',k:'kx',s:'이#2 // 아이들'}],'kx'),kf='아이들이 공원에서 놀아요.',kp=ctx.X.gzpFind(kf,['이#2'],'ko');
+if(kt[0]!=='이#2'||!kp||kp.sp[0][0]!==3){console.log('GAGAL ko',kt,kp);process.exit(1)}
+/* sisi depan: kata pasangan di kalimat asing ikut berwarna, jawaban tetap kosong */
+const tf='Bago ang telepono ni Maria.',tq=ctx.X.gzpFind(tf,['Bago'],'tl'),qf=ctx.X.gzpFq({f:tf,t:tq.t,sp:tq.sp,L:'tl',hs:['Bago // ang telepono ni Maria']},()=>'[_]');
+if(qf!=='[_] <mark class=sgl>ang telepono ni Maria</mark>.'){console.log('GAGAL depan',qf);process.exit(1)}
+console.log('OK rumpang dua tingkat');
+
+//#### test_sambut.js
+/* 8.12.167: sambutan dibuka sebelum data dimuat: daftar bahasanya harus sama dengan D.L, urutan muatnya paling awal, dan sw.js memeriksa sidik sebelum memakai salinan browser */
+const fs=require('fs'),vm=require('vm'),path=require('path'),R=path.join(__dirname,'..','docs');const rd=f=>fs.readFileSync(path.join(R,f),'utf8');
+let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
+const ix=rd('index.html'),ord=[...ix.matchAll(/<script src="js\/([^"]+)"/g)].map(m=>m[1]);
+ok(ord.slice(0,3).join()=='nyaman.js,pembuka.js,sambut.js','urutan awal harus nyaman, pembuka, sambut, lalu data');
+const c={console};vm.createContext(c);vm.runInContext(ord.filter(f=>/^data-/.test(f)).map(f=>rd('js/'+f)).join('\n')+';this.X=D.L',c);
+const s=rd('js/sambut.js'),d=JSON.parse(s.match(/DAFTAR=(\[\[.*?\]\])/)[1]);
+ok(JSON.stringify(d)==JSON.stringify(c.X.map(l=>[l[0],l[1]])),'DAFTAR di sambut.js berbeda dari D.L: '+JSON.stringify(c.X.map(l=>[l[0],l[1]])));
+const w=rd('sw.js');ok(/const r=await fetch\(u\);if\(r\.ok&&H\[u\]&&await sha\(r\)===H\[u\]\)/.test(w)&&/cache:'reload'/.test(w),'sw.js: salinan browser hanya boleh dipakai bila sidiknya cocok');
+console.log(fail?'GAGAL '+fail:'sambut: LULUS');process.exit(fail?1:0);
 
 //#### test_scframe.js
 /* v7.102.0: kerangka Speaking Cloze — 1 garis = 1 kosakata, clue tampil langsung di soal, verba garis merah / nomina garis kuning */
@@ -3335,7 +3565,7 @@ console.log(bad?'GAGAL: '+bad:'statx ok');process.exit(bad?1:0);
 /* v7.120: Statistik bertab — tab, donut status, grafik grammar, jenis kata, interval per cakupan */
 const fs=require('fs'),vm=require('vm'),path=require('path');
 let bad=0;const ck=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
-const src=fs.readFileSync(path.join(__dirname,'..','docs','js','statx.js'),'utf8');
+const src='var ikon=x=>x;'+fs.readFileSync(path.join(__dirname,'..','docs','js','statx.js'),'utf8');
 const TD=20000,S={o:{},srs:{},nw:{},lg:{},p:{'g1':2,'g2':1,'g3':0}};
 S.srs={'g1':{t:2,i:30},'g2':{t:1,i:0},'v@zh':{t:2,i:5},'w@zh':{t:2,i:100}};
 const ctx={S,GK:{g1:1,g2:1,g3:1,g4:1},lang:k=>k.split('@')[1]||'',fcDay:()=>TD,Date,Math,Object,Array,JSON,console,
@@ -3345,9 +3575,11 @@ const ctx={S,GK:{g1:1,g2:1,g3:1,g4:1},lang:k=>k.split('@')[1]||'',fcDay:()=>TD,D
 ctx.window=ctx;vm.createContext(ctx);vm.runInContext(src,ctx);const stx=ctx.stx;
 ck(stx.tab()=='ring','tab awal Ringkasan');
 for(const t of['kosa','gram','anal','ring']){stx.act('sxtab',t);ck(stx.tab()==t,'pindah tab '+t);ck(/aria-selected=true/.test(stx.tabs()),'tab aktif ditandai')}
-ck((stx.tabs().match(/data-a=sxtab/g)||[]).length==4,'4 tab');
+ck((stx.tabs().match(/data-a=sxtab/g)||[]).length==5,'5 tab');
+{const s1=stx.card('gram');ck(/Ringkasan grammar/.test(s1)&&!/Peta level/.test(s1),'satu bahasa: tanpa kartu yang mengulang');stx.act('sxbhs','zh');const v=stx.card('vprog');ck(/HSK 1/.test(v)&&/Belum/.test(v),'progres per level');stx.act('sxbhs','');ck(!/HSK 1/.test(stx.card('vprog')),'semua: per bahasa');
+ const lp=()=>stx.lipat('x','*','Judul','info',()=>'<div class=card><b>Judul</b> — ekor<p>isi</p></div>');ck(!/isi/.test(lp()),'terlipat');stx.act('sxfold','x');const o=lp();ck(/isi/.test(o)&&(o.match(/Judul/g)||[]).length==1&&!/ekor/.test(o)&&S.o.sxf.x==1,'terbuka, judul tidak dobel, diingat');stx.act('sxtab','anal:hfl');ck(stx.tab()=='anal'&&S.o.sxf.hfl==1,'tautan membuka bagian');stx.act('sxtab','ring');ck(!stx.langs().includes('ja'),'hanya bahasa yang dipelajari')}
 const g=stx.card('gram');ck(!/Gagal memuat/.test(g),'kartu grammar tidak gagal');ck(/Ringkasan grammar/.test(g)&&/Peta level/.test(g)&&/Kematangan/.test(g),'bagian grammar lengkap');
-ck(/50%|75%|25%/.test(g),'persen dikenal ada');
+ck(/[1-9]\d?\d?%/.test(g),'persen dikenal ada');
 const pos=stx.card('pos');ck(!/Gagal memuat/.test(pos)&&/Kata Benda/.test(pos)&&/Kata Kerja/.test(pos),'jenis kata');
 const ig=stx.card('ivg'),iv=stx.card('ivl');ck(/interval grammar/.test(ig)&&/interval kosakata/.test(iv),'judul interval per cakupan');
 ck(!/Gagal memuat/.test(ig+iv),'interval tidak gagal');
@@ -3367,7 +3599,7 @@ const ctx={confirm:()=>true,toast:m=>TS.push(m),libOpenId:'',console,Math,Date,J
 vm.createContext(ctx);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)};";
 const STUB="const LT=n=>S.lt[n]||(S.lt[n]={}),GCAP=20;let SI={w:{},g:{}};const KM={},PRK={},PRR={},PRIL={},txT=()=>[],txFn=()=>[],txPri=()=>0,txL=x=>x,txNm=k=>k;";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+STUB+'\n'+J('pustaka.js')+'\n;this.X={rdHtml,rdkHtml,lpChipsHtml,lpBuild,lpOpen,lpClose,lpStop,lpGoS,lpAB,lpSleep,lpPar,lpO,STIC,getLP:()=>LP};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+STUB+'\n'+J('pustaka.js')+'\n;this.X={rdHtml,rdkHtml,lpChipsHtml,lpBuild,lpOpen,lpClose,lpStop,lpGoS,lpAB,lpSleep,lpPar,lpO,STIC,getLP:()=>LP};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,6).join(' | '));process.exit(2)}
 const X=ctx.X;
 const mk=()=>({id:'s1',t:'Tes',L:'de',c:Date.now(),ps:[{f:['A eins.','B zwei.','C drei.'],i:['1','2','3'],r:['','',''],a:1},{f:['D vier.','E funf.'],i:['4','5'],r:['',''],a:1}]});
@@ -3412,7 +3644,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmResolveTags,gmApplyTags,libFailHtml,gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmResolveTags,gmApplyTags,libFailHtml,gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 
@@ -3454,11 +3686,13 @@ const fs=require('fs'),vm=require('vm'),path=require('path');
 const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+require('./prompt_parts.js')(f);
 const S={o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{}};
 const noop=()=>{};
-let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,S,esc:s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),spk:()=>'',document:{addEventListener:noop,getElementById:()=>null,querySelector:()=>null,body:{}},window:{addEventListener:noop},navigator:{},localStorage:{getItem:()=>null,setItem:noop},setTimeout:noop,clearTimeout:noop};
+/* acak berbenih tetap: hasil tes sama di tiap jalan */
+let sd=1;const RM=Object.create(Math);RM.random=()=>(sd=(sd*48271)%2147483647)/2147483647;
+let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpenId:'',console,Math:RM,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,S,esc:s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),spk:()=>'',document:{addEventListener:noop,getElementById:()=>null,querySelector:()=>null,body:{}},window:{addEventListener:noop},navigator:{},localStorage:{getItem:()=>null,setItem:noop},setTimeout:noop,clearTimeout:noop};
 vm.createContext(ctx);ctx.LT=()=>({});
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={aiGatherLib,aiLibBuild,aiO,gmPromptCards,gmTagReport,libRepHtml,libParseSents,gmResolveTags,gmApplyTags,libFailHtml,gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={aiGatherLib,aiLibBuild,aiO,gmPromptCards,gmTagReport,libRepHtml,libParseSents,gmResolveTags,gmApplyTags,libFailHtml,gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 
@@ -3497,7 +3731,7 @@ const S={o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{},lt:{}};const noop=()=>{};
 const ctx={confirm:()=>true,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,S,esc:s=>String(s),spk:()=>'',document:{addEventListener:noop,getElementById:()=>null,querySelector:()=>null,querySelectorAll:()=>[],body:{style:{}}},window:{addEventListener:noop},navigator:{},localStorage:{getItem:()=>null,setItem:noop},setTimeout:noop,clearTimeout:noop,save:noop,render:noop,libAddClose:noop,lpOpen:noop,tab:'lib'};
 vm.createContext(ctx);ctx.LT=()=>({});
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};";
-vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={libParseSents,libSaveR,gmVerNE,gmDelCaches,gmCollect,gmTagEnt,gmEnN,aiGatherLib,aiLibBuild,aiO,AIDEF,aiTry,aiTryNote,K,ik};',ctx);
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={libParseSents,libSaveR,gmVerNE,gmDelCaches,gmCollect,gmTagEnt,gmEnN,aiGatherLib,aiLibBuild,aiO,AIDEF,aiTry,aiTryNote,K,ik};',ctx);
 const X=ctx.X,{K}=X;let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const reset=()=>{S.o={};S.srs={};S.p={};S.lib=[];S.sl=[];X.gmDelCaches()};
 /* 1. lemma bertulis dengan bacaan/lafal tetap terverifikasi di kartu multi-entri */
@@ -3537,12 +3771,12 @@ const S={o:{},lib:[],sl:[],g:{},srs:{},p:{},s:{},lt:{}};const noop=()=>{};
 const ctx={confirm:()=>true,toast:noop,libOpenId:'',console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,S,esc:s=>String(s),spk:()=>'',document:{addEventListener:noop,getElementById:()=>null,querySelector:()=>null,querySelectorAll:()=>[],body:{style:{}}},window:{addEventListener:noop},navigator:{},localStorage:{getItem:()=>null,setItem:noop},setTimeout:noop,clearTimeout:noop,save:noop,render:noop,libAddClose:noop,lpOpen:noop,tab:'lib'};
 vm.createContext(ctx);ctx.LT=()=>({});
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};";
-vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={libParseSents,libSaveR,gmVerNE,gmDelCaches,gmWordKeys,gmWordMap,gmTitleKeys,gmEnV,gmTagReport,gmPromptCards,aiTagSpec,gmIdOk,K,GK,ik};',ctx);
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={libParseSents,libSaveR,gmVerNE,gmDelCaches,gmWordKeys,gmWordMap,gmTitleKeys,gmEnV,gmTagReport,gmPromptCards,aiTagSpec,gmIdOk,K,GK,ik};',ctx);
 const X=ctx.X,{K,GK}=X;let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;if(fail<25)console.log('GAGAL:',m)}};
 const reset=()=>{S.o={};S.srs={};S.p={};S.lib=[];S.sl=[];X.gmDelCaches()};
 const mulberry32=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const R=mulberry32(4242),pick=a=>a[Math.floor(R()*a.length)],shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const GSB={};vm.runInNewContext(J('gsb-all.js'),{GSB,Object});
+const GSB={};for(const f of require('fs').readdirSync(require('path').join(__dirname,'..','docs','js')).filter(f=>/^gsb-(?:zh|ja|de|nl|en|eo|fr|es)\.js$/.test(f)))vm.runInNewContext(J(f),{GSB,Object});
 const lvOf=g=>g[2],ttl=g=>String(g[4]).replace(/\s+/g,' ').trim();
 const twinSuffix=k=>{const m=String(k).match(/#(\d+)$/);return m?' #'+m[1]:''};
 const gl0=id=>String(K[id][2]).split(/[\/~]/)[0].trim().toLowerCase();
@@ -3688,7 +3922,7 @@ vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
 
-vm.runInContext(J('data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={gmCollect,gmVerN,gmResolveTags,gzvCands,gzvIdSpan,gmWordKeys,K};',ctx,{filename:'b.js'});
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={gmCollect,gmVerN,gmResolveTags,gzvCands,gzvIdSpan,gmWordKeys,K};',ctx,{filename:'b.js'});
 const X=ctx.X,{K}=X;
 const sasu='V:menancapkan~ menyorot@ja',sasuNaiTag=(f,s)=>[{t:'v',k:sasu,ks:[sasu],n:'差す',s,f:''}];
 let n=0;const sl=(f,i,tg)=>({id:'q'+(++n),L:'ja',f,r:'',i,c:n,tg});
@@ -3734,7 +3968,7 @@ const dtag=()=>'';const ctx={dtag,confirm:()=>true,toast:noop,libOpenId:'',conso
 vm.createContext(ctx);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;";
 const PH="const aiRem=()=>false;function phAll(){return[['give up','up','menyerah'],['turn off','off','mematikan'],['pick up','up','mengambil'],['look forward to','forward','menantikan']].map(a=>({v:a[0],id:a[0],p:a[1],ar:a[2],s:'x {'+a[1]+'}',tr:'x',pt:a[1],ss:[]}))}";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+PH+'\n'+J('teks.js')+'\n;this.X={vtTier,vtAnn,vtHtml,vtLinks,vtBar,vtOpen,vtDraw,vtPopHtml,vtClose,VTS,libKind,libSecV,libSecN,libView,libRow,libFilter,libAct,libId,libParse,libSaveR,LIBKN,K,D,vtO,get VP(){return VP}};',ctx,{filename:'t.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\nvar ikon=x=>x;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+PH+'\n'+J('teks.js')+'\n;this.X={vtTier,vtAnn,vtHtml,vtLinks,vtBar,vtOpen,vtDraw,vtPopHtml,vtClose,VTS,libKind,libSecV,libSecN,libView,libRow,libFilter,libAct,libId,libParse,libSaveR,LIBKN,K,D,vtO,get VP(){return VP}};',ctx,{filename:'t.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,6).join(' | '));process.exit(2)}
 const X=ctx.X;
 /* 1. tier: level naik → tier naik, HSK/JLPT/CEFR */
@@ -3811,7 +4045,7 @@ const dtag=()=>'';const ctx={dtag,confirm:()=>true,toast:noop,libOpenId:'',conso
 vm.createContext(ctx);let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;";
 const PH="const aiRem=()=>false;function phAll(){return[['give up','up','menyerah'],['turn off','off','mematikan'],['pick up','up','mengambil'],['look forward to','forward','menantikan']].map(a=>({v:a[0],id:a[0],p:a[1],ar:a[2],s:'x {'+a[1]+'}',tr:'x',pt:a[1],ss:[]}))}";
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+PH+'\n'+J('teks.js')+'\n;this.X={vtHtml0,vtGAnn,vtGPopHtml,vtTier,vtAnn,vtHtml,vtLinks,vtBar,vtOpen,vtDraw,vtPopHtml,vtClose,VTS,libKind,libSecV,libSecN,libView,libRow,libFilter,libAct,libId,libParse,libSaveR,LIBKN,K,D,vtO,get VP(){return VP}};',ctx,{filename:'t.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+PH+'\n'+J('teks.js')+'\n;this.X={vtHtml0,vtGAnn,vtGPopHtml,vtTier,vtAnn,vtHtml,vtLinks,vtBar,vtOpen,vtDraw,vtPopHtml,vtClose,VTS,libKind,libSecV,libSecN,libView,libRow,libFilter,libAct,libId,libParse,libSaveR,LIBKN,K,D,vtO,get VP(){return VP}};',ctx,{filename:'t.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,6).join(' | '));process.exit(2)}
 const X=ctx.X;
 const O=X.vtO();O.vtG=1;O.vtGM='ver';
@@ -3845,7 +4079,7 @@ const PRE=eval(fs.readFileSync(path.join(__dirname,'test_vocabcloze.js'),'utf8')
 const app=J('app.js');
 const cut=(a,b)=>{const i=app.indexOf(a),j=app.indexOf(b,i);if(i<0||j<0)throw new Error('penanda tidak ada: '+a);return app.slice(i,j)};
 const HELP=cut('let GZG=null;','function fcBody(k,rev){'),HERO=cut('function fcHdGet()','function fcCelebrate');
-vm.runInContext(J('data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+HELP+'\nlet fcQC=null;const fcDay=t=>Math.floor(t/864e5),fcStreak=()=>({run:0});\n'+HERO+'\n;this.X={gzvIdSpan,gmGloss,fcMean,fcHintGloss,gzTrH,GZGset:g=>{GZG=g},fcHero,fcHdMark,setQ:q=>{fcQC=q},K,GK,gzTrG};',ctx,{filename:'t.js'});
+vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+HELP+'\nlet fcQC=null;const fcDay=t=>Math.floor(t/864e5),fcStreak=()=>({run:0});\n'+HERO+'\n;this.X={gzvIdSpan,gmGloss,fcMean,fcHintGloss,gzTrH,GZGset:g=>{GZG=g},fcHero,fcHdMark,setQ:q=>{fcQC=q},K,GK,gzTrG};',ctx,{filename:'t.js'});
 const X=ctx.X;let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 /* (3) "umum" tidak boleh menyorot Pengumuman */
 const gl=X.gmGloss('V:mengerti@de');
@@ -3881,7 +4115,7 @@ console.log(fail?'test_v767: '+fail+' gagal':'test_v767: lolos');process.exit(fa
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+require('./prompt_parts.js')(f);
 let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
-const ctx={};vm.createContext(ctx);vm.runInContext(J('data.js')+'\n'+J('vclue.js')+'\nthis.X={D,VCX};',ctx);const {D,VCX}=ctx.X;
+const ctx={};vm.createContext(ctx);vm.runInContext(J('../../tools/data_src/data.js')+'\n'+J('vclue.js')+'\nthis.X={D,VCX};',ctx);const {D,VCX}=ctx.X;
 const K={};D.C.forEach(c=>K[c[0]]=c);let cnt=0,bad=0,over=0;
 for(const L in VCX)for(const id in VCX[L]){const c=K[id];if(!c||!c[3][L]){bad++;console.log('konsep/bahasa tak ada',L,id);continue}
  for(const w in VCX[L][id]){const t=VCX[L][id][w],e=c[3][L].find(x=>x[0]==w);cnt++;
@@ -3906,7 +4140,7 @@ let CONF=true;const TS=[];const ctx={confirm:()=>CONF,toast:m=>TS.push(m),libOpe
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n'+J('ai-class.js')+'\nconst ik=(k,l)=>k+SEP+l;let fcCur=null;\n;this.X={gmCollect,gmExBlock,gmExamples,gmRoll,gmVerN,gmVerFirst,gzvCands,gmDelSent,aiCovCands,aiCoverage,setCur:v=>{fcCur=v},ik,gmDelSent,gmExBlock,gmExamples,gmRoll,GMEXC,libSD,libDocs,gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 
@@ -3954,7 +4188,7 @@ const ctx={console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,pars
 vm.createContext(ctx);
 let fail=0;const ok=(c,m)=>{if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE="const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\\d+$/,'')},ent=k=>{const m=/~(\\d+)$/.exec(String(k));return m?+m[1]:0};"
-try{vm.runInContext(J('data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
+try{vm.runInContext(J('../../tools/data_src/data.js')+'\n'+PRE+'\nconst ik=(k,l)=>k+SEP+l;\n'+J('pustaka.js')+'\n'+J('gram.js')+'\n;this.X={gzvExt,gzvCands,gzvPick,gzvFront,gzvBack,gzpRoll,gzvRow,GZP,K,GK,SEP,base,lang,libOfKey,gmCollect,libHL,libForms};',ctx,{filename:'b.js'})}
 catch(e){console.log('MUAT GAGAL:',String(e.stack).split('\n').slice(0,4).join(' | '));process.exit(2)}
 const X=ctx.X;
 /* 1. perluasan artikel */
@@ -3994,6 +4228,18 @@ for(const [L,pos,tpl] of [['de','N',w=>`Gestern habe ich ${w} im Park gesehen un
 }
 console.log(fail?'ADA GAGAL '+fail:'test_vocabcloze: bagian 2 lolos');
 
+//#### test_vrclean.js
+/* 8.12.97: vrClean membuang data rusak tanpa mengubah data sehat */
+const fs=require('fs');const src=fs.readFileSync('docs/js/vr-store.js','utf8');
+const a=src.indexOf('/* 8.12.97: buang entri'),b=src.indexOf('/* v7.29.1');const w={};new Function('window',src.slice(a,b))(w);
+const cek=(c,m)=>{if(!c){console.log('GAGAL',m);process.exit(1)}};
+const sehat={p:{'a@de':1},s:{'a@de':1},srs:{'a@de':{t:2,r:1}},lg:{20000:[3,0]},f:['de:A1'],o:{ff:[],sp:[]},lib:[{id:'x',ps:[{f:['a'],i:['b'],r:null,tg:[0,[{t:'g',k:'k'}]],a:1}]}],sl:[{id:'q',f:'a',tg:[{t:'v',k:'z'}]}],lt:{h:[{k:['a'],g:'g'}],g:{},d:{}}};
+const salin=JSON.stringify(sehat);cek(w.vrClean(sehat)===0&&JSON.stringify(sehat)===salin,'data sehat berubah');
+const d={lg:{1:null,2:[1]},srs:{x:null},lib:[null,{id:'z',ps:[null,{f:['a'],tg:[[null],5]}]}],sl:[null],f:5};
+cek(w.vrClean(d)>0,'tidak ada yang dibersihkan');
+cek(!('1' in d.lg)&&d.lg[2]&&!('x' in d.srs)&&d.lib.length==1&&d.lib[0].ps.length==1&&d.sl.length==0&&!('f' in d),'hasil salah '+JSON.stringify(d));
+cek(w.vrClean(d)===0,'tidak idempoten');console.log('test_vrclean lulus');
+
 //#### test_zcl.js
 const V=require('./load.js');const assert=require('assert');
 const {S,GXO,zcAns,zcMake,zcAll,ZCT,gxScore,zcRes}=V;
@@ -4020,3 +4266,44 @@ o.ov={};
 for(const m of['b','l','a']){o.acc=m;for(let i=0;i<1000;i++){const it=all[i%all.length];q=zcMake(it);const b=q.blanks[0];T(b.ok.length>0,'ok kosong '+it.k);for(const c of q.A.all.map(a=>a.c))T(b.opts.includes(c),'opsi hilang');T(new Set(b.opts).size==b.opts.length,'opsi ganda');
  q.sel=[new Set(b.ok)];T(gxScore(q)==3,'skor sempurna');const h=zcRes(q);T(!/undefined|NaN/.test(h),'undefined di hasil '+it.k)}}
 console.log('test_zcl OK',n,'asersi');
+//#### test_gulir.js
+/* layar diam saat mengatur + bawaan latihan flashcard kosakata+grammar (periksa di browser: python3 tools/cek_gulir.py) */
+const fs=require('fs'),path=require('path'),A=require('assert'),R=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');
+const app=R('app.js'),ny=R('nyaman.js'),sx=R('srsx.js');
+A(app.includes("fmin:1,deck:'all'"),'bawaan harus kosakata+grammar');
+const f=app.slice(app.indexOf('function dkAwal(){'),app.indexOf('dkAwal();\n')),D={GL:[['zh',0,0,['HSK 1','HSK 2']],['ko',0,0,['TOPIK 1']]]};
+const jl=o=>{const S={o};new Function('S','D',f+';dkAwal()')(S,D);return S.o};
+let o=jl({deck:'v',ff:['zh:HSK 1','ko:TOPIK 6'],gff:[]});A.equal(o.deck,'all');A.deepEqual(o.gff,['zh:HSK 1','ko:TOPIK 1']);
+o.deck='v';A.equal(jl(o).deck,'v','pilihan pengguna sesudahnya harus dihormati');A.equal(jl({deck:'g',ff:[],gff:[]}).deck,'g');
+A(/jgPasang\(\)/.test(app)&&/overflowAnchor='none'/.test(ny)&&/fcAtur\|\|/.test(sx),'penjaga gulir hilang');
+A(app.includes('lastIndexOf(SEP)'),'id kartu bertanda @');
+console.log('test_gulir OK');
+//#### test_level.js
+/* level (EXP) & lencana: tanpa batas, makin mahal, progres lama terhitung, tidak dobel, gabung aman, urungkan */
+const fs=require('fs'),vm=require('vm'),path=require('path'),A=require('assert');let TD0=20000,simpan=0;
+const S={o:{},lg:{19990:[30,1],19991:[10,2],20000:[5,1]},gg:{a:{gn:10,go:7}},gxd:{d:20000,g:{x:{a:4,ok:3}}},srs:{},p:{},nvk:{}};
+const c={S,console,Math,Object,Array,JSON,Number,GK:{},lang:()=>'zh',fcDay:()=>TD0,Date,setTimeout:()=>1,ltDay:()=>'2026-01-01',save:()=>simpan++,tab:'hm',esc:x=>x,stx:{mig(){}}};
+vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(__dirname,'..','docs','js','level.js'),'utf8')+';this.LV=LV',c);const LV=c.LV;
+let s=0;for(let n=1;n<400;n++){A(LV.butuh(n+1)>LV.butuh(n),'makin banyak');A.equal(LV.dari(s).lv,n);s+=LV.butuh(n)}A(LV.dari(1e10).lv>1000,'tanpa batas');
+const h=LV.hitung(),v=29*10+4+8*10+2*4+4*10+4+3*6+2+3*30+(4*6+2*2);A.equal(h.xp,v,'EXP dari progres lama '+h.xp+' vs '+v);A.equal(LV.hitung().xp,v,'dihitung ulang tidak dobel');
+A.equal(LV.nilai().soal,7);A.equal(LV.nilai().ulasan,45);A.equal(LV.nilai().jitu,1);
+S.lg={20000:[6,1]};A.equal(LV.hitung().xp,v+10,'S.lg dipangkas: EXP tetap');LV.urung(3);S.lg={20000:[5,1]};A.equal(LV.hitung().xp,v,'urungkan');
+const m={};LV.gabung(m,S.xp);LV.gabung(m,S.xp);const o=S.xp;S.xp=m.xp;A.equal(LV.hitung().xp,v,'gabung dua kali tidak dobel');S.xp=o;
+A.equal(LV.gelar(1).n,'Pemula');A.equal(LV.gelar(1000).nx[0]>1000,true);const d=LV.DF[0];A.equal(LV.amb(d,7),365);A.equal(LV.amb(d,8),730);
+A.equal(new Set(LV.DF.map(x=>x[0])).size,LV.DF.length);A(LV.DF.every(x=>x[5].every((q,i,a)=>!i||q>a[i-1])));A.equal(S.srs.x,undefined);
+console.log('test_level OK');
+//#### test_porsi.js
+/* 9.6.0: grammar bergiliran antarbahasa, porsi bahasa, cadangan satu berkas */
+const fs=require('fs'),vm=require('vm'),path=require('path'),A=require('assert'),R=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');
+const src=R('pemula.js'),a=src.indexOf('let udBaru=[];'),b=src.indexOf('/* ---------- 3. Pelajaran A0');
+const GK={},S={o:{}};for(const l of['zh','en','ko'])for(let i=0;i<30;i++)GK['g|'+l+i]=[0,l];
+const c={S,GK,D:{L:[['zh'],['en'],['ko']]},fcDay:()=>5,Date,Set,Map,Math,Object,UD_BARU:[],UD_LEWAT:{},udRank:()=>0,base:k=>k.split('@')[0],lang:k=>k.split('@')[1]};
+vm.createContext(c);vm.runInContext(src.slice(a,b)+';this.X={udUrut,udCatat}',c);const X=c.X,G=Object.keys(GK),V=[];for(const l of['zh','en','ko'])for(let i=0;i<60;i++)V.push('w'+l+i+'@'+l);
+const lg=k=>GK[k]?GK[k][1]:k.split('@')[1],hit=(N,n)=>{const h={};N.slice(0,n).forEach(k=>h[lg(k)]=(h[lg(k)]|0)+1);return h},urut=(N,l)=>N.filter(k=>lg(k)==l).join();
+let N=X.udUrut(G);A.equal(N.length,G.length);A.equal(new Set(N).size,G.length);A.deepEqual(hit(N,9),{zh:3,en:3,ko:3});A.equal(urut(N,'zh'),urut(G,'zh'),'urutan dalam bahasa tetap');
+X.udCatat(N[0],1);A.equal(lg(X.udUrut(G)[0]),'en','giliran berikutnya');X.udCatat(N[0],-1);
+S.o={pb:{zh:4,ko:1}};N=X.udUrut(G);A.deepEqual(hit(N,28),{zh:16,en:8,ko:4});N=X.udUrut(V);A.equal(new Set(N).size,V.length);const h=hit(N,28);A(h.zh==16&&h.en==8&&h.ko==4,JSON.stringify(h));
+/* satu per satu seperti belajar sungguhan */
+S.o={pb:{zh:4,ko:1}};let P=V.slice(),j={};for(let i=0;i<42;i++){const k=X.udUrut(P)[0];X.udCatat(k,1);S.o.fcn=k;j[lg(k)]=(j[lg(k)]|0)+1;P=P.filter(x=>x!=k)}A(Math.abs(j.zh-24)<=1&&Math.abs(j.en-12)<=1&&Math.abs(j.ko-6)<=1,JSON.stringify(j));
+const cd=R('cadang.js');A(/\.\.\.gmProg\(\)/.test(cd)&&/lib:S\.lib,sl:S\.sl/.test(cd));
+console.log('test_porsi OK');

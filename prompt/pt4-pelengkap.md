@@ -1,0 +1,15 @@
+# pt4 — Portugis: pelengkap
+
+> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+
+> Baca dulu `bahasa-peta-infrastruktur.md`, `bahasa-sekali-jalan.md`, dan `bahasa-baru-dasar.md`. Jika belum tuntas, PERBARUI bagian Progres di file ini (jangan buat file prompt baru). Jika tuntas, hapus file ini.
+
+**Prasyarat:** pt1–pt3.
+
+## Pekerjaan
+Kelas AI (AIP.pt, AIFORM.pt: minta ragam Brasil), Kosakata Baru, Adaptasi, permainan, clue (`vclue_pt.json`, utamakan kawan palsu Spanyol–Portugis), onboarding, angka/jam/tanggal di speech.js.
+
+Suara TTS sudah terdaftar; yang belum hanya angka/jam/tanggal.
+
+## Progres
+- BELUM: semua.

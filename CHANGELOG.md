@@ -1,3 +1,581 @@
+## 9.6.0
+- Grammar bergiliran antarbahasa (dulu hanya satu bahasa sampai habis), porsi bahasa, cadangan satu tombol berisi progres dan Pustaka, cadangan otomatis ke berkas di browser yang mendukung, pengaturan flashcard lebih ringkas
+
+## 9.5.0
+- Level berdasarkan EXP tanpa batas, gelar, dan 15 jenis lencana bertingkat dengan animasi saat didapat; progres lama langsung terhitung; tab Lencana baru di Statistik
+
+## 9.4.0
+- Statistik dirombak: pemilih bahasa bersama untuk Kosakata dan Grammar, bagian rinci bisa dilipat dan diingat, angka dan kartu yang berulang digabung, grafik tumbuh halus saat pertama terlihat
+
+## 9.3.10
+- Perbaikan layar bergeser saat filter diatur: semua tombol level kini diam di tempat, juga di panel Kelas AI
+
+## 9.3.9
+- Latihan flashcard dimulai dengan kosakata + grammar; layar tidak lagi melompat ke kartu saat filter diatur; kartu Belanda «Tanda @» tidak lagi membuat layar gagal
+
+## 9.3.8
+- Animasi pembuka: bintang menulis tepat di tengah kata dan huruf memberi jalan; kedipan logo di awal dihilangkan
+
+## 9.3.7
+- Animasi pembuka: pena bintang berjalan di atas tulisan, di celah antara logo dan huruf, tanpa menutupi keduanya
+
+## 9.3.6
+- Animasi pembuka: pena bintang berjalan di bawah tulisan (tidak menutupi huruf), arahnya selalu bolak-balik, dan melompat ke logo lewat sisi luar
+
+## 9.3.5
+- Animasi pembuka: huruf muncul di tempatnya tanpa bergeser (tidak bisa terseret), gerakan kartu dan pembalikan lebih halus, logo dan nama tepat di tengah layar
+
+## 9.3.4
+- Animasi pembuka mulus walau aplikasi sedang memuat data; aksara ditulis Arab, Korea, Jepang, Kiril, lalu Latin
+
+## 9.3.3
+- Animasi pembuka lebih mulus dan rapi: mulai setelah hurufnya siap, pekerjaan berat menunggu animasi selesai, kartu masuk lurus membentuk V lalu dibalik sekaligus menjadi logo
+
+## 9.3.2
+- Nama di animasi pembuka kini ditulis menyambung oleh pena bintang dalam aksara Kiril, Arab, Hangul, dan Katakana, lalu berakhir sebagai Vortaro
+
+## 9.3.1
+- Animasi pembuka baru: kartu 14 bahasa berputar masuk membentuk huruf V, dibalik seperti flashcard, lalu menyatu menjadi logo; versi singkat ikut diperbarui
+
+## 9.3.0
+- Grammar A2 untuk 8 bahasa baru (Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, Arab): 252 kartu dengan 15 kalimat dua warna, dicocokkan dengan daftar ujian resmi
+
+## 9.2.0
+- Pelajaran A0 untuk Jepang, Mandarin, Korea, Rusia, Arab; latihan menulis dengan jari; tombol Tulis di kartu
+
+## 9.1.0
+- Ramah untuk semua: Kenyamanan, Bantuan, sesi singkat, kontras; Adaptasi dan Kelas AI bahasa baru lebih tepat
+
+## 9.0.0
+- Setiap kata di kalimat kartu bisa diketuk: kartu kamus gaya Todai dan sorotan arti Indonesia di 14 bahasa; furigana dan pinyin; mode belajar layar penuh; tampilan baru
+
+## 8.12.168
+- 176 kartu kata paling dasar di 8 bahasa baru (muncul di awal untuk pemula); kartu «miliknya (perempuan)» Portugis dan Arab dibetulkan; cara baca kata tugas Arab dilengkapi
+
+## 8.12.167
+- Pengguna baru langsung melihat sambutan dan pilihan bahasa selagi kartu diunduh; pemasangan offline tidak lagi mengunduh berkas dua kali
+
+## 8.12.166
+- Prompt diperbarui: konteks, sumber level, kemajuan, temuan kosakata; alat pasang_kosakata.py
+
+## 8.12.165
+- Kosakata Prancis, Spanyol, Portugis, Turki, Tagalog dicocokkan ke silabus resmi dan penelitian: 1.100 kata A1/A2 resmi ditambahkan, 155 kata pindah level, kartu punggung dan bekerja dibetulkan
+
+## 8.12.164
+- Kosakata A2 / TOPIK 2 untuk 8 bahasa baru (lebih dari 2.400 kata, level dicocokkan ke daftar acuan), 78 kata lama dipindah ke level yang benar, perbaikan konjugasi Korea, Portugis, Turki, Arab, dan romanisasi Arab
+
+## 8.12.163
+- Perbaikan: pilihan bahasa bisa lebih dari satu di semua jalur sambutan (layar lama satu bahasa dihapus), level bisa lebih dari satu, bahasa bisa diganti lewat Beranda, Ubah; HTML tunggal diperiksa sama dengan ZIP di setiap rilis
+
+## 8.12.162
+- Pengguna baru bisa memilih beberapa bahasa sekaligus, lalu level untuk masing-masing bahasa
+
+## 8.12.161
+- Perombakan tampilan: 5 menu dengan submenu, Beranda, rencana hari ini, kilas balik, filter Kartu dilipat, halaman masuk Grammar dan Kosakata, petunjuk tombol nilai
+
+## 8.12.160
+- Prompt game: rujukan data dibetulkan
+
+## 8.12.159
+- Prompt game: sumber clue dibetulkan
+
+## 8.12.158
+- Prompt dan alat untuk membuat game: cukup tulis «kembangkan game X di bahasa Y»
+
+## 8.12.157
+- Logo kembali ke V putih dengan bintang hijau, juga di animasi pembuka
+
+## 8.12.156
+- Logo baru huruf V dengan bintang; animasi pembuka: 14 kartu, satu untuk tiap bahasa, mengelilingi logo
+
+## 8.12.155
+- Animasi pembuka juga tampil di versi satu berkas HTML
+
+## 8.12.154
+- Animasi pembuka Hangeul + Kiril, empat game untuk delapan bahasa baru, Pustaka dan Kelas AI untuk Korea Rusia Turki Tagalog Portugis Arab
+
+## 8.12.153
+- Urutan kartu banyak bahasa dihitung lebih ringan
+
+## 8.12.152
+- Ramah pemula: kata penting lebih dulu (bahasa baru), kenalan dengan huruf Korea/Rusia/Arab, bahasa pilihan didahulukan di semua tab, soal tidak lagi tertutup tombol, Mulai latihan bisa ditekan, folder Pustaka di mode gelap, bahasa bergiliran untuk polyglot
+
+## 8.12.151
+- Panduan kerja diperbarui dan rilis kini otomatis memeriksa: kelengkapan kalimat, pasangan dua warna, sisi depan kartu, dan data bahasa baru dibangun ulang
+
+## 8.12.150
+- Warna pola dan kata pasangan lebih beda di mode gelap; 11 kalimat Korea dan Portugis yang warnanya tidak berpasangan dibetulkan
+
+## 8.12.149
+- Kartu grammar sebelum dibuka: kalimat asing ikut dua warna di semua bahasa; warna pola dan warna kata pasangan lebih beda di mode gelap
+
+## 8.12.148
+- Prancis dan Spanyol Meksiko: dua contoh kartu terakhir ikut dua warna
+
+## 8.12.147
+- Prancis dan Spanyol Meksiko: sorotan dua warna di semua kalimat grammar lama (72 kartu × 15) dan di semua contoh di badan kartu
+
+## 8.12.146
+- Soal rumpang dan daftar contoh Arab: arah baris kanan ke kiri dan letak titik benar
+
+## 8.12.145
+- Kalimat latihan grammar level terendah semua bahasa baru lengkap: pt tr ru tl ar A1 (170 kartu × 15, dua warna, contoh kartu ikut dua warna) dan 15 kartu fr/es yang belum punya kalimat; soal rumpang untuk akhiran di semua bahasa baru
+
+## 8.12.144
+- Korea TOPIK 1: 540 kalimat grammar (36 kartu × 15) dengan sorotan dua warna, soal rumpang untuk akhiran, dan dua warna pada contoh di badan kartu
+
+## 8.12.143
+- Kartu grammar baru: Korea TOPIK 1-2, Rusia, Turki, Tagalog, Portugis, Arab A1 (251); Prancis +7, Spanyol +8; dua kartu Spanyol dipindah ke A2; tag grammar fr/es diperbaiki
+
+## 8.12.142
+- Level kosakata 8 bahasa baru diaudit dan dipindah sesuai ujian (tools/level_baru.txt); 75 konsep dasar baru dan celah Prancis/Spanyol ditambahkan di level terendah
+
+## 8.12.141
+- Semua prompt diperbarui agar tidak kerja dua kali
+
+## 8.12.140
+- Tabel verba Arab lengkap 13 kata ganti + larangan; uji konjugator
+
+## 8.12.139
+- Catatan prompt Portugis dan Arab diperbarui
+
+## 8.12.138
+- Portugis (Brasil) dan Arab A1 masuk Flashcard: suara, tabel verba, data nomina (Arab: gender, dua, jamak 3+) dan adjektiva
+
+## 8.12.137
+- Draf kosakata A1 Arab (MSA) dan Portugis (Brasil), 863 konsep; belum masuk aplikasi
+
+## 8.12.136
+- Rencana infrastruktur Arab MSA dan Portugis Brasil: prompt ar1–ar4, pt1–pt4
+
+## 8.12.135
+- Prompt: daftar SUDAH-ADA.md dan rujukannya di semua prompt
+
+## 8.12.134
+- Kata satuan diperluas: Korea TOPIK 1, Mandarin HSK 3–7-9, Jepang N3–N2
+
+## 8.12.133
+- Catatan prompt: daftar kata satuan
+
+## 8.12.132
+- Kata satuan (量词 / 助数詞) pada kartu nomina Mandarin HSK 1–2 dan Jepang N5–N4
+
+## 8.12.131
+- Prompt direvisi: mencegah kerja ganda, rujuk konjug.js
+
+## 8.12.130
+- Imperatif Jerman (du/ihr/Sie) dan Konjunktiv II (sein, haben, werden, modal), imperatif Spanyol (tú/usted), perintah sopan Korea
+
+## 8.12.129
+- Prompt ko2/tr2 diperbarui: tabel verba sudah ada di konjug.js
+
+## 8.12.128
+- Kartu verba Rusia, Tagalog, Turki, Jepang, Korea: tabel bentuk verba
+
+## 8.12.127
+- Kartu verba Jerman & Belanda: tabel konjugasi (Präsens/Präteritum, presens/verleden) per orang; bentuk pokok yang kurang dilengkapi, bentuk salah diperbaiki
+
+## 8.12.126
+- Tabel konjugasi muat di layar 360
+
+## 8.12.125
+- Rapikan lebar tabel konjugasi
+
+## 8.12.124
+- Kartu kata kerja Spanyol dan Prancis: konjugasi ditampilkan sebagai tabel
+
+## 8.12.123
+- Prompt bahasa baru diperbarui: bentuk teratur dibuat skrip, tak teratur manual
+
+## 8.12.122
+- Tagalog A1: akar, fokus, dan tiga aspek kata kerja di kartu
+
+## 8.12.121
+- Perbaikan teks bentuk kata kerja Rusia
+
+## 8.12.120
+- Rusia A1: gender, genitif, jamak, bentuk kata kerja dan kata sifat di kartu
+
+## 8.12.119
+- Perbaikan jamak Inggris dan Jerman, artikel Belanda, bentuk kata kerja Jerman, dan kata kartu yang memuat catatan koreksi
+
+## 8.12.118
+- Kosakata Turki A1 dan Tagalog A1 tampil di aplikasi
+
+## 8.12.117
+- Kosakata Korea TOPIK 1 dan Rusia A1 tampil di aplikasi (kartu, daftar, romanisasi, suara)
+
+## 8.12.116
+- Draf kosakata Rusia A1 (863 konsep, belum dipasang di aplikasi)
+
+## 8.12.115
+- Rapikan arti kata jeon di draf kosakata Korea
+
+## 8.12.114
+- Rapikan dua arti di draf kosakata Korea
+
+## 8.12.113
+- Draf kosakata Korea TOPIK 1 (863 konsep, belum dipasang di aplikasi)
+
+## 8.12.112
+- Prompt bahasa baru: aturan sekali jalan, highlight dua tingkat
+
+## 8.12.111
+- Prompt infrastruktur bahasa Rusia dan Turki (folder prompt)
+
+## 8.12.110
+- Prompt infrastruktur bahasa Korea dan Tagalog (folder prompt)
+
+## 8.12.109
+- Arti Indonesia untuk 880 contoh kalimat Jepang N3, batch 1 (arti-ja.js)
+
+## 8.12.108
+- Arti Indonesia untuk 882 contoh kalimat Mandarin HSK 2 (arti-zh.js)
+
+## 8.12.107
+- Tes penempatan di onboarding; latihan dengar untuk kartu kosakata
+
+## 8.12.106
+- Rapikan posisi tombol «Sudah tahu»
+
+## 8.12.105
+- Tombol «Sudah tahu» pada kartu baru; panduan «Cara pakai» di Atur
+
+## 8.12.104
+- Target harian saat pertama buka; kalender Statistik lebih besar; catatan Info versi diperbarui; huruf awal teks kosong Pustaka; test_tagreport tidak acak
+
+## 8.12.102
+- Layar muat memakai animasi tumpukan kartu
+
+## 8.12.101
+- P3: pencarian di Daftar tidak lagi tersendat saat mengetik
+
+## 8.12.100
+- P2: tab Games tampil jauh lebih cepat saat pertama dibuka (hitungan Shadowing menyusul)
+
+## 8.12.99
+- P1: tiap ketukan di layar Kartu jauh lebih ringan (daftar kartu di-cache, pengecekan contoh dipersempit)
+
+## 8.12.98
+- Pengguna baru wajib memilih bahasa (atau Semua bahasa); tombol Lapor salah (disalin ke papan klip); menu Atur «Tema, suara & huruf»
+
+## 8.12.97
+- PERBAIKAN P7: data atau berkas impor yang rusak dibersihkan (saat impor dan saat dibuka), salinan asli dicadangkan, layar gagal punya tombol pulihkan cadangan
+
+## 8.12.96
+- Uji asap browser (tools/uji_asap.py) ikut dijalankan rakit.py; 8.12.95 jangan dipakai.
+- PERBAIKAN 8.12.95: SK, STN, PN hilang saat data.js dipecah sehingga layar Kartu gagal dimuat; dikembalikan + tes diperketat
+
+## 8.12.95
+- D3: data.js dipecah per bahasa (data-inti/tx/zh/ja/de/eo/nl/en); sumber pindah ke tools/data_src/data.js; semua bahasa tetap dimuat, progres tidak berubah
+
+## 8.12.94
+- D2: kalimat bawaan dipecah per bahasa, dimuat setelah aplikasi tampil
+
+## 8.12.93
+- D1: update hanya mengunduh berkas yang berubah
+
+## 8.12.92
+- G: pengingat ntfy dilewati bila kartu hari ini sudah habis
+
+## 8.12.91
+- F2: Adaptasi Level tiga langkah, opsi lanjutan, hasil beda bahasa ditahan, tombol Pindah ke Hasil, ringkasan setelah simpan
+
+## 8.12.90
+- F1b: draf tempelan Kelas AI tidak hilang saat ganti bahasa/jenis, tombol Pindah bila salah jenis, ringkasan kartu terverifikasi + Batch berikutnya
+
+## 8.12.89
+- F1a: Kelas AI tiga langkah, status disalin, tautan AI menyalin pesan terakhir, lihat/edit prompt di panel Pustaka, saran Claude untuk paket gratis
+
+## 8.12.88
+- Proyek E: onboarding pilih bahasa & level untuk pengguna baru, bagian Lanjutkan di layar Kartu
+
+## 8.12.87
+- Proyek A: arti Indonesia untuk 50 contoh kalimat Inggris A1 (docs/js/arti-en.js)
+
+## 8.12.86
+- Proyek B: contoh kalimat + arti untuk 30 entri Jepang N3 (docs/js/contoh-ja.js)
+
+## 8.12.85
+- Tahap 3 temuan: Atur jadi 4 bagian tanpa pilihan dobel, pencarian pengaturan per baris, pilihan flashcard jarang dipakai ke Lanjutan, 4 tombol untuk pengguna baru, pencarian cepat menampilkan kata, teks contoh Pustaka, aksi kartu rapi, mode mendatar
+
+## 8.12.84
+- Perbaiki sorotan soal rumpang grammar: format terang//gelap terbaca lagi, arti Indonesia tersorot, sorotan tidak terpotong antarbaris
+
+## 8.12.83
+- Tahap 2 temuan: pengingat ekspor cadangan, kartu semakna tidak berurutan, tanya sebelum update, semua tab berlabel, tombol level diperbesar, tombol AI Pustaka dipisah dari tab, pesan Kelas AI Pustaka di kartu dihapus, petunjuk ketuk bagian buram
+
+## 8.12.82
+- Tahap 1 temuan: tombol Periksa game, cache service worker per versi, petunjuk tombol di HP, aria-live kartu, warna tema, label dan nomor versi, README dan manifest, tombol impor
+
+## 8.12.81
+- Grammar: hapus kartu Kelas AI
+
+## 8.12.80
+- TTS fr/es: IPA sebaris tidak ikut dibacakan
+
+## 8.12.79
+- Prompt fr/es: IPA di Dialog/Kalimat/Akurat, contoh & sapaan formal/santai, catatan integrasi
+
+## 8.12.78
+- fr/es: bentuk kata kerja di Pustaka dan Teks (melengkapi 8.12.77)
+
+## 8.12.77
+- fr/es: bentuk kata kerja di Pustaka dan Teks
+
+## 8.12.76
+- fr/es: arti kata fungsi, kata fungsi Adaptasi, artikel di prompt & peringatan, sembunyikan artikel
+
+## 8.12.75
+- fr/es: IPA di Pustaka & Kelas AI, IPA contoh di editor, Salah artikel, Adaptasi Level
+
+## 8.12.74
+- Infrastruktur fr & es: Pustaka, garis bawah kosakata, Kelas AI, peta grammar, Kosakata Baru
+
+## 8.12.73
+- Semua prompt: sorotan dua tingkat wajib untuk kartu baru; cek_2warna di rakit; split_ja tidak menimpa hasil audit
+
+## 8.12.72
+- Sorotan dua warna Jerman A1 #40–#79
+
+## 8.12.71
+- Sorotan dua warna Jerman A1 #0–#39
+
+## 8.12.70
+- Audit sorotan dua warna ja N5 tuntas (#60–#98); romaji 開く/空く, kōhī, pātī, karaku, dll. dibetulkan
+
+## 8.12.69
+- Audit sorotan dua warna ja N5 #40–#59; romaji 寝ちゃ (nechaikenai) dan 十分 (juppun) dibetulkan
+
+## 8.12.68
+- Sorotan dua warna ja N5 #20-#39 (300 kalimat)
+
+## 8.12.67
+- Sorotan dua warna ja N5 #0-#19 (300 kalimat)
+
+## 8.12.66
+- Sorotan dua warna ja N4 #140-#161 (330 kalimat); ja N4 tuntas
+
+## 8.12.65
+- Sorotan dua warna ja N4 #120-#139 (294 kalimat)
+
+## 8.12.64
+- Sorotan dua warna ja N4 #100-#119 (295 kalimat)
+
+## 8.12.63
+- Sorotan dua warna ja N4 #80-#99 (287 kalimat)
+
+## 8.12.62
+- Sorotan dua warna ja N4 #60-#79 (300 kalimat)
+
+## 8.12.61
+- Sorotan dua warna ja N4 #30-#59; kalimat 歩きスマホ: stasiun -> kereta
+
+## 8.12.60
+- Sorotan dua warna ja N4 #0-#29
+
+## 8.12.59
+- Sorotan dua warna ja N3 #200-#225 (N3 tuntas)
+
+## 8.12.58
+- Sorotan dua warna ja N3 #174-#199
+
+## 8.12.57
+- Sorotan dua warna ja N3 #148-#173; arti kalimat とは限らない dibetulkan
+
+## 8.12.56
+- Sorotan dua warna ja N3 #134-#147
+
+## 8.12.55
+- Sorotan dua warna ja N3 #110-#133; arti kalimat 暑いというより dibetulkan
+
+## 8.12.54
+- sorotan dua warna ja N3 #86-#109 + koreksi 3 kalimat/arti
+
+## 8.12.53
+- sorotan dua warna ja N3 #70-#85
+
+## 8.12.52
+- sorotan dua warna ja N3 #62-#69
+
+## 8.12.51
+- sorotan dua warna ja N3 #54-#61
+
+## 8.12.50
+- sorotan dua warna ja N3 #46-#53
+
+## 8.12.49
+- sorotan dua warna ja N3 #38-#45
+
+## 8.12.48
+- sorotan dua warna ja N3 #30-#37
+
+## 8.12.47
+- sorotan dua warna ja N3 #22-#29
+
+## 8.12.46
+- sorotan dua warna ja N3 #14-#21
+
+## 8.12.45
+- sorotan dua warna ja N3 #6-#13
+
+## 8.12.44
+- perbaiki sorotan gelap yang tampil sebagai balok (bentrok kelas .gl)
+
+## 8.12.43
+- sorotan dua warna (terang/gelap); ja N3 #0-#5
+
+## 8.12.42
+- Prompt: aturan sorotan dua tingkat (terang/gelap) untuk semua bahasa; kode dan data belum diubah
+
+## 8.12.41
+- audit ja N3 #120-#159: sorotan dan kesalahan diperbaiki
+
+## 8.12.40
+- audit ja N3 #80-#119: sorotan dan kesalahan arti diperbaiki
+
+## 8.12.39
+- koreksi romaji/kalimat/kunci Jepang; audit ja N3 #40-#79
+
+## 8.12.38
+- audit kalimat ja N3 kartu #0-#39: 84 sorotan dirapikan, kartu ditandai diaudit
+
+## 8.12.37
+- audit kalimat ja N5 kartu #40-#79: sorotan #48 dan #60 diperbaiki, kartu yang sudah diaudit ditandai
+
+## 8.12.36
+- Audit sorotan Jepang N5: 45 partikel ね・よ・なあ diberi sorotan, 15 sorotan terlalu lebar dirapikan (kartu #0–#39 ditinjau)
+
+## 8.12.35
+- A1 Prancis & Spanyol: sisa kata dasar (815/860)
+
+## 8.12.34
+- Audit ulang A1 Prancis & Spanyol Meksiko: kata dasar yang masih kurang (807/858) + grammar très/beaucoup, on, venir de, perbandingan
+
+## 8.12.33
+- Audit A1 Prancis & Spanyol Meksiko: +65/+46 kosakata, +7/+3 kartu grammar + 150 kalimat contoh
+
+## 8.12.32
+- Spanyol Meksiko A1: tambah domingo, lo siento, mal
+
+## 8.12.31
+- Spanyol Meksiko A1 dilengkapi: +105 kata dasar (788), +8 kartu grammar (29) + 120 kalimat contoh
+
+## 8.12.30
+- Spanyol Meksiko A1: +4 kartu grammar (posesif, kata tunjuk, jam & cuaca, preposisi tempat) + 60 kalimat contoh
+
+## 8.12.29
+- Spanyol Meksiko A1: +7 kartu grammar (ir, ir a, tener, akar berubah, refleksif, kata sifat, ser vs estar) + 105 kalimat contoh
+
+## 8.12.28
+- Prancis A1: tinjau 435 sorotan grammar, 15 dibetulkan
+
+## 8.12.27
+- Aturan sorotan di prompt; 7 sorotan grammar Spanyol dibetulkan
+
+## 8.12.26
+- Spanyol Meksiko: 10 kartu grammar A1 + 150 kalimat contoh dan soal rumpang
+
+## 8.12.25
+- Prancis & Spanyol A1: tambal celah kosakata (+41/+40), bentuk midi/minuit, j’ di konjugasi Prancis
+
+## 8.12.24
+- Spanyol Meksiko A1 batch 5: +93 kosakata (total 643, draf)
+
+## 8.12.23
+- Spanyol Meksiko A1 batch 4: +150 kosakata (total 550, draf)
+
+## 8.12.22
+- Spanyol Meksiko A1 batch 3: +150 kosakata (total 400, draf)
+
+## 8.12.21
+- Spanyol Meksiko A1 batch 2: +150 kosakata (total 250, draf)
+
+## 8.12.20
+- Spanyol Meksiko (es): 100 kosakata A1 percobaan + infrastruktur dasar
+
+## 8.12.19
+- Prancis: soal rumpang grammar aktif untuk 29 kartu A1
+
+## 8.12.18
+- +60 clue pasangan Jepang
+
+## 8.12.17
+- Sorotan nl C2 't; +60 clue pasangan Jepang
+
+## 8.12.16
+- Sorotan kosong: 121 kalimat diisi (de/eo/nl/zh); +45 clue pasangan Jepang
+
+## 8.12.15
+- Sorotan terjemahan yang terlalu lebar dirapikan dan +clue pembeda grammar Jepang.
+
+## 8.12.14
+- Kartu grammar Jepang: 40 clue pembeda baru, arti 末に diperbaiki, audit sorotan «di dalam kata» tuntas.
+
+## 8.12.13
+- Audit sorotan batch 3 (75 baris nl/zh: sorotan kata ganda menunjuk kemunculan yang benar); clue pembeda grammar Jepang +140 pasangan
+
+## 8.12.12
+- Prancis A1: 150 kalimat bawaan grammar (kartu #19–#28); 29 kartu penuh
+
+## 8.12.11
+- Prancis A1: 135 kalimat bawaan grammar (kartu #10–#18, total 19 kartu penuh)
+
+## 8.12.10
+- Prancis A1: 105 kalimat bawaan grammar (kartu #3–#9, total 10 kartu penuh)
+
+## 8.12.9
+- Prancis: dukungan contoh kalimat grammar (GSB) + 45 kalimat A1, prompt diperbarui
+
+## 8.12.8
+- Prancis A1: clue pola mirip aktif (perbaikan build)
+
+## 8.12.7
+- Prancis A1: clue pola mirip + 2 kartu
+
+## 8.12.6
+- Prancis: 27 kartu grammar A1
+
+## 8.12.5
+- Prancis A1: tinjauan IPA kedua
+
+## 8.12.4
+- Prancis A1: koreksi IPA + 48 kosakata inti (total 646)
+
+## 8.12.3
+- Prancis A1: isi celah kosakata inti (total 598, draf)
+
+## 8.12.2
+- Prancis A1 batch 3: +150 kosakata (total 500, draf); midi/minuit tanpa artikel
+
+## 8.12.1
+- Prancis A1 batch 2: +150 kosakata (total 350, draf)
+
+## 8.12.0
+- Bahasa Prancis (fr): pendaftaran dasar + 200 kosakata A1 draf (IPA kata & kalimat, bentuk kata)
+
+## 8.11.9
+- Audit sorotan batch 2: en/eo/ja, kata persis diutamakan
+
+## 8.11.8
+- Audit sorotan: batas kata, kata#n, «-» tanpa tebakan; 67 kalimat de/en diperbaiki
+
+## 8.11.7
+- **Kode prompt dipisah per tugas (tanpa perubahan perilaku).** 25 fungsi penyusun prompt dipindah apa adanya ke `docs/js/prompt/` (9 berkas): `adapt-konversi.js`, `adapt-naik-turun.js`, `adapt-perbaikan.js`, `ai-kelas-guru.js`, `ai-kelas-bahan.js`, `ai-kelas-format.js`, `ai-cloze.js`, `ai-soal-game.js`, `kosakata-baru.js`. Tiap berkas punya kepala penjelas tugas + daftar fungsi; `docs/js/prompt/README.md` memuat peta tugas → berkas → fungsi → pemanggil (diverifikasi lewat AST) + aturan mengubah prompt. Berkas induk hanya menyisakan satu baris penunjuk. Dimuat setelah induknya (index.html, sw.js SHELL). Diverifikasi lewat AST: tidak ada pemanggilan/referensi fungsi prompt saat muat, jadi urutan skrip di browser aman. `gram.js` sengaja tidak dipindah (`gmPromptCards` mengurai prompt; `gm*Spec` pencocok kartu, bukan prompt).
+- Tes: pemuat tes memakai `tests/prompt_parts.js` (J(f) = berkas + bagian promptnya); test_adapt_gram 132 asersi (struktur prompt/: fungsi ada, tidak ganda, terdaftar, README lengkap).
+## 8.11.6
+- **Pustaka berfolder: bahasa (lapisan 1) → level (lapisan 2), hanya yang berisi >=1 teks.** `libFolderHtml`; buka/tutup disimpan di `S.o.libFo`; pertama kali folder teks terbaru terbuka otomatis; saat mencari teks atau memilih kartu tetap daftar datar. Filter bahasa teks DIHAPUS (diganti folder); chip bahasa tetap untuk bagian Kalimat. Level lama dihitung sekali dari kosakata (`libEstLv` via `adCover`) lalu disimpan di item (`it.lv`).
+- **Bahasa & level otomatis saat tempel:** `libMeta` membaca baris `Bahasa:`/`Level:` di awal teks dan judul «Adaptasi N4 · …»; prompt Adaptasi Level kini meminta baris `Bahasa: <nama>`. `libParse` membungkus `libParse0`. Tanpa meta: bahasa dari deteksi, level dari perkiraan kosakata.
+- **Belum:** uji di browser nyata untuk folder, tombol Romaji/Pinyin, dan ketuk `.vx`; folder untuk bagian Dialog/Kalimat sama seperti Baca? (folder berlaku untuk daftar teks Baca/Dengar dan Dialog).
+
+## 8.11.5
+- **Perbaikan tes 8.11.4:** prompt Belanda dan bagian 1 melewati batas (tangga fungsi memperpanjang prompt). Tangga fungsi dibatasi 1 entri, `adBandCore` hanya mengisi daftar AD_GP yang <5 (maks 3), label padanan fungsi dipersingkat; batas tes panjang prompt 6000→6200.
+- **Pustaka baca/dengar: sensor romanisasi bisa dibuka.** Tombol «Romaji/Pinyin: Ketuk/Tampil» di toolbar mode baca (ja/zh), `S.o.rdr`, kelas body `romon`; CSS hanya membuka `.rom` di #rdr, .lpi, .sli (Kartu tidak berubah).
+- **Semua kata di teks bisa diketuk (teks.js).** Kata yang tak tertutup anotasi dibungkus `span.vx` (ketuk tunggal, juga Enter/Spasi); `vtGap`, `vtTokens`. Popup `vtOMean`: glosarium kata fungsi (`VTFWS`: de, nl, en, ja, zh) → arti; angka → «Angka»; teks Latin di ja/zh → «Teks Latin»; kana pendek → «Potongan kata / akhiran»; selain itu «Belum ada di kamus» (arti TIDAK ditebak). Ukur (600 kalimat/bahasa): 0 kata di luar span di 6 bahasa; kata vx yang berarti: ja 90%, de 81%, nl 86%, en 87%, zh 14%, eo 0%.
+- **Laporan menyusut/mengembang** (`adSize`, `adSizeHtml`): kata (karakter untuk ja/zh), % perubahan, jumlah kalimat, paragraf menyusut/mengembang/tetap (±5%); putaran >=2 juga vs putaran sebelumnya.
+- Tes: test_adapt_gram 113 asersi; test_teks diperbarui (escape HTML).
+- **Belum:** folder Pustaka bahasa→level, penetapan bahasa/level otomatis saat tempel, uji di browser nyata (klik .vx, tombol Romaji).
+
 ## 8.11.4
 - **Adaptasi Level: taksonomi grammar (TX) membantu padanan dan tangga konversi level (adapt.js saja).**
   - `adTx(L)` (info per kartu: tag fn.* beserta induknya, bobot IDF per bahasa, prioritas, register, relasi `TX.R`), `adTxSim` (kosinus fungsi), `adGEqFn` (padanan di pita level target: skor = .6 fungsi + .4 arti Indonesia, −.25 bila lebih formal, −.08 `pri.rare`, +.04 `pri.core`).
