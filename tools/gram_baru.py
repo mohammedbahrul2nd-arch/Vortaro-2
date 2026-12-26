@@ -1,6 +1,6 @@
 """Kartu grammar bahasa baru (ko ru tr tl pt ar) dari tools/<kode>_src/grammar.txt. Dipanggil baru_build.py.
 Format:  @ LEVEL   # bagian   = judul|fn.tag|fungsi|pola|kasus khusus|kunci=nilai; kunci=nilai   kalimat~arti (3 contoh)
-Romanisasi contoh (ko, ru, ar) dibuat otomatis. Kartu baru HANYA ditambah di akhir level (GSB/GCL memakai urutan)."""
+Romanisasi contoh (ko, ru, ar) dibuat otomatis. «! kunci=judul lama» menjaga ID saat judul diubah. Kartu baru HANYA ditambah di akhir level (GSB/GCL memakai urutan)."""
 import os,re,json
 from latin_ar import latin
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -25,6 +25,7 @@ def baca(code,rom):
         elif l.startswith('! '):  # ID lama dipertahankan saat kartu pindah level; alasan level khusus
             k,v=l[2:].split('=',1);g=G[-1]
             if k=='id':n=f'g|{code}|{v}|{g[4]}';T['G'][n]=T['G'].pop(g[0]);g[0]=n
+            elif k=='kunci':n=g[0].rsplit('|',len(g[4].split('|')))[0]+'|'+v;T['G'][n]=T['G'].pop(g[0]);g[0]=n  # judul berubah, ID (judul lama) tetap
             elif k=='alasan':g[8]=[v]
         elif l.startswith('= '):
             p=l[2:].split('|');assert len(p)==6,(code,no,len(p),l[:60])

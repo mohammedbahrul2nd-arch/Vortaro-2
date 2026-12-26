@@ -59,42 +59,42 @@ O limão {é} [azedo].|Jeruk nipis itu [asam].
 Você {está com} [sono]?|Kamu [mengantuk]?
 #3
 *Eu {tenho} [dois irmãos].|Saya {punya} [dua saudara].
-*[Quantos anos] você {tem}?|[Umurmu] berapa?
-*{Tem} [um banco] aqui perto?|{Ada} [bank] di dekat sini?
+*Meu amigo {tem} [um carro novo].|Teman saya {punya} [mobil baru].
+*Vocês {têm} [filhos]?|Kalian {punya} [anak]?
 Minha irmã {tem} [um gato].|Kakak saya {punya} [kucing].
 Nós {temos} [uma casa] pequena.|Kami {punya} [rumah] kecil.
-Eu {tenho} [vinte anos] agora.|Sekarang [umur] saya dua puluh tahun.
 Eles {têm} [três filhos].|Mereka {punya} [tiga anak].
 Você {tem} [tempo] amanhã?|Besok kamu {punya} [waktu]?
-{Tem} [leite] na geladeira.|{Ada} [susu] di kulkas.
-{Há} [um parque] perto da escola.|{Ada} [taman] di dekat sekolah.
 O quarto {tem} [duas janelas].|Kamarnya {punya} [dua jendela].
 Eu não {tenho} [dinheiro].|Saya tidak {punya} [uang].
 Vocês {têm} [uma mesa] para quatro?|Kalian {punya} [meja] untuk empat orang?
-Não {tem} [água] no copo.|Tidak {ada} [air] di gelas.
 Nós {temos} [aula] às dez.|Kami {ada} [pelajaran] pukul sepuluh.
-{Há} muitas [pessoas] na praça.|{Ada} banyak [orang] di alun-alun.
 A Maria {tem} [cabelo] longo.|Maria {punya} [rambut] panjang.
-Quantos [quartos] {tem} o hotel?|{Ada} berapa [kamar] di hotel itu?
+Eu {tenho} [uma pergunta].|Saya {punya} [pertanyaan].
+Ele não {tem} [celular].|Dia tidak {punya} [ponsel].
+Nós {temos} [dois cachorros].|Kami {punya} [dua anjing].
+Ela {tem} [olhos] verdes.|Dia {punya} [mata] hijau.
+Meus avós {têm} [uma fazenda].|Kakek dan nenek saya {punya} [ladang].
+Você {tem} [irmãos]?|Kamu {punya} [saudara]?
 #4
 *[Onde] {fica} a farmácia?|[Di mana] {letak} apotek?
-*Ela {ficou} [feliz].|Dia {menjadi} [senang].
-*Hoje eu {fico} [em casa].|Hari ini saya [di rumah] saja.
+*O hotel {fica} [na praia].|Hotelnya {terletak} [di pantai].
+*A padaria {fica} [em frente à escola].|Toko rotinya {terletak} [di depan sekolah].
 O museu {fica} [no centro].|Museumnya {terletak} [di pusat kota].
 Minha casa {fica} [perto da praia].|Rumah saya {terletak} [dekat pantai].
 O banco {fica} [ao lado do correio].|Banknya {terletak} [di sebelah kantor pos].
-Eu {fiquei} [doente] ontem.|Kemarin saya {jatuh} [sakit].
 A escola {fica} [longe] daqui.|Sekolahnya {terletak} [jauh] dari sini.
-Nós {ficamos} [em casa] no domingo.|Hari Minggu kami {tinggal} [di rumah].
-Meu pai {ficou} [bravo] comigo.|Ayah saya {menjadi} [marah] kepada saya.
-Eles {ficaram} [cansados] depois do jogo.|Mereka {menjadi} [lelah] setelah pertandingan.
 Os banheiros {ficam} [no primeiro andar].|Kamar mandinya {terletak} [di lantai satu].
-Você {fica} [aqui] ou vai embora?|Kamu {tinggal} [di sini] atau pergi?
 Onde {fica} a [estação de trem]?|Di mana {letak} [stasiun kereta]?
-O café {ficou} [frio].|Kopinya {menjadi} [dingin].
-Nós {ficamos} três dias [no hotel].|Kami {tinggal} [di hotel] tiga hari.
 Recife {fica} [no Brasil].|Recife {terletak} [di Brasil].
-Minha irmã {ficou} [nervosa] antes da prova.|Kakak saya {menjadi} [gugup] sebelum ujian.
+O hospital {fica} [atrás do parque].|Rumah sakitnya {terletak} [di belakang taman].
+Minha cidade {fica} [no norte].|Kota saya {terletak} [di utara].
+As lojas {ficam} [perto da estação].|Toko-tokonya {terletak} [dekat stasiun].
+O aeroporto {fica} [fora da cidade].|Bandaranya {terletak} [di luar kota].
+O restaurante {fica} [na esquina].|Restorannya {terletak} [di sudut jalan].
+Meu escritório {fica} [no terceiro andar].|Kantor saya {terletak} [di lantai tiga].
+A praça {fica} [entre os dois prédios].|Alun-alunnya {terletak} [di antara dua gedung].
+O mercado {fica} [à esquerda].|Pasarnya {terletak} [di sebelah kiri].
 #5
 *{O} [livro] está na mesa.|[Bukunya] ada di meja.
 *Eu quero {uma} [água].|Saya mau {satu} [air].
@@ -401,23 +401,23 @@ O avião {acabou de} [chegar] de Lisboa.|Pesawatnya {baru saja} [tiba] dari Lisb
 Você {acabou de} [comer] três bananas!|Kamu {baru saja} [makan] tiga pisang!
 #21
 *{Posso} [entrar]?|{Boleh} saya [masuk]?
-*Eu não {consigo} [abrir] a porta.|Saya tidak {bisa} [membuka] pintunya.
-*Você {sabe} [cozinhar]?|Kamu {bisa} [memasak]?
-Eu {sei} [nadar] muito bem.|Saya {bisa} [berenang] dengan sangat baik.
+*Aqui não {pode} [estacionar].|Di sini tidak {boleh} [parkir].
+*Você {pode} me [ajudar]?|{Bisa} kamu [membantu] saya?
 {Posso} [usar] o seu telefone?|{Boleh} saya [memakai] teleponmu?
-Nós não {conseguimos} [dormir] ontem.|Kemarin kami tidak {bisa} [tidur].
-Ela {sabe} [dirigir] bem.|Dia {bisa} [menyetir] dengan baik.
 Você {pode} [esperar] um pouco?|{Bisa} kamu [menunggu] sebentar?
-Eu {conheço} [um bom restaurante].|Saya {tahu} [restoran bagus].
 Vocês {podem} [sentar] aqui.|Kalian {boleh} [duduk] di sini.
-Meu filho já {sabe} [ler].|Putra saya sudah {bisa} [membaca].
-Eu não {consigo} [ouvir] você.|Saya tidak {bisa} [mendengarmu].
 Nós {podemos} [pagar] com cartão?|{Boleh} kami [membayar] dengan kartu?
-Eles {sabem} [falar] três línguas.|Mereka {bisa} [berbicara] tiga bahasa.
-Você {conhece} [a minha irmã]?|Kamu {kenal} [kakak saya]?
 Não {pode} [fumar] no hospital.|Tidak {boleh} [merokok] di rumah sakit.
-Você {consegue} [ver] o navio?|Kamu {bisa} [melihat] kapalnya?
 Eu {posso} [ir] com vocês amanhã.|Besok saya {bisa} [pergi] dengan kalian.
+{Posso} [abrir] a janela?|{Boleh} saya [membuka] jendela?
+Nós {podemos} [começar] agora.|Kita {bisa} [mulai] sekarang.
+Você {pode} [falar] mais devagar?|{Bisa} kamu [berbicara] lebih pelan?
+Eles não {podem} [vir] hoje.|Hari ini mereka tidak {bisa} [datang].
+{Posso} [levar] este mapa?|{Boleh} saya [membawa] peta ini?
+Ela {pode} [ficar] até domingo.|Dia {boleh} [tinggal] sampai hari Minggu.
+Vocês {podem} [comer] tudo.|Kalian {boleh} [makan] semuanya.
+Não {posso} [sair] agora.|Saya tidak {bisa} [keluar] sekarang.
+Quem {pode} [responder]?|Siapa yang {bisa} [menjawab]?
 #22
 *Eu {tenho que} [trabalhar].|Saya {harus} [bekerja].
 *{Preciso de} [um táxi].|Saya {perlu} [taksi].
@@ -646,3 +646,136 @@ Este é o meu {quinto} [livro].|Ini [buku] {kelima} saya.
 O ano tem {doze} [meses].|Setahun ada {dua belas} [bulan].
 Preciso de {seis} [ovos] para o bolo.|Saya perlu {enam} [telur] untuk kue.
 Meu tio tem {quarenta e um} [anos].|Umur paman saya {empat puluh satu} [tahun].
+#34
+*[Quantos anos] você {tem}?|[Umurmu] berapa?
+*Eu {tenho} [trinta anos].|[Umur] saya tiga puluh tahun.
+*Minha filha {tem} [cinco anos].|[Umur] anak saya lima tahun.
+Eu {tenho} [vinte anos] agora.|Sekarang [umur] saya dua puluh tahun.
+Quantos [anos] {tem} a sua mãe?|Berapa [umur] ibumu?
+Meu avô {tem} [oitenta anos].|[Umur] kakek saya delapan puluh tahun.
+Nós {temos} [dezoito anos].|[Umur] kami delapan belas tahun.
+O bebê {tem} [um ano].|[Umur] bayinya satu tahun.
+Eles {têm} [quinze anos].|[Umur] mereka lima belas tahun.
+Você {tem} mais de [vinte anos]?|Apakah [umurmu] lebih dari dua puluh tahun?
+Minha professora {tem} [quarenta anos].|[Umur] guru saya empat puluh tahun.
+Essa igreja {tem} [duzentos anos].|[Umur] gereja itu dua ratus tahun.
+O Pedro {tem} [sete anos] e lê bem.|[Umur] Pedro tujuh tahun dan dia pandai membaca.
+Nosso gato {tem} [três anos].|[Umur] kucing kami tiga tahun.
+Quantos [anos] {têm} as crianças?|Berapa [umur] anak-anak itu?
+Eu ainda não {tenho} [dezesseis anos].|[Umur] saya belum enam belas tahun.
+Meu irmão mais novo {tem} [doze anos].|[Umur] adik saya dua belas tahun.
+A cidade {tem} [cem anos].|[Umur] kota itu seratus tahun.
+#35
+*{Tem} [um banco] aqui perto?|{Ada} [bank] di dekat sini?
+*{Há} [dois hotéis] na praia.|{Ada} [dua hotel] di pantai.
+*Não {tem} [ônibus] hoje.|Hari ini tidak {ada} [bus].
+{Tem} [leite] na geladeira.|{Ada} [susu] di kulkas.
+{Há} [um parque] perto da escola.|{Ada} [taman] di dekat sekolah.
+Não {tem} [água] no copo.|Tidak {ada} [air] di gelas.
+{Há} muitas [pessoas] na praça.|{Ada} banyak [orang] di alun-alun.
+Quantos [quartos] {tem} o hotel?|{Ada} berapa [kamar] di hotel itu?
+{Tem} [um gato] na janela.|{Ada} [kucing] di jendela.
+{Há} [um problema] com a conta.|{Ada} [masalah] dengan tagihannya.
+{Tem} [alguém] na porta.|{Ada} [seseorang] di pintu.
+Não {há} [lugar] no trem.|Tidak {ada} [tempat] di kereta.
+{Tem} [pão] em casa?|{Ada} [roti] di rumah?
+{Há} [muitas flores] no jardim.|{Ada} [banyak bunga] di kebun.
+{Tem} [uma farmácia] nesta rua?|{Ada} [apotek] di jalan ini?
+Aqui {tem} [muito barulho].|Di sini {ada} [banyak kebisingan].
+{Há} [uma festa] no sábado.|{Ada} [pesta] hari Sabtu.
+Não {tem} [açúcar] no café.|Tidak {ada} [gula] di kopinya.
+#36
+*Ela {ficou} [feliz].|Dia {menjadi} [senang].
+*Eu {fiquei} [triste] com a notícia.|Saya {menjadi} [sedih] karena berita itu.
+*O céu {ficou} [escuro].|Langit {menjadi} [gelap].
+Eu {fiquei} [doente] ontem.|Kemarin saya {jatuh} [sakit].
+Meu pai {ficou} [bravo] comigo.|Ayah saya {menjadi} [marah] kepada saya.
+Eles {ficaram} [cansados] depois do jogo.|Mereka {menjadi} [lelah] setelah pertandingan.
+O café {ficou} [frio].|Kopinya {menjadi} [dingin].
+Minha irmã {ficou} [nervosa] antes da prova.|Kakak saya {menjadi} [gugup] sebelum ujian.
+Minha mãe {ficou} [preocupada].|Ibu saya {menjadi} [cemas].
+A sala {ficou} [limpa].|Ruangannya {menjadi} [bersih].
+Nós {ficamos} [contentes] com o presente.|Kami {menjadi} [senang] dengan hadiahnya.
+O cabelo dela {ficou} [curto].|Rambutnya {menjadi} [pendek].
+Ele {fica} [vermelho] quando corre.|Dia {menjadi} [merah] kalau berlari.
+As crianças {ficaram} [quietas].|Anak-anak {menjadi} [tenang].
+A comida {ficou} [ótima].|Makanannya {jadi} [enak sekali].
+Eu {fico} [nervoso] no avião.|Saya {menjadi} [gugup] di pesawat.
+A rua {ficou} [cheia] de gente.|Jalanan {menjadi} [penuh] orang.
+Meus sapatos {ficaram} [sujos].|Sepatu saya {menjadi} [kotor].
+#37
+*Hoje eu {fico} [em casa].|Hari ini saya [di rumah] saja.
+*Vou {ficar} [no hotel] duas noites.|Saya akan {menginap} [di hotel] dua malam.
+*Ela {ficou} [no trabalho] até tarde.|Dia {tetap} [di tempat kerja] sampai larut.
+Nós {ficamos} [em casa] no domingo.|Hari Minggu kami {tinggal} [di rumah].
+Você {fica} [aqui] ou vai embora?|Kamu {tinggal} [di sini] atau pergi?
+Nós {ficamos} três dias [no hotel].|Kami {tinggal} [di hotel] tiga hari.
+Eu quero {ficar} [na praia] o dia todo.|Saya mau {tinggal} [di pantai] seharian.
+O cachorro {fica} [no jardim].|Anjingnya {tinggal} [di kebun].
+Elas {ficaram} [na escola] até as cinco.|Mereka {tinggal} [di sekolah] sampai pukul lima.
+Vamos {ficar} [na casa] da minha tia.|Kami akan {menginap} [di rumah] bibi saya.
+Meu pai {ficou} [no hospital] uma semana.|Ayah saya {tinggal} [di rumah sakit] seminggu.
+Você pode {ficar} [no meu quarto].|Kamu bisa {menginap} [di kamar saya].
+Hoje à noite nós {ficamos} [em casa].|Malam ini kami {tinggal} [di rumah].
+Quanto tempo você {fica} [no Rio]?|Berapa lama kamu {tinggal} [di Rio]?
+As malas {ficam} [no carro].|Kopernya {tetap} [di mobil].
+Eles {ficaram} [em Lisboa] três semanas.|Mereka {tinggal} [di Lisbon] tiga minggu.
+{Fique} [aqui] comigo, por favor.|{Tinggallah} [di sini] bersama saya.
+Minha tia {ficou} [na cozinha] a manhã toda.|Bibi saya {tetap} [di dapur] sepanjang pagi.
+#38
+*Eu não {consigo} [abrir] a porta.|Saya tidak {bisa} [membuka] pintunya.
+*Eu {consegui} [terminar] o trabalho.|Saya {berhasil} [menyelesaikan] pekerjaan itu.
+*Você {consegue} [levantar] esta caixa?|Kamu {sanggup} [mengangkat] kotak ini?
+Nós não {conseguimos} [dormir] ontem.|Kemarin kami tidak {bisa} [tidur].
+Eu não {consigo} [ouvir] você.|Saya tidak {bisa} [mendengarmu].
+Você {consegue} [ver] o navio?|Kamu {bisa} [melihat] kapalnya?
+Ela não {consegue} [acordar] cedo.|Dia tidak {sanggup} [bangun] pagi.
+Nós {conseguimos} [comprar] os ingressos.|Kami {berhasil} [membeli] tiketnya.
+Não {consigo} [achar] minhas chaves.|Saya tidak {berhasil} [menemukan] kunci saya.
+Ele {conseguiu} [pegar] o último ônibus.|Dia {berhasil} [mengejar] bus terakhir.
+As crianças não {conseguem} [ficar] quietas.|Anak-anak tidak {sanggup} [diam].
+Eu não {consegui} [entender] a aula.|Saya tidak {berhasil} [memahami] pelajarannya.
+Você {conseguiu} [falar] com o médico?|Kamu {berhasil} [berbicara] dengan dokter?
+Minha avó não {consegue} [ler] sem óculos.|Nenek saya tidak {bisa} [membaca] tanpa kacamata.
+Eles {conseguiram} [ganhar] o jogo.|Mereka {berhasil} [memenangkan] pertandingan.
+Não {consigo} [comer] tudo isso.|Saya tidak {sanggup} [makan] semua itu.
+Nós não {conseguimos} [ouvir] a música.|Kami tidak {bisa} [mendengar] musiknya.
+Ela {conseguiu} [abrir] a garrafa.|Dia {berhasil} [membuka] botolnya.
+#39
+*Você {sabe} [cozinhar]?|Kamu {bisa} [memasak]?
+*Eu não {sei} [dançar].|Saya tidak {bisa} [menari].
+*Minha irmã {sabe} [tocar] piano.|Kakak saya {bisa} [bermain] piano.
+Eu {sei} [nadar] muito bem.|Saya {bisa} [berenang] dengan sangat baik.
+Ela {sabe} [dirigir] bem.|Dia {bisa} [menyetir] dengan baik.
+Meu filho já {sabe} [ler].|Putra saya sudah {bisa} [membaca].
+Eles {sabem} [falar] três línguas.|Mereka {bisa} [berbicara] tiga bahasa.
+Nós não {sabemos} [jogar] xadrez.|Kami tidak {bisa} [bermain] catur.
+Vocês {sabem} [andar] de bicicleta?|Kalian {bisa} [naik] sepeda?
+Meu avô não {sabe} [usar] o computador.|Kakek saya tidak {bisa} [memakai] komputer.
+Eu {sei} [fazer] bolo de chocolate.|Saya {bisa} [membuat] kue cokelat.
+Ela {sabe} [cantar] em japonês.|Dia {bisa} [bernyanyi] dalam bahasa Jepang.
+Você {sabe} [escrever] em árabe?|Kamu {bisa} [menulis] dalam bahasa Arab?
+As meninas {sabem} [desenhar] muito bem.|Anak-anak perempuan itu {bisa} [menggambar] dengan sangat baik.
+Eu ainda não {sei} [dirigir].|Saya belum {bisa} [menyetir].
+O Paulo {sabe} [consertar] carros.|Paulo {bisa} [memperbaiki] mobil.
+Quem {sabe} [falar] alemão aqui?|Siapa yang {bisa} [berbicara] bahasa Jerman di sini?
+Eu {sei} [montar] a cavalo.|Saya {bisa} [menunggang] kuda.
+#40
+*Eu {conheço} [o seu pai].|Saya {kenal} [ayahmu].
+*Você {conhece} [Salvador]?|Kamu {pernah ke} [Salvador]?
+*Nós não {conhecemos} [os vizinhos].|Kami tidak {kenal} [tetangga].
+Eu {conheço} [um bom restaurante].|Saya {tahu} [restoran bagus].
+Você {conhece} [a minha irmã]?|Kamu {kenal} [kakak saya]?
+Ela {conhece} [muita gente] aqui.|Dia {kenal} [banyak orang] di sini.
+Eu não {conheço} [esta cidade].|Saya tidak {mengenal} [kota ini].
+Vocês {conhecem} [o novo professor]?|Kalian {kenal} [guru baru itu]?
+Meus pais {conhecem} [a sua família].|Orang tua saya {kenal} [keluargamu].
+Você {conhece} [um hotel barato]?|Kamu {tahu} [hotel murah]?
+Eu {conheci} [meu marido] na escola.|Saya {mengenal} [suami saya] di sekolah.
+Ele {conhece} bem [a história] do Brasil.|Dia {mengenal} baik [sejarah] Brasil.
+Nós {conhecemos} [uma praia] linda.|Kami {tahu} [pantai] yang indah.
+Você já {conhece} [o Museu do Amanhã]?|Kamu sudah {pernah ke} [Museu do Amanhã]?
+Eu quero {conhecer} [o Japão].|Saya ingin {mengenal} [Jepang].
+Eles não {conhecem} [essa música].|Mereka tidak {tahu} [lagu itu].
+Quem {conhece} [este homem]?|Siapa yang {kenal} [laki-laki ini]?
+Minha irmã {conhece} [o dono] do bar.|Kakak saya {kenal} [pemilik] bar itu.

@@ -81,20 +81,20 @@
 Студент обратился к преподавателю. | Mahasiswa itu bertanya kepada dosen. | к | kepada // dosen | Student obratilsya k prepodavatelyu. | к // преподавателю
 #5 [2warna]
 Туристы ходят по городу. | Para turis berjalan keliling kota. | по | keliling // kota | Turisty khodyat po gorodu. | по // городу
-Я смотрел матч по телевизору. | Saya menonton pertandingan di televisi. | по | di // televisi | Ya smotrel match po televizoru. | по // телевизору
-Это учебник по истории. | Ini buku pelajaran untuk sejarah. | по | untuk // sejarah | Eto uchebnik po istorii. | по // истории
-По субботам мы ходим в бассейн. | Setiap hari Sabtu kami ke kolam renang. | По | Setiap // hari Sabtu | Po subbotam my khodim v basseyn. | По // субботам
 Дети бегают по двору. | Anak-anak berlari di halaman. | по | di // halaman | Deti begayut po dvoru. | по // двору
-Он прислал фото по почте. | Dia mengirim foto lewat pos. | по#1 | lewat // pos | On prislal foto po pochte. | по#1 // почте
 Я люблю путешествовать по России. | Saya suka bepergian keliling Rusia. | по | keliling // Rusia | Ya lyublyu puteshestvovat’ po Rossii. | по // России
-По радио играет музыка. | Musik diputar di radio. | По | di // radio | Po radio igrayet muzyka. | По // радио
 Машина едет по дороге. | Mobilnya melaju di jalan. | по | di // jalan | Mashina yedet po doroge. | по // дороге
-У нас урок по физике. | Kami ada pelajaran untuk fisika. | по | untuk // fisika | U nas urok po fizike. | по // физике
-По вечерам он читает газету. | Setiap malam dia membaca koran. | По | Setiap // malam | Po vecheram on chitayet gazetu. | По // вечерам
 Кошка ходит по крыше. | Kucingnya berjalan di atap. | по | di // atap | Koshka khodit po kryshe. | по // крыше
 Мы плыли по реке. | Kami berlayar di sungai. | по | di // sungai | My plyli po reke. | по // реке
-Она занимается по новой книге. | Dia belajar dengan buku baru. | по | dengan // buku baru | Ona zanimayetsya po novoy knige. | по // новой книге
-По утрам я пью кофе. | Setiap pagi saya minum kopi. | По | Setiap // pagi | Po utram ya p’yu kofe. | По // утрам
+Мы долго ходили по музею. | Kami lama berjalan keliling museum. | по | keliling // museum | My dolgo khodili po muzeyu. | по // музею
+Дети бегут по лестнице. | Anak-anak berlari di tangga. | по | di // tangga | Deti begut po lestnitse. | по // лестнице
+Он ходит по комнате. | Dia mondar-mandir di kamar. | по | di // kamar | On khodit po komnate. | по // комнате
+Мы гуляли по берегу моря. | Kami berjalan-jalan di tepi laut. | по | di // tepi | My gulyali po beregu morya. | по // берегу
+Лодка плывёт по озеру. | Perahu melaju di danau. | по | di // danau | Lodka plyvyot po ozeru. | по // озеру
+Я еду по мосту. | Saya berkendara di jembatan. | по | di // jembatan | Ya yedu po mostu. | по // мосту
+Они ходили по магазинам. | Mereka berjalan keliling toko-toko. | по | keliling // toko-toko | Oni khodili po magazinam. | по // магазинам
+Идите прямо по этой улице. | Jalanlah lurus di sepanjang jalan ini. | по | di sepanjang // jalan ini | Idite pryamo po etoy ulitse. | по // этой улице
+Поезд идёт по лесу. | Keretanya melaju melewati hutan. | по#2 | melewati // hutan | Poyezd idyot po lesu. | по#2 // лесу
 #6 [2warna]
 Она ждала автобус час. | Dia menunggu bus selama satu jam. | час | satu jam // menunggu | Ona zhdala avtobus chas. | час // ждала
 Дождь шёл всю ночь. | Hujan turun sepanjang malam. | всю ночь | sepanjang malam // turun | Dozhd’ shyol vsyu noch’. | всю ночь // шёл
@@ -447,3 +447,51 @@
 Экскурсия была не только в музей, но и в парк. | Tur itu bukan hanya ke museum tetapi juga ke taman. | не только … но и | bukan hanya … tetapi juga // museum | Ekskursiya byla ne tol’ko v muzey, no i v park. | не только … но и // музей
 Он помог не только мне, но и брату. | Dia membantu bukan hanya saya tetapi juga kakak saya. | не только … но и | bukan hanya … tetapi juga // saya#1 | On pomog ne tol’ko mne, no i bratu. | не только … но и // мне
 Студенты изучают не только язык, но и историю. | Para mahasiswa mempelajari bukan hanya bahasa tetapi juga sejarah. | не только … но и | bukan hanya … tetapi juga // bahasa | Studenty izuchayut ne tol’ko yazyk, no i istoriyu. | не только … но и // язык
+#28 [2warna]
+Я смотрел матч по телевизору. | Saya menonton pertandingan di televisi. | по | di // televisi | Ya smotrel match po televizoru. | по // телевизору
+Он прислал фото по почте. | Dia mengirim foto lewat pos. | по#1 | lewat // pos | On prislal foto po pochte. | по#1 // почте
+По радио играет музыка. | Musik diputar di radio. | По | di // radio | Po radio igrayet muzyka. | По // радио
+Мы говорили по скайпу. | Kami berbicara lewat Skype. | по | lewat // Skype | My govorili po skaypu. | по // скайпу
+Позвоните нам по этому номеру. | Teleponlah kami lewat nomor ini. | по#2 | lewat // nomor ini | Pozvonite nam po etomu nomeru. | по#2 // этому номеру
+Он прислал документы по электронной почте. | Dia mengirim dokumen lewat surel. | по#1 | lewat // surel | On prislal dokumenty po elektronnoy pochte. | по#1 // электронной почте
+Я слышал новость по радио. | Saya mendengar beritanya di radio. | по | di // radio | Ya slyshal novost’ po radio. | по // радио
+Мама долго говорит по телефону. | Ibu lama berbicara lewat telepon. | по | lewat // telepon | Mama dolgo govorit po telefonu. | по // телефону
+Этот фильм показали по телевизору. | Film ini ditayangkan di televisi. | по#2 | di // televisi | Etot fil’m pokazali po televizoru. | по#2 // телевизору
+Она учит язык по интернету. | Dia belajar bahasa lewat internet. | по | lewat // internet | Ona uchit yazyk po internetu. | по // интернету
+Подарок пришёл по почте. | Hadiahnya datang lewat pos. | по#2 | lewat // pos | Podarok prishyol po pochte. | по#2 // почте
+Врач ответил мне по телефону. | Dokter menjawab saya lewat telepon. | по | lewat // telepon | Vrach otvetil mne po telefonu. | по // телефону
+Футбол идёт по первому каналу. | Sepak bola tayang di saluran satu. | по | di // saluran satu | Futbol idyot po pervomu kanalu. | по // первому каналу
+Можно заплатить по интернету? | Bisakah membayar lewat internet? | по | lewat // internet | Mozhno zaplatit’ po internetu? | по // интернету
+Концерт передают по радио. | Konsernya disiarkan di radio. | по | di // radio | Kontsert peredayut po radio. | по // радио
+#29 [2warna]
+Это учебник по истории. | Ini buku pelajaran untuk sejarah. | по | untuk // sejarah | Eto uchebnik po istorii. | по // истории
+У нас урок по физике. | Kami ada pelajaran untuk fisika. | по | untuk // fisika | U nas urok po fizike. | по // физике
+Она занимается по новой книге. | Dia belajar dengan buku baru. | по | dengan // buku baru | Ona zanimayetsya po novoy knige. | по // новой книге
+У меня пятёрка по химии. | Nilai saya lima untuk kimia. | по | untuk // kimia | U menya pyatyorka po khimii. | по // химии
+Когда экзамен по литературе? | Kapan ujian untuk sastra? | по | untuk // sastra | Kogda ekzamen po literature? | по // литературе
+Она читает лекции по биологии. | Dia memberi kuliah tentang biologi. | по | tentang // biologi | Ona chitayet lektsii po biologii. | по // биологии
+Мне нужен учебник по грамматике. | Saya perlu buku pelajaran tentang tata bahasa. | по | tentang // tata bahasa | Mne nuzhen uchebnik po grammatike. | по // грамматике
+Мы сделали задание по географии. | Kami mengerjakan tugas untuk geografi. | по | untuk // geografi | My sdelali zadaniye po geografii. | по // географии
+Он чемпион мира по шахматам. | Dia juara dunia di bidang catur. | по | di bidang // catur | On chempion mira po shakhmatam. | по // шахматам
+Завтра тест по английскому языку. | Besok tes untuk bahasa Inggris. | по | untuk // bahasa Inggris | Zavtra test po angliyskomu yazyku. | по // английскому языку
+Это книга по искусству. | Ini buku tentang seni. | по | tentang // seni | Eto kniga po iskusstvu. | по // искусству
+Вчера был матч по футболу. | Kemarin ada pertandingan di bidang sepak bola. | по | di bidang // sepak bola | Vchera byl match po futbolu. | по // футболу
+Она готовит проект по экологии. | Dia menyiapkan proyek tentang ekologi. | по | tentang // ekologi | Ona gotovit proyekt po ekologii. | по // экологии
+У нас курсы по рисованию. | Kami punya kursus untuk menggambar. | по | untuk // menggambar | U nas kursy po risovaniyu. | по // рисованию
+Мой дядя инженер по профессии. | Paman saya insinyur menurut profesinya. | по | menurut // profesinya | Moy dyadya inzhener po professii. | по // профессии
+#30 [2warna]
+По субботам мы ходим в бассейн. | Setiap hari Sabtu kami ke kolam renang. | По | Setiap // hari Sabtu | Po subbotam my khodim v basseyn. | По // субботам
+По вечерам он читает газету. | Setiap malam dia membaca koran. | По | Setiap // malam | Po vecheram on chitayet gazetu. | По // вечерам
+По утрам я пью кофе. | Setiap pagi saya minum kopi. | По | Setiap // pagi | Po utram ya p’yu kofe. | По // утрам
+По вторникам у меня английский. | Setiap hari Selasa saya ada pelajaran bahasa Inggris. | По | Setiap // hari Selasa | Po vtornikam u menya angliyskiy. | По // вторникам
+Он работает по ночам. | Dia bekerja setiap malam. | по | setiap // malam | On rabotayet po nocham. | по // ночам
+По пятницам они ходят в кино. | Setiap hari Jumat mereka ke bioskop. | По | Setiap // hari Jumat | Po pyatnitsam oni khodyat v kino. | По // пятницам
+Мы встречаемся по средам. | Kami bertemu setiap hari Rabu. | по | setiap // hari Rabu | My vstrechayemsya po sredam. | по // средам
+По вечерам мама смотрит сериал. | Setiap malam Ibu menonton serial. | По | Setiap // malam | Po vecheram mama smotrit serial. | По // вечерам
+По выходным мы ездим на дачу. | Setiap akhir pekan kami pergi ke rumah pedesaan. | По | Setiap // akhir pekan | Po vykhodnym my yezdim na dachu. | По // выходным
+Бабушка печёт пироги по праздникам. | Nenek memanggang pai setiap hari raya. | по | setiap // hari raya | Babushka pechyot pirogi po prazdnikam. | по // праздникам
+По четвергам здесь рынок. | Setiap hari Kamis di sini ada pasar. | По | Setiap // hari Kamis | Po chetvergam zdes’ rynok. | По // четвергам
+По утрам в парке тихо. | Setiap pagi taman sepi. | По | Setiap // pagi | Po utram v parke tikho. | По // утрам
+Музей не работает по вторникам. | Museum tutup setiap hari Selasa. | по | setiap // hari Selasa | Muzey ne rabotayet po vtornikam. | по // вторникам
+По субботам я убираю квартиру. | Setiap hari Sabtu saya membersihkan apartemen. | По | Setiap // hari Sabtu | Po subbotam ya ubirayu kvartiru. | По // субботам
+Дедушка играет в шахматы по вечерам. | Kakek bermain catur setiap malam. | по | setiap // malam | Dedushka igrayet v shakhmaty po vecheram. | по // вечерам

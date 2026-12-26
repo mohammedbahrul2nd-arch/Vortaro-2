@@ -1,5 +1,5 @@
 # Kosakata A2 (dan beberapa kata A1 yang terlewat). Kolom sama dengan A1_kosakata.txt. Level tiap kata di tools/level_baru.txt.
-N:awal|нача́ло|Мне нравится начало этой истории.|Saya suka awal cerita ini.|
+N:awal|нача́ло|Мне нравится начало этой истории.|Saya suka awal cerita ini.|Kata benda: permulaan. Pagi-pagi, terlalu cepat: рано.
 N:alat|инструме́нт|Этот инструмент очень полезный.|Alat ini sangat berguna.|juga berarti alat musik
 N:arti|значе́ние|Какое значение у этого слова?|Apa arti kata ini?|
 N:acara|мероприя́тие|Мероприятие начинается в девять часов.|Acaranya mulai pukul sembilan.|kata resmi untuk acara terorganisasi
@@ -16,7 +16,7 @@ N:istirahat|о́тдых|После работы нужен отдых.|Setelah 
 N:jamur|гриб|Осенью мы собираем грибы.|Pada musim gugur kami mengumpulkan jamur.|
 N:janji temu|встре́ча|У меня встреча в три часа.|Saya ada janji temu pukul tiga.|
 N:kalender|календа́рь|Календарь висит на стене.|Kalendernya tergantung di dinding.|
-N:kebiasaan|привы́чка|Читать утром — хорошая привычка.|Membaca pada pagi hari adalah kebiasaan yang baik.|
+N:kebiasaan|привы́чка|Читать утром — хорошая привычка.|Membaca pada pagi hari adalah kebiasaan yang baik.|Untuk «terbiasa»: привыкать.
 N:kecelakaan|ава́рия|На дороге случилась авария.|Terjadi kecelakaan di jalan.|
 N:kesehatan|здоро́вье|Спорт полезен для здоровья.|Olahraga bermanfaat bagi kesehatan.|
 N:keberuntungan|уда́ча|Желаю вам удачи!|Semoga Anda beruntung!|желать удачи = mendoakan semoga berhasil
@@ -27,7 +27,7 @@ N:masa depan|бу́дущее|Мы часто говорим о будущем.|
 N:mesin cuci|стира́льная маши́на|Стиральная машина стоит в ванной.|Mesin cucinya ada di kamar mandi.|
 N:pelanggan|клие́нт|Клиент ждёт в офисе.|Pelanggannya menunggu di kantor.|
 N:pemandangan|вид|Из окна красивый вид на море.|Dari jendela terlihat pemandangan laut yang indah.|вид на + akusatif
-N:penyakit|боле́знь|Это очень опасная болезнь.|Itu penyakit yang sangat berbahaya.|
+N:penyakit|боле́знь|Это очень опасная болезнь.|Itu penyakit yang sangat berbahaya.|Untuk «sakit»: болеть.
 N:pengalaman|о́пыт|У нашего врача большой опыт.|Dokter kami punya banyak pengalaman.|
 N:perasaan|чу́вство|Любовь — сильное чувство.|Cinta adalah perasaan yang kuat.|в pertama tidak dibaca
 N:pertunjukan|представле́ние|Представление в цирке начинается в шесть.|Pertunjukan di sirkus mulai pukul enam.|
@@ -42,7 +42,7 @@ N:situs web|сайт|Я прочитал новость на сайте.|Saya me
 N:sisi|сторона́|Аптека на другой стороне улицы.|Apotek ada di sisi lain jalan.|
 N:tanah|земля́|После дождя земля мокрая.|Setelah hujan, tanahnya basah.|
 N:topik|те́ма|Сегодня мы обсуждаем важную тему.|Hari ini kami membahas topik penting.|
-N:undangan|приглаше́ние|Спасибо за приглашение!|Terima kasih atas undangannya!|
+N:undangan|приглаше́ние|Спасибо за приглашение!|Terima kasih atas undangannya!|Untuk «mengundang»: приглашать.
 N:remaja|подро́сток|Этот подросток любит музыку.|Remaja itu suka musik.|
 N:tujuan|цель|Моя цель — говорить по-русски.|Tujuan saya adalah bisa berbahasa Rusia.|
 N:berita|но́вость|У меня хорошая новость!|Saya punya berita baik!|siaran berita = новости
@@ -69,7 +69,7 @@ V:memperbaiki|чини́ть|Папа чинит старый велосипед
 V:membangun|стро́ить|Здесь строят новую школу.|Di sini sedang dibangun sekolah baru.|
 V:membangunkan|буди́ть|Мама будит меня в семь часов.|Ibu membangunkan saya pukul tujuh.|bangun sendiri = просыпаться
 V:memberitahu|сообща́ть|Он всегда сообщает нам новости.|Dia selalu memberitahukan berita kepada kami.|сообщать + datif
-V:memegang|держа́ть|Девочка держит маму за руку.|Anak perempuan itu memegang tangan ibunya.|
+V:memegang|держа́ть|Девочка держит маму за руку.|Anak perempuan itu memegang tangan ibunya.|Untuk «memiliki»: владеть.
 V:memotong|ре́зать|Я режу хлеб этим ножом.|Saya memotong roti dengan pisau ini.|
 V:memotret|фотографи́ровать|Туристы фотографируют старую церковь.|Para turis memotret gereja tua.|
 V:memutuskan|реша́ть|Я сам решаю, что делать.|Saya sendiri yang memutuskan harus berbuat apa.|juga berarti memecahkan soal
@@ -110,9 +110,9 @@ A:kering|сухо́й|Дай мне сухое полотенце.|Beri saya han
 A:malas|лени́вый|Наш кот толстый и ленивый.|Kucing kami gemuk dan malas.|
 A:modern|совреме́нный|Они живут в современном доме.|Mereka tinggal di rumah modern.|
 A:nyaman|удо́бный|Это кресло очень удобное.|Kursi berlengan ini sangat nyaman.|
-A:perlu|необходи́мый|Возьмите все необходимые документы.|Bawalah semua dokumen yang diperlukan.|
+A:perlu|необходи́мый|Возьмите все необходимые документы.|Bawalah semua dokumen yang diperlukan.|Kata sifat: wajib ada. «Perlu, harus» = надо, нужно.
 A:populer|популя́рный|Это самая популярная песня года.|Ini lagu paling populer tahun ini.|
-A:rusak|сло́манный|В углу стоит сломанный стул.|Di sudut ada kursi rusak.|
+A:rusak|сло́манный|В углу стоит сломанный стул.|Di sudut ada kursi rusak.|Untuk «buruk»: вредный.
 A:segar|све́жий|На рынке всегда свежие фрукты.|Di pasar selalu ada buah segar.|
 A:sejuk|прохла́дный|Вечером дует прохладный ветер.|Pada petang hari angin sejuk bertiup.|
 A:takut|испу́ганный|Испуганный ребёнок громко плачет.|Anak yang ketakutan itu menangis keras.|saya takut = я боюсь
@@ -124,15 +124,15 @@ A:ketat|те́сный|Мне не нравятся эти тесные туфл
 A:imut|ми́лый|Какой милый котёнок!|Imut sekali anak kucing itu!|juga ramah, menyenangkan
 O:akhirnya|наконе́ц|Наконец мы дома!|Akhirnya kita sampai di rumah!|
 O:belum|ещё не|Я ещё не обедал.|Saya belum makan siang.|diikuti kata kerja
-O:hampir|почти́|Мы почти готовы.|Kami hampir siap.|
+O:hampir|почти́|Мы почти готовы.|Kami hampir siap.|Untuk «mendekati»: приближаться.
 O:di mana-mana|везде́|Здесь везде цветы.|Di sini ada bunga di mana-mana.|
-O:sekali|оди́н раз|Я был там только один раз.|Saya baru sekali ke sana.|
+O:sekali|оди́н раз|Я был там только один раз.|Saya baru sekali ke sana.|Untuk «sangat»: очень.
 O:baru saja|то́лько что|Поезд только что ушёл.|Keretanya baru saja berangkat.|что dibaca што
 O:sayangnya|к сожале́нию|К сожалению, я не могу прийти.|Sayangnya, saya tidak bisa datang.|
 O:di seberang|напро́тив|Банк находится напротив школы.|Bank terletak di seberang sekolah.|напротив + genitif
 O:kira-kira|приме́рно|Урок длится примерно час.|Pelajarannya berlangsung kira-kira satu jam.|
 O:pertama-tama|снача́ла|Сначала помой руки.|Pertama-tama, cucilah tanganmu.|
-O:tepat|то́чно|Фильм начинается точно в семь.|Filmnya mulai tepat pukul tujuh.|
+O:tepat|то́чно|Фильм начинается точно в семь.|Filmnya mulai tepat pukul tujuh.|Kata keterangan. Kata sifatnya: точный.
 O:sendiri|сам|Он сам готовит ужин.|Dia memasak makan malam sendiri.|сам, сама, само, сами
 O:melawan|про́тив|Сегодня мы играем против сильной команды.|Hari ini kami bermain melawan tim kuat.|против + genitif
 O:satu sama lain|друг дру́га|Они хорошо знают друг друга.|Mereka saling mengenal dengan baik.|hanya kata kedua yang berubah: друг другу
@@ -148,7 +148,7 @@ N:area|райо́н|Мы живём в тихом районе.|Kami tinggal di 
 A:biasa|обы́чный|Сегодня обычный рабочий день.|Hari ini hari kerja biasa.|
 A:serupa|похо́жий|У нас похожие куртки.|Jaket kita serupa.|похож на + akusatif = mirip dengan
 N:alam|приро́да|Летом мы отдыхаем на природе.|Pada musim panas kami bersantai di alam terbuka.|
-N:kebebasan|свобо́да|Птицы любят свободу.|Burung menyukai kebebasan.|
+N:kebebasan|свобо́да|Птицы любят свободу.|Burung menyukai kebebasan.|Untuk «bebas»: свободный.
 N:bahan makanan|проду́кты|Я покупаю продукты на рынке.|Saya membeli bahan makanan di pasar.|
 N:kesusastraan|литерату́ра|Она преподаёт русскую литературу.|Dia mengajar kesusastraan Rusia.|
 A:khusus|специа́льный|Для этого нужен специальный ключ.|Untuk ini diperlukan kunci khusus.|
@@ -182,7 +182,7 @@ A:jujur~ lurus|че́стный|Мой друг честный человек.|T
 N:selang~ jarak|расстоя́ние|Расстояние между домами небольшое.|Jarak antara rumah-rumah itu tidak jauh.|
 A:gembira|весёлый|Сегодня она очень весёлая.|Hari ini dia sangat gembira.|lawannya грустный
 N:potong|кусо́к|Я съел два куска торта.|Saya makan dua potong kue.|
-A:jauh|далёкий|Он приехал из далёкой страны.|Dia datang dari negeri yang jauh.|
+A:jauh|далёкий|Он приехал из далёкой страны.|Dia datang dari negeri yang jauh.|Kata sifat. Kata keterangannya: далеко.
 N:gaji|зарпла́та|У неё хорошая зарплата.|Gajinya bagus.|
 N:penonton|зри́тель|Зрители громко смеются.|Para penonton tertawa keras.|
 A:sangat baik|отли́чный|Это отличный ресторан!|Ini restoran yang sangat bagus!|
@@ -208,13 +208,13 @@ O:di sebelah kanan|спра́ва|Лифт находится справа.|Lift
 O:hal yang sama|то же са́мое|Он всегда говорит то же самое.|Dia selalu mengatakan hal yang sama.|
 V:bergegas|торопи́ться|Мы торопимся на поезд.|Kami bergegas mengejar kereta.|
 N:surat keterangan|спра́вка|Мне нужна справка от врача.|Saya butuh surat keterangan dokter.|
-V:mengobati|лечи́ть|Этот врач лечит детей.|Dokter ini mengobati anak-anak.|
+V:mengobati|лечи́ть|Этот врач лечит детей.|Dokter ini mengobati anak-anak.|Untuk «memerintah»: управлять.
 V:bercanda|шути́ть|Мой папа любит шутить.|Ayah saya suka bercanda.|
 N:karpet|ковёр|Кошка спит на ковре.|Kucing tidur di atas karpet.|
 V:berkurang|уменьша́ться|Число учеников уменьшается.|Jumlah murid berkurang.|lawannya увеличиваться
 V:jatuh sakit|заболе́ть|Она заболела и не пришла.|Dia jatuh sakit dan tidak datang.|perfektif; sedang sakit = болеть
 N:pil|табле́тка|Принимайте одну таблетку в день.|Minumlah satu pil sehari.|minum obat = принимать
-V:berjalan kaki|идти́ пешко́м|Я иду на работу пешком.|Saya berjalan kaki ke kantor.|
+V:berjalan kaki|идти́ пешко́м|Я иду на работу пешком.|Saya berjalan kaki ke kantor.|Untuk «berjalan»: ходить.
 V:mengizinkan|разреша́ть|Мама разрешает мне гулять вечером.|Ibu mengizinkan saya jalan-jalan malam hari.|разрешать + datif
 V:membesarkan|воспи́тывать|Она одна воспитывает двоих детей.|Dia membesarkan dua anak seorang diri.|
 V:melarang|запреща́ть|Врач запрещает мне есть сладкое.|Dokter melarang saya makan makanan manis.|запрещать + datif
@@ -295,7 +295,7 @@ N:tim|кома́нда|Наша команда играет сегодня ве�
 N:tugas|зада́ние|Учитель дал нам трудное задание.|Guru memberi kami tugas yang sulit.|
 N:bagian|часть|Последняя часть книги самая интересная.|Bagian terakhir buku itu paling menarik.|
 N:loket|ка́сса|Билеты продают в кассе.|Tiket dijual di loket.|juga kasir di toko
-N:cahaya|свет|В этой комнате слабый свет.|Cahaya di kamar ini lemah.|
+N:cahaya|свет|В этой комнате слабый свет.|Cahaya di kamar ini lemah.|Untuk «hanya»: только.
 V:jatuh|па́дать|Осенью листья падают на землю.|Pada musim gugur daun-daun jatuh ke tanah.|
 V:mengisi|заполня́ть|Гости заполняют анкету в гостинице.|Para tamu mengisi formulir di hotel.|
 V:meninggal|умира́ть|В конце книги герой умирает.|Di akhir buku tokoh utamanya meninggal.|
@@ -315,7 +315,7 @@ O:bukan|не|Я не врач.|Saya bukan dokter.|не = tidak/bukan di depan ka
 O:sedangkan|а|Я студент, а он врач.|Saya mahasiswa, sedangkan dia dokter.|а membandingkan; но = tetapi
 O:ini adalah|э́то|Это мой брат.|Ini saudara laki-laki saya.|Tidak berubah bentuk; этот = ini (menerangkan benda)
 O:benda itu|тот|Мне нравится тот дом.|Saya suka rumah itu.|f. та, n. то, jamak те
-O:dia perempuan|она́|Она работает в школе.|Dia bekerja di sekolah.|
+O:dia perempuan|она́|Она работает в школе.|Dia bekerja di sekolah.|Untuk «dia»: он.
 O:ia|оно́|Вот письмо. Оно от мамы.|Ini surat. Surat itu dari ibu.|Untuk kata benda netral
 O:inilah|вот|Вот мой паспорт.|Ini paspor saya.|Saat menyerahkan atau memperlihatkan sesuatu
 O:di dekat|у|Он стоит у окна.|Dia berdiri di dekat jendela.|у меня есть = saya punya
@@ -336,8 +336,642 @@ O:sampai besok|до за́втра|До завтра, Анна!|Sampai besok, An
 O:di sebelah|ря́дом|Магазин рядом с домом.|Toko itu di sebelah rumah.|рядом с + instrumental
 O:awal|ра́но|Я встаю рано.|Saya bangun pagi-pagi.|Lawannya: поздно
 A:sedikit|ма́ло|У меня мало времени.|Waktu saya sedikit.|Lawannya: много
-O:halo di telepon|алло́|Алло, кто это?|Halo, ini siapa?|
+O:halo di telepon|алло́|Алло, кто это?|Halo, ini siapa?|Untuk «halo»: здравствуйте.
 N:rusia|Росси́я|Она живёт в России.|Dia tinggal di Rusia.|
 N:bahasa rusia|ру́сский язы́к|Я изучаю русский язык.|Saya belajar bahasa Rusia.|
 N:rubel|рубль|Хлеб стоит сорок рублей.|Roti itu harganya empat puluh rubel.|
 N:orang indonesia|индонези́ец|Мой друг — индонезиец.|Teman saya orang Indonesia.|Perempuan: индонезийка
+N:keputusan|реше́ние|Это трудное решение.|Itu keputusan yang sulit.|принять решение = mengambil keputusan
+N:pengetahuan|зна́ние|Эта книга расширяет мои знания.|Buku ini menambah pengetahuan saya.|Biasanya jamak: знания
+N:pemerintah|прави́тельство|Правительство строит новую школу.|Pemerintah membangun sekolah baru.|
+N:tradisi|тради́ция|Это традиция нашей семьи.|Ini tradisi keluarga kami.|
+N:bahaya|опа́сность|Это животное в опасности.|Hewan itu dalam bahaya.|
+N:perkembangan|разви́тие|Развитие этого города очень быстрое.|Perkembangan kota ini sangat cepat.|
+N:kerugian|недоста́ток|У этого плана есть один недостаток.|Rencana ini punya satu kerugian.|Segi buruk sesuatu, bukan rugi uang
+N:tanggung jawab|отве́тственность|Это моя ответственность.|Ini tanggung jawab saya.|
+N:penyebab|причи́на|Врач ищет причину болезни.|Dokter mencari penyebab penyakit itu.|Untuk «karena»: потому что.
+N:pajak|нало́г|Все должны платить налоги.|Semua orang harus membayar pajak.|
+N:asuransi|страхо́вка|У тебя есть медицинская страховка?|Apakah kamu punya asuransi kesehatan?|
+N:kontrak|догово́р|Вчера я подписал договор.|Saya menandatangani kontrak kemarin.|
+N:kemampuan|спосо́бность|Практика развивает твои способности.|Latihan meningkatkan kemampuanmu.|Biasanya jamak: способности
+N:situasi|ситуа́ция|Ситуация становится труднее.|Situasinya semakin sulit.|
+N:pilihan|вы́бор|У нас нет другого выбора.|Kita tidak punya pilihan lain.|
+N:persahabatan|дру́жба|Наша дружба очень важна для меня.|Persahabatan kami sangat penting bagi saya.|
+N:perhatian|внима́ние|Учитель просит внимания учеников.|Guru meminta perhatian murid.|
+N:energi|эне́ргия|Мы должны экономить энергию.|Kita harus menghemat energi.|
+N:sikap|отноше́ние|Мне не нравится его отношение к работе.|Saya tidak suka sikapnya terhadap pekerjaan.|отношение к + datif
+N:beasiswa|стипе́ндия|Он получил стипендию для учёбы за границей.|Dia mendapat beasiswa untuk belajar di luar negeri.|
+N:kesimpulan|вы́вод|Какой вывод можно сделать из этого текста?|Kesimpulan apa yang bisa diambil dari teks ini?|сделать вывод = menarik kesimpulan
+V:membandingkan|сра́внивать|Я всегда сравниваю цены.|Saya selalu membandingkan harga.|
+V:mengumumkan|объявля́ть|Завтра объявляют результаты.|Besok mereka mengumumkan hasilnya.|
+V:membagi|дели́ть|Мама делит торт на шесть частей.|Ibu membagi kue menjadi enam bagian.|
+V:mengeluh|жа́ловаться|Клиенты жалуются на обслуживание.|Para tamu mengeluh tentang pelayanannya.|жаловаться на + akusatif
+V:menciptakan|создава́ть|Эта компания создаёт новые рабочие места.|Perusahaan itu menciptakan lapangan kerja baru.|
+V:memperingatkan|предупрежда́ть|Он предупреждает меня об опасности.|Dia memperingatkan saya tentang bahaya itu.|Untuk «peringatan»: предупреждение.
+V:berjanji|обеща́ть|Он обещает прийти.|Dia berjanji akan datang.|
+V:menghubungkan|соединя́ть|Этот мост соединяет два города.|Jembatan ini menghubungkan dua kota.|
+V:mewakili|представля́ть|Она представляет свою страну.|Dia mewakili negaranya.|Juga: membayangkan
+V:menghasilkan|производи́ть|Этот завод производит машины.|Pabrik ini menghasilkan mobil.|
+V:menerjemahkan|переводи́ть|Он переводит этот текст.|Dia menerjemahkan teks ini.|
+V:memeriksa|проверя́ть|Ты должен проверять свои ответы.|Kamu harus memeriksa jawabanmu.|
+V:menganalisis|анализи́ровать|Они анализируют проблему.|Mereka menganalisis masalah itu.|Untuk «analisis»: анализ.
+A:resmi|официа́льный|Это официальная информация.|Ini informasi resmi.|
+A:berani|сме́лый|Этот ребёнок очень смелый.|Anak itu sangat berani.|
+A:pribadi|ли́чный|Это личный вопрос.|Itu pertanyaan pribadi.|
+A:hemat|эконо́мный|Мой отец очень экономный.|Ayah saya sangat hemat.|Untuk «nyata»: реальный.
+A:internasional|междунаро́дный|Это международная компания.|Ini perusahaan internasional.|
+A:nasional|национа́льный|Завтра национальный праздник.|Besok hari raya nasional.|
+A:cukup|доста́точный|У нас достаточный опыт.|Kami punya pengalaman yang cukup.|Kata keterangannya: достаточно
+A:positif|положи́тельный|У него положительное отношение к жизни.|Dia punya sikap positif terhadap hidup.|Untuk «aktif»: активный.
+A:negatif|отрица́тельный|Это имеет отрицательное влияние.|Itu punya pengaruh negatif.|Untuk «pasif»: пассивный.
+A:efektif|эффекти́вный|Это лекарство очень эффективное.|Obat ini sangat efektif.|
+A:buatan|иску́сственный|Это искусственные цветы.|Ini bunga buatan.|
+A:tepat|то́чный|Я не знаю точное время.|Saya tidak tahu jam yang tepat.|Kata sifat. Kata keterangannya: точно.
+O:terus-menerus|постоя́нно|Дождь идёт постоянно.|Hujan turun terus-menerus.|
+V:membungkus|завора́чивать|Я заворачиваю подарок.|Saya membungkus hadiahnya.|
+V:mengganggu|меша́ть|Не мешай мне.|Jangan ganggu saya.|мешать + datif
+V:menipu|обма́нывать|Он обманывает многих людей.|Dia menipu banyak orang.|
+V:memutar|враща́ть|Он вращает колесо.|Dia memutar roda.|
+V:mendarat|приземля́ться|Самолёт приземляется в пять часов.|Pesawatnya mendarat pukul lima.|
+V:mengetuk|стуча́ть|Кто-то стучит в дверь.|Seseorang mengetuk pintu.|
+V:berbisik|шепта́ть|Она шепчет мне на ухо.|Dia berbisik di telinga saya.|
+V:memberi makan|корми́ть|Я кормлю кошку каждое утро.|Saya memberi makan kucing setiap pagi.|
+V:mengerem|тормози́ть|Водитель тормозит перед светофором.|Sopirnya mengerem di depan lampu lalu lintas.|
+V:menggali|копа́ть|Собака копает яму в саду.|Anjingnya menggali lubang di kebun.|
+V:berjuang|боро́ться|Он борется за свои права.|Dia berjuang untuk haknya.|
+V:berkeringat|поте́ть|Летом я много потею.|Saya banyak berkeringat di musim panas.|
+V:bertepuk tangan|хло́пать|Зрители хлопают.|Penontonnya bertepuk tangan.|
+V:menderita|страда́ть|Он страдает от головной боли.|Dia menderita sakit kepala.|
+V:memanaskan|греть|Я грею суп.|Saya memanaskan supnya.|
+V:melarikan diri|убега́ть|Вор убегает.|Pencurinya melarikan diri.|
+V:merencanakan|плани́ровать|Мы планируем поездку.|Kami merencanakan perjalanan.|
+V:mengunci|запира́ть|Не забывай запирать дверь.|Jangan lupa mengunci pintu.|
+V:menghilang|исчеза́ть|Мой кот часто исчезает.|Kucing saya sering menghilang.|
+V:mengangguk|кива́ть|Он кивает головой.|Dia mengangguk.|
+V:bersantai|расслабля́ться|Дома я расслабляюсь.|Di rumah saya bersantai.|
+V:mengungkapkan|выража́ть|Трудно выражать свои чувства.|Sulit mengungkapkan perasaan saya.|Untuk «ekspresi»: выражение.
+V:menentang|возража́ть|Он возражает против плана.|Dia menentang rencana itu.|
+V:memaksa|заставля́ть|Не заставляй меня.|Jangan paksa saya.|
+V:memperlakukan|обраща́ться|Он хорошо обращается с нами.|Dia memperlakukan kami dengan baik.|обращаться с + instrumental
+V:mendekati|приближа́ться|К нам приближается собака.|Seekor anjing mendekati kami.|Untuk «dekat»: близко.
+V:meledak|взрыва́ться|Эти бомбы не взрываются.|Bom-bom ini tidak meledak.|
+N:tenda|пала́тка|Мы спим в палатке.|Kami tidur di tenda.|
+N:bakat|тала́нт|У неё талант к музыке.|Dia punya bakat musik.|Untuk «kemampuan»: способность.
+N:keberanian|сме́лость|Тебе нужна смелость.|Kamu butuh keberanian.|
+N:operasi|опера́ция|Операция длилась три часа.|Operasinya berlangsung tiga jam.|
+N:baterai|батаре́йка|Мне нужна новая батарейка.|Saya butuh baterai baru.|
+N:pengecualian|исключе́ние|Это исключение.|Ini sebuah pengecualian.|
+N:bab|глава́|Я читаю первую главу.|Saya membaca bab pertama.|
+N:teka-teki|зага́дка|Эта загадка очень трудная.|Teka-teki ini sangat sulit.|
+N:puncak|верши́на|Мы дошли до вершины горы.|Kami sampai di puncak gunung.|
+N:vitamin|витами́н|В апельсине много витаминов.|Jeruk mengandung banyak vitamin.|
+N:suntikan|уко́л|Ребёнок боится уколов.|Anak itu takut disuntik.|
+N:benang|ни́тка|Мне нужны иголка и нитка.|Saya butuh jarum dan benang.|
+N:kata sandi|паро́ль|Я забыл свой пароль.|Saya lupa kata sandi saya.|
+N:korek api|спи́чка|У тебя есть спички?|Apakah kamu punya korek api?|
+N:pengumuman|объявле́ние|Прочитайте это объявление.|Baca pengumuman ini.|
+N:paku|гвоздь|Мне нужны молоток и гвоздь.|Saya butuh palu dan paku.|
+N:pemuda|молодёжь|Молодёжь — наше будущее.|Pemuda adalah masa depan kita.|
+N:musuh|враг|У него нет врагов.|Dia tidak punya musuh.|
+N:akar|ко́рень|Корень этого дерева длинный.|Akar pohon ini panjang.|
+N:samudra|океа́н|Океан очень глубокий.|Samudra ini sangat dalam.|
+N:penerjemah|перево́дчик|Я работаю переводчиком.|Saya bekerja sebagai penerjemah.|
+N:penyair|поэ́т|Он известный поэт.|Dia penyair terkenal.|
+N:ketinggian|высота́|Какая высота у этой горы?|Berapa ketinggian gunung ini?|Untuk «sangat»: очень.
+N:mikrofon|микрофо́н|Микрофон не работает.|Mikrofonnya tidak berfungsi.|
+N:mayoritas|большинство́|Большинство согласно.|Mayoritas setuju.|
+N:lingkaran|круг|Нарисуйте круг.|Gambarlah sebuah lingkaran.|
+N:presiden|президе́нт|Президент выступает сегодня.|Presiden berpidato hari ini.|
+N:kesabaran|терпе́ние|Спасибо за ваше терпение.|Terima kasih atas kesabaranmu.|
+N:tepi|край|Она сидит на краю кровати.|Dia duduk di tepi tempat tidur.|
+N:keluhan|жа́лоба|Мы получаем много жалоб.|Kami menerima banyak keluhan.|
+N:pinggiran kota|при́город|Я живу в пригороде.|Saya tinggal di pinggiran kota.|
+N:kemenangan|побе́да|Мы празднуем победу.|Kami merayakan kemenangan.|
+N:pertumbuhan|рост|Рост экономики медленный.|Pertumbuhan ekonominya lambat.|
+N:psikologi|психоло́гия|Он изучает психологию.|Dia belajar psikologi.|
+N:visa|ви́за|Мне нужна виза.|Saya butuh visa.|
+N:model|моде́ль|Это последняя модель.|Ini model terbaru.|
+N:kolam|пруд|В пруду есть рыба.|Ada ikan di kolam.|
+N:taman bermain|де́тская площа́дка|Дети играют на детской площадке.|Anak-anak bermain di taman bermain.|
+N:serigala|волк|Волк живёт в лесу.|Serigala hidup di hutan.|
+N:manajer|ме́неджер|Я хочу поговорить с менеджером.|Saya ingin berbicara dengan manajer.|
+N:kepercayaan diri|уве́ренность|Ей не хватает уверенности.|Dia kurang percaya diri.|
+N:perban|бинт|Медсестра меняет бинт.|Perawat mengganti perbannya.|
+N:perbatasan|грани́ца|Мы пересекаем границу.|Kami menyeberangi perbatasan.|
+N:kuliah|ле́кция|Лекция начинается в девять часов.|Kuliahnya dimulai pukul sembilan.|
+N:kematian|смерть|Он не боится смерти.|Dia tidak takut akan kematian.|
+N:sayap|крыло́|У птицы большие крылья.|Burung itu punya sayap besar.|
+N:petualangan|приключе́ние|Эта поездка — приключение.|Perjalanan ini sebuah petualangan.|
+N:tebing|скала́|Эта скала очень высокая.|Tebing ini sangat tinggi.|
+N:pernyataan|заявле́ние|Он сделал важное заявление.|Dia membuat pernyataan penting.|
+N:penjara|тюрьма́|Он сидит в тюрьме.|Dia ada di penjara.|
+N:burung beo|попуга́й|Этот попугай умеет говорить.|Burung beo ini bisa berbicara.|
+N:alis|бровь|У него чёрные брови.|Alisnya hitam.|
+N:bulu mata|ресни́ца|У неё длинные ресницы.|Bulu matanya panjang.|
+N:tuan rumah|хозя́ин|Хозяин очень приветливый.|Tuan rumahnya sangat ramah.|Juga: pemilik
+N:merek|ма́рка|Какая это марка машины?|Merek mobil apa ini?|Juga: prangko
+N:pemandu wisata|гид|Гид говорит по-английски.|Pemandu wisatanya berbicara bahasa Inggris.|
+N:pahlawan|геро́й|Мой папа — мой герой.|Ayah saya pahlawan saya.|
+N:jas hujan|плащ|Надень плащ.|Pakai jas hujan.|
+N:izin|разреше́ние|У вас есть разрешение?|Apakah kamu punya izin?|
+N:juara|чемпио́н|Он чемпион мира.|Dia juara dunia.|
+N:humor|ю́мор|У него есть чувство юмора.|Dia punya selera humor.|
+N:kandang|кле́тка|Птица сидит в клетке.|Burungnya ada di kandang.|
+N:pinjaman|креди́т|Он берёт кредит в банке.|Dia mengambil pinjaman di bank.|Untuk «meminjamkan»: одалживать.
+N:kedalaman|глубина́|Какая глубина у этого озера?|Berapa kedalaman danau ini?|
+N:sutra|шёлк|Это платье из шёлка.|Gaun ini dari sutra.|
+N:persetujuan|согла́сие|Мне нужно твоё согласие.|Saya butuh persetujuanmu.|
+N:kapten|капита́н|Капитан на корабле.|Kaptennya ada di kapal.|
+N:pengiriman|доста́вка|Доставка бесплатная.|Pengirimannya gratis.|
+N:ekspresi|выраже́ние|Мне нравится выражение её лица.|Saya suka ekspresi wajahnya.|
+N:posisi|пози́ция|Какая у вас позиция по этому вопросу?|Apa posisi Anda dalam masalah ini?|Juga: sikap
+N:kecerdasan|ум|У неё острый ум.|Dia punya pikiran yang tajam.|
+N:jiwa|душа́|Музыка — пища для души.|Musik adalah makanan jiwa.|
+N:napas|дыха́ние|Его дыхание стало спокойным.|Napasnya menjadi tenang.|
+A:rapi|аккура́тный|Он аккуратный студент.|Dia mahasiswa yang rapi.|
+A:dangkal|ме́лкий|Это мелкая река.|Ini sungai yang dangkal.|Juga: kecil-kecil
+A:sangat besar|огро́мный|У них огромный дом.|Mereka punya rumah yang sangat besar.|
+A:pelit|жа́дный|Его дядя очень жадный.|Pamannya sangat pelit.|
+A:seluruh|весь|Весь город спит.|Seluruh kota tidur.|
+A:bersalah|винова́тый|У него виноватый вид.|Wajahnya tampak bersalah.|
+A:misterius|таи́нственный|Он таинственный человек.|Dia orang yang misterius.|
+A:asli|настоя́щий|Это настоящее золото.|Ini emas asli.|
+A:damai|ми́рный|Это мирный город.|Ini kota yang damai.|
+A:percaya diri|уве́ренный|Он уверенный человек.|Dia orang yang percaya diri.|
+A:liar|ди́кий|Это дикое животное.|Itu hewan liar.|
+O:selamanya|навсегда́|Он уехал навсегда.|Dia pergi untuk selamanya.|
+N:kesenangan|удово́льствие|Читать для меня удовольствие.|Membaca adalah kesenangan bagi saya.|
+A:jelas|я́сный|Это ясный ответ.|Ini jawaban yang jelas.|
+N:bayangan|тень|Я вижу тень дерева.|Saya melihat bayangan pohon.|
+N:pasien|пацие́нт|Пациент ждёт врача.|Pasiennya menunggu dokter.|
+O:sepenuhnya|по́лностью|Я полностью согласен.|Saya setuju sepenuhnya.|
+V:muncul|появля́ться|Он всегда появляется поздно.|Dia selalu muncul terlambat.|
+N:dokumen|докуме́нт|Подпишите этот документ, пожалуйста.|Tolong tanda tangani dokumen ini.|
+N:ekonomi|эконо́мика|Экономика страны сильная.|Ekonomi negara itu kuat.|
+N:iklim|кли́мат|Климат меняется.|Iklimnya sedang berubah.|
+N:profesor|профе́ссор|Профессор очень известный.|Profesornya sangat terkenal.|
+N:panggung|сце́на|Певица стоит на сцене.|Penyanyinya ada di atas panggung.|Untuk «mesin»: машина.
+N:pelatih|тре́нер|Тренер говорит с командой.|Pelatihnya berbicara dengan tim.|
+A:cocok|подходя́щий|Это подходящий момент.|Ini waktu yang cocok.|Kata sifat. Kata kerjanya: подходить.
+A:otomatis|автомати́ческий|Это автоматический замок.|Ini kunci otomatis.|
+N:abad|век|Мы живём в двадцать первом веке.|Kita hidup di abad kedua puluh satu.|
+N:anggota|член|Я член этого клуба.|Saya anggota klub ini.|
+N:arah|направле́ние|Это правильное направление.|Ini arah yang benar.|
+N:atap|кры́ша|Кот сидит на крыше.|Kucingnya ada di atas atap.|
+N:dada|грудь|У меня болит грудь.|Dada saya sakit.|
+N:kesempatan|возмо́жность|Это хорошая возможность.|Ini kesempatan yang bagus.|
+N:pelukis|худо́жник|Он известный художник.|Dia pelukis terkenal.|Pelukis, seniman rupa. Seniman panggung: артист.
+N:penduduk|населе́ние|Население растёт.|Jumlah penduduk meningkat.|
+N:pengadilan|суд|Он должен пойти в суд.|Dia harus pergi ke pengadilan.|
+A:mendesak|сро́чный|Это срочный вопрос.|Ini masalah mendesak.|
+O:tiba-tiba|вдруг|Вдруг пошёл дождь.|Tiba-tiba hujan turun.|
+V:melaksanakan|выполня́ть|Они выполняют план.|Mereka melaksanakan rencana itu.|
+V:membatalkan|отменя́ть|Я не хочу отменять встречу.|Saya tidak mau membatalkan pertemuannya.|
+V:membedakan|различа́ть|Я не могу различать эти цвета.|Saya tidak bisa membedakan warna-warna ini.|Untuk «perbedaan»: разница.
+V:mengukur|измеря́ть|Врач измеряет температуру.|Dokter mengukur suhu badan.|
+V:mengurangi|уменьша́ть|Мы должны уменьшать расходы.|Kita harus mengurangi pengeluaran.|
+N:aula|зал|Зал полный.|Aulanya penuh.|
+N:karakter|хара́ктер|У неё хороший характер.|Dia punya karakter yang baik.|Untuk «huruf»: буква.
+N:keterampilan|на́вык|Это полезный навык.|Ini keterampilan yang berguna.|
+N:menara|ба́шня|Эта башня очень высокая.|Menara ini sangat tinggi.|
+N:peran|роль|Он играет важную роль.|Dia memainkan peran penting.|
+N:perbedaan|ра́зница|Какая разница?|Apa perbedaannya?|
+V:membunuh|убива́ть|Этот яд убивает мышей.|Racun ini membunuh tikus.|
+N:hukum|зако́н|Надо уважать закон.|Kita harus menghormati hukum.|
+N:judul|назва́ние|Какое название у этой книги?|Apa judul buku ini?|
+N:kebenaran|пра́вда|Скажи правду.|Katakan yang sebenarnya.|
+N:ketakutan|страх|Он дрожит от страха.|Dia gemetar karena ketakutan.|
+N:kondisi|состоя́ние|Машина в хорошем состоянии.|Mobilnya dalam kondisi baik.|
+N:penampilan|вне́шность|Внешность не важна.|Penampilan itu tidak penting.|
+N:perak|серебро́|Это кольцо из серебра.|Cincin ini dari perak.|
+N:rahasia|секре́т|Это секрет.|Ini sebuah rahasia.|
+N:semester|семе́стр|Семестр начинается в феврале.|Semesternya dimulai bulan Februari.|
+N:sutradara|режиссёр|Режиссёр этого фильма известный.|Sutradara film ini terkenal.|
+N:tingkat|у́ровень|У него высокий уровень языка.|Tingkat bahasanya tinggi.|Untuk «kelas kelompok»: класс.
+O:bagaimanapun|всё равно́|Я всё равно пойду.|Bagaimanapun, saya akan pergi.|
+O:baru-baru ini|неда́вно|Недавно я переехал.|Baru-baru ini saya pindah rumah.|
+O:terutama|осо́бенно|Я люблю фрукты, особенно манго.|Saya suka buah, terutama mangga.|
+V:berkumpul|собира́ться|Семья собирается каждое воскресенье.|Keluarga itu berkumpul setiap hari Minggu.|
+V:menembak|стреля́ть|Полицейский стреляет.|Polisi menembak.|
+A:berharga|це́нный|Это ценный подарок.|Ini hadiah yang berharga.|Bernilai tinggi. «Harganya sekian» = стоить.
+A:rajin|трудолюби́вый|Он трудолюбивый студент.|Dia murid yang rajin.|
+A:utama|гла́вный|Это главный вопрос.|Ini masalah utama.|
+N:geografi|геогра́фия|Я люблю географию.|Saya suka geografi.|
+N:industri|промы́шленность|Промышленность страны растёт.|Industri negara itu berkembang.|
+N:isi|содержа́ние|Мне нравится содержание этой книги.|Saya suka isi buku ini.|
+N:kerabat|ро́дственник|Он мой родственник.|Dia kerabat saya.|
+N:kontribusi|вклад|Спасибо за ваш вклад.|Terima kasih atas kontribusi Anda.|
+N:penjahat|престу́пник|Полиция поймала преступника.|Polisi menangkap penjahat itu.|
+N:petir|мо́лния|Я боюсь молнии.|Saya takut petir.|
+N:stres|стресс|Стресс вреден для здоровья.|Stres tidak baik untuk kesehatan.|
+V:melipat|скла́дывать|Я складываю бумагу.|Saya melipat kertas itu.|
+V:memerintah|управля́ть|Король управляет страной.|Raja memerintah negara itu.|управлять + instrumental
+V:memperpanjang|продлева́ть|Я хочу продлевать визу каждый год.|Saya ingin memperpanjang visa setiap tahun.|
+V:mengalir|течь|Вода течёт в реке.|Air mengalir di sungai.|
+V:mengejutkan|удивля́ть|Эта новость меня удивляет.|Berita itu mengejutkan saya.|
+V:menuntut|тре́бовать|Они требуют ответа.|Mereka menuntut jawaban.|Untuk «meminta»: просить.
+N:koleksi|колле́кция|У него коллекция марок.|Dia punya koleksi perangko.|
+N:lubang|дыра́|В стене дыра.|Ada lubang di dinding.|
+N:polusi|загрязне́ние|Загрязнение воздуха опасно.|Polusi udara itu berbahaya.|
+N:tetes|ка́пля|Упала капля воды.|Setetes air jatuh.|
+A:ilegal|незако́нный|Это незаконный бизнес.|Ini bisnis ilegal.|
+A:kreatif|тво́рческий|Он творческий человек.|Dia orang yang kreatif.|
+A:lokal|ме́стный|Я люблю местный рынок.|Saya suka pasar lokal.|
+A:tidak biasa|необы́чный|Это необычный подарок.|Ini hadiah yang tidak biasa.|
+N:asisten|помо́щник|Помощник очень приветливый.|Asistennya sangat ramah.|
+N:bangsa|наро́д|У этого народа длинная история.|Bangsa ini punya sejarah panjang.|
+N:benua|контине́нт|Азия — самый большой континент.|Asia adalah benua terbesar.|
+N:buku harian|дневни́к|Я пишу дневник.|Saya menulis buku harian.|
+N:deskripsi|описа́ние|Прочитайте описание продукта.|Baca deskripsi produknya.|
+N:fotografer|фото́граф|Фотограф делает снимок.|Fotografernya mengambil foto.|
+N:hiburan|развлече́ние|В этом городе много развлечений.|Kota ini punya banyak hiburan.|
+N:irama|ритм|Мне нравится ритм этой песни.|Saya suka irama lagu ini.|
+N:kata kerja|глаго́л|Это слово — глагол.|Kata ini adalah kata kerja.|
+N:kata sifat|прилага́тельное|Это слово — прилагательное.|Kata ini adalah kata sifat.|
+N:kesulitan|тру́дность|Это большая трудность.|Ini kesulitan yang besar.|Untuk «sulit»: трудный.
+N:komunikasi|обще́ние|Общение очень важно.|Komunikasi itu sangat penting.|
+N:kosakata|ле́ксика|Я учу новую лексику.|Saya mempelajari kosakata baru.|
+N:nelayan|рыба́к|Рыбак возвращается рано утром.|Nelayannya pulang pagi-pagi.|
+N:pelancong|путеше́ственник|Путешественник устал.|Pelancong itu lelah.|
+N:pengantin wanita|неве́ста|Невеста очень красивая.|Pengantin wanitanya sangat cantik.|Juga: tunangan perempuan
+N:suasana|атмосфе́ра|Здесь приятная атмосфера.|Suasana di sini menyenangkan.|
+N:sumber|исто́чник|Какой источник у этой информации?|Apa sumber informasi ini?|
+V:bergantung|зави́сеть|Это зависит от погоды.|Itu bergantung pada cuaca.|зависеть от + genitif
+V:berkomunikasi|обща́ться|Мы общаемся на английском.|Kami berkomunikasi dalam bahasa Inggris.|Untuk «komunikasi»: общение.
+V:mengemas|упако́вывать|Я упаковываю подарки.|Saya mengemas hadiah-hadiah.|
+V:mengharapkan|ожида́ть|Я ожидаю хороший результат.|Saya mengharapkan hasil yang baik.|
+V:mengingatkan|напомина́ть|Она напоминает мне о встрече.|Dia mengingatkan saya tentang rapat itu.|
+V:meragukan|сомнева́ться|Я в этом сомневаюсь.|Saya meragukannya.|
+A:beragam|разнообра́зный|Здесь разнообразный выбор.|Pilihan di sini beragam.|
+A:bertanggung jawab|отве́тственный|Он ответственный человек.|Dia orang yang bertanggung jawab.|
+A:langka|ре́дкий|Это редкий вид птиц.|Ini jenis burung yang langka.|
+A:sebelumnya|предыду́щий|Это был предыдущий вопрос.|Itu pertanyaan sebelumnya.|
+N:cedera|тра́вма|У него тяжёлая травма.|Cederanya parah.|
+N:emosi|эмо́ция|Радость — это эмоция.|Kegembiraan adalah emosi.|
+N:keyakinan|ве́ра|Я уважаю его веру.|Saya menghormati keyakinannya.|
+N:kimia|хи́мия|Я люблю химию.|Saya suka kimia.|
+N:mata uang|валю́та|Какая валюта в этой стране?|Apa mata uang negara ini?|
+N:pembeli|покупа́тель|Покупатель доволен.|Pembelinya puas.|
+N:penghuni|жи́тель|Он житель этой деревни.|Dia penghuni desa ini.|
+N:pengobatan|лече́ние|Лечение длится долго.|Pengobatannya berlangsung lama.|
+N:perbaikan|улучше́ние|Мы видим улучшение.|Kami melihat sebuah perbaikan.|
+N:peringatan|предупрежде́ние|Это последнее предупреждение.|Ini peringatan terakhir.|
+N:persiapan|подгото́вка|Подготовка закончилась.|Persiapannya sudah selesai.|
+N:politikus|поли́тик|Политик выступает сегодня.|Politikus itu berpidato.|
+N:virus|ви́рус|Вирус распространяется быстро.|Virusnya menyebar dengan cepat.|
+V:memasang|устана́вливать|Я устанавливаю приложение.|Saya memasang sebuah aplikasi.|Untuk «berpura-pura»: притворяться.
+V:membela|защища́ть|Он защищает своего друга.|Dia membela temannya.|
+V:membuang|выбра́сывать|Я выбрасываю мусор.|Saya membuang sampah.|
+V:membujuk|угова́ривать|Она уговаривает меня пойти.|Dia membujuk saya untuk ikut.|
+V:menekankan|подчёркивать|Врач подчёркивает важность спорта.|Dokter menekankan pentingnya olahraga.|
+V:mengalahkan|побежда́ть|Наша команда всегда побеждает.|Tim kami selalu menang.|
+V:mengucapkan selamat|поздравля́ть|Мы поздравляем победителя.|Kami mengucapkan selamat kepada pemenangnya.|
+V:menyela|перебива́ть|Не перебивай меня.|Jangan menyela saya.|
+V:menggigit|куса́ть|Собака меня кусает.|Anjing itu menggigit saya.|
+V:tenggelam|тону́ть|Помогите, он тонет!|Tolong, dia tenggelam!|
+V:menyapu|подмета́ть|Я подметаю пол каждый день.|Saya menyapu lantai setiap hari.|
+V:merobek|рвать|Он рвёт письмо.|Dia merobek surat itu.|
+V:meniup|дуть|Сегодня дует сильный ветер.|Hari ini angin bertiup kencang.|
+V:memimpin|руководи́ть|Она руководит командой.|Dia memimpin tim itu.|руководить + instrumental
+V:mendukung|подде́рживать|Я тебя поддерживаю.|Saya mendukungmu.|
+V:menyelam|ныря́ть|Мы ныряем в море.|Kami menyelam di laut.|
+V:mengkritik|критикова́ть|Он всегда меня критикует.|Dia selalu mengkritik saya.|
+V:menghukum|нака́зывать|Учитель не наказывает учеников.|Guru itu tidak menghukum murid-murid.|Untuk «hukuman»: наказание.
+V:menunda|откла́дывать|Не откладывай дела на завтра.|Jangan menunda pekerjaan sampai besok.|
+V:menutupi|накрыва́ть|Мама накрывает ребёнка одеялом.|Ibu menutupi anaknya dengan selimut.|Untuk «menerima panggilan/surat»: принимать.
+V:menggaruk|чеса́ть|Не чеши руку.|Jangan garuk tanganmu.|
+V:mengejar|пресле́довать|Кот преследует мышь.|Kucing itu mengejar tikus.|
+V:menghargai|цени́ть|Я ценю твою помощь.|Saya menghargai bantuanmu.|
+V:menelan|глота́ть|Ему больно глотать.|Dia sakit saat menelan.|
+V:meniru|подража́ть|Дети подражают родителям.|Anak-anak meniru orang tuanya.|подражать + datif
+V:melayani|обслу́живать|Официант обслуживает гостей.|Pelayannya melayani para tamu.|
+V:memindahkan|перемеща́ть|Они перемещают мебель.|Mereka memindahkan perabot.|
+V:menemani|сопровожда́ть|Я сопровождаю маму к врачу.|Saya menemani ibu saya ke dokter.|
+V:bertahan hidup|выжива́ть|Эти животные выживают в пустыне.|Hewan-hewan ini bertahan hidup di gurun.|
+V:memperluas|расширя́ть|Они расширяют дорогу.|Mereka memperluas jalan itu.|
+V:merajut|вяза́ть|Моя бабушка вяжет.|Nenek saya merajut.|
+V:menghina|оскорбля́ть|Не оскорбляй меня.|Jangan menghina saya.|
+V:menyediakan|обеспе́чивать|Компания обеспечивает нас работой.|Perusahaan itu menyediakan pekerjaan bagi kami.|
+V:memperbarui|обновля́ть|Я обновляю приложение.|Saya memperbarui aplikasinya.|
+V:menyalahkan|обвиня́ть|Он меня обвиняет.|Dia menyalahkan saya.|
+V:berpura-pura|притворя́ться|Он притворяется больным.|Dia berpura-pura sakit.|Untuk «menentukan»: определять.
+N:ban|ши́на|Мне нужна новая шина.|Saya butuh ban baru.|
+N:lembah|доли́на|Деревня находится в долине.|Desanya ada di lembah.|
+N:proses|проце́сс|Это долгий процесс.|Ini proses yang lama.|
+N:efek|эффе́кт|Какой эффект у этого лекарства?|Apa efek obat ini?|Untuk «hasil»: результат.
+N:pengeluaran|расхо́д|Этот расход слишком большой.|Pengeluaran ini terlalu besar.|
+N:otot|мы́шца|Это сильная мышца.|Ini otot yang kuat.|
+N:prinsip|при́нцип|Это мой принцип.|Ini prinsip saya.|
+N:utang|долг|У него большой долг.|Dia punya utang besar.|
+N:jarum|игла́|Осторожно, острая игла!|Hati-hati, jarumnya tajam!|
+N:ruang bawah tanah|подва́л|В этом доме есть подвал.|Ada ruang bawah tanah di rumah ini.|
+N:ekspor|э́кспорт|Экспорт вырос в этом году.|Ekspor meningkat tahun ini.|Untuk «pintu keluar»: выход.
+N:gunung berapi|вулка́н|Этот вулкан ещё активный.|Gunung berapi ini masih aktif.|
+N:kekurangan|нехва́тка|Здесь нехватка воды.|Ada kekurangan air di sini.|
+N:kualifikasi|квалифика́ция|У неё высокая квалификация.|Kualifikasinya tinggi.|Untuk «hak»: право.
+N:anggaran|бюдже́т|Наш бюджет маленький.|Anggaran kami kecil.|
+N:sinyal|сигна́л|Здесь слабый сигнал.|Sinyalnya lemah di sini.|
+N:motivasi|мотива́ция|У него сильная мотивация.|Motivasinya kuat.|
+N:teori|тео́рия|Эта теория сложная.|Teori ini rumit.|
+N:laboratorium|лаборато́рия|Они работают в лаборатории.|Mereka bekerja di laboratorium.|
+N:dukungan|подде́ржка|Спасибо за поддержку.|Terima kasih atas dukunganmu.|
+N:struktur|структу́ра|Структура текста простая.|Struktur teksnya sederhana.|
+N:penemuan|изобрете́ние|Телефон — важное изобретение.|Telepon adalah penemuan penting.|
+N:robot|ро́бот|Этот робот умеет говорить.|Robot ini bisa berbicara.|
+N:pencurian|кра́жа|Кража произошла вчера.|Pencurian itu terjadi kemarin.|
+N:penerbit|изда́тельство|Это большое издательство.|Penerbit ini besar.|
+N:palu|молото́к|Где молоток?|Di mana palunya?|
+N:paus|кит|Кит живёт в море.|Paus hidup di laut.|
+N:perawatan|ухо́д|Ребёнку нужен хороший уход.|Anak itu butuh perawatan yang baik.|Untuk «merawat»: ухаживать.
+N:setir|руль|Он держит руль.|Dia memegang setir.|
+N:lumba-lumba|дельфи́н|Дельфин умный.|Lumba-lumba itu cerdas.|
+N:peralatan|обору́дование|Мы купили новое оборудование.|Kami membeli peralatan baru.|
+N:tekanan|давле́ние|Давление воды низкое.|Tekanan airnya rendah.|
+N:simbol|си́мвол|Голубь — символ мира.|Merpati adalah simbol perdamaian.|
+N:bahan bakar|то́пливо|Топливо становится дороже.|Bahan bakar semakin mahal.|
+N:detail|дета́ль|Это важная деталь.|Ini detail yang penting.|
+N:pemberi kerja|работода́тель|Работодатель платит зарплату.|Pemberi kerja membayar gaji.|
+N:fungsi|фу́нкция|Какая функция у этой кнопки?|Apa fungsi tombol ini?|Untuk «peran»: роль.
+N:roket|раке́та|Ракета летит на Луну.|Roketnya terbang ke bulan.|
+N:gaya|стиль|Мне нравится твой стиль.|Saya suka gayamu.|
+N:beban|груз|Этот груз слишком тяжёлый.|Beban ini terlalu berat.|
+N:konflik|конфли́кт|Они обсуждают конфликт.|Mereka membahas konflik itu.|
+N:upacara|церемо́ния|Церемония начинается в десять часов.|Upacaranya dimulai pukul sepuluh.|
+N:batas|преде́л|У моего терпения есть предел.|Kesabaran saya ada batasnya.|Untuk «dunia»: мир.
+N:faktor|фа́ктор|Это важный фактор.|Ini faktor yang penting.|
+N:perbandingan|сравне́ние|Это хорошее сравнение.|Itu perbandingan yang bagus.|
+N:rasa ingin tahu|любопы́тство|У детей большое любопытство.|Anak-anak punya banyak rasa ingin tahu.|
+A:keras kepala|упря́мый|Он очень упрямый.|Dia sangat keras kepala.|
+A:datar|пло́ский|Здесь плоская крыша.|Atap di sini datar.|
+A:mentah|сыро́й|Это сырое мясо.|Ini daging mentah.|
+A:cemas|трево́жный|У неё тревожный голос.|Suaranya terdengar cemas.|
+A:gila|сумасше́дший|Ты сумасшедший?|Apakah kamu gila?|
+A:masuk akal|разу́мный|Это разумная цена.|Ini harga yang masuk akal.|
+A:stabil|стаби́льный|У него стабильная работа.|Pekerjaannya stabil.|
+A:kejam|жесто́кий|Он жестокий человек.|Dia orang yang kejam.|
+N:hakim|судья́|Судья принимает решение.|Hakimnya mengambil keputusan.|
+V:menyalin|копи́ровать|Я копирую текст.|Saya menyalin teks itu.|
+O:selain itu|кро́ме того́|Это дёшево, кроме того, вкусно.|Murah, dan selain itu enak.|
+V:menghapus|удаля́ть|Я удаляю сообщение.|Saya menghapus pesan itu.|Untuk «mematikan hp/komp»: выключать.
+N:dasar|осно́ва|Доверие — основа дружбы.|Kepercayaan adalah dasar persahabatan.|
+N:festival|фестива́ль|Фестиваль начинается завтра.|Festivalnya dimulai besok.|
+N:kain|ткань|Эта ткань очень мягкая.|Kain ini sangat lembut.|
+V:memiliki|владе́ть|Он владеет тремя домами.|Dia memiliki tiga rumah.|владеть + instrumental
+N:metode|ме́тод|Этот метод простой.|Metode ini sederhana.|
+V:memeluk|обнима́ть|Она обнимает маму.|Dia memeluk ibunya.|
+V:mempertimbangkan|обду́мывать|Он долго обдумывает ответ.|Dia lama mempertimbangkan jawabannya.|
+V:mencapai|достига́ть|Она всегда достигает цели.|Dia selalu mencapai tujuannya.|достигать + genitif
+V:mendirikan|осно́вывать|Он основывает компанию.|Dia mendirikan sebuah perusahaan.|
+V:mengakui|признава́ть|Он признаёт свою ошибку.|Dia mengakui kesalahannya.|
+V:menghancurkan|разруша́ть|Вода медленно разрушает камень.|Air perlahan-lahan menghancurkan batu.|
+A:bangga|го́рдый|Он гордый отец.|Dia ayah yang bangga.|
+A:unik|уника́льный|Это уникальное место.|Ini tempat yang unik.|
+N:pengangguran|безрабо́тица|Безработица растёт.|Pengangguran meningkat.|
+V:menyetujui|одобря́ть|Директор одобряет план.|Direkturnya menyetujui rencana itu.|
+A:kasar|гру́бый|Он очень грубый человек.|Dia sangat kasar.|Untuk «tebal»: толстый.
+A:nyata|реа́льный|Это реальная история.|Ini cerita nyata.|
+N:drama|дра́ма|Мне нравится эта драма.|Saya suka drama ini.|
+N:sikat|щётка|Мне нужна щётка.|Saya butuh sikat.|
+N:ahli|экспе́рт|Он эксперт по экономике.|Dia ahli ekonomi.|
+N:logam|мета́лл|Железо — это металл.|Besi adalah logam.|
+V:menangani|справля́ться|Я сам справляюсь с этой проблемой.|Saya yang menangani masalah ini.|справляться с + instrumental
+N:analisis|ана́лиз|Нам нужен анализ.|Kami butuh analisis.|
+N:bea cukai|тамо́жня|Где находится таможня?|Di mana kantor bea cukai?|
+N:hukuman|наказа́ние|Это строгое наказание.|Ini hukuman yang berat.|
+N:kesalahpahaman|недоразуме́ние|Это просто недоразумение.|Itu hanya kesalahpahaman.|
+N:larangan|запре́т|Запрет начинается завтра.|Larangannya berlaku mulai besok.|
+N:risiko|риск|Риск слишком большой.|Risikonya terlalu besar.|
+V:memastikan|убежда́ться|Он всегда убеждается, что дверь закрыта.|Dia selalu memastikan pintunya tertutup.|
+V:mengandung|содержа́ть|Этот напиток содержит сахар.|Minuman ini mengandung gula.|
+V:menghibur|утеша́ть|Она утешает подругу.|Dia menghibur temannya.|
+V:menyatakan|заявля́ть|Он заявляет, что это правда.|Dia menyatakan bahwa itu benar.|
+V:meyakinkan|убежда́ть|Он меня убеждает.|Dia meyakinkan saya.|
+A:palsu|фальши́вый|Это фальшивые деньги.|Uang ini palsu.|
+N:reporter|корреспонде́нт|Корреспондент задаёт вопрос.|Reporter itu mengajukan pertanyaan.|
+V:bergabung|присоединя́ться|Новые люди присоединяются к группе.|Orang-orang baru bergabung dengan kelompok itu.|
+V:menyakiti|ра́нить|Его слова меня ранят.|Kata-katanya menyakiti saya.|
+A:alami|есте́ственный|Это естественный процесс.|Ini proses yang alami.|Untuk «alam»: природа.
+A:romantis|романти́ческий|Это романтический фильм.|Ini film romantis.|
+N:arsitektur|архитекту́ра|Мне нравится архитектура этого города.|Saya suka arsitektur kota ini.|Untuk «membangun»: строить.
+N:fakta|факт|Это факт.|Itu sebuah fakta.|
+N:kata benda|существи́тельное|Это слово — существительное.|Kata ini adalah kata benda.|
+N:kebijaksanaan|му́дрость|Мудрость приходит с годами.|Kebijaksanaan datang seiring usia.|
+N:konsekuensi|после́дствие|Это серьёзное последствие.|Ini konsekuensi yang serius.|
+N:latar belakang|фон|Фон этой фотографии синий.|Latar belakang foto ini biru.|
+N:rantai|цепь|Собака сидит на цепи.|Anjing itu dirantai.|Untuk «kalung»: ожерелье.
+N:riset|иссле́дование|Это исследование длилось два года.|Riset ini memakan waktu dua tahun.|
+V:memuaskan|удовлетворя́ть|Результат меня удовлетворяет.|Hasilnya memuaskan saya.|
+V:menyerang|напада́ть|Волки нападают на овец.|Serigala menyerang domba.|
+V:menyesuaikan|приспоса́бливать|Мы приспосабливаем дом для бабушки.|Kami menyesuaikan rumah untuk nenek.|
+A:buta|слепо́й|Он слепой.|Dia buta.|
+A:kritis|крити́ческий|У неё критический ум.|Pikirannya kritis.|
+A:lembap|вла́жный|Здесь влажный воздух.|Udaranya lembap.|
+A:penasaran|любопы́тный|Это любопытный ребёнок.|Ini anak yang penuh rasa ingin tahu.|
+A:tersedia|досту́пный|Это доступная информация.|Informasi ini tersedia untuk umum.|
+N:agama|рели́гия|Эта религия очень древняя.|Agama ini sangat tua.|
+N:filsafat|филосо́фия|Он изучает философию.|Dia belajar filsafat.|
+N:identitas|ли́чность|Полиция проверяет его личность.|Polisi memeriksa identitasnya.|
+N:kekerasan|наси́лие|Я против насилия.|Saya menentang kekerasan.|
+N:kemarahan|гнев|Он не может скрыть гнев.|Dia tidak bisa menyembunyikan kemarahannya.|
+N:kenyataan|реа́льность|Мы должны принять реальность.|Kita harus menerima kenyataan.|
+N:kesedihan|печа́ль|В её глазах печаль.|Ada kesedihan di matanya.|
+N:konsumsi|потребле́ние|Потребление сахара растёт.|Konsumsi gula meningkat.|
+N:korban|же́ртва|Жертва находится в больнице.|Korbannya ada di rumah sakit.|
+N:krisis|кри́зис|Это экономический кризис.|Ini krisis ekonomi.|
+N:oksigen|кислоро́д|Нам нужен кислород.|Kita butuh oksigen.|
+N:pemakaman|кла́дбище|Кладбище находится рядом с церковью.|Pemakamannya dekat gereja.|
+N:pendapatan|дохо́д|У неё высокий доход.|Pendapatannya tinggi.|
+N:penggunaan|испо́льзование|Использование телефона запрещено.|Penggunaan ponsel dilarang.|
+N:perlindungan|защи́та|Защита природы очень важна.|Perlindungan alam sangat penting.|
+N:protes|проте́ст|Это был мирный протест.|Itu protes yang damai.|
+V:meleleh|та́ять|Лёд тает.|Esnya meleleh.|
+V:mengabaikan|игнори́ровать|Он меня игнорирует.|Dia mengabaikan saya.|
+V:menyangkal|отрица́ть|Он всё отрицает.|Dia menyangkal semuanya.|
+V:menyiarkan|трансли́ровать|Канал транслирует матч.|Stasiun TV itu menyiarkan pertandingannya.|
+V:ragu|колеба́ться|Он долго колеблется.|Dia ragu lama sekali.|
+V:memisahkan|отделя́ть|Мы отделяем стекло от бумаги.|Kami memisahkan kaca dari kertas.|
+V:mempekerjakan|нанима́ть|Компания нанимает десять человек.|Perusahaan itu mempekerjakan sepuluh orang.|Untuk «mengundang»: приглашать.
+V:memuji|хвали́ть|Учитель хвалит ученика.|Guru memuji murid itu.|
+V:mengelap|вытира́ть|Я вытираю стол.|Saya mengelap meja.|
+V:mengikat|завя́зывать|Он завязывает шнурки.|Dia mengikat tali sepatunya.|Untuk «menghasilkan»: производить.
+V:menyebar|распространя́ться|Новость быстро распространяется.|Beritanya menyebar dengan cepat.|
+V:menggosok|тере́ть|Он трёт руки.|Dia menggosok tangannya.|
+V:bertengkar|ссо́риться|Они часто ссорятся.|Mereka sering bertengkar.|
+V:bekerja sama|сотру́дничать|Наши компании сотрудничают.|Perusahaan-perusahaan kami bekerja sama.|
+V:memasukkan|вставля́ть|Вставляйте карту сюда.|Masukkan kartunya di sini.|
+V:membagikan|раздава́ть|Учитель раздаёт книги.|Guru membagikan bukunya.|
+V:menjamin|гаранти́ровать|Мы гарантируем качество.|Kami menjamin kualitasnya.|
+V:menyebabkan|вызыва́ть|Курение вызывает болезни.|Merokok menyebabkan penyakit.|
+V:mengalami|испы́тывать|Он испытывает большие трудности.|Dia mengalami kesulitan besar.|Untuk «pengalaman»: опыт.
+V:menghadiri|посеща́ть|Я посещаю лекции.|Saya menghadiri kuliah.|
+V:menghemat|эконо́мить|Мы должны экономить воду.|Kita harus menghemat air.|
+V:menentukan|определя́ть|Врач определяет причину.|Dokter menentukan penyebabnya.|
+V:pulih|выздора́вливать|Он быстро выздоравливает.|Dia pulih dengan cepat.|
+V:berdebat|спо́рить|Они спорят о политике.|Mereka berdebat tentang politik.|
+V:mengecewakan|разочаро́вывать|Ты меня разочаровываешь.|Kamu mengecewakan saya.|
+V:merampok|гра́бить|Они грабят банк.|Mereka merampok bank.|
+V:melatih|тренирова́ть|Он тренирует команду.|Dia melatih tim itu.|Untuk «latihan»: упражнение.
+V:memprotes|протестова́ть|Рабочие протестуют.|Para pekerja memprotes.|
+A:akrab|бли́зкий|Он мой близкий друг.|Dia teman akrab saya.|
+A:bersyukur|благода́рный|Она благодарный человек.|Dia orang yang tahu berterima kasih.|
+A:bijaksana|му́дрый|Мой дедушка очень мудрый.|Kakek saya sangat bijaksana.|
+A:halus|гла́дкий|У неё гладкая кожа.|Kulitnya halus.|
+A:tidak berguna|бесполе́зный|Это бесполезный совет.|Ini nasihat yang tidak berguna.|
+A:tidak adil|несправедли́вый|Это несправедливое решение.|Ini keputusan yang tidak adil.|
+A:tradisional|традицио́нный|Это традиционный танец.|Ini tarian tradisional.|
+A:teratur|регуля́рный|Нужны регулярные тренировки.|Latihan yang teratur itu perlu.|
+A:mendadak|внеза́пный|Это внезапное изменение.|Ini perubahan yang mendadak.|
+A:menyakitkan|боле́зненный|Это болезненный укол.|Ini suntikan yang menyakitkan.|
+A:mewah|роско́шный|Это роскошный отель.|Ini hotel mewah.|
+A:emosional|эмоциона́льный|Он очень эмоциональный.|Dia sangat emosional.|
+A:profesional|профессиона́льный|Он профессиональный игрок.|Dia pemain profesional.|
+A:fisik|физи́ческий|Физическая активность очень важна.|Aktivitas fisik sangat penting.|
+A:sukses|успе́шный|Он успешный бизнесмен.|Dia pengusaha sukses.|
+A:tahunan|ежего́дный|Это ежегодный праздник.|Ini perayaan tahunan.|
+A:lemah lembut|не́жный|У неё нежный голос.|Suaranya lembut.|
+A:mampu|спосо́бный|Он способный ученик.|Dia murid yang cakap.|
+A:cair|жи́дкий|Это жидкое мыло.|Ini sabun cair.|
+A:padat|твёрдый|Лёд — твёрдое тело.|Es adalah benda padat.|Juga: keras
+A:sering|ча́стый|Это частая проблема.|Ini masalah yang sering terjadi.|Kata sifat untuk benda. «Sering melakukan» = часто.
+A:tidak mungkin|невозмо́жный|Это невозможная задача.|Ini tugas yang mustahil.|Kata sifat. Seruan «tidak mungkin!» = не может быть.
+N:air mata|слеза́|По её щеке течёт слеза.|Air mata mengalir di pipinya.|
+N:adegan|эпизо́д|Мне нравится этот эпизод.|Saya suka adegan ini.|
+N:aksen|акце́нт|У него иностранный акцент.|Dia punya aksen asing.|
+N:banjir|наводне́ние|Наводнение разрушило дорогу.|Banjir menghancurkan jalan itu.|
+N:barang|това́р|Товар придёт завтра.|Barangnya tiba besok.|Untuk «benda»: вещь; «makanan»: пища.
+N:bencana|катастро́фа|Это катастрофа.|Ini sebuah bencana.|
+N:dana|фонд|Они создали специальный фонд.|Mereka membentuk dana khusus.|
+N:gempa|землетрясе́ние|Землетрясение было очень сильное.|Gempanya sangat kuat.|
+N:grafik|гра́фик|Посмотрите на этот график.|Lihat grafik ini.|Juga: jadwal
+N:gua|пеще́ра|В пещере темно.|Di dalam gua gelap.|
+N:hak|пра́во|У тебя есть на это право.|Kamu punya hak atas itu.|
+N:hantu|привиде́ние|Он видел привидение.|Dia melihat hantu.|
+N:imajinasi|воображе́ние|У неё богатое воображение.|Imajinasinya kaya.|
+N:ingatan|па́мять|У меня плохая память.|Ingatan saya buruk.|
+N:isyarat|жест|Он сделал жест рукой.|Dia membuat isyarat dengan tangan.|
+N:karya|произведе́ние|Это известное произведение.|Ini karya terkenal.|
+N:karyawan|сотру́дник|Он наш новый сотрудник.|Dia karyawan baru kami.|
+N:karier|карье́ра|У неё блестящая карьера.|Kariernya cemerlang.|
+N:keadilan|справедли́вость|Мы хотим справедливости.|Kami menginginkan keadilan.|
+N:keajaiban|чу́до|Это чудо.|Ini sebuah keajaiban.|
+N:kebijakan|поли́тика|Политика компании изменилась.|Kebijakan perusahaan berubah.|Juga: politik
+N:kecantikan|красота́|Красота — это не всё.|Kecantikan bukan segalanya.|
+N:kegagalan|неуда́ча|Неудача — это урок.|Kegagalan adalah pelajaran.|
+N:kemungkinan|вероя́тность|Вероятность дождя высокая.|Kemungkinan hujan tinggi.|Untuk «kesempatan»: возможность.
+N:kepercayaan|дове́рие|Спасибо за доверие.|Terima kasih atas kepercayaanmu.|
+N:kepuasan|удовлетворе́ние|Эта работа приносит удовлетворение.|Pekerjaan ini memberi kepuasan.|
+N:kerumunan|толпа́|На улице стоит толпа.|Ada kerumunan di jalan.|
+N:kesetaraan|ра́венство|Равенство очень важно.|Kesetaraan sangat penting.|
+N:ketegangan|напряже́ние|Напряжение растёт.|Ketegangannya meningkat.|
+N:keuangan|фина́нсы|Она изучает финансы.|Dia belajar keuangan.|
+N:kewajiban|обя́занность|Это моя обязанность.|Ini kewajiban saya.|
+N:konsep|поня́тие|Это сложное понятие.|Ini konsep yang sulit.|
+N:masa lalu|про́шлое|Забудь прошлое.|Lupakan masa lalu.|
+N:misteri|та́йна|Это тайна.|Ini sebuah misteri.|
+N:niat|наме́рение|У него хорошее намерение.|Niatnya baik.|
+N:panen|урожа́й|В этом году хороший урожай.|Tahun ini panennya bagus.|
+N:pemilihan umum|вы́боры|Выборы будут в воскресенье.|Pemilihan umumnya hari Minggu.|
+N:pemula|новичо́к|Он ещё новичок.|Dia masih pemula.|
+N:peneliti|иссле́дователь|Исследователь работает в университете.|Peneliti itu bekerja di universitas.|
+N:perdagangan|торго́вля|Международная торговля растёт.|Perdagangan internasional meningkat.|
+N:perintah|прика́з|Это приказ.|Ini sebuah perintah.|
+N:permintaan maaf|извине́ние|Он принял моё извинение.|Dia menerima permintaan maaf saya.|
+N:permukaan|пове́рхность|Поверхность воды спокойная.|Permukaan airnya tenang.|
+N:perubahan|измене́ние|Это большое изменение.|Ini perubahan besar.|
+N:pesaing|конкуре́нт|Он мой конкурент.|Dia pesaing saya.|
+N:peternakan|фе́рма|У них большая ферма.|Mereka punya peternakan besar.|
+N:pidato|речь|Его речь очень длинная.|Pidatonya sangat panjang.|
+N:pola|узо́р|Мне нравится этот узор.|Saya suka pola ini.|
+N:proyek|прое́кт|Этот проект очень важен.|Proyek ini sangat penting.|
+N:saluran|кана́л|Переключи канал.|Ganti salurannya.|
+N:senjata|ору́жие|Оружие опасно.|Senjata itu berbahaya.|
+N:sistem|систе́ма|Эта система работает хорошо.|Sistem ini berfungsi baik.|
+N:sumber daya|ресу́рс|Вода — важный ресурс.|Air adalah sumber daya penting.|
+N:tawa|смех|Я слышу смех детей.|Saya mendengar tawa anak-anak.|
+N:tindakan|де́йствие|Это смелое действие.|Ini tindakan yang berani.|
+N:percobaan|экспериме́нт|Эксперимент удался.|Percobaannya berhasil.|
+N:tersangka|подозрева́емый|Полиция ищет подозреваемого.|Polisi mencari tersangka itu.|
+N:kritikus|кри́тик|Он известный критик.|Dia kritikus terkenal.|
+N:lulusan|выпускни́к|Он выпускник этого университета.|Dia lulusan universitas ini.|
+N:guntur|гром|Я слышу гром.|Saya mendengar guntur.|
+N:pergelangan tangan|запя́стье|У меня болит запястье.|Pergelangan tangan saya sakit.|
+N:kesadaran|созна́ние|Он потерял сознание.|Dia kehilangan kesadaran.|Untuk «sadar»: просыпаться.
+O:jarang|ре́дко|Он редко приходит.|Dia jarang datang.|
+O:secara teratur|регуля́рно|Я бегаю регулярно.|Saya berlari secara teratur.|
+O:dengan sengaja|наро́чно|Он сделал это нарочно.|Dia melakukannya dengan sengaja.|Untuk «khusus»: специальный.
+O:kebetulan|случа́йно|Мы встретились случайно.|Kami bertemu secara kebetulan.|
+O:hampir tidak|едва́|Я едва его знаю.|Saya hampir tidak mengenalnya.|
+O:akhir-akhir ini|в после́днее вре́мя|В последнее время я занят.|Akhir-akhir ini saya sibuk.|
+O:jika tidak|ина́че|Быстрее, иначе мы опоздаем.|Cepat, jika tidak kita terlambat.|
+O:dengan mudah|легко́|Она легко учится.|Dia belajar dengan mudah.|Untuk «baik»: хороший.
+O:perlahan-lahan|постепе́нно|Постепенно я начинаю понимать.|Perlahan-lahan saya mulai mengerti.|
+V:memengaruhi|влия́ть|Погода влияет на моё настроение.|Cuaca memengaruhi suasana hati saya.|влиять на + akusatif
+V:melampirkan|прилага́ть|Я прилагаю фото к письму.|Saya melampirkan foto di surel.|прилагать к + datif
+V:bersaing|соревнова́ться|Две компании соревнуются.|Kedua perusahaan itu bersaing.|соревноваться с + instrumental
+V:mengonsumsi|потребля́ть|Мы потребляем слишком много сахара.|Kita mengonsumsi terlalu banyak gula.|
+V:memperkirakan|оце́нивать|Мы оцениваем расходы в тысячу долларов.|Kami memperkirakan biayanya seribu dolar.|Juga berarti menilai.
+V:memungkinkan|позволя́ть|Интернет позволяет работать из дома.|Internet memungkinkan bekerja dari rumah.|Juga berarti mengizinkan, dengan datif.
+V:menghilangkan|устраня́ть|Это мыло устраняет пятна.|Sabun ini menghilangkan noda.|Untuk «membuang»: выбрасывать.
+V:meluncurkan|запуска́ть|Компания запускает новый телефон.|Perusahaan itu meluncurkan ponsel baru.|
+V:melestarikan|сохраня́ть|Мы должны сохранять природу.|Kita harus melestarikan alam.|Juga berarti menyimpan berkas.
+V:memulihkan|восстана́вливать|Они восстанавливают старое здание.|Mereka memulihkan bangunan tua itu.|
+V:menakuti|пуга́ть|Фильм пугает детей.|Film itu menakuti anak-anak.|пугаться = menjadi takut
+V:menyederhanakan|упроща́ть|Нам надо упрощать план.|Kita harus menyederhanakan rencana ini.|
+V:memasok|поставля́ть|Компания поставляет воду в город.|Perusahaan itu memasok air ke kota.|
+V:berkomentar|комменти́ровать|Многие комментируют мои фотографии.|Banyak orang mengomentari foto saya.|Langsung akusatif, tanpa на.
+V:memantau|следи́ть|Врач следит за пациентом.|Dokter memantau pasien.|следить за + instrumental
+N:akses|до́ступ|У нас нет доступа к интернету.|Kami tidak punya akses internet.|доступ к + datif
+N:akuntan|бухга́лтер|Она работает бухгалтером.|Dia bekerja sebagai akuntan.|Dari kata Jerman Buchhalter.
+N:alam semesta|вселе́нная|Вселенная огромна.|Alam semesta sangat besar.|
+N:ancaman|угро́за|Загрязнение — угроза для моря.|Polusi adalah ancaman bagi laut.|
+N:aspek|аспе́кт|Это важный аспект.|Ini aspek yang penting.|
+N:bom|бо́мба|Полиция нашла бомбу.|Polisi menemukan sebuah bom.|
+N:definisi|определе́ние|Какое определение у этого слова?|Apa definisi kata ini?|
+N:demokrasi|демокра́тия|Демократия важна для нас.|Demokrasi penting bagi kami.|
+N:depresi|депре́ссия|У неё депрессия.|Dia menderita depresi.|
+N:desainer|диза́йнер|Дизайнер сделал красивое платье.|Desainer itu membuat gaun yang indah.|
+N:detektif|детекти́в|Детектив нашёл вора.|Detektif itu menemukan pencurinya.|Juga berarti cerita detektif.
+N:diskriminasi|дискримина́ция|Мы против дискриминации.|Kami menentang diskriminasi.|
+N:doa|моли́тва|Она читает молитву перед сном.|Dia membaca doa sebelum tidur.|
+N:dokter hewan|ветерина́р|Я везу кошку к ветеринару.|Saya membawa kucing saya ke dokter hewan.|
+N:gosip|спле́тня|Я не люблю сплетни.|Saya tidak suka gosip.|Biasanya jamak: сплетни.
+N:infeksi|инфе́кция|У него инфекция уха.|Dia terkena infeksi telinga.|
+N:kanker|рак|Его дедушка умер от рака.|Kakeknya meninggal karena kanker.|Juga berarti udang karang.
+N:kategori|катего́рия|Эта книга в категории «История».|Buku ini masuk kategori sejarah.|
+N:kebencian|не́нависть|Любовь сильнее ненависти.|Cinta lebih kuat daripada kebencian.|
+N:kebosanan|ску́ка|Я читаю от скуки.|Saya membaca karena kebosanan.|
+N:kejujuran|че́стность|Я ценю твою честность.|Saya menghargai kejujuranmu.|
+N:kelaparan|го́лод|Многие люди страдают от голода.|Banyak orang menderita kelaparan.|Lapar badan: Я голоден.
+N:kelemahan|сла́бость|У каждого есть свои слабости.|Setiap orang punya kelemahannya sendiri.|
+N:kemiskinan|бе́дность|Бедность — большая проблема.|Kemiskinan adalah masalah besar.|
+N:kombinasi|сочета́ние|Это хорошее сочетание цветов.|Ini kombinasi warna yang bagus.|
+N:konsumen|потреби́тель|Потребители хотят низкие цены.|Konsumen ingin harga rendah.|Pembeli di toko: покупатель.
+N:ledakan|взрыв|Мы услышали громкий взрыв.|Kami mendengar ledakan keras.|
+N:logika|ло́гика|Я не понимаю эту логику.|Saya tidak mengerti logika itu.|
+N:mitos|миф|Это просто миф.|Itu hanya mitos.|
+N:privasi|ли́чная жизнь|Я уважаю твою личную жизнь.|Saya menghormati privasimu.|Harfiah: kehidupan pribadi.
+N:rasa hormat|уваже́ние|У нас есть уважение к учителю.|Kami punya rasa hormat kepada guru kami.|уважение к + datif
+N:rintangan|препя́тствие|Мы преодолели все препятствия.|Kami mengatasi semua rintangan.|
+N:surga|рай|Этот остров — настоящий рай.|Pulau ini benar-benar surga.|в раю = di surga
+N:tragedi|траге́дия|Эта авария — трагедия.|Kecelakaan itu sebuah tragedi.|
+N:turnamen|турни́р|Наша команда выиграла турнир.|Tim kami memenangkan turnamen.|
+N:wali kota|мэр|Мэр открыл новый парк.|Wali kota membuka taman baru.|
+N:matahari terbit|восхо́д|Мы смотрим восход на пляже.|Kami melihat matahari terbit di pantai.|Lengkapnya восход солнца. Lawannya: закат.
+N:matahari terbenam|зака́т|Сегодня красивый закат.|Hari ini matahari terbenam indah.|Lengkapnya закат солнца. Lawannya: восход.
+A:abadi|ве́чный|Их любовь вечная.|Cinta mereka abadi.|Untuk «selamanya»: навсегда.
+A:agresif|агресси́вный|Эта собака агрессивная.|Anjing itu agresif.|
+A:berbagai|разли́чный|Есть различные мнения.|Ada berbagai macam pendapat.|Biasanya jamak. Lebih umum: разный.
+A:dapat diandalkan|надёжный|Он надёжный друг.|Dia teman yang dapat diandalkan.|
+A:digital|цифрово́й|У меня цифровой фотоаппарат.|Saya punya kamera digital.|Dari цифра = angka.
+A:global|мирово́й|Это мировая проблема.|Ini masalah global.|Untuk «dunia»: мир.
+A:kompleks|сло́жный|Это сложный вопрос.|Ini pertanyaan yang kompleks.|Juga berarti sulit. Lawannya: простой.
+A:modis|мо́дный|Эти туфли очень модные.|Sepatu ini sangat modis.|
+A:netral|нейтра́льный|Эта страна нейтральная.|Negara itu netral.|
+A:pasif|пасси́вный|Он слишком пассивный.|Dia terlalu pasif.|
+A:permanen|постоя́нный|Она ищет постоянную работу.|Dia mencari pekerjaan permanen.|
+A:religius|религио́зный|Его семья очень религиозная.|Keluarganya sangat religius.|
+A:singkat|кра́ткий|Его речь была краткой.|Pidatonya singkat.|Untuk tulisan atau pidato. Pendek ukurannya: короткий.
+A:tuli|глухо́й|Мой дедушка глухой.|Kakek saya tuli.|
+O:akibatnya|в результа́те|Шёл дождь. В результате матч отменили.|Hujan turun. Akibatnya, pertandingan dibatalkan.|
+O:berulang kali|неоднокра́тно|Я неоднократно звонил ему.|Saya sudah berulang kali meneleponnya.|Resmi. Sehari-hari: много раз.
+O:umumnya|в це́лом|В целом мне здесь нравится.|Pada umumnya saya suka di sini.|Secara keseluruhan. Biasanya: обычно.

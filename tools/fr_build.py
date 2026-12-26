@@ -23,6 +23,7 @@ NG={}
 def no(lv):NG[lv]=NG.get(lv,0)+1;return NG[lv]
 for lv,l in [(lv,l) for lv in ('A1','A2') if os.path.exists(os.path.join(R,f'tools/fr_src/{lv}_grammar.txt')) for l in open(os.path.join(R,f'tools/fr_src/{lv}_grammar.txt'),encoding='utf-8').read().strip().split('\n')]:
     if l.startswith('# '):cat=l[2:]
+    elif l.startswith('! kunci='):n=f'g|fr|{lv}|{l[8:]}';T['G'][n]=T['G'].pop(G[-1][0]);G[-1][0]=n  # judul berubah, ID (judul lama) tetap
     elif l.startswith('= '):
         t,fn,desc,pat,err,forms=l[2:].split('|')
         G.append([f'g|fr|{lv}|{t}','fr',lv,cat,t,desc,pat,[],['Alasan level: '+('grammar dasar A1.' if lv=='A1' else 'A2 (DELF A2). DELF tidak menerbitkan daftar grammar; kartu ini ada di daftar A2 Aix-Marseille, Jenewa, atau CASNAV.')],[err],[x.strip().split('=',1) for x in forms.split(';')],'Penjelasan & Aturan','Keterangan'])

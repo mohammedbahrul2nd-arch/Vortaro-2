@@ -5362,3 +5362,5184 @@ tl|N:kebersihan|A2
 tl|A:sempurna|A2
 tl|N:gejala|A2
 tl|V:mencuci muka|A2
+fr|N:lingkungan|B1
+fr|N:keputusan|B1
+fr|N:pengetahuan|B1
+fr|N:pemerintah|B1
+fr|N:tradisi|B1
+fr|N:bahaya|B1
+fr|N:perkembangan|B1
+fr|N:keuntungan|B1
+fr|N:kerugian|B1
+fr|N:tanggung jawab|B1
+fr|N:penyebab|B1
+fr|N:konsekuensi|B1
+fr|N:pajak|B1
+fr|N:asuransi|B1
+fr|N:kontrak|B1
+fr|N:situasi|B1
+fr|N:usaha|B1
+fr|N:pilihan|B1
+fr|N:persahabatan|B1
+fr|N:perhatian|B1
+fr|N:kesan|B1
+fr|N:generasi|B1
+fr|N:pertanian|B1
+fr|N:energi|B1
+fr|N:kejahatan|B1
+fr|N:penghasilan|B1
+fr|N:metode|B1
+fr|N:risiko|B1
+fr|N:sikap|B1
+fr|N:bukti|B1
+fr|N:kemajuan|B1
+fr|V:membandingkan|B1
+fr|V:menghindari|B1
+fr|V:menghancurkan|B1
+fr|V:mengumumkan|B1
+fr|V:melindungi|B1
+fr|V:mengeluh|B1
+fr|V:merekomendasikan|B1
+fr|V:menciptakan|B1
+fr|V:membuktikan|B1
+fr|V:memperingatkan|B1
+fr|V:berjanji|B1
+fr|V:mengembangkan|B1
+fr|V:bereaksi|B1
+fr|V:menghubungkan|B1
+fr|V:membatasi|B1
+fr|V:menerbitkan|B1
+fr|V:mewakili|B1
+fr|V:mengandung|B1
+fr|V:menghasilkan|B1
+fr|V:mencegah|B1
+fr|V:mengatasi|B1
+fr|V:menerjemahkan|B1
+fr|V:memeriksa|B1
+fr|V:menganalisis|B1
+fr|V:mengenali|B1
+fr|A:resmi|B1
+fr|A:jujur|B1
+fr|A:praktis|B1
+fr|A:berani|B1
+fr|A:pribadi|B1
+fr|A:mandiri|B1
+fr|A:internasional|B1
+fr|A:kecewa|B1
+fr|A:nasional|B1
+fr|A:setia|B1
+fr|A:cukup|B1
+fr|A:positif|B1
+fr|A:negatif|B1
+fr|A:sensitif|B1
+fr|A:efektif|B1
+fr|A:buatan|B1
+fr|A:lokal|B1
+fr|A:tepat|B1
+fr|O:menurut|B1
+fr|O:terus-menerus|B1
+fr|O:kecuali|B1
+es|N:lingkungan|B1
+es|N:keputusan|B1
+es|N:pengetahuan|B1
+es|N:pemerintah|B1
+es|N:tradisi|B1
+es|N:bahaya|B1
+es|N:perkembangan|B1
+es|N:keuntungan|B1
+es|N:kerugian|B1
+es|N:tanggung jawab|B1
+es|N:penyebab|B1
+es|N:pajak|B1
+es|N:asuransi|B1
+es|N:kontrak|B1
+es|N:situasi|B1
+es|N:usaha|B1
+es|N:pilihan|B1
+es|N:persahabatan|B1
+es|N:perhatian|B1
+es|N:kesan|B1
+es|N:generasi|B1
+es|N:pertanian|B1
+es|N:energi|B1
+es|N:kejahatan|B1
+es|N:penghasilan|B1
+es|N:metode|B1
+es|N:sikap|B1
+es|N:bukti|B1
+es|N:kemajuan|B1
+es|N:beasiswa|B1
+es|N:kesimpulan|B1
+es|V:membandingkan|B1
+es|V:menghindari|B1
+es|V:menghancurkan|B1
+es|V:mengumumkan|B1
+es|V:membagi|B1
+es|V:melindungi|B1
+es|V:mengeluh|B1
+es|V:merekomendasikan|B1
+es|V:menciptakan|B1
+es|V:membuktikan|B1
+es|V:memperingatkan|B1
+es|V:berjanji|B1
+es|V:mengembangkan|B1
+es|V:bereaksi|B1
+es|V:menghubungkan|B1
+es|V:membatasi|B1
+es|V:menerbitkan|B1
+es|V:mewakili|B1
+es|V:menghasilkan|B1
+es|V:mencegah|B1
+es|V:mengatasi|B1
+es|V:menerjemahkan|B1
+es|V:memeriksa|B1
+es|V:mengusulkan|B1
+es|V:menganalisis|B1
+es|V:mengenali|B1
+es|V:menyadari|B1
+es|A:resmi|B1
+es|A:jujur|B1
+es|A:praktis|B1
+es|A:berani|B1
+es|A:pribadi|B1
+es|A:mandiri|B1
+es|A:internasional|B1
+es|A:kecewa|B1
+es|A:nasional|B1
+es|A:cukup|B1
+es|A:positif|B1
+es|A:negatif|B1
+es|A:sensitif|B1
+es|A:efektif|B1
+es|A:buatan|B1
+es|A:tepat|B1
+es|O:terus-menerus|B1
+es|O:kecuali|B1
+ko|N:lingkungan|TOPIK 3
+ko|N:keputusan|TOPIK 3
+ko|N:pengetahuan|TOPIK 3
+ko|N:pemerintah|TOPIK 3
+ko|N:tradisi|TOPIK 3
+ko|N:bahaya|TOPIK 3
+ko|N:perkembangan|TOPIK 3
+ko|N:keuntungan|TOPIK 3
+ko|N:kerugian|TOPIK 3
+ko|N:tanggung jawab|TOPIK 3
+ko|N:penyebab|TOPIK 3
+ko|N:pajak|TOPIK 3
+ko|N:asuransi|TOPIK 3
+ko|N:kontrak|TOPIK 3
+ko|N:kemampuan|TOPIK 3
+ko|N:situasi|TOPIK 3
+ko|N:usaha|TOPIK 3
+ko|N:pilihan|TOPIK 3
+ko|N:persahabatan|TOPIK 3
+ko|N:kesan|TOPIK 3
+ko|N:generasi|TOPIK 3
+ko|N:pertanian|TOPIK 3
+ko|N:energi|TOPIK 3
+ko|N:kejahatan|TOPIK 3
+ko|N:penghasilan|TOPIK 3
+ko|N:sikap|TOPIK 3
+ko|N:bukti|TOPIK 3
+ko|N:beasiswa|TOPIK 3
+ko|N:kesimpulan|TOPIK 3
+ko|V:membandingkan|TOPIK 3
+ko|V:menghindari|TOPIK 3
+ko|V:mengumumkan|TOPIK 3
+ko|V:melindungi|TOPIK 3
+ko|V:mengeluh|TOPIK 3
+ko|V:merekomendasikan|TOPIK 3
+ko|V:membuktikan|TOPIK 3
+ko|V:memperingatkan|TOPIK 3
+ko|V:berjanji|TOPIK 3
+ko|V:mengembangkan|TOPIK 3
+ko|V:bereaksi|TOPIK 3
+ko|V:menghubungkan|TOPIK 3
+ko|V:membatasi|TOPIK 3
+ko|V:menerbitkan|TOPIK 3
+ko|V:mewakili|TOPIK 3
+ko|V:menghasilkan|TOPIK 3
+ko|V:mencegah|TOPIK 3
+ko|V:mengatasi|TOPIK 3
+ko|V:menerjemahkan|TOPIK 3
+ko|V:memeriksa|TOPIK 3
+ko|V:mengusulkan|TOPIK 3
+ko|V:menganalisis|TOPIK 3
+ko|V:mengenali|TOPIK 3
+ko|V:menyadari|TOPIK 3
+ko|A:jujur|TOPIK 3
+ko|A:praktis|TOPIK 3
+ko|A:berani|TOPIK 3
+ko|A:pribadi|TOPIK 3
+ko|A:positif|TOPIK 3
+ko|A:negatif|TOPIK 3
+ko|A:efektif|TOPIK 3
+ko|A:tepat|TOPIK 3
+ko|O:selain itu|TOPIK 3
+ko|O:terus-menerus|TOPIK 3
+ko|O:selamanya|TOPIK 3
+ru|N:keputusan|B1
+ru|N:pengetahuan|B1
+ru|N:pemerintah|B1
+ru|N:tradisi|B1
+ru|N:bahaya|B1
+ru|N:perkembangan|B1
+ru|N:kerugian|B1
+ru|N:tanggung jawab|B1
+ru|N:penyebab|B1
+ru|N:pajak|B1
+ru|N:asuransi|B1
+ru|N:kontrak|B1
+ru|N:kemampuan|B1
+ru|N:situasi|B1
+ru|N:pilihan|B1
+ru|N:persahabatan|B1
+ru|N:perhatian|B1
+ru|N:energi|B1
+ru|N:sikap|B1
+ru|N:beasiswa|B1
+ru|N:kesimpulan|B1
+ru|V:membandingkan|B1
+ru|V:mengumumkan|B1
+ru|V:membagi|B1
+ru|V:mengeluh|B1
+ru|V:menciptakan|B1
+ru|V:memperingatkan|B1
+ru|V:berjanji|B1
+ru|V:menghubungkan|B1
+ru|V:mewakili|B1
+ru|V:menghasilkan|B1
+ru|V:menerjemahkan|B1
+ru|V:memeriksa|B1
+ru|V:menganalisis|B1
+ru|A:resmi|B1
+ru|A:berani|B1
+ru|A:pribadi|B1
+ru|A:hemat|B1
+ru|A:internasional|B1
+ru|A:nasional|B1
+ru|A:cukup|B1
+ru|A:positif|B1
+ru|A:negatif|B1
+ru|A:efektif|B1
+ru|A:buatan|B1
+ru|A:tepat|B1
+ru|O:terus-menerus|B1
+ar|N:pemerintah|B1
+ar|N:tradisi|B1
+ar|N:bahaya|B1
+ar|N:kerugian|B1
+ar|N:tanggung jawab|B1
+ar|N:pajak|B1
+ar|N:asuransi|B1
+ar|N:situasi|B1
+ar|N:usaha|B1
+ar|N:perhatian|B1
+ar|N:kesan|B1
+ar|N:generasi|B1
+ar|N:pertanian|B1
+ar|N:energi|B1
+ar|N:kejahatan|B1
+ar|N:penghasilan|B1
+ar|N:sikap|B1
+ar|N:kemajuan|B1
+ar|N:beasiswa|B1
+ar|V:membandingkan|B1
+ar|V:menghindari|B1
+ar|V:mengumumkan|B1
+ar|V:memperingatkan|B1
+ar|V:berjanji|B1
+ar|V:menghubungkan|B1
+ar|V:mencegah|B1
+ar|V:mengusulkan|B1
+ar|A:resmi|B1
+ar|A:jujur|B1
+ar|A:praktis|B1
+ar|A:berani|B1
+ar|A:pribadi|B1
+ar|A:mandiri|B1
+ar|A:internasional|B1
+ar|A:sensitif|B1
+ar|A:efektif|B1
+ar|A:buatan|B1
+ar|O:menurut|B1
+ar|O:terus-menerus|B1
+ar|O:kecuali|B1
+pt|N:lingkungan|B1
+pt|N:keputusan|B1
+pt|N:pengetahuan|B1
+pt|N:pemerintah|B1
+pt|N:tradisi|B1
+pt|N:bahaya|B1
+pt|N:perkembangan|B1
+pt|N:keuntungan|B1
+pt|N:kerugian|B1
+pt|N:tanggung jawab|B1
+pt|N:penyebab|B1
+pt|N:pajak|B1
+pt|N:asuransi|B1
+pt|N:kontrak|B1
+pt|N:kemampuan|B1
+pt|N:situasi|B1
+pt|N:usaha|B1
+pt|N:pilihan|B1
+pt|N:persahabatan|B1
+pt|N:perhatian|B1
+pt|N:kesan|B1
+pt|N:generasi|B1
+pt|N:pertanian|B1
+pt|N:energi|B1
+pt|N:kejahatan|B1
+pt|N:penghasilan|B1
+pt|N:sikap|B1
+pt|N:kemajuan|B1
+pt|N:beasiswa|B1
+pt|N:kesimpulan|B1
+pt|V:membandingkan|B1
+pt|V:menghindari|B1
+pt|V:mengumumkan|B1
+pt|V:melindungi|B1
+pt|V:mengeluh|B1
+pt|V:merekomendasikan|B1
+pt|V:menciptakan|B1
+pt|V:berjanji|B1
+pt|V:mengembangkan|B1
+pt|V:bereaksi|B1
+pt|V:membatasi|B1
+pt|V:menerbitkan|B1
+pt|V:mewakili|B1
+pt|V:menghasilkan|B1
+pt|V:mencegah|B1
+pt|V:mengatasi|B1
+pt|V:menerjemahkan|B1
+pt|V:memeriksa|B1
+pt|V:mengusulkan|B1
+pt|V:menganalisis|B1
+pt|V:mengenali|B1
+pt|A:resmi|B1
+pt|A:jujur|B1
+pt|A:praktis|B1
+pt|A:berani|B1
+pt|A:pribadi|B1
+pt|A:mandiri|B1
+pt|A:internasional|B1
+pt|A:kecewa|B1
+pt|A:nasional|B1
+pt|A:positif|B1
+pt|A:negatif|B1
+pt|A:efektif|B1
+pt|A:buatan|B1
+pt|A:tepat|B1
+pt|O:terus-menerus|B1
+pt|O:kecuali|B1
+pt|V:membuktikan|B1
+pt|V:memperingatkan|B1
+pt|V:menghubungkan|B1
+tr|N:lingkungan|B1
+tr|N:keputusan|B1
+tr|N:pemerintah|B1
+tr|N:tradisi|B1
+tr|N:bahaya|B1
+tr|N:perkembangan|B1
+tr|N:keuntungan|B1
+tr|N:kerugian|B1
+tr|N:tanggung jawab|B1
+tr|N:pajak|B1
+tr|N:asuransi|B1
+tr|N:kontrak|B1
+tr|N:kemampuan|B1
+tr|N:situasi|B1
+tr|N:usaha|B1
+tr|N:pilihan|B1
+tr|N:persahabatan|B1
+tr|N:perhatian|B1
+tr|N:kesan|B1
+tr|N:generasi|B1
+tr|N:pertanian|B1
+tr|N:energi|B1
+tr|N:kejahatan|B1
+tr|N:penghasilan|B1
+tr|N:sikap|B1
+tr|N:bukti|B1
+tr|N:kemajuan|B1
+tr|N:beasiswa|B1
+tr|V:membandingkan|B1
+tr|V:menghindari|B1
+tr|V:mengumumkan|B1
+tr|V:melindungi|B1
+tr|V:mengeluh|B1
+tr|V:merekomendasikan|B1
+tr|V:menciptakan|B1
+tr|V:membuktikan|B1
+tr|V:memperingatkan|B1
+tr|V:berjanji|B1
+tr|V:mengembangkan|B1
+tr|V:bereaksi|B1
+tr|V:menghubungkan|B1
+tr|V:membatasi|B1
+tr|V:menerbitkan|B1
+tr|V:mewakili|B1
+tr|V:mencegah|B1
+tr|V:mengatasi|B1
+tr|V:menerjemahkan|B1
+tr|V:memeriksa|B1
+tr|V:menganalisis|B1
+tr|A:resmi|B1
+tr|A:jujur|B1
+tr|A:praktis|B1
+tr|A:berani|B1
+tr|A:pribadi|B1
+tr|A:mandiri|B1
+tr|A:internasional|B1
+tr|A:nasional|B1
+tr|A:positif|B1
+tr|A:negatif|B1
+tr|A:efektif|B1
+tr|A:buatan|B1
+tr|A:tepat|B1
+tr|O:terus-menerus|B1
+tr|O:kecuali|B1
+tl|N:lingkungan|B1
+tl|N:keputusan|B1
+tl|N:pengetahuan|B1
+tl|N:pemerintah|B1
+tl|N:tradisi|B1
+tl|N:bahaya|B1
+tl|N:perkembangan|B1
+tl|N:keuntungan|B1
+tl|N:kerugian|B1
+tl|N:tanggung jawab|B1
+tl|N:penyebab|B1
+tl|N:pajak|B1
+tl|N:asuransi|B1
+tl|N:kontrak|B1
+tl|N:kemampuan|B1
+tl|N:situasi|B1
+tl|N:usaha|B1
+tl|N:pilihan|B1
+tl|N:persahabatan|B1
+tl|N:perhatian|B1
+tl|N:kesan|B1
+tl|N:generasi|B1
+tl|N:pertanian|B1
+tl|N:energi|B1
+tl|N:kejahatan|B1
+tl|N:penghasilan|B1
+tl|N:bukti|B1
+tl|N:kemajuan|B1
+tl|N:kesimpulan|B1
+tl|V:membandingkan|B1
+tl|V:menghindari|B1
+tl|V:mengumumkan|B1
+tl|V:melindungi|B1
+tl|V:mengeluh|B1
+tl|V:merekomendasikan|B1
+tl|V:menciptakan|B1
+tl|V:membuktikan|B1
+tl|V:memperingatkan|B1
+tl|V:berjanji|B1
+tl|V:bereaksi|B1
+tl|V:membatasi|B1
+tl|V:mencegah|B1
+tl|V:menerjemahkan|B1
+tl|V:memeriksa|B1
+tl|V:mengusulkan|B1
+tl|A:resmi|B1
+tl|A:jujur|B1
+tl|A:praktis|B1
+tl|A:berani|B1
+tl|A:pribadi|B1
+tl|A:mandiri|B1
+tl|A:internasional|B1
+tl|A:nasional|B1
+tl|A:positif|B1
+tl|A:negatif|B1
+tl|A:efektif|B1
+tl|A:buatan|B1
+tl|O:terus-menerus|B1
+tl|O:kecuali|B1
+fr|V:menggigit|B1
+fr|V:membakar|B1
+fr|V:mengganggu|B1
+fr|V:menipu|B1
+fr|V:menyerah|B1
+fr|V:merobek|B1
+fr|V:melaporkan|B1
+fr|V:meniup|B1
+fr|V:memimpin|B1
+fr|V:memberi makan|B1
+fr|V:memperoleh|B1
+fr|V:mengkritik|B1
+fr|V:menutupi|B1
+fr|V:menggali|B1
+fr|V:mengejar|B1
+fr|V:menghargai|B1
+fr|V:bertepuk tangan|B1
+fr|V:menderita|B1
+fr|V:memanaskan|B1
+fr|V:melarikan diri|B1
+fr|V:meniru|B1
+fr|V:mengatur|B1
+fr|V:melayani|B1
+fr|V:bersandar|B1
+fr|V:memindahkan|B1
+fr|V:bersantai|B1
+fr|V:menemani|B1
+fr|V:bertahan hidup|B1
+fr|V:mengungkapkan|B1
+fr|V:menentang|B1
+fr|V:termasuk|B1
+fr|V:menyalahkan|B1
+fr|V:memaksa|B1
+fr|V:menganggap|B1
+fr|V:memperlakukan|B1
+fr|V:mendekati|B1
+fr|V:meledak|B1
+fr|N:kendaraan|B1
+fr|N:tenda|B1
+fr|N:ban|B1
+fr|N:bakat|B1
+fr|N:keberanian|B1
+fr|N:lembah|B1
+fr|N:efek|B1
+fr|N:operasi|B1
+fr|N:pengeluaran|B1
+fr|N:prinsip|B1
+fr|N:benang|B1
+fr|N:jarum|B1
+fr|N:tema|B1
+fr|N:pengumuman|B1
+fr|N:pemuda|B1
+fr|N:musuh|B1
+fr|N:samudra|B1
+fr|N:gunung berapi|B1
+fr|N:penyair|B1
+fr|N:ketinggian|B1
+fr|N:rata-rata|B1
+fr|N:mikrofon|B1
+fr|N:anggaran|B1
+fr|N:motivasi|B1
+fr|N:laboratorium|B1
+fr|N:fenomena|B1
+fr|N:presiden|B1
+fr|N:kesabaran|B1
+fr|N:tepi|B1
+fr|N:keluhan|B1
+fr|N:struktur|B1
+fr|N:pinggiran kota|B1
+fr|N:kemenangan|B1
+fr|N:penemuan|B1
+fr|N:robot|B1
+fr|N:peraturan|B1
+fr|N:model|B1
+fr|N:berat badan|B1
+fr|N:serigala|B1
+fr|N:perbatasan|B1
+fr|N:wol|B1
+fr|N:kematian|B1
+fr|N:sayap|B1
+fr|N:petualangan|B1
+fr|N:tebing|B1
+fr|N:oven|B1
+fr|N:penjara|B1
+fr|N:steker|B1
+fr|N:alis|B1
+fr|N:simbol|B1
+fr|N:bahan bakar|B1
+fr|N:detail|B1
+fr|N:izin|B1
+fr|N:juara|B1
+fr|N:humor|B1
+fr|N:fungsi|B1
+fr|N:fasilitas|B1
+fr|N:perangkat|B1
+fr|N:pinjaman|B1
+fr|N:kedalaman|B1
+fr|N:kapten|B1
+fr|N:kritik|B1
+fr|N:ekspresi|B1
+fr|N:gaya|B1
+fr|N:beban|B1
+fr|N:posisi|B1
+fr|N:kecerdasan|B1
+fr|N:konflik|B1
+fr|N:upacara|B1
+fr|N:batas|B1
+fr|N:perbandingan|B1
+fr|N:reaksi|B1
+fr|N:napas|B1
+fr|N:rasa ingin tahu|B1
+fr|A:datar|B1
+fr|A:hidup|B1
+fr|A:seluruh|B1
+fr|A:bersalah|B1
+fr|A:curam|B1
+fr|A:misterius|B1
+fr|A:gila|B1
+fr|A:masuk akal|B1
+fr|A:liar|B1
+es|V:membungkus|B1
+es|V:menggigit|B1
+es|V:membakar|B1
+es|V:mengganggu|B1
+es|V:menipu|B1
+es|V:menyerah|B1
+es|V:merobek|B1
+es|V:melaporkan|B1
+es|V:meniup|B1
+es|V:memimpin|B1
+es|V:memberi makan|B1
+es|V:memperoleh|B1
+es|V:mengkritik|B1
+es|V:menutupi|B1
+es|V:menggali|B1
+es|V:mengejar|B1
+es|V:menggabungkan|B1
+es|V:menghargai|B1
+es|V:berkeringat|B1
+es|V:bertepuk tangan|B1
+es|V:menderita|B1
+es|V:memanaskan|B1
+es|V:melarikan diri|B1
+es|V:meniru|B1
+es|V:mengatur|B1
+es|V:merencanakan|B1
+es|V:mengunci|B1
+es|V:mengangguk|B1
+es|V:bersandar|B1
+es|V:memindahkan|B1
+es|V:bersantai|B1
+es|V:bertahan hidup|B1
+es|V:mendidik|B1
+es|V:mengungkapkan|B1
+es|V:menentang|B1
+es|V:memanfaatkan|B1
+es|V:termasuk|B1
+es|V:menyediakan|B1
+es|V:memaksa|B1
+es|V:menganggap|B1
+es|V:memperlakukan|B1
+es|V:mendekati|B1
+es|V:meledak|B1
+es|N:kendaraan|B1
+es|N:tenda|B1
+es|N:ban|B1
+es|N:bakat|B1
+es|N:keberanian|B1
+es|N:kotak surat|B1
+es|N:lembah|B1
+es|N:efek|B1
+es|N:operasi|B1
+es|N:pengeluaran|B1
+es|N:baterai|B1
+es|N:pengecualian|B1
+es|N:bab|B1
+es|N:utang|B1
+es|N:benang|B1
+es|N:kata sandi|B1
+es|N:jarum|B1
+es|N:korek api|B1
+es|N:paku|B1
+es|N:pemuda|B1
+es|N:musuh|B1
+es|N:akar|B1
+es|N:samudra|B1
+es|N:penyair|B1
+es|N:ketinggian|B1
+es|N:rata-rata|B1
+es|N:mikrofon|B1
+es|N:anggaran|B1
+es|N:mayoritas|B1
+es|N:motivasi|B1
+es|N:teori|B1
+es|N:laboratorium|B1
+es|N:fenomena|B1
+es|N:lingkaran|B1
+es|N:presiden|B1
+es|N:kesabaran|B1
+es|N:tepi|B1
+es|N:keluhan|B1
+es|N:struktur|B1
+es|N:pinggiran kota|B1
+es|N:kemenangan|B1
+es|N:pertumbuhan|B1
+es|N:penemuan|B1
+es|N:robot|B1
+es|N:visa|B1
+es|N:peraturan|B1
+es|N:model|B1
+es|N:wajan|B1
+es|N:taman bermain|B1
+es|N:serigala|B1
+es|N:manajer|B1
+es|N:kepercayaan diri|B1
+es|N:perbatasan|B1
+es|N:perawatan|B1
+es|N:wol|B1
+es|N:kematian|B1
+es|N:sayap|B1
+es|N:petualangan|B1
+es|N:tebing|B1
+es|N:pernyataan|B1
+es|N:oven|B1
+es|N:penjara|B1
+es|N:alis|B1
+es|N:tuan rumah|B1
+es|N:simbol|B1
+es|N:bahan bakar|B1
+es|N:pahlawan|B1
+es|N:izin|B1
+es|N:juara|B1
+es|N:humor|B1
+es|N:fungsi|B1
+es|N:fasilitas|B1
+es|N:pinjaman|B1
+es|N:kedalaman|B1
+es|N:persetujuan|B1
+es|N:kapten|B1
+es|N:kritik|B1
+es|N:pengiriman|B1
+es|N:gaya|B1
+es|N:beban|B1
+es|N:posisi|B1
+es|N:kecerdasan|B1
+es|N:konflik|B1
+es|N:upacara|B1
+es|N:batas|B1
+es|N:jiwa|B1
+es|N:perbandingan|B1
+es|N:napas|B1
+es|N:rasa ingin tahu|B1
+es|A:rapi|B1
+es|A:hidup|B1
+es|A:dangkal|B1
+es|A:tajam|B1
+es|A:cemas|B1
+es|A:sangat besar|B1
+es|A:seluruh|B1
+es|A:bersalah|B1
+es|A:misterius|B1
+es|A:gila|B1
+es|A:damai|B1
+es|A:masuk akal|B1
+es|A:liar|B1
+es|A:memalukan|B1
+ko|V:membungkus|TOPIK 3
+ko|V:menggigit|TOPIK 3
+ko|V:membakar|TOPIK 3
+ko|V:mengganggu|TOPIK 3
+ko|V:menyapu|TOPIK 3
+ko|V:menipu|TOPIK 3
+ko|V:menyerah|TOPIK 3
+ko|V:merobek|TOPIK 3
+ko|V:melaporkan|TOPIK 3
+ko|V:memutar|TOPIK 3
+ko|V:berdarah|TOPIK 3
+ko|V:mengetuk|TOPIK 3
+ko|V:memimpin|TOPIK 3
+ko|V:memberi makan|TOPIK 3
+ko|V:memperoleh|TOPIK 3
+ko|V:mengkritik|TOPIK 3
+ko|V:menghukum|TOPIK 3
+ko|V:menunda|TOPIK 3
+ko|V:menutupi|TOPIK 3
+ko|V:menggali|TOPIK 3
+ko|V:menggaruk|TOPIK 3
+ko|V:mengejar|TOPIK 3
+ko|V:menggabungkan|TOPIK 3
+ko|V:menghargai|TOPIK 3
+ko|V:berkeringat|TOPIK 3
+ko|V:bertepuk tangan|TOPIK 3
+ko|V:menderita|TOPIK 3
+ko|V:menelan|TOPIK 3
+ko|V:memanaskan|TOPIK 3
+ko|V:melarikan diri|TOPIK 3
+ko|V:meniru|TOPIK 3
+ko|V:merancang|TOPIK 3
+ko|V:merencanakan|TOPIK 3
+ko|V:mengunci|TOPIK 3
+ko|V:menghilang|TOPIK 3
+ko|V:mengangguk|TOPIK 3
+ko|V:bersandar|TOPIK 3
+ko|V:memindahkan|TOPIK 3
+ko|V:melamar|TOPIK 3
+ko|V:menguap|TOPIK 3
+ko|V:menyelidiki|TOPIK 3
+ko|V:bertahan hidup|TOPIK 3
+ko|V:memperluas|TOPIK 3
+ko|V:mendidik|TOPIK 3
+ko|V:mengungkapkan|TOPIK 3
+ko|V:menentang|TOPIK 3
+ko|V:memanfaatkan|TOPIK 3
+ko|V:termasuk|TOPIK 3
+ko|V:menyediakan|TOPIK 3
+ko|V:memaksa|TOPIK 3
+ko|V:menatap|TOPIK 3
+ko|V:menganggap|TOPIK 3
+ko|V:memperlakukan|TOPIK 3
+ko|V:mendekati|TOPIK 3
+ko|V:meledak|TOPIK 3
+ko|N:kendaraan|TOPIK 3
+ko|N:bakat|TOPIK 3
+ko|N:keberanian|TOPIK 3
+ko|N:kotak surat|TOPIK 3
+ko|N:lembah|TOPIK 3
+ko|N:proses|TOPIK 3
+ko|N:efek|TOPIK 3
+ko|N:operasi|TOPIK 3
+ko|N:pengeluaran|TOPIK 3
+ko|N:baterai|TOPIK 3
+ko|N:otot|TOPIK 3
+ko|N:pengecualian|TOPIK 3
+ko|N:prosedur|TOPIK 3
+ko|N:puncak|TOPIK 3
+ko|N:prinsip|TOPIK 3
+ko|N:saraf|TOPIK 3
+ko|N:vitamin|TOPIK 3
+ko|N:utang|TOPIK 3
+ko|N:suntikan|TOPIK 3
+ko|N:benang|TOPIK 3
+ko|N:anting|TOPIK 3
+ko|N:waktu luang|TOPIK 3
+ko|N:kata sandi|TOPIK 3
+ko|N:jarum|TOPIK 3
+ko|N:tema|TOPIK 3
+ko|N:ruang bawah tanah|TOPIK 3
+ko|N:ekspor|TOPIK 3
+ko|N:pemuda|TOPIK 3
+ko|N:musuh|TOPIK 3
+ko|N:akar|TOPIK 3
+ko|N:kekurangan|TOPIK 3
+ko|N:lawan|TOPIK 3
+ko|N:kualifikasi|TOPIK 3
+ko|N:penyair|TOPIK 3
+ko|N:ketinggian|TOPIK 3
+ko|N:rata-rata|TOPIK 3
+ko|N:mikrofon|TOPIK 3
+ko|N:anggaran|TOPIK 3
+ko|N:mayoritas|TOPIK 3
+ko|N:sinyal|TOPIK 3
+ko|N:motivasi|TOPIK 3
+ko|N:teori|TOPIK 3
+ko|N:fenomena|TOPIK 3
+ko|N:presiden|TOPIK 3
+ko|N:cuka|TOPIK 3
+ko|N:dukungan|TOPIK 3
+ko|N:keluhan|TOPIK 3
+ko|N:struktur|TOPIK 3
+ko|N:pinggiran kota|TOPIK 3
+ko|N:kemenangan|TOPIK 3
+ko|N:pertumbuhan|TOPIK 3
+ko|N:penemuan|TOPIK 3
+ko|N:robot|TOPIK 3
+ko|N:visa|TOPIK 3
+ko|N:model|TOPIK 3
+ko|N:berat badan|TOPIK 3
+ko|N:kolam|TOPIK 3
+ko|N:wajan|TOPIK 3
+ko|N:taman bermain|TOPIK 3
+ko|N:paus|TOPIK 3
+ko|N:kepercayaan diri|TOPIK 3
+ko|N:kuliah|TOPIK 3
+ko|N:perawatan|TOPIK 3
+ko|N:kematian|TOPIK 3
+ko|N:sayap|TOPIK 3
+ko|N:petualangan|TOPIK 3
+ko|N:kalkulator|TOPIK 3
+ko|N:oven|TOPIK 3
+ko|N:penjara|TOPIK 3
+ko|N:alis|TOPIK 3
+ko|N:bulu mata|TOPIK 3
+ko|N:tekanan|TOPIK 3
+ko|N:pemandu wisata|TOPIK 3
+ko|N:simbol|TOPIK 3
+ko|N:pahlawan|TOPIK 3
+ko|N:izin|TOPIK 3
+ko|N:juara|TOPIK 3
+ko|N:humor|TOPIK 3
+ko|N:kampus|TOPIK 3
+ko|N:fungsi|TOPIK 3
+ko|N:media|TOPIK 3
+ko|N:fasilitas|TOPIK 3
+ko|N:pinjaman|TOPIK 3
+ko|N:kedalaman|TOPIK 3
+ko|N:impor|TOPIK 3
+ko|N:persetujuan|TOPIK 3
+ko|N:kritik|TOPIK 3
+ko|N:pengiriman|TOPIK 3
+ko|N:ekspresi|TOPIK 3
+ko|N:gaya|TOPIK 3
+ko|N:beban|TOPIK 3
+ko|N:data|TOPIK 3
+ko|N:posisi|TOPIK 3
+ko|N:kecerdasan|TOPIK 3
+ko|N:konflik|TOPIK 3
+ko|N:upacara|TOPIK 3
+ko|N:batas|TOPIK 3
+ko|N:jiwa|TOPIK 3
+ko|N:faktor|TOPIK 3
+ko|N:perbandingan|TOPIK 3
+ko|N:reaksi|TOPIK 3
+ko|N:napas|TOPIK 3
+ko|N:rasa ingin tahu|TOPIK 3
+ko|A:rapi|TOPIK 3
+ko|A:dangkal|TOPIK 3
+ko|A:tajam|TOPIK 3
+ko|A:ceroboh|TOPIK 3
+ko|A:cemas|TOPIK 3
+ko|A:sangat besar|TOPIK 3
+ko|A:misterius|TOPIK 3
+ko|A:damai|TOPIK 3
+ko|A:masuk akal|TOPIK 3
+ko|A:memalukan|TOPIK 3
+ko|O:diam-diam|TOPIK 3
+ru|V:membungkus|B1
+ru|V:mengganggu|B1
+ru|V:menipu|B1
+ru|V:memutar|B1
+ru|V:mendarat|B1
+ru|V:mengetuk|B1
+ru|V:berbisik|B1
+ru|V:memberi makan|B1
+ru|V:mengerem|B1
+ru|V:menggali|B1
+ru|V:berjuang|B1
+ru|V:berkeringat|B1
+ru|V:bertepuk tangan|B1
+ru|V:menderita|B1
+ru|V:memanaskan|B1
+ru|V:melarikan diri|B1
+ru|V:merencanakan|B1
+ru|V:mengunci|B1
+ru|V:menghilang|B1
+ru|V:mengangguk|B1
+ru|V:bersantai|B1
+ru|V:mengungkapkan|B1
+ru|V:menentang|B1
+ru|V:memaksa|B1
+ru|V:memperlakukan|B1
+ru|V:mendekati|B1
+ru|V:meledak|B1
+ru|N:tenda|B1
+ru|N:bakat|B1
+ru|N:keberanian|B1
+ru|N:operasi|B1
+ru|N:baterai|B1
+ru|N:pengecualian|B1
+ru|N:bab|B1
+ru|N:teka-teki|B1
+ru|N:puncak|B1
+ru|N:vitamin|B1
+ru|N:suntikan|B1
+ru|N:benang|B1
+ru|N:kata sandi|B1
+ru|N:korek api|B1
+ru|N:pengumuman|B1
+ru|N:paku|B1
+ru|N:pemuda|B1
+ru|N:musuh|B1
+ru|N:akar|B1
+ru|N:samudra|B1
+ru|N:penerjemah|B1
+ru|N:penyair|B1
+ru|N:ketinggian|B1
+ru|N:mikrofon|B1
+ru|N:mayoritas|B1
+ru|N:lingkaran|B1
+ru|N:presiden|B1
+ru|N:kesabaran|B1
+ru|N:tepi|B1
+ru|N:keluhan|B1
+ru|N:pinggiran kota|B1
+ru|N:kemenangan|B1
+ru|N:pertumbuhan|B1
+ru|N:psikologi|B1
+ru|N:visa|B1
+ru|N:model|B1
+ru|N:kolam|B1
+ru|N:taman bermain|B1
+ru|N:serigala|B1
+ru|N:manajer|B1
+ru|N:kepercayaan diri|B1
+ru|N:perban|B1
+ru|N:perbatasan|B1
+ru|N:kuliah|B1
+ru|N:kematian|B1
+ru|N:sayap|B1
+ru|N:petualangan|B1
+ru|N:tebing|B1
+ru|N:pernyataan|B1
+ru|N:penjara|B1
+ru|N:burung beo|B1
+ru|N:alis|B1
+ru|N:bulu mata|B1
+ru|N:tuan rumah|B1
+ru|N:merek|B1
+ru|N:pemandu wisata|B1
+ru|N:pahlawan|B1
+ru|N:jas hujan|B1
+ru|N:izin|B1
+ru|N:juara|B1
+ru|N:humor|B1
+ru|N:kandang|B1
+ru|N:pinjaman|B1
+ru|N:kedalaman|B1
+ru|N:sutra|B1
+ru|N:persetujuan|B1
+ru|N:kapten|B1
+ru|N:pengiriman|B1
+ru|N:ekspresi|B1
+ru|N:posisi|B1
+ru|N:kecerdasan|B1
+ru|N:jiwa|B1
+ru|N:napas|B1
+ru|A:rapi|B1
+ru|A:dangkal|B1
+ru|A:sangat besar|B1
+ru|A:pelit|B1
+ru|A:seluruh|B1
+ru|A:bersalah|B1
+ru|A:misterius|B1
+ru|A:asli|B1
+ru|A:damai|B1
+ru|A:percaya diri|B1
+ru|A:liar|B1
+ru|O:selamanya|B1
+ar|V:membungkus|B1
+ar|V:menyapu|B1
+ar|V:mengetuk|B1
+ar|V:menghargai|B1
+ar|V:melarikan diri|B1
+ar|V:mengatur|B1
+ar|V:merencanakan|B1
+ar|V:melayani|B1
+ar|V:memindahkan|B1
+ar|V:menyelidiki|B1
+ar|V:termasuk|B1
+ar|V:menyediakan|B1
+ar|V:memperbarui|B1
+ar|V:menganggap|B1
+ar|V:memperlakukan|B1
+ar|N:kendaraan|B1
+ar|N:ban|B1
+ar|N:lembah|B1
+ar|N:operasi|B1
+ar|N:baterai|B1
+ar|N:pengecualian|B1
+ar|N:prosedur|B1
+ar|N:puncak|B1
+ar|N:prinsip|B1
+ar|N:saraf|B1
+ar|N:utang|B1
+ar|N:korek api|B1
+ar|N:pengumuman|B1
+ar|N:paku|B1
+ar|N:ekspor|B1
+ar|N:pemuda|B1
+ar|N:musuh|B1
+ar|N:akar|B1
+ar|N:samudra|B1
+ar|N:kekurangan|B1
+ar|N:penyair|B1
+ar|N:ketinggian|B1
+ar|N:rata-rata|B1
+ar|N:mikrofon|B1
+ar|N:anggaran|B1
+ar|N:mayoritas|B1
+ar|N:sinyal|B1
+ar|N:motivasi|B1
+ar|N:teori|B1
+ar|N:laboratorium|B1
+ar|N:fenomena|B1
+ar|N:lingkaran|B1
+ar|N:kesabaran|B1
+ar|N:tepi|B1
+ar|N:cuka|B1
+ar|N:keluhan|B1
+ar|N:struktur|B1
+ar|N:kemenangan|B1
+ar|N:pertumbuhan|B1
+ar|N:visa|B1
+ar|N:pencurian|B1
+ar|N:model|B1
+ar|N:kolam|B1
+ar|N:serigala|B1
+ar|N:kuliah|B1
+ar|N:perawatan|B1
+ar|N:kematian|B1
+ar|N:sayap|B1
+ar|N:petualangan|B1
+ar|N:pernyataan|B1
+ar|N:oven|B1
+ar|N:penjara|B1
+ar|N:cacing|B1
+ar|N:tuan rumah|B1
+ar|N:peralatan|B1
+ar|N:simbol|B1
+ar|N:bahan bakar|B1
+ar|N:pahlawan|B1
+ar|N:humor|B1
+ar|N:pinjaman|B1
+ar|N:kedalaman|B1
+ar|N:roket|B1
+ar|N:persetujuan|B1
+ar|N:kapten|B1
+ar|N:kritik|B1
+ar|N:ekspresi|B1
+ar|N:beban|B1
+ar|N:kecerdasan|B1
+ar|N:konflik|B1
+ar|N:perbandingan|B1
+ar|N:napas|B1
+ar|A:rapi|B1
+ar|A:tajam|B1
+ar|A:cemas|B1
+ar|A:sangat besar|B1
+ar|A:seluruh|B1
+ar|A:gila|B1
+ar|A:asli|B1
+ar|A:damai|B1
+ar|A:masuk akal|B1
+ar|A:liar|B1
+ar|A:memalukan|B1
+ar|A:kejam|B1
+pt|V:membungkus|B1
+pt|V:menggigit|B1
+pt|V:membakar|B1
+pt|V:mengganggu|B1
+pt|V:menipu|B1
+pt|V:menyerah|B1
+pt|V:merobek|B1
+pt|V:melaporkan|B1
+pt|V:memutar|B1
+pt|V:meniup|B1
+pt|V:memimpin|B1
+pt|V:memberi makan|B1
+pt|V:memperoleh|B1
+pt|V:mengkritik|B1
+pt|V:menutupi|B1
+pt|V:menggali|B1
+pt|V:mengejar|B1
+pt|V:menghargai|B1
+pt|V:berkeringat|B1
+pt|V:bertepuk tangan|B1
+pt|V:menderita|B1
+pt|V:memanaskan|B1
+pt|V:melarikan diri|B1
+pt|V:meniru|B1
+pt|V:mengatur|B1
+pt|V:merencanakan|B1
+pt|V:mengunci|B1
+pt|V:melayani|B1
+pt|V:mengangguk|B1
+pt|V:bersandar|B1
+pt|V:memindahkan|B1
+pt|V:bersantai|B1
+pt|V:bertahan hidup|B1
+pt|V:mendidik|B1
+pt|V:mengungkapkan|B1
+pt|V:menentang|B1
+pt|V:termasuk|B1
+pt|V:menyediakan|B1
+pt|V:memaksa|B1
+pt|V:menganggap|B1
+pt|V:memperlakukan|B1
+pt|V:mendekati|B1
+pt|V:meledak|B1
+pt|N:kendaraan|B1
+pt|N:tenda|B1
+pt|N:ban|B1
+pt|N:bakat|B1
+pt|N:keberanian|B1
+pt|N:kotak surat|B1
+pt|N:lembah|B1
+pt|N:efek|B1
+pt|N:operasi|B1
+pt|N:pengeluaran|B1
+pt|N:baterai|B1
+pt|N:pengecualian|B1
+pt|N:bab|B1
+pt|N:puncak|B1
+pt|N:prinsip|B1
+pt|N:utang|B1
+pt|N:benang|B1
+pt|N:kata sandi|B1
+pt|N:jarum|B1
+pt|N:tema|B1
+pt|N:korek api|B1
+pt|N:paku|B1
+pt|N:pemuda|B1
+pt|N:musuh|B1
+pt|N:akar|B1
+pt|N:samudra|B1
+pt|N:kekurangan|B1
+pt|N:penyair|B1
+pt|N:ketinggian|B1
+pt|N:rata-rata|B1
+pt|N:mikrofon|B1
+pt|N:anggaran|B1
+pt|N:mayoritas|B1
+pt|N:motivasi|B1
+pt|N:teori|B1
+pt|N:laboratorium|B1
+pt|N:fenomena|B1
+pt|N:lingkaran|B1
+pt|N:presiden|B1
+pt|N:kesabaran|B1
+pt|N:tepi|B1
+pt|N:keluhan|B1
+pt|N:struktur|B1
+pt|N:pinggiran kota|B1
+pt|N:kemenangan|B1
+pt|N:pertumbuhan|B1
+pt|N:penemuan|B1
+pt|N:robot|B1
+pt|N:visa|B1
+pt|N:model|B1
+pt|N:kolam|B1
+pt|N:wajan|B1
+pt|N:taman bermain|B1
+pt|N:serigala|B1
+pt|N:manajer|B1
+pt|N:kepercayaan diri|B1
+pt|N:perbatasan|B1
+pt|N:kuliah|B1
+pt|N:perawatan|B1
+pt|N:wol|B1
+pt|N:kematian|B1
+pt|N:sayap|B1
+pt|N:petualangan|B1
+pt|N:tebing|B1
+pt|N:pernyataan|B1
+pt|N:oven|B1
+pt|N:penjara|B1
+pt|N:alis|B1
+pt|N:tuan rumah|B1
+pt|N:simbol|B1
+pt|N:bahan bakar|B1
+pt|N:pahlawan|B1
+pt|N:izin|B1
+pt|N:juara|B1
+pt|N:humor|B1
+pt|N:fungsi|B1
+pt|N:fasilitas|B1
+pt|N:pinjaman|B1
+pt|N:kedalaman|B1
+pt|N:persetujuan|B1
+pt|N:kapten|B1
+pt|N:kritik|B1
+pt|N:pengiriman|B1
+pt|N:ekspresi|B1
+pt|N:gaya|B1
+pt|N:beban|B1
+pt|N:posisi|B1
+pt|N:kecerdasan|B1
+pt|N:konflik|B1
+pt|N:upacara|B1
+pt|N:batas|B1
+pt|N:jiwa|B1
+pt|N:perbandingan|B1
+pt|N:napas|B1
+pt|N:rasa ingin tahu|B1
+pt|A:rapi|B1
+pt|A:dangkal|B1
+pt|A:tajam|B1
+pt|A:cemas|B1
+pt|A:sangat besar|B1
+pt|A:seluruh|B1
+pt|A:bersalah|B1
+pt|A:misterius|B1
+pt|A:gila|B1
+pt|A:damai|B1
+pt|A:masuk akal|B1
+pt|A:liar|B1
+pt|A:memalukan|B1
+tr|V:membungkus|B1
+tr|V:menggigit|B1
+tr|V:membakar|B1
+tr|V:mengganggu|B1
+tr|V:menipu|B1
+tr|V:menyerah|B1
+tr|V:merobek|B1
+tr|V:melaporkan|B1
+tr|V:memutar|B1
+tr|V:meniup|B1
+tr|V:mengetuk|B1
+tr|V:memimpin|B1
+tr|V:memberi makan|B1
+tr|V:mengkritik|B1
+tr|V:menutupi|B1
+tr|V:menggali|B1
+tr|V:mengejar|B1
+tr|V:menggabungkan|B1
+tr|V:menghargai|B1
+tr|V:berkeringat|B1
+tr|V:bertepuk tangan|B1
+tr|V:menderita|B1
+tr|V:memanaskan|B1
+tr|V:melarikan diri|B1
+tr|V:meniru|B1
+tr|V:mengatur|B1
+tr|V:merencanakan|B1
+tr|V:mengunci|B1
+tr|V:melayani|B1
+tr|V:mengangguk|B1
+tr|V:bersandar|B1
+tr|V:bersantai|B1
+tr|V:bertahan hidup|B1
+tr|V:mendidik|B1
+tr|V:mengungkapkan|B1
+tr|V:menentang|B1
+tr|V:memanfaatkan|B1
+tr|V:termasuk|B1
+tr|V:menyediakan|B1
+tr|V:memaksa|B1
+tr|V:memperlakukan|B1
+tr|V:mendekati|B1
+tr|V:meledak|B1
+tr|N:kendaraan|B1
+tr|N:tenda|B1
+tr|N:ban|B1
+tr|N:keberanian|B1
+tr|N:kotak surat|B1
+tr|N:lembah|B1
+tr|N:efek|B1
+tr|N:operasi|B1
+tr|N:pengeluaran|B1
+tr|N:baterai|B1
+tr|N:pengecualian|B1
+tr|N:puncak|B1
+tr|N:prinsip|B1
+tr|N:utang|B1
+tr|N:benang|B1
+tr|N:kata sandi|B1
+tr|N:korek api|B1
+tr|N:pengumuman|B1
+tr|N:paku|B1
+tr|N:pemuda|B1
+tr|N:musuh|B1
+tr|N:akar|B1
+tr|N:samudra|B1
+tr|N:kekurangan|B1
+tr|N:penyair|B1
+tr|N:ketinggian|B1
+tr|N:rata-rata|B1
+tr|N:mikrofon|B1
+tr|N:anggaran|B1
+tr|N:mayoritas|B1
+tr|N:sinyal|B1
+tr|N:motivasi|B1
+tr|N:teori|B1
+tr|N:laboratorium|B1
+tr|N:fenomena|B1
+tr|N:presiden|B1
+tr|N:kesabaran|B1
+tr|N:tepi|B1
+tr|N:keluhan|B1
+tr|N:struktur|B1
+tr|N:pinggiran kota|B1
+tr|N:kemenangan|B1
+tr|N:pertumbuhan|B1
+tr|N:penemuan|B1
+tr|N:robot|B1
+tr|N:visa|B1
+tr|N:model|B1
+tr|N:kolam|B1
+tr|N:wajan|B1
+tr|N:taman bermain|B1
+tr|N:serigala|B1
+tr|N:manajer|B1
+tr|N:kepercayaan diri|B1
+tr|N:perbatasan|B1
+tr|N:perawatan|B1
+tr|N:wol|B1
+tr|N:kematian|B1
+tr|N:sayap|B1
+tr|N:petualangan|B1
+tr|N:tebing|B1
+tr|N:pernyataan|B1
+tr|N:penjara|B1
+tr|N:alis|B1
+tr|N:simbol|B1
+tr|N:bahan bakar|B1
+tr|N:pahlawan|B1
+tr|N:izin|B1
+tr|N:juara|B1
+tr|N:humor|B1
+tr|N:fungsi|B1
+tr|N:fasilitas|B1
+tr|N:pinjaman|B1
+tr|N:kedalaman|B1
+tr|N:persetujuan|B1
+tr|N:kapten|B1
+tr|N:kritik|B1
+tr|N:pengiriman|B1
+tr|N:ekspresi|B1
+tr|N:gaya|B1
+tr|N:beban|B1
+tr|N:posisi|B1
+tr|N:kecerdasan|B1
+tr|N:konflik|B1
+tr|N:upacara|B1
+tr|N:jiwa|B1
+tr|N:perbandingan|B1
+tr|N:napas|B1
+tr|N:rasa ingin tahu|B1
+tr|A:rapi|B1
+tr|A:dangkal|B1
+tr|A:tajam|B1
+tr|A:sangat besar|B1
+tr|A:seluruh|B1
+tr|A:bersalah|B1
+tr|A:misterius|B1
+tr|A:gila|B1
+tr|A:damai|B1
+tr|A:masuk akal|B1
+tr|A:liar|B1
+tr|A:memalukan|B1
+tl|V:membungkus|B1
+tl|V:menggigit|B1
+tl|V:membakar|B1
+tl|V:mengganggu|B1
+tl|V:menipu|B1
+tl|V:menyerah|B1
+tl|V:merobek|B1
+tl|V:melaporkan|B1
+tl|V:memutar|B1
+tl|V:meniup|B1
+tl|V:mengetuk|B1
+tl|V:memimpin|B1
+tl|V:memberi makan|B1
+tl|V:memperoleh|B1
+tl|V:mengkritik|B1
+tl|V:menutupi|B1
+tl|V:menggali|B1
+tl|V:mengejar|B1
+tl|V:menggabungkan|B1
+tl|V:menghargai|B1
+tl|V:berkeringat|B1
+tl|V:bertepuk tangan|B1
+tl|V:menderita|B1
+tl|V:memanaskan|B1
+tl|V:melarikan diri|B1
+tl|V:meniru|B1
+tl|V:mengatur|B1
+tl|V:merencanakan|B1
+tl|V:mengunci|B1
+tl|V:melayani|B1
+tl|V:menghilang|B1
+tl|V:mengangguk|B1
+tl|V:bersandar|B1
+tl|V:memindahkan|B1
+tl|V:bersantai|B1
+tl|V:bertahan hidup|B1
+tl|V:mendidik|B1
+tl|V:mengungkapkan|B1
+tl|V:menentang|B1
+tl|V:memanfaatkan|B1
+tl|V:menyediakan|B1
+tl|V:memaksa|B1
+tl|V:menganggap|B1
+tl|V:memperlakukan|B1
+tl|V:mendekati|B1
+tl|V:meledak|B1
+tl|N:kendaraan|B1
+tl|N:tenda|B1
+tl|N:bakat|B1
+tl|N:keberanian|B1
+tl|N:kotak surat|B1
+tl|N:lembah|B1
+tl|N:efek|B1
+tl|N:operasi|B1
+tl|N:pengeluaran|B1
+tl|N:baterai|B1
+tl|N:pengecualian|B1
+tl|N:bab|B1
+tl|N:puncak|B1
+tl|N:prinsip|B1
+tl|N:utang|B1
+tl|N:benang|B1
+tl|N:kata sandi|B1
+tl|N:jarum|B1
+tl|N:tema|B1
+tl|N:korek api|B1
+tl|N:pengumuman|B1
+tl|N:paku|B1
+tl|N:pemuda|B1
+tl|N:musuh|B1
+tl|N:akar|B1
+tl|N:samudra|B1
+tl|N:kekurangan|B1
+tl|N:penyair|B1
+tl|N:ketinggian|B1
+tl|N:mikrofon|B1
+tl|N:anggaran|B1
+tl|N:mayoritas|B1
+tl|N:sinyal|B1
+tl|N:motivasi|B1
+tl|N:teori|B1
+tl|N:laboratorium|B1
+tl|N:fenomena|B1
+tl|N:presiden|B1
+tl|N:kesabaran|B1
+tl|N:keluhan|B1
+tl|N:struktur|B1
+tl|N:kemenangan|B1
+tl|N:pertumbuhan|B1
+tl|N:penemuan|B1
+tl|N:robot|B1
+tl|N:visa|B1
+tl|N:model|B1
+tl|N:berat badan|B1
+tl|N:wajan|B1
+tl|N:taman bermain|B1
+tl|N:serigala|B1
+tl|N:manajer|B1
+tl|N:kepercayaan diri|B1
+tl|N:perbatasan|B1
+tl|N:perawatan|B1
+tl|N:wol|B1
+tl|N:kematian|B1
+tl|N:sayap|B1
+tl|N:petualangan|B1
+tl|N:tebing|B1
+tl|N:pernyataan|B1
+tl|N:oven|B1
+tl|N:penjara|B1
+tl|N:alis|B1
+tl|N:simbol|B1
+tl|N:bahan bakar|B1
+tl|N:pahlawan|B1
+tl|N:izin|B1
+tl|N:juara|B1
+tl|N:fasilitas|B1
+tl|N:pinjaman|B1
+tl|N:kedalaman|B1
+tl|N:persetujuan|B1
+tl|N:kapten|B1
+tl|N:kritik|B1
+tl|N:pengiriman|B1
+tl|N:ekspresi|B1
+tl|N:gaya|B1
+tl|N:beban|B1
+tl|N:posisi|B1
+tl|N:kecerdasan|B1
+tl|N:upacara|B1
+tl|N:batas|B1
+tl|N:jiwa|B1
+tl|N:perbandingan|B1
+tl|N:napas|B1
+tl|N:rasa ingin tahu|B1
+tl|A:rapi|B1
+tl|A:dangkal|B1
+tl|A:tajam|B1
+tl|A:cemas|B1
+tl|A:sangat besar|B1
+tl|A:seluruh|B1
+tl|A:misterius|B1
+tl|A:gila|B1
+tl|A:damai|B1
+tl|A:masuk akal|B1
+tl|A:liar|B1
+tl|A:memalukan|B1
+fr|N:hakim|B1
+fr|N:kesenangan|B1
+fr|V:melempar|B1
+fr|A:jelas|B1
+fr|N:bayangan|B1
+fr|N:pasien|B1
+fr|V:menggoreng|B1
+fr|V:muncul|B1
+fr|N:dokumen|B1
+fr|N:ekonomi|B1
+fr|N:hubungan|B1
+fr|O:pasti|B1
+fr|V:menghapus|B1
+fr|N:dasar|B1
+fr|N:festival|B1
+fr|N:kain|B1
+fr|N:pelatih|B1
+fr|N:abad|B1
+fr|N:anggota|B1
+fr|N:arah|B1
+fr|N:atap|B1
+fr|N:dada|B1
+fr|N:kebebasan|B1
+fr|N:kesempatan|B1
+fr|N:pelukis|B1
+fr|N:penduduk|B1
+fr|N:pengadilan|B1
+fr|V:melarang|B1
+fr|V:memeluk|B1
+fr|V:mempertimbangkan|B1
+fr|V:mencapai|B1
+fr|V:mendirikan|B1
+fr|V:mengakui|B1
+fr|A:unik|B1
+fr|N:pengangguran|B1
+fr|V:melaksanakan|B1
+fr|V:membedakan|B1
+fr|V:mengukur|B1
+fr|V:mengurangi|B1
+fr|A:kasar|B1
+fr|A:nyata|B1
+fr|N:aula|B1
+fr|N:drama|B1
+fr|N:kartu kredit|B1
+fr|N:lonceng|B1
+fr|N:menara|B1
+fr|N:peran|B1
+fr|N:perbedaan|B1
+fr|V:bergegas|B1
+fr|V:membunuh|B1
+fr|V:mengetik|B1
+fr|V:menghabiskan|B1
+fr|N:hukum|B1
+fr|N:jenis kelamin|B1
+fr|N:judul|B1
+fr|N:kebenaran|B1
+fr|N:ketakutan|B1
+fr|N:kondisi|B1
+fr|N:logam|B1
+fr|N:penampilan|B1
+fr|N:penjelasan|B1
+fr|N:rahasia|B1
+fr|N:tingkat|B1
+fr|O:bagaimanapun|B1
+fr|O:terutama|B1
+fr|V:berkumpul|B1
+fr|V:membagi|B1
+fr|V:menangani|B1
+fr|V:mengizinkan|B1
+fr|V:menyadari|B1
+fr|A:aktif|B1
+fr|A:berharga|B1
+fr|A:rajin|B1
+fr|N:hukuman|B1
+fr|N:industri|B1
+fr|N:isi|B1
+fr|N:keamanan|B1
+fr|N:kesalahpahaman|B1
+fr|N:petir|B1
+fr|N:stres|B1
+fr|V:melipat|B1
+fr|V:memerintah|B1
+fr|V:mengalir|B1
+fr|V:mengejutkan|B1
+fr|V:menuntut|B1
+fr|V:menyatakan|B1
+fr|V:meyakinkan|B1
+fr|N:koleksi|B1
+fr|N:lubang|B1
+fr|N:polusi|B1
+fr|N:tetes|B1
+fr|V:bergabung|B1
+fr|V:membayangkan|B1
+fr|V:menyakiti|B1
+fr|V:menyembunyikan|B1
+fr|A:alami|B1
+fr|A:ilegal|B1
+fr|A:medis|B1
+fr|N:arsitektur|B1
+fr|N:asisten|B1
+fr|N:benua|B1
+fr|N:buku harian|B1
+fr|N:bulu|B1
+fr|N:deskripsi|B1
+fr|N:fakta|B1
+fr|N:fotografer|B1
+fr|N:hiburan|B1
+fr|N:irama|B1
+fr|N:kesulitan|B1
+fr|N:komunikasi|B1
+fr|N:latar belakang|B1
+fr|N:mode|B1
+fr|N:nasihat|B1
+fr|N:pelancong|B1
+fr|N:petunjuk|B1
+fr|N:rantai|B1
+fr|N:riset|B1
+fr|N:solusi|B1
+fr|N:sumber|B1
+fr|O:rupanya|B1
+fr|V:bergantung|B1
+fr|V:berkomunikasi|B1
+fr|V:berkonsentrasi|B1
+fr|V:memuaskan|B1
+fr|V:mengemas|B1
+fr|V:menyerang|B1
+fr|V:menyesuaikan|B1
+fr|V:meragukan|B1
+fr|V:pensiun|B1
+fr|A:beragam|B1
+fr|A:bertanggung jawab|B1
+fr|A:buta|B1
+fr|A:kritis|B1
+fr|A:langka|B1
+fr|A:malu|B1
+fr|A:sebelumnya|B1
+fr|N:agama|B1
+fr|N:cedera|B1
+fr|N:emosi|B1
+fr|N:filsafat|B1
+fr|N:helm|B1
+fr|N:identitas|B1
+fr|N:kekerasan|B1
+fr|N:kemarahan|B1
+fr|N:kenyataan|B1
+fr|N:kesedihan|B1
+fr|N:konsumsi|B1
+fr|N:korban|B1
+fr|N:krisis|B1
+fr|N:paru-paru|B1
+fr|N:pemakaman|B1
+fr|N:penggunaan|B1
+fr|N:penghuni|B1
+fr|N:perbaikan|B1
+fr|N:politikus|B1
+fr|N:resep dokter|B1
+fr|N:tren|B1
+fr|N:usulan|B1
+fr|V:berani|B1
+fr|V:berperilaku|B1
+fr|V:memarahi|B1
+fr|V:memasang|B1
+fr|V:membela|B1
+fr|V:membuang|B1
+fr|V:mengabaikan|B1
+fr|V:mengalahkan|B1
+fr|V:menyela|B1
+fr|V:menyiarkan|B1
+fr|V:menyimpulkan|B1
+fr|V:ragu|B1
+es|N:kesenangan|B1
+es|V:melempar|B1
+es|V:menyalin|B1
+es|N:pasien|B1
+es|V:menggoreng|B1
+es|V:muncul|B1
+es|A:asam|B1
+es|N:dokumen|B1
+es|N:hubungan|B1
+es|O:pasti|B1
+es|V:menghapus|B1
+es|N:dasar|B1
+es|N:festival|B1
+es|N:panggung|B1
+es|N:pelatih|B1
+es|A:cocok|B1
+es|N:abad|B1
+es|N:anggota|B1
+es|N:dada|B1
+es|N:kebebasan|B1
+es|N:kesempatan|B1
+es|O:oleh karena itu|B1
+es|V:melarang|B1
+es|V:memeluk|B1
+es|V:mempertimbangkan|B1
+es|V:mendirikan|B1
+es|V:mengakui|B1
+es|A:bangga|B1
+es|A:mendesak|B1
+es|O:tiba-tiba|B1
+es|V:melaksanakan|B1
+es|V:membatalkan|B1
+es|V:membedakan|B1
+es|V:mengukur|B1
+es|V:mengurangi|B1
+es|V:merusak|B1
+es|A:nyata|B1
+es|N:aula|B1
+es|N:drama|B1
+es|N:kartu kredit|B1
+es|N:keterampilan|B1
+es|N:lonceng|B1
+es|N:menara|B1
+es|N:perayaan|B1
+es|N:perbedaan|B1
+es|V:bergegas|B1
+es|V:membunuh|B1
+es|V:mengetik|B1
+es|V:menghabiskan|B1
+es|N:ahli|B1
+es|N:atlet|B1
+es|N:jenis kelamin|B1
+es|N:judul|B1
+es|N:kebenaran|B1
+es|N:kondisi|B1
+es|N:penampilan|B1
+es|N:penjelasan|B1
+es|N:pil|B1
+es|N:rahasia|B1
+es|N:semester|B1
+es|N:tingkat|B1
+es|O:bagaimanapun|B1
+es|O:baru-baru ini|B1
+es|O:terutama|B1
+es|V:berkumpul|B1
+es|V:menangani|B1
+es|V:menembak|B1
+es|V:mengizinkan|B1
+es|V:menukar|B1
+es|V:menyarankan|B1
+es|A:aktif|B1
+es|A:berharga|B1
+es|A:rajin|B1
+es|A:setia|B1
+es|A:utama|B1
+es|N:hukuman|B1
+es|N:isi|B1
+es|N:kenalan|B1
+es|N:kerabat|B1
+es|N:kesalahpahaman|B1
+es|N:kontribusi|B1
+es|N:larangan|B1
+es|N:penjahat|B1
+es|N:petir|B1
+es|N:risiko|B1
+es|N:standar|B1
+es|N:stres|B1
+es|N:tinggi badan|B1
+es|O:menurut|B1
+es|V:melipat|B1
+es|V:memastikan|B1
+es|V:memelihara|B1
+es|V:memerintah|B1
+es|V:memperpanjang|B1
+es|V:mengalir|B1
+es|V:mengandung|B1
+es|V:mengejutkan|B1
+es|V:menghibur|B1
+es|V:menuntut|B1
+es|V:menyatakan|B1
+es|V:meyakinkan|B1
+es|N:koleksi|B1
+es|N:lubang|B1
+es|N:polusi|B1
+es|N:reporter|B1
+es|N:tetes|B1
+es|V:bergabung|B1
+es|V:membayangkan|B1
+es|V:memecahkan|B1
+es|V:menyembunyikan|B1
+es|A:alami|B1
+es|A:ilegal|B1
+es|A:kreatif|B1
+es|A:lokal|B1
+es|A:medis|B1
+es|N:asisten|B1
+es|N:bangsa|B1
+es|N:benua|B1
+es|N:buku harian|B1
+es|N:deskripsi|B1
+es|N:fakta|B1
+es|N:hiburan|B1
+es|N:irama|B1
+es|N:kata benda|B1
+es|N:kata kerja|B1
+es|N:kebijaksanaan|B1
+es|N:kesulitan|B1
+es|N:konsekuensi|B1
+es|N:kosakata|B1
+es|N:mode|B1
+es|N:nasihat|B1
+es|N:nelayan|B1
+es|N:pelancong|B1
+es|N:petunjuk|B1
+es|N:rantai|B1
+es|N:riset|B1
+es|N:solusi|B1
+es|N:suasana|B1
+es|N:sumber|B1
+es|V:bergantung|B1
+es|V:berkomunikasi|B1
+es|V:berkonsentrasi|B1
+es|V:memuaskan|B1
+es|V:menyerang|B1
+es|V:menyesuaikan|B1
+es|V:meragukan|B1
+es|V:pensiun|B1
+es|A:beragam|B1
+es|A:bertanggung jawab|B1
+es|A:buta|B1
+es|A:kritis|B1
+es|A:lembap|B1
+es|A:penasaran|B1
+es|A:sebelumnya|B1
+es|A:tersedia|B1
+es|N:agama|B1
+es|N:emosi|B1
+es|N:helm|B1
+es|N:kekerasan|B1
+es|N:kenyataan|B1
+es|N:kesedihan|B1
+es|N:keyakinan|B1
+es|N:klinik|B1
+es|N:konsumsi|B1
+es|N:korban|B1
+es|N:krisis|B1
+es|N:oksigen|B1
+es|N:paru-paru|B1
+es|N:pemakaman|B1
+es|N:pembeli|B1
+es|N:pengobatan|B1
+es|N:peringatan|B1
+es|N:perlindungan|B1
+es|N:persiapan|B1
+es|N:politikus|B1
+es|N:protes|B1
+es|N:resep dokter|B1
+es|N:tren|B1
+es|N:usulan|B1
+es|V:berani|B1
+es|V:berperilaku|B1
+es|V:meleleh|B1
+es|V:memasang|B1
+es|V:membela|B1
+es|V:membuang|B1
+es|V:menekankan|B1
+es|V:mengabaikan|B1
+es|V:mengalahkan|B1
+es|V:mengucapkan selamat|B1
+es|V:menyangkal|B1
+es|V:menyela|B1
+es|V:menyiarkan|B1
+es|V:menyimpulkan|B1
+ko|N:hakim|TOPIK 3
+ko|N:kesenangan|TOPIK 3
+ko|A:jelas|TOPIK 3
+ko|N:bayangan|TOPIK 3
+ko|O:sepenuhnya|TOPIK 3
+ko|V:melanjutkan|TOPIK 3
+ko|V:menggoreng|TOPIK 3
+ko|N:dokumen|TOPIK 3
+ko|N:ekonomi|TOPIK 3
+ko|N:iklim|TOPIK 3
+ko|N:dasar|TOPIK 3
+ko|N:festival|TOPIK 3
+ko|N:panggung|TOPIK 3
+ko|V:memiliki|TOPIK 3
+ko|N:abad|TOPIK 3
+ko|N:anggota|TOPIK 3
+ko|N:atap|TOPIK 3
+ko|N:dada|TOPIK 3
+ko|N:kebebasan|TOPIK 3
+ko|N:pelukis|TOPIK 3
+ko|N:penduduk|TOPIK 3
+ko|N:pengadilan|TOPIK 3
+ko|V:melarang|TOPIK 3
+ko|V:mempertimbangkan|TOPIK 3
+ko|V:mencapai|TOPIK 3
+ko|V:mendirikan|TOPIK 3
+ko|V:mengakui|TOPIK 3
+ko|V:menghancurkan|TOPIK 3
+ko|A:bangga|TOPIK 3
+ko|A:unik|TOPIK 3
+ko|N:pengangguran|TOPIK 3
+ko|N:sastra|TOPIK 3
+ko|V:membedakan|TOPIK 3
+ko|V:mengukur|TOPIK 3
+ko|A:kasar|TOPIK 3
+ko|N:aula|TOPIK 3
+ko|N:drama|TOPIK 3
+ko|N:kartu kredit|TOPIK 3
+ko|N:keterampilan|TOPIK 3
+ko|N:lonceng|TOPIK 3
+ko|N:menara|TOPIK 3
+ko|N:peran|TOPIK 3
+ko|N:perbedaan|TOPIK 3
+ko|V:membunuh|TOPIK 3
+ko|V:menghabiskan|TOPIK 3
+ko|A:biasa|TOPIK 3
+ko|N:ahli|TOPIK 3
+ko|N:atlet|TOPIK 3
+ko|N:hukum|TOPIK 3
+ko|N:jenis kelamin|TOPIK 3
+ko|N:kebenaran|TOPIK 3
+ko|N:ketakutan|TOPIK 3
+ko|N:kondisi|TOPIK 3
+ko|N:perak|TOPIK 3
+ko|N:sutradara|TOPIK 3
+ko|N:tingkat|TOPIK 3
+ko|O:bagaimanapun|TOPIK 3
+ko|V:menangani|TOPIK 3
+ko|V:menembak|TOPIK 3
+ko|V:mengizinkan|TOPIK 3
+ko|V:menukar|TOPIK 3
+ko|A:aktif|TOPIK 3
+ko|A:utama|TOPIK 3
+ko|N:analisis|TOPIK 3
+ko|N:industri|TOPIK 3
+ko|N:kesalahpahaman|TOPIK 3
+ko|N:kontribusi|TOPIK 3
+ko|N:larangan|TOPIK 3
+ko|N:penjahat|TOPIK 3
+ko|N:petir|TOPIK 3
+ko|N:standar|TOPIK 3
+ko|V:berpartisipasi|TOPIK 3
+ko|V:bersin|TOPIK 3
+ko|V:memperpanjang|TOPIK 3
+ko|V:mengejutkan|TOPIK 3
+ko|V:menghibur|TOPIK 3
+ko|V:menuntut|TOPIK 3
+ko|V:meyakinkan|TOPIK 3
+ko|N:hidup|TOPIK 3
+ko|N:koleksi|TOPIK 3
+ko|N:lubang|TOPIK 3
+ko|N:polusi|TOPIK 3
+ko|N:tetes|TOPIK 3
+ko|V:bergabung|TOPIK 3
+ko|V:membayangkan|TOPIK 3
+ko|V:menendang|TOPIK 3
+ko|V:menyakiti|TOPIK 3
+ko|V:menyembunyikan|TOPIK 3
+ko|A:alami|TOPIK 3
+ko|A:ramai|TOPIK 3
+ko|N:arsitektur|TOPIK 3
+ko|N:bangsa|TOPIK 3
+ko|N:bulu|TOPIK 3
+ko|N:deskripsi|TOPIK 3
+ko|N:hiburan|TOPIK 3
+ko|N:irama|TOPIK 3
+ko|N:kebijaksanaan|TOPIK 3
+ko|N:kesulitan|TOPIK 3
+ko|N:latar belakang|TOPIK 3
+ko|N:mode|TOPIK 3
+ko|N:nasihat|TOPIK 3
+ko|N:pengantin wanita|TOPIK 3
+ko|N:riset|TOPIK 3
+ko|N:solusi|TOPIK 3
+ko|N:target|TOPIK 3
+ko|V:bergantung|TOPIK 3
+ko|V:berkonsentrasi|TOPIK 3
+ko|V:mengharapkan|TOPIK 3
+ko|V:menyerang|TOPIK 3
+ko|V:menyesuaikan|TOPIK 3
+ko|V:meragukan|TOPIK 3
+ko|A:beragam|TOPIK 3
+ko|A:bertanggung jawab|TOPIK 3
+ko|A:kritis|TOPIK 3
+ko|A:langka|TOPIK 3
+ko|A:lembap|TOPIK 3
+ko|A:tersedia|TOPIK 3
+ko|N:agama|TOPIK 3
+ko|N:cedera|TOPIK 3
+ko|N:emosi|TOPIK 3
+ko|N:identitas|TOPIK 3
+ko|N:kekerasan|TOPIK 3
+ko|N:kemarahan|TOPIK 3
+ko|N:kenyataan|TOPIK 3
+ko|N:kesedihan|TOPIK 3
+ko|N:keyakinan|TOPIK 3
+ko|N:konsumsi|TOPIK 3
+ko|N:korban|TOPIK 3
+ko|N:krisis|TOPIK 3
+ko|N:mata uang|TOPIK 3
+ko|N:oksigen|TOPIK 3
+ko|N:penggunaan|TOPIK 3
+ko|N:penghuni|TOPIK 3
+ko|N:pengobatan|TOPIK 3
+ko|N:perbaikan|TOPIK 3
+ko|N:peringatan|TOPIK 3
+ko|N:perlindungan|TOPIK 3
+ko|N:persiapan|TOPIK 3
+ko|N:politikus|TOPIK 3
+ko|N:protes|TOPIK 3
+ko|N:resep dokter|TOPIK 3
+ko|N:usulan|TOPIK 3
+ko|O:sementara itu|TOPIK 3
+ko|V:berperilaku|TOPIK 3
+ko|V:meleleh|TOPIK 3
+ko|V:memarahi|TOPIK 3
+ko|V:memasang|TOPIK 3
+ko|V:membujuk|TOPIK 3
+ko|V:menekankan|TOPIK 3
+ko|V:mengabaikan|TOPIK 3
+ko|V:menyangkal|TOPIK 3
+ko|V:menyela|TOPIK 3
+ko|V:menyiarkan|TOPIK 3
+ko|V:menyimpulkan|TOPIK 3
+ko|V:ragu|TOPIK 3
+ru|N:kesenangan|B1
+ru|A:jelas|B1
+ru|N:bayangan|B1
+ru|N:pasien|B1
+ru|O:sepenuhnya|B1
+ru|V:muncul|B1
+ru|N:dokumen|B1
+ru|N:ekonomi|B1
+ru|N:iklim|B1
+ru|N:profesor|B1
+ru|N:panggung|B1
+ru|N:pelatih|B1
+ru|A:cocok|B1
+ru|A:otomatis|B1
+ru|N:abad|B1
+ru|N:anggota|B1
+ru|N:arah|B1
+ru|N:atap|B1
+ru|N:dada|B1
+ru|N:kesempatan|B1
+ru|N:pelukis|B1
+ru|N:penduduk|B1
+ru|N:pengadilan|B1
+ru|A:mendesak|B1
+ru|O:tiba-tiba|B1
+ru|V:melaksanakan|B1
+ru|V:membatalkan|B1
+ru|V:membedakan|B1
+ru|V:mengukur|B1
+ru|V:mengurangi|B1
+ru|N:aula|B1
+ru|N:karakter|B1
+ru|N:keterampilan|B1
+ru|N:menara|B1
+ru|N:peran|B1
+ru|N:perbedaan|B1
+ru|V:membunuh|B1
+ru|N:hukum|B1
+ru|N:judul|B1
+ru|N:kebenaran|B1
+ru|N:ketakutan|B1
+ru|N:kondisi|B1
+ru|N:penampilan|B1
+ru|N:perak|B1
+ru|N:rahasia|B1
+ru|N:semester|B1
+ru|N:sutradara|B1
+ru|N:tingkat|B1
+ru|O:bagaimanapun|B1
+ru|O:baru-baru ini|B1
+ru|O:terutama|B1
+ru|V:berkumpul|B1
+ru|V:menembak|B1
+ru|A:berharga|B1
+ru|A:rajin|B1
+ru|A:utama|B1
+ru|N:geografi|B1
+ru|N:industri|B1
+ru|N:isi|B1
+ru|N:kerabat|B1
+ru|N:kontribusi|B1
+ru|N:penjahat|B1
+ru|N:petir|B1
+ru|N:stres|B1
+ru|V:melipat|B1
+ru|V:memerintah|B1
+ru|V:memperpanjang|B1
+ru|V:mengalir|B1
+ru|V:mengejutkan|B1
+ru|V:menuntut|B1
+ru|N:koleksi|B1
+ru|N:lubang|B1
+ru|N:polusi|B1
+ru|N:tetes|B1
+ru|A:ilegal|B1
+ru|A:kreatif|B1
+ru|A:lokal|B1
+ru|A:tidak biasa|B1
+ru|N:asisten|B1
+ru|N:bangsa|B1
+ru|N:benua|B1
+ru|N:buku harian|B1
+ru|N:deskripsi|B1
+ru|N:fotografer|B1
+ru|N:hiburan|B1
+ru|N:irama|B1
+ru|N:kata kerja|B1
+ru|N:kata sifat|B1
+ru|N:kesulitan|B1
+ru|N:komunikasi|B1
+ru|N:kosakata|B1
+ru|N:nelayan|B1
+ru|N:pelancong|B1
+ru|N:pengantin wanita|B1
+ru|N:suasana|B1
+ru|N:sumber|B1
+ru|V:bergantung|B1
+ru|V:berkomunikasi|B1
+ru|V:mengemas|B1
+ru|V:mengharapkan|B1
+ru|V:mengingatkan|B1
+ru|V:meragukan|B1
+ru|A:beragam|B1
+ru|A:bertanggung jawab|B1
+ru|A:langka|B1
+ru|A:sebelumnya|B1
+ru|N:cedera|B1
+ru|N:emosi|B1
+ru|N:keyakinan|B1
+ru|N:kimia|B1
+ru|N:mata uang|B1
+ru|N:pembeli|B1
+ru|N:penghuni|B1
+ru|N:pengobatan|B1
+ru|N:perbaikan|B1
+ru|N:peringatan|B1
+ru|N:persiapan|B1
+ru|N:politikus|B1
+ru|N:virus|B1
+ru|V:memasang|B1
+ru|V:membela|B1
+ru|V:membuang|B1
+ru|V:membujuk|B1
+ru|V:menekankan|B1
+ru|V:mengalahkan|B1
+ru|V:mengucapkan selamat|B1
+ru|V:menyela|B1
+ar|N:hakim|B1
+ar|N:kesenangan|B1
+ar|A:jelas|B1
+ar|N:pasien|B1
+ar|O:sepenuhnya|B1
+ar|V:melanjutkan|B1
+ar|V:menggoreng|B1
+ar|V:muncul|B1
+ar|A:antusias|B1
+ar|N:hubungan|B1
+ar|N:iklim|B1
+ar|N:profesor|B1
+ar|O:pasti|B1
+ar|V:menghapus|B1
+ar|N:dasar|B1
+ar|V:memiliki|B1
+ar|A:cocok|B1
+ar|A:otomatis|B1
+ar|N:arah|B1
+ar|N:dada|B1
+ar|N:kebebasan|B1
+ar|N:metode|B1
+ar|N:pelukis|B1
+ar|V:mengakui|B1
+ar|A:bangga|B1
+ar|A:mendesak|B1
+ar|N:pengangguran|B1
+ar|O:tiba-tiba|B1
+ar|V:melaksanakan|B1
+ar|V:membedakan|B1
+ar|V:mengukur|B1
+ar|V:mengurangi|B1
+ar|A:kasar|B1
+ar|A:nyata|B1
+ar|N:keterampilan|B1
+ar|N:menara|B1
+ar|N:peran|B1
+ar|N:perayaan|B1
+ar|N:perbedaan|B1
+ar|N:sikat|B1
+ar|A:biasa|B1
+ar|N:atlet|B1
+ar|N:jenis kelamin|B1
+ar|N:kebenaran|B1
+ar|N:ketakutan|B1
+ar|N:kondisi|B1
+ar|N:pedesaan|B1
+ar|N:penampilan|B1
+ar|N:penjelasan|B1
+ar|N:rahasia|B1
+ar|N:sutradara|B1
+ar|O:baru-baru ini|B1
+ar|O:terutama|B1
+ar|V:berkumpul|B1
+ar|V:membagi|B1
+ar|V:menangani|B1
+ar|V:menembak|B1
+ar|V:mengizinkan|B1
+ar|V:menukar|B1
+ar|A:utama|B1
+ar|N:hukuman|B1
+ar|N:industri|B1
+ar|N:kontribusi|B1
+ar|N:larangan|B1
+ar|N:penjahat|B1
+ar|N:standar|B1
+ar|N:tinggi badan|B1
+ar|V:memastikan|B1
+ar|V:menuntut|B1
+ar|N:lubang|B1
+ar|V:membayangkan|B1
+ar|V:memecahkan|B1
+ar|A:kreatif|B1
+ar|A:medis|B1
+ar|N:benua|B1
+ar|N:buku harian|B1
+ar|N:deskripsi|B1
+ar|N:kata kerja|B1
+ar|N:kebijaksanaan|B1
+ar|N:kesulitan|B1
+ar|N:komunikasi|B1
+ar|N:latar belakang|B1
+ar|N:nelayan|B1
+ar|N:pengantin wanita|B1
+ar|N:rantai|B1
+ar|N:riset|B1
+ar|N:solusi|B1
+ar|N:suasana|B1
+ar|V:bergantung|B1
+ar|V:memuaskan|B1
+ar|V:mengharapkan|B1
+ar|V:mengingatkan|B1
+ar|A:beragam|B1
+ar|A:bertanggung jawab|B1
+ar|A:ceria|B1
+ar|A:kritis|B1
+ar|A:penasaran|B1
+ar|A:sebelumnya|B1
+ar|A:tersedia|B1
+ar|N:agama|B1
+ar|N:alternatif|B1
+ar|N:cedera|B1
+ar|N:filsafat|B1
+ar|N:identitas|B1
+ar|N:kekerasan|B1
+ar|N:kemarahan|B1
+ar|N:kesedihan|B1
+ar|N:keyakinan|B1
+ar|N:kimia|B1
+ar|N:konsumsi|B1
+ar|N:korban|B1
+ar|N:krisis|B1
+ar|N:mata uang|B1
+ar|N:oksigen|B1
+ar|N:paru-paru|B1
+ar|N:pembeli|B1
+ar|N:penggunaan|B1
+ar|N:penghuni|B1
+ar|N:pengobatan|B1
+ar|N:perbaikan|B1
+ar|N:perlindungan|B1
+ar|N:politikus|B1
+ar|N:protes|B1
+ar|V:berperilaku|B1
+ar|V:membela|B1
+ar|V:membuang|B1
+ar|V:menekankan|B1
+ar|V:mengucapkan selamat|B1
+ar|V:menyiarkan|B1
+pt|N:hakim|B1
+pt|N:kesenangan|B1
+pt|V:menyalin|B1
+pt|N:bayangan|B1
+pt|N:pasien|B1
+pt|O:sepenuhnya|B1
+pt|V:menggoreng|B1
+pt|V:muncul|B1
+pt|A:asam|B1
+pt|N:dokumen|B1
+pt|N:ekonomi|B1
+pt|N:hubungan|B1
+pt|O:pasti|B1
+pt|N:dasar|B1
+pt|N:festival|B1
+pt|N:kain|B1
+pt|N:panggung|B1
+pt|N:pelatih|B1
+pt|V:memiliki|B1
+pt|A:cocok|B1
+pt|A:otomatis|B1
+pt|N:abad|B1
+pt|N:arah|B1
+pt|N:atap|B1
+pt|N:dada|B1
+pt|N:kebebasan|B1
+pt|N:kesempatan|B1
+pt|N:metode|B1
+pt|N:pelukis|B1
+pt|N:penduduk|B1
+pt|N:pengadilan|B1
+pt|O:oleh karena itu|B1
+pt|V:melarang|B1
+pt|V:memeluk|B1
+pt|V:mencapai|B1
+pt|V:mendirikan|B1
+pt|V:mengakui|B1
+pt|V:menghancurkan|B1
+pt|A:bangga|B1
+pt|A:mendesak|B1
+pt|N:pengangguran|B1
+pt|N:sastra|B1
+pt|O:tiba-tiba|B1
+pt|V:melaksanakan|B1
+pt|V:membatalkan|B1
+pt|V:membedakan|B1
+pt|V:mengurangi|B1
+pt|V:merusak|B1
+pt|A:kasar|B1
+pt|A:nyata|B1
+pt|N:aula|B1
+pt|N:drama|B1
+pt|N:kartu kredit|B1
+pt|N:keterampilan|B1
+pt|N:lonceng|B1
+pt|N:menara|B1
+pt|N:perayaan|B1
+pt|N:perbedaan|B1
+pt|N:sikat|B1
+pt|V:bergegas|B1
+pt|V:membunuh|B1
+pt|V:menghabiskan|B1
+pt|N:ahli|B1
+pt|N:atlet|B1
+pt|N:hukum|B1
+pt|N:jenis kelamin|B1
+pt|N:judul|B1
+pt|N:kondisi|B1
+pt|N:logam|B1
+pt|N:penampilan|B1
+pt|N:penjelasan|B1
+pt|N:perak|B1
+pt|N:pil|B1
+pt|N:rahasia|B1
+pt|N:semester|B1
+pt|N:tingkat|B1
+pt|O:bagaimanapun|B1
+pt|O:baru-baru ini|B1
+pt|O:terutama|B1
+pt|V:berkumpul|B1
+pt|V:membagi|B1
+pt|V:menangani|B1
+pt|V:menembak|B1
+pt|V:mengizinkan|B1
+pt|V:menyadari|B1
+pt|V:menyarankan|B1
+pt|A:aktif|B1
+pt|A:rajin|B1
+pt|A:setia|B1
+pt|A:utama|B1
+pt|N:geografi|B1
+pt|N:hukuman|B1
+pt|N:industri|B1
+pt|N:isi|B1
+pt|N:kenalan|B1
+pt|N:kerabat|B1
+pt|N:kesalahpahaman|B1
+pt|N:kontribusi|B1
+pt|N:larangan|B1
+pt|N:penjahat|B1
+pt|N:petir|B1
+pt|N:risiko|B1
+pt|N:standar|B1
+pt|N:stres|B1
+pt|N:tinggi badan|B1
+pt|V:melipat|B1
+pt|V:memastikan|B1
+pt|V:memelihara|B1
+pt|V:memerintah|B1
+pt|V:memperpanjang|B1
+pt|V:mengalir|B1
+pt|V:mengandung|B1
+pt|V:mengejutkan|B1
+pt|V:menuntut|B1
+pt|V:menyatakan|B1
+pt|V:meyakinkan|B1
+pt|N:koleksi|B1
+pt|N:lubang|B1
+pt|N:polusi|B1
+pt|N:reporter|B1
+pt|N:tetes|B1
+pt|V:bergabung|B1
+pt|V:membayangkan|B1
+pt|V:memecahkan|B1
+pt|V:menyakiti|B1
+pt|V:menyembunyikan|B1
+pt|A:alami|B1
+pt|A:ilegal|B1
+pt|A:kreatif|B1
+pt|A:lokal|B1
+pt|A:medis|B1
+pt|N:arsitektur|B1
+pt|N:asisten|B1
+pt|N:bangsa|B1
+pt|N:benua|B1
+pt|N:buku harian|B1
+pt|N:bulu|B1
+pt|N:deskripsi|B1
+pt|N:fakta|B1
+pt|N:hiburan|B1
+pt|N:irama|B1
+pt|N:kata benda|B1
+pt|N:kata kerja|B1
+pt|N:kebijaksanaan|B1
+pt|N:kesulitan|B1
+pt|N:konsekuensi|B1
+pt|N:kosakata|B1
+pt|N:latar belakang|B1
+pt|N:mode|B1
+pt|N:nasihat|B1
+pt|N:nelayan|B1
+pt|N:pelancong|B1
+pt|N:pengantin wanita|B1
+pt|N:petunjuk|B1
+pt|N:rantai|B1
+pt|N:riset|B1
+pt|N:solusi|B1
+pt|N:suasana|B1
+pt|N:sumber|B1
+pt|N:target|B1
+pt|V:bergantung|B1
+pt|V:berkomunikasi|B1
+pt|V:berkonsentrasi|B1
+pt|V:memuaskan|B1
+pt|V:mengemas|B1
+pt|V:menyerang|B1
+pt|V:menyesuaikan|B1
+pt|V:meragukan|B1
+pt|V:pensiun|B1
+pt|A:beragam|B1
+pt|A:bertanggung jawab|B1
+pt|A:buta|B1
+pt|A:kritis|B1
+pt|A:langka|B1
+pt|A:lembap|B1
+pt|A:malu|B1
+pt|A:sebelumnya|B1
+pt|N:agama|B1
+pt|N:cedera|B1
+pt|N:emosi|B1
+pt|N:filsafat|B1
+pt|N:helm|B1
+pt|N:identitas|B1
+pt|N:kekerasan|B1
+pt|N:kemarahan|B1
+pt|N:kenyataan|B1
+pt|N:kesedihan|B1
+pt|N:keyakinan|B1
+pt|N:kimia|B1
+pt|N:konsumsi|B1
+pt|N:korban|B1
+pt|N:krisis|B1
+pt|N:oksigen|B1
+pt|N:paru-paru|B1
+pt|N:pembeli|B1
+pt|N:penggunaan|B1
+pt|N:pengobatan|B1
+pt|N:peringatan|B1
+pt|N:perlindungan|B1
+pt|N:persiapan|B1
+pt|N:politikus|B1
+pt|N:protes|B1
+pt|N:resep dokter|B1
+pt|N:tren|B1
+pt|N:usulan|B1
+pt|N:virus|B1
+pt|V:berani|B1
+pt|V:berperilaku|B1
+pt|V:meleleh|B1
+pt|V:memarahi|B1
+pt|V:memasang|B1
+pt|V:membela|B1
+pt|V:membuang|B1
+pt|V:membujuk|B1
+pt|V:menekankan|B1
+pt|V:mengabaikan|B1
+pt|V:mengalahkan|B1
+pt|V:mengucapkan selamat|B1
+pt|V:menyangkal|B1
+pt|V:menyela|B1
+pt|V:menyiarkan|B1
+pt|V:menyimpulkan|B1
+pt|V:ragu|B1
+tr|N:hakim|B1
+tr|N:kesenangan|B1
+tr|V:melempar|B1
+tr|V:menyalin|B1
+tr|A:jelas|B1
+tr|V:menggoreng|B1
+tr|V:muncul|B1
+tr|A:asam|B1
+tr|N:dokumen|B1
+tr|N:ekonomi|B1
+tr|N:hubungan|B1
+tr|N:iklim|B1
+tr|N:profesor|B1
+tr|N:dasar|B1
+tr|N:festival|B1
+tr|N:kain|B1
+tr|N:panggung|B1
+tr|N:pelatih|B1
+tr|A:cocok|B1
+tr|A:otomatis|B1
+tr|N:abad|B1
+tr|N:anggota|B1
+tr|N:arah|B1
+tr|N:atap|B1
+tr|N:kebebasan|B1
+tr|N:kesempatan|B1
+tr|N:metode|B1
+tr|N:pelukis|B1
+tr|N:penduduk|B1
+tr|N:pengadilan|B1
+tr|O:oleh karena itu|B1
+tr|V:melarang|B1
+tr|V:memeluk|B1
+tr|V:mendirikan|B1
+tr|V:mengakui|B1
+tr|V:menghancurkan|B1
+tr|A:bangga|B1
+tr|A:unik|B1
+tr|N:pengangguran|B1
+tr|N:sastra|B1
+tr|O:tiba-tiba|B1
+tr|V:melaksanakan|B1
+tr|V:membatalkan|B1
+tr|V:membedakan|B1
+tr|V:mengukur|B1
+tr|V:mengurangi|B1
+tr|V:merusak|B1
+tr|A:kasar|B1
+tr|A:nyata|B1
+tr|N:drama|B1
+tr|N:kartu kredit|B1
+tr|N:keterampilan|B1
+tr|N:lonceng|B1
+tr|N:menara|B1
+tr|N:peran|B1
+tr|N:perayaan|B1
+tr|N:perbedaan|B1
+tr|V:membunuh|B1
+tr|V:menghabiskan|B1
+tr|A:biasa|B1
+tr|N:ahli|B1
+tr|N:hukum|B1
+tr|N:judul|B1
+tr|N:kebenaran|B1
+tr|N:ketakutan|B1
+tr|N:logam|B1
+tr|N:pedesaan|B1
+tr|N:penampilan|B1
+tr|N:pil|B1
+tr|N:rahasia|B1
+tr|N:semester|B1
+tr|N:sutradara|B1
+tr|N:tingkat|B1
+tr|O:baru-baru ini|B1
+tr|O:terutama|B1
+tr|V:berkumpul|B1
+tr|V:membagi|B1
+tr|V:menangani|B1
+tr|V:menembak|B1
+tr|V:mengizinkan|B1
+tr|V:menukar|B1
+tr|V:menyadari|B1
+tr|A:aktif|B1
+tr|A:berharga|B1
+tr|A:rajin|B1
+tr|A:setia|B1
+tr|A:utama|B1
+tr|N:geografi|B1
+tr|N:hukuman|B1
+tr|N:industri|B1
+tr|N:isi|B1
+tr|N:kenalan|B1
+tr|N:kerabat|B1
+tr|N:kesalahpahaman|B1
+tr|N:kontribusi|B1
+tr|N:larangan|B1
+tr|N:petir|B1
+tr|N:risiko|B1
+tr|N:standar|B1
+tr|N:stres|B1
+tr|V:melipat|B1
+tr|V:memastikan|B1
+tr|V:memelihara|B1
+tr|V:memperpanjang|B1
+tr|V:mengalir|B1
+tr|V:mengejutkan|B1
+tr|V:menuntut|B1
+tr|V:menyatakan|B1
+tr|V:meyakinkan|B1
+tr|A:palsu|B1
+tr|N:koleksi|B1
+tr|N:lubang|B1
+tr|N:polusi|B1
+tr|N:reporter|B1
+tr|N:tetes|B1
+tr|V:bergabung|B1
+tr|V:membayangkan|B1
+tr|V:memecahkan|B1
+tr|V:menyakiti|B1
+tr|A:alami|B1
+tr|A:ilegal|B1
+tr|A:kreatif|B1
+tr|A:lokal|B1
+tr|A:medis|B1
+tr|N:arsitektur|B1
+tr|N:asisten|B1
+tr|N:bangsa|B1
+tr|N:benua|B1
+tr|N:bulu|B1
+tr|N:deskripsi|B1
+tr|N:fotografer|B1
+tr|N:hiburan|B1
+tr|N:irama|B1
+tr|N:kebijaksanaan|B1
+tr|N:kesulitan|B1
+tr|N:komunikasi|B1
+tr|N:latar belakang|B1
+tr|N:mode|B1
+tr|N:nasihat|B1
+tr|N:nelayan|B1
+tr|N:pelancong|B1
+tr|N:pengantin wanita|B1
+tr|N:petunjuk|B1
+tr|N:rantai|B1
+tr|N:riset|B1
+tr|N:solusi|B1
+tr|N:suasana|B1
+tr|N:sumber|B1
+tr|N:target|B1
+tr|V:bergantung|B1
+tr|V:berkomunikasi|B1
+tr|V:berkonsentrasi|B1
+tr|V:memuaskan|B1
+tr|V:mengemas|B1
+tr|V:menyerang|B1
+tr|V:menyesuaikan|B1
+tr|V:meragukan|B1
+tr|V:pensiun|B1
+tr|A:beragam|B1
+tr|A:bertanggung jawab|B1
+tr|A:buta|B1
+tr|A:kritis|B1
+tr|A:langka|B1
+tr|A:lembap|B1
+tr|A:sebelumnya|B1
+tr|A:tersedia|B1
+tr|N:agama|B1
+tr|N:cedera|B1
+tr|N:filsafat|B1
+tr|N:helm|B1
+tr|N:identitas|B1
+tr|N:kekerasan|B1
+tr|N:kemarahan|B1
+tr|N:kesedihan|B1
+tr|N:keyakinan|B1
+tr|N:kimia|B1
+tr|N:konsumsi|B1
+tr|N:korban|B1
+tr|N:krisis|B1
+tr|N:mata uang|B1
+tr|N:oksigen|B1
+tr|N:paru-paru|B1
+tr|N:pembeli|B1
+tr|N:penggunaan|B1
+tr|N:penghuni|B1
+tr|N:pengobatan|B1
+tr|N:perbaikan|B1
+tr|N:peringatan|B1
+tr|N:perlindungan|B1
+tr|N:persiapan|B1
+tr|N:politikus|B1
+tr|N:protes|B1
+tr|N:resep dokter|B1
+tr|N:tren|B1
+tr|N:usulan|B1
+tr|V:berani|B1
+tr|V:meleleh|B1
+tr|V:memarahi|B1
+tr|V:memasang|B1
+tr|V:membela|B1
+tr|V:membuang|B1
+tr|V:membujuk|B1
+tr|V:mencicipi|B1
+tr|V:menekankan|B1
+tr|V:mengabaikan|B1
+tr|V:mengalahkan|B1
+tr|V:mengucapkan selamat|B1
+tr|V:menyangkal|B1
+tr|V:menyela|B1
+tr|V:menyiarkan|B1
+tr|V:menyimpulkan|B1
+tr|V:ragu|B1
+tl|N:kesenangan|B1
+tl|V:melempar|B1
+tl|V:menyalin|B1
+tl|A:jelas|B1
+tl|N:bayangan|B1
+tl|N:pasien|B1
+tl|O:sepenuhnya|B1
+tl|V:melanjutkan|B1
+tl|V:menggoreng|B1
+tl|V:muncul|B1
+tl|A:asam|B1
+tl|N:dokumen|B1
+tl|N:ekonomi|B1
+tl|N:hubungan|B1
+tl|N:profesor|B1
+tl|N:dasar|B1
+tl|N:festival|B1
+tl|N:panggung|B1
+tl|N:pelatih|B1
+tl|V:memiliki|B1
+tl|A:cocok|B1
+tl|A:otomatis|B1
+tl|N:abad|B1
+tl|N:arah|B1
+tl|N:atap|B1
+tl|N:dada|B1
+tl|N:kebebasan|B1
+tl|N:kesempatan|B1
+tl|N:metode|B1
+tl|N:penduduk|B1
+tl|N:pengadilan|B1
+tl|O:oleh karena itu|B1
+tl|V:melarang|B1
+tl|V:memeluk|B1
+tl|V:mempertimbangkan|B1
+tl|V:mencapai|B1
+tl|V:mendirikan|B1
+tl|V:mengakui|B1
+tl|V:menghancurkan|B1
+tl|A:mendesak|B1
+tl|A:unik|B1
+tl|N:sastra|B1
+tl|O:tiba-tiba|B1
+tl|V:melaksanakan|B1
+tl|V:membatalkan|B1
+tl|V:mengukur|B1
+tl|V:mengurangi|B1
+tl|V:merusak|B1
+tl|A:kasar|B1
+tl|A:nyata|B1
+tl|N:aula|B1
+tl|N:drama|B1
+tl|N:keterampilan|B1
+tl|N:lonceng|B1
+tl|N:menara|B1
+tl|N:perbedaan|B1
+tl|N:sikat|B1
+tl|V:membunuh|B1
+tl|V:menghabiskan|B1
+tl|N:ahli|B1
+tl|N:judul|B1
+tl|N:kebenaran|B1
+tl|N:kondisi|B1
+tl|N:logam|B1
+tl|N:penampilan|B1
+tl|N:penjelasan|B1
+tl|N:perak|B1
+tl|N:pil|B1
+tl|N:rahasia|B1
+tl|N:semester|B1
+tl|N:tingkat|B1
+tl|O:baru-baru ini|B1
+tl|O:terutama|B1
+tl|V:berkumpul|B1
+tl|V:membagi|B1
+tl|V:menangani|B1
+tl|V:menembak|B1
+tl|V:mengizinkan|B1
+tl|V:menyadari|B1
+tl|V:menyarankan|B1
+tl|A:aktif|B1
+tl|A:rajin|B1
+tl|A:setia|B1
+tl|A:utama|B1
+tl|N:geografi|B1
+tl|N:hukuman|B1
+tl|N:industri|B1
+tl|N:isi|B1
+tl|N:keamanan|B1
+tl|N:kenalan|B1
+tl|N:kerabat|B1
+tl|N:kesalahpahaman|B1
+tl|N:kontribusi|B1
+tl|N:larangan|B1
+tl|N:penjahat|B1
+tl|N:petir|B1
+tl|N:standar|B1
+tl|N:stres|B1
+tl|N:tinggi badan|B1
+tl|O:menurut|B1
+tl|V:berpartisipasi|B1
+tl|V:melipat|B1
+tl|V:memastikan|B1
+tl|V:memelihara|B1
+tl|V:memerintah|B1
+tl|V:memperpanjang|B1
+tl|V:mengalir|B1
+tl|V:mengandung|B1
+tl|V:menyatakan|B1
+tl|V:meyakinkan|B1
+tl|N:koleksi|B1
+tl|N:lubang|B1
+tl|N:polusi|B1
+tl|N:reporter|B1
+tl|N:tetes|B1
+tl|V:memecahkan|B1
+tl|V:menyakiti|B1
+tl|A:alami|B1
+tl|A:ilegal|B1
+tl|A:kreatif|B1
+tl|A:lokal|B1
+tl|A:medis|B1
+tl|N:arsitektur|B1
+tl|N:benua|B1
+tl|N:buku harian|B1
+tl|N:bulu|B1
+tl|N:deskripsi|B1
+tl|N:fotografer|B1
+tl|N:irama|B1
+tl|N:kata benda|B1
+tl|N:kebijaksanaan|B1
+tl|N:komunikasi|B1
+tl|N:konsekuensi|B1
+tl|N:kosakata|B1
+tl|N:latar belakang|B1
+tl|N:mode|B1
+tl|N:nasihat|B1
+tl|N:pelancong|B1
+tl|N:petunjuk|B1
+tl|N:rantai|B1
+tl|N:riset|B1
+tl|N:solusi|B1
+tl|N:target|B1
+tl|V:bergantung|B1
+tl|V:berkomunikasi|B1
+tl|V:berkonsentrasi|B1
+tl|V:mengemas|B1
+tl|V:menyerang|B1
+tl|V:menyesuaikan|B1
+tl|V:meragukan|B1
+tl|V:pensiun|B1
+tl|A:beragam|B1
+tl|A:bertanggung jawab|B1
+tl|A:buta|B1
+tl|A:kritis|B1
+tl|A:langka|B1
+tl|A:lembap|B1
+tl|A:malu|B1
+tl|A:penasaran|B1
+tl|N:agama|B1
+tl|N:cedera|B1
+tl|N:emosi|B1
+tl|N:filsafat|B1
+tl|N:helm|B1
+tl|N:identitas|B1
+tl|N:kekerasan|B1
+tl|N:kenyataan|B1
+tl|N:kesedihan|B1
+tl|N:keyakinan|B1
+tl|N:kimia|B1
+tl|N:konsumsi|B1
+tl|N:korban|B1
+tl|N:krisis|B1
+tl|N:mata uang|B1
+tl|N:oksigen|B1
+tl|N:paru-paru|B1
+tl|N:pembeli|B1
+tl|N:penggunaan|B1
+tl|N:penghuni|B1
+tl|N:pengobatan|B1
+tl|N:perbaikan|B1
+tl|N:peringatan|B1
+tl|N:perlindungan|B1
+tl|N:persiapan|B1
+tl|N:politikus|B1
+tl|N:protes|B1
+tl|N:resep dokter|B1
+tl|N:usulan|B1
+tl|N:virus|B1
+tl|V:berani|B1
+tl|V:berperilaku|B1
+tl|V:meleleh|B1
+tl|V:memasang|B1
+tl|V:membela|B1
+tl|V:membuang|B1
+tl|V:mencicipi|B1
+tl|V:mengabaikan|B1
+tl|V:mengalahkan|B1
+tl|V:mengucapkan selamat|B1
+tl|V:menyangkal|B1
+tl|V:menyela|B1
+tl|V:ragu|B1
+fr|V:memisahkan|B1
+fr|V:mengelap|B1
+fr|V:mengikat|B1
+fr|V:menyebar|B1
+fr|V:menggosok|B1
+fr|V:bertengkar|B1
+fr|V:membagikan|B1
+fr|V:menghubungi|B1
+fr|V:menjamin|B1
+fr|V:menyebabkan|B1
+fr|V:menghadapi|B1
+fr|V:menghadiri|B1
+fr|V:menyebutkan|B1
+fr|V:menyeret|B1
+fr|V:pulih|B1
+fr|V:membesarkan|B1
+fr|V:beradaptasi|B1
+fr|V:mengecewakan|B1
+fr|V:menumpahkan|B1
+fr|V:melatih|B1
+fr|A:akrab|B1
+fr|A:cemburu|B1
+fr|A:bijaksana|B1
+fr|A:tidak berguna|B1
+fr|A:tidak adil|B1
+fr|A:tidak sabar|B1
+fr|A:tradisional|B1
+fr|A:teratur|B1
+fr|A:profesional|B1
+fr|A:tahunan|B1
+fr|A:tidak bersalah|B1
+fr|A:kelelahan|B1
+fr|A:akurat|B1
+fr|A:mampu|B1
+fr|A:padat|B1
+fr|A:sering|B1
+fr|N:air mata|B1
+fr|N:aksen|B1
+fr|N:barang|B1
+fr|N:bencana|B1
+fr|N:biji|B1
+fr|N:grafik|B1
+fr|N:gua|B1
+fr|N:hak|B1
+fr|N:hantu|B1
+fr|N:imajinasi|B1
+fr|N:ingatan|B1
+fr|N:isyarat|B1
+fr|N:jenis|B1
+fr|N:karya|B1
+fr|N:karier|B1
+fr|N:keadilan|B1
+fr|N:keajaiban|B1
+fr|N:kebijakan|B1
+fr|N:kecantikan|B1
+fr|N:kegagalan|B1
+fr|N:kemungkinan|B1
+fr|N:kepercayaan|B1
+fr|N:kepuasan|B1
+fr|N:kerumunan|B1
+fr|N:kesetaraan|B1
+fr|N:kesuksesan|B1
+fr|N:kewajiban|B1
+fr|N:masa kecil|B1
+fr|N:masa lalu|B1
+fr|N:menteri|B1
+fr|N:misteri|B1
+fr|N:niat|B1
+fr|N:papan|B1
+fr|N:pemilihan umum|B1
+fr|N:pemula|B1
+fr|N:pertempuran|B1
+fr|N:perdagangan|B1
+fr|N:perintah|B1
+fr|N:permintaan maaf|B1
+fr|N:permukaan|B1
+fr|N:perubahan|B1
+fr|N:pidato|B1
+fr|N:pola|B1
+fr|N:senjata|B1
+fr|N:sistem|B1
+fr|N:sudut pandang|B1
+fr|N:sumber daya|B1
+fr|N:tawa|B1
+fr|N:tindakan|B1
+fr|N:kritikus|B1
+fr|N:kesadaran|B1
+fr|O:jarang|B1
+fr|O:langsung|B1
+fr|O:sesekali|B1
+fr|O:sebagai gantinya|B1
+fr|O:dengan sengaja|B1
+fr|O:kebetulan|B1
+fr|O:hampir tidak|B1
+fr|O:akhir-akhir ini|B1
+fr|O:jika tidak|B1
+fr|O:dengan mudah|B1
+fr|O:perlahan-lahan|B1
+es|V:menabrak|B1
+es|V:memisahkan|B1
+es|V:mempekerjakan|B1
+es|V:memuji|B1
+es|V:mengikat|B1
+es|V:menyebar|B1
+es|V:menggosok|B1
+es|V:bertengkar|B1
+es|V:bekerja sama|B1
+es|V:memasukkan|B1
+es|V:membagikan|B1
+es|V:menghubungi|B1
+es|V:menjamin|B1
+es|V:menyebabkan|B1
+es|V:merindukan|B1
+es|V:mengalami|B1
+es|V:menghadapi|B1
+es|V:menghadiri|B1
+es|V:menasihati|B1
+es|V:menentukan|B1
+es|V:mengobati|B1
+es|V:memprediksi|B1
+es|V:menyebutkan|B1
+es|V:menyeret|B1
+es|V:pulih|B1
+es|V:membesarkan|B1
+es|V:beradaptasi|B1
+es|V:mengecewakan|B1
+es|V:menumpahkan|B1
+es|V:menyerap|B1
+es|V:mengelola|B1
+es|V:mengapung|B1
+es|V:melatih|B1
+es|V:memprotes|B1
+es|A:beruntung|B1
+es|A:akrab|B1
+es|A:cemburu|B1
+es|A:tidak berguna|B1
+es|A:tidak adil|B1
+es|A:tidak sabar|B1
+es|A:tradisional|B1
+es|A:teratur|B1
+es|A:menyakitkan|B1
+es|A:murni|B1
+es|A:logis|B1
+es|A:emosional|B1
+es|A:profesional|B1
+es|A:fisik|B1
+es|A:sukses|B1
+es|A:tahunan|B1
+es|A:tidak bersalah|B1
+es|A:tidak nyaman|B1
+es|A:membantu|B1
+es|A:lemah lembut|B1
+es|A:efisien|B1
+es|A:akurat|B1
+es|A:mampu|B1
+es|A:cair|B1
+es|A:padat|B1
+es|A:formal|B1
+es|A:sering|B1
+es|N:air mata|B1
+es|N:adegan|B1
+es|N:aksen|B1
+es|N:barang|B1
+es|N:bencana|B1
+es|N:dana|B1
+es|N:gempa|B1
+es|N:gua|B1
+es|N:gelembung|B1
+es|N:hak|B1
+es|N:hantu|B1
+es|N:imajinasi|B1
+es|N:ingatan|B1
+es|N:isyarat|B1
+es|N:jenis|B1
+es|N:karier|B1
+es|N:keajaiban|B1
+es|N:kebijakan|B1
+es|N:kecantikan|B1
+es|N:kegagalan|B1
+es|N:kemungkinan|B1
+es|N:kepercayaan|B1
+es|N:kepuasan|B1
+es|N:kerumunan|B1
+es|N:kesetaraan|B1
+es|N:kesuksesan|B1
+es|N:ketegangan|B1
+es|N:konsep|B1
+es|N:kotoran|B1
+es|N:kuitansi|B1
+es|N:masa kecil|B1
+es|N:masa lalu|B1
+es|N:menteri|B1
+es|N:misteri|B1
+es|N:niat|B1
+es|N:panen|B1
+es|N:papan|B1
+es|N:pemula|B1
+es|N:peneliti|B1
+es|N:pertempuran|B1
+es|N:perintah|B1
+es|N:permintaan maaf|B1
+es|N:pesaing|B1
+es|N:peternakan|B1
+es|N:pidato|B1
+es|N:pola|B1
+es|N:proyek|B1
+es|N:saluran|B1
+es|N:selera makan|B1
+es|N:senjata|B1
+es|N:sistem|B1
+es|N:strategi|B1
+es|N:sudut pandang|B1
+es|N:sumber daya|B1
+es|N:tawa|B1
+es|N:tindakan|B1
+es|N:manfaat|B1
+es|N:sel|B1
+es|N:percobaan|B1
+es|N:kritikus|B1
+es|N:pertemuan|B1
+es|N:guntur|B1
+es|N:kesadaran|B1
+es|O:jarang|B1
+es|O:langsung|B1
+es|O:sesekali|B1
+es|O:sebagai gantinya|B1
+es|O:secara teratur|B1
+es|O:kebetulan|B1
+es|O:hampir tidak|B1
+es|O:akhir-akhir ini|B1
+es|O:dengan mudah|B1
+ko|V:mendarat|TOPIK 3
+ko|V:berbisik|TOPIK 3
+ko|V:mendukung|TOPIK 3
+ko|V:merajut|TOPIK 3
+ko|V:menyalahkan|TOPIK 3
+ko|N:tenda|TOPIK 3
+ko|N:ban|TOPIK 3
+ko|N:teka-teki|TOPIK 3
+ko|N:penjual|TOPIK 3
+ko|N:korek api|TOPIK 3
+ko|N:gunung berapi|TOPIK 3
+ko|N:jahe|TOPIK 3
+ko|N:laboratorium|TOPIK 3
+ko|N:manajer|TOPIK 3
+ko|N:perban|TOPIK 3
+ko|N:setir|TOPIK 3
+ko|N:merek|TOPIK 3
+ko|N:peralatan|TOPIK 3
+ko|N:kursi roda|TOPIK 3
+ko|N:bahan bakar|TOPIK 3
+ko|N:jas hujan|TOPIK 3
+ko|N:perangkat|TOPIK 3
+ko|N:roket|TOPIK 3
+ko|N:tinta|TOPIK 3
+ko|N:sutra|TOPIK 3
+ko|N:kapten|TOPIK 3
+ko|V:menyalin|TOPIK 3
+ko|A:antusias|TOPIK 3
+ko|N:pelatih|TOPIK 3
+ko|A:otomatis|TOPIK 3
+ko|V:melaksanakan|TOPIK 3
+ko|V:menyetujui|TOPIK 3
+ko|V:merusak|TOPIK 3
+ko|A:nyata|TOPIK 3
+ko|N:sikat|TOPIK 3
+ko|N:logam|TOPIK 3
+ko|N:pil|TOPIK 3
+ko|N:geografi|TOPIK 3
+ko|V:menyatakan|TOPIK 3
+ko|N:asisten|TOPIK 3
+ko|N:benua|TOPIK 3
+ko|N:komunikasi|TOPIK 3
+ko|N:sumber|TOPIK 3
+ko|V:berkomunikasi|TOPIK 3
+ko|V:memuaskan|TOPIK 3
+ko|V:mengingatkan|TOPIK 3
+ko|V:pensiun|TOPIK 3
+ko|A:ceria|TOPIK 3
+ko|N:filsafat|TOPIK 3
+ko|N:kimia|TOPIK 3
+ko|N:pemakaman|TOPIK 3
+ko|N:pembeli|TOPIK 3
+ko|N:tren|TOPIK 3
+ko|N:virus|TOPIK 3
+ko|V:menabrak|TOPIK 3
+ko|V:memisahkan|TOPIK 3
+ko|V:mengikat|TOPIK 3
+ko|V:menggantikan|TOPIK 3
+ko|V:menyebar|TOPIK 3
+ko|V:menggosok|TOPIK 3
+ko|V:bekerja sama|TOPIK 3
+ko|V:membagikan|TOPIK 3
+ko|V:menjamin|TOPIK 3
+ko|V:menyebabkan|TOPIK 3
+ko|V:merindukan|TOPIK 3
+ko|V:mengalami|TOPIK 3
+ko|V:menghadapi|TOPIK 3
+ko|V:menghadiri|TOPIK 3
+ko|V:menghemat|TOPIK 3
+ko|V:menasihati|TOPIK 3
+ko|V:mengobati|TOPIK 3
+ko|V:meningkat|TOPIK 3
+ko|V:memprediksi|TOPIK 3
+ko|V:menyebutkan|TOPIK 3
+ko|V:menyeret|TOPIK 3
+ko|V:pulih|TOPIK 3
+ko|V:beradaptasi|TOPIK 3
+ko|V:berdebat|TOPIK 3
+ko|V:menumpahkan|TOPIK 3
+ko|V:menyerap|TOPIK 3
+ko|V:mengelola|TOPIK 3
+ko|V:mengapung|TOPIK 3
+ko|V:merampok|TOPIK 3
+ko|V:melatih|TOPIK 3
+ko|V:memprotes|TOPIK 3
+ko|A:beruntung|TOPIK 3
+ko|A:cemburu|TOPIK 3
+ko|A:tidak berguna|TOPIK 3
+ko|A:tradisional|TOPIK 3
+ko|A:teratur|TOPIK 3
+ko|A:mendadak|TOPIK 3
+ko|A:menyakitkan|TOPIK 3
+ko|A:serakah|TOPIK 3
+ko|A:berantakan|TOPIK 3
+ko|A:murni|TOPIK 3
+ko|A:mewah|TOPIK 3
+ko|A:logis|TOPIK 3
+ko|A:profesional|TOPIK 3
+ko|A:fisik|TOPIK 3
+ko|A:sukses|TOPIK 3
+ko|A:tidak nyaman|TOPIK 3
+ko|A:membantu|TOPIK 3
+ko|A:efisien|TOPIK 3
+ko|A:kelelahan|TOPIK 3
+ko|A:mampu|TOPIK 3
+ko|A:padat|TOPIK 3
+ko|A:tidak mungkin|TOPIK 3
+ko|N:adegan|TOPIK 3
+ko|N:aksen|TOPIK 3
+ko|N:banjir|TOPIK 3
+ko|N:daerah|TOPIK 3
+ko|N:dana|TOPIK 3
+ko|N:gempa|TOPIK 3
+ko|N:gelembung|TOPIK 3
+ko|N:hak|TOPIK 3
+ko|N:hantu|TOPIK 3
+ko|N:imajinasi|TOPIK 3
+ko|N:isyarat|TOPIK 3
+ko|N:karya|TOPIK 3
+ko|N:karier|TOPIK 3
+ko|N:keadilan|TOPIK 3
+ko|N:keajaiban|TOPIK 3
+ko|N:kebijakan|TOPIK 3
+ko|N:kegagalan|TOPIK 3
+ko|N:kemungkinan|TOPIK 3
+ko|N:kepercayaan|TOPIK 3
+ko|N:kepuasan|TOPIK 3
+ko|N:kesetaraan|TOPIK 3
+ko|N:kesuksesan|TOPIK 3
+ko|N:ketegangan|TOPIK 3
+ko|N:keuangan|TOPIK 3
+ko|N:kewajiban|TOPIK 3
+ko|N:konsep|TOPIK 3
+ko|N:kuitansi|TOPIK 3
+ko|N:makna|TOPIK 3
+ko|N:masa kecil|TOPIK 3
+ko|N:masa lalu|TOPIK 3
+ko|N:menteri|TOPIK 3
+ko|N:misteri|TOPIK 3
+ko|N:niat|TOPIK 3
+ko|N:papan|TOPIK 3
+ko|N:pemilihan umum|TOPIK 3
+ko|N:pemula|TOPIK 3
+ko|N:peneliti|TOPIK 3
+ko|N:pertempuran|TOPIK 3
+ko|N:perdagangan|TOPIK 3
+ko|N:perintah|TOPIK 3
+ko|N:permukaan|TOPIK 3
+ko|N:perubahan|TOPIK 3
+ko|N:pidato|TOPIK 3
+ko|N:pola|TOPIK 3
+ko|N:proyek|TOPIK 3
+ko|N:saluran|TOPIK 3
+ko|N:selera makan|TOPIK 3
+ko|N:senjata|TOPIK 3
+ko|N:sistem|TOPIK 3
+ko|N:sumber daya|TOPIK 3
+ko|N:tawa|TOPIK 3
+ko|N:terowongan|TOPIK 3
+ko|N:tindakan|TOPIK 3
+ko|N:manfaat|TOPIK 3
+ko|N:percobaan|TOPIK 3
+ko|N:wartawan|TOPIK 3
+ko|N:lulusan|TOPIK 3
+ko|N:guntur|TOPIK 3
+ko|N:pergelangan tangan|TOPIK 3
+ko|O:dengan sengaja|TOPIK 3
+ko|O:setidaknya|TOPIK 3
+ko|O:kebetulan|TOPIK 3
+ko|O:jika tidak|TOPIK 3
+ko|O:dengan mudah|TOPIK 3
+ru|V:menggigit|B1
+ru|V:tenggelam|B1
+ru|V:menyapu|B1
+ru|V:merobek|B1
+ru|V:meniup|B1
+ru|V:memimpin|B1
+ru|V:mendukung|B1
+ru|V:menyelam|B1
+ru|V:mengkritik|B1
+ru|V:menghukum|B1
+ru|V:menunda|B1
+ru|V:menutupi|B1
+ru|V:menggaruk|B1
+ru|V:mengejar|B1
+ru|V:menghargai|B1
+ru|V:menelan|B1
+ru|V:meniru|B1
+ru|V:melayani|B1
+ru|V:memindahkan|B1
+ru|V:menemani|B1
+ru|V:bertahan hidup|B1
+ru|V:memperluas|B1
+ru|V:merajut|B1
+ru|V:menghina|B1
+ru|V:menyediakan|B1
+ru|V:memperbarui|B1
+ru|V:menyalahkan|B1
+ru|V:berpura-pura|B1
+ru|N:ban|B1
+ru|N:lembah|B1
+ru|N:proses|B1
+ru|N:efek|B1
+ru|N:pengeluaran|B1
+ru|N:otot|B1
+ru|N:prinsip|B1
+ru|N:utang|B1
+ru|N:jarum|B1
+ru|N:ruang bawah tanah|B1
+ru|N:ekspor|B1
+ru|N:gunung berapi|B1
+ru|N:kekurangan|B1
+ru|N:kualifikasi|B1
+ru|N:anggaran|B1
+ru|N:sinyal|B1
+ru|N:motivasi|B1
+ru|N:teori|B1
+ru|N:laboratorium|B1
+ru|N:dukungan|B1
+ru|N:struktur|B1
+ru|N:penemuan|B1
+ru|N:robot|B1
+ru|N:pencurian|B1
+ru|N:penerbit|B1
+ru|N:palu|B1
+ru|N:paus|B1
+ru|N:perawatan|B1
+ru|N:setir|B1
+ru|N:lumba-lumba|B1
+ru|N:peralatan|B1
+ru|N:tekanan|B1
+ru|N:simbol|B1
+ru|N:bahan bakar|B1
+ru|N:detail|B1
+ru|N:pemberi kerja|B1
+ru|N:fungsi|B1
+ru|N:roket|B1
+ru|N:gaya|B1
+ru|N:beban|B1
+ru|N:konflik|B1
+ru|N:upacara|B1
+ru|N:batas|B1
+ru|N:faktor|B1
+ru|N:perbandingan|B1
+ru|N:rasa ingin tahu|B1
+ru|A:keras kepala|B1
+ru|A:datar|B1
+ru|A:mentah|B1
+ru|A:cemas|B1
+ru|A:gila|B1
+ru|A:masuk akal|B1
+ru|A:stabil|B1
+ru|A:kejam|B1
+ru|N:hakim|B1
+ru|V:menyalin|B1
+ru|O:selain itu|B1
+ru|V:menghapus|B1
+ru|N:dasar|B1
+ru|N:festival|B1
+ru|N:kain|B1
+ru|V:memiliki|B1
+ru|N:metode|B1
+ru|V:memeluk|B1
+ru|V:mempertimbangkan|B1
+ru|V:mencapai|B1
+ru|V:mendirikan|B1
+ru|V:mengakui|B1
+ru|V:menghancurkan|B1
+ru|A:bangga|B1
+ru|A:unik|B1
+ru|N:pengangguran|B1
+ru|V:menyetujui|B1
+ru|A:kasar|B1
+ru|A:nyata|B1
+ru|N:drama|B1
+ru|N:sikat|B1
+ru|N:ahli|B1
+ru|N:logam|B1
+ru|V:menangani|B1
+ru|N:analisis|B1
+ru|N:bea cukai|B1
+ru|N:hukuman|B1
+ru|N:kesalahpahaman|B1
+ru|N:larangan|B1
+ru|N:risiko|B1
+ru|V:memastikan|B1
+ru|V:mengandung|B1
+ru|V:menghibur|B1
+ru|V:menyatakan|B1
+ru|V:meyakinkan|B1
+ru|A:palsu|B1
+ru|N:reporter|B1
+ru|V:bergabung|B1
+ru|V:menyakiti|B1
+ru|A:alami|B1
+ru|A:romantis|B1
+ru|N:arsitektur|B1
+ru|N:fakta|B1
+ru|N:kata benda|B1
+ru|N:kebijaksanaan|B1
+ru|N:konsekuensi|B1
+ru|N:latar belakang|B1
+ru|N:rantai|B1
+ru|N:riset|B1
+ru|V:memuaskan|B1
+ru|V:menyerang|B1
+ru|V:menyesuaikan|B1
+ru|A:buta|B1
+ru|A:kritis|B1
+ru|A:lembap|B1
+ru|A:penasaran|B1
+ru|A:tersedia|B1
+ru|N:agama|B1
+ru|N:filsafat|B1
+ru|N:identitas|B1
+ru|N:kekerasan|B1
+ru|N:kemarahan|B1
+ru|N:kenyataan|B1
+ru|N:kesedihan|B1
+ru|N:konsumsi|B1
+ru|N:korban|B1
+ru|N:krisis|B1
+ru|N:oksigen|B1
+ru|N:pemakaman|B1
+ru|N:pendapatan|B1
+ru|N:penggunaan|B1
+ru|N:perlindungan|B1
+ru|N:protes|B1
+ru|V:meleleh|B1
+ru|V:mengabaikan|B1
+ru|V:menyangkal|B1
+ru|V:menyiarkan|B1
+ru|V:ragu|B1
+ru|V:memisahkan|B1
+ru|V:mempekerjakan|B1
+ru|V:memuji|B1
+ru|V:mengelap|B1
+ru|V:mengikat|B1
+ru|V:menyebar|B1
+ru|V:menggosok|B1
+ru|V:bertengkar|B1
+ru|V:bekerja sama|B1
+ru|V:memasukkan|B1
+ru|V:membagikan|B1
+ru|V:menjamin|B1
+ru|V:menyebabkan|B1
+ru|V:mengalami|B1
+ru|V:menghadiri|B1
+ru|V:menghemat|B1
+ru|V:menentukan|B1
+ru|V:pulih|B1
+ru|V:berdebat|B1
+ru|V:mengecewakan|B1
+ru|V:merampok|B1
+ru|V:melatih|B1
+ru|V:memprotes|B1
+ru|A:akrab|B1
+ru|A:bersyukur|B1
+ru|A:bijaksana|B1
+ru|A:halus|B1
+ru|A:tidak berguna|B1
+ru|A:tidak adil|B1
+ru|A:tradisional|B1
+ru|A:teratur|B1
+ru|A:mendadak|B1
+ru|A:menyakitkan|B1
+ru|A:mewah|B1
+ru|A:emosional|B1
+ru|A:profesional|B1
+ru|A:fisik|B1
+ru|A:sukses|B1
+ru|A:tahunan|B1
+ru|A:lemah lembut|B1
+ru|A:mampu|B1
+ru|A:cair|B1
+ru|A:padat|B1
+ru|A:sering|B1
+ru|A:tidak mungkin|B1
+ru|N:air mata|B1
+ru|N:adegan|B1
+ru|N:aksen|B1
+ru|N:banjir|B1
+ru|N:barang|B1
+ru|N:bencana|B1
+ru|N:dana|B1
+ru|N:gempa|B1
+ru|N:grafik|B1
+ru|N:gua|B1
+ru|N:hak|B1
+ru|N:hantu|B1
+ru|N:imajinasi|B1
+ru|N:ingatan|B1
+ru|N:isyarat|B1
+ru|N:karya|B1
+ru|N:karyawan|B1
+ru|N:karier|B1
+ru|N:keadilan|B1
+ru|N:keajaiban|B1
+ru|N:kebijakan|B1
+ru|N:kecantikan|B1
+ru|N:kegagalan|B1
+ru|N:kemungkinan|B1
+ru|N:kepercayaan|B1
+ru|N:kepuasan|B1
+ru|N:kerumunan|B1
+ru|N:kesetaraan|B1
+ru|N:ketegangan|B1
+ru|N:keuangan|B1
+ru|N:kewajiban|B1
+ru|N:konsep|B1
+ru|N:masa lalu|B1
+ru|N:misteri|B1
+ru|N:niat|B1
+ru|N:panen|B1
+ru|N:pemilihan umum|B1
+ru|N:pemula|B1
+ru|N:peneliti|B1
+ru|N:perdagangan|B1
+ru|N:perintah|B1
+ru|N:permintaan maaf|B1
+ru|N:permukaan|B1
+ru|N:perubahan|B1
+ru|N:pesaing|B1
+ru|N:peternakan|B1
+ru|N:pidato|B1
+ru|N:pola|B1
+ru|N:proyek|B1
+ru|N:saluran|B1
+ru|N:senjata|B1
+ru|N:sistem|B1
+ru|N:sumber daya|B1
+ru|N:tawa|B1
+ru|N:tindakan|B1
+ru|N:percobaan|B1
+ru|N:tersangka|B1
+ru|N:kritikus|B1
+ru|N:lulusan|B1
+ru|N:guntur|B1
+ru|N:pergelangan tangan|B1
+ru|N:kesadaran|B1
+ru|O:jarang|B1
+ru|O:secara teratur|B1
+ru|O:dengan sengaja|B1
+ru|O:kebetulan|B1
+ru|O:hampir tidak|B1
+ru|O:akhir-akhir ini|B1
+ru|O:jika tidak|B1
+ru|O:dengan mudah|B1
+ru|O:perlahan-lahan|B1
+ar|V:menggigit|B1
+ar|V:membakar|B1
+ar|V:mengganggu|B1
+ar|V:melaporkan|B1
+ar|V:meniup|B1
+ar|V:berbisik|B1
+ar|V:mendukung|B1
+ar|V:menghukum|B1
+ar|V:menutupi|B1
+ar|V:menggali|B1
+ar|V:menggaruk|B1
+ar|V:merancang|B1
+ar|V:menghilang|B1
+ar|V:menemani|B1
+ar|V:mengungkapkan|B1
+ar|V:menentang|B1
+ar|V:menatap|B1
+ar|V:mendekati|B1
+ar|N:keberanian|B1
+ar|N:efek|B1
+ar|N:benang|B1
+ar|N:jarum|B1
+ar|N:dukungan|B1
+ar|N:penemuan|B1
+ar|N:penerbit|B1
+ar|N:perbatasan|B1
+ar|N:wol|B1
+ar|N:bulu mata|B1
+ar|N:tekanan|B1
+ar|N:detail|B1
+ar|N:kandang|B1
+ar|N:fasilitas|B1
+ar|N:perangkat|B1
+ar|N:tinta|B1
+ar|N:gaya|B1
+ar|A:keras kepala|B1
+ar|A:bersalah|B1
+ar|A:stabil|B1
+ar|O:diam-diam|B1
+ar|A:asam|B1
+ar|N:ekonomi|B1
+ar|N:festival|B1
+ar|N:kain|B1
+ar|N:anggota|B1
+ar|N:atap|B1
+ar|N:penduduk|B1
+ar|N:pengadilan|B1
+ar|V:mendirikan|B1
+ar|N:sastra|B1
+ar|V:membunuh|B1
+ar|N:hukum|B1
+ar|N:logam|B1
+ar|N:pil|B1
+ar|V:menyadari|B1
+ar|N:analisis|B1
+ar|N:kenalan|B1
+ar|V:memerintah|B1
+ar|V:mengandung|B1
+ar|V:meyakinkan|B1
+ar|N:polusi|B1
+ar|N:reporter|B1
+ar|V:menyakiti|B1
+ar|V:menyembunyikan|B1
+ar|N:asisten|B1
+ar|N:bulu|B1
+ar|N:fakta|B1
+ar|N:irama|B1
+ar|N:kata sifat|B1
+ar|N:kosakata|B1
+ar|N:nasihat|B1
+ar|N:pelancong|B1
+ar|N:petunjuk|B1
+ar|N:sumber|B1
+ar|V:berkonsentrasi|B1
+ar|V:menyerang|B1
+ar|A:buta|B1
+ar|N:helm|B1
+ar|N:pemakaman|B1
+ar|N:peringatan|B1
+ar|N:persiapan|B1
+ar|N:virus|B1
+ar|V:memasang|B1
+ar|V:mengabaikan|B1
+ar|V:mengalahkan|B1
+ar|V:menyangkal|B1
+ar|V:menyela|B1
+ar|V:memisahkan|B1
+ar|V:memuji|B1
+ar|V:mengelap|B1
+ar|V:menyebar|B1
+ar|V:bertengkar|B1
+ar|V:bekerja sama|B1
+ar|V:memasukkan|B1
+ar|V:membagikan|B1
+ar|V:menjamin|B1
+ar|V:menyebabkan|B1
+ar|V:menghadapi|B1
+ar|V:menasihati|B1
+ar|V:menentukan|B1
+ar|V:mengobati|B1
+ar|V:menyeret|B1
+ar|V:berdebat|B1
+ar|V:merampok|B1
+ar|V:melatih|B1
+ar|A:beruntung|B1
+ar|A:bersyukur|B1
+ar|A:bijaksana|B1
+ar|A:tidak adil|B1
+ar|A:tradisional|B1
+ar|A:teratur|B1
+ar|A:mendadak|B1
+ar|A:menyakitkan|B1
+ar|A:mewah|B1
+ar|A:logis|B1
+ar|A:emosional|B1
+ar|A:tidak bersalah|B1
+ar|A:mampu|B1
+ar|A:cair|B1
+ar|A:padat|B1
+ar|A:sering|B1
+ar|A:tersembunyi|B1
+ar|N:air mata|B1
+ar|N:adegan|B1
+ar|N:banjir|B1
+ar|N:barang|B1
+ar|N:bencana|B1
+ar|N:daerah|B1
+ar|N:gelembung|B1
+ar|N:hak|B1
+ar|N:imajinasi|B1
+ar|N:ingatan|B1
+ar|N:jenis|B1
+ar|N:keadilan|B1
+ar|N:keajaiban|B1
+ar|N:kebijakan|B1
+ar|N:kebingungan|B1
+ar|N:kegagalan|B1
+ar|N:kemungkinan|B1
+ar|N:kepercayaan|B1
+ar|N:kepuasan|B1
+ar|N:kerumunan|B1
+ar|N:kesetaraan|B1
+ar|N:kesuksesan|B1
+ar|N:ketegangan|B1
+ar|N:kewajiban|B1
+ar|N:konsep|B1
+ar|N:kotoran|B1
+ar|N:masa kecil|B1
+ar|N:niat|B1
+ar|N:papan|B1
+ar|N:pemilihan umum|B1
+ar|N:pemula|B1
+ar|N:peneliti|B1
+ar|N:pertempuran|B1
+ar|N:perdagangan|B1
+ar|N:perintah|B1
+ar|N:permintaan maaf|B1
+ar|N:perubahan|B1
+ar|N:pesaing|B1
+ar|N:peternakan|B1
+ar|N:pidato|B1
+ar|N:pola|B1
+ar|N:proyek|B1
+ar|N:saluran|B1
+ar|N:senjata|B1
+ar|N:sistem|B1
+ar|N:sumber daya|B1
+ar|N:tawa|B1
+ar|N:terowongan|B1
+ar|N:sel|B1
+ar|N:wartawan|B1
+ar|N:kritikus|B1
+ar|N:pertemuan|B1
+ar|N:kesadaran|B1
+ar|N:sudut pandang|B1
+ar|O:langsung|B1
+ar|O:dengan sengaja|B1
+ar|O:kebetulan|B1
+ar|O:hampir tidak|B1
+ar|O:dengan mudah|B1
+ar|O:perlahan-lahan|B1
+pt|V:tenggelam|B1
+pt|V:menyapu|B1
+pt|V:berdarah|B1
+pt|V:mendarat|B1
+pt|V:berbisik|B1
+pt|V:mendukung|B1
+pt|V:menyelam|B1
+pt|V:mengerem|B1
+pt|V:menghukum|B1
+pt|V:menunda|B1
+pt|V:menggaruk|B1
+pt|V:berjuang|B1
+pt|V:menelan|B1
+pt|V:merancang|B1
+pt|V:menemani|B1
+pt|V:melamar|B1
+pt|V:menguap|B1
+pt|V:memperluas|B1
+pt|V:merajut|B1
+pt|V:menghina|B1
+pt|V:memperbarui|B1
+pt|V:menyalahkan|B1
+pt|V:menatap|B1
+pt|V:berpura-pura|B1
+pt|N:proses|B1
+pt|N:otot|B1
+pt|N:teka-teki|B1
+pt|N:vitamin|B1
+pt|N:suntikan|B1
+pt|N:anting|B1
+pt|N:waktu luang|B1
+pt|N:ruang bawah tanah|B1
+pt|N:ekspor|B1
+pt|N:gunung berapi|B1
+pt|N:kualifikasi|B1
+pt|N:jahe|B1
+pt|N:cuka|B1
+pt|N:dukungan|B1
+pt|N:pencurian|B1
+pt|N:penerbit|B1
+pt|N:palu|B1
+pt|N:paus|B1
+pt|N:perban|B1
+pt|N:setir|B1
+pt|N:kalkulator|B1
+pt|N:steker|B1
+pt|N:cacing|B1
+pt|N:burung beo|B1
+pt|N:lumba-lumba|B1
+pt|N:bulu mata|B1
+pt|N:merek|B1
+pt|N:peralatan|B1
+pt|N:tekanan|B1
+pt|N:kursi roda|B1
+pt|N:detail|B1
+pt|N:jas hujan|B1
+pt|N:pemberi kerja|B1
+pt|N:kandang|B1
+pt|N:kampus|B1
+pt|N:perangkat|B1
+pt|N:roket|B1
+pt|N:sutra|B1
+pt|N:faktor|B1
+pt|N:pustakawan|B1
+pt|A:keras kepala|B1
+pt|A:datar|B1
+pt|A:mentah|B1
+pt|A:ceroboh|B1
+pt|A:curam|B1
+pt|A:nakal|B1
+pt|A:asli|B1
+pt|A:sadar|B1
+pt|A:percaya diri|B1
+pt|A:stabil|B1
+pt|A:putus asa|B1
+pt|A:kejam|B1
+pt|O:selamanya|B1
+pt|A:antusias|B1
+pt|O:selain itu|B1
+pt|V:menyetujui|B1
+pt|N:analisis|B1
+pt|N:bea cukai|B1
+pt|V:bersin|B1
+pt|V:menghibur|B1
+pt|V:menendang|B1
+pt|A:ramai|B1
+pt|A:tidak biasa|B1
+pt|N:kata sifat|B1
+pt|O:rupanya|B1
+pt|N:alternatif|B1
+pt|N:klinik|B1
+pt|N:pemakaman|B1
+pt|O:sementara itu|B1
+pt|V:memisahkan|B1
+pt|V:memuji|B1
+pt|V:mengelap|B1
+pt|V:mengikat|B1
+pt|V:menggantikan|B1
+pt|V:menyebar|B1
+pt|V:menggosok|B1
+pt|V:bertengkar|B1
+pt|V:bekerja sama|B1
+pt|V:memasukkan|B1
+pt|V:membagikan|B1
+pt|V:menghubungi|B1
+pt|V:menjamin|B1
+pt|V:menyebabkan|B1
+pt|V:mengalami|B1
+pt|V:menghadiri|B1
+pt|V:menentukan|B1
+pt|V:memprediksi|B1
+pt|V:menyebutkan|B1
+pt|V:menyeret|B1
+pt|V:pulih|B1
+pt|V:beradaptasi|B1
+pt|V:mengecewakan|B1
+pt|V:menumpahkan|B1
+pt|V:menyerap|B1
+pt|V:mengelola|B1
+pt|V:mengapung|B1
+pt|V:merampok|B1
+pt|V:memprotes|B1
+pt|A:beruntung|B1
+pt|A:akrab|B1
+pt|A:bersyukur|B1
+pt|A:cemburu|B1
+pt|A:bijaksana|B1
+pt|A:halus|B1
+pt|A:tidak berguna|B1
+pt|A:tidak adil|B1
+pt|A:tidak sabar|B1
+pt|A:tradisional|B1
+pt|A:teratur|B1
+pt|A:mendadak|B1
+pt|A:menyakitkan|B1
+pt|A:serakah|B1
+pt|A:berantakan|B1
+pt|A:murni|B1
+pt|A:logis|B1
+pt|A:emosional|B1
+pt|A:profesional|B1
+pt|A:fisik|B1
+pt|A:sukses|B1
+pt|A:tahunan|B1
+pt|A:tidak bersalah|B1
+pt|A:tidak nyaman|B1
+pt|A:membantu|B1
+pt|A:lemah lembut|B1
+pt|A:efisien|B1
+pt|A:kelelahan|B1
+pt|A:akurat|B1
+pt|A:mampu|B1
+pt|A:cair|B1
+pt|A:padat|B1
+pt|A:formal|B1
+pt|A:sering|B1
+pt|A:tersembunyi|B1
+pt|N:air mata|B1
+pt|N:adegan|B1
+pt|N:aksen|B1
+pt|N:banjir|B1
+pt|N:barang|B1
+pt|N:bencana|B1
+pt|N:biji|B1
+pt|N:gempa|B1
+pt|N:grafik|B1
+pt|N:gua|B1
+pt|N:gelembung|B1
+pt|N:hak|B1
+pt|N:hantu|B1
+pt|N:imajinasi|B1
+pt|N:ingatan|B1
+pt|N:isyarat|B1
+pt|N:jenis|B1
+pt|N:karya|B1
+pt|N:karier|B1
+pt|N:keadilan|B1
+pt|N:keajaiban|B1
+pt|N:kebijakan|B1
+pt|N:kebingungan|B1
+pt|N:kecantikan|B1
+pt|N:kegagalan|B1
+pt|N:kemungkinan|B1
+pt|N:kepercayaan|B1
+pt|N:kepuasan|B1
+pt|N:kerumunan|B1
+pt|N:kesetaraan|B1
+pt|N:kesuksesan|B1
+pt|N:ketegangan|B1
+pt|N:keuangan|B1
+pt|N:konsep|B1
+pt|N:kotoran|B1
+pt|N:kuitansi|B1
+pt|N:masa kecil|B1
+pt|N:masa lalu|B1
+pt|N:misteri|B1
+pt|N:niat|B1
+pt|N:panen|B1
+pt|N:papan|B1
+pt|N:pemilihan umum|B1
+pt|N:pemula|B1
+pt|N:peneliti|B1
+pt|N:pertempuran|B1
+pt|N:perdagangan|B1
+pt|N:permintaan maaf|B1
+pt|N:permukaan|B1
+pt|N:perubahan|B1
+pt|N:pesaing|B1
+pt|N:pidato|B1
+pt|N:proyek|B1
+pt|N:saluran|B1
+pt|N:selera makan|B1
+pt|N:senjata|B1
+pt|N:sistem|B1
+pt|N:strategi|B1
+pt|N:sudut pandang|B1
+pt|N:sumber daya|B1
+pt|N:tawa|B1
+pt|N:tindakan|B1
+pt|N:manfaat|B1
+pt|N:sel|B1
+pt|N:tersangka|B1
+pt|N:kritikus|B1
+pt|N:lulusan|B1
+pt|N:pertemuan|B1
+pt|N:guntur|B1
+pt|N:pergelangan tangan|B1
+pt|N:kesadaran|B1
+pt|O:jarang|B1
+pt|O:langsung|B1
+pt|O:sesekali|B1
+pt|O:sebagai gantinya|B1
+pt|O:secara teratur|B1
+pt|O:kebetulan|B1
+pt|O:akhir-akhir ini|B1
+pt|O:jika tidak|B1
+pt|O:dengan mudah|B1
+tr|V:tenggelam|B1
+tr|V:menyapu|B1
+tr|V:berdarah|B1
+tr|V:mendarat|B1
+tr|V:berbisik|B1
+tr|V:mendukung|B1
+tr|V:menyelam|B1
+tr|V:mengerem|B1
+tr|V:menghukum|B1
+tr|V:menunda|B1
+tr|V:menggaruk|B1
+tr|V:berjuang|B1
+tr|V:menelan|B1
+tr|V:merancang|B1
+tr|V:menemani|B1
+tr|V:melamar|B1
+tr|V:menguap|B1
+tr|V:memperluas|B1
+tr|V:merajut|B1
+tr|V:menghina|B1
+tr|V:memperbarui|B1
+tr|V:menyalahkan|B1
+tr|V:menatap|B1
+tr|V:berpura-pura|B1
+tr|N:proses|B1
+tr|N:otot|B1
+tr|N:teka-teki|B1
+tr|N:vitamin|B1
+tr|N:suntikan|B1
+tr|N:anting|B1
+tr|N:waktu luang|B1
+tr|N:penjual|B1
+tr|N:ruang bawah tanah|B1
+tr|N:ekspor|B1
+tr|N:gunung berapi|B1
+tr|N:kualifikasi|B1
+tr|N:jahe|B1
+tr|N:cuka|B1
+tr|N:dukungan|B1
+tr|N:pencurian|B1
+tr|N:penerbit|B1
+tr|N:palu|B1
+tr|N:paus|B1
+tr|N:perban|B1
+tr|N:setir|B1
+tr|N:kalkulator|B1
+tr|N:steker|B1
+tr|N:cacing|B1
+tr|N:burung beo|B1
+tr|N:lumba-lumba|B1
+tr|N:bulu mata|B1
+tr|N:merek|B1
+tr|N:peralatan|B1
+tr|N:tekanan|B1
+tr|N:kursi roda|B1
+tr|N:detail|B1
+tr|N:jas hujan|B1
+tr|N:pemberi kerja|B1
+tr|N:kandang|B1
+tr|N:kampus|B1
+tr|N:perangkat|B1
+tr|N:roket|B1
+tr|N:tinta|B1
+tr|N:sutra|B1
+tr|N:faktor|B1
+tr|N:pustakawan|B1
+tr|A:keras kepala|B1
+tr|A:mentah|B1
+tr|A:ceroboh|B1
+tr|A:curam|B1
+tr|A:nakal|B1
+tr|A:sadar|B1
+tr|A:stabil|B1
+tr|A:putus asa|B1
+tr|A:kejam|B1
+tr|O:diam-diam|B1
+tr|O:selamanya|B1
+tr|A:antusias|B1
+tr|O:selain itu|B1
+tr|V:menyetujui|B1
+tr|N:analisis|B1
+tr|N:bea cukai|B1
+tr|V:bersin|B1
+tr|V:menghibur|B1
+tr|V:menendang|B1
+tr|A:romantis|B1
+tr|A:tidak biasa|B1
+tr|N:kata sifat|B1
+tr|O:rupanya|B1
+tr|N:alternatif|B1
+tr|N:klinik|B1
+tr|N:pemakaman|B1
+tr|O:sementara itu|B1
+tr|V:menabrak|B1
+tr|V:memisahkan|B1
+tr|V:memuji|B1
+tr|V:menggantikan|B1
+tr|V:menyebar|B1
+tr|V:menggosok|B1
+tr|V:bertengkar|B1
+tr|V:bekerja sama|B1
+tr|V:memasukkan|B1
+tr|V:membagikan|B1
+tr|V:menghubungi|B1
+tr|V:menjamin|B1
+tr|V:menyebabkan|B1
+tr|V:merindukan|B1
+tr|V:mengalami|B1
+tr|V:menghemat|B1
+tr|V:menasihati|B1
+tr|V:menentukan|B1
+tr|V:mengobati|B1
+tr|V:meningkat|B1
+tr|V:menyebutkan|B1
+tr|V:menyeret|B1
+tr|V:pulih|B1
+tr|V:membesarkan|B1
+tr|V:beradaptasi|B1
+tr|V:mengecewakan|B1
+tr|V:menyerap|B1
+tr|V:mengelola|B1
+tr|V:merampok|B1
+tr|V:memprotes|B1
+tr|A:beruntung|B1
+tr|A:akrab|B1
+tr|A:bersyukur|B1
+tr|A:cemburu|B1
+tr|A:bijaksana|B1
+tr|A:halus|B1
+tr|A:tidak berguna|B1
+tr|A:tidak adil|B1
+tr|A:tidak sabar|B1
+tr|A:tradisional|B1
+tr|A:mendadak|B1
+tr|A:menyakitkan|B1
+tr|A:serakah|B1
+tr|A:murni|B1
+tr|A:emosional|B1
+tr|A:profesional|B1
+tr|A:fisik|B1
+tr|A:sukses|B1
+tr|A:tahunan|B1
+tr|A:tidak bersalah|B1
+tr|A:tidak nyaman|B1
+tr|A:membantu|B1
+tr|A:lemah lembut|B1
+tr|A:efisien|B1
+tr|A:kelelahan|B1
+tr|A:mampu|B1
+tr|A:cair|B1
+tr|A:padat|B1
+tr|A:sering|B1
+tr|A:tersembunyi|B1
+tr|N:air mata|B1
+tr|N:aksen|B1
+tr|N:banjir|B1
+tr|N:bencana|B1
+tr|N:biji|B1
+tr|N:daerah|B1
+tr|N:dana|B1
+tr|N:gempa|B1
+tr|N:grafik|B1
+tr|N:gua|B1
+tr|N:gelembung|B1
+tr|N:hak|B1
+tr|N:hantu|B1
+tr|N:imajinasi|B1
+tr|N:ingatan|B1
+tr|N:jenis|B1
+tr|N:karya|B1
+tr|N:karyawan|B1
+tr|N:karier|B1
+tr|N:keadilan|B1
+tr|N:keajaiban|B1
+tr|N:kebijakan|B1
+tr|N:kebingungan|B1
+tr|N:kecantikan|B1
+tr|N:kegagalan|B1
+tr|N:kemungkinan|B1
+tr|N:kepercayaan|B1
+tr|N:kepuasan|B1
+tr|N:kesetaraan|B1
+tr|N:kesuksesan|B1
+tr|N:ketegangan|B1
+tr|N:keuangan|B1
+tr|N:konsep|B1
+tr|N:kotoran|B1
+tr|N:kuitansi|B1
+tr|N:masa kecil|B1
+tr|N:misteri|B1
+tr|N:niat|B1
+tr|N:panen|B1
+tr|N:pemula|B1
+tr|N:peneliti|B1
+tr|N:pertempuran|B1
+tr|N:perdagangan|B1
+tr|N:perintah|B1
+tr|N:permukaan|B1
+tr|N:perubahan|B1
+tr|N:pesaing|B1
+tr|N:peternakan|B1
+tr|N:pidato|B1
+tr|N:pola|B1
+tr|N:proyek|B1
+tr|N:saluran|B1
+tr|N:selera makan|B1
+tr|N:senjata|B1
+tr|N:sistem|B1
+tr|N:strategi|B1
+tr|N:tawa|B1
+tr|N:tindakan|B1
+tr|N:manfaat|B1
+tr|N:sel|B1
+tr|N:percobaan|B1
+tr|N:tersangka|B1
+tr|N:kritikus|B1
+tr|N:lulusan|B1
+tr|N:pertemuan|B1
+tr|N:guntur|B1
+tr|N:kesadaran|B1
+tr|O:jarang|B1
+tr|O:langsung|B1
+tr|O:sesekali|B1
+tr|O:sebagai gantinya|B1
+tr|O:secara teratur|B1
+tr|O:kebetulan|B1
+tr|O:hampir tidak|B1
+tr|O:akhir-akhir ini|B1
+tr|O:jika tidak|B1
+tr|O:dengan mudah|B1
+tl|V:tenggelam|B1
+tl|V:menyapu|B1
+tl|V:berdarah|B1
+tl|V:mendarat|B1
+tl|V:berbisik|B1
+tl|V:menyelam|B1
+tl|V:mengerem|B1
+tl|V:menghukum|B1
+tl|V:menunda|B1
+tl|V:menggaruk|B1
+tl|V:berjuang|B1
+tl|V:menelan|B1
+tl|V:merancang|B1
+tl|V:menemani|B1
+tl|V:melamar|B1
+tl|V:menguap|B1
+tl|V:memperluas|B1
+tl|V:merajut|B1
+tl|V:menghina|B1
+tl|V:menyalahkan|B1
+tl|V:menatap|B1
+tl|V:berpura-pura|B1
+tl|N:proses|B1
+tl|N:otot|B1
+tl|N:teka-teki|B1
+tl|N:vitamin|B1
+tl|N:suntikan|B1
+tl|N:anting|B1
+tl|N:waktu luang|B1
+tl|N:penjual|B1
+tl|N:ruang bawah tanah|B1
+tl|N:ekspor|B1
+tl|N:gunung berapi|B1
+tl|N:kualifikasi|B1
+tl|N:jahe|B1
+tl|N:cuka|B1
+tl|N:dukungan|B1
+tl|N:pencurian|B1
+tl|N:penerbit|B1
+tl|N:palu|B1
+tl|N:paus|B1
+tl|N:perban|B1
+tl|N:setir|B1
+tl|N:kalkulator|B1
+tl|N:cacing|B1
+tl|N:burung beo|B1
+tl|N:lumba-lumba|B1
+tl|N:bulu mata|B1
+tl|N:merek|B1
+tl|N:peralatan|B1
+tl|N:tekanan|B1
+tl|N:kursi roda|B1
+tl|N:detail|B1
+tl|N:jas hujan|B1
+tl|N:kampus|B1
+tl|N:perangkat|B1
+tl|N:roket|B1
+tl|N:tinta|B1
+tl|N:sutra|B1
+tl|N:faktor|B1
+tl|A:keras kepala|B1
+tl|A:datar|B1
+tl|A:mentah|B1
+tl|A:ceroboh|B1
+tl|A:curam|B1
+tl|A:nakal|B1
+tl|A:asli|B1
+tl|A:stabil|B1
+tl|A:putus asa|B1
+tl|A:kejam|B1
+tl|O:diam-diam|B1
+tl|O:selamanya|B1
+tl|A:antusias|B1
+tl|O:selain itu|B1
+tl|V:menyetujui|B1
+tl|N:analisis|B1
+tl|N:bea cukai|B1
+tl|V:bersin|B1
+tl|V:menghibur|B1
+tl|V:menendang|B1
+tl|A:romantis|B1
+tl|N:kata sifat|B1
+tl|N:alternatif|B1
+tl|N:klinik|B1
+tl|N:pemakaman|B1
+tl|O:sementara itu|B1
+tl|V:menabrak|B1
+tl|V:memisahkan|B1
+tl|V:memuji|B1
+tl|V:mengelap|B1
+tl|V:mengikat|B1
+tl|V:menyebar|B1
+tl|V:menggosok|B1
+tl|V:bertengkar|B1
+tl|V:bekerja sama|B1
+tl|V:memasukkan|B1
+tl|V:membagikan|B1
+tl|V:menjamin|B1
+tl|V:menyebabkan|B1
+tl|V:mengalami|B1
+tl|V:menghadiri|B1
+tl|V:menghemat|B1
+tl|V:menentukan|B1
+tl|V:mengobati|B1
+tl|V:menyebutkan|B1
+tl|V:menyeret|B1
+tl|V:pulih|B1
+tl|V:membesarkan|B1
+tl|V:beradaptasi|B1
+tl|V:berdebat|B1
+tl|V:mengecewakan|B1
+tl|V:menyerap|B1
+tl|V:mengapung|B1
+tl|V:merampok|B1
+tl|V:melatih|B1
+tl|V:memprotes|B1
+tl|A:beruntung|B1
+tl|A:akrab|B1
+tl|A:bersyukur|B1
+tl|A:cemburu|B1
+tl|A:bijaksana|B1
+tl|A:halus|B1
+tl|A:tradisional|B1
+tl|A:teratur|B1
+tl|A:mendadak|B1
+tl|A:menyakitkan|B1
+tl|A:serakah|B1
+tl|A:murni|B1
+tl|A:logis|B1
+tl|A:emosional|B1
+tl|A:profesional|B1
+tl|A:fisik|B1
+tl|A:sukses|B1
+tl|A:tahunan|B1
+tl|A:tidak bersalah|B1
+tl|A:membantu|B1
+tl|A:lemah lembut|B1
+tl|A:efisien|B1
+tl|A:akurat|B1
+tl|A:cair|B1
+tl|A:padat|B1
+tl|A:formal|B1
+tl|A:tersembunyi|B1
+tl|N:air mata|B1
+tl|N:adegan|B1
+tl|N:aksen|B1
+tl|N:banjir|B1
+tl|N:barang|B1
+tl|N:bencana|B1
+tl|N:dana|B1
+tl|N:gempa|B1
+tl|N:grafik|B1
+tl|N:gua|B1
+tl|N:gelembung|B1
+tl|N:hak|B1
+tl|N:hantu|B1
+tl|N:imajinasi|B1
+tl|N:ingatan|B1
+tl|N:isyarat|B1
+tl|N:jenis|B1
+tl|N:karya|B1
+tl|N:karier|B1
+tl|N:keajaiban|B1
+tl|N:kebingungan|B1
+tl|N:kecantikan|B1
+tl|N:kegagalan|B1
+tl|N:kemungkinan|B1
+tl|N:kepercayaan|B1
+tl|N:kesetaraan|B1
+tl|N:ketegangan|B1
+tl|N:keuangan|B1
+tl|N:konsep|B1
+tl|N:kotoran|B1
+tl|N:masa kecil|B1
+tl|N:misteri|B1
+tl|N:niat|B1
+tl|N:panen|B1
+tl|N:papan|B1
+tl|N:pemilihan umum|B1
+tl|N:pemula|B1
+tl|N:peneliti|B1
+tl|N:pertempuran|B1
+tl|N:perdagangan|B1
+tl|N:perintah|B1
+tl|N:pesaing|B1
+tl|N:pidato|B1
+tl|N:pola|B1
+tl|N:proyek|B1
+tl|N:saluran|B1
+tl|N:selera makan|B1
+tl|N:senjata|B1
+tl|N:sistem|B1
+tl|N:strategi|B1
+tl|N:sumber daya|B1
+tl|N:tawa|B1
+tl|N:tindakan|B1
+tl|N:manfaat|B1
+tl|N:sel|B1
+tl|N:percobaan|B1
+tl|N:tersangka|B1
+tl|N:kritikus|B1
+tl|N:pertemuan|B1
+tl|N:pergelangan tangan|B1
+tl|N:kesadaran|B1
+tl|O:langsung|B1
+tl|O:sesekali|B1
+tl|O:sebagai gantinya|B1
+tl|O:kebetulan|B1
+tl|O:jika tidak|B1
+fr|V:melampirkan|B1
+fr|V:berkontribusi|B1
+fr|V:mengonsumsi|B1
+fr|V:mendefinisikan|B1
+fr|V:membahayakan|B1
+fr|V:melibatkan|B1
+fr|V:memperkirakan|B1
+fr|V:menginspirasi|B1
+fr|V:memotivasi|B1
+fr|V:mengandalkan|B1
+fr|V:memulihkan|B1
+fr|V:bersumpah|B1
+fr|V:mengunggah|B1
+fr|V:mengadopsi|B1
+fr|V:berkomentar|B1
+fr|V:memantau|B1
+fr|N:akses|B1
+fr|N:aspek|B1
+fr|N:bulan madu|B1
+fr|N:detektif|B1
+fr|N:doa|B1
+fr|N:kategori|B1
+fr|N:kebencian|B1
+fr|N:kebosanan|B1
+fr|N:kelemahan|B1
+fr|N:kemiskinan|B1
+fr|N:konsumen|B1
+fr|N:misi|B1
+fr|N:mitos|B1
+fr|N:rasa hormat|B1
+fr|N:reputasi|B1
+fr|N:surga|B1
+fr|N:tragedi|B1
+fr|N:turnamen|B1
+fr|N:matahari terbit|B1
+fr|N:matahari terbenam|B1
+fr|A:digital|B1
+fr|A:global|B1
+fr|A:modis|B1
+fr|A:religius|B1
+fr|A:singkat|B1
+fr|A:tuli|B1
+fr|O:akibatnya|B1
+fr|O:awalnya|B1
+fr|O:berulang kali|B1
+fr|O:semoga|B1
+fr|O:umumnya|B1
+fr|O:entah bagaimana|B1
+fr|O:di luar ruangan|B1
+es|V:memengaruhi|B1
+es|V:menuduh|B1
+es|V:melampirkan|B1
+es|V:bersaing|B1
+es|V:berkontribusi|B1
+es|V:mengonsumsi|B1
+es|V:mendefinisikan|B1
+es|V:membahayakan|B1
+es|V:memperkirakan|B1
+es|V:menghilangkan|B1
+es|V:menginspirasi|B1
+es|V:berinvestasi|B1
+es|V:memotivasi|B1
+es|V:berutang|B1
+es|V:mengandalkan|B1
+es|V:memulihkan|B1
+es|V:menakuti|B1
+es|V:tergelincir|B1
+es|V:meregangkan|B1
+es|V:meringkas|B1
+es|V:bersumpah|B1
+es|V:mengunggah|B1
+es|V:mengadopsi|B1
+es|V:berkomentar|B1
+es|N:akses|B1
+es|N:ahli bedah|B1
+es|N:akuntan|B1
+es|N:alam semesta|B1
+es|N:ancaman|B1
+es|N:aspek|B1
+es|N:bom|B1
+es|N:bulan madu|B1
+es|N:demokrasi|B1
+es|N:depresi|B1
+es|N:detektif|B1
+es|N:diskriminasi|B1
+es|N:era|B1
+es|N:gelang|B1
+es|N:infeksi|B1
+es|N:kategori|B1
+es|N:kebencian|B1
+es|N:kebosanan|B1
+es|N:kekacauan|B1
+es|N:kemiskinan|B1
+es|N:kombinasi|B1
+es|N:konsumen|B1
+es|N:ledakan|B1
+es|N:logika|B1
+es|N:misi|B1
+es|N:mitos|B1
+es|N:prasangka|B1
+es|N:rasa bersalah|B1
+es|N:rasa hormat|B1
+es|N:reputasi|B1
+es|N:rintangan|B1
+es|N:rutinitas|B1
+es|N:surga|B1
+es|N:tragedi|B1
+es|N:turnamen|B1
+es|N:wali kota|B1
+es|N:matahari terbit|B1
+es|A:abadi|B1
+es|A:agresif|B1
+es|A:ambisius|B1
+es|A:berbagai|B1
+es|A:digital|B1
+es|A:dramatis|B1
+es|A:ekstrem|B1
+es|A:global|B1
+es|A:kompleks|B1
+es|A:lengket|B1
+es|A:modis|B1
+es|A:netral|B1
+es|A:organik|B1
+es|A:pasif|B1
+es|A:permanen|B1
+es|A:produktif|B1
+es|A:religius|B1
+es|A:singkat|B1
+es|A:tropis|B1
+es|O:akibatnya|B1
+es|O:awalnya|B1
+es|O:semoga|B1
+es|O:umumnya|B1
+es|O:entah bagaimana|B1
+es|O:di luar ruangan|B1
+ko|V:memengaruhi|TOPIK 3
+ko|V:menuduh|TOPIK 3
+ko|V:melampirkan|TOPIK 3
+ko|V:bersaing|TOPIK 3
+ko|V:berkontribusi|TOPIK 3
+ko|V:mendefinisikan|TOPIK 3
+ko|V:membahayakan|TOPIK 3
+ko|V:memungkinkan|TOPIK 3
+ko|V:menghilangkan|TOPIK 3
+ko|V:menginspirasi|TOPIK 3
+ko|V:berinvestasi|TOPIK 3
+ko|V:memotivasi|TOPIK 3
+ko|V:berutang|TOPIK 3
+ko|V:melestarikan|TOPIK 3
+ko|V:mengandalkan|TOPIK 3
+ko|V:tergelincir|TOPIK 3
+ko|V:meringkas|TOPIK 3
+ko|V:memasok|TOPIK 3
+ko|V:mengunggah|TOPIK 3
+ko|V:membuang-buang|TOPIK 3
+ko|V:mengadopsi|TOPIK 3
+ko|V:berkomentar|TOPIK 3
+ko|V:memantau|TOPIK 3
+ko|N:akses|TOPIK 3
+ko|N:ahli bedah|TOPIK 3
+ko|N:akuntan|TOPIK 3
+ko|N:alam semesta|TOPIK 3
+ko|N:ancaman|TOPIK 3
+ko|N:aspek|TOPIK 3
+ko|N:bulan madu|TOPIK 3
+ko|N:demokrasi|TOPIK 3
+ko|N:desainer|TOPIK 3
+ko|N:detektif|TOPIK 3
+ko|N:diskriminasi|TOPIK 3
+ko|N:doa|TOPIK 3
+ko|N:era|TOPIK 3
+ko|N:gosip|TOPIK 3
+ko|N:kanker|TOPIK 3
+ko|N:kejujuran|TOPIK 3
+ko|N:kelaparan|TOPIK 3
+ko|N:kelemahan|TOPIK 3
+ko|N:kemiskinan|TOPIK 3
+ko|N:kombinasi|TOPIK 3
+ko|N:konsumen|TOPIK 3
+ko|N:ledakan|TOPIK 3
+ko|N:logika|TOPIK 3
+ko|N:misi|TOPIK 3
+ko|N:mitos|TOPIK 3
+ko|N:prasangka|TOPIK 3
+ko|N:privasi|TOPIK 3
+ko|N:rasa hormat|TOPIK 3
+ko|N:rutinitas|TOPIK 3
+ko|N:surga|TOPIK 3
+ko|N:tragedi|TOPIK 3
+ko|N:wasit|TOPIK 3
+ko|N:matahari terbit|TOPIK 3
+ko|N:matahari terbenam|TOPIK 3
+ko|A:abadi|TOPIK 3
+ko|A:dapat diandalkan|TOPIK 3
+ko|A:digital|TOPIK 3
+ko|A:fasih|TOPIK 3
+ko|A:global|TOPIK 3
+ko|A:modis|TOPIK 3
+ko|A:pasif|TOPIK 3
+ko|A:religius|TOPIK 3
+ko|A:tidak langsung|TOPIK 3
+ko|A:tuli|TOPIK 3
+ko|O:berulang kali|TOPIK 3
+ko|O:relatif|TOPIK 3
+ru|V:memengaruhi|B1
+ru|V:melampirkan|B1
+ru|V:bersaing|B1
+ru|V:mengonsumsi|B1
+ru|V:memperkirakan|B1
+ru|V:memungkinkan|B1
+ru|V:menghilangkan|B1
+ru|V:meluncurkan|B1
+ru|V:melestarikan|B1
+ru|V:memulihkan|B1
+ru|V:menakuti|B1
+ru|V:menyederhanakan|B1
+ru|V:memasok|B1
+ru|V:berkomentar|B1
+ru|V:memantau|B1
+ru|N:akses|B1
+ru|N:akuntan|B1
+ru|N:alam semesta|B1
+ru|N:ancaman|B1
+ru|N:aspek|B1
+ru|N:bom|B1
+ru|N:definisi|B1
+ru|N:demokrasi|B1
+ru|N:depresi|B1
+ru|N:desainer|B1
+ru|N:detektif|B1
+ru|N:diskriminasi|B1
+ru|N:doa|B1
+ru|N:dokter hewan|B1
+ru|N:gosip|B1
+ru|N:infeksi|B1
+ru|N:kanker|B1
+ru|N:kategori|B1
+ru|N:kebencian|B1
+ru|N:kebosanan|B1
+ru|N:kejujuran|B1
+ru|N:kelaparan|B1
+ru|N:kelemahan|B1
+ru|N:kemiskinan|B1
+ru|N:kombinasi|B1
+ru|N:konsumen|B1
+ru|N:ledakan|B1
+ru|N:logika|B1
+ru|N:mitos|B1
+ru|N:privasi|B1
+ru|N:rasa hormat|B1
+ru|N:rintangan|B1
+ru|N:surga|B1
+ru|N:tragedi|B1
+ru|N:turnamen|B1
+ru|N:wali kota|B1
+ru|N:matahari terbit|B1
+ru|N:matahari terbenam|B1
+ru|A:abadi|B1
+ru|A:agresif|B1
+ru|A:berbagai|B1
+ru|A:dapat diandalkan|B1
+ru|A:digital|B1
+ru|A:global|B1
+ru|A:kompleks|B1
+ru|A:modis|B1
+ru|A:netral|B1
+ru|A:pasif|B1
+ru|A:permanen|B1
+ru|A:religius|B1
+ru|A:singkat|B1
+ru|A:tuli|B1
+ru|O:akibatnya|B1
+ru|O:berulang kali|B1
+ru|O:umumnya|B1
+ar|V:memengaruhi|B1
+ar|V:menuduh|B1
+ar|V:bersaing|B1
+ar|V:berkontribusi|B1
+ar|V:mendefinisikan|B1
+ar|V:menghilangkan|B1
+ar|V:berinvestasi|B1
+ar|V:menyederhanakan|B1
+ar|V:memasok|B1
+ar|V:memantau|B1
+ar|N:akses|B1
+ar|N:ahli bedah|B1
+ar|N:akuntan|B1
+ar|N:alam semesta|B1
+ar|N:ancaman|B1
+ar|N:bom|B1
+ar|N:definisi|B1
+ar|N:demokrasi|B1
+ar|N:detektif|B1
+ar|N:diskriminasi|B1
+ar|N:doa|B1
+ar|N:era|B1
+ar|N:kanker|B1
+ar|N:kategori|B1
+ar|N:kebencian|B1
+ar|N:kejujuran|B1
+ar|N:kekacauan|B1
+ar|N:kelaparan|B1
+ar|N:kelemahan|B1
+ar|N:kemiskinan|B1
+ar|N:konsumen|B1
+ar|N:ledakan|B1
+ar|N:logika|B1
+ar|N:mitos|B1
+ar|N:privasi|B1
+ar|N:rasa hormat|B1
+ar|N:reputasi|B1
+ar|N:surga|B1
+ar|N:tragedi|B1
+ar|N:turnamen|B1
+ar|N:wasit|B1
+ar|A:abadi|B1
+ar|A:agresif|B1
+ar|A:ambisius|B1
+ar|A:dapat diandalkan|B1
+ar|A:digital|B1
+ar|A:ekstrem|B1
+ar|A:global|B1
+ar|A:kompleks|B1
+ar|A:modis|B1
+ar|A:netral|B1
+ar|A:organik|B1
+ar|A:permanen|B1
+ar|A:produktif|B1
+ar|A:religius|B1
+ar|O:berulang kali|B1
+ar|O:relatif|B1
+ar|O:umumnya|B1
+pt|V:memengaruhi|B1
+pt|V:menuduh|B1
+pt|V:melampirkan|B1
+pt|V:bersaing|B1
+pt|V:berkontribusi|B1
+pt|V:mengonsumsi|B1
+pt|V:mendefinisikan|B1
+pt|V:membahayakan|B1
+pt|V:melibatkan|B1
+pt|V:memperkirakan|B1
+pt|V:memungkinkan|B1
+pt|V:menghilangkan|B1
+pt|V:menginspirasi|B1
+pt|V:berinvestasi|B1
+pt|V:meluncurkan|B1
+pt|V:memotivasi|B1
+pt|V:berutang|B1
+pt|V:melestarikan|B1
+pt|V:mengandalkan|B1
+pt|V:memulihkan|B1
+pt|V:menakuti|B1
+pt|V:menyederhanakan|B1
+pt|V:tergelincir|B1
+pt|V:meregangkan|B1
+pt|V:meringkas|B1
+pt|V:bersumpah|B1
+pt|V:mengunggah|B1
+pt|V:membuang-buang|B1
+pt|V:mengadopsi|B1
+pt|V:berkomentar|B1
+pt|V:memantau|B1
+pt|N:akses|B1
+pt|N:ahli bedah|B1
+pt|N:akuntan|B1
+pt|N:alam semesta|B1
+pt|N:ancaman|B1
+pt|N:aspek|B1
+pt|N:bom|B1
+pt|N:bulan madu|B1
+pt|N:definisi|B1
+pt|N:demokrasi|B1
+pt|N:depresi|B1
+pt|N:desainer|B1
+pt|N:detektif|B1
+pt|N:diskriminasi|B1
+pt|N:doa|B1
+pt|N:dokter hewan|B1
+pt|N:era|B1
+pt|N:gelang|B1
+pt|N:gosip|B1
+pt|N:infeksi|B1
+pt|N:kanker|B1
+pt|N:kategori|B1
+pt|N:kebencian|B1
+pt|N:kebosanan|B1
+pt|N:kejujuran|B1
+pt|N:kekacauan|B1
+pt|N:kelemahan|B1
+pt|N:kemiskinan|B1
+pt|N:kombinasi|B1
+pt|N:konsumen|B1
+pt|N:ledakan|B1
+pt|N:logika|B1
+pt|N:misi|B1
+pt|N:mitos|B1
+pt|N:prasangka|B1
+pt|N:privasi|B1
+pt|N:rasa bersalah|B1
+pt|N:rasa hormat|B1
+pt|N:reputasi|B1
+pt|N:rintangan|B1
+pt|N:rutinitas|B1
+pt|N:surga|B1
+pt|N:tragedi|B1
+pt|N:turnamen|B1
+pt|N:wali kota|B1
+pt|N:wasit|B1
+pt|N:matahari terbit|B1
+pt|N:matahari terbenam|B1
+pt|A:abadi|B1
+pt|A:agresif|B1
+pt|A:ambisius|B1
+pt|A:berbagai|B1
+pt|A:dapat diandalkan|B1
+pt|A:digital|B1
+pt|A:dramatis|B1
+pt|A:ekstrem|B1
+pt|A:fasih|B1
+pt|A:global|B1
+pt|A:kompleks|B1
+pt|A:lengket|B1
+pt|A:modis|B1
+pt|A:netral|B1
+pt|A:organik|B1
+pt|A:pasif|B1
+pt|A:permanen|B1
+pt|A:produktif|B1
+pt|A:religius|B1
+pt|A:singkat|B1
+pt|A:tidak langsung|B1
+pt|A:tropis|B1
+pt|A:tuli|B1
+pt|O:akibatnya|B1
+pt|O:awalnya|B1
+pt|O:berulang kali|B1
+pt|O:semoga|B1
+pt|O:relatif|B1
+pt|O:umumnya|B1
+pt|O:entah bagaimana|B1
+pt|O:di luar ruangan|B1
+tr|V:memengaruhi|B1
+tr|V:bersaing|B1
+tr|V:berkontribusi|B1
+tr|V:mengonsumsi|B1
+tr|V:mendefinisikan|B1
+tr|V:membahayakan|B1
+tr|V:melibatkan|B1
+tr|V:memperkirakan|B1
+tr|V:memungkinkan|B1
+tr|V:menghilangkan|B1
+tr|V:menginspirasi|B1
+tr|V:berinvestasi|B1
+tr|V:meluncurkan|B1
+tr|V:memotivasi|B1
+tr|V:berutang|B1
+tr|V:melestarikan|B1
+tr|V:menakuti|B1
+tr|V:menyederhanakan|B1
+tr|V:tergelincir|B1
+tr|V:meregangkan|B1
+tr|V:meringkas|B1
+tr|V:memasok|B1
+tr|V:bersumpah|B1
+tr|V:mengunggah|B1
+tr|V:membuang-buang|B1
+tr|V:mengadopsi|B1
+tr|V:berkomentar|B1
+tr|N:akses|B1
+tr|N:ahli bedah|B1
+tr|N:akuntan|B1
+tr|N:alam semesta|B1
+tr|N:ancaman|B1
+tr|N:bom|B1
+tr|N:bulan madu|B1
+tr|N:definisi|B1
+tr|N:demokrasi|B1
+tr|N:depresi|B1
+tr|N:desainer|B1
+tr|N:detektif|B1
+tr|N:diskriminasi|B1
+tr|N:doa|B1
+tr|N:dokter hewan|B1
+tr|N:era|B1
+tr|N:gelang|B1
+tr|N:gosip|B1
+tr|N:infeksi|B1
+tr|N:kanker|B1
+tr|N:kategori|B1
+tr|N:kebencian|B1
+tr|N:kebosanan|B1
+tr|N:kejujuran|B1
+tr|N:kekacauan|B1
+tr|N:kelaparan|B1
+tr|N:kelemahan|B1
+tr|N:kemiskinan|B1
+tr|N:kombinasi|B1
+tr|N:konsumen|B1
+tr|N:ledakan|B1
+tr|N:logika|B1
+tr|N:mitos|B1
+tr|N:prasangka|B1
+tr|N:privasi|B1
+tr|N:rasa bersalah|B1
+tr|N:rasa hormat|B1
+tr|N:reputasi|B1
+tr|N:rintangan|B1
+tr|N:rutinitas|B1
+tr|N:surga|B1
+tr|N:tragedi|B1
+tr|N:turnamen|B1
+tr|N:wali kota|B1
+tr|N:wasit|B1
+tr|N:matahari terbit|B1
+tr|N:matahari terbenam|B1
+tr|A:abadi|B1
+tr|A:agresif|B1
+tr|A:ambisius|B1
+tr|A:dapat diandalkan|B1
+tr|A:digital|B1
+tr|A:dramatis|B1
+tr|A:ekstrem|B1
+tr|A:fasih|B1
+tr|A:global|B1
+tr|A:kompleks|B1
+tr|A:lengket|B1
+tr|A:modis|B1
+tr|A:netral|B1
+tr|A:organik|B1
+tr|A:pasif|B1
+tr|A:permanen|B1
+tr|A:produktif|B1
+tr|A:religius|B1
+tr|A:singkat|B1
+tr|A:tidak langsung|B1
+tr|A:tropis|B1
+tr|A:tuli|B1
+tr|O:akibatnya|B1
+tr|O:awalnya|B1
+tr|O:berulang kali|B1
+tr|O:semoga|B1
+tr|O:relatif|B1
+tr|O:entah bagaimana|B1
+tr|O:di luar ruangan|B1
+tl|V:memengaruhi|B1
+tl|V:menuduh|B1
+tl|V:melampirkan|B1
+tl|V:bersaing|B1
+tl|V:berkontribusi|B1
+tl|V:mengonsumsi|B1
+tl|V:mendefinisikan|B1
+tl|V:membahayakan|B1
+tl|V:melibatkan|B1
+tl|V:memperkirakan|B1
+tl|V:memungkinkan|B1
+tl|V:menghilangkan|B1
+tl|V:menginspirasi|B1
+tl|V:berinvestasi|B1
+tl|V:meluncurkan|B1
+tl|V:memotivasi|B1
+tl|V:berutang|B1
+tl|V:melestarikan|B1
+tl|V:memulihkan|B1
+tl|V:menakuti|B1
+tl|V:menyederhanakan|B1
+tl|V:tergelincir|B1
+tl|V:meregangkan|B1
+tl|V:meringkas|B1
+tl|V:memasok|B1
+tl|V:bersumpah|B1
+tl|V:mengunggah|B1
+tl|V:membuang-buang|B1
+tl|V:mengadopsi|B1
+tl|V:berkomentar|B1
+tl|V:memantau|B1
+tl|N:akses|B1
+tl|N:ahli bedah|B1
+tl|N:akuntan|B1
+tl|N:alam semesta|B1
+tl|N:ancaman|B1
+tl|N:aspek|B1
+tl|N:bom|B1
+tl|N:bulan madu|B1
+tl|N:definisi|B1
+tl|N:demokrasi|B1
+tl|N:depresi|B1
+tl|N:desainer|B1
+tl|N:detektif|B1
+tl|N:diskriminasi|B1
+tl|N:doa|B1
+tl|N:dokter hewan|B1
+tl|N:gelang|B1
+tl|N:gosip|B1
+tl|N:infeksi|B1
+tl|N:kanker|B1
+tl|N:kategori|B1
+tl|N:kebencian|B1
+tl|N:kebosanan|B1
+tl|N:kejujuran|B1
+tl|N:kekacauan|B1
+tl|N:kelemahan|B1
+tl|N:kemiskinan|B1
+tl|N:kombinasi|B1
+tl|N:konsumen|B1
+tl|N:ledakan|B1
+tl|N:logika|B1
+tl|N:misi|B1
+tl|N:mitos|B1
+tl|N:prasangka|B1
+tl|N:privasi|B1
+tl|N:rasa bersalah|B1
+tl|N:rasa hormat|B1
+tl|N:reputasi|B1
+tl|N:rintangan|B1
+tl|N:rutinitas|B1
+tl|N:surga|B1
+tl|N:tragedi|B1
+tl|N:turnamen|B1
+tl|N:wali kota|B1
+tl|N:wasit|B1
+tl|N:matahari terbit|B1
+tl|N:matahari terbenam|B1
+tl|A:abadi|B1
+tl|A:agresif|B1
+tl|A:ambisius|B1
+tl|A:berbagai|B1
+tl|A:dapat diandalkan|B1
+tl|A:digital|B1
+tl|A:dramatis|B1
+tl|A:ekstrem|B1
+tl|A:fasih|B1
+tl|A:global|B1
+tl|A:kompleks|B1
+tl|A:lengket|B1
+tl|A:modis|B1
+tl|A:netral|B1
+tl|A:organik|B1
+tl|A:pasif|B1
+tl|A:permanen|B1
+tl|A:produktif|B1
+tl|A:religius|B1
+tl|A:singkat|B1
+tl|A:tidak langsung|B1
+tl|A:tropis|B1
+tl|A:tuli|B1
+tl|O:akibatnya|B1
+tl|O:awalnya|B1
+tl|O:berulang kali|B1
+tl|O:semoga|B1
+tl|O:entah bagaimana|B1
+tl|O:di luar ruangan|B1

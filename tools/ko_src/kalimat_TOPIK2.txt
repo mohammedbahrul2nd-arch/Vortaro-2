@@ -2,23 +2,23 @@
 # Diolah tools/gsb_tanda.py -> gsb_src (jangan edit hasilnya).
 #0
 *같이 점심을 [먹]{을까요}?|{Bagaimana kalau} kita [makan] siang bersama?
-*창문을 [열]{까요}?|{Perlu} saya [buka] jendelanya?
-*내일 비가 [올]{까요}?|{Apakah} besok [hujan], ya?
+*우리 택시를 [탈]{까요}?|{Bagaimana kalau} kita [naik] taksi?
+*오늘 저녁에 뭐 [먹]{을까요}?|{Kita} [makan] apa malam ini?
 주말에 같이 영화를 [볼]{까요}?|{Bagaimana kalau} akhir pekan kita [menonton] film?
 오늘 저녁에 어디에서 [만날]{까요}?|{Kira-kira} nanti malam kita [bertemu] di mana?
 날씨가 좋은데 공원에서 [걸]{을까요}?|Cuacanya bagus, {bagaimana kalau} kita [berjalan] di taman?
 커피 한 잔 [마실]{까요}?|{Bagaimana kalau} kita [minum] secangkir kopi?
-제가 [도와드릴]{까요}?|{Perlu} saya [bantu]?
 택시를 [탈]{까요}?|{Bagaimana kalau} kita [naik] taksi?
 수업이 끝나고 도서관에 [갈]{까요}?|{Bagaimana kalau} sesudah kelas kita [pergi] ke perpustakaan?
-이 옷이 저한테 [작]{을까요}?|{Apakah} baju ini [kecil] untuk saya, ya?
-민수 씨가 오늘 [올]{까요}?|{Apakah} Minsu akan [datang] hari ini, ya?
 무슨 선물을 [살]{까요}?|{Kira-kira} kita [beli] hadiah apa?
 너무 더운데 문을 [닫]{지 말까요}?|Panas sekali, {bagaimana kalau} pintunya {tidak} [ditutup]?
 우리 여기에 [앉]{을까요}?|{Bagaimana kalau} kita [duduk] di sini?
-시험이 [어려울]{까요}?|{Apakah} ujiannya [sulit], ya?
-음악 소리를 좀 [줄일]{까요}?|{Perlu} saya [kecilkan] suara musiknya?
 다음 주에 같이 [등산할]{까요}?|{Bagaimana kalau} minggu depan kita [mendaki gunung]?
+내일 같이 [운동할]{까요}?|{Bagaimana kalau} besok kita [berolahraga] bersama?
+우리 잠깐 [쉴]{까요}?|{Bagaimana kalau} kita [istirahat] sebentar?
+저녁에 피자를 [시킬]{까요}?|{Bagaimana kalau} malam ini kita [pesan] piza?
+주말에 바다에 [갈]{까요}?|{Bagaimana kalau} akhir pekan kita [pergi] ke laut?
+같이 사진을 [찍]{을까요}?|{Bagaimana kalau} kita [berfoto] bersama?
 #1
 *같이 [갑]{시다}.|{Ayo} [pergi] bersama.
 *여기에 [앉]{읍시다}.|{Ayo} [duduk] di sini.
@@ -59,23 +59,23 @@
 표는 제가 [예매할]{게요}.|Tiketnya {biar} saya yang [pesan].
 #3
 *제가 [하]{겠습니다}.|Saya yang {akan} [melakukannya].
-*[맛있]{겠어요}!|{Pasti} [enak]!
-*내일은 [춥]{겠습니다}.|Besok {akan} [dingin].
+*지금 [시작하]{겠습니다}.|Saya {akan} [mulai] sekarang.
+*내일 다시 [전화하]{겠습니다}.|Besok saya {akan} [menelepon] lagi.
 잠시 후에 회의를 [시작하]{겠습니다}.|Sebentar lagi rapat {akan} [dimulai].
-오후에는 비가 [오]{겠습니다}.|Siang nanti {akan} [hujan].
 열심히 [공부하]{겠습니다}.|Saya {akan} [belajar] dengan giat.
-일이 많아서 [피곤하]{겠어요}.|Kerjanya banyak, {pasti} [lelah].
-시험에 합격해서 [기쁘]{겠어요}.|Lulus ujian, {pasti} [senang].
 저는 냉면을 [먹]{겠습니다}.|Saya {akan} [makan] naengmyeon.
 다음 역에서 [내리]{겠습니다}.|Saya {akan} [turun] di stasiun berikutnya.
-그 영화는 정말 [재미있]{겠어요}.|Film itu {pasti} [menarik] sekali.
-혼자 살아서 [외롭]{겠어요}.|Tinggal sendirian, {pasti} [kesepian].
 내일 아침에 다시 [전화하]{겠습니다}.|Saya {akan} [menelepon] lagi besok pagi.
-점심을 안 먹어서 배가 [고프]{겠어요}.|Belum makan siang, {pasti} [lapar].
 제가 길을 [안내하]{겠습니다}.|Saya {akan} [menunjukkan] jalannya.
-주말에는 날씨가 [맑]{겠습니다}.|Akhir pekan cuacanya {akan} [cerah].
-이 가방은 [비싸]{겠어요}.|Tas ini {pasti} [mahal].
 약속을 꼭 [지키]{겠습니다}.|Saya {akan} selalu [menepati] janji.
+내일까지 [끝내]{겠습니다}.|Saya {akan} [menyelesaikannya] sampai besok.
+제가 [설명하]{겠습니다}.|Saya {akan} [menjelaskan].
+다시는 [늦지 않]{겠습니다}.|Saya {tidak akan} [terlambat] lagi.
+오늘부터 담배를 [끊]{겠습니다}.|Mulai hari ini saya {akan} [berhenti] merokok.
+여기에서 [기다리]{겠습니다}.|Saya {akan} [menunggu] di sini.
+제가 [도와드리]{겠습니다}.|Saya {akan} [membantu] Anda.
+매일 [연습하]{겠습니다}.|Saya {akan} [berlatih] setiap hari.
+이 일은 제가 [맡]{겠습니다}.|Pekerjaan ini {akan} saya [tangani].
 #4
 *방학에 여행을 [가]{려고 해요}.|Saya {berencana} [bepergian] saat liburan.
 *이 책을 [읽]{으려고 해요}.|Saya {berniat} [membaca] buku ini.
@@ -153,24 +153,24 @@
 방이 더러워서 [청소해]{야 돼요}.|Kamarnya kotor, jadi {harus} [dibersihkan].
 내일은 정장을 [입]{어야 해요}.|Besok {harus} [memakai] setelan jas.
 #8
-*여기에서 담배를 [피우]{면 안 돼요}.|{Tidak boleh} [merokok] di sini.
 *지하철을 [타]{면 돼요}.|{Cukup} [naik] kereta bawah tanah.
-*여기에 [앉]{아도 돼요}?|{Boleh} saya [duduk] di sini?
-수업 시간에 [자]{면 안 돼요}.|{Tidak boleh} [tidur] saat pelajaran.
-박물관에서 사진을 [찍]{으면 안 돼요}.|{Tidak boleh} [memotret] di museum.
+*여기에 이름을 [쓰]{면 돼요}.|{Cukup} [tulis] nama di sini.
+*일곱 시까지 [오]{면 돼요}.|{Cukup} [datang] sampai pukul tujuh.
 이 버튼을 [누르]{면 돼요}.|{Cukup} [tekan] tombol ini.
 여기에 이름만 [쓰]{면 돼요}.|{Cukup} [tulis] nama saja di sini.
-도서관에서 [떠들]{면 안 돼요}.|{Tidak boleh} [ribut] di perpustakaan.
 약은 하루에 세 번 [먹]{으면 돼요}.|Obatnya {cukup} [diminum] tiga kali sehari.
-이 물은 [마시]{면 안 돼요}.|Air ini {tidak boleh} [diminum].
 삼 번 출구로 [나가]{면 돼요}.|{Cukup} [keluar] lewat pintu tiga.
-약속 시간에 [늦]{으면 안 돼요}.|{Tidak boleh} [terlambat] dari waktu janji.
-여기에 차를 [세우]{면 안 돼요}.|{Tidak boleh} [memarkir] mobil di sini.
 내일 아홉 시까지 [오]{면 돼요}.|{Cukup} [datang] sebelum pukul sembilan besok.
-음식을 [버리]{면 안 돼요}.|{Tidak boleh} [membuang] makanan.
 모르면 선생님께 [물어보]{면 돼요}.|Kalau tidak tahu, {cukup} [tanya] guru.
-운전할 때 전화를 [하]{면 안 돼요}.|{Tidak boleh} [menelepon] saat menyetir.
 카드로 [계산하]{면 돼요}.|{Cukup} [bayar] dengan kartu.
+이 서류에 [사인하]{면 돼요}.|{Cukup} [tanda tangani] dokumen ini.
+여기에서 [기다리]{면 돼요}.|{Cukup} [tunggu] di sini.
+오 분만 더 [걸]{으면 돼요}.|{Cukup} [berjalan] lima menit lagi.
+이메일을 [보내]{면 돼요}.|{Cukup} [kirim] email.
+신분증만 [가져오]{면 돼요}.|{Cukup} [bawa] kartu identitas saja.
+단어를 열 개만 [외우]{면 돼요}.|{Cukup} [hafalkan] sepuluh kata saja.
+다음 역에서 [내리]{면 돼요}.|{Cukup} [turun] di stasiun berikutnya.
+문을 [밀]{면 돼요}.|{Cukup} [dorong] pintunya.
 #9
 *사진을 [찍]{지 마세요}.|{Jangan} [memotret].
 *[걱정하]{지 마세요}.|{Jangan} [khawatir].
@@ -211,23 +211,23 @@
 지금 [운전하]{는 중이에요}.|Saya {sedang} [menyetir].
 #11
 *이 김치를 [먹어] {보세요}.|{Cobalah} [makan] kimchi ini.
-*제주도에 [가] {봤어요}?|{Pernah} [ke] Pulau Jeju?
-*한복을 [입어] {봤어요}.|Saya {pernah} [mencoba] hanbok.
+*이 책을 [읽어] {보세요}.|{Cobalah} [baca] buku ini.
+*제가 한번 [찾아] {볼게요}.|Saya akan {coba} [mencarinya].
 이 신발을 [신어] {보세요}.|{Cobalah} [pakai] sepatu ini.
-한국 음식을 [만들어] {봤어요}?|Apakah kamu {pernah} [membuat] makanan Korea?
 이 노래를 한번 [들어] {보세요}.|{Coba} [dengarkan] lagu ini.
-저는 혼자 [여행해] {봤어요}.|Saya {pernah} [bepergian] sendirian.
 선생님께 [물어] {보세요}.|{Coba} [tanyakan] kepada guru.
-불고기를 [먹어] {봤어요}.|Saya {pernah} [makan] bulgogi.
 이 책을 꼭 [읽어] {보세요}.|{Coba} [baca] buku ini.
-스키를 [타] {봤어요}?|Apakah kamu {pernah} [bermain] ski?
 여기에 이름을 [써] {보세요}.|{Coba} [tulis] nama di sini.
-기타를 [배워] {봤어요}.|Saya {pernah} [belajar] gitar.
 인터넷에서 [찾아] {보세요}.|{Coba} [cari] di internet.
 저 식당에 [가] {보세요}.|{Coba} [pergi] ke restoran itu.
-말을 [타] {봤어요}.|Saya {pernah} [naik] kuda.
 이 문제를 다시 [풀어] {보세요}.|{Coba} [kerjakan] soal ini lagi.
-시장에서 [일해] {봤어요}.|Saya {pernah} [bekerja] di pasar.
+창문을 한번 [열어] {보세요}.|{Coba} [buka] jendelanya.
+천천히 [생각해] {보세요}.|{Coba} [pikirkan] pelan-pelan.
+제가 한번 [해] {볼게요}.|Saya akan {mencoba} [melakukannya].
+이 단어를 [읽어] {보세요}.|{Coba} [baca] kata ini.
+친구에게 [전화해] {보세요}.|{Coba} [telepon] temanmu.
+이 의자에 [앉아] {보세요}.|{Coba} [duduk] di kursi ini.
+김밥을 [만들어] {보고 싶어요}.|Saya {ingin mencoba} [membuat] gimbap.
 #12
 *한국에 [간] {적이 있어요}.|Saya {pernah} [pergi] ke Korea.
 *이 책을 [읽은] {적이 없어요}.|Saya {belum pernah} [membaca] buku ini.
@@ -572,23 +572,23 @@
 일은 [힘든]{데} 월급이 많아요.|Pekerjaannya [berat] {tetapi} gajinya besar.
 #30
 *[버스]{로} 학교에 가요.|Saya pergi ke sekolah {naik} [bus].
-*[오른쪽]{으로} 가세요.|Belok {ke} [kanan].
 *[한국어]{로} 말하세요.|Bicaralah {dalam} [bahasa Korea].
+*[택시]{로} 갈 거예요.|Saya akan pergi {naik} [taksi].
 [젓가락]{으로} 라면을 먹어요.|Saya makan mi {dengan} [sumpit].
 [지하철]{로} 한 시간 걸려요.|Perlu satu jam {naik} [kereta bawah tanah].
 이름을 [볼펜]{으로} 쓰세요.|Tulislah nama {dengan} [pulpen].
 [카드]{로} 계산할게요.|Saya bayar {dengan} [kartu].
-다음 역에서 [이 호선]{으로} 갈아타세요.|Ganti {ke} [jalur dua] di stasiun berikutnya.
 이 빵은 [쌀]{로} 만들었어요.|Roti ini dibuat {dari} [beras].
 [이메일]{로} 사진을 보냈어요.|Saya mengirim foto {lewat} [email].
-사거리에서 [왼쪽]{으로} 도세요.|Di perempatan beloklah {ke} [kiri].
 [인터넷]{으로} 표를 샀어요.|Saya membeli tiket {lewat} [internet].
 이 단어는 [영어]{로} 뭐예요?|Kata ini {dalam} [bahasa Inggris] apa?
 [손]{으로} 옷을 빨았어요.|Saya mencuci baju {dengan} [tangan].
-[밖]{으로} 나가세요.|Silakan pergi {ke} [luar].
 [자전거]{로} 회사에 다녀요.|Saya pergi ke kantor {naik} [sepeda].
 [칼]{로} 사과를 잘랐어요.|Saya memotong apel {dengan} [pisau].
-[부산]{으로} 이사했어요.|Kami pindah {ke} [Busan].
+[비행기]{로} 두 시간 걸려요.|Perlu dua jam {naik} [pesawat].
+[연필]{로} 그림을 그려요.|Saya menggambar {dengan} [pensil].
+[전화]{로} 예약했어요.|Saya memesan {lewat} [telepon].
+이 의자는 [나무]{로} 만들었어요.|Kursi ini dibuat {dari} [kayu].
 #31
 *[친구]{한테} 선물을 줬어요.|Saya memberi hadiah {kepada} [teman].
 *[어머니]{께} 편지를 썼어요.|Saya menulis surat {kepada} [Ibu].
@@ -1026,3 +1026,117 @@
 [일하]{러} 서울에 왔어요.|Saya datang ke Seoul {untuk} [bekerja].
 비자를 [받]{으러} 대사관에 가요.|Saya ke kedutaan {untuk} [mendapat] visa.
 아이를 [데리]{러} 학교에 갔어요.|Saya ke sekolah {untuk} [menjemput] anak.
+#54
+*창문을 [열]{까요}?|{Perlu} saya [buka] jendelanya?
+*제가 책을 [읽어 드릴]{까요}?|{Perlu} saya [bacakan] bukunya?
+*제가 음식을 [만들]{까요}?|{Perlu} saya yang [membuat] makanannya?
+제가 [도와드릴]{까요}?|{Perlu} saya [bantu]?
+음악 소리를 좀 [줄일]{까요}?|{Perlu} saya [kecilkan] suara musiknya?
+제가 문을 [닫]{을까요}?|{Perlu} saya [tutup] pintunya?
+제가 커피를 [탈]{까요}?|{Perlu} saya [buatkan] kopi?
+제가 전화를 [할]{까요}?|{Perlu} saya yang [menelepon]?
+제가 표를 [살]{까요}?|{Perlu} saya yang [membeli] tiketnya?
+불을 [켤]{까요}?|{Perlu} saya [nyalakan] lampunya?
+제가 사진을 [찍어 드릴]{까요}?|{Perlu} saya [ambilkan] fotonya?
+물을 좀 [가져올]{까요}?|{Perlu} saya [ambilkan] air?
+제가 길을 [찾아볼]{까요}?|{Perlu} saya [carikan] jalannya?
+에어컨을 [끌]{까요}?|{Perlu} saya [matikan] AC-nya?
+제가 먼저 [시작할]{까요}?|{Perlu} saya [mulai] duluan?
+제가 [설명할]{까요}?|{Perlu} saya [jelaskan]?
+제가 설거지를 [할]{까요}?|{Perlu} saya yang [mencuci] piring?
+의자를 하나 더 [가져올]{까요}?|{Perlu} saya [ambilkan] satu kursi lagi?
+#55
+*내일 비가 [올]{까요}?|{Apakah} besok [hujan], ya?
+*이 신발이 저한테 [맞]{을까요}?|{Apakah} sepatu ini [pas] untuk saya, ya?
+*지금 은행에 사람이 [많]{을까요}?|{Apakah} sekarang bank [ramai], ya?
+이 옷이 저한테 [작]{을까요}?|{Apakah} baju ini [kecil] untuk saya, ya?
+민수 씨가 오늘 [올]{까요}?|{Apakah} Minsu akan [datang] hari ini, ya?
+시험이 [어려울]{까요}?|{Apakah} ujiannya [sulit], ya?
+그 가게가 지금 [열었]{을까요}?|{Apakah} toko itu sekarang [sudah buka], ya?
+이 가방은 [비쌀]{까요}?|{Apakah} tas ini [mahal], ya?
+기차가 벌써 [출발했]{을까요}?|{Apakah} keretanya sudah [berangkat], ya?
+동생이 이 선물을 [좋아할]{까요}?|{Apakah} adik saya akan [suka] hadiah ini, ya?
+내일은 날씨가 [좋]{을까요}?|{Apakah} besok cuacanya [bagus], ya?
+이 물은 [깨끗할]{까요}?|{Apakah} air ini [bersih], ya?
+그 사람은 몇 [살일]{까요}?|{Kira-kira} orang itu berapa [umurnya], ya?
+길이 많이 [막힐]{까요}?|{Apakah} jalannya akan [macet] parah, ya?
+한국은 지금 [추울]{까요}?|{Apakah} Korea sekarang [dingin], ya?
+이 음식은 [매울]{까요}?|{Apakah} makanan ini [pedas], ya?
+표가 아직 [있]{을까요}?|{Apakah} tiketnya masih [ada], ya?
+누가 [이길]{까요}?|{Kira-kira} siapa yang [menang], ya?
+#56
+*[맛있]{겠어요}!|{Pasti} [enak]!
+*내일은 [춥]{겠습니다}.|Besok {akan} [dingin].
+*시험에 합격해서 [기쁘]{겠어요}!|Lulus ujian, kamu {pasti} [senang]!
+오후에는 비가 [오]{겠습니다}.|Siang nanti {akan} [hujan].
+일이 많아서 [피곤하]{겠어요}.|Kerjanya banyak, {pasti} [lelah].
+시험에 합격해서 [기쁘]{겠어요}.|Lulus ujian, {pasti} [senang].
+그 영화는 정말 [재미있]{겠어요}.|Film itu {pasti} [menarik] sekali.
+혼자 살아서 [외롭]{겠어요}.|Tinggal sendirian, {pasti} [kesepian].
+점심을 안 먹어서 배가 [고프]{겠어요}.|Belum makan siang, {pasti} [lapar].
+주말에는 날씨가 [맑]{겠습니다}.|Akhir pekan cuacanya {akan} [cerah].
+이 가방은 [비싸]{겠어요}.|Tas ini {pasti} [mahal].
+그렇게 입으면 [덥]{겠어요}.|Kalau berpakaian begitu {pasti} [panas].
+아이가 [졸리]{겠어요}.|Anak itu {pasti} [mengantuk].
+이 상자는 [무겁]{겠어요}.|Kotak ini {pasti} [berat].
+혼자 일해서 [힘들었]{겠어요}.|Bekerja sendirian {pasti} [melelahkan].
+차가 많아서 [늦]{겠어요}.|Mobilnya banyak, {pasti} [terlambat].
+부모님이 [걱정하시]{겠어요}.|Orang tuamu {pasti} [khawatir].
+이 아이스크림은 [달]{겠어요}.|Es krim ini {pasti} [manis].
+#57
+*여기에서 담배를 [피우]{면 안 돼요}.|{Tidak boleh} [merokok] di sini.
+*여기에 [앉]{아도 돼요}?|{Boleh} saya [duduk] di sini?
+*수업에 [늦]{으면 안 돼요}.|{Tidak boleh} [terlambat] masuk kelas.
+수업 시간에 [자]{면 안 돼요}.|{Tidak boleh} [tidur] saat pelajaran.
+박물관에서 사진을 [찍]{으면 안 돼요}.|{Tidak boleh} [memotret] di museum.
+도서관에서 [떠들]{면 안 돼요}.|{Tidak boleh} [ribut] di perpustakaan.
+이 물은 [마시]{면 안 돼요}.|Air ini {tidak boleh} [diminum].
+약속 시간에 [늦]{으면 안 돼요}.|{Tidak boleh} [terlambat] dari waktu janji.
+여기에 차를 [세우]{면 안 돼요}.|{Tidak boleh} [memarkir] mobil di sini.
+음식을 [버리]{면 안 돼요}.|{Tidak boleh} [membuang] makanan.
+운전할 때 전화를 [하]{면 안 돼요}.|{Tidak boleh} [menelepon] saat menyetir.
+여기에서 [수영하]{면 안 돼요}.|{Tidak boleh} [berenang] di sini.
+밤에 음악을 크게 [틀]{면 안 돼요}.|{Tidak boleh} [memutar] musik keras-keras pada malam hari.
+시험 때 책을 [보]{면 안 돼요}.|{Tidak boleh} [melihat] buku saat ujian.
+이 약은 많이 [먹]{으면 안 돼요}.|Obat ini {tidak boleh} [diminum] banyak-banyak.
+꽃을 [만지]{면 안 돼요}.|{Tidak boleh} [menyentuh] bunganya.
+길에 쓰레기를 [버리]{면 안 돼요}.|{Tidak boleh} [membuang] sampah di jalan.
+비밀번호를 [잊어버리]{면 안 돼요}.|{Tidak boleh} [lupa] kata sandinya.
+#58
+*제주도에 [가] {봤어요}?|{Pernah} [ke] Pulau Jeju?
+*한복을 [입어] {봤어요}.|Saya {pernah} [mencoba] hanbok.
+*한국 음식을 [먹어] {봤어요}?|Apakah kamu {pernah} [makan] masakan Korea?
+한국 음식을 [만들어] {봤어요}?|Apakah kamu {pernah} [membuat] makanan Korea?
+저는 혼자 [여행해] {봤어요}.|Saya {pernah} [bepergian] sendirian.
+불고기를 [먹어] {봤어요}.|Saya {pernah} [makan] bulgogi.
+스키를 [타] {봤어요}?|Apakah kamu {pernah} [bermain] ski?
+기타를 [배워] {봤어요}.|Saya {pernah} [belajar] gitar.
+말을 [타] {봤어요}.|Saya {pernah} [naik] kuda.
+부산에 [가] {봤어요}?|Apakah kamu {pernah} [pergi] ke Busan?
+저는 비빔밥을 [만들어] {봤어요}.|Saya {pernah} [membuat] bibimbap.
+한국 소설을 [읽어] {봤어요}.|Saya {pernah} [membaca] novel Korea.
+이 노래를 [들어] {봤어요}?|Apakah kamu {pernah} [mendengar] lagu ini?
+혼자 영화를 [봐] {봤어요}?|Apakah kamu {pernah} [menonton] film sendirian?
+바다에서 [수영해] {봤어요}.|Saya {pernah} [berenang] di laut.
+아르바이트를 [해] {봤어요}.|Saya {pernah} [melakukan] kerja paruh waktu.
+그 호텔에서 [자] {봤어요}.|Saya {pernah} [menginap] di hotel itu.
+일본어를 [배워] {봤어요}?|Apakah kamu {pernah} [belajar] bahasa Jepang?
+#59
+*[오른쪽]{으로} 가세요.|Belok {ke} [kanan].
+*아이들이 [바다]{로} 뛰어가요.|Anak-anak berlari {ke} [laut].
+*[이 층]{으로} 올라가세요.|Naiklah {ke} [lantai dua].
+다음 역에서 [이 호선]{으로} 갈아타세요.|Ganti {ke} [jalur dua] di stasiun berikutnya.
+사거리에서 [왼쪽]{으로} 도세요.|Di perempatan beloklah {ke} [kiri].
+[밖]{으로} 나가세요.|Silakan pergi {ke} [luar].
+[부산]{으로} 이사했어요.|Kami pindah {ke} [Busan].
+[위]{로} 올라가세요.|Naiklah {ke} [atas].
+[이쪽]{으로} 앉으세요.|Silakan duduk {ke} [sebelah sini].
+새가 [남쪽]{으로} 날아가요.|Burung terbang {ke} [selatan].
+이 버스는 [시내]{로} 가요.|Bus ini {ke} [pusat kota].
+[제주도]{로} 여행을 떠났어요.|Mereka berangkat berlibur {ke} [Pulau Jeju].
+[앞]{으로} 조금 나오세요.|Majulah sedikit {ke} [depan].
+[아래]{로} 내려가 주세요.|Tolong turun {ke} [bawah].
+아이가 [엄마 쪽]{으로} 뛰어갔어요.|Anak itu berlari {ke} [arah ibunya].
+[뒤]{로} 가지 마세요.|Jangan {ke} [belakang].
+[삼 번 출구]{로} 나가세요.|Keluarlah {lewat} [pintu tiga].
+[안]{으로} 들어오세요.|Silakan masuk {ke} [dalam].

@@ -25,10 +25,11 @@ Yorgun değiliz.~Kami tidak lelah.
 Bu senin çantan mı?~Ini tasmu?
 Türkçe biliyor musun?~Kamu bisa bahasa Turki?
 Kahve içtiniz mi?~Anda sudah minum kopi?
-= var / yok: ada / tidak ada|fn.exist|Keberadaan dan kepemilikan (nomina + akhiran milik + var/yok).|N + var / yok · N-milik + var / yok|Salah: *Ben bir araba var*. Benar: Arabam var.|ada=su var; tidak ada=su yok; punya=arabam var; tidak punya=param yok
+= var / yok: ada, tidak ada|fn.exist|Keberadaan benda, orang, atau acara di suatu tempat.|(tempat-da) + N + var / yok|Tanpa kata «adalah» dan tanpa değil: *var değil* salah, pakai yok.|ada=su var; tidak ada=su yok; tanya=su var mı?
 Evde ekmek yok.~Di rumah tidak ada roti.
-İki kedim var.~Saya punya dua kucing.
 Burada banka var mı?~Apakah ada bank di sini?
+Çantada iki kitap var.~Di tas ada dua buku.
+! kunci=var / yok: ada / tidak ada
 = bu, şu, o; burası, orası|fn.pronoun|bu dekat, şu yang ditunjuk, o jauh atau sudah disebut. Tempat: burası, şurası, orası.|bu / şu / o + N · burası + N|Di depan nomina jamak tetap bu: bu kitaplar.|benda=bu, şu, o; jamak=bunlar, şunlar, onlar; tempat=burası, orası; di sini/sana=burada, orada
 Bu ne?~Apa ini?
 Bunlar benim kitaplarım.~Ini buku-buku saya.
@@ -96,19 +97,21 @@ Bugün çalışmak istemiyorum.~Hari ini saya tidak ingin bekerja.
 Kitap okumayı seviyorum.~Saya suka membaca buku.
 Yüzmekten hoşlanır mısın?~Kamu suka berenang?
 Yemek yapmayı sevmiyorum.~Saya tidak suka memasak.
-= -mek için, için: untuk|fn.purpose|Tujuan (akar + mek için) atau penerima (N için).|akar + mek için · N + için|Kata ganti memakai genitif: benim için, senin için.|tujuan=öğrenmek için; penerima=annem için, senin için
+= -mek için: untuk, supaya (tujuan)|fn.purpose|Tujuan suatu kegiatan. Pelaku kedua kata kerjanya sama.|akar + mek / mak için + kegiatan|Negatif: -memek / -mamak için: geç kalmamak için.|e, i, ö, ü=öğrenmek için; a, ı, o, u=almak için; negatif=unutmamak için
 Türkçe öğrenmek için geldim.~Saya datang untuk belajar bahasa Turki.
-Bu hediye senin için.~Hadiah ini untukmu.
-Kahvaltı için ekmek aldım.~Saya membeli roti untuk sarapan.
+Seni görmek için geldim.~Saya datang untuk melihatmu.
+Su içmek için durduk.~Kami berhenti untuk minum air.
+! kunci=-mek için, için: untuk
 = -meden önce, -dikten sonra|fn.time|Sebelum = -meden önce; sesudah = -dikten sonra. Dengan nomina: -den önce / -den sonra.|akar + meden önce · akar + dikten sonra|Dengan nomina memakai ablatif: dersten sonra.|sebelum=yemeden önce; sesudah=yedikten sonra; nomina=dersten önce / sonra
 Yatmadan önce kitap okurum.~Saya membaca buku sebelum tidur.
 Yemek yedikten sonra çay içtik.~Setelah makan kami minum teh.
 Dersten sonra eve gidiyorum.~Setelah pelajaran saya pulang.
 # 6. Penghubung, Perbandingan & Kata Turunan
-= ile / -(y)le: dengan, naik|fn.manner|Bersama, alat, atau kendaraan. Bisa terpisah (ile) atau menempel.|N + ile · N + (y)le / (y)la|Kata ganti memakai genitif: benimle, seninle.|bersama=arkadaşımla; kendaraan=otobüsle; alat=kalemle; vokal=arabayla
-Okula otobüsle gidiyorum.~Saya ke sekolah naik bus.
+= ile, -(y)le: dengan, bersama (orang)|fn.manner.accompany|Teman melakukan sesuatu. Bisa terpisah (ile) atau menempel.|N + ile · N + (y)le / (y)la|Kata ganti memakai genitif: benimle, seninle, onunla.|teman=arkadaşımla; saya=benimle; kamu=seninle; siapa=kiminle?
 Arkadaşımla konuştum.~Saya berbicara dengan teman saya.
 Benimle gelir misin?~Kamu mau ikut denganku?
+Dedemle balık tuttuk.~Kami memancing bersama Kakek.
+! kunci=ile / -(y)le: dengan, naik
 = Perbandingan: -den daha, en|fn.compare|Lebih = N-den daha + sifat; paling = en + sifat.|N + den (daha) + A · en + A|Sifatnya sendiri tidak berubah.|lebih=benden daha uzun; paling=en uzun; kurang=daha az
 Ali benden daha uzun.~Ali lebih tinggi daripada saya.
 En sevdiğim renk mavi.~Warna kesukaan saya biru.
@@ -142,6 +145,25 @@ Ne zaman geleceksin?~Kapan kamu akan datang?
 Bazen yürüyüş yaparım.~Kadang-kadang saya berjalan-jalan.
 Hiç kahve içmem.~Saya tidak pernah minum kopi.
 İki yıldan beri burada yaşıyorum.~Saya tinggal di sini sejak dua tahun lalu.
+# 2. Kalimat Nominal
+= -im var / yok: punya, tidak punya|fn.possession|Kepemilikan: bendanya memakai akhiran milik, lalu var atau yok.|(benim) N + akhiran milik + var / yok|Salah: *Ben bir araba var*. Benar: Arabam var.|saya=arabam var; kamu=araban var; dia=arabası var; kami=arabamız var
+İki kedim var.~Saya punya dua kucing.
+Param yok.~Saya tidak punya uang.
+Ali’nin üç çocuğu var.~Ali punya tiga anak.
+# 5. Verba + Verba & Kemampuan
+= N için: untuk (penerima, kegunaan)|fn.topic.target|Orang yang menerima, atau acara dan kegunaan.|N + için|Kata ganti memakai genitif: benim için, senin için. onlar için tidak berubah.|benda=parti için; saya=benim için; kamu=senin için; siapa=kimin için?
+Bu hediye senin için.~Hadiah ini untukmu.
+Kahvaltı için ekmek aldım.~Saya membeli roti untuk sarapan.
+Bu mektup babam için.~Surat ini untuk ayah saya.
+# 6. Penghubung, Perbandingan & Kata Turunan
+= ile, -(y)le: dengan (alat)|fn.manner.means|Alat atau bahan yang dipakai.|N + (y)le / (y)la · N + ile|Sesudah vokal ada y: fırça → fırçayla.|konsonan=kalemle, bıçakla; vokal=fırçayla; bahan=sütle
+Resmi fırçayla yaptım.~Saya membuat gambar itu dengan kuas.
+Ellerini sabunla yıka.~Cuci tanganmu dengan sabun.
+Kapıyı anahtarla açtık.~Kami membuka pintu dengan kunci.
+= ile, -(y)le: naik (kendaraan)|fn.manner.means|Kendaraan yang dipakai untuk pergi.|kendaraan + (y)le / (y)la + gitmek / gelmek|Jalan kaki: yürüyerek atau yayan, bukan *ayakla*.|bus=otobüsle; mobil=arabayla; pesawat=uçakla; kereta=trenle
+Okula otobüsle gidiyorum.~Saya ke sekolah naik bus.
+Adaya vapurla gittik.~Kami pergi ke pulau naik kapal.
+Eve taksiyle döndüm.~Saya pulang naik taksi.
 @ A2
 # 6. Kala & Modus Lanjutan
 = Duyulan geçmiş -miş: konon, ternyata|fn.hearsay|Kejadian yang didengar dari orang lain atau baru disadari.|akar + miş / mış / muş / müş + akhiran orang|Menyaksikan sendiri memakai -di: geldi. Mendengar kabar: gelmiş.|ben=gelmişim; sen=gelmişsin; o=gelmiş; biz=gelmişiz; siz=gelmişsiniz; onlar=gelmişler; negatif=gelmemiş
@@ -193,10 +215,11 @@ Ağlaya ağlaya anlattı.~Dia bercerita sambil terus menangis.
 Kapıda bekleyen adam babam.~Pria yang menunggu di pintu itu ayah saya.
 Türkçe bilen bir arkadaşım var.~Saya punya teman yang bisa bahasa Turki.
 Burada çalışan kadın çok nazik.~Wanita yang bekerja di sini sangat ramah.
-= -mek üzere: hampir; dengan maksud|fn.aspect|Sesuatu yang hampir terjadi, atau tujuan yang resmi.|akar + mek / mak + üzere|Dengan nomina kendaraan: Uçak kalkmak üzere.|hampir=çıkmak üzereyim; tujuan=görüşmek üzere
+= -mek üzere: hampir|fn.aspect.imminent|Sesuatu akan terjadi sebentar lagi.|akar + mek / mak + üzere (+ akhiran orang)|Lampau: -mek üzereydi = waktu itu hampir.|dia=kalkmak üzere; saya=çıkmak üzereyim; lampau=bitmek üzereydi
 Film başlamak üzere.~Filmnya hampir mulai.
 Evden çıkmak üzereyim.~Saya hampir keluar rumah.
-Tekrar görüşmek üzere!~Sampai bertemu lagi!
+Tren kalkmak üzere, koş!~Keretanya hampir berangkat, lari!
+! kunci=-mek üzere: hampir; dengan maksud
 = -mesi için / -mem için: supaya (orang lain)|fn.purpose|Tujuan bila pelakunya berbeda. Pelaku yang sama memakai -mek için.|akar + me / ma + akhiran milik + için|Pelaku berakhiran milik: çocuğun uyuması için.|ben=gelmem için; sen=gelmen için; o=gelmesi için; biz=gelmemiz için; onlar=gelmeleri için
 Çocuğun uyuması için ışığı kapattım.~Saya mematikan lampu supaya anak itu tidur.
 Herkesin anlaması için yavaş konuşuyor.~Dia berbicara pelan supaya semua orang mengerti.
@@ -218,10 +241,11 @@ Ya bugün ya da yarın gelirim.~Saya datang kalau tidak hari ini ya besok.
 O annesi gibi güzel.~Dia cantik seperti ibunya.
 Sen de benim gibi düşünüyorsun.~Kamu juga berpikir seperti saya.
 Çocuk gibi güldü.~Dia tertawa seperti anak kecil.
-= kadar: sebesar, sampai|fn.compare|N kadar = setara; -e kadar = sampai.|N + kadar · N-e / -a + kadar|Kata ganti berakhiran genitif: benim kadar.|setara=Ali kadar uzun; sampai=akşama kadar; jumlah=iki saat kadar
+= N kadar: se- … (setara)|fn.compare.similarity|Dua hal sama tingkatnya.|N + kadar + sifat|Kata ganti memakai genitif: benim kadar, senin kadar. «Tidak se-…»: kadar … değil.|setinggi=Ali kadar uzun; sebaik kamu=senin kadar iyi; tidak se-=dün kadar soğuk değil
 Ben Ali kadar uzunum.~Saya setinggi Ali.
-Saat beşe kadar çalışıyorum.~Saya bekerja sampai pukul lima.
-İstasyona kadar yürüdük.~Kami berjalan sampai stasiun.
+Bu göl deniz kadar büyük.~Danau ini sebesar laut.
+Sen kardeşin kadar çalışkansın.~Kamu serajin adikmu.
+! kunci=kadar: sebesar, sampai
 = -ce / -ca, -e göre: menurut|fn.topic|Menyatakan pendapat atau sumber.|kata ganti + ce / ca · N-e / -a + göre|bence = bana göre. Untuk nama orang pakai göre: Ali'ye göre.|ben=bence; sen=sence; biz=bizce; siz=sizce; orang=Ali'ye göre
 Bence bu film çok güzel.~Menurut saya film ini sangat bagus.
 Sence hangisi daha iyi?~Menurutmu mana yang lebih baik?
@@ -259,3 +283,17 @@ Annem «Yemek hazır» dedi.~Ibu berkata, «Makanan sudah siap».
 Az önce seni aradım.~Baru saja saya meneleponmu.
 Birazdan çıkacağız.~Sebentar lagi kami berangkat.
 Otobüs henüz gelmedi.~Busnya belum datang.
+# 7. Kata Kerja yang Menyambung Kalimat
+= -mek üzere: untuk, dengan maksud (resmi)|fn.purpose|Tujuan suatu tindakan dalam ragam resmi atau tulis.|akar + mek / mak + üzere + tindakan|Sehari-hari pakai -mek için. Salam tetap: Görüşmek üzere!|tujuan=konuşmak üzere; salam=görüşmek üzere
+Tekrar görüşmek üzere!~Sampai bertemu lagi!
+Toplantıya katılmak üzere Ankara’ya gitti.~Dia pergi ke Ankara untuk menghadiri rapat.
+Geri vermek üzere para aldım.~Saya meminjam uang untuk dikembalikan.
+# 8. Kata Penghubung & Pembanding
+= -e kadar: sampai|fn.time.limit|Batas akhir waktu atau tempat.|N + (y)e / (y)a + kadar|Berbeda dari N kadar tanpa -e, yang berarti «se-…».|waktu=akşama kadar; jam=beşe kadar; tempat=eve kadar; dari-sampai=sabahtan akşama kadar
+Saat beşe kadar çalışıyorum.~Saya bekerja sampai pukul lima.
+İstasyona kadar yürüdük.~Kami berjalan sampai stasiun.
+Saat ona kadar uyudum.~Saya tidur sampai pukul sepuluh.
+= angka + kadar: kira-kira|fn.quantity.approx|Jumlah atau lamanya yang tidak pasti.|angka + N + kadar|Tanpa -e di belakang jumlahnya. Sinonim: yaklaşık, ditaruh di depan.|jam=iki saat kadar; orang=yirmi kişi kadar; uang=yüz lira kadar
+İki saat kadar bekledik.~Kami menunggu kira-kira dua jam.
+Toplantıda yirmi kişi kadar vardı.~Di rapat itu ada kira-kira dua puluh orang.
+Yüz lira kadar harcadım.~Saya menghabiskan kira-kira seratus lira.

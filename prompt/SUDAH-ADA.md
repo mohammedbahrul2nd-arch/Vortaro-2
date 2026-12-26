@@ -28,6 +28,8 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Bahasa yang dipelajari tampil dulu | `aktifLg()`, `lgDulu()` di `docs/js/pemula.js` | pakai untuk setiap daftar bahasa baru |
 | Daftar, uji otomatis, dan cetak pilihan jawaban game | `tools/cek_game.py` (`--status`, `<id>`, `--pilihan <id>`) | jangan menulis skrip Playwright baru |
 | Menu game yang bisa dibuat + aturan soal | `prompt/game-baru.md` | satu-satunya daftar rencana game |
+| Game khas bahasa & tambahan bahasa lama (9.14.0): `pl_ko` `ku_ru` `ra_tr` `fk_tl` `kl_ar` `ea_fr` `se_es` `gk_pt`; `tk_ kk_` (en de nl eo ja zh), `kj_` (en de nl eo ja), `nd_zh` `bc_ja` `kr_eo` | `docs/js/games6.js`; data `tools/khas/*.txt` → `tools/khas_buat.py` (butuh `pip install pymorphy3`) → `gamedata-khas.js`; tes `test_game6.js` | tambah baris di `tools/khas/`, jalankan ulang; kalimat Rusia berubah → jalankan ulang |
+| Game tambahan (9.13.0): Kata dalam kalimat `kk`, Pahami kalimat `pk`, Bentuk kata kerja `kj`, Tebak gender `gd`, Bentuk jamak `jm`, Susun kalimat diperluas `sk` | `docs/js/games5.js`, tes `test_game5.js` | semua soal otomatis dari kosakata, contoh, dan tabel bentuk; kata baru langsung ikut |
 | Game bahasa baru: tebak kata, lengkapi, susun, angka | `docs/js/games4.js` (soal dari kosakata + kalimat GSB; aturan pengecoh `G4ATUR`) | bahasa baru: kode di `G4L`, fungsi angka di `G4ANG`; kalimat level baru otomatis jadi soal; cek `tools/cek_angka.py` |
 | Bentuk kata untuk Pustaka (ko ru tr tl pt ar) | `docs/js/bentuk.js` | ukur dengan `tools/cek_bentuk.py` (kata yang luput = calon kata baru) |
 | Prompt Kelas AI per bahasa | `AIP`, `AIFORM` di `docs/js/ai-class.js` | satu entri per bahasa |
@@ -67,6 +69,9 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Memasang satu batch kosakata + bentuk kata | `tools/pasang_kosakata.py <folder> <kode …> [--pasang]` | tulis berkasnya, jangan membuat skrip pemasang baru |
 | Benarkah kata ini A2? | `tools/cek_level_kata.py` (Kelly ru/ar, daftar resmi TOPIK I, CEFR-J + level bahasa lama + frekuensi; cara mengunduh acuan ada di kepala berkas) | uji SEBELUM menulis kalimat; jangan menebak level |
 | Clue kata mirip | `tools/vclue_*.json`, `vclue_tambah.py` | tambah entri |
+| Clue 8 bahasa baru | `tools/clue_tangan.txt`, `tools/clue_baru.py`, tes `test_clue_baru.js` | tambah baris, jalankan `--pasang` |
+| Pecah kartu grammar bermakna ganda (satu kartu = satu makna) | `tools/gram_pecah.py` + `tools/pecah/<kode>.txt`; ID lama dijaga baris `! kunci=` di grammar.txt | aturan + sisa: `pecah-makna-grammar.md`; berkas yang sudah dipasang jangan dipasang ulang |
+| Catatan kartu Jepang tanpa arti Inggris | `tools/tulis_ulang/catatan_ja.json` (608 catatan, 9.15.0) | tulis catatan pemakaian sendiri; jangan menyalin definisi situs lain |
 | Kalimat latihan grammar | `tools/gsb_src` + `gsb_release.py` | tambah kalimat, jalankan rilis |
 | Romaji kalimat ja | `tools/gsb_rom.py` | jalankan, jangan ketik manual |
 | Highlight dua warna | `tools/cek_2warna.py`, `audit_sorot.py` | jalankan pemeriksa |
@@ -98,6 +103,6 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 - Grammar Prancis (46) dan Spanyol (41): 7 + 8 kartu terakhir dan semua kartu lama punya kalimat GSB dua warna. Kartu es «estar + gerundio» dan «más … que» kini level A2 dengan ID lama (memuat |A1|).
 
 ## Grammar A2 bahasa baru (9.3.0)
-- fr 29, es 30 (+2 kartu lama), ko TOPIK 2 54, ru 28, tr 28, tl 25, pt 25, ar 33 kartu; masing-masing 3 contoh + 15 kalimat, dua warna di kalimat asing dan artinya. Daftar + sumber: `DAFTAR-GRAMMAR-A2.md`.
+- Jumlah sesudah pemecahan 9.15.0: fr 36, es 35 (+2 kartu lama), ko TOPIK 2 60, ru 31, tr 31, tl 28, pt 26, ar 36 kartu A2 (A1: ko TOPIK 1 44, ru 41, tr 38, tl 38, pt 41, ar 35); masing-masing 3 contoh + 15 kalimat, dua warna di kalimat asing dan artinya. Daftar + sumber: `DAFTAR-GRAMMAR-A2.md`.
 - Alat `tools/gram_blok.py`: satu berkas blok (kepala kartu + kalimat) -> diperiksa -> dipasang. fr/es juga memakainya mulai A2 (`tools/<kode>_src/A2_grammar.txt`, `kalimat_A2.txt`; fr berkolom ketiga IPA). 2 kartu es lama ada di `es_src/gsb_lama_A2.txt`.
 - Game «Lengkapi kalimat»: aturan pengecoh kartu A2 ada di `G4ATUR` (docs/js/games4.js): `setara`, `lewat`, `aman`, `ekstra`.

@@ -1,0 +1,4860 @@
+{
+"g|ja|N5|それから": [
+[
+2,
+"Berarti \"and then\" atau \"after that\".",
+"Menghubungkan dua kalimat menurut urutan waktu; tidak menyebut sebab.",
+"N5"
+]
+],
+"g|ja|N5|いつも": [
+[
+1,
+"Berarti \"always\" atau \"usually\".",
+"Dipakai untuk kebiasaan tetap; letaknya biasanya di awal kalimat atau sebelum kata kerja.",
+"N5"
+]
+],
+"g|ja|N5|なくてもいい": [
+[
+1,
+"Lawan kata dari \"must\".",
+"Lawannya なくてはいけない: yang ini membebaskan dari kewajiban.",
+"N5"
+]
+],
+"g|ja|N4|なかなか～ない": [
+[
+2,
+"Berarti \"not easily\" atau \"struggling to\".",
+"Cocok untuk hal yang sudah lama ditunggu atau diusahakan, misalnya バスがなかなか来ない.",
+"N4"
+]
+],
+"g|ja|N4|急に": [
+[
+1,
+"Berarti \"suddenly\" atau \"abruptly\".",
+"Dipakai untuk perubahan yang datang tanpa tanda, misalnya cuaca atau sakit.",
+"N4"
+]
+],
+"g|ja|N4|やっと": [
+[
+2,
+"Berarti \"At last\" atau \"Finally\".",
+"Ada rasa lega karena hasilnya sudah lama ditunggu; tidak dipakai untuk hasil buruk.",
+"N4"
+]
+],
+"g|ja|N4|ぜひ": [
+[
+2,
+"Berarti \"By all means\" atau \"Definitely\".",
+"Sering berpasangan dengan てください, たい, atau ましょう.",
+"N4"
+]
+],
+"g|ja|N4|てみる": [
+[
+2,
+"Berarti \"try doing...\".",
+"Hasilnya belum diketahui saat dicoba; niatnya melihat bagaimana jadinya.",
+"N4"
+]
+],
+"g|ja|N4|てよかった": [
+[
+1,
+"Berarti \"\"I'm glad that...\"\".",
+"Menilai hal yang sudah terjadi; bentuk ingkarnya なくてよかった.",
+"N4"
+]
+],
+"g|ja|N4|それに": [
+[
+1,
+"Berarti \"Besides\" atau \"In addition\".",
+"Informasi kedua memperkuat yang pertama: baik + baik, atau buruk + buruk.",
+"N4"
+]
+],
+"g|ja|N4|それでも": [
+[
+1,
+"Berarti \"Even so\" atau \"But still\".",
+"Kalimat sebelumnya diterima sebagai fakta, tetapi hasilnya tetap berlawanan.",
+"N4"
+]
+],
+"g|ja|N4|たらどう": [
+[
+2,
+"Berarti \"Why don't you...\".",
+"Dipakai kepada teman atau bawahan; kepada atasan pakai たらいかがですか.",
+"N4"
+]
+],
+"g|ja|N4|より": [
+[
+1,
+"Berarti \"than\" atau \"rather than\".",
+"Yang diberi より adalah pembandingnya, bukan yang menang.",
+"N4"
+]
+],
+"g|ja|N4|の中で": [
+[
+1,
+"Berarti \"among\" atau \"in\".",
+"Kelompoknya disebut dulu, lalu anggota yang menonjol, sering dengan 一番.",
+"N4"
+]
+],
+"g|ja|N4|はずがない": [
+[
+1,
+"Berarti \"impossible that...\".",
+"Pembicara punya alasan kuat untuk tidak percaya; lebih yakin daripada ないだろう.",
+"N4"
+]
+],
+"g|ja|N4|かどうか": [
+[
+2,
+"Berarti \"whether or not\".",
+"Mengubah pertanyaan ya-tidak menjadi bagian dari kalimat lain, misalnya sebelum 分かりません.",
+"N4"
+]
+],
+"g|ja|N4|ようにする": [
+[
+2,
+"Berarti \"Try to\" atau \"Make sure to\".",
+"Menekankan usaha sendiri; untuk perubahan yang terjadi dengan sendirinya pakai ようになる.",
+"N4"
+]
+],
+"g|ja|N4|ばかり": [
+[
+1,
+"Berarti \"nothing but\".",
+"Sering bernada mengeluh: hal yang sama terus, tanpa yang lain.",
+"N4"
+]
+],
+"g|ja|N4|おきに": [
+[
+1,
+"Berarti \"at intervals of\" atau \"every...\".",
+"Hitung jaraknya: 一日おき = selang sehari, jadi dua hari sekali.",
+"N4"
+]
+],
+"g|ja|N4|という": [
+[
+2,
+"Berarti \"\"Called\"\" atau \"\"Named\"\".",
+"Dipakai bila lawan bicara mungkin belum mengenal nama itu.",
+"N4"
+]
+],
+"g|ja|N4|させてください": [
+[
+1,
+"Berarti \"Please let me do...\".",
+"Pembicara meminta izin untuk melakukan sesuatu sendiri; sopan dan rendah hati.",
+"N4"
+]
+],
+"g|ja|N4|だけで": [
+[
+1,
+"Berarti \"just by doing\".",
+"Usaha atau syaratnya kecil, tetapi akibatnya sudah terasa.",
+"N4"
+]
+],
+"g|ja|N4|さすが": [
+[
+1,
+"Berarti \"As expected of...\".",
+"Memuji: kenyataannya sesuai dengan nama baik orang atau benda itu.",
+"N4"
+]
+],
+"g|ja|N4|と言ってもいい": [
+[
+2,
+"Berarti \"\"One might say...\"\".",
+"Melunakkan penilaian agar tidak terdengar mutlak.",
+"N4"
+]
+],
+"g|ja|N3|ほど～ない": [
+[
+2,
+"Berarti \"not as... as\".",
+"Bagian yang diberi ほど justru lebih tinggi tingkatnya daripada subjek.",
+"N3"
+]
+],
+"g|ja|N3|てばかりいる": [
+[
+2,
+"Berarti \"\"Nothing but doing...\"\".",
+"Menggambarkan kebiasaan berlebihan dan biasanya dikritik.",
+"N3"
+]
+],
+"g|ja|N3|さえ": [
+[
+1,
+"Berarti \"\"even\"\" atau \"\"not even\"\".",
+"Mengambil contoh paling ekstrem, supaya yang lain dianggap sudah jelas.",
+"N3"
+]
+],
+"g|ja|N3|さえ～ば": [
+[
+1,
+"Berarti \"\"if only\"\" atau \"\"as long as\"\".",
+"Menyebut satu-satunya syarat yang dibutuhkan; hal lain tidak menjadi soal.",
+"N3"
+]
+],
+"g|ja|N3|こそ": [
+[
+2,
+"Berarti \"\"for sure\"\" atau \"\"definitely\"\".",
+"Ditempel pada kata yang ingin ditonjolkan: 今年こそ, こちらこそ.",
+"N3"
+]
+],
+"g|ja|N3|ごとに": [
+[
+1,
+"Berarti \"each\" atau \"every\".",
+"Dipasang pada satuan berulang: 三時間ごとに, 国ごとに.",
+"N3"
+]
+],
+"g|ja|N3|数量 + は": [
+[
+1,
+"Berarti \"\"at least\"\".",
+"Angka yang disebut adalah batas bawah menurut perkiraan pembicara.",
+"N3"
+]
+],
+"g|ja|N3|だらけ": [
+[
+1,
+"Berarti \"covered with\".",
+"Dipakai untuk hal yang mengganggu, seperti lumpur, debu, atau kesalahan.",
+"N3"
+]
+],
+"g|ja|N3|的な": [
+[
+1,
+"Berarti \"\"-ish\"\" atau \"\"related to\"\".",
+"Dalam percakapan, 私的には atau 気持ち的には memberi kesan santai.",
+"N3"
+]
+],
+"g|ja|N3|がち": [
+[
+2,
+"Berarti \"tend to\".",
+"Dipasang pada keadaan yang kurang baik: 病気がち, 忘れがち.",
+"N3"
+]
+],
+"g|ja|N3|気味 (gimi)": [
+[
+2,
+"Berarti \"tending to\" atau \"-like\".",
+"Gejalanya ringan dan dirasakan saat ini: 風邪気味, 疲れ気味.",
+"N3"
+]
+],
+"g|ja|N3|向け": [
+[
+1,
+"Berarti \"intended for\" atau \"aimed at\".",
+"Pembuatnya memang merancang untuk kelompok itu: 子供向けの本.",
+"N3"
+]
+],
+"g|ja|N3|向き": [
+[
+1,
+"Berarti \"suitable for\".",
+"Menilai kecocokan, walaupun awalnya tidak dirancang untuk itu.",
+"N3"
+]
+],
+"g|ja|N3|っぱなし": [
+[
+1,
+"Berarti \"\"leaving (something) on/as it is\"\".",
+"Ada kesan lalai: 電気をつけっぱなしにする.",
+"N3"
+]
+],
+"g|ja|N3|たて": [
+[
+1,
+"Berarti \"\"freshly done\"\".",
+"Hanya untuk beberapa kata kerja: 焼きたて, できたて, 取れたて.",
+"N3"
+]
+],
+"g|ja|N3|はもちろん": [
+[
+1,
+"Berarti \"\"not to mention\"\" atau \"\"of course\"\".",
+"Yang disebut pertama sudah pasti termasuk; sorotannya pada tambahan sesudahnya.",
+"N3"
+]
+],
+"g|ja|N3|は～で有名": [
+[
+2,
+"Berarti \"\"famous for\"\".",
+"Sesudah は disebut tempat atau orangnya, sebelum で disebut hal yang membuatnya terkenal.",
+"N3"
+]
+],
+"g|ja|N3|は別として": [
+[
+1,
+"Berarti \"\"aside from\"\" atau \"\"apart from\"\".",
+"Hal itu disisihkan dulu dari pembicaraan, lalu pokok utamanya dibahas.",
+"N3"
+]
+],
+"g|ja|N3|上げる": [
+[
+2,
+"Berarti \"finish doing\".",
+"Menekankan hasil yang rampung: 書き上げる, 作り上げる.",
+"N3"
+]
+],
+"g|ja|N3|合う": [
+[
+1,
+"Berarti \"do something together/each other\".",
+"Kedua pihak saling melakukan: 話し合う, 助け合う.",
+"N3"
+]
+],
+"g|ja|N3|切れない": [
+[
+2,
+"Berarti \"\"unable to finish/complete\"\".",
+"Jumlahnya terlalu banyak untuk diselesaikan: 食べきれない, 数えきれない.",
+"N3"
+]
+],
+"g|ja|N3|直す": [
+[
+1,
+"Berarti \"to do over\" atau \"to do again\".",
+"Hasil pertama kurang baik, jadi diulang: 書き直す, やり直す.",
+"N3"
+]
+],
+"g|ja|N3|通す": [
+[
+2,
+"Berarti \"\"Through\"\" atau \"\"Continually\"\".",
+"Dilakukan tanpa putus dari awal sampai akhir: やり通す, 歩き通す.",
+"N3"
+]
+],
+"g|ja|N3|てごらん": [
+[
+2,
+"Berarti \"\"(Please) try to\"\".",
+"Dipakai kepada anak atau orang yang lebih muda; tidak kepada atasan.",
+"N3"
+]
+],
+"g|ja|N3|てしょうがない": [
+[
+1,
+"Berarti \"\"Can't help but\"\" atau \"\"Extremely\"\".",
+"Perasaan atau keadaan tubuh datang sendiri dan sulit ditahan.",
+"N3"
+]
+],
+"g|ja|N3|て済む": [
+[
+1,
+"Berarti \"\"Resolve by\"\" atau \"\"Sufficient by\"\".",
+"Masalahnya ternyata lebih ringan daripada yang dikhawatirkan.",
+"N3"
+]
+],
+"g|ja|N3|ようがない": [
+[
+1,
+"Berarti \"\"there is no way to\"\".",
+"Dipasang pada akar ます: 直しようがない, 連絡しようがない.",
+"N3"
+]
+],
+"g|ja|N3|ずに": [
+[
+1,
+"Berarti \"\"without doing\"\".",
+"Sepadan dengan ないで, tetapi lebih tulis; する menjadi せずに.",
+"N3"
+]
+],
+"g|ja|N3|ずにはいられない": [
+[
+1,
+"Berarti \"\"cannot help but do\"\".",
+"Dorongannya datang dari dalam hati, bukan karena aturan.",
+"N3"
+]
+],
+"g|ja|N3|ふりをする": [
+[
+2,
+"Berarti \"to pretend\".",
+"Yang ditampilkan sengaja dibuat berbeda dari keadaan sebenarnya.",
+"N3"
+]
+],
+"g|ja|N3|に慣れる": [
+[
+1,
+"Berarti \"to get used to\".",
+"Partikelnya に: 仕事に慣れる, 早起きに慣れる.",
+"N3"
+]
+],
+"g|ja|N3|ている場合じゃない": [
+[
+1,
+"Berarti \"\"This is no time to be doing...\"\".",
+"Menegur atau mengingatkan bahwa ada hal yang lebih mendesak.",
+"N3"
+]
+],
+"g|ja|N3|最中に": [
+[
+1,
+"Berarti \"\"in the middle of\"\".",
+"Kejadian yang masuk biasanya mengganggu: 食事の最中に電話が鳴った.",
+"N3"
+]
+],
+"g|ja|N3|ぶりに": [
+[
+1,
+"Berarti \"for the first time in...\".",
+"Lamanya disebut dulu: 三年ぶりに = setelah tiga tahun tidak terjadi.",
+"N3"
+]
+],
+"g|ja|N3|途中で": [
+[
+1,
+"Berarti \"\"On the way\"\" atau \"\"In the middle\"\".",
+"Kegiatannya belum selesai ketika hal lain terjadi atau ketika dihentikan.",
+"N3"
+]
+],
+"g|ja|N3|ついでに": [
+[
+1,
+"Berarti \"\"While incidentally\"\".",
+"Tujuan utama disebut lebih dulu; yang kedua dilakukan karena sempat.",
+"N3"
+]
+],
+"g|ja|N3|たびに": [
+[
+1,
+"Berarti \"\"whenever\"\" atau \"\"every time\"\".",
+"Kejadian kedua selalu menyertai yang pertama; tidak untuk rutinitas biasa seperti makan pagi.",
+"N3"
+]
+],
+"g|ja|N3|たとたん": [
+[
+1,
+"Berarti \"\"as soon as\"\".",
+"Kejadian kedua mengejutkan dan di luar kendali pembicara.",
+"N3"
+]
+],
+"g|ja|N3|際に": [
+[
+2,
+"Berarti \"\"at the time of\"\".",
+"Terdengar resmi; sering di pengumuman dan petunjuk.",
+"N3"
+]
+],
+"g|ja|N3|てはじめて": [
+[
+1,
+"Berarti \"\"Not until\"\" atau \"\"Only after\"\".",
+"Pengalaman itu membuat orangnya baru menyadari sesuatu.",
+"N3"
+]
+],
+"g|ja|N3|てからでないと": [
+[
+1,
+"Berarti \"\"Cannot do without first doing\"\".",
+"Bagian belakangnya selalu bernada tidak bisa atau merugikan.",
+"N3"
+]
+],
+"g|ja|N3|にかけて": [
+[
+1,
+"Berarti \"concerning\" atau \"regarding\".",
+"Dalam pola AにかけてはB, A adalah bidang keahlian yang dibanggakan.",
+"N3"
+]
+],
+"g|ja|N3|すでに": [
+[
+1,
+"Berarti \"\"already\"\".",
+"Bahasa tulis atau resmi; dalam percakapan pakai もう.",
+"N3"
+]
+],
+"g|ja|N3|について": [
+[
+1,
+"Berarti \"\"concerning\"\" atau \"\"about\"\".",
+"Topiknya dibahas langsung, sering diikuti 話す, 調べる, atau 考える.",
+"N3"
+]
+],
+"g|ja|N3|に比べて": [
+[
+1,
+"Berarti \"compared to\".",
+"Pembandingnya ditaruh sebelum に比べて, seperti より tetapi lebih resmi.",
+"N3"
+]
+],
+"g|ja|N3|にとって": [
+[
+1,
+"Berarti \"\"to; for; as far as... is concerned\"\".",
+"Penilaian dilihat dari sisi orang itu, misalnya 大切だ atau 難しい.",
+"N3"
+]
+],
+"g|ja|N3|によると": [
+[
+1,
+"Berarti \"\"according to\"\".",
+"Akhir kalimatnya biasanya そうだ, ということだ, atau らしい.",
+"N3"
+]
+],
+"g|ja|N3|にかわって": [
+[
+1,
+"Berarti \"instead of\" atau \"on behalf of\".",
+"Satu orang atau benda mengambil alih peran yang lain.",
+"N3"
+]
+],
+"g|ja|N3|を中心に": [
+[
+1,
+"Berarti \"\"focused on\"\" atau \"\"centered on\"\".",
+"Yang disebut menjadi pusat kegiatan, wilayah, atau perhatian.",
+"N3"
+]
+],
+"g|ja|N3|をはじめ": [
+[
+1,
+"Berarti \"\"starting with\"\" atau \"\"for example\"\".",
+"Menyebut satu wakil terkenal dari kelompoknya, lalu anggota lain.",
+"N3"
+]
+],
+"g|ja|N3|を込めて": [
+[
+1,
+"Berarti \"\"filled with\"\" atau \"\"full of\"\".",
+"Isinya biasanya perasaan: 心を込めて, 愛を込めて.",
+"N3"
+]
+],
+"g|ja|N3|につれて": [
+[
+1,
+"Berarti \"\"as... then\"\" atau \"\"in proportion to\"\".",
+"Kedua perubahan berjalan sedikit demi sedikit ke arah yang sama.",
+"N3"
+]
+],
+"g|ja|N3|一方だ": [
+[
+2,
+"Berarti \"continue to...\".",
+"Arahnya satu dan biasanya memburuk: 悪くなる一方だ.",
+"N3"
+]
+],
+"g|ja|N3|上に": [
+[
+1,
+"Berarti \"\"not only... but also\"\".",
+"Tambahannya sejalan: baik dengan baik, buruk dengan buruk.",
+"N3"
+]
+],
+"g|ja|N3|ばいい": [
+[
+1,
+"Berarti \"should\" atau \"it'd be good if\".",
+"Memberi saran ringan; dengan のに atau けど menjadi harapan.",
+"N3"
+]
+],
+"g|ja|N3|ばよかった": [
+[
+1,
+"Berarti \"should have\".",
+"Menyesali hal yang tidak dilakukan; kebalikannya なければよかった.",
+"N3"
+]
+],
+"g|ja|N3|もしも～たら": [
+[
+1,
+"Berarti \"\"supposing\"\" atau \"\"if\"\".",
+"もしも lebih tegas daripada もし; pengandaiannya terasa jauh dari kenyataan.",
+"N3"
+]
+],
+"g|ja|N3|たとえ～ても": [
+[
+1,
+"Berarti \"\"Even if... is the case\"\".",
+"たとえ memberi tanda sejak awal bahwa syaratnya tidak mengubah hasil.",
+"N3"
+]
+],
+"g|ja|N3|ても構わない": [
+[
+2,
+"Berarti \"\"It doesn't matter if...\"\".",
+"Memberi izin; sedikit lebih resmi daripada てもいい.",
+"N3"
+]
+],
+"g|ja|N3|ても始まらない": [
+[
+1,
+"Berarti \"\"There is no point to...\"\".",
+"Mengajak berhenti menyesal atau mengeluh lalu mulai bertindak.",
+"N3"
+]
+],
+"g|ja|N3|てもしょうがない": [
+[
+1,
+"Berarti \"\"It cannot be helped\"\".",
+"Tindakannya tidak akan memperbaiki keadaan yang sudah terjadi.",
+"N3"
+]
+],
+"g|ja|N3|どんなに～ても": [
+[
+1,
+"Berarti \"no matter how much\".",
+"Seberapa pun tingkatnya dinaikkan, hasilnya tetap sama.",
+"N3"
+]
+],
+"g|ja|N3|ば～のに": [
+[
+1,
+"Berarti \"if only\" atau \"would have\".",
+"Ada rasa kecewa atau heran karena kenyataannya berbeda.",
+"N3"
+]
+],
+"g|ja|N3|べきだ": [
+[
+1,
+"Berarti \"must do\" atau \"should do\".",
+"Menilai apa yang pantas atau benar; bukan aturan tertulis.",
+"N3"
+]
+],
+"g|ja|N3|ないと": [
+[
+2,
+"Berarti \"must do\" atau \"unless\".",
+"Akhiran いけない sering dihilangkan: もう行かないと.",
+"N3"
+]
+],
+"g|ja|N3|てはいけないから": [
+[
+1,
+"Berarti \"\"In order to not\"\" (pencegahan).",
+"Tindakan sesudahnya dilakukan sebagai penjagaan.",
+"N3"
+]
+],
+"g|ja|N3|として": [
+[
+1,
+"Berarti \"\"As\"\" atau \"\"In the role of\"\".",
+"Yang disebut adalah kedudukan, peran, atau fungsi: 教師として働く.",
+"N3"
+]
+],
+"g|ja|N3|結果": [
+[
+1,
+"Berarti \"as a result of\".",
+"Ditaruh sesudah bentuk た atau nomina + の.",
+"N3"
+]
+],
+"g|ja|N3|せいで": [
+[
+2,
+"Berarti \"\"because of\"\" (blaming).",
+"Menyalahkan penyebabnya; untuk hasil baik pakai おかげで.",
+"N3"
+]
+],
+"g|ja|N3|おかげで": [
+[
+1,
+"Berarti \"\"thanks to\"\" atau \"\"owing to\"\".",
+"Berterima kasih atas penyebabnya; kadang dipakai untuk menyindir.",
+"N3"
+]
+],
+"g|ja|N3|ことから": [
+[
+1,
+"Berarti \"\"from the fact that...\"\".",
+"Faktanya menjadi dasar kesimpulan atau asal sebuah nama.",
+"N3"
+]
+],
+"g|ja|N3|わけではない": [
+[
+2,
+"Berarti \"\"it doesn't mean that\"\".",
+"Membetulkan kesimpulan yang mungkin diambil pendengar.",
+"N3"
+]
+],
+"g|ja|N3|わけがない": [
+[
+1,
+"Berarti \"\"there is no way that\"\".",
+"Penolakan yang sangat yakin; lebih kuat daripada はずがない dalam percakapan.",
+"N3"
+]
+],
+"g|ja|N3|わけにはいかない": [
+[
+1,
+"Berarti \"\"cannot afford to\"\" atau \"\"must not\"\".",
+"Secara fisik bisa, tetapi tanggung jawab atau kesopanan melarangnya.",
+"N3"
+]
+],
+"g|ja|N3|こと": [
+[
+2,
+"Berarti \"\"(must) do\"\".",
+"Biasa di papan pengumuman dan daftar aturan, di akhir kalimat.",
+"N3"
+]
+],
+"g|ja|N3|ことになっている": [
+[
+1,
+"Berarti \"\"it has been decided that\"\" atau \"\"is expected to\"\".",
+"Aturan atau jadwalnya sudah tetap dan bukan keputusan pembicara.",
+"N3"
+]
+],
+"g|ja|N3|ことはない": [
+[
+1,
+"Berarti \"\"there is no need to\"\".",
+"Menenangkan atau menasihati: 心配することはない.",
+"N3"
+]
+],
+"g|ja|N3|ことは～が": [
+[
+2,
+"Berarti \"\"although... but...\"\".",
+"Kata yang sama diulang: 高いことは高いが.",
+"N3"
+]
+],
+"g|ja|N3|というのは": [
+[
+1,
+"Berarti \"\"The meaning of... is\"\".",
+"Kata yang belum jelas disebut dulu, lalu dijelaskan.",
+"N3"
+]
+],
+"g|ja|N3|と言うと": [
+[
+2,
+"Berarti \"\"Speaking of\"\".",
+"Satu kata memancing gambaran atau topik yang langsung terpikir.",
+"N3"
+]
+],
+"g|ja|N3|というより": [
+[
+1,
+"Berarti \"\"Rather than\"\".",
+"Sebutan kedua dianggap lebih tepat daripada yang pertama.",
+"N3"
+]
+],
+"g|ja|N3|と言えば": [
+[
+1,
+"Berarti \"\"Speaking of...\"\".",
+"Pembicara menyambung topik dari kata yang baru disebut.",
+"N3"
+]
+],
+"g|ja|N3|といっても": [
+[
+1,
+"Berarti \"\"Although I say...\"\".",
+"Membatasi kesan yang mungkin terlalu besar dari ucapan sebelumnya.",
+"N3"
+]
+],
+"g|ja|N3|なぜなら": [
+[
+2,
+"Berarti \"because\" atau \"the reason is\".",
+"Biasanya ditutup dengan からだ: なぜなら～からだ.",
+"N3"
+]
+],
+"g|ja|N3|割に": [
+[
+2,
+"Berarti \"\"considering\"\" atau \"\"despite\"\".",
+"Hasilnya tidak sebanding dengan ukuran yang umum.",
+"N3"
+]
+],
+"g|ja|N3|にしては": [
+[
+1,
+"Berarti \"\"considering it's...\"\" atau \"\"for\"\".",
+"Dibandingkan dengan harapan untuk status atau keadaan itu.",
+"N3"
+]
+],
+"g|ja|N3|にしても": [
+[
+1,
+"Berarti \"\"regardless of\"\" atau \"\"even if\"\".",
+"Keadaannya diakui, tetapi penilaian pembicara tidak berubah.",
+"N3"
+]
+],
+"g|ja|N3|ところが": [
+[
+1,
+"Berarti \"\"However\"\" (di luar dugaan).",
+"Yang menyusul berbeda dari dugaan; tidak dipakai untuk pendapat sendiri.",
+"N3"
+]
+],
+"g|ja|N3|それとも": [
+[
+1,
+"Berarti \"\"or\"\" (in questions).",
+"Hanya di antara dua pertanyaan: コーヒーですか、それともお茶ですか.",
+"N3"
+]
+],
+"g|ja|N3|あまりにも": [
+[
+2,
+"Berarti \"excessively\".",
+"Tingkatnya melewati batas wajar; lebih tegas daripada あまり.",
+"N3"
+]
+],
+"g|ja|N3|別に～ない": [
+[
+1,
+"Berarti \"not particularly\".",
+"Menjawab ringan bahwa tidak ada yang istimewa.",
+"N3"
+]
+],
+"g|ja|N3|ふと": [
+[
+2,
+"Berarti \"unexpectedly\" atau \"accidentally\".",
+"Terjadi tanpa rencana: ふと思い出す, ふと気がつく.",
+"N3"
+]
+],
+"g|ja|N3|一度に": [
+[
+1,
+"Berarti \"all at once\" atau \"simultaneously\".",
+"Beberapa hal terjadi pada saat yang sama, tidak satu per satu.",
+"N3"
+]
+],
+"g|ja|N3|一体": [
+[
+1,
+"Berarti \"What on earth\" atau \"What in the world\".",
+"Menguatkan kata tanya karena heran atau kesal: 一体何があったのか.",
+"N3"
+]
+],
+"g|ja|N3|か何か": [
+[
+2,
+"Berarti \"or something\".",
+"Dipasang sesudah nomina untuk contoh yang tidak dipastikan.",
+"N3"
+]
+],
+"g|ja|N3|結局": [
+[
+1,
+"Berarti \"eventually\" atau \"in the end\".",
+"Setelah berbagai proses, inilah hasil akhirnya.",
+"N3"
+]
+],
+"g|ja|N3|決して～ない": [
+[
+1,
+"Berarti \"\"never\"\" atau \"\"by no means\"\".",
+"Janji atau penegasan yang kuat; selalu dengan bentuk ingkar.",
+"N3"
+]
+],
+"g|ja|N3|っけ": [
+[
+2,
+"Berarti \"\"did I/we...?\"\" atau \"\"...right?\"\".",
+"Yang ditanyakan sebenarnya pernah diketahui, tetapi terlupa.",
+"N3"
+]
+],
+"g|ja|N3|くせに": [
+[
+2,
+"Berarti \"\"and yet\"\" atau \"\"despite\"\".",
+"Nadanya mencela; subjek kedua bagian orang yang sama.",
+"N3"
+]
+],
+"g|ja|N3|まるで": [
+[
+1,
+"Berarti \"\"as if\"\" atau \"\"just like\"\".",
+"Biasanya berpasangan dengan ようだ atau みたいだ.",
+"N3"
+]
+],
+"g|ja|N3|めったに～ない": [
+[
+1,
+"Berarti \"\"hardly\"\" atau \"\"rarely\"\".",
+"Kejadiannya ada, tetapi sangat jarang; bentuknya selalu ingkar.",
+"N3"
+]
+],
+"g|ja|N3|も～ば～も": [
+[
+1,
+"Berarti \"\"and; also; as well\"\".",
+"Dua hal sejajar disebut untuk mendukung satu kesimpulan.",
+"N3"
+]
+],
+"g|ja|N3|もしかしたら": [
+[
+2,
+"Berarti \"\"perhaps\"\" atau \"\"by any chance\"\".",
+"Peluangnya kecil; sering ditutup かもしれない.",
+"N3"
+]
+],
+"g|ja|N3|むしろ": [
+[
+1,
+"Berarti \"rather\" atau \"instead\".",
+"Dari dua pilihan, yang kedua dinilai lebih tepat.",
+"N3"
+]
+],
+"g|ja|N3|ないことはない": [
+[
+2,
+"Berarti \"it's not impossible to\".",
+"Bentuk ingkar ganda: bisa, tetapi dengan ragu atau enggan.",
+"N3"
+]
+],
+"g|ja|N3|なるべく": [
+[
+1,
+"Berarti \"as much as possible\".",
+"Meminta atau berusaha sejauh keadaan mengizinkan: なるべく早く.",
+"N3"
+]
+],
+"g|ja|N3|んだって": [
+[
+2,
+"Berarti \"I heard that\" atau \"they say\".",
+"Bentuk santai dari のだそうだ; meneruskan kabar dengan rasa kaget.",
+"N3"
+]
+],
+"g|ja|N3|に違いない": [
+[
+1,
+"Berarti \"I'm sure\" atau \"no doubt\".",
+"Dugaan yang hampir pasti berdasarkan bukti.",
+"N3"
+]
+],
+"g|ja|N3|に反して": [
+[
+1,
+"Berarti \"contrary to\" atau \"against\".",
+"Kenyataannya terbalik dari 期待, 予想, atau aturan.",
+"N3"
+]
+],
+"g|ja|N3|には": [
+[
+1,
+"Berarti \"\"for the purpose of\"\" atau \"\"in order to\"\".",
+"Dipasang sesudah kata kerja bentuk kamus: 駅へ行くには.",
+"N3"
+]
+],
+"g|ja|N3|のでしょうか": [
+[
+1,
+"Berarti \"\"I wonder if...\"\" (politely).",
+"Bertanya dengan halus sambil menunjukkan keraguan.",
+"N3"
+]
+],
+"g|ja|N3|さらに": [
+[
+1,
+"Berarti \"\"furthermore\"\" atau \"\"more and more\"\".",
+"Tingkatnya naik lagi dari keadaan sebelumnya.",
+"N3"
+]
+],
+"g|ja|N3|さて": [
+[
+1,
+"Berarti \"\"well\"\" atau \"\"now then\"\".",
+"Menandai pergantian topik atau mulainya kegiatan baru.",
+"N3"
+]
+],
+"g|ja|N3|せいぜい": [
+[
+1,
+"Berarti \"\"at the most\"\".",
+"Batas atasnya dianggap kecil: せいぜい千円.",
+"N3"
+]
+],
+"g|ja|N3|そうもない": [
+[
+1,
+"Berarti \"\"very unlikely to\"\".",
+"Dilihat dari keadaannya sekarang, peluangnya hampir tidak ada.",
+"N3"
+]
+],
+"g|ja|N3|すなわち": [
+[
+1,
+"Berarti \"\"namely\"\" atau \"\"in other words\"\".",
+"Kalimat sesudahnya menerangkan hal yang sama dengan kata lain; ragam tulis.",
+"N3"
+]
+],
+"g|ja|N3|たものだ": [
+[
+1,
+"Berarti \"\"used to do\"\".",
+"Mengenang kebiasaan lama; sering bersama よく.",
+"N3"
+]
+],
+"g|ja|N3|確かに": [
+[
+1,
+"Berarti \"\"surely\"\" atau \"\"certainly\"\".",
+"Mengakui kebenaran suatu hal; sering diikuti が atau けど.",
+"N3"
+]
+],
+"g|ja|N3|例えば": [
+[
+1,
+"Berarti \"\"For example\"\".",
+"Kalimat sesudahnya memberi contoh nyata dari pernyataan umum.",
+"N3"
+]
+],
+"g|ja|N3|たって": [
+[
+2,
+"Berarti \"\"Even if\"\" atau \"\"No matter how\"\".",
+"Bentuk lisan dari ても: 行ったって, 高くたって.",
+"N3"
+]
+],
+"g|ja|N3|とみえる": [
+[
+2,
+"Berarti \"\"It seems that\"\".",
+"Kesimpulan diambil dari tanda yang terlihat oleh pembicara.",
+"N3"
+]
+],
+"g|ja|N3|とおりに": [
+[
+1,
+"Berarti \"\"In the same way as\"\".",
+"Tindakannya mengikuti contoh, rencana, atau perintah: 言われたとおりに.",
+"N3"
+]
+],
+"g|ja|N3|とても～ない": [
+[
+1,
+"Berarti \"\"Cannot possibly\"\".",
+"とても di sini tidak berarti «sangat» karena diikuti bentuk ingkar.",
+"N3"
+]
+],
+"g|ja|N3|とは限らない": [
+[
+1,
+"Berarti \"\"Not necessarily so\"\".",
+"Umumnya begitu, tetapi ada kekecualian; sering dengan 必ずしも.",
+"N3"
+]
+],
+"g|ja|N3|ついに": [
+[
+2,
+"Berarti \"\"Finally\"\" atau \"\"At last\"\".",
+"Titik akhir dari proses panjang; hasilnya bisa baik atau buruk.",
+"N3"
+]
+],
+"g|ja|N3|つまり": [
+[
+1,
+"Berarti \"\"In other words\"\" atau \"\"In short\"\".",
+"Merangkum atau menerangkan ulang ucapan sebelumnya.",
+"N3"
+]
+],
+"g|ja|N3|わざと": [
+[
+1,
+"Berarti \"\"on purpose\"\" atau \"\"intentionally\"\".",
+"Biasanya untuk hal yang kurang baik; untuk niat baik pakai わざわざ.",
+"N3"
+]
+],
+"g|ja|N3|わざわざ": [
+[
+2,
+"Berarti \"\"go out of one's way to\"\".",
+"Menghargai tenaga yang dikeluarkan: わざわざ来てくださって.",
+"N3"
+]
+],
+"g|ja|N3|よりも": [
+[
+1,
+"Berarti \"\"more than\"\" atau \"\"rather than\"\".",
+"Sama dengan より, hanya lebih tegas.",
+"N3"
+]
+],
+"g|ja|N3|ような気がする": [
+[
+1,
+"Berarti \"\"have a feeling that\"\".",
+"Perasaan pribadi yang tidak didukung bukti kuat.",
+"N3"
+]
+],
+"g|ja|N3|ように見える": [
+[
+1,
+"Berarti \"\"to look\"\" atau \"\"to appear\"\".",
+"Kesannya datang dari penglihatan; kenyataannya bisa berbeda.",
+"N3"
+]
+],
+"g|ja|N3|ようとしない": [
+[
+1,
+"Berarti \"\"not try to\"\" atau \"\"refuse to\"\".",
+"Orang lain menolak bertindak; tidak dipakai untuk diri sendiri.",
+"N3"
+]
+],
+"g|ja|N3|しかない": [
+[
+1,
+"Berarti \"\"have no choice but\"\".",
+"Dipasang sesudah bentuk kamus: 歩いて帰るしかない.",
+"N3"
+]
+],
+"g|ja|N2|あげく": [
+[
+2,
+"Berarti \"in the end\".",
+"Usahanya panjang atau melelahkan; sering bersama さんざん.",
+"N2"
+]
+],
+"g|ja|N2|ばかり": [
+[
+2,
+"Berarti \"approximately\".",
+"Dipasang sesudah jumlah: 一週間ばかり; lebih kaku daripada ぐらい.",
+"N2"
+]
+],
+"g|ja|N2|ばかりか": [
+[
+2,
+"Berarti \"not only... but also\".",
+"Tambahannya di luar dugaan dan lebih berat daripada yang pertama.",
+"N2"
+]
+],
+"g|ja|N2|ちなみに": [
+[
+1,
+"Berarti \"by the way\" atau \"incidentally\".",
+"Menambahkan keterangan kecil yang tidak wajib diketahui.",
+"N2"
+]
+],
+"g|ja|N2|ちっとも～ない": [
+[
+2,
+"Berarti \"not in the least\".",
+"Ragam lisan; sepadan dengan 少しも tetapi lebih santai.",
+"N2"
+]
+],
+"g|ja|N2|だけあって": [
+[
+2,
+"Berarti \"as expected from\".",
+"Bagian belakangnya penilaian yang cocok dengan alasan di depan; sering dengan さすが.",
+"N2"
+]
+],
+"g|ja|N2|だけましだ": [
+[
+1,
+"Berarti \"at least... is better\".",
+"Keadaannya buruk, tetapi masih ada satu hal yang patut disyukuri.",
+"N2"
+]
+],
+"g|ja|N2|だけに": [
+[
+2,
+"Berarti \"precisely because\".",
+"Karena alasannya khusus, akibatnya terasa lebih kuat daripada biasa.",
+"N2"
+]
+],
+"g|ja|N2|だけのことはある": [
+[
+2,
+"Berarti \"no wonder\".",
+"Usaha atau nama besarnya terbukti pada hasil yang terlihat.",
+"N2"
+]
+],
+"g|ja|N2|だけは": [
+[
+2,
+"Berarti \"to do all that one can\".",
+"Kata kerjanya diulang: やるだけはやった; selebihnya diserahkan pada keadaan.",
+"N2"
+]
+],
+"g|ja|N2|だって": [
+[
+1,
+"Berarti \"even\" atau \"also\" di tengah kalimat.",
+"Di awal kalimat menjawab «mengapa» dengan nada membela diri.",
+"N2"
+]
+],
+"g|ja|N2|でしかない": [
+[
+1,
+"Berarti \"nothing but\" atau \"merely\".",
+"Menilai rendah: kenyataannya tidak lebih dari itu.",
+"N2"
+]
+],
+"g|ja|N2|どころではない": [
+[
+1,
+"Berarti \"not the time for\".",
+"Keadaannya terlalu sibuk atau genting untuk kegiatan yang disebut.",
+"N2"
+]
+],
+"g|ja|N2|どころか": [
+[
+1,
+"Berarti \"far from\" atau \"let alone\".",
+"Yang terjadi justru kebalikan atau jauh lebih parah.",
+"N2"
+]
+],
+"g|ja|N2|どうやら": [
+[
+1,
+"Berarti \"apparently\" atau \"it seems\".",
+"Dugaan dari beberapa petunjuk; sering dengan らしい atau ようだ.",
+"N2"
+]
+],
+"g|ja|N2|どうせ": [
+[
+1,
+"Berarti \"anyhow\" atau \"after all\".",
+"Pembicara sudah menyerah sebelum mencoba; hati-hati, bisa terdengar sinis.",
+"N2"
+]
+],
+"g|ja|N2|得ない": [
+[
+1,
+"Berarti \"cannot be\" atau \"impossible\".",
+"Dibaca えない dan dipasang pada akar ます: あり得ない.",
+"N2"
+]
+],
+"g|ja|N2|得る": [
+[
+2,
+"Berarti \"can\" atau \"is possible\".",
+"Dibaca うる atau える; dipasang pada akar ます: 起こり得る.",
+"N2"
+]
+],
+"g|ja|N2|再び": [
+[
+1,
+"Berarti \"again\" atau \"once more\".",
+"Ragam tulis dari もう一度 atau また.",
+"N2"
+]
+],
+"g|ja|N2|ふうに": [
+[
+1,
+"Berarti \"in such a way\" atau \"how\".",
+"Cara atau keadaannya ditunjukkan lewat contoh: こんなふうに.",
+"N2"
+]
+],
+"g|ja|N2|がきっかけで": [
+[
+1,
+"Berarti \"with... as a start\".",
+"Satu kejadian kecil memulai perubahan yang lebih besar.",
+"N2"
+]
+],
+"g|ja|N2|げ": [
+[
+1,
+"Berarti \"looks like\" atau \"appears to\".",
+"Dipasang pada akar sifat untuk raut atau suasana: 悲しげ, 楽しげ.",
+"N2"
+]
+],
+"g|ja|N2|逆に": [
+[
+1,
+"Berarti \"conversely\" atau \"on the contrary\".",
+"Arahnya dibalik dari dugaan atau dari kalimat sebelumnya.",
+"N2"
+]
+],
+"g|ja|N2|反面": [
+[
+1,
+"Berarti \"on the other hand\".",
+"Satu hal yang sama punya dua sisi yang bertentangan.",
+"N2"
+]
+],
+"g|ja|N2|一応": [
+[
+1,
+"Berarti \"more or less\" atau \"tentatively\".",
+"Belum sempurna atau belum pasti, tetapi cukup untuk sekarang.",
+"N2"
+]
+],
+"g|ja|N2|以外": [
+[
+1,
+"Berarti \"with the exception of\".",
+"Semua anggota di luar yang disebut termasuk atau tidak termasuk.",
+"N2"
+]
+],
+"g|ja|N2|以上に": [
+[
+1,
+"Berarti \"more than\" atau \"beyond\".",
+"Pembandingnya sudah tinggi, dan yang ini melampauinya.",
+"N2"
+]
+],
+"g|ja|N2|以上は": [
+[
+1,
+"Berarti \"since\" atau \"seeing that\".",
+"Karena sudah begitu keadaannya, sikap di bagian belakang wajib diambil.",
+"N2"
+]
+],
+"g|ja|N2|いきなり": [
+[
+1,
+"Berarti \"suddenly\" atau \"abruptly\".",
+"Tindakannya tanpa pemberitahuan atau langkah pendahuluan.",
+"N2"
+]
+],
+"g|ja|N2|一気に": [
+[
+1,
+"Berarti \"in one go\" atau \"all at once\".",
+"Selesai dalam satu tarikan tanpa jeda: 一気に飲む.",
+"N2"
+]
+],
+"g|ja|N2|一方で": [
+[
+1,
+"Berarti \"on the other hand\".",
+"Dua keadaan yang berbeda disandingkan pada saat yang sama.",
+"N2"
+]
+],
+"g|ja|N2|いわゆる": [
+[
+1,
+"Berarti \"so-called\" atau \"what is called\".",
+"Memperkenalkan sebutan yang sudah dikenal umum.",
+"N2"
+]
+],
+"g|ja|N2|いよいよ": [
+[
+2,
+"Berarti \"at last\" atau \"finally\".",
+"Saat penting yang ditunggu sudah di depan mata.",
+"N2"
+]
+],
+"g|ja|N2|上": [
+[
+1,
+"Berarti \"in terms of\" atau \"from standpoint of\".",
+"Dipasang pada nomina: 法律上, 仕事上, 健康上.",
+"N2"
+]
+],
+"g|ja|N2|かのように": [
+[
+1,
+"Berarti \"as if\" atau \"just like\".",
+"Kenyataannya tidak demikian; hanya tampak begitu.",
+"N2"
+]
+],
+"g|ja|N2|かと思ったら": [
+[
+1,
+"Berarti \"just when\" atau \"no sooner than\".",
+"Pergantiannya cepat dan mengejutkan; bukan untuk tindakan sendiri.",
+"N2"
+]
+],
+"g|ja|N2|か～ないかのうちに": [
+[
+2,
+"Berarti \"\"as soon as\"\".",
+"Belum benar-benar selesai, kejadian berikutnya sudah mulai.",
+"N2"
+]
+],
+"g|ja|N2|かえって": [
+[
+1,
+"Berarti \"\"on the contrary\"\".",
+"Usahanya berniat baik, tetapi hasilnya terbalik.",
+"N2"
+]
+],
+"g|ja|N2|限り": [
+[
+1,
+"Berarti \"\"as long as\"\" atau \"\"as far as\"\".",
+"Selama syaratnya berlaku, akibatnya juga berlaku.",
+"N2"
+]
+],
+"g|ja|N2|甲斐がある": [
+[
+1,
+"Berarti \"\"worth one's effort\"\".",
+"Hasilnya membayar jerih payah yang dikeluarkan.",
+"N2"
+]
+],
+"g|ja|N2|かねない": [
+[
+1,
+"Berarti \"\"might do something (bad)\"\".",
+"Selalu untuk kemungkinan buruk; dipasang pada akar ます.",
+"N2"
+]
+],
+"g|ja|N2|かねる": [
+[
+1,
+"Berarti \"\"unable to do\"\" (psikologis/etika).",
+"Menolak dengan halus dalam urusan resmi: 分かりかねます.",
+"N2"
+]
+],
+"g|ja|N2|から言うと": [
+[
+1,
+"Berarti \"\"in terms of\"\".",
+"Dipasang pada bidang atau sudut penilaian: 能力から言うと.",
+"N2"
+]
+],
+"g|ja|N2|からこそ": [
+[
+1,
+"Berarti \"\"precisely because\"\".",
+"Alasannya satu dan ditegaskan; bagian belakang tidak berupa kritik.",
+"N2"
+]
+],
+"g|ja|N2|から見ると": [
+[
+1,
+"Berarti \"\"judging from the look of\"\".",
+"Penilaian berdasarkan keadaan yang terlihat atau posisi seseorang.",
+"N2"
+]
+],
+"g|ja|N2|からには": [
+[
+1,
+"Berarti \"\"now that\"\" atau \"\"since\"\".",
+"Diikuti tekad atau kewajiban: 約束したからには守る.",
+"N2"
+]
+],
+"g|ja|N2|からして": [
+[
+1,
+"Berarti \"\"judging even from\"\".",
+"Satu contoh dasar saja sudah menunjukkan sifat keseluruhannya.",
+"N2"
+]
+],
+"g|ja|N2|からすると": [
+[
+1,
+"Berarti \"\"judging from\"\" (inference).",
+"Kesimpulan ditarik dari petunjuk atau dari posisi seseorang.",
+"N2"
+]
+],
+"g|ja|N2|からと言って": [
+[
+1,
+"Berarti \"\"just because\"\".",
+"Alasannya tidak cukup untuk membenarkan kesimpulan; diikuti ingkar.",
+"N2"
+]
+],
+"g|ja|N2|っこない": [
+[
+1,
+"Berarti \"\"no chance of\"\".",
+"Percakapan akrab; dipasang pada akar ます: できっこない.",
+"N2"
+]
+],
+"g|ja|N2|ことだ": [
+[
+1,
+"Berarti \"\"should do\"\".",
+"Nasihat langsung kepada lawan bicara, bukan kepada atasan.",
+"N2"
+]
+],
+"g|ja|N2|ことだから": [
+[
+1,
+"Berarti \"\"because it is (someone)\"\".",
+"Sifat orangnya sudah dikenal, jadi tindakannya dapat ditebak.",
+"N2"
+]
+],
+"g|ja|N2|ことか": [
+[
+1,
+"Berarti \"\"how...!\"\" atau \"\"what...!\"\".",
+"Didahului kata tanya: どんなに, 何度, どれほど.",
+"N2"
+]
+],
+"g|ja|N2|ことなく": [
+[
+1,
+"Berarti \"\"without doing even once\"\".",
+"Hal yang biasanya terjadi ternyata tidak terjadi sama sekali.",
+"N2"
+]
+],
+"g|ja|N2|ことに": [
+[
+1,
+"Berarti \"\"to my (surprise/etc)\"\".",
+"Perasaannya disebut di depan: 驚いたことに, 残念なことに.",
+"N2"
+]
+],
+"g|ja|N2|ことにはならない": [
+[
+1,
+"Berarti \"\"doesn't mean that\"\".",
+"Perbuatan itu belum cukup untuk dianggap demikian.",
+"N2"
+]
+],
+"g|ja|N2|くせして": [
+[
+1,
+"Berarti \"\"despite the fact that\"\".",
+"Sama dengan くせに, tetapi lebih santai.",
+"N2"
+]
+],
+"g|ja|N2|まだしも": [
+[
+1,
+"Berarti \"\"rather\"\" atau \"\"better\"\".",
+"Yang pertama masih dapat diterima; yang kedua sudah keterlaluan.",
+"N2"
+]
+],
+"g|ja|N2|まい": [
+[
+1,
+"Berarti \"\"will not\"\" atau \"\"intend not to\"\".",
+"Sepadan dengan ないだろう atau ないつもりだ dalam ragam tulis.",
+"N2"
+]
+],
+"g|ja|N2|ままに": [
+[
+1,
+"Berarti \"\"to do as...\"\".",
+"Mengikuti kehendak orang lain atau arus keadaan: 言われるままに.",
+"N2"
+]
+],
+"g|ja|N2|全く～ない": [
+[
+1,
+"Berarti \"\"not at all\"\".",
+"Penyangkalan penuh; bentuknya selalu diikuti ingkar.",
+"N2"
+]
+],
+"g|ja|N2|もかまわず": [
+[
+1,
+"Berarti \"\"without caring\"\".",
+"Orangnya tidak peduli pada hal yang biasanya dijaga: 人目もかまわず.",
+"N2"
+]
+],
+"g|ja|N2|も当然だ": [
+[
+1,
+"Berarti \"\"it's only natural\"\".",
+"Dilihat dari sebabnya, akibat itu tidak mengherankan.",
+"N2"
+]
+],
+"g|ja|N2|もの / もん": [
+[
+1,
+"Berarti \"\"because\"\" (informal/feminine/childish).",
+"Memberi alasan dengan nada manja atau membela diri.",
+"N2"
+]
+],
+"g|ja|N2|ものだ": [
+[
+1,
+"Berarti \"\"it is a fact that\"\" atau \"\"used to\"\".",
+"Bisa untuk sifat umum, atau kebiasaan lama bila memakai bentuk た.",
+"N2"
+]
+],
+"g|ja|N2|ものだから": [
+[
+1,
+"Berarti \"\"so; therefore; the reason is\"\".",
+"Menjelaskan sebab yang di luar kendali, sering untuk minta maaf.",
+"N2"
+]
+],
+"g|ja|N2|ものではない": [
+[
+1,
+"Berarti \"\"shouldn't do\"\".",
+"Menasihati berdasarkan akal sehat, bukan larangan satu kali.",
+"N2"
+]
+],
+"g|ja|N2|ものがある": [
+[
+1,
+"Berarti \"\"there is something like...\"\".",
+"Kesan mendalam yang sulit dirinci: 胸に迫るものがある.",
+"N2"
+]
+],
+"g|ja|N2|ものか / もんか": [
+[
+1,
+"Berarti \"\"as if\"\" atau \"\"no way\"\".",
+"Tekad menolak yang keras; もんか lebih lisan.",
+"N2"
+]
+],
+"g|ja|N2|ものなら": [
+[
+1,
+"Berarti \"\"if I could\"\".",
+"Hampir mustahil, tetapi sangat diinginkan; memakai bentuk bisa.",
+"N2"
+]
+],
+"g|ja|N2|ものの": [
+[
+1,
+"Berarti \"\"but; although\"\".",
+"Fakta pertama benar, tetapi hasilnya tidak seperti harapan.",
+"N2"
+]
+],
+"g|ja|N2|もっとも": [
+[
+1,
+"Berarti \"\"but then; although\"\".",
+"Menambahkan pengecualian atas ucapan sendiri.",
+"N2"
+]
+],
+"g|ja|N2|もう少しで": [
+[
+1,
+"Berarti \"\"almost; nearly\"\".",
+"Diikuti ところだった atau そうだった untuk hal yang batal terjadi.",
+"N2"
+]
+],
+"g|ja|N2|ないではいられない": [
+[
+1,
+"Berarti \"\"can't help but do\"\".",
+"Sepadan dengan ずにはいられない, sedikit lebih lisan.",
+"N2"
+]
+],
+"g|ja|N2|中を / 中では": [
+[
+1,
+"Berarti \"\"in the midst of\"\".",
+"Keadaan sulit di sekeliling kegiatan: 雨の中を, お忙しい中を.",
+"N2"
+]
+],
+"g|ja|N2|なくはない": [
+[
+1,
+"Berarti \"it's not that I don't...\".",
+"Mengiyakan sebagian dengan ragu; lebih halus daripada setuju penuh.",
+"N2"
+]
+],
+"g|ja|N2|なくて済む": [
+[
+1,
+"Berarti \"get by without doing\".",
+"Hal yang tidak diinginkan berhasil dihindari.",
+"N2"
+]
+],
+"g|ja|N2|何も～ない": [
+[
+1,
+"Berarti \"nothing\" atau \"no need to\".",
+"Dengan ことはない menjadi teguran bahwa itu berlebihan.",
+"N2"
+]
+],
+"g|ja|N2|なお": [
+[
+1,
+"Berarti \"still; furthermore; in addition\".",
+"Keadaannya masih berlanjut, atau tingkatnya bertambah.",
+"N2"
+]
+],
+"g|ja|N2|ねばならない": [
+[
+1,
+"Berarti \"must; have to\".",
+"Bentuk tulis dari なければならない; する menjadi せねばならない.",
+"N2"
+]
+],
+"g|ja|N2|にあたって": [
+[
+1,
+"Berarti \"at the time of\" (special occasion).",
+"Untuk peristiwa penting yang disiapkan: 開会にあたって.",
+"N2"
+]
+],
+"g|ja|N2|に限らず": [
+[
+1,
+"Berarti \"not just; not only... but also\".",
+"Yang disebut hanya salah satu contoh; cakupannya lebih luas.",
+"N2"
+]
+],
+"g|ja|N2|に限る": [
+[
+1,
+"Berarti \"is best; nothing is better than\".",
+"Rekomendasi pribadi: 夏はビールに限る.",
+"N2"
+]
+],
+"g|ja|N2|に限って": [
+[
+2,
+"Berarti \"only; in particular\".",
+"Justru pada saat atau orang itu kejadiannya berbeda dari biasa.",
+"N2"
+]
+],
+"g|ja|N2|に関わらず": [
+[
+1,
+"Berarti \"regardless of; in spite of\".",
+"Perbedaan syaratnya tidak memengaruhi hasil.",
+"N2"
+]
+],
+"g|ja|N2|に関わる": [
+[
+1,
+"Berarti \"to relate to; have to do with\".",
+"Yang dipengaruhi hal besar: 命に関わる, 名誉に関わる.",
+"N2"
+]
+],
+"g|ja|N2|に越したことはない": [
+[
+1,
+"Berarti \"it's best that; nothing better than\".",
+"Kalau bisa begitu tentu bagus, walau tidak wajib.",
+"N2"
+]
+],
+"g|ja|N2|に応えて": [
+[
+1,
+"Berarti \"in response to\".",
+"Menjawab 期待, 要望, atau permintaan orang.",
+"N2"
+]
+],
+"g|ja|N2|に加えて": [
+[
+1,
+"Berarti \"in addition\".",
+"Menambahkan hal baru pada yang sudah ada; ragam resmi.",
+"N2"
+]
+],
+"g|ja|N2|に基づいて": [
+[
+1,
+"Berarti \"based on; on the basis of\".",
+"Dasarnya data, fakta, atau aturan yang jelas.",
+"N2"
+]
+],
+"g|ja|N2|に向かって": [
+[
+1,
+"Berarti \"to face; head to; towards\".",
+"Bisa arah gerak, sasaran ucapan, atau perkembangan.",
+"N2"
+]
+],
+"g|ja|N2|に応じて": [
+[
+1,
+"Berarti \"depending on; in accordance with\".",
+"Hasilnya menyesuaikan dengan besar kecilnya syarat: 年齢に応じて.",
+"N2"
+]
+],
+"g|ja|N2|に際して": [
+[
+1,
+"Berarti \"on the occasion of\".",
+"Ragam resmi untuk peristiwa khusus: 契約に際して.",
+"N2"
+]
+],
+"g|ja|N2|に先立ち": [
+[
+1,
+"Berarti \"prior to; before\".",
+"Persiapan dilakukan sebelum acara utamanya: 開店に先立ち.",
+"N2"
+]
+],
+"g|ja|N2|にしろ～にしろ": [
+[
+1,
+"Berarti \"whether... or...\".",
+"Kedua kemungkinan disebut, dan kesimpulannya sama untuk keduanya.",
+"N2"
+]
+],
+"g|ja|N2|にしたら": [
+[
+1,
+"Berarti \"from one's perspective\".",
+"Dipasang pada orang; pembicara membayangkan perasaan orang itu.",
+"N2"
+]
+],
+"g|ja|N2|にしても～にしても": [
+[
+1,
+"Berarti \"regardless of whether... or...\".",
+"Kedua contoh sama-sama berlaku untuk pernyataan di belakang.",
+"N2"
+]
+],
+"g|ja|N2|に沿って": [
+[
+1,
+"Berarti \"along with; in accordance with\".",
+"Bergerak mengikuti jalan, garis, atau kebijakan: 川に沿って, 方針に沿って.",
+"N2"
+]
+],
+"g|ja|N2|に伴って": [
+[
+1,
+"Berarti \"as; along with; due to\".",
+"Perubahan pertama membawa perubahan kedua; ragam resmi.",
+"N2"
+]
+],
+"g|ja|N2|につけ": [
+[
+1,
+"Berarti \"whenever; in either case\".",
+"Kata kerja 見る, 聞く, 考える sering di depannya, lalu perasaan menyusul.",
+"N2"
+]
+],
+"g|ja|N2|につき": [
+[
+2,
+"Berarti \"due to; because of; per\".",
+"Biasa di pengumuman: 工事中につき = karena sedang ada perbaikan.",
+"N2"
+]
+],
+"g|ja|N2|にわたって": [
+[
+1,
+"Berarti \"throughout; over a period of\".",
+"Dipasang pada rentang waktu atau wilayah yang luas: 三日間にわたって.",
+"N2"
+]
+],
+"g|ja|N2|にも関わらず": [
+[
+1,
+"Berarti \"despite; in spite of\".",
+"Fakta yang disebut seharusnya mencegah hasil itu.",
+"N2"
+]
+],
+"g|ja|N2|にて": [
+[
+1,
+"Berarti \"in; at; with; by\".",
+"Pengganti で dalam surat dan pengumuman resmi.",
+"N2"
+]
+],
+"g|ja|N2|のももっともだ": [
+[
+1,
+"Berarti \"no wonder; it is only natural\".",
+"Pembicara memahami alasan orang lain: 怒るのももっともだ.",
+"N2"
+]
+],
+"g|ja|N2|の下で": [
+[
+1,
+"Berarti \"under; with (guidance/conditions)\".",
+"Dibaca もとで; untuk guru, pemimpin, atau syarat yang menaungi.",
+"N2"
+]
+],
+"g|ja|N2|の上では": [
+[
+1,
+"Berarti \"according to; from viewpoint of\".",
+"Membatasi penilaian pada satu segi: 計算の上では.",
+"N2"
+]
+],
+"g|ja|N2|のみならず": [
+[
+1,
+"Berarti \"not only; besides\".",
+"Ragam tulis dari だけでなく; bagian kedua diberi も.",
+"N2"
+]
+],
+"g|ja|N2|ぬ": [
+[
+1,
+"Berarti \"not (traditional nai)\".",
+"Tersisa dalam peribahasa dan ungkapan tetap: 知らぬ間に.",
+"N2"
+]
+],
+"g|ja|N2|抜きにして": [
+[
+1,
+"Berarti \"without\" atau \"leaving out\".",
+"Hal yang biasanya ada sengaja ditinggalkan: 冗談は抜きにして.",
+"N2"
+]
+],
+"g|ja|N2|抜く": [
+[
+2,
+"Berarti \"completely\" atau \"to the end\".",
+"Bertahan sampai garis akhir: 走り抜く, 考え抜く.",
+"N2"
+]
+],
+"g|ja|N2|を契機に": [
+[
+2,
+"Berarti \"as a good opportunity to\".",
+"Kejadian penting dipakai sebagai titik awal perubahan; ragam tulis.",
+"N2"
+]
+],
+"g|ja|N2|をめぐって": [
+[
+1,
+"Berarti \"concerning\" atau \"in regard to\".",
+"Ada perdebatan atau perselisihan tentang hal itu.",
+"N2"
+]
+],
+"g|ja|N2|をもとに": [
+[
+1,
+"Berarti \"based on\" atau \"derived from\".",
+"Bahannya diolah menjadi sesuatu yang baru: 事実をもとに書かれた小説.",
+"N2"
+]
+],
+"g|ja|N2|を除いて": [
+[
+1,
+"Berarti \"except\" atau \"excluding\".",
+"Semuanya berlaku, hanya yang disebut dikeluarkan.",
+"N2"
+]
+],
+"g|ja|N2|を問わず": [
+[
+1,
+"Berarti \"regardless of\" atau \"irrespective of\".",
+"Dipasang pada 年齢, 経験, 国籍, atau pasangan seperti 男女.",
+"N2"
+]
+],
+"g|ja|N2|お～願う": [
+[
+2,
+"Berarti \"please do\" atau \"I ask of you\".",
+"Ragam bisnis yang lebih kaku daripada お～ください.",
+"N2"
+]
+],
+"g|ja|N2|おまけに": [
+[
+1,
+"Berarti \"to make matters worse\" atau \"besides\".",
+"Menambah satu hal lagi, sering yang membuat keadaan makin buruk.",
+"N2"
+]
+],
+"g|ja|N2|恐らく": [
+[
+1,
+"Berarti \"perhaps\" atau \"probably\".",
+"Keyakinannya tinggi tetapi belum pasti; sering ditutup だろう.",
+"N2"
+]
+],
+"g|ja|N2|恐れがある": [
+[
+1,
+"Berarti \"it is feared that\" atau \"danger of\".",
+"Biasa di berita dan peringatan: 大雨の恐れがある.",
+"N2"
+]
+],
+"g|ja|N2|及び": [
+[
+1,
+"Berarti \"and\" atau \"as well as\".",
+"Ragam resmi untuk merangkai nomina; dalam percakapan pakai と atau や.",
+"N2"
+]
+],
+"g|ja|N2|ろくに～ない": [
+[
+1,
+"Berarti \"insufficiently\" atau \"not well\".",
+"Kegiatannya dilakukan, tetapi tidak sampai cukup atau layak.",
+"N2"
+]
+],
+"g|ja|N2|幸いなことに": [
+[
+1,
+"Berarti \"fortunately\" atau \"luckily\".",
+"Menilai kejadian yang disebut sesudahnya sebagai keberuntungan.",
+"N2"
+]
+],
+"g|ja|N2|せいか": [
+[
+1,
+"Berarti \"perhaps because\" (blaming subtly).",
+"Penyebabnya hanya dugaan; hasilnya bisa baik atau buruk.",
+"N2"
+]
+],
+"g|ja|N2|せっかく": [
+[
+2,
+"Berarti \"at great pains\" atau \"especially\".",
+"Usaha atau kesempatan itu berharga, jadi sayang bila disia-siakan.",
+"N2"
+]
+],
+"g|ja|N2|せめて": [
+[
+1,
+"Berarti \"at least\" (as a minimum wish).",
+"Harapan paling kecil yang masih diinginkan pembicara.",
+"N2"
+]
+],
+"g|ja|N2|次第": [
+[
+1,
+"Berarti \"as soon as\".",
+"Dipasang pada akar ます: 着き次第連絡します; bagian belakang rencana.",
+"N2"
+]
+],
+"g|ja|N2|次第で": [
+[
+1,
+"Berarti \"depending on\".",
+"Hasilnya berubah menurut hal itu: 天気次第で.",
+"N2"
+]
+],
+"g|ja|N2|次第に": [
+[
+1,
+"Berarti \"gradually\".",
+"Perubahannya sedikit demi sedikit; ragam tulis dari だんだん.",
+"N2"
+]
+],
+"g|ja|N2|しかも": [
+[
+1,
+"Berarti \"moreover\" atau \"furthermore\".",
+"Tambahannya memperkuat penilaian yang sama: 安くて、しかもおいしい.",
+"N2"
+]
+],
+"g|ja|N2|その上": [
+[
+1,
+"Berarti \"besides\" atau \"in addition\".",
+"Menambahkan hal sejenis; sifatnya selalu searah dengan yang pertama.",
+"N2"
+]
+],
+"g|ja|N2|それなのに": [
+[
+1,
+"Berarti \"and yet\" atau \"despite this\".",
+"Ada rasa kecewa atau heran terhadap kenyataan.",
+"N2"
+]
+],
+"g|ja|N2|それなら": [
+[
+1,
+"Berarti \"if that's the case\".",
+"Menanggapi ucapan lawan bicara lalu memberi usul atau keputusan.",
+"N2"
+]
+],
+"g|ja|N2|それにしても": [
+[
+1,
+"Berarti \"nevertheless\" atau \"at any rate\".",
+"Dipakai untuk kembali menilai sesudah alasan diakui.",
+"N2"
+]
+],
+"g|ja|N2|そう言えば": [
+[
+1,
+"Berarti \"now that you mention it\".",
+"Sesuatu yang baru dilihat atau didengar memancing ingatan.",
+"N2"
+]
+],
+"g|ja|N2|そうすると": [
+[
+1,
+"Berarti \"having done that\".",
+"Akibat atau kesimpulan yang muncul dari tindakan sebelumnya.",
+"N2"
+]
+],
+"g|ja|N2|末に": [
+[
+1,
+"Berarti \"finally\" atau \"at the end of\".",
+"Hasilnya netral atau baik; untuk hasil buruk lebih cocok あげく.",
+"N2"
+]
+],
+"g|ja|N2|少しも～ない": [
+[
+1,
+"Berarti \"not even a little\".",
+"Lebih sopan dan tulis daripada ちっとも.",
+"N2"
+]
+],
+"g|ja|N2|少なくとも": [
+[
+1,
+"Berarti \"at least\" (quantity).",
+"Memberi batas bawah jumlah atau penilaian; bisa di awal kalimat.",
+"N2"
+]
+],
+"g|ja|N2|直ちに": [
+[
+1,
+"Berarti \"at once\" atau \"immediately\".",
+"Ragam resmi dari すぐに; dipakai dalam perintah dan berita.",
+"N2"
+]
+],
+"g|ja|N2|たまえ": [
+[
+2,
+"Berarti \"do...\" (command).",
+"Dipakai laki-laki berkedudukan tinggi kepada bawahan; kini terdengar kuno.",
+"N2"
+]
+],
+"g|ja|N2|てばかりはいられない": [
+[
+1,
+"Berarti \"can't keep doing...\".",
+"Keadaan memaksa orangnya berhenti dan bertindak lain.",
+"N2"
+]
+],
+"g|ja|N2|てでも": [
+[
+1,
+"Berarti \"even if I have to\".",
+"Tekad kuat meski harus memakai cara yang berat: 借金してでも.",
+"N2"
+]
+],
+"g|ja|N2|て以来": [
+[
+1,
+"Berarti \"since\" atau \"henceforth\".",
+"Keadaan sesudahnya terus berlangsung sampai sekarang.",
+"N2"
+]
+],
+"g|ja|N2|ていては": [
+[
+1,
+"Berarti \"if one keeps doing...\".",
+"Peringatan: bila dibiarkan, akibatnya buruk.",
+"N2"
+]
+],
+"g|ja|N2|てこそ": [
+[
+1,
+"Berarti \"now that\" atau \"only after... then\".",
+"Nilainya baru terasa setelah tindakan itu dilakukan: 使ってこそ.",
+"N2"
+]
+],
+"g|ja|N2|てまで": [
+[
+1,
+"Berarti \"even to the point of\".",
+"Cara yang dipakai dianggap berlebihan; bisa kagum atau mencela.",
+"N2"
+]
+],
+"g|ja|N2|てならない": [
+[
+1,
+"Berarti \"can't help but\" (natural feelings).",
+"Untuk perasaan yang muncul dengan sendirinya: 心配でならない.",
+"N2"
+]
+],
+"g|ja|N2|てたまらない": [
+[
+1,
+"Berarti \"can't help but\" atau \"dying to\".",
+"Untuk rasa tubuh dan keinginan kuat: 暑くてたまらない, 会いたくてたまらない.",
+"N2"
+]
+],
+"g|ja|N2|て当然だ": [
+[
+1,
+"Berarti \"\"natural\"\" atau \"\"as a matter of course\"\".",
+"Menilai bahwa akibatnya sudah semestinya.",
+"N2"
+]
+],
+"g|ja|N2|てはいられない": [
+[
+1,
+"Berarti \"\"can't afford to\"\" atau \"\"unable to\"\".",
+"Dorongan untuk segera bertindak, misalnya じっとしてはいられない.",
+"N2"
+]
+],
+"g|ja|N2|てはならない": [
+[
+1,
+"Berarti \"\"must not\"\" atau \"\"should not\"\".",
+"Larangan umum yang berlaku bagi semua orang; ragam tulis.",
+"N2"
+]
+],
+"g|ja|N2|ては～ては": [
+[
+1,
+"Berarti \"\"repetitive actions\"\".",
+"Dua tindakan bergantian berkali-kali: 書いては消し.",
+"N2"
+]
+],
+"g|ja|N2|と同時に": [
+[
+1,
+"Berarti \"\"simultaneously\"\" atau \"\"at the same time\"\".",
+"Dipasang pada kata kerja atau nomina: 卒業と同時に.",
+"N2"
+]
+],
+"g|ja|N2|といった": [
+[
+1,
+"Berarti \"\"such as\"\" atau \"\"like\"\".",
+"Contoh disebut sebelum nama kelompoknya: 京都や奈良といった町.",
+"N2"
+]
+],
+"g|ja|N2|というふうに": [
+[
+1,
+"Berarti \"\"in such a way that\"\".",
+"Cara atau urutannya dicontohkan sebelum というふうに.",
+"N2"
+]
+],
+"g|ja|N2|ということは": [
+[
+1,
+"Berarti \"\"that is to say\"\" atau \"\"so it means\"\".",
+"Menarik kesimpulan dari informasi yang baru didengar.",
+"N2"
+]
+],
+"g|ja|N2|というものだ": [
+[
+1,
+"Berarti \"\"something like\"\" atau \"\"the thing called\"\".",
+"Pembicara menyatakan penilaian yang dianggap wajar oleh umum.",
+"N2"
+]
+],
+"g|ja|N2|というものではない": [
+[
+1,
+"Berarti \"\"not necessarily\"\" atau \"\"no guarantee\"\".",
+"Membantah anggapan umum; sering dengan ば: 高ければいいというものではない.",
+"N2"
+]
+],
+"g|ja|N2|と考えられる": [
+[
+1,
+"Berarti \"\"it is conceivable that\"\".",
+"Penilaian yang objektif dalam berita dan karya ilmiah.",
+"N2"
+]
+],
+"g|ja|N2|とか（で）": [
+[
+1,
+"Berarti \"\"I heard that\"\" (rumor).",
+"Meneruskan kabar yang belum dipastikan kebenarannya.",
+"N2"
+]
+],
+"g|ja|N2|とっくに": [
+[
+1,
+"Berarti \"\"long ago\"\" atau \"\"already\"\".",
+"Waktunya sudah lama lewat; sering ada nada «kamu terlambat».",
+"N2"
+]
+],
+"g|ja|N2|ところだった": [
+[
+1,
+"Berarti \"\"was just about to\"\" atau \"\"almost\"\".",
+"Kejadian buruknya tidak jadi terjadi.",
+"N2"
+]
+],
+"g|ja|N2|ところに": [
+[
+1,
+"Berarti \"\"just as I was...\"\".",
+"Kejadian lain datang tepat pada saat itu.",
+"N2"
+]
+],
+"g|ja|N2|ところを見ると": [
+[
+1,
+"Berarti \"\"judging from the look of\"\".",
+"Kesimpulan pembicara didasarkan pada tanda yang terlihat.",
+"N2"
+]
+],
+"g|ja|N2|とも": [
+[
+1,
+"Berarti \"\"even if\"\" atau \"\"no matter\"\".",
+"Dipasang pada bentuk maksud: 何があろうとも; terdengar tegas.",
+"N2"
+]
+],
+"g|ja|N2|として～ない": [
+[
+1,
+"Berarti \"\"not even one\"\".",
+"Didahului 一 + kata bantu hitung: 一人として, 一日として.",
+"N2"
+]
+],
+"g|ja|N2|としても": [
+[
+1,
+"Berarti \"\"assuming\"\" atau \"\"even if\"\".",
+"Walaupun pengandaiannya benar, kesimpulannya tidak berubah.",
+"N2"
+]
+],
+"g|ja|N2|つつある": [
+[
+1,
+"Berarti \"\"in the process of doing\"\".",
+"Perubahannya sedang berjalan; ragam tulis dan berita.",
+"N2"
+]
+],
+"g|ja|N2|上は": [
+[
+1,
+"Berarti \"\"now that\"\" atau \"\"since\"\".",
+"Diikuti tekad atau keharusan, seperti 以上は.",
+"N2"
+]
+],
+"g|ja|N2|はもとより": [
+[
+1,
+"Berarti \"\"let alone\"\" atau \"\"from the beginning\"\".",
+"Hal pertama sudah jelas termasuk, lalu disebut hal lain yang juga berlaku.",
+"N2"
+]
+],
+"g|ja|N2|はともかく": [
+[
+1,
+"Berarti \"\"regardless\"\" atau \"\"anyhow\"\".",
+"Hal itu ditunda dulu karena ada yang lebih penting.",
+"N2"
+]
+],
+"g|ja|N2|わずかに": [
+[
+1,
+"Berarti \"\"slightly\"\" atau \"\"barely\"\".",
+"Jumlah atau selisihnya sangat kecil.",
+"N2"
+]
+],
+"g|ja|N2|やがて": [
+[
+1,
+"Berarti \"\"before long\"\" atau \"\"eventually\"\".",
+"Terjadi beberapa waktu kemudian tanpa disengaja; ragam tulis.",
+"N2"
+]
+],
+"g|ja|N2|やら～やら": [
+[
+1,
+"Berarti \"\"such things as A and B\"\".",
+"Contohnya beragam dan memberi kesan ramai atau kacau.",
+"N2"
+]
+],
+"g|ja|N2|よほど": [
+[
+1,
+"Berarti \"\"very much\"\" atau \"\"to a large extent\"\".",
+"Tingkatnya jauh di atas biasa, atau dugaan yang kuat.",
+"N2"
+]
+],
+"g|ja|N2|より": [
+[
+1,
+"Berarti \"\"from\"\" (starting point).",
+"Dalam surat dan pengumuman: 五時より始めます.",
+"N2"
+]
+],
+"g|ja|N2|よりほかない": [
+[
+1,
+"Berarti \"\"have no choice but\"\".",
+"Semua pilihan lain sudah tertutup; sama dengan しかない.",
+"N2"
+]
+],
+"g|ja|N2|ようでは": [
+[
+1,
+"Berarti \"\"if (this bad state continues)\"\".",
+"Keadaan sekarang buruk, dan akibatnya juga akan buruk.",
+"N2"
+]
+],
+"g|ja|N2|ようではないか": [
+[
+1,
+"Berarti \"\"let's do\"\" atau \"\"why don't we\"\".",
+"Ajakan bersemangat di depan umum, misalnya dalam pidato.",
+"N2"
+]
+],
+"g|ja|N2|ようか～まいか": [
+[
+1,
+"Berarti \"\"whether or not\"\".",
+"Pembicara bimbang antara melakukan dan tidak melakukan.",
+"N2"
+]
+],
+"g|ja|N2|要するに": [
+[
+1,
+"Berarti \"\"in short\"\" atau \"\"to put it simply\"\".",
+"Meringkas penjelasan panjang menjadi satu kesimpulan.",
+"N2"
+]
+],
+"g|ja|N2|ざるを得ない": [
+[
+1,
+"Berarti \"\"cannot help doing\"\" (obligation).",
+"Sebenarnya tidak mau, tetapi keadaan memaksa; する menjadi せざるを得ない.",
+"N2"
+]
+],
+"g|ja|N2|ずに済む": [
+[
+1,
+"Berarti \"\"get by without doing\"\".",
+"Hal yang merepotkan berhasil dihindari; ずに adalah bentuk tulis dari ないで.",
+"N2"
+]
+],
+"g|ja|N1|敢えて": [
+[
+1,
+"Berarti \"\"dare to\"\" atau \"\"purposely\"\".",
+"Pembicara tahu ada risikonya, tetapi tetap memilih melakukannya.",
+"N1"
+]
+],
+"g|ja|N1|あくまでも": [
+[
+1,
+"Berarti \"\"persistently\"\" atau \"\"absolutely\"\".",
+"Pendirian atau batasannya tidak bergeser.",
+"N1"
+]
+],
+"g|ja|N1|案の定": [
+[
+1,
+"Berarti \"\"sure enough\"\" atau \"\"as expected\"\".",
+"Dugaan sejak awal terbukti; biasanya untuk hal yang kurang baik.",
+"N1"
+]
+],
+"g|ja|N1|あらかじめ": [
+[
+1,
+"Berarti \"\"beforehand\"\" atau \"\"in advance\"\".",
+"Persiapan dilakukan sebelum waktunya: あらかじめ予約する.",
+"N1"
+]
+],
+"g|ja|N1|あっての": [
+[
+1,
+"Berarti \"\"solely due to the presence of\"\".",
+"Yang kedua tidak akan ada tanpa yang pertama: お客様あっての店.",
+"N1"
+]
+],
+"g|ja|N1|ばこそ": [
+[
+1,
+"Berarti \"\"only because\"\".",
+"Alasan positif yang ditonjolkan; ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|ばそれまでだ": [
+[
+1,
+"Berarti \"\"if... then it's over\"\".",
+"Bila itu terjadi, semua usaha sebelumnya sia-sia.",
+"N1"
+]
+],
+"g|ja|N1|べからず": [
+[
+1,
+"Berarti \"\"must not\"\" atau \"\"should not\"\".",
+"Terlihat di papan larangan: 立ち入るべからず.",
+"N1"
+]
+],
+"g|ja|N1|べく": [
+[
+1,
+"Berarti \"\"in order to\"\" (formal).",
+"Dipasang pada bentuk kamus; する menjadi すべく.",
+"N1"
+]
+],
+"g|ja|N1|べくもない": [
+[
+1,
+"Berarti \"\"cannot possibly be\"\".",
+"Tidak ada harapan sejak awal: 望むべくもない.",
+"N1"
+]
+],
+"g|ja|N1|べくして": [
+[
+1,
+"Berarti \"\"as it is bound to happen\"\".",
+"Kata kerja yang sama diulang: 起こるべくして起こった.",
+"N1"
+]
+],
+"g|ja|N1|びる / びた": [
+[
+1,
+"Berarti \"\"to appear\"\" atau \"\"behave as\"\".",
+"Dipasang pada nomina: 大人びる, 古びる; hanya beberapa kata.",
+"N1"
+]
+],
+"g|ja|N1|ぶり / っぷり": [
+[
+1,
+"Berarti \"\"style\"\" atau \"\"manner\"\".",
+"Menilai cara seseorang melakukan sesuatu: 働きぶり, 食べっぷり.",
+"N1"
+]
+],
+"g|ja|N1|ぶる": [
+[
+1,
+"Berarti \"\"behaving like\"\" atau \"\"to pretend\"\".",
+"Orangnya ingin terlihat seperti itu: 大人ぶる, 上品ぶる.",
+"N1"
+]
+],
+"g|ja|N1|だに": [
+[
+1,
+"Berarti \"\"even; not even\"\".",
+"Ragam tulis; sering pada 想像だに, 夢にだに.",
+"N1"
+]
+],
+"g|ja|N1|だの～だの": [
+[
+1,
+"Berarti \"\"and the like\"\" (nuansa mengeluh).",
+"Keluhan atau alasan orang lain dirangkai dengan nada kesal.",
+"N1"
+]
+],
+"g|ja|N1|だろうに": [
+[
+1,
+"Berarti \"\"surely... but\"\" atau \"\"should have\"\".",
+"Dugaan yang disertai rasa kasihan atau menyayangkan.",
+"N1"
+]
+],
+"g|ja|N1|であれ": [
+[
+1,
+"Berarti \"\"whoever\"\" atau \"\"whatever\"\".",
+"Siapa atau apa pun orangnya, aturan yang sama berlaku.",
+"N1"
+]
+],
+"g|ja|N1|であれ～であれ": [
+[
+1,
+"Berarti \"\"whether A or B\"\".",
+"Dua contoh disebut, dan kesimpulannya sama untuk keduanya.",
+"N1"
+]
+],
+"g|ja|N1|でもあり～でもある": [
+[
+1,
+"Berarti \"\"both... and\"\".",
+"Satu orang atau benda memiliki dua sifat sekaligus.",
+"N1"
+]
+],
+"g|ja|N1|でも何でもない": [
+[
+1,
+"Berarti \"\"not in the least\"\".",
+"Menolak keras sebutan atau anggapan orang lain.",
+"N1"
+]
+],
+"g|ja|N1|でなくてなんだろう": [
+[
+1,
+"Berarti \"\"must be; is definitely\"\".",
+"Pertanyaan retoris: 愛でなくてなんだろう = inilah cinta.",
+"N1"
+]
+],
+"g|ja|N1|ではあるまいか": [
+[
+1,
+"Berarti \"\"isn't it\"\" atau \"\"I wonder if\"\".",
+"Dugaan hati-hati dalam ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|ではあるまいし": [
+[
+1,
+"Berarti \"\"it's not like\"\" atau \"\"it isn't as if\"\".",
+"Orang itu bukan begitu, jadi sikapnya dianggap tidak pantas.",
+"N1"
+]
+],
+"g|ja|N1|では済まない": [
+[
+1,
+"Berarti \"\"it doesn't end with just\"\".",
+"Masalahnya lebih serius sehingga perlu tanggung jawab lebih.",
+"N1"
+]
+],
+"g|ja|N1|どうにも～ない": [
+[
+1,
+"Berarti \"\"not by any means\"\".",
+"Berbagai cara sudah dicoba, tetapi tidak berhasil.",
+"N1"
+]
+],
+"g|ja|N1|が早いか": [
+[
+1,
+"Berarti \"\"as soon as\"\" (formal).",
+"Dua tindakan orang lain hampir bersamaan; ragam tulis dan fakta lampau.",
+"N1"
+]
+],
+"g|ja|N1|がも～なら～もだ": [
+[
+1,
+"Berarti \"like A\tlike B\" (negatif).",
+"Kedua pihak sama-sama dikritik: 親も親なら子も子だ.",
+"N1"
+]
+],
+"g|ja|N1|がましい": [
+[
+1,
+"Berarti \"\"sound like\"\" atau \"\"approximate\"\".",
+"Dipasang pada kata tertentu: 言い訳がましい, 押しつけがましい.",
+"N1"
+]
+],
+"g|ja|N1|がてら": [
+[
+1,
+"Berarti \"\"while; at the same time\"\".",
+"Satu perjalanan untuk dua keperluan: 散歩がてら.",
+"N1"
+]
+],
+"g|ja|N1|ごとき / ごとく": [
+[
+1,
+"Berarti \"\"like; as if\"\".",
+"ごとき menerangkan nomina, ごとく menerangkan kata kerja; ragam sastra.",
+"N1"
+]
+],
+"g|ja|N1|ぐるみ": [
+[
+1,
+"Berarti \"\"together with\"\" atau \"\"-wide\"\".",
+"Seluruh anggota kelompok ikut: 家族ぐるみ, 町ぐるみ.",
+"N1"
+]
+],
+"g|ja|N1|羽目になる": [
+[
+1,
+"Berarti \"\"to end up with (bad luck)\"\".",
+"Akibat buruk yang tidak diinginkan sendiri.",
+"N1"
+]
+],
+"g|ja|N1|ほどのことではない": [
+[
+1,
+"Berarti \"\"it's not worth\"\" atau \"\"no need to\"\".",
+"Reaksi yang disebut dianggap terlalu besar.",
+"N1"
+]
+],
+"g|ja|N1|ほうがましだ": [
+[
+1,
+"Berarti \"\"better than\"\" (meski tidak ideal).",
+"Kedua pilihan buruk, tetapi yang ini lebih dapat diterima.",
+"N1"
+]
+],
+"g|ja|N1|放題": [
+[
+1,
+"Berarti \"\"to one's heart's content\"\".",
+"Dipasang pada akar ます: 食べ放題; atau untuk hal yang dibiarkan: 荒れ放題.",
+"N1"
+]
+],
+"g|ja|N1|いかんだ": [
+[
+1,
+"Berarti \"\"depending on\"\".",
+"Hasilnya ditentukan oleh hal yang disebut: 努力いかんだ.",
+"N1"
+]
+],
+"g|ja|N1|いかんにかかわらず": [
+[
+1,
+"Berarti \"\"regardless of\"\".",
+"Keputusannya sama untuk semua keadaan; biasa dalam peraturan.",
+"N1"
+]
+],
+"g|ja|N1|いかなる": [
+[
+1,
+"Berarti \"\"any kind of\"\" atau \"\"whatever\"\".",
+"Diikuti nomina: いかなる理由でも; ragam resmi.",
+"N1"
+]
+],
+"g|ja|N1|いかに": [
+[
+1,
+"Berarti \"\"how much\"\" atau \"\"to what extent\"\".",
+"Menunjukkan tingkat atau cara, sering diikuti か.",
+"N1"
+]
+],
+"g|ja|N1|いかにも": [
+[
+1,
+"Berarti \"indeed\" atau \"truly\".",
+"Penampilannya cocok dengan bayangan umum; sering dengan らしい.",
+"N1"
+]
+],
+"g|ja|N1|いずれにしても": [
+[
+1,
+"Berarti \"anyway\" atau \"in any case\".",
+"Kemungkinannya beberapa, tetapi kesimpulannya satu.",
+"N1"
+]
+],
+"g|ja|N1|か否か": [
+[
+1,
+"Berarti \"whether or not\".",
+"Bentuk resmi dari かどうか.",
+"N1"
+]
+],
+"g|ja|N1|かと思いきや": [
+[
+1,
+"Berarti \"contrary to expectations\".",
+"Dugaan pertama masuk akal, tetapi kenyataannya lain.",
+"N1"
+]
+],
+"g|ja|N1|限りだ": [
+[
+1,
+"Berarti \"to feel strongly\".",
+"Perasaan pembicara sendiri: うれしい限りだ, 羨ましい限りだ.",
+"N1"
+]
+],
+"g|ja|N1|甲斐もなく": [
+[
+1,
+"Berarti \"despite; even though\".",
+"Usahanya tidak berbuah: 看病の甲斐もなく.",
+"N1"
+]
+],
+"g|ja|N1|可能性がある": [
+[
+1,
+"Berarti \"there's a possibility that\".",
+"Penilaian objektif; peluangnya bisa besar atau kecil: 可能性が高い.",
+"N1"
+]
+],
+"g|ja|N1|かれ～かれ": [
+[
+1,
+"Berarti \"more or less\" atau \"sooner or later\".",
+"Pasangan sifat berlawanan: 遅かれ早かれ, 多かれ少なかれ.",
+"N1"
+]
+],
+"g|ja|N1|かたがた": [
+[
+1,
+"Berarti \"while; for the purpose of\".",
+"Ragam resmi untuk kunjungan: お礼かたがた.",
+"N1"
+]
+],
+"g|ja|N1|かたわら": [
+[
+1,
+"Berarti \"besides; at the same time\".",
+"Kegiatan utama disebut di depan; yang lain dilakukan di waktu luang.",
+"N1"
+]
+],
+"g|ja|N1|かつて": [
+[
+1,
+"Berarti \"once; formerly\".",
+"Ragam tulis untuk pengalaman atau keadaan masa lampau.",
+"N1"
+]
+],
+"g|ja|N1|嫌いがある": [
+[
+1,
+"Berarti \"to have a tendency to (bad trait)\".",
+"Sifat buruk yang cenderung muncul; tidak untuk hal baik.",
+"N1"
+]
+],
+"g|ja|N1|切りがない": [
+[
+1,
+"Berarti \"there's no end to\".",
+"Bila diteruskan tidak akan selesai, jadi lebih baik berhenti.",
+"N1"
+]
+],
+"g|ja|N1|きっての": [
+[
+1,
+"Berarti \"the most/greatest of all\".",
+"Dipasang pada nama kelompok: 日本きっての, 町きっての.",
+"N1"
+]
+],
+"g|ja|N1|極まる": [
+[
+1,
+"Berarti \"extremely; very\".",
+"Dipasang pada sifat-な, sering buruk: 失礼極まる, 危険極まる.",
+"N1"
+]
+],
+"g|ja|N1|こそあれ": [
+[
+1,
+"Berarti \"although there is\".",
+"Bagian pertama diakui dengan こそ, bagian kedua bertentangan.",
+"N1"
+]
+],
+"g|ja|N1|こそすれ": [
+[
+1,
+"Berarti \"although; but (exclusively)\".",
+"Yang benar hanya bagian pertama; yang kedua tidak terjadi.",
+"N1"
+]
+],
+"g|ja|N1|こそ～が": [
+[
+1,
+"Berarti \"although (emphasis)\".",
+"Hal pertama ditekankan dulu sebelum disangkal sebagian.",
+"N1"
+]
+],
+"g|ja|N1|ことごとく": [
+[
+1,
+"Berarti \"altogether; entirely\".",
+"Tidak ada satu pun yang tersisa; ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|ことこの上ない": [
+[
+1,
+"Berarti \"the most of all; nothing is more\".",
+"Dipasang pada sifat: 便利なことこの上ない; pujian atau keluhan yang kuat.",
+"N1"
+]
+],
+"g|ja|N1|こともあって": [
+[
+1,
+"Berarti \"partly because\".",
+"Alasan yang disebut hanya salah satu dari beberapa.",
+"N1"
+]
+],
+"g|ja|N1|ことなしに": [
+[
+1,
+"Berarti \"without doing something\".",
+"Tanpa syarat pertama, yang kedua tidak mungkin; ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|ことのないように": [
+[
+1,
+"Berarti \"so as not to\".",
+"Permintaan atau persiapan untuk mencegah kejadian buruk.",
+"N1"
+]
+],
+"g|ja|N1|こととて": [
+[
+1,
+"Berarti \"because; since\".",
+"Alasan yang diajukan sambil meminta maaf; ragam lama.",
+"N1"
+]
+],
+"g|ja|N1|くらいなら": [
+[
+1,
+"Berarti \"rather than (do A, I'd prefer B)\".",
+"Pilihan pertama sangat dihindari, jadi dipilih yang kedua.",
+"N1"
+]
+],
+"g|ja|N1|くらいのものだ": [
+[
+1,
+"Berarti \"only (emphasis)\".",
+"Pembicara tidak menemukan contoh lain selain yang disebut.",
+"N1"
+]
+],
+"g|ja|N1|までだ": [
+[
+1,
+"Berarti \"only; just nothing else\".",
+"Dengan ば: bila gagal, tinggal melakukan cara itu.",
+"N1"
+]
+],
+"g|ja|N1|までもない": [
+[
+1,
+"Berarti \"no need to\".",
+"Sudah jelas sehingga langkah itu berlebihan: 言うまでもない.",
+"N1"
+]
+],
+"g|ja|N1|まじき": [
+[
+1,
+"Berarti \"should not; must not\".",
+"Dipasang pada bentuk kamus dan menerangkan nomina: 許すまじき行為.",
+"N1"
+]
+],
+"g|ja|N1|まくる": [
+[
+1,
+"Berarti \"to do relentlessly\".",
+"Dipasang pada akar ます: 食べまくる, しゃべりまくる; lisan.",
+"N1"
+]
+],
+"g|ja|N1|まみれ": [
+[
+1,
+"Berarti \"covered with; stained\".",
+"Kotorannya menempel di permukaan: 泥まみれ, 血まみれ.",
+"N1"
+]
+],
+"g|ja|N1|まるっきり": [
+[
+1,
+"Berarti \"completely; absolutely\".",
+"Bentuk lisan dari まるで～ない.",
+"N1"
+]
+],
+"g|ja|N1|めく": [
+[
+1,
+"Berarti \"seems; show signs of\".",
+"Dipasang pada nomina: 春めく, 謎めく.",
+"N1"
+]
+],
+"g|ja|N1|も同然だ": [
+[
+1,
+"Berarti \"just like; same as\".",
+"Walau belum resmi, keadaannya praktis sudah begitu.",
+"N1"
+]
+],
+"g|ja|N1|もさることながら": [
+[
+1,
+"Berarti \"not only... but also\".",
+"Yang pertama penting, tetapi yang kedua lebih ditonjolkan.",
+"N1"
+]
+],
+"g|ja|N1|もしないで": [
+[
+1,
+"Berarti \"without even doing\".",
+"Kata kerjanya diulang dengan も: 読みもしないで批判する.",
+"N1"
+]
+],
+"g|ja|N1|もはや": [
+[
+1,
+"Berarti \"already; no longer\".",
+"Keadaannya sudah lewat batas dan tidak bisa kembali.",
+"N1"
+]
+],
+"g|ja|N1|もので": [
+[
+1,
+"Berarti \"because; for that reason\".",
+"Alasan pribadi yang disampaikan halus, sering untuk minta maaf.",
+"N1"
+]
+],
+"g|ja|N1|ものを": [
+[
+1,
+"Berarti \"if only\" atau \"I wish\".",
+"Menyayangkan hal yang tidak terjadi: 言ってくれればいいものを.",
+"N1"
+]
+],
+"g|ja|N1|ものと思われる": [
+[
+1,
+"Berarti \"it is believed/expected that\".",
+"Dugaan resmi dalam berita, tanpa menyebut siapa yang menduga.",
+"N1"
+]
+],
+"g|ja|N1|ものとする": [
+[
+1,
+"Berarti \"shall\" atau \"to assume/decide\".",
+"Bahasa kontrak dan peraturan: 禁止するものとする.",
+"N1"
+]
+],
+"g|ja|N1|ものとして": [
+[
+1,
+"Berarti \"on the presumption that\".",
+"Sesuatu dianggap sudah terjadi atau benar, lalu orang bertindak.",
+"N1"
+]
+],
+"g|ja|N1|もしくは": [
+[
+1,
+"Berarti \"or\" atau \"otherwise\".",
+"Ragam resmi dalam formulir dan peraturan.",
+"N1"
+]
+],
+"g|ja|N1|んばかりに": [
+[
+1,
+"Berarti \"as if; as though\".",
+"Dipasang pada bentuk ない tanpa ない: 泣かんばかりに.",
+"N1"
+]
+],
+"g|ja|N1|んがために": [
+[
+1,
+"Berarti \"in order to\" (literatur/formal).",
+"する menjadi せんがために; tujuannya sangat penting.",
+"N1"
+]
+],
+"g|ja|N1|ながらに / ながらの": [
+[
+1,
+"Berarti \"without change\" atau \"during\".",
+"Keadaan asalnya tidak berubah: 涙ながらに, 昔ながらの.",
+"N1"
+]
+],
+"g|ja|N1|ないまでも": [
+[
+1,
+"Berarti \"although it does not reach level of\".",
+"Tingkat tinggi tidak tercapai, tetapi yang lebih rendah terpenuhi.",
+"N1"
+]
+],
+"g|ja|N1|ないものでもない": [
+[
+1,
+"Berarti \"is not entirely impossible\".",
+"Kemungkinannya kecil, dan pembicara agak enggan.",
+"N1"
+]
+],
+"g|ja|N1|ないものか": [
+[
+1,
+"Berarti \"can't we...?\" atau \"isn't there?\".",
+"Harapan kuat agar ada jalan: 何とかならないものか.",
+"N1"
+]
+],
+"g|ja|N1|ないとも限らない": [
+[
+1,
+"Berarti \"not necessarily no; might\".",
+"Peluangnya kecil tetapi tetap perlu diwaspadai.",
+"N1"
+]
+],
+"g|ja|N1|なくしては": [
+[
+1,
+"Berarti \"cannot do without\".",
+"Bagian belakangnya selalu tidak mungkin: 努力なくしては成功はない.",
+"N1"
+]
+],
+"g|ja|N1|並み": [
+[
+1,
+"Berarti \"average\" atau \"on par with\".",
+"Dipasang pada nomina: 人並み, プロ並み, 例年並み.",
+"N1"
+]
+],
+"g|ja|N1|なんという": [
+[
+1,
+"Berarti \"how...!\" atau \"what a...\".",
+"Kekaguman atau keterkejutan terhadap nomina di belakangnya.",
+"N1"
+]
+],
+"g|ja|N1|何しろ": [
+[
+1,
+"Berarti \"at any rate\" atau \"as you know\".",
+"Alasan utama ditonjolkan; sering ditutup から atau ので.",
+"N1"
+]
+],
+"g|ja|N1|ならでは": [
+[
+1,
+"Berarti \"distinctive of; uniquely applying to\".",
+"Sifat baik yang tidak ditemukan di tempat lain: 京都ならではの.",
+"N1"
+]
+],
+"g|ja|N1|ならいざしらず": [
+[
+1,
+"Berarti \"I don't know about A, but B...\".",
+"Contoh ekstrem dimaklumi, tetapi kasus ini tidak.",
+"N1"
+]
+],
+"g|ja|N1|なり": [
+[
+1,
+"Berarti \"as soon as\".",
+"Tindakan kedua orang yang sama terjadi seketika dan tidak biasa.",
+"N1"
+]
+],
+"g|ja|N1|なりに": [
+[
+1,
+"Berarti \"in one's own style/way\".",
+"Kemampuannya terbatas, tetapi usahanya dihargai: 私なりに.",
+"N1"
+]
+],
+"g|ja|N1|なりとも": [
+[
+1,
+"Berarti \"at least; even just a little\".",
+"Harapan minimum: 一目なりとも; ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|なり～なり": [
+[
+1,
+"Berarti \"A or B or something\".",
+"Dua saran disebut, pendengar bebas memilih, termasuk cara lain.",
+"N1"
+]
+],
+"g|ja|N1|なしに": [
+[
+1,
+"Berarti \"without\".",
+"Dipasang pada nomina: 断りなしに, 休みなしに.",
+"N1"
+]
+],
+"g|ja|N1|に": [
+[
+1,
+"Berarti \"and\" atau \"in addition to\".",
+"Nomina disusun berurutan seperti daftar: ビールに枝豆.",
+"N1"
+]
+],
+"g|ja|N1|に値する": [
+[
+1,
+"Berarti \"to be worth\" atau \"to deserve\".",
+"Dipasang pada 注目, 尊敬, 賞賛; ragam resmi.",
+"N1"
+]
+],
+"g|ja|N1|にあって": [
+[
+1,
+"Berarti \"at; in the condition of\".",
+"Keadaannya khusus, dan tindakannya menyesuaikan atau tetap teguh.",
+"N1"
+]
+],
+"g|ja|N1|に引き換え": [
+[
+1,
+"Berarti \"compared to; in contrast to\".",
+"Dua hal yang bertolak belakang disandingkan.",
+"N1"
+]
+],
+"g|ja|N1|に至る": [
+[
+1,
+"Berarti \"leads to; come to conclusion\".",
+"Perjalanan panjang berakhir pada keadaan itu: 死に至る.",
+"N1"
+]
+],
+"g|ja|N1|に至るまで": [
+[
+1,
+"Berarti \"everything from... to\".",
+"Sampai hal terkecil pun termasuk: 靴に至るまで.",
+"N1"
+]
+],
+"g|ja|N1|に至っても": [
+[
+1,
+"Berarti \"even if it reached the point\".",
+"Keadaannya sudah parah, tetapi sikapnya belum berubah.",
+"N1"
+]
+],
+"g|ja|N1|に至っては": [
+[
+1,
+"Berarti \"when it comes to\".",
+"Contoh paling ekstrem dari beberapa yang disebut.",
+"N1"
+]
+],
+"g|ja|N1|に言わせれば": [
+[
+1,
+"Berarti \"if you ask; in my opinion\".",
+"Pendapat orang itu tegas dan bisa berbeda dari umum.",
+"N1"
+]
+],
+"g|ja|N1|に限ったことではない": [
+[
+1,
+"Berarti \"not limited to only\".",
+"Kejadiannya juga berlaku di luar contoh itu.",
+"N1"
+]
+],
+"g|ja|N1|にかかっては": [
+[
+1,
+"Berarti \"when handled by\".",
+"Di hadapan orang itu, siapa pun tidak berdaya.",
+"N1"
+]
+],
+"g|ja|N1|にかかっている": [
+[
+1,
+"Berarti \"depending on\".",
+"Nasib hasilnya ditentukan oleh hal itu saja.",
+"N1"
+]
+],
+"g|ja|N1|にかこつけて": [
+[
+1,
+"Berarti \"to use as a pretext/excuse\".",
+"Alasannya hanya dalih: 病気にかこつけて休む.",
+"N1"
+]
+],
+"g|ja|N1|にかまけて": [
+[
+1,
+"Berarti \"to be too busy with A to do B\".",
+"Karena tenggelam dalam satu hal, hal lain terabaikan.",
+"N1"
+]
+],
+"g|ja|N1|に難くない": [
+[
+1,
+"Berarti \"it's not hard to (imagine/etc)\".",
+"Dipasang pada 想像 atau 理解: 想像に難くない.",
+"N1"
+]
+],
+"g|ja|N1|にまつわる": [
+[
+1,
+"Berarti \"related to; associated with\".",
+"Cerita, kenangan, atau rahasia yang melekat pada sesuatu.",
+"N1"
+]
+],
+"g|ja|N1|に則って": [
+[
+1,
+"Berarti \"based on; in accordance with\".",
+"Mengikuti aturan, tradisi, atau hukum; ragam resmi.",
+"N1"
+]
+],
+"g|ja|N1|に先駆けて": [
+[
+1,
+"Berarti \"prior to\" atau \"to be the first (pioneer)\".",
+"Melakukan lebih dulu daripada semua orang lain: 世界に先駆けて.",
+"N1"
+]
+],
+"g|ja|N1|に忍びない": [
+[
+1,
+"Berarti \"cannot bring oneself to\".",
+"Dipasang pada kata kerja: 見るに忍びない, 捨てるに忍びない.",
+"N1"
+]
+],
+"g|ja|N1|にしたところで": [
+[
+1,
+"Berarti \"even if\" atau \"even supposing\".",
+"Dicoba atau diandaikan pun, hasilnya tidak banyak berubah.",
+"N1"
+]
+],
+"g|ja|N1|にして": [
+[
+2,
+"Berarti \"at / on / under certain conditions\".",
+"Tingkat tinggi itu baru bisa dicapai: この年にして初めて.",
+"N1"
+]
+],
+"g|ja|N1|に即して": [
+[
+1,
+"Berarti \"according to\" atau \"in keeping with\".",
+"Dipasang pada 事実, 現実, atau 規則; ragam resmi.",
+"N1"
+]
+],
+"g|ja|N1|に足らない": [
+[
+1,
+"Berarti \"not worthy\" atau \"not worth doing\".",
+"Dipasang pada bentuk kamus: 恐れるに足らない.",
+"N1"
+]
+],
+"g|ja|N1|に足る": [
+[
+1,
+"Berarti \"worthy\" atau \"worth doing\".",
+"Dipasang pada bentuk kamus: 信頼するに足る人.",
+"N1"
+]
+],
+"g|ja|N1|に照らして": [
+[
+1,
+"Berarti \"in light of\" atau \"according to\".",
+"Aturan, pengalaman, atau bukti dipakai sebagai ukuran.",
+"N1"
+]
+],
+"g|ja|N1|にとどまらず": [
+[
+1,
+"Berarti \"not limited to\" atau \"not only... but also\".",
+"Pengaruhnya melebar melewati batas yang disebut.",
+"N1"
+]
+],
+"g|ja|N1|には無理がある": [
+[
+1,
+"Berarti \"unreasonable\" atau \"unrealistic\".",
+"Rencana atau pendapat itu sulit dijalankan.",
+"N1"
+]
+],
+"g|ja|N1|によらず": [
+[
+1,
+"Berarti \"regardless of\".",
+"Dipasang pada 年齢, 理由, atau 何事: 何事によらず.",
+"N1"
+]
+],
+"g|ja|N1|に～を重ねて": [
+[
+1,
+"Berarti \"success after continuous effort\".",
+"Nomina yang sama diulang: 失敗に失敗を重ねて.",
+"N1"
+]
+],
+"g|ja|N1|にもほどがある": [
+[
+1,
+"Berarti \"to go too far\" atau \"there is a limit\".",
+"Dipasang pada sifat: 冗談にもほどがある.",
+"N1"
+]
+],
+"g|ja|N1|にも増して": [
+[
+1,
+"Berarti \"more than\" atau \"above all\".",
+"Tingkatnya bertambah dari sebelumnya: 以前にも増して.",
+"N1"
+]
+],
+"g|ja|N1|には当たらない": [
+[
+1,
+"Berarti \"it's not worth\" atau \"no need to\".",
+"Reaksi seperti heran atau memuji dianggap berlebihan.",
+"N1"
+]
+],
+"g|ja|N1|には及ばない": [
+[
+1,
+"Berarti \"no need to\" atau \"no match for\".",
+"Menenangkan dengan sopan: ご心配には及びません.",
+"N1"
+]
+],
+"g|ja|N1|の至り": [
+[
+1,
+"Berarti \"utmost\" atau \"extremely\".",
+"Ragam resmi pada kata tertentu: 光栄の至り, 若気の至り.",
+"N1"
+]
+],
+"g|ja|N1|の極み": [
+[
+1,
+"Berarti \"utmost\" atau \"extremely\".",
+"Dipasang pada nomina: 贅沢の極み, 痛恨の極み.",
+"N1"
+]
+],
+"g|ja|N1|のなんのって": [
+[
+1,
+"Berarti \"extremely\" (cannot be put into words).",
+"Percakapan santai: 痛いのなんのって.",
+"N1"
+]
+],
+"g|ja|N1|のやら": [
+[
+1,
+"Berarti \"I wonder\" atau \"unsure\".",
+"Pembicara sendiri tidak tahu jawabannya; ada nada bingung.",
+"N1"
+]
+],
+"g|ja|N1|のやら～のやら": [
+[
+1,
+"Berarti \"or\" (in uncertainty).",
+"Dua perasaan atau kemungkinan membuat pembicara bingung.",
+"N1"
+]
+],
+"g|ja|N1|を踏まえて": [
+[
+1,
+"Berarti \"to be based on\" atau \"take into account\".",
+"Fakta atau pengalaman dipertimbangkan sebelum langkah berikutnya.",
+"N1"
+]
+],
+"g|ja|N1|を経て": [
+[
+1,
+"Berarti \"through\" atau \"by way of\".",
+"Melewati tahap, waktu, atau tempat sebelum hasilnya.",
+"N1"
+]
+],
+"g|ja|N1|を控えて": [
+[
+1,
+"Berarti \"to be soon\" atau \"ahead of\".",
+"Peristiwa penting sudah dekat: 試験を控えて.",
+"N1"
+]
+],
+"g|ja|N1|をいいことに": [
+[
+1,
+"Berarti \"to take advantage of\".",
+"Kesempatan dipakai untuk hal yang tidak terpuji.",
+"N1"
+]
+],
+"g|ja|N1|を顧みず": [
+[
+1,
+"Berarti \"regardless of\" atau \"not worrying about\".",
+"Bahaya atau kepentingan sendiri dikesampingkan demi tujuan.",
+"N1"
+]
+],
+"g|ja|N1|を限りに": [
+[
+1,
+"Berarti \"starting from (as the last)\" atau \"to the limit\".",
+"Batas akhirnya disebut: 今日を限りに; juga 声を限りに.",
+"N1"
+]
+],
+"g|ja|N1|を兼ねて": [
+[
+1,
+"Berarti \"also for the purpose of\".",
+"Satu kegiatan punya dua tujuan: 趣味と実益を兼ねて.",
+"N1"
+]
+],
+"g|ja|N1|を皮切りに": [
+[
+1,
+"Berarti \"starting with\" (one after another).",
+"Acara pertama disusul rangkaian acara serupa.",
+"N1"
+]
+],
+"g|ja|N1|を機に": [
+[
+1,
+"Berarti \"as an opportunity/chance to\".",
+"Peristiwa penting dipakai untuk memulai kebiasaan baru.",
+"N1"
+]
+],
+"g|ja|N1|を禁じ得ない": [
+[
+1,
+"Berarti \"can't help but\" (feel/do).",
+"Dipasang pada 涙, 怒り, 同情; ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|をものともせずに": [
+[
+1,
+"Berarti \"in defiance of\" atau \"not losing to\".",
+"Rintangannya besar, tetapi orangnya terus maju.",
+"N1"
+]
+],
+"g|ja|N1|をもって": [
+[
+1,
+"Berarti \"by means of\" atau \"as of (time)\".",
+"Bisa menyatakan sarana, atau batas waktu dalam pengumuman.",
+"N1"
+]
+],
+"g|ja|N1|をおいて～ない": [
+[
+1,
+"Berarti \"only; there is no alternative\".",
+"Pilihan terbaik hanya satu: 彼をおいてほかにいない.",
+"N1"
+]
+],
+"g|ja|N1|を押して": [
+[
+1,
+"Berarti \"to push past\" atau \"overcome\".",
+"Dipasang pada 病気, 反対, 無理 yang seharusnya menghalangi.",
+"N1"
+]
+],
+"g|ja|N1|を境に": [
+[
+1,
+"Berarti \"since\" (indicates a large change).",
+"Keadaan sebelum dan sesudahnya sangat berbeda.",
+"N1"
+]
+],
+"g|ja|N1|を余儀なくされる": [
+[
+1,
+"Berarti \"to be forced to do\".",
+"Keadaan luar memaksa: 中止を余儀なくされた.",
+"N1"
+]
+],
+"g|ja|N1|をよそに": [
+[
+1,
+"Berarti \"despite\" atau \"without regards to\".",
+"Orangnya tidak menghiraukan 心配 atau 期待 orang lain.",
+"N1"
+]
+],
+"g|ja|N1|を前提として": [
+[
+1,
+"Berarti \"on the condition/assumption\".",
+"Syarat itu harus diterima dulu sebelum hal lain dibahas.",
+"N1"
+]
+],
+"g|ja|N1|思いをする": [
+[
+1,
+"Berarti \"to feel\" atau \"to experience\".",
+"Didahului sifat: 怖い思いをする, 楽しい思いをする.",
+"N1"
+]
+],
+"g|ja|N1|折に": [
+[
+1,
+"Berarti \"on the occasion\" atau \"when\".",
+"Kesempatan yang baik; lebih halus daripada とき.",
+"N1"
+]
+],
+"g|ja|N1|およそ": [
+[
+1,
+"Berarti \"completely not\" (dalam konteks ini).",
+"Dipasangkan dengan ingkar: およそ関係がない.",
+"N1"
+]
+],
+"g|ja|N1|さ": [
+[
+1,
+"Berarti \"assertion\" atau \"you know\".",
+"Percakapan laki-laki; menegaskan hal yang dianggap jelas.",
+"N1"
+]
+],
+"g|ja|N1|さも": [
+[
+1,
+"Berarti \"really\" atau \"as if\".",
+"Kenyataannya lain: さも知っているように.",
+"N1"
+]
+],
+"g|ja|N1|さもないと": [
+[
+1,
+"Berarti \"otherwise\" atau \"or else\".",
+"Peringatan: akibat buruk disebut sesudahnya.",
+"N1"
+]
+],
+"g|ja|N1|さぞ": [
+[
+1,
+"Berarti \"surely\" atau \"indeed\".",
+"Ditujukan pada perasaan orang lain; ditutup だろう atau でしょう.",
+"N1"
+]
+],
+"g|ja|N1|始末だ": [
+[
+1,
+"Berarti \"end up with (bad result)\".",
+"Rangkaian hal buruk berakhir lebih parah: 泣き出す始末だ.",
+"N1"
+]
+],
+"g|ja|N1|そばから": [
+[
+1,
+"Berarti \"as soon as (repetitive)\".",
+"Terjadi berulang kali: 覚えるそばから忘れる.",
+"N1"
+]
+],
+"g|ja|N1|そびれる": [
+[
+1,
+"Berarti \"to miss a chance to\".",
+"Dipasang pada akar ます: 言いそびれる, 寝そびれる.",
+"N1"
+]
+],
+"g|ja|N1|損なう": [
+[
+1,
+"Berarti \"to do wrong\" atau \"to miss\".",
+"Dipasang pada akar ます: 書き損なう, 乗り損なう.",
+"N1"
+]
+],
+"g|ja|N1|術がない": [
+[
+1,
+"Berarti \"there is no way/means\".",
+"Dibaca すべ; dipasang pada bentuk kamus: なす術がない.",
+"N1"
+]
+],
+"g|ja|N1|すら": [
+[
+1,
+"Berarti \"even\" (lebih kuat dari さえ).",
+"Biasanya diikuti ingkar: 名前すら知らない.",
+"N1"
+]
+],
+"g|ja|N1|た弾みに": [
+[
+1,
+"Berarti \"at the moment\" (inadvertently).",
+"Kejadian tak sengaja akibat gerakan: 転んだ弾みに.",
+"N1"
+]
+],
+"g|ja|N1|たことにする": [
+[
+1,
+"Berarti \"to pretend\" atau \"contrary to truth\".",
+"Kenyataan diubah dalam ucapan saja: 聞かなかったことにする.",
+"N1"
+]
+],
+"g|ja|N1|たところで": [
+[
+1,
+"Berarti \"even if\" (negative outcome).",
+"Usaha itu percuma: 今行ったところで間に合わない.",
+"N1"
+]
+],
+"g|ja|N1|たつもりはない": [
+[
+1,
+"Berarti \"had no intention to\".",
+"Membantah tafsiran orang lain atas perbuatannya.",
+"N1"
+]
+],
+"g|ja|N1|ただ～のみだ": [
+[
+1,
+"Berarti \"can do nothing but\".",
+"Tidak ada jalan lain selain hal itu: ただ祈るのみだ.",
+"N1"
+]
+],
+"g|ja|N1|ためしがない": [
+[
+1,
+"Berarti \"is never the case\".",
+"Berdasarkan pengalaman, belum pernah sekali pun.",
+"N1"
+]
+],
+"g|ja|N1|たら最後": [
+[
+1,
+"Berarti \"if you do... it's the end\".",
+"Setelah terjadi, keadaan tidak bisa dikembalikan.",
+"N1"
+]
+],
+"g|ja|N1|たら～たで": [
+[
+1,
+"Berarti \"in the case of... of course\".",
+"Keadaan itu diterima apa adanya: なかったらなかったで.",
+"N1"
+]
+],
+"g|ja|N1|たら～ところだ": [
+[
+1,
+"Berarti \"if... then would be...\".",
+"Hal itu tidak terjadi, hanya diandaikan: 普段なら断るところだ.",
+"N1"
+]
+],
+"g|ja|N1|たりとも": [
+[
+1,
+"Berarti \"not even a tiny bit\".",
+"Didahului satuan terkecil: 一円たりとも, 一瞬たりとも.",
+"N1"
+]
+],
+"g|ja|N1|たるもの": [
+[
+1,
+"Berarti \"who are; in capacity of\".",
+"Orang dengan kedudukan itu wajib bersikap pantas: 医者たるもの.",
+"N1"
+]
+],
+"g|ja|N1|て敵わない": [
+[
+1,
+"Berarti \"can't stand to\" atau \"troublesome\".",
+"Keluhan lisan: うるさくて敵わない.",
+"N1"
+]
+],
+"g|ja|N1|てからというもの": [
+[
+1,
+"Berarti \"ever since\".",
+"Perubahan besar yang berlangsung sampai sekarang.",
+"N1"
+]
+],
+"g|ja|N1|てみせる": [
+[
+1,
+"Berarti \"I'll definitely do/show you\".",
+"Tekad yang ditunjukkan kepada orang lain: 必ず勝ってみせる.",
+"N1"
+]
+],
+"g|ja|N1|てしかるべきだ": [
+[
+1,
+"Berarti \"appropriate\" atau \"natural to do\".",
+"Penilaian tegas dalam ragam resmi: 評価されてしかるべきだ.",
+"N1"
+]
+],
+"g|ja|N1|て済むことではない": [
+[
+1,
+"Berarti \"is not enough to solve\".",
+"Permintaan maaf saja, misalnya, tidak menyelesaikan masalah.",
+"N1"
+]
+],
+"g|ja|N1|てやまない": [
+[
+1,
+"Berarti \"always\" atau \"never stop\".",
+"Dipasang pada 願う, 祈る, 愛する; ragam resmi.",
+"N1"
+]
+],
+"g|ja|N1|手前": [
+[
+1,
+"Berarti \"from standpoint of\" atau \"considering\".",
+"Menjaga muka di depan orang: 約束した手前.",
+"N1"
+]
+],
+"g|ja|N1|てもどうにもならない": [
+[
+1,
+"Berarti \"it's no use\" atau \"can't do anything\".",
+"Usaha apa pun tidak mengubah keadaan.",
+"N1"
+]
+],
+"g|ja|N1|ても差し支えない": [
+[
+1,
+"Berarti \"it's okay if\" atau \"can\".",
+"Izin yang sopan dan resmi: 入っても差し支えありません.",
+"N1"
+]
+],
+"g|ja|N1|ても知らない": [
+[
+1,
+"Berarti \"if you continue... I don't care\".",
+"Peringatan bahwa pembicara tidak akan bertanggung jawab.",
+"N1"
+]
+],
+"g|ja|N1|と相まって": [
+[
+1,
+"Berarti \"together with\" (synergy).",
+"Dua faktor saling memperkuat hasilnya: 天気と相まって.",
+"N1"
+]
+],
+"g|ja|N1|とあれば": [
+[
+1,
+"Berarti \"if it is the case that\".",
+"Demi alasan khusus itu, orang rela melakukan apa saja.",
+"N1"
+]
+],
+"g|ja|N1|to atte": [
+[
+1,
+"Berarti \"due to the fact that\".",
+"Keadaan istimewa menjelaskan akibatnya: 祭りとあって.",
+"N1"
+]
+],
+"g|ja|N1|とばかりに": [
+[
+1,
+"Berarti \"as if to say\".",
+"Sikapnya menunjukkan ucapan yang tidak keluar.",
+"N1"
+]
+],
+"g|ja|N1|といえども": [
+[
+1,
+"Berarti \"even though\" atau \"despite\".",
+"Kedudukan atau keadaan itu tidak menjadi pengecualian.",
+"N1"
+]
+],
+"g|ja|N1|と言えなくもない": [
+[
+1,
+"Berarti \"one can even say that\".",
+"Penilaian hati-hati yang tidak sepenuhnya setuju.",
+"N1"
+]
+],
+"g|ja|N1|といい～といい": [
+[
+1,
+"Berarti \"both... and\" atau \"whether it be\".",
+"Dua segi dipakai untuk satu penilaian: 色といい形といい.",
+"N1"
+]
+],
+"g|ja|N1|といったらない": [
+[
+1,
+"Berarti \"extremely\" atau \"nothing more than\".",
+"Tingkatnya tak terlukiskan: 寒いといったらない.",
+"N1"
+]
+],
+"g|ja|N1|という": [
+[
+1,
+"Berarti \"every single... (no exceptions)\".",
+"Nomina yang sama diulang: 窓という窓.",
+"N1"
+]
+],
+"g|ja|N1|というか～というか": [
+[
+1,
+"Berarti \"or rather; I mean...\".",
+"Pembicara mencari sebutan yang paling tepat.",
+"N1"
+]
+],
+"g|ja|N1|というもの": [
+[
+1,
+"Berarti \"for; since; over a period of time\".",
+"Dipasang pada lamanya waktu: この一週間というもの.",
+"N1"
+]
+],
+"g|ja|N1|というところだ": [
+[
+1,
+"Berarti \"at the most\" atau \"roughly\".",
+"Perkiraan yang tidak tinggi: 三千円というところだ.",
+"N1"
+]
+],
+"g|ja|N1|というわけだ": [
+[
+1,
+"Berarti \"that's why\" atau \"it means that\".",
+"Menutup penjelasan: itulah sebab atau kesimpulannya.",
+"N1"
+]
+],
+"g|ja|N1|というわけではない": [
+[
+1,
+"Berarti \"it doesn't mean that\".",
+"Membetulkan kesimpulan yang terlalu jauh; sering dengan 必ずしも.",
+"N1"
+]
+],
+"g|ja|N1|といわず～といわず": [
+[
+1,
+"Berarti \"both; regardless of A or B\".",
+"Tidak terbatas pada kedua contoh; semua bagian termasuk.",
+"N1"
+]
+],
+"g|ja|N1|ときている": [
+[
+1,
+"Berarti \"because of... (as expected)\".",
+"Beberapa sifat dirangkai lalu kesimpulannya wajar.",
+"N1"
+]
+],
+"g|ja|N1|とみると": [
+[
+1,
+"Berarti \"as soon as one realizes\".",
+"Setelah melihat keadaan, orangnya langsung bertindak.",
+"N1"
+]
+],
+"g|ja|N1|と見るや": [
+[
+1,
+"Berarti \"at the sight of\" atau \"upon seeing\".",
+"Reaksinya seketika, sering karena mengambil kesempatan.",
+"N1"
+]
+],
+"g|ja|N1|となると / となれば": [
+[
+1,
+"Berarti \"when it comes to\" atau \"in such a case\".",
+"Bila keadaannya sungguh begitu, akibatnya disebut sesudahnya.",
+"N1"
+]
+],
+"g|ja|N1|とされる": [
+[
+1,
+"Berarti \"is considered to\" atau \"it is said that\".",
+"Pendapat umum tanpa menyebut sumbernya; ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|ときたら": [
+[
+1,
+"Berarti \"when it comes to... (negative bias)\".",
+"Topiknya orang dekat yang membuat kesal: うちの子ときたら.",
+"N1"
+]
+],
+"g|ja|N1|ところを": [
+[
+1,
+"Berarti \"although it is... (a certain time)\".",
+"Meminta maaf karena mengganggu: お休みのところを.",
+"N1"
+]
+],
+"g|ja|N1|ともあろうものが": [
+[
+1,
+"Berarti \"of all people (with such high standing)\".",
+"Orang terhormat melakukan hal yang tidak pantas.",
+"N1"
+]
+],
+"g|ja|N1|ともなく": [
+[
+1,
+"Berarti \"unconsciously\" atau \"somehow\".",
+"Tanpa maksud tertentu: 見るともなく; atau tidak jelas asalnya: どこからともなく.",
+"N1"
+]
+],
+"g|ja|N1|ともすれば": [
+[
+1,
+"Berarti \"apt to\" atau \"prone to\".",
+"Kecenderungan yang mudah muncul bila tidak hati-hati.",
+"N1"
+]
+],
+"g|ja|N1|とも～とも": [
+[
+1,
+"Berarti \"unable to judge; neither... nor...\".",
+"Keadaannya tidak jelas untuk digolongkan: 海とも空ともつかない.",
+"N1"
+]
+],
+"g|ja|N1|とりわけ": [
+[
+1,
+"Berarti \"especially\" atau \"above all\".",
+"Satu hal ditonjolkan dari kelompoknya; ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|としたことが": [
+[
+1,
+"Berarti \"of all people (including myself)\".",
+"Kesalahan yang tidak biasa: 私としたことが.",
+"N1"
+]
+],
+"g|ja|N1|とっさに": [
+[
+1,
+"Berarti \"at once\" atau \"promptly\".",
+"Reaksi spontan tanpa sempat berpikir: とっさに手を出す.",
+"N1"
+]
+],
+"g|ja|N1|とて": [
+[
+1,
+"Berarti \"even if\" atau \"even though\".",
+"Ragam tulis lama: 子供とて許されない.",
+"N1"
+]
+],
+"g|ja|N1|とは": [
+[
+1,
+"Berarti \"the fact that... (is surprising)\".",
+"Kabar yang baru diketahui membuat terkejut: ここで会うとは.",
+"N1"
+]
+],
+"g|ja|N1|とはいえ": [
+[
+1,
+"Berarti \"nonetheless\" atau \"be that as it may\".",
+"Fakta diakui, tetapi masih ada hal yang bertentangan.",
+"N1"
+]
+],
+"g|ja|N1|とは比べものにならない": [
+[
+1,
+"Berarti \"can't compare with\".",
+"Selisihnya terlalu jauh untuk disandingkan.",
+"N1"
+]
+],
+"g|ja|N1|とは打って変わって": [
+[
+1,
+"Berarti \"unlike\" atau \"totally different from\".",
+"Keadaannya sekarang kebalikan dari sebelumnya.",
+"N1"
+]
+],
+"g|ja|N1|つ～つ": [
+[
+1,
+"Berarti \"and\" (alternating/reciprocal).",
+"Dua tindakan berlawanan bergantian: 行きつ戻りつ, 持ちつ持たれつ.",
+"N1"
+]
+],
+"g|ja|N1|尽くす": [
+[
+1,
+"Berarti \"to exhaust\" atau \"run out of\".",
+"Dipasang pada akar ます: 食べ尽くす, 言い尽くす.",
+"N1"
+]
+],
+"g|ja|N1|ってば / ったら": [
+[
+1,
+"Berarti \"I told you already!\" (annoyance).",
+"Pendengar belum menanggapi, jadi diulang dengan kesal.",
+"N1"
+]
+],
+"g|ja|N1|うちに入らない": [
+[
+1,
+"Berarti \"can't be regarded as\" atau \"nothing special\".",
+"Standarnya belum tercapai: これは仕事のうちに入らない.",
+"N1"
+]
+],
+"g|ja|N1|わ": [
+[
+1,
+"Berarti \"feminine ending particle\".",
+"Memberi nada lembut atau kagum di akhir kalimat.",
+"N1"
+]
+],
+"g|ja|N1|はどうであれ": [
+[
+1,
+"Berarti \"however it may be\" atau \"whatever\".",
+"Keadaannya boleh berbeda, sikap pembicara tetap.",
+"N1"
+]
+],
+"g|ja|N1|はおろか": [
+[
+1,
+"Berarti \"let alone\" atau \"not to mention\".",
+"Yang ringan saja tidak, apalagi yang berat; diikuti ingkar atau も.",
+"N1"
+]
+],
+"g|ja|N1|はさておき": [
+[
+1,
+"Berarti \"setting aside\".",
+"Topik itu ditunda, lalu pokok yang lebih penting dibahas.",
+"N1"
+]
+],
+"g|ja|N1|はそっちのけで": [
+[
+1,
+"Berarti \"ignoring one thing for another\".",
+"Hal yang wajib diabaikan karena asyik dengan yang lain.",
+"N1"
+]
+],
+"g|ja|N1|わ～わで": [
+[
+1,
+"Berarti \"listing (negative) things\".",
+"Keluhan beruntun: 雨は降るわ、風は吹くわで.",
+"N1"
+]
+],
+"g|ja|N1|や否や": [
+[
+1,
+"Berarti \"as soon as\" atau \"the moment\".",
+"Dua kejadian hampir tanpa jeda; ragam tulis.",
+"N1"
+]
+],
+"g|ja|N1|やしない": [
+[
+1,
+"Berarti \"absolutely not\" atau \"should do, but don't\".",
+"Lisan, dengan nada kesal: 誰も来やしない.",
+"N1"
+]
+],
+"g|ja|N1|やれ～やれ": [
+[
+1,
+"Berarti \"representative examples (negative)\".",
+"Rangkaian kesibukan atau keluhan: やれ会議だ、やれ出張だ.",
+"N1"
+]
+],
+"g|ja|N1|ようが / ようと": [
+[
+1,
+"Berarti \"even if\" atau \"no matter what\".",
+"Dipasang pada bentuk maksud: 何を言われようと.",
+"N1"
+]
+],
+"g|ja|N1|ようが～ようが": [
+[
+1,
+"Berarti \"no matter; whether A or B\".",
+"Dua keadaan berlawanan tidak mengubah hasil: 雨が降ろうが降るまいが.",
+"N1"
+]
+],
+"g|ja|N1|ようによっては": [
+[
+1,
+"Berarti \"depending on the way\".",
+"Dipasang pada akar ます: 考えようによっては.",
+"N1"
+]
+],
+"g|ja|N1|ようにも～ない": [
+[
+1,
+"Berarti \"even if I wanted to... I couldn't\".",
+"Bentuk maksud + にも, lalu bentuk tidak bisa: 帰ろうにも帰れない.",
+"N1"
+]
+],
+"g|ja|N1|ようと～まいと": [
+[
+1,
+"Berarti \"whether or not; regardless\".",
+"Kata kerja yang sama dalam dua bentuk: 行こうと行くまいと.",
+"N1"
+]
+],
+"g|ja|N1|ゆえに": [
+[
+1,
+"Berarti \"therefore\" atau \"due to\".",
+"Ragam tulis dan ilmiah; dalam percakapan pakai だから.",
+"N1"
+]
+],
+"g|ja|N1|ぞ / ぜ": [
+[
+1,
+"Berarti \"assertion\" atau \"command\".",
+"ぞ menegaskan niat, ぜ mengajak; keduanya kasar atau sangat akrab.",
+"N1"
+]
+],
+"g|ja|N1|ずじまい": [
+[
+1,
+"Berarti \"ended up not doing\".",
+"Kesempatannya terlewat dan disesali: 会えずじまいだった.",
+"N1"
+]
+],
+"g|ja|N1|ずにはおかない": [
+[
+1,
+"Berarti \"will definitely/certainly do\".",
+"Reaksi atau akibatnya pasti ditimbulkan; する menjadi せずにはおかない.",
+"N1"
+]
+],
+"g|ja|N1|ずには済まない": [
+[
+1,
+"Berarti \"must; cannot help but do\".",
+"Kewajiban sosial atau rasa bersalah memaksa: 謝らずには済まない.",
+"N1"
+]
+],
+"g|ja|N1|ずとも": [
+[
+1,
+"Berarti \"even without doing\".",
+"Tindakan itu tidak diperlukan: 言わずとも分かる.",
+"N1"
+]
+],
+"g|ja|N1|ずくめ": [
+[
+1,
+"Berarti \"completely; nothing but\".",
+"Dipasang pada nomina: 黒ずくめ, いいことずくめ.",
+"N1"
+]
+],
+"g|ja|N5|や": [
+[
+1,
+"Berarti \"A, B, dan lain-lain\".",
+"Hanya sebagian contoh yang disebut; masih ada yang lain.",
+"N5"
+]
+],
+"g|ja|N3|だけでなく": [
+[
+0,
+"Pola paling umum untuk \"not only\".",
+"Bentuk yang aman untuk percakapan maupun tulisan.",
+"N3"
+],
+[
+2,
+"Berarti \"not only... but also\".",
+"Bagian kedua sering diberi も: Aだけでなく Bも.",
+"N3"
+]
+],
+"g|ja|N3|しばらく": [
+[
+1,
+"Berarti \"\"for a while\"\".",
+"Lamanya tidak pasti: bisa beberapa menit atau beberapa bulan, tergantung konteks.",
+"N3"
+],
+[
+2,
+"Bisa berarti \"\"lama tidak bertemu\"\" (obishashiburi).",
+"Salam しばらくですね dipakai kepada orang yang lama tidak ditemui.",
+"N3"
+]
+],
+"g|ja|N3|において / における": [
+[
+1,
+"において untuk fungsi \"at/in\".",
+"において menyebut tempat atau waktu acara; における menerangkan nomina.",
+"N3"
+]
+],
+"g|ja|N3|ながらも": [
+[
+1,
+"Berarti \"but; although; despite\".",
+"Keadaan pertama tidak menghalangi yang kedua: 狭いながらも楽しい我が家.",
+"N3"
+]
+],
+"g|ja|N2|果たして": [
+[
+2,
+"Berarti \"actually\" atau \"really\".",
+"Dengan か menyatakan ragu: 果たして成功するだろうか.",
+"N2"
+],
+[
+1,
+"Bisa berarti \"sure enough\" (ternyata benar).",
+"Tanpa か berarti dugaan semula terbukti: 果たして雨が降った.",
+"N2"
+]
+],
+"g|ja|N2|ないことには～ない": [
+[
+1,
+"Berarti \"unless you do A\tB won't happen\".",
+"Syarat pertama mutlak: 食べてみないことには分からない.",
+"N2"
+]
+],
+"g|ja|N2|にほかならない": [
+[
+1,
+"Berarti \"nothing but; none other than\".",
+"Menegaskan satu-satunya sebab atau hakikat suatu hal; ragam tulis.",
+"N2"
+]
+],
+"g|ja|N2|に決まっている": [
+[
+1,
+"Berarti \"must be; certainly\".",
+"Keyakinan pribadi yang kuat dalam percakapan, tidak perlu bukti.",
+"N2"
+]
+],
+"g|ja|N2|にせよ / にしろ": [
+[
+1,
+"Berarti \"even if; regardless\".",
+"Pengandaian itu diterima dulu, tetapi sikap pembicara tetap.",
+"N2"
+]
+],
+"g|ja|N2|に相違ない": [
+[
+1,
+"Berarti \"without a doubt; certain\".",
+"Bentuk tulis dari に違いない.",
+"N2"
+]
+],
+"g|ja|N2|に過ぎない": [
+[
+1,
+"Berarti \"no more than; just; merely\".",
+"Menilai hal itu kecil atau tidak istimewa: 噂に過ぎない.",
+"N2"
+]
+],
+"g|ja|N2|のみ": [
+[
+1,
+"Berarti \"only; nothing but\".",
+"Ragam tulis dari だけ; biasa di pengumuman: 会員のみ.",
+"N2"
+]
+],
+"g|ja|N1|じみた": [
+[
+1,
+"Berarti \"tainted with\" atau \"looks like\".",
+"Kesan yang tidak disukai: 子供じみた, 狂気じみた.",
+"N1"
+]
+]
+}

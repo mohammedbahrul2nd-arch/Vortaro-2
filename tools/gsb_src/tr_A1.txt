@@ -98,19 +98,19 @@ Yarın hava güzel mi? | Apakah cuaca besok bagus? | mi | Apakah // bagus |  | m
 #6 [2warna]
 Masada bir mektup var. | Ada surat di meja. | var | Ada // surat |  | var // mektup
 Bugün ders yok. | Hari ini tidak ada pelajaran. | yok | tidak ada // pelajaran |  | yok // ders
-Benim bir ablam var. | Saya punya seorang kakak perempuan. | var | punya // kakak perempuan |  | var // ablam
-Maalesef hiç vaktim yok. | Sayangnya saya tidak punya waktu. | yok | tidak punya // waktu |  | yok // vaktim
 Buzdolabında süt var mı? | Apakah ada susu di kulkas? | var | ada // susu |  | var // süt
-Onun arabası yok. | Dia tidak punya mobil. | yok | tidak punya // mobil |  | yok // arabası
 Bu şehirde büyük bir park var. | Di kota ini ada taman besar. | var | ada // taman |  | var // park
 Sınıfta kaç öğrenci var? | Ada berapa siswa di kelas? | var | Ada // siswa |  | var // öğrenci
 Odada televizyon yok. | Di kamar tidak ada televisi. | yok | tidak ada // televisi |  | yok // televizyon
-Küçük bir sorunum var. | Saya punya masalah kecil. | var | punya // masalah |  | var // sorunum
 Çayda şeker yok. | Di tehnya tidak ada gula. | yok | tidak ada // gula |  | yok // şeker
-Senin kardeşin var mı? | Apakah kamu punya saudara? | var | punya // saudara |  | var // kardeşin
 Bahçede güzel çiçekler var. | Di kebun ada bunga-bunga indah. | var | ada // bunga-bunga |  | var // çiçekler
 Bugün sokakta kimse yok. | Hari ini tidak ada siapa pun di jalan. | yok | tidak ada // siapa pun |  | yok // kimse
 Yarın bir toplantımız var. | Besok kami ada rapat. | var | ada // rapat |  | var // toplantımız
+Köyde hastane yok. | Di desa tidak ada rumah sakit. | yok | tidak ada // rumah sakit |  | yok // hastane
+Bu otelde internet var mı? | Apakah ada internet di hotel ini? | var | ada // internet |  | var // internet
+Duvarda eski bir saat var. | Di dinding ada jam tua. | var#2 | ada // jam |  | var#2 // saat
+Pazar günü okul yok. | Hari Minggu tidak ada sekolah. | yok | tidak ada // sekolah |  | yok // okul
+Kapının önünde bir araba var. | Di depan pintu ada mobil. | var | ada // mobil |  | var // araba
 #7 [2warna]
 Bu telefon çok pahalı. | Ponsel ini sangat mahal. | Bu | ini // Ponsel |  | Bu // telefon
 Şu adam kim? | Siapa pria itu? | Şu | itu // pria |  | Şu // adam
@@ -368,21 +368,21 @@ Dedem kalabalık yerlerde beklemekten hoşlanmaz. | Kakek saya tidak suka menung
 Ayşe partilerde dans etmeyi seviyor. | Ayşe suka menari di pesta. | meyi seviyor | suka // menari |  | meyi seviyor // et
 Onlar televizyonda futbol izlemekten hoşlanır. | Mereka suka menonton sepak bola di televisi. | mekten hoşlanır | suka // menonton |  | mekten hoşlanır // izle
 #23 [2warna]
-Bu çiçekler annem için. | Bunga ini untuk ibu saya. | için | untuk // ibu saya |  | için // annem
 Ekmek almak için markete gittim. | Saya pergi ke supermarket untuk membeli roti. | mak için | untuk // membeli |  | mak için // al
 Çalışmak için kütüphaneye gidiyoruz. | Kami pergi ke perpustakaan untuk belajar. | mak için | untuk // belajar |  | mak için // Çalış
-Bu masa dört kişi için. | Meja ini untuk empat orang. | için | untuk // orang |  | için // kişi
 Dinlenmek için eve geldim. | Saya pulang untuk beristirahat. | mek için | untuk // beristirahat |  | mek için // Dinlen
-Benim için bir kahve yapar mısın? | Bisa buatkan kopi untuk saya? | için | untuk // saya |  | için // Benim
 Ev almak için para biriktiriyoruz. | Kami menabung uang untuk membeli rumah. | mak için | untuk // membeli |  | mak için // al
-Sınav için çok çalıştım. | Saya banyak belajar untuk ujian. | için | untuk // ujian |  | için // Sınav
 Trene binmek için istasyona gittik. | Kami pergi ke stasiun untuk naik kereta. | mek için | untuk // naik |  | mek için // bin
-Bu ilaç çocuklar için değil. | Obat ini bukan untuk anak-anak. | için | untuk // anak-anak |  | için // çocuklar
 Seni görmek için buradayım. | Saya di sini untuk melihatmu. | mek için | untuk // melihatmu |  | mek için // gör
-Parti için pasta yaptım. | Saya membuat kue untuk pesta. | için | untuk // pesta |  | için // Parti
 Sağlıklı olmak için spor yapıyorum. | Saya berolahraga untuk menjadi sehat. | mak için | untuk // menjadi |  | mak için // ol
-Bu oda misafirler için. | Kamar ini untuk tamu. | için | untuk // tamu |  | için // misafirler
 Film izlemek için sinemaya gidiyorlar. | Mereka pergi ke bioskop untuk menonton film. | mek için | untuk // menonton |  | mek için // izle
+Uyumak için odasına gitti. | Dia pergi ke kamarnya untuk tidur. | mak için | untuk // tidur |  | mak için // Uyu
+Annemi aramak için telefonu aldım. | Saya mengambil telepon untuk menghubungi ibu. | mak için | untuk // menghubungi |  | mak için // ara
+Yemek yemek için lokantaya gidelim. | Ayo ke rumah makan untuk makan. | mek için | untuk // makan#2 |  | mek için // ye#2
+Bilet almak için sırada bekliyoruz. | Kami mengantre untuk membeli tiket. | mak için | untuk // membeli |  | mak için // al
+Yüzmek için denize gittik. | Kami pergi ke laut untuk berenang. | mek için | untuk // berenang |  | mek için // Yüz
+Ders çalışmak için erken kalktım. | Saya bangun pagi untuk belajar. | mak için | untuk // belajar |  | mak için // çalış
+Resim yapmak için kâğıt lazım. | Perlu kertas untuk menggambar. | mak için | untuk // menggambar |  | mak için // yap
 #24 [2warna]
 Yemek yemeden önce ellerini yıka. | Cuci tanganmu sebelum makan. | meden önce | sebelum // makan |  | meden önce // ye#2
 Evden çıkmadan önce kapıyı kapat. | Tutup pintu sebelum keluar rumah. | madan önce | sebelum // keluar |  | madan önce // çık
@@ -400,21 +400,21 @@ Mektubu okuduktan sonra ağladı. | Setelah membaca surat itu dia menangis. | du
 Karar vermeden önce düşün. | Berpikirlah sebelum mengambil keputusan. | meden önce | sebelum // mengambil |  | meden önce // ver
 Eve geldikten sonra seni aradım. | Setelah sampai di rumah saya meneleponmu. | dikten sonra | Setelah // sampai |  | dikten sonra // gel
 #25 [2warna]
-İzmir’e trenle gittik. | Kami pergi ke İzmir naik kereta. | le | naik // kereta |  | le // tren
 Annem Ayşe ile konuşuyor. | Ibu saya berbicara dengan Ayşe. | ile | dengan // Ayşe |  | ile // Ayşe
-Lütfen kalemle yazın. | Tolong tulis dengan pena. | le#2 | dengan // pena |  | le#2 // kalem
-Babam işe arabayla gidiyor. | Ayah saya pergi bekerja naik mobil. | yla | naik // mobil |  | yla // araba
 Yarın doktorla görüşeceğim. | Besok saya akan bertemu dengan dokter. | la | dengan // dokter |  | la // doktor
-Çorbayı kaşıkla içiyoruz. | Kami makan sup dengan sendok. | la | dengan // sendok |  | la // kaşık
 Hafta sonu ailemle evdeyim. | Akhir pekan saya di rumah bersama keluarga saya. | le#2 | bersama // keluarga saya |  | le#2 // ailem
-Paris’e uçakla gidecekler. | Mereka akan pergi ke Paris naik pesawat. | la | naik // pesawat |  | la // uçak
 Seninle çalışmak çok güzel. | Bekerja denganmu sangat menyenangkan. | le | dengan // mu |  | le // Senin
-Çocuk top ile oynuyor. | Anak itu bermain dengan bola. | ile | dengan // bola |  | ile // top
-Ekmeği bıçakla kestim. | Saya memotong roti dengan pisau. | la | dengan // pisau |  | la // bıçak
 Öğretmenimizle müzeye gittik. | Kami pergi ke museum bersama guru kami. | le | bersama // guru kami |  | le // Öğretmenimiz
-Kahveyi sütle içiyorum. | Saya minum kopi dengan susu. | le | dengan // susu |  | le // süt
-Okula bisikletle geliyor. | Dia datang ke sekolah naik sepeda. | le#2 | naik // sepeda |  | le#2 // bisiklet
 Tatile kardeşimle çıktım. | Saya pergi berlibur bersama adik saya. | le#2 | bersama // adik saya |  | le#2 // kardeşim
+Kiminle yaşıyorsun? | Kamu tinggal dengan siapa? | le | dengan // siapa |  | le // Kimin
+Çocuklarla parkta oynadım. | Saya bermain di taman dengan anak-anak. | la#2 | dengan // anak-anak |  | la#2 // Çocuklar
+Onunla dün tanıştım. | Kemarin saya berkenalan dengannya. | la | dengan // nya |  | la // Onun
+Akşam Mehmet ile buluşacağız. | Nanti malam kami akan bertemu dengan Mehmet. | ile | dengan // Mehmet |  | ile // Mehmet
+Müdürle konuşmak istiyorum. | Saya ingin berbicara dengan direktur. | le | dengan // direktur |  | le // Müdür
+Komşumuzla çay içtik. | Kami minum teh bersama tetangga kami. | la | bersama // tetangga kami |  | la // Komşumuz
+Annemle alışverişe çıktım. | Saya pergi belanja bersama ibu saya. | le | bersama // ibu saya |  | le // Annem
+Bizimle gelmek ister misin? | Kamu mau ikut dengan kami? | le | dengan // kami |  | le // Bizim
+Eşi ile İstanbul’da oturuyor. | Dia tinggal di Istanbul bersama istrinya. | ile | bersama // istrinya |  | ile // Eşi
 #26 [2warna]
 Bugün hava daha sıcak. | Hari ini cuacanya lebih panas. | daha | lebih // panas |  | daha // sıcak
 Uçak trenden daha hızlı. | Pesawat lebih cepat daripada kereta. | den daha | lebih … daripada // cepat … kereta |  | den daha // tren … hızlı
@@ -543,3 +543,67 @@ Dedem hiç uçağa binmedi. | Kakek saya tidak pernah naik pesawat. | hiç | tid
 Akşamları bazen kitap okuruz. | Malam hari kami kadang-kadang membaca buku. | bazen | kadang-kadang // membaca |  | bazen // okuruz
 Çocukluktan beri arkadaşız. | Kami berteman sejak kecil. | tan beri | sejak // kecil |  | tan beri // Çocukluk
 Kardeşim sık sık hasta olur. | Adik saya sering sakit. | sık sık | sering // sakit |  | sık sık // hasta
+#34 [2warna]
+Benim bir ablam var. | Saya punya seorang kakak perempuan. | var | punya // kakak perempuan |  | var // ablam
+Maalesef hiç vaktim yok. | Sayangnya saya tidak punya waktu. | yok | tidak punya // waktu |  | yok // vaktim
+Onun arabası yok. | Dia tidak punya mobil. | yok | tidak punya // mobil |  | yok // arabası
+Küçük bir sorunum var. | Saya punya masalah kecil. | var | punya // masalah |  | var // sorunum
+Senin kardeşin var mı? | Apakah kamu punya saudara? | var | punya // saudara |  | var // kardeşin
+Bizim küçük bir evimiz var. | Kami punya rumah kecil. | var | punya // rumah |  | var // evimiz
+Bir sorum var, öğretmenim. | Saya punya pertanyaan, Pak Guru. | var | punya // pertanyaan |  | var // sorum
+Onların bahçesi yok. | Mereka tidak punya kebun. | yok | tidak punya // kebun |  | yok // bahçesi
+Senin köpeğin var mı? | Apakah kamu punya anjing? | var | punya // anjing |  | var // köpeğin
+Yarın işim yok. | Besok saya tidak punya pekerjaan. | yok | tidak punya // pekerjaan |  | yok // işim
+Annemin mavi gözleri var. | Ibu saya punya mata biru. | var | punya // mata |  | var // gözleri
+Sizin biletiniz var mı? | Apakah Anda punya tiket? | var | punya // tiket |  | var // biletiniz
+Hiç arkadaşım yok burada. | Di sini saya tidak punya teman. | yok | tidak punya // teman |  | yok // arkadaşım
+Dedemin iki ineği var. | Kakek saya punya dua sapi. | var | punya // sapi |  | var // ineği
+Güzel bir fikrim var. | Saya punya ide bagus. | var | punya // ide |  | var // fikrim
+#35 [2warna]
+Bu çiçekler annem için. | Bunga ini untuk ibu saya. | için | untuk // ibu saya |  | için // annem
+Bu masa dört kişi için. | Meja ini untuk empat orang. | için | untuk // orang |  | için // kişi
+Benim için bir kahve yapar mısın? | Bisa buatkan kopi untuk saya? | için | untuk // saya |  | için // Benim
+Sınav için çok çalıştım. | Saya banyak belajar untuk ujian. | için | untuk // ujian |  | için // Sınav
+Bu ilaç çocuklar için değil. | Obat ini bukan untuk anak-anak. | için | untuk // anak-anak |  | için // çocuklar
+Parti için pasta yaptım. | Saya membuat kue untuk pesta. | için | untuk // pesta |  | için // Parti
+Bu oda misafirler için. | Kamar ini untuk tamu. | için | untuk // tamu |  | için // misafirler
+Bu koltuk yaşlılar için. | Kursi ini untuk orang tua. | için | untuk // orang tua |  | için // yaşlılar
+Akşam yemeği için balık aldık. | Kami membeli ikan untuk makan malam. | için | untuk // makan malam |  | için // Akşam yemeği
+Sizin için bir masa ayırdım. | Saya memesan satu meja untuk Anda. | için | untuk // Anda |  | için // Sizin
+Bu kitaplar okul için. | Buku-buku ini untuk sekolah. | için | untuk // sekolah |  | için // okul
+Yolculuk için çanta hazırlıyorum. | Saya menyiapkan tas untuk perjalanan. | için | untuk // perjalanan |  | için // Yolculuk
+Kimin için çalışıyorsun? | Kamu bekerja untuk siapa? | için | untuk // siapa |  | için // Kimin
+Bebek için süt aldın mı? | Apakah kamu membeli susu untuk bayi? | için | untuk // bayi |  | için // Bebek
+Kardeşim için oyuncak arıyorum. | Saya mencari mainan untuk adik saya. | için | untuk // adik saya |  | için // Kardeşim
+#36 [2warna]
+Lütfen kalemle yazın. | Tolong tulis dengan pena. | le#2 | dengan // pena |  | le#2 // kalem
+Çorbayı kaşıkla içiyoruz. | Kami makan sup dengan sendok. | la | dengan // sendok |  | la // kaşık
+Çocuk top ile oynuyor. | Anak itu bermain dengan bola. | ile | dengan // bola |  | ile // top
+Ekmeği bıçakla kestim. | Saya memotong roti dengan pisau. | la | dengan // pisau |  | la // bıçak
+Kahveyi sütle içiyorum. | Saya minum kopi dengan susu. | le | dengan // susu |  | le // süt
+Pilavı çatalla yiyorum. | Saya makan nasi dengan garpu. | la#2 | dengan // garpu |  | la#2 // çatal
+Kâğıdı makasla kesti. | Dia memotong kertas dengan gunting. | la | dengan // gunting |  | la // makas
+Keki çikolatayla yaptık. | Kami membuat kue dengan cokelat. | yla | dengan // cokelat |  | yla // çikolata
+Hesabı kartla ödedim. | Saya membayar dengan kartu. | la | dengan // kartu |  | la // kart
+Çiviyi çekiçle vur. | Pukul pakunya dengan palu. | le | dengan // palu |  | le // çekiç
+Yerleri suyla temizledi. | Dia membersihkan lantai dengan air. | yla | dengan // air |  | yla // su
+Çayı şekerle içer misin? | Kamu minum teh dengan gula? | le | dengan // gula |  | le // şeker
+Fotoğrafı telefonla çektim. | Saya mengambil foto dengan telepon. | la | dengan // telepon |  | la // telefon
+Saçını havluyla kuruladı. | Dia mengeringkan rambutnya dengan handuk. | yla | dengan // handuk |  | yla // havlu
+Mektubu kurşun kalemle yazdı. | Dia menulis surat dengan pensil. | le#2 | dengan // pensil |  | le#2 // kurşun kalem
+#37 [2warna]
+İzmir’e trenle gittik. | Kami pergi ke İzmir naik kereta. | le | naik // kereta |  | le // tren
+Babam işe arabayla gidiyor. | Ayah saya pergi bekerja naik mobil. | yla | naik // mobil |  | yla // araba
+Paris’e uçakla gidecekler. | Mereka akan pergi ke Paris naik pesawat. | la | naik // pesawat |  | la // uçak
+Okula bisikletle geliyor. | Dia datang ke sekolah naik sepeda. | le#2 | naik // sepeda |  | le#2 // bisiklet
+Havaalanına metroyla gidebilirsin. | Kamu bisa ke bandara naik metro. | yla | naik // metro |  | yla // metro
+Ankara’dan otobüsle geldiler. | Mereka datang dari Ankara naik bus. | le#1 | naik // bus |  | le#1 // otobüs
+İşe motosikletle gidiyorum. | Saya pergi bekerja naik sepeda motor. | le#2 | naik // sepeda motor |  | le#2 // motosiklet
+Köye minibüsle gidiliyor. | Ke desa orang pergi naik minibus. | le | naik // minibus |  | le // minibüs
+Almanya’ya arabayla mı gittiniz? | Apakah kalian ke Jerman naik mobil? | yla | naik // mobil |  | yla // araba
+Müzeye tramvayla gidelim. | Ayo ke museum naik trem. | la | naik // trem |  | la // tramvay
+Karşıya feribotla geçtik. | Kami menyeberang naik feri. | la | naik // feri |  | la // feribot
+Bursa’ya hızlı trenle gideceğim. | Saya akan ke Bursa naik kereta cepat. | le | naik // kereta cepat |  | le // hızlı tren
+Dedem pazara atla giderdi. | Dulu Kakek ke pasar naik kuda. | la | naik // kuda |  | la // at
+Doktor köye helikopterle geldi. | Dokter datang ke desa naik helikopter. | le | naik // helikopter |  | le // helikopter
+Her gün okula servisle gidiyor. | Setiap hari dia ke sekolah naik bus jemputan. | le | naik // bus jemputan |  | le // servis

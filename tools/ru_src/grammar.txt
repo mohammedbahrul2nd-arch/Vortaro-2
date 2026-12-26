@@ -73,10 +73,11 @@
 Я хочу спать.~Saya ingin tidur.
 Вы можете помочь?~Bisakah Anda membantu?
 Он не может прийти.~Dia tidak bisa datang.
-= можно, нельзя, надо, нужно|fn.permit|Kata tak berorang: boleh, tidak boleh, perlu. Orangnya memakai datif.|(мне) + можно / нельзя / надо + infinitif|Salah: *Я надо*. Benar: Мне надо.|boleh=можно; tidak boleh=нельзя; perlu=надо, нужно
+= можно: boleh, bisa|fn.permit|Meminta atau memberi izin. Orangnya memakai datif atau tidak disebut.|(мне) + можно + infinitif|Salah: *Я можно*. Benar: Мне можно.|boleh=можно; tanya=Можно войти?; jawab=Да, можно
 Можно войти?~Boleh masuk?
-Здесь нельзя курить.~Di sini tidak boleh merokok.
-Мне надо работать.~Saya perlu bekerja.
+Мне можно взять эту книгу?~Bolehkah saya mengambil buku ini?
+Здесь можно купить воду.~Di sini bisa membeli air.
+! kunci=можно, нельзя, надо, нужно
 # 3. Kasus
 = Akusatif: objek langsung|fn.case|Objek kata kerja. Feminin -а → -у, -я → -ю. Maskulin/netral tak bernyawa tetap; maskulin bernyawa = genitif.|V + N akusatif|Salah: *Я читаю книга*. Benar: книгу.|feminin=книга → книгу; benda maskulin=стол → стол; bernyawa=брат → брата
 Я читаю газету.~Saya membaca koran.
@@ -102,10 +103,11 @@
 У меня есть собака.~Saya punya anjing.
 У него нет машины.~Dia tidak punya mobil.
 У вас есть вопросы?~Apakah Anda punya pertanyaan?
-= Datif: kepada, umur, dan мне нравится|fn.case|Penerima, umur, dan orang yang merasa suka. Maskulin -у/-ю, feminin -е. к + datif = ke (orang).|N datif + нравится / … лет · к + datif|Salah: *Я нравится музыка*. Benar: Мне нравится музыка.|saya=мне; kamu=тебе; dia=ему / ей; kami=нам; Anda=вам; mereka=им
-Мне двадцать лет.~Umur saya dua puluh tahun.
-Ей нравится этот город.~Dia suka kota ini.
-Я иду к врачу.~Saya pergi ke dokter.
+= Datif: kepada, untuk (penerima)|fn.case.dative|Orang yang menerima benda, bantuan, atau pesan.|V + N datif: maskulin -у / -ю, feminin -е|помогать dan звонить juga memakai datif: помогать маме.|saya=мне; kamu=тебе; dia=ему / ей; kami=нам; Anda=вам; mereka=им
+Я пишу брату.~Saya menulis kepada kakak saya.
+Дайте мне меню, пожалуйста.~Tolong beri saya menu.
+Мы купили цветы учительнице.~Kami membeli bunga untuk guru.
+! kunci=Datif: kepada, umur, dan мне нравится
 = Instrumental: с кем, кем|fn.case|с + instrumental = bersama; tanpa preposisi untuk profesi dengan быть dan sesudah заниматься. Maskulin -ом/-ем, feminin -ой/-ей.|с + N instrumental · быть + N instrumental|чай с молоком = teh dengan susu.|maskulin=братом; feminin=сестрой; kata ganti=со мной, с тобой, с ним, с ней
 Я говорю с братом.~Saya berbicara dengan saudara saya.
 Он хочет быть врачом.~Dia ingin menjadi dokter.
@@ -152,6 +154,24 @@
 Сегодня холодно.~Hari ini dingin.
 Мне жарко.~Saya kepanasan.
 Вчера было тепло.~Kemarin hangat.
+# 2. Kata Kerja
+= нельзя: tidak boleh|fn.oblig.prohibit|Larangan. Orangnya memakai datif atau tidak disebut.|(мне) + нельзя + infinitif|Kata kerjanya biasanya bentuk imperfektif: нельзя курить.|tidak boleh=нельзя; orangnya=ему нельзя; lampau=нельзя было
+Здесь нельзя курить.~Di sini tidak boleh merokok.
+Мне нельзя есть сахар.~Saya tidak boleh makan gula.
+Тут нельзя купаться.~Di sini tidak boleh berenang.
+= надо, нужно: perlu, harus|fn.oblig|Keperluan. Keduanya sama artinya; orangnya memakai datif.|мне / тебе / ему … + надо / нужно + infinitif|Salah: *Я надо*. Benar: Мне надо.|perlu=надо, нужно; tidak perlu=не надо; lampau=надо было
+Мне надо работать.~Saya perlu bekerja.
+Нам нужно купить хлеб.~Kami perlu membeli roti.
+Тебе надо больше спать.~Kamu perlu lebih banyak tidur.
+# 3. Kasus
+= Datif + нравится: suka|fn.preference|Orang yang merasa suka memakai datif; yang disukai menjadi subjek.|N datif + нравится (tunggal) / нравятся (jamak)|Salah: *Я нравится музыка*. Benar: Мне нравится музыка.|satu benda=нравится; banyak benda=нравятся; lampau=понравился / понравилась
+Ей нравится этот город.~Dia suka kota ini.
+Мне не нравится этот суп.~Saya tidak suka sup ini.
+Нам нравятся русские песни.~Kami suka lagu-lagu Rusia.
+= Datif + лет: umur|fn.number|Orangnya memakai datif, umurnya angka + год / года / лет.|N datif + angka + год / года / лет|1 год; 2–4 года; 5–20 лет; 21 год.|satu=один год; dua sampai empat=три года; lima ke atas=десять лет; tanya=Сколько вам лет?
+Мне двадцать лет.~Umur saya dua puluh tahun.
+Сколько вам лет?~Berapa umur Anda?
+Маме сорок лет.~Umur Ibu empat puluh tahun.
 @ A2
 # 6. Kasus Lanjutan
 = Genitif jamak: много книг, пять студентов|fn.case|Setelah много, мало, несколько, сколько, dan angka 5 ke atas, nomina memakai genitif jamak.|много / мало / 5+ + genitif jamak|Bentuk khusus: люди → людей, дети → детей, друзья → друзей, деньги → денег.|maskulin=студентов, домов; akhir lunak=дней, врачей; feminin=книг, сестёр; netral=мест, окон
@@ -174,10 +194,11 @@
 Завтра я иду к врачу.~Besok saya pergi ke dokter.
 Летом мы ездили к бабушке.~Musim panas lalu kami ke rumah Nenek.
 Приходи ко мне в гости.~Datanglah ke rumah saya.
-= по + datif: lewat, di sepanjang, tentang|fn.case|Menyatakan gerak di sepanjang tempat, sarana komunikasi, dan bidang.|по + datif|Hari berulang: по понедельникам = setiap Senin.|tempat=по улице; sarana=по телефону; bidang=по математике; berulang=по субботам
+= по + datif: di sepanjang, keliling|fn.place.route|Gerak di sepanjang atau di seluruh permukaan suatu tempat.|kata kerja gerak + по + datif|Tujuan memakai в / на + akusatif: идти в парк = ke taman.|jalan=по улице; kota=по городу; negeri=по России
 Мы гуляем по парку.~Kami berjalan-jalan di taman.
-Она говорит по телефону.~Dia berbicara lewat telepon.
-Завтра экзамен по математике.~Besok ujian untuk matematika.
+Он идёт по улице.~Dia berjalan di jalan.
+Мы ездили по Европе.~Kami bepergian keliling Eropa.
+! kunci=по + datif: lewat, di sepanjang, tentang
 = Lamanya: неделю, весь день|fn.time|Lama kegiatan memakai akusatif tanpa preposisi, menjawab как долго?|V tak selesai + akusatif waktu|Selesai dalam waktu tertentu: за + akusatif (за час).|satu minggu=неделю; seharian=весь день; dua jam=два часа; setahun=год
 Я жил там всю неделю.~Saya tinggal di sana seminggu penuh.
 Мы работали весь день.~Kami bekerja seharian penuh.
@@ -268,3 +289,16 @@
 Он знает не только английский, но и русский.~Dia tahu bukan hanya bahasa Inggris tetapi juga Rusia.
 Она не только поёт, но и танцует.~Dia bukan hanya menyanyi tetapi juga menari.
 Мы были не только в Москве, но и в Казани.~Kami bukan hanya ke Moskwa tetapi juga ke Kazan.
+# 6. Kasus Lanjutan
+= по + datif: lewat (sarana)|fn.manner.means|Sarana komunikasi: telepon, pos, internet, televisi, radio.|по + телефону / почте / интернету / телевизору / радио|радио tidak pernah berubah: по радио.|telepon=по телефону; internet=по интернету; televisi=по телевизору; pos=по почте
+Она говорит по телефону.~Dia berbicara lewat telepon.
+Я заказал билет по интернету.~Saya memesan tiket lewat internet.
+Что сегодня по телевизору?~Hari ini ada apa di televisi?
+= по + datif: dalam bidang|fn.topic.scope|Bidang pelajaran, pekerjaan, atau isi buku dan ujian.|N + по + datif (bidang)|экзамен по русскому языку, bukan *экзамен русского языка*.|ujian=экзамен по физике; buku=учебник по истории; pekerjaan=инженер по образованию
+Завтра экзамен по математике.~Besok ujian untuk matematika.
+Это тетрадь по русскому языку.~Ini buku tulis untuk bahasa Rusia.
+Он специалист по экономике.~Dia ahli di bidang ekonomi.
+= по + datif jamak: setiap (berulang)|fn.time.freq|Kebiasaan yang berulang pada hari atau bagian hari yang sama.|по + datif jamak (-ам / -ям)|Satu kali saja: в субботу = pada hari Sabtu.|Senin=по понедельникам; Sabtu=по субботам; pagi=по утрам; malam=по вечерам
+По воскресеньям мы обедаем вместе.~Setiap hari Minggu kami makan siang bersama.
+По утрам он бегает.~Setiap pagi dia berlari.
+Магазин закрыт по понедельникам.~Tokonya tutup setiap hari Senin.

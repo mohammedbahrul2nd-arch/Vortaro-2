@@ -12,14 +12,16 @@ O café está quente.~Kopinya panas.
 A sopa está fria.~Supnya dingin.
 O gelo é frio.~Es itu dingin.
 Estou com sede.~Saya haus.
-= ter: punya; tem: ada|fn.possession|Kepemilikan dan umur. Dalam percakapan Brasil, tem juga berarti «ada»; ragam resmi memakai há.|S + ter + N · tem / há + N|Salah: *Eu sou vinte anos*. Benar: Eu tenho vinte anos.|eu=tenho; você/ele/ela=tem; nós=temos; vocês/eles/elas=têm; ada=tem / há
+= ter: punya|fn.possession|Kepemilikan: benda, keluarga, hewan, waktu, atau uang.|S + ter + N|Tidak punya: não tenho. Artikel sering hilang: Não tenho carro.|eu=tenho; você/ele/ela=tem; nós=temos; vocês/eles/elas=têm
 Eu tenho dois irmãos.~Saya punya dua saudara.
-Quantos anos você tem?~Umurmu berapa?
-Tem um banco aqui perto?~Ada bank di dekat sini?
-= ficar: terletak, menjadi, tinggal|fn.wordchoice|Letak tetap, perubahan keadaan, atau tetap berada.|ficar + em + tempat · ficar + sifat|Untuk tempat tinggal pakai morar.|letak=O hotel fica no centro; berubah=Fiquei triste; tinggal=Vou ficar em casa
+Meu amigo tem um carro novo.~Teman saya punya mobil baru.
+Vocês têm filhos?~Kalian punya anak?
+! kunci=ter: punya; tem: ada
+= ficar: terletak|fn.place.static|Letak tetap bangunan, kota, atau negeri.|S + ficar + em / perto de / ao lado de + tempat|Untuk orang dan benda yang berpindah pakai estar: Eu estou no centro.|satu=fica; banyak=ficam; tanya=Onde fica …?
 Onde fica a farmácia?~Di mana letak apotek?
-Ela ficou feliz.~Dia menjadi senang.
-Hoje eu fico em casa.~Hari ini saya di rumah saja.
+O hotel fica na praia.~Hotelnya terletak di pantai.
+A padaria fica em frente à escola.~Toko rotinya terletak di depan sekolah.
+! kunci=ficar: terletak, menjadi, tinggal
 # 2. Nomina, Artikel & Kata Penjelas
 = Artikel: o, a, os, as; um, uma|fn.article|Tertentu o/a/os/as; tak tentu um/uma/uns/umas. Di Brasil nama orang boleh memakai artikel.|artikel + N|Berakhiran -ma asal Yunani maskulin: o problema.|maskulin=o / um; feminin=a / uma; jamak=os, as / uns, umas
 O livro está na mesa.~Bukunya ada di meja.
@@ -88,10 +90,11 @@ Eu acabei de chegar.~Saya baru saja tiba.
 Ela acabou de sair.~Dia baru saja keluar.
 Nós acabamos de almoçar.~Kami baru saja makan siang.
 # 5. Verba Bantu, Refleksif & Perintah
-= poder, conseguir, saber: bisa|fn.ability|poder = boleh/mungkin; conseguir = berhasil/sanggup; saber = punya keterampilan. conhecer = kenal.|poder / conseguir / saber + infinitivo|Salah: *Eu conheço nadar*. Benar: Eu sei nadar.|boleh=Posso entrar?; sanggup=Não consigo dormir; keterampilan=Sei nadar; kenal=Conheço a Ana
+= poder: boleh, bisa (izin, kesempatan)|fn.permit|Izin, permintaan, atau kemungkinan karena keadaan.|S + poder + infinitivo|Kepandaian memakai saber: Eu sei nadar.|eu=posso; você/ele/ela=pode; nós=podemos; vocês/eles=podem
 Posso entrar?~Boleh saya masuk?
-Eu não consigo abrir a porta.~Saya tidak bisa membuka pintunya.
-Você sabe cozinhar?~Kamu bisa memasak?
+Aqui não pode estacionar.~Di sini tidak boleh parkir.
+Você pode me ajudar?~Bisa kamu membantu saya?
+! kunci=poder, conseguir, saber: bisa
 = ter que, precisar, dever: harus|fn.oblig|ter que = harus; precisar = perlu (dengan nomina memakai de); dever = sebaiknya/mungkin.|tenho que / preciso / devo + infinitivo · precisar de + N|Salah: *preciso um táxi*. Benar: preciso de um táxi.|harus=tenho que ir; perlu=preciso ir, preciso de ajuda; sebaiknya=você deve descansar
 Eu tenho que trabalhar.~Saya harus bekerja.
 Preciso de um táxi.~Saya perlu taksi.
@@ -142,6 +145,36 @@ Eu trabalho na segunda-feira.~Saya bekerja hari Senin.
 Tenho duas irmãs.~Saya punya dua saudara perempuan.
 Moro no terceiro andar.~Saya tinggal di lantai tiga.
 Ele tem trinta e cinco anos.~Umurnya tiga puluh lima tahun.
+# 1. Kopula, Ada & Punya
+= ter … anos: umur|fn.number|Umur dinyatakan dengan ter, bukan ser atau estar.|S + ter + angka + ano(s)|Salah: *Eu sou vinte anos*. Benar: Eu tenho vinte anos.|tanya=Quantos anos você tem?; saya=Tenho vinte anos; dia=Ela tem um ano
+Quantos anos você tem?~Umurmu berapa?
+Eu tenho trinta anos.~Umur saya tiga puluh tahun.
+Minha filha tem cinco anos.~Umur anak saya lima tahun.
+= tem, há: ada|fn.exist|Keberadaan sesuatu di suatu tempat. Lisan memakai tem, ragam resmi há.|tem / há + N + tempat|Keduanya selalu tunggal: Tem muitas pessoas. Há dois bancos.|lisan=tem; resmi=há; tidak ada=não tem / não há
+Tem um banco aqui perto?~Ada bank di dekat sini?
+Há dois hotéis na praia.~Ada dua hotel di pantai.
+Não tem ônibus hoje.~Hari ini tidak ada bus.
+= ficar + sifat: menjadi|fn.change.become|Perubahan perasaan, kesehatan, atau keadaan.|S + ficar + kata sifat|Sering dalam bentuk lampau: fiquei, ficou, ficaram.|eu=fiquei; você/ele/ela=ficou; nós=ficamos; vocês/eles=ficaram
+Ela ficou feliz.~Dia menjadi senang.
+Eu fiquei triste com a notícia.~Saya menjadi sedih karena berita itu.
+O céu ficou escuro.~Langit menjadi gelap.
+= ficar em: tetap di, menginap|fn.situation|Tidak pergi ke mana-mana, atau menginap sementara.|S + ficar + em + tempat (+ lamanya)|Untuk tempat tinggal tetap pakai morar.|eu=fico; você/ele/ela=fica; nós=ficamos; rencana=vou ficar
+Hoje eu fico em casa.~Hari ini saya di rumah saja.
+Vou ficar no hotel duas noites.~Saya akan menginap di hotel dua malam.
+Ela ficou no trabalho até tarde.~Dia tetap di tempat kerja sampai larut.
+# 5. Verba Bantu, Refleksif & Perintah
+= conseguir: berhasil, sanggup|fn.ability|Mampu melakukan sesuatu yang perlu usaha.|S + (não) conseguir + infinitivo|Sering dengan não untuk hal yang gagal: Não consigo dormir.|eu=consigo; você/ele/ela=consegue; nós=conseguimos; vocês/eles=conseguem; lampau=consegui, conseguiu
+Eu não consigo abrir a porta.~Saya tidak bisa membuka pintunya.
+Eu consegui terminar o trabalho.~Saya berhasil menyelesaikan pekerjaan itu.
+Você consegue levantar esta caixa?~Kamu sanggup mengangkat kotak ini?
+= saber + infinitivo: bisa (keterampilan)|fn.ability.can|Kepandaian yang dipelajari: berenang, memasak, bahasa.|S + saber + infinitivo|Tidak ada preposisi: *sei de nadar* salah.|eu=sei; você/ele/ela=sabe; nós=sabemos; vocês/eles=sabem
+Você sabe cozinhar?~Kamu bisa memasak?
+Eu não sei dançar.~Saya tidak bisa menari.
+Minha irmã sabe tocar piano.~Kakak saya bisa bermain piano.
+= conhecer: kenal, tahu (tempat)|fn.wordchoice|Mengenal orang, atau pernah ke suatu tempat.|S + conhecer + orang / tempat|Fakta memakai saber: Eu sei o endereço. Tidak diikuti kata kerja.|eu=conheço; você/ele/ela=conhece; nós=conhecemos; vocês/eles=conhecem
+Eu conheço o seu pai.~Saya kenal ayahmu.
+Você conhece Salvador?~Kamu pernah ke Salvador?
+Nós não conhecemos os vizinhos.~Kami tidak kenal tetangga.
 @ A2
 # 6. Kala Lampau & Modus
 = Imperfeito tak teratur: era, tinha, ia, vinha|fn.tense|Bentuk khusus pretérito imperfeito untuk keadaan dan kebiasaan dulu.|ser → era · ter → tinha · ir → ia · vir → vinha · pôr → punha|Hanya ser, ter, vir, dan pôr yang tak teratur; ir memakai ia.|ser=era, éramos, eram; ter=tinha, tínhamos, tinham; ir=ia, íamos, iam; vir=vinha, vinham
@@ -227,10 +260,11 @@ Eu sei que você tem razão.~Saya tahu bahwa kamu benar.
 Se chove, fico em casa.~Kalau hujan, saya di rumah.
 Se você quer, podemos sair.~Kalau kamu mau, kita bisa keluar.
 Se está cansado, descanse.~Kalau lelah, istirahatlah.
-= quando, enquanto: ketika, sementara|fn.time|quando untuk saat kejadian; enquanto untuk dua kegiatan bersamaan.|quando + kalimat · enquanto + kalimat|enquanto biasanya dengan imperfeito atau presente.|saat=quando; bersamaan=enquanto
+= quando: ketika, kalau|fn.time.point|Saat suatu kejadian berlangsung.|quando + kalimat, kalimat|Untuk yang akan datang memakai futuro do subjuntivo: quando você chegar.|kebiasaan=quando chego; lampau=quando cheguei; nanti=quando chegar
 Quando chego em casa, tomo banho.~Ketika tiba di rumah, saya mandi.
-Ela cozinha enquanto eu limpo.~Dia memasak sementara saya bersih-bersih.
-Enquanto esperava, li o jornal.~Sementara menunggu, saya membaca koran.
+Quando tenho tempo, leio.~Ketika punya waktu, saya membaca.
+Eu estava em casa quando ela chegou.~Saya di rumah ketika dia tiba.
+! kunci=quando, enquanto: ketika, sementara
 = por isso, então, como: jadi, karena|fn.cause|Akibat dengan por isso / então / logo; sebab di awal kalimat dengan como.|sebab, + por isso + akibat · Como + sebab, + akibat|porque ditaruh di tengah; como di awal kalimat.|akibat=por isso, então, logo; sebab di awal=como
 Estava doente, por isso não fui.~Saya sakit, jadi tidak pergi.
 Como chovia, ficamos em casa.~Karena hujan, kami di rumah.
@@ -247,3 +281,8 @@ Para que serve isto?~Ini gunanya untuk apa?
 Você é brasileiro, né?~Kamu orang Brasil, kan?
 Que lindo!~Betapa indahnya!
 Está quente hoje, não é?~Hari ini panas, bukan?
+# 9. Kalimat Majemuk
+= enquanto: sementara, sambil|fn.time.simultaneous|Dua kegiatan berlangsung bersamaan.|enquanto + kalimat, kalimat|Biasanya dengan presente atau imperfeito, bukan pretérito perfeito.|kini=enquanto trabalho; lampau=enquanto trabalhava
+Ela cozinha enquanto eu limpo.~Dia memasak sementara saya bersih-bersih.
+Enquanto esperava, li o jornal.~Sementara menunggu, saya membaca koran.
+Enquanto você toma banho, eu faço o café.~Sementara kamu mandi, saya membuat kopi.

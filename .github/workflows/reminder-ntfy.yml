@@ -1,0 +1,34 @@
+# Pengingat harian OPSIONAL lewat ntfy.sh — andal di Android, iPhone, dan desktop,
+# walau Vortaro sedang tidak dibuka. Hanya aktif jika secret NTFY_TOPIC diisi.
+# Panduan: lihat TUTORIAL.md bagian "Pengingat yang andal (ntfy)".
+name: Pengingat harian (ntfy)
+
+on:
+  schedule:
+    - cron: '0 1 * * *'    # 08:00 WIB (UTC+7)
+    - cron: '0 12 * * *'   # 19:00 WIB
+  workflow_dispatch:       # tombol "Run workflow" untuk mencoba
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kirim pengingat
+        env:
+          TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -z "$TOPIC" ]; then echo "NTFY_TOPIC belum diisi, dilewati."; exit 0; fi
+          OWNER="${GITHUB_REPOSITORY%%/*}"; NAME="${GITHUB_REPOSITORY##*/}"
+          # Aplikasi mengirim tanggal WIB ke <topik>-selesai saat kartu hari ini habis -> pengingat terjadwal dilewati.
+          # Tanpa echo & tanpa keluaran curl, supaya log tidak memuat status. Bila pengecekan gagal, pengingat tetap dikirim.
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            TODAY=$(TZ=Asia/Jakarta date +%F)
+            DONE=$(curl -fs --max-time 20 "https://ntfy.sh/${TOPIC}-selesai/json?poll=1&since=all" || true)
+            case "$DONE" in *"\"message\":\"${TODAY}\""*) exit 0 ;; esac
+          fi
+          curl -fsS -o /dev/null \
+            -H "Title: Vortaro - Waktunya hafalan" \
+            -H "Click: https://${OWNER}.github.io/${NAME}/?tab=fc" \
+            -H "Tags: books" \
+            -d "Buka Vortaro dan selesaikan kartu hari ini. Cukup 5 menit saja!" \
+            "https://ntfy.sh/${TOPIC}"

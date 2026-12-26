@@ -108,6 +108,16 @@ Untuk Jerman/Jepang/dst: lihat isi kartu lewat `V.D.G.filter(g=>g[1]==L&&g[2]==l
 - ja N2 dimulai (ja_N2.txt): #0–#39 selesai (あげく…かと思ったら); lanjut #40. Alur hemat: tulis 4 kolom (tanpa romaji) ke berkas mentah, lalu `python3 -I tools/gsb_rom.py mentah.txt` (cutlet) menambah romaji otomatis, tambahkan ke tools/gsb_src/ja_N2.txt. Kunci ja = bentuk persis di kalimat (mis. だけのことはあって, どころではなかった, 悲しげ); hindari 上 ganda untuk kartu «N+上». Setelah ja N2: de B2, en B1+.
 - Status 7.124.16: zh HSK4 dimulai (zh_HSK4.txt): #0–#44 selesai (kata satuan, kata keterangan, preposisi, konjungsi, 似的, 啊, 四字格); lanjut #45. Perintah: `python3 tools/gsb_next.py zh "HSK 4" 15`; cek level `python3 tools/gsb_lvl.py zh_HSK4.txt <baris_awal>` (kata «HSK?» = kata dasar yang tak tercatat, boleh). Jangan memakai «？» di tengah kalimat. Urutan berikutnya (non-Inggris dulu, Inggris DIKERJAKAN BELAKANGAN atas permintaan pengguna): zh HSK4 #45+ → zh HSK5 → ja N1 → nl C2 → baru en A2/B1/B2/C1/C2. Tes tests/test_tagreport.js kadang acak-gagal («sisanya belum masuk: 72»); jalankan ulang bila hanya itu yang gagal.
 
+### ATURAN WAJIB: SATU KARTU = SATU MAKNA (keputusan pemilik, 9.15.0)
+- Satu kartu grammar hanya menjelaskan SATU konsep: satu makna dalam satu konteks. Bentuk yang sama dengan arti Indonesia berbeda («에» = ke / pada) = kartu berbeda. Dua bentuk dengan fungsi berbeda (sebelum / sesudah, boleh / tidak boleh) = kartu berbeda.
+- Tanda harus dipecah: judul atau artinya memakai «dan», «;», atau koma antar-arti; kotak bentuk berisi arti berbeda; terang di arti Indonesia berbeda-beda; satu aturan hanya berlaku untuk sebagian kalimat.
+- TIDAK dipecah: variasi bentuk dari makna yang sama (이/가, 와/과, akhiran orang, bentuk lampau), sinonim yang bisa saling ganti (надо/нужно), dan kartu yang memang membandingkan dua hal (ser atau estar?). Kartu pembanding hanya boleh ada bila tiap bentuk sudah punya kartunya sendiri.
+- Judul = pola + satu arti: «에: ke (tujuan)». Kasus khusus menyebut kartu tetangganya supaya tidak tertukar.
+- Tiap kartu hasil pecahan: 3 contoh + 15 kalimat, semuanya dengan makna kartu itu, dua warna, tanpa kalimat ganda di bahasa yang sama.
+- Kartu lama tetap ada dengan ID lama dan makna pertama; makna lain menjadi kartu baru di AKHIR level (progres pengguna aman).
+- Jangan menyalin arti, catatan, atau kalimat dari situs lain. Daftar pola boleh dipakai sebagai acuan; penjelasan dan kalimat ditulis sendiri dalam bahasa Indonesia, tanpa terjemahan Inggris.
+Cara memecah dan daftar sisa: `pecah-makna-grammar.md`.
+
 ### Aturan isi (dari prompt pengguna, berlaku untuk semua bahasa)
 1. PRIORITAS TERTINGGI: kalimat NATURAL (benar-benar diucapkan penutur asli, kolokasi wajar, bukan terjemahan harfiah). Lebih baik < 15 kalimat natural daripada ada yang janggal; kartu boleh punya <15 (catat di CHANGELOG/prompt kartu mana).
 2. Tiap kalimat memuat grammar kartu itu; berdiri sendiri (tanpa kata ganti merujuk kalimat lain); urut pendek → panjang; bervariasi (subjek, kosakata, situasi, jenis kalimat); tak ada dua kalimat hampir sama; panjang sedang (zh/ja ±8–35 aksara, lain ±6–20 kata; minimal 5 aksara zh agar lolos soal rumpang).

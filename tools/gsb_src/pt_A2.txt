@@ -321,20 +321,20 @@ Se você sai cedo, chega a tempo. | Kalau kamu berangkat pagi, kamu sampai tepat
 Se tenho tempo, leio um livro. | Kalau ada waktu, saya membaca buku. | Se | Kalau // ada |  | Se // tenho
 #20 [2warna]
 Quando era criança, tinha medo do escuro. | Ketika masih kecil, saya takut gelap. | Quando | Ketika // masih |  | Quando // era
-Não fale enquanto come. | Jangan berbicara sambil makan. | enquanto | sambil // makan |  | enquanto // come
 Me avise quando o ônibus chegar. | Beri tahu saya ketika busnya tiba. | quando | ketika // tiba |  | quando // chegar
-Enquanto o bebê dorme, eu trabalho. | Sementara bayi tidur, saya bekerja. | Enquanto | Sementara // tidur |  | Enquanto // dorme
 Fiquei feliz quando você ligou. | Saya senang ketika kamu menelepon. | quando | ketika // menelepon |  | quando // ligou
-Ouço música enquanto corro. | Saya mendengarkan musik sambil berlari. | enquanto | sambil // berlari |  | enquanto // corro
 Quando viajo, tiro muitas fotos. | Ketika bepergian, saya banyak memotret. | Quando | Ketika // bepergian |  | Quando // viajo
-Eles conversavam enquanto nós jogávamos. | Mereka mengobrol sementara kami bermain. | enquanto | sementara // bermain |  | enquanto // jogávamos
 Choveu quando saímos do teatro. | Hujan turun ketika kami keluar dari teater. | quando | ketika // keluar |  | quando // saímos
-Enquanto estudo, bebo chá. | Sambil belajar, saya minum teh. | Enquanto | Sambil // belajar |  | Enquanto // estudo
 Quando terminou o jogo, fomos embora. | Ketika pertandingan selesai, kami pergi. | Quando | Ketika // selesai |  | Quando // terminou
-Minha mãe canta enquanto cozinha. | Ibu bernyanyi sambil memasak. | enquanto | sambil // memasak |  | enquanto // cozinha
 Quando ele entrou, todos riram. | Ketika dia masuk, semua tertawa. | Quando | Ketika // masuk |  | Quando // entrou
-Enquanto morava em Lisboa, aprendi a cozinhar. | Selama tinggal di Lisbon, saya belajar memasak. | Enquanto | Selama // tinggal |  | Enquanto // morava
 Eu acordo quando o sol nasce. | Saya bangun ketika matahari terbit. | quando | ketika // terbit |  | quando // nasce
+Quando ouvi o barulho, acordei. | Ketika mendengar suara itu, saya bangun. | Quando | Ketika // mendengar |  | Quando // ouvi
+Ele aprendeu a ler quando tinha quatro anos. | Dia belajar membaca ketika berumur empat tahun. | quando | ketika // berumur |  | quando // tinha
+Quando chove, ficamos em casa. | Ketika hujan, kami di rumah saja. | Quando | Ketika // hujan |  | Quando // chove
+A luz acabou quando nós jantávamos. | Listrik padam ketika kami makan malam. | quando | ketika // makan malam |  | quando // jantávamos
+Sorria quando tirar a foto. | Tersenyumlah ketika difoto. | quando | ketika // difoto |  | quando // tirar
+Quando a aula começa, todos ficam quietos. | Ketika pelajaran mulai, semua diam. | Quando | Ketika // mulai |  | Quando // começa
+Ela sempre me abraça quando me vê. | Dia selalu memeluk saya ketika melihat saya. | quando | ketika // melihat |  | quando // vê
 #21 [2warna]
 Não tenho carro, por isso ando de ônibus. | Saya tidak punya mobil, jadi naik bus. | por isso | jadi // naik |  | por isso // ando
 Como estava cansado, dormi cedo. | Karena lelah, saya tidur cepat. | Como | Karena // lelah |  | Como // estava
@@ -399,3 +399,19 @@ Nós já nos conhecemos, não é? | Kita sudah saling kenal, bukan? | não é | 
 Que cachorro bonitinho! | Anjingnya lucu sekali! | Que | sekali // Anjingnya |  | Que // cachorro
 Hoje é sexta, né? | Hari ini Jumat, kan? | né | kan // Jumat |  | né // sexta
 Que bom ver você! | Senang sekali bertemu kamu! | Que | sekali // Senang |  | Que // bom
+#25 [2warna]
+Não fale enquanto come. | Jangan berbicara sambil makan. | enquanto | sambil // makan |  | enquanto // come
+Enquanto o bebê dorme, eu trabalho. | Sementara bayi tidur, saya bekerja. | Enquanto | Sementara // tidur |  | Enquanto // dorme
+Ouço música enquanto corro. | Saya mendengarkan musik sambil berlari. | enquanto | sambil // berlari |  | enquanto // corro
+Eles conversavam enquanto nós jogávamos. | Mereka mengobrol sementara kami bermain. | enquanto | sementara // bermain |  | enquanto // jogávamos
+Enquanto estudo, bebo chá. | Sambil belajar, saya minum teh. | Enquanto | Sambil // belajar |  | Enquanto // estudo
+Minha mãe canta enquanto cozinha. | Ibu bernyanyi sambil memasak. | enquanto | sambil // memasak |  | enquanto // cozinha
+Enquanto morava em Lisboa, aprendi a cozinhar. | Selama tinggal di Lisbon, saya belajar memasak. | Enquanto | Selama // tinggal |  | Enquanto // morava
+Não use o celular enquanto dirige. | Jangan memakai ponsel sambil menyetir. | enquanto | sambil // menyetir |  | enquanto // dirige
+Enquanto chovia, jogamos cartas. | Sementara hujan, kami bermain kartu. | Enquanto | Sementara // hujan |  | Enquanto // chovia
+Ele assobia enquanto trabalha. | Dia bersiul sambil bekerja. | enquanto | sambil // bekerja |  | enquanto // trabalha
+Enquanto a sopa cozinha, arrumo a mesa. | Sementara sup dimasak, saya menata meja. | Enquanto | Sementara // dimasak |  | Enquanto // cozinha
+Eu descansava enquanto eles nadavam. | Saya beristirahat sementara mereka berenang. | enquanto | sementara // berenang |  | enquanto // nadavam
+Ela toma café enquanto lê as notícias. | Dia minum kopi sambil membaca berita. | enquanto | sambil // membaca |  | enquanto // lê
+Enquanto esperamos, vamos tomar um suco. | Sambil menunggu, ayo kita minum jus. | Enquanto | Sambil // menunggu |  | Enquanto // esperamos
+O cachorro late enquanto nós dormimos. | Anjingnya menggonggong sementara kami tidur. | enquanto | sementara // tidur |  | enquanto // dormimos

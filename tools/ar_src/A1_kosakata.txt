@@ -1,98 +1,98 @@
 # Draf kosakata Arab MSA A1 (CEFR), 863 konsep. Belum diverifikasi penutur asli.
 # Kolom: kunci konsep|kata|contoh|arti (arti contoh)|clue|latin kata|latin contoh   (romanisasi otomatis)
-V:mencintai|أَحَبَّ|أُحِبُّ عَائِلَتِي.|Saya mencintai keluarga saya.|أَحَبَّ = mencintai; أَحَبَّ = cinta|aḥabba|uḥibbu ʿāʾilatī.
+V:mencintai|أَحَبَّ|أُحِبُّ عَائِلَتِي.|Saya mencintai keluarga saya.|Untuk orang maupun hal yang disukai. Kata bendanya: حُبّ.|aḥabba|uḥibbu ʿāʾilatī.
 O:delapan|ثَمَانِيَة|عِنْدِي ثَمَانِي تُفَّاحَاتٍ.|Saya punya delapan apel.||thamāniya|ʿindī thamānī tuffāḥāt.
 N:ayah|أَب|أَبِي يَعْمَلُ فِي البَنْكِ.|Ayah saya bekerja di bank.||ab|abī yaʿmalu fī al-bank.
 A:putih|أَبْيَض|عَلَى الطَّاوِلَةِ فِنْجَانٌ أَبْيَضُ.|Di meja ada cangkir putih.||abyaḍ|ʿalā aṭ-ṭāwilati finjānun abyaḍ.
 O:seratus|مِئَة|فِي المَدْرَسَةِ مِئَةُ طَالِبٍ.|Di sekolah ada seratus murid.||miʾa|fī al-madrasati miʾatu ṭālib.
 N:kelas|صَفّ|فِي صَفِّنَا عِشْرُونَ طَالِبًا.|Di kelas kami ada dua puluh murid.||ṣaff|fī ṣaffinā ʿishrūna ṭāliban.
-O:setengah|نِصْف|أَكَلْتُ نِصْفَ تُفَّاحَةٍ.|Saya makan setengah apel.||niṣf|akaltu niṣfa tuffāḥa.
+O:setengah|نِصْف|أَكَلْتُ نِصْفَ تُفَّاحَةٍ.|Saya makan setengah apel.|Di depan benda: نِصْفُ سَاعَةٍ = setengah jam.|niṣf|akaltu niṣfa tuffāḥa.
 V:membantu|سَاعَدَ|أُسَاعِدُ صَدِيقِي.|Saya membantu teman saya.||sāʿada|usāʿidu ṣadīqī.
 N:tas|حَقِيبَة|حَقِيبَتِي ثَقِيلَةٌ جِدًّا.|Tas saya sangat berat.||ḥaqība|ḥaqībatī thaqīlatun jiddan.
-N:gelas|كُوب|كُوبَ مَاءٍ، مِنْ فَضْلِكَ.|Segelas air, tolong.||kūb|kūba māʾ, min faḍlik.
+N:gelas|كُوب|كُوبَ مَاءٍ، مِنْ فَضْلِكَ.|Segelas air, tolong.|Untuk «cangkir»: فِنْجَان.|kūb|kūba māʾ, min faḍlik.
 N:utara|شَمَال|مَدِينَتُنَا فِي الشَّمَالِ.|Kota kami di utara.||shamāl|madīnatunā fī ash-shamāl.
 A:salah|خَطَأ|هَذَا الجَوَابُ خَطَأٌ.|Jawaban ini salah.||khaṭaʾ|hādhā al-jawābu khaṭaʾ.
 O:sama-sama|عَفْوًا|شُكْرًا. عَفْوًا.|Terima kasih. Sama-sama.||ʿafwan|shukran. ʿafwan.
-O:tidak|لَا|لَا، لَسْتُ طَالِبًا.|Tidak, saya bukan mahasiswa.||lā|lā, lastu ṭāliban.
+O:tidak|لَا|لَا، لَسْتُ طَالِبًا.|Tidak, saya bukan mahasiswa.|Tidak, untuk masa kini. Masa lampau: لَمْ atau مَا. Bukan: لَيْسَ.|lā|lā, lastu ṭāliban.
 N:hidangan|طَبَق|هَذَا الطَّبَقُ لَذِيذٌ جِدًّا.|Masakan ini sangat enak.||ṭabaq|hādhā aṭ-ṭabaqu ladhīdhun jiddan.
 N:teh|شَاي|أَشْرَبُ شَايًا سَاخِنًا.|Saya minum teh panas.||shāy|ashrabu shāyan sākhinan.
-A:kurang|سَيِّئ|الجَوُّ سَيِّئٌ اليَوْمَ.|Hari ini cuacanya buruk.||sayyiʾ|al-jawwu sayyiʾun al-yawm.
-O:sering|كَثِيرًا|أُشَاهِدُ الأَفْلَامَ كَثِيرًا.|Saya sering menonton film.||kathīran|ushāhidu al-aflāma kathīran.
+A:kurang|سَيِّئ|الجَوُّ سَيِّئٌ اليَوْمَ.|Hari ini cuacanya buruk.|Kata sifat: buruk. Jumlah kurang: أَقَلّ.|sayyiʾ|al-jawwu sayyiʾun al-yawm.
+O:sering|كَثِيرًا|أُشَاهِدُ الأَفْلَامَ كَثِيرًا.|Saya sering menonton film.|Kata keterangan: sering, banyak. Kata sifat «berulang»: مُتَكَرِّر.|kathīran|ushāhidu al-aflāma kathīran.
 V:makan|أَكَلَ|نَأْكُلُ فِي السَّاعَةِ السَّابِعَةِ.|Kami makan jam tujuh.||akala|naʾkulu fī as-sāʿati as-sābiʿa.
 V:keluar|خَرَجَ|أَخْرُجُ مِنَ البَيْتِ فِي الثَّامِنَةِ.|Saya keluar rumah jam delapan.||kharaja|akhruju mina al-bayti fī ath-thāmina.
 V:memakai|لَبِسَ|أَلْبَسُ قَمِيصًا جَدِيدًا.|Saya memakai kemeja baru.||labisa|albasu qamīṣan jadīdan.
 O:dari|مِنْ|أَنَا مِنْ إِنْدُونِيسِيَا.|Saya datang dari Indonesia.||min|anā min indūnīsiyā.
 V:menelepon|اِتَّصَلَ|فِي المَسَاءِ أَتَّصِلُ بِأُمِّي.|Malam hari saya menelepon Ibu.||ittaṣala|fī al-masāʾi attaṣilu biʾummī.
-V:membuka|فَتَحَ|اِفْتَحِ النَّافِذَةَ، مِنْ فَضْلِكَ.|Tolong buka jendelanya.||fataḥa|iftaḥi an-nāfidha, min faḍlik.
-A:besar|كَبِير|هَذَا البَيْتُ كَبِيرٌ جِدًّا.|Rumah ini sangat besar.||kabīr|hādhā al-baytu kabīrun jiddan.
+V:membuka|فَتَحَ|اِفْتَحِ النَّافِذَةَ، مِنْ فَضْلِكَ.|Tolong buka jendelanya.|Untuk «menyalakan hp/komp»: شَغَّلَ.|fataḥa|iftaḥi an-nāfidha, min faḍlik.
+A:besar|كَبِير|هَذَا البَيْتُ كَبِيرٌ جِدًّا.|Rumah ini sangat besar.|Besar; untuk orang juga berarti tua. Lawan: صَغِير.|kabīr|hādhā al-baytu kabīrun jiddan.
 N:universitas|جَامِعَة|أُخْتِي الكَبِيرَةُ تَدْرُسُ فِي الجَامِعَةِ.|Kakak perempuan saya kuliah di universitas.||jāmiʿa|ukhtī al-kabīratu tadrusu fī al-jāmiʿa.
-V:tiba|وَصَلَ|يَصِلُ القِطَارُ فِي الخَامِسَةِ.|Kereta tiba jam lima.||waṣala|yaṣilu al-qiṭāru fī al-khāmisa.
+V:tiba|وَصَلَ|يَصِلُ القِطَارُ فِي الخَامِسَةِ.|Kereta tiba jam lima.|Untuk «sampai»: حَتَّى.|waṣala|yaṣilu al-qiṭāru fī al-khāmisa.
 V:menunggu|اِنْتَظَرَ|أَنْتَظِرُ الحَافِلَةَ.|Saya menunggu bus.||intaẓara|antaẓiru al-ḥāfila.
-N:tempat|مَكَان|هَذَا مَكَانٌ هَادِئٌ.|Ini tempat yang tenang.||makān|hādhā makānun hādiʾ.
+N:tempat|مَكَان|هَذَا مَكَانٌ هَادِئٌ.|Ini tempat yang tenang.|Untuk «daerah»: مِنْطَقَة.|makān|hādhā makānun hādiʾ.
 N:peta|خَرِيطَة|أَنْظُرُ إِلَى الخَرِيطَةِ.|Saya melihat peta.||kharīṭa|anẓuru ilā al-kharīṭa.
 N:telepon|هَاتِف|أَيْنَ هَاتِفِي؟|Di mana telepon saya?||hātif|ayna hātifī?
 N:komputer|حَاسُوب|أَعْمَلُ عَلَى الحَاسُوبِ.|Saya bekerja di komputer.||ḥāsūb|aʿmalu ʿalā al-ḥāsūb.
 N:televisi|تِلْفَاز|فِي المَسَاءِ نُشَاهِدُ التِّلْفَازَ.|Malam hari kami menonton TV.||tilfāz|fī al-masāʾi nushāhidu at-tilfāz.
-N:film|فِيلْم|هَذَا الفِيلْمُ جَيِّدٌ جِدًّا.|Film ini sangat bagus.||fīlm|hādhā al-fīlmu jayyidun jiddan.
+N:film|فِيلْم|هَذَا الفِيلْمُ جَيِّدٌ جِدًّا.|Film ini sangat bagus.|Untuk «bioskop tempat»: سِينَمَا.|fīlm|hādhā al-fīlmu jayyidun jiddan.
 N:bioskop|سِينَمَا|لِنَلْتَقِ أَمَامَ السِّينَمَا.|Ayo bertemu di depan bioskop.||sīnamā|linaltaqi amāma as-sīnamā.
 O:semua|كُلّ|وَصَلَ كُلُّ الطُّلَّابِ.|Semua murid sudah datang.||kull|waṣala kullu aṭ-ṭullāb.
-V:membaca|قَرَأَ|أَقْرَأُ كِتَابًا.|Saya membaca buku.||qaraʾa|aqraʾu kitāban.
-A:benar|صَحِيح|جَوَابُكَ صَحِيحٌ.|Jawaban Anda benar.||ṣaḥīḥ|jawābuka ṣaḥīḥ.
-O:maaf|آسِف|آسِف، تَأَخَّرْتُ.|Maaf, saya terlambat.|آسِف = maaf; آسِف = maaf|ʾāsif|ʾāsif, taʾakhkhart.
+V:membaca|قَرَأَ|أَقْرَأُ كِتَابًا.|Saya membaca buku.|Untuk «belajar»: دَرَسَ.|qaraʾa|aqraʾu kitāban.
+A:benar|صَحِيح|جَوَابُكَ صَحِيحٌ.|Jawaban Anda benar.|Untuk «tepat»: بِالضَّبْطِ.|ṣaḥīḥ|jawābuka ṣaḥīḥ.
+O:maaf|آسِف|آسِف، تَأَخَّرْتُ.|Maaf, saya terlambat.|Diucapkan laki-laki. Perempuan: آسِفَة.|ʾāsif|ʾāsif, taʾakhkhart.
 O:berapa|كَمْ|كَمْ أَخًا لَكَ؟|Berapa saudaramu?||kam|kam akhan lak?
 N:anak laki-laki|اِبْن|اِبْنِي عُمْرُهُ خَمْسُ سَنَوَاتٍ.|Anak laki-laki saya lima tahun.||ibn|ibnī ʿumruhu khamsu sanawāt.
 O:dua|اِثْنَان|لِي أَخَوَانِ اثْنَانِ.|Saya punya dua saudara.||ithnān|lī akhawāni athnān.
-N:nasi|أَرُزّ|أَكَلْنَا الأَرُزَّ لَيْلَةَ أَمْسِ.|Malam tadi kami makan nasi.||aruzz|akalnā al-aruzza laylata ams.
-N:restoran|مَطْعَم|هَذَا المَطْعَمُ رَخِيصٌ.|Rumah makan ini murah.||maṭʿam|hādhā al-maṭʿamu rakhīṣ.
+N:nasi|أَرُزّ|أَكَلْنَا الأَرُزَّ لَيْلَةَ أَمْسِ.|Malam tadi kami makan nasi.|Untuk «makanan»: طَعَام; «hidangan»: طَبَق.|aruzz|akalnā al-aruzza laylata ams.
+N:restoran|مَطْعَم|هَذَا المَطْعَمُ رَخِيصٌ.|Rumah makan ini murah.|Untuk «hotel»: فُنْدُق.|maṭʿam|hādhā al-maṭʿamu rakhīṣ.
 N:kamar|غُرْفَة|غُرْفَتِي صَغِيرَةٌ.|Kamar saya kecil.||ghurfa|ghurfatī ṣaghīra.
-N:rumah|بَيْت|أَنَا فِي البَيْتِ فِي عُطْلَةِ الأُسْبُوعِ.|Akhir pekan saya di rumah.||bayt|anā fī al-bayti fī ʿuṭlati al-usbūʿ.
-V:menaruh|وَضَعَ|أَضَعُ الكِتَابَ عَلَى الطَّاوِلَةِ.|Saya meletakkan buku di meja.||waḍaʿa|aḍaʿu al-kitāba ʿalā aṭ-ṭāwila.
+N:rumah|بَيْت|أَنَا فِي البَيْتِ فِي عُطْلَةِ الأُسْبُوعِ.|Akhir pekan saya di rumah.|Rumah. Apartemen: شَقَّة.|bayt|anā fī al-bayti fī ʿuṭlati al-usbūʿ.
+V:menaruh|وَضَعَ|أَضَعُ الكِتَابَ عَلَى الطَّاوِلَةِ.|Saya meletakkan buku di meja.|Untuk «meletakkan»: تَرَكَ.|waḍaʿa|aḍaʿu al-kitāba ʿalā aṭ-ṭāwila.
 V:terbang|طَارَ|تَطِيرُ الطُّيُورُ فِي السَّمَاءِ.|Burung-burung terbang di langit.||ṭāra|taṭīru aṭ-ṭuyūru fī as-samāʾ.
 O:sangat|جِدًّا|الجَوُّ جَمِيلٌ جِدًّا.|Cuacanya sangat bagus.||jiddan|al-jawwu jamīlun jiddan.
 N:menit|دَقِيقَة|اِنْتَظِرْ خَمْسَ دَقَائِقَ.|Tunggu lima menit.||daqīqa|intaẓir khamsa daqāʾiq.
-N:angin|رِيح|الرِّيحُ قَوِيَّةٌ اليَوْمَ.|Hari ini anginnya kencang.||rīḥ|ar-rīḥu qawiyyatun al-yawm.
+N:angin|رِيح|الرِّيحُ قَوِيَّةٌ اليَوْمَ.|Hari ini anginnya kencang.|Feminin walau tanpa ة.|rīḥ|ar-rīḥu qawiyyatun al-yawm.
 A:bersih|نَظِيف|الغُرْفَةُ نَظِيفَةٌ جِدًّا.|Kamarnya sangat bersih.||naẓīf|al-ghurfatu naẓīfatun jiddan.
 V:melakukan|فَعَلَ|مَاذَا تَفْعَلُ؟|Kamu sedang apa?||faʿala|mādhā tafʿal?
 A:tinggi|عَالٍ|هَذَا الجَبَلُ عَالٍ جِدًّا.|Gunung ini sangat tinggi.||ʿāl|hādhā al-jabalu ʿālin jiddan.
 N:lagu|أُغْنِيَة|أُحِبُّ هَذِهِ الأُغْنِيَةَ.|Saya suka lagu ini.||ughniya|uḥibbu hādhihi al-ughniya.
 V:memberi|أَعْطَى|أُعْطِي صَدِيقِي كِتَابًا.|Saya memberi teman sebuah buku.||aʿṭā|uʿṭī ṣadīqī kitāban.
-O:dengan|مَعَ|جِئْتُ مَعَ صَدِيقِي.|Saya datang bersama teman.||maʿa|jiʾtu maʿa ṣadīqī.
-N:pekerjaan|عَمَل|عِنْدِي عَمَلٌ كَثِيرٌ اليَوْمَ.|Hari ini pekerjaan saya banyak.||ʿamal|ʿindī ʿamalun kathīrun al-yawm.
-V:menutup|أَغْلَقَ|أَغْلِقِ البَابَ.|Tutuplah pintunya.||aghlaqa|aghliqi al-bāb.
-A:mahal|غَالٍ|هَذِهِ السَّاعَةُ غَالِيَةٌ جِدًّا.|Jam ini sangat mahal.||ghāl|hādhihi as-sāʿatu ghāliyatun jiddan.
+O:dengan|مَعَ|جِئْتُ مَعَ صَدِيقِي.|Saya datang bersama teman.|Untuk «dan»: وَ.|maʿa|jiʾtu maʿa ṣadīqī.
+N:pekerjaan|عَمَل|عِنْدِي عَمَلٌ كَثِيرٌ اليَوْمَ.|Hari ini pekerjaan saya banyak.|Pekerjaan atau tindakan. Kata kerjanya: عَمِلَ.|ʿamal|ʿindī ʿamalun kathīrun al-yawm.
+V:menutup|أَغْلَقَ|أَغْلِقِ البَابَ.|Tutuplah pintunya.|Untuk «mematikan hp/komp»: أَطْفَأَ.|aghlaqa|aghliqi al-bāb.
+A:mahal|غَالٍ|هَذِهِ السَّاعَةُ غَالِيَةٌ جِدًّا.|Jam ini sangat mahal.|Untuk «berharga»: ثَمِين.|ghāl|hādhihi as-sāʿatu ghāliyatun jiddan.
 N:negara|بَلَد|مِنْ أَيِّ بَلَدٍ أَنْتَ؟|Anda dari negara mana?||balad|min ayyi baladin ant?
-O:masih|مَا زَالَ|مَا زَالَ نَائِمًا.|Dia masih tidur.||mā zāl|mā zāla nāʾiman.
+O:masih|مَا زَالَ|مَا زَالَ نَائِمًا.|Dia masih tidur.|Untuk «juga»: أَيْضًا.|mā zāl|mā zāla nāʾiman.
 N:anak|طِفْل|الطِّفْلُ يَلْعَبُ فِي الحَدِيقَةِ.|Anak itu bermain di taman.||ṭifl|aṭ-ṭiflu yalʿabu fī al-ḥadīqa.
-A:baik|جَيِّد|هَذَا كِتَابٌ جَيِّدٌ جِدًّا.|Ini buku yang sangat bagus.||jayyid|hādhā kitābun jayyidun jiddan.
-A:enak|لَذِيذ|الحَسَاءُ لَذِيذٌ جِدًّا.|Supnya sangat enak.||ladhīdh|al-ḥasāʾu ladhīdhun jiddan.
-N:nomor|رَقْم|مَا رَقْمُ هَاتِفِكَ؟|Berapa nomor telepon Anda?||raqm|mā raqmu hātifik?
+A:baik|جَيِّد|هَذَا كِتَابٌ جَيِّدٌ جِدًّا.|Ini buku yang sangat bagus.|Kata sifat: bagus. Kata keterangan: جَيِّدًا.|jayyid|hādhā kitābun jayyidun jiddan.
+A:enak|لَذِيذ|الحَسَاءُ لَذِيذٌ جِدًّا.|Supnya sangat enak.|Untuk «lezat»: شَهِيّ.|ladhīdh|al-ḥasāʾu ladhīdhun jiddan.
+N:nomor|رَقْم|مَا رَقْمُ هَاتِفِكَ؟|Berapa nomor telepon Anda?|Untuk «tanggal»: تَارِيخ.|raqm|mā raqmu hātifik?
 V:minum|شَرِبَ|أَشْرَبُ مَاءً كَثِيرًا.|Saya minum banyak air.||shariba|ashrabu māʾan kathīran.
-O:dan|وَ|أَنَا أَقْرَأُ وَأَكْتُبُ.|Saya membaca dan menulis.||wa|anā aqraʾu waʾaktub.
+O:dan|وَ|أَنَا أَقْرَأُ وَأَكْتُبُ.|Saya membaca dan menulis.|Untuk «bersama»: مَعًا.|wa|anā aqraʾu waʾaktub.
 N:bunga|زَهْرَة|هَذِهِ الزَّهْرَةُ جَمِيلَةٌ جِدًّا.|Bunga ini sangat cantik.||zahra|hādhihi az-zahratu jamīlatun jiddan.
 N:kata|كَلِمَة|لَا أَعْرِفُ هَذِهِ الكَلِمَةَ.|Saya tidak tahu kata ini.||kalima|lā aʿrifu hādhihi al-kalima.
-V:kembali|رَجَعَ|أَرْجِعُ إِلَى البَيْتِ مَسَاءً.|Malam hari saya pulang.||rajaʿa|arjiʿu ilā al-bayti masāʾan.
-V:menjawab|أَجَابَ|أُجِيبُ عَنِ السُّؤَالِ.|Saya menjawab pertanyaan.||ajāba|ujību ʿani as-suʾāl.
-V:bisa|اِسْتَطَاعَ|أَسْتَطِيعُ أَنْ أُسَاعِدَكَ.|Saya bisa membantumu.||istaṭāʿa|astaṭīʿu an usāʿidak.
+V:kembali|رَجَعَ|أَرْجِعُ إِلَى البَيْتِ مَسَاءً.|Malam hari saya pulang.|Untuk «pulang»: عَادَ.|rajaʿa|arjiʿu ilā al-bayti masāʾan.
+V:menjawab|أَجَابَ|أُجِيبُ عَنِ السُّؤَالِ.|Saya menjawab pertanyaan.|Untuk «jawaban»: رَدّ.|ajāba|ujību ʿani as-suʾāl.
+V:bisa|اِسْتَطَاعَ|أَسْتَطِيعُ أَنْ أُسَاعِدَكَ.|Saya bisa membantumu.|Untuk «akan»: سَوْفَ.|istaṭāʿa|astaṭīʿu an usāʿidak.
 N:bandara|مَطَار|نَذْهَبُ إِلَى المَطَارِ بِسَيَّارَةِ الأُجْرَةِ.|Kami pergi ke bandara naik taksi.||maṭār|nadhhabu ilā al-maṭāri bisayyārati al-ujra.
 N:telur|بَيْضَة|آكُلُ بَيْضَةً فِي الفَطُورِ.|Saya makan telur saat sarapan.||bayḍa|ʾākulu bayḍatan fī al-faṭūr.
 V:ingat|تَذَكَّرَ|أَتَذَكَّرُ هَذَا الِاسْمَ.|Saya ingat nama ini.||tadhakkara|atadhakkaru hādhā al-ism.
-V:melihat|رَأَى|أَرَى البَحْرَ.|Saya melihat laut.||raʾā|arā al-baḥr.
-V:mengajar|عَلَّمَ|أُمِّي تُعَلِّمُ اللُّغَةَ الإِنْجِلِيزِيَّةَ.|Ibu saya mengajar bahasa Inggris.||ʿallama|ummī tuʿallimu al-lughata al-injilīziyya.
+V:melihat|رَأَى|أَرَى البَحْرَ.|Saya melihat laut.|Melihat. Menonton: شَاهَدَ.|raʾā|arā al-baḥr.
+V:mengajar|عَلَّمَ|أُمِّي تُعَلِّمُ اللُّغَةَ الإِنْجِلِيزِيَّةَ.|Ibu saya mengajar bahasa Inggris.|Untuk «melatih»: دَرَّبَ.|ʿallama|ummī tuʿallimu al-lughata al-injilīziyya.
 V:masuk|دَخَلَ|يَدْخُلُ المُعَلِّمُ الصَّفَّ.|Guru masuk ke kelas.||dakhala|yadkhulu al-muʿallimu aṣ-ṣaff.
 O:sembilan|تِسْعَة|السَّاعَةُ الآنَ التَّاسِعَةُ.|Sekarang jam sembilan.||tisʿa|as-sāʿatu al-ʾāna at-tāsiʿa.
-V:merasa|فَكَّرَ|أُفَكِّرُ فِيكَ.|Saya memikirkanmu.||fakkara|ufakkiru fīk.
+V:merasa|فَكَّرَ|أُفَكِّرُ فِيكَ.|Saya memikirkanmu.|Untuk «berpikir»: تَأَمَّلَ; «menurut»: حَسَبَ.|fakkara|ufakkiru fīk.
 N:ujian|اِمْتِحَان|عِنْدِي اِمْتِحَانٌ غَدًا.|Besok saya ada ujian.||imtiḥān|ʿindī imtiḥānun ghadan.
 N:pelajaran|دَرْس|يَبْدَأُ الدَّرْسُ فِي الثَّامِنَةِ.|Pelajaran mulai jam delapan.||dars|yabdaʾu ad-darsu fī ath-thāmina.
 N:mulut|فَم|اِفْتَحْ فَمَكَ.|Bukalah mulut Anda.||fam|iftaḥ famak.
-A:cepat|سَرِيع|هُوَ سَرِيعُ الكَلَامِ جِدًّا.|Dia berbicara sangat cepat.||sarīʿ|huwa sarīʿu al-kalāmi jiddan.
+A:cepat|سَرِيع|هُوَ سَرِيعُ الكَلَامِ جِدًّا.|Dia berbicara sangat cepat.|Untuk «segera»: حَالًا.|sarīʿ|huwa sarīʿu al-kalāmi jiddan.
 V:datang|جَاءَ|يَجِيءُ صَدِيقِي إِلَى بَيْتِنَا.|Teman saya datang ke rumah kami.||jāʾa|yajīʾu ṣadīqī ilā baytinā.
 A:tua|مُسِنّ|رَجُلٌ مُسِنٌّ جَالِسٌ.|Seorang pria tua sedang duduk.||musinn|rajulun musinnun jālis.
 N:guru|مُعَلِّم|مُعَلِّمُنَا طَيِّبٌ جِدًّا.|Guru kami sangat baik.||muʿallim|muʿallimunā ṭayyibun jiddan.
-A:lelah|مُتْعَب|أَنَا مُتْعَبٌ جِدًّا اليَوْمَ.|Hari ini saya sangat lelah.||mutʿab|anā mutʿabun jiddan al-yawm.
+A:lelah|مُتْعَب|أَنَا مُتْعَبٌ جِدًّا اليَوْمَ.|Hari ini saya sangat lelah.|Untuk «capek»: تَعْبَان.|mutʿab|anā mutʿabun jiddan al-yawm.
 A:dingin|بَارِد|الجَوُّ بَارِدٌ فِي الشِّتَاءِ.|Musim dingin udaranya dingin.||bārid|al-jawwu bāridun fī ash-shitāʾ.
 O:nol|صِفْر|دَرَجَةُ الحَرَارَةِ صِفْر.|Suhunya nol derajat.||ṣifr|darajatu al-ḥarārati ṣifr.
 O:enam|سِتَّة|فِي الغُرْفَةِ سِتَّةُ كَرَاسِيَّ.|Di kamar ada enam kursi.||sitta|fī al-ghurfati sittatu karāsiyy.
-N:lantai|طَابَق|نَسْكُنُ فِي الطَّابَقِ الثَّالِثِ.|Kami tinggal di lantai tiga.||ṭābaq|naskunu fī aṭ-ṭābaqi ath-thālith.
+N:lantai|طَابَق|نَسْكُنُ فِي الطَّابَقِ الثَّالِثِ.|Kami tinggal di lantai tiga.|Untuk «gedung»: عِمَارَة.|ṭābaq|naskunu fī aṭ-ṭābaqi ath-thālith.
 N:jalan|طَرِيق|طَرِيقُ هَذِهِ الحَافِلَةِ طَوِيلٌ.|Rute bus ini panjang.||ṭarīq|ṭarīqu hādhihi al-ḥāfilati ṭawīl.
 N:ibu|أُمّ|أُمِّي طَبِيبَةٌ.|Ibu saya dokter.||umm|ummī ṭabība.
 N:jalan raya|شَارِع|الشَّارِعُ مُزْدَحِمٌ جِدًّا.|Jalan raya sangat ramai.||shāriʿ|ash-shāriʿu muzdaḥimun jiddan.
@@ -101,19 +101,19 @@ V:membeli|اِشْتَرَى|أَشْتَرِي الفَاكِهَةَ مِنَ 
 A:lambat|بَطِيء|الإِنْتَرْنِت بَطِيءٌ جِدًّا.|Internetnya sangat lambat.||baṭīʾ|al-intarnit baṭīʾun jiddan.
 A:sibuk|مَشْغُول|أَنَا مَشْغُولٌ الآنَ.|Sekarang saya sibuk.||mashghūl|anā mashghūlun al-ʾān.
 O:tidak ada apa-apa|لَا بَأْسَ|لَا تَقْلَقْ، لَا بَأْسَ.|Jangan khawatir, tidak ada apa-apa.||lā baʾs|lā taqlaq, lā baʾs.
-N:pintu|بَاب|البَابُ مَفْتُوحٌ.|Pintunya terbuka.||bāb|al-bābu maftūḥ.
+N:pintu|بَاب|أَغْلِقِ البَابَ مِنْ فَضْلِكَ.|Tolong tutup pintunya.|Untuk «gerbang»: بَوَّابَة.|bāb|aghliqi al-bāba min faḍlika.
 N:roti|خُبْز|أَشْتَرِي خُبْزًا طَازَجًا.|Saya membeli roti segar.||khubz|ashtarī khubzan ṭāzajan.
 N:nama|اِسْم|مَا اسْمُكَ؟|Siapa nama Anda?||ism|mā asmuk?
-V:mengambil|أَخَذَ|آخُذُ مِظَلَّتِي.|Saya mengambil payung saya.||akhadha|ʾākhudhu miẓallatī.
+V:mengambil|أَخَذَ|آخُذُ مِظَلَّتِي.|Saya mengambil payung saya.|Untuk «membawa»: حَمَلَ.|akhadha|ʾākhudhu miẓallatī.
 O:itu|إِذَنْ|إِذَنْ، إِلَى الغَدِ.|Kalau begitu, sampai besok.||idhan|idhan, ilā al-ghad.
-O:di sana|هُنَاكَ|بَيْتِي هُنَاكَ.|Rumah saya di sana.|هُنَاكَ = di sana; هُنَاكَ = situ|hunāka|baytī hunāk.
+O:di sana|هُنَاكَ|بَيْتِي هُنَاكَ.|Rumah saya di sana.|Di sana, jauh. Juga berarti «ada»: هُنَاكَ مُشْكِلَةٌ.|hunāka|baytī hunāk.
 N:susu|حَلِيب|أَشْرَبُ كُوبَ حَلِيبٍ.|Saya minum segelas susu.||ḥalīb|ashrabu kūba ḥalīb.
 N:nenek|جَدَّة|جَدَّتِي تَسْكُنُ فِي القَرْيَةِ.|Nenek tinggal di desa.||jadda|jaddatī taskunu fī al-qarya.
 N:pacar laki-laki|حَبِيب|حَبِيبِي طَوِيلٌ.|Pacar laki-laki saya tinggi.||ḥabīb|ḥabībī ṭawīl.
 N:pria|رَجُل|مَنْ هَذَا الرَّجُلُ؟|Siapa pria ini?||rajul|man hādhā ar-rajul?
 N:selatan|جَنُوب|نَذْهَبُ إِلَى الجَنُوبِ فِي الصَّيْفِ.|Musim panas kami ke selatan.||janūb|nadhhabu ilā al-janūbi fī aṣ-ṣayf.
 A:sulit|صَعْب|هَذَا السُّؤَالُ صَعْبٌ جِدًّا.|Soal ini sangat sulit.||ṣaʿb|hādhā as-suʾālu ṣaʿbun jiddan.
-O:kamu|أَنْتَ|أَيْنَ أَنْتَ؟|Kamu di mana?||anta|ayna anta?
+O:kamu|أَنْتَ|أَيْنَ أَنْتَ؟|Kamu di mana?|Untuk laki-laki. Perempuan: أَنْتِ.|anta|ayna anta?
 O:kalian|أَنْتُمْ|هَلْ أَنْتُمْ طُلَّابٌ؟|Apakah kalian mahasiswa?||antum|hal antum ṭullāb?
 N:tahun|سَنَة|سَكَنْتُ هُنَاكَ سَنَةً وَاحِدَةً.|Saya tinggal di sana satu tahun.||sana|sakantu hunāka sanatan wāḥida.
 O:anda|حَضْرَتُكَ|تَشَرَّفْتُ بِمَعْرِفَةِ حَضْرَتِكَ.|Senang berkenalan dengan Anda.||ḥaḍratuk|tasharraftu bimaʿrifati ḥaḍratik.
@@ -124,65 +124,65 @@ V:berlari|رَكَضَ|أَرْكُضُ فِي الحَدِيقَةِ صَبَا
 N:teman|صَدِيق|صَدِيقِي يَسْكُنُ فِي جَاكَرْتَا.|Teman saya tinggal di Jakarta.||ṣadīq|ṣadīqī yaskunu fī jākartā.
 N:tiket|تَذْكَرَة|تَذْكَرَتَيْنِ، مِنْ فَضْلِكَ.|Dua tiket, tolong.||tadhkara|tadhkaratayn, min faḍlik.
 O:tujuh|سَبْعَة|أَسْتَيْقِظُ فِي السَّابِعَةِ.|Saya bangun jam tujuh.||sabʿa|astayqiẓu fī as-sābiʿa.
-V:bangun|اِسْتَيْقَظَ|أَسْتَيْقِظُ مُبَكِّرًا.|Saya bangun awal.||istayqaẓa|astayqiẓu mubakkiran.
+V:bangun|اِسْتَيْقَظَ|أَسْتَيْقِظُ مُبَكِّرًا.|Saya bangun awal.|Untuk «mulai»: بَدَأَ.|istayqaẓa|astayqiẓu mubakkiran.
 N:mobil|سَيَّارَة|سَيَّارَةُ أَبِي سَوْدَاءُ.|Mobil ayah saya hitam.||sayyāra|sayyāratu abī sawdāʾ.
 N:uang|نُقُود|لَيْسَ عِنْدِي نُقُودٌ.|Saya tidak punya uang.||nuqūd|laysa ʿindī nuqūd.
 N:dompet|مِحْفَظَة|ضَاعَتْ مِحْفَظَتِي.|Saya kehilangan dompet.||miḥfaẓa|ḍāʿat miḥfaẓatī.
-V:pergi|ذَهَبَ|أَذْهَبُ إِلَى المَدْرَسَةِ.|Saya pergi ke sekolah.||dhahaba|adhhabu ilā al-madrasa.
-A:panas|حَارّ|الجَوُّ حَارٌّ جِدًّا اليَوْمَ.|Hari ini sangat panas.||ḥārr|al-jawwu ḥārrun jiddan al-yawm.
-N:orang|شَخْص|هُوَ شَخْصٌ طَيِّبٌ.|Dia orang baik.||shakhṣ|huwa shakhṣun ṭayyib.
-N:hari|يَوْم|اليَوْمُ يَوْمٌ جَمِيلٌ.|Hari ini hari yang indah.||yawm|al-yawmu yawmun jamīl.
+V:pergi|ذَهَبَ|أَذْهَبُ إِلَى المَدْرَسَةِ.|Saya pergi ke sekolah.|Kata kerja: pergi, dengan إِلَى. ذَهَب tanpa akhir = emas.|dhahaba|adhhabu ilā al-madrasa.
+A:panas|حَارّ|الجَوُّ حَارٌّ جِدًّا اليَوْمَ.|Hari ini sangat panas.|Kata sifat: cuaca atau benda panas. Panas badan: حُمَّى.|ḥārr|al-jawwu ḥārrun jiddan al-yawm.
+N:orang|شَخْص|هُوَ شَخْصٌ طَيِّبٌ.|Dia orang baik.|Untuk «manusia»: إِنْسَان.|shakhṣ|huwa shakhṣun ṭayyib.
+N:hari|يَوْم|اليَوْمُ يَوْمٌ جَمِيلٌ.|Hari ini hari yang indah.|Hari. Hari ini: اليَوْمَ. Jamak: أَيَّام.|yawm|al-yawmu yawmun jamīl.
 N:tanggal|تَارِيخ|مَا تَارِيخُ اليَوْمِ؟|Tanggal berapa hari ini?||tārīkh|mā tārīkhu al-yawm?
 N:daging|لَحْم|لَا آكُلُ اللَّحْمَ.|Saya tidak makan daging.||laḥm|lā ʾākulu al-laḥm.
 O:tiga|ثَلَاثَة|عِنْدَنَا ثَلَاثُ قِطَطٍ.|Kami punya tiga kucing.||thalātha|ʿindanā thalāthu qiṭaṭ.
 N:gunung|جَبَل|نَذْهَبُ إِلَى الجَبَلِ فِي عُطْلَةِ الأُسْبُوعِ.|Akhir pekan kami ke gunung.||jabal|nadhhabu ilā al-jabali fī ʿuṭlati al-usbūʿ.
 N:toko|مَتْجَر|يُغْلَقُ هَذَا المَتْجَرُ مُبَكِّرًا.|Toko ini tutup lebih awal.||matjar|yughlaqu hādhā al-matjaru mubakkiran.
-N:tubuh|جِسْم|الرِّيَاضَةُ مُفِيدَةٌ لِلْجِسْمِ.|Olahraga baik untuk tubuh.||jism|ar-riyāḍatu mufīdatun lil-jism.
+N:tubuh|جِسْم|الرِّيَاضَةُ مُفِيدَةٌ لِلْجِسْمِ.|Olahraga baik untuk tubuh.|Untuk «kesehatan»: صِحَّة.|jism|ar-riyāḍatu mufīdatun lil-jism.
 A:marah|غَاضِب|لِمَاذَا أَنْتَ غَاضِبٌ؟|Kenapa kamu marah?||ghāḍib|limādhā anta ghāḍib?
 O:sepuluh|عَشَرَة|فِي المَجْمُوعَةِ عَشَرَةُ أَشْخَاصٍ.|Di kelompok ada sepuluh orang.||ʿashara|fī al-majmūʿati ʿasharatu ashkhāṣ.
 N:waktu|وَقْت|لَيْسَ عِنْدِي وَقْتٌ.|Saya tidak punya waktu.||waqt|laysa ʿindī waqt.
 V:mencoba|جَرَّبَ|أُجَرِّبُ طَعَامًا جَدِيدًا.|Saya mencoba masakan baru.||jarraba|ujarribu ṭaʿāman jadīdan.
-V:adalah|أَصْبَحَ|أُرِيدُ أَنْ أُصْبِحَ طَبِيبًا.|Saya ingin menjadi dokter.||aṣbaḥa|urīdu an uṣbiḥa ṭabīban.
-N:tangan|يَد|أَغْسِلُ يَدَيَّ قَبْلَ الأَكْلِ.|Saya mencuci tangan sebelum makan.||yad|aghsilu yadayya qabla al-akl.
+V:adalah|أَصْبَحَ|أُرِيدُ أَنْ أُصْبِحَ طَبِيبًا.|Saya ingin menjadi dokter.|Untuk «ya»: نَعَمْ; «benar»: صَحِيح.|aṣbaḥa|urīdu an uṣbiḥa ṭabīban.
+N:tangan|يَد|أَغْسِلُ يَدَيَّ قَبْلَ الأَكْلِ.|Saya mencuci tangan sebelum makan.|Feminin walau tanpa ة, seperti bagian badan yang berpasangan.|yad|aghsilu yadayya qabla al-akl.
 N:ponsel|جَوَّال|جَوَّالِي فِي البَيْتِ.|Ponsel saya di rumah.||jawwāl|jawwālī fī al-bayt.
 N:buku|كِتَاب|لِمَنْ هَذَا الكِتَابُ؟|Buku ini milik siapa?||kitāb|liman hādhā al-kitāb?
 N:pohon|شَجَرَة|أَمَامَ البَيْتِ شَجَرَةٌ.|Di depan rumah ada pohon.||shajara|amāma al-bayti shajara.
 N:air|مَاء|مَاءً، مِنْ فَضْلِكَ.|Air satu, tolong.||māʾ|māʾan, min faḍlik.
 N:buah|فَاكِهَة|آكُلُ الفَاكِهَةَ كَثِيرًا.|Saya sering makan buah.||fākiha|ʾākulu al-fākihata kathīran.
 V:tidur|نَامَ|نِمْتُ عَشْرَ سَاعَاتٍ أَمْسِ.|Kemarin saya tidur sepuluh jam.||nāma|nimtu ʿashra sāʿātin ams.
-V:berbicara|تَكَلَّمَ|تَكَلَّمْ بِبُطْءٍ، مِنْ فَضْلِكَ.|Tolong bicara pelan-pelan.||takallama|takallam bibuṭʾ, min faḍlik.
+V:berbicara|تَكَلَّمَ|تَكَلَّمْ بِبُطْءٍ، مِنْ فَضْلِكَ.|Tolong bicara pelan-pelan.|Untuk «berkata sopan»: قَالَ.|takallama|takallam bibuṭʾ, min faḍlik.
 O:empat|أَرْبَعَة|فِي الصَّفِّ أَرْبَعُ نَوَافِذَ.|Di kelas ada empat jendela.||arbaʿa|fī aṣ-ṣaffi arbaʿu nawāfidh.
 O:dia|هُوَ|هُوَ أَخِي.|Dia saudara saya.||huwa|huwa akhī.
 O:mereka|هُمْ|هُمْ يَلْعَبُونَ كُرَةَ القَدَمِ.|Mereka bermain sepak bola.||hum|hum yalʿabūna kurata al-qadam.
 O:terlalu|أَكْثَرَ مِنَ اللَّازِمِ|هَذِهِ السُّتْرَةُ كَبِيرَةٌ أَكْثَرَ مِنَ اللَّازِمِ.|Jaket ini terlalu besar.||akthara mina al-lāzim|hādhihi as-sutratu kabīratun akthara mina al-lāzim.
 N:cuaca|طَقْس|كَيْفَ الطَّقْسُ اليَوْمَ؟|Bagaimana cuaca hari ini?||ṭaqs|kayfa aṭ-ṭaqsu al-yawm?
-V:mendengar|سَمِعَ|أَسْمَعُ المُوسِيقَى.|Saya mendengarkan musik.||samiʿa|asmaʿu al-mūsīqā.
+V:mendengar|سَمِعَ|أَسْمَعُ المُوسِيقَى.|Saya mendengarkan musik.|Mendengar. Mendengarkan dengan sengaja: اِسْتَمَعَ إِلَى.|samiʿa|asmaʿu al-mūsīqā.
 N:teman sekelas|زَمِيل|هُوَ زَمِيلِي فِي الصَّفِّ.|Dia teman sekelas saya.||zamīl|huwa zamīlī fī aṣ-ṣaff.
-N:perpustakaan|مَكْتَبَة|أَدْرُسُ فِي المَكْتَبَةِ.|Saya belajar di perpustakaan.||maktaba|adrusu fī al-maktaba.
+N:perpustakaan|مَكْتَبَة|أَدْرُسُ فِي المَكْتَبَةِ.|Saya belajar di perpustakaan.|Perpustakaan, juga toko buku. Kantor atau meja: مَكْتَب.|maktaba|adrusu fī al-maktaba.
 V:bermain|لَعِبَ|يَلْعَبُ الأَطْفَالُ فِي الفِنَاءِ.|Anak-anak bermain di halaman.||laʿiba|yalʿabu al-aṭfālu fī al-fināʾ.
 N:makan malam|عَشَاء|العَشَاءُ فِي السَّابِعَةِ.|Makan malam jam tujuh.||ʿashāʾ|al-ʿashāʾu fī as-sābiʿa.
 V:lupa|نَسِيَ|نَسِيتُ كَلِمَةَ المُرُورِ.|Saya lupa kata sandi saya.||nasiya|nasītu kalimata al-murūr.
 V:bertanya|سَأَلَ|أَسْأَلُ عَنِ الطَّرِيقِ.|Saya menanyakan jalan.||saʾala|asʾalu ʿani aṭ-ṭarīq.
-O:saya|أَنَا|أَنَا إِنْدُونِيسِيٌّ.|Saya orang Indonesia.||anā|anā indūnīsiyy.
+O:saya|أَنَا|أَنَا طَالِبٌ.|Saya mahasiswa.||anā|anā ṭālib.
 O:kami|نَحْنُ|نَحْنُ أَصْدِقَاءُ.|Kami berteman.||naḥnu|naḥnu aṣdiqāʾ.
 O:lima|خَمْسَة|أَشْتَرِي خَمْسَةَ كُتُبٍ.|Saya membeli lima buku.||khamsa|ashtarī khamsata kutub.
 N:makan siang|غَدَاء|الغَدَاءُ فِي الثَّانِيَةَ عَشْرَةَ.|Makan siang jam dua belas.||ghadāʾ|al-ghadāʾu fī ath-thāniyata ʿashra.
 V:mencuci|غَسَلَ|أَغْسِلُ الأَطْبَاقَ.|Saya mencuci piring.||ghasala|aghsilu al-aṭbāq.
-N:toilet|حَمَّام|أَيْنَ الحَمَّامُ؟|Di mana toilet?|حَمَّام = toilet; حَمَّام = kamar mandi|ḥammām|ayna al-ḥammām?
-V:turun hujan|أَمْطَرَ|تُمْطِرُ فِي الخَارِجِ.|Di luar sedang hujan.||amṭara|tumṭiru fī al-khārij.
-N:tuan|السَّيِّد|السَّيِّدُ أَحْمَدُ مُدِيرُنَا.|Pak Ahmad direktur kami.||as-sayyid|as-sayyidu aḥmadu mudīrunā.
-V:ingin|أَرَادَ|أُرِيدُ أَنْ أَذْهَبَ إِلَى مِصْرَ.|Saya ingin pergi ke luar negeri.||arāda|urīdu an adhhaba ilā miṣr.
+N:toilet|حَمَّام|أَيْنَ الحَمَّامُ؟|Di mana toilet?|Dipakai untuk toilet maupun kamar mandi.|ḥammām|ayna al-ḥammām?
+V:turun hujan|أَمْطَرَ|تُمْطِرُ فِي الخَارِجِ.|Di luar sedang hujan.|Untuk «hujan»: مَطَر.|amṭara|tumṭiru fī al-khārij.
+N:tuan|السَّيِّد|السَّيِّدُ أَحْمَدُ مُدِيرُنَا.|Pak Ahmad direktur kami.|Untuk «suami»: زَوْج.|as-sayyid|as-sayyidu aḥmadu mudīrunā.
+V:ingin|أَرَادَ|أُرِيدُ أَنْ أَذْهَبَ إِلَى مِصْرَ.|Saya ingin pergi ke luar negeri.|Untuk «berpikir»: تَأَمَّلَ.|arāda|urīdu an adhhaba ilā miṣr.
 A:kecil|صَغِير|هَذَا الحِذَاءُ صَغِيرٌ.|Sepatu ini kecil.||ṣaghīr|hādhā al-ḥidhāʾu ṣaghīr.
-N:jam|سَاعَة|أَدْرُسُ ثَلَاثَ سَاعَاتٍ.|Saya belajar tiga jam.||sāʿa|adrusu thalātha sāʿāt.
-V:tertawa|ضَحِكَ|يَضْحَكُ الأَطْفَالُ.|Anak-anak tertawa.||ḍaḥika|yaḍḥaku al-aṭfāl.
+N:jam|سَاعَة|أَدْرُسُ ثَلَاثَ سَاعَاتٍ.|Saya belajar tiga jam.|Jam: waktu, durasi, dan jam tangan.|sāʿa|adrusu thalātha sāʿāt.
+V:tertawa|ضَحِكَ|يَضْحَكُ الأَطْفَالُ.|Anak-anak tertawa.|Untuk «tersenyum»: اِبْتَسَمَ.|ḍaḥika|yaḍḥaku al-aṭfāl.
 V:menulis|كَتَبَ|أَكْتُبُ رِسَالَةً.|Saya menulis surat.||kataba|aktubu risāla.
 O:terima kasih|شُكْرًا|شُكْرًا عَلَى مُسَاعَدَتِكَ.|Terima kasih atas bantuanmu.||shukran|shukran ʿalā musāʿadatik.
-A:baru|جَدِيد|اِشْتَرَيْتُ حَقِيبَةً جَدِيدَةً.|Saya membeli tas baru.||jadīd|ishtaraytu ḥaqībatan jadīda.
-N:minggu|أُسْبُوع|أَنَا مَشْغُولٌ هَذَا الأُسْبُوعَ.|Minggu ini saya sibuk.||usbūʿ|anā mashghūlun hādhā al-usbūʿ.
+A:baru|جَدِيد|اِشْتَرَيْتُ حَقِيبَةً جَدِيدَةً.|Saya membeli tas baru.|Baru. Lawan: قَدِيم.|jadīd|ishtaraytu ḥaqībatan jadīda.
+N:minggu|أُسْبُوع|أَنَا مَشْغُولٌ هَذَا الأُسْبُوعَ.|Minggu ini saya sibuk.|Untuk «hari»: يَوْم.|usbūʿ|anā mashghūlun hādhā al-usbūʿ.
 N:hari minggu|الأَحَد|نَسْتَرِيحُ يَوْمَ الأَحَدِ.|Hari Minggu kami beristirahat.||al-aḥad|nastarīḥu yawma al-aḥad.
-V:beristirahat|اِسْتَرَاحَ|أَسْتَرِيحُ بَعْدَ العَمَلِ.|Setelah bekerja saya beristirahat.||istarāḥa|astarīḥu baʿda al-ʿamal.
-V:belajar|دَرَسَ|أَدْرُسُ اللُّغَةَ العَرَبِيَّةَ.|Saya belajar bahasa (asing).||darasa|adrusu al-lughata al-ʿarabiyya.
-N:siswa|طَالِب|أَخِي الأَصْغَرُ طَالِبٌ.|Adik saya mahasiswa.||ṭālib|akhī al-aṣgharu ṭālib.
+V:beristirahat|اِسْتَرَاحَ|أَسْتَرِيحُ بَعْدَ العَمَلِ.|Setelah bekerja saya beristirahat.|Untuk «istirahat»: اِسْتِرَاحَة.|istarāḥa|astarīḥu baʿda al-ʿamal.
+V:belajar|دَرَسَ|أَدْرُسُ اللُّغَةَ العَرَبِيَّةَ.|Saya belajar bahasa (asing).|Belajar. دَرَّسَ dengan tasydid = mengajar.|darasa|adrusu al-lughata al-ʿarabiyya.
+N:siswa|طَالِب|أَخِي الأَصْغَرُ طَالِبٌ.|Adik saya mahasiswa.|Mahasiswa atau pelajar. Murid sekolah dasar: تِلْمِيذ.|ṭālib|akhī al-aṣgharu ṭālib.
 N:sekolah|مَدْرَسَة|المَدْرَسَةُ قَرِيبَةٌ مِنَ البَيْتِ.|Sekolah dekat dari rumah.||madrasa|al-madrasatu qarībatun mina al-bayt.
 N:kakek|جَدّ|يَقْرَأُ جَدِّي الجَرِيدَةَ.|Kakek membaca koran.||jadd|yaqraʾu jaddī al-jarīda.
 O:juga|أَيْضًا|أَنَا أَيْضًا طَالِبٌ.|Saya juga mahasiswa.||ayḍan|anā ayḍan ṭālib.
@@ -190,38 +190,38 @@ O:satu|وَاحِد|تَذْكَرَةً وَاحِدَةً، مِنْ فَضْ�
 N:pakaian|مَلَابِس|تُبَاعُ المَلَابِسُ هُنَا.|Di sini dijual pakaian.||malābis|tubāʿu al-malābisu hunā.
 N:dokter|طَبِيب|أَخِي الأَكْبَرُ طَبِيبٌ.|Kakak laki-laki saya dokter.||ṭabīb|akhī al-akbaru ṭabīb.
 N:rumah sakit|مُسْتَشْفَى|هُوَ فِي المُسْتَشْفَى.|Dia dirawat di rumah sakit.||mustashfā|huwa fī al-mustashfā.
-A:sama|نَفْس|حَقِيبَتَانَا مِنَ النَّوْعِ نَفْسِهِ.|Tas kami sama.||nafs|ḥaqībatānā mina an-nawʿi nafsih.
+A:sama|نَفْس|حَقِيبَتَانَا مِنَ النَّوْعِ نَفْسِهِ.|Tas kami sama.|Di depan benda: نَفْسُ الكِتَابِ = buku yang sama. «Seperti» = مِثْلَ.|nafs|ḥaqībatānā mina an-nawʿi nafsih.
 O:sedikit|قَلِيلًا|أَعْرِفُ العَرَبِيَّةَ قَلِيلًا.|Saya tahu sedikit bahasa (asing).||qalīlan|aʿrifu al-ʿarabiyyata qalīlan.
 O:bersama|مَعًا|نَسْكُنُ مَعًا.|Kami tinggal bersama.||maʿan|naskunu maʿan.
 O:beberapa|بَعْض|جَاءَ بَعْضُ أَصْدِقَائِي.|Beberapa teman saya datang.||baʿḍ|jāʾa baʿḍu aṣdiqāʾī.
-V:menggunakan|اِسْتَعْمَلَ|أَسْتَعْمِلُ القَامُوسَ.|Saya memakai kamus.||istaʿmala|astaʿmilu al-qāmūs.
-V:mempunyai|عِنْدَ|عِنْدِي أَخٌ كَبِيرٌ.|Saya punya seorang kakak laki-laki.||ʿinda|ʿindī akhun kabīr.
+V:menggunakan|اِسْتَعْمَلَ|أَسْتَعْمِلُ القَامُوسَ.|Saya memakai kamus.|Untuk «memakai pakaian/sepatu»: لَبِسَ.|istaʿmala|astaʿmilu al-qāmūs.
+V:mempunyai|عِنْدَ|عِنْدِي أَخٌ كَبِيرٌ.|Saya punya seorang kakak laki-laki.|Di sisi; dipakai untuk punya: عِنْدِي = saya punya.|ʿinda|ʿindī akhun kabīr.
 A:terkenal|مَشْهُور|هَذَا المَطْعَمُ مَشْهُورٌ جِدًّا.|Rumah makan ini sangat terkenal.||mashhūr|hādhā al-maṭʿamu mashhūrun jiddan.
 O:kadang-kadang|أَحْيَانًا|أَحْيَانًا أَتَمَشَّى فِي المَسَاءِ.|Kadang-kadang saya berjalan sore.||aḥyānan|aḥyānan atamashshā fī al-masāʾ.
 N:kanan|يَمِين|اِنْعَطِفْ إِلَى اليَمِينِ.|Beloklah ke kanan.||yamīn|inʿaṭif ilā al-yamīn.
 N:hujan|مَطَر|نَزَلَ مَطَرٌ غَزِيرٌ لَيْلَةَ أَمْسِ.|Tadi malam hujan deras.||maṭar|nazala maṭarun ghazīrun laylata ams.
-N:bulan|شَهْر|فِي هَذَا الشَّهْرِ عُطَلٌ كَثِيرَةٌ.|Bulan ini banyak libur.||shahr|fī hādhā ash-shahri ʿuṭalun kathīra.
-O:sampai jumpa|إِلَى اللِّقَاءِ|رِحْلَةً سَعِيدَةً، إِلَى اللِّقَاءِ.|Selamat jalan, kami tunggu lagi.||ilā al-liqāʾ|riḥlatan saʿīda, ilā al-liqāʾ.
+N:bulan|شَهْر|فِي هَذَا الشَّهْرِ عُطَلٌ كَثِيرَةٌ.|Bulan ini banyak libur.|Bulan dalam kalender. Bulan di langit: قَمَر.|shahr|fī hādhā ash-shahri ʿuṭalun kathīra.
+O:sampai jumpa|إِلَى اللِّقَاءِ|رِحْلَةً سَعِيدَةً، إِلَى اللِّقَاءِ.|Selamat jalan, kami tunggu lagi.|Untuk «selamat tinggal»: مَعَ السَّلَامَةِ.|ilā al-liqāʾ|riḥlatan saʿīda, ilā al-liqāʾ.
 O:di|فِي|نَحْنُ الآنَ فِي الحَدِيقَةِ.|Sekarang kami di taman.||fī|naḥnu al-ʾāna fī al-ḥadīqa.
 O:di rumah|فِي البَيْتِ|أَنَا فِي البَيْتِ طَوَالَ اليَوْمِ.|Hari ini saya di rumah seharian.||fī al-bayt|anā fī al-bayti ṭawāla al-yawm.
-N:sarapan|فَطُور|الفَطُورُ جَاهِزٌ.|Sarapan sudah siap.||faṭūr|al-faṭūru jāhiz.
-N:stasiun|مَحَطَّة|مَحَطَّةُ المِتْرُو قَرِيبَةٌ.|Stasiun metro dekat.||maḥaṭṭa|maḥaṭṭatu al-mitrū qarība.
+N:sarapan|فَطُور|الفَطُورُ جَاهِزٌ.|Sarapan sudah siap.|Kata benda. Kata kerjanya: فَطَرَ.|faṭūr|al-faṭūru jāhiz.
+N:stasiun|مَحَطَّة|مَحَطَّةُ المِتْرُو قَرِيبَةٌ.|Stasiun metro dekat.|Untuk «berdiri»: وَقَفَ.|maḥaṭṭa|maḥaṭṭatu al-mitrū qarība.
 V:mencari|بَحَثَ|أَبْحَثُ عَنْ نَظَّارَتِي.|Saya mencari kacamata saya.||baḥatha|abḥathu ʿan naẓẓāratī.
 V:menemukan|وَجَدَ|أَخِيرًا وَجَدْتُ المِفْتَاحَ.|Akhirnya saya menemukan kuncinya.||wajada|akhīran wajadtu al-miftāḥ.
-O:ini|هَذَا|هَذَا الشَّخْصُ صَدِيقِي.|Orang ini teman saya.||hādhā|hādhā ash-shakhṣu ṣadīqī.
+O:ini|هَذَا|هَذَا الشَّخْصُ صَدِيقِي.|Orang ini teman saya.|Untuk benda maskulin. Feminin: هَذِهِ.|hādhā|hādhā ash-shakhṣu ṣadīqī.
 O:di sini|هُنَا|اُكْتُبِ اسْمَكَ هُنَا.|Tulislah nama Anda di sini.||hunā|uktubi asmaka hunā.
-V:tahu|عَرَفَ|أَعْرِفُ الجَوَابَ.|Saya tahu jawabannya.||ʿarafa|aʿrifu al-jawāb.
-A:berat|ثَقِيل|هَذَا الصُّنْدُوقُ ثَقِيلٌ جِدًّا.|Kotak ini sangat berat.||thaqīl|hādhā aṣ-ṣundūqu thaqīlun jiddan.
+V:tahu|عَرَفَ|أَعْرِفُ الجَوَابَ.|Saya tahu jawabannya.|Tahu atau kenal. Memahami: فَهِمَ.|ʿarafa|aʿrifu al-jawāb.
+A:berat|ثَقِيل|هَذَا الصُّنْدُوقُ ثَقِيلٌ جِدًّا.|Kotak ini sangat berat.|Kata sifat. Kata bendanya: وَزْن.|thaqīl|hādhā aṣ-ṣundūqu thaqīlun jiddan.
 A:penting|مُهِمّ|هَذَا سُؤَالٌ مُهِمٌّ جِدًّا.|Ini pertanyaan yang sangat penting.||muhimm|hādhā suʾālun muhimmun jiddan.
 V:tinggal|سَكَنَ|أَسْكُنُ فِي جَاكَرْتَا.|Saya tinggal di Jakarta.||sakana|askunu fī jākartā.
 N:meja|طَاوِلَة|الحَاسُوبُ عَلَى الطَّاوِلَةِ.|Komputer ada di atas meja.||ṭāwila|al-ḥāsūbu ʿalā aṭ-ṭāwila.
-V:berjalan|مَشَى|أَمْشِي إِلَى المَدْرَسَةِ.|Saya berjalan kaki ke sekolah.||mashā|amshī ilā al-madrasa.
-N:kiri|يَسَار|اِنْعَطِفْ إِلَى اليَسَارِ.|Beloklah ke kiri.|يَسَار = kiri; يَسَار = kiri|yasār|inʿaṭif ilā al-yasār.
-V:duduk|جَلَسَ|اِجْلِسْ عَلَى الكُرْسِيِّ، مِنْ فَضْلِكَ.|Silakan duduk di kursi.||jalasa|ijlis ʿalā al-kursiyy, min faḍlik.
-N:cinta|حُبّ|الحُبُّ شُعُورٌ جَمِيلٌ.|Cinta adalah perasaan yang indah.||ḥubb|al-ḥubbu shuʿūrun jamīl.
+V:berjalan|مَشَى|أَمْشِي إِلَى المَدْرَسَةِ.|Saya berjalan kaki ke sekolah.|Untuk «pergi»: ذَهَبَ; «berangkat»: غَادَرَ.|mashā|amshī ilā al-madrasa.
+N:kiri|يَسَار|اِنْعَطِفْ إِلَى اليَسَارِ.|Beloklah ke kiri.|Arah kiri. Di sebelah kiri: عَلَى اليَسَارِ.|yasār|inʿaṭif ilā al-yasār.
+V:duduk|جَلَسَ|اِجْلِسْ عَلَى الكُرْسِيِّ، مِنْ فَضْلِكَ.|Silakan duduk di kursi.|Untuk «naik»: اِرْتَفَعَ.|jalasa|ijlis ʿalā al-kursiyy, min faḍlik.
+N:cinta|حُبّ|الحُبُّ شُعُورٌ جَمِيلٌ.|Cinta adalah perasaan yang indah.|Kata benda. Kata kerjanya: أَحَبَّ.|ḥubb|al-ḥubbu shuʿūrun jamīl.
 A:tenang|هَادِئ|هَذَا شَارِعٌ هَادِئٌ.|Ini jalan yang tenang.||hādiʾ|hādhā shāriʿun hādiʾ.
 A:aman|أَمْن|الأَمْنُ مُهِمٌّ جِدًّا.|Keamanan sangat penting.||amn|al-amnu muhimmun jiddan.
-N:kantor|مَكْتَب|مَكْتَبُنَا فِي الطَّابَقِ الثَّانِي.|Kantor kami di lantai dua.||maktab|maktabunā fī aṭ-ṭābaqi ath-thānī.
+N:kantor|مَكْتَب|مَكْتَبُنَا فِي الطَّابَقِ الثَّانِي.|Kantor kami di lantai dua.|Kantor atau meja kerja. Perpustakaan: مَكْتَبَة.|maktab|maktabunā fī aṭ-ṭābaqi ath-thānī.
 N:tengah malam|مُنْتَصَفُ اللَّيْلِ|رَنَّ الهَاتِفُ فِي مُنْتَصَفِ اللَّيْلِ.|Telepon berdering tengah malam.||muntaṣafu al-layl|ranna al-hātifu fī muntaṣafi al-layl.
 N:koran|جَرِيدَة|أَقْرَأُ الجَرِيدَةَ صَبَاحًا.|Pagi hari saya membaca koran.||jarīda|aqraʾu al-jarīdata ṣabāḥan.
 V:harus|يَجِبُ|يَجِبُ أَنْ أَذْهَبَ الآنَ.|Saya harus pergi sekarang.||yajibu|yajibu an adhhaba al-ʾān.
@@ -266,7 +266,7 @@ V:mematikan|أَطْفَأَ|أَطْفِئِ النُّورَ.|Matikan lampunya
 N:alun-alun|سَاحَة|فِي وَسَطِ المَدِينَةِ سَاحَةٌ كَبِيرَةٌ.|Di pusat kota ada alun-alun besar.||sāḥa|fī wasaṭi al-madīnati sāḥatun kabīra.
 N:pantai|شَاطِئ|نَتَشَمَّسُ عَلَى الشَّاطِئِ.|Kami berjemur di pantai.||shāṭiʾ|natashammasu ʿalā ash-shāṭiʾ.
 N:sungai|نَهْر|يَمُرُّ نَهْرٌ بِالمَدِينَةِ.|Sebuah sungai melewati kota.||nahr|yamurru nahrun bil-madīna.
-A:hitam|أَسْوَد|عِنْدَهُمْ قِطٌّ أَسْوَدُ.|Mereka punya kucing hitam.||aswad|ʿindahum qiṭṭun aswad.
+A:hitam|أَسْوَد|عِنْدَهُمْ قِطٌّ أَسْوَدُ.|Mereka punya kucing hitam.|Untuk «gelap»: مُظْلِم.|aswad|ʿindahum qiṭṭun aswad.
 A:merah|أَحْمَر|تَلْبَسُ فُسْتَانًا أَحْمَرَ.|Dia memakai gaun merah.||aḥmar|talbasu fustānan aḥmar.
 N:danau|بُحَيْرَة|هَذِهِ البُحَيْرَةُ عَمِيقَةٌ جِدًّا.|Danau ini sangat dalam.||buḥayra|hādhihi al-buḥayratu ʿamīqatun jiddan.
 N:paspor|جَوَازُ سَفَرٍ|أَرِنِي جَوَازَ سَفَرِكَ.|Tunjukkan paspor Anda.||jawāzu safar|arinī jawāza safarik.
@@ -276,10 +276,10 @@ N:ayam|دَجَاج|العَشَاءُ دَجَاجٌ.|Makan malamnya ayam.||daj
 N:keluarga|عَائِلَة|عَائِلَتِي كَبِيرَةٌ.|Keluarga saya besar.||ʿāʾila|ʿāʾilatī kabīra.
 N:orang tua|وَالِدَانِ|وَالِدَايَ يَسْكُنَانِ فِي بَانْدُونْغ.|Orang tua saya tinggal di Bandung.||wālidān|wālidāya yaskunāni fī bāndūngh.
 N:liburan|عُطْلَة|بَدَأَتْ عُطْلَةُ الصَّيْفِ.|Libur musim panas sudah mulai.||ʿuṭla|badaʾat ʿuṭlatu aṣ-ṣayf.
-V:bertemu|قَابَلَ|غَدًا سَأُقَابِلُ صَدِيقِي.|Besok saya akan bertemu teman.||qābala|ghadan saʾuqābilu ṣadīqī.
+V:bertemu|قَابَلَ|غَدًا سَأُقَابِلُ صَدِيقِي.|Besok saya akan bertemu teman.|Untuk «melihat»: رَأَى.|qābala|ghadan saʾuqābilu ṣadīqī.
 A:sehat|صِحِّيّ|أَكْلِي صِحِّيٌّ.|Saya makan secara sehat.||ṣiḥḥiyy|aklī ṣiḥḥiyy.
 N:sudut|زَاوِيَة|زَاوِيَةُ نَظَرِهِ مُخْتَلِفَةٌ.|Sudut pandangnya berbeda.||zāwiya|zāwiyatu naẓarihi mukhtalifa.
-N:kaki|رِجْل|رِجْلِي تُؤْلِمُنِي.|Kaki saya sakit.|رِجْل = kaki; رِجْل = tungkai|rijl|rijlī tuʾlimunī.
+N:kaki|رِجْل|رِجْلِي تُؤْلِمُنِي.|Kaki saya sakit.|Seluruh kaki, feminin. Telapak kaki: قَدَم.|rijl|rijlī tuʾlimunī.
 V:menerima|قَبِلَ|أَقْبَلُ دَعْوَتَكَ.|Saya menerima undangan Anda.||qabila|aqbalu daʿwatak.
 N:hotel|فُنْدُق|نُقِيمُ فِي فُنْدُقٍ.|Kami menginap di hotel.||funduq|nuqīmu fī funduq.
 N:kalimat|جُمْلَة|اِقْرَأْ هَذِهِ الجُمْلَةَ.|Bacalah kalimat ini.||jumla|iqraʾ hādhihi al-jumla.
@@ -290,7 +290,7 @@ N:tamu|ضَيْف|عِنْدَنَا ضَيْفٌ اليَوْمَ.|Hari ini kam
 N:udara|هَوَاء|الهَوَاءُ نَقِيٌّ فِي الجَبَلِ.|Di gunung udaranya bersih.||hawāʾ|al-hawāʾu naqiyyun fī al-jabal.
 V:menangis|بَكَى|يَبْكِي الرَّضِيعُ.|Bayi itu menangis.||bakā|yabkī ar-raḍīʿ.
 A:bahagia|سَعِيد|هُمْ عَائِلَةٌ سَعِيدَةٌ.|Mereka keluarga bahagia.||saʿīd|hum ʿāʾilatun saʿīda.
-V:menarik|مُمْتِع|أَقْرَأُ كِتَابًا مُمْتِعًا.|Saya membaca buku yang menarik.|مُمْتِع = menarik; مُمْتِع = menyenangkan|mumtiʿ|aqraʾu kitāban mumtiʿan.
+V:menarik|مُمْتِع|أَقْرَأُ كِتَابًا مُمْتِعًا.|Saya membaca buku yang menarik.|Menyenangkan, seru untuk diikuti.|mumtiʿ|aqraʾu kitāban mumtiʿan.
 A:biru|أَزْرَق|السَّمَاءُ زَرْقَاءُ اليَوْمَ.|Hari ini langitnya biru.||azraq|as-samāʾu zarqāʾu al-yawm.
 O:selalu|دَائِمًا|هُوَ يَبْتَسِمُ دَائِمًا.|Dia selalu tersenyum.||dāʾiman|huwa yabtasimu dāʾiman.
 N:hadiah|هَدِيَّة|هَذِهِ هَدِيَّةٌ لِأُمِّي.|Ini hadiah untuk Ibu.||hadiyya|hādhihi hadiyyatun liʾummī.
@@ -315,26 +315,26 @@ N:dinding|حَائِط|عَلَى الحَائِطِ لَوْحَةٌ.|Ada lukis
 A:ringan|خَفِيف|حَقِيبَتِي خَفِيفَةٌ جِدًّا.|Tas saya sangat ringan.||khafīf|ḥaqībatī khafīfatun jiddan.
 N:musim gugur|خَرِيف|تُمْطِرُ كَثِيرًا فِي الخَرِيفِ.|Di musim gugur sering hujan.||kharīf|tumṭiru kathīran fī al-kharīf.
 O:kemudian|ثُمَّ|اُدْرُسْ أَوَّلًا ثُمَّ الْعَبْ.|Belajar dulu, baru bermain.||thumm|udrus awwalan thumma al-ʿab.
-A:ramah|لَطِيف|البَائِعُ لَطِيفٌ جِدًّا.|Penjualnya sangat ramah.||laṭīf|al-bāʾiʿu laṭīfun jiddan.
+A:ramah|لَطِيف|البَائِعُ لَطِيفٌ جِدًّا.|Penjualnya sangat ramah.|Untuk «antusias»: مُتَحَمِّس.|laṭīf|al-bāʾiʿu laṭīfun jiddan.
 N:orang-orang|النَّاس|يَنْتَظِرُ النَّاسُ فِي الطَّابُورِ.|Orang-orang menunggu dalam antrean.||an-nās|yantaẓiru an-nāsu fī aṭ-ṭābūr.
 N:pintu masuk|مَدْخَل|أَيْنَ المَدْخَلُ؟|Di mana pintu masuknya?||madkhal|ayna al-madkhal?
-N:kehidupan|حَيَاة|الحَيَاةُ فِي القَرْيَةِ هَادِئَةٌ.|Kehidupan di desa tenang.||ḥayāh|al-ḥayātu fī al-qaryati hādiʾa.
+N:kehidupan|حَيَاة|الحَيَاةُ فِي القَرْيَةِ هَادِئَةٌ.|Kehidupan di desa tenang.|Untuk «hidup»: حَيّ.|ḥayāh|al-ḥayātu fī al-qaryati hādiʾa.
 N:suara|صَوْت|أَسْمَعُ صَوْتًا غَرِيبًا.|Saya mendengar suara aneh.||ṣawt|asmaʿu ṣawtan gharīban.
 N:makanan|طَعَام|اِشْتَرِ طَعَامًا صِحِّيًّا.|Belilah makanan sehat.||ṭaʿām|ishtari ṭaʿāman ṣiḥḥiyyan.
 N:kota|مَدِينَة|سُورَابَايَا مَدِينَةٌ كَبِيرَةٌ.|Surabaya kota besar.||madīna|sūrābāyā madīnatun kabīra.
 V:menghitung|عَدَّ|يَعُدُّ الطِّفْلُ إِلَى العَشَرَةِ.|Anak itu menghitung sampai sepuluh.||ʿadda|yaʿuddu aṭ-ṭiflu ilā al-ʿashara.
-V:menjelaskan|شَرَحَ|يَشْرَحُ المُعَلِّمُ القَاعِدَةَ.|Guru menjelaskan kaidah.||sharaḥa|yashraḥu al-muʿallimu al-qāʿida.
+V:menjelaskan|شَرَحَ|يَشْرَحُ المُعَلِّمُ القَاعِدَةَ.|Guru menjelaskan kaidah.|Untuk «penjelasan»: شَرْح.|sharaḥa|yashraḥu al-muʿallimu al-qāʿida.
 N:pengemudi|سَائِق|سَائِقُ الحَافِلَةِ مُهَذَّبٌ جِدًّا.|Sopir busnya sangat sopan.||sāʾiq|sāʾiqu al-ḥāfilati muhadhdhabun jiddan.
 O:jadi|لِذَلِكَ|تُمْطِرُ، لِذَلِكَ أَنَا فِي البَيْتِ.|Hujan, jadi saya di rumah.||lidhalik|tumṭir, lidhalika anā fī al-bayt.
 N:nyonya|السَّيِّدَة|السَّيِّدَةُ عَائِشَةُ مُدِيرَتُنَا.|Bu Aisyah direktur kami.||as-sayyida|as-sayyidatu ʿāʾishatu mudīratunā.
-N:matahari|شَمْس|تُشْرِقُ الشَّمْسُ صَبَاحًا.|Pagi hari matahari terbit.||shams|tushriqu ash-shamsu ṣabāḥan.
+N:matahari|شَمْس|تُشْرِقُ الشَّمْسُ صَبَاحًا.|Pagi hari matahari terbit.|Feminin walau tanpa ة: الشَّمْسُ جَمِيلَةٌ.|shams|tushriqu ash-shamsu ṣabāḥan.
 N:olahraga|رِيَاضَة|أُحِبُّ مُمَارَسَةَ الرِّيَاضَةِ.|Saya suka berolahraga.||riyāḍa|uḥibbu mumārasata ar-riyāḍa.
 V:mendengarkan|اِسْتَمَعَ|يَسْتَمِعُ الطُّلَّابُ إِلَى المُحَاضَرَةِ.|Mahasiswa mendengarkan ceramah.||istamaʿa|yastamiʿu aṭ-ṭullābu ilā al-muḥāḍara.
 V:berhenti|تَوَقَّفَ|تَتَوَقَّفُ الحَافِلَةُ هُنَا.|Bus berhenti di sini.||tawaqqafa|tatawaqqafu al-ḥāfilatu hunā.
 N:kepala|رَأْس|رَأْسِي يُؤْلِمُنِي.|Kepala saya sakit.||raʾs|raʾsī yuʾlimunī.
 N:rambut|شَعْر|شَعْرُهَا دَاكِنٌ.|Rambutnya berwarna gelap.||shaʿr|shaʿruhā dākin.
 N:gambar|صُورَة|فِي الكِتَابِ صُوَرٌ.|Di buku ada gambar.||ṣūra|fī al-kitābi ṣuwar.
-V:mendorong|دَفَعَ|لَا تَدْفَعْنِي!|Jangan dorong saya!|دَفَعَ = mendorong; دَفَعَ = membayar|dafaʿa|lā tadfaʿnī!
+V:mendorong|دَفَعَ|لَا تَدْفَعْنِي!|Jangan dorong saya!|Dua arti: membayar, dan mendorong.|dafaʿa|lā tadfaʿnī!
 V:menyelesaikan|أَنْهَى|أُنْهِي عَمَلِي فِي الخَامِسَةِ.|Saya selesai bekerja jam lima.||anhā|unhī ʿamalī fī al-khāmisa.
 N:tenis|تِنِس|نَلْعَبُ التِّنِسَ.|Kami bermain tenis.||tinis|nalʿabu at-tinis.
 O:ke|إِلَى|أَمْشِي إِلَى البَيْتِ.|Saya berjalan menuju rumah.||ilā|amshī ilā al-bayt.
@@ -342,7 +342,7 @@ O:untuk|لِ|هَذَا لَكَ.|Ini untuk Anda.||li|hādhā lak.
 O:mengapa|لِمَاذَا|لِمَاذَا تَأَخَّرْتَ؟|Mengapa Anda terlambat?||limādhā|limādhā taʾakhkhart?
 O:halo|مَرْحَبًا|مَرْحَبًا، اِسْمِي دِينَا.|Halo, nama saya Dina.||marḥaban|marḥaban, ismī dīnā.
 V:mencium|شَمَّ|يَشُمُّ الكَلْبُ العُشْبَ.|Anjing mengendus rumput.||shamma|yashummu al-kalbu al-ʿushb.
-N:masalah|مُشْكِلَة|عِنْدَنَا مُشْكِلَةٌ.|Kami punya masalah.||mushkila|ʿindanā mushkila.
+N:masalah|مُشْكِلَة|عِنْدَنَا مُشْكِلَةٌ.|Kami punya masalah.|Untuk «pertanyaan»: سُؤَال.|mushkila|ʿindanā mushkila.
 V:mandi|اِسْتَحَمَّ|أَسْتَحِمُّ صَبَاحًا.|Pagi hari saya mandi.||istaḥamma|astaḥimmu ṣabāḥan.
 N:musim panas|صَيْف|الصَّيْفُ حَارٌّ جِدًّا.|Musim panas sangat panas.||ṣayf|aṣ-ṣayfu ḥārrun jiddan.
 V:percaya|وَثِقَ|أَثِقُ بِصَدِيقِي.|Saya percaya teman saya.||wathiqa|athiqu biṣadīqī.
@@ -352,10 +352,10 @@ N:sepatu|حِذَاء|اِخْلَعْ حِذَاءَكَ.|Lepaslah sepatu Anda.
 V:memilih|اِخْتَارَ|اِخْتَرِ اللَّوْنَ الَّذِي تُرِيدُهُ.|Pilih warna yang kamu mau.||ikhtāra|ikhtari al-lawna alladhī turīduh.
 N:salju|ثَلْج|يَنْزِلُ الثَّلْجُ مُنْذُ الصَّبَاحِ.|Salju turun sejak pagi.||thalj|yanzilu ath-thalju mundhu aṣ-ṣabāḥ.
 N:warna|لَوْن|مَا لَوْنُكَ المُفَضَّلُ؟|Apa warna favorit Anda?||lawn|mā lawnuka al-mufaḍḍal?
-N:mata|عَيْن|عَيْنَاهُ زَرْقَاوَانِ.|Matanya biru.||ʿayn|ʿaynāhu zarqāwān.
+N:mata|عَيْن|عَيْنَاهُ زَرْقَاوَانِ.|Matanya biru.|Feminin walau tanpa ة. Juga berarti mata air.|ʿayn|ʿaynāhu zarqāwān.
 N:obat|دَوَاء|اِشْرَبْ هَذَا الدَّوَاءَ.|Minumlah obat ini.||dawāʾ|ishrab hādhā ad-dawāʾ.
 N:apotek|صَيْدَلِيَّة|الصَّيْدَلِيَّةُ بِجَانِبِ المُسْتَشْفَى.|Apotek di sebelah rumah sakit.||ṣaydaliyya|aṣ-ṣaydaliyyatu bijānibi al-mustashfā.
-O:mungkin|رُبَّمَا|رُبَّمَا تُمْطِرُ غَدًا.|Mungkin besok hujan.||rubbamā|rubbamā tumṭiru ghadan.
+O:mungkin|رُبَّمَا|رُبَّمَا تُمْطِرُ غَدًا.|Mungkin besok hujan.|Barangkali. Kata sifatnya: مُمْكِن.|rubbamā|rubbamā tumṭiru ghadan.
 N:malam|لَيْل|اللَّيْلُ هَادِئٌ جِدًّا.|Malam hari sangat sepi.||layl|al-laylu hādiʾun jiddan.
 O:sudah|قَدْ|لَقَدْ تَأَخَّرَ الوَقْتُ.|Sudah larut.||qad|laqad taʾakhkhara al-waqt.
 N:kursi|كُرْسِيّ|هَذَا الكُرْسِيُّ مُرِيحٌ.|Kursi ini nyaman.||kursiyy|hādhā al-kursiyyu murīḥ.
@@ -364,13 +364,13 @@ N:musik|مُوسِيقَى|أُحِبُّ المُوسِيقَى الهَادِ�
 N:bank|بَنْك|أَسْحَبُ النُّقُودَ مِنَ البَنْكِ.|Saya mengambil uang di bank.||bank|asḥabu an-nuqūda mina al-bank.
 N:minyak|زَيْت|أَضِفْ قَلِيلًا مِنَ الزَّيْتِ.|Tambahkan sedikit minyak.||zayt|aḍif qalīlan mina az-zayt.
 N:turis|سَائِح|هُنَا سُيَّاحٌ كَثِيرُونَ.|Di sini banyak turis.||sāʾiḥ|hunā suyyāḥun kathīrūn.
-A:menarik|جَذَّاب|هَذِهِ قِصَّةٌ جَذَّابَةٌ.|Kisah yang memikat.||jadhdhāb|hādhihi qiṣṣatun jadhdhāba.
+A:menarik|جَذَّاب|هَذِهِ قِصَّةٌ جَذَّابَةٌ.|Kisah yang memikat.|Memikat karena rupa atau gaya. Seru: مُمْتِع.|jadhdhāb|hādhihi qiṣṣatun jadhdhāba.
 N:ikan|سَمَك|أَكَلْنَا السَّمَكَ لَيْلَةَ أَمْسِ.|Malam tadi kami makan ikan.||samak|akalnā as-samaka laylata ams.
 N:bahasa|لُغَة|كَمْ لُغَةً تَعْرِفُ؟|Berapa bahasa yang Anda kuasai?||lugha|kam lughatan taʿrif?
 N:halaman|صَفْحَة|اِفْتَحِ الصَّفْحَةَ العَاشِرَةَ.|Bukalah halaman sepuluh.||ṣafḥa|iftaḥi aṣ-ṣafḥata al-ʿāshira.
 N:awan|غَيْم|فِي السَّمَاءِ غَيْمٌ أَبْيَضُ.|Di langit ada awan putih.||ghaym|fī as-samāʾi ghaymun abyaḍ.
 A:kotor|وَسِخ|الحِذَاءُ وَسِخٌ.|Sepatunya kotor.||wasikh|al-ḥidhāʾu wasikh.
-V:berdiri|وَقَفَ|نَقِفُ عِنْدَ البَابِ.|Kami berdiri di pintu.||waqafa|naqifu ʿinda al-bāb.
+V:berdiri|وَقَفَ|نَقِفُ عِنْدَ البَابِ.|Kami berdiri di pintu.|Untuk «berhenti»: تَوَقَّفَ.|waqafa|naqifu ʿinda al-bāb.
 N:foto|صُورَةٌ فُوتُوغْرَافِيَّة|هَذِهِ صُورَةُ عَائِلَتِي.|Ini foto keluarga saya.||ṣūratun fūtūghrāfiyya|hādhihi ṣūratu ʿāʾilatī.
 O:hanya|فَقَطْ|أَشْرَبُ المَاءَ فَقَطْ.|Saya hanya minum air.||faqaṭ|ashrabu al-māʾa faqaṭ.
 N:kertas|وَرَقَة|اُكْتُبْ هَذَا عَلَى الوَرَقَةِ.|Tulislah ini di kertas.||waraqa|uktub hādhā ʿalā al-waraqa.
@@ -382,7 +382,7 @@ A:bebas|شَاغِر|هَلْ هَذَا المَكَانُ شَاغِرٌ؟|Apa
 N:penulis|كَاتِب|هُوَ كَاتِبٌ مَشْهُورٌ.|Dia penulis terkenal.||kātib|huwa kātibun mashhūr.
 N:pekerjaan rumah|وَاجِبٌ مَنْزِلِيّ|أَعْمَلُ الوَاجِبَ المَنْزِلِيَّ.|Saya mengerjakan PR.||wājibun manziliyy|aʿmalu al-wājiba al-manziliyy.
 V:memasak|طَبَخَ|تَطْبُخُ أُمِّي.|Ibu sedang memasak.||ṭabakha|taṭbukhu ummī.
-N:punggung|ظَهْر|ظَهْرِي يُؤْلِمُنِي.|Punggung saya sakit.||ẓahr|ẓahrī yuʾlimunī.
+N:punggung|ظَهْر|ظَهْرِي يُؤْلِمُنِي.|Punggung saya sakit.|Untuk «menghafal»: حَفِظَ.|ẓahr|ẓahrī yuʾlimunī.
 N:selimut|بَطَّانِيَّة|عِنْدِي بَطَّانِيَّةٌ دَافِئَةٌ.|Saya punya selimut hangat.||baṭṭāniyya|ʿindī baṭṭāniyyatun dāfiʾa.
 V:menunjukkan|أَرَى|أَرِنِي الصُّورَةَ.|Tunjukkan fotonya kepada saya.||arā|arinī aṣ-ṣūra.
 N:kemeja|قَمِيص|يَلْبَسُ قَمِيصًا أَبْيَضَ.|Dia memakai kemeja putih.||qamīṣ|yalbasu qamīṣan abyaḍ.
@@ -393,21 +393,21 @@ O:di bawah|تَحْتَ|القِطُّ تَحْتَ الطَّاوِلَةِ.|Ku
 V:memesan|طَلَبَ|نَطْلُبُ بِيتْزَا.|Kami memesan pizza.||ṭalaba|naṭlubu bītzā.
 N:celana pendek|سِرْوَالٌ قَصِير|أَلْبَسُ سِرْوَالًا قَصِيرًا فِي الصَّيْفِ.|Musim panas saya memakai celana pendek.||sirwālun qaṣīr|albasu sirwālan qaṣīran fī aṣ-ṣayf.
 A:kaya|غَنِيّ|هُوَ غَنِيٌّ جِدًّا.|Dia orang yang sangat kaya.||ghaniyy|huwa ghaniyyun jiddan.
-V:membayar|دَفَعَ|أَنَا أَدْفَعُ الحِسَابَ.|Saya yang membayar tagihan.|دَفَعَ = mendorong; دَفَعَ = membayar|dafaʿa|anā adfaʿu al-ḥisāb.
+V:membayar|دَفَعَ|أَنَا أَدْفَعُ الحِسَابَ.|Saya yang membayar tagihan.|Dua arti: membayar, dan mendorong.|dafaʿa|anā adfaʿu al-ḥisāb.
 N:penyanyi|مُغَنٍّ|هُوَ مُغَنِّيَّ المُفَضَّلُ.|Penyanyi favorit saya.||mughann|huwa mughanniyya al-mufaḍḍal.
 N:insinyur|مُهَنْدِس|أَبِي مُهَنْدِسٌ.|Ayah saya insinyur.||muhandis|abī muhandis.
-A:terbuka|مَفْتُوح|البَابُ مَفْتُوحٌ.|Pintunya terbuka.||maftūḥ|al-bābu maftūḥ.
-V:menonton|شَاهَدَ|نُشَاهِدُ فِيلْمًا جَدِيدًا.|Kami menonton film baru.||shāhada|nushāhidu fīlman jadīdan.
+A:terbuka|مَفْتُوح|البَابُ مَفْتُوحٌ.|Pintunya terbuka.|Untuk «membuka»: فَتَحَ.|maftūḥ|al-bābu maftūḥ.
+V:menonton|شَاهَدَ|نُشَاهِدُ فِيلْمًا جَدِيدًا.|Kami menonton film baru.|Menonton. Melihat: رَأَى.|shāhada|nushāhidu fīlman jadīdan.
 N:anggur|نَبِيذ|يَشْرَبُ النَّبِيذَ الأَحْمَرَ.|Dia minum anggur merah.||nabīdh|yashrabu an-nabīdha al-aḥmar.
 N:internet|إِنْتَرْنِت|اِشْتَرَيْتُ التَّذْكَرَةَ عَبْرَ الإِنْتَرْنِت.|Saya membeli tiket di internet.||intarnit|ishtaraytu at-tadhkarata ʿabra al-intarnit.
 V:hidup|حَيّ|السَّمَكَةُ مَا زَالَتْ حَيَّةً.|Ikannya masih hidup.||ḥayy|as-samakatu mā zālat ḥayya.
-N:api|نَار|لَا تُشْعِلِ النَّارَ فِي الغَابَةِ.|Jangan menyalakan api di hutan.||nār|lā tushʿili an-nāra fī al-ghāba.
+N:api|نَار|لَا تُشْعِلِ النَّارَ فِي الغَابَةِ.|Jangan menyalakan api di hutan.|Feminin walau tanpa ة.|nār|lā tushʿili an-nāra fī al-ghāba.
 N:mesin|آلَة|هَذِهِ الآلَةُ لَا تَعْمَلُ.|Mesin ini tidak jalan.||ʾāla|hādhihi al-ʾālatu lā taʿmal.
 N:harga|سِعْر|مَا سِعْرُ التَّذْكَرَةِ؟|Berapa harga tiketnya?||siʿr|mā siʿru at-tadhkara?
 N:rak|رَفّ|الكُتُبُ عَلَى الرَّفِّ.|Buku-buku ada di rak.||raff|al-kutubu ʿalā ar-raff.
 A:kuat|قَوِيّ|هُوَ قَوِيٌّ جِدًّا.|Dia sangat kuat.||qawiyy|huwa qawiyyun jiddan.
 A:sederhana|بَسِيط|هَذَا سُؤَالٌ بَسِيطٌ.|Ini pertanyaan sederhana.||basīṭ|hādhā suʾālun basīṭ.
-N:emas|ذَهَب|هَذَا الخَاتَمُ مِنَ الذَّهَبِ.|Cincin ini emas.||dhahab|hādhā al-khātamu mina adh-dhahab.
+N:emas|ذَهَب|هَذَا الخَاتَمُ مِنَ الذَّهَبِ.|Cincin ini emas.|Emas. Kata kerja ذَهَبَ = pergi.|dhahab|hādhā al-khātamu mina adh-dhahab.
 N:polisi|شُرْطَة|اِتَّصِلْ بِالشُّرْطَةِ.|Teleponlah polisi.||shurṭa|ittaṣil bish-shurṭa.
 N:kopi|قَهْوَة|أَشْرَبُ القَهْوَةَ بِدُونِ سُكَّرٍ.|Saya minum kopi tanpa gula.||qahwa|ashrabu al-qahwata bidūni sukkar.
 V:mulai|بَدَأَ|يَبْدَأُ الدَّرْسُ فِي التَّاسِعَةِ.|Pelajaran mulai jam sembilan.||badaʾa|yabdaʾu ad-darsu fī at-tāsiʿa.
@@ -439,7 +439,7 @@ V:kehilangan|أَضَاعَ|كَثِيرًا مَا أُضِيعُ المِفْ�
 N:batu|حَجَر|فِي الطَّرِيقِ حَجَرٌ.|Ada batu di jalan.||ḥajar|fī aṭ-ṭarīqi ḥajar.
 V:membuat|صَنَعَ|يَصْنَعُونَ الأَثَاثَ هُنَا.|Di sini mereka membuat perabot.||ṣanaʿa|yaṣnaʿūna al-athātha hunā.
 N:dunia|عَالَم|أُرِيدُ أَنْ أَطُوفَ العَالَمَ.|Saya ingin keliling dunia.||ʿālam|urīdu an aṭūfa al-ʿālam.
-N:pasar|سُوق|الخُضْرَوَاتُ أَرْخَصُ فِي السُّوقِ.|Di pasar sayur lebih murah.||sūq|al-khuḍrawātu arkhaṣu fī as-sūq.
+N:pasar|سُوق|الخُضْرَوَاتُ أَرْخَصُ فِي السُّوقِ.|Di pasar sayur lebih murah.|Biasanya feminin walau tanpa ة.|sūq|al-khuḍrawātu arkhaṣu fī as-sūq.
 N:radio|رَادْيُو|أَسْمَعُ الرَّادْيُو صَبَاحًا.|Pagi hari saya mendengarkan radio.||rādyū|asmaʿu ar-rādyū ṣabāḥan.
 N:jari|إِصْبَع|جَرَحْتُ إِصْبَعِي.|Jari saya teriris.||iṣbaʿ|jaraḥtu iṣbaʿī.
 V:mengikuti|تَبِعَ|اِتْبَعْنِي.|Ikuti saya.||tabiʿa|itbaʿnī.
@@ -457,14 +457,14 @@ O:cukup|كَافٍ|هَذَا كَافٍ.|Segini cukup.||kāf|hādhā kāf.
 N:pisang|مَوْزَة|آكُلُ مَوْزَتَيْنِ.|Saya makan dua pisang.||mawza|ʾākulu mawzatayn.
 N:darah|دَم|فِي يَدِي دَمٌ.|Tangan saya berdarah.||dam|fī yadī dam.
 N:amplop|ظَرْف|ضَعِ الرِّسَالَةَ فِي الظَّرْفِ.|Masukkan surat ke amplop.||ẓarf|ḍaʿi ar-risālata fī aẓ-ẓarf.
-N:pemain|لَاعِب|هَذَا اللَّاعِبُ سَرِيعٌ جِدًّا.|Atlet ini sangat cepat.||lāʿib|hādhā al-lāʿibu sarīʿun jiddan.
-N:asap|دُخَان|مَمْنُوعٌ التَّدْخِينُ هُنَا.|Dilarang merokok di sini.||dukhān|mamnūʿun at-tadkhīnu hunā.
+N:pemain|لَاعِب|هَذَا اللَّاعِبُ سَرِيعٌ جِدًّا.|Atlet ini sangat cepat.|Untuk «atlet»: رِيَاضِيّ.|lāʿib|hādhā al-lāʿibu sarīʿun jiddan.
+N:asap|دُخَان|مَمْنُوعٌ التَّدْخِينُ هُنَا.|Dilarang merokok di sini.|Untuk «rokok»: سِيجَارَة.|dukhān|mamnūʿun at-tadkhīnu hunā.
 N:konser|حَفْلَةٌ مُوسِيقِيَّة|سَنَذْهَبُ إِلَى حَفْلَةٍ مُوسِيقِيَّةٍ اللَّيْلَةَ.|Malam ini kami ke konser.||ḥaflatun mūsīqiyya|sanadhhabu ilā ḥaflatin mūsīqiyyatin al-layla.
-N:domba|خَرُوف|يَأْكُلُ الخَرُوفُ العُشْبَ.|Domba makan rumput.||kharūf|yaʾkulu al-kharūfu al-ʿushb.
+N:domba|خَرُوف|يَأْكُلُ الخَرُوفُ العُشْبَ.|Domba makan rumput.|Untuk «kambing»: مَاعِز.|kharūf|yaʾkulu al-kharūfu al-ʿushb.
 O:sejak|مُنْذُ|أَعْمَلُ مُنْذُ يَوْمِ الِاثْنَيْنِ.|Saya bekerja sejak Senin.||mundh|aʿmalu mundhu yawmi al-ithnayn.
 V:berenang|سَبَحَ|نَسْبَحُ فِي البُحَيْرَةِ صَيْفًا.|Musim panas kami berenang di danau.||sabaḥa|nasbaḥu fī al-buḥayrati ṣayfan.
 N:permainan|مُبَارَاة|هَذِهِ مُبَارَاةٌ مُمْتِعَةٌ.|Ini permainan yang seru.||mubārāh|hādhihi mubārātun mumtiʿa.
-N:profesi|مِهْنَة|مَا مِهْنَتُكَ؟|Apa profesi Anda?||mihna|mā mihnatuk?
+N:profesi|مِهْنَة|مَا مِهْنَتُكَ؟|Apa profesi Anda?|Untuk «pekerjaan»: عَمَل.|mihna|mā mihnatuk?
 N:babi|خِنْزِير|الخِنْزِيرُ يَأْكُلُ كَثِيرًا.|Babi makan banyak.||khinzīr|al-khinzīru yaʾkulu kathīran.
 N:sepak bola|كُرَةُ القَدَمِ|نَلْعَبُ كُرَةَ القَدَمِ.|Kami bermain sepak bola.||kuratu al-qadam|nalʿabu kurata al-qadam.
 N:bibi|خَالَة|جَاءَتْ خَالَتِي إِلَى بَيْتِنَا.|Bibi datang ke rumah kami.||khāla|jāʾat khālatī ilā baytinā.
@@ -474,11 +474,11 @@ A:bodoh|غَبِيّ|لَسْتُ غَبِيًّا.|Saya tidak bodoh.||ghabiyy|l
 N:kulkas|ثَلَّاجَة|الحَلِيبُ فِي الثَّلَّاجَةِ.|Susu ada di kulkas.||thallāja|al-ḥalību fī ath-thallāja.
 N:tentara|جُنْدِيّ|أَخِي الأَكْبَرُ جُنْدِيٌّ.|Kakak saya tentara.||jundiyy|akhī al-akbaru jundiyy.
 N:serangga|حَشَرَة|فِي الغُرْفَةِ حَشَرَةٌ.|Ada serangga di kamar.||ḥashara|fī al-ghurfati ḥashara.
-N:pintu keluar|مَخْرَج|المَخْرَجُ عَلَى اليَمِينِ.|Pintu keluar di kanan.||makhraj|al-makhraju ʿalā al-yamīn.
+N:pintu keluar|مَخْرَج|المَخْرَجُ عَلَى اليَمِينِ.|Pintu keluar di kanan.|Untuk «ekspor»: تَصْدِير.|makhraj|al-makhraju ʿalā al-yamīn.
 N:jendela|نَافِذَة|أَغْلِقِ النَّافِذَةَ.|Tutuplah jendela.||nāfidha|aghliqi an-nāfidha.
 N:jawaban|رَدّ|أَنْتَظِرُ رَدَّكَ.|Saya menunggu jawaban Anda.||radd|antaẓiru raddak.
 V:membersihkan|نَظَّفَ|أُنَظِّفُ غُرْفَتِي يَوْمَ السَّبْتِ.|Hari Sabtu saya membersihkan kamar.||naẓẓafa|unaẓẓifu ghurfatī yawma as-sabt.
-N:paman|عَمّ|عَمِّي مُعَلِّمٌ.|Paman saya guru.||ʿamm|ʿammī muʿallim.
+N:paman|عَمّ|عَمِّي مُعَلِّمٌ.|Paman saya guru.|Untuk «kakek dari pihak ayah»: جَدّ.|ʿamm|ʿammī muʿallim.
 N:alamat|عُنْوَان|اُكْتُبْ عُنْوَانَكَ.|Tulislah alamat Anda.||ʿunwān|uktub ʿunwānak.
 N:lift|مِصْعَد|المِصْعَدُ مُعَطَّلٌ.|Liftnya rusak.||miṣʿad|al-miṣʿadu muʿaṭṭal.
 N:perut|بَطْن|أَنَا جَائِعٌ.|Saya lapar.||baṭn|anā jāʾiʿ.
@@ -487,7 +487,7 @@ A:tebal|سَمِيك|هَذَا الكِتَابُ سَمِيكٌ جِدًّا.|
 N:perawat|مُمَرِّضَة|أُخْتِي الكَبِيرَةُ مُمَرِّضَةٌ.|Kakak perempuan saya perawat.||mumarriḍa|ukhtī al-kabīratu mumarriḍa.
 N:pernikahan|زَوَاج|سَيَتِمُّ زَوَاجُهُمَا يَوْمَ السَّبْتِ.|Hari Sabtu mereka menikah.||zawāj|sayatimmu zawājuhumā yawma as-sabt.
 N:musim|فَصْل|أَيُّ فَصْلٍ تُحِبُّهُ أَكْثَرَ؟|Musim apa yang paling kamu suka?||faṣl|ayyu faṣlin tuḥibbuhu akthar?
-N:saudara perempuan|أُخْت|لِي أُخْتَانِ.|Saya punya dua saudara perempuan.||ukht|lī ukhtān.
+N:saudara perempuan|أُخْت|لِي أُخْتَانِ.|Saya punya dua saudara perempuan.|Saudara perempuan. Kakak: الكُبْرَى. Adik: الصُّغْرَى.|ukht|lī ukhtān.
 N:cermin|مِرْآة|أَنْظُرُ فِي المِرْآةِ.|Saya bercermin.||mirʾāh|anẓuru fī al-mirʾāh.
 N:pesta|حَفْلَة|تَعَالَ إِلَى حَفْلَتِي.|Datanglah ke pesta saya.||ḥafla|taʿāla ilā ḥaflatī.
 A:lebar|عَرِيض|هَذَا الطَّرِيقُ عَرِيضٌ جِدًّا.|Jalan ini sangat lebar.||ʿarīḍ|hādhā aṭ-ṭarīqu ʿarīḍun jiddan.
@@ -502,7 +502,7 @@ N:sekretaris|سِكْرِتِير|هُوَ سِكْرِتِيرُ المُدِي
 O:yang mana|أَيّ|أَيَّ وَاحِدٍ تُرِيدُ؟|Yang mana yang Anda mau?||ayy|ayya wāḥidin turīd?
 N:piring|صَحْن|عَلَى الطَّاوِلَةِ صَحْنٌ نَظِيفٌ.|Di meja ada piring bersih.||ṣaḥn|ʿalā aṭ-ṭāwilati ṣaḥnun naẓīf.
 N:bensin|بَنْزِين|اِرْتَفَعَ سِعْرُ البَنْزِينِ مَرَّةً أُخْرَى.|Bensin naik lagi.||banzīn|irtafaʿa siʿru al-banzīni marratan ukhrā.
-N:cokelat|شُوكُولَاتَة|أُحِبُّ الشُّوكُولَاتَةَ المُرَّةَ.|Saya suka cokelat pahit.||shūkūlāta|uḥibbu ash-shūkūlātata al-murra.
+N:cokelat|شُوكُولَاتَة|أُحِبُّ الشُّوكُولَاتَةَ المُرَّةَ.|Saya suka cokelat pahit.|Makanan. Warna cokelat: بُنِّيّ.|shūkūlāta|uḥibbu ash-shūkūlātata al-murra.
 A:miskin|فَقِير|هُمْ عَائِلَةٌ فَقِيرَةٌ.|Mereka keluarga miskin.||faqīr|hum ʿāʾilatun faqīra.
 A:lemah|ضَعِيف|هُوَ ضَعِيفٌ بَعْدَ المَرَضِ.|Setelah sakit dia lemah.||ḍaʿīf|huwa ḍaʿīfun baʿda al-maraḍ.
 N:payung|مِظَلَّة|خُذْ مِظَلَّةً.|Bawalah payung.||miẓalla|khudh miẓalla.
@@ -520,8 +520,8 @@ N:raja|مَلِك|فِي الحِكَايَةِ مَلِكٌ.|Dalam dongeng ada 
 N:syal|وِشَاح|عِنْدَهُ وِشَاحٌ دَافِئٌ.|Dia punya syal hangat.||wishāḥ|ʿindahu wishāḥun dāfiʾ.
 N:semangka|بَطِّيخ|البَطِّيخُ حُلْوٌ جِدًّا فِي الصَّيْفِ.|Musim panas semangka sangat manis.||baṭṭīkh|al-baṭṭīkhu ḥulwun jiddan fī aṣ-ṣayf.
 N:kotak|صُنْدُوق|مَاذَا فِي هَذَا الصُّنْدُوقِ؟|Apa isi kotak ini?||ṣundūq|mādhā fī hādhā aṣ-ṣundūq?
-N:koper|حَقِيبَةُ سَفَرٍ|حَقِيبَةُ سَفَرِي ثَقِيلَةٌ جِدًّا.|Koper saya sangat berat.||ḥaqībatu safar|ḥaqībatu safarī thaqīlatun jiddan.
-N:saudara laki-laki|أَخ|لِي أَخٌ وَاحِدٌ.|Saya punya seorang saudara laki-laki.||akh|lī akhun wāḥid.
+N:koper|حَقِيبَةُ سَفَرٍ|حَقِيبَةُ سَفَرِي ثَقِيلَةٌ جِدًّا.|Koper saya sangat berat.|Untuk «kotak»: صُنْدُوق.|ḥaqībatu safar|ḥaqībatu safarī thaqīlatun jiddan.
+N:saudara laki-laki|أَخ|لِي أَخٌ وَاحِدٌ.|Saya punya seorang saudara laki-laki.|Saudara laki-laki. Kakak: الأَكْبَر. Adik: الأَصْغَر.|akh|lī akhun wāḥid.
 N:gigi|سِنّ|سِنِّي تُؤْلِمُنِي.|Gigi saya sakit.||sinn|sinnī tuʾlimunī.
 N:sikat gigi|فُرْشَاةُ أَسْنَانٍ|هَذِهِ فُرْشَاةُ أَسْنَانٍ جَدِيدَةٌ.|Ini sikat gigi baru.||furshātu asnān|hādhihi furshātu asnānin jadīda.
 A:serius|جِدِّيّ|هَذَا مَوْضُوعٌ جِدِّيٌّ.|Ini topik serius.||jiddiyy|hādhā mawḍūʿun jiddiyy.
@@ -529,7 +529,7 @@ N:garam|مِلْح|هَلْ يُمْكِنُكَ أَنْ تُنَاوِلَنِ
 N:kacamata|نَظَّارَة|أَلْبَسُ نَظَّارَةً.|Saya memakai kacamata.||naẓẓāra|albasu naẓẓāra.
 N:kantor pos|مَكْتَبُ البَرِيدِ|أَذْهَبُ إِلَى مَكْتَبِ البَرِيدِ.|Saya pergi ke kantor pos.||maktabu al-barīd|adhhabu ilā maktabi al-barīd.
 N:jagung|ذُرَة|أَكَلْنَا ذُرَةً مَسْلُوقَةً.|Kami makan jagung rebus.||dhura|akalnā dhuratan maslūqa.
-N:berat|وَزْن|مَا وَزْنُ تِلْكَ الحَقِيبَةِ؟|Berapa berat koper itu?||wazn|mā waznu tilka al-ḥaqība?
+N:berat|وَزْن|مَا وَزْنُ تِلْكَ الحَقِيبَةِ؟|Berapa berat koper itu?|Kata benda. Kata sifatnya: ثَقِيل.|wazn|mā waznu tilka al-ḥaqība?
 N:hidung|أَنْف|أَنْفِي مَسْدُودٌ.|Hidung saya tersumbat.||anf|anfī masdūd.
 N:kue|كَعْكَة|تَصْنَعُ جَدَّتِي الكَعْكَ.|Nenek membuat kue.||kaʿka|taṣnaʿu jaddatī al-kaʿk.
 N:biskuit|بَسْكَوِيت|هُنَاكَ بَسْكَوِيتٌ مَعَ الشَّايِ.|Ada biskuit untuk teman teh.||baskawīt|hunāka baskawītun maʿa ash-shāy.
@@ -537,16 +537,16 @@ N:kaca|زُجَاج|هَذَا البَابُ مِنَ الزُّجَاجِ.|Pin
 N:museum|مَتْحَف|نَذْهَبُ إِلَى المَتْحَفِ يَوْمَ الأَحَدِ.|Hari Minggu kami ke museum.||matḥaf|nadhhabu ilā al-matḥafi yawma al-aḥad.
 O:tidak pernah|أَبَدًا|لَا أُدَخِّنُ أَبَدًا.|Saya tidak pernah merokok.||abadan|lā udakhkhinu abadan.
 A:buruk|ضَارّ|التَّدْخِينُ ضَارٌّ بِالصِّحَّةِ.|Rokok berbahaya bagi kesehatan.||ḍārr|at-tadkhīnu ḍārrun biṣ-ṣiḥḥa.
-N:ruang makan|مَقْصِف|نَأْكُلُ الغَدَاءَ فِي المَقْصِفِ.|Siang kami makan di kantin.||maqṣif|naʾkulu al-ghadāʾa fī al-maqṣif.
+N:ruang makan|مَقْصِف|نَأْكُلُ الغَدَاءَ فِي المَقْصِفِ.|Siang kami makan di kantin.|Untuk «restoran»: مَطْعَم.|maqṣif|naʾkulu al-ghadāʾa fī al-maqṣif.
 N:garpu|شَوْكَة|شَوْكَةً، مِنْ فَضْلِكَ.|Satu garpu, tolong.||shawka|shawka, min faḍlik.
 N:dapur|مَطْبَخ|أُمِّي فِي المَطْبَخِ.|Ibu di dapur.||maṭbakh|ummī fī al-maṭbakh.
 O:semua orang|الجَمِيع|مَرْحَبًا بِالجَمِيعِ!|Halo semuanya!||al-jamīʿ|marḥaban bil-jamīʿ!
 N:gajah|فِيل|خُرْطُومُ الفِيلِ طَوِيلٌ.|Belalai gajah panjang.||fīl|khurṭūmu al-fīli ṭawīl.
-N:telinga|أُذُن|أُذُنِي تُؤْلِمُنِي.|Telinga saya sakit.||udhun|udhunī tuʾlimunī.
+N:telinga|أُذُن|أُذُنِي تُؤْلِمُنِي.|Telinga saya sakit.|Feminin walau tanpa ة.|udhun|udhunī tuʾlimunī.
 N:pulpen|قَلَمُ حِبْرٍ|هَلْ أَسْتَطِيعُ أَنْ أَسْتَعِيرَ قَلَمَكَ؟|Boleh saya pinjam pulpenmu?||qalamu ḥibr|hal astaṭīʿu an astaʿīra qalamak?
 N:piano|بِيَانُو|أَخِي الصَّغِيرُ يَعْزِفُ عَلَى البِيَانُو.|Adik saya bermain piano.||biyānū|akhī aṣ-ṣaghīru yaʿzifu ʿalā al-biyānū.
 O:di depan|أَمَامَ|لِنَلْتَقِ أَمَامَ المَدْرَسَةِ.|Ayo bertemu di depan sekolah.||amāma|linaltaqi amāma al-madrasa.
-N:kunci|مِفْتَاح|لَا أَجِدُ مِفْتَاحِي.|Saya tidak bisa menemukan kunci saya.||miftāḥ|lā ajidu miftāḥī.
+N:kunci|مِفْتَاح|لَا أَجِدُ مِفْتَاحِي.|Saya tidak bisa menemukan kunci saya.|Untuk «kritis»: نَقْدِيّ.|miftāḥ|lā ajidu miftāḥī.
 N:lemari|خِزَانَة|المَلَابِسُ فِي الخِزَانَةِ.|Pakaian ada di lemari.||khizāna|al-malābisu fī al-khizāna.
 N:monyet|قِرْد|يَأْكُلُ القِرْدُ المَوْزَ.|Monyet makan pisang.||qird|yaʾkulu al-qirdu al-mawz.
 N:kumis|لِحْيَة|لِجَدِّي لِحْيَةٌ بَيْضَاءُ.|Ayah saya berkumis.||liḥya|lijaddī liḥyatun bayḍāʾ.
@@ -568,14 +568,14 @@ N:tomat|طَمَاطِم|أَقْطَعُ الطَّمَاطِمَ.|Saya memoton
 N:sosis|سُجُقّ|فِي الفَطُورِ سُجُقٌّ.|Sarapannya ada sosis.||sujuqq|fī al-faṭūri sujuqq.
 N:beruang|دُبّ|يَنَامُ الدُّبُّ فِي الشِّتَاءِ.|Beruang tidur di musim dingin.||dubb|yanāmu ad-dubbu fī ash-shitāʾ.
 N:bebek|بَطَّة|تَسْبَحُ البَطَّةُ فِي البُحَيْرَةِ.|Bebek berenang di danau.||baṭṭa|tasbaḥu al-baṭṭatu fī al-buḥayra.
-V:mengundang|دَعَا|أَدْعُوكَ إِلَى بَيْتِي.|Saya mengundang Anda ke rumah.||daʿā|adʿūka ilā baytī.
+V:mengundang|دَعَا|أَدْعُوكَ إِلَى بَيْتِي.|Saya mengundang Anda ke rumah.|Untuk «undangan»: دَعْوَة.|daʿā|adʿūka ilā baytī.
 O:baiklah|حَسَنًا|حَسَنًا، هَيَّا بِنَا.|Baiklah, ayo pergi.||ḥasanan|ḥasanan, hayyā binā.
 N:minuman|مَشْرُوب|مَا المَشْرُوبَاتُ المَوْجُودَةُ؟|Ada minuman apa saja?||mashrūb|mā al-mashrūbātu al-mawjūda?
 N:kolam renang|مَسْبَح|فِي الفُنْدُقِ مَسْبَحٌ.|Di hotel ada kolam renang.||masbaḥ|fī al-funduqi masbaḥ.
 N:bulu tangkis|الرِّيشَةُ الطَّائِرَةُ|نَلْعَبُ الرِّيشَةَ الطَّائِرَةَ.|Kami bermain bulu tangkis.||ar-rīshatu aṭ-ṭāʾira|nalʿabu ar-rīshata aṭ-ṭāʾira.
-O:sampai|حَتَّى|المَتْجَرُ مَفْتُوحٌ حَتَّى الثَّامِنَةِ.|Toko buka sampai jam delapan.||ḥattā|al-matjaru maftūḥun ḥattā ath-thāmina.
+O:sampai|حَتَّى|المَتْجَرُ مَفْتُوحٌ حَتَّى الثَّامِنَةِ.|Toko buka sampai jam delapan.|Untuk «paling»: الأَكْثَرُ.|ḥattā|al-matjaru maftūḥun ḥattā ath-thāmina.
 A:ungu|بَنَفْسَجِيّ|حَقِيبَتُهُ بَنَفْسَجِيَّةٌ.|Tasnya ungu.||banafsajiyy|ḥaqībatuhu banafsajiyya.
-O:lalu|إِذًا|إِذًا لَنْ تَأْتِيَ؟|Jadi Anda tidak datang?||idhan|idhan lan taʾtiy?
+O:lalu|إِذًا|إِذًا لَنْ تَأْتِيَ؟|Jadi Anda tidak datang?|Untuk «jadi»: لِذَلِكَ.|idhan|idhan lan taʾtiy?
 N:ombak|مَوْج|المَوْجُ عَالٍ اليَوْمَ.|Hari ini ombaknya besar.||mawj|al-mawju ʿālin al-yawm.
 N:koki|طَبَّاخ|يَعْمَلُ طَبَّاخًا.|Dia bekerja sebagai koki.||ṭabbākh|yaʿmalu ṭabbākhan.
 N:pasangan|زَوْجَانِ|هُمَا زَوْجَانِ مُنْسَجِمَانِ.|Mereka pasangan yang serasi.||zawjān|humā zawjāni munsajimān.
@@ -584,16 +584,16 @@ V:menyeberang|عَبَرَ|نَعْبُرُ الشَّارِعَ.|Kami menyebera
 N:pilot|طَيَّار|عَمِّي طَيَّارٌ.|Paman saya pilot.||ṭayyār|ʿammī ṭayyār.
 N:selai|مُرَبَّى|أَدْهَنُ المُرَبَّى عَلَى الخُبْزِ.|Saya mengoleskan selai pada roti.||murabbā|adhanu al-murabbā ʿalā al-khubz.
 N:kacang tanah|فُولٌ سُودَانِيّ|عِنْدِي حَسَاسِيَّةٌ مِنَ الفُولِ السُّودَانِيِّ.|Saya alergi kacang tanah.||fūlun sūdāniyy|ʿindī ḥasāsiyyatun mina al-fūli as-sūdāniyy.
-N:saus|صَلْصَة|أَضِفْ قَلِيلًا مِنَ الصَّلْصَةِ.|Tambahkan sedikit saus.||ṣalṣa|aḍif qalīlan mina aṣ-ṣalṣa.
+N:saus|صَلْصَة|أَضِفْ قَلِيلًا مِنَ الصَّلْصَةِ.|Tambahkan sedikit saus.|Untuk «pasta»: مَعْكَرُونَة.|ṣalṣa|aḍif qalīlan mina aṣ-ṣalṣa.
 N:gereja|كَنِيسَة|بِالقُرْبِ مِنْ هُنَا كَنِيسَةٌ قَدِيمَةٌ.|Di dekat sini ada gereja tua.||kanīsa|bil-qurbi min hunā kanīsatun qadīma.
 N:sandal|صَنْدَل|أَلْبَسُ الصَّنْدَلَ فِي البَيْتِ.|Di rumah saya memakai sandal.||ṣandal|albasu aṣ-ṣandala fī al-bayt.
-V:mengobrol|تَحَدَّثَ|أَتَحَدَّثُ مَعَ صَدِيقِي.|Saya mengobrol dengan teman.||taḥaddatha|ataḥaddathu maʿa ṣadīqī.
+V:mengobrol|تَحَدَّثَ|أَتَحَدَّثُ مَعَ صَدِيقِي.|Saya mengobrol dengan teman.|Untuk «hanya»: فَقَطْ.|taḥaddatha|ataḥaddathu maʿa ṣadīqī.
 N:pemimpin|قَائِد|هُوَ قَائِدٌ جَيِّدٌ.|Dia pemimpin yang baik.||qāʾid|huwa qāʾidun jayyid.
 O:lain|آخَر|هَلْ هُنَاكَ لَوْنٌ آخَرُ؟|Ada warna lain?||ʾākhar|hal hunāka lawnun ʾākhar?
 N:lumpur|وَحْل|عَلَى حِذَائِي وَحْلٌ.|Ada lumpur di sepatu saya.||waḥl|ʿalā ḥidhāʾī waḥl.
 N:pensil|قَلَمُ رَصَاصٍ|اُكْتُبْ بِقَلَمِ الرَّصَاصِ.|Tulislah dengan pensil.||qalamu raṣāṣ|uktub biqalami ar-raṣāṣ.
 N:lidah|لِسَان|اِحْتَرَقَ لِسَانِي.|Lidah saya terbakar.||lisān|iḥtaraqa lisānī.
-V:kenal|تَعَرَّفَ|أَنَا أَعْرِفُهُ.|Saya mengenalnya.||taʿarrafa|anā aʿrifuh.
+V:kenal|تَعَرَّفَ|أَنَا أَعْرِفُهُ.|Saya mengenalnya.|Untuk «tahu»: عَرَفَ.|taʿarrafa|anā aʿrifuh.
 N:kentang goreng|بَطَاطِسُ مَقْلِيَّة|يُحِبُّ الأَطْفَالُ البَطَاطِسَ المَقْلِيَّةَ.|Anak-anak suka kentang goreng.||baṭāṭisu maqliyya|yuḥibbu al-aṭfālu al-baṭāṭisa al-maqliyya.
 N:rasa sakit|أَلَم|أَشْعُرُ بِأَلَمٍ شَدِيدٍ.|Saya merasa nyeri hebat.||alam|ashʿuru biʾalamin shadīd.
 N:murid|تِلْمِيذ|هُوَ أَفْضَلُ تَلَامِيذِي.|Dia murid terbaik saya.||tilmīdh|huwa afḍalu talāmīdhī.
@@ -602,7 +602,7 @@ N:tempat tidur|سَرِير|أَنَامُ عَلَى سَرِيرٍ فِي ال
 N:tip|إِكْرَامِيَّة|أَعْطَيْنَا النَّادِلَ إِكْرَامِيَّةً.|Kami memberi tip kepada pelayan.||ikrāmiyya|aʿṭaynā an-nādila ikrāmiyya.
 N:senyum|اِبْتِسَامَة|اِبْتِسَامَتُهَا حُلْوَةٌ.|Senyumnya manis.||ibtisāma|ibtisāmatuhā ḥulwa.
 N:jantung|قَلْب|قَلْبِي يَدُقُّ بِسُرْعَةٍ.|Jantung saya berdetak cepat.||qalb|qalbī yaduqqu bisurʿa.
-N:kebun|بُسْتَان|تَعْمَلُ جَدَّتِي فِي البُسْتَانِ.|Nenek bekerja di kebun.||bustān|taʿmalu jaddatī fī al-bustān.
+N:kebun|بُسْتَان|تَعْمَلُ جَدَّتِي فِي البُسْتَانِ.|Nenek bekerja di kebun.|Untuk «tempat»: مَكَان.|bustān|taʿmalu jaddatī fī al-bustān.
 N:cabang|غُصْن|يَقِفُ الطَّائِرُ عَلَى الغُصْنِ.|Burung hinggap di dahan.||ghuṣn|yaqifu aṭ-ṭāʾiru ʿalā al-ghuṣn.
 N:helikopter|مِرْوَحِيَّة|فِي السَّمَاءِ مِرْوَحِيَّةٌ.|Ada helikopter di langit.||mirwaḥiyya|fī as-samāʾi mirwaḥiyya.
 N:pagi|صَبَاح|أَسْتَيْقِظُ مُبَكِّرًا فِي الصَّبَاحِ.|Pagi hari saya bangun awal.||ṣabāḥ|astayqiẓu mubakkiran fī aṣ-ṣabāḥ.
@@ -622,38 +622,38 @@ N:gitar|غِيتَار|أَعْزِفُ عَلَى الغِيتَارِ.|Saya be
 N:kafe|مَقْهَى|لِنَلْتَقِ فِي المَقْهَى.|Ayo bertemu di kafe.||maqhā|linaltaqi fī al-maqhā.
 N:daging sapi|لَحْمُ البَقَرِ|لَحْمُ البَقَرِ غَالٍ.|Daging sapi mahal.||laḥmu al-baqar|laḥmu al-baqari ghāl.
 N:jalan-jalan|تَنَزَّهَ|نَتَنَزَّهُ فِي المَسَاءِ.|Sore hari kami jalan-jalan.||tanazzah|natanazzahu fī al-masāʾ.
-N:pertanyaan|سُؤَال|عِنْدِي سُؤَالٌ.|Saya punya pertanyaan.||suʾāl|ʿindī suʾāl.
+N:pertanyaan|سُؤَال|عِنْدِي سُؤَالٌ.|Saya punya pertanyaan.|Untuk «bertanya»: سَأَلَ.|suʾāl|ʿindī suʾāl.
 N:kompor|مَوْقِد|ضَعِ الحَسَاءَ عَلَى المَوْقِدِ.|Letakkan sup di atas kompor.||mawqid|ḍaʿi al-ḥasāʾa ʿalā al-mawqid.
 N:sendok|مِلْعَقَة|يُؤْكَلُ الحَسَاءُ بِالمِلْعَقَةِ.|Sup dimakan dengan sendok.||milʿaqa|yuʾkalu al-ḥasāʾu bil-milʿaqa.
 A:sempit|ضَيِّق|هَذَا الطَّرِيقُ ضَيِّقٌ جِدًّا.|Jalan ini sangat sempit.||ḍayyiq|hādhā aṭ-ṭarīqu ḍayyiqun jiddan.
 O:seribu|أَلْف|هَذِهِ أَلْفُ رُوبِيَّةٍ.|Ini seribu rupiah.||alf|hādhihi alfu rūbiyya.
 O:banyak|كَثِير|فِي المَدِينَةِ حَدَائِقُ كَثِيرَةٌ.|Di kota banyak sekali taman.||kathīr|fī al-madīnati ḥadāʾiqu kathīra.
-A:menyenangkan|مُمْتِع|قَضَيْنَا يَوْمًا مُمْتِعًا.|Kami melewati hari yang menyenangkan.|مُمْتِع = menarik; مُمْتِع = menyenangkan|mumtiʿ|qaḍaynā yawman mumtiʿan.
+A:menyenangkan|مُمْتِع|قَضَيْنَا يَوْمًا مُمْتِعًا.|Kami melewati hari yang menyenangkan.|Menyenangkan, seru untuk diikuti.|mumtiʿ|qaḍaynā yawman mumtiʿan.
 O:siapa|مَنْ|مَنْ تَنْتَظِرُ؟|Siapa yang Anda tunggu?||man|man tantaẓir?
 O:seseorang|أَحَدٌ مَا|شَخْصٌ مَا يَطْرُقُ البَابَ.|Seseorang mengetuk pintu.||aḥadun mā|shakhṣun mā yaṭruqu al-bāb.
 O:di mana|أَيْنَ|أَيْنَ أَنْتَ الآنَ؟|Di mana Anda sekarang?||ayna|ayna anta al-ʾān?
 O:apa|مَا|مَا هَذَا؟|Apa ini?||mā|mā hādhā?
 N:buku tulis|دَفْتَر|أَكْتُبُ الكَلِمَةَ فِي الدَّفْتَرِ.|Saya menulis kata di buku tulis.||daftar|aktubu al-kalimata fī ad-daftar.
 N:mentega|زُبْدَة|أَدْهَنُ الزُّبْدَةَ عَلَى الخُبْزِ.|Saya mengoleskan mentega pada roti.||zubda|adhanu az-zubdata ʿalā al-khubz.
-N:setengah|النِّصْف|السَّاعَةُ الثَّانِيَةُ وَالنِّصْفُ.|Jam setengah tiga.||an-niṣf|as-sāʿatu ath-thāniyatu wa-an-niṣf.
+N:setengah|النِّصْف|السَّاعَةُ الثَّانِيَةُ وَالنِّصْفُ.|Jam setengah tiga.|Dipakai untuk jam: الوَاحِدَةُ وَالنِّصْفُ = pukul satu lewat tiga puluh.|an-niṣf|as-sāʿatu ath-thāniyatu wa-an-niṣf.
 N:siang|ظُهْر|لِنَلْتَقِ وَقْتَ الظُّهْرِ.|Ayo bertemu siang hari.||ẓuhr|linaltaqi waqta aẓ-ẓuhr.
 N:saku|جَيْب|المِفْتَاحُ فِي جَيْبِي.|Kunci ada di saku saya.||jayb|al-miftāḥu fī jaybī.
 N:kancing|زِرّ|سَقَطَ زِرِّي.|Kancing saya lepas.||zirr|saqaṭa zirrī.
 O:lurus|مُسْتَقِيم|اِمْشِ عَلَى طُولٍ.|Jalanlah lurus.||mustaqīm|imshi ʿalā ṭūl.
 V:memanggil|نَادَى|تُنَادِي الأُمُّ الأَطْفَالَ.|Ibu memanggil anak-anak.||nādā|tunādī al-ummu al-aṭfāl.
-N:perjalanan|رِحْلَة|كَانَتِ الرِّحْلَةُ مُمْتِعَةً.|Perjalanannya menyenangkan.||riḥla|kānati ar-riḥlatu mumtiʿa.
+N:perjalanan|رِحْلَة|كَانَتِ الرِّحْلَةُ مُمْتِعَةً.|Perjalanannya menyenangkan.|Untuk «bepergian»: سَافَرَ.|riḥla|kānati ar-riḥlatu mumtiʿa.
 N:dokter gigi|طَبِيبُ الأَسْنَانِ|أَذْهَبُ إِلَى طَبِيبِ الأَسْنَانِ.|Saya pergi ke dokter gigi.||ṭabību al-asnān|adhhabu ilā ṭabībi al-asnān.
 V:bersinar|لَمَعَ|تَلْمَعُ النُّجُومُ.|Bintang-bintang bersinar.||lamaʿa|talmaʿu an-nujūm.
 N:laci|دُرْج|المِقَصُّ فِي الدُّرْجِ.|Gunting ada di laci.||durj|al-miqaṣṣu fī ad-durj.
 N:leher|رَقَبَة|رَقَبَتِي تُؤْلِمُنِي.|Leher saya sakit.||raqaba|raqabatī tuʾlimunī.
 N:katun|قُطْن|هَذَا القَمِيصُ مِنَ القُطْنِ.|Kemeja ini dari katun.||quṭn|hādhā al-qamīṣu mina al-quṭn.
-N:panas|حُمَّى|عِنْدَ الطِّفْلِ حُمَّى شَدِيدَةٌ.|Anak itu demam tinggi.||ḥummā|ʿinda aṭ-ṭifli ḥummā shadīda.
+N:panas|حُمَّى|عِنْدَ الطِّفْلِ حُمَّى شَدِيدَةٌ.|Anak itu demam tinggi.|Demam, panas badan. Cuaca panas: حَارّ.|ḥummā|ʿinda aṭ-ṭifli ḥummā shadīda.
 N:boneka|دُمْيَة|تَلْعَبُ البِنْتُ بِالدُّمْيَةِ.|Gadis kecil bermain boneka.||dumya|talʿabu al-bintu bid-dumya.
 V:berkata|قَالَ|هَلْ يُمْكِنُ أَنْ تَقُولَ اسْمَكَ؟|Bisa sebutkan nama Anda?||qāla|hal yumkinu an taqūla asmak?
 N:salad|سَلَطَة|أَكَلْتُ السَّلَطَةَ فِي الغَدَاءِ.|Siang tadi saya makan salad.||salaṭa|akaltu as-salaṭata fī al-ghadāʾ.
 N:renang|سِبَاحَة|السِّبَاحَةُ مُفِيدَةٌ لِلصِّحَّةِ.|Renang baik untuk kesehatan.||sibāḥa|as-sibāḥatu mufīdatun liṣ-ṣiḥḥa.
 N:lengan|ذِرَاع|ذِرَاعُهُ مَكْسُورَةٌ.|Lengannya patah.||dhirāʿ|dhirāʿuhu maksūra.
-O:tolong|مِنْ فَضْلِكَ|تَعَالَ مِنْ فَضْلِكَ.|Pastikan datang.||min faḍlik|taʿāla min faḍlik.
+O:tolong|مِنْ فَضْلِكَ|تَعَالَ مِنْ فَضْلِكَ.|Pastikan datang.|Untuk «pasti»: بِالتَّأْكِيد.|min faḍlik|taʿāla min faḍlik.
 N:es krim|بُوظَة|أُرِيدُ بُوظَةً.|Saya ingin es krim.||būẓa|urīdu būẓa.
 A:berikutnya|تَالٍ|غَادَرَ فِي اليَوْمِ التَّالِي.|Keesokan harinya dia berangkat.||tāl|ghādara fī al-yawmi at-tālī.
 V:memanggang|خَبَزَ|تَخْبِزُ أُمِّي كَعْكَةً.|Ibu memanggang kue.||khabaza|takhbizu ummī kaʿka.
@@ -673,7 +673,7 @@ N:tengah hari|الظَّهِيرَة|الجَوُّ حَارٌّ جِدًّا و
 N:aktris|مُمَثِّلَة|هِيَ مُمَثِّلَةٌ مَشْهُورَةٌ.|Dia aktris terkenal.||mumaththila|hiya mumaththilatun mashhūra.
 N:lampu lalu lintas|إِشَارَةُ المُرُورِ|إِشَارَةُ المُرُورِ حَمْرَاءُ.|Lampu lalu lintasnya merah.||ishāratu al-murūr|ishāratu al-murūri ḥamrāʾ.
 N:marga|اِسْمُ العَائِلَةِ|مَا اسْمُ عَائِلَتِكَ؟|Apa nama keluarga Anda?||ismu al-ʿāʾila|mā asmu ʿāʾilatik?
-O:situ|هُنَاكَ|مَكَانُكَ هُنَاكَ.|Tempat Anda di situ.|هُنَاكَ = di sana; هُنَاكَ = situ|hunāka|makānuka hunāk.
+O:situ|هُنَاكَ|مَكَانُكَ هُنَاكَ.|Tempat Anda di situ.|Di sana, jauh. Juga berarti «ada»: هُنَاكَ مُشْكِلَةٌ.|hunāka|makānuka hunāk.
 O:tetapi|لَكِنْ|إِنَّهُ غَالٍ لَكِنَّهُ جَيِّدٌ.|Mahal tetapi bagus.||lākin|innahu ghālin lākinnahu jayyid.
 N:keju|جُبْن|نَأْكُلُ الجُبْنَ فِي الفَطُورِ.|Kami makan keju saat sarapan.||jubn|naʾkulu al-jubna fī al-faṭūr.
 N:sabtu|السَّبْت|لَا أَعْمَلُ يَوْمَ السَّبْتِ.|Hari Sabtu saya tidak bekerja.||as-sabt|lā aʿmalu yawma as-sabt.
@@ -694,8 +694,8 @@ N:cucu|حَفِيد|تُحِبُّ الجَدَّةُ حَفِيدَهَا كَ�
 N:gerbang|بَوَّابَة|البَوَّابَةُ مُغْلَقَةٌ.|Gerbangnya tertutup.||bawwāba|al-bawwābatu mughlaqa.
 N:pagar|سِيَاج|البَيْتُ مُحَاطٌ بِسِيَاجٍ.|Rumah itu dikelilingi pagar.||siyāj|al-baytu muḥāṭun bisiyāj.
 N:jeruk|بُرْتُقَالَة|البُرْتُقَالَةُ حَامِضَةٌ.|Jeruknya asam.||burtuqāla|al-burtuqālatu ḥāmiḍa.
-O:dengan cepat|بِسُرْعَة|تَعَالَ بِسُرْعَةٍ.|Cepatlah datang.||bisurʿa|taʿāla bisurʿa.
-N:kamar mandi|حَمَّام|هُوَ فِي الحَمَّامِ.|Dia di kamar mandi.|حَمَّام = toilet; حَمَّام = kamar mandi|ḥammām|huwa fī al-ḥammām.
+O:dengan cepat|بِسُرْعَة|تَعَالَ بِسُرْعَةٍ.|Cepatlah datang.|Untuk «segera»: حَالًا.|bisurʿa|taʿāla bisurʿa.
+N:kamar mandi|حَمَّام|هُوَ فِي الحَمَّامِ.|Dia di kamar mandi.|Dipakai untuk toilet maupun kamar mandi.|ḥammām|huwa fī al-ḥammām.
 N:nama depan|الاِسْمُ الأَوَّلُ|اُكْتُبِ الاِسْمَ الأَوَّلَ وَاسْمَ العَائِلَةِ.|Tulislah nama depan dan marga.||al-ismu al-awwal|uktubi al-isma al-awwala wāsma al-ʿāʾila.
 N:sewa|إِيجَار|إِيجَارُ البَيْتِ غَالٍ.|Sewa rumah mahal.||ījār|ījāru al-bayti ghāl.
 N:toko roti|مَخْبَز|أَشْتَرِي الخُبْزَ مِنَ المَخْبَزِ.|Saya membeli roti di toko roti.||makhbaz|ashtarī al-khubza mina al-makhbaz.
@@ -706,12 +706,12 @@ N:haus|عَطْشَان|أَنَا عَطْشَانُ جِدًّا.|Saya sangat 
 N:lapar|جَائِع|أَنَا جَائِعٌ جِدًّا.|Saya sangat lapar.||jāʾiʿ|anā jāʾiʿun jiddan.
 V:suka|أَعْجَبَ|تُعْجِبُنِي المُوسِيقَى.|Saya suka musik.||aʿjaba|tuʿjibunī al-mūsīqā.
 V:berkenalan|تَعَارَفَ|تَعَارَفْنَا مَعَ الجِيرَانِ.|Kami berkenalan dengan tetangga.||taʿārafa|taʿārafnā maʿa al-jīrān.
-V:berharga|ثَمِين|هَذِهِ اللَّوْحَةُ تُسَاوِي المَلَايِينَ.|Lukisan ini bernilai jutaan.||thamīn|hādhihi al-lawḥatu tusāwī al-malāyīn.
+V:berharga|ثَمِين|هَذِهِ اللَّوْحَةُ تُسَاوِي المَلَايِينَ.|Lukisan ini bernilai jutaan.|Untuk «biaya»: رُسُوم.|thamīn|hādhihi al-lawḥatu tusāwī al-malāyīn.
 V:bernama|سُمِّيَ|مَاذَا يُسَمَّى هَذَا الشَّارِعُ؟|Jalan ini dinamai apa?||summiya|mādhā yusammā hādhā ash-shāriʿ?
-V:sarapan|فَطَرَ|أَفْطُرُ فِي السَّابِعَةِ.|Saya sarapan jam tujuh.||faṭara|afṭuru fī as-sābiʿa.
+V:sarapan|فَطَرَ|أَفْطُرُ فِي السَّابِعَةِ.|Saya sarapan jam tujuh.|Kata kerja. Kata bendanya: فَطُور.|faṭara|afṭuru fī as-sābiʿa.
 V:mengemudi|قَادَ|أَبِي يَقُودُ السَّيَّارَةَ جَيِّدًا.|Ayah pandai menyetir.||qāda|abī yaqūdu as-sayyārata jayyidan.
 V:membutuhkan|اِحْتَاجَ|أَحْتَاجُ إِلَى مُسَاعَدَةٍ.|Saya membutuhkan bantuan.||iḥtāja|aḥtāju ilā musāʿada.
-O:tidak ada|لَيْسَ|لَيْسَ عِنْدِي سَيَّارَةٌ.|Saya tidak punya mobil.||lays|laysa ʿindī sayyāra.
+O:tidak ada|لَيْسَ|لَيْسَ عِنْدِي سَيَّارَةٌ.|Saya tidak punya mobil.|Bukan atau tidak, untuk kalimat tanpa kata kerja.|lays|laysa ʿindī sayyāra.
 O:milik kami|ـنَا|مَدْرَسَتُنَا كَبِيرَةٌ.|Sekolah kami besar.||-nā|madrasatunā kabīra.
 A:terakhir|أَخِير|هَذِهِ هِيَ الحَافِلَةُ الأَخِيرَةُ.|Ini bus terakhir.||akhīr|hādhihi hiya al-ḥāfilatu al-akhīra.
 A:tutup|مُغْلَق|المَتْجَرُ مُغْلَقٌ.|Tokonya tutup.||mughlaq|al-matjaru mughlaq.
@@ -723,7 +723,7 @@ O:di belakang|خَلْفَ|خَلْفَ البَيْتِ حَدِيقَةٌ.|Di 
 O:besok|غَدًا|أَرَاكَ غَدًا.|Sampai bertemu besok.||ghadan|arāka ghadan.
 O:melalui|عَبْرَ|مَرَرْنَا عَبْرَ الحَدِيقَةِ.|Kami lewat melalui taman.||ʿabr|mararnā ʿabra al-ḥadīqa.
 O:tanpa|بِدُونِ|قَهْوَةٌ بِدُونِ سُكَّرٍ، مِنْ فَضْلِكَ.|Kopi tanpa gula, tolong.||bidūni|qahwatun bidūni sukkar, min faḍlik.
-O:sebelum|قَبْلَ|أَعْمَلُ قَبْلَ الأَكْلِ.|Saya bekerja sebelum makan.||qabla|aʿmalu qabla al-akl.
+O:sebelum|قَبْلَ|أَعْمَلُ قَبْلَ الأَكْلِ.|Saya bekerja sebelum makan.|Untuk «di depan»: أَمَامَ.|qabla|aʿmalu qabla al-akl.
 N:tukang roti|خَبَّاز|يَخْبِزُ الخَبَّازُ الخُبْزَ.|Tukang roti memanggang roti.||khabbāz|yakhbizu al-khabbāzu al-khubz.
 N:pelayan|نَادِل|نَادَيْنَا النَّادِلَ.|Kami memanggil pelayan.||nādil|nādaynā an-nādil.
 A:abu-abu|رَمَادِيّ|السَّمَاءُ رَمَادِيَّةٌ اليَوْمَ.|Hari ini langitnya abu-abu.||ramādiyy|as-samāʾu ramādiyyatun al-yawm.
@@ -748,8 +748,8 @@ N:jumat|الجُمُعَة|نَذْهَبُ إِلَى السِّينَمَا ي
 A:kedua|ثَانٍ|هَذَا وَلَدِي الثَّانِي.|Ini anak kedua saya.||thān|hādhā waladī ath-thānī.
 A:pirang|أَشْقَر|بِنْتٌ شَقْرَاءُ الشَّعْرِ.|Gadis berambut pirang.||ashqar|bintun shaqrāʾu ash-shaʿr.
 N:kacang|مُكَسَّرَات|المُكَسَّرَاتُ مُفِيدَةٌ لِلصِّحَّةِ.|Kacang-kacangan itu menyehatkan.||mukassarāt|al-mukassarātu mufīdatun liṣ-ṣiḥḥa.
-A:jahat|شِرِّير|هُوَ رَجُلٌ شِرِّيرٌ.|Dia orang berniat jahat.||shirrīr|huwa rajulun shirrīr.
-O:setuju|وَافَقَ|أَنَا أُوَافِقُكَ.|Saya setuju dengan Anda.||wāfaq|anā uwāfiquk.
+A:jahat|شِرِّير|هُوَ رَجُلٌ شِرِّيرٌ.|Dia orang berniat jahat.|Untuk «marah»: غَاضِب.|shirrīr|huwa rajulun shirrīr.
+O:setuju|وَافَقَ|أَنَا أُوَافِقُكَ.|Saya setuju dengan Anda.|Menyetujui, dengan عَلَى. Sepakat bersama: اِتَّفَقَ.|wāfaq|anā uwāfiquk.
 O:bahwa|أَنَّ|أَعْرِفُ أَنَّكَ مَشْغُولٌ جِدًّا.|Saya tahu bahwa kamu sangat sibuk.||ann|aʿrifu annaka mashghūlun jiddan.
 N:pancuran|دُشّ|الدُّشُّ مُعَطَّلٌ.|Pancurannya rusak.||dushsh|ad-dushshu muʿaṭṭal.
 A:cerdas|ذَكِيّ|طِفْلٌ ذَكِيٌّ جِدًّا.|Anak yang sangat cerdas.||dhakiyy|ṭiflun dhakiyyun jiddan.
@@ -763,30 +763,30 @@ N:lemon|لَيْمُون|اللَّيْمُونُ حَامِضٌ جِدًّا.|L
 N:tempat sampah|سَلَّةُ المُهْمَلَاتِ|اِرْمِ هَذَا فِي سَلَّةِ المُهْمَلَاتِ.|Buang ini ke tempat sampah.||sallatu al-muhmalāt|irmi hādhā fī sallati al-muhmalāt.
 A:siap|جَاهِز|العَشَاءُ جَاهِزٌ.|Makan malam sudah siap.||jāhiz|al-ʿashāʾu jāhiz.
 N:lebah|نَحْلَة|النَّحْلَةُ عَلَى الزَّهْرَةِ.|Lebah ada di atas bunga.||naḥla|an-naḥlatu ʿalā az-zahra.
-A:cokelat|بُنِّيّ|اِشْتَرَى حِذَاءً بُنِّيًّا.|Dia membeli sepatu cokelat.||bunniyy|ishtarā ḥidhāʾan bunniyyan.
+A:cokelat|بُنِّيّ|اِشْتَرَى حِذَاءً بُنِّيًّا.|Dia membeli sepatu cokelat.|Warna, dari kata بُنّ = biji kopi. Makanannya: شُوكُولَاتَة.|bunniyy|ishtarā ḥidhāʾan bunniyyan.
 A:pertama|أَوَّل|اُنْظُرْ إِلَى السُّؤَالِ الأَوَّلِ.|Lihat soal pertama.||awwal|unẓur ilā as-suʾāli al-awwal.
 N:pesawat|طَائِرَة|جِئْنَا بِالطَّائِرَةِ.|Kami datang naik pesawat.||ṭāʾira|jiʾnā biṭ-ṭāʾira.
-O:baik|جَيِّدًا|اِسْتَرِحْ جَيِّدًا.|Beristirahatlah dengan baik.||jayyidan|istariḥ jayyidan.
+O:baik|جَيِّدًا|اِسْتَرِحْ جَيِّدًا.|Beristirahatlah dengan baik.|Kata keterangan: dengan baik. Kata sifatnya: جَيِّد.|jayyidan|istariḥ jayyidan.
 N:madu|عَسَل|أَضَعُ العَسَلَ فِي الشَّايِ.|Saya memasukkan madu ke teh.||ʿasal|aḍaʿu al-ʿasala fī ash-shāy.
 N:wortel|جَزَر|يَأْكُلُ الأَرْنَبُ الجَزَرَ.|Kelinci makan wortel.||jazar|yaʾkulu al-arnabu al-jazar.
 N:bantal|وِسَادَة|الوِسَادَةُ عَالِيَةٌ جِدًّا.|Bantalnya terlalu tinggi.||wisāda|al-wisādatu ʿāliyatun jiddan.
 V:memanjat|تَسَلَّقَ|يَتَسَلَّقُ الوَلَدُ الشَّجَرَةَ.|Anak itu memanjat pohon.||tasallaqa|yatasallaqu al-waladu ash-shajara.
 N:lutut|رُكْبَة|رُكْبَتِي تُؤْلِمُنِي.|Lutut saya sakit.||rukba|rukbatī tuʾlimunī.
-A:kiri|يَسَار|المَبْنَى عَلَى اليَسَارِ هُوَ المَدْرَسَةُ.|Gedung di kiri adalah sekolah.|يَسَار = kiri; يَسَار = kiri|yasār|al-mabnā ʿalā al-yasāri huwa al-madrasa.
+A:kiri|يَسَار|المَبْنَى عَلَى اليَسَارِ هُوَ المَدْرَسَةُ.|Gedung di kiri adalah sekolah.|Arah kiri. Di sebelah kiri: عَلَى اليَسَارِ.|yasār|al-mabnā ʿalā al-yasāri huwa al-madrasa.
 N:bibir|شَفَة|شَفَتَاهُ جَافَّتَانِ.|Bibirnya kering.||shafa|shafatāhu jāffatān.
 N:singa|أَسَد|الأَسَدُ مَلِكُ الغَابَةِ.|Singa raja hutan.||asad|al-asadu maliku al-ghāba.
-O:kurang|أَقَلّ|تَنَاوَلْ سُكَّرًا أَقَلَّ.|Makanlah lebih sedikit gula.||aqall|tanāwal sukkaran aqall.
+O:kurang|أَقَلّ|تَنَاوَلْ سُكَّرًا أَقَلَّ.|Makanlah lebih sedikit gula.|Jumlah kurang, lawan أَكْثَر. Mutu buruk: سَيِّئ.|aqall|tanāwal sukkaran aqall.
 N:koin|قِطْعَةٌ نَقْدِيَّة|هَلْ عِنْدَكَ قِطَعٌ نَقْدِيَّةٌ؟|Anda punya uang koin?||qiṭʿatun naqdiyya|hal ʿindaka qiṭaʿun naqdiyya?
 O:setelah|بَعْدَ|نَمْشِي بَعْدَ الأَكْلِ.|Kami berjalan setelah makan.||baʿda|namshī baʿda al-akl.
 N:kabut|ضَبَاب|كَانَ هُنَاكَ ضَبَابٌ هَذَا الصَّبَاحَ.|Pagi tadi berkabut.||ḍabāb|kāna hunāka ḍabābun hādhā aṣ-ṣabāḥ.
-O:sama|مِثْلَ|إِنَّهُ مِثْلُ هَاتِفِي.|Sama seperti ponsel saya.||mithl|innahu mithlu hātifī.
+O:sama|مِثْلَ|إِنَّهُ مِثْلُ هَاتِفِي.|Sama seperti ponsel saya.|Seperti. «Yang sama» = نَفْس.|mithl|innahu mithlu hātifī.
 V:berada|وَقَعَ|يَقَعُ المَتْحَفُ فِي المَرْكَزِ.|Museum berada di pusat.||waqaʿa|yaqaʿu al-matḥafu fī al-markaz.
 O:selama|خِلَالَ|لَا تَتَكَلَّمْ خِلَالَ الدَّرْسِ.|Jangan bicara selama pelajaran.||khilāl|lā tatakallam khilāla ad-dars.
 N:planet|كَوْكَب|الأَرْضُ كَوْكَبُنَا.|Bumi planet kita.||kawkab|al-arḍu kawkabunā.
 N:pipi|خَدّ|خَدَّا الطِّفْلِ أَحْمَرَانِ.|Pipi anak itu merah.||khadd|khaddā aṭ-ṭifli aḥmarān.
 A:lezat|شَهِيّ|هَذِهِ الحَلْوَى شَهِيَّةٌ جِدًّا.|Hidangan penutup ini lezat sekali.||shahiyy|hādhihi al-ḥalwā shahiyyatun jiddan.
 N:persik|خَوْخ|الخَوْخُ كَثِيرُ العُصَارَةِ.|Persiknya sangat berair.||khawkh|al-khawkhu kathīru al-ʿuṣāra.
-N:tungkai|رِجْل|رِجْلُ الكُرْسِيِّ مَكْسُورَةٌ.|Kaki kursi itu patah.|رِجْل = kaki; رِجْل = tungkai|rijl|rijlu al-kursiyyi maksūra.
+N:tungkai|رِجْل|رِجْلُ الكُرْسِيِّ مَكْسُورَةٌ.|Kaki kursi itu patah.|Seluruh kaki, feminin. Telapak kaki: قَدَم.|rijl|rijlu al-kursiyyi maksūra.
 N:kambing|مَاعِز|يَأْكُلُ المَاعِزُ العُشْبَ.|Kambing makan rumput.||māʿiz|yaʾkulu al-māʿizu al-ʿushb.
 N:katak|ضِفْدَع|فِي البِرْكَةِ ضِفْدَعٌ.|Ada katak di kolam.||ḍifdaʿ|fī al-birkati ḍifdaʿ.
 N:kupu-kupu|فَرَاشَة|تَطِيرُ الفَرَاشَةُ فَوْقَ الأَزْهَارِ.|Kupu-kupu terbang di atas bunga.||farāsha|taṭīru al-farāshatu fawqa al-azhār.
@@ -839,10 +839,10 @@ N:sweter|كَنْزَة|هَذِهِ الكَنْزَةُ دَافِئَةٌ.|Sw
 O:-ku|ـِي|هَذَا بَيْتِي.|Ini rumahku.||-ī|hādhā baytī.
 O:-mu|ـكَ|أَيْنَ كِتَابُكَ؟|Di mana bukumu?||-ka|ayna kitābuk?
 O:milik mereka|ـهُمْ|بَيْتُهُمْ كَبِيرٌ.|Rumah mereka besar.||-hum|baytuhum kabīr.
-V:punya|مَلَكَ|لِكُلِّ شَخْصٍ حَقٌّ فِي الرَّاحَةِ.|Setiap orang punya hak beristirahat.||malaka|likulli shakhṣin ḥaqqun fī ar-rāḥa.
-V:cinta|أَحَبَّ|أُحِبُّ المُوسِيقَى كَثِيرًا.|Saya sangat suka musik.|أَحَبَّ = mencintai; أَحَبَّ = cinta|aḥabba|uḥibbu al-mūsīqā kathīran.
+V:punya|مَلَكَ|لِكُلِّ شَخْصٍ حَقٌّ فِي الرَّاحَةِ.|Setiap orang punya hak beristirahat.|Untuk «memiliki»: اِمْتَلَكَ.|malaka|likulli shakhṣin ḥaqqun fī ar-rāḥa.
+V:cinta|أَحَبَّ|أُحِبُّ المُوسِيقَى كَثِيرًا.|Saya sangat suka musik.|Untuk orang maupun hal yang disukai. Kata bendanya: حُبّ.|aḥabba|uḥibbu al-mūsīqā kathīran.
 A:ketiga|ثَالِث|هَذَا دَرْسُنَا الثَّالِثُ.|Ini pelajaran ketiga kami.||thālith|hādhā darsunā ath-thālith.
-A:maaf|آسِف|أَنَا آسِفٌ، هَذَا خَطَئِي.|Maaf, itu kesalahan saya.|آسِف = maaf; آسِف = maaf|ʾāsif|anā ʾāsif, hādhā khaṭaʾī.
+A:maaf|آسِف|أَنَا آسِفٌ، هَذَا خَطَئِي.|Maaf, itu kesalahan saya.|Diucapkan laki-laki. Perempuan: آسِفَة.|ʾāsif|anā ʾāsif, hādhā khaṭaʾī.
 O:lebih awal|أَبْكَر|تَعَالَ مُبَكِّرًا.|Datanglah lebih awal.||abkar|taʿāla mubakkiran.
 N:bak cuci|حَوْض|الصُّحُونُ الوَسِخَةُ فِي الحَوْضِ.|Piring kotor di bak cuci.||ḥawḍ|aṣ-ṣuḥūnu al-wasikhatu fī al-ḥawḍ.
 N:soda|صُودَا|لَا أَشْرَبُ الصُّودَا.|Saya tidak minum soda.||ṣūdā|lā ashrabu aṣ-ṣūdā.

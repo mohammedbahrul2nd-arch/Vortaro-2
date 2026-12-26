@@ -344,23 +344,23 @@
 Он {хочет} [жить] у моря.|Dia {ingin} [tinggal] di dekat laut.
 #18
 *{Можно} [войти]?|{Boleh} [masuk]?
-*Здесь {нельзя} [курить].|Di sini {tidak boleh} [merokok].
-*Мне {надо} [работать].|Saya {perlu} [bekerja].
+*Мне {можно} [взять] эту книгу?|{Boleh}kah saya [mengambil] buku ini?
+*Здесь {можно} [купить] воду.|Di sini {bisa} [membeli] air.
 Здесь {можно} [фотографировать]?|{Boleh}kah [memotret] di sini?
-Вам {нужно} [отдохнуть].|Anda {perlu} [beristirahat].
-Мне {надо} [купить] лекарство.|Saya {perlu} [membeli] obat.
-Детям {нельзя} [пить] кофе.|Anak-anak {tidak boleh} [minum] kopi.
 {Можно} [открыть] окно?|{Boleh}kah [membuka] jendela?
-Нам {надо} [идти], уже поздно.|Kami {perlu} [pergi], sudah larut.
-В музее {нельзя} [говорить] громко.|Di museum {tidak boleh} [berbicara] keras.
-Тебе {нужно} [позвонить] маме.|Kamu {perlu} [menelepon] Ibu.
 Где {можно} [купить] билет?|Di mana {bisa} [membeli] tiket?
-{Нельзя} [опаздывать] на урок.|{Tidak boleh} [terlambat] masuk kelas.
-Мне {нужно} [поменять] деньги.|Saya {perlu} [menukar] uang.
 {Можно} [заплатить] картой?|{Boleh}kah [membayar] dengan kartu?
-Ему {надо} [учить] новые слова.|Dia {perlu} [menghafal] kata-kata baru.
-Сюда {нельзя} [входить].|{Tidak boleh} [masuk] ke sini.
 Вечером {можно} [погулять] в парке.|Malam hari {bisa} [berjalan-jalan] di taman.
+{Можно} [задать] вам вопрос?|{Boleh}kah saya [mengajukan] pertanyaan?
+Где здесь {можно} [поесть]?|Di mana {bisa} [makan] di sini?
+{Можно} [сесть] рядом с вами?|{Boleh}kah [duduk] di sebelah Anda?
+Детям {можно} [смотреть] этот фильм.|Anak-anak {boleh} [menonton] film ini.
+Мне {можно} [посмотреть] фотографии?|{Boleh}kah saya [melihat] foto-fotonya?
+Летом тут {можно} [купаться].|Di musim panas {bisa} [berenang] di sini.
+{Можно} [включить] свет?|{Boleh}kah [menyalakan] lampu?
+Сюда {можно} [приходить] с собакой.|Ke sini {boleh} [datang] dengan anjing.
+Как {можно} [доехать] до центра?|Bagaimana {bisa} [sampai] ke pusat kota?
+Вам уже {можно} [вставать].|Anda sudah {boleh} [bangun].
 #19
 *Я читаю [газет]{у}.|Saya membaca [koran].
 *Он любит [брат]{а}.|Dia menyayangi [saudaranya].
@@ -476,24 +476,24 @@
 {У них есть} [дом у моря].|Mereka {punya} [rumah di tepi laut].
 {У тебя нет} [синего зонта]?|Kamu {tidak punya} [payung biru]?
 #25
-*{Мне} [двадцать лет].|[Umur] {saya} [dua puluh tahun].
-*{Ей} [нравится] этот город.|{Dia} [suka] kota ini.
-*Я иду {к} [врач]{у}.|Saya pergi {ke} [dokter].
-{Мне} [нравится] русская музыка.|{Saya} [suka] musik Rusia.
-{Ему} [тридцать лет].|[Umur]{nya} [tiga puluh tahun].
+*Я пишу [брат]{у}.|Saya menulis {kepada} [kakak saya].
+*Дайте {мне} [меню], пожалуйста.|Tolong beri {saya} [menu].
+*Мы купили цветы [учительниц]{е}.|Kami membeli bunga {untuk} [guru].
 Я купил подарок [мам]{е}.|Saya membeli hadiah {untuk} [Ibu].
-{Вам} [нравится] эта книга?|Apakah {Anda} [suka] buku ini?
-Мы едем {к} [бабушк]{е}.|Kami pergi {ke} [rumah Nenek].
 Дай {мне} [воды], пожалуйста.|Tolong beri {saya} [air].
-[Брат]{у} [пять лет].|[Umur adik saya lima tahun].
-{Нам} [нравится] ваш дом.|{Kami} [suka] rumah Anda.
 Я звоню [друг]{у} каждый день.|Saya menelepon [teman saya] setiap hari.
-{Тебе} [нравятся] эти цветы?|{Kamu} [suka] bunga-bunga ini?
 Учитель помогает [студент]{у}.|Guru membantu [mahasiswa] itu.
-{Им} не [нравится] холодная погода.|{Mereka} tidak [suka] cuaca dingin.
-Сколько {ей} [лет]?|Berapa [umur]{nya}?
 Напиши письмо [сестр]{е}.|Tulislah surat {kepada} [adikmu].
-Приходи {к} [нам] в субботу.|Datanglah {ke} [rumah kami] hari Sabtu.
+Он показал {нам} [город].|Dia menunjukkan [kota] {kepada kami}.
+Я помогаю [бабушк]{е} готовить.|Saya membantu [Nenek] memasak.
+Скажи [Анн]{е}, что я дома.|Katakan {kepada} [Anna] bahwa saya di rumah.
+Она подарила [муж]{у} часы.|Dia memberi [suaminya] jam tangan.
+Покажите {мне} эту [сумку].|Tunjukkan {saya} [tas] itu.
+Я ответил [врач]{у} на вопрос.|Saya menjawab pertanyaan [dokter].
+Мама читает [сын]{у} книгу.|Ibu membacakan [anaknya] buku.
+Мы послали [друзь]{ям} открытку.|Kami mengirim kartu pos {kepada} [teman-teman].
+Я дам {тебе} [ключ].|Saya akan memberi {kamu} [kunci].
+Учитель объяснил [ученик]{у} правило.|Guru menjelaskan aturan {kepada} [murid].
 #26
 *Я говорю {с} [брат]{ом}.|Saya berbicara {dengan} [saudara saya].
 *Он хочет быть [врач]{ом}.|Dia ingin menjadi [dokter].
@@ -703,3 +703,79 @@
 {Мне} [интересно] читать эту книгу.|{Saya} [tertarik] membaca buku ini.
 В горах [опасн]{о} зимой.|Di gunung [berbahaya] pada musim dingin.
 {Тебе} не [страшно] одному?|{Kamu} tidak [takut] sendirian?
+#37
+*Здесь {нельзя} [курить].|Di sini {tidak boleh} [merokok].
+*Мне {нельзя} [есть] сахар.|Saya {tidak boleh} [makan] gula.
+*Тут {нельзя} [купаться].|Di sini {tidak boleh} [berenang].
+Детям {нельзя} [пить] кофе.|Anak-anak {tidak boleh} [minum] kopi.
+В музее {нельзя} [говорить] громко.|Di museum {tidak boleh} [berbicara] keras.
+{Нельзя} [опаздывать] на урок.|{Tidak boleh} [terlambat] masuk kelas.
+Сюда {нельзя} [входить].|{Tidak boleh} [masuk] ke sini.
+Здесь {нельзя} [парковать] машину.|Di sini {tidak boleh} [memarkir] mobil.
+В самолёте {нельзя} [курить].|Di pesawat {tidak boleh} [merokok].
+Вам {нельзя} [поднимать] тяжёлые вещи.|Anda {tidak boleh} [mengangkat] barang berat.
+{Нельзя} [трогать] картины руками.|{Tidak boleh} [menyentuh] lukisan dengan tangan.
+Ночью {нельзя} [шуметь].|Malam hari {tidak boleh} [berisik].
+Собакам {нельзя} [давать] шоколад.|{Tidak boleh} [memberi] anjing cokelat.
+{Нельзя} [переходить] улицу на красный свет.|{Tidak boleh} [menyeberang] jalan saat lampu merah.
+Ему {нельзя} [пить] холодную воду.|Dia {tidak boleh} [minum] air dingin.
+В театре {нельзя} [говорить] по телефону.|Di teater {tidak boleh} [berbicara] lewat telepon.
+Эту воду {нельзя} [пить].|Air ini {tidak boleh} [diminum].
+На экзамене {нельзя} [пользоваться] словарём.|Saat ujian {tidak boleh} [memakai] kamus.
+#38
+*Мне {надо} [работать].|Saya {perlu} [bekerja].
+*Нам {нужно} [купить] хлеб.|Kami {perlu} [membeli] roti.
+*Тебе {надо} больше [спать].|Kamu {perlu} lebih banyak [tidur].
+Вам {нужно} [отдохнуть].|Anda {perlu} [beristirahat].
+Мне {надо} [купить] лекарство.|Saya {perlu} [membeli] obat.
+Нам {надо} [идти], уже поздно.|Kami {perlu} [pergi], sudah larut.
+Тебе {нужно} [позвонить] маме.|Kamu {perlu} [menelepon] Ibu.
+Мне {нужно} [поменять] деньги.|Saya {perlu} [menukar] uang.
+Ему {надо} [учить] новые слова.|Dia {perlu} [menghafal] kata-kata baru.
+Мне {нужно} [найти] ключи.|Saya {perlu} [menemukan] kunci.
+Ей {надо} [вернуться] домой рано.|Dia {perlu} [pulang] cepat.
+{Надо} [помыть] посуду.|{Perlu} [mencuci] piring.
+Вам {нужно} [заполнить] эту анкету.|Anda {perlu} [mengisi] formulir ini.
+Нам {надо} [подождать] пять минут.|Kami {perlu} [menunggu] lima menit.
+Что {нужно} [взять] с собой?|Apa yang {perlu} [dibawa]?
+Мне {надо} [написать] письмо.|Saya {perlu} [menulis] surat.
+Им {нужно} [сделать] домашнее задание.|Mereka {perlu} [mengerjakan] PR.
+Завтра {надо} [встать] в шесть.|Besok {perlu} [bangun] pukul enam.
+#39
+*{Ей} [нравится] этот город.|{Dia} [suka] kota ini.
+*{Мне} не [нравится] этот суп.|{Saya} tidak [suka] sup ini.
+*{Нам} [нравятся] русские песни.|{Kami} [suka] lagu-lagu Rusia.
+{Мне} [нравится] русская музыка.|{Saya} [suka] musik Rusia.
+{Вам} [нравится] эта книга?|Apakah {Anda} [suka] buku ini?
+{Нам} [нравится] ваш дом.|{Kami} [suka] rumah Anda.
+{Тебе} [нравятся] эти цветы?|{Kamu} [suka] bunga-bunga ini?
+{Им} не [нравится] холодная погода.|{Mereka} tidak [suka] cuaca dingin.
+{Тебе} [нравится] твоя работа?|Apakah {kamu} [suka] pekerjaanmu?
+{Ему} [нравится] играть в футбол.|{Dia} [suka] bermain sepak bola.
+{Ей} [нравятся] красные розы.|{Dia} [suka] mawar merah.
+{Детям} [нравится] мороженое.|{Anak-anak} [suka] es krim.
+{Мне} [понравился] ваш город.|{Saya} [suka] kota Anda.
+Какая музыка {вам} [нравится]?|Musik apa yang {Anda} [suka]?
+{Маме} [нравится] готовить.|{Ibu} [suka] memasak.
+{Им} [нравится] жить у моря.|{Mereka} [suka] tinggal di dekat laut.
+{Мне} [нравятся] эти туфли.|{Saya} [suka] sepatu ini.
+{Брату} не [нравится] рыба.|{Kakak saya} tidak [suka] ikan.
+#40
+*{Мне} [двадцать лет].|[Umur] {saya} [dua puluh tahun].
+*Сколько {вам} [лет]?|Berapa [umur] {Anda}?
+*{Маме} [сорок лет].|[Umur] {Ibu} [empat puluh tahun].
+{Ему} [тридцать лет].|[Umur]{nya} [tiga puluh tahun].
+[Брат]{у} [пять лет].|[Umur adik saya lima tahun].
+Сколько {ей} [лет]?|Berapa [umur]{nya}?
+{Ей} [восемнадцать лет].|[Umur]{nya} [delapan belas tahun].
+{Тебе} уже [двадцать лет]?|[Umur]{mu} sudah [dua puluh tahun]?
+{Дедушке} [семьдесят лет].|[Umur] {Kakek} [tujuh puluh tahun].
+Завтра {мне} будет [тридцать лет].|Besok [umur] {saya} [tiga puluh tahun].
+{Анне} [двадцать один год].|[Umur] {Anna} [dua puluh satu tahun].
+{Ребёнку} только [один год].|[Umur] {bayi itu} baru [satu tahun].
+{Ивану} [двадцать четыре года].|[Umur] {Ivan} [dua puluh empat tahun].
+В этом году {ему} будет [сорок лет].|Tahun ini [umur]{nya} [empat puluh tahun].
+{Мне} было [семь лет], когда я пошёл в школу.|[Umur] {saya} [tujuh tahun] ketika saya masuk sekolah.
+Сколько [лет] {вашей маме} сейчас, Анна?|Berapa [umur] {ibu Anda} sekarang, Anna?
+{Им} обоим [двадцать пять лет].|[Umur] {mereka} berdua [dua puluh lima tahun].
+{Нам} было по [десять лет], и мы жили в Москве.|[Umur] {kami} [sepuluh tahun], dan kami tinggal di Moskow.

@@ -12,10 +12,11 @@
 저는 의사가 아니에요.~Saya bukan dokter.
 이건 제 가방이 아니에요.~Ini bukan tas saya.
 오늘은 일요일이 아니에요.~Hari ini bukan hari Minggu.
-= N이/가 있다/없다: ada, punya|fn.exist|있어요 = ada/punya, 없어요 = tidak ada/tidak punya.|N + 이/가 + 있어요 / 없어요|Salah: *안 있어요*. Benar: 없어요.|ada=있어요; tidak ada=없어요; resmi=있습니다 / 없습니다
-저는 동생이 있어요.~Saya punya adik.
+= N이/가 있다/없다: ada, tidak ada|fn.exist|Menyatakan sesuatu ada atau tidak ada di suatu tempat atau waktu.|N + 이/가 있다 / 없다|Untuk kepemilikan (punya) lihat kartu «N이/가 있다/없다: punya».|ada=있어요; tidak ada=없어요; resmi=있습니다 / 없습니다
 시간이 없어요.~Tidak ada waktu.
 질문이 있어요?~Ada pertanyaan?
+집에 우유가 없어요.~Tidak ada susu di rumah.
+! kunci=N이/가 있다/없다: ada, punya
 = Tempat + 에 있다/없다|fn.place|Menyatakan letak. Kata posisi (위, 아래, 앞, 뒤, 옆, 안) ditaruh sesudah nomina.|N + (posisi) + 에 있어요|Salah: *위 책상에*. Benar: 책상 위에.|atas=위; bawah=아래 / 밑; depan=앞; belakang=뒤; sebelah=옆; dalam=안
 책이 책상 위에 있어요.~Bukunya ada di atas meja.
 은행은 병원 옆에 있어요.~Bank ada di sebelah rumah sakit.
@@ -33,14 +34,16 @@
 저는 밥을 먹어요.~Saya makan nasi.
 커피를 마셔요.~Saya minum kopi.
 한국어를 공부해요.~Saya belajar bahasa Korea.
-= 에: tujuan dan waktu|fn.particle|Arah tujuan (ke) dan titik waktu (pada).|tempat/waktu + 에|오늘, 내일, 어제, 지금 tidak memakai 에.|tujuan=학교에 가요; waktu=일곱 시에, 월요일에
+= 에: ke (tujuan)|fn.particle|Arah tujuan dengan kata kerja gerak seperti 가다, 오다, 도착하다.|N tempat + 에 + 가다 / 오다 / 도착하다|Untuk tempat melakukan kegiatan pakai 에서.|ke mana=어디에 가요?; ke sekolah=학교에 가요; tiba=집에 도착했어요
 학교에 가요.~Saya pergi ke sekolah.
-일곱 시에 일어나요.~Saya bangun pukul tujuh.
-토요일에 만나요.~Kita bertemu hari Sabtu.
-= 에서: tempat kegiatan, asal|fn.place|Tempat berlangsungnya kegiatan (di) atau titik asal (dari).|tempat + 에서 + V|Salah: *도서관에 공부해요*. Benar: 도서관에서 공부해요.|kegiatan=집에서 쉬어요; asal=인도네시아에서 왔어요
+아이가 병원에 갔어요.~Anak itu pergi ke rumah sakit.
+지금 어디에 가요?~Kamu sedang pergi ke mana?
+! kunci=에: tujuan dan waktu
+= 에서: di (tempat kegiatan)|fn.place|Tempat berlangsungnya suatu kegiatan.|N tempat + 에서 + kata kerja kegiatan|Untuk letak benda (있다, 없다) pakai 에: 집에 있어요.|di rumah=집에서; di sekolah=학교에서; di mana=어디에서
 도서관에서 공부해요.~Saya belajar di perpustakaan.
 식당에서 점심을 먹어요.~Saya makan siang di restoran.
-인도네시아에서 왔어요.~Saya datang dari Indonesia.
+방에서 음악을 들어요.~Saya mendengarkan musik di kamar.
+! kunci=에서: tempat kegiatan, asal
 = 도: juga|fn.addition|Berarti «juga»; menggantikan 은/는, 이/가, 을/를.|N + 도|Salah: *저는도*. Benar: 저도.|subjek=저도; objek=빵도; tempat=학교에도
 저도 학생이에요.~Saya juga siswa.
 빵도 먹어요.~Saya makan roti juga.
@@ -49,10 +52,11 @@
 물만 마셔요.~Saya hanya minum air.
 동생만 집에 있어요.~Hanya adik saya yang ada di rumah.
 하나만 주세요.~Tolong satu saja.
-= 하고, 와/과: dan, dengan|fn.addition|Menghubungkan nomina. 하고 lisan; 와 (vokal) / 과 (konsonan) lebih tulis.|N + 하고 / 와 / 과 + N|Tidak dipakai untuk menghubungkan kata kerja; untuk itu -고.|lisan=빵하고 우유; vokal=커피와 빵; konsonan=빵과 커피
+= 하고, 와/과: dan|fn.addition|Menghubungkan dua nomina yang setara. 하고 lisan; 와 (sesudah vokal) dan 과 (sesudah konsonan) lebih tulis.|N1 + 하고 / 와 / 과 + N2|Hanya untuk nomina. Kalimat dihubungkan dengan -고.|lisan=빵하고 우유; vokal=사과와 배; konsonan=책과 연필
 빵하고 우유를 사요.~Saya membeli roti dan susu.
-친구하고 영화를 봐요.~Saya menonton film dengan teman.
 사과와 바나나가 있어요.~Ada apel dan pisang.
+눈과 코가 예뻐요.~Mata dan hidungnya cantik.
+! kunci=하고, 와/과: dan, dengan
 = 의 dan 제, 내: milik|fn.possession|의 menandai pemilik (dibaca «e»), sering dihilangkan. 저의 → 제, 나의 → 내.|pemilik + (의) + N|Urutannya pemilik dulu: 친구 책 = buku teman.|saya (sopan)=제; saya (akrab)=내; dia=그 사람의
 이건 제 책이에요.~Ini buku saya.
 친구의 이름은 민수예요.~Nama teman saya Minsu.
@@ -88,23 +92,26 @@
 어제 영화를 봤어요.~Kemarin saya menonton film.
 아침을 먹었어요?~Sudah sarapan?
 주말에 청소했어요.~Akhir pekan saya bersih-bersih.
-= -(으)ㄹ 거예요: akan|fn.tense|Rencana atau perkiraan. Akar vokal + ㄹ, konsonan + 을.|akar + (으)ㄹ 거예요|Akar ㄹ tidak ditambah: 만들 거예요.|vokal=갈 거예요; konsonan=먹을 거예요; ㄹ=만들 거예요
+= -(으)ㄹ 거예요: akan (rencana)|fn.tense|Rencana atau niat pembicara maupun lawan bicara.|akar vokal + ㄹ 거예요; akar konsonan + 을 거예요|Pelakunya biasanya «saya, kami» atau «kamu» dalam pertanyaan.|vokal=갈 거예요; konsonan=먹을 거예요; tanya=뭐 할 거예요?
 내일 친구를 만날 거예요.~Besok saya akan bertemu teman.
 주말에 책을 읽을 거예요.~Akhir pekan saya akan membaca buku.
-내일은 비가 올 거예요.~Besok mungkin hujan.
+오늘 집에서 쉴 거예요.~Hari ini saya akan beristirahat di rumah.
+! kunci=-(으)ㄹ 거예요: akan
 # 6. Penghubung
-= -고: dan, lalu|fn.addition|Menghubungkan dua kegiatan atau sifat secara berurutan atau setara.|akar + 고|Kala cukup ditandai di kata kerja terakhir.|kata kerja=먹고; sifat=싸고; lampau=숙제하고 잤어요
-저는 밥을 먹고 커피를 마셔요.~Saya makan lalu minum kopi.
+= -고: dan (setara)|fn.addition|Menghubungkan dua sifat atau dua keadaan yang setara; urutannya boleh dibalik.|akar + 고|Untuk nomina pakai 하고 atau 와/과, bukan -고.|sifat=싸고 맛있어요; dua orang=저는 읽고 동생은 자요
 이 식당은 싸고 맛있어요.~Restoran ini murah dan enak.
-숙제를 하고 잤어요.~Saya mengerjakan PR lalu tidur.
+이 우산은 작고 가벼워요.~Payung ini kecil dan ringan.
+제 방은 넓고 밝아요.~Kamar saya luas dan terang.
+! kunci=-고: dan, lalu
 = -지만: tetapi|fn.contrast|Menyatakan pertentangan.|akar + 지만|Boleh memakai lampau: 갔지만.|kata kerja=가지만; sifat=비싸지만; lampau=먹었지만
 한국어는 어렵지만 재미있어요.~Bahasa Korea sulit tetapi menarik.
 비싸지만 맛있어요.~Mahal tetapi enak.
 많이 먹었지만 배고파요.~Saya sudah banyak makan tetapi lapar.
-= -아서/어서: karena; lalu|fn.cause|Sebab yang wajar, atau urutan yang berkaitan erat.|akar + 아서 / 어서 / 해서|Tidak memakai lampau dan tidak diikuti perintah atau ajakan (pakai -(으)니까).|sebab=아파서; urutan=가서; 하다=피곤해서
+= -아서/어서: karena|fn.cause|Sebab yang wajar bagi akibatnya. Kala hanya ada di klausa kedua.|akar + 아서 / 어서 / 해서 + akibat|Tidak dipakai dengan perintah atau ajakan; untuk itu pakai -(으)니까.|ㅏ/ㅗ=비싸서; lainnya=맛있어서; 하다=피곤해서
 배가 아파서 병원에 갔어요.~Saya pergi ke rumah sakit karena sakit perut.
 늦어서 죄송합니다.~Maaf saya terlambat.
-친구를 만나서 영화를 봤어요.~Saya bertemu teman lalu menonton film.
+시간이 없어서 못 가요.~Saya tidak bisa pergi karena tidak ada waktu.
+! kunci=-아서/어서: karena; lalu
 = -(으)면: jika|fn.cond|Syarat atau pengandaian. Vokal dan ㄹ + 면, konsonan + 으면.|akar + (으)면|Berbeda dari -(으)ㄹ 때 (ketika).|vokal=가면; konsonan=먹으면; ㄹ=만들면
 시간이 있으면 오세요.~Kalau ada waktu, datanglah.
 비가 오면 집에 있어요.~Kalau hujan saya di rumah.
@@ -122,10 +129,11 @@
 여기에 앉으세요.~Silakan duduk di sini.
 천천히 말하세요.~Bicaralah pelan-pelan.
 많이 드세요.~Silakan makan yang banyak.
-= N 주세요, -아/어 주세요: tolong|fn.request|Meminta benda (N 주세요) atau bantuan (kata kerja + 아/어 주세요).|N + 주세요 · akar + 아/어 주세요|Lebih sopan daripada -(으)세요 untuk meminta tolong.|benda=물 주세요; bantuan=도와주세요
+= N 주세요: minta (benda)|fn.request|Meminta sebuah benda, misalnya di toko atau restoran.|N (+ jumlah) + 주세요|Meminta orang melakukan sesuatu: kata kerja + 아/어 주세요.|air=물 주세요; jumlah=커피 두 잔 주세요; halus=물 좀 주세요
 커피 한 잔 주세요.~Tolong secangkir kopi.
-도와주세요.~Tolong bantu saya.
-다시 말해 주세요.~Tolong katakan sekali lagi.
+비빔밥 하나 주세요.~Minta satu bibimbap.
+빨간 사과 세 개 주세요.~Minta tiga apel merah.
+! kunci=N 주세요, -아/어 주세요: tolong
 # 8. Angka & Kata Tanya
 = Angka asli Korea: 하나, 둘, 셋|fn.number|Untuk menghitung benda, umur, dan jam. Sebelum kata satuan: 한, 두, 세, 네, 스무.|angka asli + satuan|Salah: *하나 개*. Benar: 한 개.|1–5=하나, 둘, 셋, 넷, 다섯; 6–10=여섯, 일곱, 여덟, 아홉, 열; 20=스물 (스무 살)
 사과 두 개 주세요.~Tolong dua apel.
@@ -151,12 +159,50 @@
 이 책은 재미있어요.~Buku ini menarik.
 저 사람은 누구예요?~Siapa orang itu?
 그거 주세요.~Tolong yang itu.
+# 1. Kopula & Keberadaan
+= N이/가 있다/없다: punya, tidak punya|fn.exist|Menyatakan kepemilikan: benda, keluarga, teman, waktu, atau uang. Pemiliknya memakai 은/는.|N1 + 은/는 N2 + 이/가 있다 / 없다|Tidak ada kata kerja khusus untuk «punya»; yang dimiliki memakai 이/가, bukan 을/를.|punya=있어요; tidak punya=없어요; contoh=저는 차가 있어요
+저는 동생이 있어요.~Saya punya adik.
+저는 차가 없어요.~Saya tidak punya mobil.
+선생님은 아이가 있어요.~Bu guru punya anak.
+# 2. Partikel
+= 에: pada (waktu)|fn.particle|Menandai waktu: jam, hari, bulan, musim, atau tahun.|N waktu + 에|Tidak dipakai sesudah 오늘, 어제, 내일, 지금, 매일.|jam=세 시에; hari=월요일에; bulan=오월에
+일곱 시에 일어나요.~Saya bangun pukul tujuh.
+토요일에 만나요.~Kita bertemu hari Sabtu.
+아침에 물을 마셔요.~Saya minum air pada pagi hari.
+= 에서: dari (asal)|fn.place|Titik asal: tempat datang, berangkat, atau sumber sesuatu.|N tempat + 에서 + 오다 / 출발하다 / 나오다|Asal orang yang memberi memakai 한테서 / 에게서, bukan 에서.|dari mana=어디에서 왔어요?; dari Korea=한국에서 왔어요; berangkat=서울에서 출발해요
+인도네시아에서 왔어요.~Saya datang dari Indonesia.
+선생님은 영국에서 왔어요.~Guru datang dari Inggris.
+호텔에서 여덟 시에 출발해요.~Kami berangkat dari hotel pukul delapan.
+= 하고, 와/과: dengan, bersama|fn.addition|Menandai teman melakukan sesuatu. Sering diikuti 같이 atau 함께.|N orang + 하고 / 와 / 과 (같이) + kata kerja|Untuk alat («dengan pena») pakai (으)로, bukan 하고.|lisan=친구하고; vokal=언니와; konsonan=가족과
+친구하고 영화를 봐요.~Saya menonton film dengan teman.
+아내와 같이 살아요.~Saya tinggal bersama dengan istri.
+형하고 게임을 해요.~Saya bermain gim dengan kakak.
+# 5. Lampau & Rencana
+= -(으)ㄹ 거예요: mungkin (perkiraan)|fn.tense|Dugaan tentang cuaca, keadaan, atau orang lain. Sering bersama 아마.|akar + (으)ㄹ 거예요; lampau: -았/었을 거예요|Pelakunya bukan pembicara sendiri. «Saya akan …» termasuk kartu rencana.|cuaca=추울 거예요; keadaan=비쌀 거예요; lampau=도착했을 거예요
+내일은 비가 올 거예요.~Besok mungkin hujan.
+그 사람은 한국 사람일 거예요.~Orang itu mungkin orang Korea.
+가게에 사과가 있을 거예요.~Di toko itu mungkin ada apel.
+# 6. Penghubung
+= -고: lalu (berurutan)|fn.addition|Dua kegiatan berurutan: yang pertama selesai, lalu yang kedua.|akar kata kerja + 고 + kegiatan berikutnya|Kala hanya ditulis di kata kerja terakhir: 먹고 갔어요, bukan *먹었고 갔어요*.|kini=씻고 자요; lampau=먹고 갔어요; perintah=씻고 드세요
+저는 밥을 먹고 커피를 마셔요.~Saya makan lalu minum kopi.
+숙제를 하고 잤어요.~Saya mengerjakan PR lalu tidur.
+이를 닦고 잤어요.~Saya menggosok gigi lalu tidur.
+= -아서/어서: lalu (berkaitan erat)|fn.cause|Urutan dua kegiatan yang bersambung: yang kedua terjadi berkat atau di tempat hasil yang pertama.|akar kata kerja + 아서 / 어서 + kegiatan lanjutan|Bandingkan: 가서 = pergi ke sana lalu di sana …; 가고 = pergi, lalu (hal lain).|pergi=가서; duduk=앉아서; bertemu=만나서
+친구를 만나서 영화를 봤어요.~Saya bertemu teman lalu menonton film.
+도서관에 가서 공부했어요.~Saya pergi ke perpustakaan lalu belajar di sana.
+여기 앉아서 기다리세요.~Duduklah di sini lalu tunggu.
+# 7. Keinginan, Kemampuan & Permintaan
+= -아/어 주세요: tolong (minta bantuan)|fn.request|Meminta seseorang melakukan sesuatu untuk kita, dengan sopan.|akar kata kerja + 아/어 주세요|-(으)세요 menyuruh atau menyilakan; -아/어 주세요 meminta tolong.|ㅏ/ㅗ=찾아 주세요; lainnya=기다려 주세요; 하다=전화해 주세요
+도와주세요.~Tolong bantu saya.
+다시 말해 주세요.~Tolong katakan sekali lagi.
+이 가방을 들어 주세요.~Tolong bawakan tas ini.
 @ TOPIK 2
 # 1. Rencana, Ajakan & Janji
-= -(으)ㄹ까요?: bagaimana kalau|fn.volition|Mengajak, menawarkan, atau menanyakan perkiraan.|akar + (으)ㄹ까요?|Jawaban ajakan: 네, 좋아요 / -(으)ㅂ시다.|vokal=갈까요?; konsonan=먹을까요?
+= -(으)ㄹ까요?: bagaimana kalau kita|fn.volition|Mengajak atau meminta pendapat tentang hal yang dilakukan bersama.|(우리) + kata kerja + (으)ㄹ까요?|Jawabannya biasanya 네, 좋아요 atau -(으)ㅂ시다.|vokal=갈까요?; konsonan=먹을까요?; jawab=네, 좋아요
 같이 점심을 먹을까요?~Bagaimana kalau kita makan siang bersama?
-창문을 열까요?~Perlu saya buka jendelanya?
-내일 비가 올까요?~Apakah besok hujan, ya?
+우리 택시를 탈까요?~Bagaimana kalau kita naik taksi?
+오늘 저녁에 뭐 먹을까요?~Kita makan apa malam ini?
+! kunci=-(으)ㄹ까요?: bagaimana kalau
 = -(으)ㅂ시다: ayo|fn.volition|Ajakan yang cukup resmi kepada orang setara atau lebih muda.|akar + (으)ㅂ시다|Kurang sopan kepada orang yang lebih tua.|vokal=갑시다; konsonan=먹읍시다; negatif=가지 맙시다
 같이 갑시다.~Ayo pergi bersama.
 여기에 앉읍시다.~Ayo duduk di sini.
@@ -165,10 +211,11 @@
 제가 전화할게요.~Nanti saya telepon.
 내일 일찍 올게요.~Besok saya datang lebih awal.
 저는 커피를 마실게요.~Saya minum kopi saja.
-= -겠-: akan; pasti|fn.volition|Niat resmi pembicara, pengumuman, atau dugaan dari keadaan.|akar + 겠어요 / 겠습니다|Ungkapan tetap: 알겠습니다, 처음 뵙겠습니다.|niat=하겠습니다; dugaan=맛있겠어요; tetap=알겠습니다
+= -겠습니다: akan (niat resmi)|fn.volition|Niat atau janji pembicara dalam suasana resmi.|akar kata kerja + 겠습니다|Hanya untuk «saya, kami». Sehari-hari lebih sering -(으)ㄹ게요.|melakukan=하겠습니다; makan=먹겠습니다; mulai=시작하겠습니다
 제가 하겠습니다.~Saya yang akan melakukannya.
-맛있겠어요!~Pasti enak!
-내일은 춥겠습니다.~Besok akan dingin.
+지금 시작하겠습니다.~Saya akan mulai sekarang.
+내일 다시 전화하겠습니다.~Besok saya akan menelepon lagi.
+! kunci=-겠-: akan; pasti
 = -(으)려고 하다: berencana|fn.volition|Niat atau rencana yang sedang dipikirkan.|akar + (으)려고 해요|Akar ㄹ: 만들려고 해요.|vokal=가려고 해요; konsonan=읽으려고 해요
 방학에 여행을 가려고 해요.~Saya berencana bepergian saat liburan.
 이 책을 읽으려고 해요.~Saya berniat membaca buku ini.
@@ -186,10 +233,11 @@
 지금 집에 가야 돼요.~Saya harus pulang sekarang.
 약을 먹어야 해요.~Harus minum obat.
 내일 일찍 일어나야 돼요.~Besok saya harus bangun pagi.
-= -(으)면 되다 / -(으)면 안 되다|fn.permit|-(으)면 돼요 = cukup begitu saja; -(으)면 안 돼요 = tidak boleh.|akar + (으)면 돼요 / 안 돼요|Izin «boleh»: -아/어도 돼요.|cukup=이 버스를 타면 돼요; larangan=들어가면 안 돼요; izin=앉아도 돼요
-여기에서 담배를 피우면 안 돼요.~Tidak boleh merokok di sini.
+= -(으)면 되다: cukup …|fn.permit|Memberi tahu bahwa satu tindakan itu saja sudah cukup.|akar + (으)면 되다|Kebalikannya -(으)면 안 되다 = tidak boleh.|vokal=타면 돼요; konsonan=읽으면 돼요; tanya=어떻게 하면 돼요?
 지하철을 타면 돼요.~Cukup naik kereta bawah tanah.
-여기에 앉아도 돼요?~Boleh saya duduk di sini?
+여기에 이름을 쓰면 돼요.~Cukup tulis nama di sini.
+일곱 시까지 오면 돼요.~Cukup datang sampai pukul tujuh.
+! kunci=-(으)면 되다 / -(으)면 안 되다
 = -지 말다: jangan|fn.command|Larangan. Sopan: -지 마세요.|akar + 지 마세요|Ajakan negatif: -지 맙시다.|sopan=가지 마세요; ajakan=가지 맙시다
 사진을 찍지 마세요.~Jangan memotret.
 걱정하지 마세요.~Jangan khawatir.
@@ -199,10 +247,11 @@
 지금 책을 읽고 있어요.~Saya sedang membaca buku.
 동생은 자고 있어요.~Adik saya sedang tidur.
 지금 가는 중이에요.~Saya sedang di jalan.
-= -아/어 보다: mencoba; pernah|fn.attempt|Mencoba melakukan sesuatu. Bentuk lampau sering berarti «pernah».|akar + 아/어 봐요|Tidak dipakai bersama verba 보다 (melihat) sendiri.|mencoba=먹어 보세요; pernah=가 봤어요
+= -아/어 보다: mencoba|fn.attempt|Mencoba melakukan sesuatu. -아/어 보세요 dipakai untuk menyarankan.|akar + 아/어 보다|Berbeda dari 보다 «melihat»; di sini 보다 hanya kata bantu.|saran=먹어 보세요; niat=해 볼게요; ingin=가 보고 싶어요
 이 김치를 먹어 보세요.~Cobalah makan kimchi ini.
-제주도에 가 봤어요?~Pernah ke Pulau Jeju?
-한복을 입어 봤어요.~Saya pernah mencoba hanbok.
+이 책을 읽어 보세요.~Cobalah baca buku ini.
+제가 한번 찾아 볼게요.~Saya akan coba mencarinya.
+! kunci=-아/어 보다: mencoba; pernah
 = -(으)ㄴ 적이 있다/없다: pernah|fn.experience|Pengalaman pernah atau belum pernah.|akar + (으)ㄴ 적이 있어요 / 없어요|Tidak untuk kejadian sehari-hari yang rutin.|pernah=간 적이 있어요; belum=먹은 적이 없어요
 한국에 간 적이 있어요.~Saya pernah pergi ke Korea.
 이 책을 읽은 적이 없어요.~Saya belum pernah membaca buku ini.
@@ -279,10 +328,11 @@
 이 식당은 비싼데 맛없어요.~Restoran ini mahal tetapi tidak enak.
 지금 없는데요.~Sekarang tidak ada.
 # 7. Partikel & Pilihan
-= (으)로: dengan, ke arah|fn.particle|Alat, cara, bahan, atau arah. Vokal dan ㄹ + 로, konsonan + 으로.|N + (으)로|Salah: *지하철으로*. Benar: 지하철로.|alat=버스로; arah=오른쪽으로; bahasa=한국어로
+= (으)로: dengan, naik (alat dan cara)|fn.particle|Alat, kendaraan, bahan, atau cara melakukan sesuatu.|N vokal / ㄹ + 로; N konsonan + 으로|Untuk teman («dengan Ibu») pakai 하고, bukan (으)로.|alat=젓가락으로; kendaraan=버스로; bahasa=한국어로
 버스로 학교에 가요.~Saya pergi ke sekolah naik bus.
-오른쪽으로 가세요.~Belok ke kanan.
 한국어로 말하세요.~Bicaralah dalam bahasa Korea.
+택시로 갈 거예요.~Saya akan pergi naik taksi.
+! kunci=(으)로: dengan, ke arah
 = 에게, 한테, 께: kepada|fn.giving|Penerima berupa orang atau hewan. 한테 lisan, 에게 tulis, 께 hormat.|orang + 에게 / 한테 / 께|Dari seseorang: 에게서 / 한테서.|lisan=친구한테; tulis=친구에게; hormat=선생님께
 친구한테 선물을 줬어요.~Saya memberi hadiah kepada teman.
 어머니께 편지를 썼어요.~Saya menulis surat kepada Ibu.
@@ -377,6 +427,34 @@
 밥을 먹으러 식당에 가요.~Saya pergi ke restoran untuk makan.
 친구를 만나러 나갔어요.~Saya keluar untuk bertemu teman.
 우리 집에 놀러 오세요.~Datanglah ke rumah kami untuk bermain.
+# 1. Rencana, Ajakan & Janji
+= -(으)ㄹ까요?: perlu saya …? (menawarkan)|fn.volition|Menawarkan bantuan atau tindakan yang akan dilakukan pembicara.|제가 + kata kerja + (으)ㄹ까요?|Pelakunya «saya» (제가), bukan «kita».|membantu=도와드릴까요?; membuka=열까요?; jawab=네, 부탁해요
+창문을 열까요?~Perlu saya buka jendelanya?
+제가 책을 읽어 드릴까요?~Perlu saya bacakan bukunya?
+제가 음식을 만들까요?~Perlu saya yang membuat makanannya?
+= -(으)ㄹ까요?: kira-kira … ya? (dugaan)|fn.volition|Menanyakan perkiraan tentang hal yang belum pasti.|pelaku ketiga + kata kerja / sifat + (으)ㄹ까요?|Pelakunya bukan «saya» atau «kita». Lampau: -았/었을까요?|cuaca=비가 올까요?; sifat=비쌀까요?; lampau=도착했을까요?
+내일 비가 올까요?~Apakah besok hujan, ya?
+이 신발이 저한테 맞을까요?~Apakah sepatu ini pas untuk saya, ya?
+지금 은행에 사람이 많을까요?~Apakah sekarang bank ramai, ya?
+= -겠-: pasti (dugaan dari keadaan)|fn.volition|Dugaan pembicara dari yang dilihat atau didengar; juga ramalan cuaca.|akar + 겠어요 / 겠습니다; lampau: -았/었겠어요|Dipakai untuk perasaan orang lain, bukan perasaan sendiri.|enak=맛있겠어요; lelah=피곤하겠어요; lampau=힘들었겠어요
+맛있겠어요!~Pasti enak!
+내일은 춥겠습니다.~Besok akan dingin.
+시험에 합격해서 기쁘겠어요!~Lulus ujian, kamu pasti senang!
+# 2. Izin, Larangan & Keharusan
+= -(으)면 안 되다: tidak boleh|fn.permit|Larangan karena aturan atau kebiasaan. Izinnya: -아/어도 되다.|akar + (으)면 안 되다|안 ditaruh tepat sebelum 되다.|vokal=자면 안 돼요; konsonan=찍으면 안 돼요; izin=앉아도 돼요?
+여기에서 담배를 피우면 안 돼요.~Tidak boleh merokok di sini.
+여기에 앉아도 돼요?~Boleh saya duduk di sini?
+수업에 늦으면 안 돼요.~Tidak boleh terlambat masuk kelas.
+# 3. Kegiatan & Pengalaman
+= -아/어 봤다: pernah|fn.attempt|Bentuk lampau 보다: pengalaman pernah mencoba atau melakukan sesuatu.|akar + 아/어 봤어요|«Belum pernah» = 안 … 봤어요 atau 못 … 봤어요.|pernah=가 봤어요; tanya=먹어 봤어요?; belum=안 해 봤어요
+제주도에 가 봤어요?~Pernah ke Pulau Jeju?
+한복을 입어 봤어요.~Saya pernah mencoba hanbok.
+한국 음식을 먹어 봤어요?~Apakah kamu pernah makan masakan Korea?
+# 7. Partikel & Pilihan
+= (으)로: ke arah|fn.particle|Arah gerak: kiri, kanan, atas, luar, atau tempat yang dituju.|N arah / tempat + (으)로 + 가다 / 돌다 / 이사하다|에 menekankan tujuan akhir, (으)로 menekankan arahnya.|kanan=오른쪽으로; luar=밖으로; atas=위로
+오른쪽으로 가세요.~Belok ke kanan.
+아이들이 바다로 뛰어가요.~Anak-anak berlari ke laut.
+이 층으로 올라가세요.~Naiklah ke lantai dua.
 @ TOPIK 3
 # 1. Ungkapan Lanjutan
 = -아/어 버리다: sampai habis, terlanjur|fn.aspect|Tindakan selesai tuntas, dengan rasa lega atau menyesal.|akar + 아/어 버렸어요|잊어버리다 dan 잃어버리다 sudah menjadi satu kata.|habis=먹어 버렸어요; terlanjur=가 버렸어요

@@ -42,7 +42,7 @@
 *عِنْدِي [سَيَّارَةٌ] {حَمْرَاءُ}.|Saya punya [mobil] {merah}.
 *[القَمِيصُ] {أَزْرَقُ}.|[Kemejanya] {biru}.
 *هَذِهِ [الوَرْدَةُ] {بَيْضَاءُ}.|[Mawar] ini {putih}.
-[السَّمَاءُ] {زَرْقَاءُ} اليَوْمَ.|[Langit] hari ini {biru}.
+[حَقِيبَتُهَا] {زَرْقَاءُ} وَجَدِيدَةٌ.|[Tasnya] {biru} dan baru.
 [قِطَّتِي] {سَوْدَاءُ} وَصَغِيرَةٌ.|[Kucing saya] {hitam} dan kecil.
 أُرِيدُ [قَلَمًا] {أَحْمَرَ}.|Saya ingin [pena] {merah}.
 [الشَّجَرَةُ] {خَضْرَاءُ} فِي الرَّبِيعِ.|[Pohonnya] {hijau} di musim semi.
@@ -160,7 +160,7 @@
 {رَأَيْنَا} [فِيلًا] فِي الحَدِيقَةِ.|Kami {melihat} [gajah] di kebun binatang.
 {نَسِيَتْ} أُخْتِي [حَقِيبَتَهَا].|Adik saya {lupa} [tasnya].
 {نَمْشِي} فِي [الحَدِيقَةِ] كُلَّ مَسَاءٍ.|Kami {berjalan} di [taman] setiap sore.
-مَاذَا {اِشْتَرَيْتَ} مِنَ [السُّوقِ]؟|Kamu {membeli} apa dari [pasar]?
+لِمَاذَا {اِشْتَرَيْتَ} هَذِهِ [السَّيَّارَةَ]؟|Mengapa kamu {membeli} [mobil] ini?
 {بَكَى} [الطِّفْلُ] طَوَالَ اللَّيْلِ.|[Anak itu] {menangis} sepanjang malam.
 لَا {أَنْسَى} هَذَا [اليَوْمَ].|Saya tidak {melupakan} [hari] ini.
 هَلْ {تَرَى} ذَلِكَ [الجَبَلَ]؟|Apakah kamu {melihat} [gunung] itu?
@@ -215,7 +215,7 @@
 *{لَا} [تَتَكَلَّمُوا] الآنَ.|{Jangan} [berbicara] sekarang.
 {لَا} [تَشْرَبْ] هَذَا المَاءَ.|{Jangan} [minum] air ini.
 {لَا} [تَنْسَ] مَوْعِدَ الطَّبِيبِ.|{Jangan} [lupa] janji dengan dokter.
-{لَا} [تَلْعَبْ] فِي الشَّارِعِ.|{Jangan} [bermain] di jalan.
+{لَا} [تَجْلِسْ] عَلَى الأَرْضِ.|{Jangan} [duduk] di lantai.
 {لَا} [تَأْكُلِي] كَثِيرًا مِنَ الحَلْوَى.|{Jangan} [makan] terlalu banyak manisan.
 {لَا} [تَكْتُبْ] عَلَى الجِدَارِ.|{Jangan} [menulis] di dinding.
 {لَا} [تَجْلِسُوا] هُنَا.|{Jangan} [duduk] di sini.
@@ -296,7 +296,7 @@
 يُسَاعِدُ {البَائِعُ} [الزَّبُونَ].|{Penjual} membantu [pembeli].
 [هِيَ] {طَالِبَةٌ} فِي الجَامِعَةِ.|[Dia] {mahasiswi} di universitas.
 {القَارِئُ} [يُحِبُّ] هَذِهِ القِصَّةَ.|{Pembaca} [menyukai] cerita ini.
-[نَحْنُ] {جَاهِزُونَ} لِلسَّفَرِ.|[Kami] {siap} bepergian.
+[المُوَظَّفُونَ] {جَاهِزُونَ} لِلِاجْتِمَاعِ.|[Para pegawai] {siap} untuk rapat.
 {العَامِلُ} [يُصْلِحُ] الطَّرِيقَ.|{Pekerja} [memperbaiki] jalan.
 [أُخْتِي] {مُمَرِّضَةٌ} فِي المُسْتَشْفَى.|[Kakak saya] {perawat} di rumah sakit.
 {الرَّاكِبُ} [نَزَلَ] مِنَ الحَافِلَةِ.|{Penumpangnya} [turun] dari bus.
@@ -403,7 +403,7 @@
 *أَكَلْتُ {ثُمَّ} [نِمْتُ].|Saya makan {kemudian} [tidur].
 *اِذْهَبْ إِلَى اليَمِينِ {ثُمَّ} [اِنْعَطِفْ].|Pergilah ke kanan {kemudian} [belok].
 *أَدْرُسُ {ثُمَّ} [أَلْعَبُ].|Saya belajar {kemudian} [bermain].
-غَسَلَ يَدَيْهِ {ثُمَّ} [أَكَلَ].|Dia mencuci tangan {kemudian} [makan].
+قَرَأَ الرِّسَالَةَ {ثُمَّ} [بَكَى].|Dia membaca surat itu {kemudian} [menangis].
 زُرْنَا المَتْحَفَ {ثُمَّ} [رَجَعْنَا].|Kami mengunjungi museum {kemudian} [pulang].
 قَرَأَتِ الرِّسَالَةَ {ثُمَّ} [بَكَتْ].|Dia membaca surat itu {kemudian} [menangis].
 أَشْرَبُ القَهْوَةَ {ثُمَّ} [أَخْرُجُ].|Saya minum kopi {kemudian} [keluar].
@@ -420,23 +420,23 @@
 سَأُنْهِي عَمَلِي {ثُمَّ} [أَتَّصِلُ] بِكَ.|Saya akan menyelesaikan pekerjaan {kemudian} [meneleponmu].
 #22
 *أَقْرَأُ {قَبْلَ أَنْ} [أَنَامَ].|Saya membaca {sebelum} [tidur].
-*نَلْعَبُ {بَعْدَ} [المَدْرَسَةِ].|Kami bermain {sesudah} [sekolah].
-*خَرَجْتُ {بَعْدَ أَنْ} [أَكَلْتُ].|Saya keluar {sesudah} [makan].
-اِغْسِلْ يَدَيْكَ {قَبْلَ} [الأَكْلِ].|Cucilah tangan {sebelum} [makan].
-أَزُورُ جَدِّي {بَعْدَ} [العَمَلِ].|Saya mengunjungi kakek {sesudah} [bekerja].
+*أَغْسِلُ وَجْهِي {قَبْلَ} [الفَطُورِ].|Saya mencuci muka {sebelum} [sarapan].
+*سَلِّمْ عَلَى جَدِّكَ {قَبْلَ أَنْ} [تَذْهَبَ].|Beri salam kepada kakekmu {sebelum} [pergi].
+أَطْعِمِ القِطَّةَ {قَبْلَ} [السَّفَرِ].|Beri makan kucing {sebelum} [bepergian].
 وَصَلْنَا {قَبْلَ أَنْ} [يَبْدَأَ] الفِيلْمُ.|Kami tiba {sebelum} filmnya [mulai].
-نَامَ الطِّفْلُ {بَعْدَ أَنْ} [شَرِبَ] الحَلِيبَ.|Anak itu tidur {sesudah} [minum] susu.
 أَشْرَبُ الشَّايَ {قَبْلَ} [العَمَلِ].|Saya minum teh {sebelum} [bekerja].
 اِتَّصِلْ بِي {قَبْلَ أَنْ} [تَخْرُجَ].|Telepon saya {sebelum} kamu [keluar].
-سَنَخْرُجُ {بَعْدَ} [الظُّهْرِ].|Kami akan keluar {sesudah} [siang].
-رَجَعَ {بَعْدَ أَنْ} [أَخَذَ] الدَّوَاءَ.|Dia pulang {sesudah} [mengambil] obat.
 فَكِّرْ {قَبْلَ أَنْ} [تَتَكَلَّمَ].|Berpikirlah {sebelum} [berbicara].
-سَافَرُوا {بَعْدَ} [العِيدِ].|Mereka bepergian {sesudah} [hari raya].
 أَغْلِقِ النَّافِذَةَ {قَبْلَ أَنْ} [يَنْزِلَ] المَطَرُ.|Tutup jendela {sebelum} hujan [turun].
-شَعَرْتُ بِالتَّعَبِ {بَعْدَ} [الرِّيَاضَةِ].|Saya merasa lelah {sesudah} [olahraga].
-سَأَتَزَوَّجُ {بَعْدَ أَنْ} [أُنْهِيَ] دِرَاسَتِي.|Saya akan menikah {sesudah} [menyelesaikan] kuliah.
 تَنَاوَلْنَا العَشَاءَ {قَبْلَ} [الفِيلْمِ].|Kami makan malam {sebelum} [film].
 رَاجِعِ الدُّرُوسَ {قَبْلَ} [الاِمْتِحَانِ].|Ulangi pelajaran {sebelum} [ujian].
+وَصَلَ أَبِي {قَبْلَ} [الغُرُوبِ].|Ayah saya tiba {sebelum} [matahari terbenam].
+اِقْرَأِ السُّؤَالَ {قَبْلَ أَنْ} [تُجِيبَ].|Baca pertanyaannya {sebelum} [menjawab].
+اِشْتَرَيْنَا التَّذَاكِرَ {قَبْلَ} [السَّفَرِ].|Kami membeli tiket {sebelum} [perjalanan].
+أَطْفِئِ النُّورَ {قَبْلَ أَنْ} [تَنَامَ].|Matikan lampu {sebelum} [tidur].
+كَتَبْتُ الرِّسَالَةَ {قَبْلَ أَنْ} [أَخْرُجَ].|Saya menulis surat {sebelum} [keluar].
+تَدَرَّبَ الفَرِيقُ {قَبْلَ} [المُبَارَاةِ].|Tim itu berlatih {sebelum} [pertandingan].
+رَجَعْنَا {قَبْلَ أَنْ} [يُغْلِقُوا] البَابَ.|Kami kembali {sebelum} mereka [menutup] pintu.
 #23
 *أَسْكُنُ هُنَا {مُنْذُ} [سَنَةٍ].|Saya tinggal di sini {sejak} [setahun] lalu.
 *هُوَ مَرِيضٌ {مُنْذُ} [أَمْسِ].|Dia sakit {sejak} [kemarin].
@@ -478,22 +478,22 @@
 #25
 *أَعْمَلُ كُلَّ يَوْمٍ {إِلَّا} [الجُمُعَةَ].|Saya bekerja setiap hari {kecuali} [Jumat].
 *حَضَرَ الطُّلَّابُ {إِلَّا} [أَحْمَدَ].|Para siswa hadir {kecuali} [Ahmad].
-*السَّاعَةُ الثَّالِثَةُ {إِلَّا} [رُبْعًا].|Pukul tiga {kurang} [seperempat].
+*فَهِمْتُ الدَّرْسَ {إِلَّا} [كَلِمَةً].|Saya mengerti pelajarannya {kecuali} satu [kata].
 أُحِبُّ كُلَّ الفَوَاكِهِ {إِلَّا} [المَوْزَ].|Saya suka semua buah {kecuali} [pisang].
 قَرَأْتُ الكِتَابَ {إِلَّا} [صَفْحَةً] وَاحِدَةً.|Saya membaca bukunya {kecuali} satu [halaman].
-لَيْسَ مَعِي {إِلَّا} [عَشَرَةُ] دَنَانِيرَ.|Saya {hanya} membawa [sepuluh] dinar.
-السَّاعَةُ الآنَ الثَّامِنَةُ {إِلَّا} [خَمْسَ] دَقَائِقَ.|Sekarang pukul delapan {kurang} [lima] menit.
 زُرْنَا كُلَّ المُدُنِ {إِلَّا} [وَاحِدَةً].|Kami mengunjungi semua kota {kecuali} [satu].
-لَا يَعْرِفُ الجَوَابَ {إِلَّا} [المُعَلِّمُ].|{Hanya} [guru] yang tahu jawabannya.
 نَامَ الجَمِيعُ {إِلَّا} [أُمِّي].|Semua tidur {kecuali} [ibu saya].
 المَكْتَبَةُ مَفْتُوحَةٌ {إِلَّا} يَوْمَ [الأَحَدِ].|Perpustakaan buka {kecuali} hari [Minggu].
-لَمْ أَشْرَبْ {إِلَّا} [المَاءَ].|Saya {hanya} minum [air].
 أَكَلْنَا كُلَّ شَيْءٍ {إِلَّا} [السَّمَكَ].|Kami makan semuanya {kecuali} [ikan].
-وَصَلْتُ السَّاعَةَ التَّاسِعَةَ {إِلَّا} [ثُلْثًا].|Saya tiba pukul sembilan {kurang} [dua puluh menit].
 كُلُّ الأَبْوَابِ مُغْلَقَةٌ {إِلَّا} [هَذَا البَابَ].|Semua pintu tertutup {kecuali} [pintu ini].
-لَا يُحِبُّ أَخِي {إِلَّا} [كُرَةَ القَدَمِ].|Adik saya {hanya} suka [sepak bola].
 كُلُّ أَصْدِقَائِي هُنَا {إِلَّا} [سَامِي].|Semua teman saya di sini {kecuali} [Sami].
-لَمْ يَبْقَ {إِلَّا} [يَوْمٌ] وَاحِدٌ.|{Hanya} tersisa satu [hari].
+وَصَلَ كُلُّ الضُّيُوفِ {إِلَّا} [خَالِي].|Semua tamu sudah tiba {kecuali} [paman saya].
+بِعْنَا كُلَّ السَّيَّارَاتِ {إِلَّا} [اِثْنَتَيْنِ].|Kami menjual semua mobil {kecuali} [dua].
+يَعْمَلُ المَطْعَمُ كُلَّ الأَيَّامِ {إِلَّا} [الاِثْنَيْنِ].|Restoran itu buka setiap hari {kecuali} [Senin].
+أُحِبُّ كُلَّ الأَلْوَانِ {إِلَّا} [الأَصْفَرَ].|Saya suka semua warna {kecuali} [kuning].
+نَجَحَ الجَمِيعُ {إِلَّا} [طَالِبًا] وَاحِدًا.|Semuanya lulus {kecuali} satu [siswa].
+حَفِظْتُ كُلَّ الأَسْمَاءِ {إِلَّا} [اِسْمَكَ].|Saya hafal semua nama {kecuali} [namamu].
+كُلُّ الغُرَفِ نَظِيفَةٌ {إِلَّا} [غُرْفَتَكَ].|Semua kamar bersih {kecuali} [kamarmu].
 #26
 *أَخِي طَوِيلٌ، {أَمَّا} [أَنَا] {فَقَصِيرٌ}.|Kakak saya tinggi, {sedangkan} [saya] {pendek}.
 *هُوَ يُحِبُّ الشَّايَ، {أَمَّا} [هِيَ] {فَتُحِبُّ} القَهْوَةَ.|Dia (lk) suka teh, {sedangkan} [dia] (pr) {suka} kopi.
@@ -613,7 +613,7 @@
 *{كَمْ} [أَخًا] لَكَ؟|Kamu punya {berapa} [saudara laki-laki]?
 *{بِكَمْ} هَذَا [القَمِيصُ]؟|{Berapa harga} [kemeja] ini?
 {كَمْ} [طَالِبًا] فِي الصَّفِّ؟|Ada {berapa} [siswa] di kelas?
-{كَمْ} [يَوْمًا] سَتَبْقَى هُنَا؟|{Berapa} [hari] kamu akan tinggal di sini?
+{كَمْ} [لُغَةً] تَتَكَلَّمُ أُخْتُكَ؟|{Berapa} [bahasa] yang dikuasai kakakmu?
 {كَمْ} [غُرْفَةً] فِي البَيْتِ؟|Ada {berapa} [kamar] di rumah itu?
 {بِكَمْ} [تَذْكِرَةُ] القِطَارِ؟|{Berapa harga} [tiket] kereta?
 {كَمْ} [سَاعَةً] تَنَامُ؟|{Berapa} [jam] kamu tidur?
@@ -627,3 +627,60 @@
 {كَمْ} [دَقِيقَةً] نَنْتَظِرُ؟|{Berapa} [menit] kita menunggu?
 {كَمْ} [سَيَّارَةً] أَمَامَ البَيْتِ؟|Ada {berapa} [mobil] di depan rumah?
 {كَمْ} [صَفْحَةً] قَرَأْتَ اليَوْمَ؟|{Berapa} [halaman] yang kamu baca hari ini?
+#33
+*نَلْعَبُ {بَعْدَ} [المَدْرَسَةِ].|Kami bermain {sesudah} [sekolah].
+*خَرَجْتُ {بَعْدَ أَنْ} [أَكَلْتُ].|Saya keluar {sesudah} [makan].
+*سَنَأْكُلُ {بَعْدَ} [الدَّرْسِ].|Kami akan makan {sesudah} [pelajaran].
+أَزُورُ جَدِّي {بَعْدَ} [العَمَلِ].|Saya mengunjungi kakek {sesudah} [bekerja].
+نَامَ الطِّفْلُ {بَعْدَ أَنْ} [شَرِبَ] الحَلِيبَ.|Anak itu tidur {sesudah} [minum] susu.
+سَنَخْرُجُ {بَعْدَ} [الظُّهْرِ].|Kami akan keluar {sesudah} [siang].
+رَجَعَ {بَعْدَ أَنْ} [أَخَذَ] الدَّوَاءَ.|Dia pulang {sesudah} [mengambil] obat.
+سَافَرُوا {بَعْدَ} [العِيدِ].|Mereka bepergian {sesudah} [hari raya].
+شَعَرْتُ بِالتَّعَبِ {بَعْدَ} [الرِّيَاضَةِ].|Saya merasa lelah {sesudah} [olahraga].
+سَأَتَزَوَّجُ {بَعْدَ أَنْ} [أُنْهِيَ] دِرَاسَتِي.|Saya akan menikah {sesudah} [menyelesaikan] kuliah.
+نَمْتُ {بَعْدَ أَنْ} [قَرَأْتُ] الكِتَابَ.|Saya tidur {sesudah} [membaca] buku.
+أَشْرَبُ القَهْوَةَ {بَعْدَ} [الغَدَاءِ].|Saya minum kopi {sesudah} [makan siang].
+خَرَجَ الطُّلَّابُ {بَعْدَ} [الاِمْتِحَانِ].|Para siswa keluar {sesudah} [ujian].
+فَرِحَتْ أُمِّي {بَعْدَ أَنْ} [سَمِعَتِ] الخَبَرَ.|Ibu saya gembira {sesudah} [mendengar] berita itu.
+اِتَّصَلَ بِنَا {بَعْدَ أَنْ} [وَصَلَ].|Dia menelepon kami {sesudah} [tiba].
+سَأَرْجِعُ {بَعْدَ} [أُسْبُوعٍ].|Saya akan kembali {sesudah} [seminggu].
+نُنَظِّفُ المَطْبَخَ {بَعْدَ} [العَشَاءِ].|Kami membersihkan dapur {sesudah} [makan malam].
+ذَهَبْنَا إِلَى البَحْرِ {بَعْدَ أَنْ} [تَوَقَّفَ] المَطَرُ.|Kami pergi ke laut {sesudah} hujan [berhenti].
+#34
+*لَا أَشْرَبُ {إِلَّا} [الشَّايَ].|Saya {hanya} minum [teh].
+*لَيْسَ عِنْدِي {إِلَّا} [أَخٌ] وَاحِدٌ.|Saya {hanya} punya satu [saudara laki-laki].
+*لَمْ يَحْضُرْ {إِلَّا} [سَامِي].|{Hanya} [Sami] yang hadir.
+لَيْسَ مَعِي {إِلَّا} [عَشَرَةُ] دَنَانِيرَ.|Saya {hanya} membawa [sepuluh] dinar.
+لَا يَعْرِفُ الجَوَابَ {إِلَّا} [المُعَلِّمُ].|{Hanya} [guru] yang tahu jawabannya.
+لَمْ أَشْرَبْ {إِلَّا} [المَاءَ].|Saya {hanya} minum [air].
+لَا يُحِبُّ أَخِي {إِلَّا} [كُرَةَ القَدَمِ].|Adik saya {hanya} suka [sepak bola].
+لَمْ يَبْقَ {إِلَّا} [يَوْمٌ] وَاحِدٌ.|{Hanya} tersisa satu [hari].
+لَا يَتَكَلَّمُ جَدِّي {إِلَّا} [العَرَبِيَّةَ].|Kakek saya {hanya} berbicara [bahasa Arab].
+لَمْ أَنَمْ {إِلَّا} [سَاعَتَيْنِ].|Saya {hanya} tidur [dua jam].
+لَيْسَ فِي الثَّلَّاجَةِ {إِلَّا} [البَيْضُ].|Di kulkas {hanya} ada [telur].
+لَا نَأْكُلُ اللَّحْمَ {إِلَّا} [يَوْمَ الجُمُعَةِ].|Kami {hanya} makan daging [pada hari Jumat].
+لَمْ أَشْتَرِ مِنَ السُّوقِ {إِلَّا} [الخُبْزَ].|Dari pasar saya {hanya} membeli [roti].
+لَا يَعْمَلُ هَذَا المَتْحَفُ {إِلَّا} [صَبَاحًا].|Museum ini {hanya} buka [pagi hari].
+لَمْ نَزُرْ {إِلَّا} [مَدِينَةً] وَاحِدَةً.|Kami {hanya} mengunjungi satu [kota].
+لَيْسَ لِي {إِلَّا} [صَدِيقٌ] وَاحِدٌ هُنَا.|Di sini saya {hanya} punya satu [teman].
+لَا تَلْبَسُ أُخْتِي {إِلَّا} [الأَسْوَدَ].|Kakak saya {hanya} memakai [warna hitam].
+لَمْ أَفْهَمْ {إِلَّا} [الجُمْلَةَ] الأُولَى.|Saya {hanya} mengerti [kalimat] pertama.
+#35
+*السَّاعَةُ الثَّالِثَةُ {إِلَّا} [رُبْعًا].|Pukul tiga {kurang} [seperempat].
+*السَّاعَةُ الخَامِسَةُ {إِلَّا} [ثُلْثًا].|Pukul lima {kurang} [dua puluh menit].
+*نَلْتَقِي السَّاعَةَ السَّادِسَةَ {إِلَّا} [رُبْعًا].|Kita bertemu pukul enam {kurang} [seperempat].
+السَّاعَةُ الآنَ الثَّامِنَةُ {إِلَّا} [خَمْسَ] دَقَائِقَ.|Sekarang pukul delapan {kurang} [lima] menit.
+وَصَلْتُ السَّاعَةَ التَّاسِعَةَ {إِلَّا} [ثُلْثًا].|Saya tiba pukul sembilan {kurang} [dua puluh menit].
+السَّاعَةُ الآنَ العَاشِرَةُ {إِلَّا} [رُبْعًا].|Sekarang pukul sepuluh {kurang} [seperempat].
+يَبْدَأُ الدَّرْسُ السَّاعَةَ التَّاسِعَةَ {إِلَّا} [رُبْعًا].|Pelajaran mulai pukul sembilan {kurang} [seperempat].
+يَصِلُ القِطَارُ السَّاعَةَ الرَّابِعَةَ {إِلَّا} [خَمْسَ] دَقَائِقَ.|Keretanya tiba pukul empat {kurang} [lima] menit.
+اِسْتَيْقَظْتُ السَّاعَةَ السَّابِعَةَ {إِلَّا} [ثُلْثًا].|Saya bangun pukul tujuh {kurang} [dua puluh menit].
+مَوْعِدِي السَّاعَةَ الثَّانِيَةَ {إِلَّا} [رُبْعًا].|Janji temu saya pukul dua {kurang} [seperempat].
+يُغْلِقُ المَتْجَرُ السَّاعَةَ الثَّامِنَةَ {إِلَّا} [ثُلْثًا].|Toko tutup pukul delapan {kurang} [dua puluh menit].
+السَّاعَةُ الآنَ الوَاحِدَةُ {إِلَّا} [عَشْرَ] دَقَائِقَ.|Sekarang pukul satu {kurang} [sepuluh] menit.
+خَرَجْنَا السَّاعَةَ الثَّالِثَةَ {إِلَّا} [خَمْسَ] دَقَائِقَ.|Kami keluar pukul tiga {kurang} [lima] menit.
+يَنَامُ الأَطْفَالُ السَّاعَةَ التَّاسِعَةَ {إِلَّا} [ثُلْثًا].|Anak-anak tidur pukul sembilan {kurang} [dua puluh menit].
+رَجَعَ أَبِي السَّاعَةَ السَّادِسَةَ {إِلَّا} [عَشْرَ] دَقَائِقَ.|Ayah saya pulang pukul enam {kurang} [sepuluh] menit.
+تُقْلِعُ الطَّائِرَةُ السَّاعَةَ الخَامِسَةَ {إِلَّا} [رُبْعًا].|Pesawatnya lepas landas pukul lima {kurang} [seperempat].
+كَانَتِ السَّاعَةُ الثَّانِيَةَ عَشْرَةَ {إِلَّا} [رُبْعًا].|Waktu itu pukul dua belas {kurang} [seperempat].
+يَبْدَأُ الفِيلْمُ السَّاعَةَ العَاشِرَةَ {إِلَّا} [ثُلْثًا].|Filmnya mulai pukul sepuluh {kurang} [dua puluh menit].

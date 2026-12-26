@@ -329,7 +329,7 @@ function wtc(){var W=watchData(),head='<b>🔎 Kartu dalam pengawasan</b><p clas
 var CARDS={hfl:hfl,hflm:hflm,wtc:wtc,ret:ret,ivl:ivl,wkd:wkd,pos:posCard,vprog:vprog,gram:gram,ivg:function(){return ivl(true)}};
 function card(id){try{return CARDS[id]()}catch(e){try{console.error('statx',id,e)}catch(_){}return'<div class=card><small>Gagal memuat statistik ini.</small></div>'}}
 function act(a,x){
- if(a=='sxmd'||a=='sxmf'){LV.act(a,x);return}
+ if(a=='sxmd'||a=='sxmf'||a=='sxmk'||a=='sxml'){LV.act(a,x);return}
  if(a=='sxlvl'){if(typeof hiTutup=='function')hiTutup();tab='stats';a='sxtab';x='lenc'}
  if(a=='sxtab'){/* «anal:hfl» = buka tab lalu bagiannya */var q=String(x).split(':');if(st.tab!=q[0])LHT={};st.tab=q[0];if(q[1]){buka(q[1],1);if(typeof goSec!='undefined')goSec='sxf-'+q[1]}else if(typeof goTop!='undefined')goTop=1}
  else if(a=='sxfold')buka(x,!terbuka(x));else if(a=='sxbhs'){st.lg=x;st.lgx=0;delete LHT['kosa|🧩 Progres kosakata'];delete LHT['gram|📖 Ringkasan grammar']}else if(a=='sxbhl')st.lgx=st.lgx?0:1;else if(a=='sxgk')st.gk=x

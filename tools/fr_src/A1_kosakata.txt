@@ -11,14 +11,14 @@ N:teman|l’ami|/la.mi/|Paul est mon ami.|Paul teman saya.|/pɔl ɛ mɔ̃.n‿a.
 N:keluarga|la famille|/la fa.mij/|Ma famille est grande.|Keluarga saya besar.|/ma fa.mij ɛ ɡʁɑ̃d/||
 N:ayah|le père|/lə pɛʁ/|Mon père est médecin.|Ayah saya dokter.|/mɔ̃ pɛʁ ɛ med.sɛ̃/|Akrab: papa.|
 N:ibu|la mère|/la mɛʁ/|Ma mère cuisine bien.|Ibu saya pandai memasak.|/ma mɛʁ kɥi.zin bjɛ̃/|Akrab: maman.|
-N:saudara laki-laki|le frère|/lə fʁɛʁ/|J’ai un frère.|Saya punya satu saudara laki-laki.|/ʒe ɛ̃ fʁɛʁ/||
-N:saudara perempuan|la sœur|/la sœʁ/|Ma sœur a dix ans.|Saudara perempuan saya berumur 10 tahun.|/ma sœʁ a di.z‿ɑ̃/||
+N:saudara laki-laki|le frère|/lə fʁɛʁ/|J’ai un frère.|Saya punya satu saudara laki-laki.|/ʒe ɛ̃ fʁɛʁ/|Tidak membedakan kakak dan adik: grand frère = kakak, petit frère = adik.|
+N:saudara perempuan|la sœur|/la sœʁ/|Ma sœur a dix ans.|Saudara perempuan saya berumur 10 tahun.|/ma sœʁ a di.z‿ɑ̃/|Tidak membedakan kakak dan adik: grande sœur = kakak, petite sœur = adik.|
 N:anak laki-laki|le fils|/lə fis/|Leur fils est petit.|Putra mereka masih kecil.|/lœʁ fis ɛ pə.ti/|l tidak dibaca.|
 N:anak perempuan|la fille|/la fij/|Leur fille chante.|Putri mereka bernyanyi.|/lœʁ fij ʃɑ̃t/|Juga: anak gadis.|
 N:nama|le nom|/lə nɔ̃/|Quel est votre nom ?|Siapa nama Anda?|/kɛl ɛ vɔtʁ nɔ̃/|Nom = nama keluarga; prénom = nama depan.|
-N:rumah|la maison|/la mɛ.zɔ̃/|La maison est grande.|Rumah itu besar.|/la mɛ.zɔ̃ ɛ ɡʁɑ̃d/||
+N:rumah|la maison|/la mɛ.zɔ̃/|La maison est grande.|Rumah itu besar.|/la mɛ.zɔ̃ ɛ ɡʁɑ̃d/|Untuk «bangunan»: le bâtiment.|
 N:kamar|la chambre|/la ʃɑ̃bʁ/|Ma chambre est calme.|Kamar saya tenang.|/ma ʃɑ̃bʁ ɛ kalm/|Kamar tidur; ruangan umum: la pièce.|
-N:pintu|la porte|/la pɔʁt/|Ferme la porte.|Tutup pintunya.|/fɛʁm la pɔʁt/||
+N:pintu|la porte|/la pɔʁt/|Ferme la porte.|Tutup pintunya.|/fɛʁm la pɔʁt/|Untuk «gerbang»: le portail.|
 N:jendela|la fenêtre|/la fə.nɛtʁ/|La fenêtre est ouverte.|Jendelanya terbuka.|/la fə.nɛtʁ ɛ.t‿u.vɛʁt/||
 N:meja|la table|/la tabl/|Le livre est sur la table.|Buku itu di atas meja.|/lə livʁ ɛ syʁ la tabl/||
 N:kursi|la chaise|/la ʃɛz/|Prends une chaise.|Ambil sebuah kursi.|/pʁɑ̃.z‿yn ʃɛz/||
@@ -29,9 +29,9 @@ N:sekolah|l’école|/le.kɔl/|L’école est fermée.|Sekolahnya tutup.|/le.kɔ
 N:guru|le professeur|/lə pʁɔ.fɛ.sœʁ/|Le professeur parle lentement.|Guru itu berbicara pelan.|/lə pʁɔ.fɛ.sœʁ paʁl lɑ̃t.mɑ̃/|Akrab: le/la prof.|
 N:siswa|l’étudiant|/le.ty.djɑ̃/|Il est étudiant.|Dia mahasiswa.|/il ɛ.t‿e.ty.djɑ̃/|Mahasiswa; murid sekolah: l’élève.|
 N:kota|la ville|/la vil/|J’aime cette ville.|Saya suka kota ini.|/ʒɛm sɛt vil/||
-N:jalan|la rue|/la ʁy/|La rue est longue.|Jalan itu panjang.|/la ʁy ɛ lɔ̃ɡ/||
-N:toko|le magasin|/lə ma.ɡa.zɛ̃/|Le magasin ouvre à neuf heures.|Toko buka pukul sembilan.|/lə ma.ɡa.zɛ̃ uvʁ a nœ.v‿œʁ/||
-N:restoran|le restaurant|/lə ʁɛs.tɔ.ʁɑ̃/|On mange au restaurant.|Kami makan di restoran.|/ɔ̃ mɑ̃ʒ o ʁɛs.tɔ.ʁɑ̃/||Arti konsep juga memuat “Hotel”
+N:jalan|la rue|/la ʁy/|La rue est longue.|Jalan itu panjang.|/la ʁy ɛ lɔ̃ɡ/|Untuk «rute»: l’itinéraire.|
+N:toko|le magasin|/lə ma.ɡa.zɛ̃/|Le magasin ouvre à neuf heures.|Toko buka pukul sembilan.|/lə ma.ɡa.zɛ̃ uvʁ a nœ.v‿œʁ/|Toko. Majalah = le magazine.|
+N:restoran|le restaurant|/lə ʁɛs.tɔ.ʁɑ̃/|On mange au restaurant.|Kami makan di restoran.|/ɔ̃ mɑ̃ʒ o ʁɛs.tɔ.ʁɑ̃/|Untuk «hotel»: l’hôtel.|Arti konsep juga memuat “Hotel”
 N:stasiun|la gare|/la ɡaʁ/|La gare est près d’ici.|Stasiun dekat dari sini.|/la ɡaʁ ɛ pʁɛ di.si/|Stasiun kereta; metro: la station.|Arti konsep juga memuat “Berdiri”
 N:kereta|le train|/lə tʁɛ̃/|Le train arrive.|Keretanya datang.|/lə tʁɛ̃ a.ʁiv/||
 N:bus|le bus|/lə bys/|Je prends le bus.|Saya naik bus.|/ʒə pʁɑ̃ lə bys/||
@@ -55,28 +55,28 @@ N:jam|l’heure|/lœʁ/|Il est quelle heure ?|Jam berapa?|/il ɛ kɛl œʁ/||
 N:pagi|le matin|/lə ma.tɛ̃/|Je cours le matin.|Saya lari pagi.|/ʒə kuʁ lə ma.tɛ̃/||
 N:malam|la nuit|/la nɥi/|La nuit est calme.|Malam itu tenang.|/la nɥi ɛ kalm/|Le soir = petang sampai tidur.|
 O:hari ini|aujourd’hui|/o.ʒuʁ.dɥi/|Aujourd’hui, il pleut.|Hari ini hujan.|/o.ʒuʁ.dɥi il plø/||
-O:besok|demain|/də.mɛ̃/|Je viens demain.|Saya datang besok.|/ʒə vjɛ̃ də.mɛ̃/||
+O:besok|demain|/də.mɛ̃/|Je viens demain.|Saya datang besok.|/ʒə vjɛ̃ də.mɛ̃/|Besok. Lusa: après-demain. Kemarin: hier.|
 O:kemarin|hier|/jɛʁ/|Hier, il a plu.|Kemarin hujan.|/jɛʁ il a ply/||
-N:pekerjaan|le travail|/lə tʁa.vaj/|Mon travail est intéressant.|Pekerjaan saya menarik.|/mɔ̃ tʁa.vaj ɛ.t‿ɛ̃.te.ʁɛ.sɑ̃/||
+N:pekerjaan|le travail|/lə tʁa.vaj/|Mon travail est intéressant.|Pekerjaan saya menarik.|/mɔ̃ tʁa.vaj ɛ.t‿ɛ̃.te.ʁɛ.sɑ̃/|Untuk «bekerja paruh waktu»: travailler.|
 N:uang|l’argent|/laʁ.ʒɑ̃/|Je n’ai pas d’argent.|Saya tidak punya uang.|/ʒə ne pa daʁ.ʒɑ̃/|Juga: perak.|
 N:telepon|le téléphone|/lə te.le.fɔn/|Mon téléphone est neuf.|Telepon saya baru.|/mɔ̃ te.le.fɔn ɛ nœf/||
 N:anjing|le chien|/lə ʃjɛ̃/|Le chien court vite.|Anjing itu lari cepat.|/lə ʃjɛ̃ kuʁ vit/||
 N:kucing|le chat|/lə ʃa/|Le chat est noir.|Kucing itu hitam.|/lə ʃa ɛ nwaʁ/||
 N:mata|l’œil|/lœj/|J’ai mal à l’œil.|Mata saya sakit.|/ʒe mal a lœj/|Jamak: les yeux.|
 N:tangan|la main|/la mɛ̃/|Donne-moi la main.|Berikan tanganmu.|/dɔn mwa la mɛ̃/||
-V:adalah|être|/ɛtʁ/|Je suis indonésien.|Saya orang Indonesia.|/ʒə sɥi.z‿ɛ̃.dɔ.ne.zjɛ̃/||
+V:adalah|être|/ɛtʁ/|Je suis indonésien.|Saya orang Indonesia.|/ʒə sɥi.z‿ɛ̃.dɔ.ne.zjɛ̃/|Untuk «ya»: oui; «benar»: vrai.|
 V:punya|avoir|/a.vwaʁ/|J’ai deux chats.|Saya punya dua kucing.|/ʒe dø ʃa/|Umur memakai avoir.|
 V:pergi|aller|/a.le/|Je vais au marché.|Saya pergi ke pasar.|/ʒə vɛ o maʁ.ʃe/|Aller + infinitif = akan.|
 V:datang|venir|/və.niʁ/|Tu viens avec nous ?|Kamu ikut kami?|/ty vjɛ̃ a.vɛk nu/||
 V:makan|manger|/mɑ̃.ʒe/|Je mange du riz.|Saya makan nasi.|/ʒə mɑ̃ʒ dy ʁi/||
 V:minum|boire|/bwaʁ/|Il boit du café.|Dia minum kopi.|/il bwa dy ka.fe/||
-V:berbicara|parler|/paʁ.le/|Vous parlez français ?|Anda bisa bahasa Prancis?|/vu paʁ.le fʁɑ̃.sɛ/||
+V:berbicara|parler|/paʁ.le/|Vous parlez français ?|Anda bisa bahasa Prancis?|/vu paʁ.le fʁɑ̃.sɛ/|Untuk «berkata sopan»: dire.|
 V:tinggal|habiter|/a.bi.te/|J’habite à Jakarta.|Saya tinggal di Jakarta.|/ʒa.bit a dʒa.kaʁ.ta/|Vivre = hidup.|
 V:suka|aimer|/e.me/|J’aime la musique.|Saya suka musik.|/ʒɛm la my.zik/|Juga: mencintai.|
 V:ingin|vouloir|/vu.lwaʁ/|Je veux dormir.|Saya ingin tidur.|/ʒə vø dɔʁ.miʁ/|Sopan: je voudrais.|
 V:bisa|pouvoir|/pu.vwaʁ/|Je peux entrer ?|Boleh saya masuk?|/ʒə pø ɑ̃.tʁe/|Kemampuan yang dipelajari: savoir.|
 V:melakukan|faire|/fɛʁ/|Qu’est-ce que tu fais ?|Kamu sedang apa?|/kɛs kə ty fɛ/|Juga: membuat.|
-V:membaca|lire|/liʁ/|Elle lit un roman.|Dia membaca novel.|/ɛl li ɛ̃ ʁɔ.mɑ̃/||
+V:membaca|lire|/liʁ/|Elle lit un roman.|Dia membaca novel.|/ɛl li ɛ̃ ʁɔ.mɑ̃/|Kata kerja. Kata bendanya: la lecture.|
 V:menulis|écrire|/e.kʁiʁ/|J’écris une lettre.|Saya menulis surat.|/ʒe.kʁi yn lɛtʁ/||
 V:membeli|acheter|/aʃ.te/|Nous achetons des pommes.|Kami membeli apel.|/nu.z‿aʃ.tɔ̃ de pɔm/||
 V:tidur|dormir|/dɔʁ.miʁ/|Le bébé dort.|Bayinya tidur.|/lə be.be dɔʁ/||
@@ -87,7 +87,7 @@ A:kecil|petit|/pə.ti/|J’ai un petit chien.|Saya punya anjing kecil.|/ʒe ɛ̃
 A:baik|bon|/bɔ̃/|C’est un bon livre.|Ini buku yang bagus.|/sɛ.t‿ɛ̃ bɔ̃ livʁ/|Keterangan: bien.|
 A:buruk|mauvais|/mo.vɛ/|Il fait mauvais.|Cuacanya buruk.|/il fɛ mo.vɛ/||
 A:baru|nouveau|/nu.vo/|J’ai un nouveau sac.|Saya punya tas baru.|/ʒe ɛ̃ nu.vo sak/|Neuf = belum pernah dipakai.|
-A:tua|vieux|/vjø/|Mon grand-père est vieux.|Kakek saya sudah tua.|/mɔ̃ ɡʁɑ̃.pɛʁ ɛ vjø/||
+A:tua|vieux|/vjø/|Mon grand-père est vieux.|Kakek saya sudah tua.|/mɔ̃ ɡʁɑ̃.pɛʁ ɛ vjø/|Di depan bunyi hidup: vieil, misalnya un vieil homme. Feminin: vieille.|
 A:cantik|beau|/bo/|Il fait beau.|Cuacanya cerah.|/il fɛ bo/|Indah/tampan; wanita: belle.|
 A:panas|chaud|/ʃo/|La soupe est chaude.|Supnya panas.|/la sup ɛ ʃod/|J’ai chaud = saya kepanasan.|
 A:dingin|froid|/fʁwa/|L’eau est froide.|Airnya dingin.|/lo ɛ fʁwad/|J’ai froid = saya kedinginan.|
@@ -95,15 +95,15 @@ A:senang|content|/kɔ̃.tɑ̃/|Je suis content.|Saya senang.|/ʒə sɥi kɔ̃.t�
 A:merah|rouge|/ʁuʒ/|La pomme est rouge.|Apel itu merah.|/la pɔm ɛ ʁuʒ/||
 O:di sini|ici|/i.si/|Viens ici.|Kemari.|/vjɛ̃ i.si/||
 O:siapa|qui|/ki/|Qui est-ce ?|Siapa itu?|/ki ɛs/||
-O:di mana|où|/u/|Où sont les toilettes ?|Toilet di mana?|/u sɔ̃ le twa.lɛt/||
+O:di mana|où|/u/|Où sont les toilettes ?|Toilet di mana?|/u sɔ̃ le twa.lɛt/|Dengan aksen = di mana. ou tanpa aksen = atau.|
 O:dan|et|/e/|Toi et moi.|Kamu dan saya.|/twa e mwa/|Tanpa liaison setelah et.|
-O:dengan|avec|/a.vɛk/|Je viens avec toi.|Saya ikut denganmu.|/ʒə vjɛ̃ a.vɛk twa/||
+O:dengan|avec|/a.vɛk/|Je viens avec toi.|Saya ikut denganmu.|/ʒə vjɛ̃ a.vɛk twa/|Untuk «dan»: et.|
 O:satu|un|/ɛ̃/|J’ai un fils.|Saya punya satu anak laki-laki.|/ʒe ɛ̃ fis/|Feminin: une.|
 O:dua|deux|/dø/|Deux cafés, s’il vous plaît.|Tolong dua kopi.|/dø ka.fe sil vu plɛ/|Liaison /z/: deux heures.|
 O:tiga|trois|/tʁwa/|Elle a trois enfants.|Dia punya tiga anak.|/ɛl a tʁwa.z‿ɑ̃.fɑ̃/||
 O:empat|quatre|/katʁ/|La table a quatre pieds.|Meja itu berkaki empat.|/la tabl a katʁ pje/||
 O:lima|cinq|/sɛ̃k/|Il est cinq heures.|Pukul lima.|/il ɛ sɛ̃.k‿œʁ/||
-A:hitam|noir|/nwaʁ/|Je porte un pull noir.|Saya memakai sweter hitam.|/ʒə pɔʁt ɛ̃ pyl nwaʁ/||
+A:hitam|noir|/nwaʁ/|Je porte un pull noir.|Saya memakai sweter hitam.|/ʒə pɔʁt ɛ̃ pyl nwaʁ/|Untuk «gelap»: sombre.|
 A:biru|bleu|/blø/|Le ciel est bleu.|Langitnya biru.|/lə sjɛl ɛ blø/||
 A:hijau|vert|/vɛʁ/|L’herbe est verte.|Rumputnya hijau.|/lɛʁb ɛ vɛʁt/||
 A:kuning|jaune|/ʒon/|Le citron est jaune.|Lemon itu kuning.|/lə si.tʁɔ̃ ɛ ʒon/||
@@ -116,7 +116,7 @@ N:kakek|le grand-père|/lə ɡʁɑ̃.pɛʁ/|Mon grand-père jardine.|Kakek saya 
 N:nenek|la grand-mère|/la ɡʁɑ̃.mɛʁ/|Ma grand-mère fait un gâteau.|Nenek saya membuat kue.|/ma ɡʁɑ̃.mɛʁ fɛ ɛ̃ ɡa.to/|Untuk nenek dari ayah maupun ibu.|Arti konsep tertulis “dari pihak ayah”
 N:dapur|la cuisine|/la kɥi.zin/|Il est dans la cuisine.|Dia di dapur.|/il ɛ dɑ̃ la kɥi.zin/|Juga: masakan.|
 N:kamar mandi|la salle de bains|/la sal də bɛ̃/|La salle de bains est propre.|Kamar mandinya bersih.|/la sal də bɛ̃ ɛ pʁɔpʁ/|WC: les toilettes.|
-N:kebun|le jardin|/lə ʒaʁ.dɛ̃/|Les enfants sont au jardin.|Anak-anak di kebun.|/le.z‿ɑ̃.fɑ̃ sɔ̃.t‿o ʒaʁ.dɛ̃/||
+N:kebun|le jardin|/lə ʒaʁ.dɛ̃/|Les enfants sont au jardin.|Anak-anak di kebun.|/le.z‿ɑ̃.fɑ̃ sɔ̃.t‿o ʒaʁ.dɛ̃/|Untuk «tempat»: l’endroit.|
 N:kunci|la clé|/la kle/|Où est ma clé ?|Di mana kunci saya?|/u ɛ ma kle/|Ejaan lain: clef.|
 N:tas|le sac|/lə sak/|Mon sac est lourd.|Tas saya berat.|/mɔ̃ sak ɛ luʁ/||
 N:pakaian|les vêtements|/le vɛt.mɑ̃/|Mes vêtements sont secs.|Pakaian saya kering.|/me vɛt.mɑ̃ sɔ̃ sɛk/|Lazim jamak.|
@@ -131,13 +131,13 @@ N:taman|le parc|/lə paʁk/|On marche dans le parc.|Kami berjalan di taman.|/ɔ�
 N:bandara|l’aéroport|/la.e.ʁɔ.pɔʁ/|Je vais à l’aéroport.|Saya pergi ke bandara.|/ʒə vɛ a la.e.ʁɔ.pɔʁ/||
 N:laut|la mer|/la mɛʁ/|La mer est calme.|Lautnya tenang.|/la mɛʁ ɛ kalm/|Bunyi sama dengan mère.|
 N:gunung|la montagne|/la mɔ̃.taɲ/|Nous aimons la montagne.|Kami suka pegunungan.|/nu.z‿e.mɔ̃ la mɔ̃.taɲ/||
-N:sungai|la rivière|/la ʁi.vjɛʁ/|La rivière est profonde.|Sungai itu dalam.|/la ʁi.vjɛʁ ɛ pʁɔ.fɔ̃d/|Sungai yang bermuara ke laut: le fleuve.|
+N:sungai|la rivière|/la ʁi.vjɛʁ/|Nous marchons le long de la rivière.|Kami berjalan di sepanjang sungai.|/nu maʁ.ʃɔ̃ lə lɔ̃ də la ʁi.vjɛʁ/|Sungai yang bermuara ke laut: le fleuve.|
 N:pohon|l’arbre|/laʁbʁ/|L’arbre est très haut.|Pohon itu sangat tinggi.|/laʁbʁ ɛ tʁɛ o/|h aspiré pada haut: tanpa liaison.|
 N:bunga|la fleur|/la flœʁ/|Cette fleur sent bon.|Bunga ini harum.|/sɛt flœʁ sɑ̃ bɔ̃/||
 N:hujan|la pluie|/la plɥi/|J’aime le bruit de la pluie.|Saya suka suara hujan.|/ʒɛm lə bʁɥi də la plɥi/||
 N:daging|la viande|/la vjɑ̃d/|Je ne mange pas de viande.|Saya tidak makan daging.|/ʒə nə mɑ̃ʒ pa də vjɑ̃d/||
 N:sayur|le légume|/lə le.ɡym/|Les légumes sont frais.|Sayurnya segar.|/le le.ɡym sɔ̃ fʁɛ/||
-N:nasi|le riz|/lə ʁi/|Le riz est prêt.|Nasinya sudah siap.|/lə ʁi ɛ pʁɛ/||
+N:nasi|le riz|/lə ʁi/|Le riz est prêt.|Nasinya sudah siap.|/lə ʁi ɛ pʁɛ/|Untuk «makanan»: la nourriture; «hidangan»: le repas.|
 N:sup|la soupe|/la sup/|Je prépare une soupe.|Saya menyiapkan sup.|/ʒə pʁe.paʁ yn sup/||
 N:gula|le sucre|/lə sykʁ/|Un café sans sucre.|Kopi tanpa gula.|/ɛ̃ ka.fe sɑ̃ sykʁ/||
 N:garam|le sel|/lə sɛl/|Passe-moi le sel.|Tolong ambilkan garam.|/pas mwa lə sɛl/||
@@ -148,8 +148,8 @@ N:kentang|la pomme de terre|/la pɔm də tɛʁ/|La pomme de terre est chaude.|Ke
 N:jus|le jus|/lə ʒy/|Un jus d’orange, s’il vous plaît.|Tolong satu jus jeruk.|/ɛ̃ ʒy dɔ.ʁɑ̃ʒ sil vu plɛ/||
 N:anggur|le vin|/lə vɛ̃/|Ce vin vient de France.|Anggur ini dari Prancis.|/sə vɛ̃ vjɛ̃ də fʁɑ̃s/|Minuman; buahnya: le raisin.|
 N:bir|la bière|/la bjɛʁ/|Il commande une bière.|Dia memesan bir.|/il kɔ.mɑ̃d yn bjɛʁ/||
-N:sarapan|le petit-déjeuner|/lə pə.ti.de.ʒœ.ne/|Le petit-déjeuner est à sept heures.|Sarapan pukul tujuh.|/lə pə.ti.de.ʒœ.ne ɛ.t‿a sɛ.t‿œʁ/||
-N:makan siang|le déjeuner|/lə de.ʒœ.ne/|Le déjeuner est prêt.|Makan siang sudah siap.|/lə de.ʒœ.ne ɛ pʁɛ/||
+N:sarapan|le petit-déjeuner|/lə pə.ti.de.ʒœ.ne/|Le petit-déjeuner est à sept heures.|Sarapan pukul tujuh.|/lə pə.ti.de.ʒœ.ne ɛ.t‿a sɛ.t‿œʁ/|Kata benda. Kata kerjanya: prendre le petit-déjeuner.|
+N:makan siang|le déjeuner|/lə de.ʒœ.ne/|Le déjeuner est prêt.|Makan siang sudah siap.|/lə de.ʒœ.ne ɛ pʁɛ/|Kata benda. Kata kerjanya: déjeuner, tanpa le.|
 N:makan malam|le dîner|/lə di.ne/|Qu’est-ce qu’on mange au dîner ?|Makan malam kita apa?|/kɛs kɔ̃ mɑ̃ʒ o di.ne/||
 N:kepala|la tête|/la tɛt/|J’ai mal à la tête.|Saya sakit kepala.|/ʒe mal a la tɛt/||
 N:kaki|le pied|/lə pje/|Mon pied est froid.|Kaki saya dingin.|/mɔ̃ pje ɛ fʁwa/|Telapak kaki; tungkai: la jambe.|
@@ -159,21 +159,21 @@ N:rambut|les cheveux|/le ʃə.vø/|Elle a les cheveux longs.|Rambutnya panjang.|
 V:melihat|voir|/vwaʁ/|Je vois la mer.|Saya melihat laut.|/ʒə vwa la mɛʁ/|Menonton: regarder.|
 V:berlari|courir|/ku.ʁiʁ/|Il court vite.|Dia lari cepat.|/il kuʁ vit/||
 V:berjalan|marcher|/maʁ.ʃe/|Nous marchons beaucoup.|Kami banyak berjalan.|/nu maʁ.ʃɔ̃ bo.ku/|Juga: berfungsi.|
-V:membuka|ouvrir|/u.vʁiʁ/|J’ouvre la fenêtre.|Saya membuka jendela.|/ʒuvʁ la fə.nɛtʁ/||
-V:menutup|fermer|/fɛʁ.me/|Vous fermez à quelle heure ?|Anda tutup jam berapa?|/vu fɛʁ.me a kɛl œʁ/||
-V:memberi|donner|/dɔ.ne/|Je donne un livre à Marie.|Saya memberi Marie buku.|/ʒə dɔn ɛ̃ livʁ a ma.ʁi/||
+V:membuka|ouvrir|/u.vʁiʁ/|J’ouvre la fenêtre.|Saya membuka jendela.|/ʒuvʁ la fə.nɛtʁ/|Untuk «menyalakan hp/komp»: allumer.|
+V:menutup|fermer|/fɛʁ.me/|Vous fermez à quelle heure ?|Anda tutup jam berapa?|/vu fɛʁ.me a kɛl œʁ/|Untuk «mematikan hp/komp»: éteindre.|
+V:memberi|donner|/dɔ.ne/|Je donne un livre à Marie.|Saya memberi Marie buku.|/ʒə dɔn ɛ̃ livʁ a ma.ʁi/|Memberi biasa. Memberi hadiah: offrir.|
 V:mengambil|prendre|/pʁɑ̃dʁ/|Je prends un parapluie.|Saya mengambil payung.|/ʒə pʁɑ̃.z‿ɛ̃ pa.ʁa.plɥi/|Juga: naik (bus), makan/minum.|
 V:berkata|dire|/diʁ/|Qu’est-ce que tu dis ?|Kamu bilang apa?|/kɛs kə ty di/||Arti konsep memuat “(sopan)”
 V:tahu|savoir|/sa.vwaʁ/|Je ne sais pas.|Saya tidak tahu.|/ʒə nə sɛ pa/|Kenal orang/tempat: connaître.|
-V:menunggu|attendre|/a.tɑ̃dʁ/|J’attends le bus.|Saya menunggu bus.|/ʒa.tɑ̃ lə bys/||
+V:menunggu|attendre|/a.tɑ̃dʁ/|J’attends le bus.|Saya menunggu bus.|/ʒa.tɑ̃ lə bys/|Langsung diikuti benda, tanpa pour: J’attends le bus.|
 V:menyanyi|chanter|/ʃɑ̃.te/|Elle chante bien.|Dia bernyanyi dengan bagus.|/ɛl ʃɑ̃t bjɛ̃/||
 V:menari|danser|/dɑ̃.se/|Tu veux danser ?|Mau menari?|/ty vø dɑ̃.se/||
 V:berenang|nager|/na.ʒe/|Je nage dans la piscine.|Saya berenang di kolam.|/ʒə naʒ dɑ̃ la pi.sin/||
 V:mencuci|laver|/la.ve/|Il lave la voiture.|Dia mencuci mobil.|/il lav la vwa.tyʁ/|Mandi: se laver.|
 V:membantu|aider|/e.de/|Vous pouvez m’aider ?|Bisa bantu saya?|/vu pu.ve me.de/||
 V:bertanya|demander|/də.mɑ̃.de/|Je demande le prix.|Saya menanyakan harga.|/ʒə də.mɑ̃d lə pʁi/|Juga: meminta. Bertanya: poser une question.|
-V:menjawab|répondre|/ʁe.pɔ̃dʁ/|Il répond à la question.|Dia menjawab pertanyaan itu.|/il ʁe.pɔ̃ a la kɛs.tjɔ̃/||
-V:bermain|jouer|/ʒwe/|Les enfants jouent au ballon.|Anak-anak bermain bola.|/le.z‿ɑ̃.fɑ̃ ʒu o ba.lɔ̃/||
+V:menjawab|répondre|/ʁe.pɔ̃dʁ/|Il répond à la question.|Dia menjawab pertanyaan itu.|/il ʁe.pɔ̃ a la kɛs.tjɔ̃/|Pakai à: répondre à la question.|
+V:bermain|jouer|/ʒwe/|Les enfants jouent au ballon.|Anak-anak bermain bola.|/le.z‿ɑ̃.fɑ̃ ʒu o ba.lɔ̃/|jouer à + olahraga atau permainan; jouer de + alat musik.|
 A:panjang|long|/lɔ̃/|Le film est long.|Filmnya panjang.|/lə film ɛ lɔ̃/||
 A:pendek|court|/kuʁ/|Ma jupe est courte.|Rok saya pendek.|/ma ʒyp ɛ kuʁt/|Untuk tinggi orang: petit.|
 A:muda|jeune|/ʒœn/|Ma mère est jeune.|Ibu saya masih muda.|/ma mɛʁ ɛ ʒœn/||
@@ -188,8 +188,8 @@ A:kotor|sale|/sal/|Mes chaussures sont sales.|Sepatu saya kotor.|/me ʃo.syʁ s�
 A:lelah|fatigué|/fa.ti.ɡe/|Je suis très fatigué.|Saya sangat lelah.|/ʒə sɥi tʁɛ fa.ti.ɡe/||
 O:sekarang|maintenant|/mɛ̃t.nɑ̃/|Je pars maintenant.|Saya berangkat sekarang.|/ʒə paʁ mɛ̃t.nɑ̃/||
 O:selalu|toujours|/tu.ʒuʁ/|Il est toujours en retard.|Dia selalu terlambat.|/il ɛ tu.ʒuʁ ɑ̃ ʁə.taʁ/|Juga: masih.|
-O:sering|souvent|/su.vɑ̃/|Je vais souvent au cinéma.|Saya sering ke bioskop.|/ʒə vɛ su.vɑ̃ o si.ne.ma/||
-O:sangat|très|/tʁɛ/|C’est très bon.|Ini enak sekali.|/sɛ tʁɛ bɔ̃/||
+O:sering|souvent|/su.vɑ̃/|Je vais souvent au cinéma.|Saya sering ke bioskop.|/ʒə vɛ su.vɑ̃ o si.ne.ma/|Kata keterangan: Je lis souvent. Kata sifatnya: fréquent.|
+O:sangat|très|/tʁɛ/|C’est très bon.|Ini enak sekali.|/sɛ tʁɛ bɔ̃/|Untuk sifat: très bon. Untuk kata kerja dan jumlah: beaucoup.|
 O:mengapa|pourquoi|/puʁ.kwa/|Pourquoi tu pleures ?|Kenapa kamu menangis?|/puʁ.kwa ty plœʁ/||
 O:bagaimana|comment|/kɔ.mɑ̃/|Comment allez-vous ?|Apa kabar?|/kɔ.mɑ̃.t‿a.le vu/||
 O:kapan|quand|/kɑ̃/|Tu arrives quand ?|Kamu tiba kapan?|/ty a.ʁiv kɑ̃/||
@@ -203,7 +203,7 @@ O:enam|six|/sis/|J’ai six cousins.|Saya punya enam sepupu.|/ʒe si ku.zɛ̃/|S
 O:tujuh|sept|/sɛt/|Il y a sept jours.|Ada tujuh hari.|/il j a sɛt ʒuʁ/||
 O:delapan|huit|/ɥit/|Il est huit heures.|Pukul delapan.|/il ɛ ɥi.t‿œʁ/||
 O:sembilan|neuf|/nœf/|Elle a neuf ans.|Dia berumur sembilan tahun.|/ɛl a nœ.v‿ɑ̃/|Juga “baru” (neuf).|
-O:sepuluh|dix|/dis/|Ça coûte dix euros.|Harganya sepuluh euro.|/sa kut di.z‿ø.ʁo/||
+O:sepuluh|dix|/dis/|J’ai dix minutes.|Saya punya waktu sepuluh menit.|/ʒ‿e di mi.nyt/||
 O:sebelas|onze|/ɔ̃z/|Mon frère a onze ans.|Saudara saya berumur sebelas tahun.|/mɔ̃ fʁɛʁ a ɔ̃.z‿ɑ̃/||
 O:dua belas|douze|/duz/|Il y a douze mois.|Ada dua belas bulan.|/il j a duz mwa/||
 O:tiga belas|treize|/tʁɛz/|J’ai treize euros.|Saya punya tiga belas euro.|/ʒe tʁɛ.z‿ø.ʁo/||
@@ -232,14 +232,14 @@ N:rabu|mercredi|/mɛʁ.kʁə.di/|Mercredi, je suis libre.|Hari Rabu saya senggan
 N:kamis|jeudi|/ʒø.di/|On se voit jeudi.|Kita bertemu hari Kamis.|/ɔ̃ sə vwa ʒø.di/||
 N:jumat|vendredi|/vɑ̃.dʁə.di/|C’est vendredi.|Ini hari Jumat.|/sɛ vɑ̃.dʁə.di/||
 N:sabtu|samedi|/sam.di/|Samedi, je dors tard.|Hari Sabtu saya bangun siang.|/sam.di ʒə dɔʁ taʁ/||
-N:menit|la minute|/la mi.nyt/|Une minute, s’il vous plaît.|Sebentar, satu menit.|/yn mi.nyt sil vu plɛ/||
+N:menit|la minute|/la mi.nyt/|Une minute, s’il vous plaît.|Sebentar, satu menit.|/yn mi.nyt sil vu plɛ/|Untuk «nilai»: la note.|
 N:siang|l’après-midi|/la.pʁɛ.mi.di/|Je travaille l’après-midi.|Saya bekerja siang hari.|/ʒə tʁa.vaj la.pʁɛ.mi.di/|Setelah pukul 12 sampai sore.|
 N:petang|le soir|/lə swaʁ/|Le soir, je lis.|Petang hari saya membaca.|/lə swaʁ ʒə li/|Sapaan: bonsoir.|
 N:akhir pekan|le week-end|/lə wi.kɛnd/|Bon week-end !|Selamat berakhir pekan!|/bɔ̃ wi.kɛnd/||
 N:tengah hari|midi|/mi.di/|On mange à midi.|Kami makan pukul dua belas.|/ɔ̃ mɑ̃ʒ a mi.di/|Jam 12: midi tanpa artikel.|
 N:tengah malam|minuit|/mi.nɥi/|Il est minuit.|Sudah tengah malam.|/il ɛ mi.nɥi/|Hampir selalu tanpa artikel.|
 N:orang tua|les parents|/le pa.ʁɑ̃/|Mes parents sont gentils.|Orang tua saya baik.|/me pa.ʁɑ̃ sɔ̃ ʒɑ̃.ti/|Juga: kerabat.|
-N:paman|l’oncle|/lɔ̃kl/|Mon oncle habite loin.|Paman saya tinggal jauh.|/mɔ̃.n‿ɔ̃kl a.bit lwɛ̃/||
+N:paman|l’oncle|/lɔ̃kl/|Mon oncle habite loin.|Paman saya tinggal jauh.|/mɔ̃.n‿ɔ̃kl a.bit lwɛ̃/|Untuk «kakek dari pihak ayah»: le grand-père.|
 N:bibi|la tante|/la tɑ̃t/|Ma tante est drôle.|Bibi saya lucu.|/ma tɑ̃t ɛ dʁol/||
 N:tetangga|le voisin|/lə vwa.zɛ̃/|Mon voisin est calme.|Tetangga saya pendiam.|/mɔ̃ vwa.zɛ̃ ɛ kalm/|Feminin: la voisine.|
 N:pacar laki-laki|le copain|/lə kɔ.pɛ̃/|C’est mon copain.|Dia pacar saya.|/sɛ mɔ̃ kɔ.pɛ̃/|Juga: teman (akrab).|
@@ -256,7 +256,7 @@ N:toilet|les toilettes|/le twa.lɛt/|Les toilettes sont au fond.|Toiletnya di uj
 N:lampu|la lampe|/la lɑ̃p/|Allume la lampe.|Nyalakan lampunya.|/a.lym la lɑ̃p/||
 N:dinding|le mur|/lə myʁ/|Le mur est blanc.|Dindingnya putih.|/lə myʁ ɛ blɑ̃/||
 N:ruang tamu|le salon|/lə sa.lɔ̃/|Ils sont dans le salon.|Mereka di ruang tamu.|/il sɔ̃ dɑ̃ lə sa.lɔ̃/||
-N:ruang makan|la salle à manger|/la sa.l‿a mɑ̃.ʒe/|La salle à manger est petite.|Ruang makannya kecil.|/la sa.l‿a mɑ̃.ʒe ɛ pə.tit/||
+N:ruang makan|la salle à manger|/la sa.l‿a mɑ̃.ʒe/|La salle à manger est petite.|Ruang makannya kecil.|/la sa.l‿a mɑ̃.ʒe ɛ pə.tit/|Untuk «restoran»: le restaurant.|
 N:tangga|l’escalier|/lɛs.ka.lje/|L’escalier est étroit.|Tangganya sempit.|/lɛs.ka.lje ɛ.t‿e.tʁwa/||
 N:rak|l’étagère|/le.ta.ʒɛʁ/|L’étagère est pleine.|Raknya penuh.|/le.ta.ʒɛʁ ɛ plɛn/||
 N:laci|le tiroir|/lə ti.ʁwaʁ/|La clé est dans le tiroir.|Kuncinya di laci.|/la kle ɛ dɑ̃ lə ti.ʁwaʁ/||
@@ -286,7 +286,7 @@ N:langit|le ciel|/lə sjɛl/|Le ciel est gris.|Langitnya kelabu.|/lə sjɛl ɛ �
 N:burung|l’oiseau|/lwa.zo/|L’oiseau chante.|Burung itu berkicau.|/lwa.zo ʃɑ̃t/||
 N:kuda|le cheval|/lə ʃə.val/|Le cheval court vite.|Kuda itu lari cepat.|/lə ʃə.val kuʁ vit/||
 N:sapi|la vache|/la vaʃ/|La vache mange de l’herbe.|Sapi makan rumput.|/la vaʃ mɑ̃ʒ də lɛʁb/||
-N:domba|le mouton|/lə mu.tɔ̃/|Le mouton est blanc.|Dombanya putih.|/lə mu.tɔ̃ ɛ blɑ̃/||
+N:domba|le mouton|/lə mu.tɔ̃/|Le mouton est blanc.|Dombanya putih.|/lə mu.tɔ̃ ɛ blɑ̃/|Untuk «kambing»: la chèvre.|
 N:babi|le cochon|/lə kɔ.ʃɔ̃/|Le cochon est rose.|Babinya merah muda.|/lə kɔ.ʃɔ̃ ɛ ʁoz/||
 N:kelinci|le lapin|/lə la.pɛ̃/|Le lapin aime les carottes.|Kelinci suka wortel.|/lə la.pɛ̃ ɛm le ka.ʁɔt/||
 N:tikus|la souris|/la su.ʁi/|Il y a une souris.|Ada tikus.|/il j a yn su.ʁi/||
@@ -317,19 +317,19 @@ N:lutut|le genou|/lə ʒə.nu/|Mon genou est rouge.|Lutut saya merah.|/mɔ̃ ʒ�
 N:pipi|la joue|/la ʒu/|Le bébé a les joues roses.|Pipi bayi itu merah muda.|/lə be.be a le ʒu ʁoz/||
 N:jempol|le pouce|/lə pus/|Il lève le pouce.|Dia mengacungkan jempol.|/il lɛv lə pus/||
 V:menemukan|trouver|/tʁu.ve/|Je ne trouve pas mon sac.|Saya tidak menemukan tas saya.|/ʒə nə tʁuv pa mɔ̃ sak/||
-V:menggunakan|utiliser|/y.ti.li.ze/|J’utilise un dictionnaire.|Saya memakai kamus.|/ʒy.ti.liz ɛ̃ dik.sjɔ.nɛʁ/||
+V:menggunakan|utiliser|/y.ti.li.ze/|J’utilise un dictionnaire.|Saya memakai kamus.|/ʒy.ti.liz ɛ̃ dik.sjɔ.nɛʁ/|Menggunakan alat. Memakai baju: porter.|
 V:mengunjungi|visiter|/vi.zi.te/|Nous visitons le musée.|Kami mengunjungi museum.|/nu vi.zi.tɔ̃ lə my.ze/|Mengunjungi orang: rendre visite à.|
 V:membawa|apporter|/a.pɔʁ.te/|Tu apportes le dessert ?|Kamu bawa pencuci mulut?|/ty a.pɔʁt lə de.sɛʁ/|Membawa orang: amener.|
-V:bertemu|rencontrer|/ʁɑ̃.kɔ̃.tʁe/|Je rencontre mes amis.|Saya bertemu teman-teman.|/ʒə ʁɑ̃.kɔ̃tʁ me.z‿a.mi/||
-V:berpikir|penser|/pɑ̃.se/|Je pense à toi.|Saya memikirkanmu.|/ʒə pɑ̃s a twa/||
+V:bertemu|rencontrer|/ʁɑ̃.kɔ̃.tʁe/|Je rencontre mes amis.|Saya bertemu teman-teman.|/ʒə ʁɑ̃.kɔ̃tʁ me.z‿a.mi/|Untuk «melihat»: voir.|
+V:berpikir|penser|/pɑ̃.se/|Je pense à toi.|Saya memikirkanmu.|/ʒə pɑ̃s a twa/|penser à = memikirkan; penser de = berpendapat tentang.|
 V:mencoba|essayer|/e.se.je/|J’essaie cette robe.|Saya mencoba gaun ini.|/ʒe.sɛ sɛt ʁɔb/||
-V:mendengarkan|écouter|/e.ku.te/|J’écoute la radio.|Saya mendengarkan radio.|/ʒe.kut la ʁa.djo/||
+V:mendengarkan|écouter|/e.ku.te/|J’écoute la radio.|Saya mendengarkan radio.|/ʒe.kut la ʁa.djo/|Mendengarkan dengan sengaja, tanpa à: écouter la radio. Tak sengaja: entendre.|
 V:membersihkan|nettoyer|/nɛ.twa.je/|Je nettoie ma chambre.|Saya membersihkan kamar.|/ʒə nɛ.twa ma ʃɑ̃bʁ/||
 V:memanggil|appeler|/a.ple/|J’appelle un taxi.|Saya memanggil taksi.|/ʒa.pɛl ɛ̃ tak.si/|S’appeler = bernama.|
 V:mulai|commencer|/kɔ.mɑ̃.se/|Le cours commence.|Pelajaran dimulai.|/lə kuʁ kɔ.mɑ̃s/||
 V:meletakkan|mettre|/mɛtʁ/|Je mets le livre ici.|Saya meletakkan buku di sini.|/ʒə mɛ lə livʁ i.si/|Juga: mengenakan.|
 V:menjual|vendre|/vɑ̃dʁ/|Ils vendent des fleurs.|Mereka menjual bunga.|/il vɑ̃d de flœʁ/||
-V:mendengar|entendre|/ɑ̃.tɑ̃dʁ/|J’entends un bruit.|Saya mendengar suara.|/ʒɑ̃.tɑ̃.z‿ɛ̃ bʁɥi/||
+V:mendengar|entendre|/ɑ̃.tɑ̃dʁ/|J’entends un bruit.|Saya mendengar suara.|/ʒɑ̃.tɑ̃.z‿ɛ̃ bʁɥi/|Mendengar tanpa sengaja. Sengaja mendengarkan: écouter.|
 V:mengemudi|conduire|/kɔ̃.dɥiʁ/|Elle conduit bien.|Dia menyetir dengan baik.|/ɛl kɔ̃.dɥi bjɛ̃/||
 A:berat|lourd|/luʁ/|La valise est lourde.|Kopernya berat.|/la va.liz ɛ luʁd/||
 A:ringan|léger|/le.ʒe/|Ce sac est léger.|Tas ini ringan.|/sə sak ɛ le.ʒe/||
@@ -346,7 +346,7 @@ O:kami|nous|/nu/|Nous sommes ici.|Kami di sini.|/nu sɔm i.si/|Lisan sehari-hari
 O:atau|ou|/u/|Thé ou café ?|Teh atau kopi?|/te u ka.fe/|Beda où = di mana.|
 O:untuk|pour|/puʁ/|C’est pour toi.|Ini untukmu.|/sɛ puʁ twa/||
 O:di belakang|derrière|/dɛ.ʁjɛʁ/|Le chat est derrière la porte.|Kucing di belakang pintu.|/lə ʃa ɛ dɛ.ʁjɛʁ la pɔʁt/||
-O:di depan|devant|/də.vɑ̃/|J’attends devant la gare.|Saya menunggu di depan stasiun.|/ʒa.tɑ̃ də.vɑ̃ la ɡaʁ/||
+O:di depan|devant|/də.vɑ̃/|J’attends devant la gare.|Saya menunggu di depan stasiun.|/ʒa.tɑ̃ də.vɑ̃ la ɡaʁ/|Untuk tempat: devant la maison. Untuk waktu: avant.|
 O:juga|aussi|/o.si/|Moi aussi.|Saya juga.|/mwa o.si/||
 O:tujuh belas|dix-sept|/di.sɛt/|Elle a dix-sept ans.|Dia berumur 17 tahun.|/ɛl a di.sɛ.t‿ɑ̃/||
 O:delapan belas|dix-huit|/di.zɥit/|J’ai dix-huit euros.|Saya punya 18 euro.|/ʒe di.zɥi.t‿ø.ʁo/||
@@ -357,13 +357,13 @@ O:enam puluh|soixante|/swa.sɑ̃t/|Une heure a soixante minutes.|Satu jam ada 60
 O:tujuh puluh|soixante-dix|/swa.sɑ̃t.dis/|Ma grand-mère a soixante-dix ans.|Nenek saya berumur 70 tahun.|/ma ɡʁɑ̃.mɛʁ a swa.sɑ̃t.di.z‿ɑ̃/|Harfiah 60+10.|
 O:delapan puluh|quatre-vingts|/ka.tʁə.vɛ̃/|Il a quatre-vingts ans.|Dia berumur 80 tahun.|/il a ka.tʁə.vɛ̃.z‿ɑ̃/|Harfiah 4×20.|
 O:sembilan puluh|quatre-vingt-dix|/ka.tʁə.vɛ̃.dis/|La page quatre-vingt-dix.|Halaman 90.|/la paʒ ka.tʁə.vɛ̃.dis/|Harfiah 4×20+10.|
-O:kamu|tu|/ty/|Tu es prêt ?|Kamu sudah siap?|/ty ɛ pʁɛ/||
-O:dia|il|/il/|Il est gentil.|Dia baik hati.|/il ɛ ʒɑ̃.ti/||
-O:mereka|ils|/il/|Ils habitent ici.|Mereka tinggal di sini.|/il.z‿a.bit i.si/||
+O:kamu|tu|/ty/|Tu es prêt ?|Kamu sudah siap?|/ty ɛ pʁɛ/|Akrab: teman, keluarga, anak. Sopan atau lebih dari satu orang: vous.|
+O:dia|il|/il/|Il est gentil.|Dia baik hati.|/il ɛ ʒɑ̃.ti/|Untuk laki-laki atau benda maskulin. Perempuan: elle.|
+O:mereka|ils|/il/|Ils habitent ici.|Mereka tinggal di sini.|/il.z‿a.bit i.si/|Kelompok laki-laki atau campuran. Semua perempuan: elles.|
 O:ini|ceci|/sə.si/|Ceci est pour vous.|Ini untuk Anda.|/sə.si ɛ puʁ vu/|Lisan: ça.|
 O:di|à|/a/|Je suis à la maison.|Saya di rumah.|/ʒə sɥi a la mɛ.zɔ̃/||
-O:di dalam|dans|/dɑ̃/|Le lait est dans le frigo.|Susu ada di dalam kulkas.|/lə lɛ ɛ dɑ̃ lə fʁi.ɡo/||
-O:di atas|sur|/syʁ/|La clé est sur la table.|Kunci ada di atas meja.|/la kle ɛ syʁ la tabl/||
+O:di dalam|dans|/dɑ̃/|Le lait est dans le frigo.|Susu ada di dalam kulkas.|/lə lɛ ɛ dɑ̃ lə fʁi.ɡo/|Diikuti benda: dans la boîte. Tanpa benda sesudahnya: dedans.|
+O:di atas|sur|/syʁ/|La clé est sur la table.|Kunci ada di atas meja.|/la kle ɛ syʁ la tabl/|Di atas sesuatu. sûr dengan topi = yakin, aman.|
 O:di bawah|sous|/su/|Le chien est sous la chaise.|Anjing itu di bawah kursi.|/lə ʃjɛ̃ ɛ su la ʃɛz/||
 O:di antara|entre|/ɑ̃tʁ/|La banque est entre deux magasins.|Bank itu di antara dua toko.|/la bɑ̃k ɛ.t‿ɑ̃tʁə dø ma.ɡa.zɛ̃/||
 O:dari|de|/də/|Je viens de Bandung.|Saya berasal dari Bandung.|/ʒə vjɛ̃ də bɑ̃.duŋ/||
@@ -382,12 +382,12 @@ O:miliknya|son|/sɔ̃/|Il cherche son chien.|Dia mencari anjingnya.|/il ʃɛʁʃ
 O:milik kami|notre|/nɔtʁ/|Voici notre maison.|Ini rumah kami.|/vwa.si nɔtʁ mɛ.zɔ̃/||
 O:milik mereka|leur|/lœʁ/|Leur jardin est joli.|Kebun mereka indah.|/lœʁ ʒaʁ.dɛ̃ ɛ ʒɔ.li/||
 O:hai|salut|/sa.ly/|Salut, ça va ?|Hai, apa kabar?|/sa.ly sa va/||
-O:permisi|pardon|/paʁ.dɔ̃/|Pardon, où est la gare ?|Permisi, di mana stasiun?|/paʁ.dɔ̃ u ɛ la ɡaʁ/||
+O:permisi|pardon|/paʁ.dɔ̃/|Pardon, où est la gare ?|Permisi, di mana stasiun?|/paʁ.dɔ̃ u ɛ la ɡaʁ/|Singkat, saat menyenggol atau minta jalan. Lebih sopan: excusez-moi.|
 O:selamat datang|bienvenue|/bjɛ̃.və.ny/|Bienvenue chez nous !|Selamat datang di rumah kami!|/bjɛ̃.və.ny ʃe nu/||
 A:maaf|désolé|/de.zɔ.le/|Je suis désolé.|Saya minta maaf.|/ʒə sɥi de.zɔ.le/||
 A:salah|faux|/fo/|La réponse est fausse.|Jawabannya salah.|/la ʁe.pɔ̃s ɛ fos/||
-A:benar|vrai|/vʁɛ/|C’est une histoire vraie.|Ini kisah nyata.|/sɛ.t‿y.n‿is.twaʁ vʁɛ/||
-A:sama|pareil|/pa.ʁɛj/|Nos sacs sont pareils.|Tas kita sama.|/no sak sɔ̃ pa.ʁɛj/||
+A:benar|vrai|/vʁɛ/|C’est une histoire vraie.|Ini kisah nyata.|/sɛ.t‿y.n‿is.twaʁ vʁɛ/|Untuk «tepat»: exactement.|
+A:sama|pareil|/pa.ʁɛj/|Nos sacs sont pareils.|Tas kita sama.|/no sak sɔ̃ pa.ʁɛj/|Mirip atau sama saja: C’est pareil. «Yang sama» = le même.|
 A:rendah|bas|/ba/|Cette table est basse.|Meja ini rendah.|/sɛt tabl ɛ bas/||
 A:hangat|tiède|/tjɛd/|L’eau est tiède.|Airnya hangat.|/lo ɛ tjɛd/||
 A:menyenangkan|agréable|/a.ɡʁe.abl/|La soirée est agréable.|Malam ini menyenangkan.|/la swa.ʁe ɛ.t‿a.ɡʁe.abl/||
@@ -398,18 +398,18 @@ V:memasak|cuisiner|/kɥi.zi.ne/|Je cuisine le soir.|Saya memasak petang hari.|/�
 V:mendapat|recevoir|/ʁə.sə.vwaʁ/|Je reçois une lettre.|Saya menerima surat.|/ʒə ʁə.swa yn lɛtʁ/||
 V:berhenti|arrêter|/a.ʁe.te/|Il arrête la voiture.|Dia menghentikan mobil.|/il a.ʁɛt la vwa.tyʁ/||
 N:televisi|la télévision|/la te.le.vi.zjɔ̃/|Je regarde la télévision.|Saya menonton televisi.|/ʒə ʁə.ɡaʁd la te.le.vi.zjɔ̃/||
-N:nomor|le numéro|/lə ny.me.ʁo/|Quel est ton numéro ?|Berapa nomormu?|/kɛl ɛ tɔ̃ ny.me.ʁo/||
-N:lantai|l’étage|/le.taʒ/|C’est au premier étage.|Itu di lantai satu.|/sɛ.t‿o pʁə.mjɛ.ʁ‿e.taʒ/||
-N:tubuh|le corps|/lə kɔʁ/|Le sport est bon pour le corps.|Olahraga baik untuk tubuh.|/lə spɔʁ ɛ bɔ̃ puʁ lə kɔʁ/||
+N:nomor|le numéro|/lə ny.me.ʁo/|Quel est ton numéro ?|Berapa nomormu?|/kɛl ɛ tɔ̃ ny.me.ʁo/|Untuk «tanggal»: la date.|
+N:lantai|l’étage|/le.taʒ/|C’est au premier étage.|Itu di lantai satu.|/sɛ.t‿o pʁə.mjɛ.ʁ‿e.taʒ/|Tingkat gedung: au premier étage = lantai dua. Lantai yang diinjak: le sol.|
+N:tubuh|le corps|/lə kɔʁ/|Le sport est bon pour le corps.|Olahraga baik untuk tubuh.|/lə spɔʁ ɛ bɔ̃ puʁ lə kɔʁ/|Untuk «kesehatan»: la santé.|
 N:waktu|le temps|/lə tɑ̃/|Je n’ai pas le temps.|Saya tidak punya waktu.|/ʒə ne pa lə tɑ̃/|Juga: cuaca.|
 N:teman sekelas|le camarade|/lə ka.ma.ʁad/|C’est un camarade de classe.|Dia teman sekelas.|/sɛ.t‿ɛ̃ ka.ma.ʁad də klas/||
-N:orang-orang|les gens|/le ʒɑ̃/|Les gens sont gentils.|Orang-orangnya ramah.|/le ʒɑ̃ sɔ̃ ʒɑ̃.ti/||
+N:orang-orang|les gens|/le ʒɑ̃/|Les gens sont gentils.|Orang-orangnya ramah.|/le ʒɑ̃ sɔ̃ ʒɑ̃.ti/|Selalu jamak. Satu orang: une personne.|
 N:makanan|la nourriture|/la nu.ʁi.tyʁ/|La nourriture est bonne.|Makanannya enak.|/la nu.ʁi.tyʁ ɛ bɔn/||
 N:pengemudi|le conducteur|/lə kɔ̃.dyk.tœʁ/|Le conducteur est prudent.|Pengemudinya hati-hati.|/lə kɔ̃.dyk.tœʁ ɛ pʁy.dɑ̃/||
 N:tenis|le tennis|/lə te.nis/|Il joue au tennis.|Dia bermain tenis.|/il ʒu o te.nis/||
 N:lelucon|la blague|/la blaɡ/|Sa blague est drôle.|Leluconnya lucu.|/sa blaɡ ɛ dʁol/||
 N:turis|le touriste|/lə tu.ʁist/|Le touriste prend une photo.|Turis itu memotret.|/lə tu.ʁist pʁɑ̃.t‿yn fɔ.to/||
-N:halaman|la cour|/la kuʁ/|Les enfants jouent dans la cour.|Anak-anak bermain di halaman.|/le.z‿ɑ̃.fɑ̃ ʒu dɑ̃ la kuʁ/||
+N:halaman|la cour|/la kuʁ/|Les enfants jouent dans la cour.|Anak-anak bermain di halaman.|/le.z‿ɑ̃.fɑ̃ ʒu dɑ̃ la kuʁ/|Halaman gedung atau sekolah. Halaman buku: la page.|
 N:penulis|l’écrivain|/le.kʁi.vɛ̃/|L’écrivain est célèbre.|Penulis itu terkenal.|/le.kʁi.vɛ̃ ɛ se.lɛbʁ/||
 N:mesin|le moteur|/lə mɔ.tœʁ/|Le moteur fait du bruit.|Mesinnya berisik.|/lə mɔ.tœʁ fɛ dy bʁɥi/||
 N:emas|l’or|/lɔʁ/|La bague est en or.|Cincin itu dari emas.|/la baɡ ɛ.t‿ɑ̃.n‿ɔʁ/||
@@ -418,13 +418,13 @@ N:usia|l’âge|/laʒ/|Quel âge as-tu ?|Berapa umurmu?|/kɛl aʒ a ty/||
 N:kulit|le cuir|/lə kɥiʁ/|C’est un sac en cuir.|Itu tas kulit.|/sɛ.t‿ɛ̃ sak ɑ̃ kɥiʁ/||
 N:pasir|le sable|/lə sabl/|Le sable est chaud.|Pasirnya panas.|/lə sabl ɛ ʃo/||
 N:batu|la pierre|/la pjɛʁ/|La pierre est lourde.|Batu itu berat.|/la pjɛʁ ɛ luʁd/||
-N:dunia|le monde|/lə mɔ̃d/|Il voyage dans le monde.|Dia berkeliling dunia.|/il vwa.jaʒ dɑ̃ lə mɔ̃d/||
+N:dunia|le monde|/lə mɔ̃d/|Il voyage dans le monde.|Dia berkeliling dunia.|/il vwa.jaʒ dɑ̃ lə mɔ̃d/|Dunia. tout le monde = semua orang; du monde = banyak orang.|
 N:otak|le cerveau|/lə sɛʁ.vo/|Le cerveau contrôle le corps.|Otak mengendalikan tubuh.|/lə sɛʁ.vo kɔ̃.tʁol lə kɔʁ/||
 N:mainan|le jouet|/lə ʒwɛ/|Ce jouet est neuf.|Mainan ini baru.|/sə ʒwɛ ɛ nœf/||
 N:darah|le sang|/lə sɑ̃/|Le sang est rouge.|Darah berwarna merah.|/lə sɑ̃ ɛ ʁuʒ/||
 N:amplop|l’enveloppe|/lɑ̃.vlɔp/|L’enveloppe est ouverte.|Amplopnya terbuka.|/lɑ̃.vlɔp ɛ.t‿u.vɛʁt/||
-N:pemain|le joueur|/lə ʒwœʁ/|Le joueur est rapide.|Pemain itu cepat.|/lə ʒwœʁ ɛ ʁa.pid/||
-N:asap|la fumée|/la fy.me/|Je vois de la fumée.|Saya melihat asap.|/ʒə vwa də la fy.me/||
+N:pemain|le joueur|/lə ʒwœʁ/|Le joueur est rapide.|Pemain itu cepat.|/lə ʒwœʁ ɛ ʁa.pid/|Untuk «atlet»: le sportif.|
+N:asap|la fumée|/la fy.me/|Je vois de la fumée.|Saya melihat asap.|/ʒə vwa də la fy.me/|Untuk «rokok»: la cigarette.|
 N:konser|le concert|/lə kɔ̃.sɛʁ/|Le concert commence.|Konser dimulai.|/lə kɔ̃.sɛʁ kɔ.mɑ̃s/||
 N:tentara|le soldat|/lə sɔl.da/|Le soldat est jeune.|Tentara itu muda.|/lə sɔl.da ɛ ʒœn/||
 N:serangga|l’insecte|/lɛ̃.sɛkt/|L’insecte est petit.|Serangga itu kecil.|/lɛ̃.sɛkt ɛ pə.ti/||
@@ -440,7 +440,7 @@ N:jagung|le maïs|/lə ma.is/|Le maïs est jaune.|Jagungnya kuning.|/lə ma.is �
 N:biskuit|le biscuit|/lə bis.kɥi/|Tu veux un biscuit ?|Mau biskuit?|/ty vø ɛ̃ bis.kɥi/||
 N:kaca|le verre|/lə vɛʁ/|La porte est en verre.|Pintunya dari kaca.|/la pɔʁt ɛ.t‿ɑ̃ vɛʁ/|Juga: gelas.|
 N:piano|le piano|/lə pja.no/|Elle joue du piano.|Dia bermain piano.|/ɛl ʒu dy pja.no/||
-N:lemari|le placard|/lə pla.kaʁ/|Les tasses sont dans le placard.|Cangkir ada di lemari.|/le tas sɔ̃ dɑ̃ lə pla.kaʁ/||
+N:lemari|le placard|/lə pla.kaʁ/|Les tasses sont dans le placard.|Cangkir ada di lemari.|/le tas sɔ̃ dɑ̃ lə pla.kaʁ/|Lemari tanam atau lemari dapur. Lemari baju yang berdiri sendiri: l’armoire.|
 N:kumis|la moustache|/la mus.taʃ/|Il a une moustache.|Dia berkumis.|/il a yn mus.taʃ/||
 N:ular|le serpent|/lə sɛʁ.pɑ̃/|Le serpent est long.|Ular itu panjang.|/lə sɛʁ.pɑ̃ ɛ lɔ̃/||
 N:bulu tangkis|le badminton|/lə bad.min.tɔn/|On joue au badminton.|Kami bermain bulu tangkis.|/ɔ̃ ʒu o bad.min.tɔn/||
@@ -449,7 +449,7 @@ N:pasangan|le couple|/lə kupl/|Ce couple est heureux.|Pasangan ini bahagia.|/s�
 N:pilot|le pilote|/lə pi.lɔt/|Mon oncle est pilote.|Paman saya pilot.|/mɔ̃.n‿ɔ̃kl ɛ pi.lɔt/||
 N:selai|la confiture|/la kɔ̃.fi.tyʁ/|J’aime la confiture.|Saya suka selai.|/ʒɛm la kɔ̃.fi.tyʁ/||
 N:kacang tanah|la cacahuète|/la ka.ka.wɛt/|La cacahuète est salée.|Kacang itu asin.|/la ka.ka.wɛt ɛ sa.le/||
-N:saus|la sauce|/la sos/|La sauce est piquante.|Sausnya pedas.|/la sos ɛ pi.kɑ̃t/||
+N:saus|la sauce|/la sos/|La sauce est piquante.|Sausnya pedas.|/la sos ɛ pi.kɑ̃t/|Untuk «pasta»: les pâtes.|
 N:sandal|les sandales|/le sɑ̃.dal/|Elle porte des sandales.|Dia memakai sandal.|/ɛl pɔʁt de sɑ̃.dal/||
 N:pemimpin|le chef|/lə ʃɛf/|Le chef parle.|Pemimpin itu berbicara.|/lə ʃɛf paʁl/|Juga: koki.|
 N:lumpur|la boue|/la bu/|Mes bottes ont de la boue.|Sepatu bot saya berlumpur.|/me bɔt ɔ̃ də la bu/||
@@ -498,14 +498,14 @@ N:semut|la fourmi|/la fuʁ.mi/|La fourmi est minuscule.|Semut itu mungil.|/la fu
 N:tali|la corde|/la kɔʁd/|La corde est longue.|Talinya panjang.|/la kɔʁd ɛ lɔ̃ɡ/||
 N:air terjun|la cascade|/la kas.kad/|La cascade est belle.|Air terjunnya indah.|/la kas.kad ɛ bɛl/||
 N:laba-laba|l’araignée|/la.ʁɛ.ɲe/|J’ai peur des araignées.|Saya takut laba-laba.|/ʒe pœʁ de.z‿a.ʁɛ.ɲe/||
-O:dia|elle|/ɛl/|Elle est là.|Dia (perempuan) ada di sana.|/ɛl ɛ la/||
-O:kamu|vous|/vu/|Vous êtes français ?|Apakah Anda orang Prancis?|/vu.z‿ɛt fʁɑ̃.sɛ/||
-O:mereka|elles|/ɛl/|Elles arrivent.|Mereka (perempuan) datang.|/ɛl.z‿a.ʁiv/||
-N:minggu|dimanche|/di.mɑ̃ʃ/|Dimanche, je me repose.|Hari Minggu saya beristirahat.|/di.mɑ̃ʃ ʒə mə ʁə.poz/||
-V:mengerti|comprendre|/kɔ̃.pʁɑ̃dʁ/|Je ne comprends pas.|Saya tidak mengerti.|/ʒə nə kɔ̃.pʁɑ̃ pa/||
-V:tiba|arriver|/a.ʁi.ve/|Le bus arrive bientôt.|Bus segera tiba.|/lə bys a.ʁiv bjɛ̃.to/||
-V:keluar|sortir|/sɔʁ.tiʁ/|Je sors ce soir.|Saya keluar malam ini.|/ʒə sɔʁ sə swaʁ/||
-V:kembali|revenir|/ʁəv.niʁ/|Je reviens tout de suite.|Saya segera kembali.|/ʒə ʁə.vjɛ̃ tu də sɥit/||
+O:dia|elle|/ɛl/|Elle est là.|Dia (perempuan) ada di sana.|/ɛl ɛ la/|Untuk perempuan atau benda feminin. Laki-laki: il.|
+O:kamu|vous|/vu/|Vous êtes français ?|Apakah Anda orang Prancis?|/vu.z‿ɛt fʁɑ̃.sɛ/|Sopan untuk satu orang, dan untuk banyak orang. Akrab: tu.|
+O:mereka|elles|/ɛl/|Elles arrivent.|Mereka (perempuan) datang.|/ɛl.z‿a.ʁiv/|Hanya bila semuanya perempuan. Campuran: ils.|
+N:minggu|dimanche|/di.mɑ̃ʃ/|Dimanche, je me repose.|Hari Minggu saya beristirahat.|/di.mɑ̃ʃ ʒə mə ʁə.poz/|Nama hari. Tujuh hari = la semaine.|
+V:mengerti|comprendre|/kɔ̃.pʁɑ̃dʁ/|Je ne comprends pas.|Saya tidak mengerti.|/ʒə nə kɔ̃.pʁɑ̃ pa/|Mengerti maksud. Mendengar suara: entendre.|
+V:tiba|arriver|/a.ʁi.ve/|Le bus arrive bientôt.|Bus segera tiba.|/lə bys a.ʁiv bjɛ̃.to/|Untuk «sampai»: jusqu’à; «mencapai»: atteindre.|
+V:keluar|sortir|/sɔʁ.tiʁ/|Je sors ce soir.|Saya keluar malam ini.|/ʒə sɔʁ sə swaʁ/|Keluar dari ruang, juga pergi hangout. Berangkat jauh: partir.|
+V:kembali|revenir|/ʁəv.niʁ/|Je reviens tout de suite.|Saya segera kembali.|/ʒə ʁə.vjɛ̃ tu də sɥit/|revenir = datang lagi ke sini; retourner = pergi lagi ke sana; rentrer = pulang ke rumah.|
 V:menyelesaikan|finir|/fi.niʁ/|Je finis à cinq heures.|Saya selesai pukul lima.|/ʒə fi.ni a sɛ̃.k‿œʁ/||
 V:memilih|choisir|/ʃwa.ziʁ/|Tu peux choisir.|Kamu boleh memilih.|/ty pø ʃwa.ziʁ/||
 V:masuk|entrer|/ɑ̃.tʁe/|Entrez, s’il vous plaît.|Silakan masuk.|/ɑ̃.tʁe sil vu plɛ/||
@@ -514,28 +514,28 @@ V:lupa|oublier|/u.bli.je/|J’oublie toujours son nom.|Saya selalu lupa namanya.
 V:membayar|payer|/pɛ.je/|Je paie par carte.|Saya membayar dengan kartu.|/ʒə pɛ paʁ kaʁt/||
 V:bepergian|voyager|/vwa.ja.ʒe/|Ils voyagent en train.|Mereka bepergian naik kereta.|/il vwa.jaʒ ɑ̃ tʁɛ̃/||
 V:menangis|pleurer|/plœ.ʁe/|L’enfant pleure.|Anak itu menangis.|/lɑ̃.fɑ̃ plœʁ/||
-V:memakai|porter|/pɔʁ.te/|Elle porte un manteau.|Dia memakai mantel.|/ɛl pɔʁt ɛ̃ mɑ̃.to/||
+V:memakai|porter|/pɔʁ.te/|Elle porte un manteau.|Dia memakai mantel.|/ɛl pɔʁt ɛ̃ mɑ̃.to/|Memakai baju, juga membawa benda. Menggunakan alat: utiliser.|
 V:mengirim|envoyer|/ɑ̃.vwa.je/|J’envoie un message.|Saya mengirim pesan.|/ʒɑ̃.vwa ɛ̃ me.saʒ/||
 V:mengulang|répéter|/ʁe.pe.te/|Vous pouvez répéter ?|Bisa diulang?|/vu pu.ve ʁe.pe.te/||
-V:menjelaskan|expliquer|/ɛks.pli.ke/|Le professeur explique la leçon.|Guru menjelaskan pelajaran.|/lə pʁɔ.fɛ.sœʁ ɛks.plik la lə.sɔ̃/||
+V:menjelaskan|expliquer|/ɛks.pli.ke/|Le professeur explique la leçon.|Guru menjelaskan pelajaran.|/lə pʁɔ.fɛ.sœʁ ɛks.plik la lə.sɔ̃/|Untuk «penjelasan»: l’explication.|
 V:menghitung|compter|/kɔ̃.te/|L’enfant compte jusqu’à dix.|Anak itu berhitung sampai sepuluh.|/lɑ̃.fɑ̃ kɔ̃t ʒys.ka dis/||
 V:menggambar|dessiner|/de.si.ne/|Je dessine un chat.|Saya menggambar kucing.|/ʒə de.sin ɛ̃ ʃa/||
 N:kamus|le dictionnaire|/lə dik.sjɔ.nɛʁ/|J’ai un dictionnaire.|Saya punya kamus.|/ʒe ɛ̃ dik.sjɔ.nɛʁ/||
-N:pelajaran|la leçon|/la lə.sɔ̃/|La leçon est facile.|Pelajarannya mudah.|/la lə.sɔ̃ ɛ fa.sil/||
-N:pertanyaan|la question|/la kɛs.tjɔ̃/|J’ai une question.|Saya punya pertanyaan.|/ʒe yn kɛs.tjɔ̃/||
+N:pelajaran|la leçon|/la lə.sɔ̃/|La leçon est facile.|Pelajarannya mudah.|/la lə.sɔ̃ ɛ fa.sil/|Satu pelajaran. le cours = kelas atau kursus.|
+N:pertanyaan|la question|/la kɛs.tjɔ̃/|J’ai une question.|Saya punya pertanyaan.|/ʒe yn kɛs.tjɔ̃/|Untuk «bertanya»: demander.|
 N:kata|le mot|/lə mo/|Ce mot est nouveau.|Kata ini baru.|/sə mo ɛ nu.vo/||
 N:kalimat|la phrase|/la fʁaz/|Lis la phrase.|Bacalah kalimat itu.|/li la fʁaz/||
-N:pekerjaan rumah|les devoirs|/le də.vwaʁ/|Je fais mes devoirs.|Saya mengerjakan PR.|/ʒə fɛ me də.vwaʁ/||
+N:pekerjaan rumah|les devoirs|/le də.vwaʁ/|Je fais mes devoirs.|Saya mengerjakan PR.|/ʒə fɛ me də.vwaʁ/|Jamak: pekerjaan rumah. Kata kerja devoir = harus.|
 N:ujian|l’examen|/lɛɡ.za.mɛ̃/|L’examen est demain.|Ujiannya besok.|/lɛɡ.za.mɛ̃ ɛ də.mɛ̃/||
 N:universitas|l’université|/ly.ni.vɛʁ.si.te/|Elle va à l’université.|Dia kuliah.|/ɛl va a ly.ni.vɛʁ.si.te/||
-N:museum|le musée|/lə my.ze/|Le musée est gratuit.|Museumnya gratis.|/lə my.ze ɛ ɡʁa.tɥi/||
+N:museum|le musée|/lə my.ze/|Le musée est gratuit.|Museumnya gratis.|/lə my.ze ɛ ɡʁa.tɥi/|Maskulin walau berakhir -ée.|
 N:bioskop|le cinéma|/lə si.ne.ma/|On va au cinéma ?|Kita ke bioskop?|/ɔ̃ va o si.ne.ma/||
 N:kantor pos|la poste|/la pɔst/|La poste est ici.|Kantor posnya di sini.|/la pɔst ɛ.t‿i.si/||
 N:toko roti|la boulangerie|/la bu.lɑ̃ʒ.ʁi/|La boulangerie ouvre tôt.|Toko roti buka pagi.|/la bu.lɑ̃ʒ.ʁi uvʁə to/||
 N:supermarket|le supermarché|/lə sy.pɛʁ.maʁ.ʃe/|Je vais au supermarché.|Saya ke supermarket.|/ʒə vɛ o sy.pɛʁ.maʁ.ʃe/||
 N:apotek|la pharmacie|/la faʁ.ma.si/|Où est la pharmacie ?|Di mana apotek?|/u ɛ la faʁ.ma.si/||
 N:gereja|l’église|/le.ɡliz/|L’église est ancienne.|Gereja itu tua.|/le.ɡliz ɛ.t‿ɑ̃.sjɛn/||
-N:perpustakaan|la bibliothèque|/la bi.bli.jɔ.tɛk/|Je lis à la bibliothèque.|Saya membaca di perpustakaan.|/ʒə li a la bi.bli.jɔ.tɛk/||
+N:perpustakaan|la bibliothèque|/la bi.bli.jɔ.tɛk/|Je lis à la bibliothèque.|Saya membaca di perpustakaan.|/ʒə li a la bi.bli.jɔ.tɛk/|Perpustakaan, juga rak buku. Toko buku: la librairie.|
 N:hotel|l’hôtel|/lo.tɛl/|L’hôtel est complet.|Hotelnya penuh.|/lo.tɛl ɛ kɔ̃.plɛ/||
 N:jembatan|le pont|/lə pɔ̃/|On traverse le pont.|Kami menyeberangi jembatan.|/ɔ̃ tʁa.vɛʁs lə pɔ̃/||
 N:salju|la neige|/la nɛʒ/|La neige tombe.|Salju turun.|/la nɛʒ tɔ̃b/||
@@ -544,7 +544,7 @@ N:musim semi|le printemps|/lə pʁɛ̃.tɑ̃/|Le printemps est doux.|Musim semi 
 N:musim panas|l’été|/le.te/|L’été est chaud.|Musim panas itu panas.|/le.te ɛ ʃo/||
 N:musim gugur|l’automne|/lo.tɔn/|J’aime l’automne.|Saya suka musim gugur.|/ʒɛm lo.tɔn/||
 N:musim dingin|l’hiver|/li.vɛʁ/|L’hiver est long.|Musim dinginnya panjang.|/li.vɛʁ ɛ lɔ̃/||
-N:liburan|les vacances|/le va.kɑ̃s/|Bonnes vacances !|Selamat berlibur!|/bɔn va.kɑ̃s/||
+N:liburan|les vacances|/le va.kɑ̃s/|Bonnes vacances !|Selamat berlibur!|/bɔn va.kɑ̃s/|Selalu jamak. Satu hari libur nasional: un jour férié.|
 N:ulang tahun|l’anniversaire|/la.ni.vɛʁ.sɛʁ/|Joyeux anniversaire !|Selamat ulang tahun!|/ʒwa.jø.z‿a.ni.vɛʁ.sɛʁ/||
 N:hadiah|le cadeau|/lə ka.do/|C’est un cadeau pour toi.|Ini hadiah untukmu.|/sɛ.t‿ɛ̃ ka.do puʁ twa/||
 N:pesta|la fête|/la fɛt/|La fête commence à huit heures.|Pestanya mulai pukul delapan.|/la fɛt kɔ.mɑ̃s a ɥi.t‿œʁ/||
@@ -556,10 +556,10 @@ N:garpu|la fourchette|/la fuʁ.ʃɛt/|Il me faut une fourchette.|Saya perlu garp
 N:pisau|le couteau|/lə ku.to/|Le couteau est dangereux.|Pisaunya berbahaya.|/lə ku.to ɛ dɑ̃.ʒə.ʁø/||
 N:kulkas|le frigo|/lə fʁi.ɡo/|Le frigo est vide.|Kulkasnya kosong.|/lə fʁi.ɡo ɛ vid/||
 N:rok|la jupe|/la ʒyp/|Sa jupe est courte.|Roknya pendek.|/sa ʒyp ɛ kuʁt/||
-N:mantel|le manteau|/lə mɑ̃.to/|Mets ton manteau.|Pakai mantelmu.|/mɛ tɔ̃ mɑ̃.to/||
+N:mantel|le manteau|/lə mɑ̃.to/|Mets ton manteau.|Pakai mantelmu.|/mɛ tɔ̃ mɑ̃.to/|Mantel panjang untuk dingin. Jaket pendek: la veste.|
 N:kaus kaki|la chaussette|/la ʃo.sɛt/|Je cherche une chaussette.|Saya mencari sebelah kaus kaki.|/ʒə ʃɛʁʃ yn ʃo.sɛt/||
 N:payung|le parapluie|/lə pa.ʁa.plɥi/|Prends un parapluie.|Bawalah payung.|/pʁɑ̃.z‿ɛ̃ pa.ʁa.plɥi/||
-N:koper|la valise|/la va.liz/|Ma valise est prête.|Koper saya sudah siap.|/ma va.liz ɛ pʁɛt/||
+N:koper|la valise|/la va.liz/|Ma valise est prête.|Koper saya sudah siap.|/ma va.liz ɛ pʁɛt/|Untuk «kotak»: la boîte.|
 N:leher|le cou|/lə ku/|La girafe a un long cou.|Jerapah berleher panjang.|/la ʒi.ʁaf a ɛ̃ lɔ̃ ku/||
 N:punggung|le dos|/lə do/|J’ai mal au dos.|Punggung saya sakit.|/ʒe mal o do/||
 N:perut|le ventre|/lə vɑ̃tʁ/|J’ai mal au ventre.|Saya sakit perut.|/ʒe mal o vɑ̃tʁ/||
@@ -569,13 +569,13 @@ N:cucu|le petit-fils|/lə pə.ti.fis/|Son petit-fils est sage.|Cucunya penurut.|
 N:keponakan laki-laki|le neveu|/lə nə.vø/|Mon neveu est petit.|Keponakan saya masih kecil.|/mɔ̃ nə.vø ɛ pə.ti/||
 N:keponakan perempuan|la nièce|/la njɛs/|Ma nièce chante.|Keponakan saya bernyanyi.|/ma njɛs ʃɑ̃t/||
 A:kiri|gauche|/ɡoʃ/|Tournez à gauche.|Belok kiri.|/tuʁ.ne a ɡoʃ/||
-A:menikah|marié|/ma.ʁje/|Il est marié.|Dia sudah menikah.|/il ɛ ma.ʁje/||
+A:menikah|marié|/ma.ʁje/|Il est marié.|Dia sudah menikah.|/il ɛ ma.ʁje/|Status sudah menikah. Kata kerjanya: se marier.|
 A:baik hati|gentil|/ʒɑ̃.ti/|Ma voisine est gentille.|Tetangga saya baik hati.|/ma vwa.zin ɛ ʒɑ̃.tij/||
 A:kuat|fort|/fɔʁ/|Il est très fort.|Dia sangat kuat.|/il ɛ tʁɛ fɔʁ/||
 A:lemah|faible|/fɛbl/|Le malade est faible.|Orang sakit itu lemah.|/lə ma.lad ɛ fɛbl/||
 A:tebal|épais|/e.pɛ/|Ce livre est épais.|Buku ini tebal.|/sə livʁ ɛ.t‿e.pɛ/||
 A:kurus|mince|/mɛ̃s/|Elle est mince.|Dia langsing.|/ɛl ɛ mɛ̃s/||
-A:gemuk|gros|/ɡʁo/|Mon chat est gros.|Kucing saya gemuk.|/mɔ̃ ʃa ɛ ɡʁo/||
+A:gemuk|gros|/ɡʁo/|Mon chat est gros.|Kucing saya gemuk.|/mɔ̃ ʃa ɛ ɡʁo/|Gemuk atau besar tebal. Tinggi atau besar umum: grand.|
 A:lebar|large|/laʁʒ/|La rue est large.|Jalannya lebar.|/la ʁy ɛ laʁʒ/||
 A:sempit|étroit|/e.tʁwa/|Le couloir est étroit.|Lorongnya sempit.|/lə ku.lwaʁ ɛ.t‿e.tʁwa/||
 A:tenang|calme|/kalm/|Ce quartier est calme.|Lingkungan ini tenang.|/sə kaʁ.tje ɛ kalm/||
@@ -584,24 +584,24 @@ A:sibuk|occupé|/ɔ.ky.pe/|Je suis occupé.|Saya sibuk.|/ʒə sɥi.z‿ɔ.ky.pe/
 A:berisik|bruyant|/bʁɥi.jɑ̃/|La rue est bruyante.|Jalannya berisik.|/la ʁy ɛ bʁɥi.jɑ̃t/||
 O:lurus|tout droit|/tu dʁwa/|Continuez tout droit.|Terus lurus.|/kɔ̃.ti.nɥe tu dʁwa/||
 O:jauh|loin|/lwɛ̃/|La plage est loin.|Pantainya jauh.|/la plaʒ ɛ lwɛ̃/||
-O:banyak|beaucoup|/bo.ku/|Il travaille beaucoup.|Dia banyak bekerja.|/il tʁa.vaj bo.ku/||
+O:banyak|beaucoup|/bo.ku/|Il travaille beaucoup.|Dia banyak bekerja.|/il tʁa.vaj bo.ku/|Untuk kata kerja dan jumlah: beaucoup de livres. Untuk sifat: très.|
 O:sedikit|un peu|/ɛ̃ pø/|Je parle un peu français.|Saya bisa sedikit bahasa Prancis.|/ʒə paʁl ɛ̃ pø fʁɑ̃.sɛ/||
 O:lebih banyak|plus|/ply/|Il travaille plus que moi.|Dia bekerja lebih banyak dari saya.|/il tʁa.vaj plys kə mwa/||
 O:setelah|après|/a.pʁɛ/|Après le dîner, je lis.|Setelah makan malam saya membaca.|/a.pʁɛ lə di.ne ʒə li/||
-O:sebelum|avant|/a.vɑ̃/|Venez avant midi.|Datanglah sebelum tengah hari.|/və.ne a.vɑ̃ mi.di/||
+O:sebelum|avant|/a.vɑ̃/|Venez avant midi.|Datanglah sebelum tengah hari.|/və.ne a.vɑ̃ mi.di/|Untuk waktu: avant midi. Di depan suatu tempat: devant.|
 O:tanpa|sans|/sɑ̃/|Un thé sans lait.|Teh tanpa susu.|/ɛ̃ te sɑ̃ lɛ/||
 O:jika|si|/si/|Si tu veux, on part.|Kalau kamu mau, kita berangkat.|/si ty vø ɔ̃ paʁ/||
-O:lalu|puis|/pɥi/|Je mange, puis je pars.|Saya makan, lalu berangkat.|/ʒə mɑ̃ʒ pɥi ʒə paʁ/||
+O:lalu|puis|/pɥi/|Je mange, puis je pars.|Saya makan, lalu berangkat.|/ʒə mɑ̃ʒ pɥi ʒə paʁ/|Untuk «jadi»: donc.|
 O:sudah|déjà|/de.ʒa/|Il est déjà parti.|Dia sudah pergi.|/il ɛ de.ʒa paʁ.ti/||
-O:masih|encore|/ɑ̃.kɔʁ/|Elle dort encore.|Dia masih tidur.|/ɛl dɔʁ ɑ̃.kɔʁ/||
+O:masih|encore|/ɑ̃.kɔʁ/|Elle dort encore.|Dia masih tidur.|/ɛl dɔʁ ɑ̃.kɔʁ/|Masih, atau lagi: encore une fois. pas encore = belum.|
 O:bersama|ensemble|/ɑ̃.sɑ̃bl/|Nous mangeons ensemble.|Kami makan bersama.|/nu mɑ̃.ʒɔ̃.z‿ɑ̃.sɑ̃bl/||
 O:di luar|dehors|/də.ɔʁ/|Les enfants jouent dehors.|Anak-anak bermain di luar.|/le.z‿ɑ̃.fɑ̃ ʒu də.ɔʁ/||
-N:tuan|monsieur|/mə.sjø/|Bonjour, monsieur.|Selamat pagi, Pak.|/bɔ̃.ʒuʁ mə.sjø/||
+N:tuan|monsieur|/mə.sjø/|Bonjour, monsieur.|Selamat pagi, Pak.|/bɔ̃.ʒuʁ mə.sjø/|Untuk «suami»: le mari.|
 N:nyonya|madame|/ma.dam/|Merci, madame.|Terima kasih, Bu.|/mɛʁ.si ma.dam/||
 N:nama depan|le prénom|/pʁe.nɔ̃/|Mon prénom est Sari.|Nama depan saya Sari.|/mɔ̃ pʁe.nɔ̃ ɛ sa.ʁi/||
 N:kelas|la classe|/klas/|La classe est grande.|Kelas itu besar.|/la klas ɛ ɡʁɑ̃d/||
 N:buku tulis|le cahier|/ka.je/|Ouvrez votre cahier.|Bukalah buku tulis kalian.|/u.vʁe vɔtʁ ka.je/||
-N:cokelat|le chocolat|/ʃɔ.kɔ.la/|J’aime le chocolat.|Saya suka cokelat.|/ʒɛm lə ʃɔ.kɔ.la/||
+N:cokelat|le chocolat|/ʃɔ.kɔ.la/|J’aime le chocolat.|Saya suka cokelat.|/ʒɛm lə ʃɔ.kɔ.la/|Makanan. Warna cokelat: marron, untuk rambut: brun.|
 N:mentega|le beurre|/bœʁ/|Il n’y a plus de beurre.|Menteganya sudah habis.|/il nja ply də bœʁ/||
 N:wortel|la carotte|/ka.ʁɔt/|Je coupe une carotte.|Saya memotong wortel.|/ʒə kup yn ka.ʁɔt/||
 N:bawang|l’oignon|/ɔ.ɲɔ̃/|Coupe un oignon.|Potonglah bawang.|/kup ɛ̃.n‿ɔ.ɲɔ̃/||
@@ -611,7 +611,7 @@ N:minuman|la boisson|/bwa.sɔ̃/|La boisson est froide.|Minumannya dingin.|/la b
 N:telinga|l’oreille|/ɔ.ʁɛj/|J’ai mal à l’oreille.|Telinga saya sakit.|/ʒe mal a lɔ.ʁɛj/||
 N:gigi|la dent|/dɑ̃/|J’ai mal aux dents.|Gigi saya sakit.|/ʒe mal o dɑ̃/||
 N:jantung|le cœur|/kœʁ/|Le cœur bat vite.|Jantung berdetak cepat.|/lə kœʁ ba vit/||
-N:jaket|la veste|/vɛst/|Ta veste est jolie.|Jaketmu bagus.|/ta vɛst ɛ ʒɔ.li/||
+N:jaket|la veste|/vɛst/|Ta veste est jolie.|Jaketmu bagus.|/ta vɛst ɛ ʒɔ.li/|Jaket atau blazer. Rompi: le gilet.|
 N:warna|la couleur|/ku.lœʁ/|J’aime cette couleur.|Saya suka warna ini.|/ʒɛm sɛt ku.lœʁ/||
 N:kapal|le bateau|/ba.to/|Le bateau est grand.|Kapal itu besar.|/lə ba.to ɛ ɡʁɑ̃/||
 N:sepeda motor|la moto|/mo.to/|Il a une moto.|Dia punya sepeda motor.|/il a yn mo.to/||
@@ -625,15 +625,15 @@ N:musik|la musique|/my.zik/|J’écoute de la musique.|Saya mendengarkan musik.|
 N:lagu|la chanson|/ʃɑ̃.sɔ̃/|Cette chanson est belle.|Lagu ini indah.|/sɛt ʃɑ̃.sɔ̃ ɛ bɛl/||
 N:olahraga|le sport|/spɔʁ/|Je fais du sport.|Saya berolahraga.|/ʒə fɛ dy spɔʁ/||
 N:sepak bola|le football|/fut.bol/|Il joue au football.|Dia bermain sepak bola.|/il ʒu o fut.bol/||
-N:perjalanan|le voyage|/vwa.jaʒ/|Bon voyage !|Selamat jalan!|/bɔ̃ vwa.jaʒ/||
+N:perjalanan|le voyage|/vwa.jaʒ/|Bon voyage !|Selamat jalan!|/bɔ̃ vwa.jaʒ/|Perjalanan. Kata kerjanya: voyager.|
 O:selamat malam|bonsoir|/bɔ̃.swaʁ/|Bonsoir, madame.|Selamat malam, Bu.|/bɔ̃.swaʁ ma.dam/||
 O:berapa|combien|/kɔ̃.bjɛ̃/|C’est combien ?|Ini berapa?|/sɛ kɔ̃.bjɛ̃/||
-O:terlalu|trop|/tʁo/|C’est trop cher.|Itu terlalu mahal.|/sɛ tʁo ʃɛʁ/||
+O:terlalu|trop|/tʁo/|C’est trop cher.|Itu terlalu mahal.|/sɛ tʁo ʃɛʁ/|Berlebihan: trop cher = terlalu mahal. Sekadar «sangat»: très.|
 O:dengan cepat|vite|/vit/|Parlez moins vite.|Bicaralah lebih pelan.|/paʁ.le mwɛ̃ vit/||
 O:dengan lambat|lentement|/lɑ̃t.mɑ̃/|Parlez lentement, s’il vous plaît.|Tolong bicara pelan-pelan.|/paʁ.le lɑ̃t.mɑ̃ sil vu plɛ/||
 O:tetapi|mais|/mɛ/|C’est petit, mais joli.|Kecil, tetapi bagus.|/sɛ pə.ti mɛ ʒɔ.li/||
 O:tidak ada apa-apa|rien|/ʁjɛ̃/|Je ne vois rien.|Saya tidak melihat apa-apa.|/ʒə nə vwa ʁjɛ̃/||
-O:semua orang|tout le monde|/tu lə mɔ̃d/|Bonjour tout le monde !|Halo semuanya!|/bɔ̃.ʒuʁ tu lə mɔ̃d/||
+O:semua orang|tout le monde|/tu lə mɔ̃d/|Bonjour tout le monde !|Halo semuanya!|/bɔ̃.ʒuʁ tu lə mɔ̃d/|Artinya semua orang, tetapi kata kerjanya tunggal: Tout le monde est là.|
 O:seseorang|quelqu’un|/kɛl.kɛ̃/|Il y a quelqu’un ?|Ada orang?|/il j a kɛl.kɛ̃/||
 O:di rumah|chez moi|/ʃe mwa/|Je reste chez moi.|Saya tinggal di rumah.|/ʒə ʁɛst ʃe mwa/||
 O:berapa lama|combien de temps|/kɔ̃.bjɛ̃ də tɑ̃/|Tu restes combien de temps ?|Kamu tinggal berapa lama?|/ty ʁɛst kɔ̃.bjɛ̃ də tɑ̃/||
@@ -642,27 +642,27 @@ A:bahagia|heureux|/ø.ʁø/|Il est heureux.|Dia bahagia.|/il ɛ.t‿ø.ʁø/||
 A:bersih|propre|/pʁɔpʁ/|La chambre est propre.|Kamarnya bersih.|/la ʃɑ̃bʁ ɛ pʁɔpʁ/||
 A:ungu|violet|/vjɔ.lɛ/|J’ai un sac violet.|Saya punya tas ungu.|/ʒe ɛ̃ sak vjɔ.lɛ/||
 A:abu-abu|gris|/ɡʁi/|Mon pantalon est gris.|Celana saya abu-abu.|/mɔ̃ pɑ̃.ta.lɔ̃ ɛ ɡʁi/||
-V:mencari|chercher|/ʃɛʁ.ʃe/|Je cherche la gare.|Saya mencari stasiun.|/ʒə ʃɛʁʃ la ɡaʁ/||
+V:mencari|chercher|/ʃɛʁ.ʃe/|Je cherche la gare.|Saya mencari stasiun.|/ʒə ʃɛʁʃ la ɡaʁ/|Langsung diikuti benda, tanpa pour: Je cherche mes clés.|
 V:harus|devoir|/də.vwaʁ/|Je dois partir.|Saya harus pergi.|/ʒə dwa paʁ.tiʁ/||
 N:gelas|le verre à eau|/lə vɛʁ a o/|Le verre à eau est vide.|Gelas air itu kosong.|/lə vɛʁ a o ɛ vid/|Saat memesan cukup: un verre.|
-N:film|le film|/lə film/|Le film est très bon.|Film itu bagus sekali.|/lə film ɛ tʁɛ bɔ̃/||
+N:film|le film|/lə film/|Le film est très bon.|Film itu bagus sekali.|/lə film ɛ tʁɛ bɔ̃/|Untuk «bioskop tempat»: le cinéma.|
 V:menaruh|poser|/po.ze/|Je vais poser le sac ici.|Saya akan menaruh tas di sini.|/ʒə vɛ po.ze lə sak i.si/|Meletakkan secara umum: mettre.|
 V:terbang|voler|/vɔ.le/|Les oiseaux savent voler.|Burung bisa terbang.|/le.z‿wa.zo sav vɔ.le/|Juga berarti mencuri.|
 O:itu|cela|/sə.la/|Cela est très important.|Itu sangat penting.|/sə.la ɛ tʁɛ.z‿ɛ̃.pɔʁ.tɑ̃/|Lisan: ça.|
-O:di sana|là-bas|/la.ba/|Ma maison est là-bas.|Rumah saya di sana.|/ma mɛ.zɔ̃ ɛ la.ba/||
+O:di sana|là-bas|/la.ba/|Ma maison est là-bas.|Rumah saya di sana.|/ma mɛ.zɔ̃ ɛ la.ba/|Tempat yang jauh dan terlihat. là = di situ, lebih dekat.|
 A:marah|fâché|/fɑ.ʃe/|Mon père est fâché.|Ayah saya marah.|/mɔ̃ pɛʁ ɛ fɑ.ʃe/|Juga: en colère.|
 V:tertawa|rire|/ʁiʁ/|Les enfants aiment rire.|Anak-anak suka tertawa.|/le.z‿ɑ̃.fɑ̃ ɛm ʁiʁ/|Tersenyum: sourire.|
 V:mempunyai|posséder|/pɔ.se.de/|Il veut posséder une maison.|Dia ingin mempunyai rumah.|/il vø pɔ.se.de yn mɛ.zɔ̃/|Formal; sehari-hari: avoir.|
 V:duduk|s’asseoir|/sa.swaʁ/|Je peux m’asseoir ici ?|Bolehkah saya duduk di sini?|/ʒə pø ma.swaʁ i.si/|Refleksif.|
 A:keras|sonore|/sɔ.nɔʁ/|La sonnerie est très sonore.|Deringnya sangat keras.|/la sɔn.ʁi ɛ tʁɛ sɔ.nɔʁ/|Bicara keras: parler fort.|
-N:surat|la lettre|/la lɛtʁ/|J’écris une lettre.|Saya menulis surat.|/ʒe.kʁi yn lɛtʁ/|Juga huruf.|
+N:surat|la lettre|/la lɛtʁ/|Il y a une lettre pour toi.|Ada surat untukmu.|/i.l‿i a yn lɛtʁ puʁ twa/|Juga huruf.|
 V:mematikan|éteindre|/e.tɛ̃dʁ/|Je vais éteindre la télé.|Saya akan mematikan TV.|/ʒə vɛ e.tɛ̃dʁ la te.le/||
-N:kartu|la carte|/la kaʁt/|Je paie par carte.|Saya membayar dengan kartu.|/ʒə pɛ paʁ kaʁt/|Juga peta dan menu.|
+N:kartu|la carte|/la kaʁt/|Où est ma carte ?|Di mana kartu saya?|/u ɛ ma kaʁt/|Juga peta dan menu.|
 N:tamu|l’invité|/lɛ̃.vi.te/|L’invité arrive à sept heures.|Tamu itu tiba pukul tujuh.|/lɛ̃.vi.te a.ʁiv a sɛ.t‿œʁ/|Feminin: l’invitée.|
 N:udara|l’air|/lɛʁ/|L’air est très frais.|Udaranya sangat segar.|/lɛʁ ɛ tʁɛ fʁɛ/||
 A:terang|lumineux|/ly.mi.nø/|Ma chambre est très lumineuse.|Kamar saya sangat terang.|/ma ʃɑ̃bʁ ɛ tʁɛ ly.mi.nøz/|Warna terang: clair.|
 A:murah|bon marché|/bɔ̃ maʁ.ʃe/|Ces fruits sont bon marché.|Buah-buahan ini murah.|/se fʁɥi sɔ̃ bɔ̃ maʁ.ʃe/|Tidak berubah bentuk.|
-N:kehidupan|la vie|/la vi/|La vie est belle.|Hidup itu indah.|/la vi ɛ bɛl/||
+N:kehidupan|la vie|/la vi/|La vie est belle.|Hidup itu indah.|/la vi ɛ bɛl/|Untuk «hidup»: vivre.|
 O:jadi|donc|/dɔ̃k/|Je suis fatigué, donc je dors.|Saya lelah, jadi saya tidur.|/ʒə sɥi fa.ti.ɡe dɔ̃k ʒə dɔʁ/||
 N:gambar|l’image|/li.maʒ/|Regardez cette image.|Lihat gambar ini.|/ʁə.ɡaʁ.de sɛ.t‿i.maʒ/|Hasil menggambar: le dessin.|
 O:ke|vers|/vɛʁ/|Le bus va vers le centre.|Bus itu menuju pusat kota.|/lə bys va vɛʁ lə sɑ̃tʁ/|Ke (tujuan pasti) biasanya à.|
@@ -677,16 +677,16 @@ V:membuat|fabriquer|/fa.bʁi.ke/|Ils vont fabriquer des meubles.|Mereka akan mem
 N:istri|l’épouse|/le.puz/|Son épouse est professeure.|Istrinya guru.|/sɔ̃.n‿e.puz ɛ pʁɔ.fɛ.sœʁ/|Sehari-hari: sa femme.|
 V:boleh|avoir le droit|/a.vwaʁ lə dʁwa/|Vous n’avez pas le droit de fumer.|Anda tidak boleh merokok.|/vu na.ve pa lə dʁwa də fy.me/|Bertanya boleh: Je peux… ?|
 N:kamar tidur|la chambre à coucher|/la ʃɑ̃.bʁ‿a ku.ʃe/|La chambre à coucher est petite.|Kamar tidurnya kecil.|/la ʃɑ̃.bʁ‿a ku.ʃe ɛ pə.tit/|Sehari-hari cukup la chambre.|
-O:sampai|jusqu’à|/ʒys.ka/|Je travaille jusqu’à six heures.|Saya bekerja sampai pukul enam.|/ʒə tʁa.vaj ʒys.ka si.z‿œʁ/||
+O:sampai|jusqu’à|/ʒys.ka/|Je travaille jusqu’à six heures.|Saya bekerja sampai pukul enam.|/ʒə tʁa.vaj ʒys.ka si.z‿œʁ/|Untuk «paling»: le plus.|
 N:kafe|le bistrot|/lə bis.tʁo/|On se voit au bistrot.|Kita bertemu di kafe.|/ɔ̃ sə vwa o bis.tʁo/|Juga: le café.|
 V:bersinar|briller|/bʁi.je/|Le soleil va briller.|Matahari akan bersinar.|/lə sɔ.lɛj va bʁi.je/||
 V:memanggang|cuire au four|/kɥiʁ o fuʁ/|Je vais cuire au four un gâteau.|Saya akan memanggang kue.|/ʒə vɛ kɥiʁ o fuʁ ɛ̃ ɡɑ.to/||
 V:menceritakan|raconter|/ʁa.kɔ̃.te/|Il va raconter une histoire.|Dia akan menceritakan sebuah kisah.|/il va ʁa.kɔ̃.te y.n‿is.twaʁ/||
 V:membutuhkan|avoir besoin de|/a.vwaʁ bə.zwɛ̃ də/|Je vais avoir besoin d’aide.|Saya akan membutuhkan bantuan.|/ʒə vɛ a.vwaʁ bə.zwɛ̃ dɛd/||
-V:mengobrol|bavarder|/ba.vaʁ.de/|Nous aimons bavarder.|Kami suka mengobrol.|/nu.z‿ɛ.mɔ̃ ba.vaʁ.de/||
+V:mengobrol|bavarder|/ba.vaʁ.de/|Nous aimons bavarder.|Kami suka mengobrol.|/nu.z‿ɛ.mɔ̃ ba.vaʁ.de/|Untuk «hanya»: seulement.|
 N:apartemen|l’appartement|/la.paʁ.tə.mɑ̃/|L’appartement est grand.|Apartemen itu besar.|/la.paʁ.tə.mɑ̃ ɛ ɡʁɑ̃/||
-N:tempat|l’endroit|/lɑ̃.dʁwa/|C’est un bel endroit.|Ini tempat yang indah.|/sɛ.t‿ɛ̃ bɛ.l‿ɑ̃.dʁwa/||
-N:masalah|le problème|/lə pʁɔ.blɛm/|Il n’y a pas de problème.|Tidak ada masalah.|/il nja pa də pʁɔ.blɛm/||
+N:tempat|l’endroit|/lɑ̃.dʁwa/|C’est un bel endroit.|Ini tempat yang indah.|/sɛ.t‿ɛ̃ bɛ.l‿ɑ̃.dʁwa/|Tempat secara umum. la place = tempat duduk atau alun-alun.|
+N:masalah|le problème|/lə pʁɔ.blɛm/|Il n’y a pas de problème.|Tidak ada masalah.|/il nja pa də pʁɔ.blɛm/|Untuk «pertanyaan»: la question.|
 N:cerita|l’histoire|/lis.twaʁ/|J’aime cette histoire.|Saya suka cerita ini.|/ʒɛm sɛt is.twaʁ/|Juga berarti sejarah.|
 N:koran|le journal|/lə ʒuʁ.nal/|Mon père lit le journal.|Ayah saya membaca koran.|/mɔ̃ pɛʁ li lə ʒuʁ.nal/|Jamak: les journaux.|
 N:hewan|l’animal|/la.ni.mal/|Le chien est un animal.|Anjing adalah hewan.|/lə ʃjɛ̃ ɛ.t‿ɛ̃.n‿a.ni.mal/|Jamak: les animaux.|
@@ -705,7 +705,7 @@ N:sofa|le canapé|/lə ka.na.pe/|Le chat dort sur le canapé.|Kucing itu tidur d
 N:obat|le médicament|/lə me.di.ka.mɑ̃/|Je prends un médicament.|Saya minum obat.|/ʒə pʁɑ̃.z‿ɛ̃ me.di.ka.mɑ̃/||
 N:minyak|l’huile|/lɥil/|Il y a de l’huile dans la poêle.|Ada minyak di wajan.|/il ja də lɥil dɑ̃ la pwal/||
 N:pernikahan|le mariage|/lə ma.ʁjaʒ/|Le mariage est samedi.|Pernikahannya hari Sabtu.|/lə ma.ʁjaʒ ɛ sam.di/||
-N:kursus|le cours|/lə kuʁ/|J’ai un cours de français.|Saya ada kursus bahasa Prancis.|/ʒe ɛ̃ kuʁ də fʁɑ̃.sɛ/||
+N:kursus|le cours|/lə kuʁ/|J’ai un cours de français.|Saya ada kursus bahasa Prancis.|/ʒe ɛ̃ kuʁ də fʁɑ̃.sɛ/|Kelas atau kursus, akhiran s tidak dibaca. la cour = halaman.|
 N:sewa|le loyer|/lə lwa.je/|Le loyer est cher.|Sewanya mahal.|/lə lwa.je ɛ ʃɛʁ/||
 N:lift|l’ascenseur|/la.sɑ̃.sœʁ/|L’ascenseur est en panne.|Liftnya rusak.|/la.sɑ̃.sœʁ ɛ.t‿ɑ̃ pan/||
 N:benda|la chose|/la ʃoz/|C’est une bonne chose.|Itu hal yang baik.|/sɛ.t‿yn bɔn ʃoz/|Benda atau hal.|
@@ -716,21 +716,21 @@ N:jawaban|la réponse|/la ʁe.pɔ̃s/|Je ne sais pas la réponse.|Saya tidak tah
 N:ponsel|le portable|/lə pɔʁ.tabl/|Mon portable est sur la table.|Ponsel saya ada di atas meja.|/mɔ̃ pɔʁ.tabl ɛ syʁ la tabl/||
 N:orang|la personne|/la pɛʁ.sɔn/|C’est une personne gentille.|Dia orang yang baik hati.|/sɛ.t‿yn pɛʁ.sɔn ʒɑ̃.tij/|Selalu feminin, juga untuk pria.|
 N:kanan|la droite|/la dʁwat/|La banque est à droite.|Bank ada di sebelah kanan.|/la bɑ̃k ɛ.t‿a dʁwat/||
-V:menelepon|téléphoner|/te.le.fɔ.ne/|Je téléphone à ma mère.|Saya menelepon ibu saya.|/ʒə te.le.fɔn a ma mɛʁ/||
-V:berangkat|partir|/paʁ.tiʁ/|Le train part à midi.|Kereta berangkat pukul dua belas.|/lə tʁɛ̃ paʁ a mi.di/||
+V:menelepon|téléphoner|/te.le.fɔ.ne/|Je téléphone à ma mère.|Saya menelepon ibu saya.|/ʒə te.le.fɔn a ma mɛʁ/|Pakai à untuk orangnya: téléphoner à Marie.|
+V:berangkat|partir|/paʁ.tiʁ/|Le train part à midi.|Kereta berangkat pukul dua belas.|/lə tʁɛ̃ paʁ a mi.di/|Berangkat dari suatu tempat. Pergi ke: aller à. Keluar: sortir de.|
 V:turun|descendre|/de.sɑ̃dʁ/|Je descends à la gare.|Saya turun di stasiun.|/ʒə de.sɑ̃.z‿a la ɡaʁ/||
 V:kehilangan|perdre|/pɛʁdʁ/|Il perd souvent ses clés.|Dia sering kehilangan kuncinya.|/il pɛʁ su.vɑ̃ se kle/||
-V:beristirahat|se reposer|/sə ʁə.po.ze/|Je me repose le dimanche.|Saya beristirahat pada hari Minggu.|/ʒə mə ʁə.poz lə di.mɑ̃ʃ/||
+V:beristirahat|se reposer|/sə ʁə.po.ze/|Je me repose le dimanche.|Saya beristirahat pada hari Minggu.|/ʒə mə ʁə.poz lə di.mɑ̃ʃ/|Untuk «istirahat»: la pause.|
 V:berterima kasih|remercier|/ʁə.mɛʁ.sje/|Je vous remercie.|Saya berterima kasih kepada Anda.|/ʒə vu ʁə.mɛʁ.si/||
 V:menerima|accepter|/ak.sɛp.te/|J’accepte avec plaisir.|Saya menerima dengan senang hati.|/ʒak.sɛpt a.vɛk plɛ.ziʁ/||
 V:menyalakan|allumer|/a.ly.me/|J’allume la lampe.|Saya menyalakan lampu.|/ʒa.lym la lɑ̃p/||
 V:mendorong|pousser|/pu.se/|Il pousse la porte.|Dia mendorong pintu.|/il pus la pɔʁt/||
-V:menarik|tirer|/ti.ʁe/|Tirez la porte, s’il vous plaît.|Tolong tarik pintunya.|/ti.ʁe la pɔʁt sil vu plɛ/||
+V:menarik|tirer|/ti.ʁe/|Tirez la porte, s’il vous plaît.|Tolong tarik pintunya.|/ti.ʁe la pɔʁt sil vu plɛ/|Menarik benda (lawan pousser). Menarik perhatian: intéressant.|
 V:mencium|embrasser|/ɑ̃.bʁa.se/|Elle embrasse son fils.|Dia mencium putranya.|/ɛl ɑ̃.bʁas sɔ̃ fis/|Juga berarti memeluk.|
 V:menyeberang|traverser|/tʁa.vɛʁ.se/|Nous traversons la rue.|Kami menyeberang jalan.|/nu tʁa.vɛʁ.sɔ̃ la ʁy/||
 V:menjadi|devenir|/də.v(ə).niʁ/|Il veut devenir médecin.|Dia ingin menjadi dokter.|/il vø də.v(ə).niʁ med.sɛ̃/||
 A:penting|important|/ɛ̃.pɔʁ.tɑ̃/|C’est très important.|Ini sangat penting.|/sɛ tʁɛ.z‿ɛ̃.pɔʁ.tɑ̃/||
-A:menarik|intéressant|/ɛ̃.te.ʁɛ.sɑ̃/|Ce film est intéressant.|Film ini menarik.|/sə film ɛ.t‿ɛ̃.te.ʁɛ.sɑ̃/||
+A:menarik|intéressant|/ɛ̃.te.ʁɛ.sɑ̃/|Ce film est intéressant.|Film ini menarik.|/sə film ɛ.t‿ɛ̃.te.ʁɛ.sɑ̃/|Menarik perhatian. Menarik benda: tirer.|
 A:terkenal|célèbre|/se.lɛbʁ/|C’est un acteur célèbre.|Dia aktor terkenal.|/sɛ.t‿ɛ̃.n‿ak.tœʁ se.lɛbʁ/||
 A:berbahaya|dangereux|/dɑ̃.ʒʁø/|Ce chien est dangereux.|Anjing ini berbahaya.|/sə ʃjɛ̃ ɛ dɑ̃.ʒʁø/||
 A:gelap|sombre|/sɔ̃bʁ/|La chambre est sombre.|Kamar itu gelap.|/la ʃɑ̃bʁ ɛ sɔ̃bʁ/||
@@ -742,19 +742,19 @@ A:sehat|sain|/sɛ̃/|Ce repas est sain.|Makanan ini sehat.|/sə ʁə.pa ɛ sɛ̃
 A:dalam|profond|/pʁɔ.fɔ̃/|La rivière est profonde.|Sungai itu dalam.|/la ʁi.vjɛʁ ɛ pʁɔ.fɔ̃d/||
 A:berikutnya|prochain|/pʁɔ.ʃɛ̃/|À la semaine prochaine !|Sampai minggu depan!|/a la sə.mɛn pʁɔ.ʃɛn/||
 O:hanya|seulement|/sœl.mɑ̃/|J’ai seulement cinq euros.|Saya hanya punya lima euro.|/ʒe sœl.mɑ̃ sɛ̃.k‿ø.ʁo/|Lisan sering: ne … que.|
-O:mungkin|peut-être|/pø.t‿ɛtʁ/|Il est peut-être malade.|Mungkin dia sakit.|/il ɛ pø.t‿ɛtʁ ma.lad/||
+O:mungkin|peut-être|/pø.t‿ɛtʁ/|Il est peut-être malade.|Mungkin dia sakit.|/il ɛ pø.t‿ɛtʁ ma.lad/|Kata keterangan: barangkali. Kata sifatnya: possible.|
 O:kemudian|ensuite|/ɑ̃.sɥit/|Je mange, ensuite je travaille.|Saya makan, kemudian bekerja.|/ʒə mɑ̃ʒ ɑ̃.sɥit ʒə tʁa.vaj/||
 O:beberapa|quelques|/kɛlk/|J’ai quelques amis ici.|Saya punya beberapa teman di sini.|/ʒe kɛl.k(ə).z‿a.mi i.si/||
-O:sejak|depuis|/də.pɥi/|J’habite ici depuis mai.|Saya tinggal di sini sejak Mei.|/ʒa.bit i.si də.pɥi mɛ/||
+O:sejak|depuis|/də.pɥi/|J’habite ici depuis mai.|Saya tinggal di sini sejak Mei.|/ʒa.bit i.si də.pɥi mɛ/|Mulai dulu dan masih berlangsung: J’habite ici depuis 2020. Sudah selesai: pendant.|
 O:baik|bien|/bjɛ̃/|Je vais bien, merci.|Saya baik-baik saja, terima kasih.|/ʒə vɛ bjɛ̃ mɛʁ.si/|bien = keterangan; bon = sifat.|
 O:lain|autre|/otʁ/|Je voudrais un autre café.|Saya ingin kopi satu lagi.|/ʒə vu.dʁɛ ɛ̃.n‿otʁ ka.fe/||
-O:sama|même|/mɛm/|Nous avons le même âge.|Umur kami sama.|/nu.z‿a.vɔ̃ lə mɛm‿ɑʒ/||
+O:sama|même|/mɛm/|Nous avons le même âge.|Umur kami sama.|/nu.z‿a.vɔ̃ lə mɛm‿ɑʒ/|Di depan benda: le même livre = buku yang sama. Juga berarti «bahkan».|
 O:kurang|moins|/mwɛ̃/|Ce sac est moins cher.|Tas ini lebih murah.|/sə sak ɛ mwɛ̃ ʃɛʁ/|moins cher = kurang mahal.|
 N:setengah|la moitié|/la mwa.tje/|Je mange la moitié du gâteau.|Saya makan setengah kue itu.|/ʒə mɑ̃ʒ la mwa.tje dy ɡɑ.to/||
 N:bahu|l’épaule|/le.pol/|J’ai mal à l’épaule.|Bahu saya sakit.|/ʒe mal a le.pol/||
-N:kaki|la jambe|/la ʒɑ̃b/|Il a les jambes longues.|Kakinya panjang.|/il a le ʒɑ̃b lɔ̃ɡ/||
-N:lantai|le sol|/lə sɔl/|Le sol est mouillé.|Lantainya basah.|/lə sɔl ɛ mu.je/||
-N:lemari|l’armoire|/laʁ.mwaʁ/|La chemise est dans l’armoire.|Kemeja ada di lemari.|/la ʃə.miz ɛ dɑ̃ laʁ.mwaʁ/||
+N:kaki|la jambe|/la ʒɑ̃b/|Il a les jambes longues.|Kakinya panjang.|/il a le ʒɑ̃b lɔ̃ɡ/|Seluruh kaki dari paha ke bawah. Telapak kaki: le pied.|
+N:lantai|le sol|/lə sɔl/|Le sol est mouillé.|Lantainya basah.|/lə sɔl ɛ mu.je/|Lantai yang diinjak. Tingkat gedung: l’étage.|
+N:lemari|l’armoire|/laʁ.mwaʁ/|La chemise est dans l’armoire.|Kemeja ada di lemari.|/la ʃə.miz ɛ dɑ̃ laʁ.mwaʁ/|Lemari besar yang berdiri sendiri. Lemari tanam: le placard.|
 N:cermin|le miroir|/lə mi.ʁwaʁ/|Il y a un miroir au mur.|Ada cermin di dinding.|/il ja ɛ̃ mi.ʁwaʁ o myʁ/||
 N:pancuran|la douche|/la duʃ/|La douche est cassée.|Pancurannya rusak.|/la duʃ ɛ kɑ.se/||
 N:pasta|les pâtes|/le pɑt/|Nous mangeons des pâtes.|Kami makan pasta.|/nu mɑ̃.ʒɔ̃ de pɑt/||
@@ -771,45 +771,45 @@ N:koki|le cuisinier|/lə kɥi.zi.nje/|Mon oncle est cuisinier.|Paman saya koki.|
 N:sekretaris|le secrétaire|/lə sə.kʁe.tɛʁ/|Le secrétaire répond au téléphone.|Sekretaris itu menjawab telepon.|/lə sə.kʁe.tɛʁ ʁe.pɔ̃ o te.le.fɔn/||
 N:pengacara|l’avocat|/la.vɔ.ka/|Son père est avocat.|Ayahnya pengacara.|/sɔ̃ pɛʁ ɛ.t‿a.vɔ.ka/||
 N:insinyur|l’ingénieur|/lɛ̃.ʒe.njœʁ/|Ma sœur est ingénieur.|Saudara perempuan saya insinyur.|/ma sœʁ ɛ.t‿ɛ̃.ʒe.njœʁ/||
-N:profesi|le métier|/lə me.tje/|Quel est votre métier ?|Apa pekerjaan Anda?|/kɛl ɛ vɔtʁ me.tje/||
+N:profesi|le métier|/lə me.tje/|Quel est votre métier ?|Apa pekerjaan Anda?|/kɛl ɛ vɔtʁ me.tje/|Untuk «pekerjaan»: le travail.|
 N:celana pendek|le short|/lə ʃɔʁt/|Je porte un short.|Saya memakai celana pendek.|/ʒə pɔʁt ɛ̃ ʃɔʁt/||
-V:kenal|connaître|/kɔ.nɛtʁ/|Je connais ce quartier.|Saya mengenal daerah ini.|/ʒə kɔ.nɛ sə kaʁ.tje/||
-V:menonton|regarder|/ʁə.ɡaʁ.de/|Nous regardons un film.|Kami menonton film.|/nu ʁə.ɡaʁ.dɔ̃.z‿ɛ̃ film/||
-V:belajar|étudier|/e.ty.dje/|J’étudie le français.|Saya belajar bahasa Prancis.|/ʒe.ty.di lə fʁɑ̃.sɛ/||
-V:hidup|vivre|/vivʁ/|Ils vivent à Lyon.|Mereka hidup di Lyon.|/il viv a ljɔ̃/||
+V:kenal|connaître|/kɔ.nɛtʁ/|Je connais ce quartier.|Saya mengenal daerah ini.|/ʒə kɔ.nɛ sə kaʁ.tje/|Kenal orang atau tempat. Tahu fakta atau bisa melakukan: savoir.|
+V:menonton|regarder|/ʁə.ɡaʁ.de/|Nous regardons un film.|Kami menonton film.|/nu ʁə.ɡaʁ.dɔ̃.z‿ɛ̃ film/|Menonton dengan sengaja, tanpa à. Sekadar melihat: voir.|
+V:belajar|étudier|/e.ty.dje/|J’étudie le français.|Saya belajar bahasa Prancis.|/ʒe.ty.di lə fʁɑ̃.sɛ/|Belajar pelajaran dengan membaca. Belajar suatu kebisaan: apprendre.|
+V:hidup|vivre|/vivʁ/|Ils vivent à Lyon.|Mereka hidup di Lyon.|/il viv a ljɔ̃/|Kata kerja. Kata sifatnya: vivant. Kata bendanya: la vie.|
 V:lebih suka|préférer|/pʁe.fe.ʁe/|Je préfère le thé.|Saya lebih suka teh.|/ʒə pʁe.fɛʁ lə te/||
 V:benci|détester|/de.tɛs.te/|Je déteste la pluie.|Saya benci hujan.|/ʒə de.tɛst la plɥi/||
 V:memuja|adorer|/a.dɔ.ʁe/|J’adore le chocolat.|Saya sangat suka cokelat.|/ʒa.dɔʁ lə ʃɔ.kɔ.la/||
-V:berharga|coûter|/ku.te/|Ça coûte dix euros.|Itu harganya sepuluh euro.|/sa kut di.z‿ø.ʁo/||
-V:tinggal|rester|/ʁɛs.te/|Je reste à la maison.|Saya tetap di rumah.|/ʒə ʁɛst a la mɛ.zɔ̃/||
+V:berharga|coûter|/ku.te/|Ça coûte dix euros.|Itu harganya sepuluh euro.|/sa kut di.z‿ø.ʁo/|Menyebut harga: Ça coûte dix euros. Bernilai tinggi: précieux.|
+V:tinggal|rester|/ʁɛs.te/|Je reste à la maison.|Saya tetap di rumah.|/ʒə ʁɛst a la mɛ.zɔ̃/|Tetap di tempat: Je reste ici. Bertempat tinggal: habiter. Bukan «rest» Inggris.|
 V:pulang|rentrer|/ʁɑ̃.tʁe/|Je rentre à six heures.|Saya pulang pukul enam.|/ʒə ʁɑ̃.tʁ‿a si.z‿œʁ/||
 V:berpakaian|s’habiller|/sa.bi.je/|Il s’habille vite.|Dia berpakaian dengan cepat.|/il sa.bij vit/||
 V:bernama|s’appeler|/sa.ple/|Je m’appelle Sari.|Nama saya Sari.|/ʒə ma.pɛl sa.ʁi/||
-V:menunjukkan|montrer|/mɔ̃.tʁe/|Montrez-moi la carte.|Tunjukkan petanya kepada saya.|/mɔ̃.tʁe mwa la kaʁt/||
-V:merasa|sentir|/sɑ̃.tiʁ/|Je sens une bonne odeur.|Saya mencium bau yang enak.|/ʒə sɑ̃.z‿yn bɔn ɔ.dœʁ/||
-V:mengundang|inviter|/ɛ̃.vi.te/|J’invite mes amis.|Saya mengundang teman-teman saya.|/ʒɛ̃.vit me.z‿a.mi/||
-A:cantik|joli|/ʒɔ.li/|C’est un joli jardin.|Itu taman yang cantik.|/sɛ.t‿ɛ̃ ʒɔ.li ʒaʁ.dɛ̃/||
+V:menunjukkan|montrer|/mɔ̃.tʁe/|Montrez-moi la carte.|Tunjukkan petanya kepada saya.|/mɔ̃.tʁe mwa la kaʁt/|Untuk «menyatakan»: déclarer.|
+V:merasa|sentir|/sɑ̃.tiʁ/|Je sens une bonne odeur.|Saya mencium bau yang enak.|/ʒə sɑ̃.z‿yn bɔn ɔ.dœʁ/|Untuk «berpikir»: penser; «menurut»: selon.|
+V:mengundang|inviter|/ɛ̃.vi.te/|J’invite mes amis.|Saya mengundang teman-teman saya.|/ʒɛ̃.vit me.z‿a.mi/|Untuk «undangan»: l’invitation.|
+A:cantik|joli|/ʒɔ.li/|C’est un joli jardin.|Itu taman yang cantik.|/sɛ.t‿ɛ̃ ʒɔ.li ʒaʁ.dɛ̃/|Manis, cantik ringan. Indah sekali: beau, belle.|
 A:jelek|laid|/lɛ/|Ce bâtiment est laid.|Gedung itu jelek.|/sə bɑ.ti.mɑ̃ ɛ lɛ/||
-A:terbuka|ouvert|/u.vɛʁ/|Le magasin est ouvert.|Tokonya buka.|/lə ma.ɡa.zɛ̃ ɛ.t‿u.vɛʁ/||
-A:tertutup|fermé|/fɛʁ.me/|La banque est fermée.|Banknya tutup.|/la bɑ̃k ɛ fɛʁ.me/||
-A:jahat|méchant|/me.ʃɑ̃/|Ce chien n’est pas méchant.|Anjing ini tidak galak.|/sə ʃjɛ̃ nɛ pa me.ʃɑ̃/||
+A:terbuka|ouvert|/u.vɛʁ/|Le magasin est ouvert.|Tokonya buka.|/lə ma.ɡa.zɛ̃ ɛ.t‿u.vɛʁ/|Untuk «membuka»: ouvrir.|
+A:tertutup|fermé|/fɛʁ.me/|La fenêtre est fermée.|Jendelanya tertutup.|/la fə.nɛtʁ ɛ fɛʁ.me/||
+A:jahat|méchant|/me.ʃɑ̃/|Ce chien n’est pas méchant.|Anjing ini tidak galak.|/sə ʃjɛ̃ nɛ pa me.ʃɑ̃/|Untuk «marah»: fâché.|
 A:ramah|sympa|/sɛ̃.pa/|Ton frère est très sympa.|Saudaramu sangat ramah.|/tɔ̃ fʁɛʁ ɛ tʁɛ sɛ̃.pa/||
 A:cerdas|intelligent|/ɛ̃.te.li.ʒɑ̃/|Cet enfant est intelligent.|Anak ini cerdas.|/sɛ.t‿ɑ̃.fɑ̃ ɛ.t‿ɛ̃.te.li.ʒɑ̃/||
 A:bodoh|bête|/bɛt/|Ce n’est pas une question bête.|Itu bukan pertanyaan bodoh.|/sə nɛ pa.z‿yn kɛs.tjɔ̃ bɛt/||
 A:serius|sérieux|/se.ʁjø/|C’est un élève sérieux.|Dia murid yang serius.|/sɛ.t‿ɛ̃.n‿e.lɛv se.ʁjø/||
 A:pirang|blond|/blɔ̃/|Elle a les cheveux blonds.|Rambutnya pirang.|/ɛl a le ʃə.vø blɔ̃/||
-A:cokelat|brun|/bʁœ̃/|Il a les cheveux bruns.|Rambutnya cokelat.|/il a le ʃə.vø bʁɛ̃/||
-O:apa|quoi|/kwa/|Tu fais quoi ?|Kamu sedang apa?|/ty fɛ kwa/||
-O:cukup|assez|/a.se/|J’ai assez d’argent.|Saya punya cukup uang.|/ʒe a.se daʁ.ʒɑ̃/||
-O:permisi|excusez-moi|/ɛk.sky.ze mwa/|Excusez-moi, où est la gare ?|Permisi, di mana stasiun?|/ɛk.sky.ze mwa u ɛ la ɡaʁ/||
-O:setuju|d’accord|/da.kɔʁ/|D’accord, à demain.|Baik, sampai besok.|/da.kɔʁ a də.mɛ̃/||
-O:selama|pendant|/pɑ̃.dɑ̃/|Je dors pendant le voyage.|Saya tidur selama perjalanan.|/ʒə dɔʁ pɑ̃.dɑ̃ lə vwa.jaʒ/||
+A:cokelat|brun|/bʁœ̃/|Il a les cheveux bruns.|Rambutnya cokelat.|/il a le ʃə.vø bʁɛ̃/|Warna rambut atau kulit. Benda dan mata: marron.|
+O:apa|quoi|/kwa/|Tu fais quoi ?|Kamu sedang apa?|/ty fɛ kwa/|Dipakai sendiri atau di akhir: C’est quoi ? Di depan kata kerja: que.|
+O:cukup|assez|/a.se/|J’ai assez d’argent.|Saya punya cukup uang.|/ʒe a.se daʁ.ʒɑ̃/|Kata keterangan: assez grand, assez de pain. Kata sifatnya: suffisant.|
+O:permisi|excusez-moi|/ɛk.sky.ze mwa/|Excusez-moi, où est la gare ?|Permisi, di mana stasiun?|/ɛk.sky.ze mwa u ɛ la ɡaʁ/|Sopan, untuk menyapa orang asing. Singkat: pardon.|
+O:setuju|d’accord|/da.kɔʁ/|D’accord, à demain.|Baik, sampai besok.|/da.kɔʁ a də.mɛ̃/|Jawaban singkat «baik, setuju». Kalimat lengkap: être d’accord.|
+O:selama|pendant|/pɑ̃.dɑ̃/|Je dors pendant le voyage.|Saya tidur selama perjalanan.|/ʒə dɔʁ pɑ̃.dɑ̃ lə vwa.jaʒ/|Lama kejadian yang selesai: pendant deux ans. Masih berlangsung: depuis.|
 O:juta|le million|/lə mi.ljɔ̃/|La ville a un million d’habitants.|Kota itu berpenduduk satu juta.|/la vil a ɛ̃ mi.ljɔ̃ da.bi.tɑ̃/||
-O:itu|ça|/sa/|C’est quoi, ça ?|Itu apa?|/sɛ kwa sa/||
-O:di sana|là|/la/|Mon sac est là.|Tas saya ada di situ.|/mɔ̃ sak ɛ la/||
+O:itu|ça|/sa/|C’est quoi, ça ?|Itu apa?|/sɛ kwa sa/|Bentuk lisan dan santai; bentuk resminya cela.|
+O:di sana|là|/la/|Mon sac est là.|Tas saya ada di situ.|/mɔ̃ sak ɛ la/|Di situ, atau «ada»: Il est là. Lebih jauh: là-bas.|
 N:lada|le poivre|/lə pwavʁ/|Passe-moi le poivre.|Tolong berikan ladanya.|/pas mwa lə pwavʁ/||
 N:balai kota|la mairie|/la mɛ.ʁi/|La mairie est sur la place.|Balai kota ada di alun-alun.|/la mɛ.ʁi ɛ syʁ la plas/||
-N:tiket|le ticket|/lə ti.kɛ/|J’achète un ticket de métro.|Saya membeli tiket metro.|/ʒa.ʃɛt ɛ̃ ti.kɛ də me.tʁo/||
+N:tiket|le ticket|/lə ti.kɛ/|J’achète un ticket de métro.|Saya membeli tiket metro.|/ʒa.ʃɛt ɛ̃ ti.kɛ də me.tʁo/|Karcis kecil: métro, bus, struk. Tiket kereta, pesawat, konser: le billet.|
 N:kaos oblong|le tee-shirt|/lə ti.ʃœʁt/|Il porte un tee-shirt blanc.|Dia memakai kaus putih.|/il pɔʁt ɛ̃ ti.ʃœʁt blɑ̃/||
 N:jin|le jean|/lə dʒin/|Je mets un jean.|Saya memakai celana jin.|/ʒə mɛ ɛ̃ dʒin/||
 O:dengan buruk|mal|/mal/|Je dors mal.|Saya susah tidur.|/ʒə dɔʁ mal/||
@@ -828,12 +828,12 @@ V:lahir|naître|/nɛtʁ/|Je suis né à Jakarta.|Saya lahir di Jakarta.|/ʒə s�
 N:ibu kota|la capitale|/la ka.pi.tal/|Paris est la capitale de la France.|Paris adalah ibu kota Prancis.|/pa.ʁi ɛ la ka.pi.tal də la fʁɑ̃s/|
 A:lajang|célibataire|/se.li.ba.tɛʁ/|Mon frère est célibataire.|Kakak saya masih lajang.|/mɔ̃ fʁɛʁ ɛ se.li.ba.tɛʁ/|
 N:yogurt|le yaourt|/lə ja.uʁt/|Je mange un yaourt.|Saya makan yogurt.|/ʒə mɑ̃ʒ ɛ̃ ja.uʁt/|
-N:majalah|le magazine|/lə ma.ɡa.zin/|Ma mère lit un magazine.|Ibu membaca majalah.|/ma mɛʁ li ɛ̃ ma.ɡa.zin/|
+N:majalah|le magazine|/lə ma.ɡa.zin/|Ma mère lit un magazine.|Ibu membaca majalah.|/ma mɛʁ li ɛ̃ ma.ɡa.zin/|Majalah. Toko = le magasin.
 N:huruf|la lettre de l’alphabet|/la lɛtʁ də lal.fa.bɛ/|Ce mot a cinq lettres.|Kata ini punya lima huruf.|/sə mo a sɛ̃k lɛtʁ/|Dalam kalimat cukup la lettre; juga berarti surat.
 N:teks|le texte|/lə tɛkst/|Lisez ce texte.|Bacalah teks ini.|/li.ze sə tɛkst/|
 N:papan tulis|le tableau|/lə ta.blo/|Le professeur écrit au tableau.|Guru menulis di papan tulis.|/lə pʁɔ.fɛ.sœʁ e.kʁi o ta.blo/|
 N:rekan kerja|le collègue|/lə kɔ.lɛɡ/|C’est mon collègue.|Dia rekan kerja saya.|/sɛ mɔ̃ kɔ.lɛɡ/|
-N:teater|le théâtre|/lə te.ɑtʁ/|Nous allons au théâtre.|Kami pergi ke teater.|/nu.z‿a.lɔ̃ o te.ɑtʁ/|
+N:teater|le théâtre|/lə te.ɑtʁ/|Nous allons au théâtre.|Kami pergi ke teater.|/nu.z‿a.lɔ̃ o te.ɑtʁ/|Untuk «drama»: le drame.
 N:kebun binatang|le zoo|/lə zo/|Les enfants sont au zoo.|Anak-anak ada di kebun binatang.|/le.z‿ɑ̃.fɑ̃ sɔ̃ o zo/|
 O:lusa|après-demain|/a.pʁɛ.də.mɛ̃/|Après-demain, c’est dimanche.|Lusa hari Minggu.|/a.pʁɛ.də.mɛ̃ sɛ di.mɑ̃ʃ/|
 N:bangunan|le bâtiment|/lə bɑ.ti.mɑ̃/|Ce bâtiment est très haut.|Bangunan ini sangat tinggi.|/sə bɑ.ti.mɑ̃ ɛ tʁɛ o/|
@@ -856,10 +856,10 @@ O:dari mana|d’où|/du/|Tu viens d’où ?|Kamu dari mana?|/ty vjɛ̃ du/|
 A:gratis|gratuit|/ɡʁa.tɥi/|Ce billet est gratuit.|Tiket ini gratis.|/sə bi.jɛ ɛ ɡʁa.tɥi/|
 N:bahasa inggris|l’anglais|/lɑ̃.ɡlɛ/|Je parle anglais.|Saya berbicara bahasa Inggris.|/ʒə paʁl ɑ̃.ɡlɛ/|
 N:indonesia|l’Indonésie|/lɛ̃.dɔ.ne.zi/|J’habite en Indonésie.|Saya tinggal di Indonesia.|/ʒa.bi.t‿ɑ̃.n‿ɛ̃.dɔ.ne.zi/|
-N:kali|la fois|/la fwa/|Je bois du café deux fois par jour.|Saya minum kopi dua kali sehari.|/ʒə bwa dy ka.fe dø fwa paʁ ʒuʁ/|
+N:kali|la fois|/la fwa/|Je bois du café deux fois par jour.|Saya minum kopi dua kali sehari.|/ʒə bwa dy ka.fe dø fwa paʁ ʒuʁ/|Hitungan kali: deux fois. Waktu secara umum: le temps.
 N:kelompok|le groupe|/lə ɡʁup/|Notre groupe est petit.|Kelompok kami kecil.|/nɔtʁ ɡʁup ɛ pə.ti/|
 N:kewarganegaraan|la nationalité|/la na.sjɔ.na.li.te/|Quelle est votre nationalité ?|Apa kewarganegaraan Anda?|/kɛ.l‿ɛ vɔtʁ na.sjɔ.na.li.te/|
-N:jurnalis|le journaliste|/lə ʒuʁ.na.list/|Mon père est journaliste.|Ayah saya jurnalis.|/mɔ̃ pɛʁ ɛ ʒuʁ.na.list/|
+N:jurnalis|le journaliste|/lə ʒuʁ.na.list/|Mon père est journaliste.|Ayah saya jurnalis.|/mɔ̃ pɛʁ ɛ ʒuʁ.na.list/|Laki-laki; perempuan: la journaliste, bentuknya sama.
 N:roti lapis|le sandwich|/lə sɑ̃.dwitʃ/|Je mange un sandwich.|Saya makan roti lapis.|/ʒə mɑ̃ʒ ɛ̃ sɑ̃.dwitʃ/|
 N:angka|le chiffre|/lə ʃifʁ/|Écrivez le chiffre cinq.|Tulislah angka lima.|/e.kʁi.ve lə ʃifʁ sɛ̃k/|
 N:makanan penutup|le dessert|/lə de.sɛʁ/|Je voudrais un dessert.|Saya mau makanan penutup.|/ʒə vu.dʁɛ ɛ̃ de.sɛʁ/|
@@ -868,7 +868,7 @@ N:bola basket|le basket|/lə bas.kɛt/|Nous jouons au basket.|Kami bermain bola 
 N:percakapan|le dialogue|/lə dja.lɔɡ/|Écoutez le dialogue.|Dengarkan percakapan ini.|/e.ku.te lə dja.lɔɡ/|
 N:tahun lalu|l’année dernière|/la.ne dɛʁ.njɛʁ/|L’année dernière, j’étais à Bali.|Tahun lalu saya di Bali.|/la.ne dɛʁ.njɛʁ ʒe.tɛ a ba.li/|
 N:tahun depan|l’année prochaine|/la.ne pʁɔ.ʃɛn/|L’année prochaine, je vais au Japon.|Tahun depan saya pergi ke Jepang.|/la.ne pʁɔ.ʃɛn ʒə vɛ o ʒa.pɔ̃/|
-N:toko buku|la librairie|/la li.bʁɛ.ʁi/|La librairie est près de la gare.|Toko buku itu dekat stasiun.|/la li.bʁɛ.ʁi ɛ pʁɛ də la ɡaʁ/|
+N:toko buku|la librairie|/la li.bʁɛ.ʁi/|La librairie est près de la gare.|Toko buku itu dekat stasiun.|/la li.bʁɛ.ʁi ɛ pʁɛ də la ɡaʁ/|Toko buku, bukan perpustakaan. Perpustakaan: la bibliothèque.
 N:ruang kelas|la salle de classe|/la sal də klas/|La salle de classe est grande.|Ruang kelas ini besar.|/la sal də klas ɛ ɡʁɑ̃d/|
 N:balkon|le balcon|/lə bal.kɔ̃/|L’appartement a un balcon.|Apartemen ini punya balkon.|/la.paʁ.tə.mɑ̃ a ɛ̃ bal.kɔ̃/|
 N:pizza|la pizza|/la pid.za/|Nous mangeons une pizza.|Kami makan pizza.|/nu mɑ̃.ʒɔ̃ yn pid.za/|
@@ -882,7 +882,7 @@ N:utara|le nord|/lə nɔʁ/|Lille est dans le nord de la France.|Lille terletak 
 N:selatan|le sud|/lə syd/|Nice est dans le sud de la France.|Nice terletak di selatan Prancis.|/nis ɛ dɑ̃ lə syd də la fʁɑ̃s/|
 N:peta|le plan|/lə plɑ̃/|Je cherche un plan de la ville.|Saya mencari peta kota.|/ʒə ʃɛʁʃ ɛ̃ plɑ̃ də la vil/|
 O:sama-sama|de rien|/də ʁjɛ̃/|Merci ! – De rien.|Terima kasih! – Sama-sama.|/mɛʁ.si də ʁjɛ̃/|
-O:sampai jumpa|à bientôt|/a bjɛ̃.to/|À bientôt, Marie !|Sampai jumpa, Marie!|/a bjɛ̃.to ma.ʁi/|
+O:sampai jumpa|à bientôt|/a bjɛ̃.to/|À bientôt, Marie !|Sampai jumpa, Marie!|/a bjɛ̃.to ma.ʁi/|Untuk «selamat tinggal»: au revoir.
 N:pusat|le centre|/lə sɑ̃tʁ/|La banque est dans le centre.|Bank itu ada di pusat.|/la bɑ̃.k‿ɛ dɑ̃ lə sɑ̃tʁ/|
 N:permainan|le jeu|/lə ʒø/|Ce jeu est facile.|Permainan ini mudah.|/sə ʒø ɛ fa.sil/|
 V:memesan|commander|/kɔ.mɑ̃.de/|Je commande une pizza.|Saya memesan pizza.|/ʒə kɔ.mɑ̃.d‿yn pid.za/|
@@ -895,4 +895,4 @@ N:ransel|le sac à dos|/lə sa.k‿a do/|Mon sac à dos est bleu.|Ransel saya bi
 A:siap|prêt|/pʁɛ/|Le dîner est prêt.|Makan malam sudah siap.|/lə di.ne ɛ pʁɛ/|
 N:surel|l’e-mail|/li.mɛl/|J’écris un e-mail.|Saya menulis surel.|/ʒe.kʁi ɛ̃.n‿i.mɛl/|
 N:soda|le soda|/lə sɔ.da/|Je bois un soda.|Saya minum soda.|/ʒə bwa ɛ̃ sɔ.da/|
-V:sarapan|prendre le petit-déjeuner|/pʁɑ̃dʁ lə pə.ti.de.ʒœ.ne/|Je prends le petit-déjeuner à sept heures.|Saya sarapan pukul tujuh.|/ʒə pʁɑ̃ lə pə.ti.de.ʒœ.ne a sɛ.t‿œʁ/|
+V:sarapan|prendre le petit-déjeuner|/pʁɑ̃dʁ lə pə.ti.de.ʒœ.ne/|Je prends le petit-déjeuner à sept heures.|Saya sarapan pukul tujuh.|/ʒə pʁɑ̃ lə pə.ti.de.ʒœ.ne a sɛ.t‿œʁ/|Kata kerja. Kata bendanya: le petit-déjeuner.

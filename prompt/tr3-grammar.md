@@ -1,5 +1,7 @@
 # tr3 — Turki: grammar A1 + kalimat + soal rumpang
 
+> **Satu kartu = satu makna dan satu konteks, 3 contoh + 15 kalimat.** Aturan, alat, dan sisa: `pecah-makna-grammar.md`.
+
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
 
 > Baca dulu `bahasa-peta-infrastruktur.md`, `bahasa-sekali-jalan.md`, dan `bahasa-baru-dasar.md`. Jika belum tuntas, PERBARUI bagian Progres di file ini (jangan buat file prompt baru). Jika tuntas, hapus file ini.

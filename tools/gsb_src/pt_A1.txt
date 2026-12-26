@@ -50,35 +50,35 @@ Você está com sono? | Kamu mengantuk? | está com | - // mengantuk |  | está 
 #3 [2warna]
 Minha irmã tem um gato. | Kakak saya punya kucing. | tem | punya // kucing |  | tem // um gato
 Nós temos uma casa pequena. | Kami punya rumah kecil. | temos | punya // rumah |  | temos // uma casa
-Eu tenho vinte anos agora. | Sekarang umur saya dua puluh tahun. | tenho | - // umur |  | tenho // vinte anos
 Eles têm três filhos. | Mereka punya tiga anak. | têm | punya // tiga anak |  | têm // três filhos
 Você tem tempo amanhã? | Besok kamu punya waktu? | tem#1 | punya // waktu |  | tem#1 // tempo
-Tem leite na geladeira. | Ada susu di kulkas. | Tem | Ada // susu |  | Tem // leite
-Há um parque perto da escola. | Ada taman di dekat sekolah. | Há | Ada // taman |  | Há // um parque
 O quarto tem duas janelas. | Kamarnya punya dua jendela. | tem | punya // dua jendela |  | tem // duas janelas
 Eu não tenho dinheiro. | Saya tidak punya uang. | tenho | punya // uang |  | tenho // dinheiro
 Vocês têm uma mesa para quatro? | Kalian punya meja untuk empat orang? | têm | punya // meja |  | têm // uma mesa
-Não tem água no copo. | Tidak ada air di gelas. | tem | ada // air |  | tem // água
 Nós temos aula às dez. | Kami ada pelajaran pukul sepuluh. | temos | ada // pelajaran |  | temos // aula
-Há muitas pessoas na praça. | Ada banyak orang di alun-alun. | Há | Ada // orang |  | Há // pessoas
 A Maria tem cabelo longo. | Maria punya rambut panjang. | tem | punya // rambut |  | tem // cabelo
-Quantos quartos tem o hotel? | Ada berapa kamar di hotel itu? | tem | Ada // kamar |  | tem // quartos
+Eu tenho uma pergunta. | Saya punya pertanyaan. | tenho | punya // pertanyaan |  | tenho // uma pergunta
+Ele não tem celular. | Dia tidak punya ponsel. | tem | punya // ponsel |  | tem // celular
+Nós temos dois cachorros. | Kami punya dua anjing. | temos | punya // dua anjing |  | temos // dois cachorros
+Ela tem olhos verdes. | Dia punya mata hijau. | tem | punya // mata |  | tem // olhos
+Meus avós têm uma fazenda. | Kakek dan nenek saya punya ladang. | têm | punya // ladang |  | têm // uma fazenda
+Você tem irmãos? | Kamu punya saudara? | tem | punya // saudara |  | tem // irmãos
 #4 [2warna]
 O museu fica no centro. | Museumnya terletak di pusat kota. | fica | terletak // di pusat kota |  | fica // no centro
 Minha casa fica perto da praia. | Rumah saya terletak dekat pantai. | fica | terletak // dekat pantai |  | fica // perto da praia
 O banco fica ao lado do correio. | Banknya terletak di sebelah kantor pos. | fica | terletak // di sebelah kantor pos |  | fica // ao lado do correio
-Eu fiquei doente ontem. | Kemarin saya jatuh sakit. | fiquei | jatuh // sakit |  | fiquei // doente
 A escola fica longe daqui. | Sekolahnya terletak jauh dari sini. | fica | terletak // jauh |  | fica // longe
-Nós ficamos em casa no domingo. | Hari Minggu kami tinggal di rumah. | ficamos | tinggal // di rumah |  | ficamos // em casa
-Meu pai ficou bravo comigo. | Ayah saya menjadi marah kepada saya. | ficou | menjadi // marah |  | ficou // bravo
-Eles ficaram cansados depois do jogo. | Mereka menjadi lelah setelah pertandingan. | ficaram | menjadi // lelah |  | ficaram // cansados
 Os banheiros ficam no primeiro andar. | Kamar mandinya terletak di lantai satu. | ficam | terletak // di lantai satu |  | ficam // no primeiro andar
-Você fica aqui ou vai embora? | Kamu tinggal di sini atau pergi? | fica | tinggal // di sini |  | fica // aqui
 Onde fica a estação de trem? | Di mana letak stasiun kereta? | fica | letak // stasiun kereta |  | fica // estação de trem
-O café ficou frio. | Kopinya menjadi dingin. | ficou | menjadi // dingin |  | ficou // frio
-Nós ficamos três dias no hotel. | Kami tinggal di hotel tiga hari. | ficamos | tinggal // di hotel |  | ficamos // no hotel
 Recife fica no Brasil. | Recife terletak di Brasil. | fica | terletak // di Brasil |  | fica // no Brasil
-Minha irmã ficou nervosa antes da prova. | Kakak saya menjadi gugup sebelum ujian. | ficou | menjadi // gugup |  | ficou // nervosa
+O hospital fica atrás do parque. | Rumah sakitnya terletak di belakang taman. | fica | terletak // di belakang taman |  | fica // atrás do parque
+Minha cidade fica no norte. | Kota saya terletak di utara. | fica | terletak // di utara |  | fica // no norte
+As lojas ficam perto da estação. | Toko-tokonya terletak dekat stasiun. | ficam | terletak // dekat stasiun |  | ficam // perto da estação
+O aeroporto fica fora da cidade. | Bandaranya terletak di luar kota. | fica | terletak // di luar kota |  | fica // fora da cidade
+O restaurante fica na esquina. | Restorannya terletak di sudut jalan. | fica | terletak // di sudut jalan |  | fica // na esquina
+Meu escritório fica no terceiro andar. | Kantor saya terletak di lantai tiga. | fica | terletak // di lantai tiga |  | fica // no terceiro andar
+A praça fica entre os dois prédios. | Alun-alunnya terletak di antara dua gedung. | fica | terletak // di antara dua gedung |  | fica // entre os dois prédios
+O mercado fica à esquerda. | Pasarnya terletak di sebelah kiri. | fica | terletak // di sebelah kiri |  | fica // à esquerda
 #5 [2warna]
 O cachorro dorme no sofá. | Anjingnya tidur di sofa. | O#1 | - // Anjingnya |  | O#1 // cachorro
 A professora fala rápido. | Gurunya berbicara cepat. | A#1 | - // Gurunya |  | A#1 // professora
@@ -336,21 +336,21 @@ Meu pai acabou de sair do banco. | Ayah saya baru saja keluar dari bank. | acabo
 O avião acabou de chegar de Lisboa. | Pesawatnya baru saja tiba dari Lisbon. | acabou de | baru saja // tiba |  | acabou de // chegar
 Você acabou de comer três bananas! | Kamu baru saja makan tiga pisang! | acabou de | baru saja // makan |  | acabou de // comer
 #21 [2warna]
-Eu sei nadar muito bem. | Saya bisa berenang dengan sangat baik. | sei | bisa // berenang |  | sei // nadar
 Posso usar o seu telefone? | Boleh saya memakai teleponmu? | Posso | Boleh // memakai |  | Posso // usar
-Nós não conseguimos dormir ontem. | Kemarin kami tidak bisa tidur. | conseguimos | bisa // tidur |  | conseguimos // dormir
-Ela sabe dirigir bem. | Dia bisa menyetir dengan baik. | sabe | bisa // menyetir |  | sabe // dirigir
 Você pode esperar um pouco? | Bisa kamu menunggu sebentar? | pode | Bisa // menunggu |  | pode // esperar
-Eu conheço um bom restaurante. | Saya tahu restoran bagus. | conheço | tahu // restoran bagus |  | conheço // um bom restaurante
 Vocês podem sentar aqui. | Kalian boleh duduk di sini. | podem | boleh // duduk |  | podem // sentar
-Meu filho já sabe ler. | Putra saya sudah bisa membaca. | sabe | bisa // membaca |  | sabe // ler
-Eu não consigo ouvir você. | Saya tidak bisa mendengarmu. | consigo | bisa // mendengarmu |  | consigo // ouvir
 Nós podemos pagar com cartão? | Boleh kami membayar dengan kartu? | podemos | Boleh // membayar |  | podemos // pagar
-Eles sabem falar três línguas. | Mereka bisa berbicara tiga bahasa. | sabem | bisa // berbicara |  | sabem // falar
-Você conhece a minha irmã? | Kamu kenal kakak saya? | conhece | kenal // kakak saya |  | conhece // a minha irmã
 Não pode fumar no hospital. | Tidak boleh merokok di rumah sakit. | pode | boleh // merokok |  | pode // fumar
-Você consegue ver o navio? | Kamu bisa melihat kapalnya? | consegue | bisa // melihat |  | consegue // ver
 Eu posso ir com vocês amanhã. | Besok saya bisa pergi dengan kalian. | posso | bisa // pergi |  | posso // ir
+Posso abrir a janela? | Boleh saya membuka jendela? | Posso | Boleh // membuka |  | Posso // abrir
+Nós podemos começar agora. | Kita bisa mulai sekarang. | podemos | bisa // mulai |  | podemos // começar
+Você pode falar mais devagar? | Bisa kamu berbicara lebih pelan? | pode | Bisa // berbicara |  | pode // falar
+Eles não podem vir hoje. | Hari ini mereka tidak bisa datang. | podem | bisa // datang |  | podem // vir
+Posso levar este mapa? | Boleh saya membawa peta ini? | Posso | Boleh // membawa |  | Posso // levar
+Ela pode ficar até domingo. | Dia boleh tinggal sampai hari Minggu. | pode | boleh // tinggal |  | pode // ficar
+Vocês podem comer tudo. | Kalian boleh makan semuanya. | podem | boleh // makan |  | podem // comer
+Não posso sair agora. | Saya tidak bisa keluar sekarang. | posso | bisa // keluar |  | posso // sair
+Quem pode responder? | Siapa yang bisa menjawab? | pode | bisa // menjawab |  | pode // responder
 #22 [2warna]
 Nós temos que sair agora. | Kami harus berangkat sekarang. | temos que | harus // berangkat |  | temos que // sair
 Eu preciso comprar pão e leite. | Saya perlu membeli roti dan susu. | preciso | perlu // membeli |  | preciso // comprar
@@ -543,3 +543,115 @@ Este é o meu quinto livro. | Ini buku kelima saya. | quinto | kelima // buku | 
 O ano tem doze meses. | Setahun ada dua belas bulan. | doze | dua belas // bulan |  | doze // meses
 Preciso de seis ovos para o bolo. | Saya perlu enam telur untuk kue. | seis | enam // telur |  | seis // ovos
 Meu tio tem quarenta e um anos. | Umur paman saya empat puluh satu tahun. | quarenta e um | empat puluh satu // tahun |  | quarenta e um // anos
+#34 [2warna]
+Eu tenho vinte anos agora. | Sekarang umur saya dua puluh tahun. | tenho | - // umur |  | tenho // vinte anos
+Quantos anos tem a sua mãe? | Berapa umur ibumu? | tem | - // umur |  | tem // anos
+Meu avô tem oitenta anos. | Umur kakek saya delapan puluh tahun. | tem | - // Umur |  | tem // oitenta anos
+Nós temos dezoito anos. | Umur kami delapan belas tahun. | temos | - // Umur |  | temos // dezoito anos
+O bebê tem um ano. | Umur bayinya satu tahun. | tem | - // Umur |  | tem // um ano
+Eles têm quinze anos. | Umur mereka lima belas tahun. | têm | - // Umur |  | têm // quinze anos
+Você tem mais de vinte anos? | Apakah umurmu lebih dari dua puluh tahun? | tem | - // umurmu |  | tem // vinte anos
+Minha professora tem quarenta anos. | Umur guru saya empat puluh tahun. | tem | - // Umur |  | tem // quarenta anos
+Essa igreja tem duzentos anos. | Umur gereja itu dua ratus tahun. | tem | - // Umur |  | tem // duzentos anos
+O Pedro tem sete anos e lê bem. | Umur Pedro tujuh tahun dan dia pandai membaca. | tem | - // Umur |  | tem // sete anos
+Nosso gato tem três anos. | Umur kucing kami tiga tahun. | tem | - // Umur |  | tem // três anos
+Quantos anos têm as crianças? | Berapa umur anak-anak itu? | têm | - // umur |  | têm // anos
+Eu ainda não tenho dezesseis anos. | Umur saya belum enam belas tahun. | tenho | - // Umur |  | tenho // dezesseis anos
+Meu irmão mais novo tem doze anos. | Umur adik saya dua belas tahun. | tem | - // Umur |  | tem // doze anos
+A cidade tem cem anos. | Umur kota itu seratus tahun. | tem | - // Umur |  | tem // cem anos
+#35 [2warna]
+Tem leite na geladeira. | Ada susu di kulkas. | Tem | Ada // susu |  | Tem // leite
+Há um parque perto da escola. | Ada taman di dekat sekolah. | Há | Ada // taman |  | Há // um parque
+Não tem água no copo. | Tidak ada air di gelas. | tem | ada // air |  | tem // água
+Há muitas pessoas na praça. | Ada banyak orang di alun-alun. | Há | Ada // orang |  | Há // pessoas
+Quantos quartos tem o hotel? | Ada berapa kamar di hotel itu? | tem | Ada // kamar |  | tem // quartos
+Tem um gato na janela. | Ada kucing di jendela. | Tem | Ada // kucing |  | Tem // um gato
+Há um problema com a conta. | Ada masalah dengan tagihannya. | Há | Ada // masalah |  | Há // um problema
+Tem alguém na porta. | Ada seseorang di pintu. | Tem | Ada // seseorang |  | Tem // alguém
+Não há lugar no trem. | Tidak ada tempat di kereta. | há | ada // tempat |  | há // lugar
+Tem pão em casa? | Ada roti di rumah? | Tem | Ada // roti |  | Tem // pão
+Há muitas flores no jardim. | Ada banyak bunga di kebun. | Há | Ada // banyak bunga |  | Há // muitas flores
+Tem uma farmácia nesta rua? | Ada apotek di jalan ini? | Tem | Ada // apotek |  | Tem // uma farmácia
+Aqui tem muito barulho. | Di sini ada banyak kebisingan. | tem | ada // banyak kebisingan |  | tem // muito barulho
+Há uma festa no sábado. | Ada pesta hari Sabtu. | Há | Ada // pesta |  | Há // uma festa
+Não tem açúcar no café. | Tidak ada gula di kopinya. | tem | ada // gula |  | tem // açúcar
+#36 [2warna]
+Eu fiquei doente ontem. | Kemarin saya jatuh sakit. | fiquei | jatuh // sakit |  | fiquei // doente
+Meu pai ficou bravo comigo. | Ayah saya menjadi marah kepada saya. | ficou | menjadi // marah |  | ficou // bravo
+Eles ficaram cansados depois do jogo. | Mereka menjadi lelah setelah pertandingan. | ficaram | menjadi // lelah |  | ficaram // cansados
+O café ficou frio. | Kopinya menjadi dingin. | ficou | menjadi // dingin |  | ficou // frio
+Minha irmã ficou nervosa antes da prova. | Kakak saya menjadi gugup sebelum ujian. | ficou | menjadi // gugup |  | ficou // nervosa
+Minha mãe ficou preocupada. | Ibu saya menjadi cemas. | ficou | menjadi // cemas |  | ficou // preocupada
+A sala ficou limpa. | Ruangannya menjadi bersih. | ficou | menjadi // bersih |  | ficou // limpa
+Nós ficamos contentes com o presente. | Kami menjadi senang dengan hadiahnya. | ficamos | menjadi // senang |  | ficamos // contentes
+O cabelo dela ficou curto. | Rambutnya menjadi pendek. | ficou | menjadi // pendek |  | ficou // curto
+Ele fica vermelho quando corre. | Dia menjadi merah kalau berlari. | fica | menjadi // merah |  | fica // vermelho
+As crianças ficaram quietas. | Anak-anak menjadi tenang. | ficaram | menjadi // tenang |  | ficaram // quietas
+A comida ficou ótima. | Makanannya jadi enak sekali. | ficou | jadi // enak sekali |  | ficou // ótima
+Eu fico nervoso no avião. | Saya menjadi gugup di pesawat. | fico | menjadi // gugup |  | fico // nervoso
+A rua ficou cheia de gente. | Jalanan menjadi penuh orang. | ficou | menjadi // penuh |  | ficou // cheia
+Meus sapatos ficaram sujos. | Sepatu saya menjadi kotor. | ficaram | menjadi // kotor |  | ficaram // sujos
+#37 [2warna]
+Nós ficamos em casa no domingo. | Hari Minggu kami tinggal di rumah. | ficamos | tinggal // di rumah |  | ficamos // em casa
+Você fica aqui ou vai embora? | Kamu tinggal di sini atau pergi? | fica | tinggal // di sini |  | fica // aqui
+Nós ficamos três dias no hotel. | Kami tinggal di hotel tiga hari. | ficamos | tinggal // di hotel |  | ficamos // no hotel
+Eu quero ficar na praia o dia todo. | Saya mau tinggal di pantai seharian. | ficar | tinggal // di pantai |  | ficar // na praia
+O cachorro fica no jardim. | Anjingnya tinggal di kebun. | fica | tinggal // di kebun |  | fica // no jardim
+Elas ficaram na escola até as cinco. | Mereka tinggal di sekolah sampai pukul lima. | ficaram | tinggal // di sekolah |  | ficaram // na escola
+Vamos ficar na casa da minha tia. | Kami akan menginap di rumah bibi saya. | ficar | menginap // di rumah |  | ficar // na casa
+Meu pai ficou no hospital uma semana. | Ayah saya tinggal di rumah sakit seminggu. | ficou | tinggal // di rumah sakit |  | ficou // no hospital
+Você pode ficar no meu quarto. | Kamu bisa menginap di kamar saya. | ficar | menginap // di kamar saya |  | ficar // no meu quarto
+Hoje à noite nós ficamos em casa. | Malam ini kami tinggal di rumah. | ficamos | tinggal // di rumah |  | ficamos // em casa
+Quanto tempo você fica no Rio? | Berapa lama kamu tinggal di Rio? | fica | tinggal // di Rio |  | fica // no Rio
+As malas ficam no carro. | Kopernya tetap di mobil. | ficam | tetap // di mobil |  | ficam // no carro
+Eles ficaram em Lisboa três semanas. | Mereka tinggal di Lisbon tiga minggu. | ficaram | tinggal // di Lisbon |  | ficaram // em Lisboa
+Fique aqui comigo, por favor. | Tinggallah di sini bersama saya. | Fique | Tinggallah // di sini |  | Fique // aqui
+Minha tia ficou na cozinha a manhã toda. | Bibi saya tetap di dapur sepanjang pagi. | ficou | tetap // di dapur |  | ficou // na cozinha
+#38 [2warna]
+Nós não conseguimos dormir ontem. | Kemarin kami tidak bisa tidur. | conseguimos | bisa // tidur |  | conseguimos // dormir
+Eu não consigo ouvir você. | Saya tidak bisa mendengarmu. | consigo | bisa // mendengarmu |  | consigo // ouvir
+Você consegue ver o navio? | Kamu bisa melihat kapalnya? | consegue | bisa // melihat |  | consegue // ver
+Ela não consegue acordar cedo. | Dia tidak sanggup bangun pagi. | consegue | sanggup // bangun |  | consegue // acordar
+Nós conseguimos comprar os ingressos. | Kami berhasil membeli tiketnya. | conseguimos | berhasil // membeli |  | conseguimos // comprar
+Não consigo achar minhas chaves. | Saya tidak berhasil menemukan kunci saya. | consigo | berhasil // menemukan |  | consigo // achar
+Ele conseguiu pegar o último ônibus. | Dia berhasil mengejar bus terakhir. | conseguiu | berhasil // mengejar |  | conseguiu // pegar
+As crianças não conseguem ficar quietas. | Anak-anak tidak sanggup diam. | conseguem | sanggup // diam |  | conseguem // ficar
+Eu não consegui entender a aula. | Saya tidak berhasil memahami pelajarannya. | consegui | berhasil // memahami |  | consegui // entender
+Você conseguiu falar com o médico? | Kamu berhasil berbicara dengan dokter? | conseguiu | berhasil // berbicara |  | conseguiu // falar
+Minha avó não consegue ler sem óculos. | Nenek saya tidak bisa membaca tanpa kacamata. | consegue | bisa // membaca |  | consegue // ler
+Eles conseguiram ganhar o jogo. | Mereka berhasil memenangkan pertandingan. | conseguiram | berhasil // memenangkan |  | conseguiram // ganhar
+Não consigo comer tudo isso. | Saya tidak sanggup makan semua itu. | consigo | sanggup // makan |  | consigo // comer
+Nós não conseguimos ouvir a música. | Kami tidak bisa mendengar musiknya. | conseguimos | bisa // mendengar |  | conseguimos // ouvir
+Ela conseguiu abrir a garrafa. | Dia berhasil membuka botolnya. | conseguiu | berhasil // membuka |  | conseguiu // abrir
+#39 [2warna]
+Eu sei nadar muito bem. | Saya bisa berenang dengan sangat baik. | sei | bisa // berenang |  | sei // nadar
+Ela sabe dirigir bem. | Dia bisa menyetir dengan baik. | sabe | bisa // menyetir |  | sabe // dirigir
+Meu filho já sabe ler. | Putra saya sudah bisa membaca. | sabe | bisa // membaca |  | sabe // ler
+Eles sabem falar três línguas. | Mereka bisa berbicara tiga bahasa. | sabem | bisa // berbicara |  | sabem // falar
+Nós não sabemos jogar xadrez. | Kami tidak bisa bermain catur. | sabemos | bisa // bermain |  | sabemos // jogar
+Vocês sabem andar de bicicleta? | Kalian bisa naik sepeda? | sabem | bisa // naik |  | sabem // andar
+Meu avô não sabe usar o computador. | Kakek saya tidak bisa memakai komputer. | sabe | bisa // memakai |  | sabe // usar
+Eu sei fazer bolo de chocolate. | Saya bisa membuat kue cokelat. | sei | bisa // membuat |  | sei // fazer
+Ela sabe cantar em japonês. | Dia bisa bernyanyi dalam bahasa Jepang. | sabe | bisa // bernyanyi |  | sabe // cantar
+Você sabe escrever em árabe? | Kamu bisa menulis dalam bahasa Arab? | sabe | bisa // menulis |  | sabe // escrever
+As meninas sabem desenhar muito bem. | Anak-anak perempuan itu bisa menggambar dengan sangat baik. | sabem | bisa // menggambar |  | sabem // desenhar
+Eu ainda não sei dirigir. | Saya belum bisa menyetir. | sei | bisa // menyetir |  | sei // dirigir
+O Paulo sabe consertar carros. | Paulo bisa memperbaiki mobil. | sabe | bisa // memperbaiki |  | sabe // consertar
+Quem sabe falar alemão aqui? | Siapa yang bisa berbicara bahasa Jerman di sini? | sabe | bisa // berbicara |  | sabe // falar
+Eu sei montar a cavalo. | Saya bisa menunggang kuda. | sei | bisa // menunggang |  | sei // montar
+#40 [2warna]
+Eu conheço um bom restaurante. | Saya tahu restoran bagus. | conheço | tahu // restoran bagus |  | conheço // um bom restaurante
+Você conhece a minha irmã? | Kamu kenal kakak saya? | conhece | kenal // kakak saya |  | conhece // a minha irmã
+Ela conhece muita gente aqui. | Dia kenal banyak orang di sini. | conhece | kenal // banyak orang |  | conhece // muita gente
+Eu não conheço esta cidade. | Saya tidak mengenal kota ini. | conheço | mengenal // kota ini |  | conheço // esta cidade
+Vocês conhecem o novo professor? | Kalian kenal guru baru itu? | conhecem | kenal // guru baru itu |  | conhecem // o novo professor
+Meus pais conhecem a sua família. | Orang tua saya kenal keluargamu. | conhecem | kenal // keluargamu |  | conhecem // a sua família
+Você conhece um hotel barato? | Kamu tahu hotel murah? | conhece | tahu // hotel murah |  | conhece // um hotel barato
+Eu conheci meu marido na escola. | Saya mengenal suami saya di sekolah. | conheci | mengenal // suami saya |  | conheci // meu marido
+Ele conhece bem a história do Brasil. | Dia mengenal baik sejarah Brasil. | conhece | mengenal // sejarah |  | conhece // a história
+Nós conhecemos uma praia linda. | Kami tahu pantai yang indah. | conhecemos | tahu // pantai |  | conhecemos // uma praia
+Você já conhece o Museu do Amanhã? | Kamu sudah pernah ke Museu do Amanhã? | conhece | pernah ke // Museu do Amanhã |  | conhece // o Museu do Amanhã
+Eu quero conhecer o Japão. | Saya ingin mengenal Jepang. | conhecer | mengenal // Jepang |  | conhecer // o Japão
+Eles não conhecem essa música. | Mereka tidak tahu lagu itu. | conhecem | tahu // lagu itu |  | conhecem // essa música
+Quem conhece este homem? | Siapa yang kenal laki-laki ini? | conhece | kenal // laki-laki ini |  | conhece // este homem
+Minha irmã conhece o dono do bar. | Kakak saya kenal pemilik bar itu. | conhece | kenal // pemilik |  | conhece // o dono

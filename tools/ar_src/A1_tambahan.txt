@@ -4,7 +4,7 @@ N:barat|غَرْب|تَغْرُبُ الشَّمْسُ فِي الغَرْبِ.|
 A:manis|حُلْو|هَذَا الشَّايُ حُلْوٌ.|Teh ini manis.||ḥulw|hādhā ash-shāyu ḥulw.
 N:hobi|هِوَايَة|هِوَايَتِي القِرَاءَةُ.|Hobi saya membaca.||hiwāya|hiwāyatī al-qirāʾa.
 N:kartu pos|بِطَاقَةٌ بَرِيدِيَّةٌ|أَكْتُبُ بِطَاقَةً بَرِيدِيَّةً.|Saya menulis kartu pos.||biṭāqatun barīdiyya|aktubu biṭāqatan barīdiyya.
-O:lagi|مَرَّةً أُخْرَى|قُلْ مَرَّةً أُخْرَى، مِنْ فَضْلِكَ.|Tolong ulangi sekali lagi.||marratan ukhrā|qul marratan ukhrā, min faḍlik.
+O:lagi|مَرَّةً أُخْرَى|قُلْ مَرَّةً أُخْرَى، مِنْ فَضْلِكَ.|Tolong ulangi sekali lagi.|Untuk «baru»: جَدِيد.|marratan ukhrā|qul marratan ukhrā, min faḍlik.
 O:biasanya|عَادَةً|عَادَةً أَسْتَيْقِظُ فِي السَّاعَةِ السَّادِسَةِ.|Biasanya saya bangun pukul enam.||ʿāda|ʿādatan astayqiẓu fī as-sāʿati as-sādisa.
 O:nanti|لَاحِقًا|سَآتِي لَاحِقًا.|Saya datang nanti.||lāḥiqan|saʾātī lāḥiqan.
 O:silakan|تَفَضَّلْ|تَفَضَّلْ، اُدْخُلْ.|Silakan masuk.||tafaḍḍal|tafaḍḍal, udkhul.
@@ -21,13 +21,13 @@ N:huruf|حَرْف|فِي هَذِهِ الكَلِمَةِ خَمْسَةُ ح�
 N:teks|نَصّ|اِقْرَأْ هَذَا النَّصَّ.|Bacalah teks ini.||naṣṣ|iqraʾ hādhā an-naṣṣ.
 N:papan tulis|سَبُّورَة|يَكْتُبُ المُعَلِّمُ عَلَى السَّبُّورَةِ.|Guru menulis di papan tulis.||sabbūra|yaktubu al-muʿallimu ʿalā as-sabbūra.
 N:rekan kerja|زَمِيلُ العَمَلِ|هُوَ زَمِيلِي فِي العَمَلِ.|Dia rekan kerja saya.||zamīlu al-ʿamal|huwa zamīlī fī al-ʿamal.
-N:teater|مَسْرَح|نَذْهَبُ إِلَى المَسْرَحِ.|Kami pergi ke teater.||masraḥ|nadhhabu ilā al-masraḥ.
+N:teater|مَسْرَح|نَذْهَبُ إِلَى المَسْرَحِ.|Kami pergi ke teater.|Untuk «drama»: مَسْرَحِيَّة.|masraḥ|nadhhabu ilā al-masraḥ.
 N:kebun binatang|حَدِيقَةُ الحَيَوَانِ|الأَطْفَالُ فِي حَدِيقَةِ الحَيَوَانِ.|Anak-anak ada di kebun binatang.||ḥadīqatu al-ḥayawān|al-aṭfālu fī ḥadīqati al-ḥayawān.
 O:lusa|بَعْدَ غَدٍ|بَعْدَ غَدٍ يَوْمُ الأَحَدِ.|Lusa hari Minggu.||baʿda ghad|baʿda ghadin yawmu al-aḥad.
 N:bangunan|مَبْنًى|هَذَا المَبْنَى عَالٍ جِدًّا.|Bangunan ini sangat tinggi.||mabnan|hādhā al-mabnā ʿālin jiddan.
 N:pesan|رِسَالَةٌ قَصِيرَةٌ|أَكْتُبُ رِسَالَةً قَصِيرَةً.|Saya menulis pesan.||risālatun qaṣīra|aktubu risālatan qaṣīra.
 N:informasi|مَعْلُومَة|هَذِهِ المَعْلُومَةُ مُهِمَّةٌ.|Informasi ini penting.||maʿlūma|hādhihi al-maʿlūmatu muhimma.
-N:formulir|اِسْتِمَارَة|اِمْلَأْ هَذِهِ الاِسْتِمَارَةَ.|Isilah formulir ini.||istimāra|imlaʾ hādhihi al-istimāra.
+N:formulir|اِسْتِمَارَة|أَيْنَ الاِسْتِمَارَةُ؟|Di mana formulirnya?||istimāra|ayna al-istimāra?
 O:paling|الأَكْثَرُ|هُوَ الأَكْثَرُ طُولًا فِي الصَّفِّ.|Dia anak paling tinggi di kelas.||al-akthar|huwa al-aktharu ṭūlan fī aṣ-ṣaff.
 N:latihan|تَمْرِين|هَذَا التَّمْرِينُ سَهْلٌ.|Latihan ini mudah.||tamrīn|hādhā at-tamrīnu sahl.
 N:contoh|مِثَال|اُكْتُبْ مِثَالًا.|Tulislah satu contoh.||mithāl|uktub mithālan.
@@ -60,7 +60,7 @@ N:toko buku|مَكْتَبَةٌ لِبَيْعِ الكُتُبِ|المَكْ�
 N:ruang kelas|غُرْفَةُ الصَّفِّ|غُرْفَةُ الصَّفِّ كَبِيرَةٌ.|Ruang kelas ini besar.||ghurfatu aṣ-ṣaff|ghurfatu aṣ-ṣaffi kabīra.
 N:balkon|شُرْفَة|فِي الشَّقَّةِ شُرْفَةٌ.|Apartemen ini punya balkon.||shurfa|fī ash-shaqqati shurfa.
 N:pizza|بِيتْزَا|نَأْكُلُ البِيتْزَا.|Kami makan pizza.||bītzā|naʾkulu al-bītzā.
-A:lama|قَدِيم|ذَلِكَ البَيْتُ قَدِيمٌ.|Rumah itu sudah lama.||qadīm|dhālika al-baytu qadīm.
+A:lama|قَدِيم|ذَلِكَ البَيْتُ قَدِيمٌ.|Rumah itu sudah lama.|Lama atau kuno untuk benda. Orang tua: كَبِيرٌ فِي السِّنِّ.|qadīm|dhālika al-baytu qadīm.
 N:minggu lalu|الأُسْبُوعُ المَاضِي|أَمْطَرَتِ السَّمَاءُ الأُسْبُوعَ المَاضِيَ.|Minggu lalu hujan.||al-usbūʿu al-māḍī|amṭarati as-samāʾu al-usbūʿa al-māḍiy.
 O:malam ini|اللَّيْلَةَ|أَنَا فِي البَيْتِ اللَّيْلَةَ.|Malam ini saya di rumah.||al-layla|anā fī al-bayti al-layla.
 N:tempat parkir|مَوْقِفُ السَّيَّارَاتِ|أَيْنَ مَوْقِفُ السَّيَّارَاتِ؟|Di mana tempat parkir?||mawqifu as-sayyārāt|ayna mawqifu as-sayyārāt?

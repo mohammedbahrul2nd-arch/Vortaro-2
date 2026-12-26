@@ -87,10 +87,11 @@
 اِجْلِسْ هُنَا، مِنْ فَضْلِكَ.~Duduk di sini, tolong.
 اِفْتَحِي البَابَ.~Buka pintunya. (kepada perempuan)
 لَا تَذْهَبْ!~Jangan pergi!
-= أُرِيدُ، يُمْكِنُ، يَجِبُ + أَنْ|fn.desire|Ingin, bisa, harus diikuti أَنْ + bentuk kini manṣūb (akhir -a).|أُرِيدُ / يُمْكِنُنِي / يَجِبُ + أَنْ + V|Dengan nomina langsung: أُرِيدُ قَهْوَةً.|ingin=أُرِيدُ أَنْ أَذْهَبَ; bisa=يُمْكِنُنِي أَنْ أَذْهَبَ; harus=يَجِبُ أَنْ أَذْهَبَ
+= أُرِيدُ (أَنْ): ingin, mau|fn.desire|Menyatakan keinginan. Sebelum verba memakai أَنْ + bentuk kini berakhir -a.|أُرِيدُ + أَنْ + V · أُرِيدُ + N|Dengan nomina langsung, tanpa أَنْ: أُرِيدُ قَهْوَةً.|saya=أُرِيدُ; kamu=تُرِيدُ; dia=يُرِيدُ; kami=نُرِيدُ
 أُرِيدُ أَنْ أَشْرَبَ المَاءَ.~Saya ingin minum air.
-يَجِبُ أَنْ أَعْمَلَ اليَوْمَ.~Hari ini saya harus bekerja.
 أُرِيدُ قَهْوَةً، مِنْ فَضْلِكَ.~Saya mau kopi, tolong.
+تُرِيدُ أَنْ تُسَافِرَ مَعَنَا.~Dia ingin bepergian bersama kami.
+! kunci=أُرِيدُ، يُمْكِنُ، يَجِبُ + أَنْ
 # 5. Pertanyaan & Negasi
 = هَلْ dan أَ: apakah|fn.question|Pertanyaan ya/tidak ditaruh di awal tanpa mengubah urutan.|هَلْ + kalimat؟ · أَ + kalimat؟|Jawab: نَعَمْ (ya) / لَا (tidak).|umum=هَلْ أَنْتَ طَالِبٌ؟; pendek=أَأَنْتَ طَالِبٌ؟
 هَلْ تَتَكَلَّمُ العَرَبِيَّةَ؟~Apakah kamu berbahasa Arab?
@@ -129,10 +130,25 @@
 أُحِبُّ الشَّايَ وَالقَهْوَةَ.~Saya suka teh dan kopi.
 البَيْتُ صَغِيرٌ لَكِنْ جَمِيلٌ.~Rumahnya kecil tetapi indah.
 لَمْ أَذْهَبْ لِأَنِّي مَرِيضٌ.~Saya tidak pergi karena sakit.
-= Lebih dan paling: أَكْبَرُ مِنْ، الأَكْبَرُ|fn.compare|Pola أَفْعَلُ + مِنْ = lebih … daripada; أَفْعَلُ + nomina tunggal genitif = paling.|أَفْعَلُ + مِنْ + N · أَفْعَلُ + N|Bentuk أَفْعَلُ + مِنْ tidak berubah menurut gender.|lebih=أَكْبَرُ مِنْ; paling=أَكْبَرُ مَدِينَةٍ; lainnya=أَصْغَر، أَجْمَل، أَحْسَن
+= أَكْبَرُ مِنْ: lebih … daripada|fn.compare.comparative|Membandingkan dua hal. Polanya أَفْعَلُ diikuti مِنْ.|N1 + أَفْعَلُ + مِنْ + N2|Bentuknya tidak berubah menurut gender: البِنْتُ أَكْبَرُ مِنَ الوَلَدِ.|besar=أَكْبَرُ; kecil=أَصْغَرُ; cepat=أَسْرَعُ; baik=أَحْسَنُ
 أَخِي أَكْبَرُ مِنِّي.~Kakak saya lebih tua dari saya.
-هَذَا أَجْمَلُ بَيْتٍ.~Ini rumah yang paling indah.
 القِطَارُ أَسْرَعُ مِنَ الحَافِلَةِ.~Kereta lebih cepat daripada bus.
+هَذَا الدَّرْسُ أَسْهَلُ مِنَ الأَوَّلِ.~Pelajaran ini lebih mudah daripada yang pertama.
+! kunci=Lebih dan paling: أَكْبَرُ مِنْ، الأَكْبَرُ
+# 4. Kalimat & Kata Kerja
+= يَجِبُ أَنْ: harus|fn.oblig.must|Keharusan. يَجِبُ tidak berubah; pelakunya terlihat dari verba sesudahnya.|يَجِبُ (عَلَى + orang) + أَنْ + V|Salah: *أَجِبُ أَنْ*. Benar: يَجِبُ أَنْ أَذْهَبَ.|saya=يَجِبُ أَنْ أَذْهَبَ; kamu=يَجِبُ أَنْ تَذْهَبَ; kami=يَجِبُ أَنْ نَذْهَبَ
+يَجِبُ أَنْ أَعْمَلَ اليَوْمَ.~Hari ini saya harus bekerja.
+يَجِبُ أَنْ تَشْرَبَ الدَّوَاءَ.~Kamu harus minum obat.
+يَجِبُ أَنْ نَصِلَ مُبَكِّرًا.~Kami harus tiba lebih awal.
+= يُمْكِنُ أَنْ: bisa, boleh|fn.ability|Kemampuan, izin, atau permintaan yang sopan. Orangnya menempel di يُمْكِنُ.|يُمْكِنُ + ـنِي / ـكَ / ـهُ … + أَنْ + V|يُمْكِنُ sendiri tidak berubah; yang berubah hanya akhiran orangnya.|saya=يُمْكِنُنِي; kamu=يُمْكِنُكَ; dia=يُمْكِنُهُ / يُمْكِنُهَا; kami=يُمْكِنُنَا
+هَلْ يُمْكِنُنِي أَنْ أَدْخُلَ؟~Bisakah saya masuk?
+يُمْكِنُكَ أَنْ تَجْلِسَ هُنَا.~Kamu bisa duduk di sini.
+يُمْكِنُهَا أَنْ تَسْبَحَ.~Dia bisa berenang.
+# 6. Preposisi, Angka & Penghubung
+= أَكْبَرُ + N: paling, ter-|fn.compare.superlative|Yang paling di antara semuanya. أَفْعَلُ langsung diikuti nomina tunggal berakhiran -in, tanpa مِنْ.|أَفْعَلُ + N tunggal tak tentu (ـٍ)|Untuk perempuan tetap أَفْعَلُ: أَذْكَى طَالِبَةٍ.|terbesar=أَكْبَرُ مَدِينَةٍ; terbaik=أَحْسَنُ لَاعِبٍ; terpanjang=أَطْوَلُ شَارِعٍ
+هَذَا أَجْمَلُ بَيْتٍ.~Ini rumah yang paling indah.
+النِّيلُ أَطْوَلُ نَهْرٍ.~Nil adalah sungai terpanjang.
+هُوَ أَصْغَرُ وَلَدٍ فِي الأُسْرَةِ.~Dia anak terkecil dalam keluarga.
 @ A2
 # 6. Nomina, Sifat & Kasus
 = Jamak benda = feminin tunggal: الكُتُبُ جَدِيدَةٌ|fn.adjective|Jamak yang bukan manusia diperlakukan sebagai feminin tunggal: sifat, kata tunjuk, dan verbanya.|jamak benda + sifat ـَة / هَذِهِ / verba feminin|Manusia tetap jamak: طُلَّابٌ جُدُدٌ. Salah: الكُتُبُ جُدُدٌ.|sifat=كُتُبٌ جَدِيدَةٌ; tunjuk=هَذِهِ الكُتُبُ; verba=وَصَلَتِ الكُتُبُ
@@ -225,10 +241,11 @@
 أَكَلْتُ ثُمَّ نِمْتُ.~Saya makan kemudian tidur.
 اِذْهَبْ إِلَى اليَمِينِ ثُمَّ اِنْعَطِفْ.~Pergilah ke kanan kemudian belok.
 أَدْرُسُ ثُمَّ أَلْعَبُ.~Saya belajar kemudian bermain.
-= قَبْلَ أَنْ، بَعْدَ أَنْ: sebelum, sesudah|fn.time|Dengan nomina langsung; dengan verba memakai أَنْ (atau مَا).|قَبْلَ أَنْ + المضارع ـَ · بَعْدَ أَنْ + الماضي|Untuk yang belum terjadi: بَعْدَ أَنْ + المضارع ـَ. Dengan nomina: قَبْلَ النَّوْمِ.|sebelum=قَبْلَ أَنْ أَنَامَ، قَبْلَ النَّوْمِ; sesudah=بَعْدَ أَنْ أَكَلْتُ، بَعْدَ الأَكْلِ
+= قَبْلَ (أَنْ): sebelum|fn.time.before|Yang terjadi lebih dulu ada di klausa utama. Nomina langsung; verba memakai أَنْ.|قَبْلَ + N genitif · قَبْلَ أَنْ + المضارع ـَ|Sesudah قَبْلَ أَنْ selalu bentuk kini, juga untuk cerita lampau.|nomina=قَبْلَ النَّوْمِ; verba=قَبْلَ أَنْ أَنَامَ
 أَقْرَأُ قَبْلَ أَنْ أَنَامَ.~Saya membaca sebelum tidur.
-نَلْعَبُ بَعْدَ المَدْرَسَةِ.~Kami bermain sesudah sekolah.
-خَرَجْتُ بَعْدَ أَنْ أَكَلْتُ.~Saya keluar sesudah makan.
+أَغْسِلُ وَجْهِي قَبْلَ الفَطُورِ.~Saya mencuci muka sebelum sarapan.
+سَلِّمْ عَلَى جَدِّكَ قَبْلَ أَنْ تَذْهَبَ.~Beri salam kepada kakekmu sebelum pergi.
+! kunci=قَبْلَ أَنْ، بَعْدَ أَنْ: sebelum, sesudah
 = مُنْذُ: sejak|fn.time|Titik mulai atau lamanya waktu sampai sekarang.|مُنْذُ + waktu (genitif)|Bila masih berlangsung, verbanya berbentuk kini: أَسْكُنُ هُنَا مُنْذُ سَنَةٍ.|lamanya=مُنْذُ سَنَةٍ; titik mulai=مُنْذُ أَمْسِ، مُنْذُ الصَّبَاحِ
 أَسْكُنُ هُنَا مُنْذُ سَنَةٍ.~Saya tinggal di sini sejak setahun lalu.
 هُوَ مَرِيضٌ مُنْذُ أَمْسِ.~Dia sakit sejak kemarin.
@@ -237,10 +254,11 @@
 أَنَا مَرِيضٌ، لِذَلِكَ لَنْ أَعْمَلَ.~Saya sakit, karena itu tidak akan bekerja.
 الجَوُّ بَارِدٌ، لِذَلِكَ لَبِسْتُ المِعْطَفَ.~Cuacanya dingin, karena itu saya memakai mantel.
 نَسِيتُ المِفْتَاحَ، لِذَلِكَ رَجَعْتُ.~Saya lupa kunci, karena itu kembali.
-= إِلَّا: kecuali, hanya|fn.exclusion|Mengecualikan. Dalam kalimat negatif berarti «hanya».|كُلّ … إِلَّا + N · لَا / لَمْ / لَيْسَ … إِلَّا|Dengan jam: الثَّالِثَةُ إِلَّا رُبْعًا = pukul tiga kurang seperempat.|kecuali=كُلَّ يَوْمٍ إِلَّا الجُمُعَةَ; hanya=لَيْسَ عِنْدِي إِلَّا; kurang=إِلَّا رُبْعًا
+= إِلَّا: kecuali|fn.exclusion.except|Mengeluarkan satu hal dari suatu kelompok. Kalimatnya positif.|كُلّ / جَمِيع … + إِلَّا + N (-a)|Sesudah kalimat positif, nominanya berakhiran -a: إِلَّا الجُمُعَةَ.|hari=كُلَّ يَوْمٍ إِلَّا الجُمُعَةَ; orang=الجَمِيعُ إِلَّا أَحْمَدَ
 أَعْمَلُ كُلَّ يَوْمٍ إِلَّا الجُمُعَةَ.~Saya bekerja setiap hari kecuali Jumat.
 حَضَرَ الطُّلَّابُ إِلَّا أَحْمَدَ.~Para siswa hadir kecuali Ahmad.
-السَّاعَةُ الثَّالِثَةُ إِلَّا رُبْعًا.~Pukul tiga kurang seperempat.
+فَهِمْتُ الدَّرْسَ إِلَّا كَلِمَةً.~Saya mengerti pelajarannya kecuali satu kata.
+! kunci=إِلَّا: kecuali, hanya
 = أَمَّا … فَـ: sedangkan|fn.contrast|Mempertentangkan topik kedua dengan yang pertama.|أَمَّا + topik + فَـ + keterangan|فَـ wajib dan menempel pada kata sesudahnya.|pola=أَمَّا أَنَا فَأُحِبُّ; topik benda=أَمَّا البَيْتُ فَهُوَ
 أَخِي طَوِيلٌ، أَمَّا أَنَا فَقَصِيرٌ.~Kakak saya tinggi, sedangkan saya pendek.
 هُوَ يُحِبُّ الشَّايَ، أَمَّا هِيَ فَتُحِبُّ القَهْوَةَ.~Dia (lk) suka teh, sedangkan dia (pr) suka kopi.
@@ -270,3 +288,16 @@
 كَمْ كِتَابًا عِنْدَكَ؟~Kamu punya berapa buku?
 كَمْ أَخًا لَكَ؟~Kamu punya berapa saudara laki-laki?
 بِكَمْ هَذَا القَمِيصُ؟~Berapa harga kemeja ini?
+# 8. Menyambung Kalimat
+= بَعْدَ (أَنْ): sesudah|fn.time.sequence|Yang terjadi lebih dulu ada sesudah بَعْدَ. Nomina langsung; verba memakai أَنْ.|بَعْدَ + N genitif · بَعْدَ أَنْ + الماضي|Untuk yang belum terjadi: بَعْدَ أَنْ + المضارع ـَ.|nomina=بَعْدَ الأَكْلِ; lampau=بَعْدَ أَنْ أَكَلْتُ; nanti=بَعْدَ أَنْ أُنْهِيَ
+نَلْعَبُ بَعْدَ المَدْرَسَةِ.~Kami bermain sesudah sekolah.
+خَرَجْتُ بَعْدَ أَنْ أَكَلْتُ.~Saya keluar sesudah makan.
+سَنَأْكُلُ بَعْدَ الدَّرْسِ.~Kami akan makan sesudah pelajaran.
+= لَا … إِلَّا: hanya|fn.quantity.only|Kalimat negatif + إِلَّا berarti «hanya».|لَا / لَمْ / لَيْسَ … + إِلَّا + N|Artinya positif walau ada kata «tidak»: لَا أَشْرَبُ إِلَّا المَاءَ = saya hanya minum air.|kini=لَا … إِلَّا; lampau=لَمْ … إِلَّا; punya=لَيْسَ عِنْدِي إِلَّا
+لَا أَشْرَبُ إِلَّا الشَّايَ.~Saya hanya minum teh.
+لَيْسَ عِنْدِي إِلَّا أَخٌ وَاحِدٌ.~Saya hanya punya satu saudara laki-laki.
+لَمْ يَحْضُرْ إِلَّا سَامِي.~Hanya Sami yang hadir.
+= الثَّالِثَةُ إِلَّا رُبْعًا: jam kurang|fn.time.clock|Menyebut jam yang belum genap: jam berikutnya dikurangi menitnya.|السَّاعَةُ + jam + إِلَّا + رُبْعًا / ثُلْثًا / خَمْسَ دَقَائِقَ|Lewat memakai وَ: الثَّالِثَةُ وَالرُّبْعُ = tiga lewat seperempat.|seperempat=إِلَّا رُبْعًا; dua puluh menit=إِلَّا ثُلْثًا; lima menit=إِلَّا خَمْسَ دَقَائِقَ
+السَّاعَةُ الثَّالِثَةُ إِلَّا رُبْعًا.~Pukul tiga kurang seperempat.
+السَّاعَةُ الخَامِسَةُ إِلَّا ثُلْثًا.~Pukul lima kurang dua puluh menit.
+نَلْتَقِي السَّاعَةَ السَّادِسَةَ إِلَّا رُبْعًا.~Kita bertemu pukul enam kurang seperempat.

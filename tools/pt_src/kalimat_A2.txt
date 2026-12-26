@@ -382,23 +382,23 @@ Não compre {se} [é] muito caro.|Jangan membeli {kalau} [harganya] terlalu maha
 {Se} [tenho] tempo, leio um livro.|{Kalau} [ada] waktu, saya membaca buku.
 #20
 *{Quando} [chego] em casa, tomo banho.|{Ketika} [tiba] di rumah, saya mandi.
-*Ela cozinha {enquanto} eu [limpo].|Dia memasak {sementara} saya [bersih-bersih].
-*{Enquanto} [esperava], li o jornal.|{Sementara} [menunggu], saya membaca koran.
+*{Quando} [tenho] tempo, leio.|{Ketika} [punya] waktu, saya membaca.
+*Eu estava em casa {quando} ela [chegou].|Saya di rumah {ketika} dia [tiba].
 {Quando} [era] criança, tinha medo do escuro.|{Ketika} [masih] kecil, saya takut gelap.
-Não fale {enquanto} [come].|Jangan berbicara {sambil} [makan].
 Me avise {quando} o ônibus [chegar].|Beri tahu saya {ketika} busnya [tiba].
-{Enquanto} o bebê [dorme], eu trabalho.|{Sementara} bayi [tidur], saya bekerja.
 Fiquei feliz {quando} você [ligou].|Saya senang {ketika} kamu [menelepon].
-Ouço música {enquanto} [corro].|Saya mendengarkan musik {sambil} [berlari].
 {Quando} [viajo], tiro muitas fotos.|{Ketika} [bepergian], saya banyak memotret.
-Eles conversavam {enquanto} nós [jogávamos].|Mereka mengobrol {sementara} kami [bermain].
 Choveu {quando} [saímos] do teatro.|Hujan turun {ketika} kami [keluar] dari teater.
-{Enquanto} [estudo], bebo chá.|{Sambil} [belajar], saya minum teh.
 {Quando} [terminou] o jogo, fomos embora.|{Ketika} pertandingan [selesai], kami pergi.
-Minha mãe canta {enquanto} [cozinha].|Ibu bernyanyi {sambil} [memasak].
 {Quando} ele [entrou], todos riram.|{Ketika} dia [masuk], semua tertawa.
-{Enquanto} [morava] em Lisboa, aprendi a cozinhar.|{Selama} [tinggal] di Lisbon, saya belajar memasak.
 Eu acordo {quando} o sol [nasce].|Saya bangun {ketika} matahari [terbit].
+{Quando} [ouvi] o barulho, acordei.|{Ketika} [mendengar] suara itu, saya bangun.
+Ele aprendeu a ler {quando} [tinha] quatro anos.|Dia belajar membaca {ketika} [berumur] empat tahun.
+{Quando} [chove], ficamos em casa.|{Ketika} [hujan], kami di rumah saja.
+A luz acabou {quando} nós [jantávamos].|Listrik padam {ketika} kami [makan malam].
+Sorria {quando} [tirar] a foto.|Tersenyumlah {ketika} [difoto].
+{Quando} a aula [começa], todos ficam quietos.|{Ketika} pelajaran [mulai], semua diam.
+Ela sempre me abraça {quando} me [vê].|Dia selalu memeluk saya {ketika} [melihat] saya.
 #21
 *Estava doente, {por isso} não [fui].|Saya sakit, {jadi} tidak [pergi].
 *{Como} [chovia], ficamos em casa.|{Karena} [hujan], kami di rumah.
@@ -475,3 +475,22 @@ Nós já nos [conhecemos], {não é}?|Kita sudah saling [kenal], {bukan}?
 {Que} [cachorro] bonitinho!|[Anjingnya] lucu {sekali}!
 Hoje é [sexta], {né}?|Hari ini [Jumat], {kan}?
 {Que} [bom] ver você!|[Senang] {sekali} bertemu kamu!
+#25
+*Ela cozinha {enquanto} eu [limpo].|Dia memasak {sementara} saya [bersih-bersih].
+*{Enquanto} [esperava], li o jornal.|{Sementara} [menunggu], saya membaca koran.
+*{Enquanto} você [toma] banho, eu faço o café.|{Sementara} kamu [mandi], saya membuat kopi.
+Não fale {enquanto} [come].|Jangan berbicara {sambil} [makan].
+{Enquanto} o bebê [dorme], eu trabalho.|{Sementara} bayi [tidur], saya bekerja.
+Ouço música {enquanto} [corro].|Saya mendengarkan musik {sambil} [berlari].
+Eles conversavam {enquanto} nós [jogávamos].|Mereka mengobrol {sementara} kami [bermain].
+{Enquanto} [estudo], bebo chá.|{Sambil} [belajar], saya minum teh.
+Minha mãe canta {enquanto} [cozinha].|Ibu bernyanyi {sambil} [memasak].
+{Enquanto} [morava] em Lisboa, aprendi a cozinhar.|{Selama} [tinggal] di Lisbon, saya belajar memasak.
+Não use o celular {enquanto} [dirige].|Jangan memakai ponsel {sambil} [menyetir].
+{Enquanto} [chovia], jogamos cartas.|{Sementara} [hujan], kami bermain kartu.
+Ele assobia {enquanto} [trabalha].|Dia bersiul {sambil} [bekerja].
+{Enquanto} a sopa [cozinha], arrumo a mesa.|{Sementara} sup [dimasak], saya menata meja.
+Eu descansava {enquanto} eles [nadavam].|Saya beristirahat {sementara} mereka [berenang].
+Ela toma café {enquanto} [lê] as notícias.|Dia minum kopi {sambil} [membaca] berita.
+{Enquanto} [esperamos], vamos tomar um suco.|{Sambil} [menunggu], ayo kita minum jus.
+O cachorro late {enquanto} nós [dormimos].|Anjingnya menggonggong {sementara} kami [tidur].

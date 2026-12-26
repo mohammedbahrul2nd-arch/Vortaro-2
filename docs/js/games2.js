@@ -318,11 +318,11 @@ function gxView(g){if(typeof vgIs=='function'&&vgIs(g)&&!(gxQ&&gxQ.aq))return vg
  return h+`</div>`}
 /* P2: kumpulan kalimat Shadowing mahal dibangun; hitungannya diisi setelah daftar game tampil, satu bahasa per giliran */
 const gxCount=id=>{const q=gxQueue(id,gxItems(id));return`${q.L.length+Math.min(q.R.length,q.rL)} ulas · ${Math.min(q.N.length,q.nL)} baru`};
-const gxLazy=m=>m.id.startsWith('shd_')&&typeof requestAnimationFrame=='function'&&typeof SHPOOL!='undefined'&&!SHPOOL[m.lg];
+let gxFn=0;const gxLazy=m=>typeof requestAnimationFrame=='function'&&(m.id.startsWith('shd_')&&typeof SHPOOL!='undefined'&&!SHPOOL[m.lg]||typeof G5SIAP!='undefined'&&/^(tk|kk|pk|kj|gd|jm|sk|pl|ku|ra|fk|kl|ea|se|gk|nd|bc|kr)_/.test(m.id)&&!(m.id.startsWith('tk_')&&G4L.includes(m.lg))&&!G5SIAP.has(m.id));
 function gxFill(m,ix){requestAnimationFrame(()=>setTimeout(()=>{const el=document.querySelector(`[data-v="${m.id}"] em, .gxed.l-${m.lg} em`);if(!el)return;try{el.textContent=el.textContent.replace('menghitung…',gxCount(m.id))}catch(e){}},60+ix*30))}
-function gxHub(){const T=(m,ix,n)=>{let st='';
+function gxHub(){gxFn=0;const T=(m,ix,n,lain)=>{let st='';
   if(gxIsGen(m.id)){const q=ggQ(m.lg);st=`${q.L.length+Math.min(q.R.length,q.rL)} ulas · ${Math.min(q.N.length,q.nL)} baru`}
-  else if(gxLazy(m)){st='menghitung…';gxFill(m,ix)}
+  else if(lain||gxLazy(m)){st='menghitung…';if(!lain)gxFill(m,ix||gxFn++)}
   else st=gxCount(m.id);
   const s=gxIsGen(m.id)?{a:(()=>{const d=ggSd(m.lg);return d?(d.n|0)+(d.r|0):0})(),ok:null}:gxStat(m.id);
   const inf=`<span class=gxic>${esc(m.ic)}</span><span class=gxtx><b>${esc(m.t)}</b><small>${esc(m.d)}</small><em>${esc(st)}${s.a?` · hari ini ${s.ok!=null?s.ok+'/'+s.a:s.a}`:''}</em></span>`;
@@ -330,8 +330,8 @@ function gxHub(){const T=(m,ix,n)=>{let st='';
   return `<button class="gxcard l-${m.lg}" data-a=ggxopen data-v=${m.id}>${inf}<span class=gxtagc>${m.tag}</span></button>`};
  const ord=gxOrdered(),custom=Array.isArray(S.o.gxOrd);const ak=typeof aktifLg=='function'?aktifLg():[],kos=ak.filter(l=>!GXLG.some(x=>x[0]==l)),utama=ak.length?ak.map(l=>ord.find(m=>m.lg==l)).find(Boolean):ord[0];let list='';
  if(custom||gxEdit)list=ord.map((m,i)=>T(m,i,ord.length)).join('');
- else{const grp=([lg,nm])=>{const ms=ord.filter(m=>m.lg==lg);return ms.length?`<div class=gxgrp>${nm}</div>`+ms.map(m=>T(m,0,0)).join(''):''},U=ak.length?ak.map(l=>GXLG.find(x=>x[0]==l)).filter(Boolean):GXLG,R=ak.length?GXLG.filter(x=>!ak.includes(x[0])):[];
-  list=(kos.length?`<div class="card gxkos"><b>Belum ada game untuk ${esc(kos.map(l=>LN[l]||l).join(', '))}</b><p>Sementara ini, latih lewat kartu grammar: isi bagian kalimat yang hilang.</p><button data-a=ggxkegram>Buka kartu grammar</button></div>`:'')+U.map(grp).join('')+(R.length?`<details class=gxlain><summary>Game bahasa lain</summary>${R.map(grp).join('')}</details>`:'')}
+ else{const grp=([lg,nm],lain)=>{const ms=ord.filter(m=>m.lg==lg);return ms.length?`<div class=gxgrp>${nm}</div>`+ms.map(m=>T(m,0,0,lain===true)).join(''):''},U=ak.length?ak.map(l=>GXLG.find(x=>x[0]==l)).filter(Boolean):GXLG,R=ak.length?GXLG.filter(x=>!ak.includes(x[0])):[];
+  list=(kos.length?`<div class="card gxkos"><b>Belum ada game untuk ${esc(kos.map(l=>LN[l]||l).join(', '))}</b><p>Sementara ini, latih lewat kartu grammar: isi bagian kalimat yang hilang.</p><button data-a=ggxkegram>Buka kartu grammar</button></div>`:'')+U.map(x=>grp(x)).join('')+(R.length?`<details class=gxlain><summary>Game bahasa lain</summary>${R.map(x=>grp(x,true)).join('')}</details>`:'')}
  const tot=Object.values((S.gxd&&S.gxd.d==gxDay()?S.gxd.g:{})).reduce((a,x)=>({a:a.a+x.a,ok:a.ok+x.ok}),{a:0,ok:0});
  return (utama?`<button class=gxhero data-a=ggxopen data-v=${utama.id}><b>${tot.a?`${tot.ok}/${tot.a} benar hari ini · lanjut`:'Mulai latihan'} ›</b><small>${esc(utama.t)} · 2–5 menit, jadwal terpisah dari Kartu.</small></button>`:'')+`<div class=gxtools><button class=chip data-a=ggxsro>🎤 Suara</button><button class=chip data-a=ggxedit>${gxEdit?'✓ Selesai mengatur':'↕ Atur urutan'}</button>${gxEdit&&custom?'<button class=chip data-a=ggxord0>Kembalikan urutan per bahasa</button>':''}</div><div class=gxlist>${list}</div>`}
 function ggView(){if(typeof srIsOpen=='function'&&srIsOpen())return srSettingsView();if(!gxCur)return gxHub();if(gxIsGen(gxCur)&&typeof aqSolo!='undefined'&&aqSolo==gxCur)return aqSoloView(gxCur);if(gxIsGen(gxCur)){ggO().ggl=gxCur=='gnl'?'nl':'de';return `<div class=gxbar><button class=gxback data-a=ggxhome aria-label="Games, kembali ke daftar">‹ Games</button><b>${esc(GXL.find(z=>z.id==gxCur).t)}</b><span></span></div>`+ggGenView()+(typeof aqGenCard=='function'?aqGenCard(gxCur):'')}return gxView(gxCur)}

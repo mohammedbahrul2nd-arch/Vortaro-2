@@ -13,7 +13,7 @@ const AQLV=L=>(typeof GCV!='undefined'&&GCV[L])||[];
 const AQN=s=>String(s==null?'':s).toUpperCase().replace(/\s+/g,'');
 const aqMeta=g=>(typeof GXL!='undefined'?GXL:[]).find(z=>z.id==g)||null;
 const aqLang=g=>{const m=aqMeta(g);return m?m.lg:''};
-const aqFam=g=>{const m=/^(num|dt|px|shd|scl|gcl)_/.exec(g);return m?m[1]:g};
+const aqFam=g=>{const m=/^(num|dt|px|shd|scl|gcl|pk|sk|tk|kk|kj)_/.exec(g);return m?m[1]:g};
 /* aturan khusus game + contoh (6 kolom pertama; kolom 7 = level terendah bahasa, ditambahkan otomatis). ex '' = pakai contoh umum ACZ[L].ex */
 const AQT={
  gen:['Game «Tebak Gender Jerman»: pemain memilih artikel yang benar (der/die/das) untuk sebuah kata benda. Soal = kalimat Nominativ dengan celah TEPAT di artikel tentu (Der/Die/Das) di depan kata benda yang diuji. Pakai kata benda umum dengan gender yang pasti (jangan yang gendernya ganda/diperdebatkan); variasikan ketiga gender dan akhiran khas (-ung, -heit, -chen, -er, -ment…). Sebut kata bendanya di petunjuk.',['___ Haus ist sehr groß.','Das','Rumah itu sangat besar.','kata benda: Haus','','']],
@@ -34,6 +34,14 @@ const AQT={
  pve:['Game «Preposisi Verba & Adjektiva Inggris»: listen to, wait for, depend on, succeed in · afraid of, good at, proud of, married to… Soal = kalimat dengan celah di PREPOSISI yang diminta verba/adjektiva. Sebut verba/adjektivanya di petunjuk. Daftarkan alternatif sah hanya bila benar-benar sama maknanya.',['I\'m looking forward ___ meeting you.','to','Saya menantikan pertemuan denganmu.','look forward to','','']],
  pvd:['Game «Preposisi Verba & Adjektiva Jerman»: warten auf, sich freuen über, kämpfen gegen · stolz auf, zufrieden mit, verliebt in… Soal = kalimat dengan celah di PREPOSISI yang diminta verba/adjektiva (kasus mengikuti). Sebut verba/adjektivanya di petunjuk.',['Ich warte ___ den Bus.','auf','Saya menunggu bus.','warten auf + Akkusativ','','']],
  pvn:['Game «Preposisi Verba & Adjektiva Belanda»: wachten op, kijken naar, houden van · bang voor, trots op, blij met… Soal = kalimat dengan celah di PREPOSISI yang diminta verba/adjektiva. Sebut verba/adjektivanya di petunjuk.',['Ik wacht ___ de bus.','op','Saya menunggu bus.','wachten op','','']],
+ tk:['Game «Tebak kata»: pemain memilih arti sebuah kata. Soal = kalimat pendek yang natural dengan celah satu kosakata umum yang artinya jelas dari terjemahan.',''],
+ kk:['Game «Kata dalam kalimat»: pemain memilih kata yang cocok untuk kalimat. Soal = kalimat natural dengan celah satu kata benda, sifat, atau kerja yang artinya jelas dari terjemahan.',''],
+ kj:['Game «Bentuk kata kerja»: pemain memilih bentuk kata kerja menurut pelaku dan waktu. Soal = kalimat dengan celah TEPAT di kata kerja; tulis kata dasarnya di petunjuk.',''],
+ nd_zh:['Game «Tebak nada Mandarin»: pemain membedakan nada. Soal = kalimat dengan celah satu kata umum yang mudah tertukar bunyinya; sebut pinyin bernada di petunjuk.',''],
+ bc_ja:['Game «Cara baca kanji»: pemain memilih bacaan kanji. Soal = kalimat dengan celah satu kata berkanji umum; tulis bacaan kananya di petunjuk.',''],
+ kr_eo:['Game «Tabel kata tanya dan tunjuk Esperanto»: korelativo (kio, tiu, iam, ĉie, neniel …). Soal = kalimat dengan celah TEPAT di korelativo; artinya jelas dari terjemahan.',''],
+ pk:['Game «Pahami kalimat»: pemain membaca atau mendengar satu kalimat lalu memilih artinya. Soal = kalimat pendek yang natural dengan celah satu kata isi yang artinya jelas dari terjemahan.',''],
+ sk:['Game «Susun kalimat»: pemain menyusun kata menjadi kalimat. Soal = kalimat 4–7 kata yang urutannya jelas, dengan celah satu kata yang menentukan urutan (kata kerja, kata bantu, atau kata penghubung).',''],
  gcl:['Game «Grammar Cloze»: soal rumpang untuk poin grammar (dipakai alur per-kartu).','']};
 const aqTopic=g=>(AQT[aqFam(g)]||[''])[0];
 function aqEx(g){const L=aqLang(g),e=(AQT[aqFam(g)]||[])[1];let c=null;

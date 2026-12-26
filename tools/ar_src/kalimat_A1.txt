@@ -401,23 +401,23 @@
 {أَغْلِقِ} [البَابَ] مِنْ فَضْلِكَ.|Tolong {tutup} [pintunya].
 #21
 *{أُرِيدُ أَنْ} [أَشْرَبَ] المَاءَ.|Saya {ingin} [minum] air.
-*{يَجِبُ أَنْ} [أَعْمَلَ] اليَوْمَ.|Hari ini saya {harus} [bekerja].
 *{أُرِيدُ} [قَهْوَةً]، مِنْ فَضْلِكَ.|Saya {mau} [kopi], tolong.
+*{تُرِيدُ أَنْ} [تُسَافِرَ] مَعَنَا.|Dia {ingin} [bepergian] bersama kami.
 {أُرِيدُ أَنْ} [أَزُورَ] مَكَّةَ.|Saya {ingin} [mengunjungi] Makkah.
-{يَجِبُ أَنْ} [تَنَامَ] الآنَ.|Kamu {harus} [tidur] sekarang.
-{يُمْكِنُنِي أَنْ} [أُسَاعِدَكَ] اليَوْمَ.|Saya {bisa} [membantumu] hari ini.
 هَلْ {تُرِيدُ أَنْ} [تَأْكُلَ] مَعَنَا؟|Apakah kamu {ingin} [makan] bersama kami?
 {يُرِيدُ أَنْ} [يَدْرُسَ] الهَنْدَسَةَ.|Dia {ingin} [belajar] teknik.
-{يَجِبُ أَنْ} [نَذْهَبَ] إِلَى المَطَارِ.|Kami {harus} [pergi] ke bandara.
-هَلْ {يُمْكِنُكَ أَنْ} [تَفْتَحَ] النَّافِذَةَ؟|{Bisa}kah kamu [membuka] jendela?
 {نُرِيدُ أَنْ} [نَسْكُنَ] فِي القَرْيَةِ.|Kami {ingin} [tinggal] di desa.
-{يَجِبُ أَنْ} [أَشْتَرِيَ] الخُبْزَ.|Saya {harus} [membeli] roti.
 {تُرِيدُ أَنْ} [تَتَعَلَّمَ] العَرَبِيَّةَ.|Dia {ingin} [belajar] bahasa Arab.
 لَا {أُرِيدُ أَنْ} [أَخْرُجَ] اليَوْمَ.|Saya tidak {ingin} [keluar] hari ini.
-{يَجِبُ أَنْ} [يَزُورَ] الطَّبِيبَ.|Dia {harus} [mengunjungi] dokter.
 {أُرِيدُ} [غُرْفَةً] لِلَيْلَةٍ وَاحِدَةٍ.|Saya {mau} [kamar] untuk satu malam.
-{يُمْكِنُنَا أَنْ} [نَجْلِسَ] تَحْتَ الشَّجَرَةِ.|Kita {bisa} [duduk] di bawah pohon.
-{يَجِبُ أَنْ} [تَكْتُبَ] الوَاجِبَ.|Kamu {harus} [menulis] PR.
+{أُرِيدُ أَنْ} [أَشْتَرِيَ] هَدِيَّةً لِأُمِّي.|Saya {ingin} [membeli] hadiah untuk ibu saya.
+مَاذَا {تُرِيدُ أَنْ} [تَفْعَلَ] غَدًا؟|Apa yang {ingin} kamu [lakukan] besok?
+{يُرِيدُ أَنْ} [يَلْعَبَ] كُرَةَ القَدَمِ.|Dia {ingin} [bermain] sepak bola.
+{نُرِيدُ أَنْ} [نَأْكُلَ] السَّمَكَ.|Kami {ingin} [makan] ikan.
+{أُرِيدُ أَنْ} [أَنَامَ] قَلِيلًا.|Saya {ingin} [tidur] sebentar.
+{نُرِيدُ} [كُرْسِيًّا] آخَرَ.|Kami {mau} [kursi] lain.
+{تُرِيدُ أَنْ} [تَكُونَ] مُعَلِّمَةً.|Dia {ingin} [menjadi] guru.
+{أُرِيدُ أَنْ} [أَتَكَلَّمَ] مَعَ المُدِيرِ.|Saya {ingin} [berbicara] dengan direktur.
 #22
 *{هَلْ} [تَتَكَلَّمُ] العَرَبِيَّةَ؟|{Apakah} kamu [berbahasa] Arab?
 *{هَلْ} [هَذَا] بَيْتُكَ؟|{Apakah} [ini] rumahmu?
@@ -591,20 +591,77 @@
 شَرِبْنَا القَهْوَةَ {ثُمَّ} [خَرَجْنَا].|Kami minum kopi {lalu} [keluar].
 #31
 *[أَخِي] {أَكْبَرُ مِنِّي}.|[Kakak saya] {lebih tua dari saya}.
-*هَذَا {أَجْمَلُ} [بَيْتٍ].|Ini [rumah] yang {paling indah}.
 *[القِطَارُ] {أَسْرَعُ مِنَ} الحَافِلَةِ.|[Kereta] {lebih cepat daripada} bus.
+*[هَذَا الدَّرْسُ] {أَسْهَلُ} مِنَ الأَوَّلِ.|[Pelajaran ini] {lebih mudah} daripada yang pertama.
 [أُخْتِي] {أَصْغَرُ} مِنْكَ.|[Adik saya] {lebih muda} darimu.
-هَذَا {أَطْوَلُ} [شَارِعٍ] فِي المَدِينَةِ.|Ini [jalan] {terpanjang} di kota.
 [اليَوْمُ] {أَبْرَدُ} مِنْ أَمْسِ.|[Hari ini] {lebih dingin} daripada kemarin.
 [الشَّايُ] {أَرْخَصُ} مِنَ القَهْوَةِ.|[Teh] {lebih murah} daripada kopi.
-هُوَ {أَحْسَنُ} [لَاعِبٍ] فِي الفَرِيقِ.|Dia [pemain] {terbaik} di tim.
 [بَيْتُكُمْ] {أَكْبَرُ} مِنْ بَيْتِنَا.|[Rumah kalian] {lebih besar} daripada rumah kami.
-القَاهِرَةُ {أَكْبَرُ} [مَدِينَةٍ] فِي مِصْرَ.|Kairo [kota] {terbesar} di Mesir.
 [الطَّائِرَةُ] {أَسْرَعُ} مِنَ السَّيَّارَةِ.|[Pesawat] {lebih cepat} daripada mobil.
-هَذِهِ {أَقْدَمُ} [مَدْرَسَةٍ] هُنَا.|Ini [sekolah] {tertua} di sini.
 [العَرَبِيَّةُ] {أَصْعَبُ} مِنَ الإِنْجِلِيزِيَّةِ.|[Bahasa Arab] {lebih sulit} daripada bahasa Inggris.
-مَا {أَقْرَبُ} [مَحَطَّةٍ] مِنْ هُنَا؟|Apa [stasiun] {terdekat} dari sini?
 [زَيْدٌ] {أَطْوَلُ} مِنْ أَبِيهِ.|[Zaid] {lebih tinggi} daripada ayahnya.
-هَذَا {أَلَذُّ} [طَعَامٍ] أَكَلْتُهُ.|Ini [makanan] {terlezat} yang pernah saya makan.
 [حَقِيبَتِي] {أَثْقَلُ} مِنْ حَقِيبَتِكَ.|[Tas saya] {lebih berat} daripada tasmu.
+[الجَبَلُ] {أَعْلَى} مِنَ البُرْجِ.|[Gunung] itu {lebih tinggi} daripada menara.
+[أُخْتِي] {أَطْوَلُ} مِنِّي.|[Kakak saya] {lebih tinggi} daripada saya.
+[الشِّتَاءُ] {أَقْصَرُ} مِنَ الصَّيْفِ هُنَا.|Di sini [musim dingin] {lebih pendek} daripada musim panas.
+[هَذَا القَمِيصُ] {أَغْلَى} مِنْ ذَلِكَ.|[Kemeja ini] {lebih mahal} daripada yang itu.
+[القَمَرُ] {أَصْغَرُ} مِنَ الأَرْضِ.|[Bulan] {lebih kecil} daripada bumi.
+[البَيْتُ الجَدِيدُ] {أَجْمَلُ} مِنَ القَدِيمِ.|[Rumah baru] {lebih indah} daripada yang lama.
+[غُرْفَتِي] {أَوْسَعُ} مِنْ غُرْفَتِكَ.|[Kamar saya] {lebih luas} daripada kamarmu.
+#32
+*{يَجِبُ أَنْ} [أَعْمَلَ] اليَوْمَ.|Hari ini saya {harus} [bekerja].
+*{يَجِبُ أَنْ} [تَشْرَبَ] الدَّوَاءَ.|Kamu {harus} [minum] obat.
+*{يَجِبُ أَنْ} [نَصِلَ] مُبَكِّرًا.|Kami {harus} [tiba] lebih awal.
+{يَجِبُ أَنْ} [تَنَامَ] الآنَ.|Kamu {harus} [tidur] sekarang.
+{يَجِبُ أَنْ} [نَذْهَبَ] إِلَى المَطَارِ.|Kami {harus} [pergi] ke bandara.
+{يَجِبُ أَنْ} [أَشْتَرِيَ] الخُبْزَ.|Saya {harus} [membeli] roti.
+{يَجِبُ أَنْ} [يَزُورَ] الطَّبِيبَ.|Dia {harus} [mengunjungi] dokter.
+{يَجِبُ أَنْ} [تَكْتُبَ] الوَاجِبَ.|Kamu {harus} [menulis] PR.
+{يَجِبُ أَنْ} [أَدْرُسَ] لِلِامْتِحَانِ.|Saya {harus} [belajar] untuk ujian.
+{يَجِبُ أَنْ} [نُنَظِّفَ] البَيْتَ.|Kami {harus} [membersihkan] rumah.
+{يَجِبُ أَنْ} [تَسْمَعَ] كَلَامَ أُمِّكَ.|Kamu {harus} [mendengarkan] kata ibumu.
+{يَجِبُ أَنْ} [يَعْمَلَ] يَوْمَ السَّبْتِ.|Dia {harus} [bekerja] hari Sabtu.
+{يَجِبُ أَنْ} [أَتَّصِلَ] بِأَبِي.|Saya {harus} [menelepon] ayah saya.
+{يَجِبُ أَنْ} [نَنْتَظِرَ] هُنَا.|Kita {harus} [menunggu] di sini.
+{يَجِبُ أَنْ} [أَغْسِلَ] المَلَابِسَ.|Saya {harus} [mencuci] pakaian.
+{يَجِبُ أَنْ} [تَدْفَعَ] الآنَ.|Kamu {harus} [membayar] sekarang.
+{يَجِبُ أَنْ} [يَرْجِعَ] قَبْلَ اللَّيْلِ.|Dia {harus} [pulang] sebelum malam.
+{يَجِبُ أَنْ} [أَنَامَ] مُبَكِّرًا.|Saya {harus} [tidur] lebih awal.
+#33
+*هَلْ {يُمْكِنُنِي أَنْ} [أَدْخُلَ]؟|{Bisa}kah saya [masuk]?
+*{يُمْكِنُكَ أَنْ} [تَجْلِسَ] هُنَا.|Kamu {bisa} [duduk] di sini.
+*{يُمْكِنُهَا أَنْ} [تَسْبَحَ].|Dia {bisa} [berenang].
+{يُمْكِنُنِي أَنْ} [أُسَاعِدَكَ] اليَوْمَ.|Saya {bisa} [membantumu] hari ini.
+هَلْ {يُمْكِنُكَ أَنْ} [تَفْتَحَ] النَّافِذَةَ؟|{Bisa}kah kamu [membuka] jendela?
+{يُمْكِنُنَا أَنْ} [نَجْلِسَ] تَحْتَ الشَّجَرَةِ.|Kita {bisa} [duduk] di bawah pohon.
+هَلْ {يُمْكِنُنِي أَنْ} [أَسْأَلَ] سُؤَالًا؟|{Bisa}kah saya [bertanya]?
+{يُمْكِنُهُ أَنْ} [يَقُودَ] السَّيَّارَةَ.|Dia {bisa} [mengemudikan] mobil.
+هَلْ {يُمْكِنُكَ أَنْ} [تُسَاعِدَنِي]؟|{Bisa}kah kamu [membantu saya]?
+{يُمْكِنُكَ أَنْ} [تَدْفَعَ] بِالبِطَاقَةِ.|Kamu {bisa} [membayar] dengan kartu.
+{يُمْكِنُنَا أَنْ} [نَذْهَبَ] بِالقِطَارِ.|Kita {bisa} [pergi] naik kereta.
+{يُمْكِنُهَا أَنْ} [تَتَكَلَّمَ] ثَلَاثَ لُغَاتٍ.|Dia {bisa} [berbicara] tiga bahasa.
+هَلْ {يُمْكِنُكَ أَنْ} [تَكْتُبَ] اسْمَكَ هُنَا؟|{Bisa}kah kamu [menulis] namamu di sini?
+{يُمْكِنُنِي أَنْ} [أَطْبُخَ] الأَرُزَّ.|Saya {bisa} [memasak] nasi.
+{يُمْكِنُكُمْ أَنْ} [تَشْرَبُوا] الشَّايَ الآنَ.|Kalian {bisa} [minum] teh sekarang.
+هَلْ {يُمْكِنُنَا أَنْ} [نَلْتَقِيَ] غَدًا؟|{Bisa}kah kita [bertemu] besok?
+لَا {يُمْكِنُنِي أَنْ} [أَحْضُرَ] اليَوْمَ.|Saya tidak {bisa} [hadir] hari ini.
+{يُمْكِنُهُ أَنْ} [يَقْرَأَ] العَرَبِيَّةَ.|Dia {bisa} [membaca] bahasa Arab.
+#34
+*هَذَا {أَجْمَلُ} [بَيْتٍ].|Ini [rumah] yang {paling indah}.
+*النِّيلُ {أَطْوَلُ} [نَهْرٍ].|Nil adalah [sungai] {terpanjang}.
+*هُوَ {أَصْغَرُ} [وَلَدٍ] فِي الأُسْرَةِ.|Dia [anak] {terkecil} dalam keluarga.
+هَذَا {أَطْوَلُ} [شَارِعٍ] فِي المَدِينَةِ.|Ini [jalan] {terpanjang} di kota.
+هُوَ {أَحْسَنُ} [لَاعِبٍ] فِي الفَرِيقِ.|Dia [pemain] {terbaik} di tim.
+القَاهِرَةُ {أَكْبَرُ} [مَدِينَةٍ] فِي مِصْرَ.|Kairo [kota] {terbesar} di Mesir.
+هَذِهِ {أَقْدَمُ} [مَدْرَسَةٍ] هُنَا.|Ini [sekolah] {tertua} di sini.
+مَا {أَقْرَبُ} [مَحَطَّةٍ] مِنْ هُنَا؟|Apa [stasiun] {terdekat} dari sini?
+هَذَا {أَلَذُّ} [طَعَامٍ] أَكَلْتُهُ.|Ini [makanan] {terlezat} yang pernah saya makan.
 هِيَ {أَذْكَى} [طَالِبَةٍ] فِي الفَصْلِ.|Dia [siswa] {terpintar} di kelas.
+هَذَا {أَرْخَصُ} [فُنْدُقٍ] فِي المَدِينَةِ.|Ini [hotel] {termurah} di kota.
+يُولِيُو {أَحَرُّ} [شَهْرٍ] فِي السَّنَةِ.|Juli [bulan] {terpanas} dalam setahun.
+أَيْنَ {أَقْرَبُ} [مُسْتَشْفًى]؟|Di mana [rumah sakit] {terdekat}?
+هَذِهِ {أَجْمَلُ} [صُورَةٍ] عِنْدِي.|Ini [foto] {terindah} yang saya punya.
+هُوَ {أَسْرَعُ} [حِصَانٍ] فِي السِّبَاقِ.|Itu [kuda] {tercepat} dalam lomba.
+هَذَا {أَصْعَبُ} [سُؤَالٍ] فِي الاِمْتِحَانِ.|Ini [pertanyaan] {tersulit} dalam ujian.
+كَانَ أَمْسِ {أَطْوَلَ} [يَوْمٍ] فِي حَيَاتِي.|Kemarin adalah [hari] {terpanjang} dalam hidup saya.
+آسِيَا {أَكْبَرُ} [قَارَّةٍ] فِي العَالَمِ.|Asia [benua] {terbesar} di dunia.

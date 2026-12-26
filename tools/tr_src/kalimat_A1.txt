@@ -116,23 +116,23 @@ Mektubu [okudunuz] {mu}?|{Apakah} Anda sudah [membaca] suratnya?
 Yarın hava [güzel] {mi}?|{Apakah} cuaca besok [bagus]?
 #6
 *Evde [ekmek] {yok}.|Di rumah {tidak ada} [roti].
-*İki [kedim] {var}.|Saya {punya} dua [kucing].
 *Burada [banka] {var} mı?|Apakah {ada} [bank] di sini?
+*Çantada iki [kitap] {var}.|Di tas {ada} dua [buku].
 Masada bir [mektup] {var}.|{Ada} [surat] di meja.
 Bugün [ders] {yok}.|Hari ini {tidak ada} [pelajaran].
-Benim bir [ablam] {var}.|Saya {punya} seorang [kakak perempuan].
-Maalesef hiç [vaktim] {yok}.|Sayangnya saya {tidak punya} [waktu].
 Buzdolabında [süt] {var} mı?|Apakah {ada} [susu] di kulkas?
-Onun [arabası] {yok}.|Dia {tidak punya} [mobil].
 Bu şehirde büyük bir [park] {var}.|Di kota ini {ada} [taman] besar.
 Sınıfta kaç [öğrenci] {var}?|{Ada} berapa [siswa] di kelas?
 Odada [televizyon] {yok}.|Di kamar {tidak ada} [televisi].
-Küçük bir [sorunum] {var}.|Saya {punya} [masalah] kecil.
 Çayda [şeker] {yok}.|Di tehnya {tidak ada} [gula].
-Senin [kardeşin] {var} mı?|Apakah kamu {punya} [saudara]?
 Bahçede güzel [çiçekler] {var}.|Di kebun {ada} [bunga-bunga] indah.
 Bugün sokakta [kimse] {yok}.|Hari ini {tidak ada} [siapa pun] di jalan.
 Yarın bir [toplantımız] {var}.|Besok kami {ada} [rapat].
+Köyde [hastane] {yok}.|Di desa {tidak ada} [rumah sakit].
+Bu otelde [internet] {var} mı?|Apakah {ada} [internet] di hotel ini?
+Duvarda eski bir [saat] {var}.|Di dinding {ada} [jam] tua.
+Pazar günü [okul] {yok}.|Hari Minggu {tidak ada} [sekolah].
+Kapının önünde bir [araba] {var}.|Di depan pintu {ada} [mobil].
 #7
 *{Bu} [ne]?|[Apa] {ini}?
 *{Bunlar} [benim kitaplarım].|{Ini} [buku-buku saya].
@@ -439,23 +439,23 @@ Ayşe partilerde dans [et]{meyi seviyor}.|Ayşe {suka} [menari] di pesta.
 Onlar televizyonda futbol [izle]{mekten hoşlanır}.|Mereka {suka} [menonton] sepak bola di televisi.
 #23
 *Türkçe [öğren]{mek için} geldim.|Saya datang {untuk} [belajar] bahasa Turki.
-*Bu hediye [senin] {için}.|Hadiah ini {untuk}[mu].
-*[Kahvaltı] {için} ekmek aldım.|Saya membeli roti {untuk} [sarapan].
-Bu çiçekler [annem] {için}.|Bunga ini {untuk} [ibu saya].
+*Seni [gör]{mek için} geldim.|Saya datang {untuk} [melihatmu].
+*Su [iç]{mek için} durduk.|Kami berhenti {untuk} [minum] air.
 Ekmek [al]{mak için} markete gittim.|Saya pergi ke supermarket {untuk} [membeli] roti.
 [Çalış]{mak için} kütüphaneye gidiyoruz.|Kami pergi ke perpustakaan {untuk} [belajar].
-Bu masa dört [kişi] {için}.|Meja ini {untuk} empat [orang].
 [Dinlen]{mek için} eve geldim.|Saya pulang {untuk} [beristirahat].
-[Benim] {için} bir kahve yapar mısın?|Bisa buatkan kopi {untuk} [saya]?
 Ev [al]{mak için} para biriktiriyoruz.|Kami menabung uang {untuk} [membeli] rumah.
-[Sınav] {için} çok çalıştım.|Saya banyak belajar {untuk} [ujian].
 Trene [bin]{mek için} istasyona gittik.|Kami pergi ke stasiun {untuk} [naik] kereta.
-Bu ilaç [çocuklar] {için} değil.|Obat ini bukan {untuk} [anak-anak].
 Seni [gör]{mek için} buradayım.|Saya di sini {untuk} [melihatmu].
-[Parti] {için} pasta yaptım.|Saya membuat kue {untuk} [pesta].
 Sağlıklı [ol]{mak için} spor yapıyorum.|Saya berolahraga {untuk} [menjadi] sehat.
-Bu oda [misafirler] {için}.|Kamar ini {untuk} [tamu].
 Film [izle]{mek için} sinemaya gidiyorlar.|Mereka pergi ke bioskop {untuk} [menonton] film.
+[Uyu]{mak için} odasına gitti.|Dia pergi ke kamarnya {untuk} [tidur].
+Annemi [ara]{mak için} telefonu aldım.|Saya mengambil telepon {untuk} [menghubungi] ibu.
+Yemek [ye]{mek için} lokantaya gidelim.|Ayo ke rumah makan {untuk} [makan].
+Bilet [al]{mak için} sırada bekliyoruz.|Kami mengantre {untuk} [membeli] tiket.
+[Yüz]{mek için} denize gittik.|Kami pergi ke laut {untuk} [berenang].
+Ders [çalış]{mak için} erken kalktım.|Saya bangun pagi {untuk} [belajar].
+Resim [yap]{mak için} kâğıt lazım.|Perlu kertas {untuk} [menggambar].
 #24
 *[Yat]{madan önce} kitap okurum.|Saya membaca buku {sebelum} [tidur].
 *Yemek [ye]{dikten sonra} çay içtik.|{Setelah} [makan] kami minum teh.
@@ -476,24 +476,24 @@ Mektubu [oku]{duktan sonra} ağladı.|{Setelah} [membaca] surat itu dia menangis
 Karar [ver]{meden önce} düşün.|Berpikirlah {sebelum} [mengambil] keputusan.
 Eve [gel]{dikten sonra} seni aradım.|{Setelah} [sampai] di rumah saya meneleponmu.
 #25
-*Okula [otobüs]{le} gidiyorum.|Saya ke sekolah {naik} [bus].
 *[Arkadaşım]{la} konuştum.|Saya berbicara {dengan} [teman saya].
 *[Benim]{le} gelir misin?|Kamu mau ikut {dengan}[ku]?
-İzmir’e [tren]{le} gittik.|Kami pergi ke İzmir {naik} [kereta].
+*[Dedem]{le} balık tuttuk.|Kami memancing {bersama} [Kakek].
 Annem [Ayşe] {ile} konuşuyor.|Ibu saya berbicara {dengan} [Ayşe].
-Lütfen [kalem]{le} yazın.|Tolong tulis {dengan} [pena].
-Babam işe [araba]{yla} gidiyor.|Ayah saya pergi bekerja {naik} [mobil].
 Yarın [doktor]{la} görüşeceğim.|Besok saya akan bertemu {dengan} [dokter].
-Çorbayı [kaşık]{la} içiyoruz.|Kami makan sup {dengan} [sendok].
 Hafta sonu [ailem]{le} evdeyim.|Akhir pekan saya di rumah {bersama} [keluarga saya].
-Paris’e [uçak]{la} gidecekler.|Mereka akan pergi ke Paris {naik} [pesawat].
 [Senin]{le} çalışmak çok güzel.|Bekerja {dengan}[mu] sangat menyenangkan.
-Çocuk [top] {ile} oynuyor.|Anak itu bermain {dengan} [bola].
-Ekmeği [bıçak]{la} kestim.|Saya memotong roti {dengan} [pisau].
 [Öğretmenimiz]{le} müzeye gittik.|Kami pergi ke museum {bersama} [guru kami].
-Kahveyi [süt]{le} içiyorum.|Saya minum kopi {dengan} [susu].
-Okula [bisiklet]{le} geliyor.|Dia datang ke sekolah {naik} [sepeda].
 Tatile [kardeşim]{le} çıktım.|Saya pergi berlibur {bersama} [adik saya].
+[Kimin]{le} yaşıyorsun?|Kamu tinggal {dengan} [siapa]?
+[Çocuklar]{la} parkta oynadım.|Saya bermain di taman {dengan} [anak-anak].
+[Onun]{la} dün tanıştım.|Kemarin saya berkenalan {dengan}[nya].
+Akşam [Mehmet] {ile} buluşacağız.|Nanti malam kami akan bertemu {dengan} [Mehmet].
+[Müdür]{le} konuşmak istiyorum.|Saya ingin berbicara {dengan} [direktur].
+[Komşumuz]{la} çay içtik.|Kami minum teh {bersama} [tetangga kami].
+[Annem]{le} alışverişe çıktım.|Saya pergi belanja {bersama} [ibu saya].
+[Bizim]{le} gelmek ister misin?|Kamu mau ikut {dengan} [kami]?
+[Eşi] {ile} İstanbul’da oturuyor.|Dia tinggal di Istanbul {bersama} [istrinya].
 #26
 *Ali [ben]{den daha} [uzun].|Ali {lebih} [tinggi] {daripada} [saya].
 *{En} [sevdiğim] renk mavi.|Warna [kesukaan] saya biru.
@@ -646,3 +646,79 @@ Dedem {hiç} uçağa [binmedi].|Kakek saya {tidak pernah} [naik] pesawat.
 Akşamları {bazen} kitap [okuruz].|Malam hari kami {kadang-kadang} [membaca] buku.
 [Çocukluk]{tan beri} arkadaşız.|Kami berteman {sejak} [kecil].
 Kardeşim {sık sık} [hasta] olur.|Adik saya {sering} [sakit].
+#34
+*İki [kedim] {var}.|Saya {punya} dua [kucing].
+*[Param] {yok}.|Saya {tidak punya} [uang].
+*Ali’nin üç [çocuğu] {var}.|Ali {punya} tiga [anak].
+Benim bir [ablam] {var}.|Saya {punya} seorang [kakak perempuan].
+Maalesef hiç [vaktim] {yok}.|Sayangnya saya {tidak punya} [waktu].
+Onun [arabası] {yok}.|Dia {tidak punya} [mobil].
+Küçük bir [sorunum] {var}.|Saya {punya} [masalah] kecil.
+Senin [kardeşin] {var} mı?|Apakah kamu {punya} [saudara]?
+Bizim küçük bir [evimiz] {var}.|Kami {punya} [rumah] kecil.
+Bir [sorum] {var}, öğretmenim.|Saya {punya} [pertanyaan], Pak Guru.
+Onların [bahçesi] {yok}.|Mereka {tidak punya} [kebun].
+Senin [köpeğin] {var} mı?|Apakah kamu {punya} [anjing]?
+Yarın [işim] {yok}.|Besok saya {tidak punya} [pekerjaan].
+Annemin mavi [gözleri] {var}.|Ibu saya {punya} [mata] biru.
+Sizin [biletiniz] {var} mı?|Apakah Anda {punya} [tiket]?
+Hiç [arkadaşım] {yok} burada.|Di sini saya {tidak punya} [teman].
+Dedemin iki [ineği] {var}.|Kakek saya {punya} dua [sapi].
+Güzel bir [fikrim] {var}.|Saya {punya} [ide] bagus.
+#35
+*Bu hediye [senin] {için}.|Hadiah ini {untuk}[mu].
+*[Kahvaltı] {için} ekmek aldım.|Saya membeli roti {untuk} [sarapan].
+*Bu mektup [babam] {için}.|Surat ini {untuk} [ayah saya].
+Bu çiçekler [annem] {için}.|Bunga ini {untuk} [ibu saya].
+Bu masa dört [kişi] {için}.|Meja ini {untuk} empat [orang].
+[Benim] {için} bir kahve yapar mısın?|Bisa buatkan kopi {untuk} [saya]?
+[Sınav] {için} çok çalıştım.|Saya banyak belajar {untuk} [ujian].
+Bu ilaç [çocuklar] {için} değil.|Obat ini bukan {untuk} [anak-anak].
+[Parti] {için} pasta yaptım.|Saya membuat kue {untuk} [pesta].
+Bu oda [misafirler] {için}.|Kamar ini {untuk} [tamu].
+Bu koltuk [yaşlılar] {için}.|Kursi ini {untuk} [orang tua].
+[Akşam yemeği] {için} balık aldık.|Kami membeli ikan {untuk} [makan malam].
+[Sizin] {için} bir masa ayırdım.|Saya memesan satu meja {untuk} [Anda].
+Bu kitaplar [okul] {için}.|Buku-buku ini {untuk} [sekolah].
+[Yolculuk] {için} çanta hazırlıyorum.|Saya menyiapkan tas {untuk} [perjalanan].
+[Kimin] {için} çalışıyorsun?|Kamu bekerja {untuk} [siapa]?
+[Bebek] {için} süt aldın mı?|Apakah kamu membeli susu {untuk} [bayi]?
+[Kardeşim] {için} oyuncak arıyorum.|Saya mencari mainan {untuk} [adik saya].
+#36
+*Resmi [fırça]{yla} yaptım.|Saya membuat gambar itu {dengan} [kuas].
+*Ellerini [sabun]{la} yıka.|Cuci tanganmu {dengan} [sabun].
+*Kapıyı [anahtar]{la} açtık.|Kami membuka pintu {dengan} [kunci].
+Lütfen [kalem]{le} yazın.|Tolong tulis {dengan} [pena].
+Çorbayı [kaşık]{la} içiyoruz.|Kami makan sup {dengan} [sendok].
+Çocuk [top] {ile} oynuyor.|Anak itu bermain {dengan} [bola].
+Ekmeği [bıçak]{la} kestim.|Saya memotong roti {dengan} [pisau].
+Kahveyi [süt]{le} içiyorum.|Saya minum kopi {dengan} [susu].
+Pilavı [çatal]{la} yiyorum.|Saya makan nasi {dengan} [garpu].
+Kâğıdı [makas]{la} kesti.|Dia memotong kertas {dengan} [gunting].
+Keki [çikolata]{yla} yaptık.|Kami membuat kue {dengan} [cokelat].
+Hesabı [kart]{la} ödedim.|Saya membayar {dengan} [kartu].
+Çiviyi [çekiç]{le} vur.|Pukul pakunya {dengan} [palu].
+Yerleri [su]{yla} temizledi.|Dia membersihkan lantai {dengan} [air].
+Çayı [şeker]{le} içer misin?|Kamu minum teh {dengan} [gula]?
+Fotoğrafı [telefon]{la} çektim.|Saya mengambil foto {dengan} [telepon].
+Saçını [havlu]{yla} kuruladı.|Dia mengeringkan rambutnya {dengan} [handuk].
+Mektubu [kurşun kalem]{le} yazdı.|Dia menulis surat {dengan} [pensil].
+#37
+*Okula [otobüs]{le} gidiyorum.|Saya ke sekolah {naik} [bus].
+*Adaya [vapur]{la} gittik.|Kami pergi ke pulau {naik} [kapal].
+*Eve [taksi]{yle} döndüm.|Saya pulang {naik} [taksi].
+İzmir’e [tren]{le} gittik.|Kami pergi ke İzmir {naik} [kereta].
+Babam işe [araba]{yla} gidiyor.|Ayah saya pergi bekerja {naik} [mobil].
+Paris’e [uçak]{la} gidecekler.|Mereka akan pergi ke Paris {naik} [pesawat].
+Okula [bisiklet]{le} geliyor.|Dia datang ke sekolah {naik} [sepeda].
+Havaalanına [metro]{yla} gidebilirsin.|Kamu bisa ke bandara {naik} [metro].
+Ankara’dan [otobüs]{le} geldiler.|Mereka datang dari Ankara {naik} [bus].
+İşe [motosiklet]{le} gidiyorum.|Saya pergi bekerja {naik} [sepeda motor].
+Köye [minibüs]{le} gidiliyor.|Ke desa orang pergi {naik} [minibus].
+Almanya’ya [araba]{yla} mı gittiniz?|Apakah kalian ke Jerman {naik} [mobil]?
+Müzeye [tramvay]{la} gidelim.|Ayo ke museum {naik} [trem].
+Karşıya [feribot]{la} geçtik.|Kami menyeberang {naik} [feri].
+Bursa’ya [hızlı tren]{le} gideceğim.|Saya akan ke Bursa {naik} [kereta cepat].
+Dedem pazara [at]{la} giderdi.|Dulu Kakek ke pasar {naik} [kuda].
+Doktor köye [helikopter]{le} geldi.|Dokter datang ke desa {naik} [helikopter].
+Her gün okula [servis]{le} gidiyor.|Setiap hari dia ke sekolah {naik} [bus jemputan].

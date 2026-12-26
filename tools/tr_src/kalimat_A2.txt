@@ -231,7 +231,7 @@ Dün [bozul]{an} [telefonu] tamir ettim.|Saya memperbaiki [telepon] {yang} [rusa
 #12
 *Film [başla]{mak üzere}.|Filmnya {hampir} [mulai].
 *Evden [çık]{mak üzereyim}.|Saya {hampir} [keluar] rumah.
-*Tekrar [görüş]{mek üzere}!|{Sampai} [bertemu] lagi!
+*Tren [kalk]{mak üzere}, koş!|Keretanya {hampir} [berangkat], lari!
 Uçak [kalk]{mak üzere}.|Pesawatnya {hampir} [berangkat].
 Yemek [bit]{mek üzere}.|Makanannya {hampir} [habis].
 Yağmur [yağ]{mak üzere}.|{Hampir} [hujan].
@@ -240,13 +240,13 @@ Telefonumun şarjı [bit]{mek üzere}.|Baterai telepon saya {hampir} [habis].
 Bebek [uyu]{mak üzere}, sessiz ol.|Bayinya {hampir} [tidur], tenanglah.
 Mağaza [kapan]{mak üzere}.|Tokonya {hampir} [tutup].
 Ben de tam seni [ara]{mak üzereydim}.|Saya juga baru {hampir} [meneleponmu].
-Doktorla [konuş]{mak üzere} hastaneye gitti.|Dia pergi ke rumah sakit {untuk} [berbicara] dengan dokter.
 Ankara treni [gel]{mek üzere}.|Kereta Ankara {hampir} [datang].
-Yarın [oku]{mak üzere} kitabı aldım.|Saya mengambil buku itu {untuk} [dibaca] besok.
 Güneş [bat]{mak üzere}.|Matahari {hampir} [terbenam].
 Çocuk [ağla]{mak üzere}.|Anak itu {hampir} [menangis].
 Kardeşim liseyi [bitir]{mek üzere}.|Adik saya {hampir} [menyelesaikan] SMA.
 Toplantı [başla]{mak üzere}, acele et.|Rapatnya {hampir} [mulai], cepatlah.
+Ev işlerini [bitir]{mek üzereyim}.|Saya {hampir} [menyelesaikan] pekerjaan rumah.
+Yeni yıl [gir]{mek üzere}, saate bak!|Tahun baru {hampir} [tiba], lihat jamnya!
 #13
 *Çocuğun [uyu]{ması için} ışığı kapattım.|Saya mematikan lampu {supaya} anak itu [tidur].
 *Herkesin [anla]{ması için} yavaş konuşuyor.|Dia berbicara pelan {supaya} semua orang [mengerti].
@@ -344,23 +344,23 @@ Kar [pamuk] {gibi} beyaz.|Salju putih {seperti} [kapas].
 Kahve [bal] {gibi} tatlı olmuş.|Kopinya manis {seperti} [madu].
 #18
 *Ben [Ali] {kadar} uzunum.|Saya {setinggi} [Ali].
-*Saat [beşe] {kadar} çalışıyorum.|Saya bekerja {sampai} pukul [lima].
-*[İstasyona] {kadar} yürüdük.|Kami berjalan {sampai} [stasiun].
+*Bu göl [deniz] {kadar} büyük.|Danau ini {sebesar} [laut].
+*Sen [kardeşin] {kadar} çalışkansın.|Kamu {serajin} [adikmu].
 Bu oda [salon] {kadar} büyük.|Kamar ini {sebesar} [ruang tamu].
-[Akşama] {kadar} seni bekledim.|Saya menunggumu {sampai} [malam].
 Kimse [senin] {kadar} iyi değil.|Tidak ada yang {sebaik} [kamu].
-[Pazartesiye] {kadar} ödevi bitir.|Selesaikan PR {sebelum} [hari Senin].
 Kız kardeşim [benim] {kadar} yiyor.|Adik saya makan {sebanyak} [saya].
-Dükkân [ona] {kadar} açık.|Tokonya buka {sampai} pukul [sepuluh].
 Bu telefon [bilgisayar] {kadar} pahalı.|Telepon ini {semahal} [komputer].
-[Ankara'ya] {kadar} trenle gittik.|Kami naik kereta {sampai} [Ankara].
 Bugün [dün] {kadar} soğuk değil.|Hari ini tidak {sedingin} [kemarin].
-[Sabaha] {kadar} dans ettik.|Kami menari {sampai} [pagi].
 Oğlum [babası] {kadar} uzun.|Anak saya {setinggi} [ayahnya].
-[Yaza] {kadar} burada kalacağım.|Saya akan tinggal di sini {sampai} [musim panas].
-Kitabı [sonuna] {kadar} okudum.|Saya membaca bukunya {sampai} [selesai].
-Köy buradan [on kilometre] {kadar} uzak.|Desanya {kira-kira} [sepuluh kilometer] dari sini.
-[Otele] {kadar} taksiye bindik.|Kami naik taksi {sampai} [hotel].
+Yeni ev [eskisi] {kadar} güzel.|Rumah baru {seindah} [yang lama].
+Hiçbir şey [sağlık] {kadar} önemli değil.|Tidak ada yang {sepenting} [kesehatan].
+Kedim [köpek] {kadar} büyük.|Kucing saya {sebesar} [anjing].
+Bu soru [ilk soru] {kadar} zor.|Soal ini {sesulit} [soal pertama].
+Kızım [annesi] {kadar} güzel.|Putri saya {secantik} [ibunya].
+Metro [taksi] {kadar} hızlı.|Metro {secepat} [taksi].
+Ben [onun] {kadar} iyi yüzemem.|Saya tidak bisa berenang {sebaik} [dia].
+Bu kış [geçen kış] {kadar} uzun sürdü.|Musim dingin ini {selama} [musim dingin lalu].
+Onun odası [benim odam] {kadar} geniş.|Kamarnya {seluas} [kamar saya].
 #19
 *{Bence} bu film çok [güzel].|{Menurut saya} film ini sangat [bagus].
 *{Sence} hangisi daha [iyi]?|{Menurutmu} mana yang lebih [baik]?
@@ -532,3 +532,60 @@ Misafirler {çoktan} [gitti].|Para tamu {sudah lama} [pergi].
 {Az önce} tren [kalktı].|{Baru saja} keretanya [berangkat].
 Ödevimi {henüz} [bitirmedim].|Saya {belum} [menyelesaikan] PR.
 {Yakında} yaz [gelecek].|{Tidak lama lagi} musim panas [tiba].
+#28
+*Tekrar [görüş]{mek üzere}!|{Sampai} [bertemu] lagi!
+*Toplantıya [katıl]{mak üzere} Ankara’ya gitti.|Dia pergi ke Ankara {untuk} [menghadiri] rapat.
+*Geri [ver]{mek üzere} para aldım.|Saya meminjam uang {untuk} [dikembalikan].
+Doktorla [konuş]{mak üzere} hastaneye gitti.|Dia pergi ke rumah sakit {untuk} [berbicara] dengan dokter.
+Yarın [oku]{mak üzere} kitabı aldım.|Saya mengambil buku itu {untuk} [dibaca] besok.
+Eğitim [al]{mak üzere} yurt dışına çıktı.|Dia pergi ke luar negeri {untuk} [mengikuti] pendidikan.
+Yarın [buluş]{mak üzere} ayrıldık.|Kami berpisah {untuk} [bertemu] besok.
+Müdür konuşma [yap]{mak üzere} ayağa kalktı.|Direktur berdiri {untuk} [menyampaikan] pidato.
+Sorunu [çöz]{mek üzere} toplandılar.|Mereka berkumpul {untuk} [menyelesaikan] masalah itu.
+Akşam [dön]{mek üzere} evden çıktı.|Dia keluar rumah {untuk} [kembali] malam hari.
+Kitabı [incele]{mek üzere} kütüphaneden aldım.|Saya mengambil buku itu dari perpustakaan {untuk} [ditelaah].
+Bize yardım [et]{mek üzere} geldiler.|Mereka datang {untuk} [membantu] kami.
+Hastayı [muayene et]{mek üzere} içeri girdi.|Dia masuk {untuk} [memeriksa] pasien.
+Tatil [yap]{mak üzere} Antalya’ya gittiler.|Mereka pergi ke Antalya {untuk} [berlibur].
+Fakir ailelere [dağıt]{mak üzere} giysi topladık.|Kami mengumpulkan pakaian {untuk} [dibagikan] kepada keluarga miskin.
+Haziranda [evlen]{mek üzere} nişanlandılar.|Mereka bertunangan {untuk} [menikah] bulan Juni.
+Belgeleri [imzala]{mak üzere} ofise uğradı.|Dia mampir ke kantor {untuk} [menandatangani] dokumen.
+İş [bul]{mak üzere} İzmir’e taşındı.|Dia pindah ke İzmir {untuk} [mencari] pekerjaan.
+#29
+*Saat [beşe] {kadar} çalışıyorum.|Saya bekerja {sampai} pukul [lima].
+*[İstasyona] {kadar} yürüdük.|Kami berjalan {sampai} [stasiun].
+*[Saat ona] {kadar} uyudum.|Saya tidur {sampai} [pukul sepuluh].
+[Akşama] {kadar} seni bekledim.|Saya menunggumu {sampai} [malam].
+[Pazartesiye] {kadar} ödevi bitir.|Selesaikan PR {sebelum} [hari Senin].
+Dükkân [ona] {kadar} açık.|Tokonya buka {sampai} pukul [sepuluh].
+[Ankara'ya] {kadar} trenle gittik.|Kami naik kereta {sampai} [Ankara].
+[Sabaha] {kadar} dans ettik.|Kami menari {sampai} [pagi].
+[Yaza] {kadar} burada kalacağım.|Saya akan tinggal di sini {sampai} [musim panas].
+Kitabı [sonuna] {kadar} okudum.|Saya membaca bukunya {sampai} [selesai].
+[Otele] {kadar} taksiye bindik.|Kami naik taksi {sampai} [hotel].
+[Yarına] {kadar} bekleyebilir misin?|Bisakah kamu menunggu {sampai} [besok]?
+Bu yol [denize] {kadar} gidiyor.|Jalan ini terus {sampai} [laut].
+[Gece yarısına] {kadar} konuştuk.|Kami mengobrol {sampai} [tengah malam].
+Seni [eve] {kadar} götürebilirim.|Saya bisa mengantarmu {sampai} [rumah].
+Sınav [cumaya] {kadar} sürüyor.|Ujiannya berlangsung {sampai} [hari Jumat].
+[Köprüye] {kadar} koştular.|Mereka berlari {sampai} [jembatan].
+Dersler [hazirana] {kadar} devam ediyor.|Pelajaran berlanjut {sampai} [Juni].
+#30
+*[İki saat] {kadar} bekledik.|Kami menunggu {kira-kira} [dua jam].
+*Toplantıda [yirmi kişi] {kadar} vardı.|Di rapat itu ada {kira-kira} [dua puluh orang].
+*[Yüz lira] {kadar} harcadım.|Saya menghabiskan {kira-kira} [seratus lira].
+Köy buradan [on kilometre] {kadar} uzak.|Desanya {kira-kira} [sepuluh kilometer] dari sini.
+Orada [bir hafta] {kadar} kaldım.|Saya tinggal di sana {kira-kira} [seminggu].
+Sınıfta [otuz öğrenci] {kadar} var.|Di kelas ada {kira-kira} [tiga puluh siswa].
+Yolculuk [üç saat] {kadar} sürüyor.|Perjalanannya makan waktu {kira-kira} [tiga jam].
+[Beş yıl] {kadar} önce tanıştık.|Kami berkenalan {kira-kira} [lima tahun] yang lalu.
+Her gün [on sayfa] {kadar} okuyorum.|Setiap hari saya membaca {kira-kira} [sepuluh halaman].
+Bu çanta [iki kilo] {kadar} geliyor.|Berat tas ini {kira-kira} [dua kilo].
+Düğüne [yüz kişi] {kadar} geldi.|{Kira-kira} [seratus orang] datang ke pernikahan itu.
+Film [iki buçuk saat] {kadar} sürdü.|Filmnya berlangsung {kira-kira} [dua setengah jam].
+Kasada [bin lira] {kadar} para vardı.|Di kasir ada uang {kira-kira} [seribu lira].
+Günde [sekiz bardak] {kadar} su içiyorum.|Saya minum {kira-kira} [delapan gelas] air sehari.
+[Bir ay] {kadar} sonra dönecek.|Dia akan kembali {kira-kira} [sebulan] lagi.
+Dün [yarım saat] {kadar} yürüdüm.|Kemarin saya berjalan {kira-kira} [setengah jam].
+Şehirde [elli müze] {kadar} var.|Di kota ini ada {kira-kira} [lima puluh museum].
+Bahçede [on ağaç] {kadar} var.|Di kebun ada {kira-kira} [sepuluh pohon].

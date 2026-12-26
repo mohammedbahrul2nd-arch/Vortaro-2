@@ -4,7 +4,7 @@ N:barat|o oeste|O sol se põe no oeste.|Matahari terbenam di barat.|
 A:manis|doce|Este chá está doce.|Teh ini manis.|
 N:hobi|o passatempo|Meu passatempo é ler.|Hobi saya membaca.|
 N:kartu pos|o cartão-postal|Escrevo um cartão-postal.|Saya menulis kartu pos.|
-O:lagi|de novo|Repita de novo, por favor.|Tolong ulangi sekali lagi.|
+O:lagi|de novo|Repita de novo, por favor.|Tolong ulangi sekali lagi.|Untuk «baru»: novo.
 O:biasanya|normalmente|Normalmente eu acordo às seis.|Biasanya saya bangun pukul enam.|
 O:nanti|mais tarde|Eu venho mais tarde.|Saya datang nanti.|
 O:setiap hari|todos os dias|Estudo todos os dias.|Saya belajar setiap hari.|
@@ -20,11 +20,11 @@ N:huruf|a letra|Esta palavra tem cinco letras.|Kata ini punya lima huruf.|
 N:teks|o texto|Leia este texto.|Bacalah teks ini.|
 N:papan tulis|o quadro|O professor escreve no quadro.|Guru menulis di papan tulis.|
 N:rekan kerja|o colega de trabalho|Ele é meu colega de trabalho.|Dia rekan kerja saya.|
-N:teater|o teatro|Vamos ao teatro.|Kami pergi ke teater.|
+N:teater|o teatro|Vamos ao teatro.|Kami pergi ke teater.|Untuk «drama»: o drama.
 N:kebun binatang|o zoológico|As crianças estão no zoológico.|Anak-anak ada di kebun binatang.|
 O:lusa|depois de amanhã|Depois de amanhã é domingo.|Lusa hari Minggu.|
 N:bangunan|o prédio|Este prédio é muito alto.|Bangunan ini sangat tinggi.|
-N:pesan|a mensagem|Escrevo uma mensagem.|Saya menulis pesan.|
+N:pesan|a mensagem|Escrevo uma mensagem.|Saya menulis pesan.|Kata berakhiran -agem feminin.
 N:informasi|a informação|Esta informação é importante.|Informasi ini penting.|
 N:formulir|o formulário|Preencha este formulário.|Isilah formulir ini.|
 O:paling|o mais|Ele é o mais alto da turma.|Dia anak paling tinggi di kelas.|
@@ -45,7 +45,7 @@ O:dari mana|de onde|De onde você é?|Kamu dari mana?|
 A:gratis|grátis|Este bilhete é grátis.|Tiket ini gratis.|
 N:bahasa inggris|o inglês|Eu falo inglês.|Saya berbicara bahasa Inggris.|
 N:indonesia|a Indonésia|Moro na Indonésia.|Saya tinggal di Indonesia.|
-N:kali|a vez|Tomo café duas vezes por dia.|Saya minum kopi dua kali sehari.|
+N:kali|a vez|Tomo café duas vezes por dia.|Saya minum kopi dua kali sehari.|Hitungan kali, jamak vezes. Waktu: o tempo.
 N:kelompok|o grupo|Nosso grupo é pequeno.|Kelompok kami kecil.|
 N:kewarganegaraan|a nacionalidade|Qual é a sua nacionalidade?|Apa kewarganegaraan Anda?|
 N:jurnalis|o jornalista|Meu pai é jornalista.|Ayah saya jurnalis.|
@@ -56,7 +56,7 @@ N:bola basket|o basquete|Jogamos basquete.|Kami bermain bola basket.|
 N:percakapan|a conversa|Escute a conversa.|Dengarkan percakapan ini.|
 N:tahun lalu|o ano passado|No ano passado, eu estive em Bali.|Tahun lalu saya di Bali.|
 N:tahun depan|o ano que vem|No ano que vem, vou ao Japão.|Tahun depan saya pergi ke Jepang.|
-N:toko buku|a livraria|A livraria fica perto da estação.|Toko buku itu dekat stasiun.|
+N:toko buku|a livraria|A livraria fica perto da estação.|Toko buku itu dekat stasiun.|Toko buku, bukan perpustakaan. Perpustakaan: a biblioteca.
 N:ruang kelas|a sala de aula|A sala de aula é grande.|Ruang kelas ini besar.|
 N:balkon|a varanda|O apartamento tem varanda.|Apartemen ini punya balkon.|
 N:pizza|a pizza|Nós comemos pizza.|Kami makan pizza.|

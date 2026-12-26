@@ -25,6 +25,7 @@ NG={}
 def no(lv):NG[lv]=NG.get(lv,0)+1;return NG[lv]
 for lv,l in [(lv,l) for lv in ('A1','A2') if os.path.exists(os.path.join(R,f'tools/es_src/{lv}_grammar.txt')) for l in open(os.path.join(R,f'tools/es_src/{lv}_grammar.txt'),encoding='utf-8').read().strip().split('\n')]:
     if l.startswith('# '):cat=l[2:]
+    elif l.startswith('! kunci='):n=f'g|es|{lv}|{l[8:]}';T['G'][n]=T['G'].pop(G[-1][0]);G[-1][0]=n  # judul berubah, ID (judul lama) tetap
     elif l.startswith('= '):
         t,fn,desc,pat,err,forms=l[2:].split('|')
         G.append([f'g|es|{lv}|{t}','es','A2' if t in KE_A2 else lv,cat,t,desc,pat,[],['Alasan level: '+('perluasan A2.' if t in KE_A2 else 'grammar dasar A1.' if lv=='A1' else 'A2 (DELE A2), dicocokkan dengan Plan Curricular Instituto Cervantes dan program A2 UCM.')],[err],[x.strip().split('=',1) for x in forms.split(';')],'Penjelasan & Aturan','Keterangan'])

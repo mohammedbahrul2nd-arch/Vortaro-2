@@ -40,10 +40,11 @@ Les clés ? Je les cherche.~le kle ʒə le ʃɛʁʃ~Kuncinya? Saya mencarinya.
 Je lui téléphone ce soir.~ʒə lɥi te.le.fɔn sə swaʁ~Nanti malam saya menelepon dia.
 Je leur écris souvent.~ʒə lœʁ e.kʁi su.vɑ̃~Saya sering menulis kepada mereka.
 Tu me donnes ton numéro ?~ty mə dɔn tɔ̃ ny.me.ʁo~Kamu memberi saya nomormu?
-= y dan en|fn.pronoun|y mengganti tempat (à, en, chez); en mengganti de + benda atau jumlah.|S + y / en + V|Jumlahnya tetap disebut: J’en ai deux.|tempat=j’y vais; jumlah=j’en ai trois; negatif=je n’en ai pas
+= y: ke sana, di sana|fn.pronoun|Mengganti tempat yang sudah disebut (à, en, chez, dans + tempat).|S + y + V|Untuk asal (de + tempat) pakai en: J’en viens.|pergi=j’y vais; tinggal=elle y habite; negatif=je n’y vais pas; ajakan=on y va
 J’y vais demain.~ʒi vɛ də.mɛ̃~Besok saya pergi ke sana.
-J’en ai deux.~ʒɑ̃ e dø~Saya punya dua buah.
-Tu en veux ?~ty ɑ̃ vø~Kamu mau itu?
+On y va ensemble ?~ɔ̃.n‿i va ɑ̃.sɑ̃bl~Kita pergi ke sana bersama?
+Il y reste deux jours.~il i ʁɛst dø ʒuʁ~Dia tinggal di sana dua hari.
+! kunci=y dan en
 = Relatif qui, que: yang|fn.clause|qui = subjek, que = objek dalam anak kalimat.|N + qui + V · N + que + S + V|que menjadi qu’ sebelum vokal; qui tidak pernah disingkat.|subjek=qui; objek=que, qu’
 L’homme qui parle est mon oncle.~lɔm ki paʁl ɛ mɔ̃.n‿ɔ̃kl~Pria yang berbicara itu paman saya.
 Le livre que je lis est long.~lə livʁ kə ʒə li ɛ lɔ̃~Buku yang saya baca panjang.
@@ -57,14 +58,16 @@ Je travaille tous les jours.~ʒə tʁa.vaj tu le ʒuʁ~Saya bekerja setiap hari.
 Chaque élève a un livre.~ʃak e.lɛv a ɛ̃ livʁ~Setiap siswa punya satu buku.
 J’ai quelques amis ici.~ʒe kɛl.kə.z‿a.mi i.si~Saya punya beberapa teman di sini.
 # 8. Negasi & Perbandingan
-= ne … plus, ne … jamais: tidak lagi, tidak pernah|fn.neg|Negasi yang berkaitan dengan waktu.|ne + V + plus / jamais / pas encore|Artikel berubah menjadi de: Je n’ai plus de pain.|tidak lagi=ne … plus; tidak pernah=ne … jamais; belum=ne … pas encore
+= ne … plus: tidak lagi|fn.neg|Hal yang dulu terjadi, sekarang berhenti atau habis.|ne + V + plus|Artikel berubah menjadi de: Je n’ai plus de pain. Dibaca /ply/, huruf s tidak berbunyi.|merokok=ne fume plus; punya=n’ai plus de; tinggal=n’habite plus
 Je ne fume plus.~ʒə nə fym ply~Saya tidak merokok lagi.
-Il ne mange jamais de viande.~il nə mɑ̃ʒ ʒa.mɛ də vjɑ̃d~Dia tidak pernah makan daging.
-Elle n’est pas encore là.~ɛl nɛ pa.z‿ɑ̃.kɔʁ la~Dia belum ada di sini.
-= ne … rien, ne … personne|fn.neg|Tidak ada apa-apa, tidak ada siapa-siapa.|ne + V + rien / personne · Rien / Personne + ne + V|pas tidak dipakai bersama rien atau personne.|apa-apa=ne … rien; siapa-siapa=ne … personne; sebagai subjek=personne ne, rien ne
+Elle ne parle plus à son frère.~ɛl nə paʁl ply a sɔ̃ fʁɛʁ~Dia tidak berbicara dengan kakaknya lagi.
+Il n’y a plus de lait.~il nja ply də lɛ~Tidak ada susu lagi.
+! kunci=ne … plus, ne … jamais: tidak lagi, tidak pernah
+= ne … rien: tidak … apa-apa|fn.neg|Tidak ada benda atau hal satu pun.|ne + V + rien · Rien + ne + V|pas tidak dipakai bersama rien.|objek=je ne vois rien; subjek=rien ne change; sifat=rien de nouveau
 Je ne vois rien.~ʒə nə vwa ʁjɛ̃~Saya tidak melihat apa-apa.
-Il n’y a personne.~il nja pɛʁ.sɔn~Tidak ada siapa-siapa.
-Personne ne répond.~pɛʁ.sɔn nə ʁe.pɔ̃~Tidak ada yang menjawab.
+Il n’y a rien sur la table.~il nja ʁjɛ̃ syʁ la tabl~Tidak ada apa-apa di atas meja.
+Rien n’est prêt.~ʁjɛ̃ nɛ pʁɛ~Tidak ada yang siap.
+! kunci=ne … rien, ne … personne
 = plus, moins, aussi … que|fn.compare|Membandingkan sifat dan keterangan.|plus / moins / aussi + A + que|que menjadi qu’ sebelum vokal: plus grand qu’elle.|lebih=plus grand que; kurang=moins cher que; sama=aussi rapide que
 Paul est plus grand que moi.~pɔl ɛ ply ɡʁɑ̃ kə mwa~Paul lebih tinggi daripada saya.
 Ce sac est moins cher que l’autre.~sə sak ɛ mwɛ̃ ʃɛʁ kə lotʁ~Tas ini kurang mahal daripada yang lain.
@@ -86,10 +89,11 @@ C’est le meilleur café de la ville.~sɛ lə mɛ.jœʁ ka.fe də la vil~Itu ka
 J’habite ici depuis deux ans.~ʒa.bit i.si də.pɥi dø.z‿ɑ̃~Saya tinggal di sini sudah dua tahun.
 Il pleut depuis ce matin.~il plø də.pɥi sə ma.tɛ̃~Hujan turun sejak tadi pagi.
 Elle travaille depuis lundi.~ɛl tʁa.vaj də.pɥi lɛ̃.di~Dia bekerja sejak Senin.
-= il y a, pendant, dans, en|fn.time|Empat cara menyebut jarak dan lamanya waktu.|il y a (lalu) · pendant (selama) · dans (lagi) · en (dalam)|dans dix minutes = sepuluh menit lagi; en dix minutes = butuh sepuluh menit.|yang lalu=il y a; selama=pendant; lagi=dans; dalam tempo=en
+= il y a + waktu: yang lalu|fn.time.point|Jarak dari kejadian lampau sampai sekarang.|passé composé + il y a + lamanya|Tanpa waktu, il y a berarti «ada»: Il y a un chat.|sejam=il y a une heure; setahun=il y a un an; tanya=il y a combien de temps ?
 Il est parti il y a une heure.~il ɛ paʁ.ti il ja yn œʁ~Dia pergi sejam yang lalu.
-Le train part dans dix minutes.~lə tʁɛ̃ paʁ dɑ̃ di mi.nyt~Keretanya berangkat sepuluh menit lagi.
-J’ai dormi pendant huit heures.~ʒe dɔʁ.mi pɑ̃.dɑ̃ ɥit œʁ~Saya tidur selama delapan jam.
+Elle a téléphoné il y a dix minutes.~ɛl a te.le.fɔ.ne il ja di mi.nyt~Dia menelepon sepuluh menit yang lalu.
+Nous avons déménagé il y a un an.~nu.z‿a.vɔ̃ de.me.na.ʒe il ja ɛ̃.n‿ɑ̃~Kami pindah rumah setahun yang lalu.
+! kunci=il y a, pendant, dans, en
 = avant de, après: sebelum, sesudah|fn.time|Mengurutkan kegiatan.|avant de + infinitif · avant / après + N|Sesudah avant de verbanya infinitif.|sebelum=avant de partir, avant le dîner; sesudah=après le travail
 Je lis avant de dormir.~ʒə li a.vɑ̃ də dɔʁ.miʁ~Saya membaca sebelum tidur.
 On se voit après le travail.~ɔ̃ sə vwa a.pʁɛ lə tʁa.vaj~Kita bertemu sesudah kerja.
@@ -119,3 +123,34 @@ Veux-tu du thé ?~vø ty dy te~Apakah kamu mau teh?
 C’est une table en bois.~sɛ.t‿yn tabl ɑ̃ bwa~Itu meja kayu.
 Je voudrais un verre d’eau.~ʒə vu.dʁɛ ɛ̃ vɛʁ do~Saya ingin segelas air.
 Où est ma brosse à dents ?~u ɛ ma bʁɔs a dɑ̃~Di mana sikat gigi saya?
+# 7. Pronomina
+= en: itu, di antaranya|fn.er.partitive|Mengganti de / du / des + benda, atau benda sesudah angka.|S + en + V (+ jumlah)|Jumlahnya tetap disebut: J’en ai deux.|jumlah=j’en ai trois; sebagian=j’en veux; negatif=je n’en ai pas
+J’en ai deux.~ʒɑ̃ e dø~Saya punya dua buah.
+Tu en veux ?~ty ɑ̃ vø~Kamu mau itu?
+Du thé ? J’en prends un peu.~dy te ʒɑ̃ pʁɑ̃ ɛ̃ pø~Teh? Saya ambil itu sedikit.
+# 8. Negasi & Perbandingan
+= ne … jamais: tidak pernah|fn.neg.adv|Hal yang tidak terjadi satu kali pun.|ne + V + jamais|Tidak ditambah pas: *ne … pas jamais* salah.|minum=ne bois jamais; di depan=Jamais je ne …; pernah?=Tu as déjà … ?
+Il ne mange jamais de viande.~il nə mɑ̃ʒ ʒa.mɛ də vjɑ̃d~Dia tidak pernah makan daging.
+Je ne prends jamais de sucre.~ʒə nə pʁɑ̃ ʒa.mɛ də sykʁ~Saya tidak pernah memakai gula.
+Elle n’est jamais contente.~ɛl nɛ ʒa.mɛ kɔ̃.tɑ̃t~Dia tidak pernah senang.
+= ne … pas encore: belum|fn.neg.partial|Hal yang belum terjadi, tetapi ditunggu.|ne + V + pas encore|Lawannya déjà (sudah): Il est déjà là.|ada=n’est pas encore là; siap=ne suis pas encore prêt; jawab=Pas encore.
+Elle n’est pas encore là.~ɛl nɛ pa.z‿ɑ̃.kɔʁ la~Dia belum ada di sini.
+Je ne connais pas encore la ville.~ʒə nə kɔ.nɛ pa.z‿ɑ̃.kɔʁ la vil~Saya belum kenal kota ini.
+Nous n’avons pas encore faim.~nu na.vɔ̃ pa.z‿ɑ̃.kɔʁ fɛ̃~Kami belum lapar.
+= ne … personne: tidak … siapa-siapa|fn.pronoun.negative|Tidak ada satu orang pun.|ne + V + personne · Personne + ne + V|Tanpa ne, une personne berarti «seorang».|objek=je ne connais personne; subjek=personne ne répond; preposisi=à personne
+Il n’y a personne.~il nja pɛʁ.sɔn~Tidak ada siapa-siapa.
+Personne ne répond.~pɛʁ.sɔn nə ʁe.pɔ̃~Tidak ada yang menjawab.
+Elle ne voit personne dans la rue.~ɛl nə vwa pɛʁ.sɔn dɑ̃ la ʁy~Dia tidak melihat siapa-siapa di jalan.
+# 9. Waktu, Sebab & Tujuan
+= pendant: selama|fn.time.during|Lamanya kegiatan yang sudah tentu batasnya, atau masa suatu acara.|V + pendant + lamanya / acara|Yang masih berlangsung sampai kini memakai depuis.|lamanya=pendant deux heures; acara=pendant le film; masa=pendant les vacances
+J’ai dormi pendant huit heures.~ʒe dɔʁ.mi pɑ̃.dɑ̃ ɥit œʁ~Saya tidur selama delapan jam.
+Elle a vécu à Rome pendant cinq ans.~ɛl a ve.ky a ʁɔm pɑ̃.dɑ̃ sɛ̃.k‿ɑ̃~Dia tinggal di Roma selama lima tahun.
+Le bébé dort pendant le voyage.~lə be.be dɔʁ pɑ̃.dɑ̃ lə vwa.jaʒ~Bayinya tidur selama perjalanan.
+= dans + waktu: lagi (nanti)|fn.time.immediate|Jarak dari sekarang sampai kejadian yang akan datang.|présent / futur + dans + lamanya|Bukan «dalam waktu»: dans dix minutes = sepuluh menit lagi.|sejam=dans une heure; seminggu=dans une semaine; sebentar=dans un instant
+Le train part dans dix minutes.~lə tʁɛ̃ paʁ dɑ̃ di mi.nyt~Keretanya berangkat sepuluh menit lagi.
+Je pars dans trois jours.~ʒə paʁ dɑ̃ tʁwa ʒuʁ~Saya berangkat tiga hari lagi.
+Le repas est prêt dans un quart d’heure.~lə ʁə.pa ɛ pʁɛ dɑ̃.z‿ɛ̃ kaʁ dœʁ~Makanannya siap seperempat jam lagi.
+= en + waktu: dalam (waktu yang dibutuhkan)|fn.time.span|Waktu yang diperlukan untuk menyelesaikan sesuatu.|V + en + lamanya|en dix minutes = butuh sepuluh menit; dans dix minutes = sepuluh menit lagi.|sejam=en une heure; dua hari=en deux jours; sekejap=en une seconde
+J’ai fini l’exercice en cinq minutes.~ʒe fi.ni lɛɡ.zɛʁ.sis ɑ̃ sɛ̃k mi.nyt~Saya menyelesaikan latihannya dalam lima menit.
+On fait le trajet en une heure.~ɔ̃ fɛ lə tʁa.ʒɛ ɑ̃.n‿yn œʁ~Kami menempuh perjalanan itu dalam sejam.
+Il a appris à nager en un mois.~il a a.pʁi a na.ʒe ɑ̃.n‿ɛ̃ mwa~Dia belajar berenang dalam sebulan.

@@ -6,8 +6,8 @@ N:ayah|ama|Nagtatrabaho sa bangko ang ama ko.|Ayah saya bekerja di bank.|ama bak
 A:putih|puti|May puting tasa sa mesa.|Ada cangkir putih di meja.|
 O:seratus|isang daan|Isang daang piso ang libro.|Buku itu seratus peso.|
 N:kelas|klase|Dalawampu kami sa klase.|Kami dua puluh orang di kelas.|
-O:setengah|kalahati|Kalahati ng keyk ang naubos.|Setengah kue sudah habis.|
-V:membantu|tumulong|Tumutulong ako sa kaibigan ko.|Saya membantu teman saya.|
+O:setengah|kalahati|Kalahati ng keyk ang naubos.|Setengah kue sudah habis.|Separuh bagian. Untuk jam: y medya, alas-dos y medya.
+V:membantu|tumulong|Tumutulong ako sa kaibigan ko.|Saya membantu teman saya.|Kata kerja. Orang yang suka membantu: matulungin.
 N:tas|bag|Mabigat ang bag ko.|Tas saya berat.|
 N:gelas|baso|Isang basong tubig nga po.|Minta segelas air.|baso gelas; tasa cangkir
 N:utara|hilaga|Nasa hilaga ang bayan namin.|Kota kami ada di utara.|
@@ -16,17 +16,17 @@ O:sama-sama|walang anuman|Salamat. Walang anuman.|Terima kasih. Sama-sama.|
 O:tidak|hindi|Hindi, hindi ako estudyante.|Tidak, saya bukan mahasiswa.|hindi menidakkan; wala = tidak ada
 N:hidangan|ulam|Masarap ang ulam ngayon.|Lauk hari ini enak.|ulam lauk; kanin nasi
 N:teh|tsaa|Umiinom ako ng mainit na tsaa.|Saya minum teh panas.|
-A:kurang|masama|Masama ang panahon ngayon.|Cuaca hari ini buruk.|
+A:kurang|masama|Masama ang panahon ngayon.|Cuaca hari ini buruk.|Kata sifat: buruk, jahat. Jumlah kurang: mas kaunti.
 O:sering|madalas|Madalas akong manood ng pelikula.|Saya sering menonton film.|
-V:makan|kumain|Kumakain ako ng almusal.|Saya sedang sarapan.|
+V:makan|kumain|Kumakain ako ng almusal.|Saya sedang sarapan.|Fokus pelaku: Kumain ako. Fokus makanan: kainin.
 V:keluar|lumabas|Lumalabas ako ng bahay nang alas-siyete.|Saya keluar rumah jam tujuh.|
 V:memakai|magsuot|Nagsusuot siya ng salamin.|Dia memakai kacamata.|
 O:dari|mula sa|Mula ako sa Indonesia.|Saya berasal dari Indonesia.|
 V:menelepon|tumawag|Tumatawag ako kay Nanay tuwing gabi.|Saya menelepon Ibu setiap malam.|
-V:membuka|magbukas|Magbukas ka ng bintana.|Bukalah jendela.|
+V:membuka|magbukas|Magbukas ka ng bintana.|Bukalah jendela.|Untuk «menyalakan hp/komp»: buksan.
 A:besar|malaki|Malaki ang bahay na ito.|Rumah ini besar.|
-N:universitas|unibersidad|Nag-aaral ang ate ko sa unibersidad.|Kakak perempuan saya kuliah di universitas.|
-V:tiba|dumating|Dumating na ang tren.|Keretanya sudah tiba.|
+N:universitas|unibersidad|Nag-aaral ang ate ko sa unibersidad.|Kakak perempuan saya kuliah di universitas.|Untuk «perguruan tinggi»: kolehiyo.
+V:tiba|dumating|Dumating na ang tren.|Keretanya sudah tiba.|Untuk «sampai»: hanggang; «mencapai»: maabot.
 V:menunggu|maghintay|Naghihintay ako ng dyip.|Saya menunggu jip angkutan.|
 N:tempat|lugar|Tahimik ang lugar na ito.|Tempat ini tenang.|
 N:peta|mapa|Tumitingin ako sa mapa.|Saya melihat peta.|
@@ -37,54 +37,54 @@ N:film|pelikula|Maganda ang pelikulang ito.|Film ini bagus.|pelikula filmnya; si
 N:bioskop|sinehan|Magkita tayo sa sinehan.|Ayo bertemu di bioskop.|
 O:semua|lahat|Dumating ang lahat ng estudyante.|Semua murid sudah datang.|
 V:membaca|magbasa|Nagbabasa ako ng libro.|Saya membaca buku.|basa (tekanan beda) juga berarti basah
-A:benar|tama|Tama ang sagot mo.|Jawabanmu benar.|
+A:benar|tama|Tama ang sagot mo.|Jawabanmu benar.|Untuk «tepat»: eksakto.
 O:maaf|pasensya na|Pasensya na, nahuli ako.|Maaf, saya terlambat.|pasensya na santai; paumanhin formal
 O:berapa|magkano|Magkano ito?|Ini berapa harganya?|magkano harga; ilan jumlah
 N:anak laki-laki|anak na lalaki|Limang taon ang anak kong lalaki.|Anak laki-laki saya lima tahun.|anak tidak membedakan gender
 O:dua|dalawa|May dalawa akong kapatid.|Saya punya dua saudara.|
 N:nasi|kanin|Kumakain kami ng kanin araw-araw.|Kami makan nasi setiap hari.|bigas beras; kanin nasi
-N:restoran|kainan|Mura ang kainang ito.|Rumah makan ini murah.|
+N:restoran|kainan|Mura ang kainang ito.|Rumah makan ini murah.|Untuk «hotel»: hotel.
 N:kamar|kuwarto|Maliit ang kuwarto ko.|Kamar saya kecil.|
-N:rumah|bahay|Nasa bahay ako tuwing Sabado.|Saya di rumah setiap Sabtu.|
-V:menaruh|maglagay|Naglalagay ako ng libro sa mesa.|Saya meletakkan buku di meja.|
+N:rumah|bahay|Nasa bahay ako tuwing Sabado.|Saya di rumah setiap Sabtu.|Untuk «bangunan»: gusali.
+V:menaruh|maglagay|Naglalagay ako ng libro sa mesa.|Saya meletakkan buku di meja.|Untuk «meletakkan»: ilapag.
 V:terbang|lumipad|Lumilipad ang mga ibon.|Burung-burung terbang.|
 O:sangat|napaka-|Napakaganda ng panahon.|Cuacanya sangat bagus.|awalan napaka- atau «sobra»
-N:menit|minuto|Maghintay ka ng limang minuto.|Tunggu lima menit.|
+N:menit|minuto|Maghintay ka ng limang minuto.|Tunggu lima menit.|Untuk «nilai»: marka.
 N:angin|hangin|Malakas ang hangin ngayon.|Anginnya kencang hari ini.|
 A:bersih|malinis|Malinis ang kuwarto niya.|Kamarnya bersih.|
 V:melakukan|gumawa|Ano ang ginagawa mo?|Kamu sedang apa?|
 A:tinggi|mataas|Mataas ang bundok na iyon.|Gunung itu tinggi.|mataas benda; matangkad orang
 N:lagu|kanta|Gusto ko ang kantang ito.|Saya suka lagu ini.|
 V:memberi|magbigay|Nagbibigay ako ng libro sa kaibigan.|Saya memberi buku kepada teman.|
-O:dengan|kasama|Kumain ako kasama ang pamilya.|Saya makan bersama keluarga.|
-N:pekerjaan|trabaho|Marami akong trabaho.|Pekerjaan saya banyak.|
-V:menutup|magsara|Magsara ka ng pinto.|Tutuplah pintu.|
-A:mahal|mamahalin|Mamahalin ang relo niya.|Jam tangannya mahal.|
+O:dengan|kasama|Kumain ako kasama ang pamilya.|Saya makan bersama keluarga.|Untuk «dan»: at.
+N:pekerjaan|trabaho|Marami akong trabaho.|Pekerjaan saya banyak.|Untuk «bekerja paruh waktu»: magtrabaho.
+V:menutup|magsara|Magsara ka ng pinto.|Tutuplah pintu.|Untuk «mematikan hp/komp»: patayin.
+A:mahal|mamahalin|Mamahalin ang relo niya.|Jam tangannya mahal.|Untuk «berharga»: nagkakahalaga.
 N:negara|bansa|Taga-anong bansa po kayo?|Anda dari negara mana?|
-O:masih|pa rin|Natutulog pa rin siya.|Dia masih tidur.|
+O:masih|pa rin|Natutulog pa rin siya.|Dia masih tidur.|Untuk «juga»: rin.
 N:anak|bata|Naglalaro ang bata sa parke.|Anak itu bermain di taman.|bata anak; batà muda
 A:baik|mabuti|Mabuti ang ginawa mo.|Yang kamu lakukan baik.|mabuti baik; maganda bagus/cantik
-A:enak|masarap|Masarap ang sabaw.|Kuahnya enak.|
-N:nomor|numero|Ano ang numero mo?|Berapa nomormu?|
-V:minum|uminom|Umiinom ako ng maraming tubig.|Saya minum banyak air.|
-O:dan|at|Nagbabasa at nagsusulat ako.|Saya membaca dan menulis.|
+A:enak|masarap|Masarap ang sabaw.|Kuahnya enak.|Untuk «lezat»: malinamnam.
+N:nomor|numero|Ano ang numero mo?|Berapa nomormu?|Untuk «tanggal»: petsa.
+V:minum|uminom|Umiinom ako ng maraming tubig.|Saya minum banyak air.|Fokus pelaku. Fokus minuman: inumin.
+O:dan|at|Nagbabasa at nagsusulat ako.|Saya membaca dan menulis.|Untuk «bersama»: magkasama.
 N:bunga|bulaklak|Maganda ang bulaklak.|Bunganya cantik.|
 N:kata|salita|Hindi ko alam ang salitang ito.|Saya tidak tahu kata ini.|
-V:kembali|umuwi|Umuuwi ako sa gabi.|Saya pulang pada malam hari.|
-V:menjawab|sumagot|Sumasagot ako sa tanong.|Saya menjawab pertanyaan.|
+V:kembali|umuwi|Umuuwi ako sa gabi.|Saya pulang pada malam hari.|Untuk «pulang»: umuwi ng bahay.
+V:menjawab|sumagot|Sumasagot ako sa tanong.|Saya menjawab pertanyaan.|Untuk «jawaban»: sagot.
 V:bisa|kaya|Kaya kong lumangoy.|Saya bisa berenang.|kaya = sanggup; puwede = boleh/bisa
 N:bandara|paliparan|Sasakay kami ng taksi papunta sa paliparan.|Kami naik taksi ke bandara.|
 N:telur|itlog|Itlog ang almusal ko.|Sarapan saya telur.|
 V:ingat|maalala|Naaalala ko ang pangalan niya.|Saya ingat namanya.|
 V:melihat|makita|Nakikita ko ang dagat.|Saya melihat laut.|makita terlihat; tumingin memandang
-V:mengajar|magturo|Nagtuturo ng Ingles ang nanay ko.|Ibu saya mengajar bahasa Inggris.|
+V:mengajar|magturo|Nagtuturo ng Ingles ang nanay ko.|Ibu saya mengajar bahasa Inggris.|Untuk «melatih»: sanayin.
 V:masuk|pumasok|Pumapasok ang guro sa silid.|Guru masuk ke ruangan.|
 O:sembilan|siyam|Siyam ang upuan dito.|Di sini ada sembilan kursi.|
-V:merasa|mag-isip|Nag-iisip ako ng sagot.|Saya sedang memikirkan jawaban.|
+V:merasa|mag-isip|Nag-iisip ako ng sagot.|Saya sedang memikirkan jawaban.|Untuk «berpikir»: magnilay; «menurut»: ayon sa.
 N:ujian|pagsusulit|May pagsusulit ako bukas.|Besok saya ada ujian.|
 N:pelajaran|aralin|Mahaba ang aralin ngayon.|Pelajaran hari ini panjang.|
 N:mulut|bibig|Ibuka mo ang bibig mo.|Buka mulutmu.|
-A:cepat|mabilis|Mabilis siyang magsalita.|Dia berbicara cepat.|
+A:cepat|mabilis|Mabilis siyang magsalita.|Dia berbicara cepat.|Untuk «segera»: agad.
 V:datang|pumunta rito|Pumupunta rito ang kaibigan ko.|Teman saya datang ke sini.|
 A:tua|matanda|May matandang lalaki sa labas.|Ada pria tua di luar.|matanda orang; luma benda
 N:guru|guro|Mabait ang guro namin.|Guru kami baik hati.|
@@ -101,10 +101,10 @@ V:membeli|bumili|Bumibili ako ng prutas sa palengke.|Saya membeli buah di pasar.
 A:lambat|mabagal|Mabagal ang internet.|Internetnya lambat.|
 A:sibuk|abala|Abala ako ngayon.|Saya sibuk sekarang.|
 O:tidak ada apa-apa|wala iyon|Huwag kang mag-alala, wala iyon.|Jangan khawatir, itu bukan apa-apa.|
-N:pintu|pinto|Bukas ang pinto.|Pintunya terbuka.|
+N:pintu|pinto|Bukas ang pinto.|Pintunya terbuka.|Untuk «gerbang»: tarangkahan.
 N:roti|tinapay|Bumibili ako ng tinapay.|Saya membeli roti.|
 N:nama|pangalan|Ano ang pangalan mo?|Siapa namamu?|
-V:mengambil|kumuha|Kumuha ka ng payong.|Ambillah payung.|
+V:mengambil|kumuha|Kumuha ka ng payong.|Ambillah payung.|Untuk «membawa»: magdala.
 O:itu|kung gayon|Kung gayon, bukas na lang.|Kalau begitu, besok saja.|
 O:di sana|doon|Doon ang bahay ko.|Rumah saya di sana.|dito sini; diyan situ; doon sana
 N:susu|gatas|Umiinom ako ng gatas.|Saya minum susu.|
@@ -114,10 +114,10 @@ N:pria|lalaki|Sino ang lalaking iyon?|Siapa pria itu?|
 N:selatan|timog|Pupunta kami sa timog.|Kami akan ke selatan.|
 A:sulit|mahirap|Mahirap ang tanong na ito.|Pertanyaan ini sulit.|mahirap sulit dan juga miskin
 O:kamu|ikaw|Ikaw ba si Ana?|Apakah kamu Ana?|ikaw di awal; ka setelah kata
-O:kalian|kayo|Estudyante ba kayo?|Apakah kalian mahasiswa?|
+O:kalian|kayo|Estudyante ba kayo?|Apakah kalian mahasiswa?|Kalian, juga sapaan sopan untuk satu orang.
 N:tahun|taon|Isang taon akong tumira doon.|Saya tinggal di sana satu tahun.|
 O:anda|kayo po|Kumusta po kayo?|Apa kabar Anda?|po menandai hormat
-N:anak perempuan|anak na babae|Nag-aaral ang anak nilang babae.|Anak perempuan mereka bersekolah.|
+N:anak perempuan|anak na babae|Nag-aaral ang anak nilang babae.|Anak perempuan mereka bersekolah.|Untuk «putri»: prinsesa.
 N:pacar perempuan|nobya|Nars ang nobya niya.|Pacarnya perawat.|
 N:wanita|babae|Doktor namin ang babaeng iyon.|Wanita itu dokter kami.|
 V:berlari|tumakbo|Tumatakbo ako tuwing umaga.|Saya berlari setiap pagi.|
@@ -129,18 +129,18 @@ N:mobil|kotse|Itim ang kotse ni Tatay.|Mobil Ayah hitam.|
 N:uang|pera|Wala akong pera.|Saya tidak punya uang.|
 N:dompet|pitaka|Nawala ang pitaka ko.|Dompet saya hilang.|
 V:pergi|pumunta|Pumupunta ako sa paaralan.|Saya pergi ke sekolah.|
-A:panas|mainit|Mainit ang panahon ngayon.|Hari ini panas.|
-N:orang|tao|Mabuting tao siya.|Dia orang baik.|
+A:panas|mainit|Mainit ang panahon ngayon.|Hari ini panas.|Cuaca atau benda panas. Panas badan: lagnat.
+N:orang|tao|Mabuting tao siya.|Dia orang baik.|Untuk «manusia»: sangkatauhan.
 N:hari|araw|Magandang araw ito.|Ini hari yang indah.|araw hari dan matahari
 N:tanggal|petsa|Ano ang petsa ngayon?|Tanggal berapa hari ini?|
 N:daging|karne|Hindi ako kumakain ng karne.|Saya tidak makan daging.|
 O:tiga|tatlo|May tatlo kaming pusa.|Kami punya tiga kucing.|
 N:gunung|bundok|Umaakyat kami ng bundok.|Kami mendaki gunung.|
 N:toko|tindahan|Maagang nagsasara ang tindahan.|Toko itu tutup lebih awal.|
-N:tubuh|katawan|Mabuti sa katawan ang ehersisyo.|Olahraga baik untuk tubuh.|
+N:tubuh|katawan|Mabuti sa katawan ang ehersisyo.|Olahraga baik untuk tubuh.|Untuk «kesehatan»: kalusugan.
 A:marah|galit|Bakit ka galit?|Kenapa kamu marah?|
 O:sepuluh|sampu|Sampu kami sa grupo.|Kami sepuluh orang di kelompok.|
-N:waktu|oras|Wala akong oras.|Saya tidak punya waktu.|
+N:waktu|oras|Wala akong oras.|Saya tidak punya waktu.|Juga berarti jam.
 V:mencoba|subukan|Susubukan ko ang pagkaing ito.|Saya akan mencoba makanan ini.|
 V:adalah|maging|Gusto kong maging doktor.|Saya ingin menjadi dokter.|«adalah» tidak diterjemahkan; pakai ay atau susunan kalimat
 N:tangan|kamay|Maghugas ka ng kamay bago kumain.|Cuci tanganmu sebelum makan.|
@@ -160,7 +160,7 @@ V:mendengar|makinig|Nakikinig ako ng musika.|Saya mendengarkan musik.|makinig me
 N:teman sekelas|kaklase|Kaklase ko siya.|Dia teman sekelas saya.|
 N:perpustakaan|aklatan|Nag-aaral ako sa aklatan.|Saya belajar di perpustakaan.|
 V:bermain|maglaro|Naglalaro ang mga bata sa labas.|Anak-anak bermain di luar.|
-N:makan malam|hapunan|Alas-siyete ang hapunan.|Makan malam jam tujuh.|
+N:makan malam|hapunan|Alas-siyete ang hapunan.|Makan malam jam tujuh.|Kata benda. Kata kerjanya: maghapunan.
 V:lupa|makalimutan|Lagi kong nakakalimutan ang password.|Saya selalu lupa kata sandi.|
 V:bertanya|magtanong|Nagtatanong ako ng daan.|Saya menanyakan jalan.|
 O:saya|ako|Taga-Indonesia ako.|Saya orang Indonesia.|
@@ -169,20 +169,20 @@ O:lima|lima|Bumili ako ng limang libro.|Saya membeli lima buku.|
 N:makan siang|tanghalian|Alas-dose ang tanghalian.|Makan siang jam dua belas.|
 V:mencuci|maghugas|Naghuhugas ako ng pinggan.|Saya mencuci piring.|maghugas benda; maglaba cucian
 N:toilet|banyo|Nasaan ang banyo?|Di mana toilet?|CR juga umum
-V:turun hujan|umulan|Umuulan sa labas.|Di luar sedang hujan.|
-N:tuan|ginoo|Si Ginoong Cruz ang direktor.|Tuan Cruz direkturnya.|
-V:ingin|gusto|Gusto kong pumunta sa Maynila.|Saya ingin pergi ke Manila.|
-A:kecil|maliit|Maliit ang sapatos na ito.|Sepatu ini kecil.|
-N:jam|oras|Tatlong oras akong nag-aral.|Saya belajar tiga jam.|
+V:turun hujan|umulan|Umuulan sa labas.|Di luar sedang hujan.|Untuk «hujan»: ulan.
+N:tuan|ginoo|Si Ginoong Cruz ang direktor.|Tuan Cruz direkturnya.|Untuk «suami»: asawang lalaki.
+V:ingin|gusto|Gusto kong pumunta sa Maynila.|Saya ingin pergi ke Manila.|Ingin atau suka. Mencintai: mahal.
+A:kecil|maliit|Maliit ang sapatos na ito.|Sepatu ini kecil.|Kecil. Pendek badannya: pandak. Pendek panjangnya: maikli.
+N:jam|oras|Tatlong oras akong nag-aral.|Saya belajar tiga jam.|Lamanya jam, juga waktu. Benda jam: relo, orasan.
 V:tertawa|tumawa|Tumatawa ang mga bata.|Anak-anak tertawa.|ngumiti tersenyum
 V:menulis|sumulat|Sumusulat ako ng liham.|Saya menulis surat.|
 O:terima kasih|salamat|Salamat sa tulong mo.|Terima kasih atas bantuanmu.|
 A:baru|bago|Bago ang bag ko.|Tas saya baru.|bago juga berarti «sebelum»
-N:minggu|linggo|Abala ako ngayong linggo.|Minggu ini saya sibuk.|
-N:hari minggu|Linggo|Nagpapahinga kami tuwing Linggo.|Kami beristirahat setiap hari Minggu.|
-V:beristirahat|magpahinga|Nagpapahinga ako pagkatapos ng trabaho.|Saya beristirahat setelah bekerja.|
+N:minggu|linggo|Abala ako ngayong linggo.|Minggu ini saya sibuk.|Tujuh hari. Huruf besar Linggo = hari Minggu.
+N:hari minggu|Linggo|Nagpapahinga kami tuwing Linggo.|Kami beristirahat setiap hari Minggu.|Huruf besar = hari Minggu. Huruf kecil linggo = tujuh hari.
+V:beristirahat|magpahinga|Nagpapahinga ako pagkatapos ng trabaho.|Saya beristirahat setelah bekerja.|Untuk «istirahat»: pahinga.
 V:belajar|mag-aral|Nag-aaral ako ng Tagalog.|Saya belajar bahasa Tagalog.|
-N:siswa|estudyante|Estudyante ang kapatid ko.|Adik saya mahasiswa.|
+N:siswa|estudyante|Estudyante ang kapatid ko.|Adik saya mahasiswa.|Untuk «murid»: mag-aaral.
 N:sekolah|paaralan|Malapit sa bahay ang paaralan.|Sekolah dekat dari rumah.|paaralan = eskuwelahan
 N:kakek|lolo|Nagbabasa ng diyaryo si Lolo.|Kakek membaca koran.|
 O:juga|rin|Estudyante rin ako.|Saya juga mahasiswa.|din sesudah konsonan; rin sesudah vokal
@@ -190,37 +190,37 @@ O:satu|isa|Isa pa nga po.|Minta satu lagi.|
 N:pakaian|damit|Maganda ang damit niya.|Bajunya bagus.|
 N:dokter|doktor|Doktor ang kuya ko.|Kakak laki-laki saya dokter.|
 N:rumah sakit|ospital|Nasa ospital siya.|Dia di rumah sakit.|
-A:sama|pareho|Pareho ang bag natin.|Tas kita sama.|
+A:sama|pareho|Pareho ang bag natin.|Tas kita sama.|Sama, untuk dua hal: Pareho kami. «Seperti» = kapareho ng.
 O:sedikit|kaunti|Kaunti lang ang alam kong Tagalog.|Saya hanya tahu sedikit bahasa Tagalog.|
 O:bersama|magkasama|Magkasama kaming nakatira.|Kami tinggal bersama.|
 O:beberapa|ilang|Dumating ang ilang kaibigan ko.|Beberapa teman saya datang.|
-V:menggunakan|gumamit|Gumagamit ako ng diksyunaryo.|Saya memakai kamus.|
+V:menggunakan|gumamit|Gumagamit ako ng diksyunaryo.|Saya memakai kamus.|Untuk «memakai pakaian/sepatu»: magsuot.
 V:mempunyai|may|May kuya ako.|Saya punya kakak laki-laki.|may/mayroon ada; wala tidak ada
 A:terkenal|sikat|Sikat ang kainang ito.|Rumah makan ini terkenal.|
 O:kadang-kadang|minsan|Minsan naglalakad ako sa hapon.|Kadang-kadang saya berjalan sore.|minsan juga «sekali»
 N:kanan|kanan|Kumanan po kayo.|Silakan belok kanan.|
 N:hujan|ulan|Malakas ang ulan kagabi.|Tadi malam hujan deras.|
 N:bulan|buwan|Maraming pista ngayong buwan.|Bulan ini banyak pesta.|buwan bulan kalender dan bulan di langit
-O:sampai jumpa|paalam|Paalam, magkita tayo ulit.|Selamat tinggal, sampai bertemu lagi.|
+O:sampai jumpa|paalam|Paalam, magkita tayo ulit.|Selamat tinggal, sampai bertemu lagi.|Untuk «selamat tinggal»: paalam na.
 O:di|sa|Nasa parke kami.|Kami di taman.|nasa = berada di
 O:di rumah|nasa bahay|Buong araw akong nasa bahay.|Saya di rumah seharian.|
-N:sarapan|almusal|Handa na ang almusal.|Sarapan sudah siap.|
-N:stasiun|istasyon|Malapit ang istasyon ng tren.|Stasiun kereta dekat.|
+N:sarapan|almusal|Handa na ang almusal.|Sarapan sudah siap.|Kata benda. Kata kerjanya: mag-almusal.
+N:stasiun|istasyon|Malapit ang istasyon ng tren.|Stasiun kereta dekat.|Untuk «berdiri»: tumayo.
 V:mencari|maghanap|Naghahanap ako ng salamin.|Saya mencari kacamata.|
 V:menemukan|mahanap|Nahanap ko na ang susi.|Saya sudah menemukan kuncinya.|
 O:ini|ito|Kaibigan ko ito.|Ini teman saya.|ito ini; iyan itu (dekat lawan bicara); iyon itu (jauh)
-O:di sini|dito|Isulat mo dito ang pangalan.|Tulislah nama di sini.|
+O:di sini|dito|Isulat mo dito ang pangalan.|Tulislah nama di sini.|Di sini, dekat pembicara. Dekat lawan bicara: diyan. Jauh: doon.
 V:tahu|alam|Alam ko ang sagot.|Saya tahu jawabannya.|alam tahu fakta; kilala kenal orang
-A:berat|mabigat|Mabigat ang kahong ito.|Kotak ini berat.|
+A:berat|mabigat|Mabigat ang kahong ito.|Kotak ini berat.|Kata sifat. Kata bendanya: bigat.
 A:penting|mahalaga|Mahalaga ang tanong na ito.|Pertanyaan ini penting.|
 V:tinggal|tumira|Tumitira ako sa Jakarta.|Saya tinggal di Jakarta.|
 N:meja|mesa|Nasa mesa ang kompyuter.|Komputer ada di meja.|
-V:berjalan|maglakad|Naglalakad ako papunta sa paaralan.|Saya berjalan kaki ke sekolah.|
-N:kiri|kaliwa|Kumaliwa po kayo.|Silakan belok kiri.|
-V:duduk|umupo|Umupo po kayo.|Silakan duduk.|
-N:cinta|pag-ibig|Malalim ang pag-ibig ng magulang.|Cinta orang tua itu dalam.|
+V:berjalan|maglakad|Naglalakad ako papunta sa paaralan.|Saya berjalan kaki ke sekolah.|Untuk «pergi»: pumunta; «berangkat»: umalis.
+N:kiri|kaliwa|Kumaliwa po kayo.|Silakan belok kiri.|Kiri. «Di sebelah kiri» = nasa kaliwa.
+V:duduk|umupo|Umupo po kayo.|Silakan duduk.|Untuk «naik»: tumaas.
+N:cinta|pag-ibig|Malalim ang pag-ibig ng magulang.|Cinta orang tua itu dalam.|Cinta, kata benda. Gemar: mahilig sa.
 A:tenang|tahimik|Tahimik ang kalyeng ito.|Jalan ini tenang.|
-A:aman|kaligtasan|Mahalaga ang kaligtasan.|Keamanan itu penting.|
+A:aman|kaligtasan|Mahalaga ang kaligtasan.|Keamanan itu penting.|Kata benda: keselamatan. Kata sifatnya: ligtas.
 N:kantor|opisina|Nasa ikalawang palapag ang opisina.|Kantornya di lantai dua.|
 N:tengah malam|hatinggabi|Tumawag siya nang hatinggabi.|Dia menelepon tengah malam.|
 N:koran|diyaryo|Nagbabasa ako ng diyaryo sa umaga.|Saya membaca koran di pagi hari.|
@@ -230,7 +230,7 @@ N:jam tangan|relo|Bago ang relo ko.|Jam tangan saya baru.|
 A:berbeda|magkaiba|Magkaiba ang opinyon namin.|Pendapat kami berbeda.|
 N:menu|menu|Puwede pong makita ang menu?|Boleh lihat menunya?|
 V:mengunjungi|mamasyal|Mamamasyal kami bukas.|Besok kami akan jalan-jalan wisata.|
-A:panjang|mahaba|Mahaba ang buhok niya.|Rambutnya panjang.|
+A:panjang|mahaba|Mahaba ang buhok niya.|Rambutnya panjang.|Panjang. Tinggi badan: matangkad. Benda tinggi: mataas.
 N:supermarket|supermarket|Bumibili ako ng gatas sa supermarket.|Saya membeli susu di supermarket.|
 V:mengulang|ulitin|Pakiulit po.|Tolong ulangi.|
 V:berangkat|umalis|Umalis na ang bus.|Busnya sudah berangkat.|
@@ -253,7 +253,7 @@ N:musim dingin|taglamig|Umuulan ng niyebe sa taglamig.|Di musim dingin turun sal
 V:mengerti|maintindihan|Hindi ko maintindihan ang tanong.|Saya tidak mengerti pertanyaannya.|
 N:hewan|hayop|Mahilig ako sa hayop.|Saya suka hewan.|
 A:pendek|maikli|Maikli ang palda.|Roknya pendek.|
-V:mengirim|magpadala|Nagpapadala ako ng mensahe.|Saya mengirim pesan.|
+V:mengirim|magpadala|Nagpapadala ako ng mensahe.|Saya mengirim pesan.|Untuk «mengeluarkan»: ilabas.
 V:meletakkan|ilapag|Ilapag mo ang susi sa mesa.|Letakkan kunci di meja.|
 N:surat|liham|Natanggap ni Lola ang liham ko.|Nenek menerima surat saya.|
 V:berterima kasih|magpasalamat|Nagpapasalamat kami sa guro.|Kami berterima kasih kepada guru.|
@@ -266,7 +266,7 @@ V:mematikan|patayin|Patayin mo ang kompyuter.|Matikan komputernya.|patayin memat
 N:alun-alun|plasa|May plasa sa gitna ng bayan.|Ada alun-alun di tengah kota.|
 N:pantai|dalampasigan|Naglalaro kami sa dalampasigan.|Kami bermain di pantai.|
 N:sungai|ilog|May ilog sa likod ng bahay.|Ada sungai di belakang rumah.|
-A:hitam|itim|May itim silang pusa.|Mereka punya kucing hitam.|
+A:hitam|itim|May itim silang pusa.|Mereka punya kucing hitam.|Untuk «gelap»: madilim.
 A:merah|pula|Pula ang damit niya.|Bajunya merah.|
 N:danau|lawa|Malalim ang lawang ito.|Danau ini dalam.|
 N:paspor|pasaporte|Patingin po ng pasaporte.|Coba lihat paspornya.|
@@ -276,7 +276,7 @@ N:ayam|manok|Manok ang ulam namin.|Lauk kami ayam.|
 N:keluarga|pamilya|Malaki ang pamilya ko.|Keluarga saya besar.|
 N:orang tua|magulang|Nasa Bandung ang mga magulang ko.|Orang tua saya di Bandung.|
 N:liburan|bakasyon|Bakasyon na namin.|Kami sudah libur.|
-V:bertemu|magkita|Magkita tayo bukas.|Ayo bertemu besok.|
+V:bertemu|magkita|Magkita tayo bukas.|Ayo bertemu besok.|Untuk «melihat»: makita.
 A:sehat|malusog|Malusog ang bata.|Anak itu sehat.|
 N:sudut|pananaw|Iba ang pananaw niya.|Sudut pandangnya lain.|
 N:kaki|paa|Masakit ang paa ko.|Kaki saya sakit.|paa telapak; binti betis; hita paha
@@ -290,7 +290,7 @@ N:tamu|bisita|May bisita kami ngayon.|Hari ini kami ada tamu.|
 N:udara|sariwang hangin|Sariwa ang hangin sa bundok.|Udara di gunung segar.|
 V:menangis|umiyak|Umiiyak ang sanggol.|Bayi itu menangis.|
 A:bahagia|maligaya|Maligaya ang pamilya nila.|Keluarga mereka bahagia.|
-V:menarik|kawili-wili|Kawili-wili ang librong ito.|Buku ini menarik.|
+V:menarik|kawili-wili|Kawili-wili ang librong ito.|Buku ini menarik.|Menarik minat. Memikat, membuat ikut: nakakaengganyo.
 A:biru|asul|Asul ang langit ngayon.|Langit hari ini biru.|
 O:selalu|palagi|Palagi siyang nakangiti.|Dia selalu tersenyum.|
 N:hadiah|regalo|Regalo ko ito kay Nanay.|Ini hadiah saya untuk Ibu.|
@@ -315,19 +315,19 @@ N:dinding|dingding|May larawan sa dingding.|Ada gambar di dinding.|
 A:ringan|magaan|Magaan ang bag ko.|Tas saya ringan.|
 N:musim gugur|taglagas|Nalalagas ang dahon sa taglagas.|Daun berguguran di musim gugur.|
 O:kemudian|pagkatapos|Mag-aral muna, pagkatapos maglaro.|Belajar dulu, kemudian bermain.|
-A:ramah|magiliw|Magiliw ang tindera.|Penjualnya ramah.|
+A:ramah|magiliw|Magiliw ang tindera.|Penjualnya ramah.|Untuk «antusias»: masigasig.
 N:orang-orang|mga tao|Nakapila ang mga tao.|Orang-orang mengantre.|
 N:pintu masuk|pasukan|Nasaan ang pasukan?|Di mana pintu masuknya?|
-N:kehidupan|buhay|Tahimik ang buhay sa probinsya.|Kehidupan di daerah tenang.|
+N:kehidupan|buhay|Tahimik ang buhay sa probinsya.|Kehidupan di daerah tenang.|Untuk «hidup»: buháy.
 N:suara|tunog|May narinig akong kakaibang tunog.|Saya mendengar bunyi aneh.|tunog bunyi; boses suara orang
 N:makanan|pagkain|Masarap ang pagkain dito.|Makanan di sini enak.|
 N:kota|lungsod|Malaking lungsod ang Cebu.|Cebu kota besar.|
 V:menghitung|magbilang|Nagbibilang ang bata hanggang sampu.|Anak itu menghitung sampai sepuluh.|
-V:menjelaskan|magpaliwanag|Nagpapaliwanag ang guro.|Guru sedang menjelaskan.|
+V:menjelaskan|magpaliwanag|Nagpapaliwanag ang guro.|Guru sedang menjelaskan.|Untuk «penjelasan»: paliwanag.
 N:pengemudi|tsuper|Magalang ang tsuper.|Sopirnya sopan.|
 O:jadi|kaya naman|Umuulan, kaya naman nasa bahay ako.|Hujan, jadi saya di rumah.|
 N:nyonya|ginang|Si Ginang Santos ang aming guro.|Nyonya Santos guru kami.|
-N:matahari|araw|Sumisikat ang araw.|Matahari terbit.|
+N:matahari|araw|Sumisikat ang araw.|Matahari terbit.|Juga berarti hari.
 N:olahraga|palakasan|Mahilig ako sa palakasan.|Saya suka olahraga.|sehari-hari: isport
 V:mendengarkan|makinig ng lektura|Nakikinig ng lektura ang mga estudyante.|Mahasiswa mengikuti kuliah.|
 V:berhenti|tumigil|Tumigil ang sasakyan.|Kendaraan itu berhenti.|
@@ -337,12 +337,12 @@ N:gambar|larawan|May mga larawan sa libro.|Ada gambar di buku.|
 V:mendorong|itulak|Huwag mo akong itulak.|Jangan dorong saya.|itulak ↔ hilahin
 V:menyelesaikan|tapusin|Tatapusin ko ang trabaho.|Saya akan menyelesaikan pekerjaan.|
 N:tenis|tennis|Naglalaro kami ng tennis.|Kami bermain tenis.|
-O:ke|papunta sa|Papunta ako sa doktor.|Saya menuju ke dokter.|
+O:ke|papunta sa|Papunta ako sa doktor.|Saya menuju ke dokter.|Untuk «menuju»: patungo.
 O:untuk|para sa|Para sa iyo ito.|Ini untukmu.|
 O:mengapa|bakit|Bakit ka nahuli?|Kenapa kamu terlambat?|
 O:halo|kumusta|Kumusta! Ako si Dina.|Halo! Saya Dina.|
 V:mencium|amuyin|Inaamoy ng aso ang damo.|Anjing itu mengendus rumput.|
-N:masalah|problema|May problema kami.|Kami punya masalah.|
+N:masalah|problema|May problema kami.|Kami punya masalah.|Untuk «pertanyaan»: tanong.
 V:mandi|maligo|Naliligo ako tuwing umaga.|Saya mandi setiap pagi.|
 N:musim panas|tag-init|Napakainit tuwing tag-init.|Musim panas sangat panas.|
 V:percaya|maniwala|Naniniwala ako sa kaibigan ko.|Saya percaya pada teman saya.|
@@ -356,7 +356,7 @@ N:mata|mata|Malaki ang mata niya.|Matanya besar.|
 N:obat|gamot|Inumin mo ang gamot.|Minumlah obatmu.|
 N:apotek|botika|Katabi ng ospital ang botika.|Apotek di sebelah rumah sakit.|
 O:mungkin|baka|Baka umulan bukas.|Mungkin besok hujan.|baka (tekanan beda) juga berarti sapi
-N:malam|gabi|Tahimik sa gabi.|Malam hari sepi.|
+N:malam|gabi|Tahimik sa gabi.|Malam hari sepi.|Malam, tekanan di belakang. Tekanan di depan = talas.
 O:sudah|na|Alas-dose na.|Sudah jam dua belas.|na = sudah; pa = masih/lagi
 N:kursi|upuan|Komportable ang upuang ito.|Kursi ini nyaman.|
 O:karena|dahil|Nasa bahay ako dahil may sakit ako.|Saya di rumah karena sakit.|
@@ -364,13 +364,13 @@ N:musik|musika|Gusto ko ng tahimik na musika.|Saya suka musik tenang.|
 N:bank|bangko|Kumukuha ako ng pera sa bangko.|Saya mengambil uang di bank.|
 N:minyak|langis|Maglagay ng kaunting langis.|Tambahkan sedikit minyak.|langis minyak; mantika minyak goreng
 N:turis|turista|Maraming turista rito.|Banyak turis di sini.|
-A:menarik|nakakaengganyo|Nakakaengganyo ang kuwento.|Kisahnya memikat.|
+A:menarik|nakakaengganyo|Nakakaengganyo ang kuwento.|Kisahnya memikat.|Memikat, membuat ingin ikut. Menarik biasa: kawili-wili.
 N:ikan|isda|Isda ang hapunan namin.|Makan malam kami ikan.|
 N:bahasa|wika|Ilang wika ang alam mo?|Berapa bahasa yang kamu kuasai?|
 N:halaman|pahina|Buksan sa pahina sampu.|Bukalah halaman sepuluh.|
 N:awan|ulap|May puting ulap sa langit.|Ada awan putih di langit.|
 A:kotor|marumi|Marumi ang sapatos mo.|Sepatumu kotor.|
-V:berdiri|tumayo|Tumayo kayo, mga bata.|Berdirilah, anak-anak.|
+V:berdiri|tumayo|Tumayo kayo, mga bata.|Berdirilah, anak-anak.|Untuk «berhenti»: tumigil.
 N:foto|litrato|Litrato ito ng pamilya ko.|Ini foto keluarga saya.|
 O:hanya|lang|Tubig lang ang iniinom ko.|Saya hanya minum air.|lang = lamang
 N:kertas|papel|Isulat mo sa papel.|Tulislah di kertas.|
@@ -384,7 +384,7 @@ N:pekerjaan rumah|takdang-aralin|Gumagawa ako ng takdang-aralin.|Saya mengerjaka
 V:memasak|magluto|Nagluluto si Nanay.|Ibu sedang memasak.|
 N:punggung|likod|Masakit ang likod ko.|Punggung saya sakit.|juga berarti belakang
 N:selimut|kumot|Makapal ang kumot ko.|Selimut saya tebal.|
-V:menunjukkan|ipakita|Ipakita mo sa akin ang litrato.|Tunjukkan fotonya kepada saya.|
+V:menunjukkan|ipakita|Ipakita mo sa akin ang litrato.|Tunjukkan fotonya kepada saya.|Untuk «menyatakan»: ideklara.
 N:kemeja|polo|Puti ang polo niya.|Kemejanya putih.|
 N:desa|nayon|Lumaki ako sa nayon.|Saya dibesarkan di desa.|
 O:di antara|sa pagitan|Nasa pagitan ng paaralan at botika ang bangko.|Bank ada di antara sekolah dan apotek.|
@@ -396,7 +396,7 @@ A:kaya|mayaman|Mayaman ang lalaking iyon.|Pria itu kaya.|
 V:membayar|magbayad|Ako ang magbabayad.|Saya yang akan membayar.|
 N:penyanyi|mang-aawit|Paborito kong mang-aawit siya.|Dia penyanyi favorit saya.|
 N:insinyur|inhinyero|Inhinyero ang tatay ko.|Ayah saya insinyur.|
-A:terbuka|bumukas|Bumukas ang pinto.|Pintunya terbuka.|
+A:terbuka|bumukas|Bumukas ang pinto.|Pintunya terbuka.|Untuk «membuka»: magbukas.
 V:menonton|manood|Manonood kami ng bagong pelikula.|Kami akan menonton film baru.|
 N:anggur|alak|Umiinom siya ng pulang alak.|Dia minum anggur merah.|alak juga miras umum
 N:internet|internet|Bumili ako ng tiket sa internet.|Saya membeli tiket di internet.|
@@ -457,14 +457,14 @@ O:cukup|sapat|Sapat na ito.|Ini sudah cukup.|
 N:pisang|saging|Kumain ako ng dalawang saging.|Saya makan dua pisang.|
 N:darah|dugo|May dugo sa kamay niya.|Ada darah di tangannya.|
 N:amplop|sobre|Ilagay mo ang liham sa sobre.|Masukkan surat ke amplop.|
-N:pemain|manlalaro|Mabilis ang manlalarong iyon.|Pemain itu cepat.|
+N:pemain|manlalaro|Mabilis ang manlalarong iyon.|Pemain itu cepat.|Untuk «atlet»: atleta.
 N:asap|sigarilyo|Bawal manigarilyo rito.|Dilarang merokok di sini.|sigarilyo rokok; usok asap
 N:konser|konsiyerto|Pupunta kami sa konsiyerto.|Kami akan ke konser.|
 N:domba|tupa|Kumakain ng damo ang tupa.|Domba makan rumput.|kambing = kambing
 O:sejak|simula|Nagtatrabaho ako simula Lunes.|Saya bekerja sejak Senin.|
 V:berenang|lumangoy|Lumalangoy kami sa ilog.|Kami berenang di sungai.|
 N:permainan|laro|Masaya ang larong ito.|Permainan ini seru.|
-N:profesi|propesyon|Ano ang propesyon mo?|Apa profesimu?|
+N:profesi|propesyon|Ano ang propesyon mo?|Apa profesimu?|Untuk «pekerjaan»: trabaho.
 N:babi|baboy|Maraming kumain ang baboy.|Babi makan banyak.|
 N:sepak bola|putbol|Naglalaro kami ng putbol.|Kami bermain sepak bola.|
 N:bibi|tita|Dumalaw ang tita ko.|Bibi saya berkunjung.|
@@ -474,11 +474,11 @@ A:bodoh|tanga|Hindi ako tanga.|Saya tidak bodoh.|kasar
 N:kulkas|ref|Nasa ref ang gatas.|Susu ada di kulkas.|pridyider juga
 N:tentara|sundalo|Sundalo ang kuya ko.|Kakak saya tentara.|
 N:serangga|insekto|May insekto sa kuwarto.|Ada serangga di kamar.|
-N:pintu keluar|labasan|Nasa kanan ang labasan.|Pintu keluar di kanan.|
+N:pintu keluar|labasan|Nasa kanan ang labasan.|Pintu keluar di kanan.|Untuk «ekspor»: pagluluwas.
 N:jendela|bintana|Isara mo ang bintana.|Tutuplah jendela.|
 N:jawaban|sagot|Hinihintay ko ang sagot mo.|Saya menunggu jawabanmu.|
 V:membersihkan|maglinis|Naglilinis ako tuwing Sabado.|Saya bersih-bersih setiap Sabtu.|
-N:paman|tito|Guro ang tito ko.|Paman saya guru.|
+N:paman|tito|Guro ang tito ko.|Paman saya guru.|Untuk «kakek dari pihak ayah»: lolo.
 N:alamat|tirahan|Isulat ang iyong tirahan.|Tulislah alamatmu.|
 N:lift|elebeytor|Sira ang elebeytor.|Liftnya rusak.|
 N:perut|tiyan|Masakit ang tiyan ko.|Perut saya sakit.|
@@ -502,12 +502,12 @@ N:sekretaris|kalihim|Kalihim siya ng direktor.|Dia sekretaris direktur.|
 O:yang mana|alin|Alin ang gusto mo?|Yang mana yang kamu mau?|
 N:piring|pinggan|Malinis ang pinggan.|Piringnya bersih.|
 N:bensin|gasolina|Mahal na ang gasolina.|Bensin sudah mahal.|
-N:cokelat|tsokolate|Gusto ko ng tsokolate.|Saya suka cokelat.|
+N:cokelat|tsokolate|Gusto ko ng tsokolate.|Saya suka cokelat.|Makanan. Warna cokelat: kayumanggi, kulay-kape.
 A:miskin|mahirap na tao|Tumutulong siya sa mahihirap.|Dia membantu orang miskin.|
 A:lemah|mahina|Mahina pa ang katawan niya.|Badannya masih lemah.|
 N:payung|payong|Magdala ka ng payong.|Bawalah payung.|
 N:hutan|gubat|Maraming puno sa gubat.|Banyak pohon di hutan.|
-A:baik hati|mabait|Mabait ang kapitbahay namin.|Tetangga kami baik hati.|
+A:baik hati|mabait|Mabait ang guro ko.|Guru saya baik hati.|
 A:basah|basa|Basâ ang dyaket ko.|Jaket saya basah.|basâ basah; basa membaca
 N:benda|bagay|Kailangang bagay ito.|Ini barang yang diperlukan.|bagay juga «cocok»
 N:sarung tangan|guwantes|Nagsusuot ako ng guwantes.|Saya memakai sarung tangan.|
@@ -520,7 +520,7 @@ N:raja|hari|May isang hari sa kuwento.|Ada seorang raja dalam cerita.|
 N:syal|bupanda|May mainit siyang bupanda.|Dia punya syal hangat.|
 N:semangka|pakwan|Matamis ang pakwan.|Semangkanya manis.|
 N:kotak|kahon|Ano ang nasa kahon?|Apa isi kotak itu?|
-N:koper|maleta|Mabigat ang maleta ko.|Koper saya berat.|
+N:koper|maleta|Mabigat ang maleta ko.|Koper saya berat.|Untuk «kotak»: kahon.
 N:saudara laki-laki|kapatid na lalaki|May kapatid akong lalaki.|Saya punya saudara laki-laki.|
 N:gigi|ngipin|Masakit ang ngipin ko.|Gigi saya sakit.|
 N:sikat gigi|sipilyo|Bago ang sipilyo ko.|Sikat gigi saya baru.|
@@ -529,7 +529,7 @@ N:garam|asin|Pakiabot ng asin.|Tolong ambilkan garam.|
 N:kacamata|salamin sa mata|Nagsusuot ako ng salamin sa mata.|Saya memakai kacamata.|
 N:kantor pos|tanggapan ng koreo|Pupunta ako sa tanggapan ng koreo.|Saya akan ke kantor pos.|
 N:jagung|mais|Kumakain kami ng nilagang mais.|Kami makan jagung rebus.|
-N:berat|bigat|Ano ang bigat ng maleta?|Berapa berat koper itu?|
+N:berat|bigat|Ano ang bigat ng maleta?|Berapa berat koper itu?|Kata benda. Kata sifatnya: mabigat.
 N:hidung|ilong|Barado ang ilong ko.|Hidung saya tersumbat.|
 N:kue|bibingka|Nagluluto ng bibingka si Lola.|Nenek memasak bibingka, sejenis kue beras pipih.|
 N:biskuit|biskwit|May biskwit ang bata.|Anak itu punya biskuit.|
@@ -537,7 +537,7 @@ N:kaca|bubog|Mag-ingat sa bubog.|Hati-hati pecahan kaca.|salamin kaca/cermin; bu
 N:museum|museo|Pumunta kami sa museo.|Kami pergi ke museum.|
 O:tidak pernah|hindi kailanman|Hindi ako kailanman nanigarilyo.|Saya tidak pernah merokok.|
 A:buruk|nakakasama|Nakakasama sa kalusugan ang sigarilyo.|Rokok merugikan kesehatan.|
-N:ruang makan|kantina|Kumakain kami sa kantina.|Kami makan di kantin.|
+N:ruang makan|kantina|Kumakain kami sa kantina.|Kami makan di kantin.|Untuk «restoran»: kainan.
 N:garpu|tinidor|Pahingi po ng tinidor.|Minta garpu.|
 N:dapur|kusina|Nasa kusina si Nanay.|Ibu di dapur.|
 O:semua orang|kayong lahat|Magandang umaga sa inyong lahat.|Selamat pagi, kalian semua.|
@@ -546,13 +546,13 @@ N:telinga|tainga|Masakit ang tainga ko.|Telinga saya sakit.|
 N:pulpen|bolpen|Pahiram ng bolpen.|Pinjam pulpen.|
 N:piano|piyano|Tumutugtog ng piyano ang kapatid ko.|Adik saya bermain piano.|
 O:di depan|sa harap|Magkita tayo sa harap ng paaralan.|Ayo bertemu di depan sekolah.|
-N:kunci|susi|Hindi ko makita ang susi.|Saya tidak bisa menemukan kunci.|
+N:kunci|susi|Hindi ko makita ang susi.|Saya tidak bisa menemukan kunci.|Untuk «kritis»: kritikal.
 N:lemari|aparador|Nasa aparador ang damit.|Pakaian ada di lemari.|
 N:monyet|unggoy|Kumakain ng saging ang unggoy.|Monyet makan pisang.|
 N:kumis|balbas|Puti ang balbas ni Lolo.|Jenggot Kakek putih.|bigote = kumis
 N:harimau|tigre|Malakas ang tigre.|Harimau itu kuat.|
 N:bahu|balikat|Masakit ang balikat ko.|Bahu saya sakit.|
-V:boleh|puwede|Puwede bang umupo rito?|Boleh duduk di sini?|
+V:boleh|puwede|Puwede bang umupo rito?|Boleh duduk di sini?|Boleh atau bisa. Pandai melakukan: marunong.
 N:ruang tamu|sala|Nasa sala kami.|Kami di ruang tamu.|sala = ruang tamu, bukan «salah»
 N:pir|peras|Matamis ang peras.|Pirnya manis.|
 N:tetangga|kapitbahay|Mabait ang kapitbahay namin.|Tetangga kami baik.|
@@ -568,14 +568,14 @@ N:tomat|kamatis|Humihiwa ako ng kamatis.|Saya mengiris tomat.|
 N:sosis|longganisa|Longganisa ang almusal namin.|Sarapan kami sosis longganisa.|
 N:beruang|oso|Natutulog ang oso sa taglamig.|Beruang tidur di musim dingin.|
 N:bebek|pato|May mga pato sa lawa.|Ada bebek di danau.|
-V:mengundang|mag-imbita|Nag-imbita ako ng mga kaibigan.|Saya mengundang teman-teman.|
+V:mengundang|mag-imbita|Nag-imbita ako ng mga kaibigan.|Saya mengundang teman-teman.|Untuk «undangan»: imbitasyon.
 O:baiklah|sige|Sige, tara na.|Baiklah, ayo.|
 N:minuman|inumin|Anong inumin ang mayroon kayo?|Ada minuman apa?|
 N:kolam renang|palanguyan|May palanguyan ang hotel.|Hotel itu punya kolam renang.|
 N:bulu tangkis|badminton|Naglalaro kami ng badminton.|Kami bermain bulu tangkis.|
-O:sampai|hanggang|Bukas ang tindahan hanggang alas-otso.|Toko buka sampai jam delapan.|
+O:sampai|hanggang|Bukas ang tindahan hanggang alas-otso.|Toko buka sampai jam delapan.|Untuk «paling»: pinaka-.
 A:ungu|lila|Lila ang bag niya.|Tasnya ungu.|
-O:lalu|ibig sabihin|Ibig sabihin, hindi ka pupunta?|Jadi, kamu tidak akan datang?|
+O:lalu|ibig sabihin|Ibig sabihin, hindi ka pupunta?|Jadi, kamu tidak akan datang?|Untuk «jadi»: kaya naman.
 N:ombak|alon|Malaki ang alon ngayon.|Ombaknya besar hari ini.|
 N:koki|kusinero|Kusinero siya sa hotel.|Dia koki di hotel.|
 N:pasangan|magkapareha|Bagay na magkapareha sila.|Mereka pasangan serasi.|
@@ -584,16 +584,16 @@ V:menyeberang|tumawid|Tumawid tayo sa kalsada.|Ayo menyeberang jalan.|
 N:pilot|piloto|Piloto ang tito ko.|Paman saya pilot.|
 N:selai|diyam|Naglalagay ako ng diyam sa tinapay.|Saya mengoleskan selai pada roti.|sehari-hari: jam
 N:kacang tanah|mani|Bawal sa akin ang mani.|Saya tidak boleh makan kacang tanah.|
-N:saus|sarsa|Dagdagan mo ng sarsa.|Tambahkan sausnya.|
+N:saus|sarsa|Dagdagan mo ng sarsa.|Tambahkan sausnya.|Untuk «pasta»: pasta.
 N:gereja|simbahan|May lumang simbahan malapit dito.|Ada gereja tua dekat sini.|
 N:sandal|tsinelas|Nagtsitsinelas ako sa bahay.|Saya memakai sandal di rumah.|
-V:mengobrol|makipagkuwentuhan|Nakikipagkuwentuhan ako sa kaibigan.|Saya mengobrol dengan teman.|
+V:mengobrol|makipagkuwentuhan|Nakikipagkuwentuhan ako sa kaibigan.|Saya mengobrol dengan teman.|Untuk «hanya»: lang.
 N:pemimpin|pinuno|Mahusay siyang pinuno.|Dia pemimpin yang baik.|
 O:lain|iba|May iba pa bang kulay?|Ada warna lain?|
 N:lumpur|putik|Puno ng putik ang sapatos ko.|Sepatu saya penuh lumpur.|
 N:pensil|lapis|Gumamit kayo ng lapis.|Pakailah pensil.|
 N:lidah|dila|Napaso ang dila ko.|Lidah saya melepuh.|
-V:kenal|kilala|Kilala ko siya.|Saya kenal dia.|
+V:kenal|kilala|Kilala ko siya.|Saya kenal dia.|Kenal orang. Tahu fakta: alam.
 N:kentang goreng|pritong patatas|Gusto ng mga bata ang pritong patatas.|Anak-anak suka kentang goreng.|
 N:rasa sakit|sakit|Matindi ang sakit.|Nyerinya hebat.|
 N:murid|mag-aaral|Mahusay siyang mag-aaral.|Dia murid yang pandai.|mag-aaral (nomina) ↔ mag-aral (belajar)
@@ -602,7 +602,7 @@ N:tempat tidur|higaan sa tren|May higaan sa tren na iyon.|Kereta itu punya tempa
 N:tip|tip|Nag-iwan kami ng tip.|Kami meninggalkan tip.|
 N:senyum|ngiti|Maganda ang ngiti niya.|Senyumnya indah.|
 N:jantung|puso|Mabilis ang tibok ng puso ko.|Jantung saya berdetak cepat.|
-N:kebun|hardin|Nagtatrabaho sa hardin si Lola.|Nenek bekerja di kebun.|
+N:kebun|hardin|Nagtatrabaho sa hardin si Lola.|Nenek bekerja di kebun.|Untuk «tempat»: lugar.
 N:cabang|sanga|May ibon sa sanga.|Ada burung di dahan.|
 N:helikopter|helikopter|May helikopter sa langit.|Ada helikopter di langit.|
 N:pagi|umaga|Maaga akong gumigising sa umaga.|Pagi hari saya bangun awal.|
@@ -622,7 +622,7 @@ N:gitar|gitara|Tumutugtog ako ng gitara.|Saya bermain gitar.|
 N:kafe|kapihan|Magkita tayo sa kapihan.|Ayo bertemu di kafe.|
 N:daging sapi|karne ng baka|Mahal ang karne ng baka.|Daging sapi mahal.|
 N:jalan-jalan|pamamasyal|Masaya ang pamamasyal namin.|Jalan-jalan kami menyenangkan.|
-N:pertanyaan|tanong|May tanong ako.|Saya punya pertanyaan.|
+N:pertanyaan|tanong|May tanong ako.|Saya punya pertanyaan.|Untuk «bertanya»: magtanong.
 N:kompor|kalan|Ilagay ang sopas sa kalan.|Letakkan sup di kompor.|
 N:sendok|kutsara|Gumamit ng kutsara sa sabaw.|Pakai sendok untuk kuah.|
 A:sempit|makitid|Makitid ang daan.|Jalannya sempit.|
@@ -635,19 +635,19 @@ O:di mana|nasaan|Nasaan ka ngayon?|Di mana kamu sekarang?|nasaan posisi; saan te
 O:apa|ano|Ano ito?|Apa ini?|
 N:buku tulis|kuwaderno|Sumusulat ako sa kuwaderno.|Saya menulis di buku tulis.|
 N:mentega|mantikilya|Naglalagay ako ng mantikilya sa tinapay.|Saya mengoleskan mentega pada roti.|
-N:setengah|medya|Alas-dos y medya na.|Sudah jam setengah tiga.|
+N:setengah|medya|Alas-dos y medya na.|Sudah jam setengah tiga.|Khusus jam: alas-dos y medya. Separuh bagian: kalahati.
 N:siang|tanghali|Magkita tayo sa tanghali.|Ayo bertemu siang hari.|
 N:saku|bulsa|Nasa bulsa ko ang susi.|Kunci ada di saku saya.|
 N:kancing|butones|Natanggal ang butones ko.|Kancing saya lepas.|
 O:lurus|diretso|Diretso lang po.|Lurus saja.|
 V:memanggil|tawagin|Tinatawag ni Nanay ang mga bata.|Ibu memanggil anak-anak.|
-N:perjalanan|biyahe|Maganda ang biyahe namin.|Perjalanan kami menyenangkan.|
+N:perjalanan|biyahe|Maganda ang biyahe namin.|Perjalanan kami menyenangkan.|Untuk «bepergian»: maglakbay.
 N:dokter gigi|dentista|Pupunta ako sa dentista.|Saya akan ke dokter gigi.|
 V:bersinar|kumislap|Kumikislap ang mga bituin.|Bintang-bintang berkelip.|
 N:laci|drawer|Nasa drawer ang gunting.|Gunting ada di laci.|
 N:leher|leeg|Masakit ang leeg ko.|Leher saya sakit.|
 N:katun|bulak|Gawa sa bulak ang damit.|Baju ini dari katun.|
-N:panas|lagnat|May lagnat ang bata.|Anak itu demam.|
+N:panas|lagnat|May lagnat ang bata.|Anak itu demam.|Demam, panas badan. Cuaca panas: mainit.
 N:boneka|manika|Naglalaro ng manika ang bata.|Anak itu bermain boneka.|
 V:berkata|magsabi|Nagsabi po siya ng totoo.|Beliau berkata jujur.|
 N:salad|ensalada|Ensalada ang tanghalian ko.|Makan siang saya salad.|
@@ -694,7 +694,7 @@ N:cucu|apo|Mahal ni Lola ang apo niya.|Nenek menyayangi cucunya.|
 N:gerbang|tarangkahan|Sarado ang tarangkahan.|Gerbangnya tertutup.|
 N:pagar|bakod|May bakod ang bahay.|Rumah itu berpagar.|
 N:jeruk|dalandan|Maasim ang dalandan.|Jeruknya asam.|
-O:dengan cepat|dali-dali|Dali-dali siyang umalis.|Dia segera pergi.|
+O:dengan cepat|dali-dali|Dali-dali siyang umalis.|Dia segera pergi.|Untuk «segera»: agad.
 N:kamar mandi|paliguan|Nasa paliguan siya.|Dia di kamar mandi.|
 N:nama depan|unang pangalan|Isulat ang unang pangalan at apelyido.|Tulislah nama depan dan marga.|
 N:sewa|upa|Mahal ang upa ng bahay.|Sewa rumahnya mahal.|
@@ -702,16 +702,16 @@ N:toko roti|panaderya|Bumibili ako sa panaderya.|Saya membeli di toko roti.|
 N:tagihan|bayarin|Pakidala po ang bayarin.|Tolong bawakan tagihannya.|sehari-hari: bill
 N:kursus|kurso|Kumukuha ako ng kurso sa Tagalog.|Saya ikut kursus bahasa Tagalog.|
 N:demam|nilalagnat|Nilalagnat ang anak ko.|Anak saya sedang demam.|
-N:haus|nauuhaw|Nauuhaw ako.|Saya haus.|
+N:haus|nauuhaw|Nauuhaw ako.|Saya haus.|Sedang merasa haus. Bentuk dasarnya: uhaw.
 N:lapar|gutom|Gutom na ako.|Saya sudah lapar.|
 V:suka|magustuhan|Nagustuhan ko ang pagkain.|Saya suka makanannya.|
 V:berkenalan|makilala|Ikinagagalak kong makilala ka.|Senang berkenalan denganmu.|
-V:berharga|nagkakahalaga|Nagkakahalaga ito ng isang libo.|Ini bernilai seribu.|
+V:berharga|nagkakahalaga|Nagkakahalaga ito ng isang libo.|Ini bernilai seribu.|Untuk «biaya»: bayad.
 V:bernama|tinatawag|Ano ang tinatawag dito?|Ini disebut apa?|
-V:sarapan|mag-almusal|Nag-aalmusal ako nang alas-siyete.|Saya sarapan jam tujuh.|
+V:sarapan|mag-almusal|Nag-aalmusal ako nang alas-siyete.|Saya sarapan jam tujuh.|Kata kerja. Kata bendanya: almusal.
 V:mengemudi|magmaneho|Mahusay magmaneho si Tatay.|Ayah pandai menyetir.|
 V:membutuhkan|kailangan|Kailangan ko ng tulong.|Saya membutuhkan bantuan.|
-O:tidak ada|wala|Wala akong kotse.|Saya tidak punya mobil.|
+O:tidak ada|wala|Wala akong kotse.|Saya tidak punya mobil.|Tidak ada atau tidak punya. Tidak: hindi.
 O:milik kami|amin|Malaki ang aming paaralan.|Sekolah kami besar.|amin = kami; atin = kita
 A:terakhir|huli|Ito ang huling bus.|Ini bus terakhir.|
 A:tutup|sarado|Sarado na ang tindahan.|Tokonya sudah tutup.|
@@ -723,7 +723,7 @@ O:di belakang|sa likod|May hardin sa likod ng bahay.|Ada kebun di belakang rumah
 O:besok|bukas|Kita tayo bukas.|Sampai bertemu besok.|bukas besok; bukás terbuka
 O:melalui|sa pamamagitan ng|Nalaman ko sa pamamagitan ng kaibigan.|Saya tahu lewat teman.|
 O:tanpa|walang|Kapeng walang asukal po.|Minta kopi tanpa gula.|
-O:sebelum|bago ang|Nag-aaral ako bago ang hapunan.|Saya belajar sebelum makan malam.|
+O:sebelum|bago ang|Nag-aaral ako bago ang hapunan.|Saya belajar sebelum makan malam.|Untuk «di depan»: sa harap.
 N:tukang roti|panadero|Gumagawa ng tinapay ang panadero.|Tukang roti membuat roti.|
 N:pelayan|serbidor|Tinawag namin ang serbidor.|Kami memanggil pelayan.|sehari-hari: weyter
 A:abu-abu|abo|Abo ang kulay ng langit.|Warna langitnya abu-abu.|
@@ -748,8 +748,8 @@ N:jumat|Biyernes|Manonood kami sa Biyernes.|Jumat kami akan menonton.|
 A:kedua|pangalawa|Pangalawang anak ko siya.|Dia anak kedua saya.|
 A:pirang|olandes ang buhok|Olandes ang buhok ng bata.|Rambut anak itu pirang.|
 N:kacang|kasoy|Masarap ang kasoy.|Kacang mete itu enak.|mani kacang tanah
-A:jahat|salbahe|Huwag kang salbahe.|Jangan jahat.|
-O:setuju|sumang-ayon|Sumasang-ayon ako sa iyo.|Saya setuju denganmu.|
+A:jahat|salbahe|Huwag kang salbahe.|Jangan jahat.|Untuk «marah»: galit.
+O:setuju|sumang-ayon|Sumasang-ayon ako sa iyo.|Saya setuju denganmu.|Setuju dengan pendapat. Mengizinkan: pumayag.
 O:bahwa|na|Alam kong abala ka na.|Saya tahu kamu sudah sibuk.|penghubung -ng/na
 N:pancuran|dutsa|Sira ang dutsa.|Pancurannya rusak.|
 A:cerdas|matalino|Matalino ang batang iyon.|Anak itu cerdas.|
@@ -763,23 +763,23 @@ N:lemon|limon|Maasim ang limon.|Lemon itu asam.|kalamansi jeruk lokal
 N:tempat sampah|basurahan|Itapon mo sa basurahan.|Buang ke tempat sampah.|
 A:siap|handa|Handa na ang hapunan.|Makan malam sudah siap.|
 N:lebah|bubuyog|May bubuyog sa bulaklak.|Ada lebah di bunga.|
-A:cokelat|kayumanggi|Kayumanggi ang sapatos niya.|Sepatunya cokelat.|
+A:cokelat|kayumanggi|Kayumanggi ang sapatos niya.|Sepatunya cokelat.|Warna, juga warna kulit sawo matang. Makanannya: tsokolate.
 A:pertama|una|Ito ang unang aralin.|Ini pelajaran pertama.|
 N:pesawat|eroplano|Sumakay kami ng eroplano.|Kami naik pesawat.|
-O:baik|nang mabuti|Magpahinga ka nang mabuti.|Beristirahatlah dengan baik.|
+O:baik|nang mabuti|Magpahinga ka nang mabuti.|Beristirahatlah dengan baik.|Kata keterangan: dengan baik. Kata sifatnya: mabuti.
 N:madu|pulot|Naglalagay ako ng pulot sa tsaa.|Saya memasukkan madu ke teh.|
 N:wortel|karot|Kumakain ng karot ang kuneho.|Kelinci makan wortel.|
 N:bantal|unan|Mataas ang unan.|Bantalnya tinggi.|
 V:memanjat|umakyat|Umaakyat sa puno ang bata.|Anak itu memanjat pohon.|
 N:lutut|tuhod|Masakit ang tuhod ko.|Lutut saya sakit.|
-A:kiri|nasa kaliwa|Nasa kaliwa ang paaralan.|Sekolah ada di kiri.|
+A:kiri|nasa kaliwa|Nasa kaliwa ang paaralan.|Sekolah ada di kiri.|Menyebut letak: di sebelah kiri. Kata kiri saja: kaliwa.
 N:bibir|labi|Tuyo ang labi niya.|Bibirnya kering.|
 N:singa|leon|Hari ng gubat ang leon.|Singa raja hutan.|
-O:kurang|mas kaunti|Kumain ng mas kaunting asukal.|Makanlah lebih sedikit gula.|
+O:kurang|mas kaunti|Kumain ng mas kaunting asukal.|Makanlah lebih sedikit gula.|Jumlah kurang. Mutu buruk: masama.
 N:koin|barya|May barya ka ba?|Kamu punya koin?|
 O:setelah|pagkatapos ng|Naglalakad kami pagkatapos ng hapunan.|Kami berjalan setelah makan malam.|
 N:kabut|hamog|Makapal ang hamog kaninang umaga.|Kabut tadi pagi tebal.|
-O:sama|kapareho|Kapareho ito ng selpon ko.|Ini sama dengan ponsel saya.|
+O:sama|kapareho|Kapareho ito ng selpon ko.|Ini sama dengan ponsel saya.|Sama dengan, diikuti ng. Dua hal sama: pareho.
 V:berada|matatagpuan|Matatagpuan sa sentro ang museo.|Museum berada di pusat.|
 O:selama|habang|Huwag mag-ingay habang may klase.|Jangan ribut selama pelajaran.|
 N:planet|planeta|Planeta natin ang Daigdig.|Bumi planet kita.|
@@ -839,10 +839,10 @@ N:sweter|suweter|Mainit ang suweter na ito.|Sweter ini hangat.|
 O:-ku|ko|Bahay ko ito.|Ini rumahku.|
 O:-mu|mo|Nasaan ang kuwaderno mo?|Di mana bukumu?|
 O:milik mereka|nila|Malaki ang bahay nila.|Rumah mereka besar.|
-V:punya|magkaroon|Gusto kong magkaroon ng sariling bahay.|Saya ingin punya rumah sendiri.|
-V:cinta|mahilig|Mahilig ako sa musika.|Saya sangat suka musik.|
+V:punya|magkaroon|Gusto kong magkaroon ng sariling bahay.|Saya ingin punya rumah sendiri.|Untuk «memiliki»: magmay-ari.
+V:cinta|mahilig|Mahilig ako sa musika.|Saya sangat suka musik.|Gemar, dengan sa: mahilig sa musika. Cinta: pag-ibig.
 A:ketiga|pangatlo|Pangatlong aralin na ito.|Ini sudah pelajaran ketiga.|
-A:maaf|paumanhin|Paumanhin po, mali ko iyon.|Maaf, itu kesalahan saya.|
+A:maaf|paumanhin|Paumanhin po, mali ko iyon.|Maaf, itu kesalahan saya.|Maaf, lebih resmi. Sehari-hari: pasensya na.
 O:lebih awal|mas maaga|Dumating ka nang mas maaga.|Datanglah lebih awal.|
 N:bak cuci|lababo|Nasa lababo ang pinggan.|Piring ada di bak cuci.|
 N:soda|sopdrink|Hindi ako umiinom ng sopdrink.|Saya tidak minum soda.|

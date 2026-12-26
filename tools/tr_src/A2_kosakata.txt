@@ -2,7 +2,7 @@
 N:awal|başlangıç|Bu hikâyenin başlangıcı çok güzel.|Awal cerita ini sangat bagus.|başlangıç awal; başlamak mulai
 N:alat|alet|Bu alet mutfakta çok yararlı.|Alat ini sangat berguna di dapur.|
 N:arti|anlam|Bu kelimenin anlamı ne?|Apa arti kata ini?|anlam arti; anlamak mengerti
-N:acara|etkinlik|Etkinlik saat dokuzda başlıyor.|Acaranya mulai pukul sembilan.|
+N:acara|etkinlik|Etkinlik saat dokuzda başlıyor.|Acaranya mulai pukul sembilan.|Untuk «program tv/radio»: program.
 N:aturan|kural|Oyunun kuralları çok kolay.|Aturan permainannya sangat mudah.|
 N:budaya|kültür|Türk kültürünü merak ediyorum.|Saya penasaran dengan budaya Turki.|
 N:daftar|liste|Adım listede yok.|Nama saya tidak ada di daftar.|
@@ -42,7 +42,7 @@ N:perasaan|duygu|Duygularını bana anlattı.|Dia menceritakan perasaannya kepad
 N:pertunjukan|gösteri|Gösteri bu akşam sekizde başlıyor.|Pertunjukannya mulai pukul delapan malam ini.|
 N:pusat perbelanjaan|alışveriş merkezi|Alışveriş merkezi saat onda açılıyor.|Pusat perbelanjaan itu buka pukul sepuluh.|sering disingkat AVM
 N:program|program|Bu programı her hafta izliyorum.|Saya menonton program ini setiap minggu.|
-N:rapat|toplantı|Toplantı pazartesi günü olacak.|Rapatnya akan diadakan hari Senin.|
+N:rapat|toplantı|Toplantı pazartesi günü olacak.|Rapatnya akan diadakan hari Senin.|Untuk «pertemuan»: buluşma.
 N:rencana|plan|Hafta sonu için planın var mı?|Apakah kamu punya rencana untuk akhir pekan?|
 N:rumput|çimen|Çocuklar çimenlerin üstünde oturuyor.|Anak-anak duduk di atas rumput.|
 N:sabun|sabun|Ellerini sabunla yıka.|Cuci tanganmu dengan sabun.|
@@ -90,7 +90,7 @@ N:kue kering|kurabiye|Büyükannem çok güzel kurabiye yapar.|Nenek saya membua
 N:cahaya|ışık|Bu odada ışık çok az.|Cahaya di kamar ini sangat kurang.|ışık juga berarti lampu
 V:berbohong|yalan söylemek|Bana neden yalan söyledin?|Mengapa kamu berbohong kepadaku?|
 V:berdoa|dua etmek|Annem her gece dua ediyor.|Ibu saya berdoa setiap malam.|namaz kılmak = salat
-V:berhasil|başarmak|Çok çalıştı ve sonunda başardı.|Dia bekerja keras dan akhirnya berhasil.|
+V:berhasil|başarmak|Çok çalıştı ve sonunda başardı.|Dia bekerja keras dan akhirnya berhasil.|Untuk «kesuksesan»: başarı.
 V:berlatih|antrenman yapmak|Takım her sabah antrenman yapıyor.|Tim itu berlatih setiap pagi.|khusus latihan olahraga
 V:bermimpi|rüya görmek|Dün gece garip bir rüya gördüm.|Tadi malam saya bermimpi aneh.|harfiah: melihat mimpi
 V:bernapas|nefes almak|Derin nefes alın, lütfen.|Tolong tarik napas dalam-dalam.|
@@ -105,7 +105,7 @@ V:memberitahu|haber vermek|Gelmeden önce bana haber ver.|Beri tahu saya sebelum
 V:memegang|tutmak|Kız annesinin elini tutuyor.|Anak perempuan itu memegang tangan ibunya.|
 V:memotong|kesmek|Ekmeği bıçakla kes.|Potong rotinya dengan pisau.|
 V:memotret|fotoğraf çekmek|Burada fotoğraf çekebilir miyim?|Bolehkah saya memotret di sini?|çekmek juga berarti menarik
-V:memutuskan|karar vermek|Henüz karar vermedik.|Kami belum memutuskan.|
+V:memutuskan|karar vermek|Henüz karar vermedik.|Kami belum memutuskan.|Untuk «keputusan»: karar.
 V:menang|kazanmak|Dünkü maçı kim kazandı?|Siapa yang menang dalam pertandingan kemarin?|para kazanmak = mendapat uang
 V:mendiskusikan|tartışmak|Bu konuyu yarın tartışacağız.|Kami akan mendiskusikan topik ini besok.|juga berarti bertengkar mulut
 V:menebak|tahmin etmek|Yaşımı tahmin et!|Tebak umurku!|
@@ -125,7 +125,7 @@ V:menyelamatkan|kurtarmak|Doktor hastanın hayatını kurtardı.|Dokter menyelam
 V:merayakan|kutlamak|Doğum gününü evde kutladık.|Kami merayakan ulang tahunnya di rumah.|
 V:merawat|bakmak|Hasta annesine bakıyor.|Dia merawat ibunya yang sakit.|-e bakmak juga berarti melihat ke
 V:merebus|kaynatmak|Çay için su kaynatıyorum.|Saya merebus air untuk teh.|kaynatmak air; haşlamak telur atau sayur
-V:merapikan|ortalığı toplamak|Misafir gelmeden ortalığı topladık.|Kami merapikan rumah sebelum tamu datang.|
+V:merapikan|ortalığı toplamak|Misafir gelmeden ortalığı topladık.|Kami merapikan rumah sebelum tamu datang.|Untuk «mengatur»: düzenlemek.
 V:meminjam|ödünç almak|Kütüphaneden iki kitap ödünç aldım.|Saya meminjam dua buku dari perpustakaan.|ödünç almak meminjam; ödünç vermek meminjamkan
 V:meminjamkan|ödünç vermek|Bana kalemini ödünç verir misin?|Maukah kamu meminjamkan penamu kepadaku?|
 V:pindah rumah|taşınmak|Gelecek ay yeni eve taşınıyoruz.|Bulan depan kami pindah ke rumah baru.|taşımak membawa; taşınmak pindah rumah
@@ -162,7 +162,7 @@ A:modern|modern|Şehirde modern binalar var.|Ada gedung-gedung modern di kota.|
 A:mungkin|mümkün|Kartla ödemek mümkün mü?|Apakah mungkin membayar dengan kartu?|mümkün bisa terjadi; belki barangkali
 A:mustahil|imkânsız|Onu bugün bitirmek imkânsız.|Mustahil menyelesaikannya hari ini.|lawan: mümkün
 A:nyaman|rahat|Yeni ayakkabılarım çok rahat.|Sepatu baru saya sangat nyaman.|
-A:perlu|gerekli|Vize için gerekli belgeler neler?|Dokumen apa saja yang perlu untuk visa?|
+A:perlu|gerekli|Vize için gerekli belgeler neler?|Dokumen apa saja yang perlu untuk visa?|Untuk «penting»: önemli.
 A:populer|popüler|Futbol burada çok popüler.|Sepak bola sangat populer di sini.|
 A:rusak|bozuk|Asansör bozuk, merdiveni kullanın.|Liftnya rusak, gunakan tangga.|bozuk para = uang receh
 A:segar|taze|Pazardan taze balık aldım.|Saya membeli ikan segar di pasar.|untuk makanan; lawan: bayat
@@ -177,7 +177,7 @@ A:terjaga|uyanık|Bebek gece yarısı hâlâ uyanıktı.|Bayi itu masih terjaga 
 A:imut|sevimli|Ne sevimli bir köpek!|Imut sekali anjing itu!|
 O:akhirnya|sonunda|Sonunda evi bulduk.|Akhirnya kami menemukan rumah itu.|
 O:belum|henüz|Otobüs henüz gelmedi.|Busnya belum datang.|dengan kata kerja negatif = belum
-O:hampir|neredeyse|Yemek neredeyse hazır.|Makanannya hampir siap.|
+O:hampir|neredeyse|Yemek neredeyse hazır.|Makanannya hampir siap.|Untuk «mendekati»: yaklaşmak.
 O:namun|ancak|Ev güzel, ancak çok pahalı.|Rumahnya bagus, namun sangat mahal.|juga berarti hanya; lebih resmi dari ama
 O:di mana-mana|her yerde|Anahtarımı her yerde aradım.|Saya sudah mencari kunci saya di mana-mana.|
 O:segalanya|her şey|Her şey için teşekkürler.|Terima kasih untuk segalanya.|selalu ditulis dua kata
@@ -189,7 +189,7 @@ O:di seberang|karşısında|Banka, okulun karşısında.|Bank itu ada di seberan
 O:saat ini|şu anda|Şu anda toplantıdayım.|Saat ini saya sedang rapat.|
 O:kira-kira|yaklaşık|Yol yaklaşık iki saat sürüyor.|Perjalanannya memakan waktu kira-kira dua jam.|diletakkan sebelum angka
 O:pertama-tama|önce|Önce ellerinizi yıkayın.|Pertama-tama, cucilah tangan Anda.|juga berarti yang lalu: iki gün önce
-O:tepat|tam|Film tam sekizde başlıyor.|Filmnya mulai tepat pukul delapan.|
+O:tepat|tam|Film tam sekizde başlıyor.|Filmnya mulai tepat pukul delapan.|Pas, tepat: tam zamanında. Juga «penuh, utuh».
 O:seperti|gibi|Oğlum babası gibi gülüyor.|Anak laki-laki saya tertawa seperti ayahnya.|diletakkan sesudah kata benda
 O:sendiri|kendi başına|Oğlum ödevini kendi başına yaptı.|Anak laki-laki saya mengerjakan PR-nya sendiri.|bentuk untuk saya: kendi başıma
 O:melawan|karşı|Yarın güçlü bir takıma karşı oynuyoruz.|Besok kami bermain melawan tim yang kuat.|didahului akhiran -e/-a
@@ -216,17 +216,17 @@ V:menyukai|beğenmek|Yeni saçını çok beğendim.|Saya sangat menyukai rambut 
 N:dagu|çene|Çenesinde küçük bir yara var.|Ada luka kecil di dagunya.|juga berarti rahang
 N:pena|kalem|Kaleminizi alabilir miyim?|Bolehkah saya meminjam pena Anda?|sebutan umum alat tulis; kurşun kalem pensil
 N:kantin|kantin|Öğlen kantinde sandviç yedik.|Siang tadi kami makan roti lapis di kantin.|
-N:titik|nokta|Cümlenin sonuna nokta koyun.|Bubuhkan titik di akhir kalimat.|
+N:titik|nokta|Cümlenin sonuna nokta koyun.|Bubuhkan titik di akhir kalimat.|Untuk «jam durasi»: saat; «memesan»: sipariş vermek.
 N:nilai|not|Matematikten iyi bir not aldım.|Saya mendapat nilai bagus dalam matematika.|not nilai atau catatan
 N:permintaan maaf|özür|Senden bir özür bekliyorum.|Saya menunggu permintaan maaf darimu.|özür dilemek = meminta maaf
-N:saudara kandung|kardeş|Kaç kardeşin var?|Berapa saudara kandungmu?|bisa laki-laki atau perempuan
+N:saudara kandung|kardeş|Kardeşim okula gidiyor.|Adik saya bersekolah.|bisa laki-laki atau perempuan
 A:sedikit|az|Bugün yolda az araba var.|Hari ini ada sedikit mobil di jalan.|az jumlahnya kecil; biraz agak banyak
 N:bagian dalam|iç|Evin içi çok sıcak.|Bagian dalam rumah itu sangat panas.|lawan: dış
 V:hilang|kaybolmak|Çantam otobüste kayboldu.|Tas saya hilang di bus.|juga berarti tersesat
 V:mencukur|tıraş olmak|Babam her sabah tıraş oluyor.|Ayah saya bercukur setiap pagi.|mencukur diri sendiri
 N:hamburger|hamburger|Bir hamburger ve bir ayran istiyorum.|Saya mau satu hamburger dan ayran.|
 N:pasien|hasta|Doktor yeni hastayla konuşuyor.|Dokter sedang berbicara dengan pasien baru.|sebagai kata sifat berarti sakit
-N:barang|eşya|Eşyalarımı bavula koydum.|Saya memasukkan barang-barang saya ke koper.|
+N:barang|eşya|Eşyalarımı bavula koydum.|Saya memasukkan barang-barang saya ke koper.|Untuk «benda»: şey; «makanan»: yiyecek.
 O:pernah|hiç|Hiç Türk kahvesi içtin mi?|Apakah kamu pernah minum kopi Turki?|dalam pertanyaan pernah; dengan negatif sama sekali tidak
 N:dada|göğüs|Göğsümde bir ağrı var.|Ada rasa sakit di dada saya.|göğüs menjadi göğsüm: ü hilang
 N:pelabuhan|liman|Gemi akşam limana geldi.|Kapal itu tiba di pelabuhan pada petang hari.|bukan angka lima; lima = beş
@@ -257,7 +257,7 @@ V:mempercayai|güvenmek|Sana her zaman güveniyorum.|Saya selalu mempercayaimu.|
 V:menggambarkan|tarif etmek|Bana evinizi tarif eder misin?|Bisakah kamu menggambarkan rumahmu kepadaku?|juga menjelaskan jalan: yol tarif etmek
 O:bahkan|bile|Pazar günü bile çalışıyor.|Dia bekerja bahkan pada hari Minggu.|diletakkan sesudah kata yang ditekankan
 O:dua kali|iki kez|Bu filmi iki kez izledim.|Saya sudah menonton film ini dua kali.|
-O:kembali|geri|Yarın geri geleceğim.|Saya akan datang kembali besok.|
+O:kembali|geri|Yarın geri geleceğim.|Saya akan datang kembali besok.|Kata keterangan: geri gel = kembalilah. Kata kerjanya: dönmek.
 O:sungguh|gerçekten|Bu pasta gerçekten çok lezzetli.|Kue ini sungguh lezat.|
 O:setiap tahun|her yıl|Her yıl denize gideriz.|Setiap tahun kami pergi ke laut.|
 O:sedikit demi sedikit|yavaş yavaş|Yavaş yavaş Türkçe öğreniyorum.|Sedikit demi sedikit saya belajar bahasa Turki.|harfiah: pelan-pelan
@@ -270,13 +270,13 @@ O:di samping|yanında|Fırın, eczanenin yanında.|Toko roti itu ada di samping 
 O:agak|oldukça|Sınav oldukça zordu.|Ujiannya cukup sulit.|lebih kuat daripada biraz
 O:keduanya|ikisi de|İkisi de İzmir'de yaşıyor.|Keduanya tinggal di Izmir.|
 A:bersemangat|heyecanlı|Çocuklar gezi için çok heyecanlı.|Anak-anak sangat bersemangat untuk tamasya itu.|juga berarti deg-degan atau seru
-A:gembira|neşeli|Öğretmenimiz her zaman neşeli.|Guru kami selalu gembira.|
+A:gembira|neşeli|Öğretmenimiz her zaman neşeli.|Guru kami selalu gembira.|Untuk «senang»: memnun; «bahagia»: mutlu.
 A:sangat baik|mükemmel|Türkçen gerçekten mükemmel!|Bahasa Turkimu benar-benar sangat baik!|juga berarti sempurna
 A:berantakan|dağınık|Odan yine çok dağınık.|Kamarmu berantakan sekali lagi.|
 A:mengerikan|korkunç|Dün korkunç bir film izledik.|Kemarin kami menonton film yang mengerikan.|
 A:ingin tahu|meraklı|Meraklı çocuklar çok soru sorar.|Anak-anak yang ingin tahu banyak bertanya.|
 A:harian|günlük|Günlük işlerimi sabah yapıyorum.|Saya mengerjakan pekerjaan harian saya pada pagi hari.|sebagai kata benda: buku harian
-N:tengah|orta|Masa odanın ortasında.|Mejanya ada di tengah ruangan.|
+N:tengah|orta|Masa odanın ortasında.|Mejanya ada di tengah ruangan.|Untuk «di dalam»: içinde.
 N:persimpangan|kavşak|Kavşakta sola dönün.|Beloklah ke kiri di persimpangan.|
 N:bola voli|voleybol|Okulda voleybol oynuyoruz.|Kami bermain bola voli di sekolah.|
 N:kelahiran|doğum|Doğum yeriniz neresi?|Di mana tempat kelahiran Anda?|doğum günü = hari ulang tahun
@@ -408,7 +408,7 @@ A:keriting|kıvırcık|Kardeşimin saçları kıvırcık.|Rambut adik saya kerit
 V:menyisir rambut|saçını taramak|Her sabah saçımı tarıyorum.|Saya menyisir rambut setiap pagi.|akhiran saç mengikuti orangnya: saçımı, saçını
 V:berjalan-jalan|dolaşmak|Parkta biraz dolaştık.|Kami berjalan-jalan sebentar di taman.|
 N:jenis kelamin|cinsiyet|Forma cinsiyetinizi yazın.|Tulislah jenis kelamin Anda di formulir.|
-N:karakter|karakter|Babamın güçlü bir karakteri var.|Ayah saya punya karakter yang kuat.|
+N:karakter|karakter|Babamın güçlü bir karakteri var.|Ayah saya punya karakter yang kuat.|Untuk «huruf»: harf.
 A:optimis|iyimser|Gelecek için iyimserim.|Saya optimis tentang masa depan.|lawan: kötümser
 A:murah hati|cömert|Teyzem çok cömert bir insan.|Bibi saya orang yang sangat murah hati.|
 A:egois|bencil|Bencil olma, çikolatanı paylaş!|Jangan egois, bagilah cokelatmu!|
@@ -420,7 +420,7 @@ V:bercerai|boşanmak|Komşularımız geçen yıl boşandı.|Tetangga kami bercer
 N:buku agenda|ajanda|Toplantıyı ajandama yazdım.|Saya mencatat rapat itu di buku agenda saya.|
 N:tas kerja|evrak çantası|Babam evrak çantasını ofiste unutmuş.|Tas kerja Ayah ternyata tertinggal di kantor.|
 N:kembar|ikiz|Bu iki çocuk ikiz.|Kedua anak ini kembar.|
-V:memberi hadiah|hediye etmek|Arkadaşıma bir kitap hediye ettim.|Saya menghadiahkan sebuah buku kepada teman saya.|
+V:memberi hadiah|hediye etmek|Arkadaşıma bir kitap hediye ettim.|Saya menghadiahkan sebuah buku kepada teman saya.|Untuk «hadiah»: hediye.
 A:vegetarian|vejetaryen|Ablam vejetaryen, et yemiyor.|Kakak perempuan saya vegetarian, dia tidak makan daging.|
 N:peterseli|maydanoz|Salataya biraz maydanoz ekledim.|Saya menambahkan sedikit peterseli ke salad.|
 N:mayones|mayonez|Sandviçe mayonez koyma lütfen.|Tolong jangan beri mayones di sandwich.|
@@ -440,7 +440,7 @@ N:ijazah|diploma|Diplomasını duvara astı.|Dia menggantung ijazahnya di dindin
 N:sertifikat|sertifika|Kursun sonunda sertifika aldım.|Saya mendapat sertifikat di akhir kursus.|
 V:lulus ujian|sınavı geçmek|Bütün arkadaşlarım sınavı geçti.|Semua teman saya lulus ujian.|
 V:tidak lulus|başarısız olmak|Sınavda başarısız oldum.|Saya tidak lulus ujian.|lawan: başarılı olmak
-V:melengkapi|tamamlamak|Cümleleri doğru kelimelerle tamamlayın.|Lengkapilah kalimat dengan kata yang tepat.|
+V:melengkapi|tamamlamak|Cümleleri doğru kelimelerle tamamlayın.|Lengkapilah kalimat dengan kata yang tepat.|Untuk «menambah»: eklemek.
 N:karangan|kompozisyon|Tatil hakkında kompozisyon yazdık.|Kami menulis karangan tentang liburan.|
 N:printer|yazıcı|Yazıcıda kâğıt kalmadı.|Kertas di printer sudah habis.|dari yazmak, menulis
 N:mesin fotokopi|fotokopi makinesi|Fotokopi makinesi ikinci katta.|Mesin fotokopinya ada di lantai dua.|
@@ -524,16 +524,16 @@ N:lilin|mum|Pastada on mum var.|Ada sepuluh lilin di kue itu.|
 N:kejutan|sürpriz|Sana küçük bir sürprizim var.|Saya punya kejutan kecil untukmu.|
 V:bersenang-senang|eğlenmek|Partide çok eğlendik.|Kami bersenang-senang di pesta itu.|
 N:bentuk|şekil|Bu masanın şekli çok ilginç.|Bentuk meja ini sangat menarik.|vokal kedua hilang: şekil → şekli
-N:mimpi|rüya|Dün gece garip bir rüya gördüm.|Tadi malam saya mendapat mimpi aneh.|rüya görmek = bermimpi
+N:mimpi|rüya|Bu sadece bir rüya.|Ini hanya mimpi.|rüya görmek = bermimpi
 N:harapan|umut|Umudumu hiç kaybetmedim.|Saya tidak pernah kehilangan harapan.|t menjadi d sebelum vokal: umut → umudu
 V:menolak|reddetmek|Bu teklifi reddettim.|Saya menolak tawaran ini.|lawan: kabul etmek
 V:memaafkan|affetmek|Beni affeder misin?|Maukah kamu memaafkan saya?|
 V:mengingatkan|hatırlatmak|Bana toplantıyı hatırlatır mısın?|Bisakah kamu mengingatkan saya tentang rapat itu?|hatırlamak = ingat
 O:selamat|tebrikler|Tebrikler, sınavı kazandın!|Selamat, kamu lulus ujian!|untuk memuji keberhasilan
-O:pasti|kesinlikle|Yarın kesinlikle geleceğim.|Besok saya pasti datang.|
+O:pasti|kesinlikle|Yarın kesinlikle geleceğim.|Besok saya pasti datang.|Untuk «tentu»: tabii ki.
 N:janggut|sakal|Dedemin beyaz sakalı var.|Kakek berjanggut putih.|bıyık = kumis
 O:lebih|daha|Bu ev daha büyük.|Rumah ini lebih besar.|-den daha = lebih … daripada
-O:minta tolong|lütfen|Bir çay, lütfen.|Tolong, satu teh.|
+O:minta tolong|lütfen|Bir çay, lütfen.|Tolong, satu teh.|Untuk «tolong»: mutlaka.
 O:bukan|değil|Bu benim çantam değil.|Ini bukan tas saya.|Untuk benda dan sifat; verba memakai -me/-ma
 O:apakah?|mi|Ali evde mi?|Apakah Ali di rumah?|mı, mi, mu, mü mengikuti vokal sebelumnya
 O:benda itu|şu|Şu çanta çok güzel.|Tas itu bagus sekali.|Sambil menunjuk; bu = ini
@@ -545,10 +545,762 @@ O:berapa umur|kaç yaşında|Baban kaç yaşında?|Berapa umur ayahmu?|
 O:jam berapa|saat kaç|Şimdi saat kaç?|Jam berapa sekarang?|
 O:sampai besok|yarın görüşürüz|Yarın görüşürüz, Ali!|Sampai besok, Ali!|
 O:dah|görüşürüz|Tamam, görüşürüz!|Oke, dah!|
-O:halo di telepon|alo|Alo, kimsiniz?|Halo, ini siapa?|
+O:halo di telepon|alo|Alo, kimsiniz?|Halo, ini siapa?|Untuk «halo»: merhaba.
 O:sini|buraya|Buraya gel!|Kemarilah!|burada = di sini (diam)
 O:inilah|işte|İşte benim evim.|Inilah rumah saya.|
 N:turki|Türkiye|Türkiye çok güzel bir ülke.|Turki negara yang sangat indah.|
 N:bahasa turki|Türkçe|Türkçe öğreniyorum.|Saya belajar bahasa Turki.|
 N:lira|lira|Bu ekmek on lira.|Roti ini sepuluh lira.|Setelah angka tidak memakai -lar
 N:orang indonesia|Endonezyalı|Arkadaşım Endonezyalı.|Teman saya orang Indonesia.|
+N:lingkungan|çevre|Çevreyi korumalıyız.|Kita harus melindungi lingkungan.|
+N:keputusan|karar|Bu zor bir karar.|Itu keputusan yang sulit.|karar vermek = memutuskan
+N:pemerintah|hükümet|Hükümet yeni bir okul yapıyor.|Pemerintah membangun sekolah baru.|
+N:tradisi|gelenek|Bu bizim ailemizin geleneği.|Ini tradisi keluarga kami.|k menjadi ğ: geleneği
+N:bahaya|tehlike|O hayvan tehlikede.|Hewan itu dalam bahaya.|
+N:perkembangan|gelişme|Bu şehrin gelişmesi çok hızlı.|Perkembangan kota ini sangat cepat.|
+N:keuntungan|avantaj|Evde çalışmanın çok avantajı var.|Bekerja di rumah punya banyak keuntungan.|Lawannya: dezavantaj
+N:kerugian|dezavantaj|Bu planın bir dezavantajı var.|Rencana ini punya satu kerugian.|Segi buruk sesuatu, bukan rugi uang
+N:tanggung jawab|sorumluluk|Bu benim sorumluluğum.|Ini tanggung jawab saya.|k menjadi ğ: sorumluluğu
+N:pajak|vergi|Herkes vergi ödemek zorunda.|Semua orang harus membayar pajak.|
+N:asuransi|sigorta|Sağlık sigortan var mı?|Apakah kamu punya asuransi kesehatan?|Untuk «pasti»: kesinlikle.
+N:kontrak|sözleşme|Dün sözleşmeyi imzaladım.|Saya menandatangani kontrak kemarin.|
+N:kemampuan|yetenek|Pratik yapmak yeteneğini geliştirir.|Latihan meningkatkan kemampuanmu.|k menjadi ğ: yeteneği
+N:situasi|durum|Durum gittikçe zorlaşıyor.|Situasinya semakin sulit.|
+N:usaha|çaba|Çaban için teşekkürler.|Terima kasih atas usahamu.|
+N:pilihan|seçim|Başka seçimimiz yok.|Kita tidak punya pilihan lain.|Juga: pemilu
+N:persahabatan|arkadaşlık|Arkadaşlığımız benim için çok önemli.|Persahabatan kami sangat penting bagi saya.|
+N:perhatian|dikkat|Öğretmen öğrencilerden dikkat istiyor.|Guru meminta perhatian murid.|Dikkat! = Awas!
+N:kesan|izlenim|O iyi bir izlenim bırakıyor.|Dia memberi kesan yang baik.|
+N:generasi|nesil|Genç nesil bu müziği seviyor.|Generasi muda suka musik ini.|i kedua hilang: nesli
+N:pertanian|tarım|Bu köy tarımla yaşıyor.|Desa ini hidup dari pertanian.|
+N:energi|enerji|Enerji tasarrufu yapmalıyız.|Kita harus menghemat energi.|
+N:kejahatan|suç|Bu şehirde suç azalıyor.|Kejahatan di kota ini berkurang.|Juga: kesalahan
+N:penghasilan|gelir|Onun geliri ailesine yetmiyor.|Penghasilannya tidak cukup untuk keluarganya.|
+N:sikap|tutum|Onun tutumunu beğenmiyorum.|Saya tidak suka sikapnya.|
+N:bukti|kanıt|Polisin henüz kanıtı yok.|Polisi belum punya bukti.|Untuk «sertifikat»: sertifika.
+N:kemajuan|ilerleme|Çok ilerleme kaydediyorsun.|Kamu membuat banyak kemajuan.|
+N:beasiswa|burs|Yurt dışında okumak için burs aldı.|Dia mendapat beasiswa untuk belajar di luar negeri.|
+V:membandingkan|karşılaştırmak|Her zaman fiyatları karşılaştırırım.|Saya selalu membandingkan harga.|Untuk «relatif»: nispeten.
+V:menghindari|kaçınmak|O yağlı yemeklerden kaçınıyor.|Dia menghindari makanan berlemak.|-den kaçınmak
+V:mengumumkan|duyurmak|Yarın sonuçları duyuruyorlar.|Besok mereka mengumumkan hasilnya.|
+V:melindungi|korumak|Şapka başı güneşten korur.|Topi melindungi kepala dari matahari.|
+V:mengeluh|şikayet etmek|Müşteriler hizmetten şikayet ediyor.|Para tamu mengeluh tentang pelayanannya.|-den şikayet etmek
+V:merekomendasikan|önermek|Hangi restoranı önerirsin?|Restoran mana yang kamu rekomendasikan?|Juga: mengusulkan
+V:menciptakan|yaratmak|O şirket yeni işler yaratıyor.|Perusahaan itu menciptakan lapangan kerja baru.|
+V:membuktikan|kanıtlamak|Bunu kanıtlamalısın.|Kamu harus membuktikannya.|Untuk «bukti»: kanıt.
+V:memperingatkan|uyarmak|Beni tehlikeye karşı uyarıyor.|Dia memperingatkan saya tentang bahaya itu.|Untuk «peringatan»: uyarı.
+V:berjanji|söz vermek|Gelmeye söz veriyor.|Dia berjanji akan datang.|
+V:mengembangkan|geliştirmek|Yeni bir uygulama geliştiriyorlar.|Mereka mengembangkan aplikasi baru.|
+V:bereaksi|tepki vermek|O nasıl tepki veriyor?|Bagaimana dia bereaksi?|
+V:menghubungkan|bağlamak|Bu köprü iki şehri bağlıyor.|Jembatan ini menghubungkan dua kota.|Juga: mengikat
+V:membatasi|sınırlamak|Ekran süresini sınırlamalıyız.|Kita harus membatasi waktu di depan layar.|
+V:menerbitkan|yayımlamak|O ilk kitabını yayımlıyor.|Dia menerbitkan buku pertamanya.|
+V:mewakili|temsil etmek|O ülkesini temsil ediyor.|Dia mewakili negaranya.|
+V:mencegah|engellemek|Yağmur gitmemizi engelliyor.|Hujan mencegah kami berangkat.|
+V:mengatasi|üstesinden gelmek|O korkusunun üstesinden geliyor.|Dia mengatasi rasa takutnya.|-in üstesinden gelmek
+V:menerjemahkan|çevirmek|Bu cümleyi çevirebilir misin?|Bisakah kamu menerjemahkan kalimat ini?|Juga: memutar
+V:memeriksa|kontrol etmek|Cevaplarını kontrol etmelisin.|Kamu harus memeriksa jawabanmu.|
+V:menganalisis|analiz etmek|Onlar sorunu analiz ediyor.|Mereka menganalisis masalah itu.|Untuk «analisis»: analiz.
+A:resmi|resmî|Bu resmî bir bilgi.|Ini informasi resmi.|
+A:jujur|dürüst|O dürüst bir insan.|Dia orang yang jujur.|
+A:praktis|pratik|Bu çanta çok pratik.|Tas ini sangat praktis.|
+A:berani|cesur|O çocuk çok cesur.|Anak itu sangat berani.|Kata sifat: orang berani. Kata kerjanya: cesaret etmek.
+A:pribadi|kişisel|Bu kişisel bir soru.|Itu pertanyaan pribadi.|
+A:mandiri|bağımsız|O çok bağımsız.|Dia sangat mandiri.|Untuk negara: merdeka
+A:internasional|uluslararası|Bu uluslararası bir şirket.|Ini perusahaan internasional.|
+A:nasional|ulusal|Yarın ulusal bayram.|Besok hari libur nasional.|
+A:positif|olumlu|Onun olumlu bir tutumu var.|Dia punya sikap positif.|Untuk «aktif»: aktif.
+A:negatif|olumsuz|Bunun olumsuz bir etkisi var.|Itu punya pengaruh negatif.|Untuk «pasif»: pasif.
+A:efektif|etkili|Bu ilaç çok etkili.|Obat ini sangat efektif.|
+A:buatan|yapay|Bunlar yapay çiçekler.|Ini bunga buatan.|
+A:tepat|kesin|Kesin saati bilmiyorum.|Saya tidak tahu jam yang tepat.|Juga: pasti
+O:terus-menerus|sürekli|Sürekli yağmur yağıyor.|Hujan turun terus-menerus.|
+O:kecuali|hariç|Dükkân pazar hariç her gün açık.|Toko buka setiap hari kecuali Minggu.|Ditaruh setelah nomina
+V:membungkus|paketlemek|Hediyeyi paketliyorum.|Saya membungkus hadiahnya.|
+V:menggigit|ısırmak|Köpek beni ısırıyor.|Anjing itu menggigit saya.|
+V:membakar|yakmak|O, kâğıdı yakıyor.|Dia membakar kertas itu.|
+V:mengganggu|rahatsız etmek|Beni rahatsız etme.|Jangan ganggu saya.|
+V:menipu|aldatmak|O, birçok insanı aldatıyor.|Dia menipu banyak orang.|
+V:menyerah|pes etmek|Pes etmeyeceğim.|Saya tidak akan menyerah.|Untuk «mengabaikan»: görmezden gelmek.
+V:merobek|yırtmak|O, mektubu yırtıyor.|Dia merobek surat itu.|
+V:melaporkan|bildirmek|O, sorunu müdüre bildiriyor.|Dia melaporkan masalah itu kepada direktur.|
+V:memutar|döndürmek|Anahtarı sağa döndür.|Putar kuncinya ke kanan.|
+V:meniup|üflemek|Çocuk mumu üflüyor.|Anak itu meniup lilinnya.|
+V:mengetuk|kapı çalmak|Birisi kapıyı çalıyor.|Seseorang mengetuk pintu.|
+V:memimpin|yönetmek|O, ekibi yönetiyor.|Dia memimpin tim itu.|
+V:memberi makan|beslemek|Kediyi her sabah besliyorum.|Saya memberi makan kucing setiap pagi.|
+V:mengkritik|eleştirmek|O, beni hep eleştiriyor.|Dia selalu mengkritik saya.|
+V:menutupi|örtmek|Kar dağı örtüyor.|Salju menutupi gunung itu.|Untuk «menerima panggilan/surat»: kabul etmek.
+V:menggali|kazmak|Köpek bahçede çukur kazıyor.|Anjingnya menggali lubang di kebun.|
+V:mengejar|kovalamak|Kedi fareyi kovalıyor.|Kucing itu mengejar tikus.|
+V:menggabungkan|birleştirmek|İki fikri birleştiriyoruz.|Kami menggabungkan dua ide.|
+V:menghargai|değer vermek|Yardımına değer veriyorum.|Saya menghargai bantuanmu.|değer = nilai
+V:berkeringat|terlemek|Yazın çok terliyorum.|Saya banyak berkeringat di musim panas.|
+V:bertepuk tangan|alkışlamak|Seyirciler alkışlıyor.|Penontonnya bertepuk tangan.|
+V:menderita|acı çekmek|O, çok acı çekiyor.|Dia sangat menderita.|
+V:memanaskan|ısıtmak|Çorbayı ısıtıyorum.|Saya memanaskan supnya.|
+V:melarikan diri|kaçmak|Hırsız kaçıyor.|Pencurinya melarikan diri.|
+V:meniru|taklit etmek|Çocuklar anne babalarını taklit ediyor.|Anak-anak meniru orang tuanya.|
+V:mengatur|düzenlemek|O, partiyi düzenliyor.|Dia mengatur pesta itu.|
+V:merencanakan|planlamak|Bir gezi planlıyoruz.|Kami merencanakan perjalanan.|
+V:mengunci|kilitlemek|Kapıyı kilitlemeyi unutma.|Jangan lupa mengunci pintu.|
+V:melayani|hizmet etmek|Garson müşterilere hizmet ediyor.|Pelayannya melayani para tamu.|
+V:mengangguk|baş sallamak|O, baş sallıyor.|Dia mengangguk.|
+V:bersandar|yaslanmak|O, duvara yaslanıyor.|Dia bersandar di dinding.|
+V:bersantai|rahatlamak|Evde rahatlamak istiyorum.|Saya ingin bersantai di rumah.|
+V:bertahan hidup|hayatta kalmak|Onlar kazada hayatta kaldılar.|Mereka bertahan hidup dari kecelakaan itu.|
+V:mendidik|eğitmek|Çocukları eğitmek kolay değil.|Mendidik anak tidak mudah.|
+V:mengungkapkan|ifade etmek|Duygularımı ifade etmek zor.|Sulit mengungkapkan perasaan saya.|Untuk «ekspresi»: ifade.
+V:menentang|karşı çıkmak|O, plana karşı çıkıyor.|Dia menentang rencana itu.|
+V:memanfaatkan|yararlanmak|Bu fırsattan yararlanmalıyız.|Kita harus memanfaatkan kesempatan ini.|-den/-dan yararlanmak
+V:termasuk|içermek|Fiyat kahvaltıyı içeriyor.|Harganya termasuk sarapan.|
+V:menyediakan|sağlamak|Bu otel kahvaltı sağlıyor.|Hotel ini menyediakan sarapan.|
+V:memaksa|zorlamak|Beni zorlama.|Jangan paksa saya.|
+V:memperlakukan|davranmak|O, bize iyi davranıyor.|Dia memperlakukan kami dengan baik.|-e/-a davranmak
+V:mendekati|yaklaşmak|Bir köpek bize yaklaşıyor.|Seekor anjing mendekati kami.|Untuk «dekat»: yakın.
+V:meledak|patlamak|Lastik patladı.|Bannya meledak.|
+N:kendaraan|taşıt|Bu taşıt çok büyük.|Kendaraan ini terlalu besar.|Untuk «mobil»: araba.
+N:tenda|çadır|Çadırda uyuyoruz.|Kami tidur di tenda.|
+N:ban|lastik|Lastiği değiştirmem lazım.|Saya harus mengganti ban.|
+N:keberanian|cesaret|Cesarete ihtiyacın var.|Kamu butuh keberanian.|
+N:kotak surat|posta kutusu|Posta kutusunda bir mektup var.|Ada surat di kotak surat.|
+N:lembah|vadi|Köy vadide.|Desanya ada di lembah.|
+N:efek|etki|Bu ilacın etkisi yok.|Obat ini tidak punya efek.|Untuk «hasil»: sonuç.
+N:operasi|ameliyat|Ameliyat üç saat sürdü.|Operasinya berlangsung tiga jam.|
+N:pengeluaran|masraf|Bu ay çok masrafımız var.|Bulan ini pengeluaran kami banyak.|
+N:baterai|pil|İki pile ihtiyacım var.|Saya butuh dua baterai.|
+N:pengecualian|istisna|Bu bir istisna.|Ini sebuah pengecualian.|
+N:puncak|zirve|Dağın zirvesine ulaştık.|Kami sampai di puncak gunung.|
+N:prinsip|ilke|Bu benim ilkelerime aykırı.|Itu bertentangan dengan prinsip saya.|
+N:utang|borç|Onun çok borcu var.|Dia punya banyak utang.|
+N:benang|iplik|İğne ve ipliğe ihtiyacım var.|Saya butuh jarum dan benang.|
+N:kata sandi|şifre|Yeni şifren ne?|Apa kata sandimu yang baru?|
+N:korek api|kibrit|Kibritin var mı?|Apakah kamu punya korek api?|
+N:pengumuman|duyuru|Bu duyuruyu okuyun.|Baca pengumuman ini.|
+N:paku|çivi|Çekiç ve çiviye ihtiyacım var.|Saya butuh palu dan paku.|
+N:pemuda|gençlik|Gençlik bizim geleceğimiz.|Pemuda adalah masa depan kita.|
+N:musuh|düşman|Onun düşmanı yok.|Dia tidak punya musuh.|
+N:akar|kök|Bu ağacın kökü uzun.|Akar pohon ini panjang.|
+N:samudra|okyanus|Okyanus çok derin.|Samudra ini sangat dalam.|
+N:kekurangan|eksiklik|Burada su eksikliği var.|Ada kekurangan air di sini.|
+N:penyair|şair|O, ünlü bir şair.|Dia penyair terkenal.|
+N:ketinggian|yükseklik|Bu dağın yüksekliği ne kadar?|Berapa ketinggian gunung ini?|Untuk «sangat»: çok.
+N:rata-rata|ortalama|Notum ortalamanın üstünde.|Nilai saya di atas rata-rata.|
+N:mikrofon|mikrofon|Mikrofon çalışmıyor.|Mikrofonnya tidak berfungsi.|
+N:anggaran|bütçe|Bütçemiz küçük.|Anggaran kami kecil.|
+N:mayoritas|çoğunluk|Çoğunluk kabul ediyor.|Mayoritas setuju.|
+N:sinyal|sinyal|Burada sinyal zayıf.|Sinyalnya lemah di sini.|
+N:motivasi|motivasyon|O, motivasyonunu kaybetti.|Dia kehilangan motivasinya.|
+N:teori|teori|Bu teoriyi anlamak zor.|Teori ini sulit dimengerti.|
+N:laboratorium|laboratuvar|Onlar bir laboratuvarda çalışıyorlar.|Mereka bekerja di laboratorium.|
+N:fenomena|olgu|Bu doğal bir olgu.|Ini fenomena alam.|
+N:presiden|cumhurbaşkanı|Cumhurbaşkanı bugün konuşuyor.|Presiden berpidato hari ini.|
+N:kesabaran|sabır|Sabrınız için teşekkürler.|Terima kasih atas kesabaranmu.|
+N:tepi|kenar|O, yatağın kenarında oturuyor.|Dia duduk di tepi tempat tidur.|
+N:keluhan|şikayet|Çok şikâyet alıyoruz.|Kami menerima banyak keluhan.|
+N:struktur|yapı|Bu binanın yapısı sağlam.|Struktur gedung ini kuat.|
+N:pinggiran kota|banliyö|Banliyöde yaşıyorum.|Saya tinggal di pinggiran kota.|
+N:kemenangan|zafer|Zaferi kutluyoruz.|Kami merayakan kemenangan.|
+N:pertumbuhan|büyüme|Ekonomik büyüme yavaş.|Pertumbuhan ekonominya lambat.|
+N:penemuan|buluş|Telefon önemli bir buluş.|Telepon adalah penemuan penting.|
+N:robot|robot|Bu robot konuşabiliyor.|Robot ini bisa berbicara.|
+N:visa|vize|Vizeye ihtiyacım var.|Saya butuh visa.|
+N:model|model|Bu son model.|Ini model terbaru.|
+N:kolam|gölet|Gölette balıklar var.|Ada ikan di kolam.|
+N:wajan|tava|Tava sıcak.|Wajannya panas.|
+N:taman bermain|oyun parkı|Çocuklar oyun parkında oynuyor.|Anak-anak bermain di taman bermain.|
+N:serigala|kurt|Kurt ormanda yaşar.|Serigala hidup di hutan.|
+N:manajer|müdür|Müdürle konuşmak istiyorum.|Saya ingin berbicara dengan direktur.|
+N:kepercayaan diri|özgüven|Onun özgüveni yüksek.|Kepercayaan dirinya tinggi.|
+N:perbatasan|sınır|Sınırı geçiyoruz.|Kami menyeberangi perbatasan.|Juga: batas
+N:perawatan|bakım|Bir bebek çok bakım ister.|Bayi butuh banyak perawatan.|Untuk «merawat»: bakmak.
+N:wol|yün|Bu kazak yünden.|Sweter ini dari wol.|
+N:kematian|ölüm|O, ölümden korkmuyor.|Dia tidak takut akan kematian.|
+N:sayap|kanat|Kuşun büyük kanatları var.|Burung itu punya sayap besar.|
+N:petualangan|macera|Bu yolculuk bir macera.|Perjalanan ini sebuah petualangan.|
+N:tebing|uçurum|Bu uçurum çok yüksek.|Tebing ini sangat tinggi.|
+N:pernyataan|açıklama|O, önemli bir açıklama yaptı.|Dia membuat pernyataan penting.|
+N:penjara|hapishane|O, hapishanede.|Dia ada di penjara.|
+N:alis|kaş|Kaşları siyah.|Alisnya hitam.|
+N:simbol|sembol|Güvercin barışın sembolü.|Merpati adalah simbol perdamaian.|
+N:bahan bakar|yakıt|Yakıt gittikçe pahalılaşıyor.|Bahan bakarnya semakin mahal.|
+N:pahlawan|kahraman|Babam benim kahramanım.|Ayah saya pahlawan saya.|
+N:izin|izin|İznin var mı?|Apakah kamu punya izin?|Juga: cuti
+N:juara|şampiyon|O, dünya şampiyonu.|Dia juara dunia.|
+N:humor|mizah|Onun mizah anlayışı var.|Dia punya selera humor.|
+N:fungsi|işlev|Bu düğmenin işlevi ne?|Apa fungsi tombol ini?|Untuk «peran»: rol.
+N:fasilitas|tesis|Bu otelin tesisleri iyi.|Fasilitas hotel ini bagus.|
+N:pinjaman|kredi|O, bankadan kredi istiyor.|Dia meminta pinjaman di bank.|Untuk «meminjamkan»: ödünç vermek.
+N:kedalaman|derinlik|Bu gölün derinliği ne kadar?|Berapa kedalaman danau ini?|
+N:persetujuan|onay|Onayına ihtiyacım var.|Saya butuh persetujuanmu.|
+N:kapten|kaptan|Kaptan gemide.|Kaptennya ada di kapal.|
+N:kritik|eleştiri|O, eleştiri kabul etmiyor.|Dia tidak menerima kritik.|
+N:pengiriman|teslimat|Teslimat ücretsiz.|Pengirimannya gratis.|
+N:ekspresi|ifade|Yüzündeki ifadeyi seviyorum.|Saya suka ekspresi wajahnya.|
+N:gaya|tarz|Tarzını seviyorum.|Saya suka gayamu.|
+N:beban|yük|Yük çok ağır.|Bebannya terlalu berat.|
+N:posisi|konum|Bana konumunu gönder.|Kirimkan lokasimu kepada saya.|Juga: lokasi
+N:kecerdasan|zekâ|Onun zekâsı etkileyici.|Kecerdasannya mengesankan.|
+N:konflik|çatışma|Onlar çatışmaya bir çözüm arıyorlar.|Mereka mencari solusi untuk konflik itu.|
+N:upacara|tören|Tören saat onda başlıyor.|Upacaranya dimulai pukul sepuluh.|
+N:jiwa|ruh|Müzik ruhun gıdasıdır.|Musik adalah makanan jiwa.|
+N:perbandingan|karşılaştırma|Bu iyi bir karşılaştırma.|Itu perbandingan yang bagus.|
+N:napas|nefes|Derin bir nefes al.|Tarik napas dalam-dalam.|
+N:rasa ingin tahu|merak|Çocuklarda çok merak var.|Anak-anak punya banyak rasa ingin tahu.|
+A:rapi|düzenli|Odası her zaman düzenli.|Kamarnya selalu rapi.|
+A:dangkal|sığ|Bu nehir sığ.|Sungai ini dangkal.|
+A:tajam|keskin|Dikkat et, bıçak keskin.|Hati-hati, pisaunya tajam.|
+A:sangat besar|kocaman|Onların kocaman bir evi var.|Mereka punya rumah yang sangat besar.|
+A:seluruh|bütün|Bütün kitabı okudum.|Saya membaca seluruh buku itu.|
+A:bersalah|suçlu|Kendimi suçlu hissediyorum.|Saya merasa bersalah.|
+A:misterius|gizemli|O, gizemli bir insan.|Dia orang yang misterius.|
+A:gila|deli|Sen deli misin?|Apakah kamu gila?|
+A:damai|huzurlu|Burası huzurlu bir yer.|Ini tempat yang damai.|
+A:masuk akal|mantıklı|Fiyat mantıklı.|Harganya masuk akal.|
+A:liar|vahşi|Bu vahşi bir hayvan.|Itu hewan liar.|
+A:memalukan|utanç verici|Durum utanç verici.|Situasinya memalukan.|
+N:hakim|hâkim|Hâkim bir karar veriyor.|Hakimnya mengambil keputusan.|
+N:kesenangan|zevk|Okumak benim için bir zevk.|Membaca adalah kesenangan bagi saya.|
+V:melempar|fırlatmak|Çocuk topu fırlatıyor.|Anak itu melempar bola.|Untuk «berinvestasi»: yatırım yapmak.
+V:menyalin|kopyalamak|Metni kopyalıyorum.|Saya menyalin teks itu.|
+A:jelas|açık|Cevabı açık.|Jawabannya jelas.|Juga: buka, terbuka
+V:menggoreng|kızartmak|Balığı kızartıyorum.|Saya menggoreng ikan.|
+V:muncul|ortaya çıkmak|Güneş bulutların arkasından ortaya çıkıyor.|Matahari muncul dari balik awan.|
+A:asam|ekşi|Bu limon ekşi.|Lemon ini asam.|
+N:dokumen|belge|Lütfen bu belgeyi imzalayın.|Tolong tanda tangani dokumen ini.|
+N:ekonomi|ekonomi|Ülkenin ekonomisi güçlü.|Ekonomi negara itu kuat.|
+N:hubungan|ilişki|Onların iyi bir ilişkisi var.|Mereka punya hubungan yang baik.|
+N:iklim|iklim|İklim değişiyor.|Iklimnya sedang berubah.|
+N:profesor|profesör|Profesör çok ünlü.|Profesornya sangat terkenal.|
+N:dasar|temel|Güven dostluğun temelidir.|Kepercayaan adalah dasar persahabatan.|
+N:festival|festival|Festival yarın başlıyor.|Festivalnya dimulai besok.|
+N:kain|kumaş|Bu kumaş çok yumuşak.|Kain ini sangat lembut.|
+N:panggung|sahne|Şarkıcı sahnede.|Penyanyinya ada di atas panggung.|Untuk «mesin»: makine.
+N:pelatih|antrenör|Antrenör takımla konuşuyor.|Pelatihnya berbicara dengan tim.|
+A:cocok|uygun|Bu uygun bir zaman.|Ini waktu yang cocok.|Kata sifat. Kata kerjanya: uymak.
+A:otomatis|otomatik|Kapı otomatik.|Pintunya otomatis.|
+N:abad|yüzyıl|Yirmi birinci yüzyılda yaşıyoruz.|Kita hidup di abad kedua puluh satu.|
+N:anggota|üye|Bu kulübün üyesiyim.|Saya anggota klub ini.|
+N:arah|yön|Bu doğru yön.|Ini arah yang benar.|
+N:atap|çatı|Kedi çatıda.|Kucingnya ada di atas atap.|
+N:kebebasan|özgürlük|Özgürlük çok önemli.|Kebebasan sangat penting.|Untuk «bebas»: boş.
+N:kesempatan|fırsat|Bu iyi bir fırsat.|Ini kesempatan yang bagus.|
+N:metode|yöntem|Bu yöntem basit.|Metode ini sederhana.|
+N:pelukis|ressam|O, ünlü bir ressam.|Dia pelukis terkenal.|
+N:penduduk|nüfus|Nüfus artıyor.|Jumlah penduduk meningkat.|
+N:pengadilan|mahkeme|O, mahkemeye gitmek zorunda.|Dia harus pergi ke pengadilan.|
+O:oleh karena itu|bu nedenle|O hasta, bu nedenle gelmiyor.|Dia sakit, oleh karena itu dia tidak datang.|
+V:melarang|yasaklamak|Doktor bana sigarayı yasaklıyor.|Dokter melarang saya merokok.|
+V:memeluk|sarılmak|O, annesine sarılıyor.|Dia memeluk ibunya.|-e/-a sarılmak
+V:mendirikan|kurmak|Onlar bir şirket kuruyorlar.|Mereka mendirikan sebuah perusahaan.|
+V:mengakui|itiraf etmek|O, hatasını itiraf ediyor.|Dia mengakui kesalahannya.|
+V:menghancurkan|yok etmek|Deprem şehri yok etti.|Gempa menghancurkan kota itu.|
+A:bangga|gururlu|O, gururlu bir baba.|Dia ayah yang bangga.|
+A:unik|eşsiz|Burası eşsiz bir yer.|Tempat ini unik.|
+N:pengangguran|işsizlik|İşsizlik artıyor.|Pengangguran meningkat.|
+N:sastra|edebiyat|Edebiyat okuyorum.|Saya belajar sastra.|
+O:tiba-tiba|aniden|Aniden yağmur başladı.|Tiba-tiba hujan turun.|
+V:melaksanakan|gerçekleştirmek|Onlar planı gerçekleştiriyorlar.|Mereka melaksanakan rencana itu.|
+V:membatalkan|iptal etmek|Rezervasyonu iptal ediyorum.|Saya membatalkan reservasinya.|
+V:membedakan|ayırt etmek|Bu iki rengi ayırt edemiyorum.|Saya tidak bisa membedakan dua warna ini.|Untuk «perbedaan»: fark.
+V:mengukur|ölçmek|Masayı ölçüyorum.|Saya mengukur meja itu.|
+V:mengurangi|azaltmak|Masrafları azaltmamız lazım.|Kita harus mengurangi pengeluaran.|
+V:merusak|bozmak|Yağmur kitapları bozdu.|Hujan merusak buku-buku itu.|
+A:kasar|kaba|O, çok kaba.|Dia sangat kasar.|Untuk «tebal»: kalın.
+A:nyata|gerçek|Bu gerçek bir hikâye.|Ini cerita nyata.|
+N:drama|dram|Bu dramı seviyorum.|Saya suka drama ini.|
+N:kartu kredit|kredi kartı|Kredi kartıyla ödüyorum.|Saya membayar dengan kartu kredit.|
+N:keterampilan|beceri|Bu beceri yararlı.|Keterampilan ini berguna.|
+N:lonceng|çan|Çan sesi duyuyorum.|Saya mendengar bunyi lonceng.|
+N:menara|kule|Bu kule çok yüksek.|Menara ini sangat tinggi.|
+N:peran|rol|O, önemli bir rol oynuyor.|Dia memainkan peran penting.|
+N:perayaan|kutlama|Kutlama cumartesi günü.|Perayaannya hari Sabtu.|
+N:perbedaan|fark|Fark ne?|Apa perbedaannya?|
+V:membunuh|öldürmek|Bu zehir fareleri öldürüyor.|Racun ini membunuh tikus.|
+V:menghabiskan|harcamak|O, çok para harcıyor.|Dia menghabiskan banyak uang.|
+A:biasa|sıradan|Bu sıradan bir gün.|Ini hari yang biasa.|
+N:ahli|uzman|O, bir ekonomi uzmanı.|Dia seorang ahli ekonomi.|
+N:hukum|hukuk|O, hukuk okuyor.|Dia kuliah hukum.|Untuk «cara»: yol.
+N:judul|başlık|Bu kitabın başlığı ne?|Apa judul buku ini?|
+N:kebenaran|gerçeklik|Bunun gerçekliğinden şüpheliyim.|Saya meragukan kebenaran hal ini.|
+N:ketakutan|korku|O, korkudan titriyor.|Dia gemetar karena ketakutan.|
+N:logam|metal|Bu sandalye metalden.|Kursi ini dari logam.|
+N:pedesaan|kırsal|Onlar kırsalda yaşıyorlar.|Mereka tinggal di pedesaan.|
+N:penampilan|görünüş|Görünüş önemli değil.|Penampilan itu tidak penting.|Untuk «bentuk»: şekil.
+N:pil|hap|Yemekten sonra bir hap alın.|Minum satu pil setelah makan.|
+N:rahasia|sır|Bu bir sır.|Ini sebuah rahasia.|
+N:semester|dönem|Dönem şubatta başlıyor.|Semesternya dimulai bulan Februari.|
+N:sutradara|yönetmen|Bu filmin yönetmeni ünlü.|Sutradara film ini terkenal.|
+N:tingkat|düzey|Onun dil düzeyi yüksek.|Tingkat bahasanya tinggi.|Untuk «kelas kelompok»: sınıf.
+O:baru-baru ini|son zamanlarda|Son zamanlarda çok çalışıyorum.|Belakangan ini saya banyak bekerja.|
+O:terutama|özellikle|Meyveyi, özellikle mangoyu seviyorum.|Saya suka buah, terutama mangga.|
+V:berkumpul|toplanmak|Aile her pazar toplanıyor.|Keluarga itu berkumpul setiap hari Minggu.|
+V:membagi|bölmek|O, pastayı ikiye bölüyor.|Dia membagi kuenya menjadi dua.|
+V:menangani|ilgilenmek|Bu sorunla ben ilgileniyorum.|Saya yang menangani masalah ini.|-le/-la ilgilenmek
+V:menembak|ateş etmek|Polis ateş ediyor.|Polisi menembak.|
+V:mengizinkan|izin vermek|Babam gitmeme izin veriyor.|Ayah saya mengizinkan saya pergi.|Untuk «izin»: izin.
+V:menukar|değiş tokuş etmek|Hediyeleri değiş tokuş ediyoruz.|Kami saling bertukar hadiah.|
+V:menyadari|farkına varmak|O, hatasının farkına varıyor.|Dia menyadari kesalahannya.|
+A:aktif|aktif|Büyükannem hâlâ aktif.|Nenek saya masih aktif.|
+A:berharga|değerli|Zaman değerli.|Waktu itu berharga.|Bernilai tinggi. «Seharga» = değerinde olmak.
+A:rajin|çalışkan|O, çalışkan bir öğrenci.|Dia murid yang rajin.|
+A:setia|sadık|Köpek sadık.|Anjing itu setia.|
+A:utama|ana|Bu ana sorun.|Ini masalah utama.|
+N:geografi|coğrafya|Coğrafyayı seviyorum.|Saya suka geografi.|
+N:hukuman|ceza|Cezası ağır.|Hukumannya berat.|
+N:industri|sanayi|Bu sanayi önemli.|Industri ini penting.|
+N:isi|içerik|Bu kitabın içeriğini seviyorum.|Saya suka isi buku ini.|
+N:kenalan|tanıdık|O, benim tanıdığım.|Dia kenalan saya.|
+N:kerabat|akraba|O, benim akrabam.|Dia kerabat saya.|
+N:kesalahpahaman|yanlış anlama|Bu sadece bir yanlış anlama.|Itu hanya kesalahpahaman.|
+N:kontribusi|katkı|Katkınız için teşekkürler.|Terima kasih atas kontribusi Anda.|
+N:larangan|yasak|Yasak yarın başlıyor.|Larangannya berlaku mulai besok.|
+N:petir|şimşek|Şimşekten korkuyorum.|Saya takut petir.|
+N:risiko|risk|Risk çok büyük.|Risikonya terlalu besar.|
+N:standar|standart|Standart çok yüksek.|Standarnya sangat tinggi.|
+N:stres|stres|Stres sağlığa zararlı.|Stres tidak baik untuk kesehatan.|
+V:melipat|katlamak|Kâğıdı katlıyorum.|Saya melipat kertas itu.|
+V:memastikan|emin olmak|Bundan emin olmak istiyorum.|Saya ingin yakin tentang hal ini.|-den/-dan emin olmak
+V:memelihara|bakımını yapmak|Her yıl arabanın bakımını yapıyorum.|Saya merawat mobil itu setiap tahun.|
+V:memperpanjang|uzatmak|Vizemi uzatmak istiyorum.|Saya ingin memperpanjang visa.|
+V:mengalir|akmak|Su nehirde akıyor.|Air mengalir di sungai.|
+V:mengejutkan|şaşırtmak|Haber beni şaşırtıyor.|Berita itu mengejutkan saya.|
+V:menuntut|talep etmek|Onlar bir cevap talep ediyorlar.|Mereka menuntut jawaban.|
+V:menyatakan|ilan etmek|Cumhurbaşkanı olağanüstü hâl ilan etti.|Presiden menyatakan keadaan darurat.|
+V:meyakinkan|ikna etmek|O, beni ikna etti.|Dia meyakinkan saya.|
+A:palsu|sahte|Bu para sahte.|Uang ini palsu.|
+N:koleksi|koleksiyon|Onun pul koleksiyonu var.|Dia punya koleksi perangko.|
+N:lubang|delik|Duvarda bir delik var.|Ada lubang di dinding.|
+N:polusi|kirlilik|Hava kirliliği tehlikeli.|Polusi udara itu berbahaya.|
+N:reporter|muhabir|Muhabir bir soru soruyor.|Reporter itu mengajukan pertanyaan.|
+N:tetes|damla|Bir damla su düştü.|Setetes air jatuh.|
+V:bergabung|üye olmak|Kulübe üye olmak istiyorum.|Saya ingin bergabung dengan klub itu.|
+V:membayangkan|hayal etmek|Savaşsız bir dünya hayal et.|Bayangkan sebuah dunia tanpa perang.|
+V:memecahkan|çözmek|O, sorunu çözüyor.|Dia memecahkan masalah itu.|
+V:menyakiti|incitmek|Sözleri beni incitiyor.|Kata-katanya menyakiti saya.|
+A:alami|doğal|Bu doğal bir şey.|Ini hal yang alami.|Untuk «alam»: doğa.
+A:ilegal|yasa dışı|Bu yasa dışı.|Itu ilegal.|
+A:kreatif|yaratıcı|O, yaratıcı bir insan.|Dia orang yang kreatif.|
+A:lokal|yerel|Yerel yemekleri seviyorum.|Saya suka makanan lokal.|
+A:medis|tıbbi|Onun tıbbi yardıma ihtiyacı var.|Dia butuh bantuan medis.|
+N:arsitektur|mimarlık|O, mimarlık okuyor.|Dia belajar arsitektur.|Untuk «membangun»: inşa etmek.
+N:asisten|asistan|Asistan çok nazik.|Asistennya sangat ramah.|
+N:bangsa|ulus|Bu ulusun uzun bir tarihi var.|Bangsa ini punya sejarah panjang.|
+N:benua|kıta|Asya en büyük kıta.|Asia adalah benua terbesar.|
+N:bulu|tüy|Bu kuşun tüyü beyaz.|Bulu burung ini putih.|Untuk «rambut»: saç.
+N:deskripsi|betimleme|Bu betimleme çok güzel.|Deskripsi ini sangat bagus.|
+N:fotografer|fotoğrafçı|Fotoğrafçı fotoğraf çekiyor.|Fotografernya mengambil foto.|
+N:hiburan|eğlence|Bu şehirde çok eğlence var.|Kota ini punya banyak hiburan.|
+N:irama|ritim|Bu şarkının ritmini seviyorum.|Saya suka irama lagu ini.|
+N:kebijaksanaan|bilgelik|Yaşlılarda bilgelik var.|Orang tua punya kebijaksanaan.|
+N:kesulitan|zorluk|O, bütün zorlukları aştı.|Dia mengatasi semua kesulitan.|Untuk «sulit»: zor.
+N:komunikasi|iletişim|İletişim çok önemli.|Komunikasi itu sangat penting.|
+N:latar belakang|arka plan|Bu fotoğrafın arka planı mavi.|Latar belakang foto ini biru.|
+N:mode|moda|O, modayla ilgileniyor.|Dia tertarik pada mode.|
+N:nasihat|öğüt|Öğüdün için teşekkürler.|Terima kasih atas nasihatmu.|
+N:nelayan|balıkçı|Balıkçı sabah erken dönüyor.|Nelayannya pulang pagi-pagi.|
+N:pelancong|gezgin|Gezginler yorgun.|Para pelancong lelah.|
+N:pengantin wanita|gelin|Gelin çok güzel.|Pengantin wanitanya sangat cantik.|
+N:petunjuk|ipucu|Polis bir ipucu buldu.|Polisi menemukan petunjuk.|
+N:rantai|zincir|Bisikletimin zinciri koptu.|Rantai sepeda saya putus.|Untuk «kalung»: kolye.
+N:riset|araştırma|Bu araştırma iki yıl sürdü.|Riset ini memakan waktu dua tahun.|
+N:solusi|çözüm|Bir çözüm bulduk.|Kami menemukan solusi.|Untuk «jawaban»: cevap.
+N:suasana|atmosfer|Atmosfer hoş.|Suasananya menyenangkan.|
+N:sumber|kaynak|Bu bilginin kaynağı ne?|Apa sumber informasi ini?|
+N:target|hedef|Hedefe ulaştık.|Kami mencapai target.|
+V:bergantung|bağlı olmak|Bu, havaya bağlı.|Itu bergantung pada cuaca.|-e/-a bağlı olmak
+V:berkomunikasi|iletişim kurmak|İngilizce iletişim kuruyoruz.|Kami berkomunikasi dalam bahasa Inggris.|Untuk «komunikasi»: iletişim.
+V:berkonsentrasi|konsantre olmak|Konsantre olamıyorum.|Saya tidak bisa berkonsentrasi.|
+V:memuaskan|tatmin etmek|Sonuç beni tatmin ediyor.|Hasilnya memuaskan saya.|
+V:mengemas|bavul hazırlamak|Bu akşam bavul hazırlıyorum.|Saya mengemas koper malam ini.|
+V:menyerang|saldırmak|Köpek bir kediye saldırdı.|Anjing itu menyerang seekor kucing.|-e/-a saldırmak
+V:menyesuaikan|uyarlamak|Planı uyarlamamız lazım.|Kita harus menyesuaikan rencananya.|
+V:meragukan|şüphelenmek|Bundan şüpheleniyorum.|Saya meragukannya.|-den/-dan şüphelenmek
+V:pensiun|emekli olmak|O, bu yıl emekli oluyor.|Dia pensiun tahun ini.|
+A:beragam|çeşitli|Menü çeşitli.|Menunya beragam.|
+A:bertanggung jawab|sorumlu|O, sorumlu bir insan.|Dia orang yang bertanggung jawab.|
+A:buta|kör|O, kör.|Dia buta.|
+A:kritis|eleştirel|Eleştirel düşünmek önemli.|Berpikir kritis itu penting.|
+A:langka|nadir|Bu kuş nadir.|Burung ini langka.|
+A:lembap|nemli|Hava nemli.|Udaranya lembap.|
+A:sebelumnya|önceki|Önceki sayfayı oku.|Baca halaman sebelumnya.|
+A:tersedia|mevcut|Bu oda mevcut.|Kamar ini tersedia.|
+N:agama|din|Bu din çok eski.|Agama ini sangat tua.|
+N:cedera|yaralanma|Yaralanma ağır değil.|Cederanya tidak parah.|Untuk «luka»: yara.
+N:filsafat|felsefe|O, felsefe okuyor.|Dia belajar filsafat.|
+N:helm|kask|Kaskını tak!|Pakai helm!|
+N:identitas|kimlik|Polis onun kimliğini kontrol ediyor.|Polisi memeriksa identitasnya.|
+N:kekerasan|şiddet|Şiddete karşıyım.|Saya menentang kekerasan.|
+N:kemarahan|öfke|O, öfkesini tutamıyor.|Dia tidak bisa menahan kemarahannya.|
+N:kesedihan|üzüntü|O, üzüntüsünü saklıyor.|Dia menyembunyikan kesedihannya.|
+N:keyakinan|inanç|Onun inancına saygı duyuyorum.|Saya menghormati keyakinannya.|
+N:kimia|kimya|Kimyayı seviyorum.|Saya suka kimia.|
+N:konsumsi|tüketim|Şeker tüketimi artıyor.|Konsumsi gula meningkat.|
+N:korban|kurban|Kurban hastanede.|Korbannya ada di rumah sakit.|
+N:krisis|kriz|Ekonomik kriz ağır.|Krisis ekonominya parah.|
+N:mata uang|para birimi|Bu ülkenin para birimi ne?|Apa mata uang negara ini?|
+N:oksigen|oksijen|Oksijene ihtiyacımız var.|Kita butuh oksigen.|
+N:paru-paru|akciğer|Sigara akciğere zarar verir.|Merokok merusak paru-paru.|
+N:pembeli|alıcı|Alıcı memnun.|Pembelinya puas.|
+N:penggunaan|kullanım|Telefon kullanımı yasak.|Penggunaan ponsel dilarang.|
+N:penghuni|sakin|Köyün sakinleri nazik.|Para penghuni desa itu ramah.|
+N:pengobatan|tedavi|Tedavi uzun sürüyor.|Pengobatannya berlangsung lama.|
+N:perbaikan|iyileştirme|Bir iyileştirme görüyoruz.|Kami melihat sebuah perbaikan.|
+N:peringatan|uyarı|Bu son uyarı.|Ini peringatan terakhir.|
+N:perlindungan|koruma|Çevre koruma çok önemli.|Perlindungan lingkungan sangat penting.|
+N:persiapan|hazırlık|Hazırlık bitti.|Persiapannya sudah selesai.|
+N:politikus|politikacı|Politikacı bir konuşma yapıyor.|Politikus itu berpidato.|
+N:protes|protesto|Protesto barışçıl geçti.|Protesnya berlangsung damai.|
+N:resep dokter|reçete|Bu ilaç için reçete gerekli.|Obat ini perlu resep dokter.|
+N:tren|eğilim|Bu yeni bir eğilim.|Ini tren baru.|
+N:usulan|öneri|Önerin güzel.|Usulanmu bagus.|
+V:berani|cesaret etmek|O, konuşmaya cesaret edemiyor.|Dia tidak berani berbicara.|Kata kerja: berani melakukan, dengan -e/-a. Kata sifatnya: cesur.
+V:meleleh|erimek|Buz eriyor.|Esnya meleleh.|
+V:memarahi|azarlamak|Anne çocuğunu azarlıyor.|Ibu memarahi anaknya.|
+V:memasang|takmak|Lambayı duvara takıyorum.|Saya memasang lampu di dinding.|Untuk «berpura-pura»: numara yapmak.
+V:membela|savunmak|O, arkadaşını savunuyor.|Dia membela temannya.|
+V:membuang|çöpe atmak|Eski ayakkabıları çöpe atıyorum.|Saya membuang sepatu lama ke tempat sampah.|
+V:membujuk|razı etmek|O, beni gelmeye razı etti.|Dia membujuk saya untuk ikut.|
+V:mencicipi|tatmak|Çorbayı tat!|Cicipi supnya!|
+V:menekankan|vurgulamak|O, sağlığın önemini vurguluyor.|Dia menekankan pentingnya kesehatan.|
+V:mengabaikan|görmezden gelmek|O, beni görmezden geliyor.|Dia mengabaikan saya.|
+V:mengalahkan|yenmek|O takımı yendik.|Kami mengalahkan tim itu.|
+V:mengucapkan selamat|tebrik etmek|Kazananı tebrik ediyoruz.|Kami mengucapkan selamat kepada pemenangnya.|
+V:menyangkal|inkâr etmek|O, her şeyi inkâr ediyor.|Dia menyangkal semuanya.|
+V:menyela|sözünü kesmek|Sözümü kesme.|Jangan menyela saya.|
+V:menyiarkan|yayınlamak|Kanal maçı yayınlıyor.|Stasiun TV itu menyiarkan pertandingannya.|
+V:menyimpulkan|sonuca varmak|Aynı sonuca varıyoruz.|Kami sampai pada kesimpulan yang sama.|
+V:ragu|tereddüt etmek|O, uzun süre tereddüt ediyor.|Dia ragu lama sekali.|
+V:tenggelam|boğulmak|O, gölde boğuldu.|Dia tenggelam di danau.|
+V:menyapu|süpürmek|Her gün yerleri süpürüyorum.|Saya menyapu lantai setiap hari.|
+V:berdarah|kanamak|Parmağım kanıyor.|Jari saya berdarah.|
+V:mendarat|iniş yapmak|Uçak saat beşte iniş yapıyor.|Pesawatnya mendarat pukul lima.|
+V:berbisik|fısıldamak|O, kulağıma fısıldıyor.|Dia berbisik di telinga saya.|
+V:mendukung|desteklemek|Seni destekliyorum.|Saya mendukungmu.|
+V:menyelam|dalmak|Denizde dalıyoruz.|Kami menyelam di laut.|
+V:mengerem|fren yapmak|Şoför kırmızı ışıkta fren yapıyor.|Sopirnya mengerem di depan lampu merah.|
+V:menghukum|cezalandırmak|Öğretmen öğrenciyi cezalandırmadı.|Guru tidak menghukum murid itu.|Untuk «hukuman»: ceza.
+V:menunda|ertelemek|Toplantıyı yarına erteledik.|Kami menunda rapat sampai besok.|
+V:menggaruk|kaşımak|Kolunu kaşıma.|Jangan garuk lenganmu.|
+V:berjuang|mücadele etmek|O, hakları için mücadele ediyor.|Dia berjuang untuk haknya.|
+V:menelan|yutmak|Bu ilacı suyla yutun.|Telan obat ini dengan air.|
+V:merancang|tasarlamak|O, kıyafet tasarlıyor.|Dia merancang baju.|
+V:menemani|eşlik etmek|Doktora giderken anneme eşlik ediyorum.|Saya menemani ibu saya ke dokter.|
+V:melamar|başvurmak|O şirkete başvurdum.|Saya melamar ke perusahaan itu.|-e/-a başvurmak
+V:menguap|esnemek|Onun uykusu var, sürekli esniyor.|Dia mengantuk dan terus menguap.|
+V:memperluas|genişletmek|Onlar yolu genişlettiler.|Mereka memperluas jalan itu.|
+V:merajut|örmek|Büyükannem kazak örüyor.|Nenek saya merajut sweter.|
+V:menghina|hakaret etmek|Bana hakaret etme.|Jangan menghina saya.|
+V:memperbarui|güncellemek|Uygulamayı güncelliyorum.|Saya memperbarui aplikasinya.|
+V:menyalahkan|suçlamak|O, beni suçluyor.|Dia menyalahkan saya.|
+V:menatap|dik dik bakmak|O, bana dik dik bakıyor.|Dia menatap saya.|
+V:berpura-pura|numara yapmak|O, numara yapıyor.|Dia berpura-pura.|Untuk «menentukan»: belirlemek.
+N:proses|süreç|Bu süreç uzun sürüyor.|Proses ini memakan waktu lama.|
+N:otot|kas|Kaslarım ağrıyor.|Otot saya sakit.|
+N:teka-teki|bulmaca|Bu bulmaca çok zor.|Teka-teki ini sangat sulit.|
+N:vitamin|vitamin|Portakalda çok vitamin var.|Jeruk mengandung banyak vitamin.|
+N:suntikan|iğne|Çocuk iğneden korkuyor.|Anak itu takut disuntik.|
+N:anting|küpe|Bu küpe güzel.|Anting ini cantik.|
+N:waktu luang|boş zaman|Boş zamanında ne yapıyorsun?|Apa yang kamu lakukan di waktu luang?|
+N:penjual|satıcı|Satıcı çok nazik.|Penjualnya ramah.|
+N:ruang bawah tanah|bodrum|Bu evde bir bodrum var.|Ada ruang bawah tanah di rumah ini.|
+N:ekspor|ihracat|Bu yıl ihracat arttı.|Ekspor meningkat tahun ini.|Untuk «pintu keluar»: çıkış.
+N:gunung berapi|yanardağ|Bu yanardağ hâlâ aktif.|Gunung berapi ini masih aktif.|
+N:kualifikasi|nitelik|Onun gerekli nitelikleri var.|Dia punya kualifikasi yang diperlukan.|Untuk «hak»: hak.
+N:jahe|zencefil|Zencefil çayı içiyorum.|Saya minum teh jahe.|
+N:cuka|sirke|Biraz sirke ekle.|Tambahkan sedikit cuka.|
+N:dukungan|destek|Desteğin için teşekkürler.|Terima kasih atas dukunganmu.|
+N:pencurian|hırsızlık|Hırsızlık dün oldu.|Pencurian itu terjadi kemarin.|
+N:penerbit|yayınevi|Bu yayınevi büyük.|Penerbit ini besar.|
+N:palu|çekiç|Çekiç nerede?|Di mana palunya?|
+N:paus|balina|Balina denizde yaşar.|Paus hidup di laut.|
+N:perban|sargı|Hemşire sargıyı değiştiriyor.|Perawat mengganti perbannya.|
+N:setir|direksiyon|O, direksiyonu tutuyor.|Dia memegang setir.|
+N:kalkulator|hesap makinesi|Hesap makinesi kullanabilir miyim?|Bolehkah saya memakai kalkulator?|
+N:steker|fiş|Fiş bozuk.|Stekernya rusak.|
+N:cacing|solucan|Kuş solucan yiyor.|Burung itu makan cacing.|
+N:burung beo|papağan|Bu papağan konuşabiliyor.|Burung beo ini bisa berbicara.|
+N:lumba-lumba|yunus|Yunus zeki bir hayvan.|Lumba-lumba adalah hewan yang cerdas.|
+N:bulu mata|kirpik|Onun kirpikleri uzun.|Bulu matanya panjang.|
+N:merek|marka|Bu arabanın markası ne?|Merek mobil apa ini?|
+N:peralatan|donanım|Yeni donanım aldık.|Kami membeli peralatan baru.|Untuk «fasilitas»: tesis.
+N:tekanan|basınç|Suyun basıncı düşük.|Tekanan airnya rendah.|
+N:kursi roda|tekerlekli sandalye|O, tekerlekli sandalye kullanıyor.|Dia memakai kursi roda.|
+N:detail|ayrıntı|Ayrıntıları hatırlamıyorum.|Saya tidak ingat detailnya.|
+N:jas hujan|yağmurluk|Yağmurluğunu giy.|Pakai jas hujanmu.|
+N:pemberi kerja|işveren|İşveren maaşı ödüyor.|Pemberi kerja membayar gaji.|
+N:kandang|kafes|Kuş kafeste.|Burungnya ada di kandang.|
+N:kampus|kampüs|Kampüs çok büyük.|Kampusnya sangat besar.|
+N:perangkat|cihaz|Bu cihaz kolay kullanılıyor.|Perangkat ini mudah dipakai.|
+N:roket|roket|Roket Ay'a uçuyor.|Roketnya terbang ke bulan.|
+N:tinta|mürekkep|Mürekkep bitti.|Tintanya habis.|
+N:sutra|ipek|Bu elbise ipekten.|Gaun ini dari sutra.|
+N:faktor|etken|Birçok etken var.|Ada banyak faktor.|
+N:pustakawan|kütüphaneci|Kütüphaneci bana yardım etti.|Pustakawannya membantu saya.|
+A:keras kepala|inatçı|O, çok inatçı.|Dia sangat keras kepala.|
+A:mentah|çiğ|Et hâlâ çiğ.|Dagingnya masih mentah.|
+A:ceroboh|dikkatsiz|O, dikkatsiz bir şoför.|Dia sopir yang ceroboh.|
+A:curam|dik|Bu merdiven dik.|Tangga ini curam.|
+A:nakal|yaramaz|Bu çocuk yaramaz.|Anak ini nakal.|
+A:sadar|bilinçli|O, bilinçli bir tüketici.|Dia konsumen yang sadar.|Untuk «kesadaran»: bilinç.
+A:stabil|istikrarlı|Fiyat istikrarlı.|Harganya stabil.|
+A:putus asa|umutsuz|O, umutsuz.|Dia putus asa.|
+A:kejam|acımasız|O, acımasız bir insan.|Dia orang yang kejam.|
+O:diam-diam|gizlice|O, gizlice çıktı.|Dia keluar diam-diam.|
+O:selamanya|sonsuza kadar|Seni sonsuza kadar seveceğim.|Saya akan mencintaimu selamanya.|
+A:antusias|hevesli|Öğrenciler hevesli.|Murid-muridnya antusias.|
+O:selain itu|ayrıca|Ucuz, ayrıca lezzetli.|Murah, dan selain itu enak.|
+V:menyetujui|onaylamak|Müdür planı onayladı.|Direkturnya menyetujui rencana itu.|
+N:analisis|analiz|Bu analiz yararlı.|Analisis ini membantu.|
+N:bea cukai|gümrük|Gümrükte bekliyoruz.|Kami menunggu di bea cukai.|
+V:bersin|hapşırmak|O, sürekli hapşırıyor.|Dia bersin terus.|
+V:menghibur|teselli etmek|O, arkadaşını teselli ediyor.|Dia menghibur temannya.|
+V:menendang|tekmelemek|O, topu tekmeliyor.|Dia menendang bola.|
+A:romantis|romantik|Bu romantik bir film.|Ini film romantis.|
+A:tidak biasa|alışılmadık|Bu alışılmadık bir isim.|Ini nama yang tidak biasa.|
+N:kata sifat|sıfat|Bu kelime bir sıfat.|Kata ini adalah kata sifat.|
+O:rupanya|görünüşe göre|Görünüşe göre o haklı.|Rupanya, dia benar.|
+N:alternatif|alternatif|Bir alternatif arıyoruz.|Kami mencari alternatif.|
+N:klinik|klinik|Bu klinik her gün açık.|Klinik ini buka setiap hari.|
+N:pemakaman|mezarlık|Mezarlık kilisenin yakınında.|Pemakamannya dekat gereja.|
+O:sementara itu|bu arada|Ben yemek yapıyorum, bu arada o evi temizliyor.|Saya memasak, sementara itu dia membersihkan rumah.|
+V:menabrak|çarpmak|Araba bir ağaca çarptı.|Mobil itu menabrak pohon.|-e/-a çarpmak
+V:memisahkan|ayırmak|Çöpleri ayırmamız lazım.|Kita harus memisahkan sampah.|
+V:memuji|övmek|Öğretmen öğrenciyi övüyor.|Guru memuji murid itu.|
+V:menggantikan|yerine geçmek|O, arkadaşının yerine geçiyor.|Dia menggantikan rekannya.|
+V:menyebar|yayılmak|Haber hızla yayılıyor.|Beritanya menyebar dengan cepat.|
+V:menggosok|ovmak|O, ellerini ovuyor.|Dia menggosok tangannya.|
+V:bertengkar|kavga etmek|Onlar sık sık kavga ediyorlar.|Mereka sering bertengkar.|
+V:bekerja sama|iş birliği yapmak|İş birliği yapmamız lazım.|Kita harus bekerja sama.|
+V:memasukkan|sokmak|O, elini cebine sokuyor.|Dia memasukkan tangannya ke saku.|
+V:membagikan|dağıtmak|Öğretmen kitapları dağıtıyor.|Guru membagikan bukunya.|
+V:menghubungi|iletişime geçmek|Yarın sizinle iletişime geçeceğim.|Saya akan menghubungi Anda besok.|-le/-la iletişime geçmek
+V:menjamin|garanti etmek|Kaliteyi garanti ediyoruz.|Kami menjamin kualitasnya.|
+V:menyebabkan|neden olmak|Yağmur kazaya neden oldu.|Hujan menyebabkan kecelakaan itu.|-e/-a neden olmak
+V:merindukan|özlemek|Ailemi özlüyorum.|Saya merindukan keluarga saya.|
+V:mengalami|deneyimlemek|O, yeni şeyler deneyimliyor.|Dia mengalami hal-hal baru.|Untuk «pengalaman»: deneyim.
+V:menghemat|tasarruf etmek|Sudan tasarruf etmemiz lazım.|Kita harus menghemat air.|
+V:menasihati|öğüt vermek|O, bana öğüt veriyor.|Dia menasihati saya.|
+V:menentukan|belirlemek|Doktor sebebi belirliyor.|Dokter menentukan penyebabnya.|Untuk «pasti»: kesinlikle.
+V:mengobati|tedavi etmek|Doktor hastayı tedavi ediyor.|Dokter mengobati pasien itu.|
+V:meningkat|artmak|Fiyatlar artıyor.|Harganya meningkat.|Untuk «naik»: yükselmek.
+V:menyebutkan|bahsetmek|O, senden bahsetti.|Dia menyebutkan kamu.|-den/-dan bahsetmek
+V:menyeret|sürüklemek|O, sandalyeyi sürüklüyor.|Dia menyeret kursi itu.|
+V:pulih|iyileşmek|O, hızla iyileşti.|Dia pulih dengan cepat.|
+V:membesarkan|yetiştirmek|O, üç çocuk yetiştirdi.|Dia membesarkan tiga anak.|
+V:beradaptasi|uyum sağlamak|O, çabuk uyum sağladı.|Dia beradaptasi dengan cepat.|
+V:mengecewakan|hayal kırıklığına uğratmak|Beni hayal kırıklığına uğrattın.|Kamu mengecewakan saya.|
+V:menyerap|emmek|Sünger suyu emiyor.|Spons menyerap air.|
+V:mengelola|işletmek|O, bir dükkân işletiyor.|Dia mengelola sebuah toko.|
+V:merampok|soymak|Onlar bankayı soydular.|Mereka merampok bank.|
+V:memprotes|protesto etmek|İşçiler protesto ediyor.|Para pekerja memprotes.|
+A:beruntung|şanslı|Sen şanslısın.|Kamu beruntung.|
+A:akrab|samimi|O, samimi bir arkadaş.|Dia teman yang akrab.|
+A:bersyukur|minnettar|Size minnettarım.|Saya sangat berterima kasih kepada Anda.|
+A:cemburu|kıskanç|O, kıskanç.|Dia cemburu.|
+A:bijaksana|bilge|Büyükbabam bilge bir insan.|Kakek saya orang yang bijaksana.|
+A:halus|pürüzsüz|Onun cildi pürüzsüz.|Kulitnya halus.|
+A:tidak berguna|işe yaramaz|Bu eşya işe yaramaz.|Benda ini tidak berguna.|
+A:tidak adil|adaletsiz|Bu adaletsiz.|Itu tidak adil.|
+A:tidak sabar|sabırsız|O, sabırsız.|Dia tidak sabar.|
+A:tradisional|geleneksel|Bu geleneksel bir dans.|Ini tarian tradisional.|
+A:mendadak|ani|Bu ani bir değişiklik.|Ini perubahan yang mendadak.|
+A:menyakitkan|acı verici|Bu acı verici bir anı.|Itu kenangan yang menyakitkan.|
+A:serakah|açgözlü|O, açgözlü bir insan.|Dia orang yang serakah.|
+A:murni|saf|Bu saf su.|Ini air murni.|
+A:emosional|duygusal|O, çok duygusal.|Dia sangat emosional.|
+A:profesional|profesyonel|O, profesyonel bir oyuncu.|Dia pemain profesional.|
+A:fisik|fiziksel|Fiziksel aktivite önemli.|Aktivitas fisik itu penting.|
+A:sukses|başarılı|O, başarılı bir iş insanı.|Dia pengusaha sukses.|
+A:tahunan|yıllık|Bu yıllık bir rapor.|Ini laporan tahunan.|
+A:tidak bersalah|masum|O, masum.|Dia tidak bersalah.|
+A:tidak nyaman|rahatsız|Bu sandalye rahatsız.|Kursi ini tidak nyaman.|
+A:membantu|yardımsever|O, çok yardımsever.|Dia sangat suka membantu.|Kata sifat: orang yang suka membantu. Kata kerjanya: yardım etmek.
+A:lemah lembut|nazik|O, nazik bir insan.|Dia orang yang lemah lembut.|
+A:efisien|verimli|Bu yöntem verimli.|Metode ini efisien.|
+A:kelelahan|bitkin|Bitkin hâldeyim.|Saya kelelahan.|
+A:mampu|yetenekli|O, yetenekli bir insan.|Dia mampu melakukannya.|
+A:cair|sıvı|Bu sıvı sabun.|Ini sabun cair.|
+A:padat|katı|Buz katı bir maddedir.|Es adalah benda padat.|
+A:sering|sık|Bu sık görülen bir sorun.|Ini masalah yang sering terlihat.|Kata sifat: rapat atau sering. Kata keterangannya: sık sık.
+A:tersembunyi|gizli|Kapı gizli.|Pintunya tersembunyi.|
+N:air mata|gözyaşı|Gözlerinde gözyaşı var.|Ada air mata di matanya.|
+N:aksen|aksan|Onun yabancı bir aksanı var.|Dia punya aksen asing.|
+N:banjir|sel|Sel yolu bozdu.|Banjir merusak jalan itu.|
+N:bencana|felaket|Bu bir felaket.|Ini sebuah bencana.|
+N:biji|tohum|Bir tohum ekiyorum.|Saya menanam sebuah biji.|
+N:daerah|bölge|Bu bölge güzel.|Daerah ini indah.|
+N:dana|fon|Bir fona ihtiyacımız var.|Kami butuh dana.|
+N:gempa|deprem|Deprem çok şiddetliydi.|Gempanya sangat kuat.|
+N:grafik|grafik|Bu grafiğe bakın.|Lihat grafik ini.|
+N:gua|mağara|Mağara karanlık.|Guanya gelap.|
+N:gelembung|baloncuk|Çocuk baloncuk yapıyor.|Anak itu membuat gelembung.|
+N:hak|hak|Buna hakkın var.|Kamu punya hak itu.|
+N:hantu|hayalet|O, hayaletten korkuyor.|Dia takut hantu.|
+N:imajinasi|hayal gücü|Onun hayal gücü geniş.|Dia punya banyak imajinasi.|
+N:ingatan|hafıza|Hafızam kötü.|Ingatan saya buruk.|
+N:jenis|tür|Bu tür müziği seviyorum.|Saya suka jenis musik ini.|
+N:karya|eser|Bu ünlü bir eser.|Ini karya terkenal.|
+N:karyawan|çalışan|On çalışan var.|Ada sepuluh karyawan.|
+N:karier|kariyer|Onun parlak bir kariyeri var.|Kariernya cemerlang.|
+N:keadilan|adalet|Adalet istiyoruz.|Kami menginginkan keadilan.|
+N:keajaiban|mucize|Bu bir mucize.|Ini sebuah keajaiban.|
+N:kebijakan|politika|Politika değişti.|Kebijakannya berubah.|
+N:kebingungan|kafa karışıklığı|Bu kafa karışıklığı yarattı.|Itu menimbulkan kebingungan.|
+N:kecantikan|güzellik|Güzellik her şey değil.|Kecantikan bukan segalanya.|
+N:kegagalan|başarısızlık|Başarısızlık bir derstir.|Kegagalan adalah pelajaran.|
+N:kemungkinan|olasılık|Bir olasılık var.|Ada satu kemungkinan.|Untuk «kesempatan»: fırsat.
+N:kepercayaan|güven|Güvenin için teşekkürler.|Terima kasih atas kepercayaanmu.|Untuk «mempercayai»: güvenmek.
+N:kepuasan|memnuniyet|Müşteri memnuniyeti önemli.|Kepuasan pelanggan itu penting.|
+N:kesetaraan|eşitlik|Eşitlik önemli.|Kesetaraan itu penting.|
+N:kesuksesan|başarı|Başarın için tebrikler.|Selamat atas kesuksesanmu.|
+N:ketegangan|gerginlik|Gerginlik artıyor.|Ketegangannya meningkat.|
+N:keuangan|finans|O, finans okuyor.|Dia kuliah keuangan.|
+N:konsep|kavram|Bu kavram zor.|Konsep ini sulit.|
+N:kotoran|kir|Yerde kir var.|Ada kotoran di lantai.|
+N:kuitansi|makbuz|Makbuzu sakla.|Simpan kuitansinya.|
+N:masa kecil|çocukluk|Mutlu bir çocukluk geçirdim.|Masa kecil saya bahagia.|
+N:misteri|gizem|Bu hâlâ bir gizem.|Itu masih misteri.|
+N:niat|niyet|Onun niyeti iyi.|Niatnya baik.|
+N:panen|hasat|Bu yılın hasadı iyi.|Panen tahun ini bagus.|
+N:pemula|acemi|O, daha acemi.|Dia masih pemula.|
+N:peneliti|araştırmacı|Araştırmacı üniversitede çalışıyor.|Peneliti itu bekerja di universitas.|
+N:pertempuran|savaş|Savaş uzun sürdü.|Pertempurannya panjang.|
+N:perdagangan|ticaret|Uluslararası ticaret artıyor.|Perdagangan internasional meningkat.|
+N:perintah|emir|Bu bir emir.|Ini sebuah perintah.|
+N:permukaan|yüzey|Suyun yüzeyi sakin.|Permukaan airnya tenang.|
+N:perubahan|değişiklik|Bu büyük bir değişiklik.|Ini perubahan besar.|
+N:pesaing|rakip|O, benim rakibim.|Dia pesaing saya.|
+N:peternakan|çiftlik|Onlar bir çiftlikte yaşıyorlar.|Mereka tinggal di peternakan.|
+N:pidato|konuşma|Onun konuşması uzun.|Pidatonya panjang.|
+N:pola|desen|Bu deseni seviyorum.|Saya suka pola ini.|
+N:proyek|proje|Bu proje önemli.|Proyek ini penting.|
+N:saluran|kanal|Kanalı değiştir.|Ganti salurannya.|
+N:selera makan|iştah|İştahım yok.|Saya tidak punya selera makan.|
+N:senjata|silah|Silah tehlikeli.|Senjata itu berbahaya.|
+N:sistem|sistem|Bu sistem iyi çalışıyor.|Sistem ini berfungsi baik.|
+N:strategi|strateji|Yeni bir stratejiye ihtiyacımız var.|Kita butuh strategi baru.|
+N:tawa|kahkaha|Bir kahkaha duydum.|Saya mendengar tawa.|
+N:tindakan|eylem|Bu cesur bir eylem.|Tindakannya berani.|
+N:manfaat|yarar|Sporun birçok yararı var.|Olahraga punya banyak manfaat.|
+N:sel|hücre|Vücut hücrelerden oluşur.|Tubuh terdiri dari sel.|
+N:percobaan|deney|Deney başarılı oldu.|Percobaannya berhasil.|
+N:tersangka|şüpheli|Polis şüpheliyi arıyor.|Polisi mencari tersangka itu.|
+N:kritikus|eleştirmen|O, film eleştirmeni.|Dia kritikus film.|
+N:lulusan|mezun|O, bu üniversiteden mezun.|Dia lulusan universitas ini.|
+N:pertemuan|buluşma|Buluşma yarın.|Pertemuannya besok.|
+N:guntur|gök gürültüsü|Gök gürültüsü duyuyorum.|Saya mendengar guntur.|
+N:kesadaran|bilinç|O, bilincini kaybetti.|Dia kehilangan kesadaran.|Untuk «sadar»: bilinçli.
+O:jarang|nadiren|O, nadiren geliyor.|Dia jarang datang.|
+O:langsung|doğrudan|Doğrudan eve gidiyoruz.|Kami langsung pulang.|Untuk «segera»: hemen.
+O:sesekali|ara sıra|Ara sıra yemek yapıyorum.|Sesekali saya memasak.|
+O:sebagai gantinya|onun yerine|Kahve yok, onun yerine çay var.|Tidak ada kopi; sebagai gantinya ada teh.|
+O:secara teratur|düzenli olarak|Düzenli olarak koşuyorum.|Saya berlari secara teratur.|
+O:kebetulan|tesadüfen|Tesadüfen karşılaştık.|Kami bertemu secara kebetulan.|
+O:hampir tidak|zar zor|Sesini zar zor duyuyorum.|Saya hampir tidak bisa mendengar suaranya.|
+O:akhir-akhir ini|bu aralar|Bu aralar meşgulüm.|Akhir-akhir ini saya sibuk.|
+O:jika tidak|yoksa|Çabuk ol, yoksa geç kalacağız.|Cepat, jika tidak kita terlambat.|
+O:dengan mudah|kolayca|O, kolayca öğreniyor.|Dia belajar dengan mudah.|Untuk «baik»: iyi.
+V:memengaruhi|etkilemek|Hava ruh hâlimi etkiliyor.|Cuaca memengaruhi suasana hati saya.|
+V:bersaing|yarışmak|İki şirket yarışıyor.|Kedua perusahaan itu bersaing.|-le/-la yarışmak = bersaing dengan
+V:berkontribusi|katkıda bulunmak|Herkes bu projeye katkıda bulunuyor.|Semua orang berkontribusi pada proyek ini.|Pakai -e/-a.
+V:mengonsumsi|tüketmek|Çok fazla şeker tüketiyoruz.|Kita mengonsumsi terlalu banyak gula.|Untuk «membuang-buang»: israf etmek.
+V:mendefinisikan|tanımlamak|Bu kelimeyi tanımlamak zor.|Sulit mendefinisikan kata ini.|Dari tanım = definisi.
+V:membahayakan|tehlikeye atmak|Hayatını tehlikeye atıyor.|Dia membahayakan nyawanya.|
+V:melibatkan|dahil etmek|Öğretmen bütün öğrencileri derse dahil ediyor.|Guru melibatkan semua murid dalam pelajaran.|Pakai -e/-a untuk kegiatannya.
+V:memperkirakan|tahmin yürütmek|Sonuç hakkında tahmin yürütüyoruz.|Kami memperkirakan hasilnya.|Lebih singkat: tahmin etmek = menebak, memperkirakan.
+V:memungkinkan|olanak sağlamak|İnternet evden çalışmaya olanak sağlıyor.|Internet memungkinkan bekerja dari rumah.|Pakai -e/-a.
+V:menghilangkan|ortadan kaldırmak|Bu sabun lekeleri ortadan kaldırıyor.|Sabun ini menghilangkan noda.|Untuk «membuang»: çöpe atmak.
+V:menginspirasi|ilham vermek|Hikâyesi bana ilham veriyor.|Kisahnya menginspirasi saya.|Pakai -e/-a: bana.
+V:berinvestasi|yatırım yapmak|Küçük bir şirkete yatırım yapıyor.|Dia berinvestasi di perusahaan kecil.|Pakai -e/-a.
+V:meluncurkan|piyasaya sürmek|Şirket yeni bir telefonu piyasaya sürdü.|Perusahaan itu meluncurkan ponsel baru.|Khusus barang dagangan.
+V:memotivasi|motive etmek|Antrenör takımı motive ediyor.|Pelatih memotivasi tim.|
+V:berutang|borçlu olmak|Ona borçluyum.|Saya berutang kepadanya.|Pakai -e/-a: ona. Bendanya: borç.
+V:melestarikan|muhafaza etmek|Doğayı muhafaza etmeliyiz.|Kita harus melestarikan alam.|
+V:menakuti|korkutmak|Film çocukları korkutuyor.|Film itu menakuti anak-anak.|korkmak = takut; korkutmak = menakuti
+V:menyederhanakan|basitleştirmek|Planı basitleştirmeliyiz.|Kita harus menyederhanakan rencana ini.|Dari basit = sederhana.
+V:tergelincir|kaymak|Buzda kaydım.|Saya tergelincir di es.|Juga meluncur, misalnya kayak kaymak.
+V:meregangkan|esnetmek|Koştuktan sonra bacaklarımı esnetiyorum.|Saya meregangkan kaki setelah berlari.|esnemek tanpa -t = menguap
+V:meringkas|özetlemek|Bu metni özetle.|Ringkaslah teks ini.|Dari özet = ringkasan.
+V:memasok|tedarik etmek|Şirket şehre su tedarik ediyor.|Perusahaan itu memasok air ke kota.|
+V:bersumpah|yemin etmek|Yemin ederim, bu doğru.|Saya bersumpah itu benar.|
+V:mengunggah|internete yüklemek|Dün internete bir video yükledim.|Saya mengunggah sebuah video ke internet kemarin.|Lawannya: indirmek.
+V:membuang-buang|israf etmek|Zamanını israf etme.|Jangan membuang-buang waktumu.|Lisan juga: boşa harcamak.
+V:mengadopsi|evlat edinmek|Bir çocuk evlat edindiler.|Mereka mengadopsi seorang anak.|Khusus anak. Hewan: sahiplenmek.
+V:berkomentar|yorum yapmak|Birçok kişi fotoğraflarıma yorum yapıyor.|Banyak orang mengomentari foto saya.|Pakai -e/-a.
+N:akses|erişim|İnternet erişimimiz yok.|Kami tidak punya akses internet.|
+N:ahli bedah|cerrah|Cerrah çok deneyimli.|Ahli bedah itu sangat berpengalaman.|
+N:akuntan|muhasebeci|Muhasebeci olarak çalışıyor.|Dia bekerja sebagai akuntan.|
+N:alam semesta|evren|Evren çok büyük.|Alam semesta sangat besar.|
+N:ancaman|tehdit|Kirlilik deniz için bir tehdit.|Polusi adalah ancaman bagi laut.|
+N:bom|bomba|Polis bir bomba buldu.|Polisi menemukan sebuah bom.|
+N:bulan madu|balayı|Balayı için Bali’ye gittiler.|Mereka pergi ke Bali untuk bulan madu.|bal = madu, ay = bulan
+N:definisi|tanım|Bu kelimenin tanımı ne?|Apa definisi kata ini?|
+N:demokrasi|demokrasi|Demokrasi bizim için önemli.|Demokrasi penting bagi kami.|
+N:depresi|depresyon|Depresyon geçiriyor.|Dia menderita depresi.|
+N:desainer|tasarımcı|Tasarımcı güzel bir elbise yaptı.|Desainer itu membuat gaun yang indah.|
+N:detektif|dedektif|Dedektif hırsızı buldu.|Detektif itu menemukan pencurinya.|
+N:diskriminasi|ayrımcılık|Ayrımcılığa karşı mücadele ediyoruz.|Kami melawan diskriminasi.|
+N:doa|dua|Uyumadan önce dua ediyor.|Dia berdoa sebelum tidur.|Kata kerjanya: dua etmek.
+N:dokter hewan|veteriner|Kedimi veterinere götürüyorum.|Saya membawa kucing saya ke dokter hewan.|
+N:era|çağ|Bu yeni bir çağın başlangıcı.|Ini awal era baru.|
+N:gelang|bilezik|Gümüş bir bilezik takıyor.|Dia memakai gelang perak.|Untuk «cincin»: yüzük.
+N:gosip|dedikodu|Dedikoduyu sevmiyorum.|Saya tidak suka gosip.|
+N:infeksi|enfeksiyon|Kulağında enfeksiyon var.|Dia terkena infeksi telinga.|
+N:kanker|kanser|Dedesi kanserden öldü.|Kakeknya meninggal karena kanker.|
+N:kategori|kategori|Bu kitap tarih kategorisinde.|Buku ini masuk kategori sejarah.|
+N:kebencian|nefret|Aşk nefretten daha güçlü.|Cinta lebih kuat daripada kebencian.|
+N:kebosanan|can sıkıntısı|Can sıkıntısından kitap okuyorum.|Saya membaca buku karena kebosanan.|Harfiah: sempitnya jiwa. canım sıkılıyor = saya bosan.
+N:kejujuran|dürüstlük|Dürüstlüğüne değer veriyorum.|Saya menghargai kejujuranmu.|Kata sifatnya: dürüst.
+N:kekacauan|kaos|Şehirde kaos var.|Ada kekacauan di kota.|
+N:kelaparan|açlık|Birçok insan açlık çekiyor.|Banyak orang menderita kelaparan.|Kata sifatnya: aç.
+N:kelemahan|zayıflık|Herkesin bir zayıflığı var.|Setiap orang punya kelemahan.|Kata sifatnya: zayıf.
+N:kemiskinan|yoksulluk|Yoksulluk büyük bir sorun.|Kemiskinan adalah masalah besar.|Kata sifatnya: yoksul.
+N:kombinasi|birleşim|Bu güzel bir renk birleşimi.|Ini kombinasi warna yang bagus.|
+N:konsumen|tüketici|Tüketiciler düşük fiyat istiyor.|Konsumen ingin harga rendah.|Pembeli di toko: müşteri.
+N:ledakan|patlama|Büyük bir patlama duyduk.|Kami mendengar ledakan keras.|
+N:logika|mantık|Bu mantığı anlamıyorum.|Saya tidak mengerti logika itu.|
+N:mitos|efsane|Bu sadece bir efsane.|Itu hanya mitos.|Juga berarti legenda.
+N:prasangka|ön yargı|Onun ön yargısı yok.|Dia tidak punya prasangka.|ön = depan, yargı = penilaian
+N:privasi|mahremiyet|Mahremiyetine saygı duyuyorum.|Saya menghormati privasimu.|
+N:rasa bersalah|suçluluk|Suçluluk hissediyor.|Dia merasakan rasa bersalah.|Kata sifatnya: suçlu.
+N:rasa hormat|saygı|Öğretmenimize saygı duyuyoruz.|Kami punya rasa hormat kepada guru kami.|saygı duymak = menghormati
+N:reputasi|itibar|Restoranın itibarı iyi.|Restoran itu punya reputasi baik.|
+N:rintangan|engel|Bütün engelleri aştık.|Kami mengatasi semua rintangan.|
+N:rutinitas|rutin|Spor günlük rutinimin bir parçası.|Olahraga adalah bagian dari rutinitas harian saya.|
+N:surga|cennet|Bu ada cennet gibi.|Pulau ini seperti surga.|
+N:tragedi|trajedi|Kaza bir trajediydi.|Kecelakaan itu sebuah tragedi.|
+N:turnamen|turnuva|Takımımız turnuvayı kazandı.|Tim kami memenangkan turnamen.|
+N:wali kota|belediye başkanı|Belediye başkanı yeni bir park açtı.|Wali kota membuka taman baru.|
+N:wasit|hakem|Hakem maçı durdurdu.|Wasit menghentikan pertandingan.|
+N:matahari terbit|gün doğumu|Sahilde gün doğumunu izliyoruz.|Kami melihat matahari terbit di pantai.|Lawannya: gün batımı.
+N:matahari terbenam|gün batımı|Bugün gün batımı çok güzel.|Matahari terbenam hari ini indah.|Lawannya: gün doğumu.
+A:abadi|sonsuz|Aşkları sonsuz.|Cinta mereka abadi.|Juga berarti tak terbatas: son = akhir, -suz = tanpa.
+A:agresif|saldırgan|Bu köpek saldırgan.|Anjing itu agresif.|
+A:ambisius|hırslı|O çok hırslı.|Dia sangat ambisius.|
+A:dapat diandalkan|güvenilir|O, güvenilir bir arkadaş.|Dia teman yang dapat diandalkan.|
+A:digital|dijital|Dijital bir kameram var.|Saya punya kamera digital.|
+A:dramatis|dramatik|Filmin sonu dramatik.|Akhir film itu dramatis.|
+A:ekstrem|aşırı|Aşırı sıcaktan hoşlanmam.|Saya tidak suka panas yang ekstrem.|Berlebihan. Olahraga ekstrem: ekstrem spor.
+A:fasih|akıcı|İngilizcesi akıcı.|Bahasa Inggrisnya fasih.|
+A:global|küresel|Bu küresel bir sorun.|Ini masalah global.|Dari küre = bola dunia.
+A:kompleks|karmaşık|Bu sorun karmaşık.|Masalah ini kompleks.|
+A:lengket|yapışkan|Ellerim yapışkan.|Tangan saya lengket.|
+A:modis|modaya uygun|Bu ayakkabılar modaya uygun.|Sepatu ini sangat modis.|
+A:netral|tarafsız|O ülke tarafsız.|Negara itu netral.|taraf = pihak, -sız = tanpa
+A:organik|organik|Organik sebze alıyoruz.|Kami membeli sayuran organik.|
+A:pasif|pasif|O çok pasif.|Dia terlalu pasif.|
+A:permanen|kalıcı|Kalıcı bir iş arıyor.|Dia mencari pekerjaan permanen.|Dari kalmak = tinggal.
+A:produktif|üretken|Bugün çok üretken bir gündü.|Hari ini hari yang sangat produktif.|Dari üretmek = menghasilkan.
+A:religius|dindar|Ailesi çok dindar.|Keluarganya sangat religius.|Dari din = agama.
+A:singkat|kısa süreli|Konuşması kısa süreliydi.|Pidatonya singkat.|Untuk waktu. Pendek ukurannya: kısa.
+A:tidak langsung|dolaylı|Bu dolaylı bir cevaptı.|Itu jawaban tidak langsung.|Lawannya: doğrudan.
+A:tropis|tropikal|Tropikal meyveleri severim.|Saya suka buah tropis.|
+A:tuli|sağır|Dedem sağır.|Kakek saya tuli.|
+O:akibatnya|sonuç olarak|Yağmur yağdı. Sonuç olarak maç iptal edildi.|Hujan turun. Akibatnya, pertandingan dibatalkan.|
+O:awalnya|başlangıçta|Başlangıçta her şey zordu.|Awalnya semuanya sulit.|
+O:berulang kali|defalarca|Onu defalarca aradım.|Saya sudah berulang kali meneleponnya.|
+O:semoga|umarım|Umarım çabuk iyileşirsin.|Semoga kamu cepat sembuh.|Sesudahnya bentuk -r: iyileşirsin.
+O:relatif|nispeten|Fiyatı nispeten ucuz.|Harganya relatif murah.|Untuk «lebih»: daha.
+O:entah bagaimana|bir şekilde|Bir şekilde başaracağız.|Entah bagaimana, kami akan berhasil.|
+O:di luar ruangan|açık havada|Açık havada yemek yiyoruz.|Kami makan di luar ruangan.|Di udara terbuka. Di luar saja: dışarıda.

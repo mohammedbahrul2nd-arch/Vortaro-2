@@ -1,0 +1,161 @@
+% A1|18
+= можно: boleh, bisa|fn.permit|Meminta atau memberi izin. Orangnya memakai datif atau tidak disebut.|(мне) + можно + infinitif|Salah: *Я можно*. Benar: Мне можно.|boleh=можно; tanya=Можно войти?; jawab=Да, можно
+< 1,5,9,12,15;1
+*Мне {можно} [взять] эту книгу?|{Boleh}kah saya [mengambil] buku ini?
+*Здесь {можно} [купить] воду.|Di sini {bisa} [membeli] air.
+{Можно} [задать] вам вопрос?|{Boleh}kah saya [mengajukan] pertanyaan?
+Где здесь {можно} [поесть]?|Di mana {bisa} [makan] di sini?
+{Можно} [сесть] рядом с вами?|{Boleh}kah [duduk] di sebelah Anda?
+Детям {можно} [смотреть] этот фильм.|Anak-anak {boleh} [menonton] film ini.
+Мне {можно} [посмотреть] фотографии?|{Boleh}kah saya [melihat] foto-fotonya?
+Летом тут {можно} [купаться].|Di musim panas {bisa} [berenang] di sini.
+{Можно} [включить] свет?|{Boleh}kah [menyalakan] lampu?
+Сюда {можно} [приходить] с собакой.|Ke sini {boleh} [datang] dengan anjing.
+Как {можно} [доехать] до центра?|Bagaimana {bisa} [sampai] ke pusat kota?
+Вам уже {можно} [вставать].|Anda sudah {boleh} [bangun].
+= нельзя: tidak boleh|fn.oblig.prohibit|Larangan. Orangnya memakai datif atau tidak disebut.|(мне) + нельзя + infinitif|Kata kerjanya biasanya bentuk imperfektif: нельзя курить.|tidak boleh=нельзя; orangnya=ему нельзя; lampau=нельзя было
+< 4,7,10,14;2
+*Мне {нельзя} [есть] сахар.|Saya {tidak boleh} [makan] gula.
+*Тут {нельзя} [купаться].|Di sini {tidak boleh} [berenang].
+Здесь {нельзя} [парковать] машину.|Di sini {tidak boleh} [memarkir] mobil.
+В самолёте {нельзя} [курить].|Di pesawat {tidak boleh} [merokok].
+Вам {нельзя} [поднимать] тяжёлые вещи.|Anda {tidak boleh} [mengangkat] barang berat.
+{Нельзя} [трогать] картины руками.|{Tidak boleh} [menyentuh] lukisan dengan tangan.
+Ночью {нельзя} [шуметь].|Malam hari {tidak boleh} [berisik].
+Собакам {нельзя} [давать] шоколад.|{Tidak boleh} [memberi] anjing cokelat.
+{Нельзя} [переходить] улицу на красный свет.|{Tidak boleh} [menyeberang] jalan saat lampu merah.
+Ему {нельзя} [пить] холодную воду.|Dia {tidak boleh} [minum] air dingin.
+В театре {нельзя} [говорить] по телефону.|Di teater {tidak boleh} [berbicara] lewat telepon.
+Эту воду {нельзя} [пить].|Air ini {tidak boleh} [diminum].
+На экзамене {нельзя} [пользоваться] словарём.|Saat ujian {tidak boleh} [memakai] kamus.
+Тебе {нельзя} так много [работать].|Kamu {tidak boleh} [bekerja] sebanyak itu.
+= надо, нужно: perlu, harus|fn.oblig|Keperluan. Keduanya sama artinya; orangnya memakai datif.|мне / тебе / ему … + надо / нужно + infinitif|Salah: *Я надо*. Benar: Мне надо.|perlu=надо, нужно; tidak perlu=не надо; lampau=надо было
+< 2,3,6,8,11,13;3
+*Нам {нужно} [купить] хлеб.|Kami {perlu} [membeli] roti.
+*Тебе {надо} больше [спать].|Kamu {perlu} lebih banyak [tidur].
+Мне {нужно} [найти] ключи.|Saya {perlu} [menemukan] kunci.
+Ей {надо} [вернуться] домой рано.|Dia {perlu} [pulang] cepat.
+{Надо} [помыть] посуду.|{Perlu} [mencuci] piring.
+Вам {нужно} [заполнить] эту анкету.|Anda {perlu} [mengisi] formulir ini.
+Нам {надо} [подождать] пять минут.|Kami {perlu} [menunggu] lima menit.
+Что {нужно} [взять] с собой?|Apa yang {perlu} [dibawa]?
+Мне {надо} [написать] письмо.|Saya {perlu} [menulis] surat.
+Им {нужно} [сделать] домашнее задание.|Mereka {perlu} [mengerjakan] PR.
+Завтра {надо} [встать] в шесть.|Besok {perlu} [bangun] pukul enam.
+% A1|25
+= Datif: kepada, untuk (penerima)|fn.case.dative|Orang yang menerima benda, bantuan, atau pesan.|V + N datif: maskulin -у / -ю, feminin -е|помогать dan звонить juga memakai datif: помогать маме.|saya=мне; kamu=тебе; dia=ему / ей; kami=нам; Anda=вам; mereka=им
+< 3,6,9,11,14
+*Я пишу [брат]{у}.|Saya menulis {kepada} [kakak saya].
+*Дайте {мне} [меню], пожалуйста.|Tolong beri {saya} [menu].
+*Мы купили цветы [учительниц]{е}.|Kami membeli bunga {untuk} [guru].
+Он показал {нам} [город].|Dia menunjukkan [kota] {kepada kami}.
+Я помогаю [бабушк]{е} готовить.|Saya membantu [Nenek] memasak.
+Скажи [Анн]{е}, что я дома.|Katakan {kepada} [Anna] bahwa saya di rumah.
+Она подарила [муж]{у} часы.|Dia memberi [suaminya] jam tangan.
+Покажите {мне} эту [сумку].|Tunjukkan {saya} [tas] itu.
+Я ответил [врач]{у} на вопрос.|Saya menjawab pertanyaan [dokter].
+Мама читает [сын]{у} книгу.|Ibu membacakan [anaknya] buku.
+Позвони {мне} [вечером].|Telepon {saya} [nanti malam].
+Мы послали [друзь]{ям} открытку.|Kami mengirim kartu pos {kepada} [teman-teman].
+Я дам {тебе} [ключ].|Saya akan memberi {kamu} [kunci].
+Учитель объяснил [ученик]{у} правило.|Guru menjelaskan aturan {kepada} [murid].
+= Datif + нравится: suka|fn.preference|Orang yang merasa suka memakai datif; yang disukai menjadi subjek.|N datif + нравится (tunggal) / нравятся (jamak)|Salah: *Я нравится музыка*. Benar: Мне нравится музыка.|satu benda=нравится; banyak benda=нравятся; lampau=понравился / понравилась
+< 1,4,8,10,12;2
+*{Мне} не [нравится] этот суп.|{Saya} tidak [suka] sup ini.
+*{Нам} [нравятся] русские песни.|{Kami} [suka] lagu-lagu Rusia.
+{Тебе} [нравится] твоя работа?|Apakah {kamu} [suka] pekerjaanmu?
+{Ему} [нравится] играть в футбол.|{Dia} [suka] bermain sepak bola.
+{Ей} [нравятся] красные розы.|{Dia} [suka] mawar merah.
+{Детям} [нравится] мороженое.|{Anak-anak} [suka] es krim.
+{Мне} [понравился] ваш город.|{Saya} [suka] kota Anda.
+Какая музыка {вам} [нравится]?|Musik apa yang {Anda} [suka]?
+{Маме} [нравится] готовить.|{Ibu} [suka] memasak.
+{Им} [нравится] жить у моря.|{Mereka} [suka] tinggal di dekat laut.
+{Мне} [нравятся] эти туфли.|{Saya} [suka] sepatu ini.
+{Брату} не [нравится] рыба.|{Kakak saya} tidak [suka] ikan.
+= Datif + лет: umur|fn.number|Orangnya memakai datif, umurnya angka + год / года / лет.|N datif + angka + год / года / лет|1 год; 2–4 года; 5–20 лет; 21 год.|satu=один год; dua sampai empat=три года; lima ke atas=десять лет; tanya=Сколько вам лет?
+< 2,7,13;1
+*Сколько {вам} [лет]?|Berapa [umur] {Anda}?
+*{Маме} [сорок лет].|[Umur] {Ibu} [empat puluh tahun].
+{Ей} [восемнадцать лет].|[Umur]{nya} [delapan belas tahun].
+{Моему сыну} [три года].|[Umur] {anak saya} [tiga tahun].
+{Тебе} уже [двадцать лет]?|[Umur]{mu} sudah [dua puluh tahun]?
+{Дедушке} [семьдесят лет].|[Umur] {Kakek} [tujuh puluh tahun].
+Сколько лет {твоей сестре}?|Berapa umur {adikmu}?
+{Нашей собаке} [два года].|[Umur] {anjing kami} [dua tahun].
+Завтра {мне} будет [тридцать лет].|Besok [umur] {saya} [tiga puluh tahun].
+{Анне} [двадцать один год].|[Umur] {Anna} [dua puluh satu tahun].
+{Ребёнку} только [один год].|[Umur] {bayi itu} baru [satu tahun].
+{Нашему учителю} [пятьдесят лет].|[Umur] {guru kami} [lima puluh tahun].
+{Моей дочери} [девять лет].|[Umur] {putri saya} [sembilan tahun].
+{Этому городу} [сто лет].|[Umur] {kota ini} [seratus tahun].
+{Ивану} [двадцать четыре года].|[Umur] {Ivan} [dua puluh empat tahun].
+В этом году {ему} будет [сорок лет].|Tahun ini [umur]{nya} [empat puluh tahun].
+{Мне} было [семь лет], когда я пошёл в школу.|[Umur] {saya} [tujuh tahun] ketika saya masuk sekolah.
+Сколько [лет] {вашей маме} сейчас, Анна?|Berapa [umur] {ibu Anda} sekarang, Anna?
+{Им} обоим [двадцать пять лет].|[Umur] {mereka} berdua [dua puluh lima tahun].
+{Нам} было по [десять лет], и мы жили в Москве.|[Umur] {kami} [sepuluh tahun], dan kami tinggal di Moskow.
+Скоро {тебе} [исполнится восемнадцать лет]!|Sebentar lagi [umur]{mu} [genap delapan belas tahun]!
+% A2|5
+= по + datif: di sepanjang, keliling|fn.place.route|Gerak di sepanjang atau di seluruh permukaan suatu tempat.|kata kerja gerak + по + datif|Tujuan memakai в / на + akusatif: идти в парк = ke taman.|jalan=по улице; kota=по городу; negeri=по России
+< 1,5,7,9,12,13;1
+*Он идёт {по} [улице].|Dia berjalan {di} [jalan].
+*Мы ездили {по} [Европе].|Kami bepergian {keliling} [Eropa].
+Мы долго ходили {по} [музею].|Kami lama berjalan {keliling} [museum].
+Дети бегут {по} [лестнице].|Anak-anak berlari {di} [tangga].
+Он ходит {по} [комнате].|Dia mondar-mandir {di} [kamar].
+Мы гуляли {по} [берегу] моря.|Kami berjalan-jalan {di} [tepi] laut.
+Лодка плывёт {по} [озеру].|Perahu melaju {di} [danau].
+Я еду {по} [мосту].|Saya berkendara {di} [jembatan].
+Они ходили {по} [магазинам].|Mereka berjalan {keliling} [toko-toko].
+Идите прямо {по} [этой улице].|Jalanlah lurus {di sepanjang} [jalan ini].
+Поезд идёт {по} [лесу].|Keretanya melaju {melewati} [hutan].
+= по + datif: lewat (sarana)|fn.manner.means|Sarana komunikasi: telepon, pos, internet, televisi, radio.|по + телефону / почте / интернету / телевизору / радио|радио tidak pernah berubah: по радио.|telepon=по телефону; internet=по интернету; televisi=по телевизору; pos=по почте
+< 2,6,8;2
+*Я заказал билет {по} [интернету].|Saya memesan tiket {lewat} [internet].
+*Что сегодня {по} [телевизору]?|Hari ini ada apa {di} [televisi]?
+Мы говорили {по} [скайпу].|Kami berbicara {lewat} [Skype].
+Позвоните нам {по} [этому номеру].|Teleponlah kami {lewat} [nomor ini].
+Он прислал документы {по} [электронной почте].|Dia mengirim dokumen {lewat} [surel].
+Я слышал новость {по} [радио].|Saya mendengar beritanya {di} [radio].
+Мама долго говорит {по} [телефону].|Ibu lama berbicara {lewat} [telepon].
+Этот фильм показали {по} [телевизору].|Film ini ditayangkan {di} [televisi].
+Она учит язык {по} [интернету].|Dia belajar bahasa {lewat} [internet].
+Подарок пришёл {по} [почте].|Hadiahnya datang {lewat} [pos].
+Врач ответил мне {по} [телефону].|Dokter menjawab saya {lewat} [telepon].
+Футбол идёт {по} [первому каналу].|Sepak bola tayang {di} [saluran satu].
+Можно заплатить {по} [интернету]?|Bisakah membayar {lewat} [internet]?
+Концерт передают {по} [радио].|Konsernya disiarkan {di} [radio].
+= по + datif: dalam bidang|fn.topic.scope|Bidang pelajaran, pekerjaan, atau isi buku dan ujian.|N + по + datif (bidang)|экзамен по русскому языку, bukan *экзамен русского языка*.|ujian=экзамен по физике; buku=учебник по истории; pekerjaan=инженер по образованию
+< 3,10,14;3
+*Это тетрадь {по} [русскому языку].|Ini buku tulis {untuk} [bahasa Rusia].
+*Он специалист {по} [экономике].|Dia ahli {di bidang} [ekonomi].
+У меня пятёрка {по} [химии].|Nilai saya lima {untuk} [kimia].
+Когда экзамен {по} [литературе]?|Kapan ujian {untuk} [sastra]?
+Она читает лекции {по} [биологии].|Dia memberi kuliah {tentang} [biologi].
+Мне нужен учебник {по} [грамматике].|Saya perlu buku pelajaran {tentang} [tata bahasa].
+Мы сделали задание {по} [географии].|Kami mengerjakan tugas {untuk} [geografi].
+Он чемпион мира {по} [шахматам].|Dia juara dunia {di bidang} [catur].
+Завтра тест {по} [английскому языку].|Besok tes {untuk} [bahasa Inggris].
+Это книга {по} [искусству].|Ini buku {tentang} [seni].
+Вчера был матч {по} [футболу].|Kemarin ada pertandingan {di bidang} [sepak bola].
+Она готовит проект {по} [экологии].|Dia menyiapkan proyek {tentang} [ekologi].
+У нас курсы {по} [рисованию].|Kami punya kursus {untuk} [menggambar].
+Мой дядя инженер {по} [профессии].|Paman saya insinyur {menurut} [profesinya].
+= по + datif jamak: setiap (berulang)|fn.time.freq|Kebiasaan yang berulang pada hari atau bagian hari yang sama.|по + datif jamak (-ам / -ям)|Satu kali saja: в субботу = pada hari Sabtu.|Senin=по понедельникам; Sabtu=по субботам; pagi=по утрам; malam=по вечерам
+< 4,11,15
+*{По} [воскресеньям] мы обедаем вместе.|{Setiap} [hari Minggu] kami makan siang bersama.
+*{По} [утрам] он бегает.|{Setiap} [pagi] dia berlari.
+*Магазин закрыт {по} [понедельникам].|Tokonya tutup {setiap} [hari Senin].
+{По} [вторникам] у меня английский.|{Setiap} [hari Selasa] saya ada pelajaran bahasa Inggris.
+Он работает {по} [ночам].|Dia bekerja {setiap} [malam].
+{По} [пятницам] они ходят в кино.|{Setiap} [hari Jumat] mereka ke bioskop.
+Мы встречаемся {по} [средам].|Kami bertemu {setiap} [hari Rabu].
+{По} [вечерам] мама смотрит сериал.|{Setiap} [malam] Ibu menonton serial.
+{По} [выходным] мы ездим на дачу.|{Setiap} [akhir pekan] kami pergi ke rumah pedesaan.
+Бабушка печёт пироги {по} [праздникам].|Nenek memanggang pai {setiap} [hari raya].
+{По} [четвергам] здесь рынок.|{Setiap} [hari Kamis] di sini ada pasar.
+{По} [утрам] в парке тихо.|{Setiap} [pagi] taman sepi.
+Музей не работает {по} [вторникам].|Museum tutup {setiap} [hari Selasa].
+{По} [субботам] я убираю квартиру.|{Setiap} [hari Sabtu] saya membersihkan apartemen.
+Дедушка играет в шахматы {по} [вечерам].|Kakek bermain catur {setiap} [malam].

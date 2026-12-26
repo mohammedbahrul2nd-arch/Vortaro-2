@@ -9,6 +9,7 @@ kata · bacaan/tekanan (bila bahasanya perlu) · bentuk (tabel DX*) · contoh ·
 Tidak ada tahap «clue belakangan» atau «arti contoh belakangan».
 
 ## 2. Satu KARTU grammar selesai bila semua ini ada
+0. **Satu kartu = satu makna dan satu konteks**; bila ada makna lain, buat kartu lain (tanda dan cara: `pecah-makna-grammar.md`). Penjelasan dan kalimat ditulis sendiri, tidak disalin dari situs lain.
 1. Kartu di `tools/<kode>_src/grammar.txt`: penjelasan, pola, catatan, tabel, TX, 3 contoh.
 2. 15 kalimat dua warna + 3 contoh kartu dua warna (§3), ditulis dan ditandai SEKALIGUS.
 3. Lolos `rakit.py` (otomatis: jumlah, warna berpasangan, bisa jadi soal rumpang, sisi depan dan belakang di browser).
@@ -18,6 +19,7 @@ Tahap berikutnya, dikerjakan terpisah: soal GCL (minimal 2 per kartu), pasangan 
 Untuk ko ru tr tl pt ar dan bahasa baru lain. (fr/es A1: 6 kolom langsung di `tools/gsb_src/`; A2 ke atas memakai alur yang sama dengan bahasa lain.)
 
 **Level yang kartunya BELUM ada (cara tercepat, dipakai untuk A2):**
+a0. Saat mencatat daftar, tulis satu baris per MAKNA, bukan per bentuk («에 ke», «에 pada» = dua baris = dua kartu × 15 kalimat).
 a. Catat dulu SEMUA grammar level itu dari sumber resmi ujiannya di satu daftar (contoh: `DAFTAR-GRAMMAR-A2.md`); buang yang sudah ada di level bawah; yang tidak ada di sumber jangan dibuat.
 b. Tulis satu berkas blok (format di kepala `tools/gram_blok.py`): kepala kartu `=…`, 3 contoh `*`, 15 kalimat.
 c. `python3 tools/gram_blok.py <kode> "<LEVEL>" berkas.txt` sampai 0 masalah, lalu tambah `--pasang`.

@@ -12,7 +12,7 @@ class H(http.server.SimpleHTTPRequestHandler):
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(H,directory='docs'));threading.Thread(target=srv.serve_forever,daemon=True).start()
 URL=f'http://127.0.0.1:{srv.server_port}/index.html'
 MAIN="""()=>{const q=gxQ;if(!q)return'TIDAK ADA SOAL';
- if(q.papan){const t=skTok(q.fullTxt),u=new Set();for(const w of t){const i=q.kata.findIndex((z,j)=>z==w&&!u.has(j));u.add(i);const b=document.querySelector('.skb2 [data-k="'+i+'"]');if(!b)return'tombol kata hilang: '+q.k;b.click()}}
+ if(q.papan){const t=q.benar||skTok(q.fullTxt),u=new Set();for(const w of t){const i=q.kata.findIndex((z,j)=>z==w&&!u.has(j));u.add(i);const b=document.querySelector('.skb2 [data-k="'+i+'"]');if(!b)return'tombol kata hilang: '+q.k;b.click()}}
  else for(let i=0;i<q.blanks.length;i++){const b=q.blanks[i],o=b.opts||[];if(new Set(o).size!=o.length)return'pilihan ganda: '+q.k+' '+o;if(o.length<2)return'pilihan < 2: '+q.k;if(!b.ok.every(v=>o.includes(v)))return'jawaban tidak ada di pilihan: '+q.k;
   for(const v of b.multi?b.ok:[b.ok[0]]){const e=[...document.querySelectorAll('.gxo')].find(e=>e.dataset.v==i&&e.dataset.k==v);if(!e)return'tombol hilang: '+q.k;e.click()}}
  const c=document.querySelector('[data-a=ggxchk]');if(c)c.click();if(!gxRes)return'tidak dinilai: '+q.k;if(document.documentElement.scrollWidth>innerWidth)return'melebar: '+q.k;return gxRes.sc}"""

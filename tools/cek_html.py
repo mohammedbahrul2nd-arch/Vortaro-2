@@ -56,6 +56,7 @@ async def jalan():
                 await g.evaluate("([l,v])=>{S.o.onb=1;S.o.ff=[l+':'+v];S.o.gff=[l+':'+v];S.o.deck='all';fcCur=null;fcQV++;__acak();save();render()}",l)
                 for t in('hm','fc','gm','gr','list','lib','stats','set'):
                     await g.evaluate("t=>{__acak();vrTab(t)}",t);await g.wait_for_timeout(120 if t!='set' else 200)
+                    if t=='gm':await g.wait_for_function("!/menghitung…/.test(document.querySelector('#v').innerText)",timeout=30000)
                     o['layar %s %s'%(l[0],t)]=await g.evaluate("document.querySelector('#v').innerText")
                 await g.evaluate("()=>{vrTab('fc');const e=[...document.querySelectorAll('#v button')].find(e=>/Tampilkan jawaban/.test(e.innerText));e&&e.click()}");o['jawaban '+l[0]]=await g.evaluate("document.querySelector('#v').innerText")
             o['gaya']=await g.evaluate("[...document.styleSheets].map(s=>[...s.cssRules].map(r=>r.cssText.replace(/url\\([^)]*\\)/g,'url()')).join('')).join('')")

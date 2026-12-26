@@ -1,3 +1,30 @@
+## 9.15.0
+- Kartu grammar: satu kartu satu makna. 41 kartu di 8 bahasa baru dipecah menjadi 103, masing-masing 15 kalimat; 608 catatan kartu Jepang ditulis ulang; prompt pembuat kartu grammar diperbarui
+
+## 9.14.0
+- Game khas untuk 8 bahasa baru (partikel, kasus, akhiran, fokus, akar kata, être/avoir, ser/estar, gabungan kata) dan 20 game tambahan untuk Inggris, Jerman, Belanda, Esperanto, Jepang, Mandarin
+
+## 9.13.0
+- Isi game jauh lebih banyak: 5 game baru untuk 8 bahasa baru, Pahami kalimat untuk semua bahasa, Susun kalimat bertambah tiga kali lipat, dan Grammar Cloze Esperanto terisi
+
+## 9.12.0
+- Clue diperiksa dari A1 sampai B1 di 8 bahasa baru: sekitar 1.500 kartu lama yang membingungkan kini punya clue, 54 kalimat contoh yang dipakai dua kali diganti; kosakata B1 bertambah 652 kata tanpa duplikasi
+
+## 9.11.0
+- Kosakata B1 dan TOPIK 3 bertambah 1.537 kartu (total 5.051) dengan patokan B1 bahasa Inggris, JLPT N3 dan HSK 3-4; tabel 5 kata kerja Portugis diperbaiki
+
+## 9.10.0
+- Kosakata B1 dan TOPIK 3 bertambah 1.411 kartu di 8 bahasa baru (total 3.514); tabel 11 kata kerja Portugis diperbaiki
+
+## 9.9.0
+- Kosakata B1 dan TOPIK 3 bertambah 1.084 kartu di 8 bahasa baru; tabel 8 kata kerja Portugis diperbaiki
+
+## 9.8.0
+- Kosakata B1 dan TOPIK 3 untuk 8 bahasa baru: +497 kata yang dicocokkan ke daftar ujian dan silabus; tabel kata kerja Portugis (impedir, produzir) dan Korea (-적이다) dibetulkan
+
+## 9.7.0
+- Lencana menjadi 100 jenis: umum, unik tiap bahasa, lintas bahasa, dan hari istimewa; progres lama langsung terhitung
+
 ## 9.6.0
 - Grammar bergiliran antarbahasa (dulu hanya satu bahasa sampai habis), porsi bahasa, cadangan satu tombol berisi progres dan Pustaka, cadangan otomatis ke berkas di browser yang mendukung, pengaturan flashcard lebih ringkas
 

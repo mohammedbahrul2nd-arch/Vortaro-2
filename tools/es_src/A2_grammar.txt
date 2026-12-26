@@ -74,14 +74,16 @@ No tengo nada.~Saya tidak punya apa-apa.
 Nadie vino a la fiesta.~Tidak ada yang datang ke pesta.
 No hay ningún problema.~Tidak ada masalah apa pun.
 # 8. Frasa Verba
-= empezar a, volver a: mulai, lagi|fn.aspect|Awal kegiatan dan pengulangan.|empezar a / volver a + infinitivo|Jangan hilangkan a.|mulai=empiezo a, empezó a; lagi=vuelvo a, volvió a
+= empezar a: mulai|fn.aspect.phase|Awal suatu kegiatan.|empezar a + infinitivo|Jangan hilangkan a. comenzar a artinya sama, sedikit lebih resmi.|yo=empiezo a, empecé a; él/ella/usted=empieza a, empezó a; ellos/ustedes=empiezan a, empezaron a
 Empiezo a trabajar a las nueve.~Saya mulai bekerja pukul sembilan.
-Volvió a llover.~Hujan turun lagi.
 El bebé empezó a caminar.~Bayinya mulai berjalan.
-= acabar de, dejar de: baru saja, berhenti|fn.aspect|Kegiatan yang baru selesai atau dihentikan.|acabar de / dejar de + infinitivo|Acabo de llegar = saya baru tiba (bukan «saya selesai»).|baru saja=acabo de, acaba de; berhenti=dejo de, dejó de
+Empecé a leer este libro ayer.~Kemarin saya mulai membaca buku ini.
+! kunci=empezar a, volver a: mulai, lagi
+= acabar de: baru saja|fn.time.immediate|Kegiatan yang selesai beberapa saat lalu.|acabar de (presente) + infinitivo|Acabo de llegar = saya baru tiba, bukan «saya selesai tiba».|yo=acabo de; tú=acabas de; él/ella/usted=acaba de; nosotros=acabamos de; ellos/ustedes=acaban de
 Acabo de llegar.~Saya baru saja tiba.
-Dejó de fumar.~Dia berhenti merokok.
 Acabamos de comer.~Kami baru saja makan.
+¿Acabas de comprar ese reloj?~Apakah kamu baru saja membeli jam itu?
+! kunci=acabar de, dejar de: baru saja, berhenti
 = tener que, hay que: harus|fn.oblig|tener que untuk orang tertentu, hay que untuk umum.|tener que / hay que + infinitivo|Salah: *hay de estudiar*.|saya=tengo que; kamu=tienes que; dia=tiene que; umum=hay que
 Tengo que irme.~Saya harus pergi.
 Hay que estudiar más.~Harus belajar lebih banyak.
@@ -91,14 +93,16 @@ La tienda está cerrada.~Tokonya tutup.
 La puerta está abierta.~Pintunya terbuka.
 Los niños están sentados.~Anak-anak duduk.
 # 9. Waktu & Kalimat Majemuk
-= hace + waktu: lalu, sudah … lamanya|fn.time|Jarak waktu dari sekarang.|pretérito + hace + waktu · hace + waktu + que + presente|Hace dos años que vivo aquí = sudah dua tahun.|yang lalu=hace un mes; sudah selama=hace un año que
+= hace + waktu: yang lalu|fn.time.point|Jarak waktu dari suatu kejadian lampau sampai sekarang.|pretérito + hace + waktu · Hace + waktu + pretérito|Salah: *dos años hace*. Benar: hace dos años.|sebulan lalu=hace un mes; tadi=hace un rato; tanya=¿Hace cuánto llegaste?
 Llegué hace un mes.~Saya tiba sebulan yang lalu.
-Hace dos años que vivo aquí.~Sudah dua tahun saya tinggal di sini.
 La vi hace una hora.~Saya melihatnya sejam yang lalu.
-= desde, hasta, durante|fn.time|Titik awal, batas akhir, dan lamanya.|desde / hasta / durante + waktu|Untuk lamanya sampai kini: desde hace dos años.|sejak=desde; sampai=hasta; selama=durante
+Empezó la clase hace diez minutos.~Pelajarannya mulai sepuluh menit yang lalu.
+! kunci=hace + waktu: lalu, sudah … lamanya
+= desde: sejak, dari|fn.time.since|Titik awal waktu atau tempat.|desde + titik waktu / tempat|Untuk lamanya: desde hace dos años.|waktu=desde enero; jam=desde las nueve; tempat=desde aquí; lamanya=desde hace un año
 Trabajo desde las nueve.~Saya bekerja dari pukul sembilan.
-La tienda está abierta hasta las diez.~Toko buka sampai pukul sepuluh.
-Dormí durante el viaje.~Saya tidur selama perjalanan.
+Estamos despiertos desde las cinco.~Kami bangun sejak pukul lima.
+Se ve el mar desde mi ventana.~Laut terlihat dari jendela saya.
+! kunci=desde, hasta, durante
 = cuando, mientras: ketika, sementara|fn.time|Menyambung dua kejadian menurut waktunya.|cuando / mientras + kalimat|Tanpa tanda aksen; ¿cuándo? hanya untuk bertanya.|ketika=cuando; sementara=mientras
 Cuando llego a casa, me baño.~Ketika tiba di rumah, saya mandi.
 Mientras cocino, escucho música.~Sambil memasak, saya mendengarkan musik.
@@ -123,3 +127,25 @@ La mujer que canta es mi tía.~Wanita yang menyanyi itu bibi saya.
 Hablo español e inglés.~Saya berbicara bahasa Spanyol dan Inggris.
 ¿Son siete u ocho?~Ada tujuh atau delapan?
 Padre e hijo viajan juntos.~Ayah dan anak bepergian bersama.
+# 8. Frasa Verba
+= volver a: lagi|fn.aspect|Kegiatan yang diulang sekali lagi.|volver a + infinitivo|Tanpa infinitivo, volver berarti kembali: Vuelvo a casa.|yo=vuelvo a, volví a; él/ella/usted=vuelve a, volvió a; perintah=no vuelvas a
+Volvió a llover.~Hujan turun lagi.
+¿Volviste a ver esa película?~Apakah kamu menonton film itu lagi?
+Nunca volví a hablar con él.~Saya tidak pernah berbicara dengannya lagi.
+= dejar de: berhenti|fn.aspect.phase|Menghentikan kegiatan atau kebiasaan.|dejar de + infinitivo|No dejar de = tidak henti-hentinya: No deja de llover.|yo=dejo de, dejé de; él/ella/usted=deja de, dejó de; perintah=deja de
+Dejó de fumar.~Dia berhenti merokok.
+Quiero dejar de comer azúcar.~Saya ingin berhenti makan gula.
+Dejamos de hablar en enero.~Kami berhenti berbicara pada bulan Januari.
+# 9. Waktu & Kalimat Majemuk
+= hace + waktu + que: sudah … lamanya|fn.time.span|Kegiatan yang mulai dulu dan masih berlangsung.|Hace + waktu + que + presente|Verbanya presente, bukan pretérito: Hace un año que vivo aquí.|sudah setahun=hace un año que; tanya=¿Cuánto tiempo hace que …?
+Hace dos años que vivo aquí.~Sudah dua tahun saya tinggal di sini.
+Hace tres meses que busco trabajo.~Sudah tiga bulan saya mencari pekerjaan.
+Hace una hora que te esperamos.~Sudah sejam kami menunggumu.
+= hasta: sampai|fn.time.limit|Batas akhir waktu atau tempat.|hasta + titik waktu / tempat|Di Meksiko «hasta» kadang berarti «baru»: Abren hasta las diez = baru buka pukul sepuluh.|waktu=hasta mañana; jam=hasta las diez; tempat=hasta la esquina; salam=Hasta luego
+La tienda está abierta hasta las diez.~Toko buka sampai pukul sepuluh.
+Dormí hasta las once.~Saya tidur sampai pukul sebelas.
+Siga derecho hasta el semáforo.~Jalan lurus sampai lampu merah.
+= durante: selama|fn.time.during|Lamanya kegiatan, atau masa berlangsungnya suatu acara.|durante + N waktu / acara|Untuk rentang lamanya, por juga dipakai: por dos horas.|acara=durante la clase; masa=durante el verano; lamanya=durante dos horas
+Dormí durante el viaje.~Saya tidur selama perjalanan.
+No se permite comer durante el examen.~Tidak boleh makan selama ujian.
+Vivimos allí durante tres años.~Kami tinggal di sana selama tiga tahun.

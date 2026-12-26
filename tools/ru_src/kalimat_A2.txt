@@ -97,23 +97,23 @@
 Студент обратился {к} [преподавателю].|Mahasiswa itu bertanya {kepada} [dosen].
 #5
 *Мы гуляем {по} [парку].|Kami berjalan-jalan {di} [taman].
-*Она говорит {по} [телефону].|Dia berbicara {lewat} [telepon].
-*Завтра экзамен {по} [математике].|Besok ujian {untuk} [matematika].
+*Он идёт {по} [улице].|Dia berjalan {di} [jalan].
+*Мы ездили {по} [Европе].|Kami bepergian {keliling} [Eropa].
 Туристы ходят {по} [городу].|Para turis berjalan {keliling} [kota].
-Я смотрел матч {по} [телевизору].|Saya menonton pertandingan {di} [televisi].
-Это учебник {по} [истории].|Ini buku pelajaran {untuk} [sejarah].
-{По} [субботам] мы ходим в бассейн.|{Setiap} [hari Sabtu] kami ke kolam renang.
 Дети бегают {по} [двору].|Anak-anak berlari {di} [halaman].
-Он прислал фото {по} [почте].|Dia mengirim foto {lewat} [pos].
 Я люблю путешествовать {по} [России].|Saya suka bepergian {keliling} [Rusia].
-{По} [радио] играет музыка.|Musik diputar {di} [radio].
 Машина едет {по} [дороге].|Mobilnya melaju {di} [jalan].
-У нас урок {по} [физике].|Kami ada pelajaran {untuk} [fisika].
-{По} [вечерам] он читает газету.|{Setiap} [malam] dia membaca koran.
 Кошка ходит {по} [крыше].|Kucingnya berjalan {di} [atap].
 Мы плыли {по} [реке].|Kami berlayar {di} [sungai].
-Она занимается {по} [новой книге].|Dia belajar {dengan} [buku baru].
-{По} [утрам] я пью кофе.|{Setiap} [pagi] saya minum kopi.
+Мы долго ходили {по} [музею].|Kami lama berjalan {keliling} [museum].
+Дети бегут {по} [лестнице].|Anak-anak berlari {di} [tangga].
+Он ходит {по} [комнате].|Dia mondar-mandir {di} [kamar].
+Мы гуляли {по} [берегу] моря.|Kami berjalan-jalan {di} [tepi] laut.
+Лодка плывёт {по} [озеру].|Perahu melaju {di} [danau].
+Я еду {по} [мосту].|Saya berkendara {di} [jembatan].
+Они ходили {по} [магазинам].|Mereka berjalan {keliling} [toko-toko].
+Идите прямо {по} [этой улице].|Jalanlah lurus {di sepanjang} [jalan ini].
+Поезд идёт {по} [лесу].|Keretanya melaju {melewati} [hutan].
 #6
 *Я жил там [всю] {неделю}.|Saya tinggal di sana {seminggu} [penuh].
 *Мы работали [весь] {день}.|Kami bekerja {seharian} [penuh].
@@ -532,3 +532,60 @@
 Экскурсия была {не только} в [музей], {но и} в парк.|Tur itu {bukan hanya} ke [museum] {tetapi juga} ke taman.
 Он помог {не только} [мне], {но и} брату.|Dia membantu {bukan hanya} [saya] {tetapi juga} kakak saya.
 Студенты изучают {не только} [язык], {но и} историю.|Para mahasiswa mempelajari {bukan hanya} [bahasa] {tetapi juga} sejarah.
+#28
+*Она говорит {по} [телефону].|Dia berbicara {lewat} [telepon].
+*Я заказал билет {по} [интернету].|Saya memesan tiket {lewat} [internet].
+*Что сегодня {по} [телевизору]?|Hari ini ada apa {di} [televisi]?
+Я смотрел матч {по} [телевизору].|Saya menonton pertandingan {di} [televisi].
+Он прислал фото {по} [почте].|Dia mengirim foto {lewat} [pos].
+{По} [радио] играет музыка.|Musik diputar {di} [radio].
+Мы говорили {по} [скайпу].|Kami berbicara {lewat} [Skype].
+Позвоните нам {по} [этому номеру].|Teleponlah kami {lewat} [nomor ini].
+Он прислал документы {по} [электронной почте].|Dia mengirim dokumen {lewat} [surel].
+Я слышал новость {по} [радио].|Saya mendengar beritanya {di} [radio].
+Мама долго говорит {по} [телефону].|Ibu lama berbicara {lewat} [telepon].
+Этот фильм показали {по} [телевизору].|Film ini ditayangkan {di} [televisi].
+Она учит язык {по} [интернету].|Dia belajar bahasa {lewat} [internet].
+Подарок пришёл {по} [почте].|Hadiahnya datang {lewat} [pos].
+Врач ответил мне {по} [телефону].|Dokter menjawab saya {lewat} [telepon].
+Футбол идёт {по} [первому каналу].|Sepak bola tayang {di} [saluran satu].
+Можно заплатить {по} [интернету]?|Bisakah membayar {lewat} [internet]?
+Концерт передают {по} [радио].|Konsernya disiarkan {di} [radio].
+#29
+*Завтра экзамен {по} [математике].|Besok ujian {untuk} [matematika].
+*Это тетрадь {по} [русскому языку].|Ini buku tulis {untuk} [bahasa Rusia].
+*Он специалист {по} [экономике].|Dia ahli {di bidang} [ekonomi].
+Это учебник {по} [истории].|Ini buku pelajaran {untuk} [sejarah].
+У нас урок {по} [физике].|Kami ada pelajaran {untuk} [fisika].
+Она занимается {по} [новой книге].|Dia belajar {dengan} [buku baru].
+У меня пятёрка {по} [химии].|Nilai saya lima {untuk} [kimia].
+Когда экзамен {по} [литературе]?|Kapan ujian {untuk} [sastra]?
+Она читает лекции {по} [биологии].|Dia memberi kuliah {tentang} [biologi].
+Мне нужен учебник {по} [грамматике].|Saya perlu buku pelajaran {tentang} [tata bahasa].
+Мы сделали задание {по} [географии].|Kami mengerjakan tugas {untuk} [geografi].
+Он чемпион мира {по} [шахматам].|Dia juara dunia {di bidang} [catur].
+Завтра тест {по} [английскому языку].|Besok tes {untuk} [bahasa Inggris].
+Это книга {по} [искусству].|Ini buku {tentang} [seni].
+Вчера был матч {по} [футболу].|Kemarin ada pertandingan {di bidang} [sepak bola].
+Она готовит проект {по} [экологии].|Dia menyiapkan proyek {tentang} [ekologi].
+У нас курсы {по} [рисованию].|Kami punya kursus {untuk} [menggambar].
+Мой дядя инженер {по} [профессии].|Paman saya insinyur {menurut} [profesinya].
+#30
+*{По} [воскресеньям] мы обедаем вместе.|{Setiap} [hari Minggu] kami makan siang bersama.
+*{По} [утрам] он бегает.|{Setiap} [pagi] dia berlari.
+*Магазин закрыт {по} [понедельникам].|Tokonya tutup {setiap} [hari Senin].
+{По} [субботам] мы ходим в бассейн.|{Setiap} [hari Sabtu] kami ke kolam renang.
+{По} [вечерам] он читает газету.|{Setiap} [malam] dia membaca koran.
+{По} [утрам] я пью кофе.|{Setiap} [pagi] saya minum kopi.
+{По} [вторникам] у меня английский.|{Setiap} [hari Selasa] saya ada pelajaran bahasa Inggris.
+Он работает {по} [ночам].|Dia bekerja {setiap} [malam].
+{По} [пятницам] они ходят в кино.|{Setiap} [hari Jumat] mereka ke bioskop.
+Мы встречаемся {по} [средам].|Kami bertemu {setiap} [hari Rabu].
+{По} [вечерам] мама смотрит сериал.|{Setiap} [malam] Ibu menonton serial.
+{По} [выходным] мы ездим на дачу.|{Setiap} [akhir pekan] kami pergi ke rumah pedesaan.
+Бабушка печёт пироги {по} [праздникам].|Nenek memanggang pai {setiap} [hari raya].
+{По} [четвергам] здесь рынок.|{Setiap} [hari Kamis] di sini ada pasar.
+{По} [утрам] в парке тихо.|{Setiap} [pagi] taman sepi.
+Музей не работает {по} [вторникам].|Museum tutup {setiap} [hari Selasa].
+{По} [субботам] я убираю квартиру.|{Setiap} [hari Sabtu] saya membersihkan apartemen.
+Дедушка играет в шахматы {по} [вечерам].|Kakek bermain catur {setiap} [malam].

@@ -104,18 +104,20 @@ Malayo ba ang ospital?~Apakah rumah sakitnya jauh?
 Ano ang pangalan mo?~Siapa namamu?
 Saan ka nakatira?~Kamu tinggal di mana?
 Magkano ito?~Ini berapa harganya?
-= na, pa: sudah, masih|fn.aspect|na = sudah/sekarang; pa = masih/lagi. hindi pa = belum; hindi na = tidak lagi.|predikat + na / pa|Sesudah ka, ko, mo; sebelum siya, tayo, sila.|sudah=Kumain na ako; masih=Bata pa siya; belum=Hindi pa; tidak lagi=Hindi na
+= na: sudah|fn.aspect.perfect|Keadaan baru: sesuatu sudah terjadi atau sudah menjadi demikian.|predikat + na|Letaknya sesudah ka, ko, mo; sebelum siya, tayo, sila.|kerja=Kumain na ako; sifat=Mainit na; waktu=Gabi na
 Tapos na ang klase.~Kelasnya sudah selesai.
-Hindi pa ako kumakain.~Saya belum makan.
-Bata pa siya.~Dia masih kecil.
+Kumain na ako.~Saya sudah makan.
+Malamig na ang sabaw.~Supnya sudah dingin.
+! kunci=na, pa: sudah, masih
 = po, opo: bentuk sopan|fn.honorific|Dipakai kepada orang yang lebih tua atau baru dikenal; ka diganti kayo.|… + po · Opo = ya (sopan)|Tidak dipakai kepada orang yang lebih muda.|ya=Oo → Opo; terima kasih=Salamat po; Anda=kayo, ninyo
 Salamat po.~Terima kasih.
 Kumusta po kayo?~Apa kabar Anda?
 Opo, taga-Jakarta po ako.~Ya, saya dari Jakarta.
-= rin/din, lang, muna|fn.particle|rin/din = juga (rin sesudah vokal, w, y); lang = hanya; muna = dulu.|kata pertama + partikel|Letaknya sesudah kata pertama, bukan di akhir.|juga=ako rin, masarap din; hanya=isa lang; dulu=kain muna
+= rin / din: juga|fn.addition|Menambahkan hal yang sama. rin sesudah vokal, w, dan y; din sesudah konsonan lain.|kata pertama + rin / din|Letaknya sesudah kata pertama, bukan di akhir kalimat.|vokal=ako rin; konsonan=masarap din; tidak juga=hindi rin
 Pupunta rin ako.~Saya juga akan pergi.
-Tubig lang ang iinumin ko.~Saya hanya akan minum air.
-Magpahinga ka muna.~Istirahatlah dulu.
+Gutom din ako.~Saya juga lapar.
+Maganda rin ang kapatid niya.~Saudaranya juga cantik.
+! kunci=rin/din, lang, muna
 = Kata hubung: at, pero, o, dahil, kasi|fn.contrast|at = dan; pero = tetapi; o = atau; dahil/kasi = karena; kaya = jadi; kung = jika.|kalimat + kata hubung + kalimat|kasi lebih santai daripada dahil.|dan=at; tetapi=pero; atau=o; karena=dahil, kasi; jadi=kaya; jika=kung
 Pagod ako pero masaya.~Saya lelah tetapi senang.
 Hindi siya pumasok dahil may sakit siya.~Dia tidak masuk karena sakit.
@@ -137,16 +139,38 @@ May tatlong kapatid ako.~Saya punya tiga saudara.
 Dumating siya noong Lunes.~Dia datang hari Senin lalu.
 Tuwing Linggo, nagsisimba kami.~Setiap Minggu kami ke gereja.
 Aalis ako bukas.~Saya berangkat besok.
+# 5. Partikel, Pertanyaan & Kesopanan
+= pa: masih|fn.aspect.durative|Keadaan yang belum berubah sampai sekarang.|predikat + pa|Letaknya sama dengan na: sesudah ka, ko, mo; sebelum siya, tayo, sila.|sifat=Bata pa siya; kerja=Kumakain pa ako; ada=May gatas pa
+Bata pa siya.~Dia masih kecil.
+Kumakain pa ako.~Saya masih makan.
+May gatas pa sa ref.~Masih ada susu di kulkas.
+= hindi pa: belum|fn.neg.partial|Hal yang belum terjadi tetapi mungkin nanti terjadi.|hindi pa + pelaku pendek + predikat|Kata kerjanya memakai bentuk sedang: Hindi pa ako kumakain.|saya=Hindi pa ako …; dia=Hindi pa siya …; jawab=Hindi pa.
+Hindi pa ako kumakain.~Saya belum makan.
+Hindi pa umaalis ang bus.~Busnya belum berangkat.
+Hindi pa luto ang kanin.~Nasinya belum matang.
+= hindi na: tidak lagi|fn.neg|Hal yang dulu terjadi, sekarang berhenti.|hindi na + pelaku pendek + predikat|hindi pa = belum; hindi na = sudah berhenti.|saya=Hindi na ako …; dia=Hindi na siya …; jawab=Hindi na.
+Hindi na ako gutom.~Saya tidak lapar lagi.
+Hindi na sila magkaibigan.~Mereka tidak berteman lagi.
+Hindi na umuulan ngayon.~Sekarang tidak hujan lagi.
+= lang: hanya, saja|fn.quantity.only|Membatasi pada satu hal atau jumlah.|kata yang dibatasi + lang|Ragam resmi: lamang. Letaknya tepat sesudah kata yang dibatasi.|jumlah=isa lang; benda=tubig lang; tempat=dito lang
+Tubig lang ang iinumin ko.~Saya hanya akan minum air.
+Dalawa lang ang kamay ko.~Tangan saya hanya dua.
+Ako lang ang nasa bahay.~Hanya saya yang di rumah.
+= muna: dulu, sebentar|fn.time.before|Satu hal didahulukan sebelum yang lain, atau dilakukan sementara.|kata kerja + muna|Sering dalam ajakan dan suruhan: Sandali muna, Kumain muna tayo.|suruhan=Magpahinga ka muna; ajakan=Kumain muna tayo; sebentar=Sandali muna
+Magpahinga ka muna.~Istirahatlah dulu.
+Uminom ka muna ng tubig.~Minumlah air dulu.
+Umupo muna tayo.~Ayo kita duduk dulu.
 @ A2
 # 7. Menyambung Kalimat
 = bago dan pagkatapos: sebelum, sesudah|fn.time|Mengurutkan dua kegiatan.|bago + V (akan / dasar) · pagkatapos + kalimat / ng + N|Sesudah bago verbanya berbentuk dasar: bago kumain.|sebelum=bago matulog, bago mag-alas-otso; sesudah=pagkatapos kumain, pagkatapos ng klase
 Maghugas ka ng kamay bago kumain.~Cuci tangan sebelum makan.
 Pagkatapos ng klase, umuwi ako.~Sesudah kelas, saya pulang.
 Nagbabasa ako bago matulog.~Saya membaca sebelum tidur.
-= kung: kalau, jika, apakah|fn.cond|Syarat, dan «apakah» dalam pertanyaan tak langsung.|kung + kalimat|Untuk kebiasaan atau hal yang pasti terjadi pakai kapag.|syarat=kung gusto mo; pertanyaan tak langsung=hindi ko alam kung
+= kung: kalau, jika|fn.cond|Syarat yang belum tentu terjadi.|kung + syarat, akibat|Untuk hal yang pasti atau berulang pakai kapag.|syarat=kung gusto mo; tidak=kung hindi; ada=kung may oras ka
 Kung gusto mo, sumama ka.~Kalau kamu mau, ikutlah.
-Hindi ko alam kung totoo iyan.~Saya tidak tahu apakah itu benar.
 Kung umulan, sa bahay lang kami.~Kalau hujan, kami di rumah saja.
+Kung gutom ka, kumain ka na.~Kalau kamu lapar, makanlah.
+! kunci=kung: kalau, jika, apakah
 = kapag / pag: apabila, setiap kali|fn.time|Kejadian yang pasti atau berulang.|kapag (pag) + kalimat|Pag adalah bentuk singkat percakapan.|setiap kali=kapag umuulan; nanti kalau=pagdating mo, pag tapos na
 Kapag umuulan, bumabaha rito.~Setiap kali hujan, di sini banjir.
 Tumawag ka pag dumating ka na.~Telepon kalau kamu sudah tiba.
@@ -155,10 +179,11 @@ Kapag Linggo, nagluluto si Nanay.~Setiap Minggu, Ibu memasak.
 Kumakanta siya habang naliligo.~Dia bernyanyi sambil mandi.
 Habang natutulog ang bata, naglilinis ako.~Selama anak itu tidur, saya bersih-bersih.
 Huwag kang magsalita habang kumakain.~Jangan berbicara sambil makan.
-= nang: ketika, dengan, terus-menerus|fn.manner|Menyambung verba dengan caranya, atau berarti «ketika» untuk kejadian lampau.|V + nang + sifat · nang + V selesai|Beda dari ng, penanda objek dan pemilik: kumain ng isda / kumain nang mabilis.|cara=tumakbo nang mabilis; ketika=nang dumating siya; terus-menerus=kain nang kain
+= nang + sifat: dengan (cara)|fn.manner.way|Menerangkan cara melakukan sesuatu.|V + nang + kata sifat|Beda dari ng, penanda objek: kumain ng isda, kumain nang mabilis.|cepat=nang mabilis; pelan=nang dahan-dahan; baik=nang mabuti
 Tumakbo siya nang mabilis.~Dia berlari dengan cepat.
-Nang dumating ako, tulog na sila.~Ketika saya tiba, mereka sudah tidur.
-Kain nang kain ang bata.~Anak itu makan terus.
+Kumanta siya nang maganda.~Dia bernyanyi dengan indah.
+Makinig kayo nang mabuti.~Dengarkanlah dengan baik.
+! kunci=nang: ketika, dengan, terus-menerus
 = kaya: jadi, makanya|fn.cause|Menyebut akibat.|sebab, kaya + akibat|dahil dan kasi menyebut sebab; kaya menyebut akibat.|akibat=kaya; sebab=dahil, kasi
 Umuulan, kaya nagdala ako ng payong.~Hujan, jadi saya membawa payung.
 May sakit siya, kaya hindi siya pumasok.~Dia sakit, makanya tidak masuk.
@@ -242,3 +267,16 @@ Oo nga.~Ya, memang.
 Sana manalo tayo.~Semoga kita menang.
 Sayang, hindi ka nakapunta.~Sayang, kamu tidak bisa datang.
 Sana nag-aral ako kagabi.~Seharusnya saya belajar tadi malam.
+# 7. Menyambung Kalimat
+= kung: apakah (pertanyaan tak langsung)|fn.question.indirect|Memasukkan pertanyaan ke dalam kalimat lain, sesudah tahu, tanya, lihat.|alam / tanungin / tingnan + kung + pertanyaan|Dengan kata tanya kung tetap dipakai: Hindi ko alam kung saan.|ya-tidak=kung totoo; di mana=kung saan; siapa=kung sino
+Hindi ko alam kung totoo iyan.~Saya tidak tahu apakah itu benar.
+Tanungin mo siya kung sasama siya.~Tanyakan apakah dia akan ikut.
+Alam mo ba kung may klase bukas?~Apakah kamu tahu apakah besok ada pelajaran?
+= nang: ketika (lampau)|fn.time.point|Saat suatu kejadian di masa lampau.|nang + V selesai, kalimat|Untuk yang akan datang atau berulang pakai kapag.|datang=nang dumating siya; kecil=nang bata pa ako; selesai=nang matapos
+Nang dumating ako, tulog na sila.~Ketika saya tiba, mereka sudah tidur.
+Nang marinig ko iyon, natakot ako.~Ketika mendengar itu, saya takut.
+Wala na siya nang bumalik ako.~Dia sudah tidak ada ketika saya kembali.
+= V nang V: terus-menerus|fn.aspect.durative|Kata yang sama diulang dengan nang: kegiatan tanpa henti.|akar + nang + akar (+ pelaku)|Bentuknya akar kata, tanpa imbuhan: kain nang kain, bukan kumain nang kumain.|makan=kain nang kain; tidur=tulog nang tulog; menangis=iyak nang iyak
+Kain nang kain ang bata.~Anak itu makan terus.
+Tulog nang tulog ang pusa.~Kucing itu tidur terus.
+Aral nang aral si Ben.~Ben belajar terus.

@@ -200,13 +200,13 @@ Telefonumun şarjı bitmek üzere. | Baterai telepon saya hampir habis. | mek ü
 Bebek uyumak üzere, sessiz ol. | Bayinya hampir tidur, tenanglah. | mak üzere | hampir // tidur |  | mak üzere // uyu
 Mağaza kapanmak üzere. | Tokonya hampir tutup. | mak üzere | hampir // tutup |  | mak üzere // kapan
 Ben de tam seni aramak üzereydim. | Saya juga baru hampir meneleponmu. | mak üzereydim | hampir // meneleponmu |  | mak üzereydim // ara
-Doktorla konuşmak üzere hastaneye gitti. | Dia pergi ke rumah sakit untuk berbicara dengan dokter. | mak üzere | untuk // berbicara |  | mak üzere // konuş
 Ankara treni gelmek üzere. | Kereta Ankara hampir datang. | mek üzere | hampir // datang |  | mek üzere // gel
-Yarın okumak üzere kitabı aldım. | Saya mengambil buku itu untuk dibaca besok. | mak üzere | untuk // dibaca |  | mak üzere // oku
 Güneş batmak üzere. | Matahari hampir terbenam. | mak üzere | hampir // terbenam |  | mak üzere // bat
 Çocuk ağlamak üzere. | Anak itu hampir menangis. | mak üzere | hampir // menangis |  | mak üzere // ağla
 Kardeşim liseyi bitirmek üzere. | Adik saya hampir menyelesaikan SMA. | mek üzere | hampir // menyelesaikan |  | mek üzere // bitir
 Toplantı başlamak üzere, acele et. | Rapatnya hampir mulai, cepatlah. | mak üzere | hampir // mulai |  | mak üzere // başla
+Ev işlerini bitirmek üzereyim. | Saya hampir menyelesaikan pekerjaan rumah. | mek üzereyim | hampir // menyelesaikan |  | mek üzereyim // bitir
+Yeni yıl girmek üzere, saate bak! | Tahun baru hampir tiba, lihat jamnya! | mek üzere | hampir // tiba |  | mek üzere // gir
 #13 [2warna]
 Babamın duyması için yüksek sesle konuştum. | Saya berbicara keras supaya Ayah mendengar. | ması için | supaya // mendengar |  | ması için // duy
 Çiçeklerin büyümesi için su veriyorum. | Saya memberi air supaya bunga-bunga tumbuh. | mesi için | supaya // tumbuh |  | mesi için // büyü
@@ -289,20 +289,20 @@ Bunun gibi bir çanta arıyorum. | Saya mencari tas seperti ini. | gibi | sepert
 Kahve bal gibi tatlı olmuş. | Kopinya manis seperti madu. | gibi | seperti // madu |  | gibi // bal
 #18 [2warna]
 Bu oda salon kadar büyük. | Kamar ini sebesar ruang tamu. | kadar | sebesar // ruang tamu |  | kadar // salon
-Akşama kadar seni bekledim. | Saya menunggumu sampai malam. | kadar | sampai // malam |  | kadar // Akşama
 Kimse senin kadar iyi değil. | Tidak ada yang sebaik kamu. | kadar | sebaik // kamu |  | kadar // senin
-Pazartesiye kadar ödevi bitir. | Selesaikan PR sebelum hari Senin. | kadar | sebelum // hari Senin |  | kadar // Pazartesiye
 Kız kardeşim benim kadar yiyor. | Adik saya makan sebanyak saya. | kadar | sebanyak // saya#2 |  | kadar // benim
-Dükkân ona kadar açık. | Tokonya buka sampai pukul sepuluh. | kadar | sampai // sepuluh |  | kadar // ona
 Bu telefon bilgisayar kadar pahalı. | Telepon ini semahal komputer. | kadar | semahal // komputer |  | kadar // bilgisayar
-Ankara'ya kadar trenle gittik. | Kami naik kereta sampai Ankara. | kadar | sampai // Ankara |  | kadar // Ankara'ya
 Bugün dün kadar soğuk değil. | Hari ini tidak sedingin kemarin. | kadar | sedingin // kemarin |  | kadar // dün
-Sabaha kadar dans ettik. | Kami menari sampai pagi. | kadar | sampai // pagi |  | kadar // Sabaha
 Oğlum babası kadar uzun. | Anak saya setinggi ayahnya. | kadar | setinggi // ayahnya |  | kadar // babası
-Yaza kadar burada kalacağım. | Saya akan tinggal di sini sampai musim panas. | kadar | sampai // musim panas |  | kadar // Yaza
-Kitabı sonuna kadar okudum. | Saya membaca bukunya sampai selesai. | kadar | sampai // selesai |  | kadar // sonuna
-Köy buradan on kilometre kadar uzak. | Desanya kira-kira sepuluh kilometer dari sini. | kadar | kira-kira // sepuluh kilometer |  | kadar // on kilometre
-Otele kadar taksiye bindik. | Kami naik taksi sampai hotel. | kadar | sampai // hotel |  | kadar // Otele
+Yeni ev eskisi kadar güzel. | Rumah baru seindah yang lama. | kadar | seindah // yang lama |  | kadar // eskisi
+Hiçbir şey sağlık kadar önemli değil. | Tidak ada yang sepenting kesehatan. | kadar | sepenting // kesehatan |  | kadar // sağlık
+Kedim köpek kadar büyük. | Kucing saya sebesar anjing. | kadar | sebesar // anjing |  | kadar // köpek
+Bu soru ilk soru kadar zor. | Soal ini sesulit soal pertama. | kadar | sesulit // soal pertama |  | kadar // ilk soru
+Kızım annesi kadar güzel. | Putri saya secantik ibunya. | kadar | secantik // ibunya |  | kadar // annesi
+Metro taksi kadar hızlı. | Metro secepat taksi. | kadar | secepat // taksi |  | kadar // taksi
+Ben onun kadar iyi yüzemem. | Saya tidak bisa berenang sebaik dia. | kadar | sebaik // dia |  | kadar // onun
+Bu kış geçen kış kadar uzun sürdü. | Musim dingin ini selama musim dingin lalu. | kadar | selama // musim dingin lalu |  | kadar // geçen kış
+Onun odası benim odam kadar geniş. | Kamarnya seluas kamar saya. | kadar | seluas // kamar saya |  | kadar // benim odam
 #19 [2warna]
 Bence Türkçe zor değil. | Menurut saya bahasa Turki tidak sulit. | Bence | Menurut saya // sulit |  | Bence // zor
 Habere göre yarın kar yağacak. | Menurut berita, besok turun salju. | göre | Menurut // berita |  | göre // Habere
@@ -447,3 +447,51 @@ Artık Türkçe anlıyorum. | Sekarang saya sudah mengerti bahasa Turki. | Artı
 Az önce tren kalktı. | Baru saja keretanya berangkat. | Az önce | Baru saja // berangkat |  | Az önce // kalktı
 Ödevimi henüz bitirmedim. | Saya belum menyelesaikan PR. | henüz | belum // menyelesaikan |  | henüz // bitirmedim
 Yakında yaz gelecek. | Tidak lama lagi musim panas tiba. | Yakında | Tidak lama lagi // tiba |  | Yakında // gelecek
+#28 [2warna]
+Doktorla konuşmak üzere hastaneye gitti. | Dia pergi ke rumah sakit untuk berbicara dengan dokter. | mak üzere | untuk // berbicara |  | mak üzere // konuş
+Yarın okumak üzere kitabı aldım. | Saya mengambil buku itu untuk dibaca besok. | mak üzere | untuk // dibaca |  | mak üzere // oku
+Eğitim almak üzere yurt dışına çıktı. | Dia pergi ke luar negeri untuk mengikuti pendidikan. | mak üzere | untuk // mengikuti |  | mak üzere // al
+Yarın buluşmak üzere ayrıldık. | Kami berpisah untuk bertemu besok. | mak üzere | untuk // bertemu |  | mak üzere // buluş
+Müdür konuşma yapmak üzere ayağa kalktı. | Direktur berdiri untuk menyampaikan pidato. | mak üzere | untuk // menyampaikan |  | mak üzere // yap
+Sorunu çözmek üzere toplandılar. | Mereka berkumpul untuk menyelesaikan masalah itu. | mek üzere | untuk // menyelesaikan |  | mek üzere // çöz
+Akşam dönmek üzere evden çıktı. | Dia keluar rumah untuk kembali malam hari. | mek üzere | untuk // kembali |  | mek üzere // dön
+Kitabı incelemek üzere kütüphaneden aldım. | Saya mengambil buku itu dari perpustakaan untuk ditelaah. | mek üzere | untuk // ditelaah |  | mek üzere // incele
+Bize yardım etmek üzere geldiler. | Mereka datang untuk membantu kami. | mek üzere | untuk // membantu |  | mek üzere // et
+Hastayı muayene etmek üzere içeri girdi. | Dia masuk untuk memeriksa pasien. | mek üzere | untuk // memeriksa |  | mek üzere // muayene et
+Tatil yapmak üzere Antalya’ya gittiler. | Mereka pergi ke Antalya untuk berlibur. | mak üzere | untuk // berlibur |  | mak üzere // yap
+Fakir ailelere dağıtmak üzere giysi topladık. | Kami mengumpulkan pakaian untuk dibagikan kepada keluarga miskin. | mak üzere | untuk // dibagikan |  | mak üzere // dağıt
+Haziranda evlenmek üzere nişanlandılar. | Mereka bertunangan untuk menikah bulan Juni. | mek üzere | untuk // menikah |  | mek üzere // evlen
+Belgeleri imzalamak üzere ofise uğradı. | Dia mampir ke kantor untuk menandatangani dokumen. | mak üzere | untuk // menandatangani |  | mak üzere // imzala
+İş bulmak üzere İzmir’e taşındı. | Dia pindah ke İzmir untuk mencari pekerjaan. | mak üzere | untuk // mencari |  | mak üzere // bul
+#29 [2warna]
+Akşama kadar seni bekledim. | Saya menunggumu sampai malam. | kadar | sampai // malam |  | kadar // Akşama
+Pazartesiye kadar ödevi bitir. | Selesaikan PR sebelum hari Senin. | kadar | sebelum // hari Senin |  | kadar // Pazartesiye
+Dükkân ona kadar açık. | Tokonya buka sampai pukul sepuluh. | kadar | sampai // sepuluh |  | kadar // ona
+Ankara'ya kadar trenle gittik. | Kami naik kereta sampai Ankara. | kadar | sampai // Ankara |  | kadar // Ankara'ya
+Sabaha kadar dans ettik. | Kami menari sampai pagi. | kadar | sampai // pagi |  | kadar // Sabaha
+Yaza kadar burada kalacağım. | Saya akan tinggal di sini sampai musim panas. | kadar | sampai // musim panas |  | kadar // Yaza
+Kitabı sonuna kadar okudum. | Saya membaca bukunya sampai selesai. | kadar | sampai // selesai |  | kadar // sonuna
+Otele kadar taksiye bindik. | Kami naik taksi sampai hotel. | kadar | sampai // hotel |  | kadar // Otele
+Yarına kadar bekleyebilir misin? | Bisakah kamu menunggu sampai besok? | kadar | sampai // besok |  | kadar // Yarına
+Bu yol denize kadar gidiyor. | Jalan ini terus sampai laut. | kadar | sampai // laut |  | kadar // denize
+Gece yarısına kadar konuştuk. | Kami mengobrol sampai tengah malam. | kadar | sampai // tengah malam |  | kadar // Gece yarısına
+Seni eve kadar götürebilirim. | Saya bisa mengantarmu sampai rumah. | kadar | sampai // rumah |  | kadar // eve
+Sınav cumaya kadar sürüyor. | Ujiannya berlangsung sampai hari Jumat. | kadar | sampai // hari Jumat |  | kadar // cumaya
+Köprüye kadar koştular. | Mereka berlari sampai jembatan. | kadar | sampai // jembatan |  | kadar // Köprüye
+Dersler hazirana kadar devam ediyor. | Pelajaran berlanjut sampai Juni. | kadar | sampai // Juni |  | kadar // hazirana
+#30 [2warna]
+Köy buradan on kilometre kadar uzak. | Desanya kira-kira sepuluh kilometer dari sini. | kadar | kira-kira // sepuluh kilometer |  | kadar // on kilometre
+Orada bir hafta kadar kaldım. | Saya tinggal di sana kira-kira seminggu. | kadar | kira-kira // seminggu |  | kadar // bir hafta
+Sınıfta otuz öğrenci kadar var. | Di kelas ada kira-kira tiga puluh siswa. | kadar | kira-kira // tiga puluh siswa |  | kadar // otuz öğrenci
+Yolculuk üç saat kadar sürüyor. | Perjalanannya makan waktu kira-kira tiga jam. | kadar | kira-kira // tiga jam |  | kadar // üç saat
+Beş yıl kadar önce tanıştık. | Kami berkenalan kira-kira lima tahun yang lalu. | kadar | kira-kira // lima tahun |  | kadar // Beş yıl
+Her gün on sayfa kadar okuyorum. | Setiap hari saya membaca kira-kira sepuluh halaman. | kadar | kira-kira // sepuluh halaman |  | kadar // on sayfa
+Bu çanta iki kilo kadar geliyor. | Berat tas ini kira-kira dua kilo. | kadar | kira-kira // dua kilo |  | kadar // iki kilo
+Düğüne yüz kişi kadar geldi. | Kira-kira seratus orang datang ke pernikahan itu. | kadar | Kira-kira // seratus orang |  | kadar // yüz kişi
+Film iki buçuk saat kadar sürdü. | Filmnya berlangsung kira-kira dua setengah jam. | kadar | kira-kira // dua setengah jam |  | kadar // iki buçuk saat
+Kasada bin lira kadar para vardı. | Di kasir ada uang kira-kira seribu lira. | kadar | kira-kira // seribu lira |  | kadar // bin lira
+Günde sekiz bardak kadar su içiyorum. | Saya minum kira-kira delapan gelas air sehari. | kadar | kira-kira // delapan gelas |  | kadar // sekiz bardak
+Bir ay kadar sonra dönecek. | Dia akan kembali kira-kira sebulan lagi. | kadar | kira-kira // sebulan |  | kadar // Bir ay
+Dün yarım saat kadar yürüdüm. | Kemarin saya berjalan kira-kira setengah jam. | kadar | kira-kira // setengah jam |  | kadar // yarım saat
+Şehirde elli müze kadar var. | Di kota ini ada kira-kira lima puluh museum. | kadar | kira-kira // lima puluh museum |  | kadar // elli müze
+Bahçede on ağaç kadar var. | Di kebun ada kira-kira sepuluh pohon. | kadar | kira-kira // sepuluh pohon |  | kadar // on ağaç

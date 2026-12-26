@@ -1131,3 +1131,16 @@ nav button[data-v=hm]{--tc:#7c3aed}
 .cdb{display:block;width:100%;text-align:left;margin:8px 0 0;padding:10px 14px}
 .cdo button{background:var(--c);border:1px solid var(--b)}
 #cdl+small{display:block;margin:6px 0 14px}
+
+/* 9.7.0: lencana bertulisan dan kelompok */
+.lvk b{font-weight:800;line-height:1;letter-spacing:-.02em;color:inherit;margin:0;font-size:1.3rem}
+.lvk b.l2{font-size:1.02rem}.lvk b.l3{font-size:.86rem}
+.lvm .lvk b{margin:0;font-size:1.3rem}.lvm .lvk b.l2{font-size:1.02rem}.lvm .lvk b.l3{font-size:.86rem}
+.lvkt{margin:10px 0}
+.lvln{width:100%;margin-top:16px}
+.lvm b{overflow-wrap:anywhere}
+.lvn.k4{grid-template-columns:repeat(4,1fr);gap:6px}
+.k4 .lvm{padding:10px 2px 8px}
+.k4 .lvm>b{font-size:.76rem}
+.k4 .lvm>small{font-size:.68rem}
+@media(max-width:359px){.lvn.k4{grid-template-columns:repeat(2,1fr)}}

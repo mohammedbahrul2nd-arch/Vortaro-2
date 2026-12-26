@@ -4,7 +4,7 @@ N:barat|batı|Güneş batıda batar.|Matahari terbenam di barat.|
 A:manis|tatlı|Bu çay tatlı.|Teh ini manis.|
 N:hobi|hobi|Hobim kitap okumak.|Hobi saya membaca.|
 N:kartu pos|kartpostal|Bir kartpostal yazıyorum.|Saya menulis kartu pos.|
-O:lagi|tekrar|Lütfen tekrar söyleyin.|Tolong ulangi sekali lagi.|
+O:lagi|tekrar|Lütfen tekrar söyleyin.|Tolong ulangi sekali lagi.|Untuk «baru»: yeni.
 O:biasanya|genellikle|Genellikle altıda kalkarım.|Biasanya saya bangun pukul enam.|
 O:silakan|buyurun|Buyurun, girin.|Silakan masuk.|
 O:setiap hari|her gün|Her gün ders çalışıyorum.|Saya belajar setiap hari.|
@@ -19,7 +19,7 @@ N:huruf|harf|Bu kelimede beş harf var.|Kata ini punya lima huruf.|
 N:teks|metin|Bu metni okuyun.|Bacalah teks ini.|
 N:papan tulis|yazı tahtası|Öğretmen yazı tahtasına yazıyor.|Guru menulis di papan tulis.|
 N:rekan kerja|iş arkadaşı|O benim iş arkadaşım.|Dia rekan kerja saya.|
-N:teater|tiyatro|Tiyatroya gidiyoruz.|Kami pergi ke teater.|
+N:teater|tiyatro|Tiyatroya gidiyoruz.|Kami pergi ke teater.|Untuk «drama»: dram.
 N:kebun binatang|hayvanat bahçesi|Çocuklar hayvanat bahçesinde.|Anak-anak ada di kebun binatang.|
 O:lusa|öbür gün|Öbür gün pazar.|Lusa hari Minggu.|
 N:bangunan|bina|Bu bina çok yüksek.|Bangunan ini sangat tinggi.|
@@ -60,8 +60,8 @@ N:ruang kelas|derslik|Bu derslik büyük.|Ruang kelas ini besar.|
 N:balkon|balkon|Dairenin balkonu var.|Apartemen ini punya balkon.|
 N:pizza|pizza|Pizza yiyoruz.|Kami makan pizza.|
 N:kakak laki-laki|abi|Abim öğrenci.|Kakak laki-laki saya mahasiswa.|
-N:kakak perempuan|abla|Ablam öğretmen.|Kakak perempuan saya guru.|
-N:ranjang|yatak|Kedi yatakta uyuyor.|Kucing tidur di ranjang.|
+N:kakak perempuan|abla|Ablam öğretmen.|Kakak perempuan saya guru.|Kakak perempuan. Adik: kardeş.
+N:ranjang|yatak|Kedi yatakta uyuyor.|Kucing tidur di ranjang.|Untuk «tempat tidur dalam kereta»: kuşet.
 A:lama|eski|O ev eski.|Rumah itu sudah lama.|
 N:minggu lalu|geçen hafta|Geçen hafta yağmur yağdı.|Minggu lalu hujan.|
 O:malam ini|bu akşam|Bu akşam evdeyim.|Malam ini saya di rumah.|

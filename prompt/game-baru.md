@@ -29,9 +29,11 @@ Sumber «otomatis» berarti soal dibuat dari data yang sudah ada, tanpa menulis 
 | Game | Inti latihan | Cocok untuk | Sumber |
 |---|---|---|---|
 | Tebak kata `tk`, Lengkapi `lk`, Susun `sk`, Angka `ak` | sudah ada | 8 bahasa baru | `games4.js` |
-| Konjugasi kilat `kj` | pelaku + waktu → bentuk verba | ko ru tr pt fr es ar | otomatis: `konjug.js`, DXF, DXS |
-| Tebak gender `gd` | nomina → artikel / gender | fr es pt ru ar | otomatis: artikel di kata, DXR, DXA |
-| Jamak `jm` | tunggal → jamak | fr es pt ru ar | otomatis: DXF DXS DXP DXR DXA |
+| Bentuk kata kerja `kj` | sudah ada | 8 bahasa baru | `games5.js` |
+| Kata dalam kalimat `kk` | sudah ada | 8 bahasa baru | `games5.js` |
+| Pahami kalimat `pk` | sudah ada | 14 bahasa | `games5.js` |
+| Tebak gender `gd` | sudah ada | fr es pt ru ar | `games5.js`; kata dua gender di `G5DUA` |
+| Bentuk jamak `jm` | sudah ada | fr es pt ru ar | `games5.js`; kata berjamak ganda dilewati (`G5JGN`) |
 | Pasangan mirip `pm` | dua kata yang sering tertukar dalam kalimat | semua | clue di aplikasi = kolom ke-5 tiap kata (`e[4]`; banyak di de ja nl ko ru tr, sedikit di tl pt ar) + kalimat baru |
 | Dikte `dk` | dengar → ketik; tanda baca dan harakat dimaafkan | semua | otomatis: kalimat GSB |
 | Jam & tanggal `dt`, Harga `px`, Menyebutkan nomor `num` | dengar / lihat → jawab | dipindahkan ke 8 bahasa baru | mesin VG `games3.js`; angka dari `G4ANG` |
@@ -81,7 +83,7 @@ Diminta menyarankan game: tawarkan paling banyak 3 dari tabel, urut manfaat, sat
 - Daftarkan `GXL.push({id,ic,t,d,tag,lg})` dan `GXX[id]={pre,modes,def:{n,r,modes,lvs:[]},cells(o),make(c),lvl atau lvd,empty}`.
   - `cells` → `[{k,lv,…}]`. `k` = kunci jadwal, tidak boleh berubah sesudah rilis: pakai isi soal atau `g4Hash(kalimat)`, bukan nomor urut.
   - `make` → `{g,k,L,cell,parts,blanks:[{lab,opts,ok,asing,lbl}],tr,fullTxt,expl,asing}`; tambahan: `putar` + `atas` (soal dengar), `papan` + `act` + `skor` (tampilan sendiri, contoh `skMake`).
-- `id` = `<kode>_<bahasa>`, `pre` = `<kode>|<bahasa>|`. Kode yang sudah terpakai: ak aq dn dr dt dv gc jc jt ks lk nu ph pv px sc sh sk tk zc zv.
+- `id` = `<kode>_<bahasa>`, `pre` = `<kode>|<bahasa>|`. Kode yang sudah terpakai: pl ku ra fk kl ea se nd bc kr gk gd jm kj kk pk ak aq dn dr dt dv gc jc jt ks lk nu ph pv px sc sh sk tk zc zv.
 - Buat satu mesin untuk semua bahasa yang cocok, walaupun baru satu bahasa yang diisi.
 - Nama game untuk pemilik dalam bahasa Indonesia biasa. Uraian satu kalimat, tanpa istilah teknis.
 
@@ -106,4 +108,10 @@ Laporan ke pemilik, singkat: game apa, melatih apa, berapa soal dan level mana, 
 | Tebak kata `tk` | fr es ko ru tr tl pt ar | semua kata yang ada | otomatis ikut kosakata baru |
 | Lengkapi `lk`, Susun `sk` | fr es ko ru tr tl pt ar | terendah | otomatis ikut kalimat grammar baru; tambah `aman` / `setara` di `G4ATUR` untuk kartu baru |
 | Angka `ak` | fr es ko ru tr tl pt ar | 0–9999 (Tagalog: di atas 99 hanya ratusan dan ribuan bulat) | uang dan nomor telepon |
-| Grammar Cloze `gcl` | zh ja de nl en | lihat `--status` | eo masih 0 soal |
+| Kata dalam kalimat `kk`, Bentuk kata kerja `kj` | 8 bahasa baru | semua level yang ada | otomatis ikut kosakata baru |
+| Pahami kalimat `pk` | 14 bahasa | semua level yang ada | – |
+| Tebak gender `gd`, Bentuk jamak `jm` | fr es pt ru ar | semua level yang ada | – |
+| Susun kalimat `sk` | juga en de nl eo | semua level yang ada | – |
+| Khas: partikel `pl_ko`, kasus `ku_ru`, akhiran `ra_tr`, fokus `fk_tl`, akar `kl_ar`, être/avoir `ea_fr`, ser/estar `se_es`, gabungan `gk_pt` | satu bahasa | selesai 9.14.0 | usulan berikut yang belum dibuat: kata satuan & tingkat sopan ko, aspek & verba gerak ru, harmoni vokal tr, kesesuaian sifat & al- ar, partitif & huruf bisu fr, por/para & Meksiko–Spanyol es, ser/estar/ficar pt |
+| Bahasa lama: `tk kk kj nd bc kr` | en de nl eo ja zh | selesai 9.14.0 | – |
+| Grammar Cloze `gcl` | zh ja de nl en eo | lihat `--status` | eo A1 selesai (105 soal), lanjut A2 |

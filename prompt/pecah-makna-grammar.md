@@ -1,4 +1,4 @@
-# Pecah makna grammar (ja, phrasal verb en)
+# Pecah makna grammar (semua bahasa)
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
 
@@ -7,6 +7,34 @@
 Lampirkan zip Vortaro terbaru, ekstrak, `node tests/jalankan.js` (harus SEMUA LULUS). Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. Nomor versi di bawah adalah catatan riwayat.
 
 **WAJIB (sorotan dua tingkat):** kalimat baru ditulis 6 kolom (lihat `_template-kalimat-grammar.md` «SOROTAN DUA TINGKAT»), termasuk di berkas `tools/split_ja/*.txt`. `split_ja.py` mempertahankan baris yang sudah diaudit bila kalimat dan kuncinya sama. Kalimat lama yang pindah makna/kunci: sorotan disesuaikan SAAT ITU JUGA. `split_pv.py` menulis ulang en: cek `git`/bandingkan file sebelum-sesudah agar sorotan tidak hilang. Setelahnya `python3 tools/cek_2warna.py`.
+
+## ATURAN WAJIB: SATU KARTU = SATU MAKNA (keputusan pemilik, 9.15.0)
+- Satu kartu grammar hanya menjelaskan SATU konsep: satu makna dalam satu konteks. Bentuk yang sama dengan arti Indonesia berbeda («에» = ke / pada) = kartu berbeda. Dua bentuk dengan fungsi berbeda (sebelum / sesudah, boleh / tidak boleh) = kartu berbeda.
+- Tanda harus dipecah: judul atau artinya memakai «dan», «;», atau koma antar-arti; kotak bentuk berisi arti berbeda; terang di arti Indonesia berbeda-beda; satu aturan hanya berlaku untuk sebagian kalimat.
+- TIDAK dipecah: variasi bentuk dari makna yang sama (이/가, 와/과, akhiran orang, bentuk lampau), sinonim yang bisa saling ganti (надо/нужно), dan kartu yang memang membandingkan dua hal (ser atau estar?). Kartu pembanding hanya boleh ada bila tiap bentuk sudah punya kartunya sendiri.
+- Judul = pola + satu arti: «에: ke (tujuan)». Kasus khusus menyebut kartu tetangganya supaya tidak tertukar.
+- Tiap kartu hasil pecahan: 3 contoh + 15 kalimat, semuanya dengan makna kartu itu, dua warna, tanpa kalimat ganda di bahasa yang sama.
+- Kartu lama tetap ada dengan ID lama dan makna pertama; makna lain menjadi kartu baru di AKHIR level (progres pengguna aman).
+- Jangan menyalin arti, catatan, atau kalimat dari situs lain. Daftar pola boleh dipakai sebagai acuan; penjelasan dan kalimat ditulis sendiri dalam bahasa Indonesia, tanpa terjemahan Inggris.
+
+### Cara memecah (ko ru ar pt tr tl, dan es/fr A2)
+1. `python3 tools/gram_pecah.py <kode> --lihat "<LEVEL>" 3,8` menampilkan kartu dan 15 kalimat bernomor.
+2. Tulis berkas BARU `tools/pecah/<kode>-<versi>.txt` (format di kepala alat; contoh jadi: `tools/pecah/ko.txt`). Blok pertama = kartu lama yang dipersempit. Tulis 1–2 kalimat cadangan: yang kembar atau terlalu pendek dilewati otomatis.
+3. Periksa tanpa `--pasang` sampai «0 masalah», lalu `--pasang` SEKALI. Berkas yang sudah dipasang jangan dipasang ulang.
+4. Awalan judul dipakai `G4ATUR` di `docs/js/games4.js`: tambahkan `ekstra:{'judul':['pengecoh',…]}` agar soal Lengkapi tetap punya pilihan. Lalu `python3 tools/khas_buat.py` dan `rakit.py`.
+
+### Sudah dipecah di 9.15.0 (41 kartu menjadi 103; rinciannya di `tools/pecah/*.txt`)
+ko 13→27, ru 3→10, ar 4→10, pt 4→12, tr 5→12, tl 4→12, es 4→9, fr 4→11.
+### BELUM dipecah (kandidat, belum dikerjakan)
+- ko: 은/는 (topik / kontras), 마다, 처럼 / 만큼, 거나 / (이)나, 기 전에 / (으)ㄴ 후에, -아/어도.
+- ru: это / вот, instrumental (bersama / alat / profesi), hari / bagian hari, после / до / во время, каждый / весь / сам.
+- ar: jam / hari, لا / ما / لم, إنّ / أنّ / لكنّ.
+- pt: ter que / precisar / dever, já / ainda, né / que!, dever / poder (dugaan).
+- tr: geniş zaman (kebiasaan / permintaan), -eyim / -elim, önce / sonra, daha / en, -li / -siz.
+- tl: gusto / ayaw, kailangan / dapat / puwede, mas / pinaka / napaka, yata / pala / nga, sana / sayang, para.
+- es A1 (berkas gsb_src ditulis tangan, belum bisa lewat gram_pecah.py): tener, jam & cuaca, para + inf / orang, creo que / que, esto / aquí; A2: cuando / mientras.
+- fr A1 (sama): avoir, faire, vouloir / pouvoir / devoir, être; A2: avant de / après, à cause de / donc, plus / moins / aussi.
+- Bahasa lama ja, zh, de, nl, en, eo: lihat catatan di bawah; alatnya `tools/split_ja.py` dan `tools/split_pv.py`.
 
 ### TUGAS BARU 7.128 — PECAH MAKNA GRAMMAR (mulai ja N3)
 Permintaan pengguna: bila satu pola grammar punya konteks/makna/arti harfiah Indonesia yang berbeda, pecah jadi kartu terpisah, lalu lengkapi tiap kartu hasil pecahan menjadi 15 kalimat. JANGAN mengganggu progres: kartu lama mempertahankan KUNCI (makna pertama), pecahan baru ditambah di AKHIR daftar level (indeks lama tidak bergeser), kalimat lama dipindah sesuai maknanya.

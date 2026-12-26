@@ -4,7 +4,7 @@ N:barat|kanluran|Lumulubog ang araw sa kanluran.|Matahari terbenam di barat.|
 A:manis|matamis|Matamis ang tsaang ito.|Teh ini manis.|
 N:hobi|libangan|Libangan ko ang pagbabasa.|Hobi saya membaca.|
 N:kartu pos|postkard|Nagsusulat ako ng postkard.|Saya menulis kartu pos.|
-O:lagi|ulit|Pakisabi ulit.|Tolong ulangi sekali lagi.|
+O:lagi|ulit|Pakisabi ulit.|Tolong ulangi sekali lagi.|Untuk «baru»: bago.
 O:biasanya|karaniwan|Karaniwan, alas-sais ako bumabangon.|Biasanya saya bangun pukul enam.|
 O:nanti|mamaya|Darating ako mamaya.|Saya datang nanti.|
 O:setiap hari|araw-araw|Nag-aaral ako araw-araw.|Saya belajar setiap hari.|
@@ -20,7 +20,7 @@ N:huruf|titik|May limang titik ang salitang ito.|Kata ini punya lima huruf.|
 N:teks|teksto|Basahin mo ang tekstong ito.|Bacalah teks ini.|
 N:papan tulis|pisara|Nagsusulat ang guro sa pisara.|Guru menulis di papan tulis.|
 N:rekan kerja|katrabaho|Katrabaho ko siya.|Dia rekan kerja saya.|
-N:teater|teatro|Pupunta kami sa teatro.|Kami pergi ke teater.|
+N:teater|teatro|Pupunta kami sa teatro.|Kami pergi ke teater.|Untuk «drama»: dula.
 N:kebun binatang|zoo|Nasa zoo ang mga bata.|Anak-anak ada di kebun binatang.|
 O:lusa|sa makalawa|Linggo sa makalawa.|Lusa hari Minggu.|
 N:bangunan|gusali|Napakataas ng gusaling ito.|Bangunan ini sangat tinggi.|
@@ -57,12 +57,12 @@ N:toko buku|tindahan ng libro|Malapit sa istasyon ang tindahan ng libro.|Toko bu
 N:ruang kelas|silid-aralan|Malaki ang silid-aralan.|Ruang kelas ini besar.|
 N:balkon|balkonahe|May balkonahe ang apartment.|Apartemen ini punya balkon.|
 N:pizza|pizza|Kumakain kami ng pizza.|Kami makan pizza.|
-N:kakak laki-laki|kuya|Estudyante ang kuya ko.|Kakak laki-laki saya mahasiswa.|
-N:kakak perempuan|ate|Guro ang ate ko.|Kakak perempuan saya guru.|
+N:kakak laki-laki|kuya|Estudyante ang kuya ko.|Kakak laki-laki saya mahasiswa.|Kakak laki-laki. Kakak perempuan: ate.
+N:kakak perempuan|ate|Guro ang ate ko.|Kakak perempuan saya guru.|Kakak perempuan, dibaca a-te. Kakak laki-laki: kuya.
 N:adik laki-laki|nakababatang kapatid na lalaki|Sampung taong gulang ang nakababatang kapatid kong lalaki.|Adik laki-laki saya sepuluh tahun.|
 N:adik perempuan|nakababatang kapatid na babae|May nakababatang kapatid akong babae.|Saya punya adik perempuan.|
-N:ranjang|kama|Natutulog ang pusa sa kama.|Kucing tidur di ranjang.|
-A:lama|luma|Luma na ang bahay na iyon.|Rumah itu sudah lama.|
+N:ranjang|kama|Natutulog ang pusa sa kama.|Kucing tidur di ranjang.|Untuk «tempat tidur dalam kereta»: higaan sa tren.
+A:lama|luma|Luma na ang bahay na iyon.|Rumah itu sudah lama.|Lama, untuk benda. Orang tua: matanda.
 N:minggu lalu|noong isang linggo|Umulan noong isang linggo.|Minggu lalu hujan.|
 O:malam ini|mamayang gabi|Nasa bahay ako mamayang gabi.|Malam ini saya di rumah.|
 N:tempat parkir|paradahan|Nasaan ang paradahan?|Di mana tempat parkir?|

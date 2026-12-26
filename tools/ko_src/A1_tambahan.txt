@@ -4,7 +4,7 @@ N:barat|서쪽|해는 서쪽으로 져요.|Matahari terbenam di barat.|
 A:manis|달다|이 차는 달아요.|Teh ini manis.|
 N:hobi|취미|제 취미는 독서예요.|Hobi saya membaca.|
 N:kartu pos|엽서|저는 엽서를 써요.|Saya menulis kartu pos.|
-O:lagi|다시|다시 말해 주세요.|Tolong ulangi sekali lagi.|
+O:lagi|다시|다시 말해 주세요.|Tolong ulangi sekali lagi.|Untuk «baru»: 새.
 O:biasanya|보통|저는 보통 여섯 시에 일어나요.|Biasanya saya bangun pukul enam.|보통 = biasanya; juga berarti biasa
 O:nanti|나중에|나중에 올게요.|Saya datang nanti.|
 O:setiap hari|매일|저는 매일 공부해요.|Saya belajar setiap hari.|
@@ -18,7 +18,7 @@ N:majalah|잡지|어머니가 잡지를 읽어요.|Ibu membaca majalah.|
 N:huruf|글자|이 단어는 다섯 글자예요.|Kata ini punya lima huruf.|
 N:teks|글|이 글을 읽으세요.|Bacalah teks ini.|글 = tulisan/teks; 글자 = huruf
 N:papan tulis|칠판|선생님이 칠판에 써요.|Guru menulis di papan tulis.|
-N:teater|극장|우리는 극장에 가요.|Kami pergi ke teater.|
+N:teater|극장|우리는 극장에 가요.|Kami pergi ke teater.|Untuk «drama»: 드라마.
 N:kebun binatang|동물원|아이들이 동물원에 있어요.|Anak-anak ada di kebun binatang.|
 O:lusa|모레|모레는 일요일이에요.|Lusa hari Minggu.|
 N:bangunan|건물|이 건물은 아주 높아요.|Bangunan ini sangat tinggi.|
@@ -61,7 +61,7 @@ N:kakak perempuan|언니|언니는 선생님이에요.|Kakak perempuan saya guru
 N:kakak perempuan|누나|누나는 선생님이에요.|Kakak perempuan saya guru.|dipakai laki-laki; perempuan memakai 언니
 N:adik laki-laki|남동생|남동생은 열 살이에요.|Adik laki-laki saya sepuluh tahun.|
 N:adik perempuan|여동생|저는 여동생이 있어요.|Saya punya adik perempuan.|
-N:ranjang|침대|고양이가 침대에서 자요.|Kucing tidur di ranjang.|
+N:ranjang|침대|고양이가 침대에서 자요.|Kucing tidur di ranjang.|Untuk «tempat tidur dalam kereta»: 침대칸.
 A:lama|오래되다|그 집은 오래됐어요.|Rumah itu sudah lama.|
 N:minggu lalu|지난주|지난주에 비가 왔어요.|Minggu lalu hujan.|
 O:malam ini|오늘 밤|오늘 밤에 집에 있어요.|Malam ini saya di rumah.|
