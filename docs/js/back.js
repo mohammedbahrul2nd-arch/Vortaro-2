@@ -32,6 +32,7 @@ function onBack(){
  var n=Date.now();msg('Gunakan tombol Beranda untuk keluar dari Vortaro');lastRoot=n}
 /* sentinel riwayat: dipasang setelah sentuhan pertama (Chrome mengabaikan entri riwayat tanpa interaksi pengguna) */
 function arm(){if(armed)return;armed=true;try{history.pushState({vr:'top'},'')}catch(_){}}
+try{history.scrollRestoration='manual'}catch(_){}/* tombol kembali yang menutup jendela tidak boleh meloncatkan halaman */
 try{history.replaceState({vr:'base'},'')}catch(_){}
 ['pointerdown','touchstart','keydown','click'].forEach(function(t){addEventListener(t,arm,{capture:true,passive:true})});
 addEventListener('popstate',function(){if(!armed)return;try{history.pushState({vr:'top'},'')}catch(_){}onBack()});

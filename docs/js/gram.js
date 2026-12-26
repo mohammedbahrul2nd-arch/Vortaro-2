@@ -10,7 +10,7 @@ function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(
       trennbar, zu-Infinitiv, Nebensatz, …) memakai bentuk kata kerja dari kartu verbmu
    6. 5 contoh dari Pustaka saat kartu dibuka
    ============================================================================================= */
-const GM_VER='9.15.0',GM_AT='2026-12-26T17:13:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
+const GM_VER='9.22.0',GM_AT='2026-12-27T00:21:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
 const gmB={n:0};
 const gmNorm=s=>String(s||'').toLowerCase().normalize('NFC').replace(/[〜～~\s()（）「」『』\[\]【】\/／・…*+,，、.。:：;；!！?？"'’`\-–—]/g,'');
 const gmHan=ch=>/[\u3400-\u9fff]/.test(ch);
@@ -517,6 +517,35 @@ const gmTagSf=(tg,key)=>(tg||[]).filter(t=>t.t=='g'&&t.k==key&&t.s).map(t=>t.h||
 const gmTagKunci=(tg,key)=>(tg||[]).filter(t=>t.t=='g'&&t.k==key&&t.s).map(t=>{const s=String(t.s).split('//')[0];return(LEKAT.has(libOfKey(key))?s:s.replace(/#\d+/g,'')).trim()}).filter(Boolean);
 const gmTagId=(tg,key)=>(tg||[]).filter(t=>t&&t.t=='g'&&t.k==key&&t.id).map(t=>t.id);
 
+/* ---------- 9.17.0: KALIMAT PUSTAKA SESUAI LEVEL ----------
+   Yang aktif hanya N4 -> kalimat Pustaka di kartu memakai kosakata dan grammar N5–N4 saja. Beban kalimat = kata + pola grammar di atas level (h) dan kata di luar kamus (u).
+   Terbaca = h 0 dan u ≤ 1. Bila yang terbaca kurang dari 3, ditambah yang paling ringan (h 1) dengan peluang kecil. Kata yang sudah dihafal pengguna dianggap terbaca.
+   Kalimat bawaan grammar (GSB) tidak disaring; kalimat bawaan kosakata (GSK) ikut disaring. Penilai: vtAnn (teks.js), adCands/adGram (adapt.js). Mati: S.o.klv='off'. */
+const KLC=new Map();
+const klOn=()=>S.o.klv!='off'&&typeof vtAnn=='function'&&typeof adGram=='function';
+function klLevel(key){const L=libOfKey(key),n=adLvIdx(L,GK[key]?GK[key][2]:((K[base(key)]&&(K[base(key)][3][L]||[])[ent(key)])||[])[3]),ix=a=>(a||[]).filter(x=>x.startsWith(L+':')).map(x=>adLvIdx(L,x.slice(L.length+1))),a=ix(S.o.ff),b=ix(S.o.gff),p=GK[key]?(b.length?b:a):(a.length?a:b);
+ return p.length||n>=0?Math.max(n,...p):-1}
+/* rincian satu kalimat, dihitung sekali: kata [kunci kartu, level terendah], jumlah kata asing, pola grammar bertag */
+function klRinci(L,f,tg){const id=L+'|'+f;let r=KLC.get(id);if(r)return r;r={v:[],u:0,g:[],gm:{}};
+ try{let p=0;for(const s of vtAnn(L,f)){if(s.a<p)continue;p=s.b;if(!s.refs||!s.refs.length||s.gn>0)continue;const t=f.slice(s.a,s.b);if(L=='ja'&&/^[ぁ-ゟ]{1,2}$/.test(t))continue;
+   let lo=99;const ks=[];for(const q of s.refs){const i=adLvIdx(L,q.lv);ks.push(q.k);if(i>=0&&i<lo)lo=i}
+   if(L=='ja'){const h=adStemJa(f,s.a,t);if(h>=0&&h<lo)lo=h}
+   r.v.push([ks,lo==99?-1:lo])}
+  for(const c of adCands(L,[{f,i:''}])){if((AD_FW[L]||[]).includes(c.w.toLowerCase())||adIsName(L,c)||(L=='zh'&&[...c.w].length==1))continue;if(L!='zh'&&L!='ja'&&adStem(L,c.w))continue;r.u++}
+  for(const t of tg||[])if(t&&t.t=='g'&&GK[t.k]&&GK[t.k][1]==L)r.g.push([t.k,adLvIdx(L,GK[t.k][2])])}catch(e){r.u=0}
+ if(KLC.size>6000)KLC.clear();KLC.set(id,r);return r}
+/* 行きます: 行 + き terbaca sebagai nomina «行き» (N3) padahal bentuk 行く (N5) — pakai level kata kerjanya */
+function adStemJa(f,a,t){const m=/^(.*[一-鿿])([いきぎしちにびみり])$/.exec(t);if(!m||!/^(?:ます|まし|ませ|たい|たく|に|な|そう|やす|にく|ながら)/.test(f.slice(a+t.length)))return-1;const e=xcFind('ja',m[1]+'うくぐすつぬぶむる'['いきぎしちにびみり'.indexOf(m[2])]);return e?adLvIdx('ja',e.e[3]):-1}
+function klBeban(L,x,ti,key){const r=klRinci(L,x.f,x.tgs||(Array.isArray(x.tg)?x.tg:null)),hafal=k=>{const c=S.srs&&S.srs[k];return!!(c&&c.t==2)||!!(S.p&&S.p[k]==2)};let h=0;
+ for(const[ks,li]of r.v)if(li>ti&&!ks.some(k=>k==key||base(k)==base(key)||hafal(k)))h+=li-ti>1?2:1;
+ if(r.gm[ti]==null){let n=0;try{n=adGram(L,[x.f],ti).length}catch(e){}r.gm[ti]=n}
+ const gt=r.g.filter(([k,li])=>li>ti&&k!=key&&!hafal(k)).length;return{h:h+Math.max(r.gm[ti],gt),u:r.u}}
+/* baris -> baris terpilih, dengan x.kl = pengali peluang. Kosong = tidak ada kalimat yang layak untuk level ini */
+function klSaring(key,rows){if(!rows.length||!klOn())return rows;const L=libOfKey(key),ti=klLevel(key);if(ti<0||ti>=xcLevels(L).length-1)return rows;
+ const A=[],B=[];for(const x of rows){if(GK[key]&&(x.t=='b'||x.src=='b')){A.push(x);continue}const q=klBeban(L,x,ti,key);if(!q.h&&q.u<2)A.push({...x,kl:q.u?.6:1});else if(q.h<2&&q.u<2)B.push({...x,kl:.15,klb:1})}
+ return A.length>=3?A:A.concat(B.slice(0,Math.max(0,5-A.length)))}
+const klSig=key=>(S.o.klv||'')+'|'+(klOn()?klLevel(key):'');
+
 /* ---------- 6. Contoh dari Pustaka saat kartu dibuka ---------- */
 const GMEXC=new Map();
 const gmSig=()=>S.lib.length+'/'+S.sl.length+'/'+gmB.n+'/'+(S.lib[0]?S.lib[0].c:0)+'/'+(S.sl[0]?S.sl[0].c:0)+'/'+gmMin();
@@ -617,18 +646,18 @@ function gmCollect0(key,E){const L=libOfKey(key),isG=!!GK[key],m=gmMin(),out=[],
  for(const x of S.sl){if(x.L!=L||(no&&no.has(x.f)))continue;const it=slPs(x),d=libSentDoc(it,0,0),lv=test(d,x.i||'');if(lv>=m)out.push({lv,f:x.f,r:x.r||'',i:x.i||'',t:'s',tg:x.tg||null,L,ver:!isG&&lv==3,o:{t:'sl',id:x.id}})}
  for(const it of S.lib){if(it.L!=L)continue;it.ps.forEach((p,pi)=>p.f.forEach((f,si)=>{if(no&&no.has(f))return;const d=libSentDoc(it,pi,si),ii=p.a!==0&&p.i?p.i[si]||'':'',lv=test(d,ii);if(lv>=m)out.push({lv,f,r:p.a!==0&&p.r?p.r[si]||'':'',i:p.a!==0&&p.i?p.i[si]||'':'',t:libKind(it),tg:p.tg&&p.tg[si]||null,L,sp:p.sp&&p.sp[si]||'',ver:!isG&&lv==3,o:{t:'lib',id:it.id,pi,si}})}))}
  return out}
-function gmPick(c,N){const seen=new Set(),sc=x=>x.lv*100+(x.i?12:0)+(x.r||x.L=='de'||x.L=='nl'||x.L=='en'||x.L=='eo'?4:0)-Math.abs(String(x.f).replace(/\s+/g,'').length-(x.L=='ja'||x.L=='zh'?14:60))*.4;
+function gmPick(c,N){const seen=new Set(),sc=x=>(x.klb?-150:0)+x.lv*100+(x.i?12:0)+(x.r||x.L=='de'||x.L=='nl'||x.L=='en'||x.L=='eo'?4:0)-Math.abs(String(x.f).replace(/\s+/g,'').length-(x.L=='ja'||x.L=='zh'?14:60))*.4;
  return c.map(x=>({...x,s:sc(x)})).sort((a,b)=>b.s-a.s).filter(x=>{const k=String(x.f).replace(/\s+/g,'').toLowerCase();if(seen.has(k))return false;seen.add(k);return true}).slice(0,N)}
 const GMSRC={b:'',s:'🔤 Kalimat',r:'📖🎧 Teks',l:'📖🎧 Teks',d:'💬 Dialog'};
-function gmExamples(key,N){N=N||5;const sig=gmSig(),c=GMEXC.get(key);if(c&&c.sig==sig&&c.N==N)return c.v;
- let v={n:0,rows:[]};try{const all=gmCollect(key,true);v={n:all.length,nv:all.filter(x=>x.ver).length,rows:gmPick(all,N)}}catch(e){v={n:0,rows:[]}}
+function gmExamples(key,N){N=N||5;const sig=gmSig()+klSig(key),c=GMEXC.get(key);if(c&&c.sig==sig&&c.N==N)return c.v;
+ let v={n:0,rows:[]};try{const all=gmCollect(key,true);v={n:all.length,nv:all.filter(x=>x.ver).length,rows:gmPick(klSaring(key,all),N)}}catch(e){v={n:0,rows:[]}}
  GMEXC.set(key,{sig,N,v});return v}
 /* 5 contoh diambil acak dari 10 kalimat berskor tertinggi; acak ulang tiap berpindah kartu, stabil selama kartu yang sama dirender ulang */
 const gmRoll={key:'',sig:'',rows:[]};
-function gmRollRows(key,v){const sig=gmSig();if(gmRoll.key==key&&gmRoll.sig==sig)return gmRoll.rows;
+function gmRollRows(key,v){const sig=gmSig()+klSig(key);if(gmRoll.key==key&&gmRoll.sig==sig)return gmRoll.rows;
  const a=v.rows.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
  gmRoll.key=key;gmRoll.sig=sig;gmRoll.rows=a.slice(0,5);return gmRoll.rows}
-function gmExBlock(key){if(!key||(!S.lib.length&&!S.sl.length&&!GSB[key]&&!GSK[key]))return'';const gsa=GSB[key]||GSK[key],v0=gmExamples(key,gsa?Math.max(30,gsa.length):10);if(!v0.rows.length)return'';const bw=gsbFull(key)||gskFull(key),e2=gskFull(key)?gskE2(key):'',rw=(bw?v0.rows:gmRollRows(key,v0)).filter(x=>!e2||x.f!==e2),v={n:e2?rw.length:v0.n,nv:v0.nv|0,rows:rw};const L=libOfKey(key);
+function gmExBlock(key){if(!key||(!S.lib.length&&!S.sl.length&&!GSB[key]&&!GSK[key]))return'';const gsa=GSB[key]||GSK[key],v0=gmExamples(key,gsa?Math.max(30,gsa.length):10);if(!v0.rows.length)return v0.n?`<div class=gmx><small class=gsub>${v0.n} kalimat di Pustakamu masih di atas level yang aktif.</small> <button class=mini data-a=libfind data-k="${esc(key)}">Lihat di Pustaka</button></div>`:'';const bw=gsbFull(key)||gskFull(key),e2=gskFull(key)?gskE2(key):'',rw=(bw?v0.rows:gmRollRows(key,v0)).filter(x=>!e2||x.f!==e2),v={n:e2?rw.length:v0.n,nv:v0.nv|0,rows:rw};const L=libOfKey(key);
  return`<div class=gmx><div class=gsec style="margin-top:12px">${bw?'📘 Contoh kalimat':'📚 Contoh dari Pustakamu'} <small>(${v.rows.length}${v.n>v.rows.length?' dari '+v.n:''})</small>${GK[key]||bw?'':`<br><small class=gmcnt>${v.nv} terverifikasi (bertag AI / kata benda cocok persis) · ${v.n-v.nv} terdeteksi otomatis</small>`}</div>`+
   v.rows.map((x,xi)=>{const sf=GK[key]?gmTagSf(x.tg,key):[];const hl=(sf.length&&gmHLS(x.f,sf,L))||libHL(x.f,key,L,true);
    return`<div class=gmr>${x.o?`<button class=gmdel data-a=fcxdel data-k=\"${esc(key)}\" data-v=${xi} title=\"Hapus kalimat ini dari Pustaka\" aria-label=\"Hapus kalimat\">🗑</button><button class="gmdel gmunt" data-a=fcxuntag data-k=\"${esc(key)}\" data-v=${xi} title=\"Lepas tag kartu ini dari kalimat ini (kalimat tetap di Pustaka)\" aria-label=\"Lepas tag kartu dari kalimat\">✕</button>`:''}<div class=eo>${x.sp?`<b class=spk>${esc(x.sp)}</b> `:''}${hl}${spk(x.f,L)}</div>${x.r?`<div class="r rom">${esc(x.r)}</div>`:''}${x.i?`<div class=idn>${(GK[key]&&gmTagId(x.tg,key).length&&gmHLS(x.i,gmTagId(x.tg,key),'id'))||esc(x.i)}</div>`:''}<small class=gmsrc>${GMSRC[x.t]||''}${GK[key]?(x.t=='b'?'':x.lv==3?' · ✓ ditandai AI':x.lv==1?' · perkiraan':''):(x.ver?' · ✓ terverifikasi':'')}</small></div>`}).join('')+
@@ -721,7 +750,7 @@ function gzpCands(g){const key=g[0],L=g[1],q=S.o.gzq=='tag'?'tag':'auto',sig=gmS
    if(!p){if(!lex||q=='tag')continue;p=gzpParse(libHL(x.f,key,L))}
    if(!gzpOk(p,L,tagged))continue;
    const nk=p.t.replace(/\s+/g,'').toLowerCase();if(seen.has(nk))continue;seen.add(nk);
-   v.push({k:key,L,t:p.t,sp:p.sp,i:x.i||'',ids:tagged?gmTagId(x.tg,key):[],hs:tagged?gmTagSf(x.tg,key):[],r:x.r||'',f:x.f,src:x.t,o:x.o,lv:tagged?3:2,w:(tagged?3:1)*(x.i?2:1)})}}
+   v.push({k:key,L,t:p.t,sp:p.sp,i:x.i||'',tg:x.tg||null,ids:tagged?gmTagId(x.tg,key):[],hs:tagged?gmTagSf(x.tg,key):[],r:x.r||'',f:x.f,src:x.t,o:x.o,lv:tagged?3:2,w:(tagged?3:1)*(x.i?2:1)})}}
  catch(e){v=[]}
  GZP.c.set(key,v);return v}
 /* dipanggil sekali tiap kartu grammar muncul (lihat fcView) */
@@ -729,11 +758,11 @@ function gzpRoll(k){const g=GK[k],fm=S.o.fct||'rumpang',bi=fm=='biasa'||(fm=='ca
  if(!g){try{GZP.cur.v=gzvPick(k)}catch(e){GZP.cur.v=null}return}
  if(typeof gzOn!='function'||!gzOn(g)||(S.o.gz||'cloze')!='cloze')return;
  const m=S.o.gzp||'pl';if(m=='off')return;
- let c;try{c=gzpCands(g)}catch(e){return}if(!c.length)return;
+ let c;try{c=gzpCands(g);if(!gsbFull(k))c=klSaring(k,c)}catch(e){return}if(!c.length)return;
  if(m=='mix'&&Math.random()<.5)return;
  if(gsbFull(k)){const p=gsrPick(k,c);GZP.last[k]=p.f;GZP.cur.row=p;return}
- const last=GZP.last[k],pool=c.length>1?c.filter(x=>x.f!==last):c;let tw=0;pool.forEach(x=>tw+=x.w);
- let r=Math.random()*tw,pick=pool[0];for(const x of pool){r-=x.w;if(r<=0){pick=x;break}}
+ const last=GZP.last[k],pool=c.length>1?c.filter(x=>x.f!==last):c;let tw=0;pool.forEach(x=>tw+=x.w*(x.kl||1));
+ let r=Math.random()*tw,pick=pool[0];for(const x of pool){r-=x.w*(x.kl||1);if(r<=0){pick=x;break}}
  GZP.last[k]=pick.f;GZP.cur.row=pick}
 /* v7.108.0: ROTASI kalimat bawaan kartu grammar. Tiap kemunculan mengambil satu kalimat yang BELUM pernah ditampilkan pada putaran ini (acak),
    lalu menandainya (S.o.gsr[kunci] = daftar kalimat sudah tampil). Setelah semua kalimat tampil, penanda direset dan putaran baru dimulai
@@ -795,18 +824,18 @@ function gzvCands(k){const sig=gmSig();if(GZV.sig!=sig){GZV.sig=sig;GZV.c.clear(
    if(!gzpOk(p,L,false))continue;
    const nk=p.t.replace(/\s+/g,'').toLowerCase();if(seen.has(nk))continue;seen.add(nk);
    const tg=!!x.ver,ix=x.i?gzvIdSpan(x.i,gl,true):null;if(!ix&&x.t!='b')continue;/* 7.30: soal rumpang hanya dari kalimat yang terjemahan Indonesianya cocok dengan arti kartu (anti false-positive) */
-   v.push({k,L,t:p.t,sp:p.sp,i:x.i||'',ix,r:x.r||'',f:x.f,src:x.t,o:x.o,lv:tg?3:2,ver:tg,tg,art:p.sp.some(([a,b])=>/\s/.test(p.t.slice(a,b))&&pos=='N'),w:(x.i?2:1)*(ix?2:1)*(tg?3:1)})}}
+   v.push({k,L,t:p.t,sp:p.sp,i:x.i||'',tgs:x.tg||null,ix,r:x.r||'',f:x.f,src:x.t,o:x.o,lv:tg?3:2,ver:tg,tg,art:p.sp.some(([a,b])=>/\s/.test(p.t.slice(a,b))&&pos=='N'),w:(x.i?2:1)*(ix?2:1)*(tg?3:1)})}}
  catch(e){v=[]}
  GZV.c.set(k,v);return v}
 /* arah soal (S.o.gzd): 'mix' = acak tiap kartu muncul · 'f' = kosongkan kata asing (kalimat Indonesia ditandai) · 'i' = kosongkan kata Indonesia (kalimat asing ditandai) */
 function gzvPick(k){if((S.o.gz||'cloze')=='old'||(S.o.gzv||'on')=='off')return null;
  if(!S.lib.length&&!S.sl.length&&!GSK[k])return null;
- const c=gzvCands(k);if(!c.length)return null;
+ const c=klSaring(k,gzvCands(k));if(!c.length)return null;
  if(gskFull(k)){const p=gsrPick(k,c);GZV.last[k]=p.f;return{...p,d:'f'}}/* 7.109: kalimat bawaan kosakata (tanpa terjemahan) -> rotasi acak tanpa ulang, arah kata asing */
  const dm=S.o.gzd||'mix',last=GZV.last[k];let pool=c.length>1?c.filter(x=>x.f!==last):c;
  if(dm=='i'){const q=pool.filter(x=>x.ix);if(q.length)pool=q}
- let tw=0;pool.forEach(x=>tw+=x.w);
- let r=Math.random()*tw,pick=pool[0];for(const x of pool){r-=x.w;if(r<=0){pick=x;break}}
+ let tw=0;pool.forEach(x=>tw+=x.w*(x.kl||1));
+ let r=Math.random()*tw,pick=pool[0];for(const x of pool){r-=x.w*(x.kl||1);if(r<=0){pick=x;break}}
  GZV.last[k]=pick.f;
  const d=pick.ix&&(dm=='i'||(dm=='mix'&&Math.random()<.5))?'i':'f';
  return{...pick,d}}

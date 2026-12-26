@@ -1,0 +1,121 @@
+// Jepang N2 (9.16.0). Format: kepala tools/split_umum.py
+@ ja|N2|68
+= ものだ（memang, sifat umum）|Memang … (kebenaran umum)|V-kamus / Sifat + ものだ|memang|||Menyatakan sifat umum atau kebenaran yang diakui semua orang. ;; Subjeknya umum: 人は, 子供は, 時間は. ;; Bedakan dari ものだ（dulu sering）, yang memakai bentuk た.
+< 3 5 8 9 11 12 13 15
+人の[心]は[変わる]{ものだ}。|[Hati] manusia {memang} [berubah].
+慣れない仕事は[疲れる]{ものだ}。|Pekerjaan yang belum terbiasa {memang} [melelahkan].
+赤ちゃんはよく[泣く]{ものだ}。|Bayi {memang} sering [menangis].
+外国語は、すぐには[話せない]{ものだ}。|Bahasa asing {memang} [tidak bisa dikuasai] dalam sekejap.
+誰でも、最初は[緊張する]{ものだ}。|Siapa pun {memang} [gugup] pada awalnya.
+お金は、使えばすぐ[なくなる]{ものだ}。|Uang {memang} cepat [habis] kalau dipakai.
+年を取ると、朝早く目が[覚める]{ものだ}。|Kalau sudah tua, orang {memang} [terbangun] pagi-pagi.
+= ものだ（dulu sering）|Dulu sering … (kenangan)|V-た + ものだ|dulu sering|||Mengenang kebiasaan masa lalu dengan rasa rindu. ;; Selalu memakai bentuk た, sering dengan よく atau 昔は. ;; Tidak dipakai untuk kejadian yang hanya sekali.
+< 1 2 7 10 14
+子供のころ、この川で[泳いだ]{ものだ}。|Waktu kecil {dulu} saya sering [berenang] di sungai ini.
+昔は、兄とよく[けんかした]{ものだ}。|{Dulu} saya sering [bertengkar] dengan kakak.
+学生時代、この店によく[通った]{ものだ}。|Waktu mahasiswa {dulu} saya sering [datang] ke toko ini.
+若いころは、一晩中[踊った]{ものだ}。|Waktu muda {dulu} saya sering [menari] semalaman.
+祖母は、よく昔話をして[くれた]{ものだ}。|Nenek {dulu} sering [menceritakan] dongeng kepada kami.
+夏休みには、毎日虫を[捕まえた]{ものだ}。|Saat libur musim panas {dulu} saya [menangkap] serangga setiap hari.
+以前は、友人に長い手紙を[書いた]{ものだ}。|{Dulu} saya sering [menulis] surat panjang kepada teman.
+父と二人で、よく釣りに[行った]{ものだ}。|{Dulu} saya sering [pergi] memancing berdua dengan ayah.
+あのころは、駅まで一時間も[歩いた]{ものだ}。|{Dulu} pada masa itu saya biasa [berjalan] satu jam ke stasiun.
+子供のころは、よく母に[叱られた]{ものだ}。|Waktu kecil {dulu} saya sering [dimarahi] ibu.
+= ものだ（seharusnya）|Seharusnya … (norma sosial)|V-kamus / V-ない + ものだ|seharusnya|||Menasihati berdasarkan norma umum, bukan pendapat pribadi. ;; Larangan: ～ものではない atau ～ないものだ. ;; Lebih kuat dan lebih umum daripada ほうがいい.
+< 4 6
+人に会ったら、[挨拶する]{ものだ}。|Kalau bertemu orang, {seharusnya} kita [memberi salam].
+借りたお金は、早く[返す]{ものだ}。|Uang pinjaman {seharusnya} segera [dikembalikan].
+食事の前には、手を[洗う]{ものだ}。|Sebelum makan {seharusnya} kita [mencuci] tangan.
+電車の中では、静かに[する]{ものだ}。|Di dalam kereta {seharusnya} kita [bersikap] tenang.
+困っている人がいたら、[助ける]{ものだ}。|Kalau ada orang kesulitan, {seharusnya} kita [menolong].
+お年寄りには、席を[譲る]{ものだ}。|Kepada orang tua {seharusnya} kita [memberikan] tempat duduk.
+プレゼントをもらったら、お礼を[言う]{ものだ}。|Kalau menerima hadiah, {seharusnya} kita [mengucapkan] terima kasih.
+人の話は、最後まで[聞く]{ものだ}。|Pembicaraan orang {seharusnya} [didengarkan] sampai selesai.
+病気のときは、ゆっくり[休む]{ものだ}。|Saat sakit {seharusnya} kita [beristirahat] dengan tenang.
+使ったものは、元の場所に[戻す]{ものだ}。|Barang yang sudah dipakai {seharusnya} [dikembalikan] ke tempatnya.
+学生は、まず勉強を[する]{ものだ}。|Pelajar {seharusnya} [belajar] terlebih dahulu.
+夜遅くに、大声で[話さない]{ものだ}。|Larut malam {seharusnya} kita [tidak berbicara] keras-keras.
+悪いことをしたら、すぐに[謝る]{ものだ}。|Kalau berbuat salah, {seharusnya} kita segera [meminta maaf].
+@ ja|N2|180
+= つつ（meski）|Meski … (bertentangan dengan perasaan sendiri)|V-ます + つつ(も)|meski|||Hampir selalu dengan kata kerja pikiran: 知る, 思う, 分かる. ;; Sering ditambah も: 知りつつも. ;; Bedakan dari つつ（sambil）.
+< 1 2 5 8 9 11 12
+早く寝ようと[思い]{つつ}、夜更かしをした。|{Meski} [berniat] tidur cepat, aku begadang.
+無理だと[知り]{つつ}、彼に頼んでみた。|{Meski} [tahu] itu mustahil, aku mencoba meminta kepadanya.
+危険だと[分かり]{つつ}、彼は山に登った。|{Meski} [tahu] itu berbahaya, dia mendaki gunung.
+返事を書こうと[思い]{つつ}、一か月も過ぎた。|{Meski} [berniat] menulis balasan, sebulan sudah berlalu.
+高いと[思い]{つつ}、ついかばんを買ってしまった。|{Meski} [merasa] mahal, akhirnya tas itu kubeli juga.
+うそだと[知り]{つつ}、彼女は黙っていた。|{Meski} [tahu] itu bohong, dia diam saja.
+やせたいと[言い]{つつ}、姉はケーキを食べている。|{Meski} [berkata] ingin kurus, kakakku makan kue.
+毎日運動しようと[思い]{つつ}、なかなかできない。|{Meski} [berniat] berolahraga setiap hari, sulit sekali terlaksana.
+= つつ（sambil）|Sambil … (formal, sama dengan ながら)|V-ます + つつ|sambil|||Dua tindakan dilakukan bersamaan oleh orang yang sama. ;; Ragam tulis; dalam percakapan dipakai ながら.
+< 3 4 7 10 13
+窓の外を[眺め]{つつ}、母の帰りを待った。|Aku menunggu ibu pulang {sambil} [memandang] ke luar jendela.
+地図を[見]{つつ}、知らない町を歩いた。|Aku berjalan di kota asing {sambil} [melihat] peta.
+酒を[飲み]{つつ}、昔の話をした。|Kami membicarakan masa lalu {sambil} [minum] sake.
+辞書を[引き]{つつ}、英語の新聞を読んだ。|Aku membaca koran bahasa Inggris {sambil} [membuka] kamus.
+資料を[確認し]{つつ}、会議を進めた。|Kami melanjutkan rapat {sambil} [memeriksa] dokumen.
+彼は[働き]{つつ}、夜は大学に通っている。|{Sambil} [bekerja], dia kuliah pada malam hari.
+みんなで[相談し]{つつ}、計画を立てた。|Kami menyusun rencana {sambil} [berunding] bersama.
+子供の様子を[見守り]{つつ}、家事をした。|Aku mengerjakan pekerjaan rumah {sambil} [mengawasi] anak.
+波の音を[聞き]{つつ}、海辺で朝食をとった。|Kami sarapan di tepi laut {sambil} [mendengarkan] suara ombak.
+景色を[楽しみ]{つつ}、列車の旅を続けた。|Kami melanjutkan perjalanan kereta {sambil} [menikmati] pemandangan.
+@ ja|N2|62
+= まい（tidak akan, tekad）|Tidak akan … (tekad pembicara)|V-kamus + まい|tidak akan|||Tekad kuat untuk tidak melakukan sesuatu; sering dengan 二度と atau 決して. ;; Subjeknya pembicara sendiri; untuk orang lain memakai ～まいと思っている / 決める. ;; Kata kerja golongan 2 boleh 食べるまい atau 食べまい.
+< 1 2 5 6 8 10 12 13 15
+彼とは、もう二度と[会う]{まい}と決めた。|Aku memutuskan {tidak akan} [bertemu] dengannya lagi.
+こんな高い店には、二度と[来る]{まい}。|Aku {tidak akan} [datang] lagi ke toko semahal ini.
+人前では決して[泣く]{まい}と思った。|Aku bertekad {tidak akan} [menangis] di depan orang.
+この秘密は、誰にも[話す]{まい}。|Rahasia ini {tidak akan} [kuceritakan] kepada siapa pun.
+もう無駄遣いは[する]{まい}と心に誓った。|Aku bersumpah dalam hati {tidak akan} [melakukan] pemborosan lagi.
+親に心配を[かける]{まい}と、平気な顔をした。|Bertekad {tidak akan} [membuat] orang tua khawatir, aku berpura-pura tenang.
+= まい（mungkin tidak, dugaan）|Mungkin tidak … (dugaan)|V-kamus + まい|mungkin tidak|||Artinya sama dengan ～ないだろう; ragam tulis. ;; Subjeknya orang lain atau keadaan, bukan pembicara. ;; Sering muncul: ～ではあるまい, ～ことはあるまい.
+< 3 4 7 9 11 14
+この問題は、子供には[解け]{まい}。|Soal ini {mungkin tidak} [bisa dipecahkan] anak-anak.
+彼が犯人では[ある]{まい}。|Dia {mungkin} [bukan] pelakunya.
+こんな時間に、店は[開いてい]{まい}。|Jam segini tokonya {mungkin tidak} [buka].
+あの様子では、明日も[来る]{まい}。|Melihat keadaannya, besok pun dia {mungkin tidak} [datang].
+この寒さでは、花はまだ[咲く]{まい}。|Dengan udara sedingin ini, bunga {mungkin} [belum mekar].
+これ以上、値段が[下がる]ことはある{まい}。|Harganya {mungkin tidak} akan [turun] lebih dari ini.
+父は、この知らせをまだ[知る]{まい}。|Ayah {mungkin} [belum tahu] kabar ini.
+彼の言葉に[嘘]はある{まい}。|Dalam perkataannya {mungkin tidak} ada [kebohongan].
+この古い橋は、長くは[もつ]{まい}。|Jembatan tua ini {mungkin tidak} akan [bertahan] lama.
+@ ja|N2|101
+= にせよ・にしろ（meskipun）|Meskipun … (tanpa kata tanya)|Bentuk biasa / N + にせよ・にしろ|meskipun|||Mengakui satu keadaan, lalu menegaskan hal yang tetap berlaku. ;; にせよ lebih formal daripada にしろ. ;; Bila ada kata tanya (何, どんな, いくら), lihat kartu lain.
+< 1 5 6 8 10 12 14 15
+[短い時間]{にせよ}、毎日練習することが大切だ。|{Meskipun} [sebentar], berlatih setiap hari itu penting.
+[知らなかった]{にせよ}、君にも責任がある。|{Meskipun} [tidak tahu], kamu juga bertanggung jawab.
+[安い物]{にしろ}、大事に使ってほしい。|{Meskipun} [barang murah], aku ingin kamu memakainya baik-baik.
+[休む]{にせよ}、会社に電話をするべきだ。|{Meskipun} [tidak masuk], kita harus menelepon kantor.
+[噂]{にしろ}、一度確かめたほうがいい。|{Meskipun} [hanya kabar burung], sebaiknya dipastikan dulu.
+[悪気がなかった]{にせよ}、彼女を傷つけたのは事実だ。|{Meskipun} [tidak berniat jahat], faktanya kamu telah melukainya.
+[一人暮らし]{にしろ}、栄養には気をつけよう。|{Meskipun} [tinggal sendiri], mari perhatikan gizi.
+= kata tanya + にせよ・にしろ（apa pun）|Apa pun … / se- … apa pun|いくら・どんな・誰・何 + … + にせよ・にしろ|apa pun, siapa pun|||Selalu ada kata tanya di depan: いくら, どんなに, 誰, どこ, 何. ;; Maknanya: hasilnya tetap sama, apa pun keadaannya.
+< 2 3 4 7 9 11 13
+[何を食べる]{にせよ}、量に気をつけなさい。|{Apa pun} yang [dimakan], perhatikan porsinya.
+[誰が来る]{にしろ}、準備はしておこう。|{Siapa pun} yang [datang], mari kita bersiap.
+[どこに住む]{にせよ}、駅に近いほうが便利だ。|Di {mana pun} [tinggal], lebih praktis kalau dekat stasiun.
+[どちらを選ぶ]{にしろ}、後悔しないようにしたい。|{Mana pun} yang [dipilih], aku tidak ingin menyesal.
+[どんなに忙しい]{にせよ}、食事は抜かないほうがいい。|Se[sibuk] {apa pun}, sebaiknya jangan melewatkan makan.
+[いつ出発する]{にせよ}、前の日に連絡してください。|{Kapan pun} [berangkat], tolong beri kabar sehari sebelumnya.
+[何が起こる]{にしろ}、私は君の味方だ。|{Apa pun} yang [terjadi], aku ada di pihakmu.
+[どのような結論]{にせよ}、全員で話し合う必要がある。|{Apa pun} [kesimpulannya], semua orang perlu berdiskusi.
+@ ja|N2|36
+= いよいよ（akhirnya tiba）|Akhirnya (saat yang ditunggu tiba)|いよいよ + kalimat|akhirnya|||Menandai saat penting yang ditunggu akhirnya datang; ada rasa tegang atau gembira. ;; Berbeda dari やっと: いよいよ menatap hal yang baru akan dimulai.
+< 1 2 3 4 5 6 7 8 9 10 12 13 14 15
+{いよいよ}明日、[結婚式]だ。|{Akhirnya} besok [pernikahannya].
+= いよいよ（semakin）|Semakin (tingkat bertambah)|いよいよ + perubahan|semakin|||Tingkat suatu keadaan bertambah kuat; sama dengan ますます, tetapi lebih formal. ;; Diikuti kata sifat atau kata kerja perubahan: ～くなる, 増す, 強まる.
+< 11
+夜になって、風が{いよいよ}[強く]なった。|Malam harinya angin {semakin} [kencang].
+話が{いよいよ}[複雑に]なってきた。|Ceritanya {semakin} [rumit].
+彼の疑いは{いよいよ}[深まった]。|Kecurigaannya {semakin} [dalam].
+山道は{いよいよ}[険しく]なった。|Jalan gunung itu {semakin} [terjal].
+雪が{いよいよ}[激しく]降り出した。|Salju turun {semakin} [lebat].
+二人の関係は{いよいよ}[悪化]した。|Hubungan mereka berdua {semakin} [memburuk].
+冬が近づき、日が{いよいよ}[短く]なった。|Musim dingin mendekat, dan hari {semakin} [pendek].
+会社の経営は{いよいよ}[苦しく]なっている。|Keuangan perusahaan {semakin} [sulit].
+試験が近づき、{いよいよ}[不安]になってきた。|Ujian mendekat, dan aku {semakin} [cemas].
+彼女の歌は{いよいよ}[上手に]なった。|Nyanyiannya {semakin} [bagus].
+森の奥は{いよいよ}[暗く]なっていった。|Bagian dalam hutan {semakin} [gelap].
+町の人口は{いよいよ}[減って]いる。|Penduduk kota itu {semakin} [berkurang].
+両国の対立は{いよいよ}[深刻]になった。|Pertentangan kedua negara itu {semakin} [serius].
+説明を聞いて、{いよいよ}[分からなく]なった。|Setelah mendengar penjelasannya, aku {semakin} [tidak mengerti].

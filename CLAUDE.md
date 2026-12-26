@@ -15,7 +15,7 @@ Aplikasi kartu hafalan untuk orang Indonesia. Kode di `docs/`, sumber isi di `to
 Lalu kirim ZIP dan HTML, dan perbarui Progres prompt.
 
 ## Keputusan pemilik (jangan ditanyakan lagi)
-- **Bahasa lama** (en nl de eo ja zh) dibuat dengan hati-hati: datanya (kosakata, kartu, kalimat, sorotan) TIDAK diubah tanpa izin. Perbaikan tampilan aplikasi boleh berlaku untuk semua bahasa.
+- **Bahasa lama** (en nl de eo ja zh) dibuat dengan hati-hati: datanya (kosakata, kartu, kalimat, sorotan) TIDAK diubah tanpa izin. Pengecualian yang sudah diizinkan: memecah kartu grammar (satu kartu = satu pola, `prompt/pecah-makna-grammar.md`). Perbaikan tampilan aplikasi boleh berlaku untuk semua bahasa.
 - **Bahasa baru** (fr es ko ru tr tl pt ar) buatan AI: boleh diperiksa dan dibetulkan. Spanyol = Meksiko, Portugis = Brasil, Arab = MSA.
 - Level mengikuti ujian aslinya (sumber dan cara membukanya: `prompt/kosakata-level.md` §4); yang tidak cocok dibetulkan DAN kata resmi yang belum ada sekalian ditambahkan. Kerjakan **level terendah sampai lengkap di semua bahasa baru dulu**, baru naik level (kosakata A1 dan A2 sudah; grammar A1 dan A2 sudah; berikutnya B1 / TOPIK 3).
 - Grammar bahasa baru SELALU: 15 kalimat per kartu dan sorotan **dua warna** di kalimat asing DAN artinya, juga di 3 contoh pada kartu.
@@ -28,6 +28,8 @@ Lalu kirim ZIP dan HTML, dan perbarui Progres prompt.
 - ID kartu dan urutan kartu tidak boleh berubah (jadwal hafalan pengguna menempel di sana). Kartu baru hanya di akhir level.
 
 - HTML tunggal harus benar-benar sama dengan ZIP (`tools/cek_html.py`, otomatis di rakit).
+- Lencana: sebagian benar-benar tersembunyi sampai didapat (`UMPET`), urutan tampil dari yang paling penting untuk hafalan (`URUT`), keduanya di `docs/js/lencana.js`. Lencana baru yang kebetulan atau hanya menghitung banyaknya jawaban masuk `UMPET`.
+- Lencana hari bahasa (mis. Hari Bahasa Rusia) hanya didapat dengan menjawab kartu bahasa itu di harinya; lencana yang sudah didapat tidak dicabut (`HB` di `docs/js/lencana.js`).
 - Pengguna baru memilih BEBERAPA bahasa, lalu level untuk masing-masing bahasa.
 - Logo V + bintang hijau tidak diganti; animasi pembuka mewakili semua bahasa.
 - Update hanya diterima bila tidak menimbulkan error dan progres lama tidak hilang.

@@ -158,22 +158,22 @@
 我 爸爸 的 电话 在 桌子 上。 | Telepon ayahku ada di atas meja. | 的 | -
 我 家 的 小猫 在 桌子 下面。 | Kucing kecil di rumahku ada di bawah meja. | 的 | -
 这 是 我 在 北京{Běijīng} 的 家。 | Ini adalah rumahku di Beijing. | 的 | rumahku
-#10 Kata Tunjuk 这 (Ini) dan 那 (Itu)
-这 是 书。 | Ini adalah buku. | 这 | Ini
-这 是 我 家。 | Ini adalah rumahku. | 这 | Ini
-这 是 我 的 杯子。 | Ini adalah gelasku. | 这 | Ini
-这 不 是 我 的 书。 | Ini bukan bukuku. | 这 | Ini
-这 个 杯子 很 漂亮。 | Gelas ini sangat cantik. | 这 | ini
-这 是 我 的 汉语 书。 | Ini adalah buku bahasa Mandarinku. | 这 | Ini
-这 是 我 朋友 的 电话。 | Ini adalah telepon temanku. | 这 | Ini
-这 是 我 妈妈 做 的 菜。 | Ini adalah masakan buatan ibuku. | 这 | Ini
-那 是 电脑。 | Itu adalah komputer. | 那 | Itu
-那 是 他 的 书。 | Itu adalah bukunya. | 那 | Itu
-那 不 是 我 的 杯子。 | Itu bukan gelasku. | 那 | Itu
-那 是 我们 的 学校。 | Itu adalah sekolah kami. | 那 | Itu
-那 个 人 是 我 的 老师。 | Orang itu adalah guruku. | 那 | itu
-那 是 你 的 衣服 吗？ | Apakah itu bajumu? | 那 | itu
-那 是 我 哥哥 的 小 狗。 | Itu adalah anjing kecil kakakku. | 那 | Itu
+#10 这是（ini adalah）  [2warna]
+这 是 书。 | Ini adalah buku. | 这 | Ini |  | 这
+这 是 我 家。 | Ini adalah rumahku. | 这 | Ini |  | 这
+这 是 什么 菜？ | Ini masakan apa? | 这 | Ini // masakan apa |  | 这 // 什么菜
+这 是 我 的 杯子。 | Ini adalah gelasku. | 这 | Ini |  | 这
+这 是 我 的 手机。 | Ini ponselku. | 这 | Ini // ponselku |  | 这 // 我的手机
+这 是 谁 的 椅子？ | Ini kursi siapa? | 这 | Ini // kursi siapa |  | 这 // 谁的椅子
+这 不 是 我 的 书。 | Ini bukan bukuku. | 这 | Ini |  | 这
+这 是 我们 的 老师。 | Ini guru kami. | 这 | Ini // guru kami |  | 这 // 我们的老师
+这 是 水，不 是 茶。 | Ini air, bukan teh. | 这 | Ini // air |  | 这 // 水
+这 是 我 的 汉语 书。 | Ini adalah buku bahasa Mandarinku. | 这 | Ini |  | 这
+这 是 你 的 手机 吗？ | Apakah ini ponselmu? | 这 | ini // ponselmu |  | 这 // 你的手机
+这 是 我 朋友 的 电话。 | Ini adalah telepon temanku. | 这 | Ini |  | 这
+这 是 医院，不 是 学校。 | Ini rumah sakit, bukan sekolah. | 这 | Ini // rumah sakit |  | 这 // 医院
+这 是 我 妈妈 做 的 菜。 | Ini adalah masakan buatan ibuku. | 这 | Ini |  | 这
+这 是 我 昨天 买 的 衣服。 | Ini baju yang kubeli kemarin. | 这 | Ini // baju yang kubeli kemarin |  | 这 // 我昨天买的衣服
 #11 Kata Negasi 不
 我 不 去。 | Aku tidak pergi. | 不 | tidak
 我 不 是 学生。 | Aku bukan murid. | 不 | bukan
@@ -318,22 +318,22 @@
 你 的 朋友 在 北京{Běijīng} 做 什么 工作？ | Temanmu di Beijing bekerja sebagai apa? | 做 | bekerja
 我 是 老师，你 做 什么 工作？ | Aku seorang guru, kamu bekerja sebagai apa? | 做 | bekerja
 你 姐姐 做 什么 工作？ | Kakak perempuanmu bekerja sebagai apa? | 做 | bekerja
-#20 Kalimat Possesif / Keberadaan dengan 有
-我 有 书。 | Aku punya buku. | 有 | punya
-我 有 一 个 哥哥。 | Aku punya seorang kakak laki-laki. | 有 | punya
-他 有 两 个 妹妹。 | Dia punya dua adik perempuan. | 有 | punya
-我 家 有 三 口 人。 | Keluargaku ada tiga orang. | 有 | ada
-我 家 有 一 个 小 狗。 | Di rumahku ada seekor anjing kecil. | 有 | ada
-桌子 上 有 一 个 杯子。 | Di atas meja ada sebuah gelas. | 有 | ada
-他 有 很 多 书。 | Dia punya banyak buku. | 有 | punya
-你 有 电话 吗？ | Apakah kamu punya telepon? | 有 | punya
-我 有 一 个 好 朋友。 | Aku punya seorang teman baik. | 有 | punya
-我 有 一 个 汉语 老师。 | Aku punya seorang guru bahasa Mandarin. | 有 | punya
-这 个 学校 有 很 多 学生。 | Sekolah ini punya banyak murid. | 有 | punya
-我们 学校 里 有 一 个 商店。 | Di dalam sekolah kami ada sebuah toko. | 有 | ada
-我 爸爸 有 一 个 朋友 在 北京{Běijīng}。 | Ayahku punya seorang teman di Beijing. | 有 | punya
-我 有 很 多 朋友 在 北京{Běijīng}。 | Aku punya banyak teman di Beijing. | 有 | punya
-我 有 两 个 汉语 老师。 | Aku punya dua guru bahasa Mandarin. | 有 | punya
+#20 有（memiliki）  [2warna]
+我 有 书。 | Aku punya buku. | 有 | punya |  | 有
+你 有 电话 吗？ | Apakah kamu punya telepon? | 有 | punya |  | 有
+你 有 手机 吗？ | Apakah kamu punya ponsel? | 有 | punya // ponsel |  | 有 // 手机
+他 有 很 多 书。 | Dia punya banyak buku. | 有 | punya |  | 有
+你 有 几 本 书？ | Kamu punya berapa buku? | 有 | punya // berapa buku |  | 有 // 几本书
+我 有 一 个 哥哥。 | Aku punya seorang kakak laki-laki. | 有 | punya |  | 有
+他 有 两 个 妹妹。 | Dia punya dua adik perempuan. | 有 | punya |  | 有
+她 有 一 个 儿子。 | Dia punya seorang putra. | 有 | punya // seorang putra |  | 有 // 一个儿子
+老师 有 很 多 学生。 | Guru punya banyak murid. | 有 | punya // banyak murid |  | 有 // 很多学生
+我 有 一 个 好 朋友。 | Aku punya seorang teman baik. | 有 | punya |  | 有
+我 有 一 个 汉语 老师。 | Aku punya seorang guru bahasa Mandarin. | 有 | punya |  | 有
+我 有 两 个 汉语 老师。 | Aku punya dua guru bahasa Mandarin. | 有 | punya |  | 有
+我 妈妈 有 一 个 妹妹。 | Ibuku punya seorang adik perempuan. | 有 | punya // seorang adik perempuan |  | 有 // 一个妹妹
+我 有 很 多 朋友 在 北京{Běijīng}。 | Aku punya banyak teman di Beijing. | 有 | punya |  | 有
+我 爸爸 有 一 个 朋友 在 北京{Běijīng}。 | Ayahku punya seorang teman di Beijing. | 有 | punya |  | 有
 #21 Negasi Kata Kerja 有 menggunakan 没
 我 没有 书。 | Aku tidak punya buku. | 没有 | tidak punya
 我 没有 哥哥。 | Aku tidak punya kakak laki-laki. | 没有 | tidak punya
@@ -382,22 +382,22 @@
 我 八 月 十五 号 在 家 看 电影。 | Aku menonton film di rumah tanggal lima belas Agustus. | 八月十五号 | lima belas Agustus
 今天 是 三 月 十二 号，天气 很 好。 | Hari ini tanggal dua belas Maret, cuacanya sangat bagus. | 三月十二号 | dua belas Maret
 明天 是 十二 月 二十 号。 | Besok tanggal dua puluh Desember. | 十二月二十号 | dua puluh Desember
-#24 Pertanyaan tentang Tanggal dan Hari
-今天 几 月 几 号？ | Hari ini tanggal berapa? | 几月几号 | tanggal berapa
-明天 几 月 几 号？ | Besok tanggal berapa? | 几月几号 | tanggal berapa
-昨天 几 月 几 号？ | Kemarin tanggal berapa? | 几月几号 | tanggal berapa
-请问，今天 几 月 几 号？ | Permisi, hari ini tanggal berapa? | 几月几号 | tanggal berapa
-你 几 月 几 号 去 北京{Běijīng}？ | Tanggal berapa kamu pergi ke Beijing? | 几月几号 | Tanggal berapa
-你 朋友 几 月 几 号 来？ | Tanggal berapa temanmu datang? | 几月几号 | Tanggal berapa
-今天 星期 几？ | Hari ini hari apa? | 星期几 | hari apa
-明天 星期 几？ | Besok hari apa? | 星期几 | hari apa
-昨天 星期 几？ | Kemarin hari apa? | 星期几 | hari apa
-请问，今天 星期 几？ | Permisi, hari ini hari apa? | 星期几 | hari apa
-你 星期 几 去 学校？ | Hari apa kamu pergi ke sekolah? | 星期几 | Hari apa
-他 星期 几 在 家？ | Hari apa dia ada di rumah? | 星期几 | Hari apa
-你 星期 几 在 北京{Běijīng} 工作？ | Hari apa kamu bekerja di Beijing? | 星期几 | Hari apa
-我们 星期 几 去 看 电影？ | Hari apa kita pergi menonton film? | 星期几 | Hari apa
-你 星期 几 去 医院？ | Hari apa kamu pergi ke rumah sakit? | 星期几 | Hari apa
+#24 几月几号（tanggal berapa）  [2warna]
+今天 几 月 几 号？ | Hari ini tanggal berapa? | 几月几号 | tanggal berapa |  | 几月几号
+明天 几 月 几 号？ | Besok tanggal berapa? | 几月几号 | tanggal berapa |  | 几月几号
+昨天 几 月 几 号？ | Kemarin tanggal berapa? | 几月几号 | tanggal berapa |  | 几月几号
+今天 是 几 月 几 号？ | Hari ini tanggal berapa? | 几月几号 | tanggal berapa |  | 几月几号
+请问，今天 几 月 几 号？ | Permisi, hari ini tanggal berapa? | 几月几号 | tanggal berapa |  | 几月几号
+星期一 是 几 月 几 号？ | Hari Senin tanggal berapa? | 几月几号 | tanggal berapa // Hari Senin |  | 几月几号 // 星期一
+你 朋友 几 月 几 号 来？ | Tanggal berapa temanmu datang? | 几月几号 | Tanggal berapa |  | 几月几号
+你 几 月 几 号 去 医院？ | Tanggal berapa kamu pergi ke rumah sakit? | 几月几号 | Tanggal berapa // pergi ke rumah sakit |  | 几月几号 // 去医院
+老师 几 月 几 号 回 学校？ | Tanggal berapa guru kembali ke sekolah? | 几月几号 | Tanggal berapa // guru … kembali ke sekolah |  | 几月几号 // 老师 … 回学校
+你们 几 月 几 号 看 电影？ | Tanggal berapa kalian menonton film? | 几月几号 | Tanggal berapa // menonton film |  | 几月几号 // 看电影
+你 爸爸 几 月 几 号 回家？ | Tanggal berapa ayahmu pulang? | 几月几号 | Tanggal berapa // pulang |  | 几月几号 // 回家
+他们 几 月 几 号 去 中国？ | Tanggal berapa mereka pergi ke Tiongkok? | 几月几号 | Tanggal berapa // pergi ke Tiongkok |  | 几月几号 // 去中国
+你 的 生日 是 几 月 几 号？ | Ulang tahunmu tanggal berapa? | 几月几号 | tanggal berapa // Ulang tahunmu |  | 几月几号 // 你的生日
+你 妈妈 的 生日 是 几 月 几 号？ | Ulang tahun ibumu tanggal berapa? | 几月几号 | tanggal berapa // Ulang tahun |  | 几月几号 // 生日
+你 几 月 几 号 去 北京{Běijīng}？ | Tanggal berapa kamu pergi ke Beijing? | 几月几号 | Tanggal berapa |  | 几月几号
 #25 Pertanyaan Pendapat dengan 怎么样
 你 的 汉语 怎么样？ | Bagaimana bahasa Mandarinmu? | 怎么样 | Bagaimana
 你 家 怎么样？ | Bagaimana rumahmu? | 怎么样 | Bagaimana
@@ -446,22 +446,22 @@
 你 觉得 这 个 学校 大 吗？ | Menurutmu, apakah sekolah ini besar? | 觉得 | Menurutmu
 我 觉得 这 个 杯子 太 小 了。 | Menurutku gelas ini terlalu kecil. | 觉得 | Menurutku
 我 妈妈 觉得 这 个 苹果 太 贵 了。 | Ibuku merasa apel ini terlalu mahal. | 觉得 | merasa
-#28 Menyatakan Waktu (Jam dan Setengah)
-现在 是 一 点。 | Sekarang jam satu. | 点 | jam
-现在 是 四 点。 | Sekarang jam empat. | 点 | jam
-现在 是 五 点。 | Sekarang jam lima. | 点 | jam
-我 七 点 起床。 | Aku bangun jam tujuh. | 点 | jam
-我 八 点 去 学校。 | Aku pergi ke sekolah jam delapan. | 点 | jam
-我们 十二 点 吃饭。 | Kami makan jam dua belas. | 点 | jam
-我 六 点 回家。 | Aku pulang jam enam. | 点 | jam
-他 九 点 睡觉。 | Dia tidur jam sembilan. | 点 | jam
-现在 是 三 点 半。 | Sekarang jam setengah empat. | 点半 | setengah empat
-现在 是 两 点 半。 | Sekarang jam setengah tiga. | 点半 | setengah tiga
-我 七 点 半 吃饭。 | Aku makan jam setengah delapan. | 点半 | setengah delapan
-我们 八 点 半 去 学校。 | Kami pergi ke sekolah jam setengah sembilan. | 点半 | setengah sembilan
-他 十一 点 半 回家。 | Dia pulang jam setengah dua belas. | 点半 | setengah dua belas
-我们 四 点 半 在 学校。 | Kami ada di sekolah jam setengah lima. | 点半 | setengah lima
-我 十二 点 半 在 家 看 电视。 | Aku menonton televisi di rumah jam setengah satu. | 点半 | setengah satu
+#28 点（jam tepat）  [2warna]
+现在 十 点。 | Sekarang jam sepuluh. | 点 | jam // sepuluh |  | 点 // 十
+现在 是 一 点。 | Sekarang jam satu. | 点 | jam |  | 点
+现在 是 四 点。 | Sekarang jam empat. | 点 | jam |  | 点
+现在 是 五 点。 | Sekarang jam lima. | 点 | jam |  | 点
+我 七 点 起床。 | Aku bangun jam tujuh. | 点 | jam |  | 点
+我 六 点 回家。 | Aku pulang jam enam. | 点 | jam |  | 点
+他 九 点 睡觉。 | Dia tidur jam sembilan. | 点 | jam |  | 点
+他 十一 点 睡觉。 | Dia tidur jam sebelas. | 点 | jam // sebelas |  | 点 // 十一
+我 八 点 去 学校。 | Aku pergi ke sekolah jam delapan. | 点 | jam |  | 点
+我们 十二 点 吃饭。 | Kami makan jam dua belas. | 点 | jam |  | 点
+我 两 点 去 商店。 | Aku pergi ke toko jam dua. | 点 | jam // dua |  | 点 // 两
+妈妈 五 点 做 饭。 | Ibu memasak jam lima. | 点 | jam // lima |  | 点 // 五
+老师 八 点 来 学校。 | Guru datang ke sekolah jam delapan. | 点 | jam // delapan |  | 点 // 八
+我们 九 点 学习 汉语。 | Kami belajar bahasa Mandarin jam sembilan. | 点 | jam // sembilan |  | 点 // 九
+我 朋友 三 点 来 我 家。 | Temanku datang ke rumahku jam tiga. | 点 | jam // tiga |  | 点 // 三
 #29 Pertanyaan dengan 几点
 现在 几 点？ | Sekarang jam berapa? | 几点 | jam berapa
 请问，现在 几 点？ | Permisi, sekarang jam berapa? | 几点 | jam berapa
@@ -638,22 +638,22 @@
 我 想 请 您 吃饭。 | Aku ingin mengundang Anda makan. | 您 | Anda
 您 的 电话 是 多少？ | Berapa nomor telepon Anda? | 您 | Anda
 您 家 有 几 口 人？ | Berapa orang di keluarga Anda? | 您 | Anda
-#40 人称代词: 他 / 她 (Dia)
-他 很 忙。 | Dia sangat sibuk. | 他 | Dia
-她 很 漂亮。 | Dia sangat cantik. | 她 | Dia
-他 在 家 看 电视。 | Dia menonton televisi di rumah. | 他 | Dia
-她 在 学校 学习。 | Dia belajar di sekolah. | 她 | Dia
-他 有 一 个 妹妹。 | Dia punya seorang adik perempuan. | 他 | Dia
-她 有 两 个 哥哥。 | Dia punya dua kakak laki-laki. | 她 | Dia
-他 想 去 北京{Běijīng}。 | Dia ingin pergi ke Beijing. | 他 | Dia
-她 想 买 衣服。 | Dia ingin membeli baju. | 她 | Dia
-他 不 喝 咖啡。 | Dia tidak minum kopi. | 他 | Dia
-她 常 给 我 打 电话。 | Dia sering menelepon aku. | 她 | Dia
-他 三 点 回家。 | Dia pulang jam tiga. | 他 | Dia
-她 八 点 去 学校。 | Dia pergi ke sekolah jam delapan. | 她 | Dia
-他 昨天 去 了 医院。 | Kemarin dia pergi ke rumah sakit. | 他 | Dia
-她 今天 做 了 很 多 菜。 | Hari ini dia memasak banyak masakan. | 她 | Dia
-他 的 名字 叫 王{Wáng} 明{Míng}。 | Nama dia adalah Wang Ming. | 他 | dia
+#40 他（dia, laki-laki）  [2warna]
+他 很 忙。 | Dia sangat sibuk. | 他 | Dia |  | 他
+我 认识 他。 | Aku kenal dia. | 他 | dia // kenal |  | 他 // 认识
+他 不 喝 咖啡。 | Dia tidak minum kopi. | 他 | Dia |  | 他
+他 三 点 回家。 | Dia pulang jam tiga. | 他 | Dia |  | 他
+他 喜欢 喝 茶。 | Dia suka minum teh. | 他 | Dia // suka minum teh |  | 他 // 喜欢喝茶
+他 今天 不 工作。 | Hari ini dia tidak bekerja. | 他 | dia // tidak bekerja |  | 他 // 不工作
+他 在 家 看 电视。 | Dia menonton televisi di rumah. | 他 | Dia |  | 他
+他 有 一 个 妹妹。 | Dia punya seorang adik perempuan. | 他 | Dia |  | 他
+他 坐 在 我 后面。 | Dia duduk di belakangku. | 他 | Dia // duduk |  | 他 // 坐
+他 昨天 去 了 医院。 | Kemarin dia pergi ke rumah sakit. | 他 | Dia |  | 他
+他 儿子 今年 五 岁。 | Tahun ini putra dia berumur lima tahun. | 他 | dia // lima tahun |  | 他 // 五岁
+他 是 我 爸爸 的 哥哥。 | Dia kakak ayahku. | 他 | Dia // kakak ayahku |  | 他 // 我爸爸的哥哥
+他 是 我 爸爸 的 朋友。 | Dia teman ayahku. | 他 | Dia // teman ayahku |  | 他 // 我爸爸的朋友
+他 想 去 北京{Běijīng}。 | Dia ingin pergi ke Beijing. | 他 | Dia |  | 他
+他 的 名字 叫 王{Wáng} 明{Míng}。 | Nama dia adalah Wang Ming. | 他 | dia |  | 他
 #41 人称代词: 们 (Jamak)
 我们 很 忙。 | Kami sangat sibuk. | 们 | Kami
 我们 是 朋友。 | Kami adalah teman. | 们 | Kami
@@ -670,54 +670,54 @@
 她们 昨天 去 了 商店。 | Kemarin mereka pergi ke toko. | 们 | mereka
 你们 的 老师 很 漂亮。 | Guru kalian sangat cantik. | 们 | kalian
 他们 正在 看 电视 呢。 | Mereka sedang menonton televisi. | 们 | Mereka
-#42 指示代词: 这 / 那 (Ini / Itu)
-这 个 苹果 很 好吃。 | Apel ini sangat enak. | 这 | ini
-这 本 书 很 好看。 | Buku ini sangat bagus. | 这 | ini
-这 杯 茶 很 热。 | Teh ini sangat panas. | 这 | ini
-这 个 人 是 我 的 同学。 | Orang ini adalah teman sekelasku. | 这 | ini
-这 个 电脑 多少 钱？ | Berapa harga komputer ini? | 这 | ini
-这 个 杯子 不 是 我 的。 | Gelas ini bukan milikku. | 这 | ini
-这 个 学校 有 多少 学生？ | Berapa murid di sekolah ini? | 这 | ini
-这 个 电影 我 看 了。 | Aku sudah menonton film ini. | 这 | ini
-那 个 杯子 是 我 的。 | Gelas itu milikku. | 那 | itu
-那 本 书 是 谁 的？ | Buku itu milik siapa? | 那 | itu
-那 个 小 狗 很 漂亮。 | Anjing kecil itu sangat cantik. | 那 | itu
-那 个 医生 是 我 爸爸。 | Dokter itu adalah ayahku. | 那 | itu
-那 个 老师 是 北京{Běijīng} 人。 | Guru itu orang Beijing. | 那 | itu
-那 个 商店 很 大。 | Toko itu sangat besar. | 那 | itu
-那 个 人 在 医院 工作。 | Orang itu bekerja di rumah sakit. | 那 | itu
-#43 指示代词: 这儿 / 那儿 (Tempat)
-我 在 这儿。 | Aku ada di sini. | 这儿 | sini
-他 在 那儿。 | Dia ada di sana. | 那儿 | sana
-这儿 很 冷。 | Di sini sangat dingin. | 这儿 | sini
-那儿 很 热。 | Di sana sangat panas. | 那儿 | sana
-这儿 有 人 吗？ | Apakah ada orang di sini? | 这儿 | sini
-那儿 有 一 个 学校。 | Di sana ada sebuah sekolah. | 那儿 | sana
-请 坐 这儿。 | Silakan duduk di sini. | 这儿 | sini
-我 家 在 那儿。 | Rumahku ada di sana. | 那儿 | sana
-我 的 书 在 那儿。 | Bukuku ada di sana. | 那儿 | sana
-这儿 没有 苹果。 | Di sini tidak ada apel. | 这儿 | sini
-你 在 那儿 工作 吗？ | Apakah kamu bekerja di sana? | 那儿 | sana
-他 常 来 这儿 吃饭。 | Dia sering datang makan di sini. | 这儿 | sini
-那儿 的 天气 很 好。 | Cuaca di sana sangat bagus. | 那儿 | sana
-这儿 的 汉语 老师 很 好。 | Guru bahasa Mandarin di sini sangat baik. | 这儿 | sini
-你 想 在 这儿 吃饭 吗？ | Apakah kamu mau makan di sini? | 这儿 | sini
-#44 指示代词: 这些 / 那些 (Jamak)
-这些 是 我 的 书。 | Ini adalah buku-bukuku. | 这些 | Ini
-那些 是 我 的 衣服。 | Itu adalah baju-bajuku. | 那些 | Itu
-这些 苹果 很 好吃。 | Apel-apel ini sangat enak. | 这些 | ini
-那些 书 很 好看。 | Buku-buku itu sangat bagus. | 那些 | itu
-这些 人 是 我 的 同学。 | Orang-orang ini adalah teman sekelasku. | 这些 | ini
-那些 人 是 老师。 | Orang-orang itu adalah guru. | 那些 | itu
-这些 杯子 多少 钱？ | Berapa harga gelas-gelas ini? | 这些 | ini
-那些 学生 都 在 学校。 | Murid-murid itu semuanya ada di sekolah. | 那些 | itu
-这些 菜 都 是 我 妈妈 做 的。 | Semua masakan ini dibuat oleh ibuku. | 这些 | ini
-那些 小 狗 很 漂亮。 | Anjing-anjing kecil itu sangat cantik. | 那些 | itu
-这些 书 我 都 想 买。 | Aku mau membeli semua buku ini. | 这些 | ini
-那些 衣服 太 贵 了。 | Baju-baju itu terlalu mahal. | 那些 | itu
-我 喜欢 这些 杯子。 | Aku suka gelas-gelas ini. | 这些 | ini
-我 不 认识 那些 人。 | Aku tidak mengenal orang-orang itu. | 那些 | itu
-你 想 买 这些 苹果 吗？ | Apakah kamu mau membeli apel-apel ini? | 这些 | ini
+#42 这 + penggolong（… ini）  [2warna]
+这 杯 茶 很 热。 | Teh ini sangat panas. | 这 | ini |  | 这
+这 本 书 很 好看。 | Buku ini sangat bagus. | 这 | ini |  | 这
+这 个 医院 很 大。 | Rumah sakit ini sangat besar. | 这 | ini // Rumah sakit |  | 这 // 医院
+这 个 苹果 很 好吃。 | Apel ini sangat enak. | 这 | ini |  | 这
+这 个 电脑 多少 钱？ | Berapa harga komputer ini? | 这 | ini |  | 这
+这 个 菜 太 贵 了。 | Masakan ini terlalu mahal. | 这 | ini // Masakan |  | 这 // 菜
+我 喜欢 这 个 电影。 | Aku suka film ini. | 这 | ini // film |  | 这 // 电影
+这 个 椅子 很 漂亮。 | Kursi ini sangat cantik. | 这 | ini // Kursi |  | 这 // 椅子
+这 个 电影 我 看 了。 | Aku sudah menonton film ini. | 这 | ini |  | 这
+这 本 书 是 老师 的。 | Buku ini milik guru. | 这 | ini // Buku |  | 这 // 书
+我 想 买 这 个 手机。 | Aku mau membeli ponsel ini. | 这 | ini // ponsel |  | 这 // 手机
+你 认识 这 个 人 吗？ | Apakah kamu kenal orang ini? | 这 | ini // orang |  | 这 // 人
+这 个 人 是 我 的 同学。 | Orang ini adalah teman sekelasku. | 这 | ini |  | 这
+这 个 杯子 不 是 我 的。 | Gelas ini bukan milikku. | 这 | ini |  | 这
+这 个 学校 有 多少 学生？ | Berapa murid di sekolah ini? | 这 | ini |  | 这
+#43 这儿（di sini）  [2warna]
+我 在 这儿。 | Aku ada di sini. | 这儿 | sini |  | 这儿
+这儿 很 冷。 | Di sini sangat dingin. | 这儿 | sini |  | 这儿
+请 坐 这儿。 | Silakan duduk di sini. | 这儿 | sini |  | 这儿
+请 来 这儿。 | Silakan datang ke sini. | 这儿 | sini // datang |  | 这儿 // 来
+这儿 有 人 吗？ | Apakah ada orang di sini? | 这儿 | sini |  | 这儿
+这儿 没有 苹果。 | Di sini tidak ada apel. | 这儿 | sini |  | 这儿
+我 在 这儿 工作。 | Aku bekerja di sini. | 这儿 | sini // bekerja |  | 这儿 // 工作
+这儿 有 很 多 书。 | Di sini ada banyak buku. | 这儿 | sini // banyak buku |  | 这儿 // 很多书
+他 常 来 这儿 吃饭。 | Dia sering datang makan di sini. | 这儿 | sini |  | 这儿
+这儿 的 茶 很 好喝。 | Teh di sini sangat enak. | 这儿 | sini // Teh |  | 这儿 // 茶
+你 的 手机 在 这儿。 | Ponselmu ada di sini. | 这儿 | sini // Ponselmu |  | 这儿 // 手机
+我 喜欢 这儿 的 菜。 | Aku suka masakan di sini. | 这儿 | sini // masakan |  | 这儿 // 菜
+这儿 是 我们 的 学校。 | Di sini sekolah kami. | 这儿 | sini // sekolah kami |  | 这儿 // 我们的学校
+你 想 在 这儿 吃饭 吗？ | Apakah kamu mau makan di sini? | 这儿 | sini |  | 这儿
+这儿 的 汉语 老师 很 好。 | Guru bahasa Mandarin di sini sangat baik. | 这儿 | sini |  | 这儿
+#44 这些（… ini, jamak）  [2warna]
+这些 菜 很 好吃。 | Masakan-masakan ini sangat enak. | 这些 | ini // Masakan-masakan |  | 这些 // 菜
+我 认识 这些 人。 | Aku kenal orang-orang ini. | 这些 | ini // orang-orang |  | 这些 // 人
+这些 是 我 的 书。 | Ini adalah buku-bukuku. | 这些 | Ini |  | 这些
+这些 苹果 很 好吃。 | Apel-apel ini sangat enak. | 这些 | ini |  | 这些
+这些 杯子 多少 钱？ | Berapa harga gelas-gelas ini? | 这些 | ini |  | 这些
+我 喜欢 这些 杯子。 | Aku suka gelas-gelas ini. | 这些 | ini |  | 这些
+这些 衣服 很 漂亮。 | Baju-baju ini sangat cantik. | 这些 | ini // Baju-baju |  | 这些 // 衣服
+这些 椅子 是 谁 的？ | Kursi-kursi ini milik siapa? | 这些 | ini // Kursi-kursi |  | 这些 // 椅子
+这些 书 我 都 想 买。 | Aku mau membeli semua buku ini. | 这些 | ini |  | 这些
+这些 人 是 我 的 同学。 | Orang-orang ini adalah teman sekelasku. | 这些 | ini |  | 这些
+你 想 买 这些 苹果 吗？ | Apakah kamu mau membeli apel-apel ini? | 这些 | ini |  | 这些
+这些 不 是 我 的 东西。 | Ini bukan barang-barangku. | 这些 | Ini // barang-barangku |  | 这些 // 我的东西
+这些 水果 是 妈妈 买 的。 | Buah-buahan ini dibeli oleh ibu. | 这些 | ini // Buah-buahan |  | 这些 // 水果
+这些 学生 都 会 说 汉语。 | Murid-murid ini semuanya bisa berbicara bahasa Mandarin. | 这些 | ini // Murid-murid |  | 这些 // 学生
+这些 菜 都 是 我 妈妈 做 的。 | Semua masakan ini dibuat oleh ibuku. | 这些 | ini |  | 这些
 #45 指示代词: 有的……，有的…… (Sebagian)
 有的 大，有的 小。 | Ada yang besar, ada yang kecil. | 有的大，有的 | Ada yang besar, ada yang
 有的 多，有的 少。 | Ada yang banyak, ada yang sedikit. | 有的多，有的 | Ada yang banyak, ada yang
@@ -748,21 +748,22 @@
 这 个 杯子 太 小 了，有 别的 吗？ | Gelas ini terlalu kecil, adakah yang lain? | 别的 | yang lain
 你 先 看 这 本 书，别的 明天 看。 | Kamu baca buku ini dulu, yang lain besok saja. | 别的 | yang lain
 这儿 没有 苹果，我们 去 别的 商店 买。 | Di sini tidak ada apel, kita beli di toko yang lain. | 别的 | yang lain
-#47 疑问代词: 几 / 多少 (Berapa)
-今天 是 几 号？ | Hari ini tanggal berapa? | 几 | berapa
-现在 几 点 了？ | Sekarang jam berapa? | 几 | berapa
-昨天 是 星期 几？ | Kemarin hari apa? | 几 | apa
-这 个 椅子 多少 钱？ | Berapa harga kursi ini? | 多少 | Berapa
-你 儿子 几 岁 了？ | Anak laki-lakimu umur berapa? | 几 | berapa
-你们 家 有 几 口 人？ | Keluarga kalian ada berapa orang? | 几 | berapa
-这 些 苹果 多少 钱？ | Berapa harga apel-apel ini? | 多少 | Berapa
-你 明天 几 点 来？ | Besok kamu datang jam berapa? | 几 | berapa
-你 要 买 几 个 杯子？ | Kamu mau membeli berapa gelas? | 几 | berapa
-你们 学校 有 多少 老师？ | Sekolah kalian ada berapa guru? | 多少 | berapa
-一 个 星期 有 几 天？ | Seminggu ada berapa hari? | 几 | berapa
-你 今天 喝 了 几 杯 茶？ | Hari ini kamu sudah minum berapa gelas teh? | 几 | berapa
-你们 班 有 多少 个 学生？ | Kelas kalian ada berapa murid? | 多少 | berapa
-你 看见 几 个 人 在 学校 前面？ | Berapa orang yang kamu lihat di depan sekolah? | 几 | Berapa
+#47 几（berapa, jumlah kecil）  [2warna]
+今天 是 几 号？ | Hari ini tanggal berapa? | 几 | berapa |  | 几
+现在 几 点 了？ | Sekarang jam berapa? | 几 | berapa |  | 几
+昨天 是 星期 几？ | Kemarin hari apa? | 几 | apa |  | 几
+你 儿子 几 岁 了？ | Anak laki-lakimu umur berapa? | 几 | berapa |  | 几
+你 明天 几 点 来？ | Besok kamu datang jam berapa? | 几 | berapa |  | 几
+他 有 几 个 孩子？ | Dia punya berapa anak? | 几 | berapa // anak |  | 几 // 个孩子
+你们 家 有 几 口 人？ | Keluarga kalian ada berapa orang? | 几 | berapa |  | 几
+你 要 买 几 个 杯子？ | Kamu mau membeli berapa gelas? | 几 | berapa |  | 几
+一 个 星期 有 几 天？ | Seminggu ada berapa hari? | 几 | berapa |  | 几
+你 想 吃 几 个 苹果？ | Kamu mau makan berapa apel? | 几 | berapa // apel |  | 几 // 个苹果
+你 家 有 几 个 椅子？ | Rumahmu punya berapa kursi? | 几 | berapa // kursi |  | 几 // 个椅子
+桌子 上 有 几 个 杯子？ | Di atas meja ada berapa gelas? | 几 | berapa // gelas |  | 几 // 个杯子
+你 今天 喝 了 几 杯 茶？ | Hari ini kamu sudah minum berapa gelas teh? | 几 | berapa |  | 几
+你 妈妈 买 了 几 个 苹果？ | Ibumu membeli berapa apel? | 几 | berapa // apel |  | 几 // 个苹果
+你 看见 几 个 人 在 学校 前面？ | Berapa orang yang kamu lihat di depan sekolah? | 几 | Berapa |  | 几
 #48 疑问代词: 什么 (Apa)
 这 是 什么？ | Ini apa? | 什么 | apa
 你 想 买 什么？ | Kamu mau membeli apa? | 什么 | apa
@@ -791,32 +792,28 @@
 这 个 东西 汉语 怎么 说？ | Bagaimana mengatakan benda ini dalam bahasa Mandarin? | 怎么 | Bagaimana
 你 今天 是 怎么 来 学校 的？ | Bagaimana kamu datang ke sekolah hari ini? | 怎么 | Bagaimana
 我 想 去 医院，怎么 去？ | Aku mau ke rumah sakit, bagaimana perginya? | 怎么 | bagaimana
-#50 疑问代词: 哪 / 哪儿 / 哪里 (Yang Mana / Di Mana)
-你 住 哪儿？ | Kamu tinggal di mana? | 哪儿 | mana
-你 去 哪儿？ | Kamu mau ke mana? | 哪儿 | mana
-你 家 在 哪儿？ | Di mana rumahmu? | 哪儿 | mana
-你 要 哪 个？ | Kamu mau yang mana? | 哪 | mana
-你 是 哪儿 的 人？ | Kamu orang dari mana? | 哪儿 | mana
-哪 个 是 你 的 杯子？ | Yang mana gelasmu? | 哪 | mana
-你 喜欢 哪 本 书？ | Kamu suka buku yang mana? | 哪 | mana
-你 昨天 去 哪儿 了？ | Kemarin kamu pergi ke mana? | 哪儿 | mana
-你们 学校 在 哪里？ | Di mana sekolah kalian? | 哪里 | mana
-对不起，医院 在 哪儿？ | Maaf, di mana rumah sakitnya? | 哪儿 | mana
-你 想 去 哪 家 商店？ | Kamu mau pergi ke toko yang mana? | 哪 | mana
-你 的 朋友 在 哪儿 工作？ | Di mana temanmu bekerja? | 哪儿 | mana
-你 今天 想 在 哪里 吃饭？ | Hari ini kamu mau makan di mana? | 哪里 | mana
-你 在 哪 个 学校 学习 汉语？ | Kamu belajar bahasa Mandarin di sekolah yang mana? | 哪 | mana
+#50 哪 + penggolong（yang mana）  [2warna]
+你 要 哪 个？ | Kamu mau yang mana? | 哪 | mana |  | 哪
+哪 个 菜 好吃？ | Masakan yang mana enak? | 哪 | yang mana // Masakan |  | 哪 // 菜
+哪 个 苹果 大？ | Apel yang mana yang besar? | 哪 | yang mana // Apel |  | 哪 // 苹果
+你 喜欢 哪 本 书？ | Kamu suka buku yang mana? | 哪 | mana |  | 哪
+哪 个 学生 没 来？ | Murid yang mana yang tidak datang? | 哪 | yang mana // Murid |  | 哪 // 学生
+你 去 哪 个 医院？ | Kamu pergi ke rumah sakit yang mana? | 哪 | yang mana // rumah sakit |  | 哪 // 医院
+哪 个 老师 很 高？ | Guru yang mana yang tinggi? | 哪 | yang mana // Guru |  | 哪 // 老师
+哪 个 是 你 的 杯子？ | Yang mana gelasmu? | 哪 | mana |  | 哪
+你 想 去 哪 家 商店？ | Kamu mau pergi ke toko yang mana? | 哪 | mana |  | 哪
+哪 个 人 是 你 哥哥？ | Orang yang mana kakakmu? | 哪 | yang mana // Orang |  | 哪 // 人
+哪 本 书 是 老师 的？ | Buku yang mana milik guru? | 哪 | yang mana // Buku |  | 哪 // 书
+你 想 看 哪 个 电影？ | Kamu mau menonton film yang mana? | 哪 | yang mana // film |  | 哪 // 电影
+你 想 买 哪 个 手机？ | Kamu mau membeli ponsel yang mana? | 哪 | yang mana // ponsel |  | 哪 // 手机
+哪 个 杯子 是 我 的？ | Gelas yang mana milikku? | 哪 | yang mana // Gelas |  | 哪 // 杯子
+你 在 哪 个 学校 学习 汉语？ | Kamu belajar bahasa Mandarin di sekolah yang mana? | 哪 | mana |  | 哪
 #51 数词: 百 / 零 (Ratusan)
-这 本 书 一百 块。 | Buku ini seratus yuan. | 一百 | seratus
-我 家 有 两百 本 书。 | Di rumahku ada dua ratus buku. | 两百 | dua ratus
-他 一百零一 岁 了。 | Usianya sudah seratus satu tahun. | 一百零一 | seratus satu
-这 个 杯子 一百零五 块。 | Gelas ini seratus lima yuan. | 一百零五 | seratus lima
-这 个 电脑 九百 块。 | Komputer ini sembilan ratus yuan. | 九百 | sembilan ratus
-我们 学校 有 三百 个 学生。 | Sekolah kami punya tiga ratus murid. | 三百 | tiga ratus
-这 本 书 有 二百零六 页。 | Buku ini ada dua ratus enam halaman. | 二百零六 | dua ratus enam
-商店 里 有 七百 个 杯子。 | Di toko ada tujuh ratus gelas. | 七百 | tujuh ratus
-他们 学校 有 六百零二 个 学生。 | Sekolah mereka punya enam ratus dua murid. | 六百零二 | enam ratus dua
-那 家 医院 有 五百 个 医生。 | Rumah sakit itu punya lima ratus dokter. | 五百 | lima ratus
+这 个 杯子 三百 块。 | Cangkir ini tiga ratus yuan. | 三百 | tiga ratus
+我们 学校 有 五百 个 学生。 | Sekolah kami punya lima ratus siswa. | 五百 | lima ratus
+他 家 有 九百 本 书。 | Di rumahnya ada sembilan ratus buku. | 九百 | sembilan ratus
+我 买 了 一百零五 个 苹果。 | Aku membeli seratus lima apel. | 一百零五 | seratus lima
+我 有 七百零九 块 钱。 | Aku punya tujuh ratus sembilan yuan. | 七百零九 | tujuh ratus sembilan
 #52 数词: 半 (Setengah)
 现在 八 点 半。 | Sekarang pukul delapan lewat setengah. | 半 | setengah
 我 六 点 半 吃饭。 | Aku makan pukul enam lewat setengah. | 半 | setengah
@@ -876,40 +873,32 @@
 我 昨天 看 了 一 个 很 好看 的 电影。 | Kemarin aku menonton sebuah film yang sangat bagus. | 个 | sebuah
 学校 里 有 二十 个 中国 学生。 | Di sekolah ada dua puluh orang murid Tiongkok. | 个 | orang
 #56 名量词: 口 (Anggota Keluarga)
-你 家 几 口 人？ | Keluargamu ada berapa orang? | 口 | orang
-我 家 有 五 口 人。 | Keluargaku ada lima orang. | 口 | orang
-他 家 有 五 口 人。 | Keluarganya ada lima orang. | 口 | orang
-我们 家 有 三 口 人。 | Keluarga kami ada tiga orang. | 口 | orang
-我 朋友 家 有 两 口 人。 | Keluarga temanku ada dua orang. | 口 | orang
-他们 家 五 口 人 都 住 在 北京。 | Lima orang anggota keluarga mereka semuanya tinggal di Beijing. | 口 | orang
-我 家 有 四 口 人，爸爸、妈妈、哥哥 和 我。 | Keluargaku ada empat orang, yaitu ayah, ibu, kakak laki-laki, dan aku. | 口 | orang
-我 朋友 家 有 三 口 人，都 喜欢 喝 茶。 | Keluarga temanku ada tiga orang, semuanya suka minum teh. | 口 | orang
-老师 家 有 三 口 人，他 有 一 个 女儿。 | Keluarga guru ada tiga orang, dia punya seorang anak perempuan. | 口 | orang
-医生 家 有 四 口 人，他 有 两 个 儿子。 | Keluarga dokter ada empat orang, dia punya dua anak laki-laki. | 口 | orang
-我 家 有 六 口 人，我们 都 喜欢 吃 米饭。 | Keluargaku ada enam orang, kami semua suka makan nasi. | 口 | orang
+我 家 有 七 口 人。 | Keluargaku ada tujuh orang. | 口 | tujuh orang
+他们 家 有 两 口 人。 | Keluarga mereka ada dua orang. | 口 | dua orang
+你 朋友 家 有 几 口 人？ | Keluarga temanmu ada berapa orang? | 口 | berapa orang
+我 同学 家 有 四 口 人。 | Keluarga teman sekelasku ada empat orang. | 口 | empat orang
 #57 名量词: 间 (Ruangan)
-我 有 一 间 房子。 | Aku punya sebuah rumah. | 间 | sebuah
-他 有 两 间 房子。 | Dia punya dua buah rumah. | 间 | buah
-医生 有 三 间 房子。 | Dokter itu punya tiga buah rumah. | 间 | buah
-我 想 买 一 间 大 房子。 | Aku mau membeli sebuah rumah besar. | 间 | sebuah
-学校 前面 有 三 间 房子。 | Di depan sekolah ada tiga buah rumah. | 间 | buah
-他 在 北京 住 在 一 间 小 房子 里。 | Dia tinggal di sebuah rumah kecil di Beijing. | 间 | sebuah
-我 朋友 在 北京 有 一 间 小 房子。 | Temanku punya sebuah rumah kecil di Beijing. | 间 | sebuah
-他们 在 北京 买 了 一 间 漂亮 的 房子。 | Mereka membeli sebuah rumah yang cantik di Beijing. | 间 | sebuah
-我 哥哥 在 学校 后面 买 了 两 间 房子。 | Kakak laki-lakiku membeli dua buah rumah di belakang sekolah. | 间 | buah
-#58 名量词: 块 (Potongan / Yuan)
-这 本 书 十 块。 | Buku ini sepuluh yuan. | 块 | yuan
-这 个 杯子 五十 块 钱。 | Gelas ini lima puluh yuan. | 块 | yuan
-这 个 东西 多少 块 钱？ | Berapa yuan barang ini? | 块 | yuan
-我 想 吃 一 块 面包。 | Aku mau makan sepotong roti. | 块 | sepotong
-我 买 了 两 块 面包。 | Aku membeli dua potong roti. | 块 | potong
-你 要 几 块 面包？ | Kamu mau berapa potong roti? | 块 | potong
-这 些 苹果 二十 块 钱。 | Apel-apel ini dua puluh yuan. | 块 | yuan
-这 些 衣服 三百 块。 | Baju-baju ini tiga ratus yuan. | 块 | yuan
-请 你 买 三 块 面包，好 吗？ | Tolong belikan tiga potong roti, ya? | 块 | potong
-我 爸爸 说 这 个 苹果 要 五 块 钱。 | Ayahku bilang apel ini lima yuan. | 块 | yuan
-我 在 商店 买 了 一 块 面包 和 一 杯 水。 | Aku membeli sepotong roti dan segelas air di toko. | 块 | sepotong
-我 同学 说 这 家 饭馆 的 菜 很 好吃，一 个 菜 二十 块。 | Temanku bilang masakan restoran ini sangat enak, satu masakan dua puluh yuan. | 块 | yuan
+他 的 家 有 五 间 房子。 | Rumahnya punya lima ruangan. | 间 | lima ruangan
+我们 学校 有 十 间 房子。 | Sekolah kami punya sepuluh ruangan. | 间 | sepuluh ruangan
+我 朋友 有 七 间 房子。 | Temanku punya tujuh ruangan. | 间 | tujuh ruangan
+老师 的 家 有 四 间 房子。 | Rumah guru punya empat ruangan. | 间 | empat ruangan
+那 个 人 有 八 间 房子。 | Orang itu punya delapan ruangan. | 间 | delapan ruangan
+#58 块（potong）  [2warna]
+你 要 几 块 面包？ | Kamu mau berapa potong roti? | 块 | potong |  | 块
+我 买 了 三 块 肉。 | Aku membeli tiga potong daging. | 块 | potong // tiga … daging |  | 块 // 三 … 肉
+我 想 吃 一 块 面包。 | Aku mau makan sepotong roti. | 块 | sepotong |  | 块
+我 买 了 两 块 面包。 | Aku membeli dua potong roti. | 块 | potong |  | 块
+他 吃 了 两 块 面包。 | Dia makan dua potong roti. | 块 | potong // dua … roti |  | 块 // 两 … 面包
+我 想 买 四 块 面包。 | Aku mau membeli empat potong roti. | 块 | potong // empat … roti |  | 块 // 四 … 面包
+请 给 我 两 块 面包。 | Tolong beri aku dua potong roti. | 块 | potong // dua … roti |  | 块 // 两 … 面包
+你 想 吃 几 块 面包？ | Kamu mau makan berapa potong roti? | 块 | potong // berapa … roti |  | 块 // 几 … 面包
+她 想 要 两 块 蛋糕。 | Dia mau dua potong kue. | 块 | potong // dua … kue |  | 块 // 两 … 蛋糕
+桌子 上 有 三 块 面包。 | Di atas meja ada tiga potong roti. | 块 | potong // tiga … roti |  | 块 // 三 … 面包
+妈妈 给 了 我 两 块 糖。 | Ibu memberiku dua potong permen. | 块 | potong // dua … permen |  | 块 // 两 … 糖
+我 早上 吃 了 一 块 蛋糕。 | Tadi pagi aku makan sepotong kue. | 块 | potong // se … kue |  | 块 // 一 … 蛋糕
+请 你 买 三 块 面包，好 吗？ | Tolong belikan tiga potong roti, ya? | 块 | potong |  | 块
+这 五 块 面包 都 是 我 的。 | Lima potong roti ini semuanya milikku. | 块 | potong // Lima … roti |  | 块 // 五 … 面包
+我 在 商店 买 了 一 块 面包 和 一 杯 水。 | Aku membeli sepotong roti dan segelas air di toko. | 块 | sepotong |  | 块
 #59 名量词: 家 (Tempat Usaha)
 这儿 有 一 家 商店。 | Di sini ada sebuah toko. | 家 | sebuah
 学校 前面 有 一 家 饭馆。 | Di depan sekolah ada sebuah restoran. | 家 | sebuah
@@ -936,7 +925,6 @@
 这 本 书 的 字 很 小，一 页 有 很 多 字。 | Tulisan di buku ini sangat kecil, satu halaman ada banyak tulisan. | 页 | halaman
 这 本 汉语 书 有 一百零二 页，我 都 看 了。 | Buku bahasa Mandarin ini ada seratus dua halaman, aku sudah membaca semuanya. | 页 | halaman
 我 想 买 一 本 有 两百 页 的 汉语 书。 | Aku mau membeli buku bahasa Mandarin yang tebalnya dua ratus halaman. | 页 | halaman
-
 #61 数量短语 (Frasa Numeral-Klasifikator)
 我 想 喝 一 杯 茶。 | Aku mau minum secangkir teh. | 一杯 | secangkir
 请 给 我 一 杯 水。 | Tolong beri aku segelas air. | 一杯 | segelas
@@ -965,12 +953,10 @@
 我 家 桌子 上 有 苹果、茶 和 米饭。 | Di atas meja rumahku ada apel, teh, dan nasi. | 上 | Di atas
 桌子 上 有 一 个 杯子，杯子 里 有 水。 | Di atas meja ada sebuah gelas, di dalam gelas ada air. | 上 | Di atas
 #63 方位名词: 下 (Di Bawah)
-书 在 桌子 下。 | Buku ada di bawah meja. | 下 | di bawah
-桌子 下 有 一 个 杯子。 | Di bawah meja ada sebuah gelas. | 下 | Di bawah
-桌子 下 没有 水。 | Di bawah meja tidak ada air. | 下 | Di bawah
-椅子 下 有 我 的 书。 | Di bawah kursi ada bukuku. | 下 | Di bawah
-桌子 下 有 两 个 苹果。 | Di bawah meja ada dua apel. | 下 | Di bawah
-我 的 杯子 在 椅子 下，你 看见 了 吗？ | Gelasku ada di bawah kursi, apakah kamu melihatnya? | 下 | di bawah
+椅子 下 有 一 只 小 猫。 | Di bawah kursi ada seekor anak kucing. | 下 | Di bawah
+树 下 有 三 个 人。 | Di bawah pohon ada tiga orang. | 下 | Di bawah
+我 的 钱 在 杯子 下。 | Uangku ada di bawah cangkir. | 下 | di bawah
+狗 不 在 树 下。 | Anjing tidak ada di bawah pohon. | 下 | di bawah
 #64 方位名词: 里 (Di Dalam)
 水 在 杯子 里。 | Air ada di dalam gelas. | 里 | di dalam
 他 在 家 里。 | Dia ada di dalam rumah. | 里 | di dalam
@@ -985,22 +971,22 @@
 饭馆 里 的 菜 很 好吃。 | Masakan di dalam restoran itu sangat enak. | 里 | di dalam
 我 的 电脑 在 家 里。 | Komputerku ada di dalam rumah. | 里 | di dalam
 学校 里 的 学生 都 喜欢 这 个 老师。 | Murid-murid di dalam sekolah semuanya suka guru ini. | 里 | di dalam
-#65 方位名词: 前边 / 后边 (Depan / Belakang)
-商店 前边 有 人。 | Di depan toko ada orang. | 前边 | Di depan
-学校 后边 有 医院。 | Di belakang sekolah ada rumah sakit. | 后边 | Di belakang
-前边 是 医院。 | Di depan sana ada rumah sakit. | 前边 | Di depan
-他 在 我 后边。 | Dia ada di belakangku. | 后边 | belakang
-椅子 在 桌子 前边。 | Kursi ada di depan meja. | 前边 | di depan
-老师 在 学生 前边。 | Guru ada di depan murid-murid. | 前边 | di depan
-我 家 前边 有 商店。 | Di depan rumahku ada toko. | 前边 | Di depan
-我 家 后边 有 一 个 学校。 | Di belakang rumahku ada sebuah sekolah. | 后边 | Di belakang
-饭馆 后边 没有 商店。 | Di belakang restoran tidak ada toko. | 后边 | Di belakang
-医院 后边 有 一 家 饭馆。 | Di belakang rumah sakit ada sebuah restoran. | 后边 | Di belakang
-学校 前边 有 一 家 饭馆。 | Di depan sekolah ada sebuah restoran. | 前边 | Di depan
-我 的 同学 坐 在 我 前边。 | Teman sekelasku duduk di depanku. | 前边 | di depan
-你 看，我 爸爸 在 商店 前边。 | Lihat, ayahku ada di depan toko. | 前边 | di depan
-他 坐 在 我 后边，我们 都 是 学生。 | Dia duduk di belakangku, kami semua adalah murid. | 后边 | belakang
-我 想 在 学校 前边 买 苹果。 | Aku mau membeli apel di depan sekolah. | 前边 | depan
+#65 前边（di depan）  [2warna]
+前边 是 医院。 | Di depan sana ada rumah sakit. | 前边 | Di depan |  | 前边
+商店 前边 有 人。 | Di depan toko ada orang. | 前边 | Di depan |  | 前边
+狗 在 桌子 前边。 | Anjing itu ada di depan meja. | 前边 | di depan // meja |  | 前边 // 桌子
+椅子 在 桌子 前边。 | Kursi ada di depan meja. | 前边 | di depan |  | 前边
+老师 在 学生 前边。 | Guru ada di depan murid-murid. | 前边 | di depan |  | 前边
+我 家 前边 有 商店。 | Di depan rumahku ada toko. | 前边 | Di depan |  | 前边
+老师 坐 在 我 前边。 | Guru duduk di depanku. | 前边 | di depan // ku |  | 前边 // 我
+我 在 学校 前边 等 你。 | Aku menunggumu di depan sekolah. | 前边 | di depan // sekolah |  | 前边 // 学校
+医院 前边 有 很 多 人。 | Di depan rumah sakit ada banyak orang. | 前边 | Di depan // rumah sakit |  | 前边 // 医院
+学校 前边 有 一 家 饭馆。 | Di depan sekolah ada sebuah restoran. | 前边 | Di depan |  | 前边
+饭馆 前边 有 一 个 商店。 | Di depan restoran ada sebuah toko. | 前边 | Di depan // restoran |  | 前边 // 饭馆
+我 的 同学 坐 在 我 前边。 | Teman sekelasku duduk di depanku. | 前边 | di depan |  | 前边
+我 家 前边 有 一 家 医院。 | Di depan rumahku ada rumah sakit. | 前边 | Di depan // rumahku |  | 前边 // 我家
+你 看，我 爸爸 在 商店 前边。 | Lihat, ayahku ada di depan toko. | 前边 | di depan |  | 前边
+我 想 在 学校 前边 买 苹果。 | Aku mau membeli apel di depan sekolah. | 前边 | depan |  | 前边
 #66 方位名词: 东 / 南 / 西 / 北边 (Arah Mata Angin)
 学校 在 东边。 | Sekolah ada di sebelah timur. | 东边 | timur
 医院 在 南边。 | Rumah sakit ada di sebelah selatan. | 南边 | selatan
@@ -1057,18 +1043,10 @@
 我 的 同学 有 一 个 很 大 的 家。 | Temanku punya keluarga yang sangat besar. | 有 | punya
 我 昨天 有 很 多 工作，没 去 学校。 | Kemarin aku punya banyak pekerjaan, jadi tidak pergi ke sekolah. | 有 | punya
 #70 “有”字句: 存在 (Ada di Tempat)
-家 里 有 人。 | Di rumah ada orang. | 有 | ada
-桌子 上 有 苹果。 | Di atas meja ada apel. | 有 | ada
-杯子 里 有 茶。 | Di dalam gelas ada teh. | 有 | ada
-学校 里 有 饭馆。 | Di dalam sekolah ada restoran. | 有 | ada
-北京 有 很 多 饭馆。 | Di Beijing ada banyak restoran. | 有 | ada
-椅子 上 有 一 本 书。 | Di atas kursi ada sebuah buku. | 有 | ada
-商店 后边 有 一 家 医院。 | Di belakang toko ada sebuah rumah sakit. | 有 | ada
-我们 班 有 十五 个 学生。 | Di kelas kami ada lima belas murid. | 有 | ada
-电视 里 有 一 个 好看 的 电影。 | Di TV ada sebuah film yang bagus. | 有 | ada
-我 家 前边 有 一 家 很 大 的 商店。 | Di depan rumahku ada sebuah toko yang sangat besar. | 有 | ada
-昨天 我 家 里 有 五 个 朋友。 | Kemarin di rumahku ada lima orang teman. | 有 | ada
-
+书 里 有 一 个 名字。 | Di dalam buku ada sebuah nama. | 有 | ada
+医院 里 有 很 多 人。 | Di rumah sakit ada banyak orang. | 有 | ada
+我们 学校 后边 有 一 个 商店。 | Di belakang sekolah kami ada sebuah toko. | 有 | ada
+你 家 里 有 几 个 人？ | Di rumahmu ada berapa orang? | 有 | ada
 #71 名词、代词或名词性短语作主语 (Subjek Kalimat)
 衣服 很 好看。 | Bajunya sangat bagus. | 衣服 | Bajunya
 苹果 在 桌子 上。 | Apel ada di atas meja. | 苹果 | Apel
@@ -1229,7 +1207,6 @@
 你 想 吃 哪 个 苹果？ | Kamu mau makan apel yang mana? | 哪 | mana
 谁 是 你 的 好 朋友？ | Siapa sahabatmu? | 谁 | Siapa
 你 今天 看 了 几 个 电影？ | Hari ini kamu menonton berapa film? | 几 | berapa
-
 #83 语气助词: 吧 (Saran / Ajakan)
 你们 回 学校 吧。 | Kalian kembali ke sekolah saja. | 吧 | saja
 你 坐 在 这儿 吧。 | Kamu duduk di sini saja. | 吧 | saja
@@ -1274,19 +1251,22 @@
 你 的 老师 是 中国 人 吗？ | Apakah gurumu orang Tiongkok? | 吗 | Apakah
 你 昨天 看见 我 哥哥 了 吗？ | Apakah kemarin kamu melihat kakak laki-lakiku? | 吗 | Apakah
 你们 班 的 学生 都 来 了 吗？ | Apakah murid-murid di kelas kalian semuanya sudah datang? | 吗 | Apakah
-#86 语气助词: 呢 (Tanya Lanjutan / Sedang)
-我 在 家，你 呢？ | Aku di rumah, kalau kamu? | 呢 | Kalau
-我 喝 茶，你 呢？ | Aku minum teh, kalau kamu? | 呢 | kalau
-我 是 医生，你 呢？ | Aku seorang dokter, kalau kamu? | 呢 | kalau
-我 想 去 商店，你 呢？ | Aku mau pergi ke toko, kalau kamu? | 呢 | kalau
-你 的 电脑 呢？ | Komputermu mana? | 呢 | -
-我 爸爸 在 北京 工作，你 爸爸 呢？ | Ayahku bekerja di Beijing, kalau ayahmu? | 呢 | kalau
-我 妈妈 在 家，你 妈妈 呢？ | Ibuku ada di rumah, kalau ibumu? | 呢 | kalau
-他 在 做 什么 呢？ | Dia sedang melakukan apa, ya? | 呢 | ya
-我 的 书 在 哪儿 呢？ | Di mana ya bukuku? | 呢 | ya
-妈妈 在 家 做 饭 呢。 | Ibu sedang memasak di rumah. | 呢 | sedang
-我 的 同学 在 商店 买 衣服 呢。 | Temanku sedang membeli baju di toko. | 呢 | sedang
-他们 都 在 学校 学习 汉语 呢。 | Mereka semua sedang belajar bahasa Mandarin di sekolah. | 呢 | sedang
+#86 呢（sedang）  [2warna]
+我 在 看 书 呢。 | Aku sedang membaca buku. | 呢 | sedang // membaca buku |  | 呢 // 看书
+老师 在 说话 呢。 | Guru sedang berbicara. | 呢 | sedang // berbicara |  | 呢 // 说话
+我们 在 吃饭 呢。 | Kami sedang makan. | 呢 | sedang // makan |  | 呢 // 吃饭
+医生 在 工作 呢。 | Dokter sedang bekerja. | 呢 | sedang // bekerja |  | 呢 // 工作
+她 在 打 电话 呢。 | Dia sedang menelepon. | 呢 | sedang // menelepon |  | 呢 // 打电话
+妹妹 在 喝 水 呢。 | Adik sedang minum air. | 呢 | sedang // minum air |  | 呢 // 喝水
+我 女儿 在 睡觉 呢。 | Putriku sedang tidur. | 呢 | sedang // tidur |  | 呢 // 睡觉
+爸爸 在 看 电视 呢。 | Ayah sedang menonton televisi. | 呢 | sedang // menonton televisi |  | 呢 // 看电视
+哥哥 在 家 学习 呢。 | Kakak sedang belajar di rumah. | 呢 | sedang // belajar |  | 呢 // 学习
+妈妈 在 家 做 饭 呢。 | Ibu sedang memasak di rumah. | 呢 | sedang |  | 呢
+我 朋友 在 写 字 呢。 | Temanku sedang menulis huruf. | 呢 | sedang // menulis huruf |  | 呢 // 写字
+我 在 听 老师 说话 呢。 | Aku sedang mendengarkan guru berbicara. | 呢 | sedang // mendengarkan guru berbicara |  | 呢 // 听老师说话
+他们 在 商店 买 水果 呢。 | Mereka sedang membeli buah di toko. | 呢 | sedang // membeli buah |  | 呢 // 买水果
+他们 都 在 学校 学习 汉语 呢。 | Mereka semua sedang belajar bahasa Mandarin di sekolah. | 呢 | sedang |  | 呢
+我 的 同学 在 商店 买 衣服 呢。 | Temanku sedang membeli baju di toko. | 呢 | sedang |  | 呢
 #87 时间表示法: 年月日 (Tanggal)
 今天 是 十一 月 十九 号。 | Hari ini tanggal sembilan belas bulan sebelas. | 月 | bulan
 明天 是 三 月 五 号。 | Besok tanggal lima bulan tiga. | 号 | tanggal
@@ -1329,51 +1309,27 @@
 现在 是 上午 九 点 零 五 分。 | Sekarang pukul sembilan lewat lima menit pagi. | 点 … 分 | pukul … menit
 明天 上午 十 点 二十 分，我 在 学校 学习 汉语。 | Besok pagi jam sepuluh lewat dua puluh menit, aku belajar bahasa Mandarin di sekolah. | 点 … 分 | jam … menit
 #90 时间表示法: 差 (Kurang)
-现在 差 五 分 八 点。 | Sekarang kurang lima menit jam delapan. | 差 | kurang
-现在 差 十 分 九 点。 | Sekarang kurang sepuluh menit jam sembilan. | 差 | kurang
-现在 差 一 分 十 点。 | Sekarang kurang satu menit jam sepuluh. | 差 | kurang
-我 差 五 分 七 点 回 家。 | Aku pulang kurang lima menit jam tujuh. | 差 | kurang
-他 差 十 分 八 点 来 学校。 | Dia datang ke sekolah kurang sepuluh menit jam delapan. | 差 | kurang
-差 五 分 三 点，老师 来 了。 | Kurang lima menit jam tiga, guru datang. | 差 | Kurang
-现在 差 三 分 两 点。 | Sekarang kurang tiga menit jam dua. | 差 | kurang
-现在 差 十五 分 十 点。 | Sekarang kurang lima belas menit jam sepuluh. | 差 | kurang
-我 昨天 差 五 分 十一 点 睡觉。 | Kemarin aku tidur kurang lima menit jam sebelas. | 差 | kurang
-医生 差 十 分 九 点 来 医院。 | Dokter datang ke rumah sakit kurang sepuluh menit jam sembilan. | 差 | kurang
-现在 差 二十 分 十二 点，我们 去 吃饭。 | Sekarang kurang dua puluh menit jam dua belas, kita pergi makan. | 差 | kurang
+现在 差 十分 四点。 | Sekarang kurang sepuluh menit jam empat. | 差 | kurang
+他 差 五分 六点 来 我 家。 | Dia datang ke rumahku jam enam kurang lima menit. | 差 | kurang
+我们 差 十分 十二点 吃饭。 | Kami makan jam dua belas kurang sepuluh menit. | 差 | kurang
+昨天 医生 差 一分 九点 到 学校。 | Kemarin dokter tiba di sekolah jam sembilan kurang semenit. | 差 | kurang
 #91 钱数表示法: 块 (Yuan)
-这 个 杯子 九 块 三。 | Gelas ini sembilan yuan tiga mao. | 块 | yuan
-这 本 书 十二 块 五。 | Buku ini dua belas yuan lima mao. | 块 | yuan
-一 杯 茶 五 块 五。 | Secangkir teh lima yuan lima mao. | 块 | yuan
-这 个 苹果 三 块 二。 | Apel ini tiga yuan dua mao. | 块 | yuan
-一 杯 水 两 块 五。 | Segelas air dua yuan lima mao. | 块 | yuan
-我 买 了 一 个 杯子，十八 块 六。 | Aku membeli sebuah gelas, delapan belas yuan enam mao. | 块 | yuan
-这 些 苹果 十五 块 八。 | Apel-apel ini lima belas yuan delapan mao. | 块 | yuan
-我 在 商店 买 水，两 块 五。 | Aku membeli air di toko, dua yuan lima mao. | 块 | yuan
-他 给 我 十 块 五。 | Dia memberiku sepuluh yuan lima mao. | 块 | yuan
-老师 的 汉语 书 二十九 块 九。 | Buku bahasa Mandarin guru dua puluh sembilan yuan sembilan mao. | 块 | yuan
+这 件 衣服 三十 块 五。 | Pakaian ini tiga puluh yuan lima. | 块 | yuan
+一 个 苹果 两 块 五。 | Satu apel dua yuan lima. | 块 | yuan
+这 杯 咖啡 十八 块 八。 | Kopi ini delapan belas yuan delapan. | 块 | yuan
+那 本 书 二十 块 四。 | Buku itu dua puluh yuan empat. | 块 | yuan
+这 个 菜 十六 块 五。 | Masakan ini enam belas yuan lima. | 块 | yuan
 #92 钱数表示法: 毛 / 分 (Satuan Kecil)
-这 本 书 十五 块 六 毛 三。 | Buku ini lima belas yuan enam mao tiga fen. | 毛 | mao
-这 个 杯子 八 块 五 毛。 | Gelas ini delapan yuan lima mao. | 毛 | mao
-一 个 苹果 一 块 二 毛。 | Satu apel satu yuan dua mao. | 毛 | mao
-这 杯 茶 九 块 九 毛 九。 | Teh ini sembilan yuan sembilan mao sembilan fen. | 毛 | mao
-我 买 了 一 杯 水，两 块 五 毛。 | Aku membeli segelas air, dua yuan lima mao. | 毛 | mao
-那 本 汉语 书 二十 块 三 毛。 | Buku bahasa Mandarin itu dua puluh yuan tiga mao. | 毛 | mao
-这 些 苹果 十二 块 四 毛。 | Apel-apel ini dua belas yuan empat mao. | 毛 | mao
-他 给 我 五 块 八 毛。 | Dia memberiku lima yuan delapan mao. | 毛 | mao
-学校 前面 的 商店 里，一 杯 茶 三 块 六 毛。 | Di toko depan sekolah, secangkir teh tiga yuan enam mao. | 毛 | mao
-我 想 买 一 个 八 块 二 毛 的 杯子。 | Aku mau membeli sebuah gelas seharga delapan yuan dua mao. | 毛 | mao
+一 个 杯子 两 块 三 毛。 | Satu cangkir dua yuan tiga mao. | 毛 | tiga mao
+这 本 书 九 块 八 毛。 | Buku ini sembilan yuan delapan mao. | 毛 | delapan mao
+我 的 米饭 五 块 五 毛。 | Nasiku lima yuan lima mao. | 毛 | lima mao
+一 杯 茶 三 块 六 毛 五 分。 | Satu cangkir teh tiga yuan enam mao lima fen. | 毛 | enam mao
+那 个 杯子 十一 块 二 毛。 | Cangkir itu sebelas yuan dua mao. | 毛 | dua mao
 #93 钱数表示法: 零 (Nol di Tengah)
-这 个 杯子 二十五 块 零 八。 | Gelas ini dua puluh lima yuan nol delapan. | 零 | nol
-这 本 书 十 块 零 五。 | Buku ini sepuluh yuan nol lima. | 零 | nol
-一 杯 茶 三 块 零 二。 | Secangkir teh tiga yuan nol dua. | 零 | nol
-那 个 苹果 五 块 零 六。 | Apel itu lima yuan nol enam. | 零 | nol
-我 买 了 一 个 杯子，九 块 零 七。 | Aku membeli sebuah gelas, sembilan yuan nol tujuh. | 零 | nol
-这 本 汉语 书 十二 块 零 五。 | Buku bahasa Mandarin ini dua belas yuan nol lima. | 零 | nol
-他 给 了 我 二十 块 零 三。 | Dia memberiku dua puluh yuan nol tiga. | 零 | nol
-我 昨天 在 商店 买 水，一 块 零 五。 | Kemarin aku membeli air di toko, satu yuan nol lima. | 零 | nol
-一 个 苹果 两 块 零 五。 | Satu apel dua yuan nol lima. | 零 | nol
-这 个 电脑 九百零五 块。 | Komputer ini sembilan ratus lima yuan. | 零 | -
-我 家 有 三百零四 本 书。 | Di rumahku ada tiga ratus empat buku. | 零 | -
+这 个 杯子 六 块 零 三。 | Cangkir ini enam yuan nol tiga. | 零 | nol
+一 本 书 十五 块 零 二。 | Satu buku lima belas yuan nol dua. | 零 | nol
+这 个 电视 四百 零 五 块。 | Televisi ini empat ratus nol lima yuan. | 零 | nol
+我 的 咖啡 八 块 零 九。 | Kopiku delapan yuan nol sembilan. | 零 | nol
 #94 钱数表示法: 元 (Formal / Bulat)
 这 本 书 十五 元。 | Buku ini lima belas yuan. | 元 | yuan
 这 个 杯子 二十 元。 | Gelas ini dua puluh yuan. | 元 | yuan
@@ -1400,31 +1356,27 @@
 我 在 椅子 上 坐 了 一 个 上午。 | Aku duduk di kursi selama satu pagi. | 在 | di
 我们 在 饭店 吃 了 很 多 菜。 | Kami makan banyak hidangan di restoran. | 在 | di
 昨天 我 在 医院 认识 了 一 个 医生。 | Kemarin aku berkenalan dengan seorang dokter di rumah sakit. | 在 | di
-#96 介词: 从 (Preposisi: Dari)
-我 从 学校 回 家。 | Aku pulang dari sekolah. | 从 | dari
-他 从 北京 来。 | Dia datang dari Beijing. | 从 | dari
-我 从 医院 回 来 了。 | Aku sudah kembali dari rumah sakit. | 从 | dari
-朋友 从 中国 来 看 我。 | Temanku datang dari Tiongkok untuk menemuiku. | 从 | dari
-老师 从 北京 给 我 打 电话。 | Guru menelepon aku dari Beijing. | 从 | dari
-这 个 水果 是 从 中国 来 的。 | Buah ini datang dari Tiongkok. | 从 | dari
-我 从 朋友 那儿 买 了 一 本 汉语 书。 | Aku membeli sebuah buku bahasa Mandarin dari temanku. | 从 | dari
-他 从 家 里 给 我 打 电话。 | Dia menelepon aku dari rumah. | 从 | dari
-这 本 书 是 从 学校 前面 的 商店 买 的。 | Buku ini dibeli dari toko depan sekolah. | 从 | dari
-他 从 昨天 下午 到 现在 都 在 医院。 | Dia ada di rumah sakit dari kemarin sore sampai sekarang. | 从 | dari
-我们 从 上午 九 点 学习 到 十一 点。 | Kami belajar dari pukul sembilan pagi sampai pukul sebelas. | 从 | dari
-商店 从 上午 八 点 开 到 下午 六 点。 | Toko buka dari pukul delapan pagi sampai pukul enam sore. | 从 | dari
+#96 从（dari tempat）  [2warna]
+他 从 北京 来。 | Dia datang dari Beijing. | 从 | dari |  | 从
+他 从 哪儿 来？ | Dia datang dari mana? | 从 | dari // mana |  | 从 // 哪儿
+我 从 商店 回家。 | Aku pulang dari toko. | 从 | dari // toko |  | 从 // 商店
+我 从 学校 回 家。 | Aku pulang dari sekolah. | 从 | dari |  | 从
+我 从 医院 回 来 了。 | Aku sudah kembali dari rumah sakit. | 从 | dari |  | 从
+妈妈 从 医院 回来 了。 | Ibu sudah kembali dari rumah sakit. | 从 | dari // rumah sakit |  | 从 // 医院
+她 从 家 里 去 学校。 | Dia pergi ke sekolah dari rumah. | 从 | dari // rumah |  | 从 // 家里
+朋友 从 中国 来 看 我。 | Temanku datang dari Tiongkok untuk menemuiku. | 从 | dari |  | 从
+老师 从 学校 来 我 家。 | Guru datang ke rumahku dari sekolah. | 从 | dari // sekolah |  | 从 // 学校
+我 朋友 从 中国 回来 了。 | Temanku sudah kembali dari Tiongkok. | 从 | dari // Tiongkok |  | 从 // 中国
+老师 从 北京 给 我 打 电话。 | Guru menelepon aku dari Beijing. | 从 | dari |  | 从
+他 从 家 里 给 我 打 电话。 | Dia menelepon aku dari rumah. | 从 | dari |  | 从
+这 个 水果 是 从 中国 来 的。 | Buah ini datang dari Tiongkok. | 从 | dari |  | 从
+我 从 朋友 那儿 买 了 一 本 汉语 书。 | Aku membeli sebuah buku bahasa Mandarin dari temanku. | 从 | dari |  | 从
+这 本 书 是 从 学校 前面 的 商店 买 的。 | Buku ini dibeli dari toko depan sekolah. | 从 | dari |  | 从
 #97 介词: 跟、和 (Preposisi: Dengan / Bersama)
-我 跟 他 一起 去。 | Aku pergi bersama dia. | 跟 | bersama
-我 和 朋友 去 商店。 | Aku pergi ke toko bersama temanku. | 和 | bersama
-我 想 跟 你 做 朋友。 | Aku ingin berteman denganmu. | 跟 | dengan
-他 跟 老师 学习 汉语。 | Dia belajar bahasa Mandarin dengan guru. | 跟 | dengan
-他 和 同学 一起 学习。 | Dia belajar bersama teman sekelas. | 和 | bersama
-我 喜欢 跟 妈妈 一起 做 菜。 | Aku suka memasak bersama ibu. | 跟 | bersama
-你 跟 谁 住 在 北京？ | Kamu tinggal di Beijing dengan siapa? | 跟 | dengan
-你 想 跟 我 一起 去 北京 吗？ | Kamu ingin pergi ke Beijing bersamaku? | 跟 | bersama
-昨天 我 和 爸爸 一起 看 了 一 个 电影。 | Kemarin aku menonton film bersama ayah. | 和 | bersama
-明天 我 想 跟 同学 去 商店 买 衣服。 | Besok aku ingin pergi ke toko bersama teman sekelas untuk membeli baju. | 跟 | bersama
-我们 和 老师 一起 在 饭店 吃 了 很 多 菜。 | Kami makan banyak hidangan di restoran bersama guru. | 和 | bersama
+我 想 和 朋友 去 北京。 | Aku ingin pergi ke Beijing bersama teman. | 和 | bersama
+她 每 天 跟 爸爸 说话。 | Setiap hari dia berbicara dengan ayahnya. | 跟 | dengan
+星期天 我 和 哥哥 在 家 看 电视。 | Hari Minggu aku dan kakak menonton televisi di rumah. | 和 | dan
+他 昨天 跟 我 一起 吃饭。 | Kemarin dia makan bersamaku. | 跟 | bersamaku
 #98 连词: 和 / 跟 (Dan)
 我 家 有 电视 和 电脑。 | Di rumahku ada TV dan komputer. | 和 | dan
 我 喜欢 茶 和 水果。 | Aku suka teh dan buah. | 和 | dan
@@ -1467,31 +1419,28 @@
 我 女儿 想 认识 一 个 中国 朋友。 | Putriku ingin berkenalan dengan seorang teman Tiongkok. | 想 | ingin
 今天 天气 很 热，我 想 喝 冷 水。 | Hari ini cuacanya sangat panas, aku ingin minum air dingin. | 想 | ingin
 下午 我 想 在 学校 前面 的 商店 买 一 些 水果。 | Sore ini aku ingin membeli sedikit buah di toko depan sekolah. | 想 | ingin
-#101 能愿动词: 要 (Mau / Akan)
-我 要 两 杯 茶。 | Aku mau dua cangkir teh. | 要 | mau
-你 好，我 要 一 个 苹果。 | Halo, aku mau sebuah apel. | 要 | mau
-你 要 喝 茶 吗？ | Apakah kamu mau minum teh? | 要 | mau
-我 要 那 个 大 杯子。 | Aku mau gelas besar itu. | 要 | mau
-明天 我 要 去 北京。 | Besok aku akan pergi ke Beijing. | 要 | akan
-我 要 去 商店 买 东西。 | Aku mau ke toko untuk membeli barang. | 要 | mau
-你 要 买 多少 苹果？ | Kamu mau beli berapa apel? | 要 | mau
-老师 说 明天 要 下雨。 | Guru bilang besok akan hujan. | 要 | akan
-今天 下午 我 要 在 家 写 字。 | Sore ini aku akan menulis di rumah. | 要 | akan
-我 女儿 要 去 学校 读 书。 | Putriku akan pergi ke sekolah untuk belajar. | 要 | akan
-他 要 一 本 汉语 书 和 一 个 杯子。 | Dia mau sebuah buku bahasa Mandarin dan sebuah gelas. | 要 | mau
-我们 要 在 北京 住 三 个 星期。 | Kami akan tinggal di Beijing selama tiga minggu. | 要 | akan
-我 朋友 要 去 医院 看 医生，我 跟 他 一起 去。 | Temanku akan ke rumah sakit menemui dokter, aku pergi bersamanya. | 要 | akan
+#101 要（mau, meminta）  [2warna]
+你 要 什么？ | Kamu mau apa? | 要 | mau // apa |  | 要 // 什么
+我 要 喝 水。 | Aku mau minum air. | 要 | mau // minum air |  | 要 // 喝水
+你 要 咖啡 吗？ | Apakah kamu mau kopi? | 要 | mau // kopi |  | 要 // 咖啡
+我 要 两 杯 茶。 | Aku mau dua cangkir teh. | 要 | mau |  | 要
+你 要 喝 茶 吗？ | Apakah kamu mau minum teh? | 要 | mau |  | 要
+我 要 这 个 菜。 | Aku mau masakan ini. | 要 | mau // masakan ini |  | 要 // 这个菜
+她 要 那 件 衣服。 | Dia mau baju itu. | 要 | mau // baju itu |  | 要 // 那件衣服
+你 要 买 多少 苹果？ | Kamu mau beli berapa apel? | 要 | mau |  | 要
+我 女儿 要 吃 苹果。 | Putriku mau makan apel. | 要 | mau // makan apel |  | 要 // 吃苹果
+我 要 那 个 大 杯子。 | Aku mau gelas besar itu. | 要 | mau |  | 要
+我 要 去 商店 买 东西。 | Aku mau ke toko untuk membeli barang. | 要 | mau |  | 要
+你 好，我 要 一 个 苹果。 | Halo, aku mau sebuah apel. | 要 | mau |  | 要
+你 好，我 要 两 个 面包。 | Halo, aku mau dua roti. | 要 | mau // dua roti |  | 要 // 两个面包
+我 要 买 一 个 新 手机。 | Aku mau membeli ponsel baru. | 要 | mau // membeli ponsel baru |  | 要 // 买一个新手机
+他 要 一 本 汉语 书 和 一 个 杯子。 | Dia mau sebuah buku bahasa Mandarin dan sebuah gelas. | 要 | mau |  | 要
 #102 能愿动词: 会 (Bisa, Hasil Belajar)
-我 会 说 汉语。 | Aku bisa berbicara bahasa Mandarin. | 会 | bisa
-我 妈妈 会 做 菜。 | Ibuku bisa memasak. | 会 | bisa
-我 爸爸 会 开 飞机。 | Ayahku bisa menerbangkan pesawat. | 会 | bisa
-你 会 做 菜 吗？ | Apakah kamu bisa memasak? | 会 | bisa
-他 会 写 很 多 字。 | Dia bisa menulis banyak huruf. | 会 | bisa
-我 不 会 做 米饭。 | Aku tidak bisa memasak nasi. | 会 | bisa
-你 会 做 中国 菜 吗？ | Apakah kamu bisa memasak masakan Tiongkok? | 会 | bisa
-我 女儿 三 岁，不 会 写 字。 | Putriku berumur tiga tahun, belum bisa menulis. | 会 | bisa
-我 学习 了 三 个 月，会 说 一 些 汉语 了。 | Aku sudah belajar tiga bulan, sudah bisa berbicara sedikit bahasa Mandarin. | 会 | bisa
-他 在 北京 住 了 三 年，会 说 很 好 的 汉语。 | Dia sudah tinggal di Beijing tiga tahun, bisa berbicara bahasa Mandarin dengan baik. | 会 | bisa
+我 会 做 饭。 | Aku bisa memasak. | 会 | bisa
+他 会 写 汉字。 | Dia bisa menulis aksara Mandarin. | 会 | bisa
+我 的 同学 不 会 开车。 | Teman sekelasku tidak bisa menyetir. | 会 | tidak bisa
+你 会 说 英语 吗？ | Apakah kamu bisa berbicara bahasa Inggris? | 会 | bisa
+爸爸 不 会 做 中国 菜。 | Ayah tidak bisa memasak masakan Mandarin. | 会 | tidak bisa
 #103 能愿动词: 能 (Bisa, Kondisi)
 你 明天 能 来 吗？ | Apakah kamu bisa datang besok? | 能 | bisa
 我 能 坐 这儿 吗？ | Bolehkah aku duduk di sini? | 能 | Bolehkah
@@ -1506,17 +1455,10 @@
 对不起，现在 我 不 能 跟 你 一起 去 商店。 | Maaf, sekarang aku tidak bisa pergi ke toko bersamamu. | 能 | tidak bisa
 明天 天气 很 好，我们 能 去 北京 看 朋友。 | Besok cuacanya bagus, kita bisa pergi ke Beijing menemui teman. | 能 | bisa
 #104 祈使句 (Kalimat Perintah / Permintaan)
-请 你 坐 这儿。 | Silakan kamu duduk di sini. | 请 | Silakan
-请 给 我 两 个 小 杯子。 | Tolong beri aku dua gelas kecil. | 请 | Tolong
-别 在 这儿 打 电话。 | Jangan menelepon di sini. | 别 | Jangan
-请 在 这儿 写 你 的 名字。 | Silakan tulis namamu di sini. | 请 | Silakan
-别 买 太 多 东西。 | Jangan membeli terlalu banyak barang. | 别 | Jangan
-别 看 电视 了，去 睡觉。 | Jangan menonton TV lagi, tidurlah. | 别 | Jangan
-请 你 给 我 打 电话，好 吗？ | Tolong telepon aku, ya? | 请 | Tolong
-请 你 在 医院 前面 的 商店 买 水果。 | Silakan beli buah di toko depan rumah sakit. | 请 | Silakan
-请 你 明天 下午 三 点 来 学校。 | Silakan datang ke sekolah besok jam tiga sore. | 请 | Silakan
-请 给 我 两 个 苹果 和 一 杯 茶。 | Tolong beri aku dua apel dan secangkir teh. | 请 | Tolong
-别 喝 冷 水，天气 太 冷 了。 | Jangan minum air dingin, cuacanya terlalu dingin. | 别 | Jangan
+请 你 明天 早上 八 点 来 这儿。 | Silakan datang ke sini besok pagi jam delapan. | 请 | Silakan
+请 喝 茶，别客气。 | Silakan minum teh, jangan sungkan. | 请 | Silakan
+别 在 这儿 吃饭，去 饭馆 吧。 | Jangan makan di sini, pergilah ke restoran. | 别 | Jangan
+别 说话，孩子 在 睡觉。 | Jangan bicara, anak sedang tidur. | 别 | Jangan
 #105 程度副词: 很 (Sangat / Penghubung)
 我 朋友 很 高。 | Temanku sangat tinggi. | 很 | sangat
 今天 天气 很 热。 | Cuaca hari ini sangat panas. | 很 | sangat
@@ -1960,74 +1902,147 @@
 再见！ | Sampai jumpa! | 再见 | Sampai jumpa
 有 人 在 家 吗？ | Ada orang di rumah? | 有 | Ada
 那 个 电脑 多少 钱？ | Berapa harga komputer itu? | 多少 | Berapa
-#51 数词: 百 / 零 (Ratusan)
-这 个 杯子 三百 块。 | Cangkir ini tiga ratus yuan. | 三百 | tiga ratus
-我们 学校 有 五百 个 学生。 | Sekolah kami punya lima ratus siswa. | 五百 | lima ratus
-他 家 有 九百 本 书。 | Di rumahnya ada sembilan ratus buku. | 九百 | sembilan ratus
-我 买 了 一百零五 个 苹果。 | Aku membeli seratus lima apel. | 一百零五 | seratus lima
-我 有 七百零九 块 钱。 | Aku punya tujuh ratus sembilan yuan. | 七百零九 | tujuh ratus sembilan
-#57 名量词: 间 (Ruangan)
-他 的 家 有 五 间 房子。 | Rumahnya punya lima ruangan. | 间 | lima ruangan
-我们 学校 有 十 间 房子。 | Sekolah kami punya sepuluh ruangan. | 间 | sepuluh ruangan
-我 朋友 有 七 间 房子。 | Temanku punya tujuh ruangan. | 间 | tujuh ruangan
-老师 的 家 有 四 间 房子。 | Rumah guru punya empat ruangan. | 间 | empat ruangan
-那 个 人 有 八 间 房子。 | Orang itu punya delapan ruangan. | 间 | delapan ruangan
-#63 方位名词: 下 (Di Bawah)
-猫 在 椅子 下。 | Kucing ada di bawah kursi. | 下 | di bawah
-钱 在 书 下。 | Uang ada di bawah buku. | 下 | di bawah
-狗 在 桌子 下 睡觉。 | Anjing tidur di bawah meja. | 下 | di bawah
-我 看见 一 只 狗 在 树 下。 | Aku melihat seekor anjing di bawah pohon. | 下 | di bawah
-椅子 下 没有 人。 | Di bawah kursi tidak ada orang. | 下 | Di bawah
-#91 钱数表示法: 块 (Yuan)
-这 件 衣服 三十 块 五。 | Pakaian ini tiga puluh yuan lima. | 块 | yuan
-一 个 苹果 两 块 五。 | Satu apel dua yuan lima. | 块 | yuan
-这 杯 咖啡 十八 块 八。 | Kopi ini delapan belas yuan delapan. | 块 | yuan
-那 本 书 二十 块 四。 | Buku itu dua puluh yuan empat. | 块 | yuan
-这 个 菜 十六 块 五。 | Masakan ini enam belas yuan lima. | 块 | yuan
-#92 钱数表示法: 毛 / 分 (Satuan Kecil)
-一 个 杯子 两 块 三 毛。 | Satu cangkir dua yuan tiga mao. | 毛 | tiga mao
-这 本 书 九 块 八 毛。 | Buku ini sembilan yuan delapan mao. | 毛 | delapan mao
-我 的 米饭 五 块 五 毛。 | Nasiku lima yuan lima mao. | 毛 | lima mao
-一 杯 茶 三 块 六 毛 五 分。 | Satu cangkir teh tiga yuan enam mao lima fen. | 毛 | enam mao
-那 个 杯子 十一 块 二 毛。 | Cangkir itu sebelas yuan dua mao. | 毛 | dua mao
-#102 能愿动词: 会 (Bisa, Hasil Belajar)
-我 会 做 饭。 | Aku bisa memasak. | 会 | bisa
-他 会 写 汉字。 | Dia bisa menulis aksara Mandarin. | 会 | bisa
-我 的 同学 不 会 开车。 | Teman sekelasku tidak bisa menyetir. | 会 | tidak bisa
-你 会 说 英语 吗？ | Apakah kamu bisa berbicara bahasa Inggris? | 会 | bisa
-爸爸 不 会 做 中国 菜。 | Ayah tidak bisa memasak masakan Mandarin. | 会 | tidak bisa
-#56 名量词: 口 (Anggota Keluarga)
-我 家 有 七 口 人。 | Keluargaku ada tujuh orang. | 口 | tujuh orang
-他们 家 有 两 口 人。 | Keluarga mereka ada dua orang. | 口 | dua orang
-你 朋友 家 有 几 口 人？ | Keluarga temanmu ada berapa orang? | 口 | berapa orang
-我 同学 家 有 四 口 人。 | Keluarga teman sekelasku ada empat orang. | 口 | empat orang
-#63 方位名词: 下 (Di Bawah)
-椅子 下 有 一 只 小 猫。 | Di bawah kursi ada seekor anak kucing. | 下 | Di bawah
-树 下 有 三 个 人。 | Di bawah pohon ada tiga orang. | 下 | Di bawah
-我 的 钱 在 杯子 下。 | Uangku ada di bawah cangkir. | 下 | di bawah
-狗 不 在 树 下。 | Anjing tidak ada di bawah pohon. | 下 | di bawah
-#70 “有”字句: 存在 (Ada di Tempat)
-书 里 有 一 个 名字。 | Di dalam buku ada sebuah nama. | 有 | ada
-医院 里 有 很 多 人。 | Di rumah sakit ada banyak orang. | 有 | ada
-我们 学校 后边 有 一 个 商店。 | Di belakang sekolah kami ada sebuah toko. | 有 | ada
-你 家 里 有 几 个 人？ | Di rumahmu ada berapa orang? | 有 | ada
-#90 时间表示法: 差 (Kurang)
-现在 差 十分 四点。 | Sekarang kurang sepuluh menit jam empat. | 差 | kurang
-他 差 五分 六点 来 我 家。 | Dia datang ke rumahku jam enam kurang lima menit. | 差 | kurang
-我们 差 十分 十二点 吃饭。 | Kami makan jam dua belas kurang sepuluh menit. | 差 | kurang
-昨天 医生 差 一分 九点 到 学校。 | Kemarin dokter tiba di sekolah jam sembilan kurang semenit. | 差 | kurang
-#93 钱数表示法: 零 (Nol di Tengah)
-这 个 杯子 六 块 零 三。 | Cangkir ini enam yuan nol tiga. | 零 | nol
-一 本 书 十五 块 零 二。 | Satu buku lima belas yuan nol dua. | 零 | nol
-这 个 电视 四百 零 五 块。 | Televisi ini empat ratus nol lima yuan. | 零 | nol
-我 的 咖啡 八 块 零 九。 | Kopiku delapan yuan nol sembilan. | 零 | nol
-#97 介词: 跟、和 (Preposisi: Dengan / Bersama)
-我 想 和 朋友 去 北京。 | Aku ingin pergi ke Beijing bersama teman. | 和 | bersama
-她 每 天 跟 爸爸 说话。 | Setiap hari dia berbicara dengan ayahnya. | 跟 | dengan
-星期天 我 和 哥哥 在 家 看 电视。 | Hari Minggu aku dan kakak menonton televisi di rumah. | 和 | dan
-他 昨天 跟 我 一起 吃饭。 | Kemarin dia makan bersamaku. | 跟 | bersamaku
-#104 祈使句 (Kalimat Perintah / Permintaan)
-请 你 明天 早上 八 点 来 这儿。 | Silakan datang ke sini besok pagi jam delapan. | 请 | Silakan
-请 喝 茶，别客气。 | Silakan minum teh, jangan sungkan. | 请 | Silakan
-别 在 这儿 吃饭，去 饭馆 吧。 | Jangan makan di sini, pergilah ke restoran. | 别 | Jangan
-别 说话，孩子 在 睡觉。 | Jangan bicara, anak sedang tidur. | 别 | Jangan
+#138 那是（itu adalah）  [2warna]
+那 是 电脑。 | Itu adalah komputer. | 那 | Itu |  | 那
+那 是 什么 书？ | Itu buku apa? | 那 | Itu // buku apa |  | 那 // 什么书
+那 是 我 爸爸。 | Itu ayahku. | 那 | Itu // ayahku |  | 那 // 我爸爸
+那 是 他 的 书。 | Itu adalah bukunya. | 那 | Itu |  | 那
+那 是 谁 的 狗？ | Itu anjing siapa? | 那 | Itu // anjing siapa |  | 那 // 谁的狗
+那 是 我 的 学校。 | Itu sekolahku. | 那 | Itu // sekolahku |  | 那 // 我的学校
+那 是 我们 的 学校。 | Itu adalah sekolah kami. | 那 | Itu |  | 那
+那 是 茶，不 是 水。 | Itu teh, bukan air. | 那 | Itu // teh |  | 那 // 茶
+那 不 是 我 的 杯子。 | Itu bukan gelasku. | 那 | Itu |  | 那
+那 是 你 的 衣服 吗？ | Apakah itu bajumu? | 那 | itu |  | 那
+那 不 是 我 的 椅子。 | Itu bukan kursiku. | 那 | Itu // kursiku |  | 那 // 我的椅子
+那 是 一 家 大 医院。 | Itu rumah sakit besar. | 那 | Itu // rumah sakit besar |  | 那 // 一家大医院
+那 是 我 同学 的 妈妈。 | Itu ibu temanku. | 那 | Itu // ibu temanku |  | 那 // 我同学的妈妈
+那 是 我 哥哥 的 小 狗。 | Itu adalah anjing kecil kakakku. | 那 | Itu |  | 那
+那 是 我 昨天 看 的 电影。 | Itu film yang kutonton kemarin. | 那 | Itu // film yang kutonton kemarin |  | 那 // 我昨天看的电影
+#139 那 + penggolong（… itu）  [2warna]
+那 个 商店 很 大。 | Toko itu sangat besar. | 那 | itu |  | 那
+那 本 书 是 谁 的？ | Buku itu milik siapa? | 那 | itu |  | 那
+我 喜欢 那 个 杯子。 | Aku suka gelas itu. | 那 | itu // gelas |  | 那 // 杯子
+那 个 学生 很 高兴。 | Murid itu sangat senang. | 那 | itu // Murid |  | 那 // 学生
+那 本 书 太 贵 了。 | Buku itu terlalu mahal. | 那 | itu // Buku |  | 那 // 书
+那 个 苹果 不 好吃。 | Apel itu tidak enak. | 那 | itu // Apel |  | 那 // 苹果
+那 个 杯子 是 我 的。 | Gelas itu milikku. | 那 | itu |  | 那
+那 个 小 狗 很 漂亮。 | Anjing kecil itu sangat cantik. | 那 | itu |  | 那
+我 想 看 那 个 电影。 | Aku mau menonton film itu. | 那 | itu // film |  | 那 // 电影
+那 个 医生 是 我 爸爸。 | Dokter itu adalah ayahku. | 那 | itu |  | 那
+那 个 人 在 医院 工作。 | Orang itu bekerja di rumah sakit. | 那 | itu |  | 那
+你 看，那 个 人 是 谁？ | Lihat, orang itu siapa? | 那 | itu // orang |  | 那 // 人
+我 不 想 买 那 个 电脑。 | Aku tidak mau membeli komputer itu. | 那 | itu // komputer |  | 那 // 电脑
+那 个 椅子 是 我 爸爸 的。 | Kursi itu milik ayahku. | 那 | itu // Kursi |  | 那 // 椅子
+那 个 老师 是 北京{Běijīng} 人。 | Guru itu orang Beijing. | 那 | itu |  | 那
+#140 星期几（hari apa）  [2warna]
+今天 星期 几？ | Hari ini hari apa? | 星期几 | hari apa |  | 星期几
+明天 星期 几？ | Besok hari apa? | 星期几 | hari apa |  | 星期几
+昨天 星期 几？ | Kemarin hari apa? | 星期几 | hari apa |  | 星期几
+你 星期 几 回家？ | Hari apa kamu pulang? | 星期几 | Hari apa // pulang |  | 星期几 // 回家
+请问，今天 星期 几？ | Permisi, hari ini hari apa? | 星期几 | hari apa |  | 星期几
+他 星期 几 在 家？ | Hari apa dia ada di rumah? | 星期几 | Hari apa |  | 星期几
+你 星期 几 去 学校？ | Hari apa kamu pergi ke sekolah? | 星期几 | Hari apa |  | 星期几
+你 星期 几 去 医院？ | Hari apa kamu pergi ke rumah sakit? | 星期几 | Hari apa |  | 星期几
+老师 星期 几 来 学校？ | Hari apa guru datang ke sekolah? | 星期几 | Hari apa // datang ke sekolah |  | 星期几 // 来学校
+你 妈妈 星期 几 工作？ | Hari apa ibumu bekerja? | 星期几 | Hari apa // bekerja |  | 星期几 // 工作
+他 星期 几 去 买 菜？ | Hari apa dia pergi membeli sayur? | 星期几 | Hari apa // pergi membeli sayur |  | 星期几 // 去买菜
+你们 星期 几 学习 汉语？ | Hari apa kalian belajar bahasa Mandarin? | 星期几 | Hari apa // belajar bahasa Mandarin |  | 星期几 // 学习汉语
+你 的 生日 是 星期 几？ | Ulang tahunmu jatuh pada hari apa? | 星期几 | hari apa // Ulang tahunmu |  | 星期几 // 生日
+我们 星期 几 去 看 电影？ | Hari apa kita pergi menonton film? | 星期几 | Hari apa |  | 星期几
+你 星期 几 在 北京{Běijīng} 工作？ | Hari apa kamu bekerja di Beijing? | 星期几 | Hari apa |  | 星期几
+#141 她（dia, perempuan）  [2warna]
+我 爱 她。 | Aku mencintai dia. | 她 | dia // mencintai |  | 她 // 爱
+她 很 漂亮。 | Dia sangat cantik. | 她 | Dia |  | 她
+她 想 买 衣服。 | Dia ingin membeli baju. | 她 | Dia |  | 她
+她 是 我 妈妈。 | Dia ibuku. | 她 | Dia // ibuku |  | 她 // 我妈妈
+她 会 说 汉语。 | Dia bisa berbicara bahasa Mandarin. | 她 | Dia // bisa berbicara |  | 她 // 会说
+她 在 学校 学习。 | Dia belajar di sekolah. | 她 | Dia |  | 她
+她 有 两 个 哥哥。 | Dia punya dua kakak laki-laki. | 她 | Dia |  | 她
+她 八 点 去 学校。 | Dia pergi ke sekolah jam delapan. | 她 | Dia |  | 她
+她 是 我 的 女儿。 | Dia putriku. | 她 | Dia // putriku |  | 她 // 我的女儿
+她 明天 来 我 家。 | Besok dia datang ke rumahku. | 她 | dia // datang ke rumahku |  | 她 // 来我家
+她 不 喜欢 喝 咖啡。 | Dia tidak suka minum kopi. | 她 | Dia // tidak suka minum kopi |  | 她 // 不喜欢喝咖啡
+她 的 衣服 很 漂亮。 | Baju dia sangat cantik. | 她 | dia // Baju |  | 她 // 衣服
+她 在 商店 买 水果。 | Dia membeli buah di toko. | 她 | Dia // membeli buah |  | 她 // 买水果
+她 常 给 我 打 电话。 | Dia sering menelepon aku. | 她 | Dia |  | 她
+她 今天 做 了 很 多 菜。 | Hari ini dia memasak banyak masakan. | 她 | Dia |  | 她
+#142 那儿（di sana）  [2warna]
+他 在 那儿。 | Dia ada di sana. | 那儿 | sana |  | 那儿
+那儿 很 热。 | Di sana sangat panas. | 那儿 | sana |  | 那儿
+我 家 在 那儿。 | Rumahku ada di sana. | 那儿 | sana |  | 那儿
+他 在 那儿 学习。 | Dia belajar di sana. | 那儿 | sana // belajar |  | 那儿 // 学习
+妈妈 坐 在 那儿。 | Ibu duduk di sana. | 那儿 | sana // duduk |  | 那儿 // 坐
+我 的 书 在 那儿。 | Bukuku ada di sana. | 那儿 | sana |  | 那儿
+我 不 想 去 那儿。 | Aku tidak mau pergi ke sana. | 那儿 | sana // pergi |  | 那儿 // 去
+那儿 的 人 很 多。 | Orang di sana sangat banyak. | 那儿 | sana // Orang |  | 那儿 // 人
+那儿 有 一 个 学校。 | Di sana ada sebuah sekolah. | 那儿 | sana |  | 那儿
+你 在 那儿 工作 吗？ | Apakah kamu bekerja di sana? | 那儿 | sana |  | 那儿
+那儿 的 天气 很 好。 | Cuaca di sana sangat bagus. | 那儿 | sana |  | 那儿
+那儿 有 一 家 商店。 | Di sana ada sebuah toko. | 那儿 | sana // sebuah toko |  | 那儿 // 一家商店
+你 的 杯子 在 那儿。 | Gelasmu ada di sana. | 那儿 | sana // Gelasmu |  | 那儿 // 杯子
+我 哥哥 住 在 那儿。 | Kakakku tinggal di sana. | 那儿 | sana // tinggal |  | 那儿 // 住
+那儿 的 苹果 太 贵 了。 | Apel di sana terlalu mahal. | 那儿 | sana // Apel |  | 那儿 // 苹果
+#143 那些（… itu, jamak）  [2warna]
+那些 书 很 好看。 | Buku-buku itu sangat bagus. | 那些 | itu |  | 那些
+那些 人 是 老师。 | Orang-orang itu adalah guru. | 那些 | itu |  | 那些
+那些 苹果 很 大。 | Apel-apel itu sangat besar. | 那些 | itu // Apel-apel |  | 那些 // 苹果
+那些 医生 很 忙。 | Dokter-dokter itu sangat sibuk. | 那些 | itu // Dokter-dokter |  | 那些 // 医生
+那些 杯子 多少 钱？ | Berapa harga gelas-gelas itu? | 那些 | itu // gelas-gelas |  | 那些 // 杯子
+那些 是 我 的 衣服。 | Itu adalah baju-bajuku. | 那些 | Itu |  | 那些
+那些 小 狗 很 漂亮。 | Anjing-anjing kecil itu sangat cantik. | 那些 | itu |  | 那些
+那些 衣服 太 贵 了。 | Baju-baju itu terlalu mahal. | 那些 | itu |  | 那些
+我 不 认识 那些 人。 | Aku tidak mengenal orang-orang itu. | 那些 | itu |  | 那些
+那些 椅子 太 小 了。 | Kursi-kursi itu terlalu kecil. | 那些 | itu // Kursi-kursi |  | 那些 // 椅子
+那些 人 在 做 什么？ | Orang-orang itu sedang melakukan apa? | 那些 | itu // Orang-orang |  | 那些 // 人
+那些 学生 都 在 学校。 | Murid-murid itu semuanya ada di sekolah. | 那些 | itu |  | 那些
+我 不 喜欢 那些 衣服。 | Aku tidak suka baju-baju itu. | 那些 | itu // baju-baju |  | 那些 // 衣服
+那些 书 都 是 老师 的。 | Buku-buku itu semuanya milik guru. | 那些 | itu // Buku-buku |  | 那些 // 书
+那些 菜 是 我 爸爸 做 的。 | Masakan-masakan itu dibuat oleh ayahku. | 那些 | itu // Masakan-masakan |  | 那些 // 菜
+#144 后边（di belakang）  [2warna]
+他 在 我 后边。 | Dia ada di belakangku. | 后边 | belakang |  | 后边
+狗 在 椅子 后边。 | Anjing itu ada di belakang kursi. | 后边 | di belakang // kursi |  | 后边 // 椅子
+学校 后边 有 医院。 | Di belakang sekolah ada rumah sakit. | 后边 | Di belakang |  | 后边
+饭馆 后边 没有 商店。 | Di belakang restoran tidak ada toko. | 后边 | Di belakang |  | 后边
+学校 后边 没有 饭馆。 | Di belakang sekolah tidak ada restoran. | 后边 | Di belakang // sekolah |  | 后边 // 学校
+小 猫 在 电视 后边。 | Kucing kecil itu ada di belakang televisi. | 后边 | di belakang // televisi |  | 后边 // 电视
+饭馆 后边 是 我 家。 | Di belakang restoran adalah rumahku. | 后边 | Di belakang // restoran |  | 后边 // 饭馆
+医院 后边 有 一 家 饭馆。 | Di belakang rumah sakit ada sebuah restoran. | 后边 | Di belakang |  | 后边
+商店 后边 有 一 个 学校。 | Di belakang toko ada sebuah sekolah. | 后边 | Di belakang // toko |  | 后边 // 商店
+妈妈 在 医院 后边 等 我。 | Ibu menungguku di belakang rumah sakit. | 后边 | di belakang // rumah sakit |  | 后边 // 医院
+我 朋友 坐 在 老师 后边。 | Temanku duduk di belakang guru. | 后边 | di belakang // guru |  | 后边 // 老师
+医院 后边 有 很 多 商店。 | Di belakang rumah sakit ada banyak toko. | 后边 | Di belakang // rumah sakit |  | 后边 // 医院
+我 家 后边 有 一 个 学校。 | Di belakang rumahku ada sebuah sekolah. | 后边 | Di belakang |  | 后边
+我 家 后边 有 一 家 饭馆。 | Di belakang rumahku ada sebuah restoran. | 后边 | Di belakang // rumahku |  | 后边 // 我家
+他 坐 在 我 后边，我们 都 是 学生。 | Dia duduk di belakangku, kami semua adalah murid. | 后边 | belakang |  | 后边
+#145 从 … 到 …（dari waktu … sampai …）  [2warna]
+我 从 八 点 到 十 点 学习。 | Aku belajar dari jam delapan sampai jam sepuluh. | 从 … 到 | dari … sampai // jam delapan … jam sepuluh |  | 从 … 到 // 八点 … 十点
+他 从 昨天 到 今天 没 吃饭。 | Dari kemarin sampai hari ini dia belum makan. | 从 … 到 | Dari … sampai // kemarin … hari ini |  | 从 … 到 // 昨天 … 今天
+饭馆 从 十 点 开 到 九 点。 | Restoran itu buka dari jam sepuluh sampai jam sembilan. | 从 … 到 | dari … sampai // jam sepuluh … jam sembilan |  | 从 … 到 // 十点 … 九点
+我 从 两 点 到 三 点 睡觉。 | Aku tidur dari jam dua sampai jam tiga. | 从 … 到 | dari … sampai // jam dua … jam tiga |  | 从 … 到 // 两点 … 三点
+我 从 三 点 到 五 点 在 家。 | Aku di rumah dari jam tiga sampai jam lima. | 从 … 到 | dari … sampai // jam tiga … jam lima |  | 从 … 到 // 三点 … 五点
+我们 从 上午 到 中午 看 电影。 | Kami menonton film dari pagi sampai siang. | 从 … 到 | dari … sampai // pagi … siang |  | 从 … 到 // 上午 … 中午
+医生 从 九 点 工作 到 四 点。 | Dokter bekerja dari jam sembilan sampai jam empat. | 从 … 到 | dari … sampai // jam sembilan … jam empat |  | 从 … 到 // 九点 … 四点
+他 从 六 点 到 八 点 看 电视。 | Dia menonton televisi dari jam enam sampai jam delapan. | 从 … 到 | dari … sampai // jam enam … jam delapan |  | 从 … 到 // 六点 … 八点
+从 七 点 到 八 点 我 在 吃饭。 | Dari jam tujuh sampai jam delapan aku sedang makan. | 从 … 到 | Dari … sampai // jam tujuh … jam delapan |  | 从 … 到 // 七点 … 八点
+从 星期二 到 星期四 她 在 北京。 | Dari Selasa sampai Kamis dia di Beijing. | 从 … 到 | Dari … sampai // Selasa … Kamis |  | 从 … 到 // 星期二 … 星期四
+从 星期一 到 星期五 我 都 很 忙。 | Dari Senin sampai Jumat aku selalu sibuk. | 从 … 到 | Dari … sampai // Senin … Jumat |  | 从 … 到 // 星期一 … 星期五
+妈妈 从 上午 到 下午 都 在 医院。 | Ibu di rumah sakit dari pagi sampai sore. | 从 … 到 | dari … sampai // pagi … sore |  | 从 … 到 // 上午 … 下午
+他 从 昨天 下午 到 现在 都 在 医院。 | Dia ada di rumah sakit dari kemarin sore sampai sekarang. | 从 | dari … sampai |  | 从 … 到
+我们 从 上午 九 点 学习 到 十一 点。 | Kami belajar dari pukul sembilan pagi sampai pukul sebelas. | 从 | dari … sampai |  | 从 … 到
+商店 从 上午 八 点 开 到 下午 六 点。 | Toko buka dari pukul delapan pagi sampai pukul enam sore. | 从 | dari … sampai |  | 从 … 到
+#146 要（akan）  [2warna]
+我 明天 要 工作。 | Besok aku akan bekerja. | 要 | akan // bekerja |  | 要 // 工作
+今天 要 下雨 吗？ | Apakah hari ini akan hujan? | 要 | akan // hujan |  | 要 // 下雨
+明天 我 要 去 北京。 | Besok aku akan pergi ke Beijing. | 要 | akan |  | 要
+明天 他 要 去 学校。 | Besok dia akan pergi ke sekolah. | 要 | akan // pergi ke sekolah |  | 要 // 去学校
+老师 说 明天 要 下雨。 | Guru bilang besok akan hujan. | 要 | akan |  | 要
+下午 妈妈 要 去 医院。 | Sore nanti ibu akan pergi ke rumah sakit. | 要 | akan // pergi ke rumah sakit |  | 要 // 去医院
+星期天 我们 要 看 电影。 | Hari Minggu kami akan menonton film. | 要 | akan // menonton film |  | 要 // 看电影
+老师 星期五 要 去 中国。 | Hari Jumat guru akan pergi ke Tiongkok. | 要 | akan // pergi ke Tiongkok |  | 要 // 去中国
+他们 下午 要 学习 汉语。 | Sore nanti mereka akan belajar bahasa Mandarin. | 要 | akan // belajar bahasa Mandarin |  | 要 // 学习汉语
+我 女儿 要 去 学校 读 书。 | Putriku akan pergi ke sekolah untuk belajar. | 要 | akan |  | 要
+我 朋友 明天 要 来 我 家。 | Besok temanku akan datang ke rumahku. | 要 | akan // datang ke rumahku |  | 要 // 来我家
+我 明天 要 给 妈妈 打 电话。 | Besok aku akan menelepon ibu. | 要 | akan // menelepon ibu |  | 要 // 给妈妈打电话
+今天 下午 我 要 在 家 写 字。 | Sore ini aku akan menulis di rumah. | 要 | akan |  | 要
+我们 要 在 北京 住 三 个 星期。 | Kami akan tinggal di Beijing selama tiga minggu. | 要 | akan |  | 要
+我 朋友 要 去 医院 看 医生，我 跟 他 一起 去。 | Temanku akan ke rumah sakit menemui dokter, aku pergi bersamanya. | 要 | akan |  | 要

@@ -97,3 +97,13 @@ body[data-kz=g] .fcard>.fcf>.kkf{font-size:1.3rem}body[data-kz=l] .fcard>.fcf>.k
 .fcard .fcf,.fcf hr~*{animation:kkf .18s ease-out!important}@keyframes kkf{from{opacity:.2}to{opacity:1}}@media(prefers-reduced-motion:reduce){.fcard .fcf,.fcf hr~*{animation:none!important}}
 .fcard{perspective:none}
 @media(min-width:960px){.ses{top:var(--navh)}.sesa{top:calc(var(--navh) + 56px)}}
+/* 9.17.0: durasi dan waktu muncul kembali di tombol nilai */
+.fcb .fbd{display:block;font-size:max(.86rem,13px);font-weight:700;line-height:1.2;color:inherit;white-space:nowrap}.fcb .fbk{display:block;font-size:max(.7rem,11px);font-weight:600;line-height:1.2;color:inherit;white-space:nowrap}.dock .fcb:not(.fsx) button{min-height:68px}
+html[data-ny-wrn] :is(.fb2,.fb4){color:#1a1200!important}
+@media(orientation:landscape) and (max-height:500px){.dock .fcb:not(.fsx) button{min-height:44px}.fcb .fbk{display:none}}
+/* pegangan menu tidak boleh menutupi tombol selama belajar */
+body.sesi .navpeek{display:none!important}
+/* 9.17.0, permintaan pemilik: garis level 25% dari sebelumnya (mode kontras kuat dan aman buta warna tetap penuh) */
+html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t1{--vc:#2f9e5840}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t2{--vc:#2a8fd040}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t3{--vc:#8e5bd640}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t4{--vc:#d97a1a40}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t5{--vc:#cf335240}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t6{--vc:#7a7f8c40}
+/* 9.18.0: romaji/pinyin kata bersebelahan tidak menempel */
+.kkf:is([lang=zh],[lang=ja]) rt{padding:0 .28em}

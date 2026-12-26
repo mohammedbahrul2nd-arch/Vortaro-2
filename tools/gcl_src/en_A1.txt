@@ -86,10 +86,10 @@ ___ you watching TV?|Are|Apakah kamu sedang menonton TV?|tanya: Be + S + V-ing||
 #28 present simple dengan be
 My parents ___ not at home today.|are|Orang tua saya tidak ada di rumah hari ini.|be + not||
 ___ he your brother?|Is|Apakah dia kakak/adikmu?|tanya: Be + S||Does
-#29 present simple
+#29 Present simple（kebiasaan）
 She ___ to work by bus every day.|goes|Dia pergi kerja naik bus setiap hari.|go + -es (orang ketiga)||
 My father ___ not like fish.|does|Ayah saya tidak suka ikan.|does + not + V||do
-#30 present continuous
+#30 be + V-ing（sedang terjadi）
 John ___ sleeping at the moment.|is|John sedang tidur saat ini.|be + V-ing||
 Look! The children ___ playing in the garden.|are|Lihat! Anak-anak sedang bermain di kebun.|jamak → are||
 #31 imperatif
@@ -158,21 +158,21 @@ She lives ___ her grandparents.|with|Dia tinggal bersama kakek-neneknya.|bersama
 #52 preposisi dan objeknya
 I live ___ Jakarta.|in|Saya tinggal di Jakarta.|kota → in||at~on
 She sits next ___ me.|to|Dia duduk di sebelah saya.|next to + objek||
-#53 at / in / on waktu
+#53 at + jam（pada pukul）
 The class starts ___ nine o'clock.|at|Kelas dimulai pukul sembilan.|jam → at||in~on
-My birthday is ___ 12 May.|on|Ulang tahun saya tanggal 12 Mei.|tanggal → on||in~at
-#54 at / in / on tempat
-The picture is ___ the wall.|on|Gambar itu ada di dinding.|permukaan → on||in~at
+I can't sleep ___.|at night|Saya tidak bisa tidur pada malam hari.|jam → at||in~on
+#54 at + tempat（di, titik lokasi）
 Wait for me ___ the bus stop.|at~by|Tunggu saya di halte bus.|titik → at||in~on
+We are ___ the party now.|at|Kami sekarang di pesta.|titik → at||in~on
 #55 can't / cannot
 I ___ swim.|can't~cannot|Saya tidak bisa berenang.|negatif: can't / cannot||
 Birds ___ read, but they can sing.|can't~cannot|Burung tidak bisa membaca, tapi bisa bernyanyi.|negatif: can't / cannot||
 #56 can: kemampuan
 She ___ speak three languages.|can|Dia bisa berbicara tiga bahasa.|can + V1||
 Can he ___ the piano? (bermain)|play|Bisakah dia bermain piano?|Can + S + V1||
-#57 can: permintaan dan tawaran
+#57 Can you ...?（permintaan）
 ___ you help me, please?|Can~Could|Bisakah kamu membantu saya?|permintaan: Can you + V||
-___ I open the window?|Can~May~Could|Bolehkah saya membuka jendela?|izin: Can I + V||
+___ you show me your new phone?|Can|Bisakah kamu memperlihatkan ponsel barumu kepada saya?|permintaan: Can you + V||Do~Are~Is~May~Must~Should~Does~Did
 #58 past simple
 She ___ in a bank last year. (work)|worked|Dia bekerja di bank tahun lalu.|regular: V + -ed||
 We ___ to Bali last summer. (go)|went|Kami pergi ke Bali musim panas lalu.|irregular: go → went||
@@ -305,9 +305,9 @@ Thank you ___ your help.|for|Terima kasih atas bantuanmu.|thank you for||
 #101 of
 I want a cup ___ tea.|of|Saya mau secangkir teh.|a cup of||from
 This is a picture ___ my family.|of|Ini foto keluarga saya.|a picture of||
-#102 too
+#102 too + adjektiva（terlalu）
 This bag is ___ heavy for me.|too|Tas ini terlalu berat untuk saya.|terlalu → too||very
-I like music. My sister likes music ___.|too|Saya suka musik. Kakak saya juga suka musik.|juga → too||
+The film is ___.|too long|Film itu terlalu panjang.|terlalu → too||very~so~really
 #103 here
 Come ___, please.|here|Tolong ke sini.|dekat pembicara||there
 I'm ___ now. Where are you?|here|Saya di sini sekarang. Kamu di mana?|dekat pembicara||
@@ -362,3 +362,27 @@ I live on the ___ floor.|second|Saya tinggal di lantai dua.|urutan 2||
 #120 third
 It is the ___ of July.|third|Hari ini tanggal tiga Juli.|urutan 3||second
 He lives on the ___ floor.|third|Dia tinggal di lantai tiga.|urutan 3||
+#121 in + bulan / tahun / bagian hari（pada）
+He started school ___ 2020.|in|Dia mulai sekolah pada tahun 2020.|bulan, tahun, bagian hari → in||at~on
+They watch TV ___ evening.|in the|Mereka menonton TV pada malam hari.|bulan, tahun, bagian hari → in||at~on
+#122 on + hari / tanggal（pada）
+My birthday is ___ 12 May.|on|Ulang tahun saya tanggal 12 Mei.|tanggal → on||in~at
+I play football ___ Sunday.|on|Saya bermain sepak bola pada hari Minggu.|hari dan tanggal → on||in~at
+#123 Can I ...?（minta izin）
+___ I open the window?|Can~May~Could|Bolehkah saya membuka jendela?|izin: Can I + V||
+___ I eat this cake?|Can|Bolehkah saya makan kue ini?|izin: Can I + V||Do~Am~Must~Will~May~Could~Shall~Should~Did
+#124 Can I ... (for you)?（menawarkan bantuan）
+___ I take your coat, sir?|Can|Bisa saya bawakan mantel Anda, Pak?|tawaran bantuan: Can I + V||Do~Am~Must~Will~May~Could~Shall~Should~Did
+___ I open that bottle for you?|Can|Bisa saya bukakan botol itu untukmu?|tawaran bantuan: Can I + V||Do~Am~Must~Will~May~Could~Shall~Should~Did
+#125 be + V-ing（rencana pasti）
+I ___ meeting my aunt tomorrow.|am|Saya akan bertemu bibi saya besok.|rencana pasti: I am + V-ing||
+We are ___ to Bali next week.|flying|Kami akan terbang ke Bali minggu depan.|rencana pasti: be + fly + -ing||
+#126 Present simple（fakta umum）
+Wood ___ on water.|floats|Kayu mengapung di atas air.|fakta umum: float + -s||
+The earth ___ around the sun.|goes|Bumi mengelilingi matahari.|fakta umum: go + -es||
+#127 Present simple（jadwal tetap）
+The train ___ at six every evening.|leaves|Kereta berangkat pukul enam setiap malam.|jadwal tetap: leave + -s||
+The library ___ at nine on Mondays.|opens|Perpustakaan buka pukul sembilan setiap hari Senin.|jadwal tetap: open + -s||
+#128 too（juga）
+I like music. My sister likes music ___.|too|Saya suka musik. Kakak saya juga suka musik.|juga → too||
+Do you live here ___?|too|Apakah kamu juga tinggal di sini?|juga → too||also~very~so~either

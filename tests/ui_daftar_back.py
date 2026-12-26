@@ -14,8 +14,7 @@ with sync_playwright() as p:
     def opened(): return pg.evaluate("[...document.querySelectorAll('#v details')].filter(d=>d.open).map(d=>(d.querySelector('summary')||{}).textContent)")
     chk(pg.evaluate("document.querySelector('#v h1').textContent")=='Kartu','mulai di Kartu')
     chk(opened()==[],'Kartu: semua details tertutup di awal '+str(opened()))
-    # buka Alat belajar lalu pindah tab dan kembali -> tertutup lagi
-    pg.click('#v details.vrfold summary'); chk(len(opened())==1,'Alat belajar bisa dibuka')
+    chk(pg.locator('#v details.vrfold').count()==0,'Alat belajar tidak ada di Kartu')
     pg.click('nav [data-v=set]'); pg.wait_for_timeout(300)
     chk(opened()==[],'Atur: semua grup tertutup '+str(opened()))
     pg.click('nav [data-v=fc]'); pg.wait_for_timeout(300)

@@ -142,38 +142,38 @@ Statt der üblichen Tomatensoße gibt es heute eine scharfe Chilisoße. | Alih-a
 Anstatt des Bargelds benutzen immer mehr Menschen ihre Karte. | Alih-alih uang tunai, semakin banyak orang memakai kartu. | Anstatt | Alih-alih
 Statt meines Bruders hat meine Schwester das Haus geputzt. | Alih-alih kakakku, adik perempuankulah yang membersihkan rumah. | Statt | Alih-alih
 Statt eines Telefonats schlage ich ein persönliches Treffen vor, damit wir alles in Ruhe besprechen können. | Alih-alih telepon, saya mengusulkan pertemuan langsung agar kita bisa membahas semuanya dengan tenang. | Statt | Alih-alih
-#9 innerhalb (di dalam [wilayah/waktu])
-Bitte antworten Sie innerhalb einer Woche. | Mohon balas dalam waktu satu minggu. | innerhalb | dalam waktu
-Innerhalb der Stadt darf man nur fünfzig fahren. | Di dalam kota hanya boleh berkendara lima puluh. | Innerhalb | Di dalam
-Das Paket kommt innerhalb eines Tages an. | Paket itu tiba dalam waktu satu hari. | innerhalb | dalam waktu
-Innerhalb des Hauses ist das Rauchen verboten. | Di dalam rumah ini merokok dilarang. | Innerhalb | Di dalam
-Wir müssen das Projekt innerhalb eines Monats abschließen. | Kami harus menyelesaikan proyek itu dalam waktu satu bulan. | innerhalb | dalam waktu
-Innerhalb der Familie sprechen wir nur Spanisch. | Di dalam keluarga kami hanya berbicara bahasa Spanyol. | Innerhalb | Di dalam
-Der Saal war innerhalb weniger Minuten voll. | Aula itu penuh dalam beberapa menit saja. | innerhalb | dalam
-Er hat innerhalb des Landes viele Städte besucht. | Dia mengunjungi banyak kota di dalam negeri. | innerhalb | di dalam
-Innerhalb der Firma gibt es viele Möglichkeiten, sich weiterzubilden. | Di dalam perusahaan ada banyak kesempatan untuk mengembangkan diri. | Innerhalb | Di dalam
-Es gibt innerhalb des Parks ein kleines Café mit Spielplatz. | Di dalam taman ada sebuah kafe kecil dengan taman bermain. | innerhalb | Di dalam
-Die Wohnung liegt innerhalb der Altstadt, nur wenige Schritte vom Marktplatz entfernt. | Apartemen itu berada di dalam kota tua, hanya beberapa langkah dari alun-alun. | innerhalb | di dalam
-Man kommt innerhalb einer Stunde mit dem Zug von München nach Salzburg. | Dari München ke Salzburg orang bisa sampai dalam waktu satu jam naik kereta. | innerhalb | dalam waktu
-Innerhalb der Gruppe herrscht eine sehr gute Stimmung. | Di dalam kelompok itu suasananya sangat baik. | Innerhalb | Di dalam
-Die Lieferung erfolgt innerhalb der nächsten Woche, wenn alles gut geht. | Pengiriman dilakukan dalam minggu depan, kalau semuanya lancar. | innerhalb | dalam
-Innerhalb der Europäischen Union kann man ohne Visum reisen und überall arbeiten. | Di dalam Uni Eropa orang bisa bepergian tanpa visa dan bekerja di mana saja. | Innerhalb | Di dalam
-#10 außerhalb (di luar [wilayah/waktu])
-Er arbeitet außerhalb der Stadt in einer Fabrik. | Dia bekerja di sebuah pabrik di luar kota. | außerhalb | di luar
-Außerhalb der Öffnungszeiten ist das Büro geschlossen. | Di luar jam buka, kantor itu tutup. | Außerhalb | Di luar
-Das Hotel liegt außerhalb des Zentrums, aber sehr ruhig. | Hotel itu berada di luar pusat kota, tetapi sangat tenang. | außerhalb | di luar
-Außerhalb des Gebäudes darf man rauchen. | Di luar gedung orang boleh merokok. | Außerhalb | Di luar
-Außerhalb der Saison sind die Preise viel niedriger. | Di luar musim ramai, harganya jauh lebih rendah. | Außerhalb | Di luar
-Mein Bruder lebt seit zehn Jahren außerhalb Europas. | Kakakku sudah sepuluh tahun tinggal di luar Eropa. | außerhalb | di luar
-Außerhalb der Arbeitszeit bin ich telefonisch nicht erreichbar. | Di luar jam kerja saya tidak bisa dihubungi lewat telepon. | Außerhalb | Di luar
-Der Supermarkt liegt außerhalb des Dorfes, direkt an der Autobahn. | Supermarket itu berada di luar desa, tepat di pinggir jalan tol. | außerhalb | di luar
-Außerhalb der Schule treffe ich meine Freunde selten. | Di luar sekolah saya jarang bertemu teman-temanku. | Außerhalb | Di luar
-Man darf den Ball außerhalb des Spielfeldes nicht berühren. | Bola tidak boleh disentuh di luar lapangan. | außerhalb | di luar
-Das liegt leider außerhalb meiner Möglichkeiten. | Itu sayangnya di luar kemampuanku. | außerhalb | di luar
-Außerhalb der Stadtmauer befindet sich ein alter Friedhof. | Di luar tembok kota terdapat sebuah pemakaman tua. | Außerhalb | Di luar
-Sie wohnen außerhalb des Zentrums, deshalb brauchen sie unbedingt ein Auto. | Mereka tinggal di luar pusat kota, karena itu mereka sangat butuh mobil. | außerhalb | di luar
-Außerhalb der Sprechzeiten kann man einen Termin per E-Mail vereinbaren. | Di luar jam konsultasi, orang bisa membuat janji lewat e-mail. | Außerhalb | Di luar
-Viele Studenten, die außerhalb der Stadt wohnen, fahren jeden Tag über eine Stunde zur Uni. | Banyak mahasiswa yang tinggal di luar kota menempuh lebih dari satu jam ke kampus setiap hari. | außerhalb | di luar
+#9 innerhalb（dalam waktu）  [2warna]
+Das Paket kommt innerhalb eines Tages an. | Paket itu tiba dalam waktu satu hari. | innerhalb | dalam waktu |  | innerhalb
+Bitte antworten Sie innerhalb einer Woche. | Mohon balas dalam waktu satu minggu. | innerhalb | dalam waktu |  | innerhalb
+Der Arzt kam innerhalb einer halben Stunde. | Dokter datang dalam waktu setengah jam. | innerhalb | dalam waktu // setengah jam |  | innerhalb // einer halben Stunde
+Der Saal war innerhalb weniger Minuten voll. | Aula itu penuh dalam beberapa menit saja. | innerhalb | dalam |  | innerhalb
+Sie hat innerhalb eines Jahres Deutsch gelernt. | Dia belajar bahasa Jerman dalam waktu satu tahun. | innerhalb | dalam waktu // satu tahun |  | innerhalb // eines Jahres
+Die Feuerwehr war innerhalb von fünf Minuten da. | Pemadam kebakaran datang dalam waktu lima menit. | innerhalb | dalam waktu // lima menit |  | innerhalb // von fünf Minuten
+Die Ware wird innerhalb von zwei Tagen geliefert. | Barang dikirim dalam waktu dua hari. | innerhalb | dalam waktu // dua hari |  | innerhalb // von zwei Tagen
+Alle Karten waren innerhalb einer Stunde ausverkauft. | Semua tiket habis terjual dalam waktu satu jam. | innerhalb | dalam waktu // satu jam |  | innerhalb // einer Stunde
+Er hat innerhalb eines Monats zwei Bücher geschrieben. | Dia menulis dua buku dalam waktu satu bulan. | innerhalb | dalam waktu // satu bulan |  | innerhalb // eines Monats
+Das Wetter hat sich innerhalb weniger Stunden geändert. | Cuaca berubah dalam waktu beberapa jam. | innerhalb | dalam waktu // beberapa jam |  | innerhalb // weniger Stunden
+Bezahlen Sie die Rechnung bitte innerhalb von zehn Tagen. | Mohon bayar tagihannya dalam waktu sepuluh hari. | innerhalb | dalam waktu // sepuluh hari |  | innerhalb // von zehn Tagen
+Wir müssen das Projekt innerhalb eines Monats abschließen. | Kami harus menyelesaikan proyek itu dalam waktu satu bulan. | innerhalb | dalam waktu |  | innerhalb
+Sie können die Schuhe innerhalb von vierzehn Tagen zurückgeben. | Anda bisa mengembalikan sepatu itu dalam waktu empat belas hari. | innerhalb | dalam waktu // empat belas hari |  | innerhalb // von vierzehn Tagen
+Man kommt innerhalb einer Stunde mit dem Zug von München nach Salzburg. | Dari München ke Salzburg orang bisa sampai dalam waktu satu jam naik kereta. | innerhalb | dalam waktu |  | innerhalb
+Die Lieferung erfolgt innerhalb der nächsten Woche, wenn alles gut geht. | Pengiriman dilakukan dalam minggu depan, kalau semuanya lancar. | innerhalb | dalam |  | innerhalb
+#10 außerhalb（di luar wilayah）  [2warna]
+Das Dorf liegt außerhalb des Tals. | Desa itu terletak di luar lembah. | außerhalb | di luar // lembah |  | außerhalb // des Tals
+Wir parken außerhalb des Zentrums. | Kami parkir di luar pusat kota. | außerhalb | di luar // pusat kota |  | außerhalb // des Zentrums
+Außerhalb des Hauses ist es sehr kalt. | Di luar rumah sangat dingin. | Außerhalb | Di luar // rumah |  | Außerhalb // des Hauses
+Außerhalb des Gebäudes darf man rauchen. | Di luar gedung orang boleh merokok. | Außerhalb | Di luar |  | Außerhalb
+Die Fabrik wurde außerhalb des Ortes gebaut. | Pabrik itu dibangun di luar desa. | außerhalb | di luar // desa |  | außerhalb // des Ortes
+Außerhalb Deutschlands kennt ihn kaum jemand. | Di luar Jerman hampir tak ada yang mengenalnya. | Außerhalb | Di luar // Jerman |  | Außerhalb // Deutschlands
+Er arbeitet außerhalb der Stadt in einer Fabrik. | Dia bekerja di sebuah pabrik di luar kota. | außerhalb | di luar |  | außerhalb
+Mein Bruder lebt seit zehn Jahren außerhalb Europas. | Kakakku sudah sepuluh tahun tinggal di luar Eropa. | außerhalb | di luar |  | außerhalb
+Außerhalb der Schule treffe ich meine Freunde selten. | Di luar sekolah saya jarang bertemu teman-temanku. | Außerhalb | Di luar |  | Außerhalb
+Das Hotel liegt außerhalb des Zentrums, aber sehr ruhig. | Hotel itu berada di luar pusat kota, tetapi sangat tenang. | außerhalb | di luar |  | außerhalb
+Außerhalb der Stadtmauer befindet sich ein alter Friedhof. | Di luar tembok kota terdapat sebuah pemakaman tua. | Außerhalb | Di luar |  | Außerhalb
+Man darf den Ball außerhalb des Spielfeldes nicht berühren. | Bola tidak boleh disentuh di luar lapangan. | außerhalb | di luar |  | außerhalb
+Der Supermarkt liegt außerhalb des Dorfes, direkt an der Autobahn. | Supermarket itu berada di luar desa, tepat di pinggir jalan tol. | außerhalb | di luar |  | außerhalb
+Sie wohnen außerhalb des Zentrums, deshalb brauchen sie unbedingt ein Auto. | Mereka tinggal di luar pusat kota, karena itu mereka sangat butuh mobil. | außerhalb | di luar |  | außerhalb
+Viele Studenten, die außerhalb der Stadt wohnen, fahren jeden Tag über eine Stunde zur Uni. | Banyak mahasiswa yang tinggal di luar kota menempuh lebih dari satu jam ke kampus setiap hari. | außerhalb | di luar |  | außerhalb
 #11 lernen (belajar)
 Ich lernte gestern zwei Stunden Deutsch. | Kemarin saya belajar bahasa Jerman dua jam. | lernte | belajar
 Er wohnte damals in Hamburg. | Dulu dia tinggal di Hamburg. | wohnte | tinggal
@@ -2142,3 +2142,35 @@ Sie hat nur wegen der Aussicht auf eine Beförderung Überstunden gemacht. | Dia
 Er hat sein Studium wegen seiner Leidenschaft für Musik abgebrochen und eine Band gegründet. | Dia berhenti kuliah demi kecintaannya pada musik dan mendirikan sebuah band. | wegen | demi
 Viele kommen nur wegen des schönen Wetters und des guten Essens in diese Gegend. | Banyak orang datang ke daerah ini hanya demi cuaca indah dan makanan enak. | wegen | demi
 Wegen der Hoffnung auf ein besseres Leben haben viele Menschen ihre Heimat verlassen und sind in ein anderes Land gezogen. | Demi harapan akan hidup yang lebih baik, banyak orang meninggalkan tanah air dan pindah ke negara lain. | Wegen | Demi
+#134 innerhalb（di dalam wilayah）  [2warna]
+Innerhalb des Vereins gab es Streit. | Di dalam perkumpulan itu terjadi perselisihan. | Innerhalb | Di dalam // perkumpulan |  | Innerhalb // des Vereins
+Die Fahrkarte gilt nur innerhalb der Stadt. | Tiket itu hanya berlaku di dalam kota. | innerhalb | di dalam // kota |  | innerhalb // der Stadt
+Innerhalb des Gebäudes gibt es drei Aufzüge. | Di dalam gedung ada tiga lift. | Innerhalb | Di dalam // gedung |  | Innerhalb // des Gebäudes
+Das bleibt bitte innerhalb unserer Abteilung. | Tolong hal ini tetap di dalam bagian kita. | innerhalb | di dalam // bagian kita |  | innerhalb // unserer Abteilung
+Innerhalb des Hauses ist das Rauchen verboten. | Di dalam rumah ini merokok dilarang. | Innerhalb | Di dalam |  | Innerhalb
+Innerhalb der Stadt darf man nur fünfzig fahren. | Di dalam kota hanya boleh berkendara lima puluh. | Innerhalb | Di dalam |  | Innerhalb
+Innerhalb der Familie sprechen wir nur Spanisch. | Di dalam keluarga kami hanya berbicara bahasa Spanyol. | Innerhalb | Di dalam |  | Innerhalb
+Der Ball muss innerhalb des Spielfeldes bleiben. | Bola harus tetap di dalam lapangan. | innerhalb | di dalam // lapangan |  | innerhalb // des Spielfeldes
+Er hat innerhalb des Landes viele Städte besucht. | Dia mengunjungi banyak kota di dalam negeri. | innerhalb | di dalam |  | innerhalb
+Hunde dürfen innerhalb des Parks nicht frei laufen. | Anjing tidak boleh berkeliaran di dalam taman. | innerhalb | di dalam // taman |  | innerhalb // des Parks
+Innerhalb der Gruppe herrscht eine sehr gute Stimmung. | Di dalam kelompok itu suasananya sangat baik. | Innerhalb | Di dalam |  | Innerhalb
+Es gibt innerhalb des Parks ein kleines Café mit Spielplatz. | Di dalam taman ada sebuah kafe kecil dengan taman bermain. | innerhalb | Di dalam |  | innerhalb
+Innerhalb der Firma gibt es viele Möglichkeiten, sich weiterzubilden. | Di dalam perusahaan ada banyak kesempatan untuk mengembangkan diri. | Innerhalb | Di dalam |  | Innerhalb
+Innerhalb der Europäischen Union kann man ohne Visum reisen und überall arbeiten. | Di dalam Uni Eropa orang bisa bepergian tanpa visa dan bekerja di mana saja. | Innerhalb | Di dalam |  | Innerhalb
+Die Wohnung liegt innerhalb der Altstadt, nur wenige Schritte vom Marktplatz entfernt. | Apartemen itu berada di dalam kota tua, hanya beberapa langkah dari alun-alun. | innerhalb | di dalam |  | innerhalb
+#135 außerhalb（di luar waktu）  [2warna]
+Außerhalb der Ferien ist der Strand leer. | Di luar masa liburan, pantai itu sepi. | Außerhalb | Di luar // masa liburan |  | Außerhalb // der Ferien
+Außerhalb der Hauptzeit ist der Flug billiger. | Di luar musim ramai, penerbangannya lebih murah. | Außerhalb | Di luar // musim ramai |  | Außerhalb // der Hauptzeit
+Außerhalb der Schulzeit fährt der Bus seltener. | Di luar masa sekolah, bus lebih jarang beroperasi. | Außerhalb | Di luar // masa sekolah |  | Außerhalb // der Schulzeit
+Der Notdienst hilft außerhalb der Sprechstunden. | Layanan darurat membantu di luar jam praktik. | außerhalb | di luar // jam praktik |  | außerhalb // der Sprechstunden
+Außerhalb der Essenszeiten gibt es nur Getränke. | Di luar jam makan hanya ada minuman. | Außerhalb | Di luar // jam makan |  | Außerhalb // der Essenszeiten
+Außerhalb des Unterrichts sprechen sie Türkisch. | Di luar jam pelajaran mereka berbicara bahasa Turki. | Außerhalb | Di luar // jam pelajaran |  | Außerhalb // des Unterrichts
+Außerhalb der Probezeit gilt eine längere Frist. | Di luar masa percobaan berlaku tenggat yang lebih panjang. | Außerhalb | Di luar // masa percobaan |  | Außerhalb // der Probezeit
+Bitte rufen Sie nicht außerhalb der Bürozeiten an. | Mohon jangan menelepon di luar jam kantor. | außerhalb | di luar // jam kantor |  | außerhalb // der Bürozeiten
+Außerhalb der Saison sind die Preise viel niedriger. | Di luar musim ramai, harganya jauh lebih rendah. | Außerhalb | Di luar |  | Außerhalb
+Außerhalb der Öffnungszeiten ist das Büro geschlossen. | Di luar jam buka, kantor itu tutup. | Außerhalb | Di luar |  | Außerhalb
+Besuche sind außerhalb der Besuchszeiten nicht erlaubt. | Kunjungan tidak diizinkan di luar jam besuk. | außerhalb | di luar // jam besuk |  | außerhalb // der Besuchszeiten
+Ich lese berufliche Mails nie außerhalb der Arbeitszeiten. | Saya tidak pernah membaca email kerja di luar jam kerja. | außerhalb | di luar // jam kerja |  | außerhalb // der Arbeitszeiten
+Man kann das Paket auch außerhalb der Geschäftszeiten abholen. | Paket juga bisa diambil di luar jam buka toko. | außerhalb | di luar // jam buka toko |  | außerhalb // der Geschäftszeiten
+Außerhalb der Arbeitszeit bin ich telefonisch nicht erreichbar. | Di luar jam kerja saya tidak bisa dihubungi lewat telepon. | Außerhalb | Di luar |  | Außerhalb
+Außerhalb der Sprechzeiten kann man einen Termin per E-Mail vereinbaren. | Di luar jam konsultasi, orang bisa membuat janji lewat e-mail. | Außerhalb | Di luar |  | Außerhalb

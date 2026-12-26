@@ -152,7 +152,7 @@ Er kommt nicht, ___ er keine Zeit hat.|weil|Dia tidak datang karena dia tidak pu
 #50 dass
 Ich weiß, ___ du Deutsch lernst.|dass|Saya tahu bahwa kamu belajar bahasa Jerman.|dass: setelah wissen/sagen/denken||weil~wenn~denn
 Er sagt, ___ er morgen kommt.|dass|Dia bilang bahwa dia datang besok.|dass: setelah sagen||weil~wenn~denn
-#51 wenn
+#51 wenn（kalau: syarat）
 Ich spiele Fußball, ___ ich Zeit habe.|wenn|Saya bermain sepak bola kalau saya punya waktu.|wenn: syarat/kejadian berulang||weil~dass~denn
 ___ es regnet, bleibe ich zu Hause.|Wenn|Kalau hujan, saya tinggal di rumah.|wenn: syarat||Weil~Dass~Denn
 #52 Struktur Terbalik (Variasi)
@@ -164,7 +164,7 @@ Das Zimmer kostet ___ 300 Euro.|ab|Kamar itu harganya mulai 300 euro.|batas mini
 #54 Auf (Dativ): Saat / Pada / Di
 Er hat ___ der Feier viel getrunken.|auf|Dia banyak minum saat pesta.|acara/peristiwa: auf||bei~an
 Wir haben ___ der Party getanzt.|auf|Kami berdansa di pesta.|acara/peristiwa: auf||bei~an
-#55 Auf (Dativ/Akk): Di / Ke
+#55 Auf (Dativ): Di (tempat umum)
 Er arbeitet ___ dem Feld.|auf|Dia bekerja di ladang.|tempat luas/terbuka: auf||in~an
 Die Kinder spielen ___ dem Spielplatz.|auf|Anak-anak bermain di taman bermain.|tempat luas/terbuka: auf||in~an
 #56 Aus (Dativ): Dari / Terbuat dari
@@ -278,3 +278,9 @@ Das Auto fährt hundert Kilometer ___ Stunde.|pro|Mobil itu melaju seratus kilom
 #92 Ob (Genitiv): Karena / Disebabkan oleh
 Sie fielen ___ ihrer sonderbaren Kleidung auf.|ob|Mereka menarik perhatian karena pakaian aneh mereka.|bentuk kuno/sastra (+ Genitiv): ob||wegen~von~durch
 Man bewunderte sie ___ ihrer Schönheit.|ob|Orang mengagumi dia karena kecantikannya.|bentuk kuno/sastra (+ Genitiv): ob||wegen~von~durch
+#93 wenn（setiap kali）
+Mein Vater singt immer, ___ er Auto fährt.|wenn|Ayah saya bernyanyi setiap kali dia menyetir.|wenn = kejadian berulang||Weil~Dass~Denn~Ob~Als
+___ wir Oma besuchten, gab es immer Apfelkuchen.|Wenn|Setiap kali kami mengunjungi nenek, selalu ada kue apel.|wenn = kejadian berulang||Weil~Dass~Denn~Ob~Als
+#94 Auf (Akkusativ): Ke (tempat umum)
+Die Kühe gehen ___ die Wiese.|auf|Sapi-sapi pergi ke padang rumput.|gerakan ke tempat terbuka: auf + Akkusativ||in~an~zu~nach~bei
+Sie geht heute Abend ___ eine Party.|auf|Dia pergi ke pesta malam ini.|gerakan ke tempat terbuka: auf + Akkusativ||in~an~zu~nach~bei

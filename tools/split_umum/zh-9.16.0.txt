@@ -1,0 +1,255 @@
+// Mandarin HSK 1 (9.16.0). Format: kepala tools/split_umum.py
+@ zh|HSK 1|10
+= 这是（ini adalah）|Memperkenalkan benda atau orang yang dekat: «Ini adalah …».|这 + 是 + benda / orang|ini|"ini" (dekat)|那~谁~哪|这 berdiri sendiri sebagai subjek. ;; Negatifnya: 这不是 …. ;; Bila langsung diikuti benda, pakai 这 + penggolong（kartu lain）.
+< 1 2 3 4 6 7 8;;这
+{这} 是 [我 的 手机]。|{Ini} [ponselku].
+{这} 是 [什么 菜]？|{Ini} [masakan apa]?
+{这} 是 [你 的 手机] 吗？|Apakah {ini} [ponselmu]?
+{这} 是 [我们 的 老师]。|{Ini} [guru kami].
+{这} 是 [水]，不 是 茶。|{Ini} [air], bukan teh.
+{这} 是 [我 昨天 买 的 衣服]。|{Ini} [baju yang kubeli kemarin].
+{这} 是 [医院]，不 是 学校。|{Ini} [rumah sakit], bukan sekolah.
+{这} 是 [谁 的 椅子]？|{Ini} [kursi siapa]?
+= 那是（itu adalah）|Menunjuk benda atau orang yang jauh: «Itu adalah …».|那 + 是 + benda / orang|itu|"itu" (jauh)|这~谁~哪|那 berdiri sendiri sebagai subjek. ;; Negatifnya: 那不是 ….
+< 9 10 11 12 14 15;;那
+{那} 是 [什么 书]？|{Itu} [buku apa]?
+{那} 是 [我 爸爸]。|{Itu} [ayahku].
+{那} 是 [我 的 学校]。|{Itu} [sekolahku].
+{那} 是 [谁 的 狗]？|{Itu} [anjing siapa]?
+{那} 不 是 [我 的 椅子]。|{Itu} bukan [kursiku].
+{那} 是 [一 家 大 医院]。|{Itu} [rumah sakit besar].
+{那} 是 [我 同学 的 妈妈]。|{Itu} [ibu temanku].
+{那} 是 [我 昨天 看 的 电影]。|{Itu} [film yang kutonton kemarin].
+{那} 是 [茶]，不 是 水。|{Itu} [teh], bukan air.
+@ zh|HSK 1|42
+= 这 + penggolong（… ini）|Menunjuk benda tertentu yang dekat: «… ini».|这 + penggolong + benda|… ini|"ini" + penggolong|那~哪~几|Penggolong wajib ada: 这个人, 这本书, 这杯茶. ;; Urutannya terbalik dari bahasa Indonesia: 这本书 = buku ini.
+< 1 2 3 4 5 6 7 8;1;这
+{这} 个 [菜] 太 贵 了。|[Masakan] {ini} terlalu mahal.
+我 喜欢 {这} 个 [电影]。|Aku suka [film] {ini}.
+{这} 个 [椅子] 很 漂亮。|[Kursi] {ini} sangat cantik.
+{这} 本 [书] 是 老师 的。|[Buku] {ini} milik guru.
+我 想 买 {这} 个 [手机]。|Aku mau membeli [ponsel] {ini}.
+{这} 个 [医院] 很 大。|[Rumah sakit] {ini} sangat besar.
+你 认识 {这} 个 [人] 吗？|Apakah kamu kenal [orang] {ini}?
+= 那 + penggolong（… itu）|Menunjuk benda tertentu yang jauh: «… itu».|那 + penggolong + benda|… itu|"itu" + penggolong|这~哪~几|Penggolong wajib ada: 那个人, 那本书. ;; Bedakan dari 哪 (nada 3) yang berarti «yang mana».
+< 9 10 11 12 13 14 15;2;那
+我 喜欢 {那} 个 [杯子]。|Aku suka [gelas] {itu}.
+{那} 个 [学生] 很 高兴。|[Murid] {itu} sangat senang.
+{那} 本 [书] 太 贵 了。|[Buku] {itu} terlalu mahal.
+你 看，{那} 个 [人] 是 谁？|Lihat, [orang] {itu} siapa?
+{那} 个 [苹果] 不 好吃。|[Apel] {itu} tidak enak.
+我 不 想 买 {那} 个 [电脑]。|Aku tidak mau membeli [komputer] {itu}.
+{那} 个 [椅子] 是 我 爸爸 的。|[Kursi] {itu} milik ayahku.
+我 想 看 {那} 个 [电影]。|Aku mau menonton [film] {itu}.
+@ zh|HSK 1|20
+= 有（memiliki）|Menyatakan bahwa seseorang memiliki sesuatu.|Orang + 有 + benda / orang|punya|kepemilikan|是~在|Negatifnya selalu 没有, bukan 不有. ;; Untuk keberadaan benda di suatu tempat, lihat kartu “有”字句: 存在.
+< 1 2 3 7 8 9 10 13 14 15;1 2
+你 {有} [手机] 吗？|Apakah kamu {punya} [ponsel]?
+她 {有} [一 个 儿子]。|Dia {punya} [seorang putra].
+老师 {有} [很 多 学生]。|Guru {punya} [banyak murid].
+我 妈妈 {有} [一 个 妹妹]。|Ibuku {punya} [seorang adik perempuan].
+你 {有} [几 本 书]？|Kamu {punya} [berapa buku]?
+@ zh|HSK 1|24
+= 几月几号（tanggal berapa）|Menanyakan tanggal: bulan berapa, tanggal berapa.|几 + 月 + 几 + 号？|tanggal berapa|几月几号|点~天~年~岁|Urutannya bulan dulu, baru tanggal. ;; Dijawab dengan angka: 五月六号 = 6 Mei.
+< 1 2 3 4 5 6;1
+今天 是 {几 月 几 号}？|Hari ini {tanggal berapa}?
+[你 的 生日] 是 {几 月 几 号}？|[Ulang tahunmu] {tanggal berapa}?
+[老师] {几 月 几 号} [回 学校]？|{Tanggal berapa} [guru] [kembali ke sekolah]?
+你们 {几 月 几 号} [看 电影]？|{Tanggal berapa} kalian [menonton film]?
+[星期一] 是 {几 月 几 号}？|[Hari Senin] {tanggal berapa}?
+你 爸爸 {几 月 几 号} [回家]？|{Tanggal berapa} ayahmu [pulang]?
+你 {几 月 几 号} [去 医院]？|{Tanggal berapa} kamu [pergi ke rumah sakit]?
+你 妈妈 的 [生日] 是 {几 月 几 号}？|[Ulang tahun] ibumu {tanggal berapa}?
+他们 {几 月 几 号} [去 中国]？|{Tanggal berapa} mereka [pergi ke Tiongkok]?
+= 星期几（hari apa）|Menanyakan hari dalam seminggu.|星期 + 几？|hari apa|星期几|什么~谁~哪|几 diletakkan setelah 星期, bukan sebelumnya: 几个星期 berarti «berapa minggu». ;; Dijawab: 星期一 sampai 星期六, dan 星期天.
+< 7 8 9 10 11 12 13 14 15;2
+你 {星期 几} [回家]？|{Hari apa} kamu [pulang]?
+老师 {星期 几} [来 学校]？|{Hari apa} guru [datang ke sekolah]?
+你 妈妈 {星期 几} [工作]？|{Hari apa} ibumu [bekerja]?
+你们 {星期 几} [学习 汉语]？|{Hari apa} kalian [belajar bahasa Mandarin]?
+你 的 [生日] 是 {星期 几}？|[Ulang tahunmu] jatuh pada {hari apa}?
+他 {星期 几} [去 买 菜]？|{Hari apa} dia [pergi membeli sayur]?
+@ zh|HSK 1|28
+= 点（jam tepat）|Menyebut jam tepat tanpa menit.|angka + 点|jam …|angka + 点|分~号~月~天~岁|Jam dua memakai 两: 两点, bukan 二点. ;; Jam setengah memakai 半（kartu lain: 数词: 半）.
+< 1 2 3 4 5 6 7 8;1
+现在 [十] {点}。|Sekarang {jam} [sepuluh].
+我 [两] {点} 去 商店。|Aku pergi ke toko {jam} [dua].
+他 [十一] {点} 睡觉。|Dia tidur {jam} [sebelas].
+我们 [九] {点} 学习 汉语。|Kami belajar bahasa Mandarin {jam} [sembilan].
+妈妈 [五] {点} 做 饭。|Ibu memasak {jam} [lima].
+老师 [八] {点} 来 学校。|Guru datang ke sekolah {jam} [delapan].
+我 朋友 [三] {点} 来 我 家。|Temanku datang ke rumahku {jam} [tiga].
+@ zh|HSK 1|40
+= 他（dia, laki-laki）|Kata ganti «dia» untuk laki-laki.|他 + predikat|dia (laki-laki)|dia (laki-laki)|她~你~我~您~它|Diucapkan sama dengan 她 dan 它 (tā); bedanya hanya pada tulisan. ;; Ada unsur 亻(orang) di kiri huruf.
+< 1 3 5 7 9 11 13 15;2
+{他} 是 [我 爸爸 的 哥哥]。|{Dia} [kakak ayahku].
+{他} [喜欢 喝 茶]。|{Dia} [suka minum teh].
+{他} 是 [我 爸爸 的 朋友]。|{Dia} [teman ayahku].
+我 [认识] {他}。|Aku [kenal] {dia}.
+{他} 今天 [不 工作]。|Hari ini {dia} [tidak bekerja].
+{他} [坐] 在 我 后面。|{Dia} [duduk] di belakangku.
+{他} 儿子 今年 [五 岁]。|Tahun ini putra {dia} berumur [lima tahun].
+= 她（dia, perempuan）|Kata ganti «dia» untuk perempuan.|她 + predikat|dia (perempuan)|dia (perempuan)|他~你~我~您~它|Diucapkan sama dengan 他 (tā); bedanya hanya pada tulisan. ;; Ada unsur 女 (perempuan) di kiri huruf.
+< 2 4 6 8 10 12 14;1
+{她} 是 [我 妈妈]。|{Dia} [ibuku].
+{她} [不 喜欢 喝 咖啡]。|{Dia} [tidak suka minum kopi].
+{她} 是 [我 的 女儿]。|{Dia} [putriku].
+{她} 的 [衣服] 很 漂亮。|[Baju] {dia} sangat cantik.
+我 [爱] {她}。|Aku [mencintai] {dia}.
+{她} 明天 [来 我 家]。|Besok {dia} [datang ke rumahku].
+{她} [会 说] 汉语。|{Dia} [bisa berbicara] bahasa Mandarin.
+{她} 在 商店 [买 水果]。|{Dia} [membeli buah] di toko.
+@ zh|HSK 1|43
+= 这儿（di sini）|Menunjuk tempat yang dekat dengan pembicara.|这儿 / 在 + 这儿|sini|"di sini"|那儿~那里~哪儿~哪里|Bentuk lainnya: 这里 (lebih umum di Tiongkok selatan).
+< 1 3 5 7 10 12 14 15;1
+请 [来] {这儿}。|Silakan [datang] ke {sini}.
+{这儿} 的 [茶] 很 好喝。|[Teh] di {sini} sangat enak.
+我 在 {这儿} [工作]。|Aku [bekerja] di {sini}.
+{这儿} 有 [很 多 书]。|Di {sini} ada [banyak buku].
+你 的 [手机] 在 {这儿}。|[Ponselmu] ada di {sini}.
+{这儿} 是 [我们 的 学校]。|Di {sini} [sekolah kami].
+我 喜欢 {这儿} 的 [菜]。|Aku suka [masakan] di {sini}.
+= 那儿（di sana）|Menunjuk tempat yang jauh dari pembicara.|那儿 / 在 + 那儿|sana|"di sana"|这儿~这里~哪儿~哪里|Bentuk lainnya: 那里. ;; Bedakan dari 哪儿 (nada 3) = di mana.
+< 2 4 6 8 9 11 13;2
+{那儿} 有 [一 家 商店]。|Di {sana} ada [sebuah toko].
+他 在 {那儿} [学习]。|Dia [belajar] di {sana}.
+我 不 想 [去] {那儿}。|Aku tidak mau [pergi] ke {sana}.
+{那儿} 的 [人] 很 多。|[Orang] di {sana} sangat banyak.
+你 的 [杯子] 在 {那儿}。|[Gelasmu] ada di {sana}.
+{那儿} 的 [苹果] 太 贵 了。|[Apel] di {sana} terlalu mahal.
+妈妈 [坐] 在 {那儿}。|Ibu [duduk] di {sana}.
+我 哥哥 [住] 在 {那儿}。|Kakakku [tinggal] di {sana}.
+@ zh|HSK 1|44
+= 这些（… ini, jamak）|Menunjuk beberapa benda atau orang yang dekat.|这些 + benda|… ini (jamak)|"ini" jamak|那些~那~哪些|Tidak memakai penggolong lagi: 这些书, bukan 这些本书.
+< 1 3 5 7 9 11 13 15;1
+{这些} [菜] 很 好吃。|[Masakan-masakan] {ini} sangat enak.
+{这些} [椅子] 是 谁 的？|[Kursi-kursi] {ini} milik siapa?
+{这些} [衣服] 很 漂亮。|[Baju-baju] {ini} sangat cantik.
+我 认识 {这些} [人]。|Aku kenal [orang-orang] {ini}.
+{这些} [水果] 是 妈妈 买 的。|[Buah-buahan] {ini} dibeli oleh ibu.
+{这些} [学生] 都 会 说 汉语。|[Murid-murid] {ini} semuanya bisa berbicara bahasa Mandarin.
+{这些} 不 是 [我 的 东西]。|{Ini} bukan [barang-barangku].
+= 那些（… itu, jamak）|Menunjuk beberapa benda atau orang yang jauh.|那些 + benda|… itu (jamak)|"itu" jamak|这些~这~哪些|Tidak memakai penggolong lagi: 那些人.
+< 2 4 6 8 10 12 14;2
+{那些} [苹果] 很 大。|[Apel-apel] {itu} sangat besar.
+{那些} [椅子] 太 小 了。|[Kursi-kursi] {itu} terlalu kecil.
+{那些} [医生] 很 忙。|[Dokter-dokter] {itu} sangat sibuk.
+{那些} [杯子] 多少 钱？|Berapa harga [gelas-gelas] {itu}?
+我 不 喜欢 {那些} [衣服]。|Aku tidak suka [baju-baju] {itu}.
+{那些} [书] 都 是 老师 的。|[Buku-buku] {itu} semuanya milik guru.
+{那些} [人] 在 做 什么？|[Orang-orang] {itu} sedang melakukan apa?
+{那些} [菜] 是 我 爸爸 做 的。|[Masakan-masakan] {itu} dibuat oleh ayahku.
+@ zh|HSK 1|47
+= 几（berapa, jumlah kecil）|Menanyakan jumlah kecil (biasanya sampai 10) dan angka jam, tanggal, umur anak.|几 + penggolong / 点 / 号 / 岁|berapa|jumlah kecil + penggolong → 几|多少~什么~哪|几 selalu diikuti penggolong. ;; Untuk jumlah besar dan harga dipakai 多少（kartu lain）.
+< 1 2 3 5 6 8 9 11 12 14;2
+你 妈妈 买 了 {几} [个 苹果]？|Ibumu membeli {berapa} [apel]?
+桌子 上 有 {几} [个 杯子]？|Di atas meja ada {berapa} [gelas]?
+他 有 {几} [个 孩子]？|Dia punya {berapa} [anak]?
+你 想 吃 {几} [个 苹果]？|Kamu mau makan {berapa} [apel]?
+你 家 有 {几} [个 椅子]？|Rumahmu punya {berapa} [kursi]?
+@ zh|HSK 1|50
+= 哪 + penggolong（yang mana）|Menanyakan pilihan di antara beberapa benda atau orang.|哪 + penggolong + benda|yang mana|哪 + penggolong|什么~谁~那~这~几|Nada 3 (nǎ); 那 bernada 4 (nà) berarti «itu». ;; Untuk menanyakan tempat dipakai 哪儿 / 哪里（kartu lain）.
+< 4 6 7 11 14;1
+{哪} 个 [人] 是 你 哥哥？|[Orang] {yang mana} kakakmu?
+{哪} 本 [书] 是 老师 的？|[Buku] {yang mana} milik guru?
+你 想 看 {哪} 个 [电影]？|Kamu mau menonton [film] {yang mana}?
+{哪} 个 [菜] 好吃？|[Masakan] {yang mana} enak?
+你 想 买 {哪} 个 [手机]？|Kamu mau membeli [ponsel] {yang mana}?
+{哪} 个 [学生] 没 来？|[Murid] {yang mana} yang tidak datang?
+你 去 {哪} 个 [医院]？|Kamu pergi ke [rumah sakit] {yang mana}?
+{哪} 个 [杯子] 是 我 的？|[Gelas] {yang mana} milikku?
+{哪} 个 [老师] 很 高？|[Guru] {yang mana} yang tinggi?
+{哪} 个 [苹果] 大？|[Apel] {yang mana} yang besar?
+@ zh|HSK 1|58
+= 块（potong）|Penggolong untuk benda berbentuk potongan atau bongkahan, misalnya roti.|angka + 块 + benda|potong|penggolong potongan|个~本~家~杯~口|块 juga berarti «yuan» dalam percakapan（kartu 钱数表示法: 块）.
+< 4 5 6 9 11;1
+桌子 上 有 [三] {块} [面包]。|Di atas meja ada [tiga] {potong} [roti].
+他 吃 了 [两] {块} [面包]。|Dia makan [dua] {potong} [roti].
+我 想 买 [四] {块} [面包]。|Aku mau membeli [empat] {potong} [roti].
+请 给 我 [两] {块} [面包]。|Tolong beri aku [dua] {potong} [roti].
+你 想 吃 [几] {块} [面包]？|Kamu mau makan [berapa] {potong} [roti]?
+妈妈 给 了 我 [两] {块} [糖]。|Ibu memberiku [dua] {potong} [permen].
+这 [五] {块} [面包] 都 是 我 的。|[Lima] {potong} [roti] ini semuanya milikku.
+我 早上 吃 了 [一] {块} [蛋糕]。|Tadi pagi aku makan [se]{potong} [kue].
+她 想 要 [两] {块} [蛋糕]。|Dia mau [dua] {potong} [kue].
+我 买 了 [三] {块} [肉]。|Aku membeli [tiga] {potong} [daging].
+@ zh|HSK 1|65
+= 前边（di depan）|Menunjukkan posisi di depan.|benda / orang + 前边|di depan|benda + 前边|后边~后面~里边~上边|Letaknya setelah benda patokan: 学校前边 = di depan sekolah. ;; Bentuk lain: 前面.
+< 1 3 5 6 7 11 12 13 15;1
+我 在 [学校] {前边} 等 你。|Aku menunggumu {di depan} [sekolah].
+[医院] {前边} 有 很 多 人。|{Di depan} [rumah sakit] ada banyak orang.
+老师 坐 在 [我] {前边}。|Guru duduk {di depan}[ku].
+[饭馆] {前边} 有 一 个 商店。|{Di depan} [restoran] ada sebuah toko.
+[我 家] {前边} 有 一 家 医院。|{Di depan} [rumahku] ada rumah sakit.
+狗 在 [桌子] {前边}。|Anjing itu ada {di depan} [meja].
+= 后边（di belakang）|Menunjukkan posisi di belakang.|benda / orang + 后边|di belakang|benda + 后边|前边~前面~里边~上边|Letaknya setelah benda patokan: 学校后边 = di belakang sekolah. ;; Bentuk lain: 后面.
+< 2 4 8 9 10 14;2
+[商店] {后边} 有 一 个 学校。|{Di belakang} [toko] ada sebuah sekolah.
+狗 在 [椅子] {后边}。|Anjing itu ada {di belakang} [kursi].
+[我 家] {后边} 有 一 家 饭馆。|{Di belakang} [rumahku] ada sebuah restoran.
+妈妈 在 [医院] {后边} 等 我。|Ibu menungguku {di belakang} [rumah sakit].
+我 朋友 坐 在 [老师] {后边}。|Temanku duduk {di belakang} [guru].
+[学校] {后边} 没有 饭馆。|{Di belakang} [sekolah] tidak ada restoran.
+小 猫 在 [电视] {后边}。|Kucing kecil itu ada {di belakang} [televisi].
+[饭馆] {后边} 是 我 家。|{Di belakang} [restoran] adalah rumahku.
+[医院] {后边} 有 很 多 商店。|{Di belakang} [rumah sakit] ada banyak toko.
+@ zh|HSK 1|86
+= 呢（sedang）|Partikel di akhir kalimat berita: menandai tindakan yang sedang berlangsung.|(在) + kata kerja + … + 呢|sedang|penanda sedang di akhir kalimat|吗~吧~了|Sering bersama 在 di depan kata kerja: 在看书呢. ;; Untuk bertanya balik（你呢？）lihat kartu Partikel 呢 untuk pertanyaan balik.
+< 10 11 12
+我 在 [看 书] {呢}。|Aku {sedang} [membaca buku].
+我 女儿 在 [睡觉] {呢}。|Putriku {sedang} [tidur].
+爸爸 在 [看 电视] {呢}。|Ayah {sedang} [menonton televisi].
+她 在 [打 电话] {呢}。|Dia {sedang} [menelepon].
+老师 在 [说话] {呢}。|Guru {sedang} [berbicara].
+我们 在 [吃饭] {呢}。|Kami {sedang} [makan].
+妹妹 在 [喝 水] {呢}。|Adik {sedang} [minum air].
+医生 在 [工作] {呢}。|Dokter {sedang} [bekerja].
+哥哥 在 家 [学习] {呢}。|Kakak {sedang} [belajar] di rumah.
+我 在 [听 老师 说话] {呢}。|Aku {sedang} [mendengarkan guru berbicara].
+他们 在 商店 [买 水果] {呢}。|Mereka {sedang} [membeli buah] di toko.
+我 朋友 在 [写 字] {呢}。|Temanku {sedang} [menulis huruf].
+@ zh|HSK 1|96
+= 从（dari tempat）|Menunjukkan tempat awal atau asal gerakan.|从 + tempat + kata kerja|dari (tempat)|从 + asal|在~跟~到~给|Frasa 从 selalu diletakkan sebelum kata kerja.
+< 1 2 3 4 5 6 7 8 9;2
+我 {从} [商店] 回家。|Aku pulang {dari} [toko].
+他 {从} [哪儿] 来？|Dia datang {dari} [mana]?
+妈妈 {从} [医院] 回来 了。|Ibu sudah kembali {dari} [rumah sakit].
+老师 {从} [学校] 来 我 家。|Guru datang ke rumahku {dari} [sekolah].
+我 朋友 {从} [中国] 回来 了。|Temanku sudah kembali {dari} [Tiongkok].
+她 {从} [家 里] 去 学校。|Dia pergi ke sekolah {dari} [rumah].
+= 从 … 到 …（dari waktu … sampai …）|Menunjukkan waktu mulai dan waktu selesai.|从 + waktu awal + 到 + waktu akhir|dari … sampai … (waktu)|从 + awal + 到 + akhir|在~跟~给|Diletakkan sebelum kata kerja. ;; Urutan waktu dari yang besar ke yang kecil: 上午九点.
+< 10 11 12;1;从 … 到>dari … sampai
+我 {从} [八 点] {到} [十 点] 学习。|Aku belajar {dari} [jam delapan] {sampai} [jam sepuluh].
+{从} [星期一] {到} [星期五] 我 都 很 忙。|{Dari} [Senin] {sampai} [Jumat] aku selalu sibuk.
+他 {从} [昨天] {到} [今天] 没 吃饭。|{Dari} [kemarin] {sampai} [hari ini] dia belum makan.
+妈妈 {从} [上午] {到} [下午] 都 在 医院。|Ibu di rumah sakit {dari} [pagi] {sampai} [sore].
+饭馆 {从} [十 点] 开 {到} [九 点]。|Restoran itu buka {dari} [jam sepuluh] {sampai} [jam sembilan].
+我 {从} [三 点] {到} [五 点] 在 家。|Aku di rumah {dari} [jam tiga] {sampai} [jam lima].
+我们 {从} [上午] {到} [中午] 看 电影。|Kami menonton film {dari} [pagi] {sampai} [siang].
+他 {从} [六 点] {到} [八 点] 看 电视。|Dia menonton televisi {dari} [jam enam] {sampai} [jam delapan].
+{从} [七 点] {到} [八 点] 我 在 吃饭。|{Dari} [jam tujuh] {sampai} [jam delapan] aku sedang makan.
+{从} [星期二] {到} [星期四] 她 在 北京。|{Dari} [Selasa] {sampai} [Kamis] dia di Beijing.
+医生 {从} [九 点] 工作 {到} [四 点]。|Dokter bekerja {dari} [jam sembilan] {sampai} [jam empat].
+我 {从} [两 点] {到} [三 点] 睡觉。|Aku tidur {dari} [jam dua] {sampai} [jam tiga].
+@ zh|HSK 1|101
+= 要（mau, meminta）|Menyatakan keinginan kuat atau meminta sesuatu.|要 + benda / 要 + kata kerja|mau|"mau" (memesan)|想~会~能|Lebih tegas daripada 想. ;; Menolak: 不要 + benda; tidak ingin melakukan: 不想.
+< 1 2 3 4 6 7 11;1 2
+我 {要} [这 个 菜]。|Aku {mau} [masakan ini].
+你 {要} [什么]？|Kamu {mau} [apa]?
+我 {要} [喝 水]。|Aku {mau} [minum air].
+她 {要} [那 件 衣服]。|Dia {mau} [baju itu].
+你 {要} [咖啡] 吗？|Apakah kamu {mau} [kopi]?
+我 女儿 {要} [吃 苹果]。|Putriku {mau} [makan apel].
+你 好，我 {要} [两 个 面包]。|Halo, aku {mau} [dua roti].
+我 {要} [买 一 个 新 手机]。|Aku {mau} [membeli ponsel baru].
+= 要（akan）|Menyatakan rencana atau hal yang akan terjadi.|waktu + S + 要 + kata kerja|akan|rencana / akan terjadi|想~会~能~在~了|Sering bersama kata waktu: 明天, 下午, 星期天. ;; Untuk cuaca: 要下雨 = akan hujan.
+< 5 8 9 10 12 13
+明天 他 {要} [去 学校]。|Besok dia {akan} [pergi ke sekolah].
+我 明天 {要} [工作]。|Besok aku {akan} [bekerja].
+星期天 我们 {要} [看 电影]。|Hari Minggu kami {akan} [menonton film].
+下午 妈妈 {要} [去 医院]。|Sore nanti ibu {akan} [pergi ke rumah sakit].
+我 朋友 明天 {要} [来 我 家]。|Besok temanku {akan} [datang ke rumahku].
+今天 {要} [下雨] 吗？|Apakah hari ini {akan} [hujan]?
+老师 星期五 {要} [去 中国]。|Hari Jumat guru {akan} [pergi ke Tiongkok].
+我 明天 {要} [给 妈妈 打 电话]。|Besok aku {akan} [menelepon ibu].
+他们 下午 {要} [学习 汉语]。|Sore nanti mereka {akan} [belajar bahasa Mandarin].

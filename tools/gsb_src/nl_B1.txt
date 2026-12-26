@@ -1118,22 +1118,22 @@ Hoewel de wedstrijd bijna voorbij was, bleef iedereen op het veld rennen. | Mesk
 Hoewel het weer slecht is, verwachten ze veel bezoekers op het festival. | Walaupun cuacanya buruk, mereka memperkirakan banyak pengunjung di festival itu. | Hoewel | walaupun
 Mijn opa is nog steeds heel actief, hoewel hij vorige maand tachtig is geworden. | Kakek saya masih sangat aktif, meskipun bulan lalu dia sudah berumur delapan puluh. | hoewel | meskipun
 Hoewel ik het niet met je eens ben, vind ik dat je het recht hebt om je mening te geven. | Meskipun saya tidak setuju denganmu, saya rasa kamu berhak menyampaikan pendapatmu. | Hoewel | meskipun
-#70 zodat
-Ik spreek langzaam, zodat je me begrijpt. | Saya berbicara pelan agar kamu mengerti. | zodat | agar
-Hij belt haar, zodat ze niet ongerust wordt. | Dia menelepon dia agar dia tidak khawatir. | zodat | agar
-Ik zet de wekker, zodat ik niet te laat kom. | Saya memasang alarm agar tidak terlambat. | zodat | agar
-Doe de deur dicht, zodat de kat niet wegloopt. | Tutup pintunya agar kucing tidak kabur. | zodat | agar
-Ze schrijft alles op, zodat ze niets vergeet. | Dia menulis semuanya agar tidak lupa apa pun. | zodat | agar
-We vertrekken vroeg, zodat we niet in de file staan. | Kami berangkat pagi agar tidak terjebak macet. | zodat | agar
-Mijn moeder kookt veel, zodat er altijd eten in de koelkast staat. | Ibu saya masak banyak agar selalu ada makanan di kulkas. | zodat | agar
-De leraar herhaalt de regel, zodat iedereen hem goed onthoudt. | Guru mengulang aturan itu agar semua orang mengingatnya dengan baik. | zodat | agar
-Het regende de hele nacht, zodat de straten onder water stonden. | Hujan sepanjang malam, sehingga jalan-jalan terendam. | zodat | sehingga
-Hij sprak heel zacht, zodat niemand hem kon verstaan. | Dia berbicara sangat pelan, sehingga tak ada yang bisa mendengarnya. | zodat | sehingga
-Ik heb de tafel vooraf gereserveerd, zodat we zeker een plek hebben. | Saya sudah memesan meja sebelumnya agar kita pasti dapat tempat. | zodat | agar
-Wij sparen elke maand een beetje, zodat we volgend jaar op vakantie kunnen. | Kami menabung sedikit setiap bulan agar tahun depan bisa berlibur. | zodat | agar
-Kun je de muziek zachter zetten, zodat de baby kan slapen? | Bisakah kamu mengecilkan musiknya agar bayi bisa tidur? | zodat | agar
-De gemeente heeft nieuwe fietspaden aangelegd, zodat het verkeer in de stad veiliger wordt. | Pemerintah kota membangun jalur sepeda baru agar lalu lintas di kota lebih aman. | zodat | agar
-Ik heb mijn werk vandaag al afgemaakt, zodat ik morgen een vrije dag kan nemen. | Saya sudah menyelesaikan pekerjaan hari ini agar besok bisa mengambil libur. | zodat | agar
+#70 zodat（supaya）  [2warna]
+Ik spreek langzaam, zodat je me begrijpt. | Saya berbicara pelan agar kamu mengerti. | zodat | agar |  | zodat
+Hij belt haar, zodat ze niet ongerust wordt. | Dia menelepon dia agar dia tidak khawatir. | zodat | agar |  | zodat
+Ik zet de wekker, zodat ik niet te laat kom. | Saya memasang alarm agar tidak terlambat. | zodat | agar |  | zodat
+Ze schrijft alles op, zodat ze niets vergeet. | Dia menulis semuanya agar tidak lupa apa pun. | zodat | agar |  | zodat
+Ik schrijf het op, zodat ik het niet vergeet. | Saya mencatatnya agar tidak lupa. | zodat | agar // lupa |  | zodat // vergeet
+Doe de deur dicht, zodat de kat niet wegloopt. | Tutup pintunya agar kucing tidak kabur. | zodat | agar |  | zodat
+Zet je telefoon uit, zodat we rustig kunnen praten. | Matikan ponselmu supaya kita bisa berbicara dengan tenang. | zodat | supaya // berbicara |  | zodat // praten
+We vertrekken vroeg, zodat we niet in de file staan. | Kami berangkat pagi agar tidak terjebak macet. | zodat | agar |  | zodat
+Kun je de muziek zachter zetten, zodat de baby kan slapen? | Bisakah kamu mengecilkan musiknya agar bayi bisa tidur? | zodat | agar |  | zodat
+De leraar herhaalt de regel, zodat iedereen hem goed onthoudt. | Guru mengulang aturan itu agar semua orang mengingatnya dengan baik. | zodat | agar |  | zodat
+Mijn moeder kookt veel, zodat er altijd eten in de koelkast staat. | Ibu saya masak banyak agar selalu ada makanan di kulkas. | zodat | agar |  | zodat
+Ik heb de tafel vooraf gereserveerd, zodat we zeker een plek hebben. | Saya sudah memesan meja sebelumnya agar kita pasti dapat tempat. | zodat | agar |  | zodat
+Wij sparen elke maand een beetje, zodat we volgend jaar op vakantie kunnen. | Kami menabung sedikit setiap bulan agar tahun depan bisa berlibur. | zodat | agar |  | zodat
+Ik heb mijn werk vandaag al afgemaakt, zodat ik morgen een vrije dag kan nemen. | Saya sudah menyelesaikan pekerjaan hari ini agar besok bisa mengambil libur. | zodat | agar |  | zodat
+De gemeente heeft nieuwe fietspaden aangelegd, zodat het verkeer in de stad veiliger wordt. | Pemerintah kota membangun jalur sepeda baru agar lalu lintas di kota lebih aman. | zodat | agar |  | zodat
 #71 opdat
 Hij werkt hard, opdat zijn kinderen kunnen studeren. | Dia bekerja keras agar anak-anaknya bisa kuliah. | opdat | agar
 Ze deed het licht uit, opdat het kind kon slapen. | Dia mematikan lampu agar anak itu bisa tidur. | opdat | agar
@@ -1405,3 +1405,19 @@ Hij is noch aardig noch behulpzaam, dus niemand vraagt hem om hulp. | Dia tidak 
 Zij sprak noch over het geld noch over de problemen met haar baas. | Dia tidak berbicara tentang uang maupun tentang masalah dengan atasannya. | noch over het geld noch | tidak … maupun
 In dit land kun je noch met de trein noch met de bus naar het eiland reizen. | Di negara ini kamu tidak bisa bepergian ke pulau itu dengan kereta maupun bus. | noch met de trein noch | tidak … maupun
 Noch de burgemeester noch de wethouders waren aanwezig bij de opening van het nieuwe gebouw. | Tidak wali kota maupun para anggota dewan hadir pada pembukaan gedung baru itu. | Noch de burgemeester noch | Tidak … maupun
+#88 zodat（sehingga）  [2warna]
+Hij was ziek, zodat hij niet kon werken. | Dia sakit, sehingga dia tidak bisa bekerja. | zodat | sehingga // bekerja |  | zodat // werken
+De trein had vertraging, zodat ik te laat kwam. | Keretanya terlambat, sehingga saya datang terlambat. | zodat | sehingga // datang |  | zodat // kwam
+Het vroor die nacht, zodat de wegen glad waren. | Malam itu udaranya membeku, sehingga jalanan menjadi licin. | zodat | sehingga // menjadi |  | zodat // waren
+Ze sprak heel snel, zodat ik haar niet begreep. | Dia berbicara sangat cepat, sehingga saya tidak memahaminya. | zodat | sehingga // memahaminya |  | zodat // begreep
+De stroom viel uit, zodat alle lampen uitgingen. | Listrik padam, sehingga semua lampu mati. | zodat | sehingga // mati |  | zodat // uitgingen
+De straat was afgesloten, zodat we moesten omrijden. | Jalannya ditutup, sehingga kami harus memutar. | zodat | sehingga // memutar |  | zodat // omrijden
+De prijzen stegen, zodat veel mensen minder kochten. | Harga naik, sehingga banyak orang membeli lebih sedikit. | zodat | sehingga // membeli |  | zodat // kochten
+Hij sprak heel zacht, zodat niemand hem kon verstaan. | Dia berbicara sangat pelan, sehingga tak ada yang bisa mendengarnya. | zodat | sehingga |  | zodat
+Zijn auto was kapot, zodat hij met de bus moest gaan. | Mobilnya rusak, sehingga dia harus pergi naik bus. | zodat | sehingga // pergi |  | zodat // gaan
+De winkel was dicht, zodat we geen brood konden kopen. | Tokonya tutup, sehingga kami tidak bisa membeli roti. | zodat | sehingga // membeli |  | zodat // kopen
+Ik had mijn bril niet bij me, zodat ik niets kon lezen. | Saya tidak membawa kacamata, sehingga saya tidak bisa membaca apa pun. | zodat | sehingga // membaca |  | zodat // lezen
+De baby huilde de hele nacht, zodat niemand kon slapen. | Bayi itu menangis sepanjang malam, sehingga tidak ada yang bisa tidur. | zodat | sehingga // tidur |  | zodat // slapen
+Er kwamen weinig mensen, zodat het concert niet doorging. | Sedikit orang yang datang, sehingga konsernya tidak berlangsung. | zodat | sehingga // berlangsung |  | zodat // doorging
+Ze had haar sleutel verloren, zodat ze buiten moest wachten. | Dia kehilangan kuncinya, sehingga dia harus menunggu di luar. | zodat | sehingga // menunggu |  | zodat // wachten
+Het regende de hele nacht, zodat de straten onder water stonden. | Hujan sepanjang malam, sehingga jalan-jalan terendam. | zodat | sehingga |  | zodat

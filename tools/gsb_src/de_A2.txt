@@ -814,22 +814,22 @@ Wir freuen uns, dass ihr am Wochenende zu uns kommt. | Kami senang bahwa kalian 
 Es ist wichtig, dass man jeden Tag genug Wasser trinkt. | Penting bahwa orang minum cukup air setiap hari. | dass | bahwa
 Ich habe gehört, dass das neue Restaurant in der Stadt sehr gut sein soll. | Saya dengar bahwa restoran baru di kota itu katanya sangat bagus. | dass | bahwa
 Der Arzt sagt, dass ich viel schlafen und mehr Obst essen muss, weil ich so oft krank bin. | Dokter bilang bahwa saya harus banyak tidur dan makan lebih banyak buah, karena saya sering sakit. | dass | bahwa
-#51 wenn
-Ich bleibe zu Hause, wenn es regnet. | Saya tinggal di rumah kalau hujan. | wenn | kalau
-Wenn ich Zeit habe, lese ich ein Buch. | Kalau saya punya waktu, saya membaca buku. | Wenn | Kalau
-Wir gehen spazieren, wenn die Sonne scheint. | Kami berjalan-jalan kalau matahari bersinar. | wenn | kalau
-Ich trinke Tee, wenn ich krank bin. | Saya minum teh kalau saya sakit. | wenn | kalau
-Wenn du Hunger hast, kannst du etwas essen. | Kalau kamu lapar, kamu boleh makan sesuatu. | Wenn | Kalau
-Rufst du mich an, wenn du zu Hause bist? | Apakah kamu akan menelepon saya kalau kamu sudah di rumah? | wenn | kalau
-Wenn es kalt ist, trage ich eine warme Jacke. | Kalau udaranya dingin, saya memakai jaket hangat. | Wenn | Kalau
-Ich komme gern, wenn ihr mich einladet. | Saya senang datang kalau kalian mengundang saya. | wenn | kalau
-Wenn meine Mutter kocht, kommen alle in die Küche. | Kalau ibuku memasak, semua orang datang ke dapur. | Wenn | Kalau
-Wir fahren ans Meer, wenn das Wetter am Wochenende schön ist. | Kami pergi ke pantai kalau cuaca akhir pekan bagus. | wenn | kalau
-Wenn ich nach Hause komme, begrüßt mich mein Hund immer. | Ketika saya pulang ke rumah, anjing saya selalu menyambut saya. | Wenn | Ketika
-Du kannst mich besuchen, wenn du nächste Woche in München bist. | Kamu boleh mengunjungi saya jika kamu berada di München minggu depan. | wenn | jika
-Wenn die Kinder Hunger haben, essen sie am liebsten Nudeln mit Tomatensoße. | Kalau anak-anak lapar, mereka paling suka makan mi dengan saus tomat. | Wenn | Kalau
-Wenn ich früh aufstehen muss, gehe ich am Abend schon um zehn Uhr ins Bett. | Kalau saya harus bangun pagi, malam hari saya sudah tidur jam sepuluh. | Wenn | Kalau
-Ich rufe den Arzt an, wenn das Fieber morgen nicht weg ist und die Kopfschmerzen stärker werden. | Saya akan menelepon dokter kalau demamnya besok belum hilang dan sakit kepalanya bertambah parah. | wenn | kalau
+#51 wenn（kalau: syarat）  [2warna]
+Wenn du müde bist, geh ins Bett. | Kalau kamu mengantuk, tidurlah. | Wenn | Kalau // mengantuk |  | Wenn // bist
+Ich trinke Tee, wenn ich krank bin. | Saya minum teh kalau saya sakit. | wenn | kalau |  | wenn
+Ich bleibe zu Hause, wenn es regnet. | Saya tinggal di rumah kalau hujan. | wenn | kalau |  | wenn
+Wenn ich Zeit habe, lese ich ein Buch. | Kalau saya punya waktu, saya membaca buku. | Wenn | Kalau |  | Wenn
+Ich komme gern, wenn ihr mich einladet. | Saya senang datang kalau kalian mengundang saya. | wenn | kalau |  | wenn
+Rufst du mich an, wenn du zu Hause bist? | Apakah kamu akan menelepon saya kalau kamu sudah di rumah? | wenn | kalau |  | wenn
+Wenn du Hunger hast, kannst du etwas essen. | Kalau kamu lapar, kamu boleh makan sesuatu. | Wenn | Kalau |  | Wenn
+Wir gehen spazieren, wenn die Sonne scheint. | Kami berjalan-jalan kalau matahari bersinar. | wenn | kalau |  | wenn
+Wenn es kalt ist, trage ich eine warme Jacke. | Kalau udaranya dingin, saya memakai jaket hangat. | Wenn | Kalau |  | Wenn
+Wenn meine Mutter kocht, kommen alle in die Küche. | Kalau ibuku memasak, semua orang datang ke dapur. | Wenn | Kalau |  | Wenn
+Wir fahren ans Meer, wenn das Wetter am Wochenende schön ist. | Kami pergi ke pantai kalau cuaca akhir pekan bagus. | wenn | kalau |  | wenn
+Du kannst mich besuchen, wenn du nächste Woche in München bist. | Kamu boleh mengunjungi saya jika kamu berada di München minggu depan. | wenn | jika |  | wenn
+Wenn die Kinder Hunger haben, essen sie am liebsten Nudeln mit Tomatensoße. | Kalau anak-anak lapar, mereka paling suka makan mi dengan saus tomat. | Wenn | Kalau |  | Wenn
+Wenn ich früh aufstehen muss, gehe ich am Abend schon um zehn Uhr ins Bett. | Kalau saya harus bangun pagi, malam hari saya sudah tidur jam sepuluh. | Wenn | Kalau |  | Wenn
+Ich rufe den Arzt an, wenn das Fieber morgen nicht weg ist und die Kopfschmerzen stärker werden. | Saya akan menelepon dokter kalau demamnya besok belum hilang dan sakit kepalanya bertambah parah. | wenn | kalau |  | wenn
 #52 Struktur Terbalik
 Weil ich müde bin, gehe ich früh ins Bett. | Karena saya capek, saya tidur lebih awal. | Weil | Karena
 Wenn es regnet, bleiben wir zu Hause. | Kalau hujan, kami tinggal di rumah. | Wenn | Kalau
@@ -878,22 +878,22 @@ Auf dem Schulfest verkaufen die Eltern Kuchen und Getränke. | Di pesta sekolah 
 Auf der Geburtstagsparty meiner Freundin habe ich viele alte Bekannte getroffen. | Di pesta ulang tahun temanku saya bertemu banyak kenalan lama. | Auf | Di
 Auf der Hochzeit meiner Cousine waren über hundert Gäste, und alle haben getanzt. | Di pernikahan sepupuku ada lebih dari seratus tamu, dan semuanya berdansa. | Auf | Di
 Auf der Rückreise aus dem Urlaub hatten wir leider eine Panne mit dem Auto. | Saat perjalanan pulang dari liburan sayangnya mobil kami mengalami kerusakan. | Auf | Saat
-#55 Auf (Dativ/Akk)
-Der Bauer geht auf das Feld. | Petani itu pergi ke ladang. | auf | ke
-Er arbeitet auf dem Feld. | Dia bekerja di ladang. | auf | di
-Wir gehen auf den Markt. | Kami pergi ke pasar. | auf | ke
-Meine Mutter holt auf dem Markt frisches Obst. | Ibuku mengambil buah segar di pasar. | auf | di
-Die Kinder spielen auf dem Spielplatz. | Anak-anak bermain di taman bermain. | auf | di
-Wir gehen auf den Spielplatz. | Kami pergi ke taman bermain. | auf | ke
-Er geht auf die Straße. | Dia pergi ke jalan. | auf | ke
-Auf der Straße spielen Kinder Fußball. | Di jalan anak-anak bermain sepak bola. | Auf | Di
-Meine Großeltern wohnen auf dem Land. | Kakek-nenekku tinggal di desa. | auf | di
-Im Sommer fahren wir aufs Land. | Pada musim panas kami pergi ke desa. | aufs | ke
-Wir sitzen auf dem Balkon und trinken Kaffee. | Kami duduk di balkon dan minum kopi. | auf | di
-Die Kinder rennen auf den Balkon und winken uns zu. | Anak-anak berlari ke balkon dan melambaikan tangan kepada kami. | auf | ke
-Nach dem Regen gehen die Leute wieder auf den Marktplatz. | Setelah hujan orang-orang pergi lagi ke alun-alun pasar. | auf | ke
-Auf dem Bauernhof meiner Tante gibt es Kühe, Schweine und viele Hühner. | Di peternakan bibiku ada sapi, babi, dan banyak ayam. | Auf | Di
-Am Sonntag gehen wir auf den Bauernhof und holen frische Eier und Milch. | Hari Minggu kami pergi ke peternakan dan mengambil telur dan susu segar. | auf | ke
+#55 Auf (Dativ): Di (tempat umum)  [2warna]
+Er arbeitet auf dem Feld. | Dia bekerja di ladang. | auf | di |  | auf
+Sie arbeitet auf der Post. | Dia bekerja di kantor pos. | auf | di // kantor pos |  | auf // der Post
+Er wartet auf dem Bahnsteig. | Dia menunggu di peron. | auf | di // peron |  | auf // dem Bahnsteig
+Die Kühe stehen auf der Wiese. | Sapi-sapi berdiri di padang rumput. | auf | di // padang rumput |  | auf // der Wiese
+Viele Leute tanzen auf der Party. | Banyak orang berdansa di pesta. | auf | di // pesta |  | auf // der Party
+Das Auto steht auf dem Parkplatz. | Mobil itu ada di tempat parkir. | auf | di // tempat parkir |  | auf // dem Parkplatz
+Meine Großeltern wohnen auf dem Land. | Kakek-nenekku tinggal di desa. | auf | di |  | auf
+Wir übernachten auf dem Campingplatz. | Kami menginap di tempat kemah. | auf | di // tempat kemah |  | auf // dem Campingplatz
+Die Kinder spielen auf dem Spielplatz. | Anak-anak bermain di taman bermain. | auf | di |  | auf
+Auf der Straße spielen Kinder Fußball. | Di jalan anak-anak bermain sepak bola. | Auf | Di |  | Auf
+Ich habe ihn auf dem Flughafen gesehen. | Saya melihat dia di bandara. | auf | di // bandara |  | auf // dem Flughafen
+Wir essen eine Bratwurst auf dem Marktplatz. | Kami makan sosis bakar di alun-alun pasar. | auf | di // alun-alun pasar |  | auf // dem Marktplatz
+Wir sitzen auf dem Balkon und trinken Kaffee. | Kami duduk di balkon dan minum kopi. | auf | di |  | auf
+Meine Mutter holt auf dem Markt frisches Obst. | Ibuku mengambil buah segar di pasar. | auf | di |  | auf
+Auf dem Bauernhof meiner Tante gibt es Kühe, Schweine und viele Hühner. | Di peternakan bibiku ada sapi, babi, dan banyak ayam. | Auf | Di |  | Auf
 #56 Aus (Dativ)
 Der Ring ist aus Silber. | Cincin itu terbuat dari perak. | aus | terbuat dari
 Der Tisch ist aus Holz. | Meja itu terbuat dari kayu. | aus | terbuat dari
@@ -1118,7 +1118,6 @@ In nur zwei Jahren hat sie fließend Deutsch gelernt. | Hanya dalam dua tahun di
 Wir müssen den Bericht in einer Woche abgeben, sonst gibt es Probleme. | Kami harus menyerahkan laporan itu dalam seminggu, kalau tidak akan ada masalah. | in einer | dalam seminggu
 Die Handwerker haben das Badezimmer in nur einer Woche fertig gemacht, und wir sind sehr zufrieden. | Para tukang menyelesaikan kamar mandi hanya dalam seminggu, dan kami sangat puas. | in nur | dalam seminggu
 Mein Onkel hat sein neues Haus in weniger als einem Jahr gebaut, obwohl er allein gearbeitet hat. | Pamanku membangun rumah barunya dalam waktu kurang dari setahun, padahal dia bekerja sendirian. | in weniger | dalam waktu
-
 #70 Mit (Dativ): Pada usia / Saat berumur
 Mit zehn Jahren kam sie nach Wien. | Pada usia sepuluh tahun dia datang ke Wina. | Mit | Pada usia
 Mit 18 darf man Auto fahren. | Pada usia 18 orang boleh mengemudi. | Mit | Pada usia
@@ -1311,7 +1310,6 @@ Die Straße ist glatt vom Eis. | Jalan itu licin karena es. | vom | karena
 Mein Rücken tut weh vom vielen Sitzen im Büro. | Punggungku sakit karena terlalu lama duduk di kantor. | vom | karena
 Die Kinder sind schmutzig vom Spielen im Garten und müssen sofort baden. | Anak-anak kotor karena bermain di kebun dan harus segera mandi. | vom | karena
 Ich bin so müde vom Autofahren, dass ich heute früh ins Bett gehen möchte. | Saya begitu lelah karena menyetir sehingga ingin tidur lebih awal hari ini. | vom | karena
-
 #82 Von (Dativ): Oleh
 Das Essen wird von meinem Vater gekocht. | Makanan itu dimasak oleh ayahku. | von | oleh
 Der Brief wurde von Anna geschrieben. | Surat itu ditulis oleh Anna. | von | oleh
@@ -1488,3 +1486,35 @@ Sie wird ob ihrer Hilfsbereitschaft von allen Nachbarn geliebt. | Dia disayangi 
 Das alte Haus ist ob seiner Lage am Fluss bei Touristen sehr beliebt. | Rumah tua itu sangat disukai turis karena letaknya di tepi sungai. | ob | karena
 Ob seines hohen Alters bekommt er im Bus immer einen Sitzplatz. | Karena usianya yang lanjut dia selalu mendapat tempat duduk di bus. | Ob | Karena
 Ob ihrer guten Noten bekommt die Studentin im nächsten Jahr ein Stipendium von der Universität. | Karena nilainya yang bagus mahasiswi itu akan mendapat beasiswa dari universitas tahun depan. | Ob | Karena
+#93 wenn（setiap kali）  [2warna]
+Immer wenn er lacht, lachen alle mit. | Setiap kali dia tertawa, semua ikut tertawa. | wenn | Setiap kali // tertawa#1 |  | wenn // lacht
+Immer wenn ich dich anrufe, ist besetzt. | Setiap kali saya meneleponmu, salurannya sibuk. | wenn | Setiap kali // meneleponmu |  | wenn // anrufe
+Immer wenn wir im Urlaub sind, regnet es. | Setiap kali kami berlibur, hujan turun. | wenn | Setiap kali // berlibur |  | wenn // sind
+Immer wenn es Fisch gibt, kommt die Katze. | Setiap kali ada ikan, kucing itu datang. | wenn | Setiap kali // ada |  | wenn // gibt
+Mein Vater singt immer, wenn er Auto fährt. | Ayah saya bernyanyi setiap kali dia menyetir. | wenn | setiap kali // menyetir |  | wenn // fährt
+Immer wenn der Zug kommt, wackelt das Haus. | Setiap kali kereta datang, rumah itu bergetar. | wenn | Setiap kali // datang |  | wenn // kommt
+Immer wenn ich im Bus lese, wird mir schlecht. | Setiap kali saya membaca di bus, saya mual. | wenn | Setiap kali // membaca |  | wenn // lese
+Immer wenn ich nervös bin, esse ich Schokolade. | Setiap kali saya gugup, saya makan cokelat. | wenn | Setiap kali // gugup |  | wenn // bin
+Immer wenn ich dieses Lied höre, muss ich weinen. | Setiap kali saya mendengar lagu ini, saya menangis. | wenn | Setiap kali // mendengar |  | wenn // höre
+Wenn wir Oma besuchten, gab es immer Apfelkuchen. | Setiap kali kami mengunjungi nenek, selalu ada kue apel. | Wenn | Setiap kali // mengunjungi |  | Wenn // besuchten
+Das Baby lacht immer, wenn es seine Mutter sieht. | Bayi itu tertawa setiap kali dia melihat ibunya. | wenn | setiap kali // melihat |  | wenn // sieht
+Immer wenn sie uns besucht, bringt sie Kuchen mit. | Setiap kali dia mengunjungi kami, dia membawa kue. | wenn | Setiap kali // mengunjungi |  | wenn // besucht
+Der Hund bellt immer, wenn jemand an der Tür klingelt. | Anjing itu menggonggong setiap kali ada yang membunyikan bel pintu. | wenn | setiap kali // membunyikan bel |  | wenn // klingelt
+Wenn ich nach Hause komme, begrüßt mich mein Hund immer. | Ketika saya pulang ke rumah, anjing saya selalu menyambut saya. | Wenn | Ketika |  | Wenn
+Wenn mein Bruder früher Geburtstag hatte, feierten wir im Garten. | Dulu setiap kali adik saya berulang tahun, kami merayakannya di kebun. | Wenn | setiap kali // berulang tahun |  | Wenn // hatte
+#94 Auf (Akkusativ): Ke (tempat umum)  [2warna]
+Er geht auf die Straße. | Dia pergi ke jalan. | auf | ke |  | auf
+Wir gehen auf den Markt. | Kami pergi ke pasar. | auf | ke |  | auf
+Der Bauer geht auf das Feld. | Petani itu pergi ke ladang. | auf | ke |  | auf
+Wir gehen auf den Spielplatz. | Kami pergi ke taman bermain. | auf | ke |  | auf
+Die Kühe gehen auf die Wiese. | Sapi-sapi pergi ke padang rumput. | auf | ke // padang rumput |  | auf // die Wiese
+Im Sommer fahren wir aufs Land. | Pada musim panas kami pergi ke desa. | aufs | ke |  | aufs
+Kommst du mit auf die Terrasse? | Apakah kamu ikut ke teras? | auf | ke // teras |  | auf // die Terrasse
+Ich bringe das Paket auf die Post. | Saya membawa paket itu ke kantor pos. | auf | ke // kantor pos |  | auf // die Post
+Die Touristen gehen auf die Brücke. | Para turis pergi ke jembatan. | auf | ke // jembatan |  | auf // die Brücke
+Sie geht heute Abend auf eine Party. | Dia pergi ke pesta malam ini. | auf | ke // pesta |  | auf // eine Party
+Fahr das Auto bitte auf den Parkplatz. | Tolong bawa mobilnya ke tempat parkir. | auf | ke // tempat parkir |  | auf // den Parkplatz
+Die Spieler rennen auf den Sportplatz. | Para pemain berlari ke lapangan olahraga. | auf | ke // lapangan olahraga |  | auf // den Sportplatz
+Die Kinder rennen auf den Balkon und winken uns zu. | Anak-anak berlari ke balkon dan melambaikan tangan kepada kami. | auf | ke |  | auf
+Nach dem Regen gehen die Leute wieder auf den Marktplatz. | Setelah hujan orang-orang pergi lagi ke alun-alun pasar. | auf | ke |  | auf
+Am Sonntag gehen wir auf den Bauernhof und holen frische Eier und Milch. | Hari Minggu kami pergi ke peternakan dan mengambil telur dan susu segar. | auf | ke |  | auf

@@ -29,9 +29,9 @@ ___ 是 你 的 老师？|谁|Siapa gurumu?|kata tanya orang|什么~哪~几
 #9 的 posesif
 这 是 我 ___ 书。|的|Ini bukuku.|penanda kepemilikan|
 他 ___ 朋友 是 医生。|的|Temannya adalah dokter.|pemilik + 的 + benda|
-#10 这/那
-___ 是 我 的 书，那 是 你 的 书。|这|Ini bukuku, itu bukumu.|"ini" (dekat)|那
-我 不 认识 ___ 个 人。|那|Aku tidak kenal orang itu.|"itu" (jauh)|这
+#10 这是（ini adalah）
+___ 是 我 的 手机。|这|Ini ponselku.|"ini" (dekat)|那~谁~哪
+___ 是 我 的 汉语 书。|这|Ini adalah buku bahasa Mandarinku.|"ini" (dekat)|那~谁~哪
 #11 不 negasi
 这 ___ 是 我 的 杯子。|不|Ini bukan cangkirku.|negasi kata kerja 是|没
 我 ___ 喝 咖啡。|不|Aku tidak minum kopi.|negasi kebiasaan/kemauan|没
@@ -59,7 +59,7 @@ ___ 是 我 的 书，那 是 你 的 书。|这|Ini bukuku, itu bukumu.|"ini" (
 #19 做 pekerjaan
 你 ___ 什么 工作？|做|Apa pekerjaanmu?|做 + 什么 + 工作|是~有
 他 ___ 老师。|做|Dia bekerja sebagai guru.|做 + profesi|有~在
-#20 有
+#20 有（memiliki）
 我 ___ 一 个 弟弟。|有|Aku punya seorang adik laki-laki.|kepemilikan|是~在
 她 ___ 两 个 朋友。|有|Dia punya dua teman.|kepemilikan|是~在
 #21 没有
@@ -71,9 +71,9 @@ ___ 是 我 的 书，那 是 你 的 书。|这|Ini bukuku, itu bukumu.|"ini" (
 #23 urutan tanggal
 今天 是 二〇二四{èr líng èr sì} ___ 五 月 一 号。|年|Hari ini 1 Mei 2024.|tahun + 年 + bulan + 月 + tanggal 号|月~日~天
 我 的 生日 是 十 ___ 二十 号。|月|Ulang tahunku tanggal 20 Oktober.|bulan + 月 + tanggal + 号|年~日~天
-#24 tanggal & hari
+#24 几月几号（tanggal berapa）
 今天 几 ___ 几 号？|月|Hari ini tanggal berapa?|几月几号|点~天
-明天 星期 ___？|几|Besok hari apa?|星期几|什么~谁~哪
+请问，今天 ___？|几 月 几 号|Permisi, hari ini tanggal berapa?|几月几号|点~天~年~岁
 #25 怎么样
 这 个 菜 ___？|怎么样|Bagaimana masakan ini?|menanyakan pendapat|什么~怎么
 你 的 身体 ___？|怎么样|Bagaimana kesehatanmu?|menanyakan keadaan|什么~怎么
@@ -83,9 +83,9 @@ ___ 是 我 的 书，那 是 你 的 书。|这|Ini bukuku, itu bukumu.|"ini" (
 #27 觉得
 我 ___ 这 个 电影 很 好。|觉得|Menurutku film ini bagus.|kata kerja pikiran|喜欢~想~要
 你 ___ 汉语 难 吗？|觉得|Menurutmu bahasa Mandarin sulit?|kata kerja pikiran|喜欢~想~要
-#28 jam
+#28 点（jam tepat）
 现在 八 ___。|点|Sekarang jam delapan.|angka + 点|分~号~月
-现在 是 十 点 ___。|半|Sekarang jam sepuluh setengah.|点 + 半|分~号
+我 七 ___ 起床。|点|Aku bangun jam tujuh.|angka + 点|分~号~月~天~岁
 #29 几点
 你 ___ 起床？|几点|Jam berapa kamu bangun?|kata tanya jam|什么~多少
 他 ___ 回 家？|几点|Jam berapa dia pulang?|kata tanya jam|什么~多少
@@ -119,39 +119,39 @@ ___ 说 话！|别|Jangan bicara!|larangan|不~没
 #39 您
 老师，___ 好！|您|Guru, halo (sopan)!|kata ganti sopan "Anda"|你~他~她
 请 问，___ 贵 姓？|您|Permisi, siapa nama keluarga Anda?|kata ganti sopan "Anda"|你~他~她
-#40 他/她
-我 的 妈妈 是 医生，___ 在 医院 工作。|她|Ibuku dokter, dia bekerja di rumah sakit.|dia (perempuan)|他~你~我
+#40 他（dia, laki-laki）
 我 的 哥哥 是 学生，___ 在 大学 学习。|他|Kakakku mahasiswa, dia belajar di universitas.|dia (laki-laki)|她~你~我
+___ 喜欢 喝 茶。|他|Dia suka minum teh.|dia (laki-laki)|她~你~我~您~它
 #41 们
 我___ 都 是 学生。|们|Kami semua murid.|akhiran jamak|
 他___ 是 我 的 朋友。|们|Mereka adalah temanku.|akhiran jamak|
-#42 这/那 + 量词
+#42 这 + penggolong（… ini）
 ___ 个 杯子 是 我 的。|这|Cangkir ini milikku.|"ini" + penggolong|那
-___ 本 书 是 谁 的？|那|Buku itu milik siapa?|"itu" + penggolong|这
-#43 这儿/那儿
+___ 个 电脑 多少 钱？|这|Berapa harga komputer ini?|"ini" + penggolong|那~哪~几
+#43 这儿（di sini）
 我 在 ___ 等 你。|这儿~这里|Aku menunggumu di sini.|"di sini"|那儿~那里
-他 家 在 ___，不 在 这儿。|那儿~那里|Rumahnya di sana, bukan di sini.|"di sana"|这儿~这里
-#44 这些/那些
+___ 有 人 吗？|这儿|Apakah ada orang di sini?|"di sini"|那儿~那里~哪儿~哪里
+#44 这些（… ini, jamak）
 ___ 书 都 是 我 的。|这些|Buku-buku ini semuanya milikku.|"ini" jamak|那些
-你 看，___ 人 是 谁？|那些|Lihat, orang-orang itu siapa?|"itu" jamak|这些
+___ 杯子 多少 钱？|这些|Berapa harga gelas-gelas ini?|"ini" jamak|那些~那~哪些
 #45 有的…有的
 ___ 的 人 喝 茶，有 的 人 喝 咖啡。|有|Sebagian orang minum teh, sebagian minum kopi.|有的……，有的……|别
 有 的 同学 在 看 书，___ 的 同学 在 休息。|有|Sebagian murid membaca, sebagian beristirahat.|有的……，有的……|别
 #46 别的
 我 不 想 吃 这 个，我 想 吃 ___ 的。|别|Aku tidak mau ini, aku mau yang lain.|别的 = yang lain|
 你 还 要 ___ 的 吗？|别|Kamu mau yang lain lagi?|别的 = yang lain|
-#47 几/多少
-你们 班 有 ___ 个 学生？|多少|Di kelasmu ada berapa murid?|jumlah besar → 多少|几
+#47 几（berapa, jumlah kecil）
 你 家 有 ___ 口 人？|几|Keluargamu ada berapa orang?|jumlah kecil + penggolong → 几|多少
+你 明天 ___ 点 来？|几|Besok kamu datang jam berapa?|jumlah kecil + penggolong → 几|多少~什么~哪
 #48 什么
 你 买 ___？|什么|Kamu beli apa?|kata tanya benda|谁~哪
 这 是 ___ 书？|什么|Ini buku apa?|什么 + benda|谁~哪
 #49 怎么
 你 ___ 去 医院？|怎么|Bagaimana kamu pergi ke rumah sakit?|cara|什么~怎么样
 这 个 字 ___ 读？|怎么|Bagaimana membaca huruf ini?|cara|什么~怎么样
-#50 哪/哪儿/哪里
+#50 哪 + penggolong（yang mana）
 你 要 ___ 个？|哪|Kamu mau yang mana?|哪 + penggolong|什么~谁
-你 去 ___？|哪儿~哪里|Kamu pergi ke mana?|kata tanya tempat|什么~谁
+___ 个 学生 没 来？|哪|Murid yang mana yang tidak datang?|哪 + penggolong|什么~谁~那~这~几
 #51 百 / 零
 二百 ___ 六|零|Dua ratus enam (206).|nol di tengah angka|
 一 ___ 零 五|百|Seratus lima (105).|satuan ratusan|
@@ -173,9 +173,9 @@ ___ 的 人 喝 茶，有 的 人 喝 咖啡。|有|Sebagian orang minum teh, se
 #57 间
 这 ___ 房子 很 大。|间~个|Rumah ini besar.|penggolong ruangan|口~家
 我 家 有 三 ___ 房间。|间~个|Rumahku ada tiga kamar.|penggolong ruangan|口~家
-#58 块
+#58 块（potong）
 我 想 买 一 ___ 面包。|块|Aku ingin membeli sepotong roti.|penggolong potongan|个~本~家
-这 个 杯子 五 ___ 钱。|块|Cangkir ini lima yuan.|块 = yuan (lisan)|个~本~家
+他 吃 了 两 ___ 面包。|块|Dia makan dua potong roti.|penggolong potongan|个~本~家~杯~口
 #59 家
 这 ___ 商店 很 大。|家~个|Toko ini besar.|penggolong tempat usaha|口~间
 那 ___ 饭店 的 菜 很 好吃。|家~个|Masakan restoran itu enak.|penggolong tempat usaha|口~间
@@ -194,9 +194,9 @@ ___ 的 人 喝 茶，有 的 人 喝 咖啡。|有|Sebagian orang minum teh, se
 #64 里
 手机 在 书包 ___。|里|Ponsel ada di dalam tas.|benda + 里|上~下
 杯子 ___ 有 水。|里|Di dalam cangkir ada air.|benda + 里|上~下
-#65 前边/后边
+#65 前边（di depan）
 学校 ___ 有 一 家 饭店。|前边|Di depan sekolah ada sebuah restoran.|benda + 前边|后边
-我 家 ___ 有 一 个 商店。|后边|Di belakang rumahku ada sebuah toko.|benda + 后边|前边
+老师 在 学生 ___。|前边|Guru ada di depan murid-murid.|benda + 前边|后边~后面~里边~上边
 #66 arah mata angin
 太阳 从 ___ 边 出来。|东|Matahari terbit dari timur.|arah mata angin + 边|
 北京 在 中国 的 ___ 边。|北|Beijing ada di bagian utara Tiongkok.|arah mata angin + 边|
@@ -257,9 +257,9 @@ ___ 跟 你 一起 去 书店？|谁|Siapa yang pergi ke toko buku bersamamu?|ka
 #85 吗
 你 是 学生 ___？|吗|Apakah kamu murid?|tanya ya/tidak|呢~吧
 他 在 家 ___？|吗|Apakah dia di rumah?|tanya ya/tidak|呢~吧
-#86 呢
-他 是 哪 国 人 ___？|呢|Dia orang mana ya?|nada tanya lanjutan|吗~吧
-我 去 学校，你 ___？|呢|Aku ke sekolah, kamu?|tanya balik|吗~吧
+#86 呢（sedang）
+她 在 打 电话 ___。|呢|Dia sedang menelepon.|penanda sedang di akhir kalimat|吗~吧~了
+妈妈 在 家 做 饭 ___。|呢|Ibu sedang memasak di rumah.|penanda sedang di akhir kalimat|吗~吧~了
 #87 tanggal
 今天 是 二〇二〇{èr líng èr líng} 年 十二 ___ 二十五 日。|月|Hari ini 25 Desember 2020.|年 + 月 + 日|号~天
 我 是 一九九九{yī jiǔ jiǔ jiǔ} ___ 出生 的。|年|Aku lahir tahun 1999.|tahun + 年|月~日
@@ -287,9 +287,9 @@ ___ 跟 你 一起 去 书店？|谁|Siapa yang pergi ke toko buku bersamamu?|ka
 #95 在 preposisi
 他 ___ 手机 上 看 电影。|在|Dia menonton film di ponsel.|在 + media + kata kerja|从~给
 我 ___ 家 吃 饭。|在|Aku makan di rumah.|在 + tempat + kata kerja|从~给
-#96 从
-我们 ___ 星期一 到 星期五 工作。|从|Kami bekerja dari Senin sampai Jumat.|从 + awal + 到 + akhir|在~跟
+#96 从（dari tempat）
 他 ___ 北京 来。|从|Dia datang dari Beijing.|从 + asal|在~跟
+我 ___ 医院 回 来 了。|从|Aku sudah kembali dari rumah sakit.|从 + asal|在~跟~到~给
 #97 跟 / 和 preposisi
 他 ___ 老师 请假 了。|跟|Dia minta izin kepada guru.|跟 + orang + kata kerja|在~给
 我 想 ___ 你 一起 去。|跟~和|Aku ingin pergi bersamamu.|跟/和 + orang + 一起|在~给
@@ -302,7 +302,7 @@ ___ 跟 你 一起 去 书店？|谁|Siapa yang pergi ke toko buku bersamamu?|ka
 #100 想
 我 ___ 学 中文。|想|Aku ingin belajar bahasa Mandarin.|keinginan|会~能
 你 ___ 去 哪儿？|想|Kamu ingin pergi ke mana?|keinginan|会~能
-#101 要
+#101 要（mau, meminta）
 你好，我 ___ 两 个 本子。|要|Halo, aku mau dua buku tulis.|"mau" (memesan)|想~会
 我 ___ 一 杯 水。|要|Aku mau segelas air.|"mau" (memesan)|想~会
 #102 会
@@ -413,3 +413,30 @@ ___ 喝 茶。|请|Silakan minum teh.|permintaan sopan|别~不
 #137 tanpa subjek
 ___ 雨 了。|下|Hujan turun.|kata kerja cuaca tanpa subjek|
 ___ 课 了，同学们 回 家 吧。|下|Pelajaran selesai, anak-anak pulanglah.|kalimat tanpa subjek|上
+#138 那是（itu adalah）
+___ 是 谁 的 狗？|那|Itu anjing siapa?|"itu" (jauh)|这~谁~哪
+___ 是 你 的 衣服 吗？|那|Apakah itu bajumu?|"itu" (jauh)|这~谁~哪
+#139 那 + penggolong（… itu）
+___ 本 书 是 谁 的？|那|Buku itu milik siapa?|"itu" + penggolong|这
+___ 本 书 太 贵 了。|那|Buku itu terlalu mahal.|"itu" + penggolong|这~哪~几
+#140 星期几（hari apa）
+明天 星期 ___？|几|Besok hari apa?|星期几|什么~谁~哪
+请问，今天 ___？|星期 几|Permisi, hari ini hari apa?|星期几|什么~谁~哪
+#141 她（dia, perempuan）
+我 的 妈妈 是 医生，___ 在 医院 工作。|她|Ibuku dokter, dia bekerja di rumah sakit.|dia (perempuan)|他~你~我
+___ 会 说 汉语。|她|Dia bisa berbicara bahasa Mandarin.|dia (perempuan)|他~你~我~您~它
+#142 那儿（di sana）
+他 家 在 ___，不 在 这儿。|那儿~那里|Rumahnya di sana, bukan di sini.|"di sana"|这儿~这里
+妈妈 坐 在 ___。|那儿|Ibu duduk di sana.|"di sana"|这儿~这里~哪儿~哪里
+#143 那些（… itu, jamak）
+你 看，___ 人 是 谁？|那些|Lihat, orang-orang itu siapa?|"itu" jamak|这些
+___ 杯子 多少 钱？|那些|Berapa harga gelas-gelas itu?|"itu" jamak|这些~这~哪些
+#144 后边（di belakang）
+我 家 ___ 有 一 个 商店。|后边|Di belakang rumahku ada sebuah toko.|benda + 后边|前边
+学校 ___ 没有 饭馆。|后边|Di belakang sekolah tidak ada restoran.|benda + 后边|前边~前面~里边~上边
+#145 从 … 到 …（dari waktu … sampai …）
+我们 ___ 星期一 到 星期五 工作。|从|Kami bekerja dari Senin sampai Jumat.|从 + awal + 到 + akhir|在~跟
+商店 从 八 点 开 ___ 六 点。|到|Toko buka dari jam delapan sampai jam enam.|从 + awal + 到 + akhir|在~跟~从
+#146 要（akan）
+老师 说 明天 ___ 下雨。|要|Guru bilang besok akan hujan.|rencana / akan terjadi|想~会~能~在~了
+我 女儿 ___ 去 学校 读 书。|要|Putriku akan pergi ke sekolah untuk belajar.|rencana / akan terjadi|想~会~能~在~了

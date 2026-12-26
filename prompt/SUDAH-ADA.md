@@ -17,6 +17,7 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Kosakata A1 ar & pt | sumber `tools/pt_src/terjemahan/` (memuat KEDUA bahasa) → `a1_bangun.py` → `baru_build.py` | jangan edit `A1_kosakata.txt` hasil; bila kata Arab diubah, samakan juga di `ar_src/{nomina,adjektiva,verba}.txt` |
 | Bentuk pt & ar (nomina, adjektiva, verba) | `tools/ptar_bentuk.py`, `tools/ar_src/{nomina,adjektiva,verba}.txt`, `kjPt`/`kjAr` | isi baris, jalankan `baru_build.py` |
 | Tabel konjugasi verba (de nl ru tl tr ja ko pt ar), imperatif es | `docs/js/konjug.js` | otomatis; hanya tambah pengecualian tak teratur |
+| Lencana (287 jenis, 28 rahasia; trivia hadiah: `tools/trivia_lencana.txt` + `trivia_pasang.py`, hanya fakta mapan dan hanya bila relevan; rincian = jendela `buka()` di `level.js`, bukan lipatan: permintaan pemilik) | daftar dan hitungan kata: `docs/js/lencana.js` (`U2` umum, `X2` lintas, `B2` per bahasa dengan pola kata, `U3` `X3` `TM` tema kata, `T2` `T3` tanggal, `HB` hari yang wajib kartu bahasanya, `Z` rahasia + petunjuk); hitungan harian: `tambahan()` di `docs/js/level.js` | tambah baris di daftar; id dan ambang lama jangan diubah; lencana baru masukkan ke himpunan baru seperti `BARU` dan naikkan `S.xp.v` supaya tidak dirayakan beramai-ramai; cek `tools/cek_lencana.py` |
 | Bentuk pokok de/nl/en, jamak | `tools/data_src/data.js` (DX, DXN, DXE) | isi baris kata baru |
 | Bentuk es, fr | `tools/es_src` + `es_build.py`, `tools/fr_src` + `fr_build.py` | isi sumbernya, jalankan build |
 | Bentuk ru | `tools/ru_src/bentuk_*.txt` + `ru_cek_bentuk.py` | isi baris, jalankan pemeriksa |
@@ -71,6 +72,11 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Clue kata mirip | `tools/vclue_*.json`, `vclue_tambah.py` | tambah entri |
 | Clue 8 bahasa baru | `tools/clue_tangan.txt`, `tools/clue_baru.py`, tes `test_clue_baru.js` | tambah baris, jalankan `--pasang` |
 | Pecah kartu grammar bermakna ganda (satu kartu = satu makna) | `tools/gram_pecah.py` + `tools/pecah/<kode>.txt`; ID lama dijaga baris `! kunci=` di grammar.txt | aturan + sisa: `pecah-makna-grammar.md`; berkas yang sudah dipasang jangan dipasang ulang |
+| Pecah kartu grammar bahasa lama en zh ja(N2, N1) de nl | `tools/split_umum.py` + `tools/split_umum/*.txt`, dijaga `test_split_umum` | sisa: `pecah-makna-grammar.md` bagian «BAHASA LAMA» |
+| Jadwal per 24 jam dan durasi di tombol nilai (9.17.0) | `fcHasil`, `fcJam`, `fcSaat`, `fcKapan` di `docs/js/app.js`; `S.srs[k].at` = saat tepat (ms), `d` tetap nomor hari; `test_jam24` | setiap kode yang mengubah jadwal kartu ulas WAJIB memanggil `fcJam(n,now)` atau menghapus `at`. Game masih per hari |
+| Kalimat Pustaka sesuai level yang aktif (9.17.0) | `klSaring`, `klBeban`, `klLevel` di `docs/js/gram.js` (penilai: `vtAnn`, `adGram`); `test_kalimat_level` | bahasa baru otomatis; kalimat bawaan grammar tidak disaring |
+| Pengaturan furigana, romaji, pinyin (9.18.0) | `kkCara`, `kkAtur`, `kkKartu` di `docs/js/ketuk.js`; `S.o.kfj/kfz/kfw`; kata zh tanpa kartu: tambah di `KKZ` | hanya untuk kalimat di kartu; Pustaka memakai baris romanisasi sendiri |
+| Lock-in | `lkKartu` di Pengaturan (layar Kartu hanya menampilkan sisa waktu) | KEPUTUSAN PEMILIK: tidak ada «Alat belajar» dan «Lanjutkan» di layar Kartu |
 | Catatan kartu Jepang tanpa arti Inggris | `tools/tulis_ulang/catatan_ja.json` (608 catatan, 9.15.0) | tulis catatan pemakaian sendiri; jangan menyalin definisi situs lain |
 | Kalimat latihan grammar | `tools/gsb_src` + `gsb_release.py` | tambah kalimat, jalankan rilis |
 | Romaji kalimat ja | `tools/gsb_rom.py` | jalankan, jangan ketik manual |

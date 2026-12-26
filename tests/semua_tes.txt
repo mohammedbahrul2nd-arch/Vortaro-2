@@ -1180,7 +1180,7 @@ S.o.ff=[];ok(X.hiMasukG()==''&&X.hiLgs()[0]=='ko','tanpa filter memakai bahasa y
 ok(!/S\.(srs|p|lg|lgl)\[[^\]]*\]\s*=[^=]|delete S\./.test(R('js/beranda.js')),'beranda.js tidak boleh menulis progres');
 /* navigasi: setiap layar di render() terjangkau dari tepat satu menu, dan tidak ada layar yang hilang */
 {const A=R('js/app.js'),T=[...A.slice(A.indexOf('const T={hm:'),A.indexOf('if(!T[tab])')).matchAll(/(\w+):\['/g)].map(m=>m[1]).sort().join(),M=vm.runInContext("MNU.flatMap(m=>m[2]).sort().join()",ctx);ok(T==M,'layar '+T+' / menu '+M);ok(['fc','gm','gr','list','lib','stats','set'].every(t=>M.split(',').includes(t)),'layar lama masih ada');
- ok(vm.runInContext("HIF.length",ctx)==8,'ubin alat');for(const f of ['fcDeckBar()','fcFilt()','lkBar()','todayNext()','vrPromo()','expBanner()'])ok((A+R('js/beranda.js')).split(f).length>(f=='vrPromo()'?1:2),'fitur tidak terpanggil: '+f)}
+ ok(vm.runInContext("HIF.length",ctx)==8,'ubin alat');for(const f of ['fcDeckBar()','fcFilt()','lkBar()','lkKartu()','expBanner()'])ok((A+R('js/beranda.js')).split(f).length>2,'fitur tidak terpanggil: '+f)}
 console.log(bad?bad+' GAGAL dari '+n:n+' cek beranda lulus');process.exit(bad?1:0);
 
 //#### test_campur.js
@@ -2529,7 +2529,7 @@ const fs=require('fs'),vm=require('vm'),path=require('path');const J=f=>fs.readF
 let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
 const PRE=String.raw`const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\d+$/,'')},ent=k=>{const m=/~(\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;const esc=x=>String(x);function phAll(){return[]}`;
 const S={o:{},lib:[],sl:[],srs:{},p:{},ed:{g:{},v:{}}},ctx={S,console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,Float32Array,Intl,setTimeout,clearTimeout,localStorage:{getItem:()=>null},document:{addEventListener(){},querySelector:()=>null,querySelectorAll:()=>[],body:{classList:{toggle(){},add(){},remove(){}},dataset:{}},getElementById:()=>null},addEventListener(){},navigator:{}};ctx.window=ctx;vm.createContext(ctx);
-const src=J('../../tools/data_src/data.js')+'\n'+['fr','es','ko','ru','tr','tl','pt','ar'].map(l=>J('data-'+l+'.js')).join('\n')+'\n'+PRE+'\n'+['pustaka.js','bentuk.js','gram.js','teks.js','padan.js','furi.js','konjug.js','ketuk.js','sesi.js'].map(J).join('\n')+'\n;this.X={kkSeg,kkId,kkPadan,kkRuby,kkJa,kkFuri,kkTabel,ikon,IKS,PADAN};';
+const src=J('../../tools/data_src/data.js')+'\n'+['fr','es','ko','ru','tr','tl','pt','ar'].map(l=>J('data-'+l+'.js')).join('\n')+'\n'+PRE+'\n'+['pustaka.js','bentuk.js','gram.js','teks.js','padan.js','furi.js','konjug.js','ketuk.js','sesi.js'].map(J).join('\n')+'\n;this.X={kkSeg,kkId,kkPadan,kkRuby,kkJa,kkFuri,kkTabel,ikon,IKS,PADAN,kkCara,kkRo,kkAtur,kkAktif,kkKartu,kkOp,KKZ};';
 vm.runInContext(src,ctx,{filename:'ketuk'});const X=ctx.X;
 const pas=(l,f,i)=>{const s=X.kkSeg(l,f),I=X.kkId(i),R=X.kkPadan(l,s,I);return Object.fromEntries(s.map((q,j)=>[q.s,R[j].map(z=>I[z].w).join(' ')]))};
 /* pemenggal: tidak tumpang tindih, urut, isi sama dengan teks */
@@ -2538,6 +2538,12 @@ ok(X.kkSeg('ar','الحَافِلَةُ مُزْدَحِمَةٌ').length==2,'ka
 ok(JSON.stringify(X.kkRuby('取り込む','とりこむ'))=='[["取","と"],["り"],["込","こ"],["む"]]','furigana hanya di atas kanji');ok(X.kkRuby('今日','きょう')[0][1]=='きょう','furigana kata utuh');
 const j=X.kkSeg('ja','日本に来て、会社を辞めた。');ok(j.find(q=>q.s=='日本').y=='にほん'&&j.find(q=>q.s=='辞めた').y=='やめた'&&j.find(q=>q.s=='辞めた').key=='辞める','bacaan dan kata dasar Jepang');
 ok(X.kkId('Rumahnya di bukunya, punya buku.').map(x=>x.w).join()=='rumah,-nya,di,buku,-nya,punya,buku','akhiran Indonesia');
+/* 9.18.0: furigana / romaji / pinyin / mati, terpisah per bahasa; sakelar lama tetap dihormati */
+ok(X.kkCara('ja')=='k'&&X.kkCara('zh')=='p'&&!X.kkOp('de').baca,'bawaan');S.o.kf=0;ok(X.kkCara('ja')=='0'&&X.kkCara('zh')=='0','sakelar lama mati');S.o.kfj='r';ok(X.kkCara('ja')=='r'&&X.kkCara('zh')=='0','terpisah');
+ok((X.kkAtur('').match(/data-ses=baca2/g)||[]).length==7&&!/kfz/.test(X.kkAtur('ja'))&&!/kfj/.test(X.kkAtur('zh')),'pilihan');S.o.kfj='0';ok(!/kfw/.test(X.kkAtur('ja')),'semua mati: pilihan kata disembunyikan');delete S.o.kf;delete S.o.kfj;
+for(const[k,r]of[['にほん','nihon'],['がっこう','gakkō'],['きょう','kyō'],['しんぶん','shinbun'],['せんせい','sensei'],['ゆうびんきょく','yūbinkyoku'],['おおきい','ōkii'],['じゅぎょう','jugyō'],['ざっし','zasshi'],['まっちゃ','matcha']])ok(X.kkRo('おもう','思う')=='omou'&&X.kkRo('くう','食う')=='kuu'&&X.kkRo('きんようび','金曜日')=='kin’yōbi'&&X.kkRo(k)==r,'romaji '+k+' '+X.kkRo(k));
+{const u=(d,f,g)=>{Object.assign(S.o,{deck:d,ff:f,gff:g});const h=X.kkKartu();return(/kfj/.test(h)?'j':'')+(/kfz/.test(h)?'z':'')};
+ok(u('all',['ja:N4'],['ja:N4'])=='j'&&u('all',['zh:HSK 1'],['zh:HSK 1'])=='z'&&u('all',['de:A1'],['de:A1'])==''&&X.kkKartu()==''&&u('v',['ja:N4','zh:HSK 1'],[])=='jz'&&u('v',[],['de:A1'])=='jz'&&u('all',['de:A1'],['ja:N4'])=='j'&&u('v',['de:A1'],['ja:N4'])==''&&u('g',['de:A1'],['zh:HSK 1'])=='z','pengaturan hanya untuk bahasa aktif');delete S.o.deck;delete S.o.ff;delete S.o.gff}
 /* padanan arti di tiap bahasa */
 for(const [l,f,i,w,a] of [['ja','弟もテニスをします。','Adik laki-laki saya juga bermain tenis.','弟','adik laki-laki'],['zh','老师站着讲课。','Guru mengajar sambil berdiri.','讲课','mengajar'],['de','Ich wohne hier.','Saya tinggal di sini.','hier','sini'],['nl','Hij is erg moe.','Dia sangat lelah.','moe','lelah'],['en','He works hard.','Dia bekerja keras.','works','bekerja'],['eo','La kato dormas.','Kucing itu tidur.','dormas','tidur'],['fr','Ma chambre est petite.','Kamar saya kecil.','chambre','kamar'],['es','El agua está muy caliente.','Airnya sangat panas.','caliente','panas'],['ko','아버지는 신문을 읽습니다.','Ayah membaca koran.','신문을','koran'],['ru','Моя мама врач.','Ibu saya dokter.','врач','dokter'],['tr','Kediler süt sever.','Kucing suka susu.','süt','susu'],['tl','Doktor ang kapatid ko.','Saudara saya dokter.','Doktor','dokter'],['pt','Ela vai estudar medicina.','Dia akan belajar kedokteran.','estudar','belajar'],['ar','هَذِهِ قِطَّةٌ بَيْضَاءُ.','Ini kucing putih.','قِطَّةٌ','kucing']])ok(pas(l,f,i)[w]==a,'padanan '+l+' '+w+' = '+JSON.stringify(pas(l,f,i)));
 for(const l of ['ja','zh','de','nl','en','eo','fr','es','ko','ru','tr','tl','pt','ar'])ok(X.kkTabel(l).size>500,'tabel padanan '+l);
@@ -4297,6 +4303,26 @@ A.equal(LV.nilai().soal,7);A.equal(LV.nilai().ulasan,45);A.equal(LV.nilai().jitu
 S.lg={20000:[6,1]};A.equal(LV.hitung().xp,v+10,'S.lg dipangkas: EXP tetap');LV.urung(3);S.lg={20000:[5,1]};A.equal(LV.hitung().xp,v,'urungkan');
 const m={};LV.gabung(m,S.xp);LV.gabung(m,S.xp);const o=S.xp;S.xp=m.xp;A.equal(LV.hitung().xp,v,'gabung dua kali tidak dobel');S.xp=o;
 A.equal(LV.gelar(1).n,'Pemula');A.equal(LV.gelar(1000).nx[0]>1000,true);const d=LV.DF[0];A.equal(LV.amb(d,7),365);A.equal(LV.amb(d,8),730);
+/* 9.19.0: lencana tambahan */{const cp=x=>JSON.parse(JSON.stringify(x)),X0=S.xp,L0=S.lg,G0=S.gxd,hd=(y,m,d)=>Math.round(Date.UTC(y,m-1,d)/864e5);S.lg={};S.gxd=null;const xp=d=>{S.xp={v:5,lv:1,g0:[0,0],d,b:{},a:{},br:{},j:{}};return LV.nilai()};
+ let v=xp({[hd(2024,12,30)]:[5,0,0,0],[hd(2024,12,31)]:[6,1,0,0],[hd(2025,1,1)]:[7,0,12,12],[hd(2025,2,2)]:[77,0,0,0],[hd(2025,6,13)]:[30,0,0,0],[hd(2025,6,14)]:[30,0,0,0],[hd(2025,7,1)]:[1,0,0,0],[hd(2026,1,3)]:[3,0,0,0]});TD0=hd(2026,1,3);v=LV.nilai();
+ A.equal(v.tangga,3);A.equal(v.gsemp,1);A.equal(v.jadian,1);for(const k of['77','13','kembar','pulang','dejavu','tahun','satu'])A.equal(v['r-'+k],1,'r-'+k);A.equal(v['r-pi'],0);A.equal(v['r-dendam'],0);
+ TD0=hd(2025,2,2);A.equal(xp({[TD0]:[77,0,0,0]})['r-77'],0,'hari ini belum ditutup');const sn=hd(2025,3,3),mg={};for(let i=0;i<7;i++)mg[sn+i]=[9,0,0,0];TD0=sn+9;v=xp(mg);A.equal(v.irama,1);A.equal(v.sisi,1);
+ /* 9.20.0: hari bahasa harus kartu bahasa itu */{const q=hd(2025,6,6),kt=hd(2025,4,21);S.lgl={[q]:{en:[9,[]]}};A.equal(xp({[q]:[9,0,0,0]})['h-6-6'],0);S.lgl={[q]:{ru:[1,[]]}};A.equal(xp({[q]:[9,0,0,0]})['h-6-6'],1);S.lgl={};A.equal(xp({[kt]:[9,0,0,0]})['h-21-4'],1,'hari umum: bahasa apa pun');delete S.lgl;for(const d of LV.DF)if(d[4]=='hari'&&/^Jawab kartu [A-Z]|bahasa Eropa/.test(d[3]))A(c.LCD.HB[d[0]],d[0]);for(const k in c.LCD.HB)A(LV.DF.some(d=>d[0]==k),k)}
+ /* 9.22.0: tersembunyi sampai didapat, terurut dari yang paling penting */{const id=new Set(LV.DF.map(d=>d[0]));for(const k of c.LCD.UMPET)A(id.has(k),k);for(const k in c.LCD.URUT)A(id.has(k),k);const T9=TD0;TD0=hd(2026,12,27);const r=LV.saring(LV.DF.map(d=>({d,n:d[0]=='rekor'||d[0]=='h-6-6'?1:0}))),q=r.map(z=>z.d[0]);
+  A(q.includes('rekor'),'tersembunyi yang sudah didapat harus tampil');A(!q.includes('jbulan')&&!q.includes('r-fib'));A(q.includes('r-13'));A(q.indexOf('matang')<q.indexOf('ulasan'));
+  const h=q.filter(k=>k.startsWith('h-'));A.deepEqual([...h],['h-31-12','h-1-1','h-4-1','h-13-2','h-14-2','h-21-2','h-6-6']);A(!q.includes('h-20-3'),'hari Prancis tidak tampil bila Prancis tidak dipelajari');TD0=T9}
+ /* 9.21.0: trivia dan lencana baru */{const id=new Set(LV.DF.map(d=>d[0]));for(const k in c.LCD.TR){A(id.has(k),'trivia tanpa lencana '+k);A(c.LCD.TR[k].length<=LV.DF.find(d=>d[0]==k)[5].length,k)}A(Object.keys(c.LCD.TR).length>200);A(LV.DF.length>280);
+  const p=hd(2026,1,3);A.equal(xp({[p]:[5,0,0,0]})['r-purnama'],1,'3 Januari 2026 purnama');A.equal(xp({[p+7]:[5,0,0,0]})['r-purnama'],0);
+  const m=hd(2025,3,3);TD0=m+9;let w=xp({[m]:[23,0,0,0],[m+1]:[29,1,2,1],[m+2]:[52,0,2,1],[m+4]:[121,0,0,0],[m+5]:[100,60,0,0]});A.equal(w['r-fib'],1);A.equal(w['r-prima'],0);A.equal(w['r-palin'],1);A.equal(w['r-100'],1);A.equal(w.mantap,3);A.equal(w.jrun,4);A.equal(w.jpekan,325);A.equal(w.jbulan,325);A.equal(w.hgame,2);
+  w=xp({[m]:[23,0,0,0],[m+1]:[29,0,0,0],[m+2]:[31,0,0,0]});A.equal(w['r-prima'],1);A.equal(w['r-fib'],0);
+  const k=c.LCD.kumpul([['en','listen','mendengar','A','A1'],['en','silent','diam','B','A1'],['nl','de hobby','hobi','C','A1'],['en','lift','lift','D','A1'],['de','Angstschweiß','keringat dingin','E','C1'],['en','up','naik','F','A1']]);A.equal(k['x-ana'],1);A.equal(k['x-id'],1);A.equal(k['x-kons'],1);A.equal(k['x-pdk'],1)}
+ /* 9.20.0: tema, rahasia, jendela rincian */{const T='satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh'.split(',').map((x,i)=>['en','n'+i,x+' (angka)','O:'+x,'A1']),k=c.LCD.kumpul(T);A.equal(k['t-hit'],1);A.equal(c.LCD.kumpul(T.slice(1))['t-hit'],0);A.deepEqual([...c.LCD.kumpul(T.slice(1))._tm['t-hit'].en],[9,10]);
+  const m=hd(2025,3,3);A.equal(xp({[m]:[20,10,0,0],[m+1]:[21,0,0,0],[m+2]:[22,0,0,0],[m+7]:[42,0,30,25],[m+8]:[5,0,3,3]}).senin,2);const w=LV.nilai();A.equal(w.pulih,1);A.equal(w['r-berat'],1);A.equal(w['r-42'],1);A.equal(w['r-urut'],1);A.equal(w.gstrk,2);A.equal(w.gbanyak,25);A.equal(w.musim,1);
+  S.xp.b={'2025-03-03':[300,0],'2025-03-04':[400,0],'2025-03-05':[10,0]};A.equal(LV.nilai().bcrun,2);A(LV.DF.length>220,'jenis '+LV.DF.length);A(!/rinci\(q\)/.test(fs.readFileSync(path.join(__dirname,'..','docs','js','level.js'),'utf8')),'rincian lencana harus jendela, bukan lipatan')}
+ S.srs={a:{t:2,i:200,r:9,l:0},b:{t:2,i:30,r:20,l:8},c:{t:2,i:90,r:0,l:0}};S.nvk={a:TD0-400};v=xp(mg);A.equal(v.gajah,1);A.equal(v.mulus,1);A.equal(v.takluk,1);A.equal(v['r-dendam'],1);A.equal(v.lama,1);S.srs={};S.nvk={};
+ const n=c.LCD.kumpul([['en','level','tingkat','A','A1'],['nl','de hand','tangan','B','A1'],['de','die Hand','tangan','B','A1'],['en','gift','hadiah','C','A1'],['de','das Gift','racun','D','A1'],['zh','学生','pelajar','E','HSK 1'],['ja','学生','pelajar','E','N5'],['ko','빵','roti','F','A1']]);A.equal(n['x-palin'],1);A.equal(n['x-kembar'],1);A.equal(n['x-palsu'],1);A.equal(n['x-hz'],2);A.equal(n['ko-3'],1);A.equal(n['x-pjg'],5);
+ /* pembaruan 9.7 → 9.19: yang sudah tercapai dicatat diam-diam (hari 0) dan yang lama tidak hilang */let fn=[];const st=c.setTimeout;c.setTimeout=f=>{fn.push(f);return 1};c.document=undefined;c.render=()=>{};S.xp={v:2,lv:9,g0:[0,0],d:cp(mg),b:{},a:{'rentet:3':sn},br:{},j:{}};S.o.xpn=0;LV.cek();fn.forEach(f=>{try{f()}catch(e){}});A.equal(S.xp.v,5);A.equal(S.xp.a['irama:1'],0);A.equal(S.xp.a['rentet:3'],sn);A.equal(S.xp.br.irama,undefined);delete S.o.xpn;c.setTimeout=st;
+ S.xp=X0;S.lg=L0;S.gxd=G0;TD0=20000;A(LV.DF.length>150)}
 A.equal(new Set(LV.DF.map(x=>x[0])).size,LV.DF.length);A(LV.DF.every(x=>x[5].every((q,i,a)=>!i||q>a[i-1])));A.equal(S.srs.x,undefined);
 console.log('test_level OK');
 //#### test_porsi.js
@@ -4375,3 +4401,49 @@ for(const l of['ko','ru','ar','pt','tr','tl','es','fr']){const D='tools/'+l+'_sr
  const seen=new Map();for(const f of fs.readdirSync(path.join(R,D)).filter(f=>f.startsWith('kalimat_'))){let i='',c=0;const tutup=()=>{if(i)ok(c==15,l+' '+f+' '+i+' = '+c+' kalimat')};for(const x of rd(D+f).split('\n')){if(/^#\d+$/.test(x)){tutup();i=x;c=0;continue}if(!i||!x||x[0]=='#'||x[0]=='*')continue;c++;const s=x.split('|')[0].replace(/[{}\[\]]/g,'');ok(!seen.has(s),l+' kalimat ganda: '+s+' ('+seen.get(s)+', '+f+i+')');seen.set(s,f+i)}tutup()}}
 const ja=rd('docs/js/data-ja.js'),C=JSON.parse(rd('tools/tulis_ulang/catatan_ja.json'));for(const k in C)for(const[,a,z]of C[k]){ok(!ja.includes(JSON.stringify(a)),'catatan lama masih ada '+k+': '+a);ok(ja.includes(JSON.stringify(z)),'catatan baru hilang '+k)}
 console.log(bad?bad+' GAGAL dari '+n:'satu makna lulus: '+n);process.exit(bad?1:0);
+//#### test_split_umum.js
+/* 9.16.0: pecahan kartu grammar en zh ja de nl (tools/split_umum/*.txt): tiap makna punya kartu sendiri, 15 kalimat dua warna, 3 contoh; kartu lama tetap di urutannya. */
+const fs=require('fs'),path=require('path'),V=require('./load.js'),D=V.D;let n=0,bad=0;const T=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+const dir=path.join(__dirname,'..','tools','split_umum'),src=path.join(__dirname,'..','tools','gsb_src');
+for(const f of fs.readdirSync(dir)){let L=null,b=null;for(const l of fs.readFileSync(path.join(dir,f),'utf8').split('\n')){
+ if(l[0]=='@'){const[a,v,i]=l.slice(1).split('|').map(x=>x.trim());L={a,v,i:+i,n:0,c:D.G.filter(g=>g[1]==a&&g[2]==v)};const t=fs.readFileSync(path.join(src,a+'_'+v.replace(' ','')+'.txt'),'utf8');L.b={};let k=null;for(const x of t.split('\n')){const m=x.match(/^#(\d+)\b/);if(m)L.b[k=+m[1]]=[];else if(k!=null&&x.trim())L.b[k].push(x.split('|'))}}
+ else if(l[0]=='='){const j=l.slice(1).split('|')[0].trim(),i=L.c.findIndex(g=>g[4]==j),m=L.a+' '+L.v+' '+j;T(i>=0,'kartu ada '+m);if(i<0)continue;
+  T(L.n?i>L.i:i==L.i,'urutan '+m);L.n++;const r=L.b[i]||[];T(r.length==15,'15 kalimat '+m+' '+r.length);T(r.every(x=>(x[5]||'').trim()),'dua warna '+m);T(L.c[i][7].length==3,'3 contoh '+m);T(new Set(r.map(x=>x[0].trim())).size==r.length,'kalimat kembar '+m)}}}
+console.log(n+' cek, '+bad+' gagal');if(bad)process.exitCode=1;
+//#### test_jam24.js
+/* 9.17.0: jarak ulang per 24 jam (c.at), durasi di tombol = jadwal sebenarnya, «Alat belajar» dan «Lanjutkan» tidak ada lagi di layar Kartu. Memuat potongan asli app.js + srsx.js */
+const fs=require('fs'),vm=require('vm'),path=require('path'),R=f=>fs.readFileSync(path.join(__dirname,'..','docs',f),'utf8');let n=0,bad=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+const A=R('js/app.js'),pot=(a,b)=>{const i=A.indexOf(a),j=A.indexOf(b,i);if(i<0||j<0)throw a;return A.slice(i,j)};
+class W extends Date{constructor(...a){a.length?super(...a):super(W.t)}static now(){return W.t}}W.t=0;
+const S={o:{ls:'1 10',rs:'10',gi:1,ei:4,se:250,eb:130,hi:120,ni:0,im:100,mx:36500,nl:9,rl:99,fbm:'x'},srs:{},sd:{d:0,n:0,r:0}};
+const ctx={S,GK:{'g|1':['g|1','ja','N3']},K:{a:['a','V']},D:{},Math,JSON,Object,String,Number,Set,Infinity,Array,parseFloat,Date:W,VRS:{},BL:['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'],LT:()=>({}),GCAP:20,lang:()=>'ja',base:k=>k.split('@')[0],fcQV:0,fcFr:'id',fcMixNew:x=>x,udUrut:x=>x,fcPool:()=>Object.keys(S.srs),innerHeight:900,window:{}};
+vm.createContext(ctx);vm.runInContext(pot('const fcDay=','function fcAL(')+pot('const fcRoOn=','const fcMin=')+pot('function gCap(','function gSrs(')+R('js/srsx.js')+';this.X={fcQ,fcHasil,fcCalc,fcJam,fcSaat,fcKapan,fcFmtD,fcFmt,fcDay,sxBtns}',ctx);const X=ctx.X,H=36e5,q=()=>{ctx.fcQV++;return X.fcQ()};
+/* contoh pemilik: belajar tepat sebelum ganti hari (04.00), jadwal +1 hari -> 24 jam kemudian */
+for(const jam of [3.98,4.02,12,22.92,23.99]){const t0=new Date(2026,11,26,0,0).getTime()+jam*H;W.t=t0;S.srs={a:X.fcHasil({t:1,s:1,e:250,i:0,d:t0,l:0,r:1},'a',3,t0)};const c=S.srs.a;ok(c.t==2&&c.i==1&&c.at==t0+24*H,'at 24 jam '+jam);
+ for(const [d,ada] of [[1,0],[6,0],[23.9,0],[24.01,1],[60,1]]){W.t=t0+d*H;ok(q().R.length==ada,`belajar jam ${jam}, +${d} jam -> ${ada}`)}
+ /* antrean yang sudah tersimpan ikut terisi tepat waktu tanpa dibangun ulang */W.t=t0+23.99*H;const q1=q();ok(q1.nextR==c.at,'nextR');W.t=t0+24.01*H;ok(X.fcQ().R.length==1,'masuk tepat waktu');ok(X.fcQ().R.length==1,'tidak dobel')}
+/* kartu lama tanpa c.at, atau c.at basi: aturan hari seperti dulu */
+W.t=new Date(2026,11,26,9,0).getTime();const td=X.fcDay(W.t);S.srs={a:{t:2,i:3,d:td,e:250,r:2}};ok(q().R.length==1,'kartu lama tetap muncul');S.srs.a.d=td+1;ok(q().R.length==0&&q().tm==1,'kartu lama besok');S.srs.a={t:2,i:3,d:td+1,at:W.t-H,e:250,r:2};ok(q().R.length==0&&X.fcSaat(S.srs.a)==0,'at basi diabaikan');S.srs.a={t:2,i:3,d:td,at:W.t+99*H,e:250,r:2};ok(q().R.length==1,'at basi tidak menahan kartu');
+ok(!('at' in X.fcHasil({t:2,i:5,d:td,at:W.t,e:200,r:3},'a',1,W.t)),'Lagi: at dihapus');
+/* tulisan tombol = hasil jawaban, urutannya naik, grammar mengikuti batas 20 hari */
+for(let i=1;i<200;i+=3)for(const k of ['a','g|1']){const c={t:2,s:0,e:170+i%9*20,i,d:td,l:0,r:i},h=X.sxBtns(c,k,null,W.t),b=[...h.matchAll(/class=fbd>([^<]+)<\/span> <span class=fbk>([^<]+)</g)];ok(b.length==4,'4 durasi '+k+i);
+ let ps=0;for(let r=2;r<5;r++){const z=X.fcHasil(c,k,r,W.t),y=X.fcHasil(c,k,r,W.t);ok(z.d==y.d&&b[r-1][1]==X.fcFmtD(z.d-td)&&b[r-1][2]==X.fcKapan(z.at,W.t),'tombol = jadwal '+k+i+r);ok(z.d>=ps&&(k=='a'||z.i<=20),'urut/batas '+k+i+r);ps=z.d}ok(b[0][1]=='10 menit'&&b[0][2]=='09.10','Lagi')}
+const V=A.slice(A.indexOf('function fcView('),A.indexOf('function fcStatsCard('));ok(!/todayNext|vrPromo/.test(V)&&!A.includes('todayNext'),'Lanjutkan');ok(!R('js/ui.js').includes('Alat belajar</span>')&&!R('js/beranda.js').includes('Alat belajar'),'Alat belajar');
+console.log(n+' cek 24 jam, '+bad+' gagal');process.exit(bad?1:0);
+//#### test_kalimat_level.js
+/* 9.17.0: kalimat Pustaka mengikuti level yang aktif (klSaring di gram.js), semua bahasa */
+const fs=require('fs'),path=require('path'),vm=require('vm'),Mod=require('module');let n=0,bad=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+const hp=path.join(__dirname,'adapt_harness.js'),mm=new Mod(hp,module);mm.filename=hp;mm.paths=module.paths;mm._compile(fs.readFileSync(hp,'utf8').replace('this.X={','this.X={gzvCands,klSaring,klBeban,klLevel,klRinci,gmExamples,gmExBlock,K,GK,'),hp);const{X,S}=mm.exports;
+const kal=(L,a)=>{S.sl=a.map(([f,i],j)=>({id:L+j+Math.random(),L,f,r:'',i,c:Math.random()}))},cari=(L,w)=>{for(const c of X.D.C){const i=(c[3][L]||[]).findIndex(e=>e[0]==w);if(i>=0)return c[0]+'@'+L+(i?'~'+i:'')}};
+S.o.ff=['ja:N4'];S.o.gff=[];const k=cari('ja','台所')||cari('ja','引っ越し'),L4=X.adLvIdx('ja','N4');
+ok(X.klLevel(cari('ja','水'))==L4,'level aktif N4');S.o.ff=['ja:N4','ja:N5'];ok(X.klLevel(cari('ja','水'))==L4,'level tertinggi yang aktif');S.o.ff=['en:C1','ja:N4'];ok(X.klLevel(cari('ja','水'))==L4,'bahasa lain tidak memengaruhi');S.o.ff=[];ok(X.klLevel(cari('ja','水'))==X.adLvIdx('ja','N5'),'tanpa filter: level kartunya');S.o.ff=['ja:N4'];
+const b=(L,f,t)=>X.klBeban(L,{f,tg:null},X.adLvIdx(L,t),'').h;
+ok(b('ja','毎日、水を飲みます。','N4')==0&&b('ja','毎週、海に行きます。','N4')==0,'kalimat N5 terbaca');ok(b('ja','この小説の作者は、実はまだ高校生だと聞いた。','N4')>0,'kosakata N3 terhitung');ok(b('ja','学生に対して、英語で話すわけにはいかない。','N4')>0,'grammar N3 terhitung');
+ok(b('en','I feel sad today.','A2')==0&&b('en','He won a bronze medal.','A2')>0,'en');ok(b('zh','这句话不对。','HSK 2')==0,'zh');ok(b('de','Das Wetter verhindert den Ausflug im Sommer.','A2')>0,'de');
+/* cukup kalimat mudah: yang sulit tidak pernah terpilih; kurang: ditambah yang paling ringan saja; mati: semua tampil */
+const w=cari('ja','水'),M=['水を飲みます。','この水は冷たいです。','山の水はきれいです。','毎朝、水を飲みます。'].map(x=>[x,'Air itu diminum.']),SU=[['水の供給に対する不満が大きな騒ぎになった。','Ketidakpuasan soal pasokan air.']];
+kal('ja',M.concat(SU));let c=X.gzvCands(w),r=X.klSaring(w,c);ok(c.length==5&&r.length==4&&!r.some(x=>x.f==SU[0][0]),'saring '+c.length+'->'+r.length);
+ok(!X.gmExamples(w,10).rows.some(x=>x.f==SU[0][0]),'daftar contoh ikut');S.o.klv='off';ok(X.klSaring(w,c).length==5&&X.gmExamples(w,10).rows.length==5,'pengaturan mati = semua');S.o.klv='on';
+kal('ja',SU);c=X.gzvCands(w);ok(c.length==1&&X.klSaring(w,c).length==0,'hanya kalimat sulit: tidak dipakai');ok(/di atas level/.test(X.gmExBlock(w)),'keterangan di atas level');
+S.o.ff=['ja:N1'];ok(X.klSaring(w,c).length==1,'level tertinggi: tanpa saringan');
+console.log(n+' cek kalimat sesuai level, '+bad+' gagal');process.exit(bad?1:0);

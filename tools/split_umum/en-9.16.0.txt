@@ -1,0 +1,164 @@
+// Inggris A1 (9.16.0). Format: kepala tools/split_umum.py  Soal rumpang #125-#127 lalu ditulis tangan di gcl_src.
+@ en|A1|53
+= at + jam（pada pukul）|Untuk titik waktu yang tepat: jam, noon, night.|at + jam / noon / midnight / night|pukul, pada|jam → at|in~on|Ungkapan tetap: at night, at noon, at the weekend (Inggris Britania).|fn.time.clock pri.core
+< 1 2 8 10 14;1;at
+School starts {at} [seven o'clock].|Sekolah mulai {pukul} [tujuh].
+The bus comes {at} [nine].|Bus datang {pukul} [sembilan].
+I go to bed {at} [ten o'clock].|Saya tidur {pukul} [sepuluh].
+The library closes {at} [half past four].|Perpustakaan itu tutup {pukul} [setengah lima].
+Can you call me {at} [four o'clock]?|Bisakah kamu menelepon saya {pukul} [empat]?
+Mum gets up {at} [six].|Ibu bangun {pukul} [enam].
+The game begins {at} [a quarter past three].|Pertandingannya mulai {pukul} [tiga lewat seperempat].
+We have breakfast {at} [seven thirty].|Kami sarapan {pukul} [setengah delapan].
+The street is quiet {at} [midnight].|Jalan itu sepi {pada} [tengah malam].
+Her class ends {at} [two o'clock].|Kelasnya selesai {pukul} [dua].
+= in + bulan / tahun / bagian hari（pada）|Untuk jangka waktu: bulan, tahun, musim, dan bagian hari.|in + bulan / tahun / musim / the morning|pada|bulan, tahun, bagian hari → in|at~on|Bagian hari memakai the: in the morning. Pengecualian: at night. ;; Bila ada nama harinya, dipakai on: on Monday morning.|fn.time.span pri.core
+< 3 5 6 11 12;;in
+It is hot {in} [August].|Cuaca panas {pada} [bulan Agustus].
+I sleep {in} [the afternoon].|Saya tidur {pada} [sore hari].
+We go on holiday {in} [December].|Kami berlibur {pada} [bulan Desember].
+He started school {in} [2020].|Dia mulai sekolah {pada} [tahun 2020].
+The park is lovely {in the} [summer].|Taman itu indah {pada} [musim panas].
+She studies {in the} [morning].|Dia belajar {pada} [pagi hari].
+The new school opens {in} [September].|Sekolah baru itu dibuka {pada} [bulan September].
+My parents got married {in} [1998].|Orang tua saya menikah {pada} [tahun 1998].
+They watch TV {in the} [evening].|Mereka menonton TV {pada} [malam hari].
+It is very cold {in} [January].|Cuaca sangat dingin {pada} [bulan Januari].
+= on + hari / tanggal（pada）|Untuk hari dan tanggal.|on + hari / tanggal|pada|hari dan tanggal → on|in~at|Nama hari berhuruf besar: on Monday. ;; Hari + s berarti «setiap»: on Mondays.|fn.time.calendar pri.core
+< 4 7 9 13 15;2;on
+I play football {on} [Sunday].|Saya bermain sepak bola {pada} [hari Minggu].
+Her birthday is {on} [3 March].|Ulang tahunnya {pada} [tanggal 3 Maret].
+We clean the house {on} [Saturday].|Kami membersihkan rumah {pada} [hari Sabtu].
+The test is {on} [Wednesday].|Ujiannya {pada} [hari Rabu].
+My uncle arrives {on} [Thursday].|Paman saya tiba {pada} [hari Kamis].
+School starts {on} [14 July].|Sekolah mulai {pada} [tanggal 14 Juli].
+Do you have a class {on} [Sunday]?|Apakah kamu ada kelas {pada} [hari Senin]?
+The museum is closed {on} [Tuesdays].|Museum itu tutup {pada} [hari Selasa].
+We visit grandma {on} [her birthday].|Kami mengunjungi nenek {pada} [hari ulang tahunnya].
+The party is {on} [Tuesday night].|Pestanya {pada} [Selasa malam].
+@ en|A1|54
+= at + tempat（di, titik lokasi）|Menyebut tempat sebagai titik pertemuan atau tempat kegiatan, bukan ruang di dalamnya.|at + titik / tempat kegiatan|di|titik → at|in~on|Ungkapan tetap: at home, at school, at work. ;; Di dalam ruang: in; di atas permukaan: on（masing-masing punya kartu sendiri）.|fn.place.static pri.core
+< 1 2 6 9 10 13;2;at
+My brother is {at} [school].|Kakak saya ada {di} [sekolah].
+I met him {at} [the bus stop].|Saya bertemu dia {di} [halte bus].
+Dad is still {at} [work].|Ayah masih {di} [tempat kerja].
+There is a man {at} [the door].|Ada seorang pria {di} [pintu].
+We are {at} [the party] now.|Kami sekarang {di} [pesta].
+Turn left {at} [the traffic lights].|Belok kiri {di} [lampu lalu lintas].
+I saw her {at} [the concert].|Saya melihat dia {di} [konser].
+Our mother is {at} [the front door].|Ibu kami ada {di} [pintu depan].
+They study {at} [a university] in London.|Mereka kuliah {di} [sebuah universitas] di London.
+@ en|A1|57
+= Can you ...?（permintaan）|Meminta orang lain melakukan sesuatu.|Can you + V1 …?|bisakah kamu|permintaan: Can you + V|Do~Are~Is~May~Must~Should~Does~Did|Tambahkan please supaya lebih sopan. ;; Could you …? terasa lebih halus daripada Can you …?|fn.request pri.core
+< 1 3 6 8 10 12 14;1;can
+{Can} you [close] the door, please?|{Bisakah} kamu [menutup] pintu?
+{Can} you [wait] for me?|{Bisakah} kamu [menunggu] saya?
+{Can} you [buy] some milk on the way home?|{Bisakah} kamu [membeli] susu dalam perjalanan pulang?
+{Can} you [call] the doctor, please?|{Bisakah} kamu [menelepon] dokter?
+{Can} you [read] this word for me?|{Bisakah} kamu [membacakan] kata ini untuk saya?
+{Can} you [turn off] the light?|{Bisakah} kamu [mematikan] lampu?
+{Can} you [show] me your new phone?|{Bisakah} kamu [memperlihatkan] ponsel barumu kepada saya?
+{Can} you [come] here for a minute?|{Bisakah} kamu [datang] ke sini sebentar?
+= Can I ...?（minta izin）|Meminta izin untuk melakukan atau mendapat sesuatu.|Can I + V1 …?|bolehkah saya|izin: Can I + V|Do~Am~Must~Will~May~Could~Shall~Should~Did|Dijawab: Yes, you can atau Sorry, you can't. ;; May I …? lebih formal.|fn.permit pri.core
+< 2 4 7 11 13 15;2;can
+{Can} I [go] home now?|{Bolehkah} saya [pulang] sekarang?
+{Can} I [open] this box?|{Bolehkah} saya [membuka] kotak ini?
+{Can} I [eat] this cake?|{Bolehkah} saya [makan] kue ini?
+Mum, {can} I [watch] TV?|Bu, {bolehkah} saya [menonton] TV?
+{Can} I [borrow] your bike?|{Bolehkah} saya [meminjam] sepedamu?
+{Can} I [try on] these shoes, please?|{Bolehkah} saya [mencoba] sepatu ini?
+{Can} I [play] outside after lunch?|{Bolehkah} saya [bermain] di luar setelah makan siang?
+{Can} I [take] a picture of your cat?|{Bolehkah} saya [memotret] kucingmu?
+{Can} I [stay] at your house tonight?|{Bolehkah} saya [menginap] di rumahmu malam ini?
+= Can I ... (for you)?（menawarkan bantuan）|Menawarkan bantuan kepada orang lain.|Can I + V1 (help / get / carry) … (for you)?|bisa saya … (untukmu)|tawaran bantuan: Can I + V|Do~Am~Must~Will~May~Could~Shall~Should~Did|Dijawab: Yes, please atau No, thanks. ;; Lebih sopan: May I help you? ;; Bedakan dari Can I …?（minta izin）: di sini yang diuntungkan lawan bicara.
+< 5 9;;can
+{Can} I [get] you a drink?|{Bisa} saya [ambilkan] kamu minuman?
+{Can} I [help] you, madam?|Ada yang {bisa} saya [bantu], Bu?
+{Can} I [make] you some tea?|{Bisa} saya [buatkan] kamu teh?
+{Can} I [clean] the table for you?|{Bisa} saya [bersihkan] mejanya untukmu?
+{Can} I [take] your coat, sir?|{Bisa} saya [bawakan] mantel Anda, Pak?
+{Can} I [help] you with the dishes?|{Bisa} saya [bantu] kamu mencuci piring?
+{Can} I [bring] you a chair?|{Bisa} saya [bawakan] kamu kursi?
+{Can} I [call] a taxi for you?|{Bisa} saya [panggilkan] taksi untukmu?
+{Can} I [open] that bottle for you?|{Bisa} saya [bukakan] botol itu untukmu?
+{Can} I [drive] you to the station?|{Bisa} saya [antar] kamu ke stasiun?
+It looks heavy. {Can} I [carry] it for you?|Kelihatannya berat. {Bisa} saya [bawakan] untukmu?
+{Can} I [show] you the way to the library?|{Bisa} saya [tunjukkan] jalan ke perpustakaan?
+{Can} I [cook] dinner for you tonight?|{Bisa} saya [masakkan] makan malam untukmu malam ini?
+@ en|A1|30
+= be + V-ing（sedang terjadi）|Menyatakan kegiatan yang sedang berlangsung saat ini.|S + am / is / are + V-ing|sedang|sedang berlangsung: be + V-ing||Sering bersama now, right now, at the moment. ;; Verba keadaan (know, like, want) tidak memakai bentuk ini.
+< 1 2 3 4 5 6 9 10 12 15;1 2
+My mother {is} [talk]{ing} on the phone.|Ibu saya {sedang} [berbicara] di telepon.
+The cat {is} [sleep]{ing} on my bed.|Kucing itu {sedang} [tidur] di tempat tidur saya.
+We {are} [watch]{ing} a film.|Kami {sedang} [menonton] film.
+I {am} [wash]{ing} the dishes.|Saya {sedang} [mencuci] piring.
+Dad {is} [clean]{ing} the car.|Ayah {sedang} [membersihkan] mobil.
+= be + V-ing（rencana pasti）|Menyatakan rencana masa depan yang sudah diatur.|S + am / is / are + V-ing + waktu mendatang|akan|rencana pasti: be + V-ing + waktu mendatang||Selalu ada keterangan waktu mendatang: tomorrow, on Friday, next week. ;; Untuk niat yang belum diatur dipakai be going to.
+< 7 8 11 13 14
+I {am} [see]{ing} the dentist on Monday.|Saya {akan} [menemui] dokter gigi hari Senin.
+We {are} [mov]{ing} to a new house next month.|Kami {akan} [pindah] ke rumah baru bulan depan.
+She {is} [start]{ing} a new job next week.|Dia {akan} [memulai] pekerjaan baru minggu depan.
+They {are} [com]{ing} to dinner tonight.|Mereka {akan} [datang] makan malam nanti malam.
+Anna {is} [get]{ting} married in June.|Anna {akan} [menikah] pada bulan Juni.
+I {am} [work]{ing} on Saturday this week.|Minggu ini saya {akan} [bekerja] pada hari Sabtu.
+We {are} [play]{ing} tennis tomorrow afternoon.|Kami {akan} [bermain] tenis besok sore.
+He {is} [tak]{ing} the train at six tomorrow.|Dia {akan} [naik] kereta pukul enam besok.
+We {are} [visit]{ing} a museum on Thursday.|Kami {akan} [mengunjungi] museum hari Kamis.
+I {am} [cook]{ing} for my friends on Sunday.|Saya {akan} [memasak] untuk teman-teman hari Minggu.
+@ en|A1|29
+= Present simple（kebiasaan）|Menyatakan kegiatan rutin atau keadaan sehari-hari.|S + V1 / V-s|(tanpa penanda)|kebiasaan → present simple||He, she, it memakai -s / -es. ;; Sering bersama every day, always, usually. ;; Negatif: don't / doesn't + V1.
+< 1 2 3 4 5 8 9 10 12 13 14;1 2
+We {walk} to school every day.|Kami {berjalan kaki} ke sekolah setiap hari.
+My father {reads} the newspaper every morning.|Ayah saya {membaca} koran setiap pagi.
+I {play} tennis with Tom on Sundays.|Saya {bermain} tenis dengan Tom setiap hari Minggu.
+She always {drinks} milk before bed.|Dia selalu {minum} susu sebelum tidur.
+= Present simple（fakta umum）|Menyatakan hal yang selalu benar: alam, ilmu, dan fakta umum.|S + V1 / V-s|(tanpa penanda)|fakta umum → present simple||Tidak bergantung pada waktu; tidak memakai will atau be + V-ing. ;; Subjek tunggal memakai -s: Water boils.
+< 7 15
+The moon {goes} around the earth.|Bulan {mengelilingi} bumi.
+Cows {eat} grass.|Sapi {makan} rumput.
+Ice {melts} in the sun.|Es {mencair} di bawah matahari.
+Birds {have} wings.|Burung {mempunyai} sayap.
+Fish {live} in water.|Ikan {hidup} di air.
+Plants {need} light and water.|Tanaman {membutuhkan} cahaya dan air.
+A week {has} seven days.|Seminggu {terdiri dari} tujuh hari.
+Snow {falls} in winter in many countries.|Salju {turun} pada musim dingin di banyak negara.
+Rice {grows} in warm places.|Padi {tumbuh} di tempat yang hangat.
+Spiders {have} eight legs.|Laba-laba {mempunyai} delapan kaki.
+Bees {make} honey.|Lebah {membuat} madu.
+Rivers {run} to the sea.|Sungai {mengalir} ke laut.
+Oil {floats} on water.|Minyak {mengapung} di atas air.
+= Present simple（jadwal tetap）|Menyatakan jadwal resmi: kereta, toko, film, kelas.|S + V-s + jam / hari|(tanpa penanda)|jadwal tetap → present simple||Dipakai untuk jadwal umum walaupun kejadiannya nanti. ;; Untuk rencana pribadi dipakai be + V-ing.|fn.time.clock pri.core
+< 6 11
+The film {starts} at eight tonight.|Filmnya {mulai} pukul delapan malam ini.
+The bank {closes} at four.|Bank itu {tutup} pukul empat.
+Our plane {lands} at midnight.|Pesawat kami {mendarat} tengah malam.
+The bus {stops} here at ten.|Bus itu {berhenti} di sini pukul sepuluh.
+The English class {begins} at nine.|Kelas bahasa Inggris {mulai} pukul sembilan.
+The museum {opens} at ten on Sundays.|Museum itu {buka} pukul sepuluh pada hari Minggu.
+The last train {leaves} at eleven.|Kereta terakhir {berangkat} pukul sebelas.
+The match {ends} at five o'clock.|Pertandingannya {selesai} pukul lima.
+School {finishes} at two on Fridays.|Sekolah {selesai} pukul dua pada hari Jumat.
+The boat to the island {goes} at noon.|Kapal ke pulau itu {berangkat} pada tengah hari.
+The new term {starts} on Monday.|Semester baru {mulai} hari Senin.
+The next bus {arrives} in ten minutes.|Bus berikutnya {tiba} dalam sepuluh menit.
+The supermarket {opens} at seven every day.|Supermarket itu {buka} pukul tujuh setiap hari.
+@ en|A1|102
+= too + adjektiva（terlalu）|Menyatakan kadar yang berlebihan sehingga tidak baik.|too + adjektiva / adverbia|terlalu|terlalu → too|very~so~really|Berbeda dari very (sangat): too berarti melebihi batas. ;; Pola lanjutan: too tired to cook = terlalu lelah untuk memasak.
+< 1 2 3 4 5 6 7 8 9 10 11 12;1;too
+You are {too} [young] to drive.|Kamu {terlalu} [muda] untuk menyetir.
+This box is {too} [big] for the car.|Kotak ini {terlalu} [besar] untuk mobil itu.
+He talks {too} [much].|Dia {terlalu} [banyak] bicara.
+= too（juga）|Berarti «juga»; diletakkan di akhir kalimat.|kalimat positif + too|juga|juga → too|also~very~so~either|Hanya untuk kalimat positif; kalimat negatif memakai either. ;; Also juga berarti «juga», tetapi letaknya di tengah kalimat.
+< 13 14 15;2
+[I] want some cake {too}.|[Saya] {juga} mau kue.
+[My father] is a doctor {too}.|[Ayah saya] {juga} seorang dokter.
+Do [you] live here {too}?|Apakah [kamu] {juga} tinggal di sini?
+[She] speaks French {too}.|[Dia] {juga} berbicara bahasa Prancis.
+We have a dog, and we have [a cat] {too}.|Kami punya anjing, dan kami punya [kucing] {juga}.
+[Tom] is coming to the party {too}.|[Tom] {juga} datang ke pesta.
+I am tired, and [my brother] is tired {too}.|Saya lelah, dan [kakak saya] {juga} lelah.
+[This shop] sells bread {too}.|[Toko ini] {juga} menjual roti.
+Nice to meet [you] {too}.|Senang bertemu [kamu] {juga}.
+[Our teacher] was late {too}.|[Guru kami] {juga} terlambat.
+Can [Anna] play {too}?|Bolehkah [Anna] {juga} bermain?
+[The children] are hungry {too}.|[Anak-anak] {juga} lapar.

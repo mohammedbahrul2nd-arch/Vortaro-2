@@ -72,7 +72,20 @@ function kkRuby(s,k){if(!k||!KKJ.test(s))return[[s]];const P=s.match(/[㐀-鿿�
 
 /* ---------- 4. Pemasang ke HTML kartu ---------- */
 const KKM=new Map();let KKN=0;
-const kkOp=()=>({baca:S.o.kf!==0,garis:S.o.kg!==0});
+/* 9.18.0: cara baca di atas huruf, diatur terpisah. ja (S.o.kfj): k = furigana, r = romaji, 0 = mati; zh (S.o.kfz): p = pinyin, 0 = mati; S.o.kfw = 'baru': hanya kata yang belum hafal.
+   Belum pernah diatur -> mengikuti sakelar lama S.o.kf */
+const kkCara=L=>L=='ja'?(S.o.kfj||(S.o.kf===0?'0':'k')):L=='zh'?(S.o.kfz||(S.o.kf===0?'0':'p')):'0';
+const KKZ={把:'bǎ',们:'men',有点儿:'yǒudiǎnr',儿:'er',打:'dǎ',有时:'yǒushí',有些:'yǒuxiē',钥匙:'yàoshi',为:'wèi',并:'bìng',第:'dì',玩:'wán',之:'zhī',批:'pī',事情:'shìqing',首:'shǒu',界:'jiè',谢:'xiè',子:'zi',正:'zhèng',李:'Lǐ',刘:'Liú',陈:'Chén',桌:'zhuō',怪:'guài',夸:'kuā',意:'yì',私:'sī',午:'wǔ',澡:'zǎo',玫瑰:'méigui',明:'míng',业:'yè',习:'xí',州:'zhōu',言:'yán',木:'mù',飘:'piāo',款:'kuǎn',脑:'nǎo',椅:'yǐ',房:'fáng',栋:'dòng',悠:'yōu',盘:'pán'};
+/* akhiran kata kerja う (思う, 食う) bukan vokal panjang; ん sebelum vokal diberi apostrof */
+const kkRo=(y,s)=>{const u=/[㐀-鿿々]う$/.test(s||'')&&/う$/.test(y);return libKana2Rom((u?y.slice(0,-1):y).replace(/ん(?=[あいうえおやゆよ])/g,'ん’')).replace(/ou|oo/g,'ō').replace(/uu/g,'ū')+(u?'u':'')};
+const kkOp=L=>({baca:kkCara(L)!='0',garis:S.o.kg!==0});
+/* pilihan yang sama dipakai di Pengaturan dan di panel «Aa» */
+function kkAtur(L){const seg=(k,c,op)=>`<div class=seg2>${op.map(([v,t])=>`<button data-ses=baca2 data-k=${k} data-v=${v} class="${c==v?'on':''}" aria-pressed=${c==v}>${t}</button>`).join('')}</div>`,a=kkCara('ja'),z=kkCara('zh');
+ return(L!='zh'?'<small class=lbl>Jepang, di atas kanji</small>'+seg('kfj',a,[['k','Furigana'],['r','Romaji'],['0','Mati']]):'')+(L!='ja'?'<small class=lbl>Mandarin, di atas hanzi</small>'+seg('kfz',z,[['p','Pinyin'],['0','Mati']]):'')+
+ ((L=='ja'?a:L=='zh'?z:a+z=='00'?'0':'1')!='0'?'<small class=lbl>Kata yang diberi cara baca</small>'+seg('kfw',S.o.kfw=='baru'?'baru':'semua',[['semua','Semua kata'],['baru','Yang belum hafal']]):'')}
+/* permintaan pemilik: pilihan hanya muncul untuk bahasa yang aktif di kartu (filter kosong = semua bahasa aktif) */
+const kkAktif=l=>{const o=S.o,p=o.deck=='g'?[o.gff]:o.deck=='v'?[o.ff]:[o.ff,o.gff];return p.some(a=>!(a||[]).length||a.some(x=>String(x).split(':')[0]==l))};
+const kkKartu=()=>{const j=kkAktif('ja'),z=kkAktif('zh');return!j&&!z?'':`<div class=card><b>${j&&z?'Furigana dan pinyin':j?'Furigana':'Pinyin'}</b><small class=gsub>Cara baca kecil di atas huruf pada kalimat di kartu. Langsung berlaku.</small>${kkAtur(j&&z?'':j?'ja':'zh')}</div>`};
 const kkSuara='<svg viewBox="0 0 24 24" aria-hidden=true><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
 /* simpul teks di dalam el; kotak kosong (.gzb) menjadi □, tombol dan latin dilewati */
 function kkTeks(el){const N=[];let t='';(function jln(e){for(const c of e.childNodes){if(c.nodeType==3){N.push({n:c,a:t.length});t+=c.nodeValue}else if(c.nodeType==1){if(c.classList.contains('gzb')){t+='□';continue}if(c.tagName=='BUTTON'||c.tagName=='SMALL'||c.classList.contains('rom')||c.classList.contains('gl'))continue;jln(c)}}})(el);return{t,N}}
@@ -80,12 +93,13 @@ function kkTeks(el){const N=[];let t='';(function jln(e){for(const c of e.childN
 function kkBungkus(T,bagian){for(const{n,a}of T.N){const v=n.nodeValue,b=a+v.length,f=document.createDocumentFragment();let p=a;for(const q of bagian){if(q.b<=p||q.a>=b)continue;const x=Math.max(q.a,p),y=Math.min(q.b,b);if(x>p)f.append(v.slice(p-a,x-a));f.append(q.buat(v.slice(x-a,y-a),x,y));p=y}if(p<b)f.append(v.slice(p-a));n.replaceWith(f)}}
 const kkEl=(t,k,d)=>{const e=document.createElement(t);if(k)e.className=k;for(const x in d||{})e.setAttribute(x,d[x]);return e};
 /* ruas dengan bacaan di atasnya; [teks,bacaan] diletakkan hanya bila potongan utuh ada di simpul ini */
-function kkIsi(e,s,L,x,y){const op=kkOp();let P=null;if(op.baca&&L=='ja'&&s.y&&s.b-s.a==s.s.length)P=kkRuby(s.s,s.y);else if(op.baca&&L=='zh'&&s.g){const r=vtEnt(s.g.refs[0].k).e,w=r&&String(r[1]||'').split(/\s*[\/~,(]/)[0].trim();if(w&&s.g.refs[0].w.split(/\s*\//)[0]==s.s)P=[[s.s,w]]}
+function kkIsi(e,s,L,x,y){const cr=kkCara(L),op={baca:cr!='0'&&!(S.o.kfw=='baru'&&s.g&&vtStat(s.g.refs[0].k)=='m')};let P=null;if(op.baca&&L=='ja'&&s.y&&s.b-s.a==s.s.length)P=cr=='r'?[[s.s,kkRo(s.y,s.s)]]:kkRuby(s.s,s.y);else if(op.baca&&L=='zh'&&s.g){const r=vtEnt(s.g.refs[0].k).e,w=r&&String(r[1]||'').split(/\s*[\/~,(]/)[0].trim();if(w&&s.g.refs[0].w.split(/\s*\//)[0]==s.s)P=[[s.s,w]]}
+ if(!P&&op.baca&&L=='zh'&&KKZ[s.s])P=[[s.s,KKZ[s.s]]];
  if(!P){e.append(e.dataset.t);return}let p=s.a;for(const[w,k]of P){const q=p+w.length,u=Math.max(p,x),v=Math.min(q,y);if(u<v){const z=w.slice(u-p,v-p);if(k&&u==p&&v==q){const r=kkEl('ruby');r.append(z);const t=kkEl('rt');t.textContent=k;t.setAttribute('aria-hidden','true');r.append(t);e.append(r)}else e.append(z)}p=q}}
 function kkPasang(f,tr,L,jawab){const T=kkTeks(f);if(!/\p{L}/u.test(T.t)||T.t.length>400)return;const Sg=kkSeg(L,T.t).filter(s=>!s.s.includes('□'));if(!Sg.length)return;const sid=++KKN,X={L,t:T.t,S:Sg,j:[]},CJ=L=='ja'||L=='zh'||L=='ko';
  if(jawab)for(const j of jawab)for(const s of kkSeg(L,j))X.j.push({...s,x:1});
  kkBungkus(T,Sg.map((s,i)=>({a:s.a,b:s.b,buat:(t,x,y)=>{const r=s.g&&s.g.refs[0],e=kkEl('span','kk'+(r?' t'+r.t:' kx')+(r?' s-'+vtStat(r.k):'')+(CJ&&s.s.length>1&&s.s.length<5?' kn':''),{'data-s':sid,'data-i':i,'data-t':t});if(x==s.a){e.tabIndex=0;e.setAttribute('role','button')}kkIsi(e,s,L,x,y);return e}})));
- f.classList.add('kkf');f.lang=L;if(kkOp().garis)f.classList.add('kkg');if(kkOp().baca&&(L=='ja'||L=='zh')&&f.querySelector('rt'))f.classList.add('kkr');
+ f.classList.add('kkf');f.lang=L;if(kkOp(L).garis)f.classList.add('kkg');if(kkOp(L).baca&&(L=='ja'||L=='zh')&&f.querySelector('rt'))f.classList.add('kkr');
  if(tr){const U=kkTeks(tr);X.it=U.t;X.I=kkId(U.t);const B=[];X.I.forEach((q,j)=>{B.push({a:q.a,b:q.b,buat:t=>{const e=kkEl('span','ki',{'data-s':sid,'data-j':j});e.textContent=t;return e}});const n=X.I[j+1];if(n&&n.a>q.b)B.push({a:q.b,b:n.a,buat:t=>{const e=kkEl('span','ki',{'data-s':sid,'data-g':j});e.textContent=t;return e}})});kkBungkus(U,B)}
  KKM.set(sid,X)}
 /* HTML badan kartu -> HTML yang kata-katanya bisa diketuk. Gagal di satu kalimat tidak merusak kartu. */

@@ -78,22 +78,22 @@ Der Preis versteht sich ausschließlich der Lieferung. | Harga itu di luar pengi
 Die Gesamtsumme beträgt ausschließlich der Trinkgelder 1800 Euro. | Jumlah keseluruhan adalah 1800 euro, tidak termasuk uang tip. | ausschließlich der Trinkgelder | tidak termasuk
 Der Kaufpreis liegt ausschließlich der Notarkosten bei 250.000 Euro. | Harga beli sebesar 250.000 euro tidak termasuk biaya notaris. | ausschließlich der Notarkosten | tidak termasuk
 Das Menü kostet ausschließlich des Weins 35 Euro. | Menu itu harganya 35 euro di luar anggur. | ausschließlich des Weins | di luar
-#5 Betreffs / Bezüglich / Hinsichtlich / Wegen (Genetiv): Mengenai / Terkait / Perihal
-Wir haben uns betreffs der Zahlung geeinigt. | Kami sepakat mengenai pembayaran. | betreffs der Zahlung | mengenai
-Ich rufe bezüglich Ihrer Anfrage an. | Saya menelepon terkait permintaan Anda. | bezüglich Ihrer Anfrage | terkait
-Es gibt hinsichtlich der Kosten noch Fragen. | Masih ada pertanyaan mengenai biaya. | hinsichtlich der Kosten | mengenai
-Er schrieb mir bezüglich des Vertrags eine E-Mail. | Dia mengirimi saya email terkait kontrak itu. | bezüglich des Vertrags | terkait
-Wir informieren Sie hinsichtlich der neuen Regeln. | Kami memberi tahu Anda perihal aturan baru. | hinsichtlich der neuen Regeln | perihal
-Wir melden uns betreffs der Bewerbung nächste Woche. | Kami akan menghubungi Anda perihal lamaran itu minggu depan. | betreffs der Bewerbung | perihal
-Die Firma ist hinsichtlich der Qualität sehr streng. | Perusahaan itu sangat ketat terkait kualitas. | hinsichtlich der Qualität | terkait
-Wir müssen bezüglich der Lieferzeit noch einmal sprechen. | Kita perlu bicara lagi mengenai waktu pengiriman. | bezüglich der Lieferzeit | mengenai
-Der Chef war hinsichtlich seiner Pläne sehr offen. | Atasan itu sangat terbuka mengenai rencananya. | hinsichtlich seiner Pläne | mengenai
-Bitte teilen Sie uns bezüglich des Termins Ihre Wünsche mit. | Mohon beri tahu kami keinginan Anda terkait jadwal itu. | bezüglich des Termins | terkait
-Es gab Streit betreffs der Erbschaft. | Terjadi perselisihan perihal warisan. | betreffs der Erbschaft | perihal
-Wir machen hinsichtlich der Sicherheit keine Kompromisse. | Kami tidak berkompromi mengenai keselamatan. | hinsichtlich der Sicherheit | mengenai
-Ich habe eine Frage bezüglich der Hausaufgabe. | Aku punya pertanyaan terkait PR itu. | bezüglich der Hausaufgabe | terkait
-Die Behörde schreibt uns betreffs der Steuererklärung. | Instansi itu menulis surat kepada kami perihal laporan pajak. | betreffs der Steuererklärung | perihal
-Wir sind uns hinsichtlich des Zeitplans einig. | Kami sepakat mengenai jadwal itu. | hinsichtlich des Zeitplans | mengenai
+#5 Betreffs (Genitiv): Perihal  [2warna]
+Es gab Streit betreffs der Erbschaft. | Terjadi perselisihan perihal warisan. | betreffs der Erbschaft | perihal |  | betreffs
+Die Bank meldete sich betreffs des Kredits. | Bank menghubungi perihal kredit itu. | betreffs | perihal // kredit itu |  | betreffs // des Kredits
+Wir haben uns betreffs der Zahlung geeinigt. | Kami sepakat mengenai pembayaran. | betreffs der Zahlung | mengenai |  | betreffs
+Wir bitten betreffs der Rechnung um Klärung. | Kami mohon penjelasan perihal tagihan itu. | betreffs | perihal // tagihan itu |  | betreffs // der Rechnung
+Betreffs der Kündigung gelten besondere Fristen. | Perihal pemutusan kontrak berlaku tenggat khusus. | Betreffs | Perihal // pemutusan kontrak |  | Betreffs // der Kündigung
+Ich wende mich betreffs eines Praktikums an Sie. | Saya menghubungi Anda perihal magang. | betreffs | perihal // magang |  | betreffs // eines Praktikums
+Betreffs Ihres Schreibens teilen wir Folgendes mit. | Perihal surat Anda, kami sampaikan hal berikut. | Betreffs | Perihal // surat Anda |  | Betreffs // Ihres Schreibens
+Betreffs der Garantie fragen Sie bitte den Händler. | Perihal garansi, silakan tanya penjualnya. | Betreffs | Perihal // garansi |  | Betreffs // der Garantie
+Wir melden uns betreffs der Bewerbung nächste Woche. | Kami akan menghubungi Anda perihal lamaran itu minggu depan. | betreffs der Bewerbung | perihal |  | betreffs
+Es liegt betreffs des Grundstücks ein Gutachten vor. | Sudah ada laporan ahli perihal tanah itu. | betreffs | perihal // tanah itu |  | betreffs // des Grundstücks
+Betreffs der Teilnahme erhalten Sie eine Bestätigung. | Perihal keikutsertaan, Anda akan menerima konfirmasi. | Betreffs | Perihal // keikutsertaan |  | Betreffs // der Teilnahme
+Die Behörde schreibt uns betreffs der Steuererklärung. | Instansi itu menulis surat kepada kami perihal laporan pajak. | betreffs der Steuererklärung | perihal |  | betreffs
+Er hat betreffs des Mietvertrags einen Anwalt gefragt. | Dia bertanya kepada pengacara perihal kontrak sewa. | betreffs | perihal // kontrak sewa |  | betreffs // des Mietvertrags
+Das Amt hat betreffs des Bauantrags noch nicht geantwortet. | Kantor itu belum menjawab perihal permohonan bangunan. | betreffs | perihal // permohonan bangunan |  | betreffs // des Bauantrags
+Der Verein schrieb betreffs des Beitrags alle Mitglieder an. | Perkumpulan itu menyurati semua anggota perihal iuran. | betreffs | perihal // iuran |  | betreffs // des Beitrags
 #6 Diesseits (Genetiv): Di sisi sebelah sini
 Wir wohnen diesseits des Flusses. | Kami tinggal di sisi sebelah sini sungai. | diesseits des Flusses | di sisi sebelah sini
 Das Dorf liegt diesseits der Grenze. | Desa itu terletak di sisi sebelah sini perbatasan. | diesseits der Grenze | di sisi sebelah sini
@@ -408,3 +408,51 @@ Zugunsten des Klimaschutzes verzichten viele auf Flugreisen. | Demi keuntungan p
 Er entschied sich zugunsten der sicheren Lösung, auch wenn sie teurer war. | Dia memilih solusi yang aman, meskipun lebih mahal. | zugunsten der sicheren Lösung | -
 Zugunsten der Pünktlichkeit wurde die Pause um fünf Minuten verkürzt. | Demi keuntungan ketepatan waktu, istirahat dipersingkat lima menit. | Zugunsten der Pünktlichkeit | Demi keuntungan
 Die Eltern verkauften das Haus zugunsten der Ausbildung ihrer Kinder. | Orang tua itu menjual rumah demi pendidikan anak-anak mereka. | zugunsten der Ausbildung | demi
+#27 Bezüglich (Genitiv): Terkait  [2warna]
+Ich rufe bezüglich Ihrer Anfrage an. | Saya menelepon terkait permintaan Anda. | bezüglich Ihrer Anfrage | terkait |  | bezüglich
+Es gibt bezüglich der Reise eine Änderung. | Ada perubahan terkait perjalanan itu. | bezüglich | terkait // perjalanan itu |  | bezüglich // der Reise
+Das Team ist sich bezüglich des Ziels einig. | Tim itu sepakat terkait tujuannya. | bezüglich | terkait // tujuannya |  | bezüglich // des Ziels
+Haben Sie bezüglich des Projekts noch Fragen? | Apakah Anda masih punya pertanyaan terkait proyek itu? | bezüglich | terkait // proyek itu |  | bezüglich // des Projekts
+Ich möchte Sie bezüglich der Stelle sprechen. | Saya ingin berbicara dengan Anda terkait lowongan itu. | bezüglich | terkait // lowongan itu |  | bezüglich // der Stelle
+Ich habe eine Frage bezüglich der Hausaufgabe. | Aku punya pertanyaan terkait PR itu. | bezüglich der Hausaufgabe | terkait |  | bezüglich
+Er gab bezüglich seiner Zukunft keine Auskunft. | Dia tidak memberi keterangan terkait masa depannya. | bezüglich | terkait // masa depannya |  | bezüglich // seiner Zukunft
+Bezüglich der Gehälter wurde nichts entschieden. | Terkait gaji, belum ada keputusan. | Bezüglich | Terkait // gaji |  | Bezüglich // der Gehälter
+Bezüglich Ihrer Bestellung melden wir uns morgen. | Terkait pesanan Anda, kami akan menghubungi besok. | Bezüglich | Terkait // pesanan Anda |  | Bezüglich // Ihrer Bestellung
+Die Eltern haben bezüglich des Ausflugs Bedenken. | Para orang tua khawatir terkait tamasya itu. | bezüglich | terkait // tamasya itu |  | bezüglich // des Ausflugs
+Er schrieb mir bezüglich des Vertrags eine E-Mail. | Dia mengirimi saya email terkait kontrak itu. | bezüglich des Vertrags | terkait |  | bezüglich
+Bezüglich des Datenschutzes gelten strenge Regeln. | Terkait perlindungan data berlaku aturan ketat. | Bezüglich | Terkait // perlindungan data |  | Bezüglich // des Datenschutzes
+Wir haben bezüglich des Umzugs schon alles geplant. | Kami sudah merencanakan semuanya terkait kepindahan itu. | bezüglich | terkait // kepindahan itu |  | bezüglich // des Umzugs
+Wir müssen bezüglich der Lieferzeit noch einmal sprechen. | Kita perlu bicara lagi mengenai waktu pengiriman. | bezüglich der Lieferzeit | mengenai |  | bezüglich
+Bitte teilen Sie uns bezüglich des Termins Ihre Wünsche mit. | Mohon beri tahu kami keinginan Anda terkait jadwal itu. | bezüglich des Termins | terkait |  | bezüglich
+#28 Hinsichtlich (Genitiv): Dari segi  [2warna]
+Es gibt hinsichtlich der Kosten noch Fragen. | Masih ada pertanyaan mengenai biaya. | hinsichtlich der Kosten | mengenai |  | hinsichtlich
+Das Hotel überzeugt hinsichtlich seiner Lage. | Hotel itu meyakinkan dari segi lokasinya. | hinsichtlich | dari segi // lokasinya |  | hinsichtlich // seiner Lage
+Wir sind uns hinsichtlich des Zeitplans einig. | Kami sepakat mengenai jadwal itu. | hinsichtlich des Zeitplans | mengenai |  | hinsichtlich
+Hinsichtlich des Preises ist dieses Gerät besser. | Dari segi harga, alat ini lebih baik. | Hinsichtlich | Dari segi // harga |  | Hinsichtlich // des Preises
+Hinsichtlich des Klimas ähneln sich die Regionen. | Dari segi iklim, wilayah-wilayah itu mirip. | Hinsichtlich | Dari segi // iklim |  | Hinsichtlich // des Klimas
+Wir informieren Sie hinsichtlich der neuen Regeln. | Kami memberi tahu Anda perihal aturan baru. | hinsichtlich der neuen Regeln | perihal |  | hinsichtlich
+Der Chef war hinsichtlich seiner Pläne sehr offen. | Atasan itu sangat terbuka mengenai rencananya. | hinsichtlich seiner Pläne | mengenai |  | hinsichtlich
+Hinsichtlich der Umwelt ist das Projekt bedenklich. | Dari segi lingkungan, proyek itu mengkhawatirkan. | Hinsichtlich | Dari segi // lingkungan |  | Hinsichtlich // der Umwelt
+Die Firma ist hinsichtlich der Qualität sehr streng. | Perusahaan itu sangat ketat terkait kualitas. | hinsichtlich der Qualität | terkait |  | hinsichtlich
+Hinsichtlich der Leistung sind beide Motoren gleich. | Dari segi tenaga, kedua mesin itu sama. | Hinsichtlich | Dari segi // tenaga |  | Hinsichtlich // der Leistung
+Die Texte wurden hinsichtlich ihres Stils verglichen. | Teks-teks itu dibandingkan dari segi gayanya. | hinsichtlich | dari segi // gayanya |  | hinsichtlich // ihres Stils
+Die Studie wurde hinsichtlich ihrer Methode kritisiert. | Penelitian itu dikritik dari segi metodenya. | hinsichtlich | dari segi // metodenya |  | hinsichtlich // ihrer Methode
+Wir machen hinsichtlich der Sicherheit keine Kompromisse. | Kami tidak berkompromi mengenai keselamatan. | hinsichtlich der Sicherheit | mengenai |  | hinsichtlich
+Hinsichtlich der Bezahlung ist die neue Stelle attraktiv. | Dari segi bayaran, pekerjaan baru itu menarik. | Hinsichtlich | Dari segi // bayaran |  | Hinsichtlich // der Bezahlung
+Die beiden Modelle unterscheiden sich hinsichtlich der Größe. | Kedua model itu berbeda dari segi ukuran. | hinsichtlich | dari segi // ukuran |  | hinsichtlich // der Größe
+#29 Wegen (Genitiv): Mengenai (menghubungi soal sesuatu)  [2warna]
+Kommen Sie wegen der Anzeige? | Apakah Anda datang soal iklan itu? | wegen | soal // iklan itu |  | wegen // der Anzeige
+Ich rufe wegen der Wohnung an. | Saya menelepon soal apartemen itu. | wegen | soal // apartemen itu |  | wegen // der Wohnung
+Sie fragt wegen eines Termins nach. | Dia bertanya soal janji temu. | wegen | soal // janji temu |  | wegen // eines Termins
+Der Nachbar war wegen des Pakets hier. | Tetangga tadi ke sini soal paket itu. | wegen | soal // paket itu |  | wegen // des Pakets
+Er geht wegen des Passes zum Bürgeramt. | Dia pergi ke kantor warga soal paspor. | wegen | soal // paspor |  | wegen // des Passes
+Jemand hat wegen der Heizung angerufen. | Seseorang menelepon soal pemanas ruangan. | wegen | soal // pemanas ruangan |  | wegen // der Heizung
+Er hat mir wegen des Treffens geschrieben. | Dia menulis kepada saya soal pertemuan itu. | wegen | soal // pertemuan itu |  | wegen // des Treffens
+Wir melden uns wegen der Schlüssel morgen. | Kami akan menghubungi besok soal kunci itu. | wegen | soal // kunci itu |  | wegen // der Schlüssel
+Hast du wegen der Karten schon nachgefragt? | Apakah kamu sudah menanyakan soal tiket itu? | wegen | soal // tiket itu |  | wegen // der Karten
+Ich wollte wegen des Geschenks mit dir reden. | Saya ingin berbicara denganmu soal hadiah itu. | wegen | soal // hadiah itu |  | wegen // des Geschenks
+Sprich bitte wegen des Urlaubs mit deinem Chef. | Tolong bicara dengan atasanmu soal cuti. | wegen | soal // cuti |  | wegen // des Urlaubs
+Die Schule hat wegen des Elternabends angerufen. | Sekolah menelepon soal pertemuan orang tua. | wegen | soal // pertemuan orang tua |  | wegen // des Elternabends
+Sie schreibt uns wegen der Hochzeit nächste Woche. | Dia akan menulis kepada kami soal pernikahan itu minggu depan. | wegen | soal // pernikahan itu |  | wegen // der Hochzeit
+Ich muss wegen des Autos mit der Werkstatt sprechen. | Saya harus berbicara dengan bengkel soal mobil itu. | wegen | soal // mobil itu |  | wegen // des Autos
+Wir haben wegen des Vertrags schon zweimal telefoniert. | Kami sudah dua kali bertelepon soal kontrak itu. | wegen | soal // kontrak itu |  | wegen // des Vertrags

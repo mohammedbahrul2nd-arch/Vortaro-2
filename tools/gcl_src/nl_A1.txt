@@ -107,9 +107,9 @@ Hij ___ vroeg opstaan.|moet|Dia harus bangun pagi.|moeten: hij moet||moeten~moet
 #35 mogen
 Ik ___ hier niet roken.|mag|Saya tidak boleh merokok di sini.|mogen: ik mag||mogen
 Hij ___ naar de film.|mag|Dia boleh pergi ke bioskop.|mogen: hij mag (tanpa -t)||mogen
-#36 zullen
-___ ik de deur openen?|Zal|Perlu saya buka pintunya?|Zal ik ...?||Zullen
+#36 zullen we（ajakan）
 ___ we een kopje koffie drinken?|Zullen|Bagaimana kalau kita minum kopi?|Zullen we ...?||Zal
+___ we morgen zwemmen?|Zullen|Bagaimana kalau kita berenang besok?|Zullen we ...? = ajakan||Zal~Gaan~Willen~Kunnen~Moeten~Mogen
 #37 imperatif jij
 ___ hier! (datanglah)|Kom|Datanglah ke sini!|stam tanpa jij dan tanpa -t||Komt
 ___ dit boek! (bacalah)|Lees|Bacalah buku ini!|stam tanpa -t||Leest
@@ -179,9 +179,9 @@ Dat is ___ huis. (rumah kami)|ons|Itu rumah kami.|het-woord → ons||onze
 #59 orang ke-2 jamak
 ___ wonen hier. (kalian)|Jullie|Kalian tinggal di sini.|subjek jullie||Jij
 Dit is ___ huis. (milik kalian)|jullie|Ini rumah kalian.|posesif jullie (tidak berubah)||jouw
-#60 orang ke-3 jamak
-Ik zie ___. (mereka, orang)|hen~ze|Saya melihat mereka.|objek mereka → hen / ze||zij
-Dit is ___ huis. (milik mereka)|hun|Ini rumah mereka.|posesif mereka → hun||hen
+#60 zij / ze（mereka, subjek）
+___ lezen een boek.|Zij~Ze|Mereka membaca buku.|mereka sebagai subjek → zij / ze||Wij~We~Jullie
+___ komen uit Spanje.|Zij~Ze|Mereka berasal dari Spanyol.|mereka sebagai subjek → zij / ze||Wij~We~Jullie
 #61 deze / die
 ___ tafel is groot. (ini)|Deze|Meja ini besar.|de-woord dekat → deze||Dit
 ___ man is mijn vader. (itu)|Die|Pria itu ayah saya.|de-woord jauh → die||Dat
@@ -245,37 +245,37 @@ In ___ is het Kerstmis. (Desember)|december|Natal ada di bulan Desember.|in + bu
 #81 musim
 In de ___ is het warm. (musim panas)|zomer|Di musim panas udaranya hangat.|musim: zomer||winter
 In de ___ is het koud. (musim dingin)|winter|Di musim dingin udaranya dingin.|musim: winter||zomer
-#82 jam
-Het is ___ vier. (03.30)|half|Sekarang pukul setengah empat (03.30).|half vier = 3.30||kwart
-Het is ___ over drie. (15 menit lewat)|kwart|Pukul tiga lewat seperempat.|kwart over||half
+#82 Jam: ... uur（tepat）
+Het is bijna ___.|twaalf uur|Sekarang hampir jam dua belas.|angka + uur = jam tepat||half~kwart
+De winkel sluit om vijf ___.|uur|Toko tutup jam lima.|angka + uur = jam tepat||half~kwart
 #83 pertanyaan waktu
 Hoe ___ begint de film? (jam berapa)|laat|Jam berapa film dimulai?|hoe laat||
 De les begint ___ negen uur. (pada pukul)|om|Pelajaran mulai pukul sembilan.|om + jam||op~in
 #84 in
 Ik woon ___ Utrecht.|in|Saya tinggal di Utrecht.|kota → in||op
 Hij is ___ de keuken.|in|Dia ada di dapur.|ruang tertutup → in||op
-#85 op
+#85 op（di atas permukaan）
 Het boek ligt ___ tafel.|op|Buku itu ada di atas meja.|permukaan → op||in
-___ maandag werk ik. (pada)|Op|Pada hari Senin saya bekerja.|hari → op||In
-#86 naar
+De lamp staat ___ de kast.|op|Lampu itu ada di atas lemari.|menempel di permukaan → op||in~onder~naast~bij~achter
+#86 naar（ke tujuan）
 Ik ga ___ Amsterdam.|naar|Saya pergi ke Amsterdam.|arah → naar||in~op
-Ik kijk ___ de tv.|naar|Saya menonton TV.|kijken naar||op
-#87 uit
+Wij lopen ___ het park.|naar|Kami berjalan ke taman.|arah → naar||in~op~uit~van~bij~met
+#87 uit（asal）
 Zij komt ___ Duitsland. (asal negara)|uit|Dia berasal dari Jerman.|asal → uit||van
 Ik kom ___ Indonesië.|uit|Saya berasal dari Indonesia.|asal → uit||van
-#88 van
+#88 van（milik / bagian dari）
 Dit is het boek ___ mijn vader.|van|Ini buku milik ayah saya.|kepemilikan → van||uit
 De fiets is ___ mijn zus. (milik)|van|Sepeda itu milik adik perempuan saya.|kepemilikan → van||uit
-#89 met
+#89 met（alat / kendaraan）
 Ik reis ___ de trein.|met|Saya bepergian dengan kereta.|transportasi → met||in~op
 Ik ga ___ de bus naar school.|met|Saya pergi ke sekolah naik bus.|transportasi → met||in~op
 #90 zonder
 Koffie ___ suiker, graag.|zonder|Kopi tanpa gula, ya.|zonder = tanpa||met
 Ik drink thee ___ melk. (tanpa)|zonder|Saya minum teh tanpa susu.|zonder = tanpa||met
-#91 bij
+#91 bij（di rumah / bersama orang）
 Ik woon ___ mijn ouders.|bij|Saya tinggal bersama orang tua saya.|bij = di tempat seseorang||met
-Hij werkt ___ een bank. (di)|bij|Dia bekerja di sebuah bank.|bij = di (tempat kerja)||op
-#92 voor
+Mijn hond is ___ mijn zus.|bij|Anjingku ada di rumah kakakku.|di tempat seseorang → bij||in~op~van~naar~uit
+#92 voor（untuk）
 Dit is ___ jou.|voor|Ini untukmu.|voor = untuk||van
 Ik koop een cadeau ___ mijn moeder.|voor|Saya membeli hadiah untuk ibu saya.|voor = untuk||van
 #93 om
@@ -293,3 +293,57 @@ ___. Hier is uw koffie. (silakan, formal)|Alstublieft|Silakan. Ini kopi Anda.|be
 #97 dasar komunikasi
 Ik ___ het niet. (tidak mengerti)|begrijp|Saya tidak mengerti.|ik + stam||begrijpt
 ___ u dat herhalen? (bisakah, formal)|Kunt|Bisakah Anda mengulanginya?|kunt u (formal)||Kun
+#98 zal ik（menawarkan bantuan）
+___ ik de deur openen?|Zal|Perlu saya buka pintunya?|Zal ik ...?||Zullen
+___ ik het raam openen?|Zal|Perlu saya membuka jendela?|Zal ik ...? = tawaran bantuan||Zullen~Ga~Wil~Kan~Mag~Moet
+#99 zullen（akan: janji / perkiraan）
+Mijn broer ___ je bellen.|zal|Kakakku akan meneleponmu.|zal / zullen = akan||
+Ik ___ het boek morgen meenemen.|zal|Saya akan membawa buku itu besok.|zal / zullen = akan||
+#100 Jam: half ...（setengah）
+Het is ___ vier. (03.30)|half|Sekarang pukul setengah empat (03.30).|half vier = 3.30||kwart
+De bus komt om ___ vijf.|half|Bus datang jam setengah lima.|half + jam berikutnya = setengah||kwart
+#101 Jam: ... over ...（lewat）
+Het is ___ twaalf.|vijf over|Sekarang jam dua belas lewat lima menit.|over = lewat dari jam itu||voor
+De film begint om tien ___ negen.|over|Filmnya mulai jam sembilan lewat sepuluh menit.|over = lewat dari jam itu||voor
+#102 Jam: ... voor ...（kurang）
+Wij eten om kwart ___ zes.|voor|Kami makan jam enam kurang seperempat.|voor = kurang dari jam itu||over
+Mijn trein gaat om tien ___ twee.|voor|Keretaku berangkat jam dua kurang sepuluh menit.|voor = kurang dari jam itu||over
+#103 op（hari）
+___ maandag werk ik. (pada)|Op|Pada hari Senin saya bekerja.|hari → op||In
+Ik ben jarig ___ vijf mei.|op|Saya berulang tahun pada lima Mei.|hari → op||in~om~aan~van
+#104 op（tempat kegiatan）
+Hij leert veel ___ school.|op|Dia belajar banyak di sekolah.|tempat kegiatan tetap: op school, op kantoor||in~aan~bij~naar
+Mijn vader is nog ___ zijn werk.|op|Ayahku masih di tempat kerjanya.|tempat kegiatan tetap: op school, op kantoor||in~aan~bij~naar
+#105 kijken naar（menonton / melihat）
+Ik kijk ___ de tv.|naar|Saya menonton TV.|kijken naar||op
+Zij ___ de foto's.|kijken naar|Mereka melihat foto-foto itu.|kijken + naar||op~in~aan~met~van
+#106 luisteren naar（mendengarkan）
+Zij ___ de dokter.|luistert naar|Dia mendengarkan dokter.|luisteren + naar||op~in~aan~met~van
+Mijn opa ___ oude muziek.|luistert naar|Kakekku mendengarkan musik lama.|luisteren + naar||op~in~aan~met~van
+#107 uit（keluar dari）
+De vogel vliegt ___ de boom.|uit|Burung itu terbang dari pohon.|dari dalam ke luar → uit||van~in~naar~bij~met
+Wij drinken thee ___ een glas.|uit|Kami minum teh dari gelas.|dari dalam ke luar → uit||van~in~naar~bij~met
+#108 van（dari pemberi）
+Deze bloemen zijn ___ mijn man.|van|Bunga-bunga ini dari suamiku.|pemberi → van||uit~voor~met~bij~naar
+Dit is een kaart ___ een vriendin.|van|Ini kartu dari seorang teman.|pemberi → van||uit~voor~met~bij~naar
+#109 met（bersama orang）
+Ik woon ___ mijn vriend.|met|Saya tinggal bersama pacarku.|bersama orang → met||in~op~zonder~van~naar
+Mijn zoon speelt ___ zijn vrienden.|met|Putraku bermain bersama teman-temannya.|bersama orang → met||in~op~zonder~van~naar
+#110 bij（di perusahaan / toko）
+Hij werkt ___ een bank. (di)|bij|Dia bekerja di sebuah bank.|bij = di (tempat kerja)||op
+Ik koop brood ___.|bij de bakker|Aku membeli roti di toko roti.|tempat kerja atau toko → bij||van~naar~uit~met~voor
+#111 bij（di dekat）
+De auto staat ___ het huis.|bij|Mobil itu ada di dekat rumah.|posisi dekat → bij||in~op~van~naar~uit~aan
+Is er een bank ___ de markt?|bij|Apakah ada bank di dekat pasar?|posisi dekat → bij||in~op~van~naar~uit~aan
+#112 voor（sebelum）
+Hij is ___ zes uur wakker.|voor|Dia sudah bangun sebelum jam enam.|sebelum waktu atau kegiatan → voor||na~om~tijdens~van~met
+___ de vakantie is er een toets.|Voor|Sebelum liburan ada ulangan.|sebelum waktu atau kegiatan → voor||na~om~tijdens~van~met
+#113 hen（mereka, objek）
+Ik zie ___. (mereka, orang)|hen~ze|Saya melihat mereka.|objek mereka → hen / ze||zij
+Wij wachten op ___.|hen|Kami menunggu mereka.|mereka sebagai objek / setelah preposisi → hen||zij~hun~ons~jullie~ze~wij
+#114 hun（kepada mereka）
+Ik geef het ___ morgen.|hun|Aku memberikannya kepada mereka besok.|penerima tanpa preposisi → hun||zij~hen~ons~ze~jullie~je~hem~haar
+Hij schrijft ___ een e-mail.|hun|Dia menulis email kepada mereka.|penerima tanpa preposisi → hun||zij~hen~ons~ze~jullie~je~hem~haar
+#115 hun（milik mereka）
+Dit is ___ huis. (milik mereka)|hun|Ini rumah mereka.|posesif mereka → hun||hen
+Waar is ___ school?|hun|Di mana sekolah mereka?|milik mereka → hun + kata benda||zij~hen~ons~ze~jullie~zijn~haar~mijn~jouw~uw~onze

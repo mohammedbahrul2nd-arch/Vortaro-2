@@ -176,9 +176,9 @@ Nach dem Winter kommt der ___.|Frühling|Setelah musim dingin datanglah musim se
 #58 Waktu Formal (24 Jam)
 Es ist vierzehn ___ dreißig.|Uhr|Sekarang pukul empat belas tiga puluh.|jam formal: angka + Uhr + menit||
 Der Zug fährt ___ achtzehn Uhr ab.|um|Kereta berangkat pukul delapan belas.|jam spesifik memakai um||am~in
-#59 Waktu Informal (12 Jam)
+#59 Jam: halb ...（setengah）
 Es ist ___ drei.|halb|Sekarang jam setengah tiga (02.30).|halb = setengah menuju jam berikutnya||viertel
-Es ist Viertel ___ zwei.|nach|Sekarang jam dua lewat lima belas.|nach = lewat||vor
+Ich stehe um ___ sieben auf.|halb|Saya bangun pukul setengah tujuh.|halb = setengah menuju jam berikutnya||viertel
 #60 Ab (Dativ): Sejak / Mulai dari
 ___ morgen bin ich im Urlaub.|Ab|Mulai besok saya berlibur.|titik awal waktu: ab + waktu||Von~Seit
 ___ nächster Woche arbeitet er in Wien.|Ab|Mulai minggu depan dia bekerja di Wina.|titik awal waktu (ke depan)||Von~Seit
@@ -305,3 +305,9 @@ Der Ball rollt hinter ___ Sofa.|das|Bola itu menggelinding ke belakang sofa.|din
 #101 Seit (Dativ): Sejak / Sudah
 Sie ist ___ sechs Monaten in Deutschland.|seit|Dia sudah enam bulan berada di Jerman.|sejak masa lalu hingga kini: seit + Dativ||für~vor
 Ich lerne ___ einem Jahr Deutsch.|seit|Saya sudah belajar bahasa Jerman selama setahun.|sejak masa lalu hingga kini: seit||für~vor
+#102 Jam: ... nach ...（lewat）
+Es ist Viertel ___ zwei.|nach|Sekarang jam dua lewat lima belas.|nach = lewat||vor
+Sie kommt um zehn ___ fünf an.|nach|Dia tiba pukul lima lewat sepuluh.|nach = lewat||vor
+#103 Jam: ... vor ...（kurang）
+Wir essen um Viertel ___ eins.|vor|Kami makan pukul satu kurang lima belas.|vor = kurang||nach
+Sie ruft mich um zwanzig ___ acht an.|vor|Dia menelepon saya pukul delapan kurang dua puluh.|vor = kurang||nach

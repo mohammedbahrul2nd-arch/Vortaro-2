@@ -222,22 +222,22 @@ Ik mag vandaag eerder naar huis, want ik ben ziek. | Hari ini saya boleh pulang 
 Mogen jullie je telefoon in de klas gebruiken? | Bolehkah kalian memakai ponsel di kelas? | Mogen | boleh
 In het museum mag je geen eten of drinken meenemen. | Di museum kamu tidak boleh membawa makanan atau minuman. | mag | boleh
 Mijn zus mag dit weekend voor het eerst alleen naar de stad. | Akhir pekan ini kakak perempuanku boleh pergi sendiri ke kota untuk pertama kali. | mag | boleh
-#36 zullen
-Zullen we gaan? | Bagaimana kalau kita pergi? | Zullen | bagaimana kalau
-Zal ik helpen? | Perlu saya bantu? | Zal | perlu saya
-Ik zal je helpen. | Saya akan membantumu. | zal | akan
-Zal ik koffie maken? | Perlu saya membuat kopi? | Zal | perlu saya
-Zullen we pizza eten? | Bagaimana kalau kita makan pizza? | Zullen | bagaimana kalau
-Hij zal morgen wel komen. | Dia akan datang besok. | zal | akan
-Zal ik de deur dichtdoen? | Perlu saya menutup pintunya? | Zal | perlu saya
-Zullen we vanavond naar de bioscoop gaan? | Bagaimana kalau malam ini kita pergi ke bioskop? | Zullen | bagaimana kalau
-Zullen we in het weekend samen fietsen? | Bagaimana kalau akhir pekan kita bersepeda bersama? | Zullen | bagaimana kalau
-Zal ik je morgen om negen uur bellen? | Perlu saya meneleponmu besok jam sembilan? | Zal | perlu saya
-Ik zal u het adres sturen, dan kunt u de weg vinden. | Saya akan mengirimkan alamatnya agar Anda bisa menemukan jalan. | zal | akan
-Zullen we eerst koffie drinken en daarna boodschappen doen? | Bagaimana kalau kita minum kopi dulu lalu berbelanja? | Zullen | bagaimana kalau
-Jij zult zien dat het niet moeilijk is. | Kamu akan lihat bahwa ini tidak sulit. | zult | akan
-Zal ik het eten maken terwijl jij naar de supermarkt gaat? | Perlu saya memasak sementara kamu pergi ke supermarket? | Zal | perlu saya
-Als het mooi weer is, zullen wij zondag in het park gaan wandelen. | Kalau cuaca bagus, kami akan berjalan-jalan di taman hari Minggu. | zullen | akan
+#36 zullen we（ajakan）  [2warna]
+Zullen we gaan? | Bagaimana kalau kita pergi? | Zullen | bagaimana kalau |  | Zullen
+Zullen we pizza eten? | Bagaimana kalau kita makan pizza? | Zullen | bagaimana kalau |  | Zullen
+Zullen we samen koken? | Bagaimana kalau kita memasak bersama? | Zullen | Bagaimana kalau // memasak |  | Zullen // koken
+Zullen we buiten zitten? | Bagaimana kalau kita duduk di luar? | Zullen | Bagaimana kalau // duduk |  | Zullen // zitten
+Zullen we morgen zwemmen? | Bagaimana kalau kita berenang besok? | Zullen | Bagaimana kalau // berenang |  | Zullen // zwemmen
+Zullen we de trein nemen? | Bagaimana kalau kita naik kereta? | Zullen | Bagaimana kalau // naik |  | Zullen // nemen
+Zullen we een film kijken? | Bagaimana kalau kita menonton film? | Zullen | Bagaimana kalau // menonton |  | Zullen // kijken
+Zullen we hier even wachten? | Bagaimana kalau kita menunggu di sini sebentar? | Zullen | Bagaimana kalau // menunggu |  | Zullen // wachten
+Zullen we oma vandaag bellen? | Bagaimana kalau kita menelepon nenek hari ini? | Zullen | Bagaimana kalau // menelepon |  | Zullen // bellen
+Zullen we om zeven uur beginnen? | Bagaimana kalau kita mulai jam tujuh? | Zullen | Bagaimana kalau // mulai |  | Zullen // beginnen
+Zullen we na de les iets drinken? | Bagaimana kalau kita minum sesuatu setelah pelajaran? | Zullen | Bagaimana kalau // minum |  | Zullen // drinken
+Zullen we een taart kopen voor papa? | Bagaimana kalau kita membeli kue untuk ayah? | Zullen | Bagaimana kalau // membeli |  | Zullen // kopen
+Zullen we in het weekend samen fietsen? | Bagaimana kalau akhir pekan kita bersepeda bersama? | Zullen | bagaimana kalau |  | Zullen
+Zullen we vanavond naar de bioscoop gaan? | Bagaimana kalau malam ini kita pergi ke bioskop? | Zullen | bagaimana kalau |  | Zullen
+Zullen we eerst koffie drinken en daarna boodschappen doen? | Bagaimana kalau kita minum kopi dulu lalu berbelanja? | Zullen | bagaimana kalau |  | Zullen
 #37 jij (kamu)
 Kom binnen! | Masuklah! | Kom | masuklah
 Wacht even! | Tunggu sebentar! | Wacht | tunggu
@@ -366,7 +366,6 @@ Ik zoek een goed restaurant in de buurt. | Saya mencari sebuah restoran yang bag
 Er staat een grote boom voor ons huis. | Ada sebuah pohon besar di depan rumah kami. | een | sebuah
 Wij hebben een nieuwe buurvrouw en zij is erg aardig. | Kami punya seorang tetangga baru dan dia sangat ramah. | een | seorang
 Mijn zus wil een jaar in Nederland studeren. | Adikku ingin kuliah selama setahun di Belanda. | een | setahun
-
 #45 Jamak -en
 Ik heb twee boeken. | Saya punya dua buku. | boeken | buku
 Zij hebben drie huizen. | Mereka punya tiga rumah. | huizen | rumah
@@ -557,7 +556,6 @@ Haar kinderen spelen graag in de tuin. | Anak-anaknya suka bermain di kebun. | H
 Ze is al drie jaar mijn beste vriendin. | Dia sudah tiga tahun menjadi sahabat terbaikku. | Ze | dia
 Mijn buurvrouw is erg aardig, ik help haar graag. | Tetangga perempuanku sangat ramah, aku senang membantu dia. | haar | dia
 Zij is ziek, dus blijft ze vandaag thuis. | Dia sakit, jadi dia tinggal di rumah hari ini. | Zij | dia#1
-
 #57 Orang ke-3 netral
 Het regent. | Hujan. | Het | -
 Het is warm. | Cuacanya panas. | Het | -
@@ -606,22 +604,22 @@ Jullie moeten vandaag vroeg naar bed. | Kalian harus tidur lebih awal hari ini. 
 Hoe laat beginnen jullie les? | Jam berapa pelajaran kalian mulai? | jullie | kalian
 De leraar wil jullie na de les even spreken. | Guru ingin berbicara sebentar dengan kalian setelah pelajaran. | jullie | kalian
 Jullie ouders wachten al een uur buiten. | Orang tua kalian sudah menunggu di luar selama satu jam. | Jullie | kalian
-#60 Orang ke-3 jamak
-Zij wonen in Utrecht. | Mereka tinggal di Utrecht. | Zij | mereka
-Ze zijn moe. | Mereka capek. | Ze | mereka
-Ik ken hen goed. | Aku mengenal mereka dengan baik. | hen | mereka
-Dit is hun huis. | Ini rumah mereka. | hun | mereka
-Zij werken in een ziekenhuis. | Mereka bekerja di rumah sakit. | Zij | mereka
-Ik geef het hun morgen. | Aku memberikannya kepada mereka besok. | hun | mereka
-Wij wachten op hen. | Kami menunggu mereka. | hen | mereka
-Hun kinderen gaan naar dezelfde school. | Anak-anak mereka bersekolah di sekolah yang sama. | Hun | mereka
-Ik zie ze elke dag in de bus. | Aku melihat mereka setiap hari di bus. | ze | mereka
-Wij gaan met hen naar het museum. | Kami pergi ke museum bersama mereka. | hen | mereka
-Zij komen morgen met de trein uit Utrecht. | Mereka datang besok naik kereta dari Utrecht. | Zij | mereka
-De leraar vertelt hun een verhaal. | Guru menceritakan sebuah cerita kepada mereka. | hun | mereka
-Mijn ouders hebben hun huis verkocht. | Orang tuaku sudah menjual rumah mereka. | hun | mereka
-Ik wil hen graag uitnodigen voor mijn verjaardag. | Aku ingin mengundang mereka ke ulang tahunku. | hen | mereka
-Ze hebben gisteren een nieuwe auto gekocht. | Mereka kemarin membeli mobil baru. | Ze | mereka
+#60 zij / ze（mereka, subjek）  [2warna]
+Ze zijn moe. | Mereka capek. | Ze | mereka |  | Ze
+Waar wonen ze nu? | Di mana mereka tinggal sekarang? | ze | mereka // tinggal |  | ze // wonen
+Zij lezen een boek. | Mereka membaca buku. | Zij | Mereka // membaca |  | Zij // lezen
+Ze komen uit Spanje. | Mereka berasal dari Spanyol. | Ze | Mereka // berasal |  | Ze // komen
+Zij wonen in Utrecht. | Mereka tinggal di Utrecht. | Zij | mereka |  | Zij
+Ze spelen in de tuin. | Mereka bermain di kebun. | Ze | Mereka // bermain |  | Ze // spelen
+Zijn zij jouw ouders? | Apakah mereka orang tuamu? | zij | mereka |  | zij#2 // Zijn
+Ze eten vandaag thuis. | Mereka makan di rumah hari ini. | Ze | Mereka // makan |  | Ze // eten
+Zij hebben twee katten. | Mereka punya dua kucing. | Zij | Mereka // punya |  | Zij // hebben
+Ze drinken geen koffie. | Mereka tidak minum kopi. | Ze | Mereka // minum |  | Ze // drinken
+Zij spreken goed Engels. | Mereka berbicara bahasa Inggris dengan baik. | Zij | Mereka // berbicara |  | Zij // spreken
+Zij gaan morgen op vakantie. | Mereka pergi berlibur besok. | Zij | Mereka // pergi |  | Zij // gaan
+Zij werken in een ziekenhuis. | Mereka bekerja di rumah sakit. | Zij | mereka |  | Zij
+Zij komen morgen met de trein uit Utrecht. | Mereka datang besok naik kereta dari Utrecht. | Zij | mereka |  | Zij
+Ze hebben gisteren een nieuwe auto gekocht. | Mereka kemarin membeli mobil baru. | Ze | mereka |  | Ze
 #61 De-woord tunggal
 Deze tafel is groot. | Meja ini besar. | Deze | ini
 Die tafel is klein. | Meja itu kecil. | Die | itu
@@ -718,7 +716,6 @@ Ik wil graag een kopje koffie drinken. | Aku ingin minum secangkir kopi. | drink
 Wij kunnen vanavond niet naar het feest komen. | Kami tidak bisa datang ke pesta malam ini. | komen | datang
 De kinderen mogen na het eten nog even buiten spelen. | Anak-anak boleh bermain di luar sebentar setelah makan. | spelen | bermain
 Mijn zus gaat in september in Leiden Nederlands studeren. | Adikku akan kuliah bahasa Belanda di Leiden pada bulan September. | studeren | kuliah
-
 #67 Kata Tanya (Vraagwoord)
 Wat zoek je in de kast? | Apa yang kamu cari di lemari? | Wat | apa
 Wie ben jij? | Siapa kamu? | Wie | siapa
@@ -879,7 +876,6 @@ De tas kost vijftien euro in de winkel. | Tas itu harganya lima belas euro di to
 Het feest begint om elf uur. | Pesta mulai jam sebelas. | elf | sebelas
 Wij hebben dertien dagen vakantie in de zomer. | Kami punya tiga belas hari liburan pada musim panas. | dertien | tiga belas
 Mijn buurman is al twintig jaar leraar in dit dorp. | Tetanggaku sudah dua puluh tahun menjadi guru di desa ini. | twintig | dua puluh
-
 #77 Puluhan
 Mijn vader is veertig jaar oud. | Ayahku berumur empat puluh tahun. | veertig | empat puluh
 Mijn oma is tachtig jaar. | Nenekku berusia delapan puluh tahun. | tachtig | delapan puluh
@@ -960,22 +956,22 @@ In de lente wordt het weer langzaam warmer. | Pada musim semi cuaca perlahan men
 Het is herfst en de dagen worden korter. | Sekarang musim gugur dan hari semakin pendek. | herfst | musim gugur
 Het is winter, dus draag ik elke dag een muts. | Sekarang musim dingin, jadi aku memakai topi setiap hari. | winter | musim dingin
 In Indonesië is er geen winter, maar er zijn twee seizoenen. | Di Indonesia tidak ada musim dingin, tetapi ada dua musim. | winter | musim dingin
-#82 Jam
-Het is drie uur. | Sekarang jam tiga. | drie uur | jam tiga
-Het is half vier. | Sekarang setengah empat. | half vier | setengah empat
-Het is kwart over drie. | Sekarang jam tiga lewat seperempat. | kwart over | lewat seperempat
-Het is kwart voor vier. | Sekarang jam empat kurang seperempat. | kwart voor | kurang seperempat
-Het is tien over drie. | Sekarang jam tiga lewat sepuluh menit. | tien over | lewat sepuluh menit
-Het is vijf over twaalf. | Sekarang jam dua belas lewat lima menit. | vijf over | lewat lima menit
-Het is half acht, wij gaan eten. | Sekarang setengah delapan, kami akan makan. | half acht | setengah delapan
-Het is bijna twaalf uur. | Sekarang hampir jam dua belas. | twaalf uur | jam dua belas
-Het is kwart over negen en de les begint zo. | Sekarang jam sembilan lewat seperempat dan pelajaran segera mulai. | kwart over | lewat seperempat
-Het is half twee, ik heb honger. | Sekarang setengah dua, aku lapar. | half twee | setengah dua
-Het is kwart voor zes, de winkel sluit zo. | Sekarang jam enam kurang seperempat, toko segera tutup. | kwart voor | kurang seperempat
-Het is tien voor negen. | Sekarang jam sembilan kurang sepuluh menit. | tien voor | kurang sepuluh menit
-Het is al elf uur en het kind slaapt nog. | Sudah jam sebelas dan anak itu masih tidur. | elf uur | jam sebelas
-Het is vijf voor drie, de bus komt zo. | Sekarang jam tiga kurang lima menit, bus segera datang. | vijf voor | kurang lima menit
-Het is half tien en de film is nog niet klaar. | Sekarang setengah sepuluh dan filmnya belum selesai. | half tien | setengah sepuluh
+#82 Jam: ... uur（tepat）  [2warna]
+Het is drie uur. | Sekarang jam tiga. | drie uur | jam tiga |  | uur
+Het is nu een uur. | Sekarang jam satu. | uur | jam // satu |  | uur // een
+Wij eten om zeven uur. | Kami makan jam tujuh. | uur | jam // tujuh |  | uur // zeven
+Hij werkt tot vier uur. | Dia bekerja sampai jam empat. | uur | jam // empat |  | uur // vier
+Het is bijna twaalf uur. | Sekarang hampir jam dua belas. | twaalf uur | jam dua belas |  | uur
+De bus komt om negen uur. | Bus datang jam sembilan. | uur | jam // sembilan |  | uur // negen
+De les begint om tien uur. | Pelajaran mulai jam sepuluh. | uur | jam // sepuluh |  | uur // tien
+De film begint om acht uur. | Filmnya mulai jam delapan. | uur | jam // delapan |  | uur // acht
+Mijn trein gaat om elf uur. | Keretaku berangkat jam sebelas. | uur | jam // sebelas |  | uur // elf
+De winkel sluit om vijf uur. | Toko tutup jam lima. | uur | jam // lima |  | uur // vijf
+Het restaurant opent om zes uur. | Restoran itu buka jam enam. | uur | jam // enam |  | uur // zes
+De bank is open vanaf negen uur. | Bank itu buka mulai jam sembilan. | uur | jam // sembilan |  | uur // negen
+Kom je om twee uur naar mijn huis? | Apakah kamu datang ke rumahku jam dua? | uur | jam // dua |  | uur // twee
+Zij slaapt al, want het is twaalf uur. | Dia sudah tidur, karena sekarang jam dua belas. | uur | jam // dua belas |  | uur // twaalf
+Het is al elf uur en het kind slaapt nog. | Sudah jam sebelas dan anak itu masih tidur. | elf uur | jam sebelas |  | uur
 #83 Pertanyaan Waktu
 Hoe laat is de les? | Jam berapa pelajarannya? | Hoe laat | jam berapa
 Om negen uur begint de les. | Jam sembilan pelajaran mulai. | Om negen uur | jam sembilan
@@ -1008,86 +1004,86 @@ Zij wonen in België. | Mereka tinggal di Belgia. | in België | di
 Het water in de fles is nog koud. | Air di dalam botol masih dingin. | in de fles | di dalam
 In Indonesië is het in december warm. | Di Indonesia hari panas pada bulan Desember. | In Indonesië | di
 Mijn ouders hebben een klein huis in een rustig dorp. | Orang tuaku punya rumah kecil di sebuah desa yang tenang. | in een rustig | di
-#85 op
-Het boek ligt op tafel. | Buku itu ada di atas meja. | op tafel | di atas
-Ik werk op kantoor. | Aku bekerja di kantor. | op kantoor | di
-Mijn kinderen zijn op school. | Anak-anakku ada di sekolah. | op school | di
-Op maandag werk ik niet. | Pada hari Senin aku tidak bekerja. | Op maandag | pada
-De kat zit op de stoel. | Kucing duduk di atas kursi. | op de stoel | di atas
-Op vrijdag heeft de school een feest. | Pada hari Jumat sekolah ada pesta. | Op vrijdag | pada
-Er staat een vaas op de kast. | Ada vas di atas lemari. | op de kast | di atas
-Zij is vandaag niet op haar werk. | Dia hari ini tidak di tempat kerjanya. | op haar werk | di
-Mijn jas hangt op de deur. | Jasku tergantung di pintu. | op de deur | di
-Op zondag is de winkel gesloten. | Pada hari Minggu toko tutup. | Op zondag | pada
-Wij staan op het plein. | Kami berdiri di alun-alun. | op het plein | di
-Zij woont op de tweede verdieping. | Dia tinggal di lantai dua. | op de tweede | di
-De kinderen lopen op straat. | Anak-anak berjalan di jalan. | op straat | di
-Op woensdag heb ik les tot vier uur. | Pada hari Rabu aku ada pelajaran sampai jam empat. | Op woensdag | pada
-Mijn broer studeert op een universiteit in Amsterdam. | Kakakku kuliah di sebuah universitas di Amsterdam. | op een universiteit | di#1
-#86 naar
-Ik ga naar Amsterdam. | Aku pergi ke Amsterdam. | naar Amsterdam | ke
-Ik kijk naar de tv. | Aku menonton TV. | kijk naar | menonton
-Wij luisteren naar muziek. | Kami mendengarkan musik. | luisteren naar | mendengarkan
-Hij gaat naar school. | Dia pergi ke sekolah. | naar school | ke
-Zij fietst naar haar werk. | Dia bersepeda ke tempat kerjanya. | naar haar werk | ke
-De kinderen kijken naar een film. | Anak-anak menonton sebuah film. | kijken naar | menonton
-Wij gaan morgen naar het strand. | Kami pergi ke pantai besok. | naar het strand | ke
-Luister naar de leraar! | Dengarkan guru! | Luister naar | dengarkan
-Mijn vader reist naar Spanje. | Ayahku bepergian ke Spanyol. | naar Spanje | ke
-Ik ga om vijf uur naar huis. | Aku pulang jam lima. | naar huis | pulang
-Zij kijkt naar de kinderen in de tuin. | Dia melihat anak-anak di kebun. | kijkt naar | melihat
-Neem de bus naar het station. | Naiklah bus ke stasiun. | naar het station | ke
-Mijn zus luistert elke avond naar de radio. | Adikku mendengarkan radio setiap malam. | luistert | mendengarkan
-Wij gaan in juli naar onze familie in Indonesië. | Kami pergi ke keluarga kami di Indonesia bulan Juli. | naar onze familie | ke
-De studenten gaan met de bus naar de universiteit. | Para mahasiswa naik bus ke universitas. | naar de universiteit | ke
-#87 uit
-Ik kom uit Indonesië en woon nu in Leiden. | Saya berasal dari Indonesia dan sekarang tinggal di Leiden. | uit Indonesië | berasal dari
-Zij komt uit Nederland. | Dia berasal dari Belanda. | uit Nederland | berasal dari
-Hij komt uit België. | Dia berasal dari Belgia. | uit België | berasal dari
-Mijn vriendin komt uit Spanje. | Temanku berasal dari Spanyol. | uit Spanje | berasal dari
-Wij komen uit een klein dorp. | Kami berasal dari sebuah desa kecil. | uit een klein dorp | berasal dari
-De trein komt uit Amsterdam. | Kereta itu datang dari Amsterdam. | uit Amsterdam | dari
-Deze koffie komt uit Brazilië. | Kopi ini berasal dari Brasil. | uit Brazilië | berasal dari
-Mijn ouders komen uit Jakarta. | Orang tuaku berasal dari Jakarta. | uit Jakarta | berasal dari
-Mijn buren komen uit Duitsland. | Tetanggaku berasal dari Jerman. | uit Duitsland | berasal dari
-Ik haal de melk uit de koelkast. | Aku mengambil susu dari kulkas. | uit de koelkast | dari
-Hij pakt een boek uit de kast. | Dia mengambil buku dari lemari. | uit de kast | dari
-De kinderen komen om vier uur uit school. | Anak-anak pulang sekolah jam empat. | uit school | pulang
-Uit welk land kom jij? | Kamu berasal dari negara mana? | Uit welk land | berasal dari
-Mijn studenten komen uit China, Japan en Indonesië. | Mahasiswaku berasal dari Tiongkok, Jepang, dan Indonesia. | uit China | berasal dari
-Hij komt vandaag niet uit zijn kamer, want hij is ziek. | Dia hari ini tidak keluar dari kamarnya karena sakit. | uit zijn kamer | dari
-#88 van
-Dit is het boek van mijn vader. | Ini buku milik ayahku. | van mijn vader | milik
-De fiets is van mijn zus. | Sepeda itu milik adikku. | van mijn zus | milik
-Dat is de auto van de leraar. | Itu mobil milik guru. | van de leraar | milik
-Waar is de sleutel van het huis? | Di mana kunci rumah itu? | van het huis | -
-Ik heb een brief van mijn oma. | Aku dapat surat dari nenekku. | van mijn oma | dari
-Het is een cadeau van mijn vrienden. | Itu kado dari teman-temanku. | van mijn vrienden | dari
-Wat is de naam van deze straat? | Apa nama jalan ini? | van deze straat | -
-Dit is de tas van mijn tante. | Ini tas milik tanteku. | van mijn tante | milik
-Van wie is deze jas? | Jas ini milik siapa? | Van wie | milik
-De kleur van jouw jas is mooi. | Warna jasmu bagus. | van jouw jas | -
-Het huis van onze buren is erg groot. | Rumah tetangga kami sangat besar. | van onze buren | -
-Ik krijg elke week een telefoontje van mijn moeder. | Setiap minggu aku mendapat telepon dari ibuku. | van mijn moeder | dari
-De bus van acht uur is al vertrokken. | Bus jam delapan sudah berangkat. | van acht uur | -
-Wij zijn gisteren naar het feest van mijn vriend geweest. | Kemarin kami pergi ke pesta temanku. | van mijn vriend | -
-De lessen van maandag tot vrijdag beginnen om negen uur. | Pelajaran dari Senin sampai Jumat mulai jam sembilan. | van maandag | dari
-#89 met
-Ik reis met de trein. | Saya bepergian dengan kereta. | met de trein | dengan
-Wij gaan met de bus. | Kami pergi dengan bus. | met de bus | dengan
-Zij komt met de fiets. | Dia datang dengan sepeda. | met de fiets | dengan
-Ik spreek met de leraar. | Aku berbicara dengan guru. | met de leraar | dengan
-Hij woont met zijn broer. | Dia tinggal bersama kakaknya. | met zijn broer | bersama
-Ik drink koffie met melk. | Aku minum kopi dengan susu. | met melk | dengan
-Wij gaan met de auto naar Utrecht. | Kami pergi ke Utrecht dengan mobil. | met de auto | dengan
-Ik schrijf met een blauwe pen. | Aku menulis dengan pena biru. | met een blauwe pen | dengan
-Mijn zus speelt met haar hond in het park. | Adikku bermain dengan anjingnya di taman. | met haar hond | dengan
-Ik ga zaterdag met mijn vrienden naar de film. | Hari Sabtu aku pergi nonton bersama teman-temanku. | met mijn vrienden | bersama
-Zij betaalt met een pinpas. | Dia membayar dengan kartu debit. | met een pinpas | dengan
-Kunnen wij morgen met de taxi naar het vliegveld? | Bisakah kami besok ke bandara dengan taksi? | met de taxi | dengan
-Het kind eet met een lepel. | Anak itu makan dengan sendok. | met een lepel | dengan
-Mijn vader gaat elke dag met de trein naar zijn werk. | Ayahku pergi ke tempat kerjanya dengan kereta setiap hari. | met de trein | dengan
-Wij vieren mijn verjaardag met de hele familie. | Kami merayakan ulang tahunku bersama seluruh keluarga. | met de hele familie | bersama
+#85 op（di atas permukaan）  [2warna]
+Het boek ligt op tafel. | Buku itu ada di atas meja. | op tafel | di atas |  | op
+De kat zit op de stoel. | Kucing duduk di atas kursi. | op de stoel | di atas |  | op
+De hond ligt op de bank. | Anjing itu berbaring di atas sofa. | op | di atas // sofa |  | op // de bank
+De kat slaapt op het bed. | Kucing tidur di atas tempat tidur. | op | di atas // tempat tidur |  | op // het bed
+De lamp staat op de kast. | Lampu itu ada di atas lemari. | op | di atas // lemari |  | op // de kast
+Er zit kaas op het brood. | Ada keju di atas roti. | op | di atas // roti |  | op // het brood
+Mijn jas hangt op de deur. | Jasku tergantung di pintu. | op de deur | di |  | op
+Er ligt sneeuw op het dak. | Ada salju di atas atap. | op | di atas // atap |  | op // het dak
+De krant ligt op mijn bed. | Koran itu ada di atas tempat tidurku. | op | di atas // tempat tidurku |  | op // mijn bed
+Het glas staat op de tafel. | Gelas itu ada di atas meja. | op | di atas // meja |  | op // de tafel
+De jongen zit op een paard. | Anak laki-laki itu duduk di atas kuda. | op | di atas // kuda |  | op // een paard
+De sleutel ligt op de stoel. | Kunci itu ada di atas kursi. | op | di atas // kursi |  | op // de stoel
+Er staat een vaas op de kast. | Ada vas di atas lemari. | op de kast | di atas |  | op
+Mijn telefoon ligt op de grond. | Ponselku ada di lantai. | op | di // lantai |  | op // de grond
+Zet de borden op de tafel, alsjeblieft. | Tolong taruh piring di atas meja. | op | di atas // meja |  | op // de tafel
+#86 naar（ke tujuan）  [2warna]
+Ik ga naar Amsterdam. | Aku pergi ke Amsterdam. | naar Amsterdam | ke |  | naar
+Hij gaat naar school. | Dia pergi ke sekolah. | naar school | ke |  | naar
+Ik fiets naar de markt. | Saya bersepeda ke pasar. | naar | ke // pasar |  | naar // de markt
+Hij rijdt naar Utrecht. | Dia berkendara ke Utrecht. | naar | ke // Utrecht |  | naar // Utrecht
+Wij lopen naar het park. | Kami berjalan ke taman. | naar | ke // taman |  | naar // het park
+Zij fietst naar haar werk. | Dia bersepeda ke tempat kerjanya. | naar haar werk | ke |  | naar
+De trein gaat naar Leiden. | Kereta itu pergi ke Leiden. | naar | ke // Leiden |  | naar // Leiden
+Ga je morgen naar de dokter? | Apakah kamu pergi ke dokter besok? | naar | ke // dokter |  | naar // de dokter
+Mijn vader reist naar Spanje. | Ayahku bepergian ke Spanyol. | naar Spanje | ke |  | naar
+Neem de bus naar het station. | Naiklah bus ke stasiun. | naar het station | ke |  | naar
+Mijn oma gaat naar de winkel. | Nenekku pergi ke toko. | naar | ke // toko |  | naar // de winkel
+Wij gaan morgen naar het strand. | Kami pergi ke pantai besok. | naar het strand | ke |  | naar
+Zij brengt haar zoon naar school. | Dia mengantar putranya ke sekolah. | naar | ke // sekolah |  | naar // school
+Wij gaan in juli naar onze familie in Indonesië. | Kami pergi ke keluarga kami di Indonesia bulan Juli. | naar onze familie | ke |  | naar
+De studenten gaan met de bus naar de universiteit. | Para mahasiswa naik bus ke universitas. | naar de universiteit | ke |  | naar
+#87 uit（asal）  [2warna]
+Hij komt uit België. | Dia berasal dari Belgia. | uit België | berasal dari |  | uit
+Uit welk land kom jij? | Kamu berasal dari negara mana? | Uit welk land | berasal dari |  | Uit
+Zij komt uit Nederland. | Dia berasal dari Belanda. | uit Nederland | berasal dari |  | uit
+De trein komt uit Amsterdam. | Kereta itu datang dari Amsterdam. | uit Amsterdam | dari |  | uit
+Hij komt uit een grote stad. | Dia berasal dari kota besar. | uit | dari // kota besar |  | uit // een grote stad
+Wij komen uit een klein dorp. | Kami berasal dari sebuah desa kecil. | uit een klein dorp | berasal dari |  | uit
+Deze kaas komt uit Nederland. | Keju ini berasal dari Belanda. | uit | dari // Belanda |  | uit // Nederland
+Mijn vriendin komt uit Spanje. | Temanku berasal dari Spanyol. | uit Spanje | berasal dari |  | uit
+Deze koffie komt uit Brazilië. | Kopi ini berasal dari Brasil. | uit Brazilië | berasal dari |  | uit
+Mijn ouders komen uit Jakarta. | Orang tuaku berasal dari Jakarta. | uit Jakarta | berasal dari |  | uit
+De toeristen komen uit Italië. | Para turis itu berasal dari Italia. | uit | dari // Italia |  | uit // Italië
+Mijn buren komen uit Duitsland. | Tetanggaku berasal dari Jerman. | uit Duitsland | berasal dari |  | uit#1
+Mijn leraar komt uit Rotterdam. | Guruku berasal dari Rotterdam. | uit | dari // Rotterdam |  | uit // Rotterdam
+Ik kom uit Indonesië en woon nu in Leiden. | Saya berasal dari Indonesia dan sekarang tinggal di Leiden. | uit Indonesië | berasal dari |  | uit
+Mijn studenten komen uit China, Japan en Indonesië. | Mahasiswaku berasal dari Tiongkok, Jepang, dan Indonesia. | uit China | berasal dari |  | uit
+#88 van（milik / bagian dari）  [2warna]
+Die pen is van mij. | Pulpen itu milik saya. | van | milik // saya |  | van // mij
+Van wie is deze jas? | Jas ini milik siapa? | Van wie | milik |  | Van
+De fiets is van mijn zus. | Sepeda itu milik adikku. | van mijn zus | milik |  | van
+Zijn deze schoenen van jou? | Apakah sepatu ini milik kamu? | van | milik // kamu |  | van // jou
+Dat huis is van een dokter. | Rumah itu milik seorang dokter. | van | milik // seorang dokter |  | van // een dokter
+Dat is de auto van de leraar. | Itu mobil milik guru. | van de leraar | milik |  | van
+Dit is de tas van mijn tante. | Ini tas milik tanteku. | van mijn tante | milik |  | van
+De hond van mijn oom is lief. | Anjing milik pamanku itu manis. | van | milik // pamanku |  | van // mijn oom
+De kleur van jouw jas is mooi. | Warna jasmu bagus. | van jouw jas | - |  | van
+Dit is het boek van mijn vader. | Ini buku milik ayahku. | van mijn vader | milik |  | van
+Wat is de naam van deze straat? | Apa nama jalan ini? | van deze straat | - |  | van
+Dit is de kamer van mijn broer. | Ini kamar milik kakakku. | van | milik // kakakku |  | van // mijn broer
+Waar is de sleutel van het huis? | Di mana kunci rumah itu? | van het huis | - |  | van
+Het huis van onze buren is erg groot. | Rumah tetangga kami sangat besar. | van onze buren | - |  | van
+Wij zijn gisteren naar het feest van mijn vriend geweest. | Kemarin kami pergi ke pesta temanku. | van mijn vriend | - |  | van
+#89 met（alat / kendaraan）  [2warna]
+Wij koken met gas. | Kami memasak dengan gas. | met | dengan // gas |  | met // gas
+Wij gaan met de bus. | Kami pergi dengan bus. | met de bus | dengan |  | met
+Ik reis met de trein. | Saya bepergian dengan kereta. | met de trein | dengan |  | met
+Zij komt met de fiets. | Dia datang dengan sepeda. | met de fiets | dengan |  | met
+Zij betaalt met een pinpas. | Dia membayar dengan kartu debit. | met een pinpas | dengan |  | met
+Het kind eet met een lepel. | Anak itu makan dengan sendok. | met een lepel | dengan |  | met
+Ik was mijn handen met zeep. | Saya mencuci tangan dengan sabun. | met | dengan // sabun |  | met // zeep
+Wij reizen met het vliegtuig. | Kami bepergian dengan pesawat. | met | dengan // pesawat |  | met // het vliegtuig
+Ik schrijf met een blauwe pen. | Aku menulis dengan pena biru. | met een blauwe pen | dengan |  | met
+Zij snijdt het brood met een mes. | Dia memotong roti dengan pisau. | met | dengan // pisau |  | met // een mes
+Wij gaan met de auto naar Utrecht. | Kami pergi ke Utrecht dengan mobil. | met de auto | dengan |  | met
+Hij opent de deur met een sleutel. | Dia membuka pintu dengan kunci. | met | dengan // kunci |  | met // een sleutel
+De kinderen tekenen met een potlood. | Anak-anak menggambar dengan pensil. | met | dengan // pensil |  | met // een potlood
+Kunnen wij morgen met de taxi naar het vliegveld? | Bisakah kami besok ke bandara dengan taksi? | met de taxi | dengan |  | met
+Mijn vader gaat elke dag met de trein naar zijn werk. | Ayahku pergi ke tempat kerjanya dengan kereta setiap hari. | met de trein | dengan |  | met
 #90 zonder
 Koffie zonder suiker, graag. | Kopi tanpa gula, ya. | zonder | tanpa
 Ik drink thee zonder melk. | Aku minum teh tanpa susu. | zonder | tanpa
@@ -1104,38 +1100,38 @@ Wij kunnen zonder jou niet beginnen. | Kami tidak bisa mulai tanpamu. | zonder |
 Ik loop zonder paraplu in de regen. | Aku berjalan tanpa payung di tengah hujan. | zonder | tanpa
 Zonder sleutel kom je het huis niet in. | Tanpa kunci kamu tidak bisa masuk rumah. | Zonder | tanpa
 Hij werkt al een week zonder pauze. | Dia sudah seminggu bekerja tanpa istirahat. | zonder | tanpa
-#91 bij
-Ik woon bij mijn ouders. | Saya tinggal bersama orang tua saya. | bij mijn ouders | bersama
-Zij werkt bij een bank. | Dia bekerja di sebuah bank. | bij een bank | di
-Er is een bakker bij het station. | Ada toko roti di dekat stasiun. | bij het station | di dekat
-Ik ben vanavond bij mijn oma. | Aku malam ini di rumah nenekku. | bij mijn oma | di rumah
-Zij zit bij het raam. | Dia duduk di dekat jendela. | bij het raam | di dekat
-Wij eten zaterdag bij vrienden. | Hari Sabtu kami makan di rumah teman. | bij vrienden | di rumah
-Mijn vader werkt bij de post. | Ayahku bekerja di kantor pos. | bij de post | di
-Ik koop brood bij de bakker. | Aku membeli roti di toko roti. | bij de bakker | di
-De kinderen zijn bij de buren. | Anak-anak ada di rumah tetangga. | bij de buren | di rumah
-Staat de fiets bij de deur? | Apakah sepeda itu ada di dekat pintu? | bij de deur | di dekat
-Ik blijf een week bij mijn tante in Rotterdam. | Aku tinggal seminggu di rumah tanteku di Rotterdam. | bij mijn tante | di rumah
-Mijn zus werkt bij een groot bedrijf in Amsterdam. | Adikku bekerja di sebuah perusahaan besar di Amsterdam. | bij een groot bedrijf | di#1
-Wij wachten bij de bushalte tot de bus komt. | Kami menunggu di halte sampai bus datang. | bij de bushalte | di
-Zij woont bij haar oom en tante in een klein dorp. | Dia tinggal bersama paman dan bibinya di desa kecil. | bij haar oom | bersama
-Mijn vriend is ziek, dus ik ga vanmiddag bij hem langs. | Temanku sakit, jadi sore ini aku mampir ke rumahnya. | bij hem | ke rumahnya
-#92 voor
-Dit is voor jou. | Ini untukmu. | voor jou | untukmu
-Dit boek is voor de kinderen. | Buku ini untuk anak-anak. | voor de kinderen | untuk
-Ik koop bloemen voor mijn vriendin. | Aku membeli bunga untuk pacarku. | voor mijn vriendin | untuk
-Heb je een brief voor mij? | Apakah kamu punya surat untukku? | voor mij | untukku
-Ik ben voor vijf uur thuis. | Aku sudah di rumah sebelum pukul lima. | voor vijf uur | sebelum
-Ik maak koffie voor iedereen. | Aku membuat kopi untuk semua orang. | voor iedereen | untuk
-Dit cadeau is voor mijn moeder. | Hadiah ini untuk ibuku. | voor mijn moeder | untuk
-Voor het eten wassen wij onze handen. | Sebelum makan kami mencuci tangan. | Voor het eten | Sebelum
-Dank je wel voor je hulp. | Terima kasih untuk bantuanmu. | voor je hulp | untuk
-Wat wil je voor je verjaardag? | Kamu mau apa untuk ulang tahunmu? | voor je verjaardag | untuk
-Wij sparen voor een nieuwe auto. | Kami menabung untuk mobil baru. | voor een nieuwe auto | untuk
-Hij komt voor het eerst naar Nederland. | Dia datang ke Belanda untuk pertama kalinya. | voor het eerst | untuk
-Hebt u een tafel voor vier personen? | Apakah Anda punya meja untuk empat orang? | voor vier personen | untuk
-Ik moet vandaag nog boodschappen doen voor het weekend. | Hari ini aku masih harus berbelanja untuk akhir pekan. | voor het weekend | untuk
-Voor het slapengaan drinkt mijn opa altijd een kopje thee. | Sebelum tidur, kakekku selalu minum secangkir teh. | Voor het slapengaan | Sebelum
+#91 bij（di rumah / bersama orang）  [2warna]
+Het feest is bij Tom. | Pestanya di rumah Tom. | bij | di rumah // Tom |  | bij // Tom
+Ik woon bij mijn ouders. | Saya tinggal bersama orang tua saya. | bij mijn ouders | bersama |  | bij
+Eet je vanavond bij ons? | Apakah kamu makan di rumah kami malam ini? | bij | di rumah // kami |  | bij // ons
+Zijn de kinderen bij opa? | Apakah anak-anak di rumah kakek? | bij | di rumah // kakek |  | bij // opa
+Mijn hond is bij mijn zus. | Anjingku ada di rumah kakakku. | bij | di rumah // kakakku |  | bij // mijn zus
+Ik ben vanavond bij mijn oma. | Aku malam ini di rumah nenekku. | bij mijn oma | di rumah |  | bij
+De kinderen zijn bij de buren. | Anak-anak ada di rumah tetangga. | bij de buren | di rumah |  | bij
+Zij woont nog bij haar moeder. | Dia masih tinggal bersama ibunya. | bij | bersama // ibunya |  | bij // haar moeder
+Wij eten zaterdag bij vrienden. | Hari Sabtu kami makan di rumah teman. | bij vrienden | di rumah |  | bij
+Ik kijk voetbal bij de buurman. | Saya menonton sepak bola di rumah tetangga. | bij | di rumah // tetangga |  | bij // de buurman
+Ik slaap vannacht bij een vriend. | Malam ini saya tidur di rumah teman. | bij | di rumah // teman |  | bij // een vriend
+Wij drinken koffie bij mijn tante. | Kami minum kopi di rumah tanteku. | bij | di rumah // tanteku |  | bij // mijn tante
+Hij logeert een week bij zijn neef. | Dia menginap seminggu di rumah sepupunya. | bij | di rumah // sepupunya |  | bij // zijn neef
+Ik blijf een week bij mijn tante in Rotterdam. | Aku tinggal seminggu di rumah tanteku di Rotterdam. | bij mijn tante | di rumah |  | bij
+Zij woont bij haar oom en tante in een klein dorp. | Dia tinggal bersama paman dan bibinya di desa kecil. | bij haar oom | bersama |  | bij
+#92 voor（untuk）  [2warna]
+Dit is voor jou. | Ini untukmu. | voor jou | untukmu |  | voor
+Ik heb nieuws voor je. | Saya punya kabar untukmu. | voor | untuk |  | voor
+Is deze brief voor ons? | Apakah surat ini untuk kami? | voor | untuk // kami |  | voor // ons
+Dank je wel voor je hulp. | Terima kasih untuk bantuanmu. | voor je hulp | untuk |  | voor
+De soep is voor het kind. | Sup itu untuk anak itu. | voor | untuk // anak itu |  | voor // het kind
+Heb je een brief voor mij? | Apakah kamu punya surat untukku? | voor mij | untukku |  | voor
+Dit boek is voor de kinderen. | Buku ini untuk anak-anak. | voor de kinderen | untuk |  | voor
+Ik maak koffie voor iedereen. | Aku membuat kopi untuk semua orang. | voor iedereen | untuk |  | voor
+Wat wil je voor je verjaardag? | Kamu mau apa untuk ulang tahunmu? | voor je verjaardag | untuk |  | voor
+Dit cadeau is voor mijn moeder. | Hadiah ini untuk ibuku. | voor mijn moeder | untuk |  | voor
+Wij sparen voor een nieuwe auto. | Kami menabung untuk mobil baru. | voor een nieuwe auto | untuk |  | voor
+Ik koop bloemen voor mijn vriendin. | Aku membeli bunga untuk pacarku. | voor mijn vriendin | untuk |  | voor
+Hebt u een tafel voor vier personen? | Apakah Anda punya meja untuk empat orang? | voor vier personen | untuk |  | voor
+Hij komt voor het eerst naar Nederland. | Dia datang ke Belanda untuk pertama kalinya. | voor het eerst | untuk |  | voor
+Ik moet vandaag nog boodschappen doen voor het weekend. | Hari ini aku masih harus berbelanja untuk akhir pekan. | voor het weekend | untuk |  | voor
 #93 om
 Om zeven uur. | Pada pukul tujuh. | Om zeven uur | Pada pukul
 Ik sta om zes uur op. | Aku bangun pukul enam. | om zes uur | pukul
@@ -1216,3 +1212,291 @@ Kunt u dat opschrijven, alstublieft? | Bisakah Anda menuliskannya, tolong? | Kun
 Wat betekent het woord gezellig precies? | Apa arti kata gezellig sebenarnya? | Wat betekent | Apa arti
 Ik begrijp u niet, kunt u het nog een keer zeggen? | Saya tidak mengerti Anda, bisakah Anda mengatakannya sekali lagi? | begrijp u niet | tidak mengerti
 Sorry, ik begrijp de vraag niet, kunt u hem herhalen? | Maaf, saya tidak mengerti pertanyaannya, bisakah Anda mengulanginya? | begrijp de vraag niet | tidak mengerti
+#98 zal ik（menawarkan bantuan）  [2warna]
+Zal ik helpen? | Perlu saya bantu? | Zal | perlu saya |  | Zal
+Zal ik koffie maken? | Perlu saya membuat kopi? | Zal | perlu saya |  | Zal
+Zal ik je tas dragen? | Perlu saya membawakan tasmu? | Zal | Perlu // membawakan |  | Zal // dragen
+Zal ik een foto maken? | Perlu saya mengambil foto? | Zal | Perlu // mengambil |  | Zal // maken
+Zal ik het raam openen? | Perlu saya membuka jendela? | Zal | Perlu // membuka |  | Zal // openen
+Zal ik de tafel dekken? | Perlu saya menata meja? | Zal | Perlu // menata |  | Zal // dekken
+Zal ik een taxi bellen? | Perlu saya memanggil taksi? | Zal | Perlu // memanggil |  | Zal // bellen
+Zal ik de deur dichtdoen? | Perlu saya menutup pintunya? | Zal | perlu saya |  | Zal
+Zal ik het licht aandoen? | Perlu saya menyalakan lampu? | Zal | Perlu // menyalakan |  | Zal // aandoen
+Zal ik u de weg wijzen, mevrouw? | Perlu saya menunjukkan jalannya, Bu? | Zal | Perlu // menunjukkan |  | Zal // wijzen
+Zal ik de vraag nog een keer lezen? | Perlu saya membaca pertanyaannya sekali lagi? | Zal | Perlu // membaca |  | Zal // lezen
+Zal ik de kinderen van school halen? | Perlu saya menjemput anak-anak dari sekolah? | Zal | Perlu // menjemput |  | Zal // halen
+Zal ik vandaag de boodschappen doen? | Perlu saya berbelanja hari ini? | Zal | Perlu // berbelanja |  | Zal // doen
+Zal ik je morgen om negen uur bellen? | Perlu saya meneleponmu besok jam sembilan? | Zal | perlu saya |  | Zal
+Zal ik het eten maken terwijl jij naar de supermarkt gaat? | Perlu saya memasak sementara kamu pergi ke supermarket? | Zal | perlu saya |  | Zal
+#99 zullen（akan: janji / perkiraan）  [2warna]
+Ik zal je helpen. | Saya akan membantumu. | zal | akan |  | zal
+Het zal morgen regenen. | Besok akan hujan. | zal | akan // hujan |  | zal // regenen
+Hij zal morgen wel komen. | Dia akan datang besok. | zal | akan |  | zal
+Wij zullen op tijd komen. | Kami akan datang tepat waktu. | zullen | akan // datang |  | zullen // komen
+Mijn broer zal je bellen. | Kakakku akan meneleponmu. | zal | akan // meneleponmu |  | zal // bellen
+Ik zal het nooit vergeten. | Saya tidak akan pernah melupakannya. | zal | akan // melupakannya |  | zal // vergeten
+Ik zal goed op je hond passen. | Saya akan menjaga anjingmu baik-baik. | zal | akan // menjaga |  | zal // passen
+Ik zal vanavond de deur sluiten. | Saya akan menutup pintu malam ini. | zal | akan // menutup |  | zal // sluiten
+De les zal om tien uur beginnen. | Pelajaran akan mulai jam sepuluh. | zal | akan // mulai |  | zal // beginnen
+Ik zal het boek morgen meenemen. | Saya akan membawa buku itu besok. | zal | akan // membawa |  | zal // meenemen
+Zij zullen blij zijn met het cadeau. | Mereka akan senang dengan hadiah itu. | zullen | akan // senang |  | zullen // zijn
+Jullie zullen het eten lekker vinden. | Kalian akan merasa makanannya enak. | zullen | akan // merasa |  | zullen // vinden
+Jij zult zien dat het niet moeilijk is. | Kamu akan lihat bahwa ini tidak sulit. | zult | akan |  | zult
+Ik zal u het adres sturen, dan kunt u de weg vinden. | Saya akan mengirimkan alamatnya agar Anda bisa menemukan jalan. | zal | akan |  | zal
+Als het mooi weer is, zullen wij zondag in het park gaan wandelen. | Kalau cuaca bagus, kami akan berjalan-jalan di taman hari Minggu. | zullen | akan |  | zullen
+#100 Jam: half ...（setengah）  [2warna]
+Het is half vier. | Sekarang setengah empat. | half vier | setengah empat |  | half
+Het is al half elf. | Sekarang sudah jam setengah sebelas. | half | setengah // sebelas |  | half // elf
+Wij eten om half een. | Kami makan jam setengah satu. | half | setengah // satu |  | half // een
+Ik sta om half zeven op. | Saya bangun jam setengah tujuh. | half | setengah // tujuh |  | half // zeven
+De bus komt om half vijf. | Bus datang jam setengah lima. | half | setengah // lima |  | half // vijf
+Hij komt om half zes thuis. | Dia sampai di rumah jam setengah enam. | half | setengah // enam |  | half // zes
+De les begint om half negen. | Pelajaran mulai jam setengah sembilan. | half | setengah // sembilan |  | half // negen
+Zij belt mij om half twaalf. | Dia meneleponku jam setengah dua belas. | half | setengah // dua belas |  | half // twaalf
+De winkel opent om half negen. | Toko itu buka jam setengah sembilan. | half | setengah // sembilan |  | half // negen
+Het feest begint om half acht. | Pestanya mulai jam setengah delapan. | half | setengah // delapan |  | half // acht
+De trein vertrekt om half drie. | Kereta berangkat jam setengah tiga. | half | setengah // tiga |  | half // drie
+Het is half acht, wij gaan eten. | Sekarang setengah delapan, kami akan makan. | half acht | setengah delapan |  | half
+Het is half twee, ik heb honger. | Sekarang setengah dua, aku lapar. | half twee | setengah dua |  | half
+De kinderen gaan om half negen naar bed. | Anak-anak tidur jam setengah sembilan. | half | setengah // sembilan |  | half // negen
+Het is half tien en de film is nog niet klaar. | Sekarang setengah sepuluh dan filmnya belum selesai. | half tien | setengah sepuluh |  | half
+#101 Jam: ... over ...（lewat）  [2warna]
+Het is tien over drie. | Sekarang jam tiga lewat sepuluh menit. | tien over | lewat sepuluh menit |  | over
+Het is vijf over vier. | Sekarang jam empat lewat lima menit. | over | lewat // lima |  | over // vijf
+Het is tien over acht. | Sekarang jam delapan lewat sepuluh menit. | over | lewat // sepuluh |  | over // tien
+Het is kwart over drie. | Sekarang jam tiga lewat seperempat. | kwart over | lewat seperempat |  | over
+Het is vijf over twaalf. | Sekarang jam dua belas lewat lima menit. | vijf over | lewat lima menit |  | over
+Ik eet om kwart over twaalf. | Saya makan jam dua belas lewat seperempat. | over | lewat // seperempat |  | over // kwart
+Wij beginnen om tien over een. | Kami mulai jam satu lewat sepuluh menit. | over | lewat // sepuluh |  | over // tien
+De bus komt om kwart over zeven. | Bus datang jam tujuh lewat seperempat. | over | lewat // seperempat |  | over // kwart
+Mijn trein gaat om vijf over zes. | Keretaku berangkat jam enam lewat lima menit. | over | lewat // lima |  | over // vijf
+De film begint om tien over negen. | Filmnya mulai jam sembilan lewat sepuluh menit. | over | lewat // sepuluh |  | over // tien
+Hij komt om kwart over vijf thuis. | Dia sampai di rumah jam lima lewat seperempat. | over | lewat // seperempat |  | over // kwart
+De winkel sluit om kwart over zes. | Toko tutup jam enam lewat seperempat. | over | lewat // seperempat |  | over // kwart
+Zij belt altijd om vijf over tien. | Dia selalu menelepon jam sepuluh lewat lima menit. | over | lewat // lima |  | over // vijf
+Het is al kwart over elf en ik ben moe. | Sekarang sudah jam sebelas lewat seperempat dan saya capek. | over | lewat // seperempat |  | over // kwart
+Het is kwart over negen en de les begint zo. | Sekarang jam sembilan lewat seperempat dan pelajaran segera mulai. | kwart over | lewat seperempat |  | over
+#102 Jam: ... voor ...（kurang）  [2warna]
+Het is tien voor een. | Sekarang jam satu kurang sepuluh menit. | voor | kurang // sepuluh |  | voor // tien
+Het is vijf voor acht. | Sekarang jam delapan kurang lima menit. | voor | kurang // lima |  | voor // vijf
+Het is kwart voor vier. | Sekarang jam empat kurang seperempat. | kwart voor | kurang seperempat |  | voor
+Het is tien voor negen. | Sekarang jam sembilan kurang sepuluh menit. | tien voor | kurang sepuluh menit |  | voor
+Wij eten om kwart voor zes. | Kami makan jam enam kurang seperempat. | voor | kurang // seperempat |  | voor // kwart
+Hij belt om vijf voor tien. | Dia menelepon jam sepuluh kurang lima menit. | voor | kurang // lima |  | voor // vijf
+Ik sta om kwart voor zeven op. | Saya bangun jam tujuh kurang seperempat. | voor | kurang // seperempat |  | voor // kwart
+De bus komt om vijf voor negen. | Bus datang jam sembilan kurang lima menit. | voor | kurang // lima |  | voor // vijf
+De les eindigt om kwart voor vier. | Pelajaran selesai jam empat kurang seperempat. | voor | kurang // seperempat |  | voor // kwart
+Mijn trein gaat om tien voor twee. | Keretaku berangkat jam dua kurang sepuluh menit. | voor | kurang // sepuluh |  | voor // tien
+De film is om tien voor elf klaar. | Filmnya selesai jam sebelas kurang sepuluh menit. | voor | kurang // sepuluh |  | voor // tien
+De winkel opent om kwart voor negen. | Toko itu buka jam sembilan kurang seperempat. | voor | kurang // seperempat |  | voor // kwart
+Het is vijf voor drie, de bus komt zo. | Sekarang jam tiga kurang lima menit, bus segera datang. | vijf voor | kurang lima menit |  | voor
+Zij komt om kwart voor acht naar school. | Dia datang ke sekolah jam delapan kurang seperempat. | voor | kurang // seperempat |  | voor // kwart
+Het is kwart voor zes, de winkel sluit zo. | Sekarang jam enam kurang seperempat, toko segera tutup. | kwart voor | kurang seperempat |  | voor
+#103 op（hari）  [2warna]
+Ik zwem op dinsdag. | Saya berenang pada hari Selasa. | op | pada // hari Selasa |  | op // dinsdag
+Het feest is op zondag. | Pestanya pada hari Minggu. | op | pada // hari Minggu |  | op // zondag
+Op maandag werk ik niet. | Pada hari Senin aku tidak bekerja. | Op maandag | pada |  | Op
+Wij eten vis op vrijdag. | Kami makan ikan pada hari Jumat. | op | pada // hari Jumat |  | op // vrijdag
+Ik ben jarig op vijf mei. | Saya berulang tahun pada lima Mei. | op | pada // lima Mei |  | op // vijf mei
+Mijn zus komt op donderdag. | Kakakku datang pada hari Kamis. | op | pada // hari Kamis |  | op // donderdag
+Op maandag begint de cursus. | Pada hari Senin kursus dimulai. | Op | Pada // hari Senin |  | Op // maandag
+De bus rijdt niet op zondag. | Bus tidak beroperasi pada hari Minggu. | op | pada // hari Minggu |  | op // zondag
+Hij belt zijn oma op woensdag. | Dia menelepon neneknya pada hari Rabu. | op | pada // hari Rabu |  | op // woensdag
+Op zaterdag wassen wij de auto. | Pada hari Sabtu kami mencuci mobil. | Op | Pada // hari Sabtu |  | Op // zaterdag
+De winkel is dicht op zaterdag. | Toko itu tutup pada hari Sabtu. | op | pada // hari Sabtu |  | op // zaterdag
+Wij hebben op dinsdag geen les. | Kami tidak ada pelajaran pada hari Selasa. | op | pada // hari Selasa |  | op // dinsdag
+Op zondag is de winkel gesloten. | Pada hari Minggu toko tutup. | Op zondag | pada |  | Op
+Op woensdag heb ik les tot vier uur. | Pada hari Rabu aku ada pelajaran sampai jam empat. | Op woensdag | pada |  | Op
+Op vrijdag heeft de school een feest. | Pada hari Jumat sekolah ada pesta. | Op vrijdag | pada |  | Op
+#104 op（tempat kegiatan）  [2warna]
+Ik werk op kantoor. | Aku bekerja di kantor. | op kantoor | di |  | op
+Wij staan op het plein. | Kami berdiri di alun-alun. | op het plein | di |  | op
+Ik wacht op het station. | Saya menunggu di stasiun. | op | di // stasiun |  | op // het station
+Wij eten vis op de markt. | Kami makan ikan di pasar. | op | di // pasar |  | op // de markt
+Hij leert veel op school. | Dia belajar banyak di sekolah. | op | di // sekolah |  | op // school
+Wij slapen op een camping. | Kami tidur di tempat kemah. | op | di // tempat kemah |  | op // een camping
+De kinderen lopen op straat. | Anak-anak berjalan di jalan. | op straat | di |  | op#2
+De koeien staan op het land. | Sapi-sapi itu berdiri di ladang. | op | di // ladang |  | op // het land
+Mijn kinderen zijn op school. | Anak-anakku ada di sekolah. | op school | di |  | op
+Mijn vader is nog op zijn werk. | Ayahku masih di tempat kerjanya. | op | di // tempat kerjanya |  | op // zijn werk
+Zij is vandaag niet op haar werk. | Dia hari ini tidak di tempat kerjanya. | op haar werk | di |  | op
+De kinderen spelen op het strand. | Anak-anak bermain di pantai. | op | di // pantai |  | op // het strand
+Er zijn veel mensen op het feest. | Ada banyak orang di pesta. | op | di // pesta |  | op // het feest
+Zij woont op de tweede verdieping. | Dia tinggal di lantai dua. | op de tweede | di |  | op
+Mijn broer studeert op een universiteit in Amsterdam. | Kakakku kuliah di sebuah universitas di Amsterdam. | op een universiteit | di#1 |  | op
+#105 kijken naar（menonton / melihat）  [2warna]
+Ik kijk naar de tv. | Aku menonton TV. | kijk naar | menonton |  | kijk naar
+Kijk naar de kaart! | Lihat petanya! | Kijk naar | Lihat // petanya |  | Kijk naar // de kaart
+Wij kijken naar de zee. | Kami melihat laut. | kijken naar | melihat // laut |  | kijken naar // de zee
+Ik kijk naar het nieuws. | Saya menonton berita. | kijk naar | menonton // berita |  | kijk naar // het nieuws
+Zij kijken naar de foto's. | Mereka melihat foto-foto itu. | kijken naar | melihat // foto-foto itu |  | kijken naar // de foto's
+De baby kijkt naar de lamp. | Bayi itu melihat lampu. | kijkt naar | melihat // lampu |  | kijkt naar // de lamp
+De kat kijkt naar de vogels. | Kucing itu melihat burung-burung. | kijkt naar | melihat // burung-burung |  | kijkt naar // de vogels
+Mijn opa kijkt naar voetbal. | Kakekku menonton sepak bola. | kijkt naar | menonton // sepak bola |  | kijkt naar // voetbal
+Hij kijkt naar zijn telefoon. | Dia melihat ponselnya. | kijkt naar | melihat // ponselnya |  | kijkt naar // zijn telefoon
+Ik kijk graag naar de sterren. | Saya suka melihat bintang. | kijk … naar | melihat // bintang |  | kijk … naar // de sterren
+De kinderen kijken naar een film. | Anak-anak menonton sebuah film. | kijken naar | menonton |  | kijken naar
+De toeristen kijken naar de kerk. | Para turis melihat gereja itu. | kijken naar | melihat // gereja itu |  | kijken naar // de kerk
+Wij kijken vanavond naar een serie. | Malam ini kami menonton sebuah serial. | kijken … naar | menonton // sebuah serial |  | kijken … naar // een serie
+De leraar kijkt naar mijn huiswerk. | Guru melihat PR-ku. | kijkt naar | melihat // PR-ku |  | kijkt naar // mijn huiswerk
+Zij kijkt naar de kinderen in de tuin. | Dia melihat anak-anak di kebun. | kijkt naar | melihat |  | kijkt naar
+#106 luisteren naar（mendengarkan）  [2warna]
+Luister naar mij! | Dengarkan aku! | Luister naar | Dengarkan // aku |  | Luister naar // mij
+Luister naar de leraar! | Dengarkan guru! | Luister naar | dengarkan |  | Luister naar
+Wij luisteren naar muziek. | Kami mendengarkan musik. | luisteren naar | mendengarkan |  | luisteren naar
+Ik luister naar een liedje. | Saya mendengarkan sebuah lagu. | luister naar | mendengarkan // sebuah lagu |  | luister naar // een liedje
+Zij luistert naar de dokter. | Dia mendengarkan dokter. | luistert naar | mendengarkan // dokter |  | luistert naar // de dokter
+Hij luistert naar zijn moeder. | Dia mendengarkan ibunya. | luistert naar | mendengarkan // ibunya |  | luistert naar // zijn moeder
+Wij luisteren naar het nieuws. | Kami mendengarkan berita. | luisteren naar | mendengarkan // berita |  | luisteren naar // het nieuws
+De kinderen luisteren naar oma. | Anak-anak mendengarkan nenek. | luisteren naar | mendengarkan // nenek |  | luisteren naar // oma
+Wij luisteren graag naar vogels. | Kami suka mendengarkan burung. | luisteren … naar | mendengarkan // burung |  | luisteren … naar // vogels
+Mijn opa luistert naar oude muziek. | Kakekku mendengarkan musik lama. | luistert naar | mendengarkan // musik lama |  | luistert naar // oude muziek
+Ik luister in de trein naar muziek. | Saya mendengarkan musik di kereta. | luister … naar | mendengarkan // musik |  | luister … naar // muziek
+Jullie luisteren niet naar de vraag. | Kalian tidak mendengarkan pertanyaannya. | luisteren … naar | mendengarkan // pertanyaannya |  | luisteren … naar // de vraag
+De hond luistert goed naar zijn baas. | Anjing itu mendengarkan tuannya dengan baik. | luistert … naar | mendengarkan // tuannya |  | luistert … naar // zijn baas
+De studenten luisteren naar de docent. | Para mahasiswa mendengarkan dosen. | luisteren naar | mendengarkan // dosen |  | luisteren naar // de docent
+Mijn zus luistert elke avond naar de radio. | Adikku mendengarkan radio setiap malam. | luistert | mendengarkan |  | luistert
+#107 uit（keluar dari）  [2warna]
+Hij stapt uit de bus. | Dia turun dari bus. | uit | dari // bus |  | uit // de bus
+Zij komt uit de winkel. | Dia keluar dari toko. | uit | dari // toko |  | uit // de winkel
+De baby valt uit het bed. | Bayi itu jatuh dari tempat tidur. | uit | dari // tempat tidur |  | uit // het bed
+Haal het brood uit de oven. | Keluarkan roti itu dari oven. | uit | dari // oven |  | uit // de oven
+De vogel vliegt uit de boom. | Burung itu terbang dari pohon. | uit | dari // pohon |  | uit // de boom
+De hond springt uit de auto. | Anjing itu melompat dari mobil. | uit | dari // mobil |  | uit // de auto
+Mijn zus loopt uit de kamer. | Kakakku berjalan keluar dari kamar. | uit | dari // kamar |  | uit // de kamer
+De kat komt niet uit de doos. | Kucing itu tidak mau keluar dari kotak. | uit | dari // kotak |  | uit // de doos
+Hij pakt een boek uit de kast. | Dia mengambil buku dari lemari. | uit de kast | dari |  | uit
+Wij drinken thee uit een glas. | Kami minum teh dari gelas. | uit | dari // gelas |  | uit // een glas
+Zij neemt de melk uit de kast. | Dia mengambil susu dari lemari. | uit | dari // lemari |  | uit // de kast
+De kinderen rennen uit de klas. | Anak-anak berlari dari kelas. | uit | dari // kelas |  | uit // de klas
+Ik haal de melk uit de koelkast. | Aku mengambil susu dari kulkas. | uit de koelkast | dari |  | uit
+Ik pak mijn sleutel uit mijn tas. | Saya mengambil kunci dari tasku. | uit | dari // tasku |  | uit // mijn tas
+Hij komt vandaag niet uit zijn kamer, want hij is ziek. | Dia hari ini tidak keluar dari kamarnya karena sakit. | uit zijn kamer | dari |  | uit
+#108 van（dari pemberi）  [2warna]
+Is dit cadeau van jou? | Apakah hadiah ini dari kamu? | van | dari // kamu |  | van // jou
+Ik heb nieuws van mijn broer. | Saya punya kabar dari kakakku. | van | dari // kakakku |  | van // mijn broer
+Ik heb een brief van mijn oma. | Aku dapat surat dari nenekku. | van mijn oma | dari |  | van
+Wij krijgen hulp van de buren. | Kami mendapat bantuan dari tetangga. | van | dari // tetangga |  | van // de buren
+Deze bloemen zijn van mijn man. | Bunga-bunga ini dari suamiku. | van | dari // suamiku |  | van // mijn man
+Wij leren veel van onze leraar. | Kami belajar banyak dari guru kami. | van | dari // guru kami |  | van // onze leraar
+Hij koopt de auto van zijn neef. | Dia membeli mobil itu dari sepupunya. | van | dari // sepupunya |  | van // zijn neef
+Ik krijg een boek van mijn tante. | Saya mendapat buku dari tanteku. | van | dari // tanteku |  | van // mijn tante
+De kinderen krijgen snoep van opa. | Anak-anak mendapat permen dari kakek. | van | dari // kakek |  | van // opa
+Dit is een kaart van een vriendin. | Ini kartu dari seorang teman. | van | dari // seorang teman |  | van // een vriendin
+Het is een cadeau van mijn vrienden. | Itu kado dari teman-temanku. | van mijn vrienden | dari |  | van
+Hij krijgt een e-mail van zijn baas. | Dia mendapat email dari bosnya. | van | dari // bosnya |  | van // zijn baas
+Zij krijgt een fiets van haar ouders. | Dia mendapat sepeda dari orang tuanya. | van | dari // orang tuanya |  | van // haar ouders
+Ik leen een paraplu van mijn collega. | Saya meminjam payung dari rekan kerjaku. | van | dari // rekan kerjaku |  | van // mijn collega
+Ik krijg elke week een telefoontje van mijn moeder. | Setiap minggu aku mendapat telepon dari ibuku. | van mijn moeder | dari |  | van
+#109 met（bersama orang）  [2warna]
+Hij werkt met Anna. | Dia bekerja bersama Anna. | met | bersama // Anna |  | met // Anna
+Wij eten met de buren. | Kami makan bersama tetangga. | met | bersama // tetangga |  | met // de buren
+Ik praat met de dokter. | Saya berbicara dengan dokter. | met | dengan // dokter |  | met // de dokter
+Ik spreek met de leraar. | Aku berbicara dengan guru. | met de leraar | dengan |  | met
+Ik woon met mijn vriend. | Saya tinggal bersama pacarku. | met | bersama // pacarku |  | met // mijn vriend
+Hij woont met zijn broer. | Dia tinggal bersama kakaknya. | met zijn broer | bersama |  | met
+Zij danst met haar vader. | Dia menari bersama ayahnya. | met | bersama // ayahnya |  | met // haar vader
+Ga je met mij naar de markt? | Apakah kamu mau ke pasar bersama aku? | met | bersama // aku |  | met // mij
+Oma reist met opa naar Spanje. | Nenek bepergian ke Spanyol bersama kakek. | met | bersama // kakek |  | met // opa
+Mijn zoon speelt met zijn vrienden. | Putraku bermain bersama teman-temannya. | met | bersama // teman-temannya |  | met // zijn vrienden
+Ik leer Nederlands met een collega. | Saya belajar bahasa Belanda bersama rekan kerja. | met | bersama // rekan kerja |  | met // een collega
+Zij fietst met haar zus naar school. | Dia bersepeda ke sekolah bersama kakaknya. | met | bersama // kakaknya |  | met // haar zus
+Mijn zus speelt met haar hond in het park. | Adikku bermain dengan anjingnya di taman. | met haar hond | dengan |  | met
+Ik ga zaterdag met mijn vrienden naar de film. | Hari Sabtu aku pergi nonton bersama teman-temanku. | met mijn vrienden | bersama |  | met
+Wij vieren mijn verjaardag met de hele familie. | Kami merayakan ulang tahunku bersama seluruh keluarga. | met de hele familie | bersama |  | met
+#110 bij（di perusahaan / toko）  [2warna]
+Zij werkt bij een bank. | Dia bekerja di sebuah bank. | bij een bank | di |  | bij
+Zij werkt bij een krant. | Dia bekerja di sebuah koran. | bij | di // sebuah koran |  | bij // een krant
+Hij werkt bij de politie. | Dia bekerja di kepolisian. | bij | di // kepolisian |  | bij // de politie
+Werk je nog bij die firma? | Apakah kamu masih bekerja di perusahaan itu? | bij | di // perusahaan itu |  | bij // die firma
+Ik koop brood bij de bakker. | Aku membeli roti di toko roti. | bij de bakker | di |  | bij
+Ik koop vlees bij de slager. | Saya membeli daging di tukang daging. | bij | di // tukang daging |  | bij // de slager
+Mijn vader werkt bij de post. | Ayahku bekerja di kantor pos. | bij de post | di |  | bij
+Mijn oom werkt bij een school. | Pamanku bekerja di sebuah sekolah. | bij | di // sebuah sekolah |  | bij // een school
+Mijn broer werkt bij de gemeente. | Kakakku bekerja di kantor pemerintah kota. | bij | di // kantor pemerintah kota |  | bij // de gemeente
+Wij halen brood bij de supermarkt. | Kami membeli roti di supermarket. | bij | di // supermarket |  | bij // de supermarkt
+Ik werk drie dagen bij een winkel. | Saya bekerja tiga hari di sebuah toko. | bij | di // sebuah toko |  | bij // een winkel
+Zij werkt al lang bij de brandweer. | Dia sudah lama bekerja di pemadam kebakaran. | bij | di // pemadam kebakaran |  | bij // de brandweer
+Hij koopt medicijnen bij de apotheek. | Dia membeli obat di apotek. | bij | di // apotek |  | bij // de apotheek
+Mijn vriendin werkt bij de bibliotheek. | Pacarku bekerja di perpustakaan. | bij | di // perpustakaan |  | bij // de bibliotheek
+Mijn zus werkt bij een groot bedrijf in Amsterdam. | Adikku bekerja di sebuah perusahaan besar di Amsterdam. | bij een groot bedrijf | di#1 |  | bij
+#111 bij（di dekat）  [2warna]
+Zij zit bij het raam. | Dia duduk di dekat jendela. | bij het raam | di dekat |  | bij
+Kom maar bij mij zitten. | Duduklah di dekat aku. | bij | di dekat // aku |  | bij // mij
+De winkel is bij de brug. | Toko itu di dekat jembatan. | bij | di dekat // jembatan |  | bij // de brug
+Staat de fiets bij de deur? | Apakah sepeda itu ada di dekat pintu? | bij de deur | di dekat |  | bij
+De auto staat bij het huis. | Mobil itu ada di dekat rumah. | bij | di dekat // rumah |  | bij // het huis
+De hond ligt bij de kachel. | Anjing itu berbaring di dekat pemanas. | bij | di dekat // pemanas |  | bij // de kachel
+De kat slaapt bij het vuur. | Kucing itu tidur di dekat api. | bij | di dekat // api |  | bij // het vuur
+De lamp staat bij de stoel. | Lampu itu ada di dekat kursi. | bij | di dekat // kursi |  | bij // de stoel
+Ons hotel is bij het strand. | Hotel kami di dekat pantai. | bij | di dekat // pantai |  | bij // het strand
+Is er een bank bij de markt? | Apakah ada bank di dekat pasar? | bij | di dekat // pasar |  | bij // de markt
+Wij wonen bij een groot park. | Kami tinggal di dekat taman besar. | bij | di dekat // taman besar |  | bij // een groot park
+Er staat een boom bij de school. | Ada pohon di dekat sekolah. | bij | di dekat // sekolah |  | bij // de school
+Er is een bakker bij het station. | Ada toko roti di dekat stasiun. | bij het station | di dekat |  | bij
+De kinderen spelen bij het water. | Anak-anak bermain di dekat air. | bij | di dekat // air |  | bij // het water
+Het ziekenhuis ligt bij de snelweg. | Rumah sakit itu terletak di dekat jalan tol. | bij | di dekat // jalan tol |  | bij // de snelweg
+#112 voor（sebelum）  [2warna]
+Bel mij voor tien uur. | Telepon aku sebelum jam sepuluh. | voor | sebelum // jam sepuluh |  | voor // tien uur
+Wij eten voor de film. | Kami makan sebelum film. | voor | sebelum // film |  | voor // de film
+Kom je voor het weekend? | Apakah kamu datang sebelum akhir pekan? | voor | sebelum // akhir pekan |  | voor // het weekend
+Ik ben voor vijf uur thuis. | Aku sudah di rumah sebelum pukul lima. | voor vijf uur | sebelum |  | voor
+Hij is voor zes uur wakker. | Dia sudah bangun sebelum jam enam. | voor | sebelum // jam enam |  | voor // zes uur
+Voor de les drink ik koffie. | Sebelum pelajaran saya minum kopi. | Voor | Sebelum // pelajaran |  | Voor // de les
+De winkel sluit voor zeven uur. | Toko itu tutup sebelum jam tujuh. | voor | sebelum // jam tujuh |  | voor // zeven uur
+Ik loop altijd voor het ontbijt. | Saya selalu jalan kaki sebelum sarapan. | voor | sebelum // sarapan |  | voor // het ontbijt
+Neem dit medicijn voor het eten. | Minum obat ini sebelum makan. | voor | sebelum // makan |  | voor // het eten
+Voor de vakantie is er een toets. | Sebelum liburan ada ulangan. | Voor | Sebelum // liburan |  | Voor // de vakantie
+Voor de lunch heb ik een afspraak. | Sebelum makan siang saya ada janji. | Voor | Sebelum // makan siang |  | Voor // de lunch
+Zij leest een boek voor het slapen. | Dia membaca buku sebelum tidur. | voor | sebelum // tidur |  | voor // het slapen
+Voor het eten wassen wij onze handen. | Sebelum makan kami mencuci tangan. | Voor het eten | Sebelum |  | Voor
+Voor mijn werk breng ik de kinderen weg. | Sebelum kerja saya mengantar anak-anak. | Voor | Sebelum // kerja |  | Voor // mijn werk
+Voor het slapengaan drinkt mijn opa altijd een kopje thee. | Sebelum tidur, kakekku selalu minum secangkir teh. | Voor het slapengaan | Sebelum |  | Voor
+#113 hen（mereka, objek）  [2warna]
+Ik ken hen goed. | Aku mengenal mereka dengan baik. | hen | mereka |  | hen
+Ik zie hen vaak. | Saya sering melihat mereka. | hen | mereka // sering |  | hen // vaak
+Ik praat met hen. | Saya berbicara dengan mereka. | hen | mereka // dengan |  | hen // met
+Mijn oma mist hen. | Nenekku merindukan mereka. | hen | mereka // merindukan |  | hen // mist
+Wij wachten op hen. | Kami menunggu mereka. | hen | mereka |  | hen
+Ken je hen al lang? | Apakah kamu sudah lama mengenal mereka? | hen | mereka // mengenal |  | hen // Ken
+Wij wonen naast hen. | Kami tinggal di sebelah mereka. | hen | mereka // di sebelah |  | hen // naast
+Wij helpen hen graag. | Kami dengan senang hati membantu mereka. | hen | mereka // membantu |  | hen // helpen
+Ik ga niet zonder hen. | Saya tidak pergi tanpa mereka. | hen | mereka // tanpa |  | hen // zonder
+Dit cadeau is voor hen. | Hadiah ini untuk mereka. | hen | mereka // untuk |  | hen // voor
+Hij belt hen elke week. | Dia menelepon mereka setiap minggu. | hen | mereka // menelepon |  | hen // belt
+De leraar hoort hen niet. | Guru tidak mendengar mereka. | hen | mereka // mendengar |  | hen // hoort
+Zij bezoekt hen op zondag. | Dia mengunjungi mereka pada hari Minggu. | hen | mereka // mengunjungi |  | hen // bezoekt
+Wij gaan met hen naar het museum. | Kami pergi ke museum bersama mereka. | hen | mereka |  | hen
+Ik wil hen graag uitnodigen voor mijn verjaardag. | Aku ingin mengundang mereka ke ulang tahunku. | hen | mereka |  | hen
+#114 hun（kepada mereka）  [2warna]
+Oma geeft hun snoep. | Nenek memberi mereka permen. | hun | mereka // permen |  | hun // snoep
+Ik geef hun een boek. | Saya memberi mereka buku. | hun | mereka // buku |  | hun // een boek
+Wij wijzen hun de weg. | Kami menunjukkan jalan kepada mereka. | hun | mereka // jalan |  | hun // de weg
+Ik stel hun een vraag. | Saya mengajukan pertanyaan kepada mereka. | hun | mereka // pertanyaan |  | hun // een vraag
+Ik geef het hun morgen. | Aku memberikannya kepada mereka besok. | hun | mereka |  | hun
+Wij sturen hun een kaart. | Kami mengirim mereka kartu. | hun | mereka // kartu |  | hun // een kaart
+Ik vertel hun het nieuws. | Saya menceritakan kabar itu kepada mereka. | hun | mereka // kabar itu |  | hun // het nieuws
+Zij leert hun Nederlands. | Dia mengajari mereka bahasa Belanda. | hun | mereka // bahasa Belanda |  | hun // Nederlands
+De ober brengt hun de soep. | Pelayan membawakan mereka sup. | hun | mereka // sup |  | hun // de soep
+Hij schrijft hun een e-mail. | Dia menulis email kepada mereka. | hun | mereka // email |  | hun // een e-mail
+De docent geeft hun huiswerk. | Dosen memberi mereka PR. | hun | mereka // PR |  | hun // huiswerk
+Wij laten hun de foto's zien. | Kami memperlihatkan foto-foto itu kepada mereka. | hun | mereka // foto-foto itu |  | hun // de foto's
+Mijn vader leent hun zijn auto. | Ayahku meminjamkan mobilnya kepada mereka. | hun | mereka // mobilnya |  | hun // zijn auto
+De dokter geeft hun goed advies. | Dokter memberi mereka nasihat bagus. | hun | mereka // nasihat bagus |  | hun // goed advies
+De leraar vertelt hun een verhaal. | Guru menceritakan sebuah cerita kepada mereka. | hun | mereka |  | hun
+#115 hun（milik mereka）  [2warna]
+Dit is hun huis. | Ini rumah mereka. | hun | mereka |  | hun
+Ik ken hun zoon. | Saya kenal putra mereka. | hun | mereka // putra |  | hun // zoon
+Hun auto is rood. | Mobil mereka merah. | Hun | mereka // Mobil |  | Hun // auto
+Hun hond heet Max. | Anjing mereka bernama Max. | Hun | mereka // Anjing |  | Hun // hond
+Waar is hun school? | Di mana sekolah mereka? | hun | mereka // sekolah |  | hun // school
+Dat zijn hun jassen. | Itu jaket-jaket mereka. | hun | mereka // jaket-jaket |  | hun // jassen
+Hun tuin is heel mooi. | Kebun mereka sangat indah. | Hun | mereka // Kebun |  | Hun // tuin
+Wij eten in hun keuken. | Kami makan di dapur mereka. | hun | mereka // dapur |  | hun // keuken
+Zij verkopen hun fietsen. | Mereka menjual sepeda mereka. | hun | mereka#2 // sepeda |  | hun // fietsen
+De leraar leest hun namen. | Guru membaca nama mereka. | hun | mereka // nama |  | hun // namen
+Hun vader werkt in Utrecht. | Ayah mereka bekerja di Utrecht. | Hun | mereka // Ayah |  | Hun // vader
+Hun vakantie begint morgen. | Liburan mereka mulai besok. | Hun | mereka // Liburan |  | Hun // vakantie
+Hun kat slaapt op mijn stoel. | Kucing mereka tidur di kursiku. | Hun | mereka // Kucing |  | Hun // kat
+Mijn ouders hebben hun huis verkocht. | Orang tuaku sudah menjual rumah mereka. | hun | mereka |  | hun
+Hun kinderen gaan naar dezelfde school. | Anak-anak mereka bersekolah di sekolah yang sama. | Hun | mereka |  | Hun

@@ -1,3 +1,24 @@
+## 9.22.0
+- Lencana lebih tenang: 40 lencana benar-benar tersembunyi sampai didapat, hari istimewa hanya menampilkan 6 tanggal terdekat, dan urutannya dari yang paling penting untuk hafalan
+
+## 9.21.0
+- Trivia sebagai hadiah lencana (248 trivia untuk 220 lencana, terbuka saat lencananya didapat, bisa dibaca ulang di satu tempat) dan 61 lencana baru menjadi 287 jenis: 19 tema kata, 20 hari istimewa, 10 rahasia, kebiasaan, dan lintas bahasa
+
+## 9.20.0
+- Lencana menjadi 226 jenis: koleksi tema kata (berhitung, warna, hari, keluarga, dan lain-lain), kebiasaan baru, hari istimewa tiap bahasa, dan 18 lencana rahasia; ketuk lencana kini membuka jendela, bukan lipatan; lencana hari bahasa hanya didapat dengan menjawab kartu bahasa itu pada harinya
+
+## 9.19.0
+- Lencana bertambah dari 100 menjadi 174 jenis: kebiasaan belajar, ingatan jangka panjang, kata unik tiap bahasa, kata kembar dan teman palsu antarbahasa, hari bahasa dunia, dan 10 lencana rahasia dengan petunjuk; progres lama langsung terhitung
+
+## 9.18.0
+- Pengaturan baru «Furigana dan pinyin», muncul hanya bila bahasanya aktif: Jepang bisa furigana, romaji, atau mati; Mandarin bisa pinyin atau mati; bisa hanya untuk kata yang belum hafal; pinyin kini juga ada di kata yang belum punya kartu
+
+## 9.17.0
+- Flashcard: jarak ulang dihitung per 24 jam sejak dijawab, tombol nilai menampilkan durasi dan waktu muncul kembali, Alat belajar dan Lanjutkan dihapus dari layar kartu (Lock-in pindah ke Pengaturan); kalimat Pustaka di kartu mengikuti level yang aktif di semua bahasa; garis level jauh lebih tipis
+
+## 9.16.0
+- Grammar Inggris, Mandarin, Jepang, Jerman, Belanda: 43 kartu yang memuat beberapa pola dipecah atau dipersempit menjadi 94 kartu (51 kartu baru), satu kartu satu pola, masing-masing 15 kalimat dua warna; 842 kalimat baru
+
 ## 9.15.0
 - Kartu grammar: satu kartu satu makna. 41 kartu di 8 bahasa baru dipecah menjadi 103, masing-masing 15 kalimat; 608 catatan kartu Jepang ditulis ulang; prompt pembuat kartu grammar diperbarui
 

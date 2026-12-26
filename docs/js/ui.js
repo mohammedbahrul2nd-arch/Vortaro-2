@@ -4,38 +4,11 @@ var r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,s=document.create
 s.style.cssText='width:'+d+'px;height:'+d+'px;left:'+(e.clientX-r.left-d/2)+'px;top:'+(e.clientY-r.top-d/2)+'px';
 b.appendChild(s);setTimeout(function(){s.remove()},600);
 if(b.closest('nav')&&navigator.vibrate)try{navigator.vibrate(8)}catch(_){}},{passive:true})})();
-/* Tahap B: layar Kartu — yang utama (belajar) tampil dulu; Lock-in + Pengingat dilipat ("Alat belajar"), status diingat */
+/* 9.17.0: lipatan «Alat belajar» di layar Kartu dihapus. Lock-in dan Pengingat ada di Pengaturan (juga lewat Beranda) */
 /* v7.73: semua lipatan (dropdown) selalu TERTUTUP saat layar dibuka; status buka/tutup hanya diingat selama layar yang sama (tanpa disimpan) dan dikosongkan saat pindah layar */
 window.vrSess=function(){var s=window.__vrs;if(!s)s=window.__vrs={fold:0,sg:{},h:null};var v=document.getElementById('v'),h=v&&v.querySelector(':scope>h1'),t=h?h.textContent.trim():'';if(t&&t!==s.h){s.h=t;s.fold=0;s.sg={}}return s};
-(function(){var KEY='vr_ui_fold_tools',busy=false;
-function get(){return !!vrSess().fold}
-function put(o){vrSess().fold=o?1:0}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function stepper(btns,val,unit,label){var d=document.createElement('div');d.className='vrstep';
-d.innerHTML='<button class=mini data-a='+btns[0]+' data-v='+btns[1]+' aria-label="Kurangi '+label+'">\u2212</button><span><b>'+esc(val)+'</b> '+label+'</span><button class=mini data-a='+btns[0]+' data-v='+(-btns[1])+' aria-label="Tambah '+label+'">+</button>';return d}
-function tidy(){if(busy)return;var v=document.getElementById('v');if(!v)return;var h=v.querySelector(':scope>h1');
-if(!h||h.textContent.trim()!=='Kartu'||v.querySelector(':scope>.vrfold'))return;
-var lk=v.querySelector(':scope>#lkbar');if(!lk)return;busy=true;
-try{var running=!!lk.querySelector('#lkt'),kids=[].slice.call(v.children),promo=null,i;
-for(i=0;i<kids.length;i++){var el=kids[i];if(el.classList.contains('card')&&el.querySelector('[data-r=promo-on]')){promo=el;break}}
-var done='';
-if(!running){var bs=lk.querySelectorAll('b'),hv=bs[1]?bs[1].textContent:'1',mv=bs[2]?bs[2].textContent:'0',sm=lk.querySelector('small');done=sm?sm.textContent:'';
-lk.removeAttribute('style');lk.className='card vrlk';lk.innerHTML='<div class=vrlkt><span>\uD83D\uDD12 <b>Lock-in</b></span><small>Waktu fokus belajar tanpa gangguan</small></div>';
-var row=document.createElement('div');row.className='vrlkr';row.appendChild(stepper(['fclkh',-1],hv,'jam','jam'));row.appendChild(stepper(['fclkm',-5],mv,'menit','menit'));lk.appendChild(row);
-var go=document.createElement('button');go.className='pri';go.setAttribute('data-a','fclkgo');go.textContent='Mulai Lock-in';lk.appendChild(go);
-if(done){var p=document.createElement('small');p.className='vrlkd';p.textContent=done;lk.appendChild(p)}
-var f=document.createElement('details');f.className='vrfold';if(get())f.open=true;
-f.innerHTML='<summary><span>\uD83E\uDDF0 Alat belajar</span><em>'+(done?esc(done):'Lock-in'+(promo?' \u00b7 Pengingat':''))+'</em>'+(promo?'<i class=vrdot aria-label="Ada yang perlu dilihat"></i>':'')+'</summary>';
-var body=document.createElement('div');body.className='vrfb';if(promo)body.appendChild(promo);body.appendChild(lk);f.appendChild(body);
-f.addEventListener('toggle',function(){put(f.open)});v.appendChild(f)}
-else if(promo){/* Lock-in berjalan: bilah tetap di atas; hanya pengingat dilipat */
-var f2=document.createElement('details');f2.className='vrfold';if(get())f2.open=true;f2.innerHTML='<summary><span>\uD83E\uDDF0 Alat belajar</span><em>Pengingat</em><i class=vrdot></i></summary>';
-var b2=document.createElement('div');b2.className='vrfb';b2.appendChild(promo);f2.appendChild(b2);f2.addEventListener('toggle',function(){put(f2.open)});v.appendChild(f2)}
-}finally{busy=false}}
-function boot(){var v=document.getElementById('v');if(!v){return setTimeout(boot,200)}new MutationObserver(function(){tidy()}).observe(v,{childList:true});tidy()}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()})();
 /* Tahap C: Tampilan & Personalisasi (semua lokal; disimpan di S.o.u_* sehingga ikut cadangan/ekspor) */
-(function(){var KEY='vr_ui_fold_tools';
+(function(){
 function O(){try{return S.o}catch(_){return null}}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function applyU(){var o=O(),r=document.documentElement;if(!o)return;
@@ -46,19 +19,13 @@ function fmtHr(t){return String(t).replace(':','.')}
 function greet(v,h){var o=O();if(!o||v.querySelector(':scope>.vrgr'))return;var nm=(o.u_nm||'').trim(),hr=o.u_hr||'';if(!nm&&!hr)return;
 var p=document.createElement('p');p.className='vrgr';p.innerHTML=(nm?'<b>'+sal()+', '+esc(nm)+' \uD83D\uDC4B</b>':'')+(hr?'<small>Jam belajar favoritmu: '+esc(fmtHr(hr))+'</small>':'');h.insertAdjacentElement('afterend',p)}
 function simple(v){var o=O();if(!o||o.u_md!=='s')return;
-var fct=v.querySelector(':scope>.fct');if(fct&&!v.querySelector(':scope>.vrmore')){var d=document.createElement('details');d.className='vrmore';d.innerHTML='<summary>Lainnya</summary>';fct.parentNode.insertBefore(d,fct);d.appendChild(fct)}
-var ff=v.querySelector(':scope>details[data-d=ff]');if(!ff)return;var fold=v.querySelector(':scope>.vrfold');
-if(!fold){fold=document.createElement('details');fold.className='vrfold';if(vrSess().fold)fold.open=true;
-fold.innerHTML='<summary><span>\uD83E\uDDF0 Alat belajar</span><em>Filter</em></summary><div class=vrfb></div>';
-fold.addEventListener('toggle',function(){vrSess().fold=fold.open?1:0});v.appendChild(fold)}
-else{var em=fold.querySelector('summary em');if(em&&!/Filter/.test(em.textContent)&&!/selesai|dihentikan/.test(em.textContent))em.textContent+=' \u00b7 Filter'}
-fold.querySelector('.vrfb').insertBefore(ff,fold.querySelector('.vrfb').firstChild)}
+var fct=v.querySelector(':scope>.fct');if(fct&&!v.querySelector(':scope>.vrmore')){var d=document.createElement('details');d.className='vrmore';d.innerHTML='<summary>Lainnya</summary>';fct.parentNode.insertBefore(d,fct);d.appendChild(fct)}}
 function seg(k,cur,op){return'<div class=seg2>'+op.map(function(x){return'<button type=button class="'+(cur==x[0]?'on':'')+'" data-vp="'+k+'" data-v="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div>'}
 function ck(k,on,t){return'<label class=fcl><span><input type=checkbox data-vpc="'+k+'"'+(on?' checked':'')+'> '+t+'</span></label>'}
 function card(v,h){var o=O();if(!o||v.querySelector('.vrp'))return;var c=document.createElement('div');c.className='card vrp';
 c.innerHTML='<b>\u2728 Tampilan &amp; Personalisasi</b><small class=gsub>Semua pilihan tersimpan di perangkat ini saja dan ikut cadangan. Tidak ada fitur yang dihapus.</small>'+
 '<small class=lbl>Nama panggilan</small><input type=text maxlength=20 data-vpi=u_nm value="'+esc(o.u_nm||'')+'" placeholder="Mis. Rina" aria-label="Nama panggilan" autocomplete=off>'+
-'<small class=lbl>Mode tampilan</small>'+seg('u_md',o.u_md==='s'?'s':'l',[['s','Sederhana'],['l','Lengkap']])+'<small class=gsub>Sederhana: hanya yang utama di depan; Filter, tombol tambahan, dan Alat belajar dilipat ("Lainnya"). Semua tetap bisa dibuka.</small>'+
+'<small class=lbl>Mode tampilan</small>'+seg('u_md',o.u_md==='s'?'s':'l',[['s','Sederhana'],['l','Lengkap']])+'<small class=gsub>Sederhana: hanya yang utama di depan; tombol tambahan dilipat ("Lainnya"). Semua tetap bisa dibuka.</small>'+
 '<small class=lbl>Kepadatan</small>'+seg('u_dn',o.u_dn==='p'?'p':'n',[['n','Nyaman'],['p','Padat']])+
 '<small class=lbl>Jam belajar favorit (hanya untuk sapaan)</small><input type=time data-vpi=u_hr value="'+esc(o.u_hr||'')+'" aria-label="Jam belajar favorit">'+
 '<small class=gsub>Hanya ditampilkan di layar Kartu; tidak membunyikan apa pun. Untuk notifikasi, atur jam di Pengingat.</small>'+
@@ -96,7 +63,7 @@ function run(){var v=document.getElementById('v');if(!v)return;var o=v.querySele
 function boot(){var v=document.getElementById('v');if(!v||!O())return setTimeout(boot,200);new MutationObserver(run).observe(v,{childList:true});run()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()})();
 /* Tahap D1: layar Pengaturan — kelompok bisa dilipat (status diingat di S.o.u_sg), kolom cari, ikon */
-(function(){var IC=[['Cara pakai','\u2753'],['Pengaturan flashcard','\u2699\uFE0F'],['Vortaro v','\uD83C\uDD95'],['Pengingat','\uD83D\uDD14'],['Aplikasi Vortaro','\uD83D\uDCF2'],['Tema, suara & huruf','\uD83C\uDFA8'],['Progres per bahasa','\uD83C\uDF10'],['Edit keterangan','\u270E'],['Cadangan','\uD83D\uDCBE'],['Kenyamanan','\u2728'],['Penyimpanan','\uD83D\uDDC4\uFE0F']];
+(function(){var IC=[['Furigana','\u270E'],['Pinyin','\u270E'],['Lock-in','\uD83D\uDD12'],['Cara pakai','\u2753'],['Pengaturan flashcard','\u2699\uFE0F'],['Vortaro v','\uD83C\uDD95'],['Pengingat','\uD83D\uDD14'],['Aplikasi Vortaro','\uD83D\uDCF2'],['Tema, suara & huruf','\uD83C\uDFA8'],['Progres per bahasa','\uD83C\uDF10'],['Edit keterangan','\u270E'],['Cadangan','\uD83D\uDCBE'],['Kenyamanan','\u2728'],['Penyimpanan','\uD83D\uDDC4\uFE0F']];
 function O(){try{return S.o}catch(_){return null}}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function icon(t){for(var i=0;i<IC.length;i++)if(t.indexOf(IC[i][0])>=0)return IC[i][1];return'\u25AB\uFE0F'}
@@ -113,7 +80,7 @@ d.innerHTML='<summary><span class=vrgi>'+ikon(el.matches('.vrp')?'\u2728':icon(t
 el.parentNode.insertBefore(d,el);var body=document.createElement('div');body.className='vrgb';body.appendChild(el);d.appendChild(body);
 var fe=el.firstElementChild;if(fe&&fe.tagName==='B')el.classList.add('vrdup');
 d.addEventListener('toggle',function(){if(d.dataset.sq)return;var s2=st(),n=d.open?1:0;if(s2[k]!==n){s2[k]=n;try{save()}catch(_){}}})})}
-var SEC=[['Belajar',['carapakai','fs','progresperbahasa','editketerangan']],['Tampilan & suara',['personal','temasuarahuruf','kenyamanan']],['Pengingat',['pengingathafalan']],['Data & aplikasi',['cadanganpenyimpana','aplikasivortaro','versipembaruan']]];
+var SEC=[['Belajar',['carapakai','fs','lockin','progresperbahasa','editketerangan']],['Tampilan & suara',['personal','temasuarahuruf','furiganadanpinyin','furigana','pinyin','kenyamanan']],['Pengingat',['pengingathafalan']],['Data & aplikasi',['cadanganpenyimpana','aplikasivortaro','versipembaruan']]];
 function sections(v){var gs=[].slice.call(v.querySelectorAll(':scope>.vrg'));if(!gs.length||v.querySelector(':scope>.vrsec'))return;var end=gs[gs.length-1].nextSibling,used=[];
 function head(t){var x=document.createElement('h2');x.className='vrsec';x.textContent=t;v.insertBefore(x,end)}
 SEC.forEach(function(S4,i){var m=[];S4[1].forEach(function(k){gs.forEach(function(d){if(d.dataset.vk===k)m.push(d)})});if(i===3)gs.forEach(function(d){if(used.indexOf(d)<0&&m.indexOf(d)<0&&!SEC.some(function(z){return z[1].indexOf(d.dataset.vk)>=0}))m.push(d)});

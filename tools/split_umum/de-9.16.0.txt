@@ -1,0 +1,173 @@
+// Jerman A1, A2, B1, C1 (9.16.0). Format: kepala tools/split_umum.py
+@ de|A1|59
+= Jam: halb ...（setengah）|Menyebut jam setengah. Halb drei = setengah tiga (02.30), sama seperti bahasa Indonesia.|halb + jam berikutnya|setengah …|halb = setengah menuju jam berikutnya|viertel|Halb selalu menuju jam berikutnya: halb acht = 07.30. ;; Setelah halb tidak ada kata Uhr.
+< 1 6 11 15;1
+Ich stehe um {halb} [sieben] auf.|Saya bangun pukul {setengah} [tujuh].
+Der Kurs beginnt um {halb} [zehn].|Kursusnya mulai pukul {setengah} [sepuluh].
+Wir essen um {halb} [eins].|Kami makan pukul {setengah} [satu].
+Es ist schon {halb} [elf].|Sekarang sudah pukul {setengah} [sebelas].
+Der Zug fährt um {halb} [vier].|Kereta berangkat pukul {setengah} [empat].
+Mein Vater kommt um {halb} [sechs] nach Hause.|Ayah saya pulang pukul {setengah} [enam].
+Die Kinder schlafen um {halb} [neun].|Anak-anak tidur pukul {setengah} [sembilan].
+Kommst du um {halb} [fünf] zu mir?|Apakah kamu datang ke tempatku pukul {setengah} [lima]?
+Das Museum öffnet um {halb} [zehn].|Museum itu buka pukul {setengah} [sepuluh].
+Ich rufe dich um {halb} [zwei] an.|Saya meneleponmu pukul {setengah} [dua].
+Die Party beginnt um {halb} [neun].|Pestanya mulai pukul {setengah} [sembilan].
+= Jam: ... nach ...（lewat）|Menyebut menit yang sudah lewat dari jam tepat.|menit / Viertel + nach + jam|lewat|nach = lewat|vor|Menit disebut dulu: zehn nach vier = pukul empat lewat sepuluh. ;; Viertel nach = lewat lima belas menit. ;; Lawannya: vor (kurang).
+< 2 4 7 8 12 13;2
+Es ist [zehn] {nach} neun.|Sekarang pukul sembilan {lewat} [sepuluh].
+Der Bus kommt um [Viertel] {nach} sieben.|Bus datang pukul tujuh {lewat} [lima belas].
+Ich gehe um [fünf] {nach} acht los.|Saya berangkat pukul delapan {lewat} [lima].
+Der Film endet um [zwanzig] {nach} zehn.|Filmnya selesai pukul sepuluh {lewat} [dua puluh].
+Die Pause beginnt um [Viertel] {nach} elf.|Istirahat mulai pukul sebelas {lewat} [lima belas].
+Sie kommt um [zehn] {nach} fünf an.|Dia tiba pukul lima {lewat} [sepuluh].
+Wir treffen uns um [Viertel] {nach} drei.|Kita bertemu pukul tiga {lewat} [lima belas].
+Der Zug fährt um [fünf] {nach} eins ab.|Kereta berangkat pukul satu {lewat} [lima].
+Es ist schon [zwanzig] {nach} sechs.|Sekarang sudah pukul enam {lewat} [dua puluh].
+= Jam: ... vor ...（kurang）|Menyebut menit yang masih kurang menuju jam tepat.|menit / Viertel + vor + jam|kurang|vor = kurang|nach|Viertel vor drei = pukul tiga kurang lima belas. ;; Lawannya: nach (lewat).
+< 3 5 9 10 14
+Es ist [fünf] {vor} zwölf.|Sekarang pukul dua belas {kurang} [lima].
+Ich stehe um [Viertel] {vor} sieben auf.|Saya bangun pukul tujuh {kurang} [lima belas].
+Der Zug kommt um [zehn] {vor} neun.|Kereta datang pukul sembilan {kurang} [sepuluh].
+Wir essen um [Viertel] {vor} eins.|Kami makan pukul satu {kurang} [lima belas].
+Der Unterricht endet um [fünf] {vor} zwei.|Pelajaran selesai pukul dua {kurang} [lima].
+Sie ruft mich um [zwanzig] {vor} acht an.|Dia menelepon saya pukul delapan {kurang} [dua puluh].
+Das Spiel beginnt um [Viertel] {vor} vier.|Pertandingannya mulai pukul empat {kurang} [lima belas].
+Mein Bus fährt um [zehn] {vor} fünf.|Bus saya berangkat pukul lima {kurang} [sepuluh].
+Es ist schon [Viertel] {vor} elf.|Sekarang sudah pukul sebelas {kurang} [lima belas].
+Der Laden schließt um [fünf] {vor} sechs.|Toko itu tutup pukul enam {kurang} [lima].
+@ de|A2|51
+= wenn（kalau: syarat）|Menyatakan syarat: sesuatu terjadi bila syaratnya terpenuhi.|wenn + S + … + V, kalimat utama|kalau, jika|wenn = syarat|Weil~Dass~Denn~Ob~Als|Kata kerja berada di akhir klausa wenn. ;; Bila klausa wenn di depan, kalimat utama langsung diawali kata kerja. ;; Bedakan dari wenn（setiap kali）, untuk hal yang berulang.
+< 1 2 3 4 5 6 7 8 9 10 12 13 14 15;1 2
+{Wenn} du müde [bist], geh ins Bett.|{Kalau} kamu [mengantuk], tidurlah.
+= wenn（setiap kali）|Menyatakan hal yang berulang: setiap kali A terjadi, B juga terjadi.|(immer) wenn + S + … + V, kalimat utama|setiap kali|wenn = kejadian berulang|Weil~Dass~Denn~Ob~Als|Sering dikuatkan dengan immer: immer wenn. ;; Berlaku untuk masa kini dan masa lampau yang berulang. ;; Untuk satu kejadian saja di masa lampau dipakai als.
+< 11
+Immer {wenn} ich dieses Lied [höre], muss ich weinen.|{Setiap kali} saya [mendengar] lagu ini, saya menangis.
+Immer {wenn} sie uns [besucht], bringt sie Kuchen mit.|{Setiap kali} dia [mengunjungi] kami, dia membawa kue.
+Immer {wenn} er [lacht], lachen alle mit.|{Setiap kali} dia [tertawa], semua ikut tertawa.
+Immer {wenn} ich im Bus [lese], wird mir schlecht.|{Setiap kali} saya [membaca] di bus, saya mual.
+{Wenn} wir Oma [besuchten], gab es immer Apfelkuchen.|{Setiap kali} kami [mengunjungi] nenek, selalu ada kue apel.
+Der Hund bellt immer, {wenn} jemand an der Tür [klingelt].|Anjing itu menggonggong {setiap kali} ada yang [membunyikan bel] pintu.
+Immer {wenn} es Fisch [gibt], kommt die Katze.|{Setiap kali} [ada] ikan, kucing itu datang.
+Mein Vater singt immer, {wenn} er Auto [fährt].|Ayah saya bernyanyi {setiap kali} dia [menyetir].
+Immer {wenn} ich dich [anrufe], ist besetzt.|{Setiap kali} saya [meneleponmu], salurannya sibuk.
+{Wenn} mein Bruder früher Geburtstag [hatte], feierten wir im Garten.|Dulu {setiap kali} adik saya [berulang tahun], kami merayakannya di kebun.
+Immer {wenn} wir im Urlaub [sind], regnet es.|{Setiap kali} kami [berlibur], hujan turun.
+Das Baby lacht immer, {wenn} es seine Mutter [sieht].|Bayi itu tertawa {setiap kali} dia [melihat] ibunya.
+Immer {wenn} ich nervös [bin], esse ich Schokolade.|{Setiap kali} saya [gugup], saya makan cokelat.
+Immer {wenn} der Zug [kommt], wackelt das Haus.|{Setiap kali} kereta [datang], rumah itu bergetar.
+@ de|A2|55
+= Auf (Dativ): Di (tempat umum)|Menyatakan lokasi diam di tempat umum yang luas atau terbuka (Wo?).|auf + Dativ (dem / der / den)|di|tempat luas/terbuka: auf|in~an~zu~bei~neben|Menjawab Wo?: auf dem Markt, auf der Straße. ;; Untuk gerakan menuju tempat itu dipakai Akkusativ（kartu lain）.|fn.place.static pri.core
+< 2 4 5 8 9 11 14;1 2
+Wir essen eine Bratwurst {auf} [dem Marktplatz].|Kami makan sosis bakar {di} [alun-alun pasar].
+Viele Leute tanzen {auf} [der Party].|Banyak orang berdansa {di} [pesta].
+Die Kühe stehen {auf} [der Wiese].|Sapi-sapi berdiri {di} [padang rumput].
+Ich habe ihn {auf} [dem Flughafen] gesehen.|Saya melihat dia {di} [bandara].
+Das Auto steht {auf} [dem Parkplatz].|Mobil itu ada {di} [tempat parkir].
+Wir übernachten {auf} [dem Campingplatz].|Kami menginap {di} [tempat kemah].
+Sie arbeitet {auf} [der Post].|Dia bekerja {di} [kantor pos].
+Er wartet {auf} [dem Bahnsteig].|Dia menunggu {di} [peron].
+= Auf (Akkusativ): Ke (tempat umum)|Menyatakan gerakan menuju tempat umum yang luas atau terbuka (Wohin?).|auf + Akkusativ (den / die / das)|ke|gerakan ke tempat terbuka: auf + Akkusativ|in~an~zu~nach~bei|Menjawab Wohin?: auf den Markt, auf die Straße. ;; Aufs = auf das. ;; Untuk lokasi diam dipakai Dativ（kartu lain）.|fn.place.direction pri.core
+< 1 3 6 7 10 12 13 15
+Die Kühe gehen {auf} [die Wiese].|Sapi-sapi pergi {ke} [padang rumput].
+Fahr das Auto bitte {auf} [den Parkplatz].|Tolong bawa mobilnya {ke} [tempat parkir].
+Sie geht heute Abend {auf} [eine Party].|Dia pergi {ke} [pesta] malam ini.
+Ich bringe das Paket {auf} [die Post].|Saya membawa paket itu {ke} [kantor pos].
+Die Spieler rennen {auf} [den Sportplatz].|Para pemain berlari {ke} [lapangan olahraga].
+Kommst du mit {auf} [die Terrasse]?|Apakah kamu ikut {ke} [teras]?
+Die Touristen gehen {auf} [die Brücke].|Para turis pergi {ke} [jembatan].
+@ de|B1|9
+= innerhalb（dalam waktu）|Menyatakan batas waktu: sesuatu selesai sebelum jangka waktu itu habis.|innerhalb + Genitiv (jangka waktu)|dalam waktu|||Diikuti Genitiv: innerhalb eines Monats. ;; Tanpa artikel sering dengan von + Dativ: innerhalb von zwei Tagen.|fn.time.limit
+< 1 3 5 7 12 14
+Der Arzt kam {innerhalb} [einer halben Stunde].|Dokter datang {dalam waktu} [setengah jam].
+Die Ware wird {innerhalb} [von zwei Tagen] geliefert.|Barang dikirim {dalam waktu} [dua hari].
+Sie hat {innerhalb} [eines Jahres] Deutsch gelernt.|Dia belajar bahasa Jerman {dalam waktu} [satu tahun].
+Sie können die Schuhe {innerhalb} [von vierzehn Tagen] zurückgeben.|Anda bisa mengembalikan sepatu itu {dalam waktu} [empat belas hari].
+Alle Karten waren {innerhalb} [einer Stunde] ausverkauft.|Semua tiket habis terjual {dalam waktu} [satu jam].
+Die Feuerwehr war {innerhalb} [von fünf Minuten] da.|Pemadam kebakaran datang {dalam waktu} [lima menit].
+Er hat {innerhalb} [eines Monats] zwei Bücher geschrieben.|Dia menulis dua buku {dalam waktu} [satu bulan].
+Bezahlen Sie die Rechnung bitte {innerhalb} [von zehn Tagen].|Mohon bayar tagihannya {dalam waktu} [sepuluh hari].
+Das Wetter hat sich {innerhalb} [weniger Stunden] geändert.|Cuaca berubah {dalam waktu} [beberapa jam].
+= innerhalb（di dalam wilayah）|Menyatakan posisi di dalam batas suatu wilayah, gedung, atau kelompok.|innerhalb + Genitiv (tempat / kelompok)|di dalam|||Diikuti Genitiv: innerhalb der Stadt. ;; Lawannya: außerhalb. ;; Untuk jangka waktu lihat innerhalb（dalam waktu）.|fn.place.static
+< 2 4 6 8 9 10 11 13 15
+Hunde dürfen {innerhalb} [des Parks] nicht frei laufen.|Anjing tidak boleh berkeliaran {di dalam} [taman].
+Die Fahrkarte gilt nur {innerhalb} [der Stadt].|Tiket itu hanya berlaku {di dalam} [kota].
+{Innerhalb} [des Gebäudes] gibt es drei Aufzüge.|{Di dalam} [gedung] ada tiga lift.
+Das bleibt bitte {innerhalb} [unserer Abteilung].|Tolong hal ini tetap {di dalam} [bagian kita].
+{Innerhalb} [des Vereins] gab es Streit.|{Di dalam} [perkumpulan] itu terjadi perselisihan.
+Der Ball muss {innerhalb} [des Spielfeldes] bleiben.|Bola harus tetap {di dalam} [lapangan].
+@ de|B1|10
+= außerhalb（di luar wilayah）|Menyatakan posisi di luar batas suatu wilayah atau gedung.|außerhalb + Genitiv (tempat)|di luar|||Diikuti Genitiv: außerhalb der Stadt. ;; Lawannya: innerhalb. ;; Untuk waktu lihat außerhalb（di luar waktu）.|fn.place.static
+< 1 3 4 6 8 9 10 12 13 15
+Das Dorf liegt {außerhalb} [des Tals].|Desa itu terletak {di luar} [lembah].
+{Außerhalb} [des Hauses] ist es sehr kalt.|{Di luar} [rumah] sangat dingin.
+Wir parken {außerhalb} [des Zentrums].|Kami parkir {di luar} [pusat kota].
+Die Fabrik wurde {außerhalb} [des Ortes] gebaut.|Pabrik itu dibangun {di luar} [desa].
+{Außerhalb} [Deutschlands] kennt ihn kaum jemand.|{Di luar} [Jerman] hampir tak ada yang mengenalnya.
+= außerhalb（di luar waktu）|Menyatakan hal yang terjadi di luar jam atau masa tertentu.|außerhalb + Genitiv (waktu)|di luar (jam)|||Sering untuk pengumuman: außerhalb der Öffnungszeiten. ;; Diikuti Genitiv.|fn.time.limit
+< 2 5 7 14
+Bitte rufen Sie nicht {außerhalb} [der Bürozeiten] an.|Mohon jangan menelepon {di luar} [jam kantor].
+{Außerhalb} [der Ferien] ist der Strand leer.|{Di luar} [masa liburan], pantai itu sepi.
+Der Notdienst hilft {außerhalb} [der Sprechstunden].|Layanan darurat membantu {di luar} [jam praktik].
+{Außerhalb} [der Schulzeit] fährt der Bus seltener.|{Di luar} [masa sekolah], bus lebih jarang beroperasi.
+Besuche sind {außerhalb} [der Besuchszeiten] nicht erlaubt.|Kunjungan tidak diizinkan {di luar} [jam besuk].
+{Außerhalb} [der Essenszeiten] gibt es nur Getränke.|{Di luar} [jam makan] hanya ada minuman.
+Man kann das Paket auch {außerhalb} [der Geschäftszeiten] abholen.|Paket juga bisa diambil {di luar} [jam buka toko].
+{Außerhalb} [des Unterrichts] sprechen sie Türkisch.|{Di luar} [jam pelajaran] mereka berbicara bahasa Turki.
+{Außerhalb} [der Hauptzeit] ist der Flug billiger.|{Di luar} [musim ramai], penerbangannya lebih murah.
+Ich lese berufliche Mails nie {außerhalb} [der Arbeitszeiten].|Saya tidak pernah membaca email kerja {di luar} [jam kerja].
+{Außerhalb} [der Probezeit] gilt eine längere Frist.|{Di luar} [masa percobaan] berlaku tenggat yang lebih panjang.
+@ de|C1|5
+= Betreffs (Genitiv): Perihal|Menyebut pokok pembahasan dalam surat atau urusan resmi; sangat formal dan agak kuno.|betreffs + Genitiv|perihal|||Terutama dalam surat dinas. ;; Lebih kaku daripada bezüglich; dalam bahasa modern sering dihindari.
+< 1 6 11 14;;betreffs
+Er hat {betreffs} [des Mietvertrags] einen Anwalt gefragt.|Dia bertanya kepada pengacara {perihal} [kontrak sewa].
+{Betreffs} [Ihres Schreibens] teilen wir Folgendes mit.|{Perihal} [surat Anda], kami sampaikan hal berikut.
+Das Amt hat {betreffs} [des Bauantrags] noch nicht geantwortet.|Kantor itu belum menjawab {perihal} [permohonan bangunan].
+Wir bitten {betreffs} [der Rechnung] um Klärung.|Kami mohon penjelasan {perihal} [tagihan itu].
+{Betreffs} [der Kündigung] gelten besondere Fristen.|{Perihal} [pemutusan kontrak] berlaku tenggat khusus.
+Der Verein schrieb {betreffs} [des Beitrags] alle Mitglieder an.|Perkumpulan itu menyurati semua anggota {perihal} [iuran].
+Ich wende mich {betreffs} [eines Praktikums] an Sie.|Saya menghubungi Anda {perihal} [magang].
+{Betreffs} [der Garantie] fragen Sie bitte den Händler.|{Perihal} [garansi], silakan tanya penjualnya.
+Es liegt {betreffs} [des Grundstücks] ein Gutachten vor.|Sudah ada laporan ahli {perihal} [tanah itu].
+Die Bank meldete sich {betreffs} [des Kredits].|Bank menghubungi {perihal} [kredit itu].
+{Betreffs} [der Teilnahme] erhalten Sie eine Bestätigung.|{Perihal} [keikutsertaan], Anda akan menerima konfirmasi.
+= Bezüglich (Genitiv): Terkait|Menghubungkan pernyataan dengan suatu urusan; formal dan lazim di surat serta rapat.|bezüglich + Genitiv|terkait|||Pilihan paling netral dalam email resmi: bezüglich Ihrer Anfrage. ;; Sinonim yang lebih kaku: betreffs.
+< 2 4 8 10 13;;bezüglich
+Haben Sie {bezüglich} [des Projekts] noch Fragen?|Apakah Anda masih punya pertanyaan {terkait} [proyek itu]?
+{Bezüglich} [der Gehälter] wurde nichts entschieden.|{Terkait} [gaji], belum ada keputusan.
+Wir haben {bezüglich} [des Umzugs] schon alles geplant.|Kami sudah merencanakan semuanya {terkait} [kepindahan itu].
+Es gibt {bezüglich} [der Reise] eine Änderung.|Ada perubahan {terkait} [perjalanan itu].
+{Bezüglich} [Ihrer Bestellung] melden wir uns morgen.|{Terkait} [pesanan Anda], kami akan menghubungi besok.
+Die Eltern haben {bezüglich} [des Ausflugs] Bedenken.|Para orang tua khawatir {terkait} [tamasya itu].
+Ich möchte Sie {bezüglich} [der Stelle] sprechen.|Saya ingin berbicara dengan Anda {terkait} [lowongan itu].
+{Bezüglich} [des Datenschutzes] gelten strenge Regeln.|{Terkait} [perlindungan data] berlaku aturan ketat.
+Er gab {bezüglich} [seiner Zukunft] keine Auskunft.|Dia tidak memberi keterangan {terkait} [masa depannya].
+Das Team ist sich {bezüglich} [des Ziels] einig.|Tim itu sepakat {terkait} [tujuannya].
+= Hinsichtlich (Genitiv): Dari segi|Membatasi penilaian pada satu segi tertentu; formal.|hinsichtlich + Genitiv|dari segi, mengenai|||Dipakai untuk menilai atau membandingkan dari satu sudut: hinsichtlich der Qualität. ;; Bentuk lain dengan arti sama: in Hinsicht auf + Akkusativ.
+< 3 5 7 9 12 15;;hinsichtlich
+{Hinsichtlich} [des Preises] ist dieses Gerät besser.|{Dari segi} [harga], alat ini lebih baik.
+Die beiden Modelle unterscheiden sich {hinsichtlich} [der Größe].|Kedua model itu berbeda {dari segi} [ukuran].
+{Hinsichtlich} [der Umwelt] ist das Projekt bedenklich.|{Dari segi} [lingkungan], proyek itu mengkhawatirkan.
+Die Studie wurde {hinsichtlich} [ihrer Methode] kritisiert.|Penelitian itu dikritik {dari segi} [metodenya].
+{Hinsichtlich} [der Leistung] sind beide Motoren gleich.|{Dari segi} [tenaga], kedua mesin itu sama.
+Das Hotel überzeugt {hinsichtlich} [seiner Lage].|Hotel itu meyakinkan {dari segi} [lokasinya].
+{Hinsichtlich} [des Klimas] ähneln sich die Regionen.|{Dari segi} [iklim], wilayah-wilayah itu mirip.
+Die Texte wurden {hinsichtlich} [ihres Stils] verglichen.|Teks-teks itu dibandingkan {dari segi} [gayanya].
+{Hinsichtlich} [der Bezahlung] ist die neue Stelle attraktiv.|{Dari segi} [bayaran], pekerjaan baru itu menarik.
+= Wegen (Genitiv): Mengenai (menghubungi soal sesuatu)|Menyebut urusan yang menjadi alasan orang menelepon, menulis, atau datang.|anrufen / schreiben / kommen + wegen + Genitiv|soal, mengenai|||Dipakai bersama anrufen, schreiben, kommen, fragen. ;; Lebih santai daripada bezüglich. ;; Berbeda dari wegen = «karena» pada level B1.
+<
+Ich rufe {wegen} [der Wohnung] an.|Saya menelepon {soal} [apartemen itu].
+Er hat mir {wegen} [des Treffens] geschrieben.|Dia menulis kepada saya {soal} [pertemuan itu].
+Kommen Sie {wegen} [der Anzeige]?|Apakah Anda datang {soal} [iklan itu]?
+Sie fragt {wegen} [eines Termins] nach.|Dia bertanya {soal} [janji temu].
+Wir melden uns {wegen} [der Schlüssel] morgen.|Kami akan menghubungi besok {soal} [kunci itu].
+Die Schule hat {wegen} [des Elternabends] angerufen.|Sekolah menelepon {soal} [pertemuan orang tua].
+Ich muss {wegen} [des Autos] mit der Werkstatt sprechen.|Saya harus berbicara dengan bengkel {soal} [mobil itu].
+Sprich bitte {wegen} [des Urlaubs] mit deinem Chef.|Tolong bicara dengan atasanmu {soal} [cuti].
+Der Nachbar war {wegen} [des Pakets] hier.|Tetangga tadi ke sini {soal} [paket itu].
+Hast du {wegen} [der Karten] schon nachgefragt?|Apakah kamu sudah menanyakan {soal} [tiket itu]?
+Sie schreibt uns {wegen} [der Hochzeit] nächste Woche.|Dia akan menulis kepada kami {soal} [pernikahan itu] minggu depan.
+Ich wollte {wegen} [des Geschenks] mit dir reden.|Saya ingin berbicara denganmu {soal} [hadiah itu].
+Er geht {wegen} [des Passes] zum Bürgeramt.|Dia pergi ke kantor warga {soal} [paspor].
+Jemand hat {wegen} [der Heizung] angerufen.|Seseorang menelepon {soal} [pemanas ruangan].
+Wir haben {wegen} [des Vertrags] schon zweimal telefoniert.|Kami sudah dua kali bertelepon {soal} [kontrak itu].

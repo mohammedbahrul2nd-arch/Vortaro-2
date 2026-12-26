@@ -942,21 +942,21 @@ Wir treffen uns um neunzehn Uhr dreißig vor dem Kino. | Kita bertemu pada pukul
 Der Zug aus München kommt um zwölf Uhr fünfzig an. | Kereta dari München tiba pada pukul 12.50. | um zwölf Uhr fünfzig | pukul // 12.50 |  | um // zwölf Uhr fünfzig
 Der Deutschkurs beginnt um siebzehn Uhr und endet um neunzehn Uhr. | Kursus bahasa Jerman mulai pada pukul 17.00 dan selesai pada pukul 19.00. | um siebzehn Uhr | pukul#1 // 17.00 |  | um#1 // siebzehn Uhr
 Der letzte Bus fährt um dreiundzwanzig Uhr fünfundvierzig. | Bus terakhir berangkat pada pukul 23.45. | um dreiundzwanzig Uhr fünfundvierzig | pukul // 23.45 |  | um // dreiundzwanzig Uhr fünfundvierzig
-#59 Waktu Informal (12 Jam)  [diaudit] [2warna]
+#59 Jam: halb ...（setengah）  [2warna]
 Es ist halb drei. | Sekarang pukul setengah tiga. | halb drei | setengah // tiga |  | halb // drei
-Es ist Viertel nach zwei. | Sekarang pukul dua lewat lima belas. | Viertel nach zwei | lewat // dua … lima belas |  | nach // Viertel … zwei
-Es ist Viertel vor drei. | Sekarang pukul tiga kurang lima belas. | Viertel vor drei | kurang // tiga … lima belas |  | vor // Viertel … drei
-Es ist fünf nach acht. | Sekarang pukul delapan lewat lima. | fünf nach acht | lewat // delapan … lima |  | nach // fünf … acht
-Es ist zehn vor sieben. | Sekarang pukul tujuh kurang sepuluh. | zehn vor sieben | kurang // tujuh … sepuluh |  | vor // zehn … sieben
+Es ist schon halb elf. | Sekarang sudah pukul setengah sebelas. | halb | setengah // sebelas |  | halb // elf
+Wir essen um halb eins. | Kami makan pukul setengah satu. | halb | setengah // satu |  | halb // eins
+Der Zug fährt um halb vier. | Kereta berangkat pukul setengah empat. | halb | setengah // empat |  | halb // vier
+Ich stehe um halb sieben auf. | Saya bangun pukul setengah tujuh. | halb | setengah // tujuh |  | halb // sieben
 Der Film beginnt um halb acht. | Filmnya mulai pukul setengah delapan. | halb acht | setengah // delapan |  | halb // acht
-Wir essen um Viertel nach zwölf. | Kami makan pukul dua belas lewat lima belas. | Viertel nach zwölf | lewat // dua belas … lima belas |  | nach // Viertel … zwölf
-Mein Zug fährt um zehn nach vier. | Kereta saya berangkat pukul empat lewat sepuluh. | zehn nach vier | lewat // empat … sepuluh |  | nach // zehn … vier
-Die Schule beginnt um Viertel vor acht. | Sekolah mulai pukul delapan kurang lima belas. | Viertel vor acht | kurang // delapan … lima belas |  | vor // Viertel … acht
-Der Bus kommt um fünf vor neun. | Bus datang pukul sembilan kurang lima. | fünf vor neun | kurang // sembilan … lima |  | vor // fünf … neun
+Der Kurs beginnt um halb zehn. | Kursusnya mulai pukul setengah sepuluh. | halb | setengah // sepuluh |  | halb // zehn
+Kommst du um halb fünf zu mir? | Apakah kamu datang ke tempatku pukul setengah lima? | halb | setengah // lima |  | halb // fünf
+Ich rufe dich um halb zwei an. | Saya meneleponmu pukul setengah dua. | halb | setengah // dua |  | halb // zwei
+Das Museum öffnet um halb zehn. | Museum itu buka pukul setengah sepuluh. | halb | setengah // sepuluh |  | halb // zehn
+Die Party beginnt um halb neun. | Pestanya mulai pukul setengah sembilan. | halb | setengah // sembilan |  | halb // neun
+Die Kinder schlafen um halb neun. | Anak-anak tidur pukul setengah sembilan. | halb | setengah // sembilan |  | halb // neun
+Mein Vater kommt um halb sechs nach Hause. | Ayah saya pulang pukul setengah enam. | halb | setengah // enam |  | halb // sechs
 Wir treffen uns um halb sechs vor dem Kino. | Kita bertemu pukul setengah enam di depan bioskop. | halb sechs | setengah // enam |  | halb // sechs
-Das Konzert beginnt um zwanzig nach acht. | Konsernya mulai pukul delapan lewat dua puluh. | zwanzig nach acht | lewat // delapan … dua puluh |  | nach // zwanzig … acht
-Meine Mutter steht um Viertel nach sechs auf und macht das Frühstück. | Ibuku bangun pukul enam lewat lima belas dan menyiapkan sarapan. | Viertel nach sechs | lewat // enam … lima belas |  | nach // Viertel … sechs
-Der Deutschkurs endet um Viertel vor sechs, dann gehe ich nach Hause. | Kursus bahasa Jerman selesai pukul enam kurang lima belas, lalu saya pulang. | Viertel vor sechs | kurang // enam … lima belas |  | vor // Viertel … sechs
 Heute kommt mein Bruder um halb zwölf, und wir essen zusammen zu Mittag. | Hari ini kakakku datang pukul setengah dua belas, dan kami makan siang bersama. | halb zwölf | setengah // dua belas |  | halb // zwölf
 #60 Ab (Dativ): Sejak / Mulai dari  [diaudit] [2warna]
 Ab heute bin ich zu Hause. | Mulai dari hari ini saya di rumah. | Ab | Mulai dari // hari ini |  | Ab // heute
@@ -1630,3 +1630,35 @@ Wir kennen uns schon seit der Schulzeit. | Kami sudah saling kenal sejak masa se
 Seit meinem Umzug habe ich wenig Zeit für Sport. | Sejak pindah rumah saya hanya punya sedikit waktu untuk olahraga. | Seit | Sejak
 Seit er in Hamburg arbeitet, sehen wir ihn nur selten. | Sejak dia bekerja di Hamburg, kami jarang bertemu dengannya. | Seit | Sejak
 Ich warte seit zehn Minuten auf den Bus, aber er kommt nicht. | Saya sudah menunggu bus selama sepuluh menit, tetapi bus itu tidak datang. | seit | sudah
+#102 Jam: ... nach ...（lewat）  [2warna]
+Es ist fünf nach acht. | Sekarang pukul delapan lewat lima. | fünf nach acht | lewat // delapan … lima |  | nach // fünf … acht
+Es ist zehn nach neun. | Sekarang pukul sembilan lewat sepuluh. | nach | lewat // sepuluh |  | nach // zehn
+Es ist Viertel nach zwei. | Sekarang pukul dua lewat lima belas. | Viertel nach zwei | lewat // dua … lima belas |  | nach // Viertel … zwei
+Ich gehe um fünf nach acht los. | Saya berangkat pukul delapan lewat lima. | nach | lewat // lima |  | nach // fünf
+Sie kommt um zehn nach fünf an. | Dia tiba pukul lima lewat sepuluh. | nach | lewat // sepuluh |  | nach // zehn
+Wir essen um Viertel nach zwölf. | Kami makan pukul dua belas lewat lima belas. | Viertel nach zwölf | lewat // dua belas … lima belas |  | nach // Viertel … zwölf
+Es ist schon zwanzig nach sechs. | Sekarang sudah pukul enam lewat dua puluh. | nach | lewat // dua puluh |  | nach // zwanzig
+Mein Zug fährt um zehn nach vier. | Kereta saya berangkat pukul empat lewat sepuluh. | zehn nach vier | lewat // empat … sepuluh |  | nach // zehn … vier
+Der Zug fährt um fünf nach eins ab. | Kereta berangkat pukul satu lewat lima. | nach | lewat // lima |  | nach // fünf
+Der Film endet um zwanzig nach zehn. | Filmnya selesai pukul sepuluh lewat dua puluh. | nach | lewat // dua puluh |  | nach // zwanzig
+Der Bus kommt um Viertel nach sieben. | Bus datang pukul tujuh lewat lima belas. | nach | lewat // lima belas |  | nach // Viertel
+Wir treffen uns um Viertel nach drei. | Kita bertemu pukul tiga lewat lima belas. | nach | lewat // lima belas |  | nach // Viertel
+Die Pause beginnt um Viertel nach elf. | Istirahat mulai pukul sebelas lewat lima belas. | nach | lewat // lima belas |  | nach // Viertel
+Das Konzert beginnt um zwanzig nach acht. | Konsernya mulai pukul delapan lewat dua puluh. | zwanzig nach acht | lewat // delapan … dua puluh |  | nach // zwanzig … acht
+Meine Mutter steht um Viertel nach sechs auf und macht das Frühstück. | Ibuku bangun pukul enam lewat lima belas dan menyiapkan sarapan. | Viertel nach sechs | lewat // enam … lima belas |  | nach // Viertel … sechs
+#103 Jam: ... vor ...（kurang）  [2warna]
+Es ist fünf vor zwölf. | Sekarang pukul dua belas kurang lima. | vor | kurang // lima |  | vor // fünf
+Es ist zehn vor sieben. | Sekarang pukul tujuh kurang sepuluh. | zehn vor sieben | kurang // tujuh … sepuluh |  | vor // zehn … sieben
+Es ist Viertel vor drei. | Sekarang pukul tiga kurang lima belas. | Viertel vor drei | kurang // tiga … lima belas |  | vor // Viertel … drei
+Es ist schon Viertel vor elf. | Sekarang sudah pukul sebelas kurang lima belas. | vor | kurang // lima belas |  | vor // Viertel
+Wir essen um Viertel vor eins. | Kami makan pukul satu kurang lima belas. | vor | kurang // lima belas |  | vor // Viertel
+Der Bus kommt um fünf vor neun. | Bus datang pukul sembilan kurang lima. | fünf vor neun | kurang // sembilan … lima |  | vor // fünf … neun
+Der Zug kommt um zehn vor neun. | Kereta datang pukul sembilan kurang sepuluh. | vor | kurang // sepuluh |  | vor // zehn
+Mein Bus fährt um zehn vor fünf. | Bus saya berangkat pukul lima kurang sepuluh. | vor | kurang // sepuluh |  | vor // zehn
+Ich stehe um Viertel vor sieben auf. | Saya bangun pukul tujuh kurang lima belas. | vor | kurang // lima belas |  | vor // Viertel
+Sie ruft mich um zwanzig vor acht an. | Dia menelepon saya pukul delapan kurang dua puluh. | vor | kurang // dua puluh |  | vor // zwanzig
+Der Laden schließt um fünf vor sechs. | Toko itu tutup pukul enam kurang lima. | vor | kurang // lima |  | vor // fünf
+Der Unterricht endet um fünf vor zwei. | Pelajaran selesai pukul dua kurang lima. | vor | kurang // lima |  | vor // fünf
+Das Spiel beginnt um Viertel vor vier. | Pertandingannya mulai pukul empat kurang lima belas. | vor | kurang // lima belas |  | vor // Viertel
+Die Schule beginnt um Viertel vor acht. | Sekolah mulai pukul delapan kurang lima belas. | Viertel vor acht | kurang // delapan … lima belas |  | vor // Viertel … acht
+Der Deutschkurs endet um Viertel vor sechs, dann gehe ich nach Hause. | Kursus bahasa Jerman selesai pukul enam kurang lima belas, lalu saya pulang. | Viertel vor sechs | kurang // enam … lima belas |  | vor // Viertel … sechs
