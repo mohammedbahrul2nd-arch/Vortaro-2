@@ -1,5 +1,7 @@
 # Kalimat bawaan grammar (GSB): BAHASA LAMA
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 > Bahasa baru (fr es ko ru tr tl pt ar): JANGAN memakai alur di file ini. Lihat `bahasa-sekali-jalan.md` §2–§4.
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.

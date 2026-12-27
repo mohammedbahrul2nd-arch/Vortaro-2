@@ -1,5 +1,7 @@
 # Aturan SEKALI JALAN (wajib dibaca semua tugas ko / tl / ru / tr / pt / ar)
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
 
 Rujukan, bukan tugas. Tujuan: tidak ada isi yang harus disisir ulang. Lebih ketat daripada file lain bila bertentangan.
@@ -20,7 +22,7 @@ Untuk ko ru tr tl pt ar dan bahasa baru lain. (fr/es A1: 6 kolom langsung di `to
 
 **Level yang kartunya BELUM ada (cara tercepat, dipakai untuk A2):**
 a0. Saat mencatat daftar, tulis satu baris per MAKNA, bukan per bentuk («에 ke», «에 pada» = dua baris = dua kartu × 15 kalimat).
-a. Catat dulu SEMUA grammar level itu dari sumber resmi ujiannya di satu daftar (contoh: `DAFTAR-GRAMMAR-A2.md`); buang yang sudah ada di level bawah; yang tidak ada di sumber jangan dibuat.
+a. Catat dulu NAMA SEMUA pola grammar level itu dari sumber ujiannya, tanpa penjelasan dan contoh sumbernya (`hak-cipta.md`), di satu daftar (contoh: `DAFTAR-GRAMMAR-A2.md`); buang yang sudah ada di level bawah; yang tidak ada di sumber jangan dibuat.
 b. Tulis satu berkas blok (format di kepala `tools/gram_blok.py`): kepala kartu `=…`, 3 contoh `*`, 15 kalimat.
 c. `python3 tools/gram_blok.py <kode> "<LEVEL>" berkas.txt` sampai 0 masalah, lalu tambah `--pasang`.
 d. Kalimat minimal 5–6 kata (fr/es: 4 kata) dan jawaban paling banyak separuh kalimat, supaya bisa jadi soal rumpang.

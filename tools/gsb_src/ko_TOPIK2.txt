@@ -959,3 +959,83 @@
 뒤로 가지 마세요. | Jangan ke belakang. | 로 | ke // belakang | Dwiro gaji maseyo. | 로 // 뒤
 삼 번 출구로 나가세요. | Keluarlah lewat pintu tiga. | 로 | lewat // pintu tiga | Sam beon chulguro nagaseyo. | 로 // 삼 번 출구
 안으로 들어오세요. | Silakan masuk ke dalam. | 으로 | ke // dalam | Aneuro deureooseyo. | 으로 // 안
+#60 [2warna]
+저는 창문 옆에 앉을래요. | Saya mau duduk di dekat jendela. | 을래요 | mau // duduk | Jeoneun changmun yeope anjeullaeyo. | 을래요 // 앉
+이 책을 먼저 읽을래요. | Saya mau membaca buku ini dulu. | 을래요 | mau // membaca | I chaegeul meonjeo ilgeullaeyo. | 을래요 // 읽
+같이 산책할래요? | Mau jalan-jalan bersama? | 래요 | Mau // jalan-jalan | Gachi sanchaekallaeyo? | 래요 // 할
+저는 물만 마실래요. | Saya mau minum air saja. | 래요 | mau // minum | Jeoneun mulman masillaeyo. | 래요 // 마실
+주말에 우리 집에 올래요? | Akhir pekan mau datang ke rumah saya? | 래요 | mau // datang | Jumare uri jibe ollaeyo? | 래요 // 올
+저는 까만 구두를 신을래요. | Saya mau memakai sepatu hitam. | 을래요 | mau // memakai | Jeoneun kkaman gudureul sineullaeyo. | 을래요 // 신
+잠깐 여기서 기다릴래요? | Mau menunggu sebentar di sini? | 래요 | Mau // menunggu | Jamkkan yeogiseo gidarillaeyo? | 래요 // 기다릴
+저는 내일 말할래요. | Saya mau bicara besok saja. | 래요 | mau // bicara | Jeoneun naeil malhallaeyo. | 래요 // 말할
+이 사진 좀 볼래요? | Mau melihat foto ini? | 래요 | Mau // melihat | I sajin jom bollaeyo? | 래요 // 볼
+저는 안 갈래요. | Saya tidak mau pergi. | 래요 | mau // pergi | Jeoneun an gallaeyo. | 래요 // 갈
+점심은 제가 만들래요. | Makan siang mau saya buat sendiri. | 래요 | mau // buat | Jeomsimeun jega mandeullaeyo. | 래요 // 만들
+우리 지하철을 탈래요? | Kita mau naik kereta bawah tanah? | 래요 | mau // naik | Uri jihacheoreul tallaeyo? | 래요 // 탈
+저는 조금 더 걸을래요. | Saya mau berjalan sedikit lagi. | 래요 | mau // berjalan | Jeoneun jogeum deo georeullaeyo. | 래요 // 걸을
+음악을 크게 틀래요? | Mau menyetel musiknya keras-keras? | 래요 | Mau // menyetel | Eumageul keuge teullaeyo? | 래요 // 틀
+저는 노란색으로 할래요. | Saya mau pilih yang kuning. | 래요 | mau // pilih | Jeoneun noransaegeuro hallaeyo. | 래요 // 할
+#61 [2warna]
+먼저 전화하는 게 좋겠어요. | Sebaiknya menelepon dulu. | 는 게 좋겠 | Sebaiknya // menelepon | Meonjeo jeonhwahaneun ge jokesseoyo. | 는 게 좋겠 // 전화하
+우산을 가져가는 게 좋겠어요. | Sebaiknya membawa payung. | 는 게 좋겠 | Sebaiknya // membawa | Usaneul gajyeoganeun ge jokesseoyo. | 는 게 좋겠 // 가져가
+일찍 자는 게 좋겠어요. | Sebaiknya tidur lebih awal. | 는 게 좋겠 | Sebaiknya // tidur | Iljjik janeun ge jokesseoyo. | 는 게 좋겠 // 자
+창문을 닫는 게 좋겠어요. | Sebaiknya jendelanya ditutup. | 는 게 좋겠 | Sebaiknya // ditutup | Changmuneul danneun ge jokesseoyo. | 는 게 좋겠 // 닫
+이 옷은 바꾸는 게 좋겠어요. | Baju ini sebaiknya ditukar. | 는 게 좋겠 | sebaiknya // ditukar | I oseun bakkuneun ge jokesseoyo. | 는 게 좋겠 // 바꾸
+선생님께 물어보는 게 좋겠어요. | Sebaiknya bertanya kepada guru. | 는 게 좋겠 | Sebaiknya // bertanya | Seonsaengnimkke mureoboneun ge jokesseoyo. | 는 게 좋겠 // 물어보
+짐을 미리 싸는 게 좋겠어요. | Sebaiknya mengemas barang lebih dulu. | 는 게 좋겠 | Sebaiknya // mengemas | Jimeul miri ssaneun ge jokesseoyo. | 는 게 좋겠 // 싸
+오늘은 밖에 안 나가는 게 좋겠어요. | Hari ini sebaiknya tidak keluar. | 는 게 좋겠 | sebaiknya // keluar | Oneureun bakke an naganeun ge jokesseoyo. | 는 게 좋겠 // 나가
+커피를 줄이는 게 좋겠어요. | Sebaiknya mengurangi kopi. | 는 게 좋겠 | Sebaiknya // mengurangi | Keopireul jurineun ge jokesseoyo. | 는 게 좋겠 // 줄이
+표를 예매하는 게 좋겠어요. | Sebaiknya memesan tiket dulu. | 는 게 좋겠 | Sebaiknya // memesan | Pyoreul yemaehaneun ge jokesseoyo. | 는 게 좋겠 // 예매하
+따뜻한 옷을 입는 게 좋겠어요. | Sebaiknya memakai baju hangat. | 는 게 좋겠 | Sebaiknya // memakai | Ttatteuthan oseul imneun ge jokesseoyo. | 는 게 좋겠 // 입
+여기서 갈아타는 게 좋겠어요. | Sebaiknya berganti kereta di sini. | 는 게 좋겠 | Sebaiknya // berganti kereta | Yeogiseo garataneun ge jokesseoyo. | 는 게 좋겠 // 갈아타
+사실대로 말하는 게 좋겠어요. | Sebaiknya berkata jujur. | 는 게 좋겠 | Sebaiknya // berkata | Sasildaero malhaneun ge jokesseoyo. | 는 게 좋겠 // 말하
+조금 더 생각해 보는 게 좋겠어요. | Sebaiknya dipikirkan sedikit lagi. | 는 게 좋겠 | Sebaiknya // dipikirkan | Jogeum deo saenggakae boneun ge jokesseoyo. | 는 게 좋겠 // 생각해 보
+병원에 가 보는 게 좋겠어요. | Sebaiknya pergi ke rumah sakit. | 는 게 좋겠 | Sebaiknya // pergi | Byeongwone ga boneun ge jokesseoyo. | 는 게 좋겠 // 가 보
+#62 [2warna]
+꽃이 피기 시작했어요. | Bunga mulai mekar. | 기 시작 | mulai // mekar | Kkochi pigi sijakaesseoyo. | 기 시작 // 피
+사람들이 모이기 시작했어요. | Orang-orang mulai berkumpul. | 기 시작 | mulai // berkumpul | Saramdeuri moigi sijakaesseoyo. | 기 시작 // 모이
+동생이 혼자 걷기 시작했어요. | Adik mulai berjalan sendiri. | 기 시작 | mulai // berjalan | Dongsaengi honja geotgi sijakaesseoyo. | 기 시작 // 걷
+날씨가 추워지기 시작했어요. | Cuaca mulai menjadi dingin. | 기 시작 | mulai // menjadi dingin | Nalssiga chuwojigi sijakaesseoyo. | 기 시작 // 추워지
+물이 끓기 시작해요. | Airnya mulai mendidih. | 기 시작 | mulai // mendidih | Muri kkeulki sijakaeyo. | 기 시작 // 끓
+영화가 재미있어지기 시작했어요. | Filmnya mulai menjadi seru. | 기 시작 | mulai // menjadi | Yeonghwaga jaemiisseojigi sijakaesseoyo. | 기 시작 // 지
+저는 일곱 시부터 일하기 시작해요. | Saya mulai bekerja pukul tujuh. | 기 시작 | mulai // bekerja | Jeoneun ilgop sibuteo ilhagi sijakaeyo. | 기 시작 // 일하
+머리가 아프기 시작했어요. | Kepala saya mulai sakit. | 기 시작 | mulai // sakit | Meoriga apeugi sijakaesseoyo. | 기 시작 // 아프
+친구가 요리를 하기 시작했어요. | Teman saya mulai memasak. | 기 시작 | mulai // memasak | Chinguga yorireul hagi sijakaesseoyo. | 기 시작 // 하
+하늘이 어두워지기 시작했어요. | Langit mulai menggelap. | 기 시작 | mulai // menggelap | Haneuri eoduwojigi sijakaesseoyo. | 기 시작 // 어두워지
+두 사람은 싸우기 시작했어요. | Keduanya mulai bertengkar. | 기 시작 | mulai // bertengkar | Du sarameun ssaugi sijakaesseoyo. | 기 시작 // 싸우
+언제부터 안경을 쓰기 시작했어요? | Sejak kapan mulai memakai kacamata? | 기 시작 | mulai // memakai | Eonjebuteo angyeongeul sseugi sijakaesseoyo? | 기 시작 // 쓰
+나뭇잎이 떨어지기 시작했어요. | Daun mulai berguguran. | 기 시작 | mulai // berguguran | Namusipi tteoreojigi sijakaesseoyo. | 기 시작 // 떨어지
+가게에 손님이 늘기 시작했어요. | Tamu di toko mulai bertambah. | 기 시작 | mulai // bertambah | Gagee sonnimi neulgi sijakaesseoyo. | 기 시작 // 늘
+학생들이 노래를 부르기 시작했어요. | Para siswa mulai bernyanyi. | 기 시작 | mulai // bernyanyi | Haksaengdeuri noraereul bureugi sijakaesseoyo. | 기 시작 // 부르
+#63 [2warna]
+머리를 짧게 잘랐어요. | Rambut saya dipotong jadi pendek. | 게 | jadi // pendek | Meorireul jjalge jallasseoyo. | 게 // 짧
+아이들이 재미있게 놀아요. | Anak-anak bermain dengan seru. | 게 | dengan // seru | Aideuri jaemiitge norayo. | 게 // 재미있
+선생님이 쉽게 설명해 주셨어요. | Guru menjelaskan dengan mudah. | 게 | dengan // mudah | Seonsaengnimi swipge seolmyeonghae jusyeosseoyo. | 게 // 쉽
+오늘은 따뜻하게 입으세요. | Hari ini berpakaianlah dengan hangat. | 게 | dengan // hangat | Oneureun ttatteuthage ibeuseyo. | 게 // 따뜻하
+직원이 친절하게 알려 줬어요. | Pegawai memberi tahu dengan ramah. | 게 | dengan // ramah | Jigwoni chinjeolhage allyeo jwosseoyo. | 게 // 친절하
+사진이 예쁘게 나왔어요. | Fotonya jadi dengan cantik. | 게 | dengan // cantik | Sajini yeppeuge nawasseoyo. | 게 // 예쁘
+고기를 얇게 썰어 주세요. | Tolong iris dagingnya dengan tipis. | 게 | dengan // tipis | Gogireul yalge sseoreo juseyo. | 게 // 얇
+어제 늦게 잤어요. | Kemarin saya tidur dengan terlambat. | 게 | dengan // terlambat | Eoje neutge jasseoyo. | 게 // 늦
+그 옷을 싸게 샀어요. | Baju itu saya beli dengan murah. | 게 | dengan // murah | Geu oseul ssage sasseoyo. | 게 // 싸
+모두 행복하게 살았어요. | Semua hidup dengan bahagia. | 게 | dengan // bahagia | Modu haengbokage sarasseoyo. | 게 // 행복하
+조용하게 말해 주세요. | Tolong bicara dengan tenang. | 게 | dengan // tenang | Joyonghage malhae juseyo. | 게 // 조용하
+국을 맵게 끓였어요. | Supnya saya masak dengan pedas. | 게 | dengan // pedas | Gugeul maepge kkeuryeosseoyo. | 게 // 맵
+자연스럽게 웃어 보세요. | Coba tersenyum dengan wajar. | 게 | dengan // wajar | Jayeonseureopge useo boseyo. | 게 // 자연스럽
+시간을 바쁘게 보냈어요. | Saya melewati waktu dengan sibuk. | 게 | dengan // sibuk | Siganeul bappeuge bonaesseoyo. | 게 // 바쁘
+집을 멋있게 꾸몄어요. | Saya menghias rumah dengan keren. | 게 | dengan // keren | Jibeul meositge kkumyeosseoyo. | 게 // 멋있
+#64 [2warna]
+사진을 찍어도 돼요? | Boleh memotret? | 도 돼요 | Boleh // memotret | Sajineul jjigeodo dwaeyo? | 도 돼요 // 찍어
+이 옷을 입어 봐도 돼요? | Boleh mencoba baju ini? | 도 돼요 | Boleh // mencoba | I oseul ibeo bwado dwaeyo? | 도 돼요 // 입어 봐
+화장실에 갔다 와도 돼요? | Boleh saya pergi ke toilet sebentar? | 도 돼요 | Boleh // pergi | Hwajangsire gatda wado dwaeyo? | 도 돼요 // 갔다 와
+연필로 써도 돼요. | Boleh menulis dengan pensil. | 도 돼요 | Boleh // menulis | Yeonpillo sseodo dwaeyo. | 도 돼요 // 써
+음식을 가져와도 돼요. | Boleh membawa makanan. | 도 돼요 | Boleh // membawa | Eumsigeul gajyeowado dwaeyo. | 도 돼요 // 가져와
+여기에 주차해도 됩니까? | Apakah boleh parkir di sini? | 도 됩니까 | boleh // parkir | Yeogie juchahaedo doemnikka? | 도 됩니까 // 주차해
+질문을 하나 해도 될까요? | Boleh saya mengajukan satu pertanyaan? | 도 될까요 | Boleh // mengajukan | Jilmuneul hana haedo doelkkayo? | 도 될까요 // 해
+이 물을 마셔도 돼요? | Boleh diminum airnya? | 도 돼요 | Boleh // diminum | I mureul masyeodo dwaeyo? | 도 돼요 // 마셔
+텔레비전을 꺼도 돼요? | Boleh televisinya dimatikan? | 도 돼요 | Boleh // dimatikan | Tellebijeoneul kkeodo dwaeyo? | 도 돼요 // 꺼
+내일은 늦게 와도 돼요. | Besok boleh datang terlambat. | 도 돼요 | boleh // datang | Naeireun neutge wado dwaeyo. | 도 돼요 // 와
+신발을 신어도 돼요. | Boleh memakai sepatu. | 도 돼요 | Boleh // memakai | Sinbareul sineodo dwaeyo. | 도 돼요 // 신어
+제 컴퓨터를 써도 돼요. | Komputer saya boleh dipakai. | 도 돼요 | boleh // dipakai | Je keompyuteoreul sseodo dwaeyo. | 도 돼요 // 써
+오늘은 일찍 퇴근해도 돼요. | Hari ini boleh pulang kerja lebih awal. | 도 돼요 | boleh // pulang kerja | Oneureun iljjik toegeunhaedo dwaeyo. | 도 돼요 // 퇴근해
+이 책을 빌려도 될까요? | Boleh saya meminjam buku ini? | 도 될까요 | Boleh // meminjam | I chaegeul billyeodo doelkkayo? | 도 될까요 // 빌려
+아이가 들어가도 돼요? | Apakah anak-anak boleh masuk? | 도 돼요 | boleh // masuk | Aiga deureogado dwaeyo? | 도 돼요 // 들어가

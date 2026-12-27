@@ -1,5 +1,5 @@
 /* Vortaro — «Rencana hari ini», kilas balik, dan halaman masuk Grammar/Daftar untuk bahasa yang sedang dipelajari.
-   Hanya MEMBACA progres (S.srs, S.p, S.lg, S.lgl, S.gxd). Satu-satunya yang ditulis: S.o.hi={d:hari,g:1} (grammar sudah dibuka hari ini).
+   Hanya MEMBACA progres (S.srs, S.p, S.lg, S.lgl, S.gxd). Satu-satunya yang ditulis: S.o.hiG={d:hari,g:1} (grammar sudah dibuka hari ini).
    Jadwal hafalan tidak pernah disentuh dari sini. Dimuat sebelum app.js; fungsi app.js dipakai saat dipanggil. */
 const hiTd=()=>fcDay(Date.now());
 const hiSafe=(f,d)=>{try{return f()}catch(e){console.error(e);return d}};
@@ -9,11 +9,11 @@ const hiLv=(l,G)=>{const all=((G?D.GL:D.L).find(x=>x[0]==l)||[])[G?3:4]||[],f=(G
 const hiNm=l=>LN[l]||l;
 function hiTopik(l){const lv=hiLv(l,1);let T=D.G.filter(g=>g[1]==l&&lv.includes(g[2]));if(!T.length){const v=(D.G.find(g=>g[1]==l)||[])[2];T=D.G.filter(g=>g[1]==l&&g[2]==v)}const n=T.filter(g=>st(g[0])==2).length,sd=T.filter(g=>st(g[0])==1).length;return{T,n,sd,lv:[...new Set(T.map(g=>g[2]))],nx:T.find(g=>st(g[0])==0)||T.find(g=>st(g[0])==1)||null}}
 function hiGame(){const ls=hiLgs(),g=S.gxd&&S.gxd.d==hiTd()?S.gxd.g:{};let n=0;for(const i in g)n+=g[i].a|0;const O=gxOrdered();let m=null;for(const l of ls)if(m=O.find(z=>z.lg==l))break;m=m||O[0];return{n,m}}
-function hiTandai(){const h=S.o.hi,d=hiTd();if(h&&h.d==d&&h.g)return;S.o.hi={d,g:1};save()}
+function hiTandai(){const h=S.o.hiG,d=hiTd();if(h&&h.d==d&&h.g)return;S.o.hiG={d,g:1};save()}
 function hiLangkah(){const q=fcQ(),nn=Math.min(q.Nw.length,q.nL),rr=Math.min(q.R.length,q.rL),sisa=q.L.length+nn+rr+(q.ah||[]).length,td=hiTd(),dj=(S.lg[td]||[0])[0]|0,L=[];
  L.push({ic:'🃏',t:'Kartu hari ini',s:sisa?sisa+' kartu lagi':dj?'Selesai, '+dj+' jawaban':'Tidak ada yang menunggu',ok:!sisa,a:'kartu'});
  const g=hiGame();if(g.m)L.push({ic:'🎮',t:g.m.t,s:g.n>=10?g.n+' soal hari ini':g.n?g.n+' dari 10 soal':'10 soal singkat',ok:g.n>=10,a:'game',v:g.m.id});
- const l=hiLgs()[0],T=l&&hiTopik(l),h=S.o.hi;if(T&&T.nx)L.push({ic:'📖',t:T.nx[4],s:'1 topik grammar '+hiNm(l),ok:!!(h&&h.d==td&&h.g),a:'topik',v:T.nx[0]});
+ const l=hiLgs()[0],T=l&&hiTopik(l),h=S.o.hiG;if(T&&T.nx)L.push({ic:'📖',t:T.nx[4],s:'1 topik grammar '+hiNm(l),ok:!!(h&&h.d==td&&h.g),a:'topik',v:T.nx[0]});
  const b=(S.lib||[]).find(x=>!x.r&&!x.h&&(!l||hiLgs().includes(x.L)));if(b)L.push({ic:'🎧',t:b.t,s:'Baca atau dengar di Pustaka',ok:false,a:'pustaka'});
  return L}
 function hiMinggu(){const td=hiTd(),H=['Min','Sen','Sel','Rab','Kam','Jum','Sab'],w=new Date(Date.now()-144e5).getDay();let h='';for(let i=6;i>=0;i--){const n=(S.lg[td-i]||[0])[0]|0;h+=`<span class="${n?'on':''}${i?'':' kini'}" title="${n} jawaban"><i>${n?'✓':''}</i><small>${H[(w-i+7)%7]}</small></span>`}return`<div class=hiw role=img aria-label="Tujuh hari terakhir">${h}</div>`}

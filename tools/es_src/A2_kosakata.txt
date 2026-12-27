@@ -1245,3 +1245,115 @@ O:semoga|ojalá||Ojalá te mejores pronto.|Semoga kamu cepat sembuh.|Sesudahnya 
 O:umumnya|generalmente||Generalmente me levanto temprano.|Umumnya saya bangun pagi.|Mirip: normalmente = biasanya.|
 O:entah bagaimana|de alguna manera||De alguna manera lo vamos a lograr.|Entah bagaimana, kami akan berhasil.||
 O:di luar ruangan|al aire libre||Comemos al aire libre.|Kami makan di luar ruangan.|Di udara terbuka. Di luar saja: afuera.|
+N:kerja sama|la cooperación||La cooperación entre países es muy importante.|Kerja sama antarnegara sangat penting.||
+N:partisipasi|la participación||Gracias por su participación.|Terima kasih atas partisipasi kalian.||
+N:inisiatif|la iniciativa||Ella tomó la iniciativa.|Dia mengambil inisiatif.|tomar la iniciativa = mengambil inisiatif|
+N:prioritas|la prioridad||La salud es nuestra prioridad.|Kesehatan adalah prioritas kami.||
+N:investasi|la inversión||La educación es una buena inversión.|Pendidikan adalah investasi yang baik.|Kata kerjanya: invertir.|
+N:statistik|la estadística||Esta estadística es sorprendente.|Statistik ini mengejutkan.||
+N:sektor|el sector||Trabaja en el sector turístico.|Dia bekerja di sektor pariwisata.||
+N:manajemen|la gestión||La gestión del tiempo es difícil.|Manajemen waktu itu sulit.||
+N:lowongan|la vacante||Hay una vacante en nuestra empresa.|Ada lowongan di perusahaan kami.||
+N:promosi|el ascenso||Consiguió un ascenso este año.|Dia mendapat promosi tahun ini.|Kenaikan jabatan, bukan diskon.|
+N:negosiasi|la negociación||La negociación duró tres días.|Negosiasi itu berlangsung tiga hari.||
+N:tabungan|los ahorros||Usó sus ahorros para comprar una casa.|Dia memakai tabungannya untuk membeli rumah.|Biasanya jamak. Kata kerjanya: ahorrar.|
+N:jaminan|la garantía||No hay garantía de que este plan funcione.|Tidak ada jaminan bahwa rencana ini berhasil.|Juga: garansi barang.|
+N:penilaian|la evaluación||La evaluación del profesor es justa.|Penilaian guru itu adil.||
+N:minoritas|la minoría||Debemos proteger los derechos de la minoría.|Kita harus melindungi hak minoritas.|Lawannya: la mayoría.|
+N:disabilitas|la discapacidad||Vive con una discapacidad desde la infancia.|Dia hidup dengan disabilitas sejak kecil.||
+N:pengungsi|el refugiado||La ciudad recibe a muchos refugiados.|Kota ini menerima banyak pengungsi.|Perempuan: la refugiada.|
+N:kesejahteraan|el bienestar||Hay que pensar en el bienestar de los empleados.|Kesejahteraan karyawan harus diperhatikan.||
+N:isolasi|el aislamiento||El aislamiento social es malo para los ancianos.|Isolasi sosial berdampak buruk bagi lansia.||
+N:kampanye|la campaña||Esta campaña invita a reducir la basura.|Kampanye ini mengajak orang mengurangi sampah.||
+N:disiplin|la disciplina||Aprender un idioma requiere disciplina.|Belajar bahasa membutuhkan disiplin.||
+N:warisan|el patrimonio||Este templo es patrimonio cultural.|Candi ini adalah warisan budaya.|Warisan bersama. Dari orang tua: la herencia.|
+N:simpati|la compasión||Mostró compasión por las víctimas.|Dia menunjukkan simpati kepada para korban.|Teman palsu: la simpatía = sifat ramah.|
+N:kekeringan|la sequía||La sequía destruyó la cosecha.|Kekeringan itu merusak panen.||
+N:habitat|el hábitat||El animal perdió su hábitat.|Hewan itu kehilangan habitatnya.||
+N:pelestarian|la conservación||La conservación de los bosques es tarea de todos.|Pelestarian hutan adalah tugas kita bersama.||
+N:kecemasan|la ansiedad||La ansiedad puede afectar el sueño.|Kecemasan bisa mengganggu tidur.||
+N:frustrasi|la frustración||No pudo ocultar su frustración.|Dia tidak bisa menyembunyikan rasa frustrasinya.||
+N:pemulihan|la recuperación||La recuperación después de la operación lleva tiempo.|Pemulihan setelah operasi butuh waktu.||
+N:konsentrasi|la concentración||El ruido afecta mi concentración.|Suara bising mengganggu konsentrasi saya.||
+N:gairah|la pasión||Habla de música con pasión.|Dia berbicara dengan penuh gairah tentang musik.||
+N:inovasi|la innovación||Esta innovación cambia nuestra forma de trabajar.|Inovasi ini mengubah cara kita bekerja.||
+N:pengamatan|la observación||Esta conclusión se basa en la observación.|Kesimpulan ini berdasarkan pengamatan.||
+N:pencapaian|el logro||Es el mayor logro de su carrera.|Ini adalah pencapaian terbesar dalam kariernya.|Kata kerjanya: lograr.|
+N:interaksi|la interacción||La interacción con hablantes nativos ayuda mucho.|Interaksi dengan penutur asli sangat membantu.||
+N:kutipan|la cita textual||Empezó su discurso con una cita textual.|Dia memulai pidatonya dengan sebuah kutipan.|La cita saja juga berarti janji temu.|
+N:evolusi|la evolución||Este museo explica la evolución humana.|Museum ini menjelaskan evolusi manusia.|Juga: perkembangan.|
+N:preferensi|la preferencia||Esta encuesta muestra las preferencias de los clientes.|Survei ini menunjukkan preferensi pelanggan.||
+N:ciri|la característica||¿Cuál es la característica principal de este producto?|Apa ciri utama produk ini?||
+N:korupsi|la corrupción||La corrupción perjudica a toda la sociedad.|Korupsi merugikan seluruh masyarakat.||
+N:toleransi|la tolerancia||La tolerancia nos permite vivir juntos.|Toleransi membuat kita bisa hidup bersama.||
+N:hipotesis|la hipótesis||Los investigadores prueban una nueva hipótesis.|Para peneliti menguji hipotesis baru.|Bentuk jamaknya sama.|
+N:diagnosis|el diagnóstico||El médico dio el diagnóstico correcto.|Dokter memberikan diagnosis yang tepat.||
+N:ekosistem|el ecosistema||El plástico daña el ecosistema marino.|Plastik merusak ekosistem laut.|Maskulin walau berakhir -a.|
+N:integrasi|la integración||El idioma facilita la integración de los inmigrantes.|Bahasa mempermudah integrasi pendatang.||
+N:migrasi|la migración||La migración a las ciudades sigue aumentando.|Migrasi ke kota terus meningkat.||
+N:kreativitas|la creatividad||El juego desarrolla la creatividad de los niños.|Permainan mengembangkan kreativitas anak.||
+N:solidaritas|la solidaridad||El desastre mostró la solidaridad de los vecinos.|Bencana itu memperlihatkan solidaritas warga.||
+N:stereotip|el estereotipo||Ese anuncio refuerza un viejo estereotipo.|Iklan itu memperkuat stereotip lama.||
+N:dampak|el impacto||¿Cuál es el impacto del turismo en el medio ambiente?|Apa dampak pariwisata terhadap lingkungan?||
+N:tantangan|el desafío||Este trabajo es un gran desafío para mí.|Pekerjaan ini adalah tantangan besar bagi saya.|Di Meksiko juga: el reto.|
+N:kesenjangan|la brecha||La brecha entre ricos y pobres crece.|Kesenjangan antara kaya dan miskin makin besar.||
+N:kecanduan|la adicción||La adicción a las redes sociales es difícil de superar.|Kecanduan media sosial sulit diatasi.|adicción a + hal|
+N:populasi|la población||La población de esta ciudad se duplicó.|Populasi kota ini bertambah dua kali lipat.||
+N:infrastruktur|la infraestructura||El pueblo necesita una mejor infraestructura.|Desa itu membutuhkan infrastruktur yang lebih baik.||
+N:globalisasi|la globalización||La globalización cambia nuestros hábitos de comida.|Globalisasi mengubah kebiasaan makan kita.||
+N:relawan|el voluntario||Los voluntarios limpian la playa.|Para relawan membersihkan pantai.|Perempuan: la voluntaria.|
+N:magang|las prácticas||Busca unas prácticas de tres meses.|Dia mencari tempat magang selama tiga bulan.|Selalu jamak dalam arti ini.|
+N:produktivitas|la productividad||Las pausas cortas aumentan la productividad.|Istirahat pendek meningkatkan produktivitas.||
+N:limbah|los residuos||La fábrica tira sus residuos al río.|Pabrik itu membuang limbah ke sungai.|Biasanya jamak.|
+N:perubahan iklim|el cambio climático||El cambio climático afecta a todo el mundo.|Perubahan iklim memengaruhi seluruh dunia.||
+N:keanekaragaman hayati|la biodiversidad||La selva tropical es rica en biodiversidad.|Hutan hujan kaya akan keanekaragaman hayati.||
+N:proporsi|la proporción||La proporción de ancianos sigue subiendo aquí.|Proporsi lansia di sini terus naik.||
+A:fleksibel|flexible||Mi horario de trabajo es flexible.|Jam kerja saya fleksibel.||
+A:wajib|obligatorio||Esta materia es obligatoria para todos los estudiantes.|Mata kuliah ini wajib untuk semua mahasiswa.|Lawannya: optativo.|
+A:mendasar|fundamental||Hay una diferencia fundamental entre las dos opiniones.|Ada perbedaan mendasar antara dua pendapat itu.||
+A:sah|válido||Este pasaporte es válido hasta el próximo año.|Paspor ini masih sah sampai tahun depan.||
+A:abstrak|abstracto||Ese concepto es demasiado abstracto para los niños.|Konsep itu terlalu abstrak bagi anak-anak.|Lawannya: concreto.|
+A:melimpah|abundante||En esta región las lluvias son abundantes.|Di daerah ini hujannya melimpah.||
+A:finansial|financiero||Necesitan ayuda financiera.|Mereka membutuhkan bantuan finansial.||
+A:konservatif|conservador||Su familia es bastante conservadora.|Keluarganya cukup konservatif.||
+A:pesimis|pesimista||No seas tan pesimista sobre el futuro.|Jangan terlalu pesimis tentang masa depan.|Lawannya: optimista. Bentuknya sama untuk laki-laki dan perempuan.|
+A:mencurigakan|sospechoso||No abras enlaces sospechosos.|Jangan buka tautan yang mencurigakan.|Sebagai nomina: tersangka.|
+A:tak terelakkan|inevitable||El cambio es inevitable.|Perubahan itu tak terelakkan.|Dari evitar = menghindari.|
+A:berkelanjutan|sostenible||Buscamos una solución sostenible.|Kami mencari solusi yang berkelanjutan.|el desarrollo sostenible = pembangunan berkelanjutan|
+A:objektif|objetivo||Un periodista debe ser objetivo.|Wartawan harus tetap objektif.|Sebagai nomina: tujuan.|
+A:kontroversial|polémico||Esa decisión es muy polémica.|Keputusan itu sangat kontroversial.|Juga: controvertido.|
+A:rentan|vulnerable||Hay que proteger a las personas vulnerables.|Kita harus melindungi orang yang rentan.||
+V:mengevaluasi|evaluar||El profesor evalúa los resultados de los alumnos.|Guru mengevaluasi hasil belajar siswa.|Memakai ú: evalúo, evalúa.|
+V:memperkuat|fortalecer||El deporte fortalece los músculos.|Olahraga memperkuat otot.|yo fortalezco|
+V:mengidentifikasi|identificar||Hay que identificar la causa del problema.|Kita harus mengidentifikasi penyebab masalahnya.||
+V:melanggar|infringir||El chofer infringió las normas de tránsito.|Sopir itu melanggar peraturan lalu lintas.|yo infrinjo|
+V:mengancam|amenazar||La contaminación amenaza nuestra salud.|Polusi mengancam kesehatan kita.||
+V:mengecualikan|excluir||Este precio excluye los impuestos.|Harga ini tidak termasuk pajak.|Lawannya: incluir.|
+V:mengutip|citar||Cita las palabras del escritor.|Dia mengutip kata-kata penulis itu.|Juga: menetapkan janji temu.|
+V:membenarkan|justificar||El fin no justifica los medios.|Tujuan tidak membenarkan segala cara.|Peribahasa.|
+V:meminimalkan|minimizar||Queremos minimizar los riesgos.|Kami ingin meminimalkan risiko.||
+V:mengasumsikan|suponer||Supongo que él ya lo sabe.|Saya mengasumsikan bahwa dia sudah tahu.|Berubah seperti poner: supongo.|
+V:bernegosiasi|negociar||Negociamos el salario.|Kami bernegosiasi soal gaji.||
+V:mendominasi|dominar||Una empresa domina el mercado.|Satu perusahaan mendominasi pasar.|Juga: menguasai bahasa atau keterampilan.|
+V:memecat|despedir||La empresa despidió a diez empleados.|Perusahaan itu memecat sepuluh karyawan.|despedirse = berpamitan|
+V:mengundurkan diri|renunciar||El director renunció ayer.|Direktur itu mengundurkan diri kemarin.|renunciar a = melepaskan sesuatu|
+V:mendiskriminasi|discriminar||La ley prohíbe discriminar a las personas.|Undang-undang melarang mendiskriminasi siapa pun.||
+V:menyeimbangkan|equilibrar||Intenta equilibrar el trabajo y la familia.|Dia berusaha menyeimbangkan pekerjaan dan keluarga.||
+V:berinteraksi|interactuar||Los niños aprenden a interactuar en la escuela.|Anak-anak belajar berinteraksi di sekolah.|Memakai ú: interactúo.|
+V:mencemari|contaminar||El humo de las fábricas contamina el aire.|Asap pabrik mencemari udara.||
+V:memperkaya|enriquecer||La lectura enriquece el vocabulario.|Membaca memperkaya kosakata.|yo enriquezco|
+V:merangsang|estimular||La música estimula el cerebro.|Musik merangsang otak.||
+O:secara keseluruhan|en conjunto||En conjunto, los resultados son buenos.|Secara keseluruhan, hasilnya bagus.||
+O:sebaliknya|por el contrario||Su hermano habla mucho. Por el contrario, ella es callada.|Kakaknya banyak bicara. Sebaliknya, dia pendiam.|Untuk membandingkan dalam esai.|
+N:obrolan setelah makan|la sobremesa||La sobremesa duró dos horas.|Obrolan setelah makan berlangsung dua jam.|Teman palsu: di Brasil sobremesa = makanan penutup.|
+V:memakai pertama kali|estrenar||Hoy voy a estrenar mis zapatos.|Hari ini saya akan memakai sepatu baru saya untuk pertama kali.|Juga: tayang perdana.|
+O:sebentar lagi santai|ahorita||Ahorita vengo.|Saya segera kembali.|Khas Meksiko. Bisa berarti sekarang juga, bisa juga nanti.|
+V:bangun dini hari|madrugar||Mañana tengo que madrugar.|Besok saya harus bangun dini hari.|Dari la madrugada = dini hari.|
+V:begadang|desvelarse||No me gusta desvelarme.|Saya tidak suka begadang.|Meksiko. Di Spanyol: trasnochar.|
+N:jajanan meksiko|el antojito||Los tacos son mi antojito favorito.|Taco adalah jajanan favorit saya.|Dari el antojo = rasa ingin makan sesuatu.|
+N:pasar kaget|el tianguis||Compramos fruta en el tianguis.|Kami membeli buah di pasar kaget.|Kata dari bahasa Nahuatl. Bentuk jamaknya sama.|
+V:memeluk dengan sayang|apapachar||Mi abuela siempre me apapacha.|Nenek saya selalu memeluk dan memanjakan saya.|Khas Meksiko, dari bahasa Nahuatl.|
+N:altar hari orang mati|la ofrenda||Ponemos fotos en la ofrenda.|Kami menaruh foto di meja sesaji.|Untuk Día de Muertos, 1 dan 2 November.|
+V:membuat enek karena manis|empalagar||Este pastel empalaga un poco.|Kue ini agak membuat enek karena manis.|Kata sifatnya: empalagoso.|
+A:gampang kedinginan|friolento||Soy muy friolento.|Saya gampang sekali kedinginan.|Di Spanyol: friolero.|
+O:apa sopan|mande||¿Mande? No escuché bien.|Maaf, apa? Saya tidak dengar.|Jawaban sopan khas Meksiko saat dipanggil atau tidak mendengar.|

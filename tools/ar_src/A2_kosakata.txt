@@ -821,3 +821,112 @@ A:religius|دِينِيّ|عَائِلَتُهُ تَقْرَأُ كُتُبًا
 O:berulang kali|مِرَارًا|اِتَّصَلْتُ بِهِ مِرَارًا.|Saya sudah berulang kali meneleponnya.|Dari مَرَّة = kali.|mirāran|ittaṣaltu bihi mirāran.
 O:relatif|نِسْبِيًّا|السِّعْرُ رَخِيصٌ نِسْبِيًّا.|Harganya relatif murah.|Dari نِسْبَة = perbandingan.|nisbiyyan|as-siʿru rakhīṣun nisbiyyan.
 O:umumnya|عُمُومًا|عُمُومًا، أَسْتَيْقِظُ مُبَكِّرًا.|Umumnya saya bangun pagi.|Biasanya: عَادَةً.|ʿumūman|ʿumūman, astayqiẓu mubakkiran.
+N:kerja sama|تَعَاوُن|التَّعَاوُنُ بَيْنَ الدُّوَلِ مُهِمٌّ جِدًّا.|Kerja sama antarnegara sangat penting.||taʿāwun|at-taʿāwunu bayna ad-duwali muhimmun jiddan.
+N:partisipasi|مُشَارَكَة|شُكْرًا عَلَى مُشَارَكَتِكُمْ.|Terima kasih atas partisipasi kalian.||mushāraka|shukran ʿalā mushārakatikum.
+N:inisiatif|مُبَادَرَة|هِيَ أَخَذَتِ الْمُبَادَرَةَ.|Dia mengambil inisiatif.||mubādara|hiya akhadhati al-mubādara.
+N:prioritas|أَوْلَوِيَّة|الصِّحَّةُ أَوْلَوِيَّتُنَا.|Kesehatan adalah prioritas kami.||awlawiyya|aṣ-ṣiḥḥatu awlawiyyatunā.
+N:investasi|اِسْتِثْمَار|التَّعْلِيمُ اِسْتِثْمَارٌ جَيِّدٌ.|Pendidikan adalah investasi yang baik.||istithmār|at-taʿlīmu istithmārun jayyid.
+N:statistik|إِحْصَائِيَّة|هَذِهِ الْإِحْصَائِيَّةُ مُفَاجِئَةٌ.|Statistik ini mengejutkan.||iḥṣāʾiyya|hādhihi al-iḥṣāʾiyyatu mufājiʾa.
+N:sektor|قِطَاع|يَعْمَلُ فِي قِطَاعِ السِّيَاحَةِ.|Dia bekerja di sektor pariwisata.||qiṭāʿ|yaʿmalu fī qiṭāʿi as-siyāḥa.
+N:manajemen|إِدَارَة|إِدَارَةُ الْوَقْتِ صَعْبَةٌ.|Manajemen waktu itu sulit.||idāra|idāratu al-waqti ṣaʿba.
+N:lowongan|وَظِيفَة شَاغِرَة|تُوجَدُ وَظِيفَةٌ شَاغِرَةٌ فِي شَرِكَتِنَا.|Ada lowongan di perusahaan kami.|شَاغِر = kosong|waẓīfa shāghira|tūjadu waẓīfatun shāghiratun fī sharikatinā.
+N:promosi|تَرْقِيَة|حَصَلَتْ عَلَى تَرْقِيَةٍ هَذَا الْعَامَ.|Dia mendapat promosi tahun ini.|Kenaikan jabatan.|tarqiya|ḥaṣalat ʿalā tarqiyatin hādhā al-ʿām.
+N:negosiasi|تَفَاوُض|اِسْتَمَرَّ التَّفَاوُضُ ثَلَاثَةَ أَيَّامٍ.|Negosiasi itu berlangsung tiga hari.|Sering jamak: مُفَاوَضَات.|tafāwuḍ|istamarra at-tafāwuḍu thalāthata ayyām.
+N:tabungan|مُدَّخَرَات|اِسْتَخْدَمَ مُدَّخَرَاتِهِ لِشِرَاءِ بَيْتٍ.|Dia memakai tabungannya untuk membeli rumah.|Selalu jamak.|muddakharāt|istakhdama muddakharātihi lishirāʾi bayt.
+N:kompromi|حَلّ وَسَط|أَخِيرًا وَجَدُوا حَلًّا وَسَطًا.|Akhirnya mereka menemukan kompromi.|Harfiah: solusi tengah.|ḥall wasaṭ|akhīran wajadū ḥallan wasaṭan.
+N:jaminan|ضَمَان|لَا يُوجَدُ ضَمَانٌ لِنَجَاحِ هَذِهِ الْخُطَّةِ.|Tidak ada jaminan bahwa rencana ini berhasil.|Juga: garansi barang.|ḍamān|lā yūjadu ḍamānun linajāḥi hādhihi al-khuṭṭa.
+N:penilaian|تَقْيِيم|تَقْيِيمُ الْمُعَلِّمِ عَادِلٌ.|Penilaian guru itu adil.||taqyīm|taqyīmu al-muʿallimi ʿādil.
+N:minoritas|أَقَلِّيَّة|يَجِبُ أَنْ نَحْمِيَ حُقُوقَ الْأَقَلِّيَّةِ.|Kita harus melindungi hak minoritas.|Lawannya: أَغْلَبِيَّة.|aqalliyya|yajibu an naḥmiya ḥuqūqa al-aqalliyya.
+N:disabilitas|إِعَاقَة|يَعِيشُ مَعَ إِعَاقَةٍ مُنْذُ الطُّفُولَةِ.|Dia hidup dengan disabilitas sejak kecil.||iʿāqa|yaʿīshu maʿa iʿāqatin mundhu aṭ-ṭufūla.
+N:pengungsi|لَاجِئ|تَسْتَقْبِلُ الْمَدِينَةُ لَاجِئِينَ كَثِيرِينَ.|Kota ini menerima banyak pengungsi.|Perempuan: لَاجِئَة.|lājiʾ|tastaqbilu al-madīnatu lājiʾīna kathīrīn.
+N:kesejahteraan|رَفَاهِيَة|يَجِبُ الِاهْتِمَامُ بِرَفَاهِيَةِ الْمُوَظَّفِينَ.|Kesejahteraan karyawan harus diperhatikan.||rafāhiya|yajibu al-ihtimāmu birafāhiyati al-muwaẓẓafīn.
+N:isolasi|عُزْلَة|الْعُزْلَةُ الِاجْتِمَاعِيَّةُ مُضِرَّةٌ بِكِبَارِ السِّنِّ.|Isolasi sosial berdampak buruk bagi lansia.||ʿuzla|al-ʿuzlatu al-ijtimāʿiyyatu muḍirratun bikibāri as-sinn.
+N:kampanye|حَمْلَة|تَدْعُو هَذِهِ الْحَمْلَةُ النَّاسَ إِلَى تَقْلِيلِ النُّفَايَاتِ.|Kampanye ini mengajak orang mengurangi sampah.||ḥamla|tadʿū hādhihi al-ḥamlatu an-nāsa ilā taqlīli an-nufāyāt.
+N:disiplin|اِنْضِبَاط|تَعَلُّمُ اللُّغَةِ يَحْتَاجُ إِلَى الِانْضِبَاطِ.|Belajar bahasa membutuhkan disiplin.||inḍibāṭ|taʿallumu al-lughati yaḥtāju ilā al-inḍibāṭ.
+N:warisan|تُرَاث|هَذَا الْمَعْبَدُ جُزْءٌ مِنَ التُّرَاثِ الثَّقَافِيِّ.|Candi ini adalah warisan budaya.||turāth|hādhā al-maʿbadu juzʾun mina at-turāthi ath-thaqāfiyy.
+N:simpati|تَعَاطُف|أَظْهَرَتْ تَعَاطُفًا مَعَ الضَّحَايَا.|Dia menunjukkan simpati kepada para korban.||taʿāṭuf|aẓharat taʿāṭufan maʿa aḍ-ḍaḥāyā.
+N:kekeringan|جَفَاف|دَمَّرَ الْجَفَافُ الْمَحْصُولَ.|Kekeringan itu merusak panen.||jafāf|dammara al-jafāfu al-maḥṣūl.
+N:habitat|مَوْطِن|فَقَدَ الْحَيَوَانُ مَوْطِنَهُ.|Hewan itu kehilangan habitatnya.|Juga: tanah air.|mawṭin|faqada al-ḥayawānu mawṭinah.
+N:pelestarian|حِفَاظ|الْحِفَاظُ عَلَى الْغَابَاتِ وَاجِبُنَا جَمِيعًا.|Pelestarian hutan adalah tugas kita bersama.|Diikuti عَلَى.|ḥifāẓ|al-ḥifāẓu ʿalā al-ghābāti wājibunā jamīʿan.
+N:kecemasan|قَلَق|قَدْ يُؤَثِّرُ الْقَلَقُ فِي النَّوْمِ.|Kecemasan bisa mengganggu tidur.||qalaq|qad yuʾaththiru al-qalaqu fī an-nawm.
+N:frustrasi|إِحْبَاط|لَمْ يَسْتَطِعْ أَنْ يُخْفِيَ إِحْبَاطَهُ.|Dia tidak bisa menyembunyikan rasa frustrasinya.||iḥbāṭ|lam yastaṭiʿ an yukhfiya iḥbāṭah.
+N:pemulihan|تَعَافٍ|التَّعَافِي بَعْدَ الْعَمَلِيَّةِ يَحْتَاجُ إِلَى وَقْتٍ.|Pemulihan setelah operasi butuh waktu.|Dengan kata sandang: التَّعَافِي.|taʿāf|at-taʿāfī baʿda al-ʿamaliyyati yaḥtāju ilā waqt.
+N:konsentrasi|تَرْكِيز|الضَّجِيجُ يُؤَثِّرُ فِي تَرْكِيزِي.|Suara bising mengganggu konsentrasi saya.||tarkīz|aḍ-ḍajīju yuʾaththiru fī tarkīzī.
+N:gairah|شَغَف|تَتَحَدَّثُ عَنِ الْمُوسِيقَى بِشَغَفٍ.|Dia berbicara dengan penuh gairah tentang musik.||shaghaf|tataḥaddathu ʿani al-mūsīqā bishaghaf.
+N:inovasi|اِبْتِكَار|هَذَا الِابْتِكَارُ يُغَيِّرُ طَرِيقَةَ عَمَلِنَا.|Inovasi ini mengubah cara kita bekerja.||ibtikār|hādhā al-ibtikāru yughayyiru ṭarīqata ʿamalinā.
+N:pengamatan|مُلَاحَظَة|هَذَا الِاسْتِنْتَاجُ مَبْنِيٌّ عَلَى الْمُلَاحَظَةِ.|Kesimpulan ini berdasarkan pengamatan.|Juga: catatan.|mulāḥaẓa|hādhā al-istintāju mabniyyun ʿalā al-mulāḥaẓa.
+N:pencapaian|إِنْجَاز|هَذَا أَكْبَرُ إِنْجَازٍ فِي مَسِيرَتِهِ.|Ini adalah pencapaian terbesar dalam kariernya.||injāz|hādhā akbaru injāzin fī masīratih.
+N:interaksi|تَفَاعُل|التَّفَاعُلُ مَعَ النَّاطِقِينَ الْأَصْلِيِّينَ يُسَاعِدُ كَثِيرًا.|Interaksi dengan penutur asli sangat membantu.||tafāʿul|at-tafāʿulu maʿa an-nāṭiqīna al-aṣliyyīna yusāʿidu kathīran.
+N:kutipan|اِقْتِبَاس|بَدَأَ خِطَابَهُ بِاقْتِبَاسٍ.|Dia memulai pidatonya dengan sebuah kutipan.||iqtibās|badaʾa khiṭābahu bāqtibās.
+N:evolusi|تَطَوُّر|يَشْرَحُ هَذَا الْمَتْحَفُ تَطَوُّرَ الْإِنْسَانِ.|Museum ini menjelaskan evolusi manusia.|Juga: perkembangan.|taṭawwur|yashraḥu hādhā al-matḥafu taṭawwura al-insān.
+N:preferensi|تَفْضِيل|يُظْهِرُ هَذَا الِاسْتِطْلَاعُ تَفْضِيلَاتِ الزَّبَائِنِ.|Survei ini menunjukkan preferensi pelanggan.||tafḍīl|yuẓhiru hādhā al-istiṭlāʿu tafḍīlāti az-zabāʾin.
+N:ciri|سِمَة|مَا السِّمَةُ الرَّئِيسِيَّةُ لِهَذَا الْمُنْتَجِ؟|Apa ciri utama produk ini?||sima|mā as-simatu ar-raʾīsiyyatu lihadhā al-muntaj?
+N:korupsi|فَسَاد|الْفَسَادُ يَضُرُّ الْمُجْتَمَعَ كُلَّهُ.|Korupsi merugikan seluruh masyarakat.||fasād|al-fasādu yaḍurru al-mujtamaʿa kullah.
+N:toleransi|تَسَامُح|التَّسَامُحُ يَجْعَلُنَا نَعِيشُ مَعًا.|Toleransi membuat kita bisa hidup bersama.||tasāmuḥ|at-tasāmuḥu yajʿalunā naʿīshu maʿan.
+N:hipotesis|فَرَضِيَّة|يَخْتَبِرُ الْبَاحِثُونَ فَرَضِيَّةً جَدِيدَةً.|Para peneliti menguji hipotesis baru.||faraḍiyya|yakhtabiru al-bāḥithūna faraḍiyyatan jadīda.
+N:diagnosis|تَشْخِيص|قَدَّمَ الطَّبِيبُ التَّشْخِيصَ الصَّحِيحَ.|Dokter memberikan diagnosis yang tepat.||tashkhīṣ|qaddama aṭ-ṭabību at-tashkhīṣa aṣ-ṣaḥīḥ.
+N:ekosistem|نِظَام بِيئِيّ|الْبِلَاسْتِيكُ يُدَمِّرُ النِّظَامَ الْبِيئِيَّ الْبَحْرِيَّ.|Plastik merusak ekosistem laut.|نِظَام = sistem, بِيئَة = lingkungan|niẓām bīʾiyy|al-bilāstīku yudammiru an-niẓāma al-bīʾiyya al-baḥriyy.
+N:integrasi|اِنْدِمَاج|اللُّغَةُ تُسَهِّلُ انْدِمَاجَ الْمُهَاجِرِينَ.|Bahasa mempermudah integrasi pendatang.||indimāj|al-lughatu tusahhilu andimāja al-muhājirīn.
+N:migrasi|هِجْرَة|تَسْتَمِرُّ الْهِجْرَةُ إِلَى الْمُدُنِ فِي الِازْدِيَادِ.|Migrasi ke kota terus meningkat.||hijra|tastamirru al-hijratu ilā al-muduni fī al-izdiyād.
+N:kreativitas|إِبْدَاع|اللَّعِبُ يُنَمِّي إِبْدَاعَ الْأَطْفَالِ.|Permainan mengembangkan kreativitas anak.||ibdāʿ|al-laʿibu yunammī ibdāʿa al-aṭfāl.
+N:solidaritas|تَضَامُن|أَظْهَرَتِ الْكَارِثَةُ تَضَامُنَ السُّكَّانِ.|Bencana itu memperlihatkan solidaritas warga.||taḍāmun|aẓharati al-kārithatu taḍāmuna as-sukkān.
+N:stereotip|صُورَة نَمَطِيَّة|هَذَا الْإِعْلَانُ يُعَزِّزُ صُورَةً نَمَطِيَّةً قَدِيمَةً.|Iklan itu memperkuat stereotip lama.|صُورَة = gambar, نَمَطِيّ = yang berpola|ṣūra namaṭiyya|hādhā al-iʿlānu yuʿazzizu ṣūratan namaṭiyyatan qadīma.
+N:tantangan|تَحَدٍّ|هَذَا الْعَمَلُ تَحَدٍّ كَبِيرٌ لِي.|Pekerjaan ini adalah tantangan besar bagi saya.|Dengan kata sandang: التَّحَدِّي.|taḥadd|hādhā al-ʿamalu taḥaddin kabīrun lī.
+N:kesenjangan|فَجْوَة|تَتَّسِعُ الْفَجْوَةُ بَيْنَ الْأَغْنِيَاءِ وَالْفُقَرَاءِ.|Kesenjangan antara kaya dan miskin makin besar.||fajwa|tattasiʿu al-fajwatu bayna al-aghniyāʾi wa-al-fuqarāʾ.
+N:kecanduan|إِدْمَان|مِنَ الصَّعْبِ التَّغَلُّبُ عَلَى إِدْمَانِ وَسَائِلِ التَّوَاصُلِ.|Kecanduan media sosial sulit diatasi.||idmān|mina aṣ-ṣaʿbi at-taghallubu ʿalā idmāni wasāʾili at-tawāṣul.
+N:infrastruktur|بِنْيَة تَحْتِيَّة|تَحْتَاجُ الْقَرْيَةُ إِلَى بِنْيَةٍ تَحْتِيَّةٍ أَفْضَلَ.|Desa itu membutuhkan infrastruktur yang lebih baik.|تَحْتَ = di bawah|binya taḥtiyya|taḥtāju al-qaryatu ilā binyatin taḥtiyyatin afḍal.
+N:globalisasi|عَوْلَمَة|الْعَوْلَمَةُ تُغَيِّرُ عَادَاتِنَا الْغِذَائِيَّةَ.|Globalisasi mengubah kebiasaan makan kita.|Dari عَالَم = dunia.|ʿawlama|al-ʿawlamatu tughayyiru ʿādātinā al-ghidhāʾiyya.
+N:relawan|مُتَطَوِّع|يُنَظِّفُ الْمُتَطَوِّعُونَ الشَّاطِئَ.|Para relawan membersihkan pantai.|Perempuan: مُتَطَوِّعَة.|mutaṭawwiʿ|yunaẓẓifu al-mutaṭawwiʿūna ash-shāṭiʾ.
+N:magang|تَدْرِيب عَمَلِيّ|تَبْحَثُ عَنْ تَدْرِيبٍ عَمَلِيٍّ لِمُدَّةِ ثَلَاثَةِ أَشْهُرٍ.|Dia mencari tempat magang selama tiga bulan.|عَمَلِيّ = praktis|tadrīb ʿamaliyy|tabḥathu ʿan tadrībin ʿamaliyyin limuddati thalāthati ashhur.
+N:produktivitas|إِنْتَاجِيَّة|الِاسْتِرَاحَاتُ الْقَصِيرَةُ تَزِيدُ الْإِنْتَاجِيَّةَ.|Istirahat pendek meningkatkan produktivitas.|Dari إِنْتَاج = produksi.|intājiyya|al-istirāḥātu al-qaṣīratu tazīdu al-intājiyya.
+N:limbah|نُفَايَات|الْمَصْنَعُ يَرْمِي النُّفَايَاتِ فِي النَّهْرِ.|Pabrik itu membuang limbah ke sungai.|Selalu jamak.|nufāyāt|al-maṣnaʿu yarmī an-nufāyāti fī an-nahr.
+N:perubahan iklim|تَغَيُّر الْمُنَاخ|يُؤَثِّرُ تَغَيُّرُ الْمُنَاخِ فِي الْعَالَمِ كُلِّهِ.|Perubahan iklim memengaruhi seluruh dunia.|مُنَاخ = iklim|taghayyur al-munākh|yuʾaththiru taghayyuru al-munākhi fī al-ʿālami kullih.
+N:keanekaragaman hayati|تَنَوُّع حَيَوِيّ|الْغَابَةُ الْمَطِيرَةُ غَنِيَّةٌ بِالتَّنَوُّعِ الْحَيَوِيِّ.|Hutan hujan kaya akan keanekaragaman hayati.|تَنَوُّع = keragaman|tanawwuʿ ḥayawiyy|al-ghābatu al-maṭīratu ghaniyyatun bit-tanawwuʿi al-ḥayawiyy.
+N:proporsi|نِسْبَة|نِسْبَةُ كِبَارِ السِّنِّ فِي الْمَدِينَةِ تَرْتَفِعُ.|Proporsi lansia di kota ini terus naik.|Juga: persentase.|nisba|nisbatu kibāri as-sinni fī al-madīnati tartafiʿ.
+A:fleksibel|مَرِن|سَاعَاتُ عَمَلِي مَرِنَةٌ.|Jam kerja saya fleksibel.||marin|sāʿātu ʿamalī marina.
+A:wajib|إِلْزَامِيّ|هَذِهِ الْمَادَّةُ إِلْزَامِيَّةٌ لِكُلِّ الطُّلَّابِ.|Mata kuliah ini wajib untuk semua mahasiswa.|Lawannya: اِخْتِيَارِيّ.|ilzāmiyy|hādhihi al-māddatu ilzāmiyyatun likulli aṭ-ṭullāb.
+A:mendasar|جَوْهَرِيّ|هُنَاكَ فَرْقٌ جَوْهَرِيٌّ بَيْنَ الرَّأْيَيْنِ.|Ada perbedaan mendasar antara dua pendapat itu.|جَوْهَر = inti|jawhariyy|hunāka farqun jawhariyyun bayna ar-raʾyayn.
+A:sah|سَارِي الْمَفْعُول|هَذَا الْجَوَازُ سَارِي الْمَفْعُولِ حَتَّى الْعَامِ الْقَادِمِ.|Paspor ini masih sah sampai tahun depan.|Untuk dokumen dan tiket yang masih berlaku.|sārī al-mafʿūl|hādhā al-jawāzu sārī al-mafʿūli ḥattā al-ʿāmi al-qādim.
+A:abstrak|مُجَرَّد|هَذَا الْمَفْهُومُ مُجَرَّدٌ جِدًّا بِالنِّسْبَةِ إِلَى الْأَطْفَالِ.|Konsep itu terlalu abstrak bagi anak-anak.||mujarrad|hādhā al-mafhūmu mujarradun jiddan bin-nisbati ilā al-aṭfāl.
+A:melimpah|وَفِير|الْأَمْطَارُ وَفِيرَةٌ فِي هَذِهِ الْمِنْطَقَةِ.|Di daerah ini hujannya melimpah.||wafīr|al-amṭāru wafīratun fī hādhihi al-minṭaqa.
+A:finansial|مَالِيّ|يَحْتَاجُونَ إِلَى مُسَاعَدَةٍ مَالِيَّةٍ.|Mereka membutuhkan bantuan finansial.|Dari مَال = uang.|māliyy|yaḥtājūna ilā musāʿadatin māliyya.
+A:konservatif|مُحَافِظ|عَائِلَتُهُ مُحَافِظَةٌ إِلَى حَدٍّ مَا.|Keluarganya cukup konservatif.||muḥāfiẓ|ʿāʾilatuhu muḥāfiẓatun ilā ḥaddin mā.
+A:pesimis|مُتَشَائِم|لَا تَكُنْ مُتَشَائِمًا جِدًّا بِشَأْنِ الْمُسْتَقْبَلِ.|Jangan terlalu pesimis tentang masa depan.|Lawannya: مُتَفَائِل.|mutashāʾim|lā takun mutashāʾiman jiddan bishaʾni al-mustaqbal.
+A:mencurigakan|مَشْبُوه|لَا تَفْتَحِ الرَّوَابِطَ الْمَشْبُوهَةَ.|Jangan buka tautan yang mencurigakan.||mashbūh|lā taftaḥi ar-rawābiṭa al-mashbūha.
+A:tak terelakkan|حَتْمِيّ|التَّغْيِيرُ حَتْمِيٌّ.|Perubahan itu tak terelakkan.||ḥatmiyy|at-taghyīru ḥatmiyy.
+A:berkelanjutan|مُسْتَدَام|نَبْحَثُ عَنْ حَلٍّ مُسْتَدَامٍ.|Kami mencari solusi yang berkelanjutan.|التَّنْمِيَةُ الْمُسْتَدَامَةُ = pembangunan berkelanjutan|mustadām|nabḥathu ʿan ḥallin mustadām.
+A:objektif|مَوْضُوعِيّ|يَجِبُ أَنْ يَكُونَ الصَّحَفِيُّ مَوْضُوعِيًّا.|Wartawan harus tetap objektif.||mawḍūʿiyy|yajibu an yakūna aṣ-ṣaḥafiyyu mawḍūʿiyyan.
+A:kontroversial|مُثِير لِلْجَدَل|هَذَا الْقَرَارُ مُثِيرٌ لِلْجَدَلِ جِدًّا.|Keputusan itu sangat kontroversial.|جَدَل = perdebatan|muthīr lil-jadal|hādhā al-qarāru muthīrun lil-jadali jiddan.
+A:rentan|ضَعِيف الْمَنَاعَة|يَجِبُ أَنْ نَحْمِيَ الْأَشْخَاصَ ضِعَافَ الْمَنَاعَةِ.|Kita harus melindungi orang yang daya tahannya lemah.|Harfiah: lemah daya tahannya. Dipakai soal kesehatan.|ḍaʿīf al-manāʿa|yajibu an naḥmiya al-ashkhāṣa ḍiʿāfa al-manāʿa.
+V:mengevaluasi|قَيَّمَ|يُقَيِّمُ الْمُعَلِّمُ نَتَائِجَ الطُّلَّابِ.|Guru mengevaluasi hasil belajar siswa.||qayyama|yuqayyimu al-muʿallimu natāʾija aṭ-ṭullāb.
+V:memperkuat|قَوَّى|الرِّيَاضَةُ تُقَوِّي الْعَضَلَاتِ.|Olahraga memperkuat otot.|Dari قَوِيّ = kuat.|qawwā|ar-riyāḍatu tuqawwī al-ʿaḍalāt.
+V:melanggar|خَالَفَ|خَالَفَ السَّائِقُ قَوَانِينَ الْمُرُورِ.|Sopir itu melanggar peraturan lalu lintas.||khālafa|khālafa as-sāʾiqu qawānīna al-murūr.
+V:mengancam|هَدَّدَ|التَّلَوُّثُ يُهَدِّدُ صِحَّتَنَا.|Polusi mengancam kesehatan kita.||haddada|at-talawwuthu yuhaddidu ṣiḥḥatanā.
+V:mengecualikan|اِسْتَثْنَى|هَذَا السِّعْرُ يَسْتَثْنِي الضَّرَائِبَ.|Harga ini tidak termasuk pajak.||istathnā|hādhā as-siʿru yastathnī aḍ-ḍarāʾib.
+V:mengutip|اِقْتَبَسَ|هِيَ تَقْتَبِسُ كَلِمَاتِ الْكَاتِبِ.|Dia mengutip kata-kata penulis itu.||iqtabasa|hiya taqtabisu kalimāti al-kātib.
+V:membenarkan|بَرَّرَ|الْغَايَةُ لَا تُبَرِّرُ الْوَسِيلَةَ.|Tujuan tidak membenarkan segala cara.|Peribahasa.|barrara|al-ghāyatu lā tubarriru al-wasīla.
+V:mempertahankan|حَافَظَ عَلَى|نَجَحَ فِي أَنْ يُحَافِظَ عَلَى وَزْنِهِ.|Dia berhasil mempertahankan berat badannya.|Selalu dengan عَلَى.|ḥāfaẓa ʿalā|najaḥa fī an yuḥāfiẓa ʿalā waznih.
+V:mengasumsikan|اِفْتَرَضَ|أَفْتَرِضُ أَنَّهُ يَعْرِفُ.|Saya mengasumsikan bahwa dia tahu.||iftaraḍa|aftariḍu annahu yaʿrif.
+V:bernegosiasi|تَفَاوَضَ|نَتَفَاوَضُ عَلَى الرَّاتِبِ.|Kami bernegosiasi soal gaji.|Dengan عَلَى atau حَوْلَ.|tafāwaḍa|natafāwaḍu ʿalā ar-rātib.
+V:mendominasi|هَيْمَنَ|تُهَيْمِنُ شَرِكَةٌ وَاحِدَةٌ عَلَى السُّوقِ.|Satu perusahaan mendominasi pasar.|Diikuti عَلَى.|haymana|tuhayminu sharikatun wāḥidatun ʿalā as-sūq.
+V:memecat|سَرَّحَ|سَرَّحَتِ الشَّرِكَةُ عَشَرَةَ مُوَظَّفِينَ.|Perusahaan itu memecat sepuluh karyawan.|Memberhentikan pegawai.|sarraḥa|sarraḥati ash-sharikatu ʿasharata muwaẓẓafīn.
+V:mengundurkan diri|اِسْتَقَالَ|اِسْتَقَالَ الْمُدِيرُ أَمْسِ.|Direktur itu mengundurkan diri kemarin.||istaqāla|istaqāla al-mudīru ams.
+V:menyeimbangkan|وَازَنَ|تُحَاوِلُ أَنْ تُوَازِنَ بَيْنَ الْعَمَلِ وَالْأُسْرَةِ.|Dia berusaha menyeimbangkan pekerjaan dan keluarga.|وَازَنَ بَيْنَ … وَ…|wāzana|tuḥāwilu an tuwāzina bayna al-ʿamali wa-al-usra.
+V:berinteraksi|تَفَاعَلَ|يَتَعَلَّمُ الْأَطْفَالُ أَنْ يَتَفَاعَلُوا فِي الْمَدْرَسَةِ.|Anak-anak belajar berinteraksi di sekolah.||tafāʿala|yataʿallamu al-aṭfālu an yatafāʿalū fī al-madrasa.
+V:mencemari|لَوَّثَ|دُخَانُ الْمَصَانِعِ يُلَوِّثُ الْهَوَاءَ.|Asap pabrik mencemari udara.|Nominanya: تَلَوُّث.|lawwatha|dukhānu al-maṣāniʿi yulawwithu al-hawāʾ.
+V:memperkaya|أَثْرَى|الْقِرَاءَةُ تُثْرِي الْمُفْرَدَاتِ.|Membaca memperkaya kosakata.||athrā|al-qirāʾatu tuthrī al-mufradāt.
+V:merangsang|حَفَّزَ|الْمُوسِيقَى تُحَفِّزُ الدِّمَاغَ.|Musik merangsang otak.||ḥaffaza|al-mūsīqā tuḥaffizu ad-dimāgh.
+O:secara keseluruhan|بِشَكْلٍ عَامّ|بِشَكْلٍ عَامٍّ، النَّتَائِجُ جَيِّدَةٌ.|Secara keseluruhan, hasilnya bagus.|عَامّ = umum|bishaklin ʿāmm|bishaklin ʿāmm, an-natāʾiju jayyida.
+O:sebaliknya|فِي الْمُقَابِل|أَخُوهَا يَتَكَلَّمُ كَثِيرًا. فِي الْمُقَابِلِ، هِيَ هَادِئَةٌ.|Kakaknya banyak bicara. Sebaliknya, dia tenang.|Untuk membandingkan dalam esai.|fī al-muqābil|akhūhā yatakallamu kathīran. fī al-muqābil, hiya hādiʾa.
+O:insyaallah|إِنْ شَاءَ اللهُ|أَرَاكَ غَدًا إِنْ شَاءَ اللهُ.|Sampai jumpa besok, insyaallah.|Harfiah: jika Allah menghendaki.|in shāʾa al-lh|arāka ghadan in shāʾa al-lh.
+O:masyaallah|مَا شَاءَ اللهُ|مَا شَاءَ اللهُ، بَيْتُكَ جَمِيلٌ!|Masyaallah, rumahmu bagus!|Diucapkan saat memuji.|mā shāʾa al-lh|mā shāʾa al-lh, baytuka jamīl!
+O:alhamdulillah|الْحَمْدُ لِلهِ|أَنَا بِخَيْرٍ، الْحَمْدُ لِلهِ.|Saya baik, alhamdulillah.|Jawaban umum saat ditanya kabar.|al-ḥamdu lillāh|anā bikhayr, al-ḥamdu lillāh.
+O:selamat habis mandi|نَعِيمًا|حَلَقْتَ شَعْرَكَ؟ نَعِيمًا!|Kamu habis potong rambut? Segar, ya!|Tidak ada padanannya dalam bahasa Indonesia.|naʿīman|ḥalaqta shaʿrak? naʿīman!
+N:bibi dari ayah|عَمَّة|عَمَّتِي تَسْكُنُ فِي الْمَدِينَةِ.|Bibi saya, saudara ayah, tinggal di kota.|Saudara ibu: خَالَة.|ʿamma|ʿammatī taskunu fī al-madīna.
+N:paman dari ibu|خَال|خَالِي طَبِيبٌ.|Paman saya, saudara ibu, adalah dokter.|Saudara ayah: عَمّ.|khāl|khālī ṭabīb.
+N:ruang menerima tamu|مَجْلِس|جَلَسَ الضُّيُوفُ فِي الْمَجْلِسِ.|Para tamu duduk di ruang tamu.|Dari جَلَسَ = duduk. Juga: dewan.|majlis|jalasa aḍ-ḍuyūfu fī al-majlis.
+N:menjamu tamu arab|ضِيَافَة|الْعَرَبُ مَشْهُورُونَ بِالضِّيَافَةِ.|Orang Arab terkenal dengan penjamuan tamunya.|Dari ضَيْف = tamu.|ḍiyāfa|al-ʿarabu mashhūrūna biḍ-ḍiyāfa.
+N:dupa wangi|بَخُور|أُحِبُّ رَائِحَةَ الْبَخُورِ.|Saya suka aroma dupa wangi.||bakhūr|uḥibbu rāʾiḥata al-bakhūr.
+N:tali silaturahmi|صِلَةُ الرَّحِم|صِلَةُ الرَّحِمِ مُهِمَّةٌ فِي ثَقَافَتِنَا.|Menjaga silaturahmi penting dalam budaya kami.|Asal kata «silaturahmi».|ṣilatu ar-raḥim|ṣilatu ar-raḥimi muhimmatun fī thaqāfatinā.
+N:kunyah|كُنْيَة|كُنْيَتُهُ أَبُو أَحْمَدَ.|Panggilannya Abu Ahmad.|Biasanya dari nama anak pertama.|kunya|kunyatuhu abū aḥmad.
+N:obrolan malam|سَمَر|قَضَيْنَا اللَّيْلَ فِي السَّمَرِ.|Kami menghabiskan malam dengan mengobrol.|Mengobrol santai hingga larut malam.|samar|qaḍaynā al-layla fī as-samar.

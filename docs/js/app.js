@@ -909,8 +909,9 @@ function fcFmtD(d){const f=x=>String(x).replace('.',',');if(d<30)return Math.rou
 function fcFmt(ms){const m=ms/6e4;if(m<1)return'<1 menit';if(m<60)return Math.round(m)+' menit';const h=m/60;if(h<24)return String(Math.round(h*10)/10).replace('.',',')+' jam';return fcFmtD(h/24)}
 /* t: 0 baru, 1 belajar, 2 ulas, 3 belajar ulang | s: langkah | e: ease % | i: interval hari | d: jatuh tempo (ms utk t=1,3; nomor hari utk t=2) | l: lupa | r: jumlah ulasan */
 function fcCalc(c,r,now,fz){
- const o=S.o,td=fcDay(now),LS=fcSt(o.ls,[1,10]),RS=fcSt(o.rs,[10]),mx=o.mx,n=c&&c.t?{...c}:fresh();
- n.r=(n.r|0)+1;
+ /* 9.22.1: angka pengaturan atau kartu yang rusak tidak boleh menular ke jadwal */
+ const fin=(v,d)=>typeof v=='number'&&isFinite(v)?v:v!==''&&v!=null&&typeof v!='object'&&isFinite(+v)?+v:d,O=S.o,o={ls:O.ls,rs:O.rs,mx:fin(O.mx,36500),gi:fin(O.gi,1),ei:fin(O.ei,4),im:fin(O.im,100),ni:fin(O.ni,0),hi:fin(O.hi,120),eb:fin(O.eb,130)},td=fcDay(now),LS=fcSt(o.ls,[1,10]),RS=fcSt(o.rs,[10]),mx=o.mx,n=c&&c.t?{...c}:fresh();
+ n.r=(n.r|0)+1;n.e=fin(n.e,fin(O.se,250));if(n.t==2){n.i=fin(n.i,1);n.d=n.d==null?td:fin(n.d,td)}
  if(n.t!=2){
   const lr=n.t==3,st=lr?RS:LS,len=st.length,cur=n.t==0?0:Math.min(n.s|0,len-1);
   const gr=iv=>{n.t=2;n.s=0;n.i=Math.min(mx,iv);n.d=td+n.i};
@@ -930,6 +931,28 @@ function fcCalc(c,r,now,fz){
   }
  }
  return n}
+/* ---------- 9.22.1: pemulihan jadwal yang rusak ----------
+   Sejak 9.0.0 penanda «grammar dibuka hari ini» di Beranda memakai nama S.o.hi, padahal itu angka pengatur tombol Sulit. Akibatnya jarak ulang kartu ulas tersimpan kosong (i dan d = null) dan kartunya selalu dianggap jatuh tempo.
+   Pemulihan: jarak ulang terakhir yang masih sehat dicari di cadangan otomatis, lalu dimajukan memakai catatan hari belajar (S.lgl) seolah dijawab Baik. Tanpa cadangan: dihitung dari catatan hari belajar saja, paling lama 30 hari. */
+const fcRusak=c=>!!c&&c.t==2&&!(typeof c.i=='number'&&isFinite(c.i)&&typeof c.d=='number'&&isFinite(c.d));
+function fcHiBetul(s){const o=s&&s.o;if(!o)return 0;if(typeof o.hi=='number'&&isFinite(o.hi))return 0;if(o.hi&&typeof o.hi=='object'&&!o.hiG)o.hiG=o.hi;o.hi=120;return 1}
+/* H = hari-hari kartu dijawab (urut), b = versi sehat dari cadangan atau null */
+function fcTaksir(c,b,H,h0,td){const at=d=>(d*864e5+432e5)+new Date().getTimezoneOffset()*6e4,ls=(c.l|0)>(b?b.l|0:0);let s,D=H.slice();
+ if(b&&b.t==2&&!ls){s={t:2,s:0,e:b.e,i:b.i,d:b.d,l:0,r:0};const last=b.d-b.i;D=D.filter(d=>d>last)}
+ else{const a=D.length?D[0]:td;s={t:2,s:0,e:c.e,i:1,d:a+1,l:0,r:0};if(!b&&h0>0&&h0<a&&!ls)s={t:2,s:0,e:c.e,i:1,d:h0+1,l:0,r:0};else D=D.slice(1)}
+ let akhir=s.d-s.i;for(const d of D){if(d<s.d)continue;s=fcCalc(s,3,at(d),false);s.d=d+s.i;akhir=d}
+ if(!b||ls)s.i=Math.min(s.i,30);return{i:Math.max(1,s.i),d:akhir+Math.max(1,s.i)}}
+function fcPulihkan(B){const td=fcDay(Date.now()),H={};let n=0,m=0;const K0=Object.keys(S.srs).filter(k=>fcRusak(S.srs[k]));if(!K0.length)return[0,0];const st=new Set(K0);
+ for(const d of Object.keys(S.lgl||{}).map(Number).sort((a,b)=>a-b))for(const l in S.lgl[d])for(const k of(S.lgl[d][l]||[])[1]||[])if(st.has(k))(H[k]=H[k]||[]).push(d);
+ for(const k of K0){const c=S.srs[k],b=B&&B[k]||null,x=fcTaksir(c,b,H[k]||[],(S.nvk||{})[k]|0,td);if(typeof c.e!='number'||!isFinite(c.e))c.e=250;c.i=x.i;c.d=x.d;delete c.at;
+  if(GK[k]&&S.o.cp!==0&&c.i>GCAP&&(LT('pt')[k]|0)<2){c.d+=GCAP-c.i;c.i=GCAP}
+  if(S.o.lk)S.p[k]=c.i>=FC_DONE?2:1;n++;if(b)m++}
+ fcQV++;return[n,m]}
+let fcPlB=0;
+async function fcPulihOto(){fcHiBetul(S);if(fcPlB)return;if(!Object.values(S.srs).some(fcRusak))return;fcPlB=1;
+ try{const B={};try{if(VRS.telusuri)await VRS.telusuri(o=>{for(const k in S.srs){if(!fcRusak(S.srs[k]))continue;const b=o.srs&&o.srs[k];if(b&&b.t&&!fcRusak(b)&&!b.z&&(!B[k]||(b.r|0)>(B[k].r|0)))B[k]=b}})}catch(e){}
+  await VRS.backup(S,'jdw');const[n]=fcPulihkan(B);if(n){save();if(!fcRevd)fcCur=null;render();toast('Jadwal '+n.toLocaleString('id-ID')+' kartu yang rusak sudah diperbaiki')}}
+ finally{fcPlB=0}}
 function fcAL(){const ff=S.o.ff,al={};D.L.forEach(l=>{const lv=ff.length?l[4].filter(x=>ff.includes(l[0]+':'+x)):null;if(!ff.length||lv.length)al[l[0]]=lv});return al}
 /* v7.19: satu entri per kartu. Kunci kartu = id@bahasa (entri pertama, tidak berubah) atau id@bahasa~n (entri ke-n+1). */
 function fcVisE(c,k,al){const v=fcVis(c,al);if(!v)return v;const L=lang(k),i=ent(k),all=c[3][L]||[],e=all[i];if(!v[L]||!e||!v[L].includes(e))return null;const o={};for(const l in v)o[l]=v[l];o[L]=[e];return o}
@@ -1752,7 +1775,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   VRS.flush().then(()=>{VRS.dropLegacy();toast('Salinan lama dihapus ✓');render()})}});
 /* v7.19.4: gabung dua tab (dipanggil VRS saat rev tersimpan lebih baru dari yang diketahui tab ini) */
 VRS.merge=function(o,m){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}try{if(!(o.o&&o.o.dd5))ddpMig(o)}catch(e){}try{if(!(o.o&&o.o.dd6))ddqMig(o)}catch(e){}try{if(!(o.o&&o.o.dd7))ddrMig(o)}catch(e){}/* v7.111: salinan dari tab/versi lama dimigrasi dulu */const A=o.srs||{};
- for(const k in A){const a=A[k],b=m.srs[k];if(!a)continue;if(!b||(a.r|0)>(b.r|0)||((a.r|0)==(b.r|0)&&(a.d||0)>(b.d||0))){m.srs[k]=a;if(a.t)fcSync(k,a)}}
+ for(const k in A){const a=A[k],b=m.srs[k];if(!a)continue;if(fcRusak(a)&&b&&!fcRusak(b))continue;if(!b||fcRusak(b)&&!fcRusak(a)||(a.r|0)>(b.r|0)||((a.r|0)==(b.r|0)&&(a.d||0)>(b.d||0))){m.srs[k]=a;if(a.t)fcSync(k,a)}}
  for(const k in(o.p||{})){const v=o.p[k];m.p[k]=k in m.p?Math.max(m.p[k]|0,v|0):v}
  for(const k in(o.s||{}))if(o.s[k])m.s[k]=1;
  for(const d in(o.lg||{})){const a=o.lg[d],b=m.lg[d];if(!b||(a&&a[0]>b[0]))m.lg[d]=a}
@@ -1765,5 +1788,5 @@ VRS.merge=function(o,m){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&
  try{if(typeof xcMergeInto=='function')xcMergeInto(m,o)}catch(e){}/* 8.4.1: kosakata buatan pengguna ikut digabung antar-tab */
  fcQV++};
 VRS.onMerged=()=>{fcQV++;try{if(typeof xcApply=='function')xcApply(D,S)}catch(e){}try{render()}catch(e){}};
-VRS.onRemote=function(o){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}try{if(!(o.o&&o.o.dd5))ddpMig(o)}catch(e){}try{if(!(o.o&&o.o.dd6))ddqMig(o)}catch(e){}try{if(!(o.o&&o.o.dd7))ddrMig(o)}catch(e){}for(const k in o)S[k]=o[k];if(!Array.isArray(S.lib))S.lib=[];try{if(typeof xcApply=='function')xcApply(D,S)}catch(e){}/* 8.4.1 */fcCur=null;fcRevd=false;fcUn=[];fcQV++;try{render()}catch(e){}};
-try{render();vrInit();onbCheck()}catch(e){window.vrFatal&&vrFatal(e)}
+VRS.onRemote=function(o){try{if(!(o.o&&o.o.dd3))ddMig(o)}catch(e){}try{if(!(o.o&&o.o.dd4))ddlMig(o)}catch(e){}try{if(!(o.o&&o.o.dd5))ddpMig(o)}catch(e){}try{if(!(o.o&&o.o.dd6))ddqMig(o)}catch(e){}try{if(!(o.o&&o.o.dd7))ddrMig(o)}catch(e){}for(const k in o)S[k]=o[k];if(!Array.isArray(S.lib))S.lib=[];try{if(typeof xcApply=='function')xcApply(D,S)}catch(e){}/* 8.4.1 */fcCur=null;fcRevd=false;fcUn=[];fcQV++;fcHiBetul(S);fcPulihOto();try{render()}catch(e){}};
+fcHiBetul(S);try{render();vrInit();onbCheck();fcPulihOto()}catch(e){window.vrFatal&&vrFatal(e)}

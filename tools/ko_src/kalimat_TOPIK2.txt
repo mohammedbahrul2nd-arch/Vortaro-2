@@ -1140,3 +1140,98 @@
 [뒤]{로} 가지 마세요.|Jangan {ke} [belakang].
 [삼 번 출구]{로} 나가세요.|Keluarlah {lewat} [pintu tiga].
 [안]{으로} 들어오세요.|Silakan masuk {ke} [dalam].
+#60
+*저는 집에 [있]{을래요}.|Saya {mau} [di rumah] saja.
+*뭐 [먹]{을래요}?|Kamu {mau} [makan] apa?
+*오늘은 일찍 [쉴]{래요}.|Hari ini saya {mau} [istirahat] lebih awal.
+저는 창문 옆에 [앉]{을래요}.|Saya {mau} [duduk] di dekat jendela.
+이 책을 먼저 [읽]{을래요}.|Saya {mau} [membaca] buku ini dulu.
+같이 산책[할]{래요}?|{Mau} [jalan-jalan] bersama?
+저는 물만 [마실]{래요}.|Saya {mau} [minum] air saja.
+주말에 우리 집에 [올]{래요}?|Akhir pekan {mau} [datang] ke rumah saya?
+저는 까만 구두를 [신]{을래요}.|Saya {mau} [memakai] sepatu hitam.
+잠깐 여기서 [기다릴]{래요}?|{Mau} [menunggu] sebentar di sini?
+저는 내일 [말할]{래요}.|Saya {mau} [bicara] besok saja.
+이 사진 좀 [볼]{래요}?|{Mau} [melihat] foto ini?
+저는 안 [갈]{래요}.|Saya tidak {mau} [pergi].
+점심은 제가 [만들]{래요}.|Makan siang {mau} saya [buat] sendiri.
+우리 지하철을 [탈]{래요}?|Kita {mau} [naik] kereta bawah tanah?
+저는 조금 더 [걸을]{래요}.|Saya {mau} [berjalan] sedikit lagi.
+음악을 크게 [틀]{래요}?|{Mau} [menyetel] musiknya keras-keras?
+저는 노란색으로 [할]{래요}.|Saya {mau} [pilih] yang kuning.
+#61
+*오늘은 [쉬]{는 게 좋겠}어요.|Hari ini {sebaiknya} [istirahat].
+*약을 [먹]{는 게 좋겠}어요.|{Sebaiknya} [minum] obat.
+*택시를 [타]{는 게 좋겠}어요.|{Sebaiknya} [naik] taksi.
+먼저 [전화하]{는 게 좋겠}어요.|{Sebaiknya} [menelepon] dulu.
+우산을 [가져가]{는 게 좋겠}어요.|{Sebaiknya} [membawa] payung.
+일찍 [자]{는 게 좋겠}어요.|{Sebaiknya} [tidur] lebih awal.
+창문을 [닫]{는 게 좋겠}어요.|{Sebaiknya} jendelanya [ditutup].
+이 옷은 [바꾸]{는 게 좋겠}어요.|Baju ini {sebaiknya} [ditukar].
+선생님께 [물어보]{는 게 좋겠}어요.|{Sebaiknya} [bertanya] kepada guru.
+짐을 미리 [싸]{는 게 좋겠}어요.|{Sebaiknya} [mengemas] barang lebih dulu.
+오늘은 밖에 안 [나가]{는 게 좋겠}어요.|Hari ini {sebaiknya} tidak [keluar].
+커피를 [줄이]{는 게 좋겠}어요.|{Sebaiknya} [mengurangi] kopi.
+표를 [예매하]{는 게 좋겠}어요.|{Sebaiknya} [memesan] tiket dulu.
+따뜻한 옷을 [입]{는 게 좋겠}어요.|{Sebaiknya} [memakai] baju hangat.
+여기서 [갈아타]{는 게 좋겠}어요.|{Sebaiknya} [berganti kereta] di sini.
+사실대로 [말하]{는 게 좋겠}어요.|{Sebaiknya} [berkata] jujur.
+조금 더 [생각해 보]{는 게 좋겠}어요.|{Sebaiknya} [dipikirkan] sedikit lagi.
+병원에 [가 보]{는 게 좋겠}어요.|{Sebaiknya} [pergi] ke rumah sakit.
+#62
+*비가 [오]{기 시작}했어요.|Hujan {mulai} [turun].
+*아기가 [울]{기 시작}했어요.|Bayinya {mulai} [menangis].
+*작년부터 한국어를 [배우]{기 시작}했어요.|Saya {mulai} [belajar] bahasa Korea tahun lalu.
+꽃이 [피]{기 시작}했어요.|Bunga {mulai} [mekar].
+사람들이 [모이]{기 시작}했어요.|Orang-orang {mulai} [berkumpul].
+동생이 혼자 [걷]{기 시작}했어요.|Adik {mulai} [berjalan] sendiri.
+날씨가 [추워지]{기 시작}했어요.|Cuaca {mulai} [menjadi dingin].
+물이 [끓]{기 시작}해요.|Airnya {mulai} [mendidih].
+영화가 재미있어[지]{기 시작}했어요.|Filmnya {mulai} [menjadi] seru.
+저는 일곱 시부터 [일하]{기 시작}해요.|Saya {mulai} [bekerja] pukul tujuh.
+머리가 [아프]{기 시작}했어요.|Kepala saya {mulai} [sakit].
+친구가 요리를 [하]{기 시작}했어요.|Teman saya {mulai} [memasak].
+하늘이 [어두워지]{기 시작}했어요.|Langit {mulai} [menggelap].
+두 사람은 [싸우]{기 시작}했어요.|Keduanya {mulai} [bertengkar].
+언제부터 안경을 [쓰]{기 시작}했어요?|Sejak kapan {mulai} [memakai] kacamata?
+나뭇잎이 [떨어지]{기 시작}했어요.|Daun {mulai} [berguguran].
+가게에 손님이 [늘]{기 시작}했어요.|Tamu di toko {mulai} [bertambah].
+학생들이 노래를 [부르]{기 시작}했어요.|Para siswa {mulai} [bernyanyi].
+#63
+*[맛있]{게} 드세요.|Selamat {menikmati} makanan [lezat].
+*방을 [깨끗하]{게} 청소했어요.|Saya membersihkan kamar {sampai} [bersih].
+*글씨를 [크]{게} 써 주세요.|Tolong tulis {dengan} huruf [besar].
+머리를 [짧]{게} 잘랐어요.|Rambut saya dipotong {jadi} [pendek].
+아이들이 [재미있]{게} 놀아요.|Anak-anak bermain {dengan} [seru].
+선생님이 [쉽]{게} 설명해 주셨어요.|Guru menjelaskan {dengan} [mudah].
+오늘은 [따뜻하]{게} 입으세요.|Hari ini berpakaianlah {dengan} [hangat].
+직원이 [친절하]{게} 알려 줬어요.|Pegawai memberi tahu {dengan} [ramah].
+사진이 [예쁘]{게} 나왔어요.|Fotonya jadi {dengan} [cantik].
+고기를 [얇]{게} 썰어 주세요.|Tolong iris dagingnya {dengan} [tipis].
+어제 [늦]{게} 잤어요.|Kemarin saya tidur {dengan} [terlambat].
+그 옷을 [싸]{게} 샀어요.|Baju itu saya beli {dengan} [murah].
+모두 [행복하]{게} 살았어요.|Semua hidup {dengan} [bahagia].
+[조용하]{게} 말해 주세요.|Tolong bicara {dengan} [tenang].
+국을 [맵]{게} 끓였어요.|Supnya saya masak {dengan} [pedas].
+[자연스럽]{게} 웃어 보세요.|Coba tersenyum {dengan} [wajar].
+시간을 [바쁘]{게} 보냈어요.|Saya melewati waktu {dengan} [sibuk].
+집을 [멋있]{게} 꾸몄어요.|Saya menghias rumah {dengan} [keren].
+#64
+*여기 [앉아]{도 돼요}?|{Boleh} [duduk] di sini?
+*이제 집에 [가]{도 돼요}.|Sekarang {boleh} [pulang].
+*창문을 [열어]{도 돼요}?|{Boleh} [membuka] jendela?
+사진을 [찍어]{도 돼요}?|{Boleh} [memotret]?
+이 옷을 [입어 봐]{도 돼요}?|{Boleh} [mencoba] baju ini?
+화장실에 [갔다 와]{도 돼요}?|{Boleh} saya [pergi] ke toilet sebentar?
+연필로 [써]{도 돼요}.|{Boleh} [menulis] dengan pensil.
+음식을 [가져와]{도 돼요}.|{Boleh} [membawa] makanan.
+여기에 [주차해]{도 됩니까}?|Apakah {boleh} [parkir] di sini?
+질문을 하나 [해]{도 될까요}?|{Boleh} saya [mengajukan] satu pertanyaan?
+이 물을 [마셔]{도 돼요}?|{Boleh} [diminum] airnya?
+텔레비전을 [꺼]{도 돼요}?|{Boleh} televisinya [dimatikan]?
+내일은 늦게 [와]{도 돼요}.|Besok {boleh} [datang] terlambat.
+신발을 [신어]{도 돼요}.|{Boleh} [memakai] sepatu.
+제 컴퓨터를 [써]{도 돼요}.|Komputer saya {boleh} [dipakai].
+오늘은 일찍 [퇴근해]{도 돼요}.|Hari ini {boleh} [pulang kerja] lebih awal.
+이 책을 [빌려]{도 될까요}?|{Boleh} saya [meminjam] buku ini?
+아이가 [들어가]{도 돼요}?|Apakah anak-anak {boleh} [masuk]?

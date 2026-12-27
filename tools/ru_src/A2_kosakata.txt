@@ -975,3 +975,103 @@ A:tuli|глухо́й|Мой дедушка глухой.|Kakek saya tuli.|
 O:akibatnya|в результа́те|Шёл дождь. В результате матч отменили.|Hujan turun. Akibatnya, pertandingan dibatalkan.|
 O:berulang kali|неоднокра́тно|Я неоднократно звонил ему.|Saya sudah berulang kali meneleponnya.|Resmi. Sehari-hari: много раз.
 O:umumnya|в це́лом|В целом мне здесь нравится.|Pada umumnya saya suka di sini.|Secara keseluruhan. Biasanya: обычно.
+N:kerja sama|сотру́дничество|Сотрудничество между странами очень важно.|Kerja sama antarnegara sangat penting.|
+N:partisipasi|уча́стие|Спасибо за ваше участие.|Terima kasih atas partisipasi kalian.|принимать участие в + предложный = ikut serta dalam
+N:inisiatif|инициати́ва|Она взяла инициативу на себя.|Dia mengambil inisiatif.|взять инициативу = mengambil inisiatif
+N:prioritas|приорите́т|Здоровье — наш приоритет.|Kesehatan adalah prioritas kami.|
+N:investasi|инвести́ция|Образование — хорошая инвестиция.|Pendidikan adalah investasi yang baik.|Sering jamak: инвестиции.
+N:statistik|стати́стика|Эта статистика удивляет.|Statistik ini mengejutkan.|Tidak dipakai dalam bentuk jamak.
+N:sektor|се́ктор|Он работает в секторе туризма.|Dia bekerja di sektor pariwisata.|
+N:manajemen|управле́ние|Управление временем — трудное дело.|Manajemen waktu itu sulit.|Diikuti творительный: управление временем.
+N:lowongan|вака́нсия|В нашей компании есть вакансия.|Ada lowongan di perusahaan kami.|
+N:promosi|повыше́ние|В этом году она получила повышение.|Dia mendapat promosi tahun ini.|Kenaikan jabatan. Juga: kenaikan gaji atau harga.
+N:negosiasi|перегово́ры|Переговоры продолжались три дня.|Negosiasi itu berlangsung tiga hari.|Selalu jamak.
+N:tabungan|сбереже́ния|Он потратил свои сбережения на дом.|Dia memakai tabungannya untuk membeli rumah.|Selalu jamak dalam arti ini.
+N:kompromi|компроми́сс|Наконец они нашли компромисс.|Akhirnya mereka menemukan kompromi.|пойти на компромисс = mau berkompromi
+N:jaminan|гара́нтия|Нет гарантии, что этот план удастся.|Tidak ada jaminan bahwa rencana ini berhasil.|Juga: garansi barang.
+N:penilaian|оце́нка|Оценка учителя справедлива.|Penilaian guru itu adil.|Juga: nilai rapor.
+N:minoritas|меньшинство́|Мы должны защищать права меньшинства.|Kita harus melindungi hak minoritas.|Lawannya: большинство.
+N:disabilitas|инвали́дность|У него инвалидность с детства.|Dia hidup dengan disabilitas sejak kecil.|
+N:pengungsi|бе́женец|Город принимает много беженцев.|Kota ini menerima banyak pengungsi.|Perempuan: беженка.
+N:kesejahteraan|благополу́чие|Нужно думать о благополучии сотрудников.|Kesejahteraan karyawan harus diperhatikan.|
+N:isolasi|изоля́ция|Социальная изоляция вредна для пожилых людей.|Isolasi sosial berdampak buruk bagi lansia.|
+N:kampanye|кампа́ния|Эта кампания призывает сократить мусор.|Kampanye ini mengajak orang mengurangi sampah.|Mirip bunyinya dengan компания = perusahaan.
+N:disiplin|дисципли́на|Изучение языка требует дисциплины.|Belajar bahasa membutuhkan disiplin.|
+N:warisan|насле́дие|Этот храм — культурное наследие.|Candi ini adalah warisan budaya.|Warisan budaya. Dari orang tua: наследство.
+N:simpati|сочу́вствие|Она выразила сочувствие жертвам.|Dia menunjukkan simpati kepada para korban.|Diikuti дательный.
+N:kekeringan|за́суха|Засуха погубила урожай.|Kekeringan itu merusak panen.|
+N:pelestarian|сохране́ние|Сохранение лесов — наша общая задача.|Pelestarian hutan adalah tugas kita bersama.|
+N:kecemasan|трево́га|Тревога может мешать сну.|Kecemasan bisa mengganggu tidur.|Juga: alarm.
+N:pemulihan|восстановле́ние|Восстановление после операции требует времени.|Pemulihan setelah operasi butuh waktu.|
+N:konsentrasi|концентра́ция|Шум мешает моей концентрации.|Suara bising mengganggu konsentrasi saya.|
+N:gairah|страсть|Она со страстью говорит о музыке.|Dia berbicara dengan penuh gairah tentang musik.|
+N:inovasi|иннова́ция|Эта инновация меняет нашу работу.|Inovasi ini mengubah pekerjaan kita.|
+N:pengamatan|наблюде́ние|Этот вывод основан на наблюдении.|Kesimpulan ini berdasarkan pengamatan.|
+N:pencapaian|достиже́ние|Это самое большое достижение в его карьере.|Ini adalah pencapaian terbesar dalam kariernya.|
+N:interaksi|взаимоде́йствие|Взаимодействие с носителями языка очень помогает.|Interaksi dengan penutur asli sangat membantu.|
+N:kutipan|цита́та|Он начал речь с цитаты.|Dia memulai pidatonya dengan sebuah kutipan.|
+N:evolusi|эволю́ция|Этот музей рассказывает об эволюции человека.|Museum ini menjelaskan evolusi manusia.|
+N:preferensi|предпочте́ние|Этот опрос показывает предпочтения клиентов.|Survei ini menunjukkan preferensi pelanggan.|
+N:ciri|при́знак|Какой главный признак этого продукта?|Apa ciri utama produk ini?|Juga: tanda.
+N:korupsi|корру́пция|Коррупция вредит всему обществу.|Korupsi merugikan seluruh masyarakat.|
+N:toleransi|терпи́мость|Терпимость помогает нам жить вместе.|Toleransi membuat kita bisa hidup bersama.|Juga: толерантность.
+N:hipotesis|гипо́теза|Исследователи проверяют новую гипотезу.|Para peneliti menguji hipotesis baru.|
+N:diagnosis|диа́гноз|Врач поставил правильный диагноз.|Dokter memberikan diagnosis yang tepat.|поставить диагноз = mendiagnosis
+N:ekosistem|экосисте́ма|Пластик разрушает морскую экосистему.|Plastik merusak ekosistem laut.|
+N:integrasi|интегра́ция|Язык облегчает интеграцию мигрантов.|Bahasa mempermudah integrasi pendatang.|
+N:migrasi|мигра́ция|Миграция в города продолжает расти.|Migrasi ke kota terus meningkat.|
+N:solidaritas|солида́рность|Катастрофа показала солидарность жителей.|Bencana itu memperlihatkan solidaritas warga.|
+N:stereotip|стереоти́п|Эта реклама укрепляет старый стереотип.|Iklan itu memperkuat stereotip lama.|
+N:dampak|возде́йствие|Какое воздействие оказывает туризм на природу?|Apa dampak pariwisata terhadap alam?|воздействие на + винительный
+N:tantangan|вы́зов|Эта работа — большой вызов для меня.|Pekerjaan ini adalah tantangan besar bagi saya.|Juga: panggilan.
+N:kesenjangan|разры́в|Разрыв между богатыми и бедными растёт.|Kesenjangan antara kaya dan miskin makin besar.|Juga: putusnya sesuatu.
+N:kecanduan|зави́симость|Зависимость от соцсетей трудно победить.|Kecanduan media sosial sulit diatasi.|зависимость от + родительный
+N:infrastruktur|инфраструкту́ра|Деревне нужна лучшая инфраструктура.|Desa itu membutuhkan infrastruktur yang lebih baik.|
+N:globalisasi|глобализа́ция|Глобализация меняет наши привычки в еде.|Globalisasi mengubah kebiasaan makan kita.|
+N:relawan|волонтёр|Волонтёры убирают пляж.|Para relawan membersihkan pantai.|
+N:magang|стажиро́вка|Она ищет стажировку на три месяца.|Dia mencari tempat magang selama tiga bulan.|
+N:limbah|отхо́ды|Завод сбрасывает отходы в реку.|Pabrik itu membuang limbah ke sungai.|Selalu jamak dalam arti ini.
+N:perubahan iklim|измене́ние кли́мата|Изменение климата влияет на весь мир.|Perubahan iklim memengaruhi seluruh dunia.|
+N:proporsi|до́ля|Доля пожилых людей в городе растёт.|Proporsi lansia di kota ini terus naik.|Bagian dari keseluruhan.
+A:fleksibel|ги́бкий|У меня гибкий график работы.|Jam kerja saya fleksibel.|
+A:wajib|обяза́тельный|Этот курс обязательный для всех студентов.|Mata kuliah ini wajib untuk semua mahasiswa.|
+A:mendasar|основно́й|Между двумя мнениями есть одно основное различие.|Di antara dua pendapat itu ada satu perbedaan utama.|Juga: utama.
+A:sah|действи́тельный|Этот паспорт действителен до следующего года.|Paspor ini masih sah sampai tahun depan.|Bentuk pendeknya: действителен.
+A:abstrak|абстра́ктный|Это понятие слишком абстрактное для детей.|Konsep itu terlalu abstrak bagi anak-anak.|
+A:melimpah|оби́льный|В этом районе обильные дожди.|Di daerah ini hujannya melimpah.|
+A:finansial|фина́нсовый|Им нужна финансовая помощь.|Mereka membutuhkan bantuan finansial.|
+A:konservatif|консервати́вный|Его семья довольно консервативная.|Keluarganya cukup konservatif.|
+A:mencurigakan|подозри́тельный|Не открывай подозрительные ссылки.|Jangan buka tautan yang mencurigakan.|
+A:tak terelakkan|неизбе́жный|Перемены неизбежны.|Perubahan itu tak terelakkan.|Dari избежать = menghindari.
+A:berkelanjutan|усто́йчивый|Мы ищем устойчивое решение.|Kami mencari solusi yang berkelanjutan.|Juga: stabil.
+A:objektif|объекти́вный|Журналист должен быть объективным.|Wartawan harus tetap objektif.|
+A:kontroversial|спо́рный|Это очень спорное решение.|Keputusan itu sangat kontroversial.|Dari спор = perdebatan.
+A:rentan|уязви́мый|Нужно защищать уязвимых людей.|Kita harus melindungi orang yang rentan.|
+V:memperkuat|укрепля́ть|Спорт укрепляет мышцы.|Olahraga memperkuat otot.|
+V:mengidentifikasi|выявля́ть|Нужно выявлять причины проблемы.|Kita perlu mengidentifikasi sebab-sebab masalahnya.|
+V:melanggar|наруша́ть|Водитель часто нарушает правила.|Sopir itu sering melanggar peraturan.|
+V:mengancam|угрожа́ть|Загрязнение угрожает нашему здоровью.|Polusi mengancam kesehatan kita.|Diikuti дательный.
+V:mengecualikan|исключа́ть|Врач не исключает аллергию.|Dokter tidak mengesampingkan kemungkinan alergi.|
+V:mengutip|цити́ровать|Она цитирует слова писателя.|Dia mengutip kata-kata penulis itu.|
+V:membenarkan|опра́вдывать|Цель не оправдывает средства.|Tujuan tidak membenarkan segala cara.|Peribahasa.
+V:mengasumsikan|предполага́ть|Я предполагаю, что он уже знает.|Saya mengasumsikan bahwa dia sudah tahu.|
+V:mendominasi|домини́ровать|Одна компания доминирует на рынке.|Satu perusahaan mendominasi pasar.|
+V:memecat|увольня́ть|Компания увольняет десять сотрудников.|Perusahaan itu memecat sepuluh karyawan.|увольняться = mengundurkan diri
+V:mengundurkan diri|увольня́ться|Директор увольняется.|Direktur itu mengundurkan diri.|Berhenti kerja atas kemauan sendiri.
+V:berinteraksi|взаимоде́йствовать|Дети учатся взаимодействовать в школе.|Anak-anak belajar berinteraksi di sekolah.|
+V:mencemari|загрязня́ть|Дым заводов загрязняет воздух.|Asap pabrik mencemari udara.|
+V:memperkaya|обогаща́ть|Чтение обогащает словарный запас.|Membaca memperkaya kosakata.|
+V:merangsang|стимули́ровать|Музыка стимулирует мозг.|Musik merangsang otak.|
+O:secara keseluruhan|в о́бщем|В общем, результаты хорошие.|Secara keseluruhan, hasilnya bagus.|Dalam percakapan juga: singkatnya.
+N:toska|тоска́|На него напала тоска.|Ia dilanda kesedihan yang dalam.|тоска по + дательный = rindu pada. Lebih dalam daripada грусть.
+N:dacha|да́ча|Летом мы живём на даче.|Musim panas kami tinggal di rumah luar kota.|Tempat berkebun dan beristirahat.
+N:pemandian uap rusia|ба́ня|В субботу мы ходим в баню.|Hari Sabtu kami pergi ke pemandian uap.|
+N:nama ayah|о́тчество|Как ваше отчество?|Siapa nama kedua Anda yang dari nama ayah?|Иван → Иванович, Ивановна. Dipakai saat memanggil dengan hormat.
+N:dua puluh empat jam|су́тки|Магазин работает круглые сутки.|Toko itu buka 24 jam.|Selalu jamak. круглые сутки = sepanjang 24 jam
+N:rasa nyaman di rumah|ую́т|Она любит домашний уют.|Dia suka suasana rumah yang nyaman.|Kata sifatnya: уютный.
+N:syukuran rumah baru|новосе́лье|Друзья пригласили нас на новоселье.|Teman-teman mengundang kami ke pesta rumah baru.|
+N:orang bernama sama|тёзка|Мы тёзки: его тоже зовут Антон.|Nama kami sama: dia juga bernama Anton.|Bisa untuk laki-laki dan perempuan.
+N:air mendidih|кипято́к|Осторожно, это кипяток!|Hati-hati, ini air mendidih!|Dari кипеть = mendidih.
+N:orang sekampung|земля́к|Мой сосед — мой земляк.|Tetangga saya orang sekampung saya.|Perempuan: землячка.
+N:samovar|самова́р|Бабушка поставила самовар на стол.|Nenek menaruh samovar di meja.|Harfiah: memasak sendiri.
+O:untung-untungan|аво́сь|Он всё делает на авось.|Dia melakukan segalanya untung-untungan.|на авось = tanpa persiapan, berharap beruntung

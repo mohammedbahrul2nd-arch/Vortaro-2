@@ -1219,3 +1219,94 @@ O:berulang kali|paulit-ulit|Paulit-ulit ko siyang tinawagan.|Saya sudah berulang
 O:semoga|sana|Sana gumaling ka agad.|Semoga kamu cepat sembuh.|Di awal kalimat: harapan.
 O:entah bagaimana|kahit paano|Magtatagumpay kami kahit paano.|Entah bagaimana, kami akan berhasil.|
 O:di luar ruangan|sa labas ng bahay|Kumakain kami sa labas ng bahay.|Kami makan di luar rumah.|sa labas saja = di luar
+N:kerja sama|pagtutulungan|Napakahalaga ng pagtutulungan ng mga bansa.|Kerja sama antarnegara sangat penting.|Dari tulong = bantuan.
+N:partisipasi|pakikilahok|Salamat sa inyong pakikilahok.|Terima kasih atas partisipasi kalian.|
+N:inisiatif|inisyatiba|Siya ang gumawa ng inisyatiba.|Dia mengambil inisiatif.|
+N:prioritas|prayoridad|Prayoridad namin ang kalusugan.|Kesehatan adalah prioritas kami.|
+N:investasi|pamumuhunan|Magandang pamumuhunan ang edukasyon.|Pendidikan adalah investasi yang baik.|Dari puhunan = modal.
+N:statistik|estadistika|Nakakagulat ang estadistikang ito.|Statistik ini mengejutkan.|
+N:sektor|sektor|Nagtatrabaho siya sa sektor ng turismo.|Dia bekerja di sektor pariwisata.|
+N:manajemen|pamamahala|Mahirap ang pamamahala ng oras.|Manajemen waktu itu sulit.|
+N:lowongan|bakanteng trabaho|May bakanteng trabaho sa kompanya namin.|Ada lowongan di perusahaan kami.|bakante = kosong
+N:promosi|promosyon|Nakakuha siya ng promosyon ngayong taon.|Dia mendapat promosi tahun ini.|
+N:negosiasi|negosasyon|Tumagal nang tatlong araw ang negosasyon.|Negosiasi itu berlangsung tiga hari.|
+N:tabungan|ipon|Ginamit niya ang ipon niya para bumili ng bahay.|Dia memakai tabungannya untuk membeli rumah.|mag-ipon = menabung
+N:kompromi|kompromiso|Sa wakas, nakahanap sila ng kompromiso.|Akhirnya mereka menemukan kompromi.|
+N:jaminan|garantiya|Walang garantiya na magtatagumpay ang planong ito.|Tidak ada jaminan bahwa rencana ini berhasil.|
+N:penilaian|ebalwasyon|Patas ang ebalwasyon ng guro.|Penilaian guru itu adil.|
+N:minoritas|minorya|Dapat nating protektahan ang mga karapatan ng minorya.|Kita harus melindungi hak minoritas.|
+N:disabilitas|kapansanan|May kapansanan siya mula pagkabata.|Dia hidup dengan disabilitas sejak kecil.|
+N:kesejahteraan|kapakanan|Dapat isipin ang kapakanan ng mga empleyado.|Kesejahteraan karyawan harus diperhatikan.|
+N:kampanye|kampanya|Hinihikayat ng kampanyang ito ang mga tao na bawasan ang basura.|Kampanye ini mengajak orang mengurangi sampah.|
+N:disiplin|disiplina|Kailangan ng disiplina sa pag-aaral ng wika.|Belajar bahasa membutuhkan disiplin.|
+N:warisan|pamana|Pamanang kultural ang templong ito.|Candi ini adalah warisan budaya.|
+N:simpati|simpatiya|Nagpakita siya ng simpatiya sa mga biktima.|Dia menunjukkan simpati kepada para korban.|
+N:kekeringan|tagtuyot|Sinira ng tagtuyot ang ani.|Kekeringan itu merusak panen.|Dari tuyo = kering.
+N:pelestarian|konserbasyon|Tungkulin nating lahat ang konserbasyon ng kagubatan.|Pelestarian hutan adalah tugas kita bersama.|
+N:kecemasan|pagkabalisa|Maaaring makaapekto sa tulog ang pagkabalisa.|Kecemasan bisa mengganggu tidur.|
+N:frustrasi|pagkabigo|Hindi niya maitago ang kaniyang pagkabigo.|Dia tidak bisa menyembunyikan rasa frustrasinya.|Juga: kegagalan, kekecewaan.
+N:pemulihan|paggaling|Kailangan ng panahon ang paggaling pagkatapos ng operasyon.|Pemulihan setelah operasi butuh waktu.|Dari galing: gumaling = sembuh.
+N:konsentrasi|konsentrasyon|Nakakaabala ang ingay sa konsentrasyon ko.|Suara bising mengganggu konsentrasi saya.|
+N:inovasi|inobasyon|Binabago ng inobasyong ito ang paraan ng ating pagtatrabaho.|Inovasi ini mengubah cara kita bekerja.|
+N:pengamatan|obserbasyon|Batay sa obserbasyon ang konklusyong ito.|Kesimpulan ini berdasarkan pengamatan.|
+N:interaksi|interaksiyon|Malaking tulong ang interaksiyon sa mga katutubong tagapagsalita.|Interaksi dengan penutur asli sangat membantu.|
+N:kutipan|sipi|Sinimulan niya ang talumpati sa isang sipi.|Dia memulai pidatonya dengan sebuah kutipan.|
+N:evolusi|ebolusyon|Ipinapaliwanag ng museong ito ang ebolusyon ng tao.|Museum ini menjelaskan evolusi manusia.|
+N:preferensi|kagustuhan|Ipinapakita ng sarbey na ito ang kagustuhan ng mga kustomer.|Survei ini menunjukkan preferensi pelanggan.|Dari gusto = suka.
+N:ciri|katangian|Ano ang pangunahing katangian ng produktong ito?|Apa ciri utama produk ini?|
+N:korupsi|korapsiyon|Nakakasama sa buong lipunan ang korapsiyon.|Korupsi merugikan seluruh masyarakat.|
+N:hipotesis|hipotesis|Sinusubok ng mga mananaliksik ang bagong hipotesis.|Para peneliti menguji hipotesis baru.|
+N:ekosistem|ekosistema|Sinisira ng plastik ang ekosistema ng dagat.|Plastik merusak ekosistem laut.|
+N:integrasi|integrasyon|Pinapadali ng wika ang integrasyon ng mga dayuhan.|Bahasa mempermudah integrasi pendatang.|
+N:migrasi|migrasyon|Patuloy na tumataas ang migrasyon sa mga lungsod.|Migrasi ke kota terus meningkat.|
+N:kreativitas|pagkamalikhain|Nililinang ng laro ang pagkamalikhain ng mga bata.|Permainan mengembangkan kreativitas anak.|malikhain = kreatif
+N:stereotip|estereotipo|Pinalalakas ng patalastas na iyon ang lumang estereotipo.|Iklan itu memperkuat stereotip lama.|
+N:tantangan|hamon|Malaking hamon para sa akin ang trabahong ito.|Pekerjaan ini adalah tantangan besar bagi saya.|
+N:kesenjangan|agwat|Lumalaki ang agwat ng mayaman at mahirap.|Kesenjangan antara kaya dan miskin makin besar.|
+N:kecanduan|adiksiyon|Mahirap labanan ang adiksiyon sa social media.|Kecanduan media sosial sulit diatasi.|
+N:infrastruktur|imprastruktura|Kailangan ng nayon ang mas maayos na imprastruktura.|Desa itu membutuhkan infrastruktur yang lebih baik.|
+N:globalisasi|globalisasyon|Binabago ng globalisasyon ang gawi natin sa pagkain.|Globalisasi mengubah kebiasaan makan kita.|
+N:relawan|boluntaryo|Nililinis ng mga boluntaryo ang dalampasigan.|Para relawan membersihkan pantai.|
+N:produktivitas|produktibidad|Pinapataas ng maiikling pahinga ang produktibidad.|Istirahat pendek meningkatkan produktivitas.|
+N:perubahan iklim|pagbabago ng klima|Nakakaapekto sa buong mundo ang pagbabago ng klima.|Perubahan iklim memengaruhi seluruh dunia.|
+N:proporsi|proporsiyon|Tumataas ang proporsiyon ng matatanda sa lungsod.|Proporsi lansia di kota ini terus naik.|
+A:wajib|sapilitan|Sapilitan ang kursong ito para sa lahat ng estudyante.|Mata kuliah ini wajib untuk semua mahasiswa.|
+A:sah|balido|Balido pa ang pasaporteng ito hanggang sa susunod na taon.|Paspor ini masih sah sampai tahun depan.|
+A:abstrak|abstrakto|Masyadong abstrakto ang konseptong iyon para sa mga bata.|Konsep itu terlalu abstrak bagi anak-anak.|
+A:finansial|pinansiyal|Kailangan nila ng tulong na pinansiyal.|Mereka membutuhkan bantuan finansial.|
+A:konservatif|konserbatibo|Medyo konserbatibo ang pamilya niya.|Keluarganya cukup konservatif.|
+A:pesimis|pesimista|Huwag kang masyadong pesimista tungkol sa hinaharap.|Jangan terlalu pesimis tentang masa depan.|
+A:mencurigakan|kahina-hinala|Huwag mong buksan ang mga kahina-hinalang link.|Jangan buka tautan yang mencurigakan.|Dari hinala = curiga.
+A:objektif|obhetibo|Dapat manatiling obhetibo ang isang mamamahayag.|Wartawan harus tetap objektif.|
+A:kontroversial|kontrobersiyal|Napakakontrobersiyal ng desisyong iyon.|Keputusan itu sangat kontroversial.|
+V:mengevaluasi|tasahin|Tinatasa ng guro ang resulta ng mga estudyante.|Guru mengevaluasi hasil belajar siswa.|
+V:memperkuat|palakasin|Pinapalakas ng ehersisyo ang mga kalamnan.|Olahraga memperkuat otot.|Dari lakas = kekuatan.
+V:melanggar|lumabag|Lumabag ang drayber sa batas trapiko.|Sopir itu melanggar peraturan lalu lintas.|lumabag sa + hal
+V:mengutip|sumipi|Sumipi siya ng mga salita ng manunulat.|Dia mengutip kata-kata penulis itu.|
+V:mempertahankan|panatilihin|Napanatili niya ang timbang niya.|Dia berhasil mempertahankan berat badannya.|
+V:mengasumsikan|ipagpalagay|Ipinagpapalagay ko na alam na niya.|Saya mengasumsikan bahwa dia sudah tahu.|
+V:bernegosiasi|makipagnegosasyon|Nakikipagnegosasyon kami tungkol sa suweldo.|Kami bernegosiasi soal gaji.|
+V:mendominasi|mangibabaw|Nangingibabaw sa merkado ang isang kompanya.|Satu perusahaan mendominasi pasar.|Dari ibabaw = atas.
+V:memecat|sisantehin|Sinisante ng kompanya ang sampung empleyado.|Perusahaan itu memecat sepuluh karyawan.|
+V:mengundurkan diri|magbitiw|Nagbitiw kahapon ang direktor.|Direktur itu mengundurkan diri kemarin.|Dari bitiw = lepas.
+V:mendiskriminasi|magdiskrimina|Ipinagbabawal ng batas na magdiskrimina.|Undang-undang melarang mendiskriminasi siapa pun.|
+V:menyeimbangkan|balansehin|Sinisikap niyang balansehin ang trabaho at pamilya.|Dia berusaha menyeimbangkan pekerjaan dan keluarga.|
+V:berinteraksi|makisalamuha|Natututong makisalamuha ang mga bata sa paaralan.|Anak-anak belajar berinteraksi di sekolah.|
+V:mencemari|dumhan|Dinudumhan ng usok ng pabrika ang hangin.|Asap pabrik mencemari udara.|Dari dumi = kotoran.
+V:memperkaya|pagyamanin|Pinagyayaman ng pagbabasa ang bokabularyo.|Membaca memperkaya kosakata.|Dari yaman = kekayaan.
+V:merangsang|pasiglahin|Pinasisigla ng musika ang utak.|Musik merangsang otak.|Dari sigla = semangat.
+O:secara keseluruhan|sa kabuuan|Sa kabuuan, maganda ang mga resulta.|Secara keseluruhan, hasilnya bagus.|buo = utuh
+O:sebaliknya|sa kabilang banda|Madaldal ang kuya niya. Sa kabilang banda, tahimik siya.|Kakaknya banyak bicara. Sebaliknya, dia pendiam.|Harfiah: di sisi lain.
+N:bayanihan|bayanihan|Itinayo ang bahay sa pamamagitan ng bayanihan.|Rumah itu dibangun dengan gotong royong.|Dari bayan = masyarakat, negeri.
+N:kilig|kilig|Nakaramdam ako ng kilig nang ngumiti siya.|Saya berbunga-bunga ketika dia tersenyum.|Juga saat menonton kisah cinta.
+N:tampo|tampo|May tampo siya sa kaibigan niya.|Dia sedang merajuk pada temannya.|Marah halus pada orang dekat, menunggu dibujuk.
+N:gigil|gigil|Nakakaramdam ako ng gigil sa cute na sanggol.|Saya merasa gemas pada bayi yang lucu.|Kata sifatnya: nakakagigil = menggemaskan.
+N:merienda|merienda|Kumain kami ng saging sa merienda.|Kami makan pisang sebagai kudapan.|
+N:jeepney|jeepney|Sumasakay ako sa jeepney papunta sa trabaho.|Saya naik jeepney ke tempat kerja.|
+N:warung kecil|sari-sari store|Bumili ako ng suka sa sari-sari store.|Saya membeli cuka di warung.|sari-sari = bermacam-macam
+N:barangay|barangay|Malinis ang barangay namin.|Kelurahan kami bersih.|Satuan pemerintahan terkecil.
+N:perantau pulang|balikbayan|Balikbayan ang tiyo ko mula sa Canada.|Paman saya perantau yang pulang dari Kanada.|balik = kembali, bayan = negeri
+N:utang budi|utang na loob|Malaki ang utang na loob ko sa kaniya.|Utang budi saya kepadanya besar.|loob = batin
+N:pandai bergaul demi kebersamaan|pakikisama|Mahalaga ang pakikisama sa trabaho.|Menjaga kebersamaan itu penting di tempat kerja.|Dari sama = ikut bersama.
+N:cara cerdik|diskarte|Magaling ang diskarte niya sa negosyo.|Akalnya bagus dalam berbisnis.|Bahasa sehari-hari.
+N:kelembutan manja|lambing|Gusto ko ang lambing ng anak ko.|Saya suka sikap manja anak saya.|Kata sifatnya: malambing.

@@ -1,9 +1,11 @@
 # Daftar grammar A2 bahasa baru (ko: TOPIK 2)
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 Dicatat SEBELUM kalimat ditulis. Tiap kartu: 3 contoh + 15 kalimat dua warna. Kartu yang sudah ada di A1 tidak diulang.
 
 ## Korea, TOPIK 2 — 54 kartu
-Sumber: Daftar pola TOPIK I (analisis soal asli dan daftar 170 pola).
+Sumber untuk memeriksa nama pola saja: daftar pola TOPIK I (analisis soal asli dan daftar 170 pola).
 
 1. -(으)ㄹ까요?: bagaimana kalau — `akar + (으)ㄹ까요?`
 2. -(으)ㅂ시다: ayo — `akar + (으)ㅂ시다`

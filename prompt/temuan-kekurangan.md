@@ -1,5 +1,7 @@
 # Temuan kekurangan (audit 8.12.81)
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
 
 Dikerjakan bertahap. Satu chat = satu tahap atau satu prompt. Lampirkan ZIP versi terbaru, lalu tempel perintahnya.

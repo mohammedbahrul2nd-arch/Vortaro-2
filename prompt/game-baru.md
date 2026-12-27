@@ -1,5 +1,7 @@
 # GAME: buat atau kembangkan satu game di satu bahasa
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 > **Sebelum mulai:** `CLAUDE.md`, lalu `prompt/SUDAH-ADA.md`.
 
 Perintah pemilik: **«kembangkan game X di bahasa Y»**. Bentuk lain yang sama artinya: «buat game X untuk Y», «game X di semua bahasa baru», «game apa yang cocok untuk Y?».
@@ -106,7 +108,7 @@ Laporan ke pemilik, singkat: game apa, melatih apa, berapa soal dan level mana, 
 | Game | Bahasa | Level selesai | Berikutnya |
 |---|---|---|---|
 | Tebak kata `tk` | fr es ko ru tr tl pt ar | semua kata yang ada | otomatis ikut kosakata baru |
-| Lengkapi `lk`, Susun `sk` | fr es ko ru tr tl pt ar | terendah | otomatis ikut kalimat grammar baru; tambah `aman` / `setara` di `G4ATUR` untuk kartu baru |
+| Lengkapi `lk`, Susun `sk` | fr es ko ru tr tl pt ar | terendah | otomatis ikut kalimat grammar baru; tambah `hanya` (pengecoh tetap, paling aman), `aman`, `setara`, atau `lewat` di `G4ATUR` untuk kartu baru; soal harus ≥55% kalimat |
 | Angka `ak` | fr es ko ru tr tl pt ar | 0–9999 (Tagalog: di atas 99 hanya ratusan dan ribuan bulat) | uang dan nomor telepon |
 | Kata dalam kalimat `kk`, Bentuk kata kerja `kj` | 8 bahasa baru | semua level yang ada | otomatis ikut kosakata baru |
 | Pahami kalimat `pk` | 14 bahasa | semua level yang ada | – |

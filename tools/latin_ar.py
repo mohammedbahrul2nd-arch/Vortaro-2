@@ -47,6 +47,7 @@ def kata(w, akhir):
     if akhir and re.search('[\u064b-\u0650]\u0651?$', utuh) and not asli.endswith('ة'): s = re.sub('(?<=[^aāiīuū-])(u|i|a|un|in)$', '', s) if len(s) > 3 else s
     return s
 def latin(t, verba=False):
+    t = t.replace('لِلهِ', 'lillāh')
     b = re.split(r'(\s+|\.\.\.|[.،؟!])', t); hasil = []
     for k, x in enumerate(b):
         if not x: continue

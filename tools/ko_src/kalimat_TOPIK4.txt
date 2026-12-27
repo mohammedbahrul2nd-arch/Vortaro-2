@@ -1,0 +1,838 @@
+# Kalimat kartu grammar ko TOPIK 4. {…}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu.
+# Diolah tools/gsb_tanda.py -> gsb_src (jangan edit hasilnya).
+#0
+*갑자기 비가 [오]{는 바람에} 옷이 젖었어요.|{Gara-gara} tiba-tiba [hujan] baju saya basah.
+*버스를 [놓치]{는 바람에} 지각했어요.|{Gara-gara} [ketinggalan] bus saya terlambat.
+*길에서 [넘어지]{는 바람에} 다리를 다쳤어요.|{Gara-gara} [jatuh] di jalan kaki saya terluka.
+휴대폰이 [고장 나]{는 바람에} 연락을 못 했어요.|{Gara-gara} ponsel [rusak] saya tak bisa menghubungi.
+아기가 [우]{는 바람에} 잠이 깼어요.|{Gara-gara} bayi [menangis] saya terbangun.
+[늦잠을 자]{는 바람에} 아침을 못 먹었어요.|{Gara-gara} [kesiangan] saya tidak sarapan.
+눈이 많이 [오]{는 바람에} 비행기가 취소됐어요.|{Gara-gara} [turun] banyak salju penerbangan dibatalkan.
+컵을 [떨어뜨리]{는 바람에} 커피를 쏟았어요.|{Gara-gara} gelas [terjatuh] kopinya tumpah.
+친구가 갑자기 [오]{는 바람에} 공부를 못 했어요.|{Gara-gara} teman mendadak [datang] saya tak sempat belajar.
+차가 [막히]{는 바람에} 약속에 늦었어요.|{Gara-gara} [macet] saya telat janjian.
+바람이 세게 [부]{는 바람에} 나무가 쓰러졌어요.|{Gara-gara} angin [bertiup] kencang pohon tumbang.
+지갑을 [잃어버리]{는 바람에} 걸어왔어요.|{Gara-gara} dompet [hilang] saya jalan kaki.
+전기가 [나가]{는 바람에} 영화를 못 봤어요.|{Gara-gara} listrik [padam] kami tak jadi menonton.
+형이 크게 [웃]{는 바람에} 모두 놀랐어요.|{Gara-gara} kakak [tertawa] keras semua kaget.
+길을 [잘못 드]{는 바람에} 한 시간이나 걸렸어요.|{Gara-gara} [salah jalan] makan waktu satu jam.
+감기에 [걸리]{는 바람에} 여행을 못 갔어요.|{Gara-gara} [kena] flu saya batal bepergian.
+문이 [잠기]{는 바람에} 밖에서 기다렸어요.|{Gara-gara} pintu [terkunci] saya menunggu di luar.
+컴퓨터가 [꺼지]{는 바람에} 자료가 사라졌어요.|{Gara-gara} komputer [mati] datanya hilang.
+#1
+*[날씨] {탓에} 행사가 취소됐다.|Acara dibatalkan {akibat} [cuaca].
+*급한 [성격] {탓에} 실수가 많아요.|{Akibat} [sifat] terburu-buru banyak salah.
+*너무 많이 [먹은] {탓에} 배가 아파요.|{Akibat} [makan] terlalu banyak perut sakit.
+[게으른] {탓에} 시험에 떨어졌어요.|{Akibat} [malas] saya gagal ujian.
+잠을 못 [잔] {탓에} 머리가 아파요.|{Akibat} kurang [tidur] kepala sakit.
+비가 안 [온] {탓에} 채소 값이 올랐다.|{Akibat} tidak [hujan] harga sayur naik.
+[불경기] {탓에} 손님이 줄었어요.|{Akibat} [ekonomi lesu] pelanggan berkurang.
+운동이 [부족한] {탓에} 살이 쪘어요.|{Akibat} [kurang] olahraga saya jadi gemuk.
+[안개] {탓에} 앞이 안 보여요.|{Akibat} [kabut] depan tidak terlihat.
+말을 [잘못한] {탓에} 오해를 받았어요.|{Akibat} [salah] bicara saya disalahpahami.
+[나이] {탓에} 기억력이 나빠졌어요.|{Akibat} [usia] ingatan menurun.
+준비를 안 [한] {탓에} 발표를 망쳤어요.|{Akibat} tidak [bersiap] presentasi gagal.
+[태풍] {탓에} 배가 뜨지 못했다.|{Akibat} [topan] kapal tak bisa berangkat.
+길이 [미끄러운] {탓에} 사고가 많았다.|{Akibat} jalan [licin] banyak kecelakaan.
+[소음] {탓에} 집중이 안 돼요.|{Akibat} [kebisingan] saya tak bisa fokus.
+옷을 얇게 [입은] {탓에} 감기에 걸렸어요.|{Akibat} [berpakaian] tipis saya kena flu.
+[욕심] {탓에} 모든 것을 잃었다.|{Akibat} [keserakahan] dia kehilangan segalanya.
+물가가 [오른] {탓에} 생활이 힘들어요.|{Akibat} harga [naik] hidup jadi berat.
+#2
+*과일이 [싸]{길래} 많이 샀어요.|{Karena kulihat} buahnya [murah], saya beli banyak.
+*비가 [오]{길래} 창문을 닫았어요.|{Karena kulihat} [hujan], jendelanya saya tutup.
+*아이가 [울]{길래} 사탕을 줬어요.|{Karena kulihat} anak itu [menangis], saya beri permen.
+네가 [좋아하]{길래} 하나 더 샀어.|{Karena kulihat} kamu [suka], aku beli satu lagi.
+문이 [열려 있]{길래} 들어왔어요.|{Karena kulihat} pintunya [terbuka], saya masuk.
+다들 [가]{길래} 저도 갔어요.|{Karena kulihat} semua [pergi], saya ikut.
+음식이 [남]{길래} 냉장고에 넣었어요.|{Karena kulihat} makanannya [sisa], saya simpan di kulkas.
+전화를 안 [받]{길래} 걱정했어요.|{Karena} teleponnya tidak [diangkat], saya khawatir.
+날씨가 [좋]{길래} 산책을 했어요.|{Karena kulihat} cuaca [bagus], saya jalan-jalan.
+옷이 [예쁘]{길래} 입어 봤어요.|{Karena kulihat} bajunya [cantik], saya coba.
+친구가 [아프다]{길래} 약을 사 갔어요.|{Karena kudengar} teman [sakit], saya bawakan obat.
+배가 [고프]{길래} 빵을 먹었어요.|{Karena} [lapar], saya makan roti.
+모르는 사람이 [인사하]{길래} 놀랐어요.|{Karena} orang asing [menyapa], saya kaget.
+버스가 안 [오]{길래} 택시를 탔어요.|{Karena} bus tidak [datang], saya naik taksi.
+방이 [어둡]{길래} 불을 켰어요.|{Karena kulihat} kamarnya [gelap], lampu saya nyalakan.
+그 책이 [유명하다]{길래} 읽어 봤어요.|{Karena kudengar} buku itu [terkenal], saya baca.
+길이 [막히]{길래} 돌아왔어요.|{Karena kulihat} jalan [macet], saya memutar.
+무슨 일이 [있]{길래} 이렇게 시끄러워요?|{Memangnya} [ada] apa sampai ribut begini?
+#3
+*[위험하]{므로} 들어가지 마십시오.|{Karena} [berbahaya], dilarang masuk.
+*비가 [오]{므로} 경기를 취소합니다.|{Karena} [hujan], pertandingan dibatalkan.
+*자리가 [없]{으므로} 예약이 필요합니다.|{Karena} [tidak ada] tempat, perlu memesan.
+길이 [미끄러우]{므로} 조심하시기 바랍니다.|{Karena} jalan [licin], harap hati-hati.
+건강에 [나쁘]{므로} 담배를 끊어야 한다.|{Karena} [buruk] bagi kesehatan, rokok harus dihentikan.
+오늘은 공휴일[이]{므로} 쉽니다.|{Karena} hari ini [adalah] hari libur, kami tutup.
+시간이 [부족하]{므로} 서둘러야 합니다.|{Karena} waktu [kurang], harus bergegas.
+사람마다 생각이 [다르]{므로} 대화가 필요하다.|{Karena} pikiran orang [berbeda], perlu dialog.
+신청자가 [많]{으므로} 빨리 접수하십시오.|{Karena} pendaftar [banyak], daftarlah segera.
+물이 [깊]{으므로} 수영을 금지합니다.|{Karena} airnya [dalam], dilarang berenang.
+이 약은 [독하]{므로} 식후에 드십시오.|{Karena} obat ini [keras], minumlah sesudah makan.
+성실히 [일했]{으므로} 상을 드립니다.|{Karena} [bekerja] tekun, Anda diberi penghargaan.
+환경은 [중요하]{므로} 함께 지켜야 한다.|{Karena} lingkungan [penting], harus dijaga bersama.
+공사 [중이]{므로} 돌아가십시오.|{Karena} [sedang] ada proyek, silakan memutar.
+자료가 [충분하]{므로} 결론을 낼 수 있다.|{Karena} data [cukup], bisa ditarik kesimpulan.
+규칙을 [어겼]{으므로} 벌금을 내야 합니다.|{Karena} [melanggar] aturan, harus bayar denda.
+음식이 [뜨거우]{므로} 천천히 드십시오.|{Karena} makanannya [panas], makanlah pelan-pelan.
+값이 [오를 것이]{므로} 미리 사는 것이 좋다.|{Karena} harga [akan naik], baiknya beli lebih dulu.
+#4
+*[태풍]{으로 인해} 학교가 쉽니다.|{Akibat} [topan], sekolah libur.
+*[사고]{로 인해} 길이 막혔습니다.|{Akibat} [kecelakaan], jalan macet.
+*[폭우]{로 인해} 다리가 무너졌다.|{Akibat} [hujan lebat], jembatan runtuh.
+[스트레스]{로 인한} 병이 늘고 있다.|Penyakit {akibat} [stres] makin banyak.
+[공사]{로 인해} 불편을 드려 죄송합니다.|Maaf atas ketidaknyamanan {akibat} [proyek] ini.
+[흡연]{으로 인해} 건강이 나빠졌다.|Kesehatannya memburuk {akibat} [merokok].
+[가뭄]{으로 인해} 물이 부족합니다.|{Akibat} [kemarau], air kurang.
+[인터넷]{으로 인해} 생활이 바뀌었다.|Hidup berubah {akibat} [internet].
+[안개]{로 인해} 비행기가 늦게 떠났다.|Pesawat berangkat terlambat {akibat} [kabut].
+[화재]{로 인한} 피해가 크다.|Kerugian {akibat} [kebakaran] besar.
+[부상]{으로 인해} 선수가 쉬고 있다.|Atlet itu istirahat {akibat} [cedera].
+[오해]{로 인해} 친구와 싸웠어요.|Saya bertengkar dengan teman {akibat} [salah paham].
+[실수]{로 인해} 큰돈을 잃었다.|Dia rugi besar {akibat} [kesalahan].
+[환경 오염]{으로 인해} 동물이 사라진다.|Hewan punah {akibat} [polusi lingkungan].
+[소음]{으로 인한} 문제가 많습니다.|Banyak masalah {akibat} [kebisingan].
+[눈]{으로 인해} 기차가 멈췄다.|Kereta berhenti {akibat} [salju].
+[과로]{로 인해} 쓰러졌습니다.|Dia pingsan {akibat} [kerja berlebihan].
+[지진]{으로 인해} 많은 집이 무너졌다.|Banyak rumah roboh {akibat} [gempa].
+#5
+*어제는 [춥]{더니} 오늘은 따뜻해요.|{Tadinya} kemarin [dingin], sekarang hangat.
+*동생이 열심히 [공부하]{더니} 합격했어요.|Adik rajin [belajar], {lalu akhirnya} lulus.
+*아침에 비가 [오]{더니} 지금은 맑아요.|{Tadinya} pagi [hujan], sekarang cerah.
+그는 많이 [먹]{더니} 배탈이 났어요.|Dia banyak [makan], {akhirnya} sakit perut.
+아이가 [울]{더니} 잠이 들었어요.|Anak itu [menangis], {lalu} tertidur.
+작년에는 [작]{더니} 키가 많이 컸네요.|{Tadinya} tahun lalu [kecil], kini tinggi sekali.
+친구가 [뛰]{더니} 넘어졌어요.|Teman [berlari], {lalu} jatuh.
+언니가 요즘 [바쁘]{더니} 병이 났어요.|Kakak belakangan [sibuk], {akhirnya} sakit.
+전에는 [조용하]{더니} 시끄러워졌어요.|{Tadinya} [tenang], kini berisik.
+하늘이 [흐리]{더니} 비가 내려요.|Langit [mendung], {lalu} turun hujan.
+그 사람이 매일 [운동하]{더니} 건강해졌어요.|Dia [berolahraga] tiap hari, {hasilnya} jadi sehat.
+민수가 [웃]{더니} 갑자기 화를 냈어요.|Minsu [tertawa], {lalu} tiba-tiba marah.
+처음에는 [싫어하]{더니} 이제 좋아해요.|{Tadinya} dia [tidak suka], sekarang suka.
+지난주에는 사람이 [많]{더니} 오늘은 없네요.|{Tadinya} minggu lalu [ramai], hari ini sepi.
+형이 전화를 [받]{더니} 뛰어나갔어요.|Kakak [menerima] telepon, {lalu} lari keluar.
+꽃이 [피]{더니} 금방 졌어요.|Bunganya [mekar], {lalu} cepat gugur.
+딸이 돈을 [모으]{더니} 차를 샀어요.|Putri saya [menabung], {akhirnya} membeli mobil.
+예전엔 [친하]{더니} 이제 말도 안 해요.|{Tadinya} mereka [akrab], kini tak bicara.
+#6
+*집에 [갔]{더니} 아무도 없었어요.|{Setelah} saya [sampai] di rumah, ternyata tak ada orang.
+*약을 [먹었]{더니} 좀 나아졌어요.|{Setelah} saya [minum] obat, agak membaik.
+*창문을 [열었]{더니} 시원해요.|{Setelah} saya [buka] jendela, jadi sejuk.
+어제 많이 [걸었]{더니} 다리가 아파요.|{Setelah} kemarin banyak [berjalan], kaki saya sakit.
+친구에게 [전화했]{더니} 안 받았어요.|{Setelah} saya [telepon], teman tidak mengangkat.
+밤에 라면을 [먹었]{더니} 얼굴이 부었어요.|{Setelah} [makan] ramyeon malam, wajah saya bengkak.
+선생님께 [물었]{더니} 가르쳐 주셨어요.|{Setelah} saya [bertanya], guru menjelaskan.
+커피를 [마셨]{더니} 잠이 안 와요.|{Setelah} [minum] kopi, saya tak bisa tidur.
+머리를 [잘랐]{더니} 다들 예쁘대요.|{Setelah} saya [potong] rambut, semua bilang cantik.
+오랜만에 [운동했]{더니} 온몸이 아파요.|{Setelah} [berolahraga] lagi, sekujur tubuh sakit.
+일찍 [왔]{더니} 자리가 많네요.|{Setelah} [datang] awal, kursinya banyak.
+가게에 [가 봤]{더니} 문을 닫았어요.|{Setelah} saya [ke] toko, ternyata tutup.
+아이에게 책을 [읽어 줬]{더니} 좋아했어요.|{Setelah} saya [bacakan] buku, anaknya senang.
+찬물로 [씻었]{더니} 정신이 들어요.|{Setelah} [mandi] air dingin, saya segar.
+매일 [연습했]{더니} 잘하게 됐어요.|{Setelah} [berlatih] tiap hari, saya jadi pandai.
+하루 종일 [굶었]{더니} 힘이 없어요.|{Setelah} seharian [tidak makan], saya lemas.
+사실을 [말했]{더니} 엄마가 화를 내셨어요.|{Setelah} saya [berkata] jujur, ibu marah.
+상자를 [열어 봤]{더니} 비어 있었어요.|{Setelah} saya [buka] kotaknya, ternyata kosong.
+#7
+*[도착하]{는 대로} 전화할게요.|{Begitu} [tiba] saya segera menelepon.
+*회의가 [끝나]{는 대로} 가겠습니다.|{Begitu} rapat [selesai] saya segera datang.
+*메일을 [받]{는 대로} 답장 주세요.|{Begitu} [menerima] surel, segera balas.
+날이 [밝]{는 대로} 출발합시다.|{Begitu} hari [terang], ayo berangkat.
+소식을 [듣]{는 대로} 알려 드릴게요.|{Begitu} [mendengar] kabar, segera saya beri tahu.
+돈이 [생기]{는 대로} 갚을게요.|{Begitu} [ada] uang, segera saya bayar.
+일을 [마치]{는 대로} 퇴근하세요.|{Begitu} [selesai] kerja, segera pulang.
+준비가 [되]{는 대로} 시작하겠습니다.|{Begitu} [siap], segera kita mulai.
+비가 [그치]{는 대로} 나갑시다.|{Begitu} hujan [reda], ayo keluar.
+졸업[하]{는 대로} 취직하고 싶어요.|{Begitu} [lulus] saya ingin segera bekerja.
+표를 [구하]{는 대로} 연락하겠습니다.|{Begitu} [dapat] tiket, segera saya hubungi.
+월급을 [타]{는 대로} 저금해요.|{Begitu} [gajian] saya segera menabung.
+자리가 [나]{는 대로} 안내해 드리겠습니다.|{Begitu} [ada] tempat, segera kami antar.
+결과가 [나오]{는 대로} 발표합니다.|{Begitu} hasil [keluar], segera diumumkan.
+몸이 [낫]{는 대로} 운동을 시작할 거예요.|{Begitu} [sembuh] saya segera mulai olahraga.
+책을 다 [읽]{는 대로} 돌려줄게요.|{Begitu} selesai [membaca], segera saya kembalikan.
+방학이 [시작되]{는 대로} 고향에 가요.|{Begitu} liburan [mulai], saya segera pulang kampung.
+물이 [끓]{는 대로} 면을 넣으세요.|{Begitu} air [mendidih], segera masukkan mi.
+#8
+*시장에 [가는] {김에} 과일도 사 오세요.|{Mumpung} [ke] pasar, beli buah juga.
+*서울에 [온] {김에} 친구를 만났어요.|{Mumpung} [datang] ke Seoul, saya menemui teman.
+*[청소하는] {김에} 창문도 닦았어요.|{Sekalian} [bersih-bersih], saya lap jendela.
+말이 [나온] {김에} 지금 정합시다.|{Mumpung} [dibicarakan], mari putuskan sekarang.
+[일어난] {김에} 물 좀 갖다 주세요.|{Mumpung} [berdiri], tolong ambilkan air.
+커피를 [사는] {김에} 제 것도 부탁해요.|{Sekalian} [beli] kopi, titip punya saya.
+[요리하는] {김에} 많이 만들었어요.|{Sekalian} [memasak], saya buat banyak.
+은행에 [간] {김에} 돈을 바꿨어요.|{Mumpung} [ke] bank, saya tukar uang.
+[쉬는] {김에} 푹 쉬세요.|{Mumpung} [libur], istirahatlah yang cukup.
+옷을 [빠는] {김에} 신발도 빨았어요.|{Sekalian} [mencuci] baju, sepatu juga saya cuci.
+부산에 [간] {김에} 바다를 봤어요.|{Mumpung} [ke] Busan, saya melihat laut.
+[모인] {김에} 사진을 찍읍시다.|{Mumpung} [berkumpul], ayo berfoto.
+책을 [찾는] {김에} 책장을 정리했어요.|{Sekalian} [mencari] buku, saya rapikan rak.
+[생각난] {김에} 전화했어요.|{Mumpung} [teringat], saya menelepon.
+병원에 [가는] {김에} 검사도 받으세요.|{Sekalian} [ke] rumah sakit, periksalah juga.
+방을 [치우는] {김에} 가구를 옮겼어요.|{Sekalian} [membereskan] kamar, saya geser perabot.
+[외출한] {김에} 저녁도 먹었어요.|{Sekalian} [keluar], kami makan malam.
+이왕 [시작한] {김에} 끝까지 해요.|{Mumpung} sudah [mulai], lakukan sampai selesai.
+#9
+*옷을 [입은] {채로} 잤어요.|Saya tidur {dalam keadaan} [berpakaian] lengkap.
+*불을 [켠] {채} 나갔어요.|Dia pergi {dalam keadaan} lampu [menyala].
+*신발을 [신은] {채로} 들어오지 마세요.|Jangan masuk {dengan} [memakai] sepatu.
+안경을 [쓴] {채로} 잠들었어요.|Saya tertidur {dalam keadaan} [memakai] kacamata.
+창문을 [열어 놓은] {채} 외출했어요.|Saya pergi {dengan} jendela [terbuka].
+입에 음식을 [넣은] {채} 말하지 마세요.|Jangan bicara {dengan} makanan [ada] di mulut.
+고개를 [숙인] {채로} 서 있었어요.|Dia berdiri {dengan} kepala [tertunduk].
+문을 안 [잠근] {채} 나왔어요.|Saya keluar {dalam keadaan} pintu tak [dikunci].
+눈을 [감은] {채로} 음악을 들었어요.|Saya mendengar musik {dengan} mata [terpejam].
+가방을 [멘] {채로} 뛰었어요.|Saya berlari {dengan} [menyandang] tas.
+생선을 [산] {채로} 먹었어요.|Ikannya dimakan {dalam keadaan} [hidup].
+차에 열쇠를 [둔] {채} 내렸어요.|Saya turun {dengan} kunci [tertinggal] di mobil.
+화장을 [한] {채로} 자면 안 돼요.|Tidak boleh tidur {dengan} [memakai] riasan.
+모자를 [쓴] {채} 인사했어요.|Dia memberi salam {dengan} [memakai] topi.
+텔레비전을 [켜 놓은] {채로} 잤어요.|Dia tidur {dengan} televisi [menyala].
+손을 [잡은] {채} 걸었어요.|Mereka berjalan {dengan} [bergandengan] tangan.
+비에 [젖은] {채로} 집에 왔어요.|Dia pulang {dalam keadaan} [basah] kehujanan.
+이유를 [모른] {채} 사과했어요.|Saya minta maaf {tanpa} [tahu] alasannya.
+#10
+*우리 팀이 [지]{고 말}았어요.|Tim kami {akhirnya} [kalah] juga.
+*비밀을 [말하]{고 말}았어요.|Saya {akhirnya malah} [membocorkan] rahasia.
+*기차를 [놓치]{고 말}았어요.|Saya {akhirnya} [ketinggalan] kereta juga.
+참다가 [울]{고 말}았어요.|Saya tahan, {akhirnya} [menangis] juga.
+다이어트 중인데 케이크를 [먹]{고 말}았어요.|Sedang diet, {akhirnya malah} [makan] kue.
+꽃이 [죽]{고 말}았어요.|Bunganya {akhirnya} [mati] juga.
+시험에 [떨어지]{고 말}았어요.|Dia {akhirnya} [gagal] ujian.
+영화를 보다가 [잠들]{고 말}았어요.|Saat menonton saya {akhirnya malah} [tertidur].
+접시를 [깨뜨리]{고 말}았어요.|Piringnya {akhirnya} saya [pecahkan].
+두 사람은 [헤어지]{고 말}았어요.|Mereka {akhirnya} [berpisah] juga.
+약속을 [잊]{고 말}았어요.|Saya {akhirnya malah} [lupa] janjinya.
+회사가 문을 [닫]{고 말았다}.|Perusahaan itu {akhirnya} [tutup] juga.
+길을 [잃]{고 말}았어요.|Kami {akhirnya malah} [tersesat].
+결국 화를 [내]{고 말}았어요.|Saya {akhirnya} [marah] juga.
+다음에는 꼭 [이기]{고 말겠어요}.|Lain kali saya {pasti} akan [menang].
+돈을 다 [써 버리]{고 말}았어요.|Uangnya {akhirnya malah} [habis].
+너무 늦어서 버스가 [끊기]{고 말}았어요.|Terlalu malam, busnya {akhirnya} [habis].
+감기에 [걸리]{고 말}았어요.|Saya {akhirnya} [kena] flu juga.
+#11
+*어려움을 [이겨] {냈어요}.|Dia {berhasil} [mengatasi] kesulitan.
+*드디어 답을 [찾아]{냈어요}.|Akhirnya saya {berhasil} [menemukan] jawabannya.
+*고통을 [참아] {냈어요}.|Dia {berhasil} [menahan] rasa sakit.
+혼자서 그 일을 [해]{냈어요}.|Dia {berhasil} [melakukannya] sendirian.
+경찰이 범인을 [밝혀]{냈다}.|Polisi {berhasil} [mengungkap] pelakunya.
+긴 시를 다 [외워] {냈어요}.|Dia {berhasil} [menghafal] puisi panjang.
+새로운 방법을 [생각해] {냈어요}.|Saya {berhasil} [memikirkan] cara baru.
+비밀번호를 [알아]{냈어요}.|Dia {berhasil} [mengetahui] kata sandinya.
+선수가 끝까지 [달려] {냈어요}.|Atlet itu {berhasil} [berlari] sampai akhir.
+힘든 훈련을 [견뎌] {냈습니다}.|Mereka {berhasil} [bertahan] dalam latihan berat.
+학자들이 약을 [만들어] {냈다}.|Para ahli {berhasil} [membuat] obatnya.
+그는 결국 꿈을 [이뤄] {냈어요}.|Dia akhirnya {berhasil} [mewujudkan] impian.
+어려운 문제를 [풀어] {냈어요}.|Dia {berhasil} [memecahkan] soal sulit.
+잃어버린 반지를 [찾아] {냈어요}.|Cincin yang hilang {berhasil} [ditemukan].
+기자가 사실을 [캐] {냈다}.|Wartawan {berhasil} [menggali] faktanya.
+마지막까지 [버텨] {냈어요}.|Kami {berhasil} [bertahan] sampai akhir.
+작은 가게를 [키워] {냈어요}.|Dia {berhasil} [membesarkan] toko kecil itu.
+두려움을 [이겨] {내야} 해요.|Kita harus {berhasil} [mengalahkan] ketakutan.
+#12
+*아기가 밤새 [울어] {댔어요}.|Bayi itu {terus-terusan} [menangis] semalaman.
+*개가 계속 [짖어] {대요}.|Anjingnya {terus-terusan} [menggonggong].
+*옆집에서 [떠들어] {대요}.|Tetangga {terus-terusan} [ribut].
+친구가 저를 [놀려] {댔어요}.|Teman {terus-terusan} [mengejek] saya.
+동생이 사 달라고 [졸라] {대요}.|Adik {terus-terusan} [merengek] minta dibelikan.
+그는 하루 종일 [먹어] {대요}.|Dia {terus-terusan} [makan] seharian.
+기자들이 사진을 [찍어] {댔다}.|Wartawan {terus-terusan} [memotret].
+사람들이 [웃어] {댔어요}.|Orang-orang {terus-terusan} [tertawa].
+형이 담배를 [피워] {대요}.|Kakak {terus-terusan} [merokok].
+아이들이 [소리를 질러] {댔어요}.|Anak-anak {terus-terusan} [berteriak].
+전화벨이 [울려] {대요}.|Telepon {terus-terusan} [berdering].
+그 사람은 거짓말을 [해] {대요}.|Dia {terus-terusan} [berbohong].
+손님이 [물어] {대서} 피곤해요.|Tamu {terus-terusan} [bertanya], saya lelah.
+뒤차가 경적을 [울려] {대요}.|Mobil di belakang {terus-terusan} [membunyikan] klakson.
+언니가 잔소리를 [해] {댔어요}.|Kakak {terus-terusan} [mengomel].
+모기가 [물어] {대서} 못 잤어요.|Nyamuk {terus-terusan} [menggigit], saya tak bisa tidur.
+윗집 아이가 [뛰어] {대요}.|Anak lantai atas {terus-terusan} [berlari].
+매미가 [울어] {대는} 여름이에요.|Ini musim panas saat tonggeret {terus-terusan} [bersuara].
+#13
+*아무리 [바쁘]{더라도} 밥은 드세요.|{Sekalipun} sangat [sibuk], makanlah.
+*비가 [오]{더라도} 갈 거예요.|{Sekalipun} [hujan] saya akan pergi.
+*[힘들]{더라도} 포기하지 마세요.|{Sekalipun} [berat], jangan menyerah.
+좀 [늦]{더라도} 꼭 오세요.|{Sekalipun} agak [terlambat], datanglah.
+[비싸]{더라도} 좋은 걸 살래요.|{Sekalipun} [mahal], saya mau beli yang bagus.
+[실패하]{더라도} 배우는 것이 있어요.|{Sekalipun} [gagal], ada yang dipelajari.
+[화가 나]{더라도} 참으세요.|{Sekalipun} [marah], tahanlah.
+시간이 [걸리]{더라도} 제대로 합시다.|{Sekalipun} [makan] waktu, mari kerjakan dengan benar.
+[떨어져 있]{더라도} 우리는 친구예요.|{Sekalipun} [berjauhan], kita teman.
+맛이 [없]{더라도} 드세요.|{Sekalipun} [tidak] enak, makanlah.
+돈이 [많]{더라도} 아껴야 해요.|{Sekalipun} [banyak] uang, harus hemat.
+[알]{더라도} 모르는 척하세요.|{Sekalipun} [tahu], pura-puralah tidak tahu.
+친구가 [부탁하]{더라도} 거절해야 해요.|{Sekalipun} teman yang [meminta], harus ditolak.
+제가 [없]{더라도} 잘 지내세요.|{Sekalipun} saya [tidak ada], baik-baiklah.
+결과가 [나쁘]{더라도} 후회하지 않아요.|{Sekalipun} hasilnya [buruk], saya tak menyesal.
+[춥]{더라도} 창문을 여세요.|{Sekalipun} [dingin], bukalah jendela.
+[졸리]{더라도} 세수를 하고 자요.|{Sekalipun} [mengantuk], cuci muka dulu.
+누가 [말리]{더라도} 할 거예요.|{Sekalipun} ada yang [melarang], akan saya lakukan.
+#14
+*일찍 [출발했]{더라면} 안 늦었을 거예요.|{Kalau tadi} [berangkat] awal, pasti tidak telat.
+*네가 [없었]{더라면} 못 했을 거야.|{Kalau dulu} [tidak ada] kamu, aku takkan bisa.
+*미리 [알았]{더라면} 도와줬을 텐데.|{Kalau dulu} [tahu], pasti saya bantu.
+공부를 더 [했]{더라면} 합격했을 거예요.|{Kalau dulu} [belajar] lebih, pasti lulus.
+우산을 [가져왔]{더라면} 좋았을 텐데요.|{Kalau tadi} [bawa] payung, pasti enak.
+그 버스를 [탔]{더라면} 사고가 났을 거예요.|{Kalau tadi} [naik] bus itu, pasti kecelakaan.
+날씨가 [좋았]{더라면} 산에 갔을 거예요.|{Kalau tadi} cuaca [bagus], pasti kami ke gunung.
+그때 [사과했]{더라면} 헤어지지 않았을 거예요.|{Kalau dulu} [minta maaf], takkan berpisah.
+조금만 더 [기다렸]{더라면} 만났을 텐데.|{Kalau tadi} [menunggu] sedikit lagi, pasti bertemu.
+약을 [먹었]{더라면} 벌써 나았을 거예요.|{Kalau tadi} [minum] obat, pasti sudah sembuh.
+돈이 [있었]{더라면} 그 집을 샀을 거예요.|{Kalau dulu} [ada] uang, pasti rumah itu saya beli.
+제가 [젊었]{더라면} 도전했을 거예요.|{Kalau saja} saya [muda], pasti saya coba.
+지도를 [봤]{더라면} 길을 안 잃었을 거예요.|{Kalau tadi} [melihat] peta, takkan tersesat.
+표를 [예매했]{더라면} 앉아서 갔을 텐데.|{Kalau dulu} [pesan] tiket, pasti dapat duduk.
+부모님이 [아셨]{더라면} 걱정하셨을 거예요.|{Kalau dulu} orang tua [tahu], pasti khawatir.
+영어를 [배웠]{더라면} 일하기 쉬웠을 거예요.|{Kalau dulu} [belajar] Inggris, kerja pasti mudah.
+조금만 [조심했]{더라면} 안 다쳤을 텐데.|{Kalau tadi} [hati-hati], pasti tidak terluka.
+그 말을 [들었]{더라면} 화냈을 거예요.|{Kalau tadi} [mendengar] itu, pasti dia marah.
+#15
+*민수를 [만나]{거든} 이것을 전해 주세요.|{Kalau} [bertemu] Minsu, tolong berikan ini.
+*[아프]{거든} 병원에 가세요.|{Kalau} [sakit], pergilah ke rumah sakit.
+*[도착하]{거든} 전화하세요.|{Kalau} sudah [sampai], teleponlah.
+질문이 [있]{거든} 손을 드세요.|{Kalau} [ada] pertanyaan, angkat tangan.
+비가 [오]{거든} 창문을 닫아 주세요.|{Kalau} [hujan], tolong tutup jendela.
+[피곤하]{거든} 먼저 자.|{Kalau} [lelah], tidurlah dulu.
+시간이 [나]{거든} 놀러 오세요.|{Kalau} [ada] waktu, mainlah ke sini.
+[배고프]{거든} 냉장고에 있는 거 먹어.|{Kalau} [lapar], makan yang di kulkas.
+일이 [끝나]{거든} 연락 주세요.|{Kalau} pekerjaan [selesai], hubungi saya.
+마음에 안 [들]{거든} 바꾸세요.|{Kalau} tidak [suka], tukarlah.
+[춥]{거든} 이 옷을 입으세요.|{Kalau} [dingin], pakai baju ini.
+손님이 [오시]{거든} 차를 드리세요.|{Kalau} tamu [datang], suguhkan teh.
+내가 [늦]{거든} 먼저 출발해.|{Kalau} aku [terlambat], berangkat saja dulu.
+돈이 [필요하]{거든} 말하세요.|{Kalau} [perlu] uang, katakan saja.
+한국에 [가]{거든} 김치를 먹어 보세요.|{Kalau} [ke] Korea, cobalah kimchi.
+그 책을 다 [읽]{거든} 빌려주세요.|{Kalau} selesai [membaca], pinjamkan ke saya.
+길을 [모르]{거든} 물어보세요.|{Kalau} [tidak tahu] jalan, bertanyalah.
+눈이 [그치]{거든} 나가자.|{Kalau} salju [reda], ayo keluar.
+#16
+*지금 [가] {봤자} 문을 닫았을 거예요.|{Percuma} [pergi] sekarang, pasti sudah tutup.
+*[말해] {봤자} 듣지 않아요.|{Percuma} [bilang], dia tak mendengar.
+*[울어] {봤자} 소용없어요.|{Percuma} [menangis], tak ada gunanya.
+[후회해] {봤자} 늦었어요.|{Percuma} [menyesal], sudah terlambat.
+[뛰어] {봤자} 버스는 떠났어요.|{Percuma} [lari], busnya sudah pergi.
+[전화해] {봤자} 안 받을 거예요.|{Percuma} [menelepon], takkan diangkat.
+[비싸] {봤자} 만 원이에요.|{Paling-paling} [mahalnya] sepuluh ribu won.
+[화내] {봤자} 달라지지 않아요.|{Percuma} [marah], tak ada yang berubah.
+[숨겨] {봤자} 다 알게 돼요.|{Percuma} [disembunyikan], nanti ketahuan.
+하루만 [공부해] {봤자} 합격 못 해요.|{Percuma} [belajar] sehari, takkan lulus.
+[싸워] {봤자} 둘 다 손해예요.|{Percuma} [bertengkar], dua-duanya rugi.
+[걱정해] {봤자} 도움이 안 돼요.|{Percuma} [khawatir], tidak membantu.
+[기다려] {봤자} 안 올 거예요.|{Percuma} [menunggu], dia takkan datang.
+지금 [자] {봤자} 한 시간밖에 못 자요.|{Percuma} [tidur] sekarang, cuma dapat satu jam.
+[고쳐] {봤자} 또 고장 날 거예요.|{Percuma} [diperbaiki], nanti rusak lagi.
+[멀어] {봤자} 십 분 거리예요.|{Paling-paling} [jauhnya] sepuluh menit.
+[물어] {봤자} 모른다고 할 거예요.|{Percuma} [bertanya], dia akan bilang tak tahu.
+[변명해] {봤자} 아무도 안 믿어요.|{Percuma} [berdalih], tak ada yang percaya.
+#17
+*네가 [있]{는 한} 나는 괜찮아.|{Selama} [ada] kamu, aku baik-baik saja.
+*포기하지 [않]{는 한} 기회는 있어요.|{Selama} [tidak] menyerah, ada kesempatan.
+*비가 오지 [않]{는 한} 경기를 합니다.|{Selama} [tidak] hujan, pertandingan berjalan.
+제가 [아]{는 한} 그는 정직해요.|{Sejauh} yang saya [tahu], dia jujur.
+특별한 일이 [없]{는 한} 매일 와요.|{Selama} [tak ada] hal khusus, saya datang tiap hari.
+건강이 [허락하]{는 한} 일하고 싶어요.|{Selama} kesehatan [mengizinkan], saya ingin bekerja.
+[노력하]{는 한} 발전할 수 있다.|{Selama} [berusaha], kita bisa maju.
+[살아 있]{는 한} 잊지 않겠습니다.|{Selama} saya [hidup], takkan saya lupakan.
+담배를 끊지 [않]{는 한} 낫지 않아요.|{Selama} [tidak] berhenti merokok, takkan sembuh.
+물이 [있]{는 한} 살 수 있어요.|{Selama} [ada] air, kita bisa hidup.
+서로 [믿]{는 한} 문제없어요.|{Selama} saling [percaya], tak ada masalah.
+규칙을 [지키]{는 한} 자유입니다.|{Selama} [mematuhi] aturan, bebas.
+제 힘이 [닿]{는 한} 돕겠습니다.|{Sejauh} saya [mampu], akan saya bantu.
+사과하지 [않]{는 한} 용서 못 해요.|{Selama} [tidak] minta maaf, tak bisa saya maafkan.
+부모님과 [사]{는 한} 돈이 덜 들어요.|{Selama} [tinggal] dengan orang tua, lebih hemat.
+제가 [기억하]{는 한} 처음이에요.|{Sejauh} yang saya [ingat], ini pertama kali.
+전기가 [있]{는 한} 쓸 수 있어요.|{Selama} [ada] listrik, bisa dipakai.
+희망이 [있]{는 한} 계속할 거예요.|{Selama} [ada] harapan, akan saya lanjutkan.
+#18
+*[비]{에도 불구하고} 많은 사람이 모였다.|{Meskipun} [hujan], banyak orang berkumpul.
+*[노력]{에도 불구하고} 실패했습니다.|{Meskipun} sudah [berusaha], kami gagal.
+*[나이]{에도 불구하고} 매일 운동하세요.|{Meskipun} [usianya] lanjut, beliau olahraga tiap hari.
+[아픈데]{도 불구하고} 출근했어요.|{Meskipun} [sakit], dia masuk kerja.
+[반대]{에도 불구하고} 결혼했어요.|{Meskipun} [ditentang], mereka menikah.
+[추위]{에도 불구하고} 밖에서 기다렸다.|{Meskipun} [dingin], mereka menunggu di luar.
+[바쁜데]{도 불구하고} 와 주셔서 감사합니다.|Terima kasih sudah datang {meskipun} [sibuk].
+[위험]{에도 불구하고} 아이를 구했다.|{Meskipun} ada [bahaya], dia menyelamatkan anak itu.
+[부상]{에도 불구하고} 끝까지 뛰었다.|{Meskipun} [cedera], dia berlari sampai akhir.
+[늦은 시간]{에도 불구하고} 길이 막힌다.|{Meskipun} [larut malam], jalan macet.
+돈이 [없는데]{도 불구하고} 행복해요.|{Meskipun} [tak punya] uang, saya bahagia.
+[높은 가격]{에도 불구하고} 잘 팔립니다.|{Meskipun} [harganya tinggi], laris.
+[약속했는데]{도 불구하고} 안 왔어요.|{Meskipun} sudah [berjanji], dia tak datang.
+[실패]{에도 불구하고} 다시 도전했다.|{Meskipun} [gagal], dia mencoba lagi.
+[어려움]{에도 불구하고} 꿈을 이뤘다.|{Meskipun} ada [kesulitan], dia meraih mimpinya.
+[거리]{에도 불구하고} 매주 만나요.|{Meskipun} [jauh], kami bertemu tiap minggu.
+[경고]{에도 불구하고} 들어갔어요.|{Meskipun} ada [peringatan], dia masuk.
+[배웠는데]{도 불구하고} 다 잊었어요.|{Meskipun} pernah [belajar], saya lupa semua.
+#19
+*열심히 [노력했]{으나} 실패했다.|Dia [berusaha] keras, {tetapi} gagal.
+*값은 [비싸]{나} 품질이 좋다.|Harganya [mahal], {tetapi} mutunya baik.
+*방은 [작]{으나} 깨끗하다.|Kamarnya [kecil], {tetapi} bersih.
+비가 [왔]{으나} 행사는 계속됐다.|[Hujan] turun, {tetapi} acara berlanjut.
+약을 [먹었]{으나} 낫지 않았다.|Sudah [minum] obat, {tetapi} tak sembuh.
+그는 [젊]{으나} 경험이 많다.|Dia [muda], {tetapi} berpengalaman.
+몸은 [피곤하]{나} 마음은 즐겁다.|Badan [lelah], {tetapi} hati senang.
+전화를 [했]{으나} 받지 않았다.|Saya [menelepon], {tetapi} tak diangkat.
+집은 [낡았]{으나} 편안하다.|Rumahnya [tua], {tetapi} nyaman.
+시험은 [어려웠]{으나} 합격했다.|Ujiannya [sulit], {tetapi} dia lulus.
+가고 [싶]{으나} 시간이 없다.|Saya [ingin] pergi, {tetapi} tak ada waktu.
+길은 [좁]{으나} 차가 많다.|Jalannya [sempit], {tetapi} banyak mobil.
+인구는 [늘었]{으나} 집은 부족하다.|Penduduk [bertambah], {tetapi} rumah kurang.
+바람은 [불었]{으나} 춥지 않았다.|Angin [bertiup], {tetapi} tidak dingin.
+말은 [쉬우]{나} 실천은 어렵다.|Mengucapkan itu [mudah], {tetapi} melakukannya sulit.
+회사는 작지 [않]{으나} 월급은 적다.|Perusahaannya [tidak] kecil, {tetapi} gajinya sedikit.
+오래 [기다렸]{으나} 그는 오지 않았다.|Saya lama [menunggu], {tetapi} dia tak datang.
+역사는 [짧]{으나} 유명한 학교이다.|Sejarahnya [pendek], {tetapi} sekolah ini terkenal.
+#20
+*불이 꺼졌네요. [자는] {모양이에요}.|Lampunya mati. {Rupanya} dia [tidur].
+*비가 [올] {모양이에요}.|{Rupanya} akan [hujan].
+*회의가 [끝난] {모양이에요}.|{Rupanya} rapat sudah [selesai].
+그는 많이 [피곤한] {모양이다}.|{Rupanya} dia sangat [lelah].
+시험이 [어려웠던] {모양이에요}.|{Rupanya} ujiannya [sulit].
+손님이 많은 걸 보니 [맛있는] {모양이에요}.|Tamunya banyak, {rupanya} [enak].
+밤에 눈이 [온] {모양이에요}.|{Rupanya} semalam [turun] salju.
+두 사람이 [사귀는] {모양이에요}.|{Rupanya} mereka [berpacaran].
+가게가 곧 문을 [닫을] {모양이다}.|{Rupanya} toko itu akan [tutup].
+동생이 [화난] {모양이에요}.|{Rupanya} adik [marah].
+옆집이 [이사하는] {모양이에요}.|{Rupanya} tetangga sedang [pindah].
+아이가 [넘어진] {모양이에요}.|{Rupanya} anak itu [jatuh].
+길이 [막히는] {모양이네요}.|{Rupanya} jalannya [macet], ya.
+그 영화가 [재미없는] {모양이에요}.|{Rupanya} film itu [tidak seru].
+선배가 회사를 [그만둘] {모양이에요}.|{Rupanya} senior akan [berhenti] kerja.
+민수가 약속을 [잊은] {모양이에요}.|{Rupanya} Minsu [lupa] janjinya.
+환자가 많이 [나아진] {모양이다}.|{Rupanya} pasien itu jauh [membaik].
+언니는 아직 [모르는] {모양이에요}.|{Rupanya} kakak masih [belum tahu].
+#21
+*그가 거짓말을 [할] {리가 없어요}.|{Mustahil} dia [berbohong].
+*벌써 [도착했을] {리가 없어요}.|{Mustahil} dia sudah [sampai].
+*이렇게 [쌀] {리가 없어요}.|{Mustahil} [semurah] ini.
+민수가 그걸 [모를] {리가 없어요}.|{Mustahil} Minsu [tidak tahu] itu.
+오늘 가게가 [쉴] {리가 없어요}.|{Mustahil} tokonya hari ini [libur].
+아이가 혼자 [갔을] {리가 없어요}.|{Mustahil} anak itu [pergi] sendiri.
+그 말이 [사실일] {리가 없어요}.|{Mustahil} itu [benar].
+엄마가 제 생일을 [잊을] {리가 없어요}.|{Mustahil} ibu [lupa] ulang tahun saya.
+여름에 눈이 [올] {리가 없어요}.|{Mustahil} [turun] salju di musim panas.
+그 많은 걸 다 [먹었을] {리가 없어요}.|{Mustahil} dia [makan] semuanya.
+선생님이 [틀리실] {리가 없어요}.|{Mustahil} guru [salah].
+이 문이 저절로 [열릴] {리가 없다}.|{Mustahil} pintu ini [terbuka] sendiri.
+그녀가 저를 [좋아할] {리가 없어요}.|{Mustahil} dia [menyukai] saya.
+시험이 [쉬울] {리가 없어요}.|{Mustahil} ujiannya [mudah].
+형이 벌써 [일어났을] {리가 없어요}.|{Mustahil} kakak sudah [bangun].
+매일 놀면 [합격할] {리가 없어요}.|Kalau main terus {mustahil} [lulus].
+제가 그런 말을 [했을] {리가 없어요}.|{Mustahil} saya [berkata] begitu.
+여기에 호랑이가 [있을] {리가 없어요}.|{Mustahil} di sini [ada] harimau.
+#22
+*지금은 아마 [잘]{걸요}.|Sekarang {kayaknya sih} dia [tidur].
+*그 식당은 오늘 [쉴]{걸요}.|Restoran itu hari ini {kayaknya sih} [libur].
+*민수 씨는 벌써 [갔을]{걸요}.|Minsu {kayaknya sih} sudah [pergi].
+내일이 더 [추울]{걸요}.|Besok {kayaknya sih} lebih [dingin].
+표가 [없을]{걸요}.|Tiketnya {kayaknya sih} [tidak ada].
+그건 생각보다 [비쌀]{걸요}.|Itu {kayaknya sih} lebih [mahal] dari dugaan.
+언니도 [모를]{걸요}.|Kakak pun {kayaknya sih} [tidak tahu].
+그 사람은 [결혼했을]{걸요}.|Dia {kayaknya sih} sudah [menikah].
+지하철이 더 [빠를]{걸요}.|Kereta {kayaknya sih} lebih [cepat].
+동생이 [싫어할]{걸요}.|Adik {kayaknya sih} [tidak suka].
+비가 곧 [그칠]{걸요}.|Hujannya {kayaknya sih} segera [reda].
+회의가 아직 안 [끝났을]{걸요}.|Rapatnya {kayaknya sih} belum [selesai].
+그 옷은 좀 [작을]{걸요}.|Baju itu {kayaknya sih} agak [kecil].
+선생님은 사무실에 [계실]{걸요}.|Guru {kayaknya sih} [ada] di kantor.
+이 시간에는 길이 [막힐]{걸요}.|Jam segini {kayaknya sih} [macet].
+그 책은 [어려울]{걸요}.|Buku itu {kayaknya sih} [sulit].
+아이들이 [좋아할]{걸요}.|Anak-anak {kayaknya sih} [suka].
+저보다 형이 [잘할]{걸요}.|Kakak {kayaknya sih} lebih [pandai] daripada saya.
+#23
+*그는 답을 [아는] {듯해요}.|{Sepertinya} dia [tahu] jawabannya.
+*곧 눈이 [올] {듯합니다}.|{Sepertinya} sebentar lagi [turun] salju.
+*꿈을 [꾸는] {듯했다}.|Rasanya {seakan} [bermimpi].
+시간이 [멈춘] {듯했다}.|Waktu {seakan} [berhenti].
+문제가 [있는] {듯합니다}.|{Sepertinya} [ada] masalah.
+방이 전보다 [넓어진] {듯해요}.|Kamarnya {seakan} lebih [luas].
+그 가게는 문을 [닫은] {듯해요}.|Toko itu {sepertinya} sudah [tutup].
+아이가 많이 [놀란] {듯해요}.|Anak itu {sepertinya} sangat [kaget].
+이번에는 [성공할] {듯하다}.|{Sepertinya} kali ini akan [berhasil].
+그의 얼굴이 [슬픈] {듯했다}.|Wajahnya {seakan} [sedih].
+두 사람은 서로 [모르는] {듯했어요}.|Mereka {seakan} [tidak kenal].
+오늘은 [바쁠] {듯해요}.|Hari ini {sepertinya} akan [sibuk].
+누가 [다녀간] {듯해요}.|{Sepertinya} ada yang [mampir].
+날씨가 [풀린] {듯합니다}.|{Sepertinya} cuaca sudah [menghangat].
+그녀는 할 말이 [있는] {듯했다}.|Dia {sepertinya} [punya] sesuatu untuk dikatakan.
+옷이 좀 [큰] {듯해요}.|Bajunya {sepertinya} agak [besar].
+길을 잘못 [든] {듯합니다}.|{Sepertinya} kita [masuk] jalan yang salah.
+마치 봄이 [온] {듯해요}.|{Seakan} musim semi sudah [tiba].
+#24
+*이제 다 [끝난] {셈}이에요.|Sekarang {bisa dibilang} sudah [selesai].
+*매일 오니까 여기서 [사는] {셈}이에요.|Datang tiap hari, {bisa dibilang} saya [tinggal] di sini.
+*이 가격이면 [공짜인] {셈}이에요.|Harga segini {bisa dibilang} [gratis].
+하나만 틀렸으니 [잘한] {셈}이에요.|Cuma salah satu, {bisa dibilang} [bagus].
+우리가 [이긴] {셈}이에요.|{Bisa dibilang} kami yang [menang].
+하루에 한 끼만 [먹는] {셈}이에요.|{Bisa dibilang} sehari cuma [makan] sekali.
+거의 다 왔으니 [도착한] {셈}이에요.|Hampir sampai, {bisa dibilang} sudah [tiba].
+열 명 중 아홉 명이 왔으니 다 [온] {셈}이다.|Sembilan dari sepuluh datang, {bisa dibilang} [hadir] semua.
+세 살부터 배웠으니 평생 [한] {셈}이에요.|Belajar sejak umur tiga, {bisa dibilang} saya [melakukannya] seumur hidup.
+돈을 [번] {셈}이네요.|{Bisa dibilang} malah [untung] uang, ya.
+그 형은 제 [가족인] {셈}이에요.|Dia {bisa dibilang} [keluarga] saya.
+혼자 [산] {셈}이에요.|{Bisa dibilang} saya [hidup] sendiri.
+이 정도면 [성공한] {셈}입니다.|Segini {bisa dibilang} [berhasil].
+한 달에 책 한 권을 [읽는] {셈}이에요.|{Bisa dibilang} saya [membaca] satu buku sebulan.
+약속을 [어긴] {셈}이에요.|{Bisa dibilang} dia [melanggar] janji.
+차가 없으니 매일 [운동하는] {셈}이에요.|Tak punya mobil, {bisa dibilang} tiap hari [olahraga].
+사과했으니 [화해한] {셈}이죠.|Sudah minta maaf, {bisa dibilang} [berbaikan].
+오늘이 마지막 [날인] {셈}이에요.|{Bisa dibilang} ini [hari] terakhir.
+#25
+*사람은 누구나 [늙]{기 마련}이에요.|{Sudah sewajarnya} semua orang [menua].
+*처음에는 [실수하]{기 마련}이에요.|{Sudah sewajarnya} awalnya [salah].
+*겨울이 가면 봄이 [오]{기 마련}이다.|Musim dingin pergi, {sudah sewajarnya} musim semi [datang].
+시간이 지나면 [잊]{기 마련}이에요.|{Sudah sewajarnya} waktu membuat kita [lupa].
+새로운 일은 [힘들]{기 마련}이에요.|{Sudah sewajarnya} hal baru itu [berat].
+비밀은 [알려지]{기 마련}이에요.|{Sudah sewajarnya} rahasia akhirnya [diketahui].
+물건은 오래 쓰면 [고장 나]{기 마련}이에요.|{Sudah sewajarnya} barang lama [rusak].
+노력하면 [늘]{기 마련}이에요.|Kalau berusaha {sudah sewajarnya} [maju].
+부모는 자식을 [걱정하]{기 마련}이에요.|{Sudah sewajarnya} orang tua [mencemaskan] anak.
+많이 먹으면 살이 [찌]{기 마련}이에요.|Makan banyak {sudah sewajarnya} [gemuk].
+혼자 살면 [외롭]{기 마련}이에요.|Hidup sendiri {sudah sewajarnya} [kesepian].
+유행은 [변하]{기 마련}이다.|{Sudah sewajarnya} tren [berubah].
+급하게 하면 문제가 [생기]{기 마련}이에요.|Kalau terburu-buru {sudah sewajarnya} [muncul] masalah.
+가까이 있으면 [싸우]{기 마련}이에요.|Kalau berdekatan {sudah sewajarnya} [bertengkar].
+피곤하면 [예민해지]{기 마련}이에요.|Kalau lelah {sudah sewajarnya} jadi [sensitif].
+만남이 있으면 이별도 [있]{기 마련}이에요.|Ada pertemuan, {sudah sewajarnya} [ada] perpisahan.
+안 쓰는 말은 [사라지]{기 마련}이다.|{Sudah sewajarnya} kata yang tak dipakai [hilang].
+인기가 많으면 말도 [많]{기 마련}이에요.|Kalau populer {sudah sewajarnya} [banyak] omongan.
+#26
+*노력하면 좋은 결과가 [오는] {법이에요}.|Usaha {pasti} [mendatangkan] hasil baik.
+*사람은 누구나 실수를 [하는] {법이에요}.|Semua orang {pasti} [berbuat] salah.
+*욕심이 많으면 다 [잃는] {법이다}.|Orang serakah {pasti} [kehilangan] semuanya.
+급하면 [넘어지는] {법이에요}.|Kalau terburu-buru {pasti} [jatuh].
+모든 일에는 때가 [있는] {법이에요}.|Segala hal {pasti} [ada] waktunya.
+거짓말은 언젠가 [들키는] {법이에요}.|Kebohongan {pasti} suatu saat [ketahuan].
+아는 사람이 더 [무서운] {법이에요}.|Orang yang dikenal {justru} lebih [menakutkan].
+기대가 크면 실망도 [큰] {법이다}.|Harapan besar, kecewanya {pasti} [besar].
+쉬운 일은 [없는] {법이에요}.|{Memang} [tidak ada] pekerjaan mudah.
+어려울 때 친구를 [아는] {법이에요}.|Saat susah kita {pasti} [mengenal] teman sejati.
+첫사랑은 [잊지 못하는] {법이죠}.|Cinta pertama {memang} [tak terlupakan].
+비 온 뒤에 땅이 [굳는] {법이에요}.|Setelah hujan tanah {pasti} [mengeras].
+좋은 약은 입에 [쓴] {법이에요}.|Obat bagus {memang} [pahit] di mulut.
+높이 오르면 [내려오는] {법이다}.|Yang naik tinggi {pasti} [turun].
+배고프면 뭐든지 [맛있는] {법이에요}.|Kalau lapar apa pun {pasti} [enak].
+부지런한 사람이 [성공하는] {법입니다}.|Orang rajin {pasti} [berhasil].
+가는 말이 고우면 오는 말도 [고운] {법이에요}.|Ucapan baik {pasti} dibalas [baik].
+뿌린 만큼 [거두는] {법이에요}.|Kita {pasti} [menuai] sebanyak yang ditanam.
+#27
+*저는 할 일을 [했을] {뿐이에요}.|Saya {hanya} [melakukan] tugas saya.
+*조금 [피곤할] {뿐이에요}.|Saya {cuma} agak [lelah].
+*그냥 [물어봤을] {뿐이에요}.|Saya {cuma} [bertanya].
+그는 말없이 [웃을] {뿐이었다}.|Dia {hanya} [tersenyum] tanpa bicara.
+우리는 [친구일] {뿐이에요}.|Kami {hanya} [teman].
+저는 사실을 [말했을] {뿐이에요}.|Saya {hanya} [mengatakan] fakta.
+그저 [고마울] {뿐입니다}.|Saya {hanya} bisa [berterima kasih].
+이름만 [알] {뿐이에요}.|Saya {hanya} [tahu] namanya.
+잠깐 [쉬었을] {뿐이에요}.|Saya {cuma} [istirahat] sebentar.
+결과를 [기다릴] {뿐이에요}.|Kita {hanya} bisa [menunggu] hasil.
+한 번 [만났을] {뿐이에요}.|Kami {cuma} [bertemu] sekali.
+말은 안 했지만 [걱정했을] {뿐이에요}.|Saya tak bilang, {cuma} [khawatir].
+도와주고 [싶을] {뿐이에요}.|Saya {hanya} [ingin] membantu.
+운이 [좋았을] {뿐이에요}.|Saya {cuma} [beruntung].
+들은 대로 [전할] {뿐이에요}.|Saya {hanya} [menyampaikan] yang saya dengar.
+그는 [바라볼] {뿐이었다}.|Dia {hanya} [memandang].
+조용히 [살았을] {뿐이에요}.|Saya {hanya} [hidup] tenang.
+창밖에는 비가 [내릴] {뿐이었다}.|Di luar {hanya} hujan yang [turun].
+#28
+*그 사람과 [가]{느니} 혼자 갈래요.|{Daripada} [pergi] dengannya, saya mau sendiri.
+*비싼 옷을 [사]{느니} 여행을 가겠어요.|{Daripada} [membeli] baju mahal, saya pilih wisata.
+*이렇게 [기다리]{느니} 걸어갑시다.|{Daripada} [menunggu] begini, ayo jalan kaki.
+맛없는 걸 [먹]{느니} 차라리 굶을래요.|{Daripada} [makan] yang tak enak, lebih baik lapar.
+[고치]{느니} 새로 사는 게 싸요.|{Daripada} [memperbaiki], beli baru lebih murah.
+[거짓말하]{느니} 말을 안 하겠어요.|{Daripada} [berbohong], saya pilih diam.
+[후회하]{느니} 지금 해 보세요.|{Daripada} [menyesal], cobalah sekarang.
+남에게 [부탁하]{느니} 제가 하겠어요.|{Daripada} [meminta] orang lain, saya kerjakan sendiri.
+집에서 [자]{느니} 운동을 하세요.|{Daripada} [tidur] di rumah, olahragalah.
+[싸우]{느니} 양보하겠어요.|{Daripada} [bertengkar], saya mengalah.
+버스를 [타]{느니} 자전거가 빨라요.|{Daripada} [naik] bus, sepeda lebih cepat.
+[포기하]{느니} 끝까지 해 볼래요.|{Daripada} [menyerah], saya coba sampai akhir.
+그런 영화를 [보]{느니} 책을 읽겠어요.|{Daripada} [menonton] film begitu, saya baca buku.
+[걱정만 하]{느니} 물어보는 게 나아요.|{Daripada} [cuma khawatir], lebih baik bertanya.
+돈을 [빌리]{느니} 덜 쓸래요.|{Daripada} [meminjam] uang, saya hemat saja.
+싫은 일을 [하]{느니} 그만두겠어요.|{Daripada} [mengerjakan] yang tak disukai, saya berhenti.
+택시를 [부르]{느니} 여기서 자고 가세요.|{Daripada} [memanggil] taksi, menginaplah di sini.
+혼자 [울]{느니} 친구에게 말하세요.|{Daripada} [menangis] sendiri, ceritalah ke teman.
+#29
+*운동도 [할] {겸} 걸어 다녀요.|Saya jalan kaki {sekaligus} [berolahraga].
+*친구도 [만날] {겸} 서울에 갔어요.|Saya ke Seoul {sekaligus} [menemui] teman.
+*한국어도 [배울] {겸} 드라마를 봐요.|Saya nonton drama {sekaligus} [belajar] bahasa Korea.
+[아침] {겸} 점심을 먹었어요.|Saya makan [sarapan] {sekaligus} makan siang.
+바람도 [쐴] {겸} 산책합시다.|Ayo jalan-jalan {sekaligus} [cari] angin.
+돈도 [벌] {겸} 아르바이트를 해요.|Saya kerja paruh waktu {sekaligus} [mencari] uang.
+머리도 [식힐] {겸} 바다에 갔어요.|Saya ke laut {sekaligus} [menyegarkan] pikiran.
+인사도 [드릴] {겸} 찾아왔습니다.|Saya datang {sekaligus} [memberi] salam.
+여기는 [거실] {겸} 침실이에요.|Ini [ruang tamu] {sekaligus} kamar tidur.
+구경도 [할] {겸} 시장에 가요.|Saya ke pasar {sekaligus} [melihat-lihat].
+스트레스도 [풀] {겸} 노래방에 갔어요.|Kami karaoke {sekaligus} [melepas] stres.
+그는 [가수] {겸} 배우예요.|Dia [penyanyi] {sekaligus} aktor.
+선물도 [살] {겸} 백화점에 들렀어요.|Saya mampir ke mal {sekaligus} [membeli] hadiah.
+[쉴] {겸} 커피를 마셨어요.|Saya minum kopi {sekaligus} [istirahat].
+사진도 [찍을] {겸} 공원에 갔어요.|Saya ke taman {sekaligus} [memotret].
+경험도 [쌓을] {겸} 봉사를 했어요.|Saya jadi sukarelawan {sekaligus} [menimba] pengalaman.
+부모님도 [뵐] {겸} 고향에 내려가요.|Saya pulang kampung {sekaligus} [menengok] orang tua.
+건강도 [챙길] {겸} 수영을 시작했어요.|Saya mulai renang {sekaligus} [menjaga] kesehatan.
+#30
+*환경을 [보호하]{고자} 이 운동을 시작했다.|Gerakan ini dimulai {untuk} [melindungi] lingkungan.
+*몇 가지 [말씀드리]{고자 합니다}.|Saya {bermaksud} [menyampaikan] beberapa hal.
+*여러분을 [돕]{고자} 왔습니다.|Saya datang {untuk} [membantu] Anda.
+문제를 [해결하]{고자} 모였습니다.|Kami berkumpul {untuk} [memecahkan] masalah.
+귀사에 [지원하]{고자 합니다}.|Saya {bermaksud} [melamar] ke perusahaan Anda.
+의견을 [듣]{고자} 설문을 합니다.|Kami mengadakan angket {untuk} [mendengar] pendapat.
+꿈을 [이루]{고자} 노력했다.|Dia berusaha {untuk} [mewujudkan] mimpi.
+한국 문화를 [알리]{고자} 책을 썼습니다.|Saya menulis buku {untuk} [mengenalkan] budaya Korea.
+원인을 [밝히]{고자} 조사하고 있다.|Penyelidikan dilakukan {untuk} [mengungkap] penyebabnya.
+감사의 마음을 [전하]{고자} 편지를 씁니다.|Saya menulis surat {untuk} [menyampaikan] terima kasih.
+건강을 [지키]{고자} 담배를 끊었다.|Dia berhenti merokok {untuk} [menjaga] kesehatan.
+새 도서관을 [짓]{고자 합니다}.|Kami {bermaksud} [membangun] perpustakaan baru.
+손님께 [보답하]{고자} 행사를 합니다.|Kami mengadakan promosi {untuk} [membalas] kebaikan pelanggan.
+시간을 [아끼]{고자} 방법을 바꿨다.|Caranya diubah {untuk} [menghemat] waktu.
+그는 진실을 [찾]{고자} 여행을 떠났다.|Dia berkelana {untuk} [mencari] kebenaran.
+이 글은 규칙을 [설명하]{고자} 쓴 것이다.|Tulisan ini dibuat {untuk} [menjelaskan] aturan.
+오늘은 미래에 대해 [이야기하]{고자 합니다}.|Hari ini saya {bermaksud} [berbicara] tentang masa depan.
+실력을 [높이]{고자} 매일 연습한다.|Saya berlatih tiap hari {untuk} [meningkatkan] kemampuan.
+#31
+*[나라]{에 따라} 문화가 달라요.|Budaya berbeda {tergantung} [negara].
+*[계절]{에 따라} 옷을 바꿔요.|Saya ganti baju {sesuai} [musim].
+*[날씨]{에 따라} 계획이 바뀔 수 있어요.|Rencana bisa berubah {tergantung} [cuaca].
+[사람]{에 따라} 생각이 달라요.|Pikiran berbeda {tergantung} [orangnya].
+[크기]{에 따라} 값이 달라요.|Harga berbeda {tergantung} [ukuran].
+[규칙]{에 따라} 진행하겠습니다.|Kita jalankan {sesuai} [aturan].
+[요일]{에 따라} 메뉴가 바뀌어요.|Menunya ganti {sesuai} [hari].
+[상황]{에 따라} 결정합시다.|Mari putuskan {sesuai} [keadaan].
+[나이]{에 따른} 차이가 있어요.|Ada perbedaan {menurut} [usia].
+[지역]{에 따라} 비가 오겠습니다.|Hujan turun {tergantung} [daerahnya].
+[성적]{에 따라} 반을 나눴어요.|Kelas dibagi {menurut} [nilai].
+[시간]{에 따라} 요금이 올라요.|Tarif naik {sesuai} [waktu].
+[기분]{에 따라} 음악을 골라요.|Saya memilih musik {sesuai} [suasana hati].
+[경험]{에 따라} 월급이 정해져요.|Gaji ditentukan {menurut} [pengalaman].
+[의사의 말]{에 따라} 약을 줄였어요.|Obatnya saya kurangi {sesuai} [kata dokter].
+[계약]{에 따라} 돈을 냈습니다.|Saya membayar {sesuai} [kontrak].
+[온도]{에 따라} 색이 변해요.|Warnanya berubah {tergantung} [suhu].
+[방법]{에 따라} 결과가 달라진다.|Hasil berbeda {tergantung} [caranya].
+#32
+*[작년]{에 비해} 손님이 늘었어요.|{Dibandingkan} [tahun lalu], tamu bertambah.
+*[나이]{에 비해} 젊어 보여요.|Dia tampak muda {dibanding} [usianya].
+*[값]{에 비해} 품질이 좋아요.|Mutunya bagus {dibanding} [harganya].
+[형]{에 비해} 동생은 조용해요.|{Dibandingkan} [kakak], adiknya pendiam.
+[서울]{에 비해} 부산은 따뜻해요.|{Dibandingkan} [Seoul], Busan hangat.
+[노력]{에 비해} 결과가 안 좋아요.|Hasilnya kurang {dibanding} [usahanya].
+[키]{에 비해} 발이 커요.|Kakinya besar {dibanding} [tingginya].
+[지난주]{에 비해} 덜 바빠요.|{Dibandingkan} [minggu lalu], tidak terlalu sibuk.
+[다른 가게]{에 비해} 싸요.|Murah {dibandingkan} [toko lain].
+[크기]{에 비해} 가벼워요.|Ringan {dibanding} [ukurannya].
+[도시]{에 비해} 시골은 공기가 맑다.|{Dibandingkan} [kota], udara desa bersih.
+[월급]{에 비해} 일이 많아요.|Kerjanya banyak {dibanding} [gajinya].
+[과거]{에 비해} 생활이 편해졌다.|{Dibandingkan} [dulu], hidup lebih nyaman.
+[영어]{에 비해} 한국어가 어려워요.|{Dibandingkan} [Inggris], bahasa Korea sulit.
+[기대]{에 비해} 영화가 별로였어요.|Filmnya biasa saja {dibanding} [harapan].
+많이 [먹는 데] {비해} 살이 안 쪄요.|{Dibanding} banyaknya [makan], dia tidak gemuk.
+[평소]{에 비해} 일찍 일어났어요.|Saya bangun awal {dibanding} [biasanya].
+[여자]{에 비해} 남자가 많습니다.|{Dibandingkan} [wanita], prianya banyak.
+#33
+*[밥]{은커녕} 물도 못 마셨어요.|{Jangankan} [makan], minum saja tidak sempat.
+*[저금]{은커녕} 빚만 있어요.|{Jangankan} [tabungan], yang ada utang.
+*[인사]{는커녕} 쳐다보지도 않아요.|{Jangankan} [menyapa], melihat saja tidak.
+[택시]{는커녕} 버스 탈 돈도 없어요.|{Jangankan} [taksi], uang bus saja tak ada.
+[쉬기]{는커녕} 더 바빠졌어요.|{Jangankan} [istirahat], malah makin sibuk.
+[여행]{은커녕} 외출도 못 해요.|{Jangankan} [wisata], keluar rumah saja tak bisa.
+[칭찬]{은커녕} 혼만 났어요.|{Jangankan} [dipuji], malah dimarahi.
+[한자]{는커녕} 한글도 몰라요.|{Jangankan} [Hanja], Hangeul saja tak tahu.
+[고맙다는 말]{은커녕} 화를 냈어요.|{Jangankan} [berterima kasih], dia malah marah.
+[눈]{은커녕} 비도 안 와요.|{Jangankan} [salju], hujan saja tidak.
+[일 등]{은커녕} 꼴찌를 했어요.|{Jangankan} [juara satu], malah paling akhir.
+[낫기]{는커녕} 더 아파요.|{Jangankan} [sembuh], malah makin sakit.
+[뛰기]{는커녕} 걷지도 못해요.|{Jangankan} [lari], berjalan saja tak bisa.
+[요리]{는커녕} 라면도 못 끓여요.|{Jangankan} [memasak], ramyeon saja tak bisa.
+[친구]{는커녕} 아는 사람도 없어요.|{Jangankan} [teman], kenalan saja tak ada.
+[도와주기]{는커녕} 방해만 해요.|{Jangankan} [membantu], malah mengganggu.
+[집]{은커녕} 방도 못 구했어요.|{Jangankan} [rumah], kamar saja tak dapat.
+[웃기]{는커녕} 울고 있었어요.|{Jangankan} [tertawa], dia malah menangis.
+#34
+*[외국인]{치고는} 한국말을 잘해요.|{Untuk ukuran} [orang asing], bahasa Koreanya bagus.
+*[겨울]{치고는} 따뜻해요.|{Untuk ukuran} [musim dingin], ini hangat.
+*[초보]{치고는} 운전을 잘해요.|{Untuk ukuran} [pemula], dia pandai menyetir.
+[아이]{치고는} 키가 커요.|{Untuk ukuran} [anak-anak], dia tinggi.
+[농구 선수]{치고는} 작아요.|{Untuk ukuran} [pemain basket], dia pendek.
+[중고]{치고는} 깨끗해요.|{Untuk ukuran} [barang bekas], ini bersih.
+[새집]{치고는} 싸네요.|{Untuk ukuran} [rumah baru], murah ya.
+[주말]{치고는} 사람이 적어요.|{Untuk ukuran} [akhir pekan], ini sepi.
+[처음]{치고는} 잘했어요.|{Untuk ukuran} [pertama kali], bagus.
+[남자]{치고는} 손이 작아요.|{Untuk ukuran} [pria], tangannya kecil.
+[한국 음식]{치고는} 안 매워요.|{Untuk ukuran} [masakan Korea], ini tidak pedas.
+[호텔]{치고는} 방이 좁아요.|{Untuk ukuran} [hotel], kamarnya sempit.
+[여름밤]{치고는} 시원하네요.|{Untuk ukuran} [malam musim panas], sejuk ya.
+[학생]{치고는} 돈이 많아요.|{Untuk ukuran} [pelajar], uangnya banyak.
+[가수]{치고는} 노래를 못해요.|{Untuk ukuran} [penyanyi], suaranya kurang.
+[일요일 아침]{치고는} 일찍 일어났네요.|{Untuk ukuran} [Minggu pagi], kamu bangun awal.
+[큰 도시]{치고는} 조용해요.|{Untuk ukuran} [kota besar], ini tenang.
+[싼 옷]{치고는} 튼튼해요.|{Untuk ukuran} [baju murah], ini awet.
+#35
+*그 사람 [이름]{조차} 몰라요.|{Bahkan} [nama] orang itu pun saya tak tahu.
+*아파서 [물]{조차} 못 마셔요.|Karena sakit, {bahkan} [air] pun tak bisa saya minum.
+*[가족]{조차} 저를 믿지 않아요.|{Bahkan} [keluarga] pun tak percaya saya.
+바빠서 [잠]{조차} 못 자요.|Karena sibuk, {bahkan} [tidur] pun tak bisa.
+그건 [상상]{조차} 못 했어요.|Itu {bahkan} tak bisa saya [bayangkan].
+[선생님]{조차} 답을 모르셨어요.|{Bahkan} [guru] pun tak tahu jawabannya.
+무서워서 [숨]{조차} 못 쉬었어요.|Karena takut, {bahkan} [bernapas] pun tak bisa.
+[전화]{조차} 하지 않았어요.|Dia {bahkan} tidak [menelepon].
+[의자]{조차} 없는 방이에요.|Kamar yang {bahkan} [kursi] pun tak ada.
+힘들어서 [말]{조차} 하기 싫어요.|Karena lelah, {bahkan} [bicara] pun malas.
+[친한 친구]{조차} 그 일을 몰랐다.|{Bahkan} [teman dekat] pun tak tahu hal itu.
+[눈물]{조차} 나오지 않았어요.|{Bahkan} [air mata] pun tak keluar.
+[인사]{조차} 안 하고 갔어요.|Dia pergi {bahkan} tanpa [pamit].
+비 때문에 [산책]{조차} 못 했어요.|Karena hujan, {bahkan} [jalan-jalan] pun tak bisa.
+[시작]{조차} 못 했어요.|{Bahkan} [mulai] pun belum.
+[어른]{조차} 들기 힘든 가방이에요.|Tas yang {bahkan} [orang dewasa] pun sulit mengangkat.
+[기억]{조차} 나지 않아요.|{Bahkan} [ingat] pun tidak.
+[앞]{조차} 보이지 않는 밤이었다.|Malam yang {bahkan} [depan] pun tak terlihat.
+#36
+*[너]{마저} 가면 저는 혼자예요.|Kalau {bahkan} [kamu] pun pergi, saya sendirian.
+*[마지막 버스]{마저} 떠났어요.|{Bahkan} [bus terakhir] pun sudah pergi.
+*비가 오는데 [바람]{마저} 불어요.|Sudah hujan, {bahkan} [angin] pun bertiup.
+[집]{마저} 팔아야 했어요.|{Bahkan} [rumah] pun harus dijual.
+[막내딸]{마저} 결혼했어요.|{Bahkan} [putri bungsu] pun sudah menikah.
+[하나 남은 빵]{마저} 먹었어요.|{Bahkan} [roti terakhir] pun dimakan.
+[친구]{마저} 저를 떠났어요.|{Bahkan} [teman] pun meninggalkan saya.
+피곤한데 [엘리베이터]{마저} 고장 났어요.|Sudah lelah, {bahkan} [lift] pun rusak.
+[희망]{마저} 사라졌다.|{Bahkan} [harapan] pun lenyap.
+[할머니]{마저} 웃으셨어요.|{Bahkan} [nenek] pun tertawa.
+돈도 없는데 [지갑]{마저} 잃어버렸어요.|Sudah tak ada uang, {bahkan} [dompet] pun hilang.
+[불빛]{마저} 꺼졌다.|{Bahkan} [cahaya] pun padam.
+[형]{마저} 병이 났어요.|{Bahkan} [kakak] pun jatuh sakit.
+[물]{마저} 다 떨어졌어요.|{Bahkan} [air] pun habis.
+[남은 일]{마저} 끝내고 갈게요.|Saya pergi setelah menyelesaikan {juga} [sisa pekerjaan].
+[그 가게]{마저} 문을 닫았어요.|{Bahkan} [toko itu] pun tutup.
+[마지막 문제]{마저} 틀렸어요.|{Bahkan} [soal terakhir] pun salah.
+[이웃]{마저} 이사를 갔어요.|{Bahkan} [tetangga] pun pindah.
+#37
+*[건강]{이야말로} 가장 중요해요.|[Kesehatan]{lah yang benar-benar} paling penting.
+*[지금]{이야말로} 시작할 때예요.|[Sekarang]{lah saatnya benar-benar} untuk mulai.
+*[김치]{야말로} 한국의 대표 음식이다.|[Kimchi]{lah yang benar-benar} makanan khas Korea.
+[어머니]{야말로} 제 선생님이에요.|[Ibu]{lah yang benar-benar} guru saya.
+[너]{야말로} 내 진짜 친구야.|[Kamu]{lah yang benar-benar} teman sejatiku.
+[이 책]{이야말로} 꼭 읽어야 해요.|[Buku ini]{lah yang benar-benar} harus dibaca.
+[정직]{이야말로} 최고의 방법이다.|[Kejujuran]{lah yang benar-benar} cara terbaik.
+[오늘]{이야말로} 꼭 끝내겠어요.|[Hari ini]{lah saya benar-benar} akan menyelesaikannya.
+[가을]{이야말로} 여행하기 좋아요.|[Musim gugur]{lah yang benar-benar} cocok untuk wisata.
+[저]{야말로} 감사합니다.|[Saya]{lah yang justru} berterima kasih.
+[물]{이야말로} 생명에 필요하다.|[Air]{lah yang benar-benar} dibutuhkan kehidupan.
+[한글]{이야말로} 자랑스러운 문화예요.|[Hangeul]{lah yang benar-benar} budaya kebanggaan.
+[그 사람]{이야말로} 천재예요.|[Dia]{lah yang benar-benar} jenius.
+[사랑]{이야말로} 가장 큰 힘이에요.|[Cinta]{lah yang benar-benar} kekuatan terbesar.
+[연습]{이야말로} 성공의 비결이에요.|[Latihan]{lah yang benar-benar} rahasia sukses.
+[이곳]{이야말로} 제가 찾던 집이에요.|[Inilah] {yang benar-benar} rumah yang saya cari.
+[독서]{야말로} 좋은 취미예요.|[Membaca]{lah yang benar-benar} hobi yang baik.
+[가족]{이야말로} 제 전부예요.|[Keluarga]{lah yang benar-benar} segalanya bagi saya.
+#38
+*[학생]{으로서} 열심히 공부해야 해요.|{Sebagai} [pelajar] kita harus rajin belajar.
+*[부모]{로서} 책임이 있어요.|{Sebagai} [orang tua] ada tanggung jawab.
+*[친구]{로서} 말하는 거예요.|Saya bicara {sebagai} [teman].
+[의사]{로서} 환자를 도와야 합니다.|{Sebagai} [dokter] harus menolong pasien.
+그는 [가수]{로서} 유명해요.|Dia terkenal {sebagai} [penyanyi].
+[외국인]{으로서} 불편한 점이 있어요.|{Sebagai} [orang asing] ada yang tak nyaman.
+[선배]{로서} 조언해 줄게요.|{Sebagai} [senior] saya beri nasihat.
+서울은 [수도]{로서} 발전했다.|Seoul berkembang {sebagai} [ibu kota].
+[회사원]{으로서} 첫날이에요.|Ini hari pertama saya {sebagai} [karyawan].
+[사람]{으로서} 그러면 안 돼요.|{Sebagai} [manusia] tidak boleh begitu.
+[대표]{로서} 인사드립니다.|Saya memberi salam {sebagai} [wakil].
+[선생님]{으로서} 기뻐요.|{Sebagai} [guru] saya senang.
+[딸]{로서} 부모님이 걱정돼요.|{Sebagai} [anak] saya mencemaskan orang tua.
+[작가]{로서} 십 년을 살았어요.|Saya hidup sepuluh tahun {sebagai} [penulis].
+[손님]{으로서} 불만이 있습니다.|{Sebagai} [pelanggan] saya punya keluhan.
+[팀장]{으로서} 결정하겠습니다.|{Sebagai} [ketua tim] saya yang memutuskan.
+[시민]{으로서} 규칙을 지켜요.|{Sebagai} [warga] saya patuh aturan.
+[이웃]{으로서} 서로 도와요.|{Sebagai} [tetangga] kami saling bantu.
+#39
+*[대화]{로써} 문제를 풀어야 해요.|Masalah harus diselesaikan {dengan} [dialog].
+*[노력]{으로써} 꿈을 이뤘다.|Dia meraih mimpi {dengan} [usaha].
+*[말]{로써} 표현하기 어려워요.|Sulit diungkapkan {dengan} [kata-kata].
+[쌀]{로써} 떡을 만든다.|Kue beras dibuat {dengan} [beras].
+[운동함]{으로써} 건강을 지켜요.|Saya menjaga kesehatan {dengan} [berolahraga].
+[법]{으로써} 질서를 지킨다.|Ketertiban dijaga {dengan} [hukum].
+[눈물]{로써} 부탁했어요.|Dia memohon {dengan} [air mata].
+[책을 읽음]{으로써} 생각이 넓어진다.|Wawasan meluas {dengan} [membaca buku].
+[사랑]{으로써} 아이를 키웠어요.|Dia membesarkan anak {dengan} [cinta].
+[칼]{로써} 이길 수 없는 것이 있다.|Ada yang tak bisa dimenangkan {dengan} [pedang].
+[웃음]{으로써} 스트레스를 풀어요.|Stres dilepas {dengan} [tawa].
+[콩]{으로써} 두부를 만들어요.|Tahu dibuat {dengan} [kedelai].
+[투표]{로써} 결정합시다.|Mari putuskan {dengan} [pemungutan suara].
+[서로 도움]{으로써} 어려움을 이겼다.|Kesulitan diatasi {dengan} [saling membantu].
+[행동]{으로써} 보여 주세요.|Tunjukkan {dengan} [tindakan].
+[약]{으로써} 병을 고쳤어요.|Penyakitnya sembuh {dengan} [obat].
+[물을 아낌]{으로써} 환경을 보호해요.|Kita melindungi lingkungan {dengan} [menghemat air].
+[편지]{로써} 마음을 전했다.|Dia menyampaikan perasaan {dengan} [surat].
+#40
+*이 집은 [넓은] {데다가} 깨끗해요.|Rumah ini [luas], {ditambah lagi} bersih.
+*비가 [오는] {데다가} 바람도 불어요.|[Hujan], {ditambah lagi} berangin.
+*그 식당은 [비싼] {데다가} 맛도 없어요.|Restoran itu [mahal], {ditambah lagi} tidak enak.
+그는 [똑똑한] {데다가} 친절해요.|Dia [pintar], {ditambah lagi} ramah.
+감기에 [걸린] {데다가} 배탈까지 났어요.|Saya [kena] flu, {ditambah lagi} sakit perut.
+길이 [좁은] {데다가} 어두워요.|Jalannya [sempit], {ditambah lagi} gelap.
+일이 [많은] {데다가} 시간도 없어요.|Pekerjaan [banyak], {ditambah lagi} tak ada waktu.
+오늘은 [주말인] {데다가} 날씨도 좋아요.|Hari ini [akhir pekan], {ditambah lagi} cuaca bagus.
+이 가방은 [가벼운] {데다가} 튼튼해요.|Tas ini [ringan], {ditambah lagi} kuat.
+늦게 [일어난] {데다가} 버스도 놓쳤어요.|Saya [bangun] telat, {ditambah lagi} ketinggalan bus.
+언니는 [예쁜] {데다가} 성격도 좋아요.|Kakak [cantik], {ditambah lagi} baik hati.
+영화가 [긴] {데다가} 지루했어요.|Filmnya [panjang], {ditambah lagi} membosankan.
+밥을 못 [먹은] {데다가} 잠도 못 잤어요.|Saya tidak [makan], {ditambah lagi} tidak tidur.
+역에서 [가까운] {데다가} 월세도 싸요.|[Dekat] stasiun, {ditambah lagi} sewanya murah.
+[초보인] {데다가} 눈까지 와서 무서웠어요.|Saya [pemula], {ditambah lagi} bersalju, jadi takut.
+방이 [추운] {데다가} 시끄러워요.|Kamarnya [dingin], {ditambah lagi} berisik.
+그 배우는 연기를 [잘하는] {데다가} 노래도 해요.|Aktor itu [pandai] berakting, {ditambah lagi} bisa menyanyi.
+짐이 [무거운] {데다가} 계단도 많았어요.|Barangnya [berat], {ditambah lagi} banyak tangga.
+#41
+*이 도시는 [크]{며} 아름답다.|Kota ini [besar] {dan} indah.
+*그는 [친절하]{며} 부지런하다.|Dia [ramah] {dan} rajin.
+*음악을 [들으]{며} 책을 읽는다.|Saya membaca buku {sambil} [mendengar] musik.
+방은 [넓]{으며} 햇빛이 잘 든다.|Kamarnya [luas] {dan} terang.
+그녀는 [의사이]{며} 작가이다.|Dia [dokter] {dan} penulis.
+아이가 [웃]{으며} 뛰어왔다.|Anak itu berlari datang {sambil} [tertawa].
+내일은 [흐리]{며} 비가 오겠습니다.|Besok [mendung] {dan} akan hujan.
+값이 [싸]{며} 품질도 좋다.|Harganya [murah] {dan} mutunya baik.
+노래를 [부르]{며} 걸었다.|Kami berjalan {sambil} [bernyanyi].
+이 약은 [안전하]{며} 효과가 빠르다.|Obat ini [aman] {dan} cepat manjur.
+제주도는 [섬이]{며} 바람이 많다.|Jeju adalah [pulau] {dan} banyak angin.
+눈물을 [흘리]{며} 말했다.|Dia bicara {sambil} [meneteskan] air mata.
+회의는 두 시에 [시작하]{며} 네 시에 끝난다.|Rapat [mulai] pukul dua {dan} selesai pukul empat.
+커피를 [마시]{며} 이야기했다.|Kami mengobrol {sambil} [minum] kopi.
+이 책은 [쉬우]{며} 재미있다.|Buku ini [mudah] {dan} seru.
+학교는 [조용하]{며} 나무가 많다.|Sekolahnya [tenang] {dan} banyak pohon.
+창밖을 [보]{며} 생각했다.|Saya berpikir {sambil} [melihat] ke luar.
+형은 키가 [크]{며} 운동을 잘한다.|Kakak [tinggi] {dan} jago olahraga.
+#42
+*오늘 회의 {없음}.|Hari ini {tidak ada} rapat.
+*관계자 외 출입을 {금함}.|{Dilarang} masuk selain petugas.
+*그가 {거짓말했음}을 알았다.|Saya tahu {bahwa} dia {berbohong}.
+{기쁨}과 슬픔을 함께 나눠요.|Kita berbagi {kegembiraan} dan kesedihan.
+{도움}이 필요하면 말하세요.|Katakan kalau perlu {bantuan}.
+회의는 세 시에 {시작함}.|Rapat {dimulai} pukul tiga.
+전화 {왔음}. 다시 걸 것.|{Ada} telepon. Harap telepon balik.
+친구의 {소중함}을 느꼈다.|Saya merasakan {berharganya} teman.
+그 사실이 {틀렸음}이 밝혀졌다.|Terungkap {bahwa} fakta itu {salah}.
+{젊음}은 다시 오지 않는다.|{Masa muda} tak datang lagi.
+내일은 문을 열지 {않음}.|Besok {tidak} buka.
+시간의 {빠름}에 놀랐다.|Saya kaget akan {cepatnya} waktu.
+신분증이 꼭 {필요함}.|Kartu identitas wajib {diperlukan}.
+그가 {옳았음}을 인정했다.|Saya mengakui {bahwa} dia {benar}.
+{아름다움}에는 기준이 없다.|{Keindahan} tak punya patokan.
+서류를 모두 {제출했음}.|Semua dokumen {sudah diserahkan}.
+{외로움}을 이겨 냈어요.|Saya mengatasi {kesepian}.
+위 내용은 {사실임}.|Isi di atas {benar adanya}.
+#43
+*[아시]{다시피} 내일은 쉽니다.|{Seperti yang} Anda [tahu], besok libur.
+*[보시]{다시피} 방이 작아요.|{Seperti yang} Anda [lihat], kamarnya kecil.
+*[들으셨]{다시피} 계획이 바뀌었습니다.|{Seperti yang} Anda [dengar], rencana berubah.
+너도 [알]{다시피} 나는 바빠.|{Seperti yang} kamu [tahu], aku sibuk.
+도서관에서 [살]{다시피} 해요.|Saya {hampir seperti} [tinggal] di perpustakaan.
+[보]{다시피} 아무것도 없어요.|{Seperti yang} [terlihat], tak ada apa-apa.
+요즘 밥을 [굶]{다시피} 해요.|Belakangan saya {hampir seperti} [tidak makan].
+여러분도 [느끼셨]{다시피} 어려운 일입니다.|{Seperti yang} Anda [rasakan], ini sulit.
+앞에서 [말했]{다시피} 시간이 없습니다.|{Seperti yang} saya [katakan] tadi, tak ada waktu.
+매일 [뛰]{다시피} 출근해요.|Tiap hari saya {hampir seperti} [berlari] ke kantor.
+[배웠]{다시피} 물은 백 도에서 끓어요.|{Seperti yang} [dipelajari], air mendidih pada seratus derajat.
+뉴스에서 [봤]{다시피} 태풍이 와요.|{Seperti yang} [dilihat] di berita, topan datang.
+[아시]{다시피} 저는 고기를 안 먹어요.|{Seperti yang} Anda [tahu], saya tidak makan daging.
+집을 [버리]{다시피} 떠났어요.|Dia pergi {hampir seperti} [membuang] rumahnya.
+그래프에서 [보]{다시피} 인구가 줄고 있다.|{Seperti yang} [terlihat] di grafik, penduduk berkurang.
+친구 집에 매일 [가]{다시피} 했어요.|Saya {hampir} tiap hari [ke] rumah teman.
+[짐작하셨]{다시피} 결과가 나쁩니다.|{Seperti yang} Anda [duga], hasilnya buruk.
+밤을 [새우]{다시피} 준비했어요.|Saya bersiap {hampir} [begadang] semalaman.

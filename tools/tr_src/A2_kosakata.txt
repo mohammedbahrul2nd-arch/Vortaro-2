@@ -1304,3 +1304,104 @@ O:semoga|umarım|Umarım çabuk iyileşirsin.|Semoga kamu cepat sembuh.|Sesudahn
 O:relatif|nispeten|Fiyatı nispeten ucuz.|Harganya relatif murah.|Untuk «lebih»: daha.
 O:entah bagaimana|bir şekilde|Bir şekilde başaracağız.|Entah bagaimana, kami akan berhasil.|
 O:di luar ruangan|açık havada|Açık havada yemek yiyoruz.|Kami makan di luar ruangan.|Di udara terbuka. Di luar saja: dışarıda.
+N:kerja sama|iş birliği|Ülkeler arasında iş birliği çok önemlidir.|Kerja sama antarnegara sangat penting.|
+N:partisipasi|katılım|Katılımınız için teşekkür ederim.|Terima kasih atas partisipasi kalian.|Kata kerjanya: katılmak.
+N:inisiatif|inisiyatif|O inisiyatif aldı.|Dia mengambil inisiatif.|inisiyatif almak = mengambil inisiatif
+N:prioritas|öncelik|Sağlık bizim önceliğimiz.|Kesehatan adalah prioritas kami.|k melunak: önceliğimiz.
+N:investasi|yatırım|Eğitim iyi bir yatırımdır.|Pendidikan adalah investasi yang baik.|yatırım yapmak = berinvestasi
+N:statistik|istatistik|Bu istatistik şaşırtıcı.|Statistik ini mengejutkan.|
+N:sektor|sektör|Turizm sektöründe çalışıyor.|Dia bekerja di sektor pariwisata.|
+N:manajemen|yönetim|Zaman yönetimi zordur.|Manajemen waktu itu sulit.|Kata kerjanya: yönetmek.
+N:lowongan|açık pozisyon|Şirketimizde açık pozisyon var.|Ada lowongan di perusahaan kami.|
+N:promosi|terfi|Bu yıl terfi aldı.|Dia mendapat promosi tahun ini.|Kenaikan jabatan. terfi etmek = naik jabatan
+N:negosiasi|müzakere|Müzakere üç gün sürdü.|Negosiasi itu berlangsung tiga hari.|
+N:tabungan|birikim|Ev almak için birikimini kullandı.|Dia memakai tabungannya untuk membeli rumah.|Kata kerjanya: biriktirmek.
+N:kompromi|uzlaşma|Sonunda bir uzlaşma buldular.|Akhirnya mereka menemukan kompromi.|Kata kerjanya: uzlaşmak.
+N:jaminan|güvence|Bu planın başarılı olacağının güvencesi yok.|Tidak ada jaminan bahwa rencana ini berhasil.|
+N:penilaian|değerlendirme|Öğretmenin değerlendirmesi adildir.|Penilaian guru itu adil.|
+N:minoritas|azınlık|Azınlığın haklarını korumalıyız.|Kita harus melindungi hak minoritas.|Lawannya: çoğunluk.
+N:disabilitas|engellilik|Çocukluğundan beri engellilikle yaşıyor.|Dia hidup dengan disabilitas sejak kecil.|engelli = penyandang disabilitas
+N:pengungsi|mülteci|Şehir çok sayıda mülteci kabul ediyor.|Kota ini menerima banyak pengungsi.|
+N:kesejahteraan|refah|Çalışanların refahı düşünülmelidir.|Kesejahteraan karyawan harus diperhatikan.|
+N:isolasi|izolasyon|Sosyal izolasyon yaşlılar için kötüdür.|Isolasi sosial berdampak buruk bagi lansia.|
+N:kampanye|kampanya|Bu kampanya çöpü azaltmaya çağırıyor.|Kampanye ini mengajak orang mengurangi sampah.|
+N:disiplin|disiplin|Dil öğrenmek disiplin gerektirir.|Belajar bahasa membutuhkan disiplin.|
+N:warisan|miras|Bu tapınak kültürel bir mirastır.|Candi ini adalah warisan budaya.|
+N:kekeringan|kuraklık|Kuraklık hasadı mahvetti.|Kekeringan itu merusak panen.|
+N:habitat|yaşam alanı|Hayvan yaşam alanını kaybetti.|Hewan itu kehilangan habitatnya.|yaşam = kehidupan, alan = area
+N:kecemasan|kaygı|Kaygı uykuyu bozabilir.|Kecemasan bisa mengganggu tidur.|
+N:pemulihan|iyileşme|Ameliyattan sonra iyileşme zaman alır.|Pemulihan setelah operasi butuh waktu.|Kata kerjanya: iyileşmek.
+N:konsentrasi|konsantrasyon|Gürültü konsantrasyonumu bozuyor.|Suara bising mengganggu konsentrasi saya.|
+N:gairah|tutku|Müzik hakkında tutkuyla konuşuyor.|Dia berbicara dengan penuh gairah tentang musik.|
+N:inovasi|yenilik|Bu yenilik çalışma şeklimizi değiştiriyor.|Inovasi ini mengubah cara kita bekerja.|Dari yeni = baru.
+N:pengamatan|gözlem|Bu sonuç gözleme dayanıyor.|Kesimpulan ini berdasarkan pengamatan.|Dari göz = mata.
+N:interaksi|etkileşim|Ana dili konuşurlarıyla etkileşim çok yardımcı olur.|Interaksi dengan penutur asli sangat membantu.|
+N:kutipan|alıntı|Konuşmasına bir alıntıyla başladı.|Dia memulai pidatonya dengan sebuah kutipan.|
+N:evolusi|evrim|Bu müze insanın evrimini anlatıyor.|Museum ini menjelaskan evolusi manusia.|
+N:preferensi|tercih|Bu anket müşterilerin tercihlerini gösteriyor.|Survei ini menunjukkan preferensi pelanggan.|Kata kerjanya: tercih etmek.
+N:korupsi|yolsuzluk|Yolsuzluk bütün topluma zarar verir.|Korupsi merugikan seluruh masyarakat.|
+N:toleransi|hoşgörü|Hoşgörü birlikte yaşamamızı sağlar.|Toleransi membuat kita bisa hidup bersama.|hoş = menyenangkan, görü = cara memandang
+N:hipotesis|hipotez|Araştırmacılar yeni bir hipotezi test ediyor.|Para peneliti menguji hipotesis baru.|
+N:diagnosis|teşhis|Doktor doğru teşhis koydu.|Dokter memberikan diagnosis yang tepat.|teşhis koymak = mendiagnosis
+N:ekosistem|ekosistem|Plastik deniz ekosistemini bozuyor.|Plastik merusak ekosistem laut.|
+N:integrasi|entegrasyon|Dil göçmenlerin entegrasyonunu kolaylaştırır.|Bahasa mempermudah integrasi pendatang.|
+N:migrasi|göç|Şehirlere göç artmaya devam ediyor.|Migrasi ke kota terus meningkat.|Kata kerjanya: göç etmek.
+N:kreativitas|yaratıcılık|Oyun çocukların yaratıcılığını geliştirir.|Permainan mengembangkan kreativitas anak.|yaratıcı = kreatif
+N:solidaritas|dayanışma|Felaket halkın dayanışmasını gösterdi.|Bencana itu memperlihatkan solidaritas warga.|
+N:stereotip|klişe|Bu reklam eski bir klişeyi güçlendiriyor.|Iklan itu memperkuat stereotip lama.|Juga: ungkapan yang sudah basi.
+N:tantangan|meydan okuma|Bu iş benim için büyük bir meydan okuma.|Pekerjaan ini adalah tantangan besar bagi saya.|
+N:kecanduan|bağımlılık|Sosyal medya bağımlılığını yenmek zordur.|Kecanduan media sosial sulit diatasi.|bağımlı = pecandu
+N:infrastruktur|altyapı|Köyün daha iyi bir altyapıya ihtiyacı var.|Desa itu membutuhkan infrastruktur yang lebih baik.|alt = bawah, yapı = bangunan
+N:globalisasi|küreselleşme|Küreselleşme yeme alışkanlıklarımızı değiştiriyor.|Globalisasi mengubah kebiasaan makan kita.|küre = bola dunia
+N:relawan|gönüllü|Gönüllüler sahili temizliyor.|Para relawan membersihkan pantai.|Dari gönül = hati.
+N:magang|staj|Üç aylık bir staj arıyor.|Dia mencari tempat magang selama tiga bulan.|staj yapmak = magang
+N:produktivitas|verimlilik|Kısa molalar verimliliği artırır.|Istirahat pendek meningkatkan produktivitas.|verimli = produktif
+N:limbah|atık|Fabrika atıklarını nehre boşaltıyor.|Pabrik itu membuang limbah ke sungai.|
+N:perubahan iklim|iklim değişikliği|İklim değişikliği bütün dünyayı etkiliyor.|Perubahan iklim memengaruhi seluruh dunia.|
+N:keanekaragaman hayati|biyoçeşitlilik|Yağmur ormanı biyoçeşitlilik açısından zengindir.|Hutan hujan kaya akan keanekaragaman hayati.|çeşit = jenis
+N:proporsi|oran|Bu şehirde yaşlıların oranı artıyor.|Proporsi lansia di kota ini terus naik.|
+A:fleksibel|esnek|Çalışma saatlerim esnek.|Jam kerja saya fleksibel.|
+A:wajib|zorunlu|Bu ders bütün öğrenciler için zorunlu.|Mata kuliah ini wajib untuk semua mahasiswa.|Lawannya: seçmeli.
+A:sah|geçerli|Bu pasaport gelecek yıla kadar geçerli.|Paspor ini masih sah sampai tahun depan.|Lawannya: geçersiz.
+A:abstrak|soyut|Bu kavram çocuklar için fazla soyut.|Konsep itu terlalu abstrak bagi anak-anak.|Lawannya: somut.
+A:finansial|mali|Mali yardıma ihtiyaçları var.|Mereka membutuhkan bantuan finansial.|Lebih santai: maddi.
+A:konservatif|muhafazakâr|Ailesi oldukça muhafazakâr.|Keluarganya cukup konservatif.|
+A:pesimis|karamsar|Gelecek hakkında bu kadar karamsar olma.|Jangan terlalu pesimis tentang masa depan.|Lawannya: iyimser.
+A:tak terelakkan|kaçınılmaz|Değişim kaçınılmaz.|Perubahan itu tak terelakkan.|Dari kaçınmak = menghindari.
+A:berkelanjutan|sürdürülebilir|Sürdürülebilir bir çözüm arıyoruz.|Kami mencari solusi yang berkelanjutan.|Dari sürdürmek = melanjutkan.
+A:objektif|nesnel|Bir gazeteci nesnel olmalıdır.|Wartawan harus tetap objektif.|Juga: objektif. Lawannya: öznel.
+A:kontroversial|tartışmalı|Bu karar çok tartışmalı.|Keputusan itu sangat kontroversial.|Dari tartışma = perdebatan.
+A:rentan|savunmasız|Savunmasız insanları korumalıyız.|Kita harus melindungi orang yang rentan.|Harfiah: tanpa pertahanan.
+V:mengevaluasi|değerlendirmek|Öğretmen öğrencilerin sonuçlarını değerlendiriyor.|Guru mengevaluasi hasil belajar siswa.|Dari değer = nilai. Juga: memanfaatkan.
+V:memperkuat|güçlendirmek|Spor kasları güçlendirir.|Olahraga memperkuat otot.|Dari güç = kekuatan.
+V:mengidentifikasi|tespit etmek|Sorunun nedenini tespit etmeliyiz.|Kita harus mengidentifikasi penyebab masalahnya.|
+V:melanggar|ihlal etmek|Şoför trafik kurallarını ihlal etti.|Sopir itu melanggar peraturan lalu lintas.|
+V:mengancam|tehdit etmek|Kirlilik sağlığımızı tehdit ediyor.|Polusi mengancam kesehatan kita.|
+V:mengutip|alıntılamak|Yazarın sözlerini alıntılıyor.|Dia mengutip kata-kata penulis itu.|
+V:membenarkan|haklı çıkarmak|Amaç aracı haklı çıkarmaz.|Tujuan tidak membenarkan segala cara.|haklı = benar, berhak
+V:meminimalkan|en aza indirmek|Riskleri en aza indirmek istiyoruz.|Kami ingin meminimalkan risiko.|en az = paling sedikit
+V:mengasumsikan|varsaymak|Onun zaten bildiğini varsayıyorum.|Saya mengasumsikan bahwa dia sudah tahu.|var = ada, saymak = menganggap
+V:bernegosiasi|müzakere etmek|Maaşı müzakere ediyoruz.|Kami bernegosiasi soal gaji.|Resmi. Menawar harga: pazarlık etmek.
+V:memecat|işten çıkarmak|Şirket on çalışanı işten çıkardı.|Perusahaan itu memecat sepuluh karyawan.|Harfiah: mengeluarkan dari pekerjaan.
+V:mengundurkan diri|istifa etmek|Müdür dün istifa etti.|Direktur itu mengundurkan diri kemarin.|
+V:mendiskriminasi|ayrımcılık yapmak|Yasa ayrımcılık yapmayı yasaklıyor.|Undang-undang melarang mendiskriminasi siapa pun.|
+V:menyeimbangkan|dengelemek|İş ve aileyi dengelemeye çalışıyor.|Dia berusaha menyeimbangkan pekerjaan dan keluarga.|Dari denge = keseimbangan.
+V:berinteraksi|etkileşim kurmak|Çocuklar okulda etkileşim kurmayı öğrenir.|Anak-anak belajar berinteraksi di sekolah.|
+V:mencemari|kirletmek|Fabrika dumanı havayı kirletiyor.|Asap pabrik mencemari udara.|Dari kirli = kotor.
+V:memperkaya|zenginleştirmek|Okumak kelime dağarcığını zenginleştirir.|Membaca memperkaya kosakata.|Dari zengin = kaya.
+O:secara keseluruhan|genel olarak|Genel olarak sonuçlar iyi.|Secara keseluruhan, hasilnya bagus.|genel = umum
+O:sebaliknya|buna karşılık|Abisi çok konuşur. Buna karşılık o sessizdir.|Kakaknya banyak bicara. Sebaliknya, dia pendiam.|Untuk membandingkan dalam esai.
+O:semoga pekerjaan lancar|kolay gelsin|Kolay gelsin! Çok çalışıyorsunuz.|Semoga lancar! Anda bekerja keras sekali.|Diucapkan kepada orang yang sedang bekerja.
+O:semoga lekas pulih|geçmiş olsun|Hasta mısın? Geçmiş olsun!|Kamu sakit? Semoga lekas pulih!|Juga setelah kecelakaan atau ujian berat. Harfiah: semoga sudah berlalu.
+O:terima kasih untuk masakan|elinize sağlık|Yemek çok güzel, elinize sağlık.|Masakannya enak sekali, terima kasih.|Harfiah: kesehatan untuk tangan Anda. Jawabannya: Afiyet olsun.
+O:selamat menikmati turki|afiyet olsun|Afiyet olsun! Beğendiniz mi?|Selamat menikmati! Anda suka?|Diucapkan sebelum, saat, dan sesudah makan.
+N:simit|simit|Kahvaltıda simit yiyorum.|Saya makan simit saat sarapan.|
+N:ayran|ayran|Bir ayran lütfen.|Satu ayran, ya.|
+N:dolmuş|dolmuş|Dolmuş dolunca kalkıyor.|Dolmuş berangkat kalau sudah penuh.|Harfiah: sudah penuh. Mirip angkot.
+N:hamam|hamam|Eski bir hamama gittik.|Kami pergi ke hamam tua.|
+N:orang sedaerah turki|hemşehri|Komşum benim hemşehrim.|Tetangga saya orang sedaerah saya.|Dari şehir = kota.
+N:mata jahat|nazar|Bu boncuk nazardan korur.|Manik ini melindungi dari pandangan iri.|nazar boncuğu = manik mata biru
+A:suka menjamu tamu|misafirperver|Türk halkı çok misafirperverdir.|Orang Turki sangat ramah menjamu tamu.|misafir = tamu
+N:perantauan|gurbet|Yıllarca gurbette yaşadı.|Dia hidup bertahun-tahun di perantauan.|Membawa rasa rindu. gurbetçi = perantau
+N:gotong royong turki|imece|Köylüler imece ile okul yaptı.|Warga desa membangun sekolah dengan gotong royong.|
+N:hati batin|gönül|Onun gönlü çok geniş.|Hatinya sangat lapang.|Vokal ü hilang saat diberi akhiran: gönlü. Jantung: kalp.

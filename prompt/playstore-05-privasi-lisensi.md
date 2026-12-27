@@ -1,5 +1,7 @@
 # Tugas: kebijakan privasi, lisensi, dan asal data
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
 
 ## Tujuan
@@ -11,7 +13,7 @@ Nama pengembang, email kontak, username GitHub, asal data kosakata dan kalimat.
 ## Pekerjaan
 1. Audit kode: daftar semua data yang disimpan atau dikirim (penyimpanan lokal, ntfy, mikrofon dan layanan pengenalan suara, rekaman, clipboard, tautan AI, AdMob). Untuk AdMob pakai halaman pengungkapan data resmi Google.
 2. Tulis privacy.html dan index.html sederhana (Indonesia + Inggris) untuk repo <username>.github.io: nama pengembang, email, data, tujuan, pihak ketiga, penyimpanan, cara menghapus, usia, tanggal berlaku. Sertakan tautannya di Atur.
-3. Audit asal konten: untuk tiap kelompok data (kosakata per bahasa, grammar, kalimat, game, font, ikon) tulis sumber, lisensi, boleh komersial atau tidak, atribusi wajib. Yang tidak bisa dipastikan tandai «TIDAK DIKETAHUI», jangan dikarang; cari jejak di tools/ dan CHANGELOG, lalu tanya aku.
+3. Audit asal konten: untuk tiap kelompok data (kosakata per bahasa, grammar, kalimat, game, font, ikon) tulis sumber, lisensi, boleh komersial atau tidak, atribusi wajib. Yang tidak bisa dipastikan tandai «TIDAK DIKETAHUI», jangan dikarang; cari jejak di tools/ dan CHANGELOG, lalu tanya aku. Isi yang asalnya tidak diketahui dan tampak menyalin: tulis ulang dari nol, ID kartu tetap.
 4. Buat LICENSE (tanyakan pilihanku: tertutup atau open source; kode dan konten boleh berbeda) dan THIRD_PARTY.md, plus layar «Tentang & lisensi».
 5. Tambah catatan bahwa sebagian materi bisa salah dan arahkan ke tombol Lapor salah; buat laporan bisa dikirim lewat share/email.
 

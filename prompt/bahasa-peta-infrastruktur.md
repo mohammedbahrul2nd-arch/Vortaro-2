@@ -1,5 +1,7 @@
 # Peta infrastruktur bahasa (dipelajari dari v8.12.109)
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
 
 Rujukan bersama untuk tugas semua bahasa baru (`ko* tl* ru* tr* pt* ar*`). Bukan tugas tersendiri. Nomor baris bisa bergeser: cari nama simbolnya.

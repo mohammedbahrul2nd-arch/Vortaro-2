@@ -455,6 +455,27 @@
 오른쪽으로 가세요.~Belok ke kanan.
 아이들이 바다로 뛰어가요.~Anak-anak berlari ke laut.
 이 층으로 올라가세요.~Naiklah ke lantai dua.
+# 8. Kemauan & Saran
+= -(으)ㄹ래요: mau (santai)|fn.volition|Menyatakan kemauan sendiri atau menanyakan kemauan teman dengan nada santai.|akar + (으)ㄹ래요|Hanya untuk orang yang akrab. Kepada atasan pakai -(으)시겠어요?|vokal=갈래요; konsonan=먹을래요; tanya=마실래요?
+저는 집에 있을래요.~Saya mau di rumah saja.
+뭐 먹을래요?~Kamu mau makan apa?
+오늘은 일찍 쉴래요.~Hari ini saya mau istirahat lebih awal.
+= -는 게 좋겠다: sebaiknya|fn.oblig.should|Memberi saran halus tentang tindakan yang lebih baik.|akar verba + 는 게 좋겠어요|게 adalah bentuk pendek dari 것이. Saran agar tidak: 안 … 는 게 좋겠어요.|saran=쉬는 게 좋겠어요; negatif=안 가는 게 좋겠어요; resmi=가는 것이 좋겠습니다
+오늘은 쉬는 게 좋겠어요.~Hari ini sebaiknya istirahat.
+약을 먹는 게 좋겠어요.~Sebaiknya minum obat.
+택시를 타는 게 좋겠어요.~Sebaiknya naik taksi.
+= -기 시작하다: mulai|fn.aspect.phase|Menandai saat suatu kegiatan atau keadaan mulai berlangsung.|akar verba + 기 시작하다|Biasanya untuk verba. Kata sifat dijadikan proses dulu: 추워지기 시작했어요.|lampau=울기 시작했어요; kini=배우기 시작해요; proses=추워지기 시작했어요
+비가 오기 시작했어요.~Hujan mulai turun.
+아기가 울기 시작했어요.~Bayinya mulai menangis.
+작년부터 한국어를 배우기 시작했어요.~Saya mulai belajar bahasa Korea tahun lalu.
+= -게: dengan … (cara)|fn.adverb|Mengubah kata sifat menjadi keterangan cara untuk kata kerja sesudahnya.|akar kata sifat + 게 + verba|Beberapa kata punya bentuk sendiri: 많다 → 많이, 빠르다 → 빨리.|rapi=깨끗하게; enak=맛있게; besar=크게
+맛있게 드세요.~Selamat menikmati makanan lezat.
+방을 깨끗하게 청소했어요.~Saya membersihkan kamar sampai bersih.
+글씨를 크게 써 주세요.~Tolong tulis dengan huruf besar.
+= -아/어도 되다: boleh|fn.permit|Meminta atau memberi izin.|akar + 아/어도 돼요|Larangannya: -(으)면 안 되다. 괜찮다 juga dipakai: -아/어도 괜찮아요.|tanya=앉아도 돼요?; izin=가도 돼요; tidak perlu=안 가도 돼요
+여기 앉아도 돼요?~Boleh duduk di sini?
+이제 집에 가도 돼요.~Sekarang boleh pulang.
+창문을 열어도 돼요?~Boleh membuka jendela?
 @ TOPIK 3
 # 1. Ungkapan Lanjutan
 = -아/어 버리다: sampai habis, terlanjur|fn.aspect|Tindakan selesai tuntas, dengan rasa lega atau menyesal.|akar + 아/어 버렸어요|잊어버리다 dan 잃어버리다 sudah menjadi satu kata.|habis=먹어 버렸어요; terlanjur=가 버렸어요
@@ -475,3 +496,432 @@
 이 신발은 그 옷에 안 어울려요.~Sepatu ini tidak cocok dengan baju itu.
 ! id=TOPIK 2
 ! alasan=Tidak ada di dua daftar pola TOPIK I yang diperiksa, jadi dipindah dari TOPIK 2.
+# 2. Waktu & Urutan
+= -자마자: begitu … langsung|fn.time.immediate|Kejadian kedua menyusul hampir tanpa jeda setelah kejadian pertama.|akar verba + 자마자|Waktu lampau hanya di kalimat akhir: 가자마자 잤어요.|vokal=오자마자; konsonan=먹자마자; hasil=도착하자마자
+집에 오자마자 잤어요.~Begitu sampai rumah saya langsung tidur.
+밥을 먹자마자 나갔어요.~Begitu selesai makan, dia pergi.
+수업이 끝나자마자 비가 왔어요.~Begitu pelajaran selesai, hujan turun.
+= -는 동안(에): selama (kegiatan)|fn.time.during|Dua hal terjadi dalam rentang waktu yang sama; pelakunya boleh berbeda.|akar verba + 는 동안(에)|Untuk nomina: 방학 동안. Pelaku yang sama dan serentak: -(으)면서.|vokal=자는 동안; konsonan=먹는 동안; nomina=일주일 동안
+아기가 자는 동안 청소했어요.~Selama bayi tidur, saya bersih-bersih.
+버스를 기다리는 동안 책을 읽었어요.~Selama menunggu bus saya membaca buku.
+제가 요리하는 동안 쉬세요.~Beristirahatlah selama saya memasak.
+= -는 길에: di perjalanan|fn.time.during|Sesuatu terjadi atau dilakukan ketika sedang dalam perjalanan ke atau dari suatu tempat.|가다 / 오다 + 는 길에|Hanya dengan verba gerak seperti 가다, 오다, 나가다, 돌아오다.|pergi=가는 길에; pulang=오는 길에; berangkat=출근하는 길에
+집에 오는 길에 빵을 샀어요.~Di jalan pulang saya membeli roti.
+학교에 가는 길에 친구를 만났어요.~Di jalan ke sekolah saya bertemu teman.
+출근하는 길에 커피를 사요.~Di jalan berangkat kerja saya membeli kopi.
+= -곤 하다: sering, biasa|fn.time.freq|Kebiasaan yang terjadi berkali-kali, sering dipakai untuk mengenang.|akar verba + 곤 하다|Bentuk lengkapnya -고는 하다. Bukan untuk hal yang terjadi sekali.|kini=가곤 해요; dulu=가곤 했어요; lengkap=가고는 했어요
+주말에는 등산을 가곤 해요.~Akhir pekan saya biasa pergi mendaki.
+어릴 때 여기서 놀곤 했어요.~Waktu kecil saya sering bermain di sini.
+슬플 때 이 노래를 듣곤 해요.~Saat sedih saya biasa mendengar lagu ini.
+= -아/어 오다: terus sampai sekarang|fn.aspect.directional|Kegiatan atau keadaan berjalan dari dulu dan masih sampai saat ini.|akar verba + 아/어 왔어요|Ke arah masa depan: -아/어 가다.|sampai kini=살아 왔어요; belajar=배워 왔어요; bekerja=일해 왔어요
+십 년 동안 이 일을 해 왔어요.~Sepuluh tahun sampai sekarang saya melakukan pekerjaan ini.
+우리는 이 마을에서 살아 왔어요.~Kami selama ini tinggal di desa ini.
+저는 일기를 계속 써 왔어요.~Saya selama ini terus menulis buku harian.
+= -아/어 가다: makin lama makin|fn.aspect.directional|Perubahan atau kegiatan yang berlanjut ke depan, sering mendekati selesai.|akar verba + 아/어 가요|Dari dulu sampai kini: -아/어 오다.|hampir selesai=끝나 가요; berubah=변해 가요; mati=죽어 가요
+일이 거의 끝나 가요.~Pekerjaannya sebentar lagi selesai.
+꽃이 시들어 가요.~Bunganya makin layu.
+저는 한국 생활에 익숙해져 가요.~Saya makin terbiasa hidup di Korea.
+= -던: yang dulu biasa, belum selesai|fn.syntax.modifier|Menerangkan benda dengan kegiatan masa lalu yang berulang atau terhenti di tengah.|akar + 던 + nomina|Kalau sudah selesai atau hanya sekali: -았/었던.|kebiasaan=자주 가던 카페; terhenti=읽던 책; keadaan=작던 아이
+이건 제가 자주 가던 카페예요.~Ini kafe yang dulu sering saya datangi.
+읽던 책이 어디 있어요?~Di mana buku yang tadi sedang saya baca?
+어릴 때 살던 집이 없어졌어요.~Rumah yang dulu saya tinggali sudah tidak ada.
+= -았/었던: yang pernah|fn.syntax.modifier|Menerangkan benda dengan kejadian lampau yang sudah selesai dan kini tinggal kenangan.|akar + 았/었던 + nomina|Kebiasaan atau yang terhenti: -던.|vokal=갔던; konsonan=먹었던; 하다=했던
+작년에 갔던 식당이 맛있었어요.~Restoran yang pernah saya datangi tahun lalu enak.
+어제 만났던 사람 이름이 뭐예요?~Siapa nama orang yang kemarin ditemui?
+결혼식 때 입었던 한복이에요.~Ini hanbok yang pernah saya pakai saat menikah.
+# 3. Sebab & Alasan
+= -느라고: karena sibuk …|fn.cause|Karena mengerjakan sesuatu, hal lain tidak sempat atau jadi buruk.|akar verba + 느라고|Pelakunya harus sama, tanpa 았/었, dan tidak untuk ajakan atau perintah.|vokal=자느라고; konsonan=먹느라고; pendek=하느라
+공부하느라고 전화를 못 받았어요.~Karena sibuk belajar saya tidak bisa menerima telepon.
+영화를 보느라고 늦게 잤어요.~Saya tidur larut karena menonton film.
+자느라고 버스를 놓쳤어요.~Karena tidur saya ketinggalan bus.
+= -(으)ㄴ/는 덕분에: berkat|fn.cause|Hasil baik yang terjadi karena bantuan orang atau suatu hal.|verba + (으)ㄴ/는 덕분에 · N 덕분에|Hanya untuk hasil baik. Hasil buruk: -는 바람에, 때문에.|lampau=도와준 덕분에; kini=있는 덕분에; nomina=친구 덕분에
+친구가 도와준 덕분에 일찍 끝났어요.~Berkat bantuan teman, cepat selesai.
+선생님 덕분에 합격했어요.~Berkat guru saya lulus.
+매일 운동한 덕분에 건강해졌어요.~Berkat berolahraga tiap hari saya jadi sehat.
+= -거든요: soalnya|fn.explain|Memberi alasan atau latar yang belum diketahui lawan bicara.|akar + 거든요 · N(이)거든요|Lisan dan akrab. Hanya di akhir kalimat penjelas, bukan pembuka topik.|kini=바쁘거든요; lampau=먹었거든요; nomina=생일이거든요
+못 가요. 오늘 바쁘거든요.~Saya tidak bisa. Soalnya hari ini sibuk.
+많이 드세요. 제가 직접 만들었거든요.~Makan yang banyak. Soalnya saya buat sendiri.
+저는 괜찮아요. 벌써 먹었거든요.~Saya tidak usah. Soalnya sudah makan.
+= -잖아요: kan (sudah tahu)|fn.explain|Mengingatkan alasan atau hal yang sebenarnya sudah diketahui lawan bicara.|akar + 잖아요 · N(이)잖아요|Alasan yang belum diketahui: -거든요. Ke atasan bisa terdengar menyalahkan.|kini=알잖아요; lampau=말했잖아요; nomina=친구잖아요
+제가 어제 말했잖아요.~Kemarin kan sudah saya bilang.
+오늘은 일요일이잖아요.~Hari ini kan Minggu.
+우리는 친구잖아요.~Kita kan teman.
+= -(으)ㄹ까 봐(서): takut kalau|fn.cause|Bertindak karena khawatir sesuatu yang tak diinginkan akan terjadi.|akar + (으)ㄹ까 봐(서)|Kalimat sesudahnya bukan perintah atau ajakan, tetapi tindakan yang diambil.|vokal=늦을까 봐; konsonan=먹을까 봐; negatif=안 올까 봐
+늦을까 봐 택시를 탔어요.~Saya naik taksi karena takut terlambat.
+비가 올까 봐 우산을 가져왔어요.~Saya bawa payung, takut hujan.
+잊어버릴까 봐 메모했어요.~Saya catat, takut lupa.
+= -(으)ㄹ 테니까: karena pasti / saya akan|fn.cause|Janji atau dugaan kuat pembicara yang menjadi alasan bagi ajakan atau perintah.|akar + (으)ㄹ 테니까|Kalimat sesudahnya biasanya permintaan atau saran.|janji=할 테니까; dugaan=추울 테니까; lampau=도착했을 테니까
+제가 요리할 테니까 쉬세요.~Biar saya yang masak, istirahatlah.
+밖은 추울 테니까 코트를 입으세요.~Di luar pasti dingin, pakailah mantel.
+제가 도와줄 테니까 걱정하지 마세요.~Saya akan bantu, jangan khawatir.
+= -아/어 가지고: lalu / karena (lisan)|fn.clause.link|Menyambung sebab atau urutan dalam percakapan santai.|akar + 아/어 가지고|Lisan, sering dipendekkan jadi 갖고. Dalam tulisan pakai -아/어서.|sebab=비싸 가지고; urutan=만들어 가지고; pendek=사 갖고
+너무 비싸 가지고 못 샀어요.~Saya tidak jadi beli karena terlalu mahal.
+김밥을 만들어 가지고 소풍을 갔어요.~Saya membuat gimbap lalu pergi piknik.
+아파 가지고 학교에 못 갔어요.~Karena sakit saya tidak masuk sekolah.
+# 4. Dugaan & Kemungkinan
+= -나 보다, -(으)ㄴ가 보다: kayaknya|fn.guess.inference|Menduga dari tanda yang terlihat, bukan dari pengalaman sendiri.|verba + 나 봐요 · kata sifat + (으)ㄴ가 봐요|Tidak dipakai untuk perasaan diri sendiri.|verba=오나 봐요; sifat=바쁜가 봐요; lampau=갔나 봐요
+밖에 비가 오나 봐요.~Kayaknya di luar hujan.
+그 사람은 많이 바쁜가 봐요.~Kayaknya dia sangat sibuk.
+모두 집에 갔나 봐요.~Kayaknya semua sudah pulang.
+= -(으)ㄹ지도 모르다: mungkin saja|fn.guess.possible|Kemungkinan yang tidak pasti, terbuka untuk ya atau tidak.|akar + (으)ㄹ지도 몰라요|Keyakinannya lebih lemah daripada -(으)ㄹ 거예요.|vokal=올지도 몰라요; konsonan=늦을지도 몰라요; lampau=갔을지도 몰라요
+내일 비가 올지도 몰라요.~Besok mungkin saja hujan.
+저는 조금 늦을지도 몰라요.~Saya mungkin saja agak terlambat.
+그 사람은 벌써 갔을지도 몰라요.~Dia mungkin saja sudah pergi.
+= -(으)ㄹ 텐데: pasti …, padahal|fn.guess.inference|Dugaan pembicara yang menjadi latar bagi rasa khawatir, saran, atau penyesalan.|akar + (으)ㄹ 텐데(요)|Bisa di tengah kalimat atau di akhir sebagai kekhawatiran halus.|kini=추울 텐데; lampau=힘들었을 텐데; akhir=비쌀 텐데요
+바쁠 텐데 와 줘서 고마워요.~Pasti sibuk, terima kasih sudah datang.
+추울 텐데 창문을 닫을까요?~Pasti dingin, jendelanya ditutup?
+피곤할 텐데 일찍 쉬세요.~Pasti lelah, istirahatlah.
+= -(으)ㄹ 뻔하다: nyaris|fn.aspect.near|Hampir terjadi, tetapi akhirnya tidak jadi terjadi.|akar verba + (으)ㄹ 뻔했어요|Selalu lampau: 뻔했다. Sering bersama 하마터면 = hampir saja.|vokal=넘어질 뻔했어요; konsonan=늦을 뻔했어요; hampir saja=하마터면
+길에서 넘어질 뻔했어요.~Saya nyaris jatuh di jalan.
+비행기를 놓칠 뻔했어요.~Saya nyaris ketinggalan pesawat.
+지갑을 잃어버릴 뻔했어요.~Dompet saya nyaris hilang.
+= -더라고요: ternyata (saya lihat sendiri)|fn.experience|Menceritakan hal yang baru disadari dari pengalaman atau pengamatan sendiri.|akar + 더라고요|Tidak untuk tindakan sengaja diri sendiri: *제가 갔더라고요*.|kini saat itu=맛있더라고요; sudah selesai=갔더라고요; nomina=학생이더라고요
+그 식당 음식이 맛있더라고요.~Ternyata makanan restoran itu enak.
+제주도는 정말 아름답더라고요.~Ternyata Jeju sungguh indah.
+민수 씨가 노래를 잘 하더라고요.~Ternyata Minsu pandai menyanyi.
+# 5. Tingkat & Perbandingan
+= -(으)ㄹ수록: semakin … semakin|fn.degree.extent|Dua hal berubah bersama: yang satu bertambah, yang lain ikut.|akar + (으)ㄹ수록 · (으)면 (으)ㄹ수록|Boleh diawali -(으)면: 보면 볼수록.|vokal=갈수록; konsonan=먹을수록; ganda=보면 볼수록
+한국어는 배울수록 재미있어요.~Bahasa Korea makin dipelajari makin seru.
+보면 볼수록 예뻐요.~Makin dilihat makin cantik.
+날이 갈수록 추워져요.~Makin hari berlalu makin dingin.
+= -(으)ㄹ 정도로: sampai-sampai|fn.degree.extent|Menggambarkan tingkat yang begitu tinggi dengan akibat atau bayangannya.|akar + (으)ㄹ 정도로|Bisa di akhir kalimat: -(으)ㄹ 정도예요.|vokal=놀랄 정도로; konsonan=못 먹을 정도로; akhir=울 정도예요
+말을 못 할 정도로 아팠어요.~Sakitnya sampai tidak bisa bicara.
+모두 놀랄 정도로 잘했어요.~Bagusnya sampai semua terkejut.
+눈을 못 뜰 정도로 피곤해요.~Lelahnya sampai mata tak bisa dibuka.
+= -(으)ㄴ/는 편이다: tergolong|fn.degree|Menilai secara umum tanpa menegaskan sepenuhnya.|sifat + (으)ㄴ 편이다 · verba + 는 편이다|Verba biasanya butuh keterangan: 많이 먹는 편이에요.|sifat=큰 편이에요; verba=많이 먹는 편이에요; lampau=조용한 편이었어요
+저는 키가 큰 편이에요.~Saya tergolong tinggi.
+동생은 말이 없는 편이에요.~Adik saya tergolong pendiam.
+이 식당은 값이 싼 편이에요.~Restoran ini tergolong murah.
+= -(으)ㄹ 만하다: layak, patut dicoba|fn.evaluation.worthy|Sesuatu bernilai cukup untuk dilakukan.|akar verba + (으)ㄹ 만하다|Bisa menerangkan benda: 볼 만한 영화.|vokal=볼 만해요; konsonan=먹을 만해요; benda=갈 만한 곳
+이 영화는 볼 만해요.~Film ini layak ditonton.
+제 요리도 먹을 만해요.~Masakan saya pun lumayan dimakan.
+부산은 한번 가 볼 만해요.~Busan patut dikunjungi.
+= 얼마나 -(으)ㄴ/는지 모르다: betapa …|fn.degree.intensity|Menekankan perasaan atau keadaan yang sangat kuat.|얼마나 + akar + (으)ㄴ/는지 몰라요|Bukan benar-benar tidak tahu, melainkan seruan.|sifat=얼마나 좋은지 몰라요; verba=얼마나 먹는지 몰라요; lampau=얼마나 울었는지 몰라요
+얼마나 좋은지 몰라요.~Betapa senangnya saya.
+아이가 얼마나 귀여운지 몰라요.~Betapa lucunya anak itu.
+어제 얼마나 추웠는지 몰라요.~Betapa dinginnya kemarin.
+= N(이)나: sampai sebanyak itu|fn.quantity|Jumlahnya melebihi dugaan pembicara.|angka + satuan + (이)나|Jumlah yang terasa sedikit: 밖에. Untuk «atau»: kartu (이)나 di TOPIK 2.|vokal=세 개나; konsonan=열 명이나; waktu=다섯 시간이나
+커피를 다섯 잔이나 마셨어요.~Saya minum kopi sampai lima cangkir.
+버스를 한 시간이나 기다렸어요.~Saya menunggu bus sampai satu jam.
+손님이 백 명이나 왔어요.~Tamunya datang sampai seratus orang.
+= N(이)라도: setidaknya, kalau tidak ada yang lain|fn.alternative|Menawarkan pilihan kedua yang dirasa cukup.|N + (이)라도|Bukan pilihan terbaik, jadi hati-hati saat menawarkan kepada tamu.|vokal=커피라도; konsonan=물이라도; waktu=지금이라도
+물이라도 드세요.~Minumlah setidaknya air.
+커피라도 한잔할까요?~Bagaimana kalau minum kopi saja?
+지금이라도 시작하세요.~Mulailah walau baru sekarang.
+= N뿐이다: hanya … saja|fn.quantity.only|Tidak ada yang lain selain yang disebut.|N + 뿐이다|뿐 menempel pada nomina. Dengan kata kerja: -(으)ㄹ 뿐이다.|kini=하나뿐이에요; lampau=물뿐이었어요; resmi=당신뿐입니다
+제가 믿는 사람은 당신뿐이에요.~Yang saya percaya hanya kamu.
+남은 돈이 만 원뿐이에요.~Sisa uangnya hanya sepuluh ribu won.
+냉장고에 있는 건 물뿐이에요.~Di kulkas hanya ada air.
+# 6. Tujuan & Niat
+= -도록: supaya, agar|fn.purpose|Menyebut hasil yang ingin dicapai; pelaku kedua kalimat boleh berbeda.|akar + 도록|Beda dengan -(으)려고 yang pelakunya harus sama.|vokal=보이도록; konsonan=늦지 않도록; negatif=잊지 않도록
+잊지 않도록 메모하세요.~Catatlah supaya tidak lupa.
+모두 들을 수 있도록 크게 말해 주세요.~Bicaralah keras agar semua bisa dengar.
+아이가 먹도록 작게 잘랐어요.~Saya potong kecil supaya anak bisa makan.
+= -(으)ㄹ까 하다: berpikir mau|fn.volition.plan|Rencana yang belum pasti, masih ditimbang.|akar verba + (으)ㄹ까 해요|Lebih ragu daripada -(으)려고 하다. Hanya untuk diri sendiri.|vokal=갈까 해요; konsonan=먹을까 해요; rencana lama=갈까 했어요
+주말에 등산을 갈까 해요.~Akhir pekan saya berpikir mau pergi mendaki.
+머리를 짧게 자를까 해요.~Saya berpikir mau memotong rambut pendek.
+저녁은 밖에서 먹을까 해요.~Makan malam saya berpikir mau makan di luar.
+= -(으)려던 참이다: baru saja mau|fn.aspect.imminent|Niat yang persis akan dilakukan saat itu juga.|akar verba + (으)려던 참이었어요|Sering dengan 마침, 막, 지금. Bukan untuk rencana jauh.|vokal=가려던 참이에요; konsonan=먹으려던 참이에요; lampau=나가려던 참이었어요
+지금 전화하려던 참이었어요.~Saya baru saja mau menelepon.
+막 나가려던 참이에요.~Saya baru saja mau keluar.
+저도 밥을 먹으려던 참이었어요.~Saya juga baru saja mau makan.
+= -(으)려다가: tadinya mau, tapi|fn.volition.plan|Niat yang batal atau berubah di tengah jalan.|akar verba + (으)려다가|Bentuk pendek dari -(으)려고 하다가.|vokal=가려다가; konsonan=먹으려다가; pendek=사려다
+버스를 타려다가 걸어왔어요.~Tadinya mau naik bus, tapi saya jalan kaki.
+옷을 사려다가 안 샀어요.~Tadinya mau membeli baju, tapi tidak jadi.
+전화를 하려다가 문자를 보냈어요.~Tadinya mau menelepon, tapi saya kirim pesan.
+= -(으)ㄹ걸 그랬다: mestinya tadi|fn.discourse.attitude|Menyesali hal yang tidak dilakukan.|akar verba + (으)ㄹ걸 그랬어요|Bisa dipendekkan jadi -(으)ㄹ걸. Menyesal telah melakukan: 안 -(으)ㄹ걸 그랬어요.|vokal=갈걸 그랬어요; konsonan=먹을걸 그랬어요; negatif=사지 말걸 그랬어요
+우산을 가져올걸 그랬어요.~Mestinya tadi saya bawa payung.
+좀 더 일찍 출발할걸 그랬어요.~Mestinya kita berangkat lebih awal.
+미리 예약할걸 그랬어요.~Mestinya saya pesan dulu.
+# 7. Syarat & Pertentangan
+= -(ㄴ/는)다면: seandainya|fn.cond.hypo|Pengandaian yang belum tentu atau sulit terjadi.|verba + ㄴ/는다면 · sifat + 다면 · N(이)라면|Lebih mengandai daripada -(으)면. Sering diawali 만약.|verba=간다면; sifat=좋다면; nomina=너라면
+만약 복권에 당첨된다면 집을 살 거예요.~Seandainya menang undian saya akan membeli rumah.
+다시 태어난다면 새가 되고 싶어요.~Seandainya lahir kembali saya ingin jadi burung.
+시간이 있다면 여행을 가고 싶어요.~Seandainya ada waktu saya ingin bepergian.
+= -다(가) 보면: lama-lama kalau terus|fn.cond.general|Jika suatu kegiatan terus dilakukan, hasilnya akan muncul dengan sendirinya.|akar verba + 다(가) 보면|Akibatnya umum atau akan datang. Yang sudah disadari: -다(가) 보니까.|vokal=가다 보면; konsonan=먹다 보면; hidup=살다 보면
+계속 연습하다 보면 잘할 수 있어요.~Kalau terus berlatih lama-lama bisa.
+살다 보면 힘든 날도 있어요.~Dalam menjalani hidup ada juga hari berat.
+이 길로 가다 보면 은행이 나와요.~Kalau terus jalan sini nanti ada bank.
+= -다(가) 보니(까): karena terus …, jadinya|fn.outcome|Baru menyadari hasil setelah suatu kegiatan berlangsung lama.|akar verba + 다(가) 보니까|Kalimat akhir biasanya lampau atau keadaan sekarang.|vokal=하다 보니까; konsonan=먹다 보니까; pendek=살다 보니
+매일 운동하다 보니까 건강해졌어요.~Karena terus berolahraga tiap hari, jadinya sehat.
+이야기하다 보니까 열두 시가 됐어요.~Keasyikan mengobrol, tahu-tahu sudah jam dua belas.
+한국에서 살다 보니까 김치가 좋아졌어요.~Karena terus tinggal di Korea, saya jadi suka kimchi.
+= -기는 하지만: memang …, tapi|fn.contrast.concession|Mengakui satu hal dulu, lalu menambahkan hal yang berlawanan.|akar + 기는 하지만|Sering dipendekkan: -긴 하지만.|sifat=비싸기는 하지만; verba=먹기는 하지만; pendek=좋긴 하지만
+비싸기는 하지만 품질이 좋아요.~Memang mahal, tapi mutunya bagus.
+한국어가 어렵기는 하지만 재미있어요.~Bahasa Korea memang sulit, tapi seru.
+맵기는 하지만 맛있어요.~Memang pedas, tapi enak.
+= -(으)ㄴ/는 반면에: sedangkan, di sisi lain|fn.contrast.compare|Membandingkan dua sisi yang berlawanan.|sifat + (으)ㄴ 반면에 · verba + 는 반면에|Agak resmi, sering di bacaan dan tulisan TOPIK.|sifat=싼 반면에; verba=가는 반면에; nomina=인 반면에
+이 가게는 값이 싼 반면에 불친절해요.~Toko ini murah, sedangkan pelayanannya buruk.
+형은 키가 큰 반면에 저는 작아요.~Kakak tinggi, sedangkan saya pendek.
+도시는 편리한 반면에 시끄러워요.~Kota itu praktis, di sisi lain bising.
+= -든지: entah … atau, bebas pilih|fn.alternative|Pilihan mana pun tidak masalah.|akar + 든지 … 든지 · kata tanya + 든지|Dengan kata tanya berarti «pun»: 언제든지 = kapan pun.|pasangan=가든지 말든지; tanya=무엇이든지; waktu=언제든지
+언제든지 전화하세요.~Teleponlah kapan pun.
+가든지 말든지 마음대로 하세요.~Entah pergi atau tidak, terserah.
+무엇이든지 물어보세요.~Tanyakan apa pun.
+= -(으)ㄴ/는 대신(에): sebagai gantinya|fn.substitution|Mengganti satu tindakan atau benda dengan yang lain, atau menukar untung dengan rugi.|verba + 는 대신에 · N 대신에|Untuk lampau: -(으)ㄴ 대신에.|verba=가는 대신에; nomina=밥 대신에; sifat=비싼 대신에
+밥 대신에 빵을 먹었어요.~Saya makan roti sebagai ganti nasi.
+영화를 보는 대신에 산책했어요.~Alih-alih menonton film, kami jalan-jalan.
+설탕 대신에 꿀을 넣었어요.~Saya memakai madu sebagai ganti gula.
+= -(으)ㄹ 뿐만 아니라: bukan hanya …, tapi juga|fn.addition.not-only|Menambah informasi yang searah dengan yang pertama.|akar + (으)ㄹ 뿐만 아니라 · N뿐만 아니라|Bagian kedua sering memakai 도.|sifat=좋을 뿐만 아니라; nomina=저뿐만 아니라; lampau=갔을 뿐만 아니라
+이 식당은 쌀 뿐만 아니라 맛도 있어요.~Restoran ini bukan hanya murah, tapi juga enak.
+저뿐만 아니라 동생도 가요.~Bukan hanya saya, adik juga ikut.
+그는 노래를 잘할 뿐만 아니라 춤도 춰요.~Dia bukan hanya pandai menyanyi, tapi juga menari.
+= -(으)ㄹ 수밖에 없다: mau tidak mau|fn.oblig.forced|Tidak ada pilihan lain.|akar + (으)ㄹ 수밖에 없다|Harfiahnya: tidak ada cara selain itu.|vokal=갈 수밖에 없어요; konsonan=먹을 수밖에 없어요; lampau=할 수밖에 없었어요
+버스가 없어서 걸을 수밖에 없어요.~Tak ada bus, jadi mau tidak mau jalan kaki.
+돈이 없어서 포기할 수밖에 없었어요.~Tak ada uang, jadi terpaksa menyerah.
+비가 와서 집에 있을 수밖에 없었어요.~Karena hujan, terpaksa di rumah.
+# 8. Hasil & Cara
+= -아/어 놓다: sudah … dan dibiarkan begitu|fn.aspect.resultative|Tindakan selesai dan hasilnya tetap ada.|akar verba + 아/어 놓다|Untuk persiapan yang disimpan lebih lama: -아/어 두다.|selesai=열어 놓았어요; pendek=사 놨어요; pinta=켜 놓으세요
+창문을 열어 놓았어요.~Jendelanya saya buka dan biarkan.
+불을 켜 놓고 나갔어요.~Saya keluar dengan lampu dibiarkan menyala.
+음식을 다 만들어 놨어요.~Makanannya sudah saya buat.
+= -아/어 두다: … dulu untuk nanti|fn.aspect.resultative|Melakukan sesuatu lebih dulu sebagai bekal atau simpanan.|akar verba + 아/어 두다|Mirip -아/어 놓다, tetapi menekankan persiapan dan penyimpanan.|selesai=외워 두었어요; pendek=사 뒀어요; saran=알아 두세요
+이 단어를 외워 두세요.~Hafalkan dulu kata ini.
+비상금을 모아 두었어요.~Saya menabung dana darurat untuk nanti.
+전화번호를 저장해 두세요.~Simpan dulu nomor teleponnya.
+= -(으)ㄴ/는 척하다: pura-pura|fn.manner|Bersikap seolah-olah, padahal tidak.|sifat + (으)ㄴ 척하다 · verba + 는 척하다|체하다 artinya sama. Lampau: -(으)ㄴ 척하다 untuk verba.|sifat=바쁜 척해요; verba=자는 척해요; lampau=못 들은 척했어요
+아이가 자는 척해요.~Anak itu pura-pura tidur.
+그는 모르는 척했어요.~Dia pura-pura tidak tahu.
+바쁜 척하지 마세요.~Jangan pura-pura sibuk.
+= -(으)ㄴ/는 대로: sesuai dengan yang|fn.manner.way|Melakukan persis seperti yang dilihat, didengar, atau dikatakan.|verba + (으)ㄴ/는 대로 · N대로|Untuk «begitu selesai langsung»: kartu -는 대로 di TOPIK 4.|kini=아는 대로; lampau=들은 대로; nomina=약속대로
+아는 대로 말해 주세요.~Katakan sesuai yang kamu tahu.
+선생님이 말씀하신 대로 했어요.~Saya lakukan sesuai yang guru katakan.
+들은 대로 써 보세요.~Coba tulis sesuai yang didengar.
+= -아/어야지요: tentu harus|fn.oblig.should|Menegaskan bahwa sesuatu memang sewajarnya dilakukan.|akar + 아/어야지요 (죠)|Kepada diri sendiri: -아/어야지 = ah, aku harus ….|vokal=가야지요; konsonan=먹어야지요; lampau=말했어야지요
+아프면 병원에 가야지요.~Kalau sakit ya harus ke rumah sakit.
+밥을 먹어야지요.~Ya harus makan dong.
+약속은 지켜야지요.~Janji ya harus ditepati.
+= -기는요: mana ada, ah tidak|fn.neg.emphatic|Menyangkal ucapan lawan bicara dengan halus, sering merendah saat dipuji.|akar + 기는요 · N은/는요|Lisan. Bentuk pendek: -긴요.|sifat=예쁘기는요; verba=잘하기는요; pendek=바쁘긴요
+한국어를 잘하기는요. 아직 멀었어요.~Pandai apanya. Masih jauh.
+예쁘기는요. 고맙습니다.~Cantik apanya. Terima kasih.
+바쁘기는요. 괜찮아요.~Sibuk apanya. Tidak apa-apa.
+# 9. Kutipan
+= -(ㄴ/는)다고 하다: katanya (pernyataan)|fn.hearsay|Menyampaikan pernyataan orang lain.|verba + ㄴ/는다고 · sifat + 다고 · N(이)라고 + 하다|Bentuk lampau semua jenis: -았/었다고 하다.|verba=간다고 해요; sifat=바쁘다고 해요; lampau=갔다고 해요
+친구가 내일 온다고 했어요.~Teman saya bilang besok datang.
+민수 씨는 요즘 바쁘다고 해요.~Minsu bilang belakangan ini sibuk.
+내일 눈이 온다고 합니다.~Katanya besok turun salju.
+= -(으)라고 하다: menyuruh (kutipan)|fn.hearsay|Menyampaikan perintah atau permintaan orang lain.|akar verba + (으)라고 하다|Larangan: -지 말라고 하다. Permintaan untuk si pembicara: 달라고 하다.|vokal=오라고 했어요; konsonan=먹으라고 했어요; larangan=가지 말라고 했어요
+의사가 푹 쉬라고 했어요.~Dokter menyuruh saya banyak istirahat.
+엄마가 일찍 오라고 하셨어요.~Ibu menyuruh pulang awal.
+선생님이 책을 읽으라고 하셨어요.~Guru menyuruh membaca buku.
+= -자고 하다: mengajak (kutipan)|fn.hearsay|Menyampaikan ajakan orang lain.|akar verba + 자고 하다|Ajakan untuk tidak: -지 말자고 하다.|vokal=가자고 했어요; konsonan=먹자고 했어요; negatif=싸우지 말자고 했어요
+친구가 영화를 보자고 했어요.~Teman mengajak menonton film.
+민수 씨가 같이 점심을 먹자고 했어요.~Minsu mengajak makan siang bersama.
+언니가 쇼핑을 가자고 해요.~Kakak mengajak pergi belanja.
+= -(느)냐고 하다: bertanya apakah (kutipan)|fn.question.indirect|Menyampaikan pertanyaan orang lain.|akar + (느)냐고 하다 / 묻다|Lisan cukup -냐고: 가냐고, 좋냐고. Nomina: (이)냐고.|verba=가냐고 물었어요; sifat=바쁘냐고 물었어요; nomina=학생이냐고 했어요
+친구가 어디에 가냐고 물었어요.~Teman bertanya saya mau ke mana.
+엄마가 밥을 먹었냐고 하셨어요.~Ibu bertanya apakah sudah makan.
+그가 저에게 학생이냐고 물었어요.~Dia bertanya apakah saya pelajar.
+= -대요: katanya (lisan)|fn.hearsay|Bentuk pendek lisan dari -다고 해요.|verba + ㄴ/는대요 · sifat + 대요 · N(이)래요|Perintah: -(으)래요. Ajakan: -재요. Pertanyaan: -냬요.|verba=온대요; sifat=바쁘대요; nomina=생일이래요
+내일 비가 온대요.~Katanya besok hujan.
+그 집 빵이 맛있대요.~Katanya roti di sana enak.
+오늘은 민수 생일이래요.~Katanya hari ini ulang tahun Minsu.
+# 10. Pasif, Kausatif & Topik
+= 피동 -이/히/리/기-: bentuk pasif|fn.voice.passive|Subjek dikenai tindakan atau berada dalam keadaan akibat tindakan.|akar verba + 이 / 히 / 리 / 기 + 다|Akhirannya tetap untuk tiap verba, jadi perlu dihafal.|이=보이다; 히=닫히다; 리=들리다; 기=끊기다
+산이 잘 보여요.~Gunungnya terlihat jelas.
+문이 갑자기 닫혔어요.~Pintunya tiba-tiba tertutup.
+어디서 음악 소리가 들려요.~Terdengar suara musik entah dari mana.
+= 사동 -이/히/리/기/우-: bentuk kausatif|fn.voice.causative|Subjek membuat orang atau benda lain melakukan atau mengalami sesuatu.|akar verba + 이 / 히 / 리 / 기 / 우 + 다|Akhirannya tetap untuk tiap verba. Cara umum untuk semua verba: -게 하다.|이=먹이다; 히=입히다; 리=울리다; 우=깨우다
+엄마가 아기에게 밥을 먹여요.~Ibu menyuapi bayi makan.
+아이에게 옷을 입혔어요.~Saya memakaikan baju pada anak.
+형이 동생을 울렸어요.~Kakak membuat adik menangis.
+= -게 하다: menyuruh, membuat|fn.voice.causative|Membuat atau membiarkan orang lain melakukan sesuatu.|akar + 게 하다|Bisa untuk semua verba. Izin atau suruhan dilihat dari konteks.|vokal=가게 했어요; konsonan=먹게 했어요; larangan=못 하게 했어요
+선생님이 학생들을 앉게 했어요.~Guru menyuruh siswa duduk.
+그 소식이 저를 슬프게 했어요.~Kabar itu membuat saya sedih.
+엄마는 동생을 일찍 자게 했어요.~Ibu menyuruh adik tidur awal.
+= 에 대해(서): tentang|fn.topic.about|Menunjukkan pokok pembicaraan, tulisan, atau pikiran.|N + 에 대해(서) · N + 에 대한 + N|Bentuk resmi: 에 관해(서).|verba=문화에 대해 말하다; benda=문화에 대한 책; resmi=문화에 관해
+한국 문화에 대해서 배워요.~Saya belajar tentang budaya Korea.
+가족에 대해 이야기해 주세요.~Ceritakan tentang keluargamu.
+이 문제에 대해 어떻게 생각해요?~Apa pendapatmu tentang masalah ini?
+= 에 따르면: menurut|fn.basis.ground|Menyebut sumber informasi.|N + 에 따르면 / 에 의하면|Kalimatnya sering ditutup dengan kutipan: -다고 하다.|berita=뉴스에 따르면; sinonim=뉴스에 의하면; orang=친구 말에 따르면
+뉴스에 따르면 내일 비가 온대요.~Menurut berita besok hujan.
+조사에 따르면 독서 인구가 줄었습니다.~Menurut survei pembaca buku berkurang.
+친구 말에 따르면 그 식당이 맛있대요.~Menurut kata teman restoran itu enak.
+= 을/를 통해(서): melalui|fn.manner.means|Menyebut perantara, sarana, atau pengalaman yang dilewati.|N + 을/를 통해(서) · N + 을/를 통한 + N|Agak resmi dibanding (으)로.|vokal=친구를 통해; konsonan=인터넷을 통해; benda=책을 통한 공부
+인터넷을 통해 정보를 찾아요.~Saya mencari informasi melalui internet.
+친구를 통해서 그를 알게 됐어요.~Saya mengenalnya melalui teman.
+책을 통해 많은 것을 배웠어요.~Saya belajar banyak melalui buku.
+@ TOPIK 4
+# 1. Sebab & Akibat
+= -는 바람에: gara-gara (tak terduga)|fn.cause.adverse|Kejadian mendadak yang menimbulkan akibat buruk.|akar verba + 는 바람에|Selalu bentuk 는 walau lampau, dan bukan untuk hasil baik.|vokal=오는 바람에; konsonan=늦는 바람에; hasil=넘어지는 바람에
+갑자기 비가 오는 바람에 옷이 젖었어요.~Gara-gara tiba-tiba hujan baju saya basah.
+버스를 놓치는 바람에 지각했어요.~Gara-gara ketinggalan bus saya terlambat.
+길에서 넘어지는 바람에 다리를 다쳤어요.~Gara-gara jatuh di jalan kaki saya terluka.
+= -(으)ㄴ/는 탓에: akibat (menyalahkan)|fn.cause.adverse|Menunjuk penyebab dari hasil yang buruk.|akar + (으)ㄴ/는 탓에 · N 탓에|Lebih bernada menyalahkan dan lebih tulis daripada 때문에.|sifat=추운 탓에; lampau=먹은 탓에; nomina=날씨 탓에
+날씨 탓에 행사가 취소됐다.~Acara dibatalkan akibat cuaca.
+급한 성격 탓에 실수가 많아요.~Akibat sifat terburu-buru banyak salah.
+너무 많이 먹은 탓에 배가 아파요.~Akibat makan terlalu banyak perut sakit.
+= -길래: karena kulihat / kudengar|fn.cause|Alasan dari hal yang dilihat atau didengar pembicara, lalu ia bertindak.|akar + 길래|Lisan. Kalimat akhirnya tindakan pembicara, bukan perintah.|vokal=싸길래; konsonan=맛있길래; lampau=갔길래
+과일이 싸길래 많이 샀어요.~Karena kulihat buahnya murah, saya beli banyak.
+비가 오길래 창문을 닫았어요.~Karena kulihat hujan, jendelanya saya tutup.
+아이가 울길래 사탕을 줬어요.~Karena kulihat anak itu menangis, saya beri permen.
+= -(으)므로: karena (tulisan resmi)|fn.cause.neutral|Alasan dalam pengumuman, laporan, dan karangan.|akar + (으)므로|Tidak dipakai dalam percakapan.|vokal=위험하므로; konsonan=있으므로; nomina=학생이므로
+위험하므로 들어가지 마십시오.~Karena berbahaya, dilarang masuk.
+비가 오므로 경기를 취소합니다.~Karena hujan, pertandingan dibatalkan.
+자리가 없으므로 예약이 필요합니다.~Karena tidak ada tempat, perlu memesan.
+= (으)로 인해: akibat (resmi)|fn.cause.neutral|Penyebab dalam berita dan laporan.|N + (으)로 인해(서) · N + (으)로 인한 + N|Lebih resmi daripada 때문에.|vokal=사고로 인해; konsonan=태풍으로 인해; benda=비로 인한 피해
+태풍으로 인해 학교가 쉽니다.~Akibat topan, sekolah libur.
+사고로 인해 길이 막혔습니다.~Akibat kecelakaan, jalan macet.
+폭우로 인해 다리가 무너졌다.~Akibat hujan lebat, jembatan runtuh.
+# 2. Waktu & Pengalaman
+= -더니: tadinya …, sekarang|fn.contrast|Membandingkan yang pernah dilihat dengan keadaan sekarang, atau akibat yang diamati pada orang lain.|akar + 더니|Subjeknya orang atau hal lain, bukan «saya». Untuk «saya»: -았/었더니.|kontras=춥더니; akibat=공부하더니; waktu=오더니
+어제는 춥더니 오늘은 따뜻해요.~Tadinya kemarin dingin, sekarang hangat.
+동생이 열심히 공부하더니 합격했어요.~Adik rajin belajar, lalu akhirnya lulus.
+아침에 비가 오더니 지금은 맑아요.~Tadinya pagi hujan, sekarang cerah.
+= -았/었더니: setelah saya …, ternyata|fn.outcome|Pembicara melakukan sesuatu, lalu menemukan hasil atau reaksi.|akar verba + 았/었더니|Pelaku bagian pertama biasanya «saya».|vokal=갔더니; konsonan=먹었더니; 하다=했더니
+집에 갔더니 아무도 없었어요.~Setelah saya sampai di rumah, ternyata tak ada orang.
+약을 먹었더니 좀 나아졌어요.~Setelah saya minum obat, agak membaik.
+창문을 열었더니 시원해요.~Setelah saya buka jendela, jadi sejuk.
+= -는 대로: begitu selesai, segera|fn.time.immediate|Melakukan hal kedua segera setelah hal pertama terjadi.|akar verba + 는 대로|Untuk hal yang akan datang. Untuk kejadian lampau pakai -자마자.|vokal=도착하는 대로; konsonan=받는 대로; hasil=끝나는 대로
+도착하는 대로 전화할게요.~Begitu tiba saya segera menelepon.
+회의가 끝나는 대로 가겠습니다.~Begitu rapat selesai saya segera datang.
+메일을 받는 대로 답장 주세요.~Begitu menerima surel, segera balas.
+= -는 김에: mumpung, sekalian|fn.time.during|Memanfaatkan kesempatan suatu kegiatan untuk melakukan hal lain.|akar verba + (으)ㄴ/는 김에|Kegiatan pertama memang sudah direncanakan.|kini=가는 김에; lampau=온 김에; ungkapan=말 나온 김에
+시장에 가는 김에 과일도 사 오세요.~Mumpung ke pasar, beli buah juga.
+서울에 온 김에 친구를 만났어요.~Mumpung datang ke Seoul, saya menemui teman.
+청소하는 김에 창문도 닦았어요.~Sekalian bersih-bersih, saya lap jendela.
+= -(으)ㄴ 채(로): dalam keadaan masih|fn.situation|Melakukan sesuatu sementara keadaan sebelumnya dibiarkan, biasanya tidak lazim.|akar verba + (으)ㄴ 채(로)|Tidak dipakai untuk dua kegiatan biasa yang serentak: itu -(으)면서.|vokal=켠 채로; konsonan=입은 채로; negatif=안 벗은 채로
+옷을 입은 채로 잤어요.~Saya tidur dalam keadaan berpakaian lengkap.
+불을 켠 채 나갔어요.~Dia pergi dalam keadaan lampu menyala.
+신발을 신은 채로 들어오지 마세요.~Jangan masuk dengan memakai sepatu.
+= -고 말다: akhirnya malah|fn.outcome.failure|Hal yang tak diinginkan akhirnya terjadi juga.|akar verba + 고 말았어요|Dengan -겠-, berarti tekad: 꼭 이기고 말겠어요.|lampau=지고 말았어요; tekad=이기고 말겠어요; hilang=잃어버리고 말았어요
+우리 팀이 지고 말았어요.~Tim kami akhirnya kalah juga.
+비밀을 말하고 말았어요.~Saya akhirnya malah membocorkan rahasia.
+기차를 놓치고 말았어요.~Saya akhirnya ketinggalan kereta juga.
+= -아/어 내다: berhasil (dengan usaha)|fn.aspect.perfective|Menyelesaikan sesuatu yang sulit sampai berhasil.|akar verba + 아/어 냈어요|Beberapa sudah menjadi satu kata: 알아내다, 찾아내다.|vokal=이겨 냈어요; konsonan=찾아냈어요; kuat=참아 냈어요
+어려움을 이겨 냈어요.~Dia berhasil mengatasi kesulitan.
+드디어 답을 찾아냈어요.~Akhirnya saya berhasil menemukan jawabannya.
+고통을 참아 냈어요.~Dia berhasil menahan rasa sakit.
+= -아/어 대다: terus-terusan (mengganggu)|fn.aspect.durative|Tindakan diulang terus sampai terasa berlebihan.|akar verba + 아/어 대다|Nadanya mengeluh.|vokal=울어 대요; konsonan=먹어 대요; lampau=떠들어 댔어요
+아기가 밤새 울어 댔어요.~Bayi itu terus-terusan menangis semalaman.
+개가 계속 짖어 대요.~Anjingnya terus-terusan menggonggong.
+옆집에서 떠들어 대요.~Tetangga terus-terusan ribut.
+# 3. Syarat & Pertentangan
+= -더라도: sekalipun|fn.contrast.concession|Andai hal pertama terjadi, hal kedua tidak berubah.|akar + 더라도|Lebih kuat dan lebih mengandai daripada -아/어도.|vokal=가더라도; konsonan=늦더라도; bersama=아무리 바쁘더라도
+아무리 바쁘더라도 밥은 드세요.~Sekalipun sangat sibuk, makanlah.
+비가 오더라도 갈 거예요.~Sekalipun hujan saya akan pergi.
+힘들더라도 포기하지 마세요.~Sekalipun berat, jangan menyerah.
+= -았/었더라면: kalau dulu …, pasti|fn.cond.hypo|Mengandaikan masa lalu yang kenyataannya tidak terjadi.|akar + 았/었더라면|Kalimat akhir sering -았/었을 거예요 atau -(으)ㄹ 텐데.|vokal=갔더라면; konsonan=먹었더라면; 하다=했더라면
+일찍 출발했더라면 안 늦었을 거예요.~Kalau tadi berangkat awal, pasti tidak telat.
+네가 없었더라면 못 했을 거야.~Kalau dulu tidak ada kamu, aku takkan bisa.
+미리 알았더라면 도와줬을 텐데.~Kalau dulu tahu, pasti saya bantu.
+= -거든: kalau (disusul pesan)|fn.cond|Syarat yang diikuti perintah, ajakan, atau janji.|akar + 거든|Tidak untuk hukum umum. Beda dengan -거든요 di akhir kalimat.|vokal=오거든; konsonan=있거든; lampau=도착했거든
+민수를 만나거든 이것을 전해 주세요.~Kalau bertemu Minsu, tolong berikan ini.
+아프거든 병원에 가세요.~Kalau sakit, pergilah ke rumah sakit.
+도착하거든 전화하세요.~Kalau sudah sampai, teleponlah.
+= -아/어 봤자: percuma, paling-paling|fn.futility|Walau dicoba, hasilnya tidak berarti.|akar verba + 아/어 봤자|Kalimat akhir bermakna sia-sia: 소용없다, 안 되다.|vokal=가 봤자; konsonan=먹어 봤자; sia-sia=말해 봤자
+지금 가 봤자 문을 닫았을 거예요.~Percuma pergi sekarang, pasti sudah tutup.
+말해 봤자 듣지 않아요.~Percuma bilang, dia tak mendengar.
+울어 봤자 소용없어요.~Percuma menangis, tak ada gunanya.
+= -는 한: selama (syarat)|fn.cond.only|Selama syarat pertama berlaku, hal kedua juga berlaku.|akar + 는 한|Bukan lamanya waktu: itu 동안.|vokal=하는 한; konsonan=있는 한; negatif=포기하지 않는 한
+네가 있는 한 나는 괜찮아.~Selama ada kamu, aku baik-baik saja.
+포기하지 않는 한 기회는 있어요.~Selama tidak menyerah, ada kesempatan.
+비가 오지 않는 한 경기를 합니다.~Selama tidak hujan, pertandingan berjalan.
+= 에도 불구하고: meskipun ada|fn.contrast.concession|Hasil yang bertentangan dengan rintangan atau keadaan.|N + 에도 불구하고 · -(으)ㄴ/는데도 불구하고|Resmi. Bentuk pendek lisan: -(으)ㄴ/는데도.|nomina=비에도 불구하고; verba=아픈데도 불구하고; pendek=아픈데도
+비에도 불구하고 많은 사람이 모였다.~Meskipun hujan, banyak orang berkumpul.
+노력에도 불구하고 실패했습니다.~Meskipun sudah berusaha, kami gagal.
+나이에도 불구하고 매일 운동하세요.~Meskipun usianya lanjut, beliau olahraga tiap hari.
+= -(으)나: tetapi (tulisan)|fn.contrast.adversative|Pertentangan dalam karangan dan berita.|akar + (으)나|Dalam percakapan pakai -지만.|vokal=비싸나; konsonan=작으나; lampau=노력했으나
+열심히 노력했으나 실패했다.~Dia berusaha keras, tetapi gagal.
+값은 비싸나 품질이 좋다.~Harganya mahal, tetapi mutunya baik.
+방은 작으나 깨끗하다.~Kamarnya kecil, tetapi bersih.
+# 4. Dugaan & Penilaian
+= -(으)ㄴ/는/(으)ㄹ 모양이다: rupanya|fn.guess.inference|Dugaan dari tanda yang dilihat, lebih tulis dan objektif daripada -나 보다.|akar + (으)ㄴ/는/(으)ㄹ 모양이다|Tidak untuk diri sendiri.|kini=자는 모양이에요; lampau=간 모양이에요; nanti=올 모양이에요
+불이 꺼졌네요. 자는 모양이에요.~Lampunya mati. Rupanya dia tidur.
+비가 올 모양이에요.~Rupanya akan hujan.
+회의가 끝난 모양이에요.~Rupanya rapat sudah selesai.
+= -(으)ㄹ 리가 없다: mustahil|fn.guess.impossible|Keyakinan kuat bahwa sesuatu tidak mungkin benar.|akar + (으)ㄹ 리가 없다|Sebagai pertanyaan: 그럴 리가 있어요? = mana mungkin?|vokal=갈 리가 없어요; konsonan=믿을 리가 없어요; lampau=했을 리가 없어요
+그가 거짓말을 할 리가 없어요.~Mustahil dia berbohong.
+벌써 도착했을 리가 없어요.~Mustahil dia sudah sampai.
+이렇게 쌀 리가 없어요.~Mustahil semurah ini.
+= -(으)ㄹ걸(요): kayaknya sih|fn.guess.possible|Dugaan ringan yang berbeda dari perkiraan lawan bicara.|akar + (으)ㄹ걸(요)|Intonasi naik di akhir. Penyesalan: kartu -(으)ㄹ걸 그랬다.|vokal=갈걸요; konsonan=있을걸요; lampau=갔을걸요
+지금은 아마 잘걸요.~Sekarang kayaknya sih dia tidur.
+그 식당은 오늘 쉴걸요.~Restoran itu hari ini kayaknya sih libur.
+민수 씨는 벌써 갔을걸요.~Minsu kayaknya sih sudah pergi.
+= -(으)ㄴ/는 듯하다: seakan, sepertinya|fn.guess.appearance|Dugaan halus, sering di tulisan.|akar + (으)ㄴ/는/(으)ㄹ 듯하다|Lebih tulis daripada -(으)ㄴ/는 것 같다.|kini=아는 듯해요; lampau=온 듯해요; nanti=올 듯해요
+그는 답을 아는 듯해요.~Sepertinya dia tahu jawabannya.
+곧 눈이 올 듯합니다.~Sepertinya sebentar lagi turun salju.
+꿈을 꾸는 듯했다.~Rasanya seakan bermimpi.
+= -(으)ㄴ/는 셈이다: bisa dibilang|fn.discourse.restate|Menyimpulkan bahwa keadaannya hampir sama dengan yang disebut.|akar + (으)ㄴ/는 셈이다|Bukan persis begitu, tetapi bila dihitung hasilnya begitu.|lampau=끝난 셈이에요; kini=사는 셈이에요; nomina=공짜인 셈이에요
+이제 다 끝난 셈이에요.~Sekarang bisa dibilang sudah selesai.
+매일 오니까 여기서 사는 셈이에요.~Datang tiap hari, bisa dibilang saya tinggal di sini.
+이 가격이면 공짜인 셈이에요.~Harga segini bisa dibilang gratis.
+= -기 마련이다: sudah sewajarnya|fn.evaluation.natural|Hal yang pasti terjadi secara alami.|akar + 기 마련이다|Artinya dekat dengan -(으)ㄴ/는 법이다.|vokal=변하기 마련이에요; konsonan=늙기 마련이에요; negatif=힘들기 마련이에요
+사람은 누구나 늙기 마련이에요.~Sudah sewajarnya semua orang menua.
+처음에는 실수하기 마련이에요.~Sudah sewajarnya awalnya salah.
+겨울이 가면 봄이 오기 마련이다.~Musim dingin pergi, sudah sewajarnya musim semi datang.
+= -(으)ㄴ/는 법이다: begitulah hukumnya|fn.evaluation.natural|Menyatakan kebenaran umum, sering seperti nasihat.|verba + 는 법이다 · sifat + (으)ㄴ 법이다|Sering dipakai dalam ungkapan bijak.|verba=오는 법이에요; sifat=무서운 법이에요; nasihat=있는 법이에요
+노력하면 좋은 결과가 오는 법이에요.~Usaha pasti mendatangkan hasil baik.
+사람은 누구나 실수를 하는 법이에요.~Semua orang pasti berbuat salah.
+욕심이 많으면 다 잃는 법이다.~Orang serakah pasti kehilangan semuanya.
+= -(으)ㄹ 뿐이다: hanya, cuma|fn.quantity.only|Tidak lebih dari tindakan atau keadaan itu.|akar + (으)ㄹ 뿐이다|Dengan nomina: N뿐이다. Bersama 그저 atau 단지.|vokal=할 뿐이에요; konsonan=들을 뿐이에요; lampau=했을 뿐이에요
+저는 할 일을 했을 뿐이에요.~Saya hanya melakukan tugas saya.
+조금 피곤할 뿐이에요.~Saya cuma agak lelah.
+그냥 물어봤을 뿐이에요.~Saya cuma bertanya.
+# 5. Pilihan & Tujuan
+= -느니 (차라리): daripada …, lebih baik|fn.preference|Dua-duanya kurang enak, tetapi pilihan kedua lebih baik.|akar verba + 느니 (차라리)|Bagian pertama adalah hal yang tidak diinginkan.|vokal=사느니; konsonan=먹느니; penguat=차라리
+그 사람과 가느니 혼자 갈래요.~Daripada pergi dengannya, saya mau sendiri.
+비싼 옷을 사느니 여행을 가겠어요.~Daripada membeli baju mahal, saya pilih wisata.
+이렇게 기다리느니 걸어갑시다.~Daripada menunggu begini, ayo jalan kaki.
+= -(으)ㄹ 겸: sekaligus (dua tujuan)|fn.purpose|Satu tindakan untuk dua tujuan atau lebih.|akar verba + (으)ㄹ 겸 · N 겸 N|Sering diulang: 구경도 할 겸 운동도 할 겸.|vokal=볼 겸; konsonan=먹을 겸; nomina=아침 겸 점심
+운동도 할 겸 걸어 다녀요.~Saya jalan kaki sekaligus berolahraga.
+친구도 만날 겸 서울에 갔어요.~Saya ke Seoul sekaligus menemui teman.
+한국어도 배울 겸 드라마를 봐요.~Saya nonton drama sekaligus belajar bahasa Korea.
+= -고자: untuk, bermaksud (resmi)|fn.purpose|Maksud atau tujuan dalam pidato dan tulisan resmi.|akar verba + 고자 (하다)|Dalam percakapan pakai -(으)려고. Tidak dengan 았/었 atau 겠.|vokal=말하고자; konsonan=돕고자; niat=하고자 합니다
+환경을 보호하고자 이 운동을 시작했다.~Gerakan ini dimulai untuk melindungi lingkungan.
+몇 가지 말씀드리고자 합니다.~Saya bermaksud menyampaikan beberapa hal.
+여러분을 돕고자 왔습니다.~Saya datang untuk membantu Anda.
+= 에 따라(서): tergantung, sesuai|fn.cond.depend|Hal kedua berubah mengikuti hal pertama.|N + 에 따라(서) · 에 따른 + N|Untuk sumber informasi: 에 따르면.|vokal=나라에 따라; konsonan=계절에 따라; benda=나이에 따른 차이
+나라에 따라 문화가 달라요.~Budaya berbeda tergantung negara.
+계절에 따라 옷을 바꿔요.~Saya ganti baju sesuai musim.
+날씨에 따라 계획이 바뀔 수 있어요.~Rencana bisa berubah tergantung cuaca.
+= 에 비해(서): dibandingkan dengan|fn.compare|Membandingkan satu hal dengan patokan.|N + 에 비해(서) · -는 데 비해|Lebih resmi daripada 보다.|nomina=작년에 비해; sifat=나이에 비해; verba=먹는 데 비해
+작년에 비해 손님이 늘었어요.~Dibandingkan tahun lalu, tamu bertambah.
+나이에 비해 젊어 보여요.~Dia tampak muda dibanding usianya.
+값에 비해 품질이 좋아요.~Mutunya bagus dibanding harganya.
+# 6. Partikel & Tekanan
+= 은/는커녕: jangankan …, … saja tidak|fn.exclusion.aside|Hal yang lebih mudah saja tidak terpenuhi, apalagi yang disebut.|N + 은/는커녕 · akar + 기는커녕|Kalimat akhir negatif, sering dengan 도 atau 조차.|vokal=커피는커녕; konsonan=밥은커녕; verba=쉬기는커녕
+밥은커녕 물도 못 마셨어요.~Jangankan makan, minum saja tidak sempat.
+저금은커녕 빚만 있어요.~Jangankan tabungan, yang ada utang.
+인사는커녕 쳐다보지도 않아요.~Jangankan menyapa, melihat saja tidak.
+= 치고(는): untuk ukuran|fn.compare|Sesuatu tidak seperti kelompoknya pada umumnya.|N + 치고(는)|Tanpa 는 juga berarti «semua tanpa kecuali»: 한국 사람치고 … 없다.|kecuali=아이치고는; benda=가격치고는; umum=학생치고
+외국인치고는 한국말을 잘해요.~Untuk ukuran orang asing, bahasa Koreanya bagus.
+겨울치고는 따뜻해요.~Untuk ukuran musim dingin, ini hangat.
+초보치고는 운전을 잘해요.~Untuk ukuran pemula, dia pandai menyetir.
+= 조차: bahkan (yang paling dasar pun)|fn.focus.extreme|Hal paling dasar atau tak terduga pun ikut termasuk, biasanya negatif.|N + 조차|Lebih kuat daripada 도. Hampir selalu dalam kalimat negatif.|vokal=친구조차; konsonan=이름조차; verba=생각조차
+그 사람 이름조차 몰라요.~Bahkan nama orang itu pun saya tak tahu.
+아파서 물조차 못 마셔요.~Karena sakit, bahkan air pun tak bisa saya minum.
+가족조차 저를 믿지 않아요.~Bahkan keluarga pun tak percaya saya.
+= 마저: bahkan yang terakhir pun|fn.focus.extreme|Yang tersisa terakhir pun ikut hilang atau terjadi.|N + 마저|Nuansanya: sudah buruk, ditambah satu lagi.|vokal=너마저; konsonan=마지막 돈마저; tambah=바람마저
+너마저 가면 저는 혼자예요.~Kalau bahkan kamu pun pergi, saya sendirian.
+마지막 버스마저 떠났어요.~Bahkan bus terakhir pun sudah pergi.
+비가 오는데 바람마저 불어요.~Sudah hujan, bahkan angin pun bertiup.
+= (이)야말로: inilah yang benar-benar|fn.focus.emphasis|Menegaskan bahwa yang disebut paling pantas.|N + (이)야말로|Hanya untuk penegasan, tidak dalam kalimat perintah biasa.|vokal=너야말로; konsonan=지금이야말로; benda=김치야말로
+건강이야말로 가장 중요해요.~Kesehatanlah yang benar-benar paling penting.
+지금이야말로 시작할 때예요.~Sekaranglah saatnya benar-benar untuk mulai.
+김치야말로 한국의 대표 음식이다.~Kimchilah yang benar-benar makanan khas Korea.
+= (으)로서: sebagai (kedudukan)|fn.topic.viewpoint|Kedudukan, status, atau peran seseorang atau sesuatu.|N + (으)로서|Bahan atau alat: (으)로써.|vokal=의사로서; konsonan=학생으로서; benda=수도로서
+학생으로서 열심히 공부해야 해요.~Sebagai pelajar kita harus rajin belajar.
+부모로서 책임이 있어요.~Sebagai orang tua ada tanggung jawab.
+친구로서 말하는 거예요.~Saya bicara sebagai teman.
+= (으)로써: dengan, lewat (sarana)|fn.manner.means|Sarana, bahan, atau cara untuk mencapai sesuatu.|N + (으)로써 · -(으)ㅁ으로써|Kedudukan orang: (으)로서.|vokal=대화로써; konsonan=말로써; verba=함으로써
+대화로써 문제를 풀어야 해요.~Masalah harus diselesaikan dengan dialog.
+노력으로써 꿈을 이뤘다.~Dia meraih mimpi dengan usaha.
+말로써 표현하기 어려워요.~Sulit diungkapkan dengan kata-kata.
+# 7. Gaya Tulis & Sambungan
+= -(으)ㄴ/는 데다(가): ditambah lagi|fn.addition.plus|Menambah hal yang searah, baik atau buruk.|sifat + (으)ㄴ 데다가 · verba + 는 데다가 · N인 데다가|Kedua hal harus searah: baik-baik atau buruk-buruk.|sifat=비싼 데다가; verba=오는 데다가; nomina=학생인 데다가
+이 집은 넓은 데다가 깨끗해요.~Rumah ini luas, ditambah lagi bersih.
+비가 오는 데다가 바람도 불어요.~Hujan, ditambah lagi berangin.
+그 식당은 비싼 데다가 맛도 없어요.~Restoran itu mahal, ditambah lagi tidak enak.
+= -(으)며: dan, sambil (tulisan)|fn.listing|Menyambung dua fakta atau tindakan dalam karangan.|akar + (으)며|Dalam percakapan pakai -고 atau -(으)면서.|vokal=싸며; konsonan=넓으며; nomina=학생이며
+이 도시는 크며 아름답다.~Kota ini besar dan indah.
+그는 친절하며 부지런하다.~Dia ramah dan rajin.
+음악을 들으며 책을 읽는다.~Saya membaca buku sambil mendengar musik.
+= -(으)ㅁ: kata benda gaya tulis|fn.nominal|Mengubah kata kerja atau sifat menjadi benda, di catatan dan pengumuman.|akar + (으)ㅁ|Fakta yang sudah pasti. Kegiatan umum atau rencana: -기.|vokal=기쁨; konsonan=있음; lampau=했음
+오늘 회의 없음.~Hari ini tidak ada rapat.
+관계자 외 출입을 금함.~Dilarang masuk selain petugas.
+그가 거짓말했음을 알았다.~Saya tahu bahwa dia berbohong.
+= -다시피: seperti yang (Anda) …|fn.basis.accord|Merujuk pada hal yang sudah diketahui atau dilihat bersama.|알다 / 보다 / 듣다 + 다시피|Dengan verba lain + 하다: hampir seperti: 살다시피 하다.|tahu=아시다시피; lihat=보시다시피; hampir=살다시피 해요
+아시다시피 내일은 쉽니다.~Seperti yang Anda tahu, besok libur.
+보시다시피 방이 작아요.~Seperti yang Anda lihat, kamarnya kecil.
+들으셨다시피 계획이 바뀌었습니다.~Seperti yang Anda dengar, rencana berubah.

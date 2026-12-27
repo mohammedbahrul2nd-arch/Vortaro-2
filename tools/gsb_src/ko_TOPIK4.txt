@@ -1,0 +1,705 @@
+// DIBUAT oleh tools/gsb_tanda.py dari tools/ko_src/kalimat_TOPIK4.txt; jangan edit manual.
+#0 [2warna]
+휴대폰이 고장 나는 바람에 연락을 못 했어요. | Gara-gara ponsel rusak saya tak bisa menghubungi. | 는 바람에 | Gara-gara // rusak | Hyudaeponi gojang naneun barame yeollageul mot haesseoyo. | 는 바람에 // 고장 나
+아기가 우는 바람에 잠이 깼어요. | Gara-gara bayi menangis saya terbangun. | 는 바람에 | Gara-gara // menangis | Agiga uneun barame jami kkaesseoyo. | 는 바람에 // 우
+늦잠을 자는 바람에 아침을 못 먹었어요. | Gara-gara kesiangan saya tidak sarapan. | 는 바람에 | Gara-gara // kesiangan | Neutjameul janeun barame achimeul mot meogeosseoyo. | 는 바람에 // 늦잠을 자
+눈이 많이 오는 바람에 비행기가 취소됐어요. | Gara-gara turun banyak salju penerbangan dibatalkan. | 는 바람에 | Gara-gara // turun | Nuni mani oneun barame bihaenggiga chwisodwaesseoyo. | 는 바람에 // 오
+컵을 떨어뜨리는 바람에 커피를 쏟았어요. | Gara-gara gelas terjatuh kopinya tumpah. | 는 바람에 | Gara-gara // terjatuh | Keobeul tteoreotteurineun barame keopireul ssodasseoyo. | 는 바람에 // 떨어뜨리
+친구가 갑자기 오는 바람에 공부를 못 했어요. | Gara-gara teman mendadak datang saya tak sempat belajar. | 는 바람에 | Gara-gara // datang | Chinguga gapjagi oneun barame gongbureul mot haesseoyo. | 는 바람에 // 오
+차가 막히는 바람에 약속에 늦었어요. | Gara-gara macet saya telat janjian. | 는 바람에 | Gara-gara // macet | Chaga makineun barame yaksoge neujeosseoyo. | 는 바람에 // 막히
+바람이 세게 부는 바람에 나무가 쓰러졌어요. | Gara-gara angin bertiup kencang pohon tumbang. | 는 바람에 | Gara-gara // bertiup | Barami sege buneun barame namuga sseureojyeosseoyo. | 는 바람에 // 부
+지갑을 잃어버리는 바람에 걸어왔어요. | Gara-gara dompet hilang saya jalan kaki. | 는 바람에 | Gara-gara // hilang | Jigabeul ireobeorineun barame georeowasseoyo. | 는 바람에 // 잃어버리
+전기가 나가는 바람에 영화를 못 봤어요. | Gara-gara listrik padam kami tak jadi menonton. | 는 바람에 | Gara-gara // padam | Jeongiga naganeun barame yeonghwareul mot bwasseoyo. | 는 바람에 // 나가
+형이 크게 웃는 바람에 모두 놀랐어요. | Gara-gara kakak tertawa keras semua kaget. | 는 바람에 | Gara-gara // tertawa | Hyeongi keuge unneun barame modu nollasseoyo. | 는 바람에 // 웃
+길을 잘못 드는 바람에 한 시간이나 걸렸어요. | Gara-gara salah jalan makan waktu satu jam. | 는 바람에 | Gara-gara // salah jalan | Gireul jalmot deuneun barame han siganina geollyeosseoyo. | 는 바람에 // 잘못 드
+감기에 걸리는 바람에 여행을 못 갔어요. | Gara-gara kena flu saya batal bepergian. | 는 바람에 | Gara-gara // kena | Gamgie geollineun barame yeohaengeul mot gasseoyo. | 는 바람에 // 걸리
+문이 잠기는 바람에 밖에서 기다렸어요. | Gara-gara pintu terkunci saya menunggu di luar. | 는 바람에 | Gara-gara // terkunci | Muni jamgineun barame bakkeseo gidaryeosseoyo. | 는 바람에 // 잠기
+컴퓨터가 꺼지는 바람에 자료가 사라졌어요. | Gara-gara komputer mati datanya hilang. | 는 바람에 | Gara-gara // mati | Keompyuteoga kkeojineun barame jaryoga sarajyeosseoyo. | 는 바람에 // 꺼지
+#1 [2warna]
+게으른 탓에 시험에 떨어졌어요. | Akibat malas saya gagal ujian. | 탓에 | Akibat // malas | Geeureun tase siheome tteoreojyeosseoyo. | 탓에 // 게으른
+잠을 못 잔 탓에 머리가 아파요. | Akibat kurang tidur kepala sakit. | 탓에 | Akibat // tidur | Jameul mot jan tase meoriga apayo. | 탓에 // 잔
+비가 안 온 탓에 채소 값이 올랐다. | Akibat tidak hujan harga sayur naik. | 탓에 | Akibat // hujan | Biga an on tase chaeso gapsi ollatda. | 탓에 // 온
+불경기 탓에 손님이 줄었어요. | Akibat ekonomi lesu pelanggan berkurang. | 탓에 | Akibat // ekonomi lesu | Bulgyeonggi tase sonnimi jureosseoyo. | 탓에 // 불경기
+운동이 부족한 탓에 살이 쪘어요. | Akibat kurang olahraga saya jadi gemuk. | 탓에 | Akibat // kurang | Undongi bujokan tase sari jjyeosseoyo. | 탓에 // 부족한
+안개 탓에 앞이 안 보여요. | Akibat kabut depan tidak terlihat. | 탓에 | Akibat // kabut | Angae tase api an boyeoyo. | 탓에 // 안개
+말을 잘못한 탓에 오해를 받았어요. | Akibat salah bicara saya disalahpahami. | 탓에 | Akibat // salah | Mareul jalmothan tase ohaereul badasseoyo. | 탓에 // 잘못한
+나이 탓에 기억력이 나빠졌어요. | Akibat usia ingatan menurun. | 탓에 | Akibat // usia | Nai tase gieongnyeogi nappajyeosseoyo. | 탓에 // 나이
+준비를 안 한 탓에 발표를 망쳤어요. | Akibat tidak bersiap presentasi gagal. | 탓에 | Akibat // bersiap | Junbireul an han tase balpyoreul mangchyeosseoyo. | 탓에 // 한
+태풍 탓에 배가 뜨지 못했다. | Akibat topan kapal tak bisa berangkat. | 탓에 | Akibat // topan | Taepung tase baega tteuji mothaetda. | 탓에 // 태풍
+길이 미끄러운 탓에 사고가 많았다. | Akibat jalan licin banyak kecelakaan. | 탓에 | Akibat // licin | Giri mikkeureoun tase sagoga manatda. | 탓에 // 미끄러운
+소음 탓에 집중이 안 돼요. | Akibat kebisingan saya tak bisa fokus. | 탓에 | Akibat // kebisingan | Soeum tase jipjungi an dwaeyo. | 탓에 // 소음
+옷을 얇게 입은 탓에 감기에 걸렸어요. | Akibat berpakaian tipis saya kena flu. | 탓에 | Akibat // berpakaian | Oseul yalge ibeun tase gamgie geollyeosseoyo. | 탓에 // 입은
+욕심 탓에 모든 것을 잃었다. | Akibat keserakahan dia kehilangan segalanya. | 탓에 | Akibat // keserakahan | Yoksim tase modeun geoseul ireotda. | 탓에 // 욕심
+물가가 오른 탓에 생활이 힘들어요. | Akibat harga naik hidup jadi berat. | 탓에 | Akibat // naik | Mulgaga oreun tase saenghwari himdeureoyo. | 탓에 // 오른
+#2 [2warna]
+네가 좋아하길래 하나 더 샀어. | Karena kulihat kamu suka, aku beli satu lagi. | 길래 | Karena kulihat // suka | Nega joahagillae hana deo sasseo. | 길래 // 좋아하
+문이 열려 있길래 들어왔어요. | Karena kulihat pintunya terbuka, saya masuk. | 길래 | Karena kulihat // terbuka | Muni yeollyeo itgillae deureowasseoyo. | 길래 // 열려 있
+다들 가길래 저도 갔어요. | Karena kulihat semua pergi, saya ikut. | 길래 | Karena kulihat // pergi | Dadeul gagillae jeodo gasseoyo. | 길래 // 가
+음식이 남길래 냉장고에 넣었어요. | Karena kulihat makanannya sisa, saya simpan di kulkas. | 길래 | Karena kulihat // sisa | Eumsigi namgillae naengjanggoe neoeosseoyo. | 길래 // 남
+전화를 안 받길래 걱정했어요. | Karena teleponnya tidak diangkat, saya khawatir. | 길래 | Karena // diangkat | Jeonhwareul an batgillae geokjeonghaesseoyo. | 길래 // 받
+날씨가 좋길래 산책을 했어요. | Karena kulihat cuaca bagus, saya jalan-jalan. | 길래 | Karena kulihat // bagus | Nalssiga jokillae sanchaegeul haesseoyo. | 길래 // 좋
+옷이 예쁘길래 입어 봤어요. | Karena kulihat bajunya cantik, saya coba. | 길래 | Karena kulihat // cantik | Osi yeppeugillae ibeo bwasseoyo. | 길래 // 예쁘
+친구가 아프다길래 약을 사 갔어요. | Karena kudengar teman sakit, saya bawakan obat. | 길래 | Karena kudengar // sakit | Chinguga apeudagillae yageul sa gasseoyo. | 길래 // 아프다
+배가 고프길래 빵을 먹었어요. | Karena lapar, saya makan roti. | 길래 | Karena // lapar | Baega gopeugillae ppangeul meogeosseoyo. | 길래 // 고프
+모르는 사람이 인사하길래 놀랐어요. | Karena orang asing menyapa, saya kaget. | 길래 | Karena // menyapa | Moreuneun sarami insahagillae nollasseoyo. | 길래 // 인사하
+버스가 안 오길래 택시를 탔어요. | Karena bus tidak datang, saya naik taksi. | 길래 | Karena // datang | Beoseuga an ogillae taeksireul tasseoyo. | 길래 // 오
+방이 어둡길래 불을 켰어요. | Karena kulihat kamarnya gelap, lampu saya nyalakan. | 길래 | Karena kulihat // gelap | Bangi eodupgillae bureul kyeosseoyo. | 길래 // 어둡
+그 책이 유명하다길래 읽어 봤어요. | Karena kudengar buku itu terkenal, saya baca. | 길래 | Karena kudengar // terkenal | Geu chaegi yumyeonghadagillae ilgeo bwasseoyo. | 길래 // 유명하다
+길이 막히길래 돌아왔어요. | Karena kulihat jalan macet, saya memutar. | 길래 | Karena kulihat // macet | Giri makigillae dorawasseoyo. | 길래 // 막히
+무슨 일이 있길래 이렇게 시끄러워요? | Memangnya ada apa sampai ribut begini? | 길래 | Memangnya // ada | Museun iri itgillae ireoke sikkeureowoyo? | 길래 // 있
+#3 [2warna]
+길이 미끄러우므로 조심하시기 바랍니다. | Karena jalan licin, harap hati-hati. | 므로 | Karena // licin | Giri mikkeureoumeuro josimhasigi baramnida. | 므로 // 미끄러우
+건강에 나쁘므로 담배를 끊어야 한다. | Karena buruk bagi kesehatan, rokok harus dihentikan. | 므로 | Karena // buruk | Geongange nappeumeuro dambaereul kkeuneoya handa. | 므로 // 나쁘
+오늘은 공휴일이므로 쉽니다. | Karena hari ini adalah hari libur, kami tutup. | 므로 | Karena // adalah | Oneureun gonghyuirimeuro swimnida. | 므로 // 이
+시간이 부족하므로 서둘러야 합니다. | Karena waktu kurang, harus bergegas. | 므로 | Karena // kurang | Sigani bujokameuro seodulleoya hamnida. | 므로 // 부족하
+사람마다 생각이 다르므로 대화가 필요하다. | Karena pikiran orang berbeda, perlu dialog. | 므로 | Karena // berbeda | Sarammada saenggagi dareumeuro daehwaga piryohada. | 므로 // 다르
+신청자가 많으므로 빨리 접수하십시오. | Karena pendaftar banyak, daftarlah segera. | 으므로 | Karena // banyak | Sincheongjaga maneumeuro ppalli jeopsuhasipsio. | 으므로 // 많
+물이 깊으므로 수영을 금지합니다. | Karena airnya dalam, dilarang berenang. | 으므로 | Karena // dalam | Muri gipeumeuro suyeongeul geumjihamnida. | 으므로 // 깊
+이 약은 독하므로 식후에 드십시오. | Karena obat ini keras, minumlah sesudah makan. | 므로 | Karena // keras | I yageun dokameuro sikue deusipsio. | 므로 // 독하
+성실히 일했으므로 상을 드립니다. | Karena bekerja tekun, Anda diberi penghargaan. | 으므로 | Karena // bekerja | Seongsilhi ilhaesseumeuro sangeul deurimnida. | 으므로 // 일했
+환경은 중요하므로 함께 지켜야 한다. | Karena lingkungan penting, harus dijaga bersama. | 므로 | Karena // penting | Hwangyeongeun jungyohameuro hamkke jikyeoya handa. | 므로 // 중요하
+공사 중이므로 돌아가십시오. | Karena sedang ada proyek, silakan memutar. | 므로 | Karena // sedang | Gongsa jungimeuro doragasipsio. | 므로 // 중이
+자료가 충분하므로 결론을 낼 수 있다. | Karena data cukup, bisa ditarik kesimpulan. | 므로 | Karena // cukup | Jaryoga chungbunhameuro gyeolloneul nael su itda. | 므로 // 충분하
+규칙을 어겼으므로 벌금을 내야 합니다. | Karena melanggar aturan, harus bayar denda. | 으므로 | Karena // melanggar | Gyuchigeul eogyeosseumeuro beolgeumeul naeya hamnida. | 으므로 // 어겼
+음식이 뜨거우므로 천천히 드십시오. | Karena makanannya panas, makanlah pelan-pelan. | 므로 | Karena // panas | Eumsigi tteugeoumeuro cheoncheonhi deusipsio. | 므로 // 뜨거우
+값이 오를 것이므로 미리 사는 것이 좋다. | Karena harga akan naik, baiknya beli lebih dulu. | 므로 | Karena // akan naik | Gapsi oreul geosimeuro miri saneun geosi jota. | 므로 // 오를 것이
+#4 [2warna]
+스트레스로 인한 병이 늘고 있다. | Penyakit akibat stres makin banyak. | 로 인한 | akibat // stres | Seuteureseuro inhan byeongi neulgo itda. | 로 인한 // 스트레스
+공사로 인해 불편을 드려 죄송합니다. | Maaf atas ketidaknyamanan akibat proyek ini. | 로 인해 | akibat // proyek | Gongsaro inhae bulpyeoneul deuryeo joesonghamnida. | 로 인해 // 공사
+흡연으로 인해 건강이 나빠졌다. | Kesehatannya memburuk akibat merokok. | 으로 인해 | akibat // merokok | Heubyeoneuro inhae geongangi nappajyeotda. | 으로 인해 // 흡연
+가뭄으로 인해 물이 부족합니다. | Akibat kemarau, air kurang. | 으로 인해 | Akibat // kemarau | Gamumeuro inhae muri bujokamnida. | 으로 인해 // 가뭄
+인터넷으로 인해 생활이 바뀌었다. | Hidup berubah akibat internet. | 으로 인해 | akibat // internet | Inteoneseuro inhae saenghwari bakkwieotda. | 으로 인해 // 인터넷
+안개로 인해 비행기가 늦게 떠났다. | Pesawat berangkat terlambat akibat kabut. | 로 인해 | akibat // kabut | Angaero inhae bihaenggiga neutge tteonatda. | 로 인해 // 안개
+화재로 인한 피해가 크다. | Kerugian akibat kebakaran besar. | 로 인한 | akibat // kebakaran | Hwajaero inhan pihaega keuda. | 로 인한 // 화재
+부상으로 인해 선수가 쉬고 있다. | Atlet itu istirahat akibat cedera. | 으로 인해 | akibat // cedera | Busangeuro inhae seonsuga swigo itda. | 으로 인해 // 부상
+오해로 인해 친구와 싸웠어요. | Saya bertengkar dengan teman akibat salah paham. | 로 인해 | akibat // salah paham | Ohaero inhae chinguwa ssawosseoyo. | 로 인해 // 오해
+실수로 인해 큰돈을 잃었다. | Dia rugi besar akibat kesalahan. | 로 인해 | akibat // kesalahan | Silsuro inhae keundoneul ireotda. | 로 인해 // 실수
+환경 오염으로 인해 동물이 사라진다. | Hewan punah akibat polusi lingkungan. | 으로 인해 | akibat // polusi lingkungan | Hwangyeong oyeomeuro inhae dongmuri sarajinda. | 으로 인해 // 환경 오염
+소음으로 인한 문제가 많습니다. | Banyak masalah akibat kebisingan. | 으로 인한 | akibat // kebisingan | Soeumeuro inhan munjega manseumnida. | 으로 인한 // 소음
+눈으로 인해 기차가 멈췄다. | Kereta berhenti akibat salju. | 으로 인해 | akibat // salju | Nuneuro inhae gichaga meomchwotda. | 으로 인해 // 눈
+과로로 인해 쓰러졌습니다. | Dia pingsan akibat kerja berlebihan. | 로 인해 | akibat // kerja berlebihan | Gwaroro inhae sseureojyeotseumnida. | 로 인해 // 과로
+지진으로 인해 많은 집이 무너졌다. | Banyak rumah roboh akibat gempa. | 으로 인해 | akibat // gempa | Jijineuro inhae maneun jibi muneojyeotda. | 으로 인해 // 지진
+#5 [2warna]
+그는 많이 먹더니 배탈이 났어요. | Dia banyak makan, akhirnya sakit perut. | 더니 | akhirnya // makan | Geuneun mani meokdeoni baetari nasseoyo. | 더니 // 먹
+아이가 울더니 잠이 들었어요. | Anak itu menangis, lalu tertidur. | 더니 | lalu // menangis | Aiga uldeoni jami deureosseoyo. | 더니 // 울
+작년에는 작더니 키가 많이 컸네요. | Tadinya tahun lalu kecil, kini tinggi sekali. | 더니 | Tadinya // kecil | Jangnyeoneneun jakdeoni kiga mani keonneyo. | 더니 // 작#2
+친구가 뛰더니 넘어졌어요. | Teman berlari, lalu jatuh. | 더니 | lalu // berlari | Chinguga ttwideoni neomeojyeosseoyo. | 더니 // 뛰
+언니가 요즘 바쁘더니 병이 났어요. | Kakak belakangan sibuk, akhirnya sakit. | 더니 | akhirnya // sibuk | Eonniga yojeum bappeudeoni byeongi nasseoyo. | 더니 // 바쁘
+전에는 조용하더니 시끄러워졌어요. | Tadinya tenang, kini berisik. | 더니 | Tadinya // tenang | Jeoneneun joyonghadeoni sikkeureowojyeosseoyo. | 더니 // 조용하
+하늘이 흐리더니 비가 내려요. | Langit mendung, lalu turun hujan. | 더니 | lalu // mendung | Haneuri heurideoni biga naeryeoyo. | 더니 // 흐리
+그 사람이 매일 운동하더니 건강해졌어요. | Dia berolahraga tiap hari, hasilnya jadi sehat. | 더니 | hasilnya // berolahraga | Geu sarami maeil undonghadeoni geonganghaejyeosseoyo. | 더니 // 운동하
+민수가 웃더니 갑자기 화를 냈어요. | Minsu tertawa, lalu tiba-tiba marah. | 더니 | lalu // tertawa | Minsuga utdeoni gapjagi hwareul naesseoyo. | 더니 // 웃
+처음에는 싫어하더니 이제 좋아해요. | Tadinya dia tidak suka, sekarang suka. | 더니 | Tadinya // tidak suka | Cheoeumeneun sireohadeoni ije joahaeyo. | 더니 // 싫어하
+지난주에는 사람이 많더니 오늘은 없네요. | Tadinya minggu lalu ramai, hari ini sepi. | 더니 | Tadinya // ramai | Jinanjueneun sarami manteoni oneureun eomneyo. | 더니 // 많
+형이 전화를 받더니 뛰어나갔어요. | Kakak menerima telepon, lalu lari keluar. | 더니 | lalu // menerima | Hyeongi jeonhwareul batdeoni ttwieonagasseoyo. | 더니 // 받
+꽃이 피더니 금방 졌어요. | Bunganya mekar, lalu cepat gugur. | 더니 | lalu // mekar | Kkochi pideoni geumbang jyeosseoyo. | 더니 // 피
+딸이 돈을 모으더니 차를 샀어요. | Putri saya menabung, akhirnya membeli mobil. | 더니 | akhirnya // menabung | Ttari doneul moeudeoni chareul sasseoyo. | 더니 // 모으
+예전엔 친하더니 이제 말도 안 해요. | Tadinya mereka akrab, kini tak bicara. | 더니 | Tadinya // akrab | Yejeonen chinhadeoni ije maldo an haeyo. | 더니 // 친하
+#6 [2warna]
+어제 많이 걸었더니 다리가 아파요. | Setelah kemarin banyak berjalan, kaki saya sakit. | 더니 | Setelah // berjalan | Eoje mani georeotdeoni dariga apayo. | 더니 // 걸었
+친구에게 전화했더니 안 받았어요. | Setelah saya telepon, teman tidak mengangkat. | 더니 | Setelah // telepon | Chinguege jeonhwahaetdeoni an badasseoyo. | 더니 // 전화했
+밤에 라면을 먹었더니 얼굴이 부었어요. | Setelah makan ramyeon malam, wajah saya bengkak. | 더니 | Setelah // makan | Bame ramyeoneul meogeotdeoni eolguri bueosseoyo. | 더니 // 먹었
+선생님께 물었더니 가르쳐 주셨어요. | Setelah saya bertanya, guru menjelaskan. | 더니 | Setelah // bertanya | Seonsaengnimkke mureotdeoni gareuchyeo jusyeosseoyo. | 더니 // 물었
+커피를 마셨더니 잠이 안 와요. | Setelah minum kopi, saya tak bisa tidur. | 더니 | Setelah // minum | Keopireul masyeotdeoni jami an wayo. | 더니 // 마셨
+머리를 잘랐더니 다들 예쁘대요. | Setelah saya potong rambut, semua bilang cantik. | 더니 | Setelah // potong | Meorireul jallatdeoni dadeul yeppeudaeyo. | 더니 // 잘랐
+오랜만에 운동했더니 온몸이 아파요. | Setelah berolahraga lagi, sekujur tubuh sakit. | 더니 | Setelah // berolahraga | Oraenmane undonghaetdeoni onmomi apayo. | 더니 // 운동했
+일찍 왔더니 자리가 많네요. | Setelah datang awal, kursinya banyak. | 더니 | Setelah // datang | Iljjik watdeoni jariga manneyo. | 더니 // 왔
+가게에 가 봤더니 문을 닫았어요. | Setelah saya ke toko, ternyata tutup. | 더니 | Setelah // ke | Gagee ga bwatdeoni muneul dadasseoyo. | 더니 // 가 봤
+아이에게 책을 읽어 줬더니 좋아했어요. | Setelah saya bacakan buku, anaknya senang. | 더니 | Setelah // bacakan | Aiege chaegeul ilgeo jwotdeoni joahaesseoyo. | 더니 // 읽어 줬
+찬물로 씻었더니 정신이 들어요. | Setelah mandi air dingin, saya segar. | 더니 | Setelah // mandi | Chanmullo ssiseotdeoni jeongsini deureoyo. | 더니 // 씻었
+매일 연습했더니 잘하게 됐어요. | Setelah berlatih tiap hari, saya jadi pandai. | 더니 | Setelah // berlatih | Maeil yeonseupaetdeoni jalhage dwaesseoyo. | 더니 // 연습했
+하루 종일 굶었더니 힘이 없어요. | Setelah seharian tidak makan, saya lemas. | 더니 | Setelah // tidak makan | Haru jongil gulmeotdeoni himi eopseoyo. | 더니 // 굶었
+사실을 말했더니 엄마가 화를 내셨어요. | Setelah saya berkata jujur, ibu marah. | 더니 | Setelah // berkata | Sasireul malhaetdeoni eommaga hwareul naesyeosseoyo. | 더니 // 말했
+상자를 열어 봤더니 비어 있었어요. | Setelah saya buka kotaknya, ternyata kosong. | 더니 | Setelah // buka | Sangjareul yeoreo bwatdeoni bieo isseosseoyo. | 더니 // 열어 봤
+#7 [2warna]
+날이 밝는 대로 출발합시다. | Begitu hari terang, ayo berangkat. | 는 대로 | Begitu // terang | Nari bangneun daero chulbalhapsida. | 는 대로 // 밝
+소식을 듣는 대로 알려 드릴게요. | Begitu mendengar kabar, segera saya beri tahu. | 는 대로 | Begitu // mendengar | Sosigeul deunneun daero allyeo deurilgeyo. | 는 대로 // 듣
+돈이 생기는 대로 갚을게요. | Begitu ada uang, segera saya bayar. | 는 대로 | Begitu // ada | Doni saenggineun daero gapeulgeyo. | 는 대로 // 생기
+일을 마치는 대로 퇴근하세요. | Begitu selesai kerja, segera pulang. | 는 대로 | Begitu // selesai | Ireul machineun daero toegeunhaseyo. | 는 대로 // 마치
+준비가 되는 대로 시작하겠습니다. | Begitu siap, segera kita mulai. | 는 대로 | Begitu // siap | Junbiga doeneun daero sijakagetseumnida. | 는 대로 // 되
+비가 그치는 대로 나갑시다. | Begitu hujan reda, ayo keluar. | 는 대로 | Begitu // reda | Biga geuchineun daero nagapsida. | 는 대로 // 그치
+졸업하는 대로 취직하고 싶어요. | Begitu lulus saya ingin segera bekerja. | 는 대로 | Begitu // lulus | Joreopaneun daero chwijikago sipeoyo. | 는 대로 // 하#1
+표를 구하는 대로 연락하겠습니다. | Begitu dapat tiket, segera saya hubungi. | 는 대로 | Begitu // dapat | Pyoreul guhaneun daero yeollakagetseumnida. | 는 대로 // 구하
+월급을 타는 대로 저금해요. | Begitu gajian saya segera menabung. | 는 대로 | Begitu // gajian | Wolgeubeul taneun daero jeogeumhaeyo. | 는 대로 // 타
+자리가 나는 대로 안내해 드리겠습니다. | Begitu ada tempat, segera kami antar. | 는 대로 | Begitu // ada | Jariga naneun daero annaehae deurigetseumnida. | 는 대로 // 나
+결과가 나오는 대로 발표합니다. | Begitu hasil keluar, segera diumumkan. | 는 대로 | Begitu // keluar | Gyeolgwaga naoneun daero balpyohamnida. | 는 대로 // 나오
+몸이 낫는 대로 운동을 시작할 거예요. | Begitu sembuh saya segera mulai olahraga. | 는 대로 | Begitu // sembuh | Momi nanneun daero undongeul sijakal geoyeyo. | 는 대로 // 낫
+책을 다 읽는 대로 돌려줄게요. | Begitu selesai membaca, segera saya kembalikan. | 는 대로 | Begitu // membaca | Chaegeul da ingneun daero dollyeojulgeyo. | 는 대로 // 읽
+방학이 시작되는 대로 고향에 가요. | Begitu liburan mulai, saya segera pulang kampung. | 는 대로 | Begitu // mulai | Banghagi sijakdoeneun daero gohyange gayo. | 는 대로 // 시작되
+물이 끓는 대로 면을 넣으세요. | Begitu air mendidih, segera masukkan mi. | 는 대로 | Begitu // mendidih | Muri kkeulleun daero myeoneul neoeuseyo. | 는 대로 // 끓
+#8 [2warna]
+말이 나온 김에 지금 정합시다. | Mumpung dibicarakan, mari putuskan sekarang. | 김에 | Mumpung // dibicarakan | Mari naon gime jigeum jeonghapsida. | 김에 // 나온
+일어난 김에 물 좀 갖다 주세요. | Mumpung berdiri, tolong ambilkan air. | 김에 | Mumpung // berdiri | Ireonan gime mul jom gatda juseyo. | 김에 // 일어난
+커피를 사는 김에 제 것도 부탁해요. | Sekalian beli kopi, titip punya saya. | 김에 | Sekalian // beli | Keopireul saneun gime je geotdo butakaeyo. | 김에 // 사는
+요리하는 김에 많이 만들었어요. | Sekalian memasak, saya buat banyak. | 김에 | Sekalian // memasak | Yorihaneun gime mani mandeureosseoyo. | 김에 // 요리하는
+은행에 간 김에 돈을 바꿨어요. | Mumpung ke bank, saya tukar uang. | 김에 | Mumpung // ke | Eunhaenge gan gime doneul bakkwosseoyo. | 김에 // 간
+쉬는 김에 푹 쉬세요. | Mumpung libur, istirahatlah yang cukup. | 김에 | Mumpung // libur | Swineun gime puk swiseyo. | 김에 // 쉬는
+옷을 빠는 김에 신발도 빨았어요. | Sekalian mencuci baju, sepatu juga saya cuci. | 김에 | Sekalian // mencuci | Oseul ppaneun gime sinbaldo pparasseoyo. | 김에 // 빠는
+부산에 간 김에 바다를 봤어요. | Mumpung ke Busan, saya melihat laut. | 김에 | Mumpung // ke | Busane gan gime badareul bwasseoyo. | 김에 // 간
+모인 김에 사진을 찍읍시다. | Mumpung berkumpul, ayo berfoto. | 김에 | Mumpung // berkumpul | Moin gime sajineul jjigeupsida. | 김에 // 모인
+책을 찾는 김에 책장을 정리했어요. | Sekalian mencari buku, saya rapikan rak. | 김에 | Sekalian // mencari | Chaegeul channeun gime chaekjangeul jeongnihaesseoyo. | 김에 // 찾는
+생각난 김에 전화했어요. | Mumpung teringat, saya menelepon. | 김에 | Mumpung // teringat | Saenggangnan gime jeonhwahaesseoyo. | 김에 // 생각난
+병원에 가는 김에 검사도 받으세요. | Sekalian ke rumah sakit, periksalah juga. | 김에 | Sekalian // ke | Byeongwone ganeun gime geomsado badeuseyo. | 김에 // 가는
+방을 치우는 김에 가구를 옮겼어요. | Sekalian membereskan kamar, saya geser perabot. | 김에 | Sekalian // membereskan | Bangeul chiuneun gime gagureul omgyeosseoyo. | 김에 // 치우는
+외출한 김에 저녁도 먹었어요. | Sekalian keluar, kami makan malam. | 김에 | Sekalian // keluar | Oechulhan gime jeonyeokdo meogeosseoyo. | 김에 // 외출한
+이왕 시작한 김에 끝까지 해요. | Mumpung sudah mulai, lakukan sampai selesai. | 김에 | Mumpung // mulai | Iwang sijakan gime kkeutkkaji haeyo. | 김에 // 시작한
+#9 [2warna]
+안경을 쓴 채로 잠들었어요. | Saya tertidur dalam keadaan memakai kacamata. | 채로 | dalam keadaan // memakai | Angyeongeul sseun chaero jamdeureosseoyo. | 채로 // 쓴
+창문을 열어 놓은 채 외출했어요. | Saya pergi dengan jendela terbuka. | 채 | dengan // terbuka | Changmuneul yeoreo noeun chae oechulhaesseoyo. | 채 // 열어 놓은
+입에 음식을 넣은 채 말하지 마세요. | Jangan bicara dengan makanan ada di mulut. | 채 | dengan // ada | Ibe eumsigeul neoeun chae malhaji maseyo. | 채 // 넣은
+고개를 숙인 채로 서 있었어요. | Dia berdiri dengan kepala tertunduk. | 채로 | dengan // tertunduk | Gogaereul sugin chaero seo isseosseoyo. | 채로 // 숙인
+문을 안 잠근 채 나왔어요. | Saya keluar dalam keadaan pintu tak dikunci. | 채 | dalam keadaan // dikunci | Muneul an jamgeun chae nawasseoyo. | 채 // 잠근
+눈을 감은 채로 음악을 들었어요. | Saya mendengar musik dengan mata terpejam. | 채로 | dengan // terpejam | Nuneul gameun chaero eumageul deureosseoyo. | 채로 // 감은
+가방을 멘 채로 뛰었어요. | Saya berlari dengan menyandang tas. | 채로 | dengan // menyandang | Gabangeul men chaero ttwieosseoyo. | 채로 // 멘
+생선을 산 채로 먹었어요. | Ikannya dimakan dalam keadaan hidup. | 채로 | dalam keadaan // hidup | Saengseoneul san chaero meogeosseoyo. | 채로 // 산
+차에 열쇠를 둔 채 내렸어요. | Saya turun dengan kunci tertinggal di mobil. | 채 | dengan // tertinggal | Chae yeolsoereul dun chae naeryeosseoyo. | 채 // 둔
+화장을 한 채로 자면 안 돼요. | Tidak boleh tidur dengan memakai riasan. | 채로 | dengan // memakai | Hwajangeul han chaero jamyeon an dwaeyo. | 채로 // 한
+모자를 쓴 채 인사했어요. | Dia memberi salam dengan memakai topi. | 채 | dengan // memakai | Mojareul sseun chae insahaesseoyo. | 채 // 쓴
+텔레비전을 켜 놓은 채로 잤어요. | Dia tidur dengan televisi menyala. | 채로 | dengan // menyala | Tellebijeoneul kyeo noeun chaero jasseoyo. | 채로 // 켜 놓은
+손을 잡은 채 걸었어요. | Mereka berjalan dengan bergandengan tangan. | 채 | dengan // bergandengan | Soneul jabeun chae georeosseoyo. | 채 // 잡은
+비에 젖은 채로 집에 왔어요. | Dia pulang dalam keadaan basah kehujanan. | 채로 | dalam keadaan // basah | Bie jeojeun chaero jibe wasseoyo. | 채로 // 젖은
+이유를 모른 채 사과했어요. | Saya minta maaf tanpa tahu alasannya. | 채 | tanpa // tahu | Iyureul moreun chae sagwahaesseoyo. | 채 // 모른
+#10 [2warna]
+참다가 울고 말았어요. | Saya tahan, akhirnya menangis juga. | 고 말 | akhirnya // menangis | Chamdaga ulgo marasseoyo. | 고 말 // 울
+다이어트 중인데 케이크를 먹고 말았어요. | Sedang diet, akhirnya malah makan kue. | 고 말 | akhirnya malah // makan | Daieoteu junginde keikeureul meokgo marasseoyo. | 고 말 // 먹
+꽃이 죽고 말았어요. | Bunganya akhirnya mati juga. | 고 말 | akhirnya // mati | Kkochi jukgo marasseoyo. | 고 말 // 죽
+시험에 떨어지고 말았어요. | Dia akhirnya gagal ujian. | 고 말 | akhirnya // gagal | Siheome tteoreojigo marasseoyo. | 고 말 // 떨어지
+영화를 보다가 잠들고 말았어요. | Saat menonton saya akhirnya malah tertidur. | 고 말 | akhirnya malah // tertidur | Yeonghwareul bodaga jamdeulgo marasseoyo. | 고 말 // 잠들
+접시를 깨뜨리고 말았어요. | Piringnya akhirnya saya pecahkan. | 고 말 | akhirnya // pecahkan | Jeopsireul kkaetteurigo marasseoyo. | 고 말 // 깨뜨리
+두 사람은 헤어지고 말았어요. | Mereka akhirnya berpisah juga. | 고 말 | akhirnya // berpisah | Du sarameun heeojigo marasseoyo. | 고 말 // 헤어지
+약속을 잊고 말았어요. | Saya akhirnya malah lupa janjinya. | 고 말 | akhirnya malah // lupa | Yaksogeul itgo marasseoyo. | 고 말 // 잊
+회사가 문을 닫고 말았다. | Perusahaan itu akhirnya tutup juga. | 고 말았다 | akhirnya // tutup | Hoesaga muneul datgo maratda. | 고 말았다 // 닫
+길을 잃고 말았어요. | Kami akhirnya malah tersesat. | 고 말 | akhirnya malah // tersesat | Gireul ilko marasseoyo. | 고 말 // 잃
+결국 화를 내고 말았어요. | Saya akhirnya marah juga. | 고 말 | akhirnya // marah | Gyeolguk hwareul naego marasseoyo. | 고 말 // 내
+다음에는 꼭 이기고 말겠어요. | Lain kali saya pasti akan menang. | 고 말겠어요 | pasti // menang | Daeumeneun kkok igigo malgesseoyo. | 고 말겠어요 // 이기
+돈을 다 써 버리고 말았어요. | Uangnya akhirnya malah habis. | 고 말 | akhirnya malah // habis | Doneul da sseo beorigo marasseoyo. | 고 말 // 써 버리
+너무 늦어서 버스가 끊기고 말았어요. | Terlalu malam, busnya akhirnya habis. | 고 말 | akhirnya // habis | Neomu neujeoseo beoseuga kkeunkigo marasseoyo. | 고 말 // 끊기
+감기에 걸리고 말았어요. | Saya akhirnya kena flu juga. | 고 말 | akhirnya // kena | Gamgie geolligo marasseoyo. | 고 말 // 걸리
+#11 [2warna]
+혼자서 그 일을 해냈어요. | Dia berhasil melakukannya sendirian. | 냈어요 | berhasil // melakukannya | Honjaseo geu ireul haenaesseoyo. | 냈어요 // 해
+경찰이 범인을 밝혀냈다. | Polisi berhasil mengungkap pelakunya. | 냈다 | berhasil // mengungkap | Gyeongchari beomineul balkyeonaetda. | 냈다 // 밝혀
+긴 시를 다 외워 냈어요. | Dia berhasil menghafal puisi panjang. | 냈어요 | berhasil // menghafal | Gin sireul da oewo naesseoyo. | 냈어요 // 외워
+새로운 방법을 생각해 냈어요. | Saya berhasil memikirkan cara baru. | 냈어요 | berhasil // memikirkan | Saeroun bangbeobeul saenggakae naesseoyo. | 냈어요 // 생각해
+비밀번호를 알아냈어요. | Dia berhasil mengetahui kata sandinya. | 냈어요 | berhasil // mengetahui | Bimilbeonhoreul aranaesseoyo. | 냈어요 // 알아
+선수가 끝까지 달려 냈어요. | Atlet itu berhasil berlari sampai akhir. | 냈어요 | berhasil // berlari | Seonsuga kkeutkkaji dallyeo naesseoyo. | 냈어요 // 달려
+힘든 훈련을 견뎌 냈습니다. | Mereka berhasil bertahan dalam latihan berat. | 냈습니다 | berhasil // bertahan | Himdeun hullyeoneul gyeondyeo naetseumnida. | 냈습니다 // 견뎌
+학자들이 약을 만들어 냈다. | Para ahli berhasil membuat obatnya. | 냈다 | berhasil // membuat | Hakjadeuri yageul mandeureo naetda. | 냈다 // 만들어
+그는 결국 꿈을 이뤄 냈어요. | Dia akhirnya berhasil mewujudkan impian. | 냈어요 | berhasil // mewujudkan | Geuneun gyeolguk kkumeul irwo naesseoyo. | 냈어요 // 이뤄
+어려운 문제를 풀어 냈어요. | Dia berhasil memecahkan soal sulit. | 냈어요 | berhasil // memecahkan | Eoryeoun munjereul pureo naesseoyo. | 냈어요 // 풀어
+잃어버린 반지를 찾아 냈어요. | Cincin yang hilang berhasil ditemukan. | 냈어요 | berhasil // ditemukan | Ireobeorin banjireul chaja naesseoyo. | 냈어요 // 찾아
+기자가 사실을 캐 냈다. | Wartawan berhasil menggali faktanya. | 냈다 | berhasil // menggali | Gijaga sasireul kae naetda. | 냈다 // 캐
+마지막까지 버텨 냈어요. | Kami berhasil bertahan sampai akhir. | 냈어요 | berhasil // bertahan | Majimakkkaji beotyeo naesseoyo. | 냈어요 // 버텨
+작은 가게를 키워 냈어요. | Dia berhasil membesarkan toko kecil itu. | 냈어요 | berhasil // membesarkan | Jageun gagereul kiwo naesseoyo. | 냈어요 // 키워
+두려움을 이겨 내야 해요. | Kita harus berhasil mengalahkan ketakutan. | 내야 | berhasil // mengalahkan | Duryeoumeul igyeo naeya haeyo. | 내야 // 이겨
+#12 [2warna]
+친구가 저를 놀려 댔어요. | Teman terus-terusan mengejek saya. | 댔어요 | terus-terusan // mengejek | Chinguga jeoreul nollyeo daesseoyo. | 댔어요 // 놀려
+동생이 사 달라고 졸라 대요. | Adik terus-terusan merengek minta dibelikan. | 대요 | terus-terusan // merengek | Dongsaengi sa dallago jolla daeyo. | 대요 // 졸라
+그는 하루 종일 먹어 대요. | Dia terus-terusan makan seharian. | 대요 | terus-terusan // makan | Geuneun haru jongil meogeo daeyo. | 대요 // 먹어
+기자들이 사진을 찍어 댔다. | Wartawan terus-terusan memotret. | 댔다 | terus-terusan // memotret | Gijadeuri sajineul jjigeo daetda. | 댔다 // 찍어
+사람들이 웃어 댔어요. | Orang-orang terus-terusan tertawa. | 댔어요 | terus-terusan // tertawa | Saramdeuri useo daesseoyo. | 댔어요 // 웃어
+형이 담배를 피워 대요. | Kakak terus-terusan merokok. | 대요 | terus-terusan // merokok | Hyeongi dambaereul piwo daeyo. | 대요 // 피워
+아이들이 소리를 질러 댔어요. | Anak-anak terus-terusan berteriak. | 댔어요 | terus-terusan // berteriak | Aideuri sorireul jilleo daesseoyo. | 댔어요 // 소리를 질러
+전화벨이 울려 대요. | Telepon terus-terusan berdering. | 대요 | terus-terusan // berdering | Jeonhwaberi ullyeo daeyo. | 대요 // 울려
+그 사람은 거짓말을 해 대요. | Dia terus-terusan berbohong. | 대요 | terus-terusan // berbohong | Geu sarameun geojinmareul hae daeyo. | 대요 // 해
+손님이 물어 대서 피곤해요. | Tamu terus-terusan bertanya, saya lelah. | 대서 | terus-terusan // bertanya | Sonnimi mureo daeseo pigonhaeyo. | 대서 // 물어
+뒤차가 경적을 울려 대요. | Mobil di belakang terus-terusan membunyikan klakson. | 대요 | terus-terusan // membunyikan | Dwichaga gyeongjeogeul ullyeo daeyo. | 대요 // 울려
+언니가 잔소리를 해 댔어요. | Kakak terus-terusan mengomel. | 댔어요 | terus-terusan // mengomel | Eonniga jansorireul hae daesseoyo. | 댔어요 // 해
+모기가 물어 대서 못 잤어요. | Nyamuk terus-terusan menggigit, saya tak bisa tidur. | 대서 | terus-terusan // menggigit | Mogiga mureo daeseo mot jasseoyo. | 대서 // 물어
+윗집 아이가 뛰어 대요. | Anak lantai atas terus-terusan berlari. | 대요 | terus-terusan // berlari | Witjip aiga ttwieo daeyo. | 대요 // 뛰어
+매미가 울어 대는 여름이에요. | Ini musim panas saat tonggeret terus-terusan bersuara. | 대는 | terus-terusan // bersuara | Maemiga ureo daeneun yeoreumieyo. | 대는 // 울어
+#13 [2warna]
+좀 늦더라도 꼭 오세요. | Sekalipun agak terlambat, datanglah. | 더라도 | Sekalipun // terlambat | Jom neutdeorado kkok oseyo. | 더라도 // 늦
+비싸더라도 좋은 걸 살래요. | Sekalipun mahal, saya mau beli yang bagus. | 더라도 | Sekalipun // mahal | Bissadeorado joeun geol sallaeyo. | 더라도 // 비싸
+실패하더라도 배우는 것이 있어요. | Sekalipun gagal, ada yang dipelajari. | 더라도 | Sekalipun // gagal | Silpaehadeorado baeuneun geosi isseoyo. | 더라도 // 실패하
+화가 나더라도 참으세요. | Sekalipun marah, tahanlah. | 더라도 | Sekalipun // marah | Hwaga nadeorado chameuseyo. | 더라도 // 화가 나
+시간이 걸리더라도 제대로 합시다. | Sekalipun makan waktu, mari kerjakan dengan benar. | 더라도 | Sekalipun // makan | Sigani geollideorado jedaero hapsida. | 더라도 // 걸리
+떨어져 있더라도 우리는 친구예요. | Sekalipun berjauhan, kita teman. | 더라도 | Sekalipun // berjauhan | Tteoreojyeo itdeorado urineun chinguyeyo. | 더라도 // 떨어져 있
+맛이 없더라도 드세요. | Sekalipun tidak enak, makanlah. | 더라도 | Sekalipun // tidak | Masi eopdeorado deuseyo. | 더라도 // 없
+돈이 많더라도 아껴야 해요. | Sekalipun banyak uang, harus hemat. | 더라도 | Sekalipun // banyak | Doni manteorado akkyeoya haeyo. | 더라도 // 많
+알더라도 모르는 척하세요. | Sekalipun tahu, pura-puralah tidak tahu. | 더라도 | Sekalipun // tahu#1 | Aldeorado moreuneun cheokaseyo. | 더라도 // 알
+친구가 부탁하더라도 거절해야 해요. | Sekalipun teman yang meminta, harus ditolak. | 더라도 | Sekalipun // meminta | Chinguga butakadeorado geojeolhaeya haeyo. | 더라도 // 부탁하
+제가 없더라도 잘 지내세요. | Sekalipun saya tidak ada, baik-baiklah. | 더라도 | Sekalipun // tidak ada | Jega eopdeorado jal jinaeseyo. | 더라도 // 없
+결과가 나쁘더라도 후회하지 않아요. | Sekalipun hasilnya buruk, saya tak menyesal. | 더라도 | Sekalipun // buruk | Gyeolgwaga nappeudeorado huhoehaji anayo. | 더라도 // 나쁘
+춥더라도 창문을 여세요. | Sekalipun dingin, bukalah jendela. | 더라도 | Sekalipun // dingin | Chupdeorado changmuneul yeoseyo. | 더라도 // 춥
+졸리더라도 세수를 하고 자요. | Sekalipun mengantuk, cuci muka dulu. | 더라도 | Sekalipun // mengantuk | Jollideorado sesureul hago jayo. | 더라도 // 졸리
+누가 말리더라도 할 거예요. | Sekalipun ada yang melarang, akan saya lakukan. | 더라도 | Sekalipun // melarang | Nuga mallideorado hal geoyeyo. | 더라도 // 말리
+#14 [2warna]
+공부를 더 했더라면 합격했을 거예요. | Kalau dulu belajar lebih, pasti lulus. | 더라면 | Kalau dulu // belajar | Gongbureul deo haetdeoramyeon hapgyeokaesseul geoyeyo. | 더라면 // 했#1
+우산을 가져왔더라면 좋았을 텐데요. | Kalau tadi bawa payung, pasti enak. | 더라면 | Kalau tadi // bawa | Usaneul gajyeowatdeoramyeon joasseul tendeyo. | 더라면 // 가져왔
+그 버스를 탔더라면 사고가 났을 거예요. | Kalau tadi naik bus itu, pasti kecelakaan. | 더라면 | Kalau tadi // naik | Geu beoseureul tatdeoramyeon sagoga nasseul geoyeyo. | 더라면 // 탔
+날씨가 좋았더라면 산에 갔을 거예요. | Kalau tadi cuaca bagus, pasti kami ke gunung. | 더라면 | Kalau tadi // bagus | Nalssiga joatdeoramyeon sane gasseul geoyeyo. | 더라면 // 좋았
+그때 사과했더라면 헤어지지 않았을 거예요. | Kalau dulu minta maaf, takkan berpisah. | 더라면 | Kalau dulu // minta maaf | Geuttae sagwahaetdeoramyeon heeojiji anasseul geoyeyo. | 더라면 // 사과했
+조금만 더 기다렸더라면 만났을 텐데. | Kalau tadi menunggu sedikit lagi, pasti bertemu. | 더라면 | Kalau tadi // menunggu | Jogeumman deo gidaryeotdeoramyeon mannasseul tende. | 더라면 // 기다렸
+약을 먹었더라면 벌써 나았을 거예요. | Kalau tadi minum obat, pasti sudah sembuh. | 더라면 | Kalau tadi // minum | Yageul meogeotdeoramyeon beolsseo naasseul geoyeyo. | 더라면 // 먹었
+돈이 있었더라면 그 집을 샀을 거예요. | Kalau dulu ada uang, pasti rumah itu saya beli. | 더라면 | Kalau dulu // ada | Doni isseotdeoramyeon geu jibeul sasseul geoyeyo. | 더라면 // 있었
+제가 젊었더라면 도전했을 거예요. | Kalau saja saya muda, pasti saya coba. | 더라면 | Kalau saja // muda | Jega jeolmeotdeoramyeon dojeonhaesseul geoyeyo. | 더라면 // 젊었
+지도를 봤더라면 길을 안 잃었을 거예요. | Kalau tadi melihat peta, takkan tersesat. | 더라면 | Kalau tadi // melihat | Jidoreul bwatdeoramyeon gireul an ireosseul geoyeyo. | 더라면 // 봤
+표를 예매했더라면 앉아서 갔을 텐데. | Kalau dulu pesan tiket, pasti dapat duduk. | 더라면 | Kalau dulu // pesan | Pyoreul yemaehaetdeoramyeon anjaseo gasseul tende. | 더라면 // 예매했
+부모님이 아셨더라면 걱정하셨을 거예요. | Kalau dulu orang tua tahu, pasti khawatir. | 더라면 | Kalau dulu // tahu | Bumonimi asyeotdeoramyeon geokjeonghasyeosseul geoyeyo. | 더라면 // 아셨
+영어를 배웠더라면 일하기 쉬웠을 거예요. | Kalau dulu belajar Inggris, kerja pasti mudah. | 더라면 | Kalau dulu // belajar | Yeongeoreul baewotdeoramyeon ilhagi swiwosseul geoyeyo. | 더라면 // 배웠
+조금만 조심했더라면 안 다쳤을 텐데. | Kalau tadi hati-hati, pasti tidak terluka. | 더라면 | Kalau tadi // hati-hati | Jogeumman josimhaetdeoramyeon an dachyeosseul tende. | 더라면 // 조심했
+그 말을 들었더라면 화냈을 거예요. | Kalau tadi mendengar itu, pasti dia marah. | 더라면 | Kalau tadi // mendengar | Geu mareul deureotdeoramyeon hwanaesseul geoyeyo. | 더라면 // 들었
+#15 [2warna]
+질문이 있거든 손을 드세요. | Kalau ada pertanyaan, angkat tangan. | 거든 | Kalau // ada | Jilmuni itgeodeun soneul deuseyo. | 거든 // 있
+비가 오거든 창문을 닫아 주세요. | Kalau hujan, tolong tutup jendela. | 거든 | Kalau // hujan | Biga ogeodeun changmuneul dada juseyo. | 거든 // 오
+피곤하거든 먼저 자. | Kalau lelah, tidurlah dulu. | 거든 | Kalau // lelah | Pigonhageodeun meonjeo ja. | 거든 // 피곤하
+시간이 나거든 놀러 오세요. | Kalau ada waktu, mainlah ke sini. | 거든 | Kalau // ada | Sigani nageodeun nolleo oseyo. | 거든 // 나
+배고프거든 냉장고에 있는 거 먹어. | Kalau lapar, makan yang di kulkas. | 거든 | Kalau // lapar | Baegopeugeodeun naengjanggoe inneun geo meogeo. | 거든 // 배고프
+일이 끝나거든 연락 주세요. | Kalau pekerjaan selesai, hubungi saya. | 거든 | Kalau // selesai | Iri kkeunnageodeun yeollak juseyo. | 거든 // 끝나
+마음에 안 들거든 바꾸세요. | Kalau tidak suka, tukarlah. | 거든 | Kalau // suka | Maeume an deulgeodeun bakkuseyo. | 거든 // 들
+춥거든 이 옷을 입으세요. | Kalau dingin, pakai baju ini. | 거든 | Kalau // dingin | Chupgeodeun i oseul ibeuseyo. | 거든 // 춥
+손님이 오시거든 차를 드리세요. | Kalau tamu datang, suguhkan teh. | 거든 | Kalau // datang | Sonnimi osigeodeun chareul deuriseyo. | 거든 // 오시
+내가 늦거든 먼저 출발해. | Kalau aku terlambat, berangkat saja dulu. | 거든 | Kalau // terlambat | Naega neutgeodeun meonjeo chulbalhae. | 거든 // 늦
+돈이 필요하거든 말하세요. | Kalau perlu uang, katakan saja. | 거든 | Kalau // perlu | Doni piryohageodeun malhaseyo. | 거든 // 필요하
+한국에 가거든 김치를 먹어 보세요. | Kalau ke Korea, cobalah kimchi. | 거든 | Kalau // ke | Hanguge gageodeun gimchireul meogeo boseyo. | 거든 // 가
+그 책을 다 읽거든 빌려주세요. | Kalau selesai membaca, pinjamkan ke saya. | 거든 | Kalau // membaca | Geu chaegeul da ikgeodeun billyeojuseyo. | 거든 // 읽
+길을 모르거든 물어보세요. | Kalau tidak tahu jalan, bertanyalah. | 거든 | Kalau // tidak tahu | Gireul moreugeodeun mureoboseyo. | 거든 // 모르
+눈이 그치거든 나가자. | Kalau salju reda, ayo keluar. | 거든 | Kalau // reda | Nuni geuchigeodeun nagaja. | 거든 // 그치
+#16 [2warna]
+후회해 봤자 늦었어요. | Percuma menyesal, sudah terlambat. | 봤자 | Percuma // menyesal | Huhoehae bwatja neujeosseoyo. | 봤자 // 후회해
+뛰어 봤자 버스는 떠났어요. | Percuma lari, busnya sudah pergi. | 봤자 | Percuma // lari | Ttwieo bwatja beoseuneun tteonasseoyo. | 봤자 // 뛰어
+전화해 봤자 안 받을 거예요. | Percuma menelepon, takkan diangkat. | 봤자 | Percuma // menelepon | Jeonhwahae bwatja an badeul geoyeyo. | 봤자 // 전화해
+비싸 봤자 만 원이에요. | Paling-paling mahalnya sepuluh ribu won. | 봤자 | Paling-paling // mahalnya | Bissa bwatja man wonieyo. | 봤자 // 비싸
+화내 봤자 달라지지 않아요. | Percuma marah, tak ada yang berubah. | 봤자 | Percuma // marah | Hwanae bwatja dallajiji anayo. | 봤자 // 화내
+숨겨 봤자 다 알게 돼요. | Percuma disembunyikan, nanti ketahuan. | 봤자 | Percuma // disembunyikan | Sumgyeo bwatja da alge dwaeyo. | 봤자 // 숨겨
+하루만 공부해 봤자 합격 못 해요. | Percuma belajar sehari, takkan lulus. | 봤자 | Percuma // belajar | Haruman gongbuhae bwatja hapgyeok mot haeyo. | 봤자 // 공부해
+싸워 봤자 둘 다 손해예요. | Percuma bertengkar, dua-duanya rugi. | 봤자 | Percuma // bertengkar | Ssawo bwatja dul da sonhaeyeyo. | 봤자 // 싸워
+걱정해 봤자 도움이 안 돼요. | Percuma khawatir, tidak membantu. | 봤자 | Percuma // khawatir | Geokjeonghae bwatja doumi an dwaeyo. | 봤자 // 걱정해
+기다려 봤자 안 올 거예요. | Percuma menunggu, dia takkan datang. | 봤자 | Percuma // menunggu | Gidaryeo bwatja an ol geoyeyo. | 봤자 // 기다려
+지금 자 봤자 한 시간밖에 못 자요. | Percuma tidur sekarang, cuma dapat satu jam. | 봤자 | Percuma // tidur | Jigeum ja bwatja han siganbakke mot jayo. | 봤자 // 자#1
+고쳐 봤자 또 고장 날 거예요. | Percuma diperbaiki, nanti rusak lagi. | 봤자 | Percuma // diperbaiki | Gochyeo bwatja tto gojang nal geoyeyo. | 봤자 // 고쳐
+멀어 봤자 십 분 거리예요. | Paling-paling jauhnya sepuluh menit. | 봤자 | Paling-paling // jauhnya | Meoreo bwatja sip bun georiyeyo. | 봤자 // 멀어
+물어 봤자 모른다고 할 거예요. | Percuma bertanya, dia akan bilang tak tahu. | 봤자 | Percuma // bertanya | Mureo bwatja moreundago hal geoyeyo. | 봤자 // 물어
+변명해 봤자 아무도 안 믿어요. | Percuma berdalih, tak ada yang percaya. | 봤자 | Percuma // berdalih | Byeonmyeonghae bwatja amudo an mideoyo. | 봤자 // 변명해
+#17 [2warna]
+제가 아는 한 그는 정직해요. | Sejauh yang saya tahu, dia jujur. | 는 한 | Sejauh // tahu | Jega aneun han geuneun jeongjikaeyo. | 는 한 // 아
+특별한 일이 없는 한 매일 와요. | Selama tak ada hal khusus, saya datang tiap hari. | 는 한 | Selama // tak ada | Teukbyeolhan iri eomneun han maeil wayo. | 는 한 // 없
+건강이 허락하는 한 일하고 싶어요. | Selama kesehatan mengizinkan, saya ingin bekerja. | 는 한 | Selama // mengizinkan | Geongangi heorakaneun han ilhago sipeoyo. | 는 한 // 허락하
+노력하는 한 발전할 수 있다. | Selama berusaha, kita bisa maju. | 는 한 | Selama // berusaha | Noryeokaneun han baljeonhal su itda. | 는 한 // 노력하
+살아 있는 한 잊지 않겠습니다. | Selama saya hidup, takkan saya lupakan. | 는 한 | Selama // hidup | Sara inneun han itji anketseumnida. | 는 한 // 살아 있
+담배를 끊지 않는 한 낫지 않아요. | Selama tidak berhenti merokok, takkan sembuh. | 는 한 | Selama // tidak | Dambaereul kkeunchi anneun han natji anayo. | 는 한 // 않#1
+물이 있는 한 살 수 있어요. | Selama ada air, kita bisa hidup. | 는 한 | Selama // ada | Muri inneun han sal su isseoyo. | 는 한 // 있#1
+서로 믿는 한 문제없어요. | Selama saling percaya, tak ada masalah. | 는 한 | Selama // percaya | Seoro minneun han munjeeopseoyo. | 는 한 // 믿
+규칙을 지키는 한 자유입니다. | Selama mematuhi aturan, bebas. | 는 한 | Selama // mematuhi | Gyuchigeul jikineun han jayuimnida. | 는 한 // 지키
+제 힘이 닿는 한 돕겠습니다. | Sejauh saya mampu, akan saya bantu. | 는 한 | Sejauh // mampu | Je himi danneun han dopgetseumnida. | 는 한 // 닿
+사과하지 않는 한 용서 못 해요. | Selama tidak minta maaf, tak bisa saya maafkan. | 는 한 | Selama // tidak | Sagwahaji anneun han yongseo mot haeyo. | 는 한 // 않
+부모님과 사는 한 돈이 덜 들어요. | Selama tinggal dengan orang tua, lebih hemat. | 는 한 | Selama // tinggal | Bumonimgwa saneun han doni deol deureoyo. | 는 한 // 사
+제가 기억하는 한 처음이에요. | Sejauh yang saya ingat, ini pertama kali. | 는 한 | Sejauh // ingat | Jega gieokaneun han cheoeumieyo. | 는 한 // 기억하
+전기가 있는 한 쓸 수 있어요. | Selama ada listrik, bisa dipakai. | 는 한 | Selama // ada | Jeongiga inneun han sseul su isseoyo. | 는 한 // 있#1
+희망이 있는 한 계속할 거예요. | Selama ada harapan, akan saya lanjutkan. | 는 한 | Selama // ada | Huimangi inneun han gyesokal geoyeyo. | 는 한 // 있
+#18 [2warna]
+아픈데도 불구하고 출근했어요. | Meskipun sakit, dia masuk kerja. | 도 불구하고 | Meskipun // sakit | Apeundedo bulguhago chulgeunhaesseoyo. | 도 불구하고 // 아픈데
+반대에도 불구하고 결혼했어요. | Meskipun ditentang, mereka menikah. | 에도 불구하고 | Meskipun // ditentang | Bandaeedo bulguhago gyeolhonhaesseoyo. | 에도 불구하고 // 반대
+추위에도 불구하고 밖에서 기다렸다. | Meskipun dingin, mereka menunggu di luar. | 에도 불구하고 | Meskipun // dingin | Chuwiedo bulguhago bakkeseo gidaryeotda. | 에도 불구하고 // 추위
+바쁜데도 불구하고 와 주셔서 감사합니다. | Terima kasih sudah datang meskipun sibuk. | 도 불구하고 | meskipun // sibuk | Bappeundedo bulguhago wa jusyeoseo gamsahamnida. | 도 불구하고 // 바쁜데
+위험에도 불구하고 아이를 구했다. | Meskipun ada bahaya, dia menyelamatkan anak itu. | 에도 불구하고 | Meskipun // bahaya | Wiheomedo bulguhago aireul guhaetda. | 에도 불구하고 // 위험
+부상에도 불구하고 끝까지 뛰었다. | Meskipun cedera, dia berlari sampai akhir. | 에도 불구하고 | Meskipun // cedera | Busangedo bulguhago kkeutkkaji ttwieotda. | 에도 불구하고 // 부상
+늦은 시간에도 불구하고 길이 막힌다. | Meskipun larut malam, jalan macet. | 에도 불구하고 | Meskipun // larut malam | Neujeun siganedo bulguhago giri makinda. | 에도 불구하고 // 늦은 시간
+돈이 없는데도 불구하고 행복해요. | Meskipun tak punya uang, saya bahagia. | 도 불구하고 | Meskipun // tak punya | Doni eomneundedo bulguhago haengbokaeyo. | 도 불구하고 // 없는데
+높은 가격에도 불구하고 잘 팔립니다. | Meskipun harganya tinggi, laris. | 에도 불구하고 | Meskipun // harganya tinggi | Nopeun gagyeogedo bulguhago jal pallimnida. | 에도 불구하고 // 높은 가격
+약속했는데도 불구하고 안 왔어요. | Meskipun sudah berjanji, dia tak datang. | 도 불구하고 | Meskipun // berjanji | Yaksokaenneundedo bulguhago an wasseoyo. | 도 불구하고 // 약속했는데
+실패에도 불구하고 다시 도전했다. | Meskipun gagal, dia mencoba lagi. | 에도 불구하고 | Meskipun // gagal | Silpaeedo bulguhago dasi dojeonhaetda. | 에도 불구하고 // 실패
+어려움에도 불구하고 꿈을 이뤘다. | Meskipun ada kesulitan, dia meraih mimpinya. | 에도 불구하고 | Meskipun // kesulitan | Eoryeoumedo bulguhago kkumeul irwotda. | 에도 불구하고 // 어려움
+거리에도 불구하고 매주 만나요. | Meskipun jauh, kami bertemu tiap minggu. | 에도 불구하고 | Meskipun // jauh | Georiedo bulguhago maeju mannayo. | 에도 불구하고 // 거리
+경고에도 불구하고 들어갔어요. | Meskipun ada peringatan, dia masuk. | 에도 불구하고 | Meskipun // peringatan | Gyeonggoedo bulguhago deureogasseoyo. | 에도 불구하고 // 경고
+배웠는데도 불구하고 다 잊었어요. | Meskipun pernah belajar, saya lupa semua. | 도 불구하고 | Meskipun // belajar | Baewonneundedo bulguhago da ijeosseoyo. | 도 불구하고 // 배웠는데
+#19 [2warna]
+비가 왔으나 행사는 계속됐다. | Hujan turun, tetapi acara berlanjut. | 으나 | tetapi // Hujan | Biga wasseuna haengsaneun gyesokdwaetda. | 으나 // 왔
+약을 먹었으나 낫지 않았다. | Sudah minum obat, tetapi tak sembuh. | 으나 | tetapi // minum | Yageul meogeosseuna natji anatda. | 으나 // 먹었
+그는 젊으나 경험이 많다. | Dia muda, tetapi berpengalaman. | 으나 | tetapi // muda | Geuneun jeolmeuna gyeongheomi manta. | 으나 // 젊
+몸은 피곤하나 마음은 즐겁다. | Badan lelah, tetapi hati senang. | 나 | tetapi // lelah | Momeun pigonhana maeumeun jeulgeopda. | 나 // 피곤하
+전화를 했으나 받지 않았다. | Saya menelepon, tetapi tak diangkat. | 으나 | tetapi // menelepon | Jeonhwareul haesseuna batji anatda. | 으나 // 했
+집은 낡았으나 편안하다. | Rumahnya tua, tetapi nyaman. | 으나 | tetapi // tua | Jibeun nalgasseuna pyeonanhada. | 으나 // 낡았
+시험은 어려웠으나 합격했다. | Ujiannya sulit, tetapi dia lulus. | 으나 | tetapi // sulit | Siheomeun eoryeowosseuna hapgyeokaetda. | 으나 // 어려웠
+가고 싶으나 시간이 없다. | Saya ingin pergi, tetapi tak ada waktu. | 으나 | tetapi // ingin | Gago sipeuna sigani eopda. | 으나 // 싶
+길은 좁으나 차가 많다. | Jalannya sempit, tetapi banyak mobil. | 으나 | tetapi // sempit | Gireun jobeuna chaga manta. | 으나 // 좁
+인구는 늘었으나 집은 부족하다. | Penduduk bertambah, tetapi rumah kurang. | 으나 | tetapi // bertambah | Inguneun neureosseuna jibeun bujokada. | 으나 // 늘었
+바람은 불었으나 춥지 않았다. | Angin bertiup, tetapi tidak dingin. | 으나 | tetapi // bertiup | Barameun bureosseuna chupji anatda. | 으나 // 불었
+말은 쉬우나 실천은 어렵다. | Mengucapkan itu mudah, tetapi melakukannya sulit. | 나 | tetapi // mudah | Mareun swiuna silcheoneun eoryeopda. | 나 // 쉬우
+회사는 작지 않으나 월급은 적다. | Perusahaannya tidak kecil, tetapi gajinya sedikit. | 으나 | tetapi // tidak | Hoesaneun jakji aneuna wolgeubeun jeokda. | 으나 // 않
+오래 기다렸으나 그는 오지 않았다. | Saya lama menunggu, tetapi dia tak datang. | 으나 | tetapi // menunggu | Orae gidaryeosseuna geuneun oji anatda. | 으나 // 기다렸
+역사는 짧으나 유명한 학교이다. | Sejarahnya pendek, tetapi sekolah ini terkenal. | 으나 | tetapi // pendek | Yeoksaneun jjalbeuna yumyeonghan hakgyoida. | 으나 // 짧
+#20 [2warna]
+그는 많이 피곤한 모양이다. | Rupanya dia sangat lelah. | 모양이다 | Rupanya // lelah | Geuneun mani pigonhan moyangida. | 모양이다 // 피곤한
+시험이 어려웠던 모양이에요. | Rupanya ujiannya sulit. | 모양이에요 | Rupanya // sulit | Siheomi eoryeowotdeon moyangieyo. | 모양이에요 // 어려웠던
+손님이 많은 걸 보니 맛있는 모양이에요. | Tamunya banyak, rupanya enak. | 모양이에요 | rupanya // enak | Sonnimi maneun geol boni masinneun moyangieyo. | 모양이에요 // 맛있는
+밤에 눈이 온 모양이에요. | Rupanya semalam turun salju. | 모양이에요 | Rupanya // turun | Bame nuni on moyangieyo. | 모양이에요 // 온
+두 사람이 사귀는 모양이에요. | Rupanya mereka berpacaran. | 모양이에요 | Rupanya // berpacaran | Du sarami sagwineun moyangieyo. | 모양이에요 // 사귀는
+가게가 곧 문을 닫을 모양이다. | Rupanya toko itu akan tutup. | 모양이다 | Rupanya // tutup | Gagega got muneul dadeul moyangida. | 모양이다 // 닫을
+동생이 화난 모양이에요. | Rupanya adik marah. | 모양이에요 | Rupanya // marah | Dongsaengi hwanan moyangieyo. | 모양이에요 // 화난
+옆집이 이사하는 모양이에요. | Rupanya tetangga sedang pindah. | 모양이에요 | Rupanya // pindah | Yeopjibi isahaneun moyangieyo. | 모양이에요 // 이사하는
+아이가 넘어진 모양이에요. | Rupanya anak itu jatuh. | 모양이에요 | Rupanya // jatuh | Aiga neomeojin moyangieyo. | 모양이에요 // 넘어진
+길이 막히는 모양이네요. | Rupanya jalannya macet, ya. | 모양이네요 | Rupanya // macet | Giri makineun moyangineyo. | 모양이네요 // 막히는
+그 영화가 재미없는 모양이에요. | Rupanya film itu tidak seru. | 모양이에요 | Rupanya // tidak seru | Geu yeonghwaga jaemieomneun moyangieyo. | 모양이에요 // 재미없는
+선배가 회사를 그만둘 모양이에요. | Rupanya senior akan berhenti kerja. | 모양이에요 | Rupanya // berhenti | Seonbaega hoesareul geumandul moyangieyo. | 모양이에요 // 그만둘
+민수가 약속을 잊은 모양이에요. | Rupanya Minsu lupa janjinya. | 모양이에요 | Rupanya // lupa | Minsuga yaksogeul ijeun moyangieyo. | 모양이에요 // 잊은
+환자가 많이 나아진 모양이다. | Rupanya pasien itu jauh membaik. | 모양이다 | Rupanya // membaik | Hwanjaga mani naajin moyangida. | 모양이다 // 나아진
+언니는 아직 모르는 모양이에요. | Rupanya kakak masih belum tahu. | 모양이에요 | Rupanya // belum tahu | Eonnineun ajik moreuneun moyangieyo. | 모양이에요 // 모르는
+#21 [2warna]
+민수가 그걸 모를 리가 없어요. | Mustahil Minsu tidak tahu itu. | 리가 없어요 | Mustahil // tidak tahu | Minsuga geugeol moreul riga eopseoyo. | 리가 없어요 // 모를
+오늘 가게가 쉴 리가 없어요. | Mustahil tokonya hari ini libur. | 리가 없어요 | Mustahil // libur | Oneul gagega swil riga eopseoyo. | 리가 없어요 // 쉴
+아이가 혼자 갔을 리가 없어요. | Mustahil anak itu pergi sendiri. | 리가 없어요 | Mustahil // pergi | Aiga honja gasseul riga eopseoyo. | 리가 없어요 // 갔을
+그 말이 사실일 리가 없어요. | Mustahil itu benar. | 리가 없어요 | Mustahil // benar | Geu mari sasiril riga eopseoyo. | 리가 없어요 // 사실일
+엄마가 제 생일을 잊을 리가 없어요. | Mustahil ibu lupa ulang tahun saya. | 리가 없어요 | Mustahil // lupa | Eommaga je saengireul ijeul riga eopseoyo. | 리가 없어요 // 잊을
+여름에 눈이 올 리가 없어요. | Mustahil turun salju di musim panas. | 리가 없어요 | Mustahil // turun | Yeoreume nuni ol riga eopseoyo. | 리가 없어요 // 올
+그 많은 걸 다 먹었을 리가 없어요. | Mustahil dia makan semuanya. | 리가 없어요 | Mustahil // makan | Geu maneun geol da meogeosseul riga eopseoyo. | 리가 없어요 // 먹었을
+선생님이 틀리실 리가 없어요. | Mustahil guru salah. | 리가 없어요 | Mustahil // salah | Seonsaengnimi teullisil riga eopseoyo. | 리가 없어요 // 틀리실
+이 문이 저절로 열릴 리가 없다. | Mustahil pintu ini terbuka sendiri. | 리가 없다 | Mustahil // terbuka | I muni jeojeollo yeollil riga eopda. | 리가 없다 // 열릴
+그녀가 저를 좋아할 리가 없어요. | Mustahil dia menyukai saya. | 리가 없어요 | Mustahil // menyukai | Geunyeoga jeoreul joahal riga eopseoyo. | 리가 없어요 // 좋아할
+시험이 쉬울 리가 없어요. | Mustahil ujiannya mudah. | 리가 없어요 | Mustahil // mudah | Siheomi swiul riga eopseoyo. | 리가 없어요 // 쉬울
+형이 벌써 일어났을 리가 없어요. | Mustahil kakak sudah bangun. | 리가 없어요 | Mustahil // bangun | Hyeongi beolsseo ireonasseul riga eopseoyo. | 리가 없어요 // 일어났을
+매일 놀면 합격할 리가 없어요. | Kalau main terus mustahil lulus. | 리가 없어요 | mustahil // lulus | Maeil nolmyeon hapgyeokal riga eopseoyo. | 리가 없어요 // 합격할
+제가 그런 말을 했을 리가 없어요. | Mustahil saya berkata begitu. | 리가 없어요 | Mustahil // berkata | Jega geureon mareul haesseul riga eopseoyo. | 리가 없어요 // 했을
+여기에 호랑이가 있을 리가 없어요. | Mustahil di sini ada harimau. | 리가 없어요 | Mustahil // ada | Yeogie horangiga isseul riga eopseoyo. | 리가 없어요 // 있을
+#22 [2warna]
+내일이 더 추울걸요. | Besok kayaknya sih lebih dingin. | 걸요 | kayaknya sih // dingin | Naeiri deo chuulgeoryo. | 걸요 // 추울
+표가 없을걸요. | Tiketnya kayaknya sih tidak ada. | 걸요 | kayaknya sih // tidak ada | Pyoga eopseulgeoryo. | 걸요 // 없을
+그건 생각보다 비쌀걸요. | Itu kayaknya sih lebih mahal dari dugaan. | 걸요 | kayaknya sih // mahal | Geugeon saenggakboda bissalgeoryo. | 걸요 // 비쌀
+언니도 모를걸요. | Kakak pun kayaknya sih tidak tahu. | 걸요 | kayaknya sih // tidak tahu | Eonnido moreulgeoryo. | 걸요 // 모를
+그 사람은 결혼했을걸요. | Dia kayaknya sih sudah menikah. | 걸요 | kayaknya sih // menikah | Geu sarameun gyeolhonhaesseulgeoryo. | 걸요 // 결혼했을
+지하철이 더 빠를걸요. | Kereta kayaknya sih lebih cepat. | 걸요 | kayaknya sih // cepat | Jihacheori deo ppareulgeoryo. | 걸요 // 빠를
+동생이 싫어할걸요. | Adik kayaknya sih tidak suka. | 걸요 | kayaknya sih // tidak suka | Dongsaengi sireohalgeoryo. | 걸요 // 싫어할
+비가 곧 그칠걸요. | Hujannya kayaknya sih segera reda. | 걸요 | kayaknya sih // reda | Biga got geuchilgeoryo. | 걸요 // 그칠
+회의가 아직 안 끝났을걸요. | Rapatnya kayaknya sih belum selesai. | 걸요 | kayaknya sih // selesai | Hoeuiga ajik an kkeunnasseulgeoryo. | 걸요 // 끝났을
+그 옷은 좀 작을걸요. | Baju itu kayaknya sih agak kecil. | 걸요 | kayaknya sih // kecil | Geu oseun jom jageulgeoryo. | 걸요 // 작을
+선생님은 사무실에 계실걸요. | Guru kayaknya sih ada di kantor. | 걸요 | kayaknya sih // ada | Seonsaengnimeun samusire gyesilgeoryo. | 걸요 // 계실
+이 시간에는 길이 막힐걸요. | Jam segini kayaknya sih macet. | 걸요 | kayaknya sih // macet | I siganeneun giri makilgeoryo. | 걸요 // 막힐
+그 책은 어려울걸요. | Buku itu kayaknya sih sulit. | 걸요 | kayaknya sih // sulit | Geu chaegeun eoryeoulgeoryo. | 걸요 // 어려울
+아이들이 좋아할걸요. | Anak-anak kayaknya sih suka. | 걸요 | kayaknya sih // suka | Aideuri joahalgeoryo. | 걸요 // 좋아할
+저보다 형이 잘할걸요. | Kakak kayaknya sih lebih pandai daripada saya. | 걸요 | kayaknya sih // pandai | Jeoboda hyeongi jalhalgeoryo. | 걸요 // 잘할
+#23 [2warna]
+시간이 멈춘 듯했다. | Waktu seakan berhenti. | 듯했다 | seakan // berhenti | Sigani meomchun deuthaetda. | 듯했다 // 멈춘
+문제가 있는 듯합니다. | Sepertinya ada masalah. | 듯합니다 | Sepertinya // ada | Munjega inneun deuthamnida. | 듯합니다 // 있는
+방이 전보다 넓어진 듯해요. | Kamarnya seakan lebih luas. | 듯해요 | seakan // luas | Bangi jeonboda neolbeojin deuthaeyo. | 듯해요 // 넓어진
+그 가게는 문을 닫은 듯해요. | Toko itu sepertinya sudah tutup. | 듯해요 | sepertinya // tutup | Geu gageneun muneul dadeun deuthaeyo. | 듯해요 // 닫은
+아이가 많이 놀란 듯해요. | Anak itu sepertinya sangat kaget. | 듯해요 | sepertinya // kaget | Aiga mani nollan deuthaeyo. | 듯해요 // 놀란
+이번에는 성공할 듯하다. | Sepertinya kali ini akan berhasil. | 듯하다 | Sepertinya // berhasil | Ibeoneneun seonggonghal deuthada. | 듯하다 // 성공할
+그의 얼굴이 슬픈 듯했다. | Wajahnya seakan sedih. | 듯했다 | seakan // sedih | Geuui eolguri seulpeun deuthaetda. | 듯했다 // 슬픈
+두 사람은 서로 모르는 듯했어요. | Mereka seakan tidak kenal. | 듯했어요 | seakan // tidak kenal | Du sarameun seoro moreuneun deuthaesseoyo. | 듯했어요 // 모르는
+오늘은 바쁠 듯해요. | Hari ini sepertinya akan sibuk. | 듯해요 | sepertinya // sibuk | Oneureun bappeul deuthaeyo. | 듯해요 // 바쁠
+누가 다녀간 듯해요. | Sepertinya ada yang mampir. | 듯해요 | Sepertinya // mampir | Nuga danyeogan deuthaeyo. | 듯해요 // 다녀간
+날씨가 풀린 듯합니다. | Sepertinya cuaca sudah menghangat. | 듯합니다 | Sepertinya // menghangat | Nalssiga pullin deuthamnida. | 듯합니다 // 풀린
+그녀는 할 말이 있는 듯했다. | Dia sepertinya punya sesuatu untuk dikatakan. | 듯했다 | sepertinya // punya | Geunyeoneun hal mari inneun deuthaetda. | 듯했다 // 있는
+옷이 좀 큰 듯해요. | Bajunya sepertinya agak besar. | 듯해요 | sepertinya // besar | Osi jom keun deuthaeyo. | 듯해요 // 큰
+길을 잘못 든 듯합니다. | Sepertinya kita masuk jalan yang salah. | 듯합니다 | Sepertinya // masuk | Gireul jalmot deun deuthamnida. | 듯합니다 // 든
+마치 봄이 온 듯해요. | Seakan musim semi sudah tiba. | 듯해요 | Seakan // tiba | Machi bomi on deuthaeyo. | 듯해요 // 온
+#24 [2warna]
+하나만 틀렸으니 잘한 셈이에요. | Cuma salah satu, bisa dibilang bagus. | 셈 | bisa dibilang // bagus | Hanaman teullyeosseuni jalhan semieyo. | 셈 // 잘한
+우리가 이긴 셈이에요. | Bisa dibilang kami yang menang. | 셈 | Bisa dibilang // menang | Uriga igin semieyo. | 셈 // 이긴
+하루에 한 끼만 먹는 셈이에요. | Bisa dibilang sehari cuma makan sekali. | 셈 | Bisa dibilang // makan | Harue han kkiman meongneun semieyo. | 셈 // 먹는
+거의 다 왔으니 도착한 셈이에요. | Hampir sampai, bisa dibilang sudah tiba. | 셈 | bisa dibilang // tiba | Geoui da wasseuni dochakan semieyo. | 셈 // 도착한
+열 명 중 아홉 명이 왔으니 다 온 셈이다. | Sembilan dari sepuluh datang, bisa dibilang hadir semua. | 셈 | bisa dibilang // hadir | Yeol myeong jung ahop myeongi wasseuni da on semida. | 셈 // 온
+세 살부터 배웠으니 평생 한 셈이에요. | Belajar sejak umur tiga, bisa dibilang saya melakukannya seumur hidup. | 셈 | bisa dibilang // melakukannya | Se salbuteo baewosseuni pyeongsaeng han semieyo. | 셈 // 한
+돈을 번 셈이네요. | Bisa dibilang malah untung uang, ya. | 셈 | Bisa dibilang // untung | Doneul beon semineyo. | 셈 // 번
+그 형은 제 가족인 셈이에요. | Dia bisa dibilang keluarga saya. | 셈 | bisa dibilang // keluarga | Geu hyeongeun je gajogin semieyo. | 셈 // 가족인
+혼자 산 셈이에요. | Bisa dibilang saya hidup sendiri. | 셈 | Bisa dibilang // hidup | Honja san semieyo. | 셈 // 산
+이 정도면 성공한 셈입니다. | Segini bisa dibilang berhasil. | 셈 | bisa dibilang // berhasil | I jeongdomyeon seonggonghan semimnida. | 셈 // 성공한
+한 달에 책 한 권을 읽는 셈이에요. | Bisa dibilang saya membaca satu buku sebulan. | 셈 | Bisa dibilang // membaca | Han dare chaek han gwoneul ingneun semieyo. | 셈 // 읽는
+약속을 어긴 셈이에요. | Bisa dibilang dia melanggar janji. | 셈 | Bisa dibilang // melanggar | Yaksogeul eogin semieyo. | 셈 // 어긴
+차가 없으니 매일 운동하는 셈이에요. | Tak punya mobil, bisa dibilang tiap hari olahraga. | 셈 | bisa dibilang // olahraga | Chaga eopseuni maeil undonghaneun semieyo. | 셈 // 운동하는
+사과했으니 화해한 셈이죠. | Sudah minta maaf, bisa dibilang berbaikan. | 셈 | bisa dibilang // berbaikan | Sagwahaesseuni hwahaehan semijyo. | 셈 // 화해한
+오늘이 마지막 날인 셈이에요. | Bisa dibilang ini hari terakhir. | 셈 | Bisa dibilang // hari | Oneuri majimak narin semieyo. | 셈 // 날인
+#25 [2warna]
+시간이 지나면 잊기 마련이에요. | Sudah sewajarnya waktu membuat kita lupa. | 기 마련 | Sudah sewajarnya // lupa | Sigani jinamyeon itgi maryeonieyo. | 기 마련 // 잊
+새로운 일은 힘들기 마련이에요. | Sudah sewajarnya hal baru itu berat. | 기 마련 | Sudah sewajarnya // berat | Saeroun ireun himdeulgi maryeonieyo. | 기 마련 // 힘들
+비밀은 알려지기 마련이에요. | Sudah sewajarnya rahasia akhirnya diketahui. | 기 마련 | Sudah sewajarnya // diketahui | Bimireun allyeojigi maryeonieyo. | 기 마련 // 알려지
+물건은 오래 쓰면 고장 나기 마련이에요. | Sudah sewajarnya barang lama rusak. | 기 마련 | Sudah sewajarnya // rusak | Mulgeoneun orae sseumyeon gojang nagi maryeonieyo. | 기 마련 // 고장 나
+노력하면 늘기 마련이에요. | Kalau berusaha sudah sewajarnya maju. | 기 마련 | sudah sewajarnya // maju | Noryeokamyeon neulgi maryeonieyo. | 기 마련 // 늘
+부모는 자식을 걱정하기 마련이에요. | Sudah sewajarnya orang tua mencemaskan anak. | 기 마련 | Sudah sewajarnya // mencemaskan | Bumoneun jasigeul geokjeonghagi maryeonieyo. | 기 마련 // 걱정하
+많이 먹으면 살이 찌기 마련이에요. | Makan banyak sudah sewajarnya gemuk. | 기 마련 | sudah sewajarnya // gemuk | Mani meogeumyeon sari jjigi maryeonieyo. | 기 마련 // 찌
+혼자 살면 외롭기 마련이에요. | Hidup sendiri sudah sewajarnya kesepian. | 기 마련 | sudah sewajarnya // kesepian | Honja salmyeon oeropgi maryeonieyo. | 기 마련 // 외롭
+유행은 변하기 마련이다. | Sudah sewajarnya tren berubah. | 기 마련 | Sudah sewajarnya // berubah | Yuhaengeun byeonhagi maryeonida. | 기 마련 // 변하
+급하게 하면 문제가 생기기 마련이에요. | Kalau terburu-buru sudah sewajarnya muncul masalah. | 기 마련 | sudah sewajarnya // muncul | Geupage hamyeon munjega saenggigi maryeonieyo. | 기 마련 // 생기
+가까이 있으면 싸우기 마련이에요. | Kalau berdekatan sudah sewajarnya bertengkar. | 기 마련 | sudah sewajarnya // bertengkar | Gakkai isseumyeon ssaugi maryeonieyo. | 기 마련 // 싸우
+피곤하면 예민해지기 마련이에요. | Kalau lelah sudah sewajarnya jadi sensitif. | 기 마련 | sudah sewajarnya // sensitif | Pigonhamyeon yeminhaejigi maryeonieyo. | 기 마련 // 예민해지
+만남이 있으면 이별도 있기 마련이에요. | Ada pertemuan, sudah sewajarnya ada perpisahan. | 기 마련 | sudah sewajarnya // ada#2 | Mannami isseumyeon ibyeoldo itgi maryeonieyo. | 기 마련 // 있#2
+안 쓰는 말은 사라지기 마련이다. | Sudah sewajarnya kata yang tak dipakai hilang. | 기 마련 | Sudah sewajarnya // hilang | An sseuneun mareun sarajigi maryeonida. | 기 마련 // 사라지
+인기가 많으면 말도 많기 마련이에요. | Kalau populer sudah sewajarnya banyak omongan. | 기 마련 | sudah sewajarnya // banyak | Ingiga maneumyeon maldo manki maryeonieyo. | 기 마련 // 많#2
+#26 [2warna]
+급하면 넘어지는 법이에요. | Kalau terburu-buru pasti jatuh. | 법이에요 | pasti // jatuh | Geupamyeon neomeojineun beobieyo. | 법이에요 // 넘어지는
+모든 일에는 때가 있는 법이에요. | Segala hal pasti ada waktunya. | 법이에요 | pasti // ada | Modeun ireneun ttaega inneun beobieyo. | 법이에요 // 있는
+거짓말은 언젠가 들키는 법이에요. | Kebohongan pasti suatu saat ketahuan. | 법이에요 | pasti // ketahuan | Geojinmareun eonjenga deulkineun beobieyo. | 법이에요 // 들키는
+아는 사람이 더 무서운 법이에요. | Orang yang dikenal justru lebih menakutkan. | 법이에요 | justru // menakutkan | Aneun sarami deo museoun beobieyo. | 법이에요 // 무서운
+기대가 크면 실망도 큰 법이다. | Harapan besar, kecewanya pasti besar. | 법이다 | pasti // besar#2 | Gidaega keumyeon silmangdo keun beobida. | 법이다 // 큰
+쉬운 일은 없는 법이에요. | Memang tidak ada pekerjaan mudah. | 법이에요 | Memang // tidak ada | Swiun ireun eomneun beobieyo. | 법이에요 // 없는
+어려울 때 친구를 아는 법이에요. | Saat susah kita pasti mengenal teman sejati. | 법이에요 | pasti // mengenal | Eoryeoul ttae chingureul aneun beobieyo. | 법이에요 // 아는
+첫사랑은 잊지 못하는 법이죠. | Cinta pertama memang tak terlupakan. | 법이죠 | memang // tak terlupakan | Cheotsarangeun itji mothaneun beobijyo. | 법이죠 // 잊지 못하는
+비 온 뒤에 땅이 굳는 법이에요. | Setelah hujan tanah pasti mengeras. | 법이에요 | pasti // mengeras | Bi on dwie ttangi gunneun beobieyo. | 법이에요 // 굳는
+좋은 약은 입에 쓴 법이에요. | Obat bagus memang pahit di mulut. | 법이에요 | memang // pahit | Joeun yageun ibe sseun beobieyo. | 법이에요 // 쓴
+높이 오르면 내려오는 법이다. | Yang naik tinggi pasti turun. | 법이다 | pasti // turun | Nopi oreumyeon naeryeooneun beobida. | 법이다 // 내려오는
+배고프면 뭐든지 맛있는 법이에요. | Kalau lapar apa pun pasti enak. | 법이에요 | pasti // enak | Baegopeumyeon mwodeunji masinneun beobieyo. | 법이에요 // 맛있는
+부지런한 사람이 성공하는 법입니다. | Orang rajin pasti berhasil. | 법입니다 | pasti // berhasil | Bujireonhan sarami seonggonghaneun beobimnida. | 법입니다 // 성공하는
+가는 말이 고우면 오는 말도 고운 법이에요. | Ucapan baik pasti dibalas baik. | 법이에요 | pasti // baik#2 | Ganeun mari goumyeon oneun maldo goun beobieyo. | 법이에요 // 고운
+뿌린 만큼 거두는 법이에요. | Kita pasti menuai sebanyak yang ditanam. | 법이에요 | pasti // menuai | Ppurin mankeum geoduneun beobieyo. | 법이에요 // 거두는
+#27 [2warna]
+그는 말없이 웃을 뿐이었다. | Dia hanya tersenyum tanpa bicara. | 뿐이었다 | hanya // tersenyum | Geuneun mareopsi useul ppunieotda. | 뿐이었다 // 웃을
+우리는 친구일 뿐이에요. | Kami hanya teman. | 뿐이에요 | hanya // teman | Urineun chinguil ppunieyo. | 뿐이에요 // 친구일
+저는 사실을 말했을 뿐이에요. | Saya hanya mengatakan fakta. | 뿐이에요 | hanya // mengatakan | Jeoneun sasireul malhaesseul ppunieyo. | 뿐이에요 // 말했을
+그저 고마울 뿐입니다. | Saya hanya bisa berterima kasih. | 뿐입니다 | hanya // berterima kasih | Geujeo gomaul ppunimnida. | 뿐입니다 // 고마울
+이름만 알 뿐이에요. | Saya hanya tahu namanya. | 뿐이에요 | hanya // tahu | Ireumman al ppunieyo. | 뿐이에요 // 알
+잠깐 쉬었을 뿐이에요. | Saya cuma istirahat sebentar. | 뿐이에요 | cuma // istirahat | Jamkkan swieosseul ppunieyo. | 뿐이에요 // 쉬었을
+결과를 기다릴 뿐이에요. | Kita hanya bisa menunggu hasil. | 뿐이에요 | hanya // menunggu | Gyeolgwareul gidaril ppunieyo. | 뿐이에요 // 기다릴
+한 번 만났을 뿐이에요. | Kami cuma bertemu sekali. | 뿐이에요 | cuma // bertemu | Han beon mannasseul ppunieyo. | 뿐이에요 // 만났을
+말은 안 했지만 걱정했을 뿐이에요. | Saya tak bilang, cuma khawatir. | 뿐이에요 | cuma // khawatir | Mareun an haetjiman geokjeonghaesseul ppunieyo. | 뿐이에요 // 걱정했을
+도와주고 싶을 뿐이에요. | Saya hanya ingin membantu. | 뿐이에요 | hanya // ingin | Dowajugo sipeul ppunieyo. | 뿐이에요 // 싶을
+운이 좋았을 뿐이에요. | Saya cuma beruntung. | 뿐이에요 | cuma // beruntung | Uni joasseul ppunieyo. | 뿐이에요 // 좋았을
+들은 대로 전할 뿐이에요. | Saya hanya menyampaikan yang saya dengar. | 뿐이에요 | hanya // menyampaikan | Deureun daero jeonhal ppunieyo. | 뿐이에요 // 전할
+그는 바라볼 뿐이었다. | Dia hanya memandang. | 뿐이었다 | hanya // memandang | Geuneun barabol ppunieotda. | 뿐이었다 // 바라볼
+조용히 살았을 뿐이에요. | Saya hanya hidup tenang. | 뿐이에요 | hanya // hidup | Joyonghi sarasseul ppunieyo. | 뿐이에요 // 살았을
+창밖에는 비가 내릴 뿐이었다. | Di luar hanya hujan yang turun. | 뿐이었다 | hanya // turun | Changbakkeneun biga naeril ppunieotda. | 뿐이었다 // 내릴
+#28 [2warna]
+맛없는 걸 먹느니 차라리 굶을래요. | Daripada makan yang tak enak, lebih baik lapar. | 느니 | Daripada // makan | Maseomneun geol meongneuni charari gulmeullaeyo. | 느니 // 먹
+고치느니 새로 사는 게 싸요. | Daripada memperbaiki, beli baru lebih murah. | 느니 | Daripada // memperbaiki | Gochineuni saero saneun ge ssayo. | 느니 // 고치
+거짓말하느니 말을 안 하겠어요. | Daripada berbohong, saya pilih diam. | 느니 | Daripada // berbohong | Geojinmalhaneuni mareul an hagesseoyo. | 느니 // 거짓말하
+후회하느니 지금 해 보세요. | Daripada menyesal, cobalah sekarang. | 느니 | Daripada // menyesal | Huhoehaneuni jigeum hae boseyo. | 느니 // 후회하
+남에게 부탁하느니 제가 하겠어요. | Daripada meminta orang lain, saya kerjakan sendiri. | 느니 | Daripada // meminta | Namege butakaneuni jega hagesseoyo. | 느니 // 부탁하
+집에서 자느니 운동을 하세요. | Daripada tidur di rumah, olahragalah. | 느니 | Daripada // tidur | Jibeseo janeuni undongeul haseyo. | 느니 // 자
+싸우느니 양보하겠어요. | Daripada bertengkar, saya mengalah. | 느니 | Daripada // bertengkar | Ssauneuni yangbohagesseoyo. | 느니 // 싸우
+버스를 타느니 자전거가 빨라요. | Daripada naik bus, sepeda lebih cepat. | 느니 | Daripada // naik | Beoseureul taneuni jajeongeoga ppallayo. | 느니 // 타
+포기하느니 끝까지 해 볼래요. | Daripada menyerah, saya coba sampai akhir. | 느니 | Daripada // menyerah | Pogihaneuni kkeutkkaji hae bollaeyo. | 느니 // 포기하
+그런 영화를 보느니 책을 읽겠어요. | Daripada menonton film begitu, saya baca buku. | 느니 | Daripada // menonton | Geureon yeonghwareul boneuni chaegeul ikgesseoyo. | 느니 // 보
+걱정만 하느니 물어보는 게 나아요. | Daripada cuma khawatir, lebih baik bertanya. | 느니 | Daripada // cuma khawatir | Geokjeongman haneuni mureoboneun ge naayo. | 느니 // 걱정만 하
+돈을 빌리느니 덜 쓸래요. | Daripada meminjam uang, saya hemat saja. | 느니 | Daripada // meminjam | Doneul billineuni deol sseullaeyo. | 느니 // 빌리
+싫은 일을 하느니 그만두겠어요. | Daripada mengerjakan yang tak disukai, saya berhenti. | 느니 | Daripada // mengerjakan | Sireun ireul haneuni geumandugesseoyo. | 느니 // 하
+택시를 부르느니 여기서 자고 가세요. | Daripada memanggil taksi, menginaplah di sini. | 느니 | Daripada // memanggil | Taeksireul bureuneuni yeogiseo jago gaseyo. | 느니 // 부르
+혼자 울느니 친구에게 말하세요. | Daripada menangis sendiri, ceritalah ke teman. | 느니 | Daripada // menangis | Honja ulleuni chinguege malhaseyo. | 느니 // 울
+#29 [2warna]
+아침 겸 점심을 먹었어요. | Saya makan sarapan sekaligus makan siang. | 겸 | sekaligus // sarapan | Achim gyeom jeomsimeul meogeosseoyo. | 겸 // 아침
+바람도 쐴 겸 산책합시다. | Ayo jalan-jalan sekaligus cari angin. | 겸 | sekaligus // cari | Baramdo ssoel gyeom sanchaekapsida. | 겸 // 쐴
+돈도 벌 겸 아르바이트를 해요. | Saya kerja paruh waktu sekaligus mencari uang. | 겸 | sekaligus // mencari | Dondo beol gyeom areubaiteureul haeyo. | 겸 // 벌
+머리도 식힐 겸 바다에 갔어요. | Saya ke laut sekaligus menyegarkan pikiran. | 겸 | sekaligus // menyegarkan | Meorido sikil gyeom badae gasseoyo. | 겸 // 식힐
+인사도 드릴 겸 찾아왔습니다. | Saya datang sekaligus memberi salam. | 겸 | sekaligus // memberi | Insado deuril gyeom chajawatseumnida. | 겸 // 드릴
+여기는 거실 겸 침실이에요. | Ini ruang tamu sekaligus kamar tidur. | 겸 | sekaligus // ruang tamu | Yeogineun geosil gyeom chimsirieyo. | 겸 // 거실
+구경도 할 겸 시장에 가요. | Saya ke pasar sekaligus melihat-lihat. | 겸 | sekaligus // melihat-lihat | Gugyeongdo hal gyeom sijange gayo. | 겸 // 할
+스트레스도 풀 겸 노래방에 갔어요. | Kami karaoke sekaligus melepas stres. | 겸 | sekaligus // melepas | Seuteureseudo pul gyeom noraebange gasseoyo. | 겸 // 풀
+그는 가수 겸 배우예요. | Dia penyanyi sekaligus aktor. | 겸 | sekaligus // penyanyi | Geuneun gasu gyeom baeuyeyo. | 겸 // 가수
+선물도 살 겸 백화점에 들렀어요. | Saya mampir ke mal sekaligus membeli hadiah. | 겸 | sekaligus // membeli | Seonmuldo sal gyeom baekwajeome deulleosseoyo. | 겸 // 살
+쉴 겸 커피를 마셨어요. | Saya minum kopi sekaligus istirahat. | 겸 | sekaligus // istirahat | Swil gyeom keopireul masyeosseoyo. | 겸 // 쉴
+사진도 찍을 겸 공원에 갔어요. | Saya ke taman sekaligus memotret. | 겸 | sekaligus // memotret | Sajindo jjigeul gyeom gongwone gasseoyo. | 겸 // 찍을
+경험도 쌓을 겸 봉사를 했어요. | Saya jadi sukarelawan sekaligus menimba pengalaman. | 겸 | sekaligus // menimba | Gyeongheomdo ssaeul gyeom bongsareul haesseoyo. | 겸 // 쌓을
+부모님도 뵐 겸 고향에 내려가요. | Saya pulang kampung sekaligus menengok orang tua. | 겸 | sekaligus // menengok | Bumonimdo boel gyeom gohyange naeryeogayo. | 겸 // 뵐
+건강도 챙길 겸 수영을 시작했어요. | Saya mulai renang sekaligus menjaga kesehatan. | 겸 | sekaligus // menjaga | Geongangdo chaenggil gyeom suyeongeul sijakaesseoyo. | 겸 // 챙길
+#30 [2warna]
+문제를 해결하고자 모였습니다. | Kami berkumpul untuk memecahkan masalah. | 고자 | untuk // memecahkan | Munjereul haegyeolhagoja moyeotseumnida. | 고자 // 해결하
+귀사에 지원하고자 합니다. | Saya bermaksud melamar ke perusahaan Anda. | 고자 합니다 | bermaksud // melamar | Gwisae jiwonhagoja hamnida. | 고자 합니다 // 지원하
+의견을 듣고자 설문을 합니다. | Kami mengadakan angket untuk mendengar pendapat. | 고자 | untuk // mendengar | Uigyeoneul deutgoja seolmuneul hamnida. | 고자 // 듣
+꿈을 이루고자 노력했다. | Dia berusaha untuk mewujudkan mimpi. | 고자 | untuk // mewujudkan | Kkumeul irugoja noryeokaetda. | 고자 // 이루
+한국 문화를 알리고자 책을 썼습니다. | Saya menulis buku untuk mengenalkan budaya Korea. | 고자 | untuk // mengenalkan | Hanguk munhwareul alligoja chaegeul sseotseumnida. | 고자 // 알리
+원인을 밝히고자 조사하고 있다. | Penyelidikan dilakukan untuk mengungkap penyebabnya. | 고자 | untuk // mengungkap | Wonineul balkigoja josahago itda. | 고자 // 밝히
+감사의 마음을 전하고자 편지를 씁니다. | Saya menulis surat untuk menyampaikan terima kasih. | 고자 | untuk // menyampaikan | Gamsaui maeumeul jeonhagoja pyeonjireul sseumnida. | 고자 // 전하
+건강을 지키고자 담배를 끊었다. | Dia berhenti merokok untuk menjaga kesehatan. | 고자 | untuk // menjaga | Geongangeul jikigoja dambaereul kkeuneotda. | 고자 // 지키
+새 도서관을 짓고자 합니다. | Kami bermaksud membangun perpustakaan baru. | 고자 합니다 | bermaksud // membangun | Sae doseogwaneul jitgoja hamnida. | 고자 합니다 // 짓
+손님께 보답하고자 행사를 합니다. | Kami mengadakan promosi untuk membalas kebaikan pelanggan. | 고자 | untuk // membalas | Sonnimkke bodapagoja haengsareul hamnida. | 고자 // 보답하
+시간을 아끼고자 방법을 바꿨다. | Caranya diubah untuk menghemat waktu. | 고자 | untuk // menghemat | Siganeul akkigoja bangbeobeul bakkwotda. | 고자 // 아끼
+그는 진실을 찾고자 여행을 떠났다. | Dia berkelana untuk mencari kebenaran. | 고자 | untuk // mencari | Geuneun jinsireul chatgoja yeohaengeul tteonatda. | 고자 // 찾
+이 글은 규칙을 설명하고자 쓴 것이다. | Tulisan ini dibuat untuk menjelaskan aturan. | 고자 | untuk // menjelaskan | I geureun gyuchigeul seolmyeonghagoja sseun geosida. | 고자 // 설명하
+오늘은 미래에 대해 이야기하고자 합니다. | Hari ini saya bermaksud berbicara tentang masa depan. | 고자 합니다 | bermaksud // berbicara | Oneureun miraee daehae iyagihagoja hamnida. | 고자 합니다 // 이야기하
+실력을 높이고자 매일 연습한다. | Saya berlatih tiap hari untuk meningkatkan kemampuan. | 고자 | untuk // meningkatkan | Sillyeogeul nopigoja maeil yeonseupanda. | 고자 // 높이
+#31 [2warna]
+사람에 따라 생각이 달라요. | Pikiran berbeda tergantung orangnya. | 에 따라 | tergantung // orangnya | Sarame ttara saenggagi dallayo. | 에 따라 // 사람
+크기에 따라 값이 달라요. | Harga berbeda tergantung ukuran. | 에 따라 | tergantung // ukuran | Keugie ttara gapsi dallayo. | 에 따라 // 크기
+규칙에 따라 진행하겠습니다. | Kita jalankan sesuai aturan. | 에 따라 | sesuai // aturan | Gyuchige ttara jinhaenghagetseumnida. | 에 따라 // 규칙
+요일에 따라 메뉴가 바뀌어요. | Menunya ganti sesuai hari. | 에 따라 | sesuai // hari | Yoire ttara menyuga bakkwieoyo. | 에 따라 // 요일
+상황에 따라 결정합시다. | Mari putuskan sesuai keadaan. | 에 따라 | sesuai // keadaan | Sanghwange ttara gyeoljeonghapsida. | 에 따라 // 상황
+나이에 따른 차이가 있어요. | Ada perbedaan menurut usia. | 에 따른 | menurut // usia | Naie ttareun chaiga isseoyo. | 에 따른 // 나이
+지역에 따라 비가 오겠습니다. | Hujan turun tergantung daerahnya. | 에 따라 | tergantung // daerahnya | Jiyeoge ttara biga ogetseumnida. | 에 따라 // 지역
+성적에 따라 반을 나눴어요. | Kelas dibagi menurut nilai. | 에 따라 | menurut // nilai | Seongjeoge ttara baneul nanwosseoyo. | 에 따라 // 성적
+시간에 따라 요금이 올라요. | Tarif naik sesuai waktu. | 에 따라 | sesuai // waktu | Sigane ttara yogeumi ollayo. | 에 따라 // 시간
+기분에 따라 음악을 골라요. | Saya memilih musik sesuai suasana hati. | 에 따라 | sesuai // suasana hati | Gibune ttara eumageul gollayo. | 에 따라 // 기분
+경험에 따라 월급이 정해져요. | Gaji ditentukan menurut pengalaman. | 에 따라 | menurut // pengalaman | Gyeongheome ttara wolgeubi jeonghaejyeoyo. | 에 따라 // 경험
+의사의 말에 따라 약을 줄였어요. | Obatnya saya kurangi sesuai kata dokter. | 에 따라 | sesuai // kata dokter | Uisaui mare ttara yageul juryeosseoyo. | 에 따라 // 의사의 말
+계약에 따라 돈을 냈습니다. | Saya membayar sesuai kontrak. | 에 따라 | sesuai // kontrak | Gyeyage ttara doneul naetseumnida. | 에 따라 // 계약
+온도에 따라 색이 변해요. | Warnanya berubah tergantung suhu. | 에 따라 | tergantung // suhu | Ondoe ttara saegi byeonhaeyo. | 에 따라 // 온도
+방법에 따라 결과가 달라진다. | Hasil berbeda tergantung caranya. | 에 따라 | tergantung // caranya | Bangbeobe ttara gyeolgwaga dallajinda. | 에 따라 // 방법
+#32 [2warna]
+형에 비해 동생은 조용해요. | Dibandingkan kakak, adiknya pendiam. | 에 비해 | Dibandingkan // kakak | Hyeonge bihae dongsaengeun joyonghaeyo. | 에 비해 // 형
+서울에 비해 부산은 따뜻해요. | Dibandingkan Seoul, Busan hangat. | 에 비해 | Dibandingkan // Seoul | Seoure bihae busaneun ttatteuthaeyo. | 에 비해 // 서울
+노력에 비해 결과가 안 좋아요. | Hasilnya kurang dibanding usahanya. | 에 비해 | dibanding // usahanya | Noryeoge bihae gyeolgwaga an joayo. | 에 비해 // 노력
+키에 비해 발이 커요. | Kakinya besar dibanding tingginya. | 에 비해 | dibanding // tingginya | Kie bihae bari keoyo. | 에 비해 // 키
+지난주에 비해 덜 바빠요. | Dibandingkan minggu lalu, tidak terlalu sibuk. | 에 비해 | Dibandingkan // minggu lalu | Jinanjue bihae deol bappayo. | 에 비해 // 지난주
+다른 가게에 비해 싸요. | Murah dibandingkan toko lain. | 에 비해 | dibandingkan // toko lain | Dareun gagee bihae ssayo. | 에 비해 // 다른 가게
+크기에 비해 가벼워요. | Ringan dibanding ukurannya. | 에 비해 | dibanding // ukurannya | Keugie bihae gabyeowoyo. | 에 비해 // 크기
+도시에 비해 시골은 공기가 맑다. | Dibandingkan kota, udara desa bersih. | 에 비해 | Dibandingkan // kota | Dosie bihae sigoreun gonggiga makda. | 에 비해 // 도시
+월급에 비해 일이 많아요. | Kerjanya banyak dibanding gajinya. | 에 비해 | dibanding // gajinya | Wolgeube bihae iri manayo. | 에 비해 // 월급
+과거에 비해 생활이 편해졌다. | Dibandingkan dulu, hidup lebih nyaman. | 에 비해 | Dibandingkan // dulu | Gwageoe bihae saenghwari pyeonhaejyeotda. | 에 비해 // 과거
+영어에 비해 한국어가 어려워요. | Dibandingkan Inggris, bahasa Korea sulit. | 에 비해 | Dibandingkan // Inggris | Yeongeoe bihae hangugeoga eoryeowoyo. | 에 비해 // 영어
+기대에 비해 영화가 별로였어요. | Filmnya biasa saja dibanding harapan. | 에 비해 | dibanding // harapan | Gidaee bihae yeonghwaga byeolloyeosseoyo. | 에 비해 // 기대
+많이 먹는 데 비해 살이 안 쪄요. | Dibanding banyaknya makan, dia tidak gemuk. | 비해 | Dibanding // makan | Mani meongneun de bihae sari an jjyeoyo. | 비해 // 먹는 데
+평소에 비해 일찍 일어났어요. | Saya bangun awal dibanding biasanya. | 에 비해 | dibanding // biasanya | Pyeongsoe bihae iljjik ireonasseoyo. | 에 비해 // 평소
+여자에 비해 남자가 많습니다. | Dibandingkan wanita, prianya banyak. | 에 비해 | Dibandingkan // wanita | Yeojae bihae namjaga manseumnida. | 에 비해 // 여자
+#33 [2warna]
+택시는커녕 버스 탈 돈도 없어요. | Jangankan taksi, uang bus saja tak ada. | 는커녕 | Jangankan // taksi | Taeksineunkeonyeong beoseu tal dondo eopseoyo. | 는커녕 // 택시
+쉬기는커녕 더 바빠졌어요. | Jangankan istirahat, malah makin sibuk. | 는커녕 | Jangankan // istirahat | Swigineunkeonyeong deo bappajyeosseoyo. | 는커녕 // 쉬기
+여행은커녕 외출도 못 해요. | Jangankan wisata, keluar rumah saja tak bisa. | 은커녕 | Jangankan // wisata | Yeohaengeunkeonyeong oechuldo mot haeyo. | 은커녕 // 여행
+칭찬은커녕 혼만 났어요. | Jangankan dipuji, malah dimarahi. | 은커녕 | Jangankan // dipuji | Chingchaneunkeonyeong honman nasseoyo. | 은커녕 // 칭찬
+한자는커녕 한글도 몰라요. | Jangankan Hanja, Hangeul saja tak tahu. | 는커녕 | Jangankan // Hanja | Hanjaneunkeonyeong hangeuldo mollayo. | 는커녕 // 한자
+고맙다는 말은커녕 화를 냈어요. | Jangankan berterima kasih, dia malah marah. | 은커녕 | Jangankan // berterima kasih | Gomapdaneun mareunkeonyeong hwareul naesseoyo. | 은커녕 // 고맙다는 말
+눈은커녕 비도 안 와요. | Jangankan salju, hujan saja tidak. | 은커녕 | Jangankan // salju | Nuneunkeonyeong bido an wayo. | 은커녕 // 눈
+일 등은커녕 꼴찌를 했어요. | Jangankan juara satu, malah paling akhir. | 은커녕 | Jangankan // juara satu | Il deungeunkeonyeong kkoljjireul haesseoyo. | 은커녕 // 일 등
+낫기는커녕 더 아파요. | Jangankan sembuh, malah makin sakit. | 는커녕 | Jangankan // sembuh | Natgineunkeonyeong deo apayo. | 는커녕 // 낫기
+뛰기는커녕 걷지도 못해요. | Jangankan lari, berjalan saja tak bisa. | 는커녕 | Jangankan // lari | Ttwigineunkeonyeong geotjido mothaeyo. | 는커녕 // 뛰기
+요리는커녕 라면도 못 끓여요. | Jangankan memasak, ramyeon saja tak bisa. | 는커녕 | Jangankan // memasak | Yorineunkeonyeong ramyeondo mot kkeuryeoyo. | 는커녕 // 요리
+친구는커녕 아는 사람도 없어요. | Jangankan teman, kenalan saja tak ada. | 는커녕 | Jangankan // teman | Chinguneunkeonyeong aneun saramdo eopseoyo. | 는커녕 // 친구
+도와주기는커녕 방해만 해요. | Jangankan membantu, malah mengganggu. | 는커녕 | Jangankan // membantu | Dowajugineunkeonyeong banghaeman haeyo. | 는커녕 // 도와주기
+집은커녕 방도 못 구했어요. | Jangankan rumah, kamar saja tak dapat. | 은커녕 | Jangankan // rumah | Jibeunkeonyeong bangdo mot guhaesseoyo. | 은커녕 // 집
+웃기는커녕 울고 있었어요. | Jangankan tertawa, dia malah menangis. | 는커녕 | Jangankan // tertawa | Utgineunkeonyeong ulgo isseosseoyo. | 는커녕 // 웃기
+#34 [2warna]
+아이치고는 키가 커요. | Untuk ukuran anak-anak, dia tinggi. | 치고는 | Untuk ukuran // anak-anak | Aichigoneun kiga keoyo. | 치고는 // 아이
+농구 선수치고는 작아요. | Untuk ukuran pemain basket, dia pendek. | 치고는 | Untuk ukuran // pemain basket | Nonggu seonsuchigoneun jagayo. | 치고는 // 농구 선수
+중고치고는 깨끗해요. | Untuk ukuran barang bekas, ini bersih. | 치고는 | Untuk ukuran // barang bekas | Junggochigoneun kkaekkeuthaeyo. | 치고는 // 중고
+새집치고는 싸네요. | Untuk ukuran rumah baru, murah ya. | 치고는 | Untuk ukuran // rumah baru | Saejipchigoneun ssaneyo. | 치고는 // 새집
+주말치고는 사람이 적어요. | Untuk ukuran akhir pekan, ini sepi. | 치고는 | Untuk ukuran // akhir pekan | Jumalchigoneun sarami jeogeoyo. | 치고는 // 주말
+처음치고는 잘했어요. | Untuk ukuran pertama kali, bagus. | 치고는 | Untuk ukuran // pertama kali | Cheoeumchigoneun jalhaesseoyo. | 치고는 // 처음
+남자치고는 손이 작아요. | Untuk ukuran pria, tangannya kecil. | 치고는 | Untuk ukuran // pria | Namjachigoneun soni jagayo. | 치고는 // 남자
+한국 음식치고는 안 매워요. | Untuk ukuran masakan Korea, ini tidak pedas. | 치고는 | Untuk ukuran // masakan Korea | Hanguk eumsikchigoneun an maewoyo. | 치고는 // 한국 음식
+호텔치고는 방이 좁아요. | Untuk ukuran hotel, kamarnya sempit. | 치고는 | Untuk ukuran // hotel | Hotelchigoneun bangi jobayo. | 치고는 // 호텔
+여름밤치고는 시원하네요. | Untuk ukuran malam musim panas, sejuk ya. | 치고는 | Untuk ukuran // malam musim panas | Yeoreumbamchigoneun siwonhaneyo. | 치고는 // 여름밤
+학생치고는 돈이 많아요. | Untuk ukuran pelajar, uangnya banyak. | 치고는 | Untuk ukuran // pelajar | Haksaengchigoneun doni manayo. | 치고는 // 학생
+가수치고는 노래를 못해요. | Untuk ukuran penyanyi, suaranya kurang. | 치고는 | Untuk ukuran // penyanyi | Gasuchigoneun noraereul mothaeyo. | 치고는 // 가수
+일요일 아침치고는 일찍 일어났네요. | Untuk ukuran Minggu pagi, kamu bangun awal. | 치고는 | Untuk ukuran // Minggu pagi | Iryoil achimchigoneun iljjik ireonanneyo. | 치고는 // 일요일 아침
+큰 도시치고는 조용해요. | Untuk ukuran kota besar, ini tenang. | 치고는 | Untuk ukuran // kota besar | Keun dosichigoneun joyonghaeyo. | 치고는 // 큰 도시
+싼 옷치고는 튼튼해요. | Untuk ukuran baju murah, ini awet. | 치고는 | Untuk ukuran // baju murah | Ssan otchigoneun teunteunhaeyo. | 치고는 // 싼 옷
+#35 [2warna]
+바빠서 잠조차 못 자요. | Karena sibuk, bahkan tidur pun tak bisa. | 조차 | bahkan // tidur | Bappaseo jamjocha mot jayo. | 조차 // 잠
+그건 상상조차 못 했어요. | Itu bahkan tak bisa saya bayangkan. | 조차 | bahkan // bayangkan | Geugeon sangsangjocha mot haesseoyo. | 조차 // 상상
+선생님조차 답을 모르셨어요. | Bahkan guru pun tak tahu jawabannya. | 조차 | Bahkan // guru | Seonsaengnimjocha dabeul moreusyeosseoyo. | 조차 // 선생님
+무서워서 숨조차 못 쉬었어요. | Karena takut, bahkan bernapas pun tak bisa. | 조차 | bahkan // bernapas | Museowoseo sumjocha mot swieosseoyo. | 조차 // 숨
+전화조차 하지 않았어요. | Dia bahkan tidak menelepon. | 조차 | bahkan // menelepon | Jeonhwajocha haji anasseoyo. | 조차 // 전화
+의자조차 없는 방이에요. | Kamar yang bahkan kursi pun tak ada. | 조차 | bahkan // kursi | Uijajocha eomneun bangieyo. | 조차 // 의자
+힘들어서 말조차 하기 싫어요. | Karena lelah, bahkan bicara pun malas. | 조차 | bahkan // bicara | Himdeureoseo maljocha hagi sireoyo. | 조차 // 말
+친한 친구조차 그 일을 몰랐다. | Bahkan teman dekat pun tak tahu hal itu. | 조차 | Bahkan // teman dekat | Chinhan chingujocha geu ireul mollatda. | 조차 // 친한 친구
+눈물조차 나오지 않았어요. | Bahkan air mata pun tak keluar. | 조차 | Bahkan // air mata | Nunmuljocha naoji anasseoyo. | 조차 // 눈물
+인사조차 안 하고 갔어요. | Dia pergi bahkan tanpa pamit. | 조차 | bahkan // pamit | Insajocha an hago gasseoyo. | 조차 // 인사
+비 때문에 산책조차 못 했어요. | Karena hujan, bahkan jalan-jalan pun tak bisa. | 조차 | bahkan // jalan-jalan | Bi ttaemune sanchaekjocha mot haesseoyo. | 조차 // 산책
+시작조차 못 했어요. | Bahkan mulai pun belum. | 조차 | Bahkan // mulai | Sijakjocha mot haesseoyo. | 조차 // 시작
+어른조차 들기 힘든 가방이에요. | Tas yang bahkan orang dewasa pun sulit mengangkat. | 조차 | bahkan // orang dewasa | Eoreunjocha deulgi himdeun gabangieyo. | 조차 // 어른
+기억조차 나지 않아요. | Bahkan ingat pun tidak. | 조차 | Bahkan // ingat | Gieokjocha naji anayo. | 조차 // 기억
+앞조차 보이지 않는 밤이었다. | Malam yang bahkan depan pun tak terlihat. | 조차 | bahkan // depan | Apjocha boiji anneun bamieotda. | 조차 // 앞
+#36 [2warna]
+집마저 팔아야 했어요. | Bahkan rumah pun harus dijual. | 마저 | Bahkan // rumah | Jimmajeo paraya haesseoyo. | 마저 // 집
+막내딸마저 결혼했어요. | Bahkan putri bungsu pun sudah menikah. | 마저 | Bahkan // putri bungsu | Mangnaettalmajeo gyeolhonhaesseoyo. | 마저 // 막내딸
+하나 남은 빵마저 먹었어요. | Bahkan roti terakhir pun dimakan. | 마저 | Bahkan // roti terakhir | Hana nameun ppangmajeo meogeosseoyo. | 마저 // 하나 남은 빵
+친구마저 저를 떠났어요. | Bahkan teman pun meninggalkan saya. | 마저 | Bahkan // teman | Chingumajeo jeoreul tteonasseoyo. | 마저 // 친구
+피곤한데 엘리베이터마저 고장 났어요. | Sudah lelah, bahkan lift pun rusak. | 마저 | bahkan // lift | Pigonhande ellibeiteomajeo gojang nasseoyo. | 마저 // 엘리베이터
+희망마저 사라졌다. | Bahkan harapan pun lenyap. | 마저 | Bahkan // harapan | Huimangmajeo sarajyeotda. | 마저 // 희망
+할머니마저 웃으셨어요. | Bahkan nenek pun tertawa. | 마저 | Bahkan // nenek | Halmeonimajeo useusyeosseoyo. | 마저 // 할머니
+돈도 없는데 지갑마저 잃어버렸어요. | Sudah tak ada uang, bahkan dompet pun hilang. | 마저 | bahkan // dompet | Dondo eomneunde jigammajeo ireobeoryeosseoyo. | 마저 // 지갑
+불빛마저 꺼졌다. | Bahkan cahaya pun padam. | 마저 | Bahkan // cahaya | Bulbinmajeo kkeojyeotda. | 마저 // 불빛
+형마저 병이 났어요. | Bahkan kakak pun jatuh sakit. | 마저 | Bahkan // kakak | Hyeongmajeo byeongi nasseoyo. | 마저 // 형
+물마저 다 떨어졌어요. | Bahkan air pun habis. | 마저 | Bahkan // air | Mulmajeo da tteoreojyeosseoyo. | 마저 // 물
+남은 일마저 끝내고 갈게요. | Saya pergi setelah menyelesaikan juga sisa pekerjaan. | 마저 | juga // sisa pekerjaan | Nameun ilmajeo kkeunnaego galgeyo. | 마저 // 남은 일
+그 가게마저 문을 닫았어요. | Bahkan toko itu pun tutup. | 마저 | Bahkan // toko itu | Geu gagemajeo muneul dadasseoyo. | 마저 // 그 가게
+마지막 문제마저 틀렸어요. | Bahkan soal terakhir pun salah. | 마저 | Bahkan // soal terakhir | Majimak munjemajeo teullyeosseoyo. | 마저 // 마지막 문제
+이웃마저 이사를 갔어요. | Bahkan tetangga pun pindah. | 마저 | Bahkan // tetangga | Iunmajeo isareul gasseoyo. | 마저 // 이웃
+#37 [2warna]
+어머니야말로 제 선생님이에요. | Ibulah yang benar-benar guru saya. | 야말로 | lah yang benar-benar // Ibu | Eomeoniyamallo je seonsaengnimieyo. | 야말로 // 어머니
+너야말로 내 진짜 친구야. | Kamulah yang benar-benar teman sejatiku. | 야말로 | lah yang benar-benar // Kamu | Neoyamallo nae jinjja chinguya. | 야말로 // 너
+이 책이야말로 꼭 읽어야 해요. | Buku inilah yang benar-benar harus dibaca. | 이야말로 | lah yang benar-benar // Buku ini | I chaegiyamallo kkok ilgeoya haeyo. | 이야말로 // 이 책
+정직이야말로 최고의 방법이다. | Kejujuranlah yang benar-benar cara terbaik. | 이야말로 | lah yang benar-benar // Kejujuran | Jeongjigiyamallo choegoui bangbeobida. | 이야말로 // 정직
+오늘이야말로 꼭 끝내겠어요. | Hari inilah saya benar-benar akan menyelesaikannya. | 이야말로 | lah saya benar-benar // Hari ini | Oneuriyamallo kkok kkeunnaegesseoyo. | 이야말로 // 오늘
+가을이야말로 여행하기 좋아요. | Musim gugurlah yang benar-benar cocok untuk wisata. | 이야말로 | lah yang benar-benar // Musim gugur | Gaeuriyamallo yeohaenghagi joayo. | 이야말로 // 가을
+저야말로 감사합니다. | Sayalah yang justru berterima kasih. | 야말로 | lah yang justru // Saya | Jeoyamallo gamsahamnida. | 야말로 // 저
+물이야말로 생명에 필요하다. | Airlah yang benar-benar dibutuhkan kehidupan. | 이야말로 | lah yang benar-benar // Air | Muriyamallo saengmyeonge piryohada. | 이야말로 // 물
+한글이야말로 자랑스러운 문화예요. | Hangeullah yang benar-benar budaya kebanggaan. | 이야말로 | lah yang benar-benar // Hangeul | Hangeuriyamallo jarangseureoun munhwayeyo. | 이야말로 // 한글
+그 사람이야말로 천재예요. | Dialah yang benar-benar jenius. | 이야말로 | lah yang benar-benar // Dia | Geu saramiyamallo cheonjaeyeyo. | 이야말로 // 그 사람
+사랑이야말로 가장 큰 힘이에요. | Cintalah yang benar-benar kekuatan terbesar. | 이야말로 | lah yang benar-benar // Cinta | Sarangiyamallo gajang keun himieyo. | 이야말로 // 사랑
+연습이야말로 성공의 비결이에요. | Latihanlah yang benar-benar rahasia sukses. | 이야말로 | lah yang benar-benar // Latihan | Yeonseubiyamallo seonggongui bigyeorieyo. | 이야말로 // 연습
+이곳이야말로 제가 찾던 집이에요. | Inilah yang benar-benar rumah yang saya cari. | 이야말로 | yang benar-benar // Inilah | Igosiyamallo jega chatdeon jibieyo. | 이야말로 // 이곳
+독서야말로 좋은 취미예요. | Membacalah yang benar-benar hobi yang baik. | 야말로 | lah yang benar-benar // Membaca | Dokseoyamallo joeun chwimiyeyo. | 야말로 // 독서
+가족이야말로 제 전부예요. | Keluargalah yang benar-benar segalanya bagi saya. | 이야말로 | lah yang benar-benar // Keluarga | Gajogiyamallo je jeonbuyeyo. | 이야말로 // 가족
+#38 [2warna]
+의사로서 환자를 도와야 합니다. | Sebagai dokter harus menolong pasien. | 로서 | Sebagai // dokter | Uisaroseo hwanjareul dowaya hamnida. | 로서 // 의사
+그는 가수로서 유명해요. | Dia terkenal sebagai penyanyi. | 로서 | sebagai // penyanyi | Geuneun gasuroseo yumyeonghaeyo. | 로서 // 가수
+외국인으로서 불편한 점이 있어요. | Sebagai orang asing ada yang tak nyaman. | 으로서 | Sebagai // orang asing | Oegugineuroseo bulpyeonhan jeomi isseoyo. | 으로서 // 외국인
+선배로서 조언해 줄게요. | Sebagai senior saya beri nasihat. | 로서 | Sebagai // senior | Seonbaeroseo joeonhae julgeyo. | 로서 // 선배
+서울은 수도로서 발전했다. | Seoul berkembang sebagai ibu kota. | 로서 | sebagai // ibu kota | Seoureun sudoroseo baljeonhaetda. | 로서 // 수도
+회사원으로서 첫날이에요. | Ini hari pertama saya sebagai karyawan. | 으로서 | sebagai // karyawan | Hoesawoneuroseo cheonnarieyo. | 으로서 // 회사원
+사람으로서 그러면 안 돼요. | Sebagai manusia tidak boleh begitu. | 으로서 | Sebagai // manusia | Sarameuroseo geureomyeon an dwaeyo. | 으로서 // 사람
+대표로서 인사드립니다. | Saya memberi salam sebagai wakil. | 로서 | sebagai // wakil | Daepyoroseo insadeurimnida. | 로서 // 대표
+선생님으로서 기뻐요. | Sebagai guru saya senang. | 으로서 | Sebagai // guru | Seonsaengnimeuroseo gippeoyo. | 으로서 // 선생님
+딸로서 부모님이 걱정돼요. | Sebagai anak saya mencemaskan orang tua. | 로서 | Sebagai // anak | Ttalloseo bumonimi geokjeongdwaeyo. | 로서 // 딸
+작가로서 십 년을 살았어요. | Saya hidup sepuluh tahun sebagai penulis. | 로서 | sebagai // penulis | Jakgaroseo sip nyeoneul sarasseoyo. | 로서 // 작가
+손님으로서 불만이 있습니다. | Sebagai pelanggan saya punya keluhan. | 으로서 | Sebagai // pelanggan | Sonnimeuroseo bulmani itseumnida. | 으로서 // 손님
+팀장으로서 결정하겠습니다. | Sebagai ketua tim saya yang memutuskan. | 으로서 | Sebagai // ketua tim | Timjangeuroseo gyeoljeonghagetseumnida. | 으로서 // 팀장
+시민으로서 규칙을 지켜요. | Sebagai warga saya patuh aturan. | 으로서 | Sebagai // warga | Simineuroseo gyuchigeul jikyeoyo. | 으로서 // 시민
+이웃으로서 서로 도와요. | Sebagai tetangga kami saling bantu. | 으로서 | Sebagai // tetangga | Iuseuroseo seoro dowayo. | 으로서 // 이웃
+#39 [2warna]
+쌀로써 떡을 만든다. | Kue beras dibuat dengan beras. | 로써 | dengan // beras#2 | Ssallosseo tteogeul mandeunda. | 로써 // 쌀
+운동함으로써 건강을 지켜요. | Saya menjaga kesehatan dengan berolahraga. | 으로써 | dengan // berolahraga | Undonghameurosseo geongangeul jikyeoyo. | 으로써 // 운동함
+법으로써 질서를 지킨다. | Ketertiban dijaga dengan hukum. | 으로써 | dengan // hukum | Beobeurosseo jilseoreul jikinda. | 으로써 // 법
+눈물로써 부탁했어요. | Dia memohon dengan air mata. | 로써 | dengan // air mata | Nunmullosseo butakaesseoyo. | 로써 // 눈물
+책을 읽음으로써 생각이 넓어진다. | Wawasan meluas dengan membaca buku. | 으로써 | dengan // membaca buku | Chaegeul ilgeumeurosseo saenggagi neolbeojinda. | 으로써 // 책을 읽음
+사랑으로써 아이를 키웠어요. | Dia membesarkan anak dengan cinta. | 으로써 | dengan // cinta | Sarangeurosseo aireul kiwosseoyo. | 으로써 // 사랑
+칼로써 이길 수 없는 것이 있다. | Ada yang tak bisa dimenangkan dengan pedang. | 로써 | dengan // pedang | Kallosseo igil su eomneun geosi itda. | 로써 // 칼
+웃음으로써 스트레스를 풀어요. | Stres dilepas dengan tawa. | 으로써 | dengan // tawa | Useumeurosseo seuteureseureul pureoyo. | 으로써 // 웃음
+콩으로써 두부를 만들어요. | Tahu dibuat dengan kedelai. | 으로써 | dengan // kedelai | Kongeurosseo dubureul mandeureoyo. | 으로써 // 콩
+투표로써 결정합시다. | Mari putuskan dengan pemungutan suara. | 로써 | dengan // pemungutan suara | Tupyorosseo gyeoljeonghapsida. | 로써 // 투표
+서로 도움으로써 어려움을 이겼다. | Kesulitan diatasi dengan saling membantu. | 으로써 | dengan // saling membantu | Seoro doumeurosseo eoryeoumeul igyeotda. | 으로써 // 서로 도움
+행동으로써 보여 주세요. | Tunjukkan dengan tindakan. | 으로써 | dengan // tindakan | Haengdongeurosseo boyeo juseyo. | 으로써 // 행동
+약으로써 병을 고쳤어요. | Penyakitnya sembuh dengan obat. | 으로써 | dengan // obat | Yageurosseo byeongeul gochyeosseoyo. | 으로써 // 약
+물을 아낌으로써 환경을 보호해요. | Kita melindungi lingkungan dengan menghemat air. | 으로써 | dengan // menghemat air | Mureul akkimeurosseo hwangyeongeul bohohaeyo. | 으로써 // 물을 아낌
+편지로써 마음을 전했다. | Dia menyampaikan perasaan dengan surat. | 로써 | dengan // surat | Pyeonjirosseo maeumeul jeonhaetda. | 로써 // 편지
+#40 [2warna]
+그는 똑똑한 데다가 친절해요. | Dia pintar, ditambah lagi ramah. | 데다가 | ditambah lagi // pintar | Geuneun ttokttokan dedaga chinjeolhaeyo. | 데다가 // 똑똑한
+감기에 걸린 데다가 배탈까지 났어요. | Saya kena flu, ditambah lagi sakit perut. | 데다가 | ditambah lagi // kena | Gamgie geollin dedaga baetalkkaji nasseoyo. | 데다가 // 걸린
+길이 좁은 데다가 어두워요. | Jalannya sempit, ditambah lagi gelap. | 데다가 | ditambah lagi // sempit | Giri jobeun dedaga eoduwoyo. | 데다가 // 좁은
+일이 많은 데다가 시간도 없어요. | Pekerjaan banyak, ditambah lagi tak ada waktu. | 데다가 | ditambah lagi // banyak | Iri maneun dedaga sigando eopseoyo. | 데다가 // 많은
+오늘은 주말인 데다가 날씨도 좋아요. | Hari ini akhir pekan, ditambah lagi cuaca bagus. | 데다가 | ditambah lagi // akhir pekan | Oneureun jumarin dedaga nalssido joayo. | 데다가 // 주말인
+이 가방은 가벼운 데다가 튼튼해요. | Tas ini ringan, ditambah lagi kuat. | 데다가 | ditambah lagi // ringan | I gabangeun gabyeoun dedaga teunteunhaeyo. | 데다가 // 가벼운
+늦게 일어난 데다가 버스도 놓쳤어요. | Saya bangun telat, ditambah lagi ketinggalan bus. | 데다가 | ditambah lagi // bangun | Neutge ireonan dedaga beoseudo notchyeosseoyo. | 데다가 // 일어난
+언니는 예쁜 데다가 성격도 좋아요. | Kakak cantik, ditambah lagi baik hati. | 데다가 | ditambah lagi // cantik | Eonnineun yeppeun dedaga seonggyeokdo joayo. | 데다가 // 예쁜
+영화가 긴 데다가 지루했어요. | Filmnya panjang, ditambah lagi membosankan. | 데다가 | ditambah lagi // panjang | Yeonghwaga gin dedaga jiruhaesseoyo. | 데다가 // 긴
+밥을 못 먹은 데다가 잠도 못 잤어요. | Saya tidak makan, ditambah lagi tidak tidur. | 데다가 | ditambah lagi // makan | Babeul mot meogeun dedaga jamdo mot jasseoyo. | 데다가 // 먹은
+역에서 가까운 데다가 월세도 싸요. | Dekat stasiun, ditambah lagi sewanya murah. | 데다가 | ditambah lagi // Dekat | Yeogeseo gakkaun dedaga wolsedo ssayo. | 데다가 // 가까운
+초보인 데다가 눈까지 와서 무서웠어요. | Saya pemula, ditambah lagi bersalju, jadi takut. | 데다가 | ditambah lagi // pemula | Choboin dedaga nunkkaji waseo museowosseoyo. | 데다가 // 초보인
+방이 추운 데다가 시끄러워요. | Kamarnya dingin, ditambah lagi berisik. | 데다가 | ditambah lagi // dingin | Bangi chuun dedaga sikkeureowoyo. | 데다가 // 추운
+그 배우는 연기를 잘하는 데다가 노래도 해요. | Aktor itu pandai berakting, ditambah lagi bisa menyanyi. | 데다가 | ditambah lagi // pandai | Geu baeuneun yeongireul jalhaneun dedaga noraedo haeyo. | 데다가 // 잘하는
+짐이 무거운 데다가 계단도 많았어요. | Barangnya berat, ditambah lagi banyak tangga. | 데다가 | ditambah lagi // berat | Jimi mugeoun dedaga gyedando manasseoyo. | 데다가 // 무거운
+#41 [2warna]
+방은 넓으며 햇빛이 잘 든다. | Kamarnya luas dan terang. | 으며 | dan // luas | Bangeun neolbeumyeo haetbichi jal deunda. | 으며 // 넓
+그녀는 의사이며 작가이다. | Dia dokter dan penulis. | 며 | dan // dokter | Geunyeoneun uisaimyeo jakgaida. | 며 // 의사이
+아이가 웃으며 뛰어왔다. | Anak itu berlari datang sambil tertawa. | 으며 | sambil // tertawa | Aiga useumyeo ttwieowatda. | 으며 // 웃
+내일은 흐리며 비가 오겠습니다. | Besok mendung dan akan hujan. | 며 | dan // mendung | Naeireun heurimyeo biga ogetseumnida. | 며 // 흐리
+값이 싸며 품질도 좋다. | Harganya murah dan mutunya baik. | 며 | dan // murah | Gapsi ssamyeo pumjildo jota. | 며 // 싸
+노래를 부르며 걸었다. | Kami berjalan sambil bernyanyi. | 며 | sambil // bernyanyi | Noraereul bureumyeo georeotda. | 며 // 부르
+이 약은 안전하며 효과가 빠르다. | Obat ini aman dan cepat manjur. | 며 | dan // aman | I yageun anjeonhamyeo hyogwaga ppareuda. | 며 // 안전하
+제주도는 섬이며 바람이 많다. | Jeju adalah pulau dan banyak angin. | 며 | dan // pulau | Jejudoneun seomimyeo barami manta. | 며 // 섬이
+눈물을 흘리며 말했다. | Dia bicara sambil meneteskan air mata. | 며 | sambil // meneteskan | Nunmureul heullimyeo malhaetda. | 며 // 흘리
+회의는 두 시에 시작하며 네 시에 끝난다. | Rapat mulai pukul dua dan selesai pukul empat. | 며 | dan // mulai | Hoeuineun du sie sijakamyeo ne sie kkeunnanda. | 며 // 시작하
+커피를 마시며 이야기했다. | Kami mengobrol sambil minum kopi. | 며 | sambil // minum | Keopireul masimyeo iyagihaetda. | 며 // 마시
+이 책은 쉬우며 재미있다. | Buku ini mudah dan seru. | 며 | dan // mudah | I chaegeun swiumyeo jaemiitda. | 며 // 쉬우
+학교는 조용하며 나무가 많다. | Sekolahnya tenang dan banyak pohon. | 며 | dan // tenang | Hakgyoneun joyonghamyeo namuga manta. | 며 // 조용하
+창밖을 보며 생각했다. | Saya berpikir sambil melihat ke luar. | 며 | sambil // melihat | Changbakkeul bomyeo saenggakaetda. | 며 // 보
+형은 키가 크며 운동을 잘한다. | Kakak tinggi dan jago olahraga. | 며 | dan // tinggi | Hyeongeun kiga keumyeo undongeul jalhanda. | 며 // 크
+#42 [2warna]
+기쁨과 슬픔을 함께 나눠요. | Kita berbagi kegembiraan dan kesedihan. | 기쁨 | kegembiraan | Gippeumgwa seulpeumeul hamkke nanwoyo. | 기쁨
+도움이 필요하면 말하세요. | Katakan kalau perlu bantuan. | 도움 | bantuan | Doumi piryohamyeon malhaseyo. | 도움
+회의는 세 시에 시작함. | Rapat dimulai pukul tiga. | 시작함 | dimulai | Hoeuineun se sie sijakam. | 시작함
+전화 왔음. 다시 걸 것. | Ada telepon. Harap telepon balik. | 왔음 | Ada | Jeonhwa wasseum. dasi geol geot. | 왔음
+친구의 소중함을 느꼈다. | Saya merasakan berharganya teman. | 소중함 | berharganya | Chinguui sojunghameul neukkyeotda. | 소중함
+그 사실이 틀렸음이 밝혀졌다. | Terungkap bahwa fakta itu salah. | 틀렸음 | bahwa … salah | Geu sasiri teullyeosseumi balkyeojyeotda. | 틀렸음
+젊음은 다시 오지 않는다. | Masa muda tak datang lagi. | 젊음 | Masa muda | Jeolmeumeun dasi oji anneunda. | 젊음
+내일은 문을 열지 않음. | Besok tidak buka. | 않음 | tidak | Naeireun muneul yeolji aneum. | 않음
+시간의 빠름에 놀랐다. | Saya kaget akan cepatnya waktu. | 빠름 | cepatnya | Siganui ppareume nollatda. | 빠름
+신분증이 꼭 필요함. | Kartu identitas wajib diperlukan. | 필요함 | diperlukan | Sinbunjeungi kkok piryoham. | 필요함
+그가 옳았음을 인정했다. | Saya mengakui bahwa dia benar. | 옳았음 | bahwa … benar | Geuga orasseumeul injeonghaetda. | 옳았음
+아름다움에는 기준이 없다. | Keindahan tak punya patokan. | 아름다움 | Keindahan | Areumdaumeneun gijuni eopda. | 아름다움
+서류를 모두 제출했음. | Semua dokumen sudah diserahkan. | 제출했음 | sudah diserahkan | Seoryureul modu jechulhaesseum. | 제출했음
+외로움을 이겨 냈어요. | Saya mengatasi kesepian. | 외로움 | kesepian | Oeroumeul igyeo naesseoyo. | 외로움
+위 내용은 사실임. | Isi di atas benar adanya. | 사실임 | benar adanya | Wi naeyongeun sasirim. | 사실임
+#43 [2warna]
+너도 알다시피 나는 바빠. | Seperti yang kamu tahu, aku sibuk. | 다시피 | Seperti yang // tahu | Neodo aldasipi naneun bappa. | 다시피 // 알
+도서관에서 살다시피 해요. | Saya hampir seperti tinggal di perpustakaan. | 다시피 | hampir seperti // tinggal | Doseogwaneseo saldasipi haeyo. | 다시피 // 살
+보다시피 아무것도 없어요. | Seperti yang terlihat, tak ada apa-apa. | 다시피 | Seperti yang // terlihat | Bodasipi amugeotdo eopseoyo. | 다시피 // 보
+요즘 밥을 굶다시피 해요. | Belakangan saya hampir seperti tidak makan. | 다시피 | hampir seperti // tidak makan | Yojeum babeul gumdasipi haeyo. | 다시피 // 굶
+여러분도 느끼셨다시피 어려운 일입니다. | Seperti yang Anda rasakan, ini sulit. | 다시피 | Seperti yang // rasakan | Yeoreobundo neukkisyeotdasipi eoryeoun irimnida. | 다시피 // 느끼셨
+앞에서 말했다시피 시간이 없습니다. | Seperti yang saya katakan tadi, tak ada waktu. | 다시피 | Seperti yang // katakan | Apeseo malhaetdasipi sigani eopseumnida. | 다시피 // 말했
+매일 뛰다시피 출근해요. | Tiap hari saya hampir seperti berlari ke kantor. | 다시피 | hampir seperti // berlari | Maeil ttwidasipi chulgeunhaeyo. | 다시피 // 뛰
+배웠다시피 물은 백 도에서 끓어요. | Seperti yang dipelajari, air mendidih pada seratus derajat. | 다시피 | Seperti yang // dipelajari | Baewotdasipi mureun baek doeseo kkeureoyo. | 다시피 // 배웠
+뉴스에서 봤다시피 태풍이 와요. | Seperti yang dilihat di berita, topan datang. | 다시피 | Seperti yang // dilihat | Nyuseueseo bwatdasipi taepungi wayo. | 다시피 // 봤
+아시다시피 저는 고기를 안 먹어요. | Seperti yang Anda tahu, saya tidak makan daging. | 다시피 | Seperti yang // tahu | Asidasipi jeoneun gogireul an meogeoyo. | 다시피 // 아시
+집을 버리다시피 떠났어요. | Dia pergi hampir seperti membuang rumahnya. | 다시피 | hampir seperti // membuang | Jibeul beoridasipi tteonasseoyo. | 다시피 // 버리
+그래프에서 보다시피 인구가 줄고 있다. | Seperti yang terlihat di grafik, penduduk berkurang. | 다시피 | Seperti yang // terlihat | Geuraepeueseo bodasipi inguga julgo itda. | 다시피 // 보
+친구 집에 매일 가다시피 했어요. | Saya hampir tiap hari ke rumah teman. | 다시피 | hampir // ke | Chingu jibe maeil gadasipi haesseoyo. | 다시피 // 가
+짐작하셨다시피 결과가 나쁩니다. | Seperti yang Anda duga, hasilnya buruk. | 다시피 | Seperti yang // duga | Jimjakasyeotdasipi gyeolgwaga nappeumnida. | 다시피 // 짐작하셨
+밤을 새우다시피 준비했어요. | Saya bersiap hampir begadang semalaman. | 다시피 | hampir // begadang | Bameul saeudasipi junbihaesseoyo. | 다시피 // 새우

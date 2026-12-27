@@ -1,5 +1,7 @@
 # Yang SUDAH ADA — baca sebelum mengerjakan apa pun
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 > Keputusan pemilik dan cara menutup kerja: `CLAUDE.md` di folder utama.
 
 Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
@@ -63,7 +65,7 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Warna contoh di badan kartu | ko dll: baris `*` di kalimat_*.txt; fr/es: `sorot_contoh.txt` + `sorot_fres.py` | otomatis masuk `GHL` |
 | Kartu grammar ko ru tr tl pt ar | `tools/<kode>_src/grammar.txt` + `tools/gram_baru.py` (dipanggil baru_build.py) | tambah kartu di AKHIR levelnya; romanisasi contoh otomatis |
 | Romanisasi Arab | `tools/latin_ar.py` | impor `latin` |
-| Sisa kata daftar ujian | `tools/rujukan/sisa_ko_TOPIK_I.txt` (±640), `sisa_tr_A1.txt` (50) | ambil dari sini untuk batch berikutnya, hapus yang sudah jadi |
+| Aturan memakai referensi | `prompt/hak-cipta.md`, dijaga `test_hak_cipta` | baca sebelum mencari sumber; daftar kata sumber tidak disimpan di proyek |
 | Kosakata ko ru tr tl pt ar | `tools/<kode>_src` + `baru_build.py` | tambah baris, jalankan build |
 | Kosakata level kedua (A2 / TOPIK 2) 8 bahasa baru, 8.12.164 | `tools/<kode>_src/A2_kosakata.txt` (ko: `TOPIK2_kosakata.txt`); bentuk: fr/es `A2_{nomina,sifat,kerja}.txt`, tl `verba_A2.txt`, pt `{nomina,sifat,verba}_A2.txt`, ru/ar di berkas bentuk biasa | tambah baris + baris level di `level_baru.txt`; jangan menulis ulang yang ada |
 | Sumber resmi level semua bahasa baru, keadaan, dan alur mengisi kosakata | `prompt/kosakata-level.md` | satu-satunya tempat; perbarui di sana |

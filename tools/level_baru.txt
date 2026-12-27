@@ -10543,3 +10543,3749 @@ tl|O:berulang kali|B1
 tl|O:semoga|B1
 tl|O:entah bagaimana|B1
 tl|O:di luar ruangan|B1
+fr|N:kerja sama|B2
+fr|N:partisipasi|B2
+fr|N:inisiatif|B2
+fr|N:prioritas|B2
+fr|N:investasi|B2
+fr|N:statistik|B2
+fr|N:sektor|B2
+fr|N:manajemen|B2
+fr|N:lowongan|B2
+fr|N:promosi|B2
+fr|N:negosiasi|B2
+fr|N:tabungan|B2
+fr|N:kompromi|B2
+fr|N:jaminan|B2
+fr|N:penilaian|B2
+fr|N:minoritas|B2
+fr|N:disabilitas|B2
+fr|N:pengungsi|B2
+fr|N:kesejahteraan|B2
+fr|N:isolasi|B2
+fr|N:kampanye|B2
+fr|N:disiplin|B2
+fr|N:warisan|B2
+fr|N:simpati|B2
+fr|N:kekeringan|B2
+fr|N:habitat|B2
+fr|N:pelestarian|B2
+fr|N:kecemasan|B2
+fr|N:frustrasi|B2
+fr|N:pemulihan|B2
+fr|N:konsentrasi|B2
+fr|N:gairah|B2
+fr|N:inovasi|B2
+fr|N:pengamatan|B2
+fr|N:pencapaian|B2
+fr|N:interaksi|B2
+fr|N:kutipan|B2
+fr|N:evolusi|B2
+fr|N:preferensi|B2
+fr|N:ciri|B2
+fr|N:korupsi|B2
+fr|N:toleransi|B2
+fr|N:hipotesis|B2
+fr|N:diagnosis|B2
+fr|N:ekosistem|B2
+fr|N:integrasi|B2
+fr|N:migrasi|B2
+fr|N:kreativitas|B2
+fr|N:solidaritas|B2
+fr|N:stereotip|B2
+fr|N:dampak|B2
+fr|N:tantangan|B2
+fr|N:kesenjangan|B2
+fr|N:kecanduan|B2
+fr|N:infrastruktur|B2
+fr|N:globalisasi|B2
+fr|N:relawan|B2
+fr|N:magang|B2
+fr|N:produktivitas|B2
+fr|N:perubahan iklim|B2
+fr|N:keanekaragaman hayati|B2
+fr|N:proporsi|B2
+fr|A:fleksibel|B2
+fr|A:wajib|B2
+fr|A:mendasar|B2
+fr|A:sah|B2
+fr|A:abstrak|B2
+fr|A:melimpah|B2
+fr|A:finansial|B2
+fr|A:konservatif|B2
+fr|A:pesimis|B2
+fr|A:mencurigakan|B2
+fr|A:tak terelakkan|B2
+fr|A:berkelanjutan|B2
+fr|A:objektif|B2
+fr|A:kontroversial|B2
+fr|A:rentan|B2
+fr|V:mengevaluasi|B2
+fr|V:memperkuat|B2
+fr|V:mengidentifikasi|B2
+fr|V:melanggar|B2
+fr|V:mengancam|B2
+fr|V:mengecualikan|B2
+fr|V:mengutip|B2
+fr|V:membenarkan|B2
+fr|V:mempertahankan|B2
+fr|V:meminimalkan|B2
+fr|V:mengasumsikan|B2
+fr|V:bernegosiasi|B2
+fr|V:mendominasi|B2
+fr|V:memecat|B2
+fr|V:mengundurkan diri|B2
+fr|V:mendiskriminasi|B2
+fr|V:menyeimbangkan|B2
+fr|V:berinteraksi|B2
+fr|V:mencemari|B2
+fr|V:memperkaya|B2
+fr|V:merangsang|B2
+fr|O:secara keseluruhan|B2
+fr|O:sebaliknya|B2
+fr|N:cium pipi|A2
+fr|N:kembali masuk sekolah|A2
+fr|N:kudapan sore|A2
+fr|N:bangun siang|B1
+fr|V:memanggil dengan tu|A2
+fr|V:memanggil dengan vous|A2
+fr|N:rasa asing di tempat baru|B2
+fr|N:rasa malas|B1
+fr|N:ciri khas tanah asal|B2
+fr|V:jalan santai menikmati kota|B1
+fr|N:tata krama bergaul|B2
+es|N:kerja sama|B2
+es|N:partisipasi|B2
+es|N:inisiatif|B2
+es|N:prioritas|B2
+es|N:investasi|B2
+es|N:statistik|B2
+es|N:sektor|B2
+es|N:manajemen|B2
+es|N:lowongan|B2
+es|N:promosi|B2
+es|N:negosiasi|B2
+es|N:tabungan|B2
+es|N:jaminan|B2
+es|N:penilaian|B2
+es|N:minoritas|B2
+es|N:disabilitas|B2
+es|N:pengungsi|B2
+es|N:kesejahteraan|B2
+es|N:isolasi|B2
+es|N:kampanye|B2
+es|N:disiplin|B2
+es|N:warisan|B2
+es|N:simpati|B2
+es|N:kekeringan|B2
+es|N:habitat|B2
+es|N:pelestarian|B2
+es|N:kecemasan|B2
+es|N:frustrasi|B2
+es|N:pemulihan|B2
+es|N:konsentrasi|B2
+es|N:gairah|B2
+es|N:inovasi|B2
+es|N:pengamatan|B2
+es|N:pencapaian|B2
+es|N:interaksi|B2
+es|N:kutipan|B2
+es|N:evolusi|B2
+es|N:preferensi|B2
+es|N:ciri|B2
+es|N:korupsi|B2
+es|N:toleransi|B2
+es|N:hipotesis|B2
+es|N:diagnosis|B2
+es|N:ekosistem|B2
+es|N:integrasi|B2
+es|N:migrasi|B2
+es|N:kreativitas|B2
+es|N:solidaritas|B2
+es|N:stereotip|B2
+es|N:dampak|B2
+es|N:tantangan|B2
+es|N:kesenjangan|B2
+es|N:kecanduan|B2
+es|N:populasi|B2
+es|N:infrastruktur|B2
+es|N:globalisasi|B2
+es|N:relawan|B2
+es|N:magang|B2
+es|N:produktivitas|B2
+es|N:limbah|B2
+es|N:perubahan iklim|B2
+es|N:keanekaragaman hayati|B2
+es|N:proporsi|B2
+es|A:fleksibel|B2
+es|A:wajib|B2
+es|A:mendasar|B2
+es|A:sah|B2
+es|A:abstrak|B2
+es|A:melimpah|B2
+es|A:finansial|B2
+es|A:konservatif|B2
+es|A:pesimis|B2
+es|A:mencurigakan|B2
+es|A:tak terelakkan|B2
+es|A:berkelanjutan|B2
+es|A:objektif|B2
+es|A:kontroversial|B2
+es|A:rentan|B2
+es|V:mengevaluasi|B2
+es|V:memperkuat|B2
+es|V:mengidentifikasi|B2
+es|V:melanggar|B2
+es|V:mengancam|B2
+es|V:mengecualikan|B2
+es|V:mengutip|B2
+es|V:membenarkan|B2
+es|V:meminimalkan|B2
+es|V:mengasumsikan|B2
+es|V:bernegosiasi|B2
+es|V:mendominasi|B2
+es|V:memecat|B2
+es|V:mengundurkan diri|B2
+es|V:mendiskriminasi|B2
+es|V:menyeimbangkan|B2
+es|V:berinteraksi|B2
+es|V:mencemari|B2
+es|V:memperkaya|B2
+es|V:merangsang|B2
+es|O:secara keseluruhan|B2
+es|O:sebaliknya|B2
+es|N:obrolan setelah makan|B1
+es|V:memakai pertama kali|A2
+es|O:sebentar lagi santai|A2
+es|V:bangun dini hari|B1
+es|V:begadang|B1
+es|N:jajanan meksiko|A2
+es|N:pasar kaget|A2
+es|V:memeluk dengan sayang|B1
+es|N:altar hari orang mati|B1
+es|V:membuat enek karena manis|B2
+es|A:gampang kedinginan|A2
+es|O:apa sopan|A2
+ko|N:kerja sama|TOPIK 4
+ko|N:partisipasi|TOPIK 4
+ko|N:investasi|TOPIK 4
+ko|N:statistik|TOPIK 4
+ko|N:sektor|TOPIK 4
+ko|N:promosi|TOPIK 4
+ko|N:tabungan|TOPIK 4
+ko|N:jaminan|TOPIK 4
+ko|N:penilaian|TOPIK 4
+ko|N:minoritas|TOPIK 4
+ko|N:disabilitas|TOPIK 4
+ko|N:kampanye|TOPIK 4
+ko|N:warisan|TOPIK 4
+ko|N:simpati|TOPIK 4
+ko|N:kekeringan|TOPIK 4
+ko|N:pelestarian|TOPIK 4
+ko|N:pemulihan|TOPIK 4
+ko|N:konsentrasi|TOPIK 4
+ko|N:gairah|TOPIK 4
+ko|N:pengamatan|TOPIK 4
+ko|N:pencapaian|TOPIK 4
+ko|N:kutipan|TOPIK 4
+ko|N:preferensi|TOPIK 4
+ko|N:ciri|TOPIK 4
+ko|N:diagnosis|TOPIK 4
+ko|N:tantangan|TOPIK 4
+ko|N:kecanduan|TOPIK 4
+ko|N:magang|TOPIK 4
+ko|N:perubahan iklim|TOPIK 4
+ko|N:proporsi|TOPIK 4
+ko|A:wajib|TOPIK 4
+ko|A:mendasar|TOPIK 4
+ko|A:melimpah|TOPIK 4
+ko|A:konservatif|TOPIK 4
+ko|A:mencurigakan|TOPIK 4
+ko|A:tak terelakkan|TOPIK 4
+ko|A:objektif|TOPIK 4
+ko|V:mengevaluasi|TOPIK 4
+ko|V:memperkuat|TOPIK 4
+ko|V:mengidentifikasi|TOPIK 4
+ko|V:melanggar|TOPIK 4
+ko|V:mengancam|TOPIK 4
+ko|V:mengecualikan|TOPIK 4
+ko|V:mengutip|TOPIK 4
+ko|V:mempertahankan|TOPIK 4
+ko|V:mengasumsikan|TOPIK 4
+ko|V:mendominasi|TOPIK 4
+ko|V:mendiskriminasi|TOPIK 4
+ko|V:mencemari|TOPIK 4
+ko|V:merangsang|TOPIK 4
+ko|N:nunchi|TOPIK 3
+ko|N:jeong|TOPIK 3
+ko|A:sesak di hati|TOPIK 2
+ko|A:sedih karena merasa diabaikan|TOPIK 2
+ko|A:merasa diperlakukan tidak adil|TOPIK 4
+ko|A:merasa tenang karena ada sandaran|TOPIK 4
+ko|N:ondol|TOPIK 3
+ko|N:makan bersama kantor|TOPIK 3
+ko|N:sembah tahun baru|TOPIK 2
+ko|N:bakti kepada orang tua|TOPIK 4
+ko|N:ketulusan dan usaha|TOPIK 4
+ko|N:ulang tahun ke-60|TOPIK 3
+ko|N:sup kue beras|TOPIK 2
+ru|N:kerja sama|B2
+ru|N:partisipasi|B2
+ru|N:inisiatif|B2
+ru|N:prioritas|B2
+ru|N:investasi|B2
+ru|N:statistik|B2
+ru|N:sektor|B2
+ru|N:manajemen|B2
+ru|N:lowongan|B2
+ru|N:promosi|B2
+ru|N:negosiasi|B2
+ru|N:tabungan|B2
+ru|N:kompromi|B2
+ru|N:jaminan|B2
+ru|N:penilaian|B2
+ru|N:minoritas|B2
+ru|N:disabilitas|B2
+ru|N:pengungsi|B2
+ru|N:kesejahteraan|B2
+ru|N:isolasi|B2
+ru|N:kampanye|B2
+ru|N:disiplin|B2
+ru|N:warisan|B2
+ru|N:simpati|B2
+ru|N:kekeringan|B2
+ru|N:pelestarian|B2
+ru|N:kecemasan|B2
+ru|N:pemulihan|B2
+ru|N:konsentrasi|B2
+ru|N:gairah|B2
+ru|N:inovasi|B2
+ru|N:pengamatan|B2
+ru|N:pencapaian|B2
+ru|N:interaksi|B2
+ru|N:kutipan|B2
+ru|N:evolusi|B2
+ru|N:preferensi|B2
+ru|N:ciri|B2
+ru|N:korupsi|B2
+ru|N:toleransi|B2
+ru|N:hipotesis|B2
+ru|N:diagnosis|B2
+ru|N:ekosistem|B2
+ru|N:integrasi|B2
+ru|N:migrasi|B2
+ru|N:solidaritas|B2
+ru|N:stereotip|B2
+ru|N:dampak|B2
+ru|N:tantangan|B2
+ru|N:kesenjangan|B2
+ru|N:kecanduan|B2
+ru|N:infrastruktur|B2
+ru|N:globalisasi|B2
+ru|N:relawan|B2
+ru|N:magang|B2
+ru|N:limbah|B2
+ru|N:perubahan iklim|B2
+ru|N:proporsi|B2
+ru|A:fleksibel|B2
+ru|A:wajib|B2
+ru|A:mendasar|B2
+ru|A:sah|B2
+ru|A:abstrak|B2
+ru|A:melimpah|B2
+ru|A:finansial|B2
+ru|A:konservatif|B2
+ru|A:mencurigakan|B2
+ru|A:tak terelakkan|B2
+ru|A:berkelanjutan|B2
+ru|A:objektif|B2
+ru|A:kontroversial|B2
+ru|A:rentan|B2
+ru|V:memperkuat|B2
+ru|V:mengidentifikasi|B2
+ru|V:melanggar|B2
+ru|V:mengancam|B2
+ru|V:mengecualikan|B2
+ru|V:mengutip|B2
+ru|V:membenarkan|B2
+ru|V:mengasumsikan|B2
+ru|V:mendominasi|B2
+ru|V:memecat|B2
+ru|V:mengundurkan diri|B2
+ru|V:berinteraksi|B2
+ru|V:mencemari|B2
+ru|V:memperkaya|B2
+ru|V:merangsang|B2
+ru|O:secara keseluruhan|B2
+ru|N:toska|B2
+ru|N:dacha|A2
+ru|N:pemandian uap rusia|A2
+ru|N:nama ayah|A2
+ru|N:dua puluh empat jam|A2
+ru|N:rasa nyaman di rumah|B1
+ru|N:syukuran rumah baru|B1
+ru|N:orang bernama sama|B2
+ru|N:air mendidih|B1
+ru|N:orang sekampung|B1
+ru|N:samovar|B1
+ru|O:untung-untungan|B2
+tr|N:kerja sama|B2
+tr|N:partisipasi|B2
+tr|N:inisiatif|B2
+tr|N:prioritas|B2
+tr|N:investasi|B2
+tr|N:statistik|B2
+tr|N:sektor|B2
+tr|N:manajemen|B2
+tr|N:lowongan|B2
+tr|N:promosi|B2
+tr|N:negosiasi|B2
+tr|N:tabungan|B2
+tr|N:kompromi|B2
+tr|N:jaminan|B2
+tr|N:penilaian|B2
+tr|N:minoritas|B2
+tr|N:disabilitas|B2
+tr|N:pengungsi|B2
+tr|N:kesejahteraan|B2
+tr|N:isolasi|B2
+tr|N:kampanye|B2
+tr|N:disiplin|B2
+tr|N:warisan|B2
+tr|N:kekeringan|B2
+tr|N:habitat|B2
+tr|N:kecemasan|B2
+tr|N:pemulihan|B2
+tr|N:konsentrasi|B2
+tr|N:gairah|B2
+tr|N:inovasi|B2
+tr|N:pengamatan|B2
+tr|N:interaksi|B2
+tr|N:kutipan|B2
+tr|N:evolusi|B2
+tr|N:preferensi|B2
+tr|N:korupsi|B2
+tr|N:toleransi|B2
+tr|N:hipotesis|B2
+tr|N:diagnosis|B2
+tr|N:ekosistem|B2
+tr|N:integrasi|B2
+tr|N:migrasi|B2
+tr|N:kreativitas|B2
+tr|N:solidaritas|B2
+tr|N:stereotip|B2
+tr|N:tantangan|B2
+tr|N:kecanduan|B2
+tr|N:infrastruktur|B2
+tr|N:globalisasi|B2
+tr|N:relawan|B2
+tr|N:magang|B2
+tr|N:produktivitas|B2
+tr|N:limbah|B2
+tr|N:perubahan iklim|B2
+tr|N:keanekaragaman hayati|B2
+tr|N:proporsi|B2
+tr|A:fleksibel|B2
+tr|A:wajib|B2
+tr|A:sah|B2
+tr|A:abstrak|B2
+tr|A:finansial|B2
+tr|A:konservatif|B2
+tr|A:pesimis|B2
+tr|A:tak terelakkan|B2
+tr|A:berkelanjutan|B2
+tr|A:objektif|B2
+tr|A:kontroversial|B2
+tr|A:rentan|B2
+tr|V:mengevaluasi|B2
+tr|V:memperkuat|B2
+tr|V:mengidentifikasi|B2
+tr|V:melanggar|B2
+tr|V:mengancam|B2
+tr|V:mengutip|B2
+tr|V:membenarkan|B2
+tr|V:meminimalkan|B2
+tr|V:mengasumsikan|B2
+tr|V:bernegosiasi|B2
+tr|V:memecat|B2
+tr|V:mengundurkan diri|B2
+tr|V:mendiskriminasi|B2
+tr|V:menyeimbangkan|B2
+tr|V:berinteraksi|B2
+tr|V:mencemari|B2
+tr|V:memperkaya|B2
+tr|O:secara keseluruhan|B2
+tr|O:sebaliknya|B2
+tr|O:terima kasih untuk masakan|A2
+tr|N:dolmuş|A2
+tr|N:hamam|A2
+tr|N:orang sedaerah turki|B1
+tr|N:mata jahat|B1
+tr|A:suka menjamu tamu|B1
+tr|N:perantauan|B2
+tr|N:gotong royong turki|B2
+tr|N:hati batin|B2
+tl|N:kerja sama|B2
+tl|N:partisipasi|B2
+tl|N:inisiatif|B2
+tl|N:prioritas|B2
+tl|N:investasi|B2
+tl|N:statistik|B2
+tl|N:sektor|B2
+tl|N:manajemen|B2
+tl|N:lowongan|B2
+tl|N:promosi|B2
+tl|N:negosiasi|B2
+tl|N:tabungan|B2
+tl|N:kompromi|B2
+tl|N:jaminan|B2
+tl|N:penilaian|B2
+tl|N:minoritas|B2
+tl|N:disabilitas|B2
+tl|N:kesejahteraan|B2
+tl|N:kampanye|B2
+tl|N:disiplin|B2
+tl|N:warisan|B2
+tl|N:simpati|B2
+tl|N:kekeringan|B2
+tl|N:pelestarian|B2
+tl|N:kecemasan|B2
+tl|N:frustrasi|B2
+tl|N:pemulihan|B2
+tl|N:konsentrasi|B2
+tl|N:inovasi|B2
+tl|N:pengamatan|B2
+tl|N:interaksi|B2
+tl|N:kutipan|B2
+tl|N:evolusi|B2
+tl|N:preferensi|B2
+tl|N:ciri|B2
+tl|N:korupsi|B2
+tl|N:hipotesis|B2
+tl|N:ekosistem|B2
+tl|N:integrasi|B2
+tl|N:migrasi|B2
+tl|N:kreativitas|B2
+tl|N:stereotip|B2
+tl|N:tantangan|B2
+tl|N:kesenjangan|B2
+tl|N:kecanduan|B2
+tl|N:infrastruktur|B2
+tl|N:globalisasi|B2
+tl|N:relawan|B2
+tl|N:produktivitas|B2
+tl|N:perubahan iklim|B2
+tl|N:proporsi|B2
+tl|A:wajib|B2
+tl|A:sah|B2
+tl|A:abstrak|B2
+tl|A:finansial|B2
+tl|A:konservatif|B2
+tl|A:pesimis|B2
+tl|A:mencurigakan|B2
+tl|A:objektif|B2
+tl|A:kontroversial|B2
+tl|V:mengevaluasi|B2
+tl|V:memperkuat|B2
+tl|V:melanggar|B2
+tl|V:mengutip|B2
+tl|V:mempertahankan|B2
+tl|V:mengasumsikan|B2
+tl|V:bernegosiasi|B2
+tl|V:mendominasi|B2
+tl|V:memecat|B2
+tl|V:mengundurkan diri|B2
+tl|V:mendiskriminasi|B2
+tl|V:menyeimbangkan|B2
+tl|V:berinteraksi|B2
+tl|V:mencemari|B2
+tl|V:memperkaya|B2
+tl|V:merangsang|B2
+tl|O:secara keseluruhan|B2
+tl|O:sebaliknya|B2
+tl|N:bayanihan|B1
+tl|N:kilig|B1
+tl|N:tampo|B1
+tl|N:gigil|B1
+tl|N:warung kecil|A2
+tl|N:barangay|A2
+tl|N:perantau pulang|B1
+tl|N:utang budi|B2
+tl|N:pandai bergaul demi kebersamaan|B2
+tl|N:cara cerdik|B2
+tl|N:kelembutan manja|B1
+pt|N:kerja sama|B2
+pt|N:partisipasi|B2
+pt|N:inisiatif|B2
+pt|N:prioritas|B2
+pt|N:investasi|B2
+pt|N:statistik|B2
+pt|N:sektor|B2
+pt|N:manajemen|B2
+pt|N:lowongan|B2
+pt|N:promosi|B2
+pt|N:negosiasi|B2
+pt|N:tabungan|B2
+pt|N:kompromi|B2
+pt|N:jaminan|B2
+pt|N:penilaian|B2
+pt|N:minoritas|B2
+pt|N:disabilitas|B2
+pt|N:pengungsi|B2
+pt|N:kesejahteraan|B2
+pt|N:isolasi|B2
+pt|N:kampanye|B2
+pt|N:disiplin|B2
+pt|N:warisan|B2
+pt|N:simpati|B2
+pt|N:kekeringan|B2
+pt|N:habitat|B2
+pt|N:pelestarian|B2
+pt|N:kecemasan|B2
+pt|N:frustrasi|B2
+pt|N:pemulihan|B2
+pt|N:konsentrasi|B2
+pt|N:gairah|B2
+pt|N:inovasi|B2
+pt|N:pengamatan|B2
+pt|N:pencapaian|B2
+pt|N:interaksi|B2
+pt|N:kutipan|B2
+pt|N:evolusi|B2
+pt|N:preferensi|B2
+pt|N:ciri|B2
+pt|N:korupsi|B2
+pt|N:toleransi|B2
+pt|N:hipotesis|B2
+pt|N:diagnosis|B2
+pt|N:ekosistem|B2
+pt|N:integrasi|B2
+pt|N:migrasi|B2
+pt|N:kreativitas|B2
+pt|N:solidaritas|B2
+pt|N:stereotip|B2
+pt|N:dampak|B2
+pt|N:tantangan|B2
+pt|N:kesenjangan|B2
+pt|N:kecanduan|B2
+pt|N:infrastruktur|B2
+pt|N:globalisasi|B2
+pt|N:relawan|B2
+pt|N:magang|B2
+pt|N:produktivitas|B2
+pt|N:limbah|B2
+pt|N:perubahan iklim|B2
+pt|N:keanekaragaman hayati|B2
+pt|N:proporsi|B2
+pt|A:fleksibel|B2
+pt|A:wajib|B2
+pt|A:mendasar|B2
+pt|A:sah|B2
+pt|A:abstrak|B2
+pt|A:melimpah|B2
+pt|A:finansial|B2
+pt|A:konservatif|B2
+pt|A:pesimis|B2
+pt|A:mencurigakan|B2
+pt|A:tak terelakkan|B2
+pt|A:berkelanjutan|B2
+pt|A:objektif|B2
+pt|A:kontroversial|B2
+pt|A:rentan|B2
+pt|V:mengevaluasi|B2
+pt|V:memperkuat|B2
+pt|V:mengidentifikasi|B2
+pt|V:melanggar|B2
+pt|V:mengancam|B2
+pt|V:mengecualikan|B2
+pt|V:mengutip|B2
+pt|V:membenarkan|B2
+pt|V:meminimalkan|B2
+pt|V:mengasumsikan|B2
+pt|V:bernegosiasi|B2
+pt|V:mendominasi|B2
+pt|V:memecat|B2
+pt|V:mengundurkan diri|B2
+pt|V:mendiskriminasi|B2
+pt|V:menyeimbangkan|B2
+pt|V:berinteraksi|B2
+pt|V:mencemari|B2
+pt|V:memperkaya|B2
+pt|V:merangsang|B2
+pt|O:secara keseluruhan|B2
+pt|O:sebaliknya|B2
+pt|N:saudade|A2
+pt|N:cara luwes brasil|B2
+pt|N:usapan rambut|B1
+pt|N:pesta juni|A2
+pt|N:kerja bakti brasil|B2
+pt|N:akal-akalan perbaikan|B2
+pt|N:brigadeiro|A2
+pt|V:mengerjakan sepenuh hati|B1
+pt|N:libur panjang akhir pekan|B1
+ar|N:kerja sama|B2
+ar|N:partisipasi|B2
+ar|N:inisiatif|B2
+ar|N:prioritas|B2
+ar|N:investasi|B2
+ar|N:statistik|B2
+ar|N:sektor|B2
+ar|N:manajemen|B2
+ar|N:lowongan|B2
+ar|N:promosi|B2
+ar|N:negosiasi|B2
+ar|N:tabungan|B2
+ar|N:kompromi|B2
+ar|N:jaminan|B2
+ar|N:penilaian|B2
+ar|N:minoritas|B2
+ar|N:disabilitas|B2
+ar|N:pengungsi|B2
+ar|N:kesejahteraan|B2
+ar|N:isolasi|B2
+ar|N:kampanye|B2
+ar|N:disiplin|B2
+ar|N:warisan|B2
+ar|N:simpati|B2
+ar|N:kekeringan|B2
+ar|N:habitat|B2
+ar|N:pelestarian|B2
+ar|N:kecemasan|B2
+ar|N:frustrasi|B2
+ar|N:pemulihan|B2
+ar|N:konsentrasi|B2
+ar|N:gairah|B2
+ar|N:inovasi|B2
+ar|N:pengamatan|B2
+ar|N:pencapaian|B2
+ar|N:interaksi|B2
+ar|N:kutipan|B2
+ar|N:evolusi|B2
+ar|N:preferensi|B2
+ar|N:ciri|B2
+ar|N:korupsi|B2
+ar|N:toleransi|B2
+ar|N:hipotesis|B2
+ar|N:diagnosis|B2
+ar|N:ekosistem|B2
+ar|N:integrasi|B2
+ar|N:migrasi|B2
+ar|N:kreativitas|B2
+ar|N:solidaritas|B2
+ar|N:stereotip|B2
+ar|N:tantangan|B2
+ar|N:kesenjangan|B2
+ar|N:kecanduan|B2
+ar|N:infrastruktur|B2
+ar|N:globalisasi|B2
+ar|N:relawan|B2
+ar|N:magang|B2
+ar|N:produktivitas|B2
+ar|N:limbah|B2
+ar|N:perubahan iklim|B2
+ar|N:keanekaragaman hayati|B2
+ar|N:proporsi|B2
+ar|A:fleksibel|B2
+ar|A:wajib|B2
+ar|A:mendasar|B2
+ar|A:sah|B2
+ar|A:abstrak|B2
+ar|A:melimpah|B2
+ar|A:finansial|B2
+ar|A:konservatif|B2
+ar|A:pesimis|B2
+ar|A:mencurigakan|B2
+ar|A:tak terelakkan|B2
+ar|A:berkelanjutan|B2
+ar|A:objektif|B2
+ar|A:kontroversial|B2
+ar|A:rentan|B2
+ar|V:mengevaluasi|B2
+ar|V:memperkuat|B2
+ar|V:melanggar|B2
+ar|V:mengancam|B2
+ar|V:mengecualikan|B2
+ar|V:mengutip|B2
+ar|V:membenarkan|B2
+ar|V:mempertahankan|B2
+ar|V:mengasumsikan|B2
+ar|V:bernegosiasi|B2
+ar|V:mendominasi|B2
+ar|V:memecat|B2
+ar|V:mengundurkan diri|B2
+ar|V:menyeimbangkan|B2
+ar|V:berinteraksi|B2
+ar|V:mencemari|B2
+ar|V:memperkaya|B2
+ar|V:merangsang|B2
+ar|O:secara keseluruhan|B2
+ar|O:sebaliknya|B2
+ar|O:selamat habis mandi|A2
+ar|N:ruang menerima tamu|B1
+ar|N:menjamu tamu arab|B1
+ar|N:dupa wangi|B1
+ar|N:tali silaturahmi|B2
+ar|N:kunyah|B2
+ar|N:obrolan malam|B2
+ko|N:penyelesaian masalah|TOPIK 4
+ko|N:pendapat|TOPIK 3
+ko|N:hasil kerja|TOPIK 4
+ko|N:biaya|TOPIK 3
+ko|N:sarana|TOPIK 4
+ko|N:keberadaan|TOPIK 4
+ko|N:syarat|TOPIK 3
+ko|N:komponen|TOPIK 4
+ko|N:tahap|TOPIK 4
+ko|N:bidang|TOPIK 4
+ko|A:aktif dan antusias|TOPIK 3
+ko|A:pasif kurang inisiatif|TOPIK 4
+ko|A:konkret|TOPIK 3
+ko|A:berkala|TOPIK 4
+ko|A:serius atau parah|TOPIK 3
+ko|A:pas jumlah atau ukuran|TOPIK 3
+ko|A:tepat guna|TOPIK 4
+ko|A:jelas dan tegas|TOPIK 4
+ko|A:tampak jelas|TOPIK 4
+ko|A:lazim|TOPIK 4
+ko|A:unggul|TOPIK 4
+ko|A:sederhana tidak rumit|TOPIK 3
+ko|A:tekun dan ajek|TOPIK 4
+ko|A:sudah sewajarnya|TOPIK 3
+ko|A:pasti benar|TOPIK 3
+ko|A:canggung|TOPIK 3
+ko|A:terasa asing|TOPIK 3
+ko|A:sayang kalau terbuang|TOPIK 4
+ko|A:memprihatinkan|TOPIK 3
+ko|A:repot|TOPIK 4
+ko|A:rewel dan pilih-pilih|TOPIK 4
+ko|A:teliti|TOPIK 4
+ko|A:rajin dan bertanggung jawab|TOPIK 3
+ko|A:terasa membebani|TOPIK 4
+ko|A:belum mahir|TOPIK 3
+ko|A:ketat atau tegas|TOPIK 4
+ko|A:murah terjangkau|TOPIK 4
+ko|A:cerdik|TOPIK 4
+ko|A:dingin sikap|TOPIK 4
+ko|A:berhati-hati memutuskan|TOPIK 4
+ko|A:nyaman dan segar|TOPIK 4
+ko|A:segar menyenangkan|TOPIK 4
+ko|A:segar bahan makanan|TOPIK 4
+ko|A:gurih harum|TOPIK 4
+ko|A:ringan tidak berminyak|TOPIK 4
+ko|A:enek karena berminyak|TOPIK 4
+ko|A:suam-suam kuku|TOPIK 4
+ko|A:adem|TOPIK 4
+ko|A:hangat dan lembut|TOPIK 4
+ko|A:panas dan gerah|TOPIK 4
+ko|A:cerah berseri|TOPIK 4
+ko|A:gelap gulita|TOPIK 4
+ko|A:praktis mudah dibuat atau dipakai|TOPIK 4
+ko|A:berselera tinggi|TOPIK 4
+ko|A:kampungan|TOPIK 4
+ko|A:sepele|TOPIK 4
+ko|A:cukup besar|TOPIK 4
+ko|A:luar biasa besar|TOPIK 4
+ko|A:agung|TOPIK 4
+ko|A:menggelikan|TOPIK 4
+ko|A:tak ada gunanya|TOPIK 4
+ko|A:bodoh keputusan|TOPIK 4
+ko|A:kalem dan penurut|TOPIK 4
+ko|A:rendah hati|TOPIK 4
+ko|A:egois|TOPIK 4
+ko|A:tertutup sifat|TOPIK 4
+ko|A:gagah berani|TOPIK 4
+ko|A:malu-malu|TOPIK 4
+ko|A:kesal dan sedih|TOPIK 4
+ko|A:sedih karena berpisah|TOPIK 4
+ko|A:sepi di hati|TOPIK 4
+ko|A:merasa gentar|TOPIK 4
+ko|A:tersiksa|TOPIK 3
+ko|A:muak karena berulang|TOPIK 4
+ko|A:ajaib dan mengherankan|TOPIK 4
+ko|A:mengejutkan|TOPIK 3
+ko|A:pusing berputar|TOPIK 4
+ko|A:gatal|TOPIK 4
+ko|A:mengantuk|TOPIK 3
+ko|A:montok|TOPIK 4
+ko|V:bertambah banyak|TOPIK 3
+ko|V:mereda|TOPIK 4
+ko|V:memperbanyak|TOPIK 3
+ko|V:muncul atau tampak|TOPIK 2
+ko|V:menandakan|TOPIK 3
+ko|V:mengungkapkan alasan atau fakta|TOPIK 3
+ko|V:menelaah|TOPIK 3
+ko|V:membahas topik|TOPIK 4
+ko|V:memiliki dengan lengkap|TOPIK 4
+ko|V:mewujudkan|TOPIK 3
+ko|V:terwujud|TOPIK 3
+ko|V:terjadi tiba-tiba|TOPIK 3
+ko|V:terjadi resmi|TOPIK 3
+ko|V:memengaruhi atau memberi pengaruh|TOPIK 3
+ko|V:memegang tugas|TOPIK 3
+ko|V:menitipkan|TOPIK 3
+ko|V:menyiapkan barang bawaan|TOPIK 3
+ko|V:merawat|TOPIK 3
+ko|V:ketinggalan kendaraan atau melewatkan|TOPIK 3
+ko|V:bertahan menghadapi|TOPIK 3
+ko|V:menahan diri|TOPIK 3
+ko|V:berhasil menyelesaikan|TOPIK 4
+ko|V:bersusah payah|TOPIK 4
+ko|V:mengerahkan tenaga|TOPIK 4
+ko|V:berada di garis depan|TOPIK 4
+ko|V:mengikuti aturan|TOPIK 3
+ko|V:mengingkari|TOPIK 4
+ko|V:tertipu|TOPIK 4
+ko|V:menutupi perasaan|TOPIK 4
+ko|V:tersingkap|TOPIK 4
+ko|V:memperlihatkan|TOPIK 4
+ko|V:mengenang kembali|TOPIK 3
+ko|V:terlintas di pikiran|TOPIK 3
+ko|V:tersesat berputar-putar|TOPIK 4
+ko|V:terbentur|TOPIK 4
+ko|V:ambruk|TOPIK 4
+ko|V:roboh|TOPIK 4
+ko|V:hancur berkeping|TOPIK 4
+ko|V:patah|TOPIK 4
+ko|V:pecah|TOPIK 3
+ko|V:sobek|TOPIK 4
+ko|V:terputus|TOPIK 3
+ko|V:tercampur|TOPIK 3
+ko|V:memasukkan ke wadah|TOPIK 3
+ko|V:terkandung|TOPIK 3
+ko|V:menumpuk|TOPIK 3
+ko|V:bertumpuk|TOPIK 3
+ko|V:mereda korea|TOPIK 3
+ko|V:menjatuhkan|TOPIK 3
+ko|V:ketinggalan memasukkan|TOPIK 4
+ko|V:rusak tak berfungsi|TOPIK 4
+ko|V:mengacaukan|TOPIK 4
+ko|V:berganti|TOPIK 2
+ko|V:menjadi berbeda|TOPIK 3
+ko|V:membaik|TOPIK 4
+ko|V:mengeras|TOPIK 4
+ko|V:mendekat|TOPIK 3
+ko|V:menginap sementara|TOPIK 3
+ko|V:lepas dari|TOPIK 4
+ko|V:lari menghindar|TOPIK 4
+ko|V:menyerobot atau menyela|TOPIK 4
+ko|V:berselisih|TOPIK 4
+ko|V:berdamai|TOPIK 4
+ko|V:memaafkan|TOPIK 4
+ko|V:memberi semangat|TOPIK 4
+ko|V:meminta secara resmi|TOPIK 3
+ko|V:menolak permintaan|TOPIK 3
+ko|V:berpendapat kuat|TOPIK 4
+ko|V:menunjukkan kesalahan|TOPIK 4
+ko|V:berunding|TOPIK 4
+ko|V:terkubur|TOPIK 4
+ko|V:membedakan golongan|TOPIK 4
+ko|V:menilai lalu menyimpulkan|TOPIK 3
+ko|V:memperkirakan|TOPIK 3
+ko|V:salah sangka|TOPIK 4
+ko|V:menurun jumlah|TOPIK 4
+ko|V:naik suhu atau harga|TOPIK 4
+ko|V:meningkat mutu atau kemampuan|TOPIK 4
+ko|V:berkembang maju|TOPIK 3
+ko|V:bertumbuh|TOPIK 3
+ko|V:memperbesar|TOPIK 4
+ko|V:memperkecil|TOPIK 4
+ko|V:menyerahkan dokumen|TOPIK 4
+ko|V:menyusun tulisan|TOPIK 4
+ko|V:mencatat sebagai data|TOPIK 4
+ko|V:menghapus berkas|TOPIK 4
+ko|V:menyimpan data|TOPIK 4
+ko|V:mencari di internet|TOPIK 4
+ko|V:terhubung ke internet|TOPIK 4
+ko|V:mengatur setelan|TOPIK 4
+ko|V:menyetel|TOPIK 4
+ko|V:menghilangkan resmi|TOPIK 4
+ko|V:mengganti yang lama|TOPIK 4
+ko|V:membeli secara resmi|TOPIK 4
+ko|V:mengembalikan uang|TOPIK 4
+ko|V:mengembalikan pinjaman|TOPIK 4
+ko|V:mengirim barang|TOPIK 4
+ko|V:memanfaatkan dengan baik|TOPIK 4
+ko|V:menghemat dan menyayangi|TOPIK 4
+ko|V:memberikan suara|TOPIK 4
+ko|V:tampil di acara|TOPIK 4
+ko|V:menggelar pertunjukan|TOPIK 3
+ko|V:menyemangati tim|TOPIK 4
+ko|V:lulus sekolah|TOPIK 2
+ko|V:lulus ujian|TOPIK 3
+ko|V:masuk sekolah|TOPIK 3
+ko|V:mulai bekerja di perusahaan|TOPIK 4
+ko|V:berhenti kerja atau purnatugas|TOPIK 4
+ko|V:bertugas di tempat kerja|TOPIK 3
+ko|V:bertugas menangani|TOPIK 4
+ko|V:menantang diri|TOPIK 4
+ko|V:memeriksa pasien|TOPIK 4
+ko|V:mencegah penyakit atau bahaya|TOPIK 4
+ko|V:mengoperasi|TOPIK 3
+ko|V:muntah|TOPIK 4
+ko|V:menderita sakit|TOPIK 3
+ko|V:meninggal bahasa berita|TOPIK 4
+ko|V:melihat-lihat|TOPIK 3
+ko|V:berkeliling ke mana-mana|TOPIK 4
+ko|V:ragu bertindak|TOPIK 4
+ko|V:bergumam|TOPIK 4
+ko|V:berseru|TOPIK 4
+ko|V:menertawakan|TOPIK 4
+ko|V:melotot|TOPIK 4
+ko|V:mengelus|TOPIK 4
+ko|V:menarik kuat-kuat|TOPIK 4
+ko|V:mengulurkan|TOPIK 3
+ko|V:membalikkan korea|TOPIK 3
+ko|V:bergoyang|TOPIK 4
+ko|V:tenggelam ke dasar|TOPIK 4
+ko|V:berpencar|TOPIK 4
+ko|V:terbagi|TOPIK 4
+ko|V:terampas|TOPIK 4
+ko|V:terpilih|TOPIK 4
+ko|V:disebut sebagai|TOPIK 4
+ko|V:dikejar|TOPIK 4
+ko|V:ketahuan|TOPIK 4
+ko|V:dimarahi|TOPIK 4
+ko|V:menderita terus karena|TOPIK 4
+ko|V:mengeringkan|TOPIK 4
+ko|V:membeku|TOPIK 3
+ko|V:membusuk|TOPIK 3
+ko|V:basi|TOPIK 3
+ko|V:merebus sampai matang|TOPIK 3
+ko|V:mengukus|TOPIK 3
+ko|V:mengiris|TOPIK 4
+ko|V:mengaduk|TOPIK 3
+ko|V:menuangkan air|TOPIK 3
+ko|V:menjadi dingin|TOPIK 4
+ko|V:bertahan sampai akhir|TOPIK 4
+ko|V:mengosongkan|TOPIK 4
+ko|V:mengisi penuh|TOPIK 3
+ko|V:memejamkan|TOPIK 4
+ko|V:terkantuk-kantuk|TOPIK 3
+ko|V:membangunkan|TOPIK 4
+ko|V:berjaga semalaman|TOPIK 4
+ko|V:memandikan|TOPIK 4
+ko|V:memakaikan baju|TOPIK 4
+ko|V:membengkokkan|TOPIK 4
+ko|V:mencurahkan perhatian|TOPIK 4
+ko|V:menjalin|TOPIK 4
+ko|V:menimbulkan kerepotan|TOPIK 4
+ko|V:berbuat salah|TOPIK 4
+ko|V:berpapasan|TOPIK 4
+ko|V:memperhitungkan|TOPIK 4
+ko|V:memilih satu|TOPIK 4
+ko|N:nilai penting|TOPIK 4
+ko|N:kepekaan indra|TOPIK 4
+ko|N:rasa haru|TOPIK 3
+ko|N:keunikan pribadi|TOPIK 4
+ko|N:transaksi|TOPIK 4
+ko|N:persaingan|TOPIK 3
+ko|N:kecenderungan umum|TOPIK 4
+ko|N:pelanggan|TOPIK 3
+ko|N:kekeraskepalaan|TOPIK 4
+ko|N:ruang|TOPIK 3
+ko|N:tempat umum|TOPIK 4
+ko|N:kesamaan|TOPIK 4
+ko|N:perbedaan antara dua hal|TOPIK 4
+ko|N:kelelahan kerja|TOPIK 4
+ko|N:belanja berlebihan|TOPIK 4
+ko|N:pihak terkait|TOPIK 4
+ko|N:pengunjung pameran|TOPIK 4
+ko|N:hal yang diminati|TOPIK 4
+ko|N:hikmah|TOPIK 4
+ko|N:pembelian|TOPIK 4
+ko|N:skala|TOPIK 4
+ko|N:keseimbangan|TOPIK 4
+ko|N:dasar alasan|TOPIK 4
+ko|N:lembaga|TOPIK 4
+ko|N:korporasi|TOPIK 4
+ko|N:kerja atau perburuhan|TOPIK 4
+ko|N:perdebatan sengit|TOPIK 4
+ko|N:penanggung jawab urusan|TOPIK 4
+ko|N:sasaran|TOPIK 4
+ko|N:langkah penanganan|TOPIK 4
+ko|N:rekan kerja|TOPIK 4
+ko|N:daya tarik|TOPIK 3
+ko|N:wawancara kerja|TOPIK 4
+ko|N:kehormatan|TOPIK 4
+ko|N:ketidakpedulian|TOPIK 4
+ko|N:peradaban|TOPIK 4
+ko|N:harga barang kebutuhan|TOPIK 4
+ko|N:cara atau gaya|TOPIK 4
+ko|N:denda|TOPIK 4
+ko|N:cakupan|TOPIK 4
+ko|N:rasa puas karena berguna|TOPIK 3
+ko|N:efek samping|TOPIK 3
+ko|N:kiat rahasia|TOPIK 4
+ko|N:bobot|TOPIK 4
+ko|N:pola pikir korea|TOPIK 4
+ko|N:contoh kasus|TOPIK 4
+ko|N:keadaan pribadi|TOPIK 4
+ko|N:konsultasi|TOPIK 4
+ko|N:lawan bicara|TOPIK 3
+ko|N:pengetahuan umum|TOPIK 4
+ko|N:kesan dan pesan|TOPIK 4
+ko|N:kebisingan|TOPIK 4
+ko|N:kerugian uang|TOPIK 4
+ko|N:keuntungan atau laba|TOPIK 3
+ko|N:usia hidup|TOPIK 4
+ko|N:masa tertentu|TOPIK 4
+ko|N:bahan pangan|TOPIK 4
+ko|N:rasa percaya|TOPIK 4
+ko|N:kartu identitas diri|TOPIK 3
+ko|N:kompetensi|TOPIK 3
+ko|N:kekecewaan|TOPIK 4
+ko|N:psikologi|TOPIK 3
+ko|N:tugas pekerjaan|TOPIK 3
+ko|N:ruang gerak|TOPIK 3
+ko|N:usia resmi|TOPIK 4
+ko|N:gizi|TOPIK 4
+ko|N:sopan santun|TOPIK 3
+ko|N:daring|TOPIK 4
+ko|N:ketamakan|TOPIK 3
+ko|N:kebetulan|TOPIK 4
+ko|N:situs bersejarah|TOPIK 4
+ko|N:semangat berkarya|TOPIK 4
+ko|N:hubungan antarmanusia|TOPIK 4
+ko|N:takdir pertemuan|TOPIK 4
+ko|N:kehidupan sehari-hari|TOPIK 3
+ko|N:jadwal|TOPIK 3
+ko|N:barang sekali pakai|TOPIK 3
+ko|N:sertifikat|TOPIK 4
+ko|N:kebanggaan|TOPIK 4
+ko|N:harga diri|TOPIK 4
+ko|N:sikap tubuh|TOPIK 4
+ko|N:penyandang disabilitas|TOPIK 4
+ko|N:daur ulang|TOPIK 4
+ko|N:kecocokan bakat|TOPIK 4
+ko|N:pemandangan dari atas|TOPIK 4
+ko|N:sistem aturan|TOPIK 4
+ko|N:batasan|TOPIK 4
+ko|N:gejala|TOPIK 3
+ko|N:ketulusan hati|TOPIK 4
+ko|N:ketertiban korea|TOPIK 3
+ko|N:rasa tanggung jawab|TOPIK 4
+ko|N:stamina|TOPIK 4
+ko|N:pengalaman langsung|TOPIK 4
+ko|N:fokus|TOPIK 4
+ko|N:usaha terbaik|TOPIK 3
+ko|N:kenangan indah|TOPIK 3
+ko|N:mendapat pekerjaan|TOPIK 4
+ko|N:keahlian khusus|TOPIK 4
+ko|N:ciri khas|TOPIK 3
+ko|N:kualitas|TOPIK 4
+ko|N:adat kebiasaan|TOPIK 4
+ko|N:kepenatan|TOPIK 3
+ko|N:kerusakan akibat bencana|TOPIK 4
+ko|N:dalih|TOPIK 4
+ko|N:riwayat pendidikan|TOPIK 4
+ko|N:peredaan|TOPIK 4
+ko|N:inti|TOPIK 4
+ko|N:parfum|TOPIK 4
+ko|N:keadaan ekonomi keluarga|TOPIK 4
+ko|N:rasa suka|TOPIK 4
+ko|N:topik hangat|TOPIK 4
+ko|N:khayalan indah|TOPIK 4
+ko|N:gairah hidup|TOPIK 4
+ko|N:penyesalan|TOPIK 4
+ko|N:harapan|TOPIK 3
+ko|N:keputusasaan|TOPIK 4
+ko|N:pengorbanan|TOPIK 4
+ko|N:ketertarikan korea|TOPIK 3
+ko|N:proyek bangunan|TOPIK 3
+ko|N:tugas kuliah|TOPIK 3
+ko|N:pertukaran budaya atau ilmu|TOPIK 3
+ko|N:warga negara|TOPIK 3
+ko|N:donasi|TOPIK 4
+ko|N:pedesaan|TOPIK 3
+ko|N:angkutan umum|TOPIK 3
+ko|N:budaya populer|TOPIK 3
+ko|N:benda cagar budaya|TOPIK 4
+ko|N:pengabdian sukarela|TOPIK 4
+ko|N:produksi|TOPIK 4
+ko|N:peribahasa|TOPIK 4
+ko|N:biaya administrasi|TOPIK 4
+ko|N:selebaran informasi|TOPIK 4
+ko|N:nenek moyang|TOPIK 3
+ko|N:promosi publik|TOPIK 4
+ko|O:malah sebaliknya|TOPIK 4
+ko|O:lebih baik|TOPIK 4
+ko|O:sebenarnya sih|TOPIK 4
+ko|O:sama sekali tidak sanggup|TOPIK 4
+ko|O:sekali-kali tidak|TOPIK 4
+ko|O:jangan pernah|TOPIK 3
+ko|O:susah payah baru bisa|TOPIK 3
+ko|O:nyaris tidak bisa|TOPIK 4
+ko|O:pada akhirnya|TOPIK 3
+ko|O:berangsur-angsur|TOPIK 3
+ko|O:makin lama makin|TOPIK 4
+ko|O:terus-menerus tekun|TOPIK 3
+ko|O:untuk sementara ini|TOPIK 4
+ko|O:masih seperti dulu|TOPIK 4
+ko|O:telanjur sudah|TOPIK 3
+ko|O:toh|TOPIK 4
+ko|O:kenapa harus|TOPIK 4
+ko|O:percuma saja|TOPIK 3
+ko|O:sampai harus|TOPIK 3
+ko|O:ketika benar-benar dilakukan|TOPIK 4
+ko|O:tiba-tiba teringat|TOPIK 4
+ko|O:dengan sendirinya|TOPIK 4
+ko|O:merata semuanya|TOPIK 4
+ko|O:dalam kenyataannya|TOPIK 4
+ko|O:biasanya atau terutama|TOPIK 3
+ko|O:pada umumnya|TOPIK 4
+ko|O:di luar dugaan|TOPIK 4
+ko|O:yaitu atau dengan kata lain|TOPIK 3
+ko|O:dengan demikian|TOPIK 4
+ko|O:andaikan|TOPIK 4
+ko|V:merintangi|TOPIK 4
+ko|V:ikut campur|TOPIK 4
+ko|V:terkurung|TOPIK 4
+ko|N:bermacam-macam|TOPIK 4
+ko|V:menyodorkan|TOPIK 4
+ko|N:pandangan|TOPIK 4
+ko|N:ongkos kegiatan|TOPIK 4
+ko|N:rekening bank|TOPIK 4
+ko|N:lapisan masyarakat|TOPIK 4
+ko|V:membuka untuk umum|TOPIK 4
+ko|N:rasa ngeri|TOPIK 4
+ko|N:pencemaran lingkungan korea|TOPIK 4
+ko|N:sudut ruangan|TOPIK 4
+ko|V:tersusun dari|TOPIK 4
+ko|N:buatan dalam negeri|TOPIK 4
+ko|V:tidak makan|TOPIK 4
+ko|N:kewibawaan|TOPIK 4
+ko|N:ketentuan|TOPIK 4
+ko|O:setidaknya masih|TOPIK 4
+ko|N:daerah sekitar kota|TOPIK 4
+ko|O:secara drastis|TOPIK 4
+ko|V:memperingati|TOPIK 4
+ko|N:suvenir|TOPIK 4
+ko|N:tiang|TOPIK 4
+ko|V:merancang acara|TOPIK 4
+ko|A:rapi dan bersih|TOPIK 4
+ko|V:memetik atau mematahkan|TOPIK 4
+ko|V:dianggap salah satu yang terbaik|TOPIK 4
+ko|N:omelan|TOPIK 4
+ko|V:tertarik hati|TOPIK 4
+ko|N:pemanas ruangan|TOPIK 4
+ko|N:pendingin ruangan|TOPIK 4
+ko|A:lebih dari cukup|TOPIK 4
+ko|O:secara luas|TOPIK 4
+ko|N:langganan tetap|TOPIK 4
+ko|O:untuk sementara waktu|TOPIK 4
+ko|V:panik|TOPIK 4
+ko|N:jumlah besar|TOPIK 4
+ko|V:menjamu|TOPIK 4
+ko|O:lebih lagi|TOPIK 4
+ko|N:berkat bantuan|TOPIK 2
+ko|A:identik|TOPIK 4
+ko|V:mendapatkan kembali|TOPIK 4
+ko|V:mengulang-ulang|TOPIK 4
+ko|A:menonjol|TOPIK 4
+ko|V:tertinggal zaman|TOPIK 4
+ko|O:sendiri-sendiri|TOPIK 4
+ko|O:tanpa disangka|TOPIK 4
+ko|V:menyediakan sebelumnya|TOPIK 4
+ko|V:merampungkan|TOPIK 4
+ko|A:memuaskan|TOPIK 4
+ko|N:adu mulut|TOPIK 4
+ko|N:nada bicara|TOPIK 4
+ko|N:suami istri sama-sama bekerja|TOPIK 4
+ko|V:menyambut|TOPIK 4
+ko|N:habis terjual|TOPIK 4
+ko|N:luas wilayah|TOPIK 4
+ko|N:teladan|TOPIK 4
+ko|V:merekrut anggota|TOPIK 4
+ko|O:setelah sekian lama|TOPIK 4
+ko|V:berjubel|TOPIK 4
+ko|A:tidak kalah dari|TOPIK 4
+ko|V:menanyakan ke bagian informasi|TOPIK 4
+ko|N:berat melepaskan|TOPIK 4
+ko|N:anak di bawah umur|TOPIK 4
+ko|O:belum sempat|TOPIK 4
+ko|A:patut diharapkan|TOPIK 4
+ko|N:sisi sebaliknya|TOPIK 4
+ko|V:introspeksi|TOPIK 4
+ko|V:mencerminkan|TOPIK 4
+ko|V:menerbitkan dokumen|TOPIK 4
+ko|V:memperhatikan perasaan orang|TOPIK 4
+ko|V:mengantar kepergian|TOPIK 4
+ko|V:mengubah rencana|TOPIK 4
+ko|V:berkilah|TOPIK 4
+ko|V:menyimpan dengan baik|TOPIK 4
+ko|V:menambah yang kurang|TOPIK 4
+ko|N:divisi kantor|TOPIK 4
+ko|V:kehilangan barang|TOPIK 4
+ko|N:barang hilang|TOPIK 4
+ko|O:kendatipun|TOPIK 4
+ko|N:obesitas|TOPIK 4
+ko|V:memikat hati|TOPIK 4
+ko|N:kehidupan bermasyarakat|TOPIK 4
+ko|A:tidak masalah|TOPIK 4
+ko|A:relatif|TOPIK 4
+ko|V:melewatkan bagian|TOPIK 4
+ko|A:jelas seperti nyata|TOPIK 4
+ko|V:mengutamakan|TOPIK 4
+ko|V:berdebar senang|TOPIK 4
+ko|A:dewasa pikirannya|TOPIK 4
+ko|V:memakan waktu|TOPIK 4
+ko|O:dengan penuh penghargaan|TOPIK 4
+ko|O:sewaktu-waktu|TOPIK 4
+ko|V:mengiakan permintaan|TOPIK 4
+ko|V:mencoba cara baru|TOPIK 4
+ko|V:bersemangat gembira|TOPIK 4
+ko|N:rasa jemu|TOPIK 4
+ko|O:bahkan sampai|TOPIK 4
+ko|O:sekalian tidak|TOPIK 4
+ko|V:memburuk|TOPIK 4
+ko|N:kestabilan|TOPIK 4
+ko|V:mengalah|TOPIK 4
+ko|N:daya pengaruh|TOPIK 4
+ko|A:sempurna|TOPIK 4
+ko|V:menuntaskan karya|TOPIK 4
+ko|N:kegunaan|TOPIK 4
+ko|V:mencemaskan|TOPIK 4
+ko|A:bermutu tinggi|TOPIK 4
+ko|A:murung|TOPIK 4
+ko|N:tingkat bahaya|TOPIK 4
+ko|V:tetap terjaga|TOPIK 4
+ko|A:kekanak-kanakan|TOPIK 4
+ko|V:bergantung pada|TOPIK 4
+ko|O:mumpung|TOPIK 4
+ko|V:menguasai keterampilan|TOPIK 4
+ko|V:menyadari pentingnya|TOPIK 4
+ko|V:cocok sama persis|TOPIK 4
+ko|V:menyambung korea|TOPIK 4
+ko|N:rangsangan|TOPIK 4
+ko|N:kerja suatu zat|TOPIK 4
+ko|A:jangka panjang|TOPIK 4
+ko|O:masing-masing orang|TOPIK 4
+ko|V:menerapkan|TOPIK 4
+ko|V:memamerkan karya|TOPIK 4
+ko|V:memeriksa mesin|TOPIK 4
+ko|V:bersentuhan dengan|TOPIK 4
+ko|V:mengemukakan|TOPIK 4
+ko|O:jarang sekali mau|TOPIK 4
+ko|V:menaruh perhatian|TOPIK 4
+ko|V:menghentikan sementara|TOPIK 4
+ko|A:berlebihan|TOPIK 3
+ko|V:membayar resmi|TOPIK 4
+ko|V:menjalankan acara|TOPIK 4
+ko|V:menduga|TOPIK 4
+ko|V:merujuk|TOPIK 4
+ko|N:hukuman|TOPIK 4
+ko|O:secara saksama|TOPIK 4
+ko|N:surat rekomendasi|TOPIK 4
+ko|V:menebak-nebak|TOPIK 4
+ko|V:bertabrakan|TOPIK 4
+ko|N:selera pribadi|TOPIK 4
+ko|V:meloloskan diri|TOPIK 4
+ko|V:lolos melewati|TOPIK 4
+ko|O:di sela-sela waktu|TOPIK 4
+ko|N:pilih-pilih makanan|TOPIK 4
+ko|N:salju lebat|TOPIK 4
+ko|N:hujan deras|TOPIK 4
+ko|V:menebarkan aroma|TOPIK 4
+ko|N:barang wajib punya|TOPIK 4
+ko|V:menuju ke arah|TOPIK 3
+ko|V:memperbolehkan|TOPIK 4
+ko|A:modern|TOPIK 4
+ko|V:bekerja sama membantu|TOPIK 4
+ko|V:mengamankan persediaan|TOPIK 4
+ko|V:yakin betul|TOPIK 4
+ko|V:menyebar luas|TOPIK 4
+ko|V:menyambut dengan hangat|TOPIK 4
+ko|N:rehat|TOPIK 4
+ko|N:tiruan gaya|TOPIK 4
+ko|V:terlalu bersemangat|TOPIK 4
+ko|A:ramping benda tipis panjang|TOPIK 2
+ko|A:tebal benda bulat panjang|TOPIK 2
+ko|N:lagu pop|TOPIK 2
+ko|V:memiliki punya|TOPIK 2
+ko|O:masing-masing|TOPIK 2
+ko|N:kecap asin|TOPIK 2
+ko|V:menyeberang ke sana|TOPIK 2
+ko|N:hitam nama warna|TOPIK 2
+ko|N:sebelah luar|TOPIK 2
+ko|N:ketidakhadiran|TOPIK 2
+ko|N:kehadiran di kelas|TOPIK 2
+ko|N:tekad|TOPIK 2
+ko|N:kepala saat mengangguk|TOPIK 2
+ko|N:siswa sd|TOPIK 2
+ko|N:bibi saudara ayah|TOPIK 2
+ko|N:kegelisahan pikiran|TOPIK 2
+ko|N:bus antarkota|TOPIK 2
+ko|N:pasta cabai|TOPIK 2
+ko|N:pasta kedelai|TOPIK 2
+ko|N:pegawai negeri|TOPIK 2
+ko|N:gratisan|TOPIK 2
+ko|N:objek wisata|TOPIK 2
+ko|N:guru sebutan profesi|TOPIK 2
+ko|N:ongkos transportasi|TOPIK 2
+ko|N:kecelakaan lalu lintas|TOPIK 2
+ko|N:dalam negeri|TOPIK 2
+ko|N:negara asing|TOPIK 2
+ko|N:internasional|TOPIK 2
+ko|V:menyayangi yang imut|TOPIK 2
+ko|N:jeruk mandarin|TOPIK 2
+ko|O:apa adanya|TOPIK 2
+ko|A:rindu|TOPIK 2
+ko|O:cukup sampai di situ|TOPIK 2
+ko|V:berhenti dari kegiatan|TOPIK 2
+ko|V:reda hujan|TOPIK 2
+ko|N:tulisan tangan|TOPIK 2
+ko|O:sebentar lagi segera|TOPIK 2
+ko|N:jangka waktu|TOPIK 2
+ko|N:ujian akhir semester|TOPIK 2
+ko|V:bergembira|TOPIK 2
+ko|N:kegembiraan|TOPIK 2
+ko|V:ingat kembali|TOPIK 2
+ko|N:suhu udara|TOPIK 2
+ko|N:stasiun kereta|TOPIK 2
+ko|N:panjangnya|TOPIK 2
+ko|N:sup kental kimchi|TOPIK 2
+ko|O:terkejut seketika|TOPIK 2
+ko|N:permen karet|TOPIK 2
+ko|N:buket bunga|TOPIK 2
+ko|N:vas bunga|TOPIK 2
+ko|V:bermimpi tidur|TOPIK 2
+ko|V:mengenakan cincin, sarung tangan|TOPIK 2
+ko|N:sisanya|TOPIK 2
+ko|N:memancing|TOPIK 2
+ko|A:langsing|TOPIK 2
+ko|V:beterbangan|TOPIK 2
+ko|V:menyisakan|TOPIK 2
+ko|N:kaum pria|TOPIK 2
+ko|N:kaum wanita|TOPIK 2
+ko|N:tidur siang|TOPIK 2
+ko|N:poli penyakit dalam|TOPIK 2
+ko|V:naik kemari|TOPIK 2
+ko|V:melebihi|TOPIK 2
+ko|N:karaoke|TOPIK 2
+ko|N:permainan tradisional, anak|TOPIK 2
+ko|V:mencurahkan semuanya|TOPIK 2
+ko|N:menyetrika|TOPIK 2
+ko|N:diet menurunkan berat|TOPIK 2
+ko|N:daun musim gugur|TOPIK 2
+ko|N:telur ayam|TOPIK 2
+ko|N:lomba lari|TOPIK 2
+ko|N:jawaban soal|TOPIK 2
+ko|N:surat balasan|TOPIK 2
+ko|N:pascasarjana|TOPIK 2
+ko|V:mengajak pergi orang|TOPIK 2
+ko|V:mengajak kemari orang|TOPIK 2
+ko|N:kencan|TOPIK 2
+ko|N:membaca buku hobi|TOPIK 2
+ko|N:lingkungan rumah|TOPIK 2
+ko|N:waktu bersamaan|TOPIK 2
+ko|N:tahu|TOPIK 2
+ko|N:sebelah belakang|TOPIK 2
+ko|N:sebelah depan|TOPIK 2
+ko|O:terpisah|TOPIK 2
+ko|V:ribut mengobrol|TOPIK 2
+ko|N:tteokbokki kue beras pedas|TOPIK 2
+ko|V:berlari ke sana|TOPIK 2
+ko|A:dingin benda|TOPIK 2
+ko|N:halaman rumah|TOPIK 2
+ko|N:desa kecil kampung|TOPIK 2
+ko|N:penjemputan|TOPIK 2
+ko|V:mengakhiri|TOPIK 2
+ko|N:pangsit Korea|TOPIK 2
+ko|O:kalau-kalau|TOPIK 2
+ko|O:setiap tahun|TOPIK 2
+ko|V:mengikat dasi, tali|TOPIK 2
+ko|O:teramat|TOPIK 2
+ko|N:loket tiket|TOPIK 2
+ko|O:jauh-jauh|TOPIK 2
+ko|N:gaya keren|TOPIK 2
+ko|V:menyandang tas|TOPIK 2
+ko|N:catatan singkat|TOPIK 2
+ko|N:surel sehari-hari|TOPIK 2
+ko|V:mengantar atau mendampingi hormat|TOPIK 2
+ko|A:kurang tidak cukup|TOPIK 2
+ko|N:suara orang|TOPIK 2
+ko|N:pemandian umum|TOPIK 2
+ko|N:lobak|TOPIK 2
+ko|N:sawi putih|TOPIK 2
+ko|N:selada|TOPIK 2
+ko|N:ikan hidup|TOPIK 2
+ko|N:museum karya seni|TOPIK 2
+ko|N:sup rumput laut|TOPIK 2
+ko|N:luar|TOPIK 2
+ko|N:permukaan lantai|TOPIK 2
+ko|N:tepi laut|TOPIK 2
+ko|V:mengoleskan|TOPIK 2
+ko|N:tepuk tangan|TOPIK 2
+ko|N:jari kaki|TOPIK 2
+ko|N:telapak tangan|TOPIK 2
+ko|N:stasiun televisi|TOPIK 2
+ko|N:sakit perut salah makan|TOPIK 2
+ko|N:kebiasaan tanpa sadar|TOPIK 2
+ko|V:mencari uang|TOPIK 2
+ko|N:membesuk|TOPIK 2
+ko|N:mengulang pelajaran|TOPIK 2
+ko|N:belajar sebelum kelas|TOPIK 2
+ko|N:nasi goreng|TOPIK 2
+ko|N:kepala departemen korea|TOPIK 2
+ko|V:mengeposkan|TOPIK 2
+ko|A:kasihan|TOPIK 2
+ko|A:merah kemerahan|TOPIK 2
+ko|V:menempel|TOPIK 2
+ko|V:mengurangi atau mengeluarkan|TOPIK 2
+ko|V:mencabut gigi, rumput|TOPIK 2
+ko|N:persimpangan jalan|TOPIK 2
+ko|N:empat musim|TOPIK 2
+ko|N:usaha dagang|TOPIK 2
+ko|N:sup ayam ginseng|TOPIK 2
+ko|N:samgyeopsal perut babi panggang|TOPIK 2
+ko|N:luka|TOPIK 2
+ko|N:produk|TOPIK 2
+ko|O:baru saja mulai baru|TOPIK 2
+ko|N:ulang tahun hormat|TOPIK 2
+ko|N:nama hormat|TOPIK 2
+ko|N:usia hormat|TOPIK 2
+ko|N:layanan|TOPIK 2
+ko|N:dunia Barat|TOPIK 2
+ko|A:sejuk udara musim gugur|TOPIK 2
+ko|N:tahun baru imlek|TOPIK 2
+ko|N:Chuseok hari panen|TOPIK 2
+ko|N:songpyeon kue beras Chuseok|TOPIK 2
+ko|N:dunia tempat manusia hidup|TOPIK 2
+ko|V:menghentikan kendaraan|TOPIK 2
+ko|N:binatu|TOPIK 2
+ko|N:paket kiriman|TOPIK 2
+ko|N:obat pencernaan|TOPIK 2
+ko|N:kecepatan|TOPIK 2
+ko|N:pakaian dalam|TOPIK 2
+ko|N:cucu perempuan|TOPIK 2
+ko|N:saputangan|TOPIK 2
+ko|N:jerih payah|TOPIK 2
+ko|N:sendok dan sumpit|TOPIK 2
+ko|N:buku saku|TOPIK 2
+ko|N:warga kota|TOPIK 2
+ko|N:ibu mertua dari suami|TOPIK 2
+ko|V:memesan makanan|TOPIK 2
+ko|N:anggota keluarga serumah|TOPIK 2
+ko|N:produk pangan|TOPIK 2
+ko|N:mempelai pria|TOPIK 2
+ko|V:memuat ke kendaraan|TOPIK 2
+ko|A:hambar kurang garam|TOPIK 2
+ko|A:dingin menggigit|TOPIK 2
+ko|V:mengunyah|TOPIK 2
+ko|N:nona|TOPIK 2
+ko|N:penyiar|TOPIK 2
+ko|N:kerja paruh waktu|TOPIK 2
+ko|O:apa pun|TOPIK 2
+ko|O:seberapa pun|TOPIK 2
+ko|N:panduan|TOPIK 2
+ko|N:sebelah dalam|TOPIK 2
+ko|A:cocok dan tepat|TOPIK 2
+ko|N:pacar|TOPIK 2
+ko|N:sayur-sayuran|TOPIK 2
+ko|O:sedikit agak|TOPIK 2
+ko|N:masakan barat|TOPIK 2
+ko|N:masakan Korea|TOPIK 2
+ko|N:masakan Jepang|TOPIK 2
+ko|N:menyikat gigi|TOPIK 2
+ko|N:anak kecil|TOPIK 2
+ko|N:pantat|TOPIK 2
+ko|V:bertanya hormat|TOPIK 2
+ko|N:biro perjalanan|TOPIK 2
+ko|N:pertunjukan teater|TOPIK 2
+ko|N:kontak|TOPIK 2
+ko|N:akhir tahun|TOPIK 2
+ko|N:selebritas|TOPIK 2
+ko|N:libur beruntun|TOPIK 2
+ko|N:kereta api|TOPIK 2
+ko|N:di bawah nol derajat|TOPIK 2
+ko|N:bintang film|TOPIK 2
+ko|N:rumah sebelah|TOPIK 2
+ko|N:pembelian tiket di muka|TOPIK 2
+ko|O:kuno atau dahulu|TOPIK 2
+ko|O:dalam waktu lama|TOPIK 2
+ko|N:tangan kanan|TOPIK 2
+ko|N:tangan kiri|TOPIK 2
+ko|N:olimpiade|TOPIK 2
+ko|A:betul secara moral|TOPIK 2
+ko|N:gantungan baju|TOPIK 2
+ko|N:keluar rumah|TOPIK 2
+ko|N:tarif|TOPIK 2
+ko|N:tangis|TOPIK 2
+ko|N:sebelah atas|TOPIK 2
+ko|N:kuliah di luar negeri|TOPIK 2
+ko|N:mahasiswa asing|TOPIK 2
+ko|N:yunnori permainan Imlek|TOPIK 2
+ko|N:minuman umum, menu|TOPIK 2
+ko|N:rumah makan|TOPIK 2
+ko|O:nanti sebentar hari ini|TOPIK 2
+ko|N:dahi|TOPIK 2
+ko|N:sebelum itu|TOPIK 2
+ko|N:sesudah itu|TOPIK 2
+ko|N:porsi|TOPIK 2
+ko|N:ginseng|TOPIK 2
+ko|V:diakui|TOPIK 2
+ko|N:sebagian|TOPIK 2
+ko|O:seluruhnya|TOPIK 2
+ko|V:berdiri bangkit|TOPIK 2
+ko|N:tiket masuk|TOPIK 2
+ko|N:perkenalan diri|TOPIK 2
+ko|O:berkali-kali terus|TOPIK 2
+ko|N:mesin penjual otomatis|TOPIK 2
+ko|N:anak keturunan|TOPIK 2
+ko|N:diri sendiri|TOPIK 2
+ko|N:pesta perayaan|TOPIK 2
+ko|N:kesalahan tanggung jawab|TOPIK 2
+ko|V:berbuat keliru|TOPIK 2
+ko|N:japchae soun tumis|TOPIK 2
+ko|N:musim hujan|TOPIK 2
+ko|N:waktu yang lalu|TOPIK 2
+ko|N:kali yang lalu|TOPIK 2
+ko|O:kami merendah|TOPIK 2
+ko|N:kereta listrik|TOPIK 2
+ko|N:keseluruhan satu kesatuan|TOPIK 2
+ko|N:halte kereta atau bus|TOPIK 2
+ko|N:kira-kira sebanyak|TOPIK 2
+ko|N:kehati-hatian|TOPIK 2
+ko|V:tidur hormat|TOPIK 2
+ko|N:sekeliling|TOPIK 2
+ko|N:warna jingga|TOPIK 2
+ko|N:titik pertengahan|TOPIK 2
+ko|N:pusat tengah|TOPIK 2
+ko|V:merasa riang|TOPIK 2
+ko|V:lewat di suatu tempat|TOPIK 2
+ko|N:tahun yang lalu tulis|TOPIK 2
+ko|V:berteriak|TOPIK 2
+ko|N:daerah luar ibu kota|TOPIK 2
+ko|O:sungguhan|TOPIK 2
+ko|N:pemalsuan|TOPIK 3
+ko|A:kental atau pekat|TOPIK 2
+ko|A:encer atau lembut|TOPIK 3
+ko|N:selamatan rumah baru|TOPIK 2
+ko|N:rasa jengkel|TOPIK 2
+ko|N:pasangan teman sebangku|TOPIK 2
+ko|N:jjamppong mi kuah pedas|TOPIK 2
+ko|N:air dingin|TOPIK 2
+ko|N:melon Korea|TOPIK 2
+ko|V:mendatangi|TOPIK 2
+ko|V:mencari-cari|TOPIK 2
+ko|N:rak buku|TOPIK 2
+ko|N:hari pertama|TOPIK 2
+ko|N:gedung olahraga|TOPIK 2
+ko|V:menatap langsung|TOPIK 2
+ko|N:kartu undangan korea|TOPIK 2
+ko|N:yang terbaik|TOPIK 2
+ko|N:berangkat kerja|TOPIK 2
+ko|N:keluar masuk orang|TOPIK 2
+ko|N:perjalanan dinas|TOPIK 2
+ko|N:pasang alas kaki|TOPIK 2
+ko|N:ingus|TOPIK 2
+ko|N:besarnya|TOPIK 2
+ko|N:tenis meja|TOPIK 2
+ko|N:bendera Korea|TOPIK 2
+ko|N:buku tabungan|TOPIK 2
+ko|N:percakapan telepon|TOPIK 2
+ko|N:keluar dari rumah sakit|TOPIK 2
+ko|N:rawat inap|TOPIK 2
+ko|V:menyalakan musik, keran|TOPIK 2
+ko|V:terjual|TOPIK 2
+ko|V:membuka buku, payung|TOPIK 2
+ko|A:sakit hormat|TOPIK 2
+ko|N:biasanya hari biasa|TOPIK 2
+ko|A:biru kehijauan|TOPIK 2
+ko|O:nyenyak|TOPIK 2
+ko|N:pemandangan seperti lukisan|TOPIK 2
+ko|N:kotak pensil|TOPIK 2
+ko|N:rumah indekos|TOPIK 2
+ko|N:tempat kursus|TOPIK 2
+ko|A:senggang|TOPIK 2
+ko|N:rumah tradisional Korea|TOPIK 2
+ko|N:traktiran|TOPIK 2
+ko|N:tiket pesawat|TOPIK 2
+ko|O:tiap tahun|TOPIK 2
+ko|N:sinar matahari|TOPIK 2
+ko|N:pusat kebugaran|TOPIK 2
+ko|V:marah|TOPIK 2
+ko|N:penukaran uang|TOPIK 2
+ko|N:zebra cross|TOPIK 2
+ko|N:ruang istirahat|TOPIK 2
+ko|V:melambaikan|TOPIK 2
+ko|N:ayah dan ibu|TOPIK 3
+ko|V:terasa|TOPIK 3
+ko|V:menjadi dekat|TOPIK 3
+ko|V:menjadi lebih baik|TOPIK 3
+ko|V:menjadi gelap|TOPIK 3
+ko|V:menjadi parah|TOPIK 3
+ko|V:menjadi terbiasa|TOPIK 3
+ko|V:membenci|TOPIK 3
+ko|N:jalan tol|TOPIK 3
+ko|N:makalah ilmiah atau skripsi|TOPIK 3
+ko|N:pengemudi siapa saja|TOPIK 3
+ko|N:pintu keluar masuk|TOPIK 3
+ko|N:bahasa hormat|TOPIK 3
+ko|N:bahasa akrab|TOPIK 3
+ko|A:muda umur kecil|TOPIK 2
+ko|N:ini itu|TOPIK 3
+ko|N:penanak nasi listrik|TOPIK 3
+ko|V:memberi tanda|TOPIK 3
+ko|N:telepon genggam|TOPIK 2
+ko|O:dari dekat|TOPIK 3
+ko|V:merawat tanaman, diri|TOPIK 3
+ko|N:bubuk|TOPIK 3
+ko|V:menghalangi pandangan|TOPIK 3
+ko|O:diam tak bergerak|TOPIK 3
+ko|N:gas|TOPIK 3
+ko|N:kulit bahan|TOPIK 3
+ko|O:tiap-tiap orang|TOPIK 3
+ko|O:aneka|TOPIK 3
+ko|V:mengganti lampu, seprai|TOPIK 3
+ko|N:menikmati karya seni|TOPIK 3
+ko|N:paksaan|TOPIK 3
+ko|N:kebohongan|TOPIK 3
+ko|V:mengangkat dari air|TOPIK 3
+ko|A:hitam tulisan|TOPIK 3
+ko|N:rasa takut|TOPIK 3
+ko|N:stadion|TOPIK 3
+ko|N:pengelolaan usaha|TOPIK 3
+ko|N:petugas polisi|TOPIK 3
+ko|N:sisi di samping|TOPIK 3
+ko|N:ubi manis|TOPIK 3
+ko|N:tingkat atas|TOPIK 3
+ko|N:bubuk cabai|TOPIK 3
+ko|O:langsung segera|TOPIK 3
+ko|N:gang|TOPIK 3
+ko|A:halus dan indah|TOPIK 3
+ko|N:di mana-mana|TOPIK 3
+ko|N:bersama-sama milik|TOPIK 3
+ko|N:telepon umum|TOPIK 3
+ko|N:mata pelajaran sekolah|TOPIK 3
+ko|N:sains|TOPIK 3
+ko|N:ilmuwan|TOPIK 3
+ko|N:penonton|TOPIK 3
+ko|N:kaitan|TOPIK 3
+ko|O:luar biasa sangat|TOPIK 3
+ko|N:negara resmi|TOPIK 3
+ko|N:bendera negara|TOPIK 3
+ko|N:kuah|TOPIK 3
+ko|N:bahasa nasional pelajaran|TOPIK 3
+ko|N:tempat satuan|TOPIK 3
+ko|N:pulang ke tanah air|TOPIK 3
+ko|N:tempat teduh|TOPIK 3
+ko|O:tidak begitu formal|TOPIK 3
+ko|O:meski begitu|TOPIK 3
+ko|N:kelompok|TOPIK 3
+ko|O:tapi lisan|TOPIK 3
+ko|N:pekerja resmi|TOPIK 3
+ko|N:dilarang merokok|TOPIK 3
+ko|N:dasar hal pokok|TOPIK 3
+ko|N:artikel berita|TOPIK 3
+ko|N:tenaga kondisi badan|TOPIK 3
+ko|N:fondasi|TOPIK 3
+ko|N:di jalanan|TOPIK 3
+ko|N:sebab musabab|TOPIK 3
+ko|O:lupa sekejap|TOPIK 3
+ko|V:padam|TOPIK 3
+ko|N:kelopak bunga|TOPIK 3
+ko|O:lumayan|TOPIK 3
+ko|V:menghias|TOPIK 3
+ko|V:memimpikan|TOPIK 3
+ko|N:sayur berbumbu|TOPIK 3
+ko|N:daun pohon|TOPIK 3
+ko|V:menjadi buruk|TOPIK 3
+ko|V:tampil ke depan|TOPIK 3
+ko|N:daun gugur|TOPIK 3
+ko|V:terbang pergi|TOPIK 3
+ko|A:usang|TOPIK 3
+ko|N:kakak beradik pria wanita|TOPIK 3
+ko|V:melahirkan|TOPIK 3
+ko|O:sepanjang waktu|TOPIK 3
+ko|V:mengeluarkan atau menyodorkan|TOPIK 3
+ko|V:meletakkan ke bawah|TOPIK 3
+ko|V:memandang ke bawah|TOPIK 3
+ko|N:di balik sana|TOPIK 3
+ko|O:terlampau|TOPIK 3
+ko|V:menjadi luas|TOPIK 3
+ko|V:melewati atau beralih|TOPIK 3
+ko|V:meluap air|TOPIK 3
+ko|N:buruh|TOPIK 3
+ko|N:rekaman suara|TOPIK 3
+ko|N:bertani|TOPIK 3
+ko|V:meninggi|TOPIK 3
+ko|N:sorot mata|TOPIK 3
+ko|N:depan mata|TOPIK 3
+ko|V:mampir lalu pergi|TOPIK 3
+ko|O:untungnya|TOPIK 3
+ko|O:hanya semata|TOPIK 3
+ko|N:rombongan kelompok resmi|TOPIK 3
+ko|N:perorangan|TOPIK 3
+ko|V:tertutup|TOPIK 3
+ko|V:berlari menuju|TOPIK 3
+ko|V:kabur|TOPIK 3
+ko|V:membuat kimchi atau merendam|TOPIK 3
+ko|N:selimut tipis|TOPIK 3
+ko|N:wali kelas|TOPIK 3
+ko|V:menarik ke arah diri|TOPIK 3
+ko|O:sekarang juga|TOPIK 3
+ko|V:tersentuh sampai mengenai|TOPIK 3
+ko|N:perusahaan besar|TOPIK 3
+ko|A:hebat|TOPIK 3
+ko|O:sungguh sangat|TOPIK 3
+ko|N:kota besar|TOPIK 3
+ko|N:khalayak ramai|TOPIK 3
+ko|O:lagipula|TOPIK 3
+ko|N:hawa panas|TOPIK 3
+ko|N:hawa dingin|TOPIK 3
+ko|N:alat perkakas|TOPIK 3
+ko|N:pencuri|TOPIK 3
+ko|N:jalan raya untuk kendaraan|TOPIK 2
+ko|N:bekal makan|TOPIK 3
+ko|N:keramik|TOPIK 3
+ko|N:di tengah jalan proses|TOPIK 3
+ko|V:menoleh|TOPIK 3
+ko|V:berbalik|TOPIK 3
+ko|N:klub kampus|TOPIK 3
+ko|N:dunia Timur|TOPIK 3
+ko|N:teman sealumni|TOPIK 3
+ko|N:dongeng anak|TOPIK 3
+ko|O:banget|TOPIK 3
+ko|A:bulat|TOPIK 3
+ko|V:terdengar dari jauh|TOPIK 3
+ko|V:memperdengarkan|TOPIK 3
+ko|V:mengintip ke dalam|TOPIK 3
+ko|N:pendaftaran|TOPIK 3
+ko|N:uang kuliah|TOPIK 3
+ko|V:memetik buah|TOPIK 3
+ko|V:ikut di belakang|TOPIK 3
+ko|O:tepat pas|TOPIK 3
+ko|O:lain berbeda|TOPIK 3
+ko|O:sesekali|TOPIK 3
+ko|V:gemetar gugup|TOPIK 3
+ko|V:melepas yang menempel|TOPIK 3
+ko|O:demikian juga korea|TOPIK 3
+ko|N:tutup wadah|TOPIK 3
+ko|V:terjun|TOPIK 3
+ko|N:lensa kontak korea|TOPIK 3
+ko|O:asal-asalan atau bertubi-tubi|TOPIK 3
+ko|N:lantai kayu|TOPIK 3
+ko|N:pijat|TOPIK 3
+ko|O:sesuka hati|TOPIK 3
+ko|N:dalam hati|TOPIK 3
+ko|O:berhadapan|TOPIK 3
+ko|N:sama saja|TOPIK 3
+ko|O:seolah-olah|TOPIK 3
+ko|O:kebetulan pas|TOPIK 3
+ko|N:anak bungsu|TOPIK 3
+ko|N:perjumpaan korea|TOPIK 3
+ko|V:menjadi banyak|TOPIK 3
+ko|N:seberang|TOPIK 3
+ko|O:paling ujung|TOPIK 3
+ko|V:menjauh|TOPIK 3
+ko|N:menantu perempuan|TOPIK 3
+ko|N:menantu laki-laki|TOPIK 3
+ko|N:kartu nama|TOPIK 3
+ko|O:beberapa orang tertentu|TOPIK 3
+ko|V:mengemudikan|TOPIK 3
+ko|N:pegal demam|TOPIK 3
+ko|O:amat hebat|TOPIK 3
+ko|N:panas terik|TOPIK 3
+ko|N:menjelang waktu|TOPIK 3
+ko|N:seni tari|TOPIK 3
+ko|N:titik masalah|TOPIK 3
+ko|N:media sarana|TOPIK 3
+ko|N:seni rupa|TOPIK 3
+ko|N:kencan kelompok|TOPIK 3
+ko|A:menyebalkan|TOPIK 3
+ko|O:serta|TOPIK 3
+ko|N:batu besar|TOPIK 3
+ko|N:doktor|TOPIK 3
+ko|N:ketua kelas|TOPIK 3
+ko|V:menerima usul, kenyataan|TOPIK 3
+ko|N:konsonan akhir atau alas|TOPIK 3
+ko|N:penemuan yang sudah ada|TOPIK 3
+ko|N:perkembangan kemampuan, teknologi|TOPIK 3
+ko|N:pergelangan kaki|TOPIK 3
+ko|N:pelafalan|TOPIK 3
+ko|V:menginjak|TOPIK 3
+ko|O:siang malam|TOPIK 3
+ko|V:semalaman hingga pagi|TOPIK 3
+ko|N:larut malam korea|TOPIK 3
+ko|N:nafsu makan korea|TOPIK 3
+ko|N:pusar|TOPIK 3
+ko|A:kenyang|TOPIK 3
+ko|N:jamur|TOPIK 3
+ko|N:tombol pencet|TOPIK 3
+ko|N:serangga kecil ulat, kutu|TOPIK 3
+ko|V:merentangkan|TOPIK 3
+ko|V:mengupas atau melepaskan|TOPIK 3
+ko|N:sabuk korea|TOPIK 3
+ko|V:jatuh sakit|TOPIK 3
+ko|N:laporan tertulis|TOPIK 3
+ko|N:koridor|TOPIK 3
+ko|N:fotokopi|TOPIK 3
+ko|O:aslinya|TOPIK 3
+ko|O:dari awalnya|TOPIK 3
+ko|N:urusan|TOPIK 3
+ko|N:kantong kemasan|TOPIK 3
+ko|N:daerah sekitar|TOPIK 3
+ko|N:properti|TOPIK 3
+ko|V:iri ingin seperti itu|TOPIK 3
+ko|N:percikan api|TOPIK 3
+ko|N:cahaya lampu|TOPIK 3
+ko|N:plastik lembaran|TOPIK 3
+ko|V:menyingkir|TOPIK 3
+ko|V:berdoa atau memohon|TOPIK 3
+ko|N:cahaya terang|TOPIK 3
+ko|V:rontok atau jatuh ke dalam|TOPIK 2
+ko|N:pipi sisi wajah|TOPIK 3
+ko|V:menjulurkan|TOPIK 3
+ko|N:urusan kantor|TOPIK 3
+ko|N:benda yang ada di sekitar|TOPIK 3
+ko|N:pengguna|TOPIK 3
+ko|A:akur|TOPIK 3
+ko|N:masyarakat|TOPIK 3
+ko|V:menyelamatkan nyawa|TOPIK 3
+ko|O:pelan-pelan ringan|TOPIK 3
+ko|N:anak hewan|TOPIK 3
+ko|N:udang|TOPIK 3
+ko|V:bermunculan|TOPIK 3
+ko|N:minyak bumi|TOPIK 3
+ko|N:orang dewasa resmi|TOPIK 3
+ko|N:arah tegak vertikal|TOPIK 3
+ko|N:arah mendatar horizontal|TOPIK 3
+ko|N:hujan mendadak|TOPIK 3
+ko|N:pohon pinus|TOPIK 3
+ko|N:gadis|TOPIK 3
+ko|N:anak laki-laki remaja|TOPIK 3
+ko|N:novelis|TOPIK 3
+ko|A:sia-sia|TOPIK 3
+ko|N:tangan dan kaki|TOPIK 3
+ko|N:pegangan|TOPIK 3
+ko|N:kuku tangan|TOPIK 3
+ko|N:daging sapi sebutan lama|TOPIK 3
+ko|N:air keran|TOPIK 3
+ko|A:tak terhitung banyaknya|TOPIK 3
+ko|N:cek alat bayar|TOPIK 3
+ko|N:penginapan|TOPIK 3
+ko|V:menundukkan kepala|TOPIK 3
+ko|N:momen|TOPIK 3
+ko|V:bersembunyi|TOPIK 3
+ko|N:agenda|TOPIK 3
+ko|N:mobil pribadi|TOPIK 3
+ko|N:bus kota|TOPIK 3
+ko|N:serial|TOPIK 3
+ko|N:mertua dari suami|TOPIK 3
+ko|N:luar kota|TOPIK 3
+ko|N:kumpulan puisi|TOPIK 3
+ko|N:pemirsa|TOPIK 3
+ko|N:minyak goreng (minyak salad)|TOPIK 3
+ko|N:laporan ke pihak berwenang|TOPIK 3
+ko|N:kertas koran|TOPIK 3
+ko|N:mahasiswa baru|TOPIK 3
+ko|N:pasangan pengantin baru|TOPIK 3
+ko|N:dalam ruangan|TOPIK 3
+ko|N:alam terbuka|TOPIK 3
+ko|N:suruhan|TOPIK 3
+ko|N:pertengkaran|TOPIK 3
+ko|V:tertumpah atau turun deras|TOPIK 3
+ko|N:ssireum gulat Korea|TOPIK 3
+ko|N:lantai bawah|TOPIK 3
+ko|N:lantai atas|TOPIK 3
+ko|O:barangkali saja|TOPIK 3
+ko|O:bagaimanapun rasanya|TOPIK 3
+ko|A:biasa saja tak apa|TOPIK 3
+ko|O:pokoknya|TOPIK 3
+ko|N:kepedihan|TOPIK 3
+ko|N:jabat tangan|TOPIK 3
+ko|N:kamar utama|TOPIK 3
+ko|V:dikenal|TOPIK 3
+ko|V:menangkap ucapan|TOPIK 3
+ko|N:masa depan jalan di depan|TOPIK 3
+ko|V:unggul di depan|TOPIK 3
+ko|N:aksesori|TOPIK 3
+ko|N:rempah|TOPIK 3
+ko|N:kol|TOPIK 3
+ko|N:kedua sisi|TOPIK 3
+ko|O:tahu-tahu|TOPIK 3
+ko|N:kegelapan|TOPIK 3
+ko|V:harus bagaimana|TOPIK 3
+ko|O:mungkin saja|TOPIK 3
+ko|O:pantas saja|TOPIK 3
+ko|O:suatu hari nanti|TOPIK 3
+ko|V:menaruh di atas|TOPIK 3
+ko|O:lekas|TOPIK 3
+ko|V:lenyap|TOPIK 3
+ko|A:nyeleneh|TOPIK 3
+ko|N:losmen|TOPIK 3
+ko|N:sejarawan|TOPIK 3
+ko|N:lembaga penelitian|TOPIK 3
+ko|N:simpanan bank|TOPIK 3
+ko|N:seniman|TOPIK 3
+ko|N:direncanakan|TOPIK 3
+ko|V:lalu-lalang|TOPIK 3
+ko|N:dewasa ini|TOPIK 3
+ko|O:yang sudah lama|TOPIK 3
+ko|N:kaki kanan|TOPIK 3
+ko|O:hanya tak ada yang lain|TOPIK 3
+ko|N:cumi-cumi|TOPIK 3
+ko|N:apartemen studio kantor|TOPIK 3
+ko|O:seantero|TOPIK 3
+ko|N:sekujur tubuh|TOPIK 3
+ko|V:menaruh ke atas|TOPIK 3
+ko|O:entah kenapa|TOPIK 3
+ko|N:diplomat|TOPIK 3
+ko|N:paman saudara ibu|TOPIK 3
+ko|N:nenek dari ibu|TOPIK 3
+ko|N:kakek dari ibu|TOPIK 3
+ko|N:akhir-akhir ini|TOPIK 3
+ko|N:uang saku|TOPIK 3
+ko|N:kemenangan juara|TOPIK 3
+ko|N:nasib baik|TOPIK 3
+ko|N:orang yang dituakan|TOPIK 3
+ko|N:piala dunia|TOPIK 3
+ko|N:tumben ada apa|TOPIK 3
+ko|N:atas dan bawah|TOPIK 3
+ko|O:lain dari biasanya sangat|TOPIK 3
+ko|N:kaca jendela|TOPIK 3
+ko|N:perpindahan|TOPIK 3
+ko|A:terlalu dini|TOPIK 2
+ko|N:citra|TOPIK 3
+ko|N:lawan jenis|TOPIK 3
+ko|N:selain|TOPIK 3
+ko|N:rumah tetangga|TOPIK 3
+ko|N:keesokan harinya|TOPIK 3
+ko|N:ke bawah batas|TOPIK 3
+ko|N:perceraian|TOPIK 3
+ko|N:jumlah orang|TOPIK 3
+ko|N:wawancara|TOPIK 3
+ko|N:juara pertama|TOPIK 3
+ko|N:umum|TOPIK 3
+ko|N:bayaran|TOPIK 3
+ko|N:sementara darurat|TOPIK 3
+ko|N:kehamilan|TOPIK 3
+ko|O:penuh-penuh|TOPIK 3
+ko|V:hidup makmur|TOPIK 3
+ko|V:tertidur|TOPIK 3
+ko|N:piama|TOPIK 3
+ko|V:tertangkap|TOPIK 3
+ko|N:masa depan seseorang|TOPIK 3
+ko|N:berdagang|TOPIK 3
+ko|N:harta kekayaan|TOPIK 3
+ko|N:dua tahun lalu|TOPIK 3
+ko|N:pengarang|TOPIK 3
+ko|N:seluruh negeri|TOPIK 3
+ko|N:sehari sebelumnya|TOPIK 3
+ko|N:elektronik|TOPIK 3
+ko|N:perang|TOPIK 3
+ko|N:anak muda|TOPIK 3
+ko|N:titik atau segi|TOPIK 3
+ko|N:jawaban benar|TOPIK 3
+ko|N:resmi|TOPIK 3
+ko|N:pikiran atau semangat|TOPIK 3
+ko|O:dengan semestinya|TOPIK 3
+ko|O:tolonglah|TOPIK 3
+ko|O:cukup di luar dugaan|TOPIK 3
+ko|N:produk buatan|TOPIK 3
+ko|A:mungil|TOPIK 3
+ko|A:penuh hati-hati|TOPIK 3
+ko|O:seharian penuh|TOPIK 3
+ko|N:gabungan menyeluruh|TOPIK 3
+ko|N:tempat duduk kendaraan, teater|TOPIK 3
+ko|N:kepalan tangan|TOPIK 3
+ko|V:menggenggam tangan|TOPIK 3
+ko|N:tokoh utama|TOPIK 3
+ko|N:perumahan|TOPIK 3
+ko|N:barang yang perlu dibawa|TOPIK 3
+ko|N:batang tanaman|TOPIK 3
+ko|N:motif garis|TOPIK 3
+ko|O:seketika itu juga|TOPIK 3
+ko|N:melangkah maju ke pasar, final|TOPIK 3
+ko|N:mutu barang|TOPIK 3
+ko|V:menjumput|TOPIK 3
+ko|N:keluarga besar|TOPIK 3
+ko|A:pekat warna, kabut|TOPIK 3
+ko|V:menusuk benda tajam|TOPIK 3
+ko|V:menghidangkan|TOPIK 3
+ko|N:gudang|TOPIK 3
+ko|N:luar jendela|TOPIK 3
+ko|N:penanggung jawab|TOPIK 3
+ko|N:besi|TOPIK 3
+ko|N:berat badan resmi|TOPIK 3
+ko|N:pemula tahap|TOPIK 3
+ko|N:pengambilan gambar|TOPIK 3
+ko|N:maksimum|TOPIK 3
+ko|O:minimal|TOPIK 3
+ko|N:pertama kali dalam sejarah|TOPIK 3
+ko|N:guncangan|TOPIK 3
+ko|V:membereskan|TOPIK 3
+ko|A:besar sekali|TOPIK 3
+ko|V:membesar|TOPIK 3
+ko|N:tirai|TOPIK 3
+ko|N:sudut toko|TOPIK 3
+ko|N:mimisan|TOPIK 3
+ko|N:taoge|TOPIK 3
+ko|N:masalah besar|TOPIK 3
+ko|N:surya|TOPIK 3
+ko|V:meletuskan|TOPIK 3
+ko|N:dagu|TOPIK 3
+ko|V:mengibaskan|TOPIK 3
+ko|N:selotip|TOPIK 3
+ko|N:telekomunikasi|TOPIK 3
+ko|V:nyambung atau tembus|TOPIK 3
+ko|A:pasti tak salah lagi|TOPIK 3
+ko|N:berkas|TOPIK 3
+ko|N:penjualan|TOPIK 3
+ko|N:mode busana|TOPIK 3
+ko|N:penggemar artis|TOPIK 3
+ko|O:dengan nyaman|TOPIK 3
+ko|V:terbentang luas|TOPIK 3
+ko|O:seumur hidup|TOPIK 3
+ko|N:kulit tubuh|TOPIK 3
+ko|O:bagaimanapun juga|TOPIK 3
+ko|N:pembelajaran|TOPIK 3
+ko|O:sekaligus serentak|TOPIK 3
+ko|O:beberapa waktu lamanya|TOPIK 3
+ko|N:helaan napas|TOPIK 3
+ko|N:sebelah sisi|TOPIK 3
+ko|O:cukup lama|TOPIK 3
+ko|O:sementara itu di sisi lain|TOPIK 3
+ko|O:sembarangan|TOPIK 3
+ko|N:penafsiran|TOPIK 3
+ko|N:hangat matahari|TOPIK 3
+ko|N:berkas sinar matahari|TOPIK 3
+ko|N:keharuman|TOPIK 3
+ko|O:bekas tua|TOPIK 3
+ko|N:beranda masuk|TOPIK 3
+ko|O:ataupun|TOPIK 3
+ko|N:situs resmi|TOPIK 3
+ko|N:pot bunga|TOPIK 3
+ko|N:kegiatan|TOPIK 3
+ko|N:ketua organisasi|TOPIK 3
+ko|O:lazimnya|TOPIK 3
+ko|V:mengalir pergi|TOPIK 3
+ko|N:tanah yang digali|TOPIK 3
+ko|A:putih tulisan|TOPIK 3
+ko|N:kemungkinan bisa|TOPIK 4
+ko|N:lampu jalan|TOPIK 4
+ko|V:membelah|TOPIK 4
+ko|N:lirik lagu|TOPIK 4
+ko|N:pelembap udara|TOPIK 4
+ko|N:orang yang terdaftar|TOPIK 4
+ko|N:alat elektronik rumah tangga|TOPIK 4
+ko|N:ibu rumah tangga lengkap|TOPIK 4
+ko|N:nilai hidup|TOPIK 4
+ko|N:kesiapan mental|TOPIK 4
+ko|N:jarak antara|TOPIK 4
+ko|A:sangat mengharap|TOPIK 4
+ko|A:geli atau gatal ringan|TOPIK 4
+ko|N:papan nama toko|TOPIK 4
+ko|O:sekali waktu|TOPIK 4
+ko|V:retak atau terbelah|TOPIK 4
+ko|N:dahaga|TOPIK 4
+ko|A:mengharukan|TOPIK 4
+ko|N:tulisan kesan|TOPIK 4
+ko|N:pengawasan|TOPIK 4
+ko|V:membalut|TOPIK 4
+ko|O:berani-beraninya|TOPIK 4
+ko|N:pengajar kursus|TOPIK 4
+ko|N:curah hujan|TOPIK 4
+ko|N:ruang kuliah|TOPIK 4
+ko|V:cerah kembali|TOPIK 4
+ko|N:dibuka untuk umum|TOPIK 4
+ko|N:satu per satu terpisah|TOPIK 4
+ko|N:penyelenggaraan|TOPIK 4
+ko|N:reformasi|TOPIK 4
+ko|O:terbalik|TOPIK 4
+ko|V:menuai|TOPIK 4
+ko|V:ikut membantu|TOPIK 4
+ko|N:mitra dagang|TOPIK 4
+ko|N:kura-kura|TOPIK 4
+ko|N:uang kembalian|TOPIK 4
+ko|V:melalui tahap, tempat|TOPIK 4
+ko|N:perlintasan|TOPIK 4
+ko|V:menyenggol|TOPIK 4
+ko|N:pembangunan konstruksi|TOPIK 4
+ko|N:kain pel|TOPIK 4
+ko|V:menyampirkan|TOPIK 4
+ko|N:pemeriksaan|TOPIK 2
+ko|N:peninjauan|TOPIK 4
+ko|V:merasa takut|TOPIK 4
+ko|N:penampilan luar|TOPIK 4
+ko|N:papan pengumuman|TOPIK 4
+ko|N:kunjungan belajar|TOPIK 4
+ko|N:absen kerja|TOPIK 4
+ko|N:babak final|TOPIK 4
+ko|N:pembayaran|TOPIK 4
+ko|N:penggabungan|TOPIK 4
+ko|V:bentrok atau bertumpuk|TOPIK 4
+ko|N:batas wilayah|TOPIK 4
+ko|N:kasus atau keadaan|TOPIK 4
+ko|N:daya saing|TOPIK 4
+ko|A:hemat atau ekonomis|TOPIK 3
+ko|N:titik awal pemicu|TOPIK 4
+ko|N:meja kasir|TOPIK 4
+ko|N:uang muka|TOPIK 4
+ko|N:surat kontrak|TOPIK 4
+ko|N:istana kuno|TOPIK 4
+ko|A:berkelas|TOPIK 4
+ko|N:zaman kuno|TOPIK 4
+ko|N:kesendirian|TOPIK 4
+ko|N:rasa kesepian|TOPIK 4
+ko|N:ikan makerel|TOPIK 4
+ko|N:karet|TOPIK 4
+ko|N:pengakuan cinta|TOPIK 4
+ko|N:asli khas|TOPIK 4
+ko|N:karya klasik|TOPIK 4
+ko|N:dibuat tetap|TOPIK 4
+ko|N:bertingkat tinggi|TOPIK 4
+ko|N:lagu satuan|TOPIK 4
+ko|N:biji-bijian hasil panen|TOPIK 4
+ko|N:kesulitan situasi rumit|TOPIK 4
+ko|A:lurus tegak|TOPIK 4
+ko|O:segera setelah itu|TOPIK 4
+ko|O:langsung tanpa mampir|TOPIK 4
+ko|N:publik umum|TOPIK 4
+ko|N:tarif layanan umum|TOPIK 4
+ko|N:tagihan bulanan listrik, air|TOPIK 4
+ko|N:komunitas|TOPIK 4
+ko|A:santun|TOPIK 4
+ko|N:bersifat resmi|TOPIK 4
+ko|N:industri pabrik|TOPIK 4
+ko|N:tempat pertunjukan|TOPIK 4
+ko|N:putri raja|TOPIK 4
+ko|N:pemberitahuan|TOPIK 4
+ko|N:ngebut|TOPIK 4
+ko|N:makan berlebihan|TOPIK 4
+ko|O:benar saja atau apakah benar|TOPIK 4
+ko|N:les privat|TOPIK 4
+ko|N:kepala seksi|TOPIK 3
+ko|A:ilmiah|TOPIK 3
+ko|A:tidak ada hubungannya|TOPIK 4
+ko|N:menonton pertunjukan|TOPIK 4
+ko|N:pemandangan peristiwa|TOPIK 4
+ko|N:penderitaan batin|TOPIK 4
+ko|V:mengganggu sampai menderita|TOPIK 4
+ko|A:dahsyat luar biasa|TOPIK 4
+ko|N:di dalam sekolah|TOPIK 4
+ko|N:wawasan umum|TOPIK 4
+ko|N:kepala sekolah|TOPIK 4
+ko|N:bahan ajar|TOPIK 4
+ko|N:alat transportasi|TOPIK 4
+ko|N:sarana angkutan|TOPIK 4
+ko|N:tontonan menarik|TOPIK 4
+ko|V:berguling|TOPIK 4
+ko|A:gurih sedap aroma|TOPIK 4
+ko|N:zona|TOPIK 4
+ko|N:regu penyelamat|TOPIK 4
+ko|N:luar wilayah negara|TOPIK 4
+ko|N:pernikahan beda negara|TOPIK 4
+ko|N:internasionalisasi|TOPIK 4
+ko|N:bunga krisan|TOPIK 4
+ko|N:tiram|TOPIK 4
+ko|V:membungkukkan|TOPIK 4
+ko|N:ajakan|TOPIK 4
+ko|A:berharga bernilai tinggi|TOPIK 4
+ko|N:Yth. surat resmi|TOPIK 4
+ko|N:ayunan|TOPIK 4
+ko|N:grafik|TOPIK 4
+ko|O:lumayanlah|TOPIK 4
+ko|O:boleh juga apa adanya|TOPIK 4
+ko|N:kerinduan|TOPIK 4
+ko|N:buku bergambar|TOPIK 4
+ko|O:sebanyak itu|TOPIK 3
+ko|O:benar-benar tak lain|TOPIK 4
+ko|O:cuma|TOPIK 4
+ko|O:baru saat itu|TOPIK 4
+ko|O:sedemikian|TOPIK 4
+ko|O:teramat sangat|TOPIK 4
+ko|N:zaman modern awal|TOPIK 4
+ko|N:belakangan tahun terakhir|TOPIK 4
+ko|N:kerisauan|TOPIK 4
+ko|N:jumlah uang|TOPIK 4
+ko|N:keuangan perbankan|TOPIK 4
+ko|O:dengan pesat|TOPIK 4
+ko|N:lonjakan|TOPIK 4
+ko|O:terburu-buru|TOPIK 4
+ko|V:menggaris|TOPIK 4
+ko|N:peralatan sederhana|TOPIK 4
+ko|N:hari jadi|TOPIK 4
+ko|V:merangkak|TOPIK 4
+ko|N:landasan|TOPIK 4
+ko|A:mendasar hal pokok|TOPIK 4
+ko|N:daya ingat|TOPIK 4
+ko|N:pengusaha|TOPIK 4
+ko|N:asal-usul|TOPIK 4
+ko|N:yang sudah ada|TOPIK 4
+ko|N:menggeliat|TOPIK 4
+ko|N:berstatus menikah|TOPIK 4
+ko|N:berstatus lajang|TOPIK 4
+ko|N:darurat|TOPIK 4
+ko|N:lengan panjang|TOPIK 4
+ko|N:lengan pendek|TOPIK 4
+ko|V:kelupaan|TOPIK 4
+ko|V:menggelar alas|TOPIK 4
+ko|A:gelap pekat|TOPIK 4
+ko|V:memecahkan piring|TOPIK 4
+ko|V:menggigit keras|TOPIK 4
+ko|V:siuman atau terbangun|TOPIK 4
+ko|V:memeluk erat|TOPIK 4
+ko|N:ekor|TOPIK 4
+ko|O:bergeming sedikit pun|TOPIK 4
+ko|V:menyebut sebagai yang terpilih|TOPIK 4
+ko|V:menancapkan|TOPIK 4
+ko|N:merangkai bunga|TOPIK 4
+ko|O:erat atau penuh sesak|TOPIK 4
+ko|V:mengemas|TOPIK 4
+ko|V:berlutut|TOPIK 4
+ko|V:terputus sambungan|TOPIK 4
+ko|V:merangkul|TOPIK 4
+ko|A:tak berujung|TOPIK 4
+ko|N:kali makan satuan|TOPIK 4
+ko|V:menyelipkan|TOPIK 4
+ko|O:berjajar|TOPIK 4
+ko|V:mengangkut barang|TOPIK 4
+ko|N:tergantung pada|TOPIK 4
+ko|V:menegur kesalahan|TOPIK 4
+ko|V:bergerak maju|TOPIK 4
+ko|N:kegemparan|TOPIK 4
+ko|A:serba salah|TOPIK 4
+ko|V:menerbangkan|TOPIK 4
+ko|N:wilayah selatan|TOPIK 4
+ko|N:wilayah utara|TOPIK 4
+ko|N:wilayah timur|TOPIK 4
+ko|N:wilayah barat|TOPIK 4
+ko|N:wilayah tengah|TOPIK 4
+ko|V:menurunkan suara, suhu|TOPIK 4
+ko|V:memandang keluar|TOPIK 4
+ko|V:mencampakkan|TOPIK 4
+ko|V:menyuruh keluar|TOPIK 4
+ko|N:bagian dalam gedung, organisasi|TOPIK 4
+ko|N:pihak atau bagian luar|TOPIK 4
+ko|V:mengedepankan|TOPIK 4
+ko|V:memberikan melepas|TOPIK 4
+ko|V:mengusir|TOPIK 4
+ko|N:pembekuan|TOPIK 4
+ko|N:air es|TOPIK 4
+ko|A:lapang hati|TOPIK 4
+ko|V:menjemur|TOPIK 4
+ko|N:luasnya|TOPIK 4
+ko|V:menyerahkan|TOPIK 4
+ko|V:membalik halaman|TOPIK 4
+ko|V:merobohkan|TOPIK 4
+ko|N:kotak bentuk|TOPIK 4
+ko|N:lingkaran|TOPIK 4
+ko|N:segitiga|TOPIK 4
+ko|N:lansia dan orang lemah|TOPIK 4
+ko|N:perekaman video|TOPIK 4
+ko|V:mengejek bercanda|TOPIK 4
+ko|N:taman hiburan|TOPIK 4
+ko|N:kaum tani|TOPIK 4
+ko|N:hasil pertanian|TOPIK 4
+ko|V:membiarkan di tempat|TOPIK 4
+ko|N:sekitar mata|TOPIK 4
+ko|V:memejamkan mata|TOPIK 4
+ko|N:pandangan orang|TOPIK 4
+ko|N:bola mata hitamnya|TOPIK 4
+ko|A:menyilaukan|TOPIK 4
+ko|N:boneka salju|TOPIK 4
+ko|N:perang bola salju|TOPIK 4
+ko|V:membaringkan|TOPIK 4
+ko|A:santai tak buru-buru|TOPIK 4
+ko|V:menggelar berserakan|TOPIK 4
+ko|N:akhir musim gugur|TOPIK 4
+ko|V:makin terlambat|TOPIK 4
+ko|N:bangun kesiangan|TOPIK 4
+ko|V:menunda atau memperlambat|TOPIK 4
+ko|V:melangkah mendekat|TOPIK 4
+ko|V:merapikan rambut, sayur|TOPIK 4
+ko|A:tak ada bedanya|TOPIK 4
+ko|N:setrika|TOPIK 4
+ko|O:hanya saja|TOPIK 4
+ko|V:mengatupkan mulut|TOPIK 4
+ko|O:agak tulisan|TOPIK 4
+ko|N:janji pada diri|TOPIK 4
+ko|A:patut disyukuri|TOPIK 4
+ko|N:jangka pendek korea|TOPIK 4
+ko|N:tunggal atau sendiri|TOPIK 4
+ko|N:rambut pendek sebahu|TOPIK 4
+ko|N:razia|TOPIK 4
+ko|N:satuan ukuran|TOPIK 4
+ko|V:menerjang|TOPIK 4
+ko|A:manis legit|TOPIK 4
+ko|V:aus|TOPIK 4
+ko|N:tanggapan resmi|TOPIK 4
+ko|A:percaya diri dan tegak|TOPIK 4
+ko|N:pada waktu itu|TOPIK 4
+ko|N:pada hari itu juga|TOPIK 4
+ko|N:menang undian|TOPIK 4
+ko|V:mengalami hal buruk|TOPIK 4
+ko|N:imbalan|TOPIK 4
+ko|O:kurang lebih|TOPIK 4
+ko|O:asal jadi|TOPIK 4
+ko|N:skala besar|TOPIK 4
+ko|N:skala kecil|TOPIK 4
+ko|N:menunggu giliran|TOPIK 4
+ko|N:sebagian besar orang|TOPIK 4
+ko|O:kurang lebih perkiraan|TOPIK 4
+ko|N:wakil pengganti|TOPIK 4
+ko|N:pertentangan|TOPIK 4
+ko|N:persiapan menghadapi|TOPIK 4
+ko|N:dialog drama|TOPIK 4
+ko|N:orang yang memenuhi syarat|TOPIK 4
+ko|O:lima atau enam|TOPIK 4
+ko|O:tiga atau empat|TOPIK 4
+ko|N:tanggapan atas situasi|TOPIK 4
+ko|N:perbandingan kontras|TOPIK 4
+ko|N:musik populer|TOPIK 4
+ko|N:cara mengatasi|TOPIK 4
+ko|O:sebenarnya sih heran|TOPIK 4
+ko|A:paling mewakili|TOPIK 3
+ko|N:berukuran besar|TOPIK 4
+ko|V:mengotori|TOPIK 4
+ko|O:lebih-lebih lagi|TOPIK 4
+ko|N:jasa atau berkat|TOPIK 4
+ko|V:mengurangi sedikit|TOPIK 4
+ko|V:menambahkan ucapan|TOPIK 4
+ko|N:bongkahan|TOPIK 4
+ko|V:melepuh kena panas|TOPIK 4
+ko|V:merebus sebentar|TOPIK 4
+ko|N:kecurian|TOPIK 4
+ko|O:malah sebaliknya tulisan|TOPIK 4
+ko|N:talenan|TOPIK 4
+ko|O:sama sekali tak habis pikir|TOPIK 4
+ko|N:buku istilah perpustakaan|TOPIK 4
+ko|N:jantung kota|TOPIK 4
+ko|N:penerapan hal baru|TOPIK 4
+ko|N:stempel|TOPIK 4
+ko|N:racun|TOPIK 4
+ko|N:influenza|TOPIK 4
+ko|N:kemandirian|TOPIK 4
+ko|N:pembaca|TOPIK 4
+ko|A:keras obat, bau|TOPIK 4
+ko|N:kerikil|TOPIK 4
+ko|N:Asia Tenggara|TOPIK 4
+ko|A:bundar|TOPIK 4
+ko|N:empat penjuru|TOPIK 4
+ko|N:video|TOPIK 4
+ko|N:lagu anak|TOPIK 4
+ko|N:gerakan|TOPIK 4
+ko|N:reuni|TOPIK 4
+ko|N:sebangsa di perantauan|TOPIK 4
+ko|N:klub hobi|TOPIK 4
+ko|O:sebisa mungkin|TOPIK 4
+ko|V:mengembalikan ke semula|TOPIK 4
+ko|V:berbalik pulang|TOPIK 4
+ko|V:menghidupkan kembali|TOPIK 4
+ko|N:ketebalan|TOPIK 4
+ko|N:otak kecerdasan|TOPIK 4
+ko|V:merasa gentar|TOPIK 4
+ko|V:melilitkan|TOPIK 4
+ko|V:celingak-celinguk|TOPIK 4
+ko|N:obat sakit kepala|TOPIK 4
+ko|V:mengelilingi|TOPIK 4
+ko|N:keliling|TOPIK 4
+ko|N:sarang|TOPIK 4
+ko|A:terlambat menyadari|TOPIK 4
+ko|V:menyusul akibat|TOPIK 4
+ko|V:menggeledah|TOPIK 4
+ko|N:sosok dari belakang|TOPIK 4
+ko|V:keluar masuk|TOPIK 4
+ko|N:jalan-jalan bermobil|TOPIK 4
+ko|N:pengering rambut|TOPIK 4
+ko|N:cuci kering|TOPIK 4
+ko|N:pos tercatat|TOPIK 4
+ko|N:kartu tanda daftar|TOPIK 4
+ko|N:kemunculan|TOPIK 4
+ko|N:putri hormat|TOPIK 4
+ko|N:putra hormat|TOPIK 4
+ko|A:keras dan kaku|TOPIK 4
+ko|O:adakalanya|TOPIK 4
+ko|V:meninggalkan tempat asal|TOPIK 4
+ko|N:kawanan|TOPIK 4
+ko|N:tahi|TOPIK 4
+ko|V:melubangi|TOPIK 4
+ko|V:berlari keluar|TOPIK 4
+ko|V:melompat turun|TOPIK 4
+ko|V:melampaui|TOPIK 4
+ko|V:bermain lari-larian|TOPIK 4
+ko|V:menyobek bungkus|TOPIK 4
+ko|N:pekarangan|TOPIK 4
+ko|N:di luar dugaan|TOPIK 4
+ko|V:tampak mencolok|TOPIK 4
+ko|N:shio|TOPIK 4
+ko|N:mobil sewaan|TOPIK 4
+ko|N:masuk akun|TOPIK 4
+ko|N:remot|TOPIK 4
+ko|N:pita|TOPIK 4
+ko|N:patah kata|TOPIK 4
+ko|A:layak atau cocok|TOPIK 4
+ko|O:sudah semestinya|TOPIK 4
+ko|N:maraton|TOPIK 4
+ko|N:tetikus komputer|TOPIK 4
+ko|N:sikap hati|TOPIK 4
+ko|O:sepuas hati|TOPIK 4
+ko|V:bertekad|TOPIK 4
+ko|N:budi hati|TOPIK 4
+ko|N:gesekan|TOPIK 4
+ko|N:tongkat kayu|TOPIK 4
+ko|A:kabur tidak jelas|TOPIK 4
+ko|N:bus atau kereta terakhir|TOPIK 4
+ko|A:gampang dihadapi|TOPIK 4
+ko|N:nilai sempurna|TOPIK 4
+ko|N:rasa puas|TOPIK 4
+ko|N:tahap akhir masa|TOPIK 4
+ko|N:tahap awal|TOPIK 4
+ko|O:sampai bersih rapi|TOPIK 4
+ko|O:tanpa bicara|TOPIK 4
+ko|V:bangkrut|TOPIK 4
+ko|N:ejaan|TOPIK 4
+ko|V:menebak benar|TOPIK 4
+ko|V:bergelantungan|TOPIK 4
+ko|O:setiap kali|TOPIK 4
+ko|N:gerai|TOPIK 4
+ko|N:kantin kecil|TOPIK 4
+ko|N:sarana media|TOPIK 4
+ko|N:kaki telanjang|TOPIK 4
+ko|V:singgah tinggal|TOPIK 4
+ko|V:mencari nafkah|TOPIK 4
+ko|N:mabuk perjalanan|TOPIK 4
+ko|A:utuh baik-baik saja|TOPIK 4
+ko|O:seenaknya|TOPIK 4
+ko|A:keren mengagumkan|TOPIK 4
+ko|N:lebam|TOPIK 4
+ko|V:terhenti hujan, darah|TOPIK 4
+ko|N:medali|TOPIK 4
+ko|V:menutup celah|TOPIK 4
+ko|N:melodi|TOPIK 4
+ko|N:tatap muka konsultasi|TOPIK 4
+ko|N:cukur jenggot|TOPIK 4
+ko|N:pewawancara|TOPIK 4
+ko|N:sim|TOPIK 4
+ko|N:ikan teri|TOPIK 4
+ko|N:daftar nama|TOPIK 4
+ko|N:penggalangan dana|TOPIK 4
+ko|V:berdatangan|TOPIK 4
+ko|N:kerongkongan|TOPIK 4
+ko|N:daftar|TOPIK 4
+ko|N:nyawa manusia|TOPIK 4
+ko|N:tempat tujuan|TOPIK 4
+ko|N:jatah|TOPIK 4
+ko|V:tidak mengenali|TOPIK 4
+ko|V:menyerbu datang|TOPIK 4
+ko|N:bentuk badan|TOPIK 4
+ko|O:habis semua|TOPIK 4
+ko|A:tidak ada sangkut paut|TOPIK 4
+ko|N:kuburan|TOPIK 4
+ko|O:tak kurang dari|TOPIK 4
+ko|N:memaksakan diri|TOPIK 4
+ko|O:dengan selamat|TOPIK 4
+ko|V:takut pada|TOPIK 4
+ko|N:ketiadaan makna|TOPIK 4
+ko|O:tanpa syarat|TOPIK 3
+ko|N:tidak bertanggung jawab|TOPIK 4
+ko|V:bermalam|TOPIK 4
+ko|O:dalam diam|TOPIK 4
+ko|N:toko alat tulis|TOPIK 4
+ko|N:menjenguk orang sakit|TOPIK 4
+ko|N:naskah dokumen|TOPIK 4
+ko|N:SMS atau aksara|TOPIK 4
+ko|N:bersifat budaya|TOPIK 4
+ko|N:cat gambar|TOPIK 4
+ko|N:riak air|TOPIK 4
+ko|N:sisa air|TOPIK 4
+ko|V:berubah warna terwarnai|TOPIK 4
+ko|V:mundur dari jabatan|TOPIK 4
+ko|V:melangkah mundur|TOPIK 4
+ko|V:tergigit|TOPIK 4
+ko|N:zat|TOPIK 4
+ko|N:bersifat materi|TOPIK 4
+ko|N:bersifat batin|TOPIK 3
+ko|N:bersifat jasmani|TOPIK 4
+ko|V:bersatu padu atau menggumpal|TOPIK 4
+ko|N:drama musikal|TOPIK 4
+ko|A:licin jalan|TOPIK 4
+ko|N:di bawah batas|TOPIK 4
+ko|N:penata rambut|TOPIK 4
+ko|N:kebencian|TOPIK 4
+ko|N:permainan rakyat|TOPIK 4
+ko|V:menumpuk tertunda|TOPIK 4
+ko|N:garis bawah|TOPIK 4
+ko|N:harga getok|TOPIK 4
+ko|N:keranjang|TOPIK 4
+ko|N:baduk igo|TOPIK 4
+ko|V:mengantar pulang|TOPIK 4
+ko|V:meluruskan kesalahan|TOPIK 4
+ko|O:kering kerontang atau mepet|TOPIK 4
+ko|V:menyumbangkan|TOPIK 4
+ko|V:memaku|TOPIK 4
+ko|N:setengah harga|TOPIK 4
+ko|V:menyambut senang|TOPIK 4
+ko|N:bulan separuh|TOPIK 4
+ko|N:bulan purnama|TOPIK 4
+ko|N:bulan sabit|TOPIK 4
+ko|N:antonim|TOPIK 4
+ko|N:sisi berlawanan|TOPIK 4
+ko|N:penolakan keras|TOPIK 4
+ko|N:adonan|TOPIK 4
+ko|V:berkilau|TOPIK 4
+ko|O:berkelap-kelip|TOPIK 4
+ko|N:plester luka|TOPIK 4
+ko|N:pengembalian barang|TOPIK 4
+ko|N:langkah kaki|TOPIK 4
+ko|N:jejak kaki|TOPIK 4
+ko|N:kuku kaki|TOPIK 4
+ko|N:acara pentas|TOPIK 4
+ko|N:penerbitan|TOPIK 4
+ko|V:terungkap|TOPIK 4
+ko|V:mengungkap|TOPIK 4
+ko|V:terinjak|TOPIK 4
+ko|N:cokelat tua|TOPIK 4
+ko|N:jurusan atau arah|TOPIK 4
+ko|N:pencegahan|TOPIK 4
+ko|N:bola voli|TOPIK 4
+ko|N:wisata ransel|TOPIK 4
+ko|V:meresap bau, keringat|TOPIK 4
+ko|N:pasangan hidup|TOPIK 4
+ko|N:tata letak|TOPIK 4
+ko|N:baterai isi ulang korea|TOPIK 4
+ko|V:meludah|TOPIK 4
+ko|V:bergantian|TOPIK 4
+ko|N:nomor antrean|TOPIK 4
+ko|A:ramai kawasan|TOPIK 4
+ko|O:bangkit mendadak|TOPIK 4
+ko|N:perundang-undangan|TOPIK 4
+ko|N:hukum alam|TOPIK 4
+ko|N:balkon|TOPIK 4
+ko|V:memberi kebaikan|TOPIK 4
+ko|N:bangku taman|TOPIK 4
+ko|N:padi|TOPIK 4
+ko|N:kertas dinding|TOPIK 4
+ko|A:gampang berubah|TOPIK 4
+ko|N:naik turun|TOPIK 4
+ko|N:sembelit|TOPIK 4
+ko|N:diare|TOPIK 4
+ko|N:tersendiri terpisah|TOPIK 4
+ko|N:julukan|TOPIK 4
+ko|N:kejadian istimewa|TOPIK 4
+ko|N:kamar rawat|TOPIK 4
+ko|N:penyebaran pemakaian|TOPIK 4
+ko|N:contoh soal|TOPIK 4
+ko|N:bonus|TOPIK 4
+ko|N:pemberitaan|TOPIK 4
+ko|N:lima belas hari|TOPIK 4
+ko|N:jelai|TOPIK 4
+ko|N:harta karun|TOPIK 4
+ko|V:merawat orang|TOPIK 4
+ko|N:ganti rugi|TOPIK 4
+ko|N:permata|TOPIK 4
+ko|N:keamanan sistem|TOPIK 4
+ko|N:penyempurnaan kekurangan|TOPIK 4
+ko|N:bantuan pendukung|TOPIK 4
+ko|N:pejalan kaki|TOPIK 4
+ko|N:berkah|TOPIK 4
+ko|N:mesin fotokopi|TOPIK 4
+ko|N:minum obat resmi|TOPIK 4
+ko|N:nyeri perut|TOPIK 4
+ko|N:tumisan|TOPIK 4
+ko|N:naluri|TOPIK 4
+ko|N:kantor pusat|TOPIK 4
+ko|N:yang bersangkutan|TOPIK 4
+ko|N:sifat|TOPIK 4
+ko|N:hal menarik untuk dilihat|TOPIK 4
+ko|N:kekayaan|TOPIK 3
+ko|V:merasa malu|TOPIK 4
+ko|V:menunjukkan ulah|TOPIK 4
+ko|N:sebagian saja|TOPIK 4
+ko|N:secara keseluruhan|TOPIK 3
+ko|V:menghancurkan benda|TOPIK 4
+ko|N:bagian tubuh|TOPIK 4
+ko|N:kipas tangan|TOPIK 4
+ko|N:suku cadang|TOPIK 4
+ko|N:banyaknya isi|TOPIK 4
+ko|N:penggolongan|TOPIK 4
+ko|N:air mancur taman|TOPIK 4
+ko|N:persebaran|TOPIK 4
+ko|N:tidak diperbolehkan|TOPIK 4
+ko|V:meskipun demikian|TOPIK 4
+ko|N:ketidakteraturan|TOPIK 4
+ko|N:ketidakseimbangan|TOPIK 4
+ko|V:membangkitkan|TOPIK 4
+ko|N:ketidakpuasan|TOPIK 4
+ko|N:ilegal|TOPIK 4
+ko|V:bertiup kemari|TOPIK 4
+ko|N:kerugian perlakuan|TOPIK 4
+ko|N:rasa tidak senang|TOPIK 4
+ko|N:keriangan|TOPIK 4
+ko|N:ketidaksetaraan|TOPIK 4
+ko|N:tidak perlu|TOPIK 4
+ko|N:ketidakbahagiaan|TOPIK 4
+ko|V:memegangi|TOPIK 4
+ko|V:menangkap erat|TOPIK 4
+ko|N:prasmanan|TOPIK 4
+ko|V:seri|TOPIK 4
+ko|O:barulah|TOPIK 4
+ko|V:bermula dari|TOPIK 4
+ko|V:termasuk yang utama|TOPIK 4
+ko|N:jeritan|TOPIK 4
+ko|N:resep rahasia|TOPIK 4
+ko|V:mengaduk rata atau menggosok|TOPIK 4
+ko|N:pintu darurat|TOPIK 4
+ko|N:kiasan|TOPIK 4
+ko|V:menyinari|TOPIK 4
+ko|V:memantul atau tembus terlihat|TOPIK 4
+ko|V:sempoyongan|TOPIK 4
+ko|N:penerbangan|TOPIK 4
+ko|N:kursi kosong|TOPIK 4
+ko|V:menyisir|TOPIK 4
+ko|N:tetes hujan|TOPIK 4
+ko|V:membentuk adonan, tanah liat|TOPIK 4
+ko|N:rona warna|TOPIK 4
+ko|V:lolos keluar|TOPIK 4
+ko|O:tanpa terlewat|TOPIK 4
+ko|V:melewatkan atau menjatuhkan ke air|TOPIK 4
+ko|V:mencuci pakaian|TOPIK 2
+ko|V:meninggalkan tak diikutkan|TOPIK 4
+ko|V:merampas|TOPIK 4
+ko|V:menepis|TOPIK 4
+ko|V:keseleo|TOPIK 4
+ko|N:kasus kejadian|TOPIK 4
+ko|A:pandai bergaul|TOPIK 4
+ko|N:penipuan|TOPIK 4
+ko|N:perburuan|TOPIK 4
+ko|V:memborong|TOPIK 4
+ko|N:milik swasta|TOPIK 4
+ko|N:milik negara|TOPIK 3
+ko|N:padang pasir|TOPIK 4
+ko|N:segala arah|TOPIK 4
+ko|N:pemikiran|TOPIK 4
+ko|N:tajuk rencana|TOPIK 4
+ko|N:kisah di baliknya|TOPIK 4
+ko|N:biaya pemakaian|TOPIK 4
+ko|N:cara pakai|TOPIK 4
+ko|N:laman web|TOPIK 4
+ko|N:tanda tangan|TOPIK 4
+ko|A:bersifat pribadi|TOPIK 4
+ko|A:bersifat dinas|TOPIK 4
+ko|N:masa puber|TOPIK 4
+ko|N:situasi genting|TOPIK 4
+ko|N:logat daerah|TOPIK 4
+ko|N:bahasa baku|TOPIK 4
+ko|N:surat pengunduran diri|TOPIK 4
+ko|N:butir hal|TOPIK 4
+ko|N:pembawa acara|TOPIK 4
+ko|N:kebakaran hutan|TOPIK 4
+ko|N:urusan rumah tangga|TOPIK 4
+ko|V:hidup kembali|TOPIK 4
+ko|V:menjalani hidup selama ini|TOPIK 4
+ko|V:bertambah gemuk|TOPIK 4
+ko|V:mengamati cermat|TOPIK 4
+ko|V:menjadikan sebagai|TOPIK 4
+ko|N:deretan pertokoan|TOPIK 4
+ko|N:urusan sangkut paut|TOPIK 4
+ko|N:uang hadiah|TOPIK 4
+ko|N:petugas konsultasi|TOPIK 4
+ko|N:pihak lawan|TOPIK 4
+ko|N:semester pertama tahun|TOPIK 4
+ko|N:atasan|TOPIK 4
+ko|N:perniagaan|TOPIK 4
+ko|N:penayangan film|TOPIK 4
+ko|N:toko tulisan|TOPIK 4
+ko|V:mengukir|TOPIK 4
+ko|V:bocor|TOPIK 4
+ko|O:sekali lagi terasa baru|TOPIK 4
+ko|V:begadang semalam suntuk|TOPIK 4
+ko|A:unik lain dari biasa|TOPIK 4
+ko|N:rupa bentuk luar|TOPIK 4
+ko|N:tanggal lahir|TOPIK 4
+ko|N:rambut lurus alami|TOPIK 4
+ko|N:kehidupan nyawa|TOPIK 4
+ko|N:siaran langsung|TOPIK 4
+ko|N:kelangsungan hidup|TOPIK 4
+ko|N:biaya hidup|TOPIK 4
+ko|N:keperluan sehari-hari|TOPIK 4
+ko|A:pedih hati|TOPIK 4
+ko|N:tanda tangan resmi|TOPIK 4
+ko|O:pelan-pelan berubah|TOPIK 4
+ko|N:buku tulisan resmi|TOPIK 4
+ko|A:belum mahir bentuk pendek|TOPIK 4
+ko|N:garis batas|TOPIK 4
+ko|N:janji terdahulu|TOPIK 4
+ko|N:penetapan pilihan|TOPIK 4
+ko|N:negara maju|TOPIK 4
+ko|N:hari raya Imlek|TOPIK 4
+ko|O:masa iya|TOPIK 4
+ko|N:buku petunjuk|TOPIK 4
+ko|N:kuesioner|TOPIK 4
+ko|N:terbentuknya|TOPIK 4
+ko|N:nama lengkap|TOPIK 4
+ko|N:rapor sekolah|TOPIK 4
+ko|N:tabiat atau sifat zat|TOPIK 4
+ko|N:globalisasi|TOPIK 4
+ko|N:kekuatan pengaruh|TOPIK 4
+ko|N:waktu tahun-tahun|TOPIK 4
+ko|N:obral|TOPIK 4
+ko|N:deterjen|TOPIK 4
+ko|N:kencan buta|TOPIK 4
+ko|N:sterilisasi|TOPIK 4
+ko|N:harapan hati|TOPIK 4
+ko|N:permohonan keinginan|TOPIK 4
+ko|N:lengan baju|TOPIK 4
+ko|N:petugas pemadam kebakaran|TOPIK 4
+ko|N:kantor pemadam kebakaran|TOPIK 4
+ko|N:mobil pemadam|TOPIK 4
+ko|N:air seni|TOPIK 4
+ko|N:buku novel|TOPIK 4
+ko|N:poli anak|TOPIK 4
+ko|N:poli mata|TOPIK 4
+ko|N:poli THT|TOPIK 4
+ko|N:gunanya|TOPIK 4
+ko|N:bahan cerita, kain|TOPIK 4
+ko|N:barang bawaan|TOPIK 4
+ko|A:lalai|TOPIK 4
+ko|N:pencernaan|TOPIK 4
+ko|N:isi hati|TOPIK 4
+ko|N:tas tangan|TOPIK 4
+ko|N:uluran tangan|TOPIK 4
+ko|N:ujung jari|TOPIK 4
+ko|N:punggung tangan|TOPIK 4
+ko|A:enteng dikerjakan|TOPIK 4
+ko|N:perawatan merapikan|TOPIK 4
+ko|N:kemahiran tangan|TOPIK 4
+ko|V:menjulang|TOPIK 4
+ko|N:pesta perpisahan|TOPIK 4
+ko|N:pesta penyambutan|TOPIK 4
+ko|N:besi logam keras|TOPIK 4
+ko|N:obrolan ringan|TOPIK 4
+ko|N:wilayah ibu kota|TOPIK 4
+ko|N:keran|TOPIK 4
+ko|N:kuantitas|TOPIK 4
+ko|N:reparasi|TOPIK 4
+ko|N:biaya reparasi|TOPIK 4
+ko|O:puluhan ribu|TOPIK 4
+ko|O:ratusan|TOPIK 4
+ko|O:puluhan|TOPIK 4
+ko|O:ribuan|TOPIK 4
+ko|N:tidur istilah medis|TOPIK 4
+ko|N:penyidikan|TOPIK 4
+ko|N:proses administrasi|TOPIK 4
+ko|N:teka-teki tebakan|TOPIK 4
+ko|O:berkali-kali tak terhitung|TOPIK 4
+ko|N:permintaan pasar|TOPIK 4
+ko|N:daya tampung atau penerimaan|TOPIK 4
+ko|N:barang impor|TOPIK 4
+ko|N:revisi|TOPIK 4
+ko|N:pelaksanaan tugas|TOPIK 4
+ko|N:wanita terhormat|TOPIK 4
+ko|N:pria terhormat|TOPIK 4
+ko|N:menginap|TOPIK 4
+ko|N:sekejap mata|TOPIK 4
+ko|N:peringkat|TOPIK 4
+ko|A:lugu|TOPIK 4
+ko|A:jinak atau lembut|TOPIK 4
+ko|V:meninggal berita|TOPIK 4
+ko|N:toko kelontong|TOPIK 4
+ko|N:sakelar|TOPIK 4
+ko|V:berpapasan sekilas atau menyerempet|TOPIK 4
+ko|O:diam-diam cepat|TOPIK 4
+ko|N:kelembapan|TOPIK 4
+ko|N:penumpang|TOPIK 4
+ko|N:awak kabin|TOPIK 4
+ko|N:menang kalah|TOPIK 4
+ko|N:sudut pandang|TOPIK 4
+ko|N:bayam|TOPIK 4
+ko|N:keluarga suami|TOPIK 4
+ko|N:keluarga asal istri|TOPIK 4
+ko|V:layu|TOPIK 4
+ko|N:ketajaman mata|TOPIK 4
+ko|N:arah pandang|TOPIK 4
+ko|N:sistem teknis|TOPIK 4
+ko|N:jangkauan pandang|TOPIK 4
+ko|N:bus luar kota|TOPIK 4
+ko|N:titik waktu|TOPIK 4
+ko|N:pasaran|TOPIK 4
+ko|V:menikah perempuan|TOPIK 4
+ko|N:rating tayangan|TOPIK 4
+ko|N:pertandingan adu|TOPIK 4
+ko|N:pemberlakuan|TOPIK 4
+ko|N:bahan makanan|TOPIK 4
+ko|N:uang makan|TOPIK 4
+ko|N:keracunan makanan|TOPIK 4
+ko|N:sesudah makan|TOPIK 4
+ko|V:mendinginkan|TOPIK 4
+ko|N:rasa asam|TOPIK 4
+ko|N:rasa pahit|TOPIK 4
+ko|N:rasa asin|TOPIK 4
+ko|N:rasa manis|TOPIK 3
+ko|N:rasa pedas|TOPIK 4
+ko|N:barang keluaran baru|TOPIK 4
+ko|N:utang budi|TOPIK 4
+ko|N:generasi muda|TOPIK 4
+ko|N:orang baru kantor, kampus|TOPIK 4
+ko|N:masa pengantin baru|TOPIK 4
+ko|N:terasa nyata|TOPIK 4
+ko|O:sebetulnya|TOPIK 4
+ko|N:hilangnya orang|TOPIK 4
+ko|N:pengamalan|TOPIK 4
+ko|O:sepuas-puasnya|TOPIK 4
+ko|N:terwujudnya|TOPIK 4
+ko|N:bersifat kejiwaan|TOPIK 4
+ko|N:penilaian juri|TOPIK 4
+ko|N:perasaan hati keadaan|TOPIK 4
+ko|N:anak kembar|TOPIK 4
+ko|A:sepi dingin atau garing|TOPIK 4
+ko|V:kena angin menghirup udara|TOPIK 4
+ko|V:nyeri ngilu|TOPIK 4
+ko|V:memakaikan topi, tutup|TOPIK 4
+ko|N:benih|TOPIK 4
+ko|N:anak-anak resmi|TOPIK 4
+ko|N:orang yang lebih muda|TOPIK 4
+ko|N:orang yang lebih senior|TOPIK 4
+ko|O:sedikit pun tidak ada|TOPIK 4
+ko|N:rasa sayang kurang puas|TOPIK 4
+ko|A:sayang sekali|TOPIK 4
+ko|O:bersamaan dengan itu|TOPIK 4
+ko|N:ide korea|TOPIK 4
+ko|N:mimpi buruk|TOPIK 4
+ko|N:bau busuk|TOPIK 4
+ko|V:berada dalam pelukan|TOPIK 4
+ko|N:buku panduan|TOPIK 4
+ko|N:pusat informasi|TOPIK 4
+ko|N:pemandu|TOPIK 4
+ko|N:papan petunjuk|TOPIK 4
+ko|N:kabar salam|TOPIK 4
+ko|N:raut muka|TOPIK 4
+ko|N:rasa lega|TOPIK 4
+ko|N:obat tetes mata|TOPIK 4
+ko|N:luar dan dalam|TOPIK 4
+ko|V:mendudukkan|TOPIK 4
+ko|N:alergi|TOPIK 4
+ko|V:menemukan jawabannya|TOPIK 4
+ko|V:menghargai mengerti|TOPIK 4
+ko|A:berisi padat|TOPIK 4
+ko|N:penghafalan|TOPIK 4
+ko|N:hari depan|TOPIK 4
+ko|V:menjelang dalam waktu dekat|TOPIK 4
+ko|N:poni|TOPIK 4
+ko|V:menaruh di depan|TOPIK 4
+ko|N:jerih upaya|TOPIK 2
+ko|N:hewan peliharaan|TOPIK 4
+ko|N:kasih sayang|TOPIK 4
+ko|N:besarnya uang|TOPIK 4
+ko|N:bingkai foto|TOPIK 4
+ko|N:pemandangan malam|TOPIK 4
+ko|N:lembur malam|TOPIK 4
+ko|N:omelan keras|TOPIK 4
+ko|N:denah jalan|TOPIK 4
+ko|N:pertunangan|TOPIK 4
+ko|N:tunangan|TOPIK 4
+ko|N:kalender Masehi|TOPIK 4
+ko|N:kalender lunar|TOPIK 4
+ko|N:payung matahari|TOPIK 4
+ko|N:hati nurani|TOPIK 4
+ko|V:meleset|TOPIK 4
+ko|O:tak terasa sudah|TOPIK 4
+ko|V:merasa kesulitan|TOPIK 4
+ko|N:orang sepuh hormat|TOPIK 4
+ko|O:begitu ... sampai|TOPIK 4
+ko|N:perbendaharaan kata|TOPIK 4
+ko|O:dengan terpaksa|TOPIK 4
+ko|N:bukit|TOPIK 4
+ko|V:makan ditraktir|TOPIK 4
+ko|N:noda|TOPIK 4
+ko|V:membekukan|TOPIK 4
+ko|A:khidmat suasana|TOPIK 4
+ko|N:dunia industri|TOPIK 4
+ko|V:menggendong di punggung|TOPIK 4
+ko|N:badan usaha|TOPIK 4
+ko|N:berantakan|TOPIK 4
+ko|N:ngawur|TOPIK 4
+ko|V:tengkurap|TOPIK 4
+ko|N:eskalator|TOPIK 4
+ko|O:bukan main|TOPIK 4
+ko|N:kondisi yang tersedia|TOPIK 4
+ko|N:jerawat|TOPIK 4
+ko|N:beberapa orang|TOPIK 4
+ko|N:ya atau tidaknya|TOPIK 4
+ko|V:menganyam|TOPIK 4
+ko|N:bersejarah|TOPIK 3
+ko|N:per tahun|TOPIK 4
+ko|N:salep|TOPIK 4
+ko|N:keterkaitan|TOPIK 4
+ko|N:ruang riset|TOPIK 4
+ko|N:peneliti jabatan|TOPIK 4
+ko|N:asap api, rokok|TOPIK 3
+ko|N:pemeran|TOPIK 4
+ko|N:tahun penanggalan|TOPIK 4
+ko|N:gaji setahun|TOPIK 4
+ko|N:berturut-turut|TOPIK 4
+ko|N:pacaran|TOPIK 4
+ko|N:sepasang kekasih|TOPIK 4
+ko|N:permainan musik|TOPIK 4
+ko|N:resital musik|TOPIK 4
+ko|N:telat membayar atau mengembalikan|TOPIK 4
+ko|N:denda keterlambatan|TOPIK 4
+ko|N:penyutradaraan|TOPIK 4
+ko|N:aliansi|TOPIK 4
+ko|N:semangat yang membara|TOPIK 4
+ko|N:buah di pohon|TOPIK 4
+ko|N:asyik tenggelam|TOPIK 4
+ko|N:pewarnaan rambut|TOPIK 4
+ko|V:mengintai|TOPIK 4
+ko|N:tayangan gambar|TOPIK 3
+ko|N:suplemen|TOPIK 4
+ko|N:operasional usaha|TOPIK 4
+ko|N:bidang atau wilayah|TOPIK 4
+ko|N:pengaruh dampak|TOPIK 4
+ko|N:sutradara film|TOPIK 4
+ko|N:firasat|TOPIK 4
+ko|N:pemberitahuan sebelumnya|TOPIK 4
+ko|N:prakiraan|TOPIK 4
+ko|N:cadangan|TOPIK 4
+ko|N:babak penyisihan|TOPIK 4
+ko|N:bernilai seni|TOPIK 4
+ko|N:gedung pernikahan|TOPIK 4
+ko|N:tata krama|TOPIK 4
+ko|O:umpamanya|TOPIK 4
+ko|O:lama-lama selamanya|TOPIK 4
+ko|O:semata-mata|TOPIK 4
+ko|V:naik turun|TOPIK 4
+ko|O:segala macam|TOPIK 4
+ko|O:sepanjang hari|TOPIK 4
+ko|N:pemandian air panas alami|TOPIK 4
+ko|O:di mana-mana penuh|TOPIK 3
+ko|V:naik ke atas kendaraan, kuda|TOPIK 4
+ko|V:menengadah|TOPIK 4
+ko|A:benar dan tepat|TOPIK 4
+ko|N:cara berpakaian|TOPIK 4
+ko|N:pulang pergi|TOPIK 4
+ko|N:memalingkan muka|TOPIK 4
+ko|N:penampilan fisik|TOPIK 4
+ko|N:bermalam di luar|TOPIK 4
+ko|N:bibi istri paman dari ibu|TOPIK 4
+ko|N:makan di luar|TOPIK 4
+ko|N:putra tunggal|TOPIK 4
+ko|N:mantel luar|TOPIK 4
+ko|N:resep|TOPIK 4
+ko|N:makian|TOPIK 4
+ko|N:gelora|TOPIK 4
+ko|N:keperluan|TOPIK 4
+ko|N:istilah bidang|TOPIK 4
+ko|N:perlengkapan|TOPIK 4
+ko|V:bersikeras|TOPIK 4
+ko|N:sumur|TOPIK 4
+ko|A:anggun|TOPIK 4
+ko|N:sebelah kanan rambu|TOPIK 4
+ko|N:sebelah kiri rambu|TOPIK 4
+ko|N:pos|TOPIK 4
+ko|N:kotak surat rumah|TOPIK 4
+ko|N:belok kanan|TOPIK 4
+ko|N:belok kiri|TOPIK 4
+ko|N:jalan lurus terus|TOPIK 4
+ko|N:banyaknya olahraga|TOPIK 4
+ko|N:takdir|TOPIK 4
+ko|N:pengangkutan|TOPIK 4
+ko|N:pengoperasian usaha|TOPIK 4
+ko|N:beroperasinya kendaraan|TOPIK 4
+ko|N:pergerakan|TOPIK 4
+ko|O:dasarnya memang|TOPIK 4
+ko|N:kamar studio|TOPIK 4
+ko|N:prinsip kerja|TOPIK 4
+ko|A:rukun lancar|TOPIK 4
+ko|N:formulir pendaftaran|TOPIK 4
+ko|N:akhir bulan|TOPIK 4
+ko|N:sewa bulanan|TOPIK 4
+ko|N:jeonse sewa dengan deposit|TOPIK 4
+ko|O:ada apa kok|TOPIK 4
+ko|A:lumayan memadai|TOPIK 4
+ko|N:komite|TOPIK 4
+ko|N:bacaan di atas|TOPIK 4
+ko|N:judo|TOPIK 4
+ko|N:kapal wisata|TOPIK 4
+ko|N:berbayar|TOPIK 4
+ko|N:benda peninggalan|TOPIK 4
+ko|N:situs peninggalan|TOPIK 4
+ko|N:satu-satunya yang ada|TOPIK 4
+ko|N:peredaran barang|TOPIK 4
+ko|N:tipe|TOPIK 4
+ko|N:godaan|TOPIK 4
+ko|N:daratan|TOPIK 4
+ko|N:budi baik|TOPIK 4
+ko|N:piringan rekaman|TOPIK 4
+ko|N:suara rekaman, resmi|TOPIK 4
+ko|N:bahan makan minum|TOPIK 4
+ko|N:konser musik klasik|TOPIK 4
+ko|N:UGD|TOPIK 4
+ko|N:respons|TOPIK 4
+ko|N:mengikuti ujian|TOPIK 4
+ko|N:busana kategori barang|TOPIK 4
+ko|N:keraguan tanda tanya|TOPIK 4
+ko|N:kostum|TOPIK 4
+ko|N:tak disangka|TOPIK 4
+ko|N:bernuansa asing|TOPIK 4
+ko|N:dalam batas|TOPIK 4
+ko|O:seperti begini|TOPIK 4
+ko|N:daftar riwayat hidup|TOPIK 4
+ko|V:mencapai prestasi besar|TOPIK 4
+ko|O:yang disebut-sebut|TOPIK 4
+ko|O:ke sana kemari|TOPIK 4
+ko|O:sampai di sini|TOPIK 4
+ko|O:sebanyak ini|TOPIK 4
+ko|N:imigrasi pindah negara|TOPIK 4
+ko|N:potong rambut pria|TOPIK 4
+ko|N:acara promosi|TOPIK 4
+ko|N:perpisahan|TOPIK 4
+ko|A:ideal|TOPIK 4
+ko|V:berlanjut|TOPIK 4
+ko|N:pemakai layanan|TOPIK 4
+ko|O:tak lama kemudian|TOPIK 4
+ko|N:bunga bank|TOPIK 4
+ko|O:baru sekarang|TOPIK 4
+ko|N:daya paham|TOPIK 4
+ko|A:manusiawi|TOPIK 4
+ko|N:martabat pribadi|TOPIK 4
+ko|N:buatan manusia|TOPIK 4
+ko|N:trotoar|TOPIK 4
+ko|N:jalur kendaraan|TOPIK 4
+ko|N:tenaga kerja|TOPIK 4
+ko|N:umat manusia|TOPIK 4
+ko|N:tokoh orang|TOPIK 4
+ko|A:mengesankan|TOPIK 4
+ko|N:pencetakan|TOPIK 4
+ko|N:serba instan|TOPIK 4
+ko|N:keramahan warga|TOPIK 4
+ko|N:sumber daya manusia unggul|TOPIK 4
+ko|N:tubuh manusia|TOPIK 4
+ko|N:penurunan harga|TOPIK 4
+ko|V:akibat dari|TOPIK 4
+ko|N:selisih suhu siang malam|TOPIK 4
+ko|N:kawasan sekitarnya|TOPIK 4
+ko|A:umumnya begitu|TOPIK 3
+ko|N:satu bagian kecil|TOPIK 4
+ko|A:sehari-hari|TOPIK 4
+ko|N:sepanjang hayat|TOPIK 4
+ko|N:sekali dayung dua pulau|TOPIK 4
+ko|N:tangan pekerja|TOPIK 4
+ko|N:bayar lunas sekaligus|TOPIK 4
+ko|N:cicilan|TOPIK 4
+ko|A:hanya sesaat|TOPIK 4
+ko|N:kerap kali terjadi|TOPIK 4
+ko|O:satu demi satu|TOPIK 4
+ko|N:lapangan kerja|TOPIK 4
+ko|N:jadwal acara|TOPIK 4
+ko|N:sejenis|TOPIK 4
+ko|N:rombongan perjalanan|TOPIK 4
+ko|N:masuk ke suatu negara|TOPIK 4
+ko|N:berangkat ke luar negeri|TOPIK 4
+ko|N:setoran ke rekening|TOPIK 4
+ko|N:pemasukan data|TOPIK 4
+ko|N:selera makan korea|TOPIK 4
+ko|N:ujian masuk universitas|TOPIK 4
+ko|N:posisi sikap|TOPIK 4
+ko|N:harga tiket masuk|TOPIK 4
+ko|V:terjadi beruntun|TOPIK 4
+ko|V:terlupakan|TOPIK 4
+ko|N:dirinya sendiri|TOPIK 4
+ko|N:putra-putri|TOPIK 4
+ko|N:teks film|TOPIK 4
+ko|N:modal|TOPIK 4
+ko|N:lingkungan alam|TOPIK 4
+ko|N:ungu kemerahan|TOPIK 4
+ko|N:tinggal sendiri dan memasak|TOPIK 4
+ko|N:penciptaan lagu|TOPIK 4
+ko|N:komponis|TOPIK 4
+ko|N:berfungsinya mesin|TOPIK 4
+ko|N:karangan|TOPIK 4
+ko|N:pengerjaan|TOPIK 4
+ko|N:paman adik ayah|TOPIK 4
+ko|N:paman kakak ayah|TOPIK 4
+ko|N:taktik|TOPIK 4
+ko|N:uang receh kembalian|TOPIK 4
+ko|N:lapangan rumput|TOPIK 4
+ko|N:omelan cerewet|TOPIK 4
+ko|N:sisa saldo|TOPIK 4
+ko|A:merasa hebat|TOPIK 4
+ko|V:terpotong atau dipecat|TOPIK 4
+ko|V:terkunci|TOPIK 4
+ko|N:tempat tidur kasur, alas|TOPIK 4
+ko|V:memangsa|TOPIK 4
+ko|N:jangka lama|TOPIK 4
+ko|N:kejahilan|TOPIK 4
+ko|N:kelebihan dan kekurangan|TOPIK 4
+ko|N:upacara pemakaman|TOPIK 4
+ko|N:genre|TOPIK 4
+ko|N:musim penghujan|TOPIK 4
+ko|N:ibu mertua dari istri|TOPIK 4
+ko|N:ayah mertua dari istri|TOPIK 4
+ko|N:panjang umur|TOPIK 4
+ko|N:hiasan|TOPIK 4
+ko|O:dengan gesit|TOPIK 4
+ko|N:daur ulang atau pemutaran|TOPIK 4
+ko|N:mengulang ujian masuk|TOPIK 4
+ko|V:menidurkan|TOPIK 4
+ko|N:kecakapan|TOPIK 4
+ko|N:persidangan|TOPIK 4
+ko|N:berstatus pelajar aktif|TOPIK 4
+ko|N:barang daur ulang|TOPIK 4
+ko|N:timbangan|TOPIK 4
+ko|N:defisit|TOPIK 4
+ko|N:jalan cerita|TOPIK 4
+ko|N:berskala nasional|TOPIK 4
+ko|N:penerusan|TOPIK 4
+ko|N:toko spesialis|TOPIK 4
+ko|N:profesi keahlian|TOPIK 4
+ko|N:legenda cerita rakyat|TOPIK 4
+ko|N:ruang pameran|TOPIK 4
+ko|N:pameran|TOPIK 4
+ko|N:khusus untuk|TOPIK 4
+ko|N:sumber listrik|TOPIK 4
+ko|N:kamus elektronik|TOPIK 4
+ko|N:prasyarat|TOPIK 4
+ko|N:sebelum dan sesudah|TOPIK 4
+ko|O:sama sekali jangan|TOPIK 3
+ko|A:mutlak|TOPIK 4
+ko|N:masa muda|TOPIK 4
+ko|A:berwibawa sopan|TOPIK 4
+ko|N:jaket santai|TOPIK 4
+ko|N:loket pendaftaran|TOPIK 4
+ko|V:memasuki masa, jalan|TOPIK 4
+ko|N:kontak sentuhan|TOPIK 4
+ko|N:tepat di depan|TOPIK 4
+ko|N:kebalikan total|TOPIK 4
+ko|N:informatisasi|TOPIK 4
+ko|N:puncak gunung|TOPIK 4
+ko|A:normal|TOPIK 4
+ko|N:dispenser penyaring air|TOPIK 4
+ko|A:kalang kabut|TOPIK 4
+ko|N:toko daging|TOPIK 4
+ko|O:giliran saatnya malah|TOPIK 4
+ko|N:pakaian resmi|TOPIK 4
+ko|N:berhenti rambu|TOPIK 4
+ko|N:menetap|TOPIK 4
+ko|N:toko kue|TOPIK 4
+ko|O:tepat pada waktunya|TOPIK 4
+ko|N:waktu yang ditentukan|TOPIK 4
+ko|N:keterbatasan syarat|TOPIK 4
+ko|N:tempat semula|TOPIK 4
+ko|N:pembuatan film, produk|TOPIK 4
+ko|N:potongan kue, kertas|TOPIK 4
+ko|N:dini|TOPIK 4
+ko|N:joging|TOPIK 4
+ko|N:rompi|TOPIK 4
+ko|V:merengek|TOPIK 4
+ko|N:pengolahan makanan|TOPIK 4
+ko|N:masakan kecap kental|TOPIK 4
+ko|N:pencahayaan|TOPIK 4
+ko|N:penyedap rasa|TOPIK 4
+ko|N:pengoperasian alat|TOPIK 4
+ko|N:penyesuaian|TOPIK 4
+ko|N:keserasian|TOPIK 4
+ko|N:rasa kantuk|TOPIK 4
+ko|V:mempersempit|TOPIK 4
+ko|N:betis kaki|TOPIK 4
+ko|O:kerap|TOPIK 4
+ko|N:kiri dan kanan|TOPIK 4
+ko|N:dosa atau kejahatan|TOPIK 4
+ko|N:mingguan|TOPIK 4
+ko|V:saling bertukar|TOPIK 4
+ko|A:subjektif|TOPIK 4
+ko|N:kerutan|TOPIK 4
+ko|N:saham|TOPIK 4
+ko|V:diberikan kesempatan|TOPIK 4
+ko|N:pom bensin|TOPIK 4
+ko|N:perhatian waspada|TOPIK 4
+ko|V:terduduk lemas|TOPIK 4
+ko|N:teko|TOPIK 4
+ko|N:biaya parkir|TOPIK 4
+ko|N:ringkasan cerita|TOPIK 4
+ko|O:terus-menerus sejak|TOPIK 4
+ko|N:lompat tali|TOPIK 4
+ko|N:barang bekas pakai|TOPIK 4
+ko|N:mobil bekas|TOPIK 4
+ko|N:tingkat menengah|TOPIK 4
+ko|N:tingkat dasar|TOPIK 4
+ko|N:pertengahan masa|TOPIK 4
+ko|N:bagian awal masa|TOPIK 4
+ko|N:bagian akhir masa|TOPIK 4
+ko|N:usaha kecil menengah|TOPIK 4
+ko|N:pertengahan bulan|TOPIK 4
+ko|N:pusat kawasan|TOPIK 4
+ko|N:di tempat saat itu juga|TOPIK 4
+ko|N:keterlambatan|TOPIK 2
+ko|O:luar biasa sungguh|TOPIK 4
+ko|N:pembayaran oleh pihak resmi|TOPIK 4
+ko|N:hari-hari lampau|TOPIK 4
+ko|V:mengandung atau menyimpan|TOPIK 4
+ko|N:jalan pintas|TOPIK 4
+ko|N:instruksi|TOPIK 4
+ko|N:cendekiawan|TOPIK 4
+ko|N:kedudukan|TOPIK 4
+ko|N:penetapan|TOPIK 4
+ko|N:ritsleting|TOPIK 4
+ko|N:uang kertas|TOPIK 4
+ko|N:garis lurus|TOPIK 4
+ko|N:pekerja kantoran|TOPIK 4
+ko|A:bersifat langsung|TOPIK 4
+ko|N:tepat sesudah|TOPIK 4
+ko|N:surat dokter|TOPIK 4
+ko|N:getaran|TOPIK 4
+ko|N:arah karier|TOPIK 4
+ko|N:kebenaran hakiki|TOPIK 4
+ko|V:menenangkan diri|TOPIK 4
+ko|N:obat pereda nyeri|TOPIK 4
+ko|N:melanjutkan sekolah|TOPIK 4
+ko|N:pemandu acara|TOPIK 4
+ko|N:penyakit resmi|TOPIK 4
+ko|N:binatang berkaki empat|TOPIK 4
+ko|N:kumpulan massa|TOPIK 4
+ko|N:uang sewa rumah|TOPIK 4
+ko|V:menjejalkan|TOPIK 4
+ko|A:terpusat|TOPIK 4
+ko|V:menggonggong|TOPIK 4
+ko|V:bertumpu atau menunjuk|TOPIK 4
+ko|N:bilangan genap|TOPIK 4
+ko|N:bilangan ganjil|TOPIK 4
+ko|V:diusir|TOPIK 4
+ko|V:mengejar dari belakang|TOPIK 4
+ko|V:menguntit ke mana-mana|TOPIK 4
+ko|O:lurus terus|TOPIK 4
+ko|V:mengernyit|TOPIK 4
+ko|V:terpotret|TOPIK 4
+ko|O:tidak tega|TOPIK 4
+ko|N:lajur jalan|TOPIK 4
+ko|N:dimensi atau segi|TOPIK 4
+ko|O:lambat laun|TOPIK 4
+ko|N:hadirin|TOPIK 4
+ko|O:sungguh sastra|TOPIK 4
+ko|N:melihat rujukan|TOPIK 4
+ko|N:dekat jendela|TOPIK 4
+ko|N:loket|TOPIK 4
+ko|N:penciptaan karya|TOPIK 4
+ko|N:kreasi|TOPIK 4
+ko|V:menghadap hormat|TOPIK 4
+ko|N:pengadopsian usul|TOPIK 4
+ko|V:bertanggung jawab|TOPIK 4
+ko|N:kertas resep dokter|TOPIK 4
+ko|V:berada dalam kesulitan|TOPIK 4
+ko|N:jenius|TOPIK 4
+ko|N:jalan kereta api|TOPIK 4
+ko|N:salju pertama|TOPIK 4
+ko|N:cinta pertama|TOPIK 4
+ko|N:kesan pertama|TOPIK 4
+ko|N:surat tagihan|TOPIK 4
+ko|V:memohon tolong|TOPIK 4
+ko|N:lamaran nikah|TOPIK 4
+ko|N:harga diri muka|TOPIK 4
+ko|N:suhu tubuh|TOPIK 4
+ko|N:senam|TOPIK 4
+ko|V:salah cerna atau pura-pura|TOPIK 4
+ko|N:kegelisahan menunggu|TOPIK 4
+ko|O:total|TOPIK 4
+ko|O:semaksimal mungkin|TOPIK 4
+ko|N:minimum|TOPIK 4
+ko|N:terkini|TOPIK 4
+ko|N:terendah|TOPIK 4
+ko|N:final terakhir|TOPIK 4
+ko|N:tambahan|TOPIK 4
+ko|N:penggerakan rencana|TOPIK 4
+ko|N:persalinan|TOPIK 4
+ko|N:asal daerah, sekolah|TOPIK 4
+ko|N:penampakan|TOPIK 4
+ko|A:mengguncang|TOPIK 4
+ko|N:sulitnya cari kerja|TOPIK 4
+ko|N:peliputan|TOPIK 4
+ko|N:cara pengobatan|TOPIK 4
+ko|V:menjalani ujian, upacara|TOPIK 4
+ko|N:ukuran jahitan|TOPIK 4
+ko|N:air liur|TOPIK 4
+ko|N:kebisuan|TOPIK 4
+ko|N:petak kolom|TOPIK 4
+ko|N:komedi|TOPIK 4
+ko|N:rute|TOPIK 4
+ko|N:senandung|TOPIK 4
+ko|N:token|TOPIK 4
+ko|N:krim|TOPIK 4
+ko|N:uang besar jumlah|TOPIK 4
+ko|N:musik klasik|TOPIK 4
+ko|V:berbakat dari lahir|TOPIK 4
+ko|N:orang lain tulisan|TOPIK 4
+ko|N:meja kecil|TOPIK 4
+ko|N:kelahiran agung|TOPIK 4
+ko|N:naik pesawat atau kapal|TOPIK 4
+ko|V:meledak atau pecah|TOPIK 4
+ko|O:kosong melompong|TOPIK 4
+ko|N:diskusi mencari solusi|TOPIK 4
+ko|N:penerjemahan lisan|TOPIK 4
+ko|N:lalu lintas orang|TOPIK 4
+ko|N:tertentu|TOPIK 4
+ko|O:pasti tanpa salah|TOPIK 4
+ko|N:celah|TOPIK 4
+ko|N:keriting rambut|TOPIK 4
+ko|N:pos polisi|TOPIK 4
+ko|N:mitra|TOPIK 4
+ko|N:penjual resmi|TOPIK 4
+ko|N:makanan cepat saji|TOPIK 4
+ko|O:agak sangat|TOPIK 4
+ko|V:menerbitkan buku|TOPIK 4
+ko|N:kemudahan|TOPIK 4
+ko|V:membentangkan|TOPIK 4
+ko|N:hari-hari biasa|TOPIK 4
+ko|N:penghapusan aturan|TOPIK 4
+ko|N:kertas kado|TOPIK 4
+ko|A:berwawasan luas|TOPIK 4
+ko|N:tanda|TOPIK 4
+ko|N:standar baku|TOPIK 4
+ko|N:sampul|TOPIK 4
+ko|N:rambu|TOPIK 4
+ko|V:menyendok nasi, air|TOPIK 4
+ko|V:terlepas atau melunak|TOPIK 4
+ko|N:dekapan|TOPIK 4
+ko|V:memendam|TOPIK 4
+ko|N:balon|TOPIK 4
+ko|N:adat zaman dulu|TOPIK 4
+ko|N:pencetak dokumen|TOPIK 4
+ko|N:liburan menghindari panas|TOPIK 4
+ko|N:catatan tulis tangan|TOPIK 4
+ko|N:wajib|TOPIK 4
+ko|A:mutlak diperlukan|TOPIK 4
+ko|N:perlunya|TOPIK 4
+ko|O:iya juga sih|TOPIK 4
+ko|O:satu-satu|TOPIK 4
+ko|O:saking|TOPIK 4
+ko|N:indekos dengan makan|TOPIK 4
+ko|N:turun dari kendaraan|TOPIK 4
+ko|N:naik kendaraan|TOPIK 4
+ko|N:jurusan kuliah|TOPIK 4
+ko|N:ilmu pengetahuan|TOPIK 4
+ko|N:orang tua murid|TOPIK 4
+ko|N:spp|TOPIK 4
+ko|N:alat tulis sekolah|TOPIK 4
+ko|N:cendekia peneliti|TOPIK 4
+ko|N:tepat di tengah|TOPIK 4
+ko|N:puncak musim dingin|TOPIK 4
+ko|N:puncak musim panas|TOPIK 4
+ko|O:jauh lebih membaik|TOPIK 4
+ko|O:setingkat lebih|TOPIK 4
+ko|N:tengah hari bolong|TOPIK 4
+ko|N:sekali pandang|TOPIK 4
+ko|O:satu dua|TOPIK 3
+ko|O:pernah pada suatu masa|TOPIK 4
+ko|N:sepatah dua patah kata|TOPIK 4
+ko|N:sebentar|TOPIK 4
+ko|O:sedang ramai-ramainya|TOPIK 4
+ko|N:toko diskon|TOPIK 4
+ko|N:peserta yang lulus|TOPIK 4
+ko|N:jumlah total|TOPIK 4
+ko|N:perjanjian|TOPIK 4
+ko|V:menjumlahkan|TOPIK 4
+ko|N:jadwal penerbangan|TOPIK 4
+ko|N:yang termasuk|TOPIK 4
+ko|N:matahari terbit asli Korea|TOPIK 4
+ko|N:makanan laut|TOPIK 4
+ko|N:hasil laut|TOPIK 4
+ko|N:pembebasan|TOPIK 4
+ko|N:ulasan penjelasan|TOPIK 4
+ko|N:pantai pemandian|TOPIK 4
+ko|N:garis pantai|TOPIK 4
+ko|V:merusak kesehatan|TOPIK 4
+ko|N:tas tangan wanita|TOPIK 4
+ko|N:tempat acara|TOPIK 4
+ko|N:keberuntungan|TOPIK 4
+ko|N:tindakan perbuatan|TOPIK 4
+ko|N:administrasi pemerintahan|TOPIK 4
+ko|V:melakukan tulisan|TOPIK 4
+ko|N:paha atas lutut|TOPIK 4
+ko|A:terjal berbahaya|TOPIK 4
+ko|V:menghitung atau memahami hati|TOPIK 4
+ko|V:berenang hewan juga|TOPIK 4
+ko|N:orang modern|TOPIK 4
+ko|A:realistis|TOPIK 4
+ko|N:lokasi kejadian|TOPIK 4
+ko|N:pembentukan|TOPIK 4
+ko|N:format|TOPIK 4
+ko|N:wujud bentuk|TOPIK 4
+ko|N:kenari|TOPIK 4
+ko|N:hormon|TOPIK 4
+ko|N:labu|TOPIK 4
+ko|N:nomor kamar|TOPIK 4
+ko|N:saku baju|TOPIK 4
+ko|N:pernapasan|TOPIK 4
+ko|N:layar|TOPIK 4
+ko|N:riasan wajah|TOPIK 4
+ko|N:meja rias|TOPIK 4
+ko|N:tisu toilet|TOPIK 4
+ko|N:kebakaran resmi|TOPIK 4
+ko|O:sekonyong-konyong|TOPIK 4
+ko|N:perluasan|TOPIK 4
+ko|A:fantastis|TOPIK 4
+ko|N:kurs mata uang|TOPIK 4
+ko|A:terang benderang|TOPIK 4
+ko|A:aktif suka bergerak|TOPIK 4
+ko|O:lebar-lebar|TOPIK 4
+ko|N:perundingan resmi|TOPIK 4
+ko|N:iuran|TOPIK 4
+ko|N:ruang rapat|TOPIK 4
+ko|N:percakapan pelajaran|TOPIK 4
+ko|N:frekuensi berapa kali|TOPIK 4
+ko|N:anak yang berbakti|TOPIK 4
+ko|N:kandidat|TOPIK 4
+ko|N:hidangan penutup|TOPIK 4
+ko|N:membawa serta|TOPIK 4
+ko|N:tempat peristirahatan|TOPIK 4
+ko|N:cuti kuliah|TOPIK 4
+ko|N:aliran|TOPIK 4
+ko|N:hitam putih|TOPIK 4
+ko|N:bekas jejak|TOPIK 4
+ko|V:mengalir turun|TOPIK 4
+ko|N:korban jiwa|TOPIK 4
+ko|O:sekuat tenaga|TOPIK 4
+ko|O:lunglai|TOPIK 4
+ko|A:penuh tenaga|TOPIK 4
+ko|N:biru nama warna|TOPIK 4
+ko|N:hijau nama warna|TOPIK 4
+ko|N:merah nama warna|TOPIK 4
+ko|N:kuning nama warna|TOPIK 4
+ko|N:obat tidur|TOPIK 4
+ko|N:dapur restoran|TOPIK 4
+ko|N:kelas teratas|TOPIK 4
+ko|A:praktis dan mudah|TOPIK 4
+ko|A:nyaman dan tenteram|TOPIK 4
+ko|V:menghitung biaya atau membayar|TOPIK 4
+ko|O:pada akhirnya hasil|TOPIK 3
+ko|V:mengeras roti, semen|TOPIK 2
+ko|N:biola|TOPIK 2
+ko|O:tiga empat di depan satuan|TOPIK 2
+ko|O:dua tiga di depan satuan|TOPIK 2
+ko|O:satu dua di depan satuan|TOPIK 2
+ko|O:sungguh-sungguh menegaskan|TOPIK 3
+ko|V:permisi|TOPIK 4
+ko|N:laptop|TOPIK 4
+ko|N:jembatan penyeberangan|TOPIK 2
+ko|N:rubah|TOPIK 4
+ko|N:monitor|TOPIK 3
+ko|N:tiap-tiap negara|TOPIK 3
+ko|V:berbunyi|TOPIK 3
+ko|N:dolar|TOPIK 3
+ko|N:kering udara, cucian|TOPIK 4
+ko|N:yang sama-sama dimiliki|TOPIK 4
+ko|N:seragam sekolah|TOPIK 4
+ko|N:kemarin lusa|TOPIK 4
+ko|V:sampai lupa|TOPIK 4
+ko|O:umumnya kebanyakan|TOPIK 4
+ko|N:pelarian|TOPIK 4
+ko|N:bendungan|TOPIK 4
+ko|V:menjadi kotor|TOPIK 4
+ko|V:membawa serta orang|TOPIK 3
+ko|V:mengantarkan barang|TOPIK 3
+ko|N:air sungai|TOPIK 3
+ko|N:forsythia bunga kuning|TOPIK 3
+ko|N:di antara itu|TOPIK 3
+ko|N:si bocah akrab|TOPIK 3
+ko|V:berlari kemari|TOPIK 3
+ko|V:melangkah masuk|TOPIK 3
+ko|V:berlarian|TOPIK 3
+ko|N:dalam benak|TOPIK 3
+ko|V:dimakan pasif|TOPIK 3
+ko|N:kardus|TOPIK 3
+ko|A:larut malam|TOPIK 3
+ko|N:rasa malu|TOPIK 3
+ko|N:air hujan|TOPIK 3
+ko|V:berteriak lantang|TOPIK 3
+ko|N:kuntum satuan bunga|TOPIK 3
+ko|N:ayah mertua dari suami|TOPIK 3
+ko|N:kantor surat kabar|TOPIK 3
+ko|N:sekali pakai|TOPIK 3
+ko|V:dibaca pasif|TOPIK 3
+ko|V:tumbuh besar|TOPIK 3
+ko|N:anak laki-laki sulung|TOPIK 3
+ko|V:makin sedikit|TOPIK 3
+ko|N:hubungan luar negeri|TOPIK 3
+ko|N:beberapa tahun|TOPIK 3
+ko|N:kompor gas|TOPIK 4
+ko|V:mengoperkan|TOPIK 4
+ko|N:baju luar|TOPIK 4
+ko|N:tempat pernikahan|TOPIK 4
+ko|N:pos satpam|TOPIK 4
+ko|N:tanah air|TOPIK 4
+ko|V:merasa berterima kasih|TOPIK 4
+ko|N:kesunyian|TOPIK 4
+ko|O:cukup pandai atau cukup sering|TOPIK 4
+ko|N:biaya pendidikan|TOPIK 4
+ko|N:pendidik|TOPIK 4
+ko|N:generasi lama|TOPIK 4
+ko|N:penerbangan domestik|TOPIK 4
+ko|N:penerbangan internasional|TOPIK 4
+ko|N:kekuasaan|TOPIK 4
+ko|O:dia perempuan, tulisan|TOPIK 4
+ko|V:terhampar|TOPIK 4
+ko|V:tertancap|TOPIK 4
+ko|V:menarik mendekat|TOPIK 4
+ko|V:hinggap atau turun mendarat|TOPIK 4
+ko|V:menyeberang kemari|TOPIK 4
+ko|N:warganet|TOPIK 4
+ko|N:peta jalur|TOPIK 4
+ko|N:perundingan bersama|TOPIK 4
+ko|N:bentuk hormat|TOPIK 4
+ko|N:sakit mata|TOPIK 4
+ko|V:berderet|TOPIK 4
+ko|N:mengunduh|TOPIK 4
+ko|N:kehangatan sikap|TOPIK 4
+ko|N:siang bolong|TOPIK 4
+ko|N:bersih-bersih besar|TOPIK 4
+ko|V:bersama dengan|TOPIK 4
+ko|N:berkat jasa orang|TOPIK 4
+ko|V:menerima kembali|TOPIK 4
+ko|V:mengirim balik|TOPIK 4
+ko|V:kembali lagi ke sini|TOPIK 4
+ko|V:bangkit kembali|TOPIK 4
+ko|N:menyimak bagian ujian|TOPIK 4
+ko|N:berbicara keterampilan|TOPIK 4
+ko|N:membaca keterampilan|TOPIK 4
+ko|N:menulis keterampilan|TOPIK 4
+ko|N:tata bahasa|TOPIK 4
+ko|V:mengabulkan|TOPIK 4
+ko|V:mengikuti ke mana-mana|TOPIK 4
+ko|V:memukul|TOPIK 4
+ko|V:pergi menjauh|TOPIK 4
+ko|V:tembus atau lancar kembali|TOPIK 4
+ko|V:mengandung warna, sifat|TOPIK 4
+ko|N:buku komik|TOPIK 4
+ko|O:semaumu|TOPIK 4
+ko|N:daftar menu|TOPIK 4
+ko|N:izin resmi mengemudi|TOPIK 4
+ko|V:berbondong datang|TOPIK 4
+ko|N:toko alat tulis sekolah|TOPIK 4
+ko|V:tertanam|TOPIK 4
+ko|N:ujung kaki|TOPIK 4
+ko|N:perusahaan penyiaran|TOPIK 4
+ko|N:bel|TOPIK 4
+ko|N:ucapan yang berlebihan|TOPIK 4
+ko|N:pelestarian dijaga utuh|TOPIK 4
+ko|N:boling|TOPIK 4
+ko|N:ketidaksempurnaan|TOPIK 4
+ko|N:ketidakramahan|TOPIK 4
+ko|N:ketidakpastian|TOPIK 4
+ko|N:hujan angin|TOPIK 4
+ko|N:keadaan darurat|TOPIK 4
+ko|N:lapangan terbang|TOPIK 4
+ko|V:keluar dari tempat sulit|TOPIK 4
+ko|V:memerah|TOPIK 4
+ko|N:kantor layanan|TOPIK 4
+ko|N:pekerjaan kantoran|TOPIK 4
+ko|N:wirausahawan|TOPIK 4
+ko|N:studio foto|TOPIK 4
+ko|N:bersifat sosial|TOPIK 3
+ko|V:menjalani hidup|TOPIK 4
+ko|N:sandal bertali|TOPIK 4
+ko|N:sampo|TOPIK 4
+ko|N:kacamata hitam|TOPIK 4
+ko|N:seminar|TOPIK 4
+ko|N:cuci mobil|TOPIK 4
+ko|N:paket satu set|TOPIK 4
+ko|N:air garam|TOPIK 4
+ko|N:berukuran kecil|TOPIK 4
+ko|N:perbaikan pakaian|TOPIK 4
+ko|N:bersifat sesaat|TOPIK 4
+ko|N:rok kata serapan|TOPIK 4
+ko|N:stoking|TOPIK 4
+ko|N:kertas ujian|TOPIK 4
+ko|N:deretan restoran|TOPIK 4
+ko|N:produk baru|TOPIK 4
+ko|V:dimuat di koran, truk|TOPIK 4
+ko|N:pelaksanaan program|TOPIK 4
+ko|N:gampang sekali jadi|TOPIK 4
+ko|N:pasang dua sejenis|TOPIK 4
+ko|N:pagi dan malam|TOPIK 4
+ko|N:sabuk pengaman|TOPIK 4
+ko|V:menyayangkan ikut sedih|TOPIK 4
+ko|N:waktu malam|TOPIK 4
+ko|N:beberapa hari yang lalu|TOPIK 3
+ko|N:petualang|TOPIK 4
+ko|N:hijau muda|TOPIK 4
+ko|N:tempat permainan elektronik|TOPIK 4
+ko|N:opera|TOPIK 4
+ko|N:musim panas tahun ini|TOPIK 4
+ko|N:rumah keluarga ibu|TOPIK 4
+ko|N:yoga|TOPIK 4
+ko|N:surat izin mengemudi|TOPIK 4
+ko|N:suara tawa|TOPIK 4
+ko|N:bulan ini|TOPIK 4
+ko|O:karena begini|TOPIK 4
+ko|O:macam-macam ini dan itu|TOPIK 4
+ko|N:tanda nama|TOPIK 4
+ko|O:ke sini|TOPIK 4
+ko|O:menyusul kemudian|TOPIK 4
+ko|N:kepentingan untung rugi|TOPIK 4
+ko|N:sifat kemanusiaan|TOPIK 4
+ko|N:upacara penerimaan siswa|TOPIK 4
+ko|N:upacara kelulusan|TOPIK 4
+ko|N:secara alami|TOPIK 4
+ko|V:tercatat|TOPIK 4
+ko|N:microwave|TOPIK 4
+ko|N:taman rumah|TOPIK 2
+ko|N:upacara leluhur jesa|TOPIK 4
+ko|N:regu|TOPIK 4
+ko|N:karcis parkir|TOPIK 4
+ko|N:barang loak|TOPIK 4
+ko|N:surat keterangan|TOPIK 4
+ko|O:sampai detik ini|TOPIK 4
+ko|V:menghalau|TOPIK 4
+ko|V:mengejar kemari|TOPIK 4
+ko|V:meringis|TOPIK 4
+ko|N:ongkos naik kendaraan|TOPIK 4
+ko|O:perlahan nanti|TOPIK 4
+ko|V:mencari ke mana-mana|TOPIK 4
+ko|N:malaikat|TOPIK 4
+ko|N:langit-langit|TOPIK 4
+ko|N:penyedot debu|TOPIK 4
+ko|N:undangan resmi|TOPIK 4
+ko|N:lapangan sepak bola|TOPIK 4
+ko|N:obat penyembuh|TOPIK 4
+ko|N:vila sewa kondominium|TOPIK 4
+ko|N:rumah kakak ayah|TOPIK 4
+ko|V:menyala berkobar|TOPIK 4
+ko|N:khusus istimewa|TOPIK 4
+ko|N:penyakit kulit|TOPIK 4
+ko|N:bernuansa Korea|TOPIK 3
+ko|N:stasiun transit|TOPIK 4
+ko|N:musim liburan|TOPIK 4
+ko|V:menyala sendiri|TOPIK 4
+ko|N:poster|TOPIK 4
+ko|N:lebarnya|TOPIK 4
+ko|V:tercipta dibuat|TOPIK 4
+ko|V:didirikan|TOPIK 4
+ko|V:menjadi tidak suka|TOPIK 4
+ko|V:mencemaskan halus|TOPIK 4
+ko|N:nyonya istri atasan|TOPIK 4
+ko|N:kantong plastik|TOPIK 4
+ko|N:di tempat negara itu|TOPIK 4
+ko|N:kasir konter|TOPIK 4
+ko|N:kilo|TOPIK 4
+ko|O:sesekali saja|TOPIK 4
+ko|N:sebab|TOPIK 4
+ko|N:hanya itu|TOPIK 4
+ko|N:swalayan|TOPIK 2
+ko|N:gedung bertingkat|TOPIK 2
+ko|N:baju renang|TOPIK 2
+ko|N:seluncur es|TOPIK 2
+ko|N:roti tawar|TOPIK 2
+ko|N:barang pindahan|TOPIK 2
+ko|N:sepuluh hari|TOPIK 2
+ko|N:tiga hari|TOPIK 2
+ko|N:empat hari|TOPIK 2
+ko|O:yang seperti itu|TOPIK 2
+ko|O:yang seperti itu jauh|TOPIK 2
+ko|N:kartu pelajar|TOPIK 2
+ko|N:sashimi Korea hoe|TOPIK 2
+ko|N:pencucian baju|TOPIK 2
+ko|N:pusat layanan|TOPIK 2
+ko|N:jajanan Korea tteokbokki, gimbap|TOPIK 2
+ko|N:pertigaan|TOPIK 2
+ko|N:telapak kaki|TOPIK 2
+ko|N:arena ski|TOPIK 2
+ko|N:mugunghwa bunga nasional Korea|TOPIK 2
+ko|V:merasa tersiksa|TOPIK 2
+ko|V:bersedih|TOPIK 2
+ko|V:menulis dikte|TOPIK 2
+ko|N:tiket kereta|TOPIK 2
+ko|N:obat flu|TOPIK 2
+ko|N:sisi luar|TOPIK 2
+ko|N:sebelah bawah|TOPIK 2
+ko|N:hari berikutnya|TOPIK 2

@@ -1,5 +1,7 @@
 # ARSIP PROMPT LANJUTAN (gabungan)
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 Semua prompt lanjutan lama, isi UTUH tanpa diubah; dipisah penanda «<!-- ##### berkas asal: … -->». Jangan diedit/diperbarui; tidak perlu dibaca untuk tugas aktif.
 
 <!-- ##### berkas asal: arsip/PROMPT_LANJUTAN_7.105.2_ARSIP.md -->

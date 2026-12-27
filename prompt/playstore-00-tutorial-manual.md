@@ -1,5 +1,7 @@
 # Tutorial: hal yang harus kamu kerjakan sendiri
 
+> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
 
 Disusun 25 Des 2026. Aturan dan tampilan Google bisa berubah. Kalau layarmu berbeda, ikuti petunjuk di layar.
@@ -28,7 +30,7 @@ Cara memakai prompt: buka chat baru, lampirkan ZIP proyek terbaru, lalu tempel s
 - Username GitHub: ______
 - Target usia: 13+ atau 18+ (saran: jangan menyasar anak, aturannya jauh lebih ketat)
 - Kuota: 15 kartu baru gratis per hari, +15 per iklan, ulasan selalu gratis (ubah bila mau)
-- Asal data kosakata, grammar, dan kalimat: ______ (ditulis AI, disalin dari buku/situs/dek Anki, atau lainnya)
+- Asal data kosakata, grammar, dan kalimat: ______ (ditulis AI, disalin dari buku/situs/dek Anki, atau lainnya; yang disalin harus diganti dulu, lihat `hak-cipta.md`)
 
 ## B. Akun Google Play Console
 

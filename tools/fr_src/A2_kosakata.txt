@@ -1049,3 +1049,114 @@ O:semoga|j’espère que|/ʒ‿ɛs.pɛʁ kə/|J’espère que tu vas vite guéri
 O:umumnya|généralement|/ʒe.ne.ʁal.mɑ̃/|Généralement, je me lève tôt.|Umumnya saya bangun pagi.|/ʒe.ne.ʁal.mɑ̃ ʒə mə lɛv to/|Mirip: d’habitude = biasanya, kebiasaan seseorang.
 O:entah bagaimana|d’une manière ou d’une autre|/d‿yn ma.njɛʁ u d‿yn otʁ/|D’une manière ou d’une autre, nous allons réussir.|Entah bagaimana, kami akan berhasil.|/d‿yn ma.njɛʁ u d‿yn otʁ nu.z‿a.lɔ̃ ʁe.y.siʁ/|
 O:di luar ruangan|en plein air|/ɑ̃ plɛ.n‿ɛʁ/|Nous mangeons en plein air.|Kami makan di luar ruangan.|/nu mɑ̃.ʒɔ̃ ɑ̃ plɛ.n‿ɛʁ/|Di udara terbuka. Di luar saja: dehors.
+N:kerja sama|la coopération|/la kɔ.ɔ.pe.ʁa.sjɔ̃/|La coopération entre les pays est très importante.|Kerja sama antarnegara sangat penting.|/la kɔ.ɔ.pe.ʁa.sjɔ̃ ɑ̃tʁ le pe.i ɛ tʁɛ.z‿ɛ̃.pɔʁ.tɑ̃t/|
+N:partisipasi|la participation|/la paʁ.ti.si.pa.sjɔ̃/|Merci de votre participation.|Terima kasih atas partisipasi kalian.|/mɛʁ.si də vɔtʁ paʁ.ti.si.pa.sjɔ̃/|
+N:inisiatif|l’initiative|/li.ni.sja.tiv/|Elle a pris l’initiative.|Dia mengambil inisiatif.|/ɛl a pʁi li.ni.sja.tiv/|prendre l’initiative = mengambil inisiatif
+N:prioritas|la priorité|/la pʁi.jɔ.ʁi.te/|La santé est notre priorité.|Kesehatan adalah prioritas kami.|/la sɑ̃.te ɛ nɔtʁ pʁi.jɔ.ʁi.te/|
+N:investasi|l’investissement|/lɛ̃.vɛs.tis.mɑ̃/|L’éducation est un bon investissement.|Pendidikan adalah investasi yang baik.|/le.dy.ka.sjɔ̃ ɛ.t‿œ̃ bɔ.n‿ɛ̃.vɛs.tis.mɑ̃/|
+N:statistik|la statistique|/la sta.tis.tik/|Cette statistique est surprenante.|Statistik ini mengejutkan.|/sɛt sta.tis.tik ɛ syʁ.pʁə.nɑ̃t/|Sering jamak: les statistiques.
+N:sektor|le secteur|/lə sɛk.tœʁ/|Il travaille dans le secteur du tourisme.|Dia bekerja di sektor pariwisata.|/il tʁa.vaj dɑ̃ lə sɛk.tœʁ dy tu.ʁism/|
+N:manajemen|la gestion|/la ʒɛs.tjɔ̃/|La gestion du temps est difficile.|Manajemen waktu itu sulit.|/la ʒɛs.tjɔ̃ dy tɑ̃ ɛ di.fi.sil/|
+N:lowongan|le poste vacant|/lə pɔst va.kɑ̃/|Il y a un poste vacant dans notre entreprise.|Ada lowongan di perusahaan kami.|/i.l‿j‿a œ̃ pɔst va.kɑ̃ dɑ̃ nɔ.tʁ‿ɑ̃.tʁə.pʁiz/|
+N:promosi|la promotion|/la pʁɔ.mɔ.sjɔ̃/|Elle a eu une promotion cette année.|Dia mendapat promosi tahun ini.|/ɛl a y yn pʁɔ.mɔ.sjɔ̃ sɛ.t‿a.ne/|Di toko artinya diskon.
+N:negosiasi|la négociation|/la ne.ɡɔ.sja.sjɔ̃/|La négociation a duré trois jours.|Negosiasi itu berlangsung tiga hari.|/la ne.ɡɔ.sja.sjɔ̃ a dy.ʁe tʁwa ʒuʁ/|
+N:tabungan|l’épargne|/le.paʁɲ/|Il a utilisé son épargne pour acheter une maison.|Dia memakai tabungannya untuk membeli rumah.|/il a y.ti.li.ze sɔ.n‿e.paʁɲ puʁ aʃ.te yn mɛ.zɔ̃/|Feminin, tapi memakai son karena diawali vokal.
+N:kompromi|le compromis|/lə kɔ̃.pʁɔ.mi/|Ils ont finalement trouvé un compromis.|Akhirnya mereka menemukan kompromi.|/il.z‿ɔ̃ fi.nal.mɑ̃ tʁu.ve œ̃ kɔ̃.pʁɔ.mi/|
+N:jaminan|la garantie|/la ɡa.ʁɑ̃.ti/|Il n’y a aucune garantie que ce plan réussisse.|Tidak ada jaminan bahwa rencana ini berhasil.|/il n‿j‿a o.kyn ɡa.ʁɑ̃.ti kə sə plɑ̃ ʁe.y.sis/|Juga: garansi barang.
+N:penilaian|l’évaluation|/le.va.lɥa.sjɔ̃/|L’évaluation du professeur est juste.|Penilaian guru itu adil.|/le.va.lɥa.sjɔ̃ dy pʁɔ.fɛ.sœʁ ɛ ʒyst/|
+N:minoritas|la minorité|/la mi.nɔ.ʁi.te/|Il faut protéger les droits de la minorité.|Kita harus melindungi hak minoritas.|/il fo pʁɔ.te.ʒe le dʁwa də la mi.nɔ.ʁi.te/|Lawannya: la majorité.
+N:disabilitas|le handicap|/lə ɑ̃.di.kap/|Il vit avec un handicap depuis l’enfance.|Dia hidup dengan disabilitas sejak kecil.|/il vi a.vɛk œ̃ ɑ̃.di.kap də.pɥi lɑ̃.fɑ̃s/|Huruf h menahan peleburan: le handicap, bukan l’handicap.
+N:pengungsi|le réfugié|/lə ʁe.fy.ʒje/|La ville accueille beaucoup de réfugiés.|Kota ini menerima banyak pengungsi.|/la vil a.kœj bo.ku də ʁe.fy.ʒje/|Perempuan: la réfugiée.
+N:kesejahteraan|le bien-être|/lə bjɛ̃.n‿ɛtʁ/|Il faut penser au bien-être des employés.|Kesejahteraan karyawan harus diperhatikan.|/il fo pɑ̃.se o bjɛ̃.n‿ɛtʁ de.z‿ɑ̃.plwa.je/|Tidak berubah dalam bentuk jamak.
+N:isolasi|l’isolement|/li.zɔl.mɑ̃/|L’isolement social est mauvais pour les personnes âgées.|Isolasi sosial berdampak buruk bagi lansia.|/li.zɔl.mɑ̃ sɔ.sjal ɛ mo.vɛ puʁ le pɛʁ.sɔn.z‿a.ʒe/|
+N:kampanye|la campagne de sensibilisation|/la kɑ̃.paɲ də sɑ̃.si.bi.li.za.sjɔ̃/|Cette campagne de sensibilisation parle des déchets.|Kampanye penyadaran ini membahas sampah.|/sɛt kɑ̃.paɲ də sɑ̃.si.bi.li.za.sjɔ̃ paʁl de de.ʃɛ/|La campagne saja juga berarti pedesaan.
+N:disiplin|la discipline|/la di.si.plin/|Apprendre une langue demande de la discipline.|Belajar bahasa membutuhkan disiplin.|/a.pʁɑ̃dʁ yn lɑ̃ɡ də.mɑ̃d də la di.si.plin/|Juga: cabang olahraga atau mata pelajaran.
+N:warisan|le patrimoine|/lə pa.tʁi.mwan/|Ce temple fait partie du patrimoine culturel.|Candi ini adalah warisan budaya.|/sə tɑ̃pl fɛ paʁ.ti dy pa.tʁi.mwan kyl.ty.ʁɛl/|Warisan bersama. Dari orang tua: l’héritage.
+N:simpati|la compassion|/la kɔ̃.pa.sjɔ̃/|Elle a montré de la compassion pour les victimes.|Dia menunjukkan simpati kepada para korban.|/ɛl a mɔ̃.tʁe də la kɔ̃.pa.sjɔ̃ puʁ le vik.tim/|Teman palsu: la sympathie = rasa suka.
+N:kekeringan|la sécheresse|/la sɛʃ.ʁɛs/|La sécheresse a détruit la récolte.|Kekeringan itu merusak panen.|/la sɛʃ.ʁɛs a de.tʁɥi la ʁe.kɔlt/|
+N:habitat|l’habitat|/la.bi.ta/|Cet animal a perdu son habitat.|Hewan itu kehilangan habitatnya.|/sɛ.t‿a.ni.mal a pɛʁ.dy sɔ.n‿a.bi.ta/|
+N:pelestarian|la préservation|/la pʁe.zɛʁ.va.sjɔ̃/|La préservation des forêts est notre devoir à tous.|Pelestarian hutan adalah tugas kita bersama.|/la pʁe.zɛʁ.va.sjɔ̃ de fɔ.ʁɛ ɛ nɔtʁ də.vwaʁ a tus/|
+N:kecemasan|l’anxiété|/lɑ̃k.sje.te/|L’anxiété peut perturber le sommeil.|Kecemasan bisa mengganggu tidur.|/lɑ̃k.sje.te pø pɛʁ.tyʁ.be lə sɔ.mɛj/|
+N:frustrasi|la frustration|/la fʁys.tʁa.sjɔ̃/|Il n’a pas pu cacher sa frustration.|Dia tidak bisa menyembunyikan rasa frustrasinya.|/il na pa py ka.ʃe sa fʁys.tʁa.sjɔ̃/|
+N:pemulihan|le rétablissement|/lə ʁe.ta.blis.mɑ̃/|Le rétablissement après l’opération prend du temps.|Pemulihan setelah operasi butuh waktu.|/lə ʁe.ta.blis.mɑ̃ a.pʁɛ lɔ.pe.ʁa.sjɔ̃ pʁɑ̃ dy tɑ̃/|
+N:konsentrasi|la concentration|/la kɔ̃.sɑ̃.tʁa.sjɔ̃/|Le bruit perturbe ma concentration.|Suara bising mengganggu konsentrasi saya.|/lə bʁɥi pɛʁ.tyʁb ma kɔ̃.sɑ̃.tʁa.sjɔ̃/|
+N:gairah|la passion|/la pa.sjɔ̃/|Elle parle de musique avec passion.|Dia berbicara dengan penuh gairah tentang musik.|/ɛl paʁl də my.zik a.vɛk pa.sjɔ̃/|
+N:inovasi|l’innovation|/li.nɔ.va.sjɔ̃/|Cette innovation change notre façon de travailler.|Inovasi ini mengubah cara kita bekerja.|/sɛ.t‿i.nɔ.va.sjɔ̃ ʃɑ̃ʒ nɔtʁ fa.sɔ̃ də tʁa.va.je/|
+N:pengamatan|l’observation|/lɔp.sɛʁ.va.sjɔ̃/|Cette conclusion repose sur l’observation.|Kesimpulan ini berdasarkan pengamatan.|/sɛt kɔ̃.kly.zjɔ̃ ʁə.poz syʁ lɔp.sɛʁ.va.sjɔ̃/|
+N:pencapaian|l’accomplissement|/la.kɔ̃.plis.mɑ̃/|C’est le plus grand accomplissement de sa carrière.|Ini adalah pencapaian terbesar dalam kariernya.|/sɛ lə ply ɡʁɑ̃.t‿a.kɔ̃.plis.mɑ̃ də sa ka.ʁjɛʁ/|
+N:interaksi|l’interaction|/lɛ̃.tɛ.ʁak.sjɔ̃/|L’interaction avec des natifs aide beaucoup.|Interaksi dengan penutur asli sangat membantu.|/lɛ̃.tɛ.ʁak.sjɔ̃ a.vɛk de na.tif ɛd bo.ku/|
+N:kutipan|la citation|/la si.ta.sjɔ̃/|Il a commencé son discours par une citation.|Dia memulai pidatonya dengan sebuah kutipan.|/il a kɔ.mɑ̃.se sɔ̃ dis.kuʁ paʁ yn si.ta.sjɔ̃/|
+N:evolusi|l’évolution|/le.vɔ.ly.sjɔ̃/|Ce musée explique l’évolution de l’homme.|Museum ini menjelaskan evolusi manusia.|/sə my.ze ɛks.plik le.vɔ.ly.sjɔ̃ də lɔm/|Juga: perkembangan.
+N:preferensi|la préférence|/la pʁe.fe.ʁɑ̃s/|Ce sondage montre les préférences des clients.|Survei ini menunjukkan preferensi pelanggan.|/sə sɔ̃.daʒ mɔ̃tʁ le pʁe.fe.ʁɑ̃s de kli.jɑ̃/|
+N:ciri|la caractéristique|/la ka.ʁak.te.ʁis.tik/|Quelle est la caractéristique principale de ce produit ?|Apa ciri utama produk ini?|/kɛ.l‿ɛ la ka.ʁak.te.ʁis.tik pʁɛ̃.si.pal də sə pʁɔ.dɥi/|
+N:korupsi|la corruption|/la kɔ.ʁyp.sjɔ̃/|La corruption nuit à toute la société.|Korupsi merugikan seluruh masyarakat.|/la kɔ.ʁyp.sjɔ̃ nɥi a tut la sɔ.sje.te/|
+N:toleransi|la tolérance|/la tɔ.le.ʁɑ̃s/|La tolérance nous permet de vivre ensemble.|Toleransi membuat kita bisa hidup bersama.|/la tɔ.le.ʁɑ̃s nu pɛʁ.mɛ də vivʁ ɑ̃.sɑ̃bl/|
+N:hipotesis|l’hypothèse|/li.pɔ.tɛz/|Les chercheurs testent une nouvelle hypothèse.|Para peneliti menguji hipotesis baru.|/le ʃɛʁ.ʃœʁ tɛst yn nu.vɛ.l‿i.pɔ.tɛz/|
+N:diagnosis|le diagnostic|/lə djaɡ.nɔs.tik/|Le médecin a fait le bon diagnostic.|Dokter memberikan diagnosis yang tepat.|/lə med.sɛ̃ a fɛ lə bɔ̃ djaɡ.nɔs.tik/|
+N:ekosistem|l’écosystème|/le.ko.sis.tɛm/|Le plastique détruit l’écosystème marin.|Plastik merusak ekosistem laut.|/lə plas.tik de.tʁɥi le.ko.sis.tɛm ma.ʁɛ̃/|
+N:integrasi|l’intégration|/lɛ̃.te.ɡʁa.sjɔ̃/|La langue facilite l’intégration des immigrés.|Bahasa mempermudah integrasi pendatang.|/la lɑ̃ɡ fa.si.lit lɛ̃.te.ɡʁa.sjɔ̃ de.z‿i.mi.ɡʁe/|
+N:migrasi|la migration|/la mi.ɡʁa.sjɔ̃/|La migration vers les villes continue d’augmenter.|Migrasi ke kota terus meningkat.|/la mi.ɡʁa.sjɔ̃ vɛʁ le vil kɔ̃.ti.ny doɡ.mɑ̃.te/|
+N:kreativitas|la créativité|/la kʁe.a.ti.vi.te/|Le jeu développe la créativité des enfants.|Permainan mengembangkan kreativitas anak.|/lə ʒø dev.lɔp la kʁe.a.ti.vi.te de.z‿ɑ̃.fɑ̃/|
+N:solidaritas|la solidarité|/la sɔ.li.da.ʁi.te/|La catastrophe a montré la solidarité des habitants.|Bencana itu memperlihatkan solidaritas warga.|/la ka.tas.tʁɔf a mɔ̃.tʁe la sɔ.li.da.ʁi.te de.z‿a.bi.tɑ̃/|
+N:stereotip|le stéréotype|/lə ste.ʁe.ɔ.tip/|Cette publicité renforce un vieux stéréotype.|Iklan itu memperkuat stereotip lama.|/sɛt py.bli.si.te ʁɑ̃.fɔʁs œ̃ vjø ste.ʁe.ɔ.tip/|
+N:dampak|l’impact|/lɛ̃.pakt/|Quel est l’impact du tourisme sur l’environnement ?|Apa dampak pariwisata terhadap lingkungan?|/kɛ.l‿ɛ lɛ̃.pakt dy tu.ʁism syʁ lɑ̃.vi.ʁɔn.mɑ̃/|avoir un impact sur = berdampak pada
+N:tantangan|le défi|/lə de.fi/|Ce travail est un grand défi pour moi.|Pekerjaan ini adalah tantangan besar bagi saya.|/sə tʁa.vaj ɛ.t‿œ̃ ɡʁɑ̃ de.fi puʁ mwa/|relever un défi = menjawab tantangan
+N:kesenjangan|l’écart|/le.kaʁ/|L’écart entre les riches et les pauvres augmente.|Kesenjangan antara kaya dan miskin makin besar.|/le.kaʁ ɑ̃tʁ le ʁiʃ e le povʁ oɡ.mɑ̃t/|l’écart salarial = kesenjangan gaji
+N:kecanduan|la dépendance|/la de.pɑ̃.dɑ̃s/|La dépendance aux réseaux sociaux est difficile à vaincre.|Kecanduan media sosial sulit diatasi.|/la de.pɑ̃.dɑ̃s o ʁe.zo sɔ.sjo ɛ di.fi.sil a vɛ̃kʁ/|dépendance à + hal
+N:infrastruktur|l’infrastructure|/lɛ̃.fʁa.stʁyk.tyʁ/|Ce village a besoin d’une meilleure infrastructure.|Desa itu membutuhkan infrastruktur yang lebih baik.|/sə vi.laʒ a bə.zwɛ̃ dyn mɛ.jœ.ʁ‿ɛ̃.fʁa.stʁyk.tyʁ/|Sering jamak: les infrastructures.
+N:globalisasi|la mondialisation|/la mɔ̃.dja.li.za.sjɔ̃/|La mondialisation change nos habitudes alimentaires.|Globalisasi mengubah kebiasaan makan kita.|/la mɔ̃.dja.li.za.sjɔ̃ ʃɑ̃ʒ no.z‿a.bi.tyd.z‿a.li.mɑ̃.tɛʁ/|Dari le monde = dunia.
+N:relawan|le bénévole|/lə be.ne.vɔl/|Les bénévoles nettoient la plage.|Para relawan membersihkan pantai.|/le be.ne.vɔl nɛ.twa la plaʒ/|Bisa untuk laki-laki dan perempuan: la bénévole.
+N:magang|le stage|/lə staʒ/|Elle cherche un stage de trois mois.|Dia mencari tempat magang selama tiga bulan.|/ɛl ʃɛʁʃ œ̃ staʒ də tʁwa mwa/|faire un stage = magang
+N:produktivitas|la productivité|/la pʁɔ.dyk.ti.vi.te/|Les petites pauses augmentent la productivité.|Istirahat pendek meningkatkan produktivitas.|/le pə.tit poz oɡ.mɑ̃t la pʁɔ.dyk.ti.vi.te/|
+N:perubahan iklim|le changement climatique|/lə ʃɑ̃ʒ.mɑ̃ kli.ma.tik/|Le changement climatique touche le monde entier.|Perubahan iklim memengaruhi seluruh dunia.|/lə ʃɑ̃ʒ.mɑ̃ kli.ma.tik tuʃ lə mɔ̃.d‿ɑ̃.tje/|
+N:keanekaragaman hayati|la biodiversité|/la bjo.di.vɛʁ.si.te/|La forêt tropicale est riche en biodiversité.|Hutan hujan kaya akan keanekaragaman hayati.|/la fɔ.ʁɛ tʁɔ.pi.kal ɛ ʁi.ʃ‿ɑ̃ bjo.di.vɛʁ.si.te/|
+N:proporsi|la proportion|/la pʁɔ.pɔʁ.sjɔ̃/|La proportion de personnes âgées augmente ici.|Proporsi lansia di sini terus naik.|/la pʁɔ.pɔʁ.sjɔ̃ də pɛʁ.sɔn.z‿a.ʒe oɡ.mɑ̃.t‿i.si/|
+A:fleksibel|flexible|/flɛk.sibl/|Mes horaires de travail sont flexibles.|Jam kerja saya fleksibel.|/me.z‿ɔ.ʁɛʁ də tʁa.vaj sɔ̃ flɛk.sibl/|
+A:wajib|obligatoire|/ɔ.bli.ɡa.twaʁ/|Ce cours est obligatoire pour tous les étudiants.|Mata kuliah ini wajib untuk semua mahasiswa.|/sə kuʁ ɛ.t‿ɔ.bli.ɡa.twaʁ puʁ tu le.z‿e.ty.djɑ̃/|Lawannya: facultatif.
+A:mendasar|fondamental|/fɔ̃.da.mɑ̃.tal/|Il y a une différence fondamentale entre ces deux avis.|Ada perbedaan mendasar antara dua pendapat itu.|/i.l‿j‿a yn di.fe.ʁɑ̃s fɔ̃.da.mɑ̃.tal ɑ̃tʁ se dø.z‿a.vi/|
+A:sah|valable|/va.labl/|Ce passeport est valable jusqu’à l’année prochaine.|Paspor ini masih sah sampai tahun depan.|/sə pas.pɔʁ ɛ va.labl ʒys.ka la.ne pʁɔ.ʃɛn/|
+A:abstrak|abstrait|/ap.stʁɛ/|Ce concept est trop abstrait pour les enfants.|Konsep itu terlalu abstrak bagi anak-anak.|/sə kɔ̃.sɛpt ɛ tʁo.p‿ap.stʁɛ puʁ le.z‿ɑ̃.fɑ̃/|Lawannya: concret.
+A:melimpah|abondant|/a.bɔ̃.dɑ̃/|Les pluies sont abondantes dans cette région.|Di daerah ini hujannya melimpah.|/le plɥi sɔ̃.t‿a.bɔ̃.dɑ̃t dɑ̃ sɛt ʁe.ʒjɔ̃/|
+A:finansial|financier|/fi.nɑ̃.sje/|Ils ont besoin d’une aide financière.|Mereka membutuhkan bantuan finansial.|/il.z‿ɔ̃ bə.zwɛ̃ dyn ɛd fi.nɑ̃.sjɛʁ/|
+A:konservatif|conservateur|/kɔ̃.sɛʁ.va.tœʁ/|Sa famille est assez conservatrice.|Keluarganya cukup konservatif.|/sa fa.mij ɛ.t‿a.se kɔ̃.sɛʁ.va.tʁis/|Feminin: conservatrice.
+A:pesimis|pessimiste|/pe.si.mist/|Ne sois pas trop pessimiste pour l’avenir.|Jangan terlalu pesimis tentang masa depan.|/nə swa pa tʁo pe.si.mist puʁ lav.niʁ/|Lawannya: optimiste.
+A:mencurigakan|suspect|/sys.pɛ/|N’ouvre pas les liens suspects.|Jangan buka tautan yang mencurigakan.|/nuvʁ pa le ljɛ̃ sys.pɛ/|Sebagai nomina: tersangka.
+A:tak terelakkan|inévitable|/i.ne.vi.tabl/|Le changement est inévitable.|Perubahan itu tak terelakkan.|/lə ʃɑ̃ʒ.mɑ̃ ɛ.t‿i.ne.vi.tabl/|Dari éviter = menghindari.
+A:berkelanjutan|durable|/dy.ʁabl/|Nous cherchons une solution durable.|Kami mencari solusi yang berkelanjutan.|/nu ʃɛʁ.ʃɔ̃ yn sɔ.ly.sjɔ̃ dy.ʁabl/|le développement durable = pembangunan berkelanjutan
+A:objektif|objectif|/ɔb.ʒɛk.tif/|Un journaliste doit rester objectif.|Wartawan harus tetap objektif.|/œ̃ ʒuʁ.na.list dwa ʁɛs.te ɔb.ʒɛk.tif/|Sebagai nomina: tujuan.
+A:kontroversial|controversé|/kɔ̃.tʁɔ.vɛʁ.se/|Cette décision est très controversée.|Keputusan itu sangat kontroversial.|/sɛt de.si.zjɔ̃ ɛ tʁɛ kɔ̃.tʁɔ.vɛʁ.se/|
+A:rentan|vulnérable|/vyl.ne.ʁabl/|Il faut protéger les personnes vulnérables.|Kita harus melindungi orang yang rentan.|/il fo pʁɔ.te.ʒe le pɛʁ.sɔn vyl.ne.ʁabl/|
+V:mengevaluasi|évaluer|/e.va.lɥe/|Le professeur évalue les résultats des élèves.|Guru mengevaluasi hasil belajar siswa.|/lə pʁɔ.fɛ.sœʁ e.va.ly le ʁe.zyl.ta de.z‿e.lɛv/|
+V:memperkuat|renforcer|/ʁɑ̃.fɔʁ.se/|Le sport renforce les muscles.|Olahraga memperkuat otot.|/lə spɔʁ ʁɑ̃.fɔʁs le myskl/|Memakai ç: nous renforçons.
+V:mengidentifikasi|identifier|/i.dɑ̃.ti.fje/|Il faut identifier la cause du problème.|Kita harus mengidentifikasi penyebab masalahnya.|/il fo i.dɑ̃.ti.fje la koz dy pʁɔ.blɛm/|
+V:melanggar|enfreindre|/ɑ̃.fʁɛ̃dʁ/|Le chauffeur a enfreint le code de la route.|Sopir itu melanggar peraturan lalu lintas.|/lə ʃo.fœʁ a ɑ̃.fʁɛ̃ lə kɔd də la ʁut/|
+V:mengancam|menacer|/mə.na.se/|La pollution menace notre santé.|Polusi mengancam kesehatan kita.|/la pɔ.ly.sjɔ̃ mə.nas nɔtʁ sɑ̃.te/|Memakai ç: nous menaçons.
+V:mengecualikan|exclure|/ɛks.klyʁ/|Ce prix exclut les taxes.|Harga ini tidak termasuk pajak.|/sə pʁi ɛks.kly le taks/|Lawannya: inclure.
+V:mengutip|citer|/si.te/|Elle cite les mots de l’écrivain.|Dia mengutip kata-kata penulis itu.|/ɛl sit le mo də le.kʁi.vɛ̃/|
+V:membenarkan|justifier|/ʒys.ti.fje/|La fin ne justifie pas les moyens.|Tujuan tidak membenarkan segala cara.|/la fɛ̃ nə ʒys.ti.fi pa le mwa.jɛ̃/|Peribahasa.
+V:mempertahankan|maintenir|/mɛ̃t.niʁ/|Il réussit à maintenir son poids.|Dia berhasil mempertahankan berat badannya.|/il ʁe.y.si a mɛ̃t.niʁ sɔ̃ pwa/|Berubah seperti tenir.
+V:meminimalkan|minimiser|/mi.ni.mi.ze/|Nous voulons minimiser les risques.|Kami ingin meminimalkan risiko.|/nu vu.lɔ̃ mi.ni.mi.ze le ʁisk/|
+V:mengasumsikan|supposer|/sy.po.ze/|Je suppose qu’il le sait déjà.|Saya mengasumsikan bahwa dia sudah tahu.|/ʒə sy.poz kil lə sɛ de.ʒa/|
+V:bernegosiasi|négocier|/ne.ɡɔ.sje/|Nous négocions le salaire.|Kami bernegosiasi soal gaji.|/nu ne.ɡɔ.sjɔ̃ lə sa.lɛʁ/|
+V:mendominasi|dominer|/dɔ.mi.ne/|Une entreprise domine le marché.|Satu perusahaan mendominasi pasar.|/y.n‿ɑ̃.tʁə.pʁiz dɔ.min lə maʁ.ʃe/|
+V:memecat|licencier|/li.sɑ̃.sje/|L’entreprise a licencié dix employés.|Perusahaan itu memecat sepuluh karyawan.|/lɑ̃.tʁə.pʁiz a li.sɑ̃.sje di.z‿ɑ̃.plwa.je/|Nominanya: le licenciement.
+V:mengundurkan diri|démissionner|/de.mi.sjɔ.ne/|Le directeur a démissionné hier.|Direktur itu mengundurkan diri kemarin.|/lə di.ʁɛk.tœʁ a de.mi.sjɔ.ne jɛʁ/|
+V:mendiskriminasi|discriminer|/dis.kʁi.mi.ne/|La loi interdit de discriminer les gens.|Undang-undang melarang mendiskriminasi siapa pun.|/la lwa ɛ̃.tɛʁ.di də dis.kʁi.mi.ne le ʒɑ̃/|
+V:menyeimbangkan|équilibrer|/e.ki.li.bʁe/|Elle essaie d’équilibrer travail et famille.|Dia berusaha menyeimbangkan pekerjaan dan keluarga.|/ɛ.l‿e.sɛ de.ki.li.bʁe tʁa.vaj e fa.mij/|
+V:berinteraksi|interagir|/ɛ̃.tɛ.ʁa.ʒiʁ/|Les enfants apprennent à interagir à l’école.|Anak-anak belajar berinteraksi di sekolah.|/le.z‿ɑ̃.fɑ̃ a.pʁɛn a ɛ̃.tɛ.ʁa.ʒiʁ a le.kɔl/|
+V:mencemari|polluer|/pɔ.lɥe/|La fumée des usines pollue l’air.|Asap pabrik mencemari udara.|/la fy.me de.z‿y.zin pɔ.ly lɛʁ/|Nominanya: la pollution.
+V:memperkaya|enrichir|/ɑ̃.ʁi.ʃiʁ/|La lecture enrichit le vocabulaire.|Membaca memperkaya kosakata.|/la lɛk.tyʁ ɑ̃.ʁi.ʃi lə vɔ.ka.by.lɛʁ/|Dari riche = kaya.
+V:merangsang|stimuler|/sti.my.le/|La musique stimule le cerveau.|Musik merangsang otak.|/la my.zik sti.myl lə sɛʁ.vo/|
+O:secara keseluruhan|dans l’ensemble|/dɑ̃ lɑ̃.sɑ̃bl/|Dans l’ensemble, les résultats sont bons.|Secara keseluruhan, hasilnya bagus.|/dɑ̃ lɑ̃.sɑ̃bl le ʁe.zyl.ta sɔ̃ bɔ̃/|
+O:sebaliknya|en revanche|/ɑ̃ ʁə.vɑ̃ʃ/|Son frère parle beaucoup. En revanche, elle est calme.|Kakaknya banyak bicara. Sebaliknya, dia tenang.|/sɔ̃ fʁɛʁ paʁl bo.ku. ɑ̃ ʁə.vɑ̃ʃ ɛ.l‿ɛ kalm/|Untuk membandingkan dalam esai.
+N:cium pipi|la bise|/la biz/|On se fait la bise pour dire bonjour.|Kami saling mencium pipi untuk menyapa.|/ɔ̃ sə fɛ la biz puʁ diʁ bɔ̃.ʒuʁ/|faire la bise = menyapa dengan cium pipi
+N:kembali masuk sekolah|la rentrée|/la ʁɑ̃.tʁe/|La rentrée est en septembre.|Tahun ajaran baru dimulai pada bulan September.|/la ʁɑ̃.tʁe ɛ.t‿ɑ̃ sɛp.tɑ̃bʁ/|Berlaku juga untuk orang kerja yang kembali dari libur musim panas.
+N:kudapan sore|le goûter|/lə ɡu.te/|Les enfants prennent leur goûter à quatre heures.|Anak-anak makan kudapan sore pukul empat.|/le.z‿ɑ̃.fɑ̃ pʁɛn lœʁ ɡu.te a katʁ œʁ/|Biasanya roti dengan cokelat sepulang sekolah.
+N:bangun siang|la grasse matinée|/la ɡʁas ma.ti.ne/|Le dimanche, je fais la grasse matinée.|Hari Minggu saya bangun siang.|/lə di.mɑ̃ʃ ʒə fɛ la ɡʁas ma.ti.ne/|faire la grasse matinée. Harfiah: pagi yang gemuk.
+V:memanggil dengan tu|tutoyer|/ty.twa.je/|On peut se tutoyer ?|Boleh kita saling memanggil «tu»?|/ɔ̃ pø sə ty.twa.je/|Lawannya: vouvoyer. Huruf y menjadi i: je tutoie.
+V:memanggil dengan vous|vouvoyer|/vu.vwa.je/|Il faut vouvoyer son professeur.|Kita harus memanggil guru dengan «vous».|/il fo vu.vwa.je sɔ̃ pʁɔ.fɛ.sœʁ/|Lawannya: tutoyer. Huruf y menjadi i: je vouvoie.
+N:rasa asing di tempat baru|le dépaysement|/lə de.pe.iz.mɑ̃/|J’aime le dépaysement des voyages lointains.|Saya suka rasa berada di dunia lain saat bepergian jauh.|/ʒɛm lə de.pe.iz.mɑ̃ de vwa.jaʒ lwɛ̃.tɛ̃/|Dari pays = negeri. Bisa menyenangkan, bisa juga membuat canggung.
+N:rasa malas|la flemme|/la flɛm/|J’ai la flemme de cuisiner ce soir.|Saya malas memasak malam ini.|/ʒe la flɛm də kɥi.zi.ne sə swaʁ/|Bahasa sehari-hari: avoir la flemme de + kata kerja.
+N:ciri khas tanah asal|le terroir|/lə tɛ.ʁwaʁ/|Ce fromage a le goût du terroir.|Keju ini punya cita rasa khas daerah asalnya.|/sə fʁɔ.maʒ a lə ɡu dy tɛ.ʁwaʁ/|Tidak ada padanan satu kata.
+V:jalan santai menikmati kota|flâner|/flɑ.ne/|J’adore flâner dans les vieilles rues.|Saya suka jalan-jalan santai di gang-gang tua.|/ʒa.dɔʁ flɑ.ne dɑ̃ le vjɛj ʁy/|Berjalan pelan sambil menikmati suasana.
+N:tata krama bergaul|le savoir-vivre|/lə sa.vwaʁ vivʁ/|Dire bonjour fait partie du savoir-vivre.|Mengucapkan salam termasuk tata krama.|/diʁ bɔ̃.ʒuʁ fɛ paʁ.ti dy sa.vwaʁ vivʁ/|Harfiah: tahu cara hidup. Tidak berubah dalam bentuk jamak.

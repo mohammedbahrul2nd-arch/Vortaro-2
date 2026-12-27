@@ -109,11 +109,13 @@ function force(){V.forceNext=true}
 function backup(S,tag){if(V.mode!='idb')return Promise.resolve();let js;try{js=JSON.stringify(S)}catch(e){return Promise.resolve()}
  return busy=busy.then(()=>db().then(d=>new Promise((res,rej)=>{const t=d.transaction(ST,'readwrite'),st=t.objectStore(ST),q=st.get('bakmeta');
   q.onsuccess=()=>{const bm=q.result||{};st.put(js,'state_'+tag);bm[tag]={t:Date.now()};st.put(bm,'bakmeta')};t.oncomplete=()=>res();t.onerror=()=>rej(t.error)}))).catch(fail)}
-const BK=[['prev','Kemarin (cadangan harian)'],['prev2','Dua hari lalu'],['pre','Sebelum Hapus/Impor terakhir'],['fix','Sebelum data rusak dibersihkan'],['undo','Sebelum pemulihan terakhir'],['dd3','Sebelum rapikan duplikat N3 (v7.111)'],['dd4','Sebelum rapikan duplikat lintas level (v7.125)'],['dd5','Sebelum rapikan duplikat phrasal verb (v7.129)'],['dd6','Sebelum rapikan duplikat phrasal verb gelombang 2 (v7.130)'],['dd7','Sebelum rapikan duplikat phrasal verb gelombang 3 (v7.131)']];
+const BK=[['prev','Kemarin (cadangan harian)'],['prev2','Dua hari lalu'],['pre','Sebelum Hapus/Impor terakhir'],['fix','Sebelum data rusak dibersihkan'],['undo','Sebelum pemulihan terakhir'],['jdw','Sebelum jadwal kartu diperbaiki (9.22.1)'],['dd3','Sebelum rapikan duplikat N3 (v7.111)'],['dd4','Sebelum rapikan duplikat lintas level (v7.125)'],['dd5','Sebelum rapikan duplikat phrasal verb (v7.129)'],['dd6','Sebelum rapikan duplikat phrasal verb gelombang 2 (v7.130)'],['dd7','Sebelum rapikan duplikat phrasal verb gelombang 3 (v7.131)']];
 async function backups(){if(V.mode!='idb')return[];const bm=(await rd('bakmeta'))||{},out=[];
  for(const[k,l]of BK){const s=await rd('state_'+k);if(typeof s!='string')continue;const o=parse(s);if(!o)continue;
   out.push({key:k,label:l,t:(bm[k]&&bm[k].t)||0,cards:Object.keys(o.srs||{}).length,bytes:s.length})}
  return out}
+/* baca isi semua cadangan satu per satu (hemat memori) */
+async function telusuri(f){if(V.mode!='idb')return;for(const[k]of BK){const s=await rd('state_'+k);if(typeof s!='string')continue;const o=parse(s);if(o)f(o,k)}}
 /* restore: state sekarang (termasuk yang belum tersimpan) → state_undo; lalu tulis cadangan sebagai state; muat ulang halaman */
 async function restore(S,key){if(V.mode!='idb')throw new Error('Hanya untuk IndexedDB');
  const cur=JSON.stringify(S);await busy;V.dead=true;clearTimeout(timer);timer=0;dirty=null;
@@ -124,7 +126,7 @@ async function restore(S,key){if(V.mode!='idb')throw new Error('Hanya untuk Inde
    const bm=g[2].result||{};st.put(cur,'state_undo');bm.undo={t:Date.now()};st.put(bm,'bakmeta');st.put(tg,'state');st.put((g[1].result|0)+1,'rev')})}).catch(e=>{V.dead=false;throw e});
  post({restore:1});return true}
 
-Object.assign(V,{boot,save,flush,dropLegacy,estimate,force,backup:(S,t)=>backup(S,t),backups,restore,pull});
+Object.assign(V,{boot,save,flush,dropLegacy,estimate,force,backup:(S,t)=>backup(S,t),backups,telusuri,restore,pull});
 g.VRS=V;
 })(window);
 
