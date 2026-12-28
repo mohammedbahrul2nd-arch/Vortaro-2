@@ -63,7 +63,7 @@ const commit=(S,force)=>db().then(d=>new Promise((res,rej)=>{
   if(!force&&rev>V.rev&&typeof old=='string'&&V.merge){const o=parse(old);if(o)try{V.merge(o,S);merged=true}catch(e){}}
   js=JSON.stringify(S);nr=Math.max(rev,V.rev)+1;
   const day=V.dayFn?V.dayFn(Date.now()):0;
-  if(typeof old=='string'&&bm.day!==day){if(typeof g[3].result=='string')st.put(g[3].result,'state_prev2');st.put(old,'state_prev');bm.prev2=bm.prev;bm.prev={t:Date.now()};bm.day=day}
+  if(typeof old=='string'&&bm.day!==day&&!(typeof g[3].result=='string'&&old.length<g[3].result.length/2)){/* 9.28.0: data yang mendadak menyusut tidak menggeser cadangan sehat */if(typeof g[3].result=='string')st.put(g[3].result,'state_prev2');st.put(old,'state_prev');bm.prev2=bm.prev;bm.prev={t:Date.now()};bm.day=day}
   st.put(js,'state');st.put(nr,'rev');st.put(bm,'bakmeta')})}));
 function flush(){
  clearTimeout(timer);timer=0;

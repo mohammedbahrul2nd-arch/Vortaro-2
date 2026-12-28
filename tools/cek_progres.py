@@ -18,7 +18,7 @@ async def main():
             await g.goto(U);await g.wait_for_function("typeof render=='function'&&!document.querySelector('.skl')&&!document.getElementById('pmb')",timeout=90000);await g.wait_for_timeout(1200);return c,g
         st=lambda g:g.evaluate("()=>JSON.parse(JSON.stringify(S))")
         c,g=await buka(T+'/a')
-        await g.evaluate("""()=>{document.querySelectorAll('.vrob').forEach(e=>e.remove());S.o.ff=['de:A1','ja:N5'];S.o.gff=['de:A1'];S.o.deck='b';S.o.nl=60;fcQV++;render();
+        await g.evaluate("""()=>{document.querySelectorAll('.vrob').forEach(e=>e.remove());S.o.ff=['de:A1','ja:N5'];S.o.gff=['de:A1'];S.o.deck='b';S.o.nl=60;fcQV++;vrTab('fc');render();
           for(let i=0;i<45;i++){const b=document.querySelector('#v [data-a=fcshow]');if(b)b.click();const x=document.querySelector('#v .fb'+[1,3,3,4,2][i%5]);if(x)x.click()}
           const d=fcDay(Date.now());for(let i=1;i<20;i++)if(i!=9)S.lg[d-i]=[20+i,5];gxAct('ggxopen','gen');S.gg['uji|x']={t:2,d:d+5,i:9,e:250,l:0,r:3};save()}""")
         await g.wait_for_timeout(1500);await c.close();c,g=await buka(T+'/a');await g.evaluate('save()');await g.wait_for_timeout(1200);a=await st(g);await c.close();assert len(a['srs'])>20,'kartu uji gagal dibuat'

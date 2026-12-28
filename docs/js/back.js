@@ -19,6 +19,7 @@ function onBack(){
  try{if(typeof kkTutup==='function'&&kkTutup())return}catch(_){}
  try{if(typeof nyTutup==='function'&&nyTutup())return}catch(_){}
  if(document.getElementById('vrbk')){document.getElementById('vrbk').remove();return}
+ var lk=document.querySelector('.lks [data-cd=lklewat],.lks [data-cd=tutup]');if(lk){lk.click();return}
  var ob=document.querySelector('.vrob');if(ob){if(window.vrobMundur)vrobMundur();else ob.remove();return}
  try{if(typeof hrMundur==='function'&&hrMundur())return}catch(_){}
  try{if(typeof hiMundur==='function'&&hiMundur())return}catch(_){}

@@ -54,3 +54,4 @@ Progres disimpan di IndexedDB `vortaro-data` (cadangan `localStorage['vortaro_v1
 - Jangan mengubah ID kartu, awalan SRS (`pre`), atau nama kunci `S.o.*` yang sudah dipakai; menambah baru aman.
 - Jangan pindah alamat (domain/folder) hosting: progres ikut alamat. Jika harus pindah, pakai «Cadangan & ekspor» di Pengaturan lebih dulu (lalu impor di alamat baru).
 - Unduh cadangan sebelum update besar (Pengaturan → Cadangan & ekspor).
+- Cadangan (`cadang.js`): satu berkas bernama tetap. Sebelum menimpa, `cdBanding` membandingkan isinya; bagian data baru yang perlu dijaga ditambahkan ke `CD_BAGIAN`. Jangan pakai `showSaveFilePicker`.

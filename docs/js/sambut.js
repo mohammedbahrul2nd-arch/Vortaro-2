@@ -81,5 +81,5 @@ window.vrobBuka=function(mode){clearTimeout(tt);LV={};saran={};baca={};pil=[];lv
 /* tunggu gambar pertama aplikasi: kerangka «Menyiapkan kartu…» hilang */
 var tk=setInterval(function(){if(document.querySelector('#v .skl'))return;clearInterval(tk);
  if(typeof render==='function'&&typeof S!=='undefined')sudahSiap();else o.remove()/* gagal dimuat: pesan kesalahannya harus terlihat */},60);
-var lama=0;try{lama=!!(localStorage.getItem('vr_onb')||localStorage.getItem('vortaro_v1'))}catch(_){lama=1/* tanpa localStorage: onbCheck di app.js yang membuka */}
+var lama=0;try{lama=!localStorage.getItem('vr_lok')||!!(localStorage.getItem('vr_onb')||localStorage.getItem('vortaro_v1'))}catch(_){lama=1/* tanpa localStorage: onbCheck di app.js yang membuka */}
 if(!lama){awalan=true;draw();pasang();if(window.pembukaSiap)pembukaSiap()}})();

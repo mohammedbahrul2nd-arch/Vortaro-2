@@ -107,3 +107,10 @@ body.sesi .navpeek{display:none!important}
 html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t1{--vc:#2f9e5840}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t2{--vc:#2a8fd040}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t3{--vc:#8e5bd640}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t4{--vc:#d97a1a40}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t5{--vc:#cf335240}html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t6{--vc:#7a7f8c40}
 /* 9.18.0: romaji/pinyin kata bersebelahan tidak menempel */
 .kkf:is([lang=zh],[lang=ja]) rt{padding:0 .28em}
+
+/* 9.27.0: cara baca untuk semua bahasa (kalimat, kata kepala, kata jawaban) */
+.kkf:is([lang=ko],[lang=ru],[lang=fr],[lang=en]) rt{padding:0 .18em}
+.fcf ruby{ruby-align:center;ruby-position:over}
+.fcf :is(.w,h2,.gzans) rt{font-size:max(.46em,11px);font-weight:500;color:var(--m);line-height:1.15;padding:0 .18em;-webkit-user-select:none;user-select:none}
+.fcf :is(.w,.gzans).kkr{line-height:2!important}
+.fcf rt{overflow-wrap:anywhere}

@@ -14,6 +14,7 @@ async def main():
             if 'gagal dimuat' in t or err:print('GAGAL di',di,err[:3],t[:300] if 'gagal dimuat' in t else '');sys.exit(1)
         await pg.goto('file://'+os.path.abspath(sys.argv[1]))
         await pg.wait_for_function("typeof render=='function'&&!document.querySelector('.skl')",timeout=90000);await cek('buka')
+        await pg.locator('.lks [data-cd=lklewat]').click()
         if await pg.locator('.vrob >> text=Lewati').count():await pg.locator('.vrob >> text=Lewati').click()
         if await pg.locator('.vrob').count():
             for t in ('[data-ob=ko]','[data-ob=ja]','.pri','[data-ob="l:ja:N4"]','.pri'):await pg.locator('.vrob >> '+t).click()

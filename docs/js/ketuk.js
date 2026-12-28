@@ -72,34 +72,88 @@ function kkRuby(s,k){if(!k||!KKJ.test(s))return[[s]];const P=s.match(/[㐀-鿿�
 
 /* ---------- 4. Pemasang ke HTML kartu ---------- */
 const KKM=new Map();let KKN=0;
-/* 9.18.0: cara baca di atas huruf, diatur terpisah. ja (S.o.kfj): k = furigana, r = romaji, 0 = mati; zh (S.o.kfz): p = pinyin, 0 = mati; S.o.kfw = 'baru': hanya kata yang belum hafal.
-   Belum pernah diatur -> mengikuti sakelar lama S.o.kf */
-const kkCara=L=>L=='ja'?(S.o.kfj||(S.o.kf===0?'0':'k')):L=='zh'?(S.o.kfz||(S.o.kf===0?'0':'p')):'0';
+/* Cara baca di atas huruf (9.18.0; semua bahasa beraksara/berejaan sulit sejak 9.27.0), diatur per bahasa. '0' = mati (Arab: harakat disembunyikan).
+   ja (S.o.kfj): k = furigana, r = romaji; zh (kfz): p = pinyin; ko (kfk): r; fr (kff), en (kfe): i = IPA; ru (kfr): l = Latin; ar (kfa): h = harakat tampil.
+   S.o.kfw = 'baru': hanya kata yang belum hafal (bcHafal di baca.js). ja/zh yang belum pernah diatur mengikuti sakelar lama S.o.kf */
+const KKB0={ja:['kfj','k','Jepang, di atas kanji',[['k','Furigana'],['r','Romaji'],['0','Mati']]],zh:['kfz','p','Mandarin, di atas hanzi',[['p','Pinyin'],['0','Mati']]],ko:['kfk','0','Korea, di atas hangul',[['r','Romanisasi'],['0','Mati']]],
+ fr:['kff','0','Prancis, di atas kata',[['i','IPA'],['0','Mati']]],en:['kfe','0','Inggris, di atas kata',[['i','IPA'],['0','Mati']]],ru:['kfr','0','Rusia, di atas kata Kiril',[['l','Latin'],['0','Mati']]],ar:['kfa','h','Arab, harakat',[['h','Harakat tampil'],['0','Disembunyikan']]]};
+const KKL=Object.keys(KKB0);
+const kkCara=L=>{const b=KKB0[L];return b?S.o[b[0]]||((L=='ja'||L=='zh')&&S.o.kf===0?'0':b[1]):'0'};
+const kkTampil=hafal=>!(S.o.kfw=='baru'&&hafal);
 const KKZ={把:'bǎ',们:'men',有点儿:'yǒudiǎnr',儿:'er',打:'dǎ',有时:'yǒushí',有些:'yǒuxiē',钥匙:'yàoshi',为:'wèi',并:'bìng',第:'dì',玩:'wán',之:'zhī',批:'pī',事情:'shìqing',首:'shǒu',界:'jiè',谢:'xiè',子:'zi',正:'zhèng',李:'Lǐ',刘:'Liú',陈:'Chén',桌:'zhuō',怪:'guài',夸:'kuā',意:'yì',私:'sī',午:'wǔ',澡:'zǎo',玫瑰:'méigui',明:'míng',业:'yè',习:'xí',州:'zhōu',言:'yán',木:'mù',飘:'piāo',款:'kuǎn',脑:'nǎo',椅:'yǐ',房:'fáng',栋:'dòng',悠:'yōu',盘:'pán'};
 /* akhiran kata kerja う (思う, 食う) bukan vokal panjang; ん sebelum vokal diberi apostrof */
 const kkRo=(y,s)=>{const u=/[㐀-鿿々]う$/.test(s||'')&&/う$/.test(y);return libKana2Rom((u?y.slice(0,-1):y).replace(/ん(?=[あいうえおやゆよ])/g,'ん’')).replace(/ou|oo/g,'ō').replace(/uu/g,'ū')+(u?'u':'')};
 const kkOp=L=>({baca:kkCara(L)!='0',garis:S.o.kg!==0});
-/* pilihan yang sama dipakai di Pengaturan dan di panel «Aa» */
-function kkAtur(L){const seg=(k,c,op)=>`<div class=seg2>${op.map(([v,t])=>`<button data-ses=baca2 data-k=${k} data-v=${v} class="${c==v?'on':''}" aria-pressed=${c==v}>${t}</button>`).join('')}</div>`,a=kkCara('ja'),z=kkCara('zh');
- return(L!='zh'?'<small class=lbl>Jepang, di atas kanji</small>'+seg('kfj',a,[['k','Furigana'],['r','Romaji'],['0','Mati']]):'')+(L!='ja'?'<small class=lbl>Mandarin, di atas hanzi</small>'+seg('kfz',z,[['p','Pinyin'],['0','Mati']]):'')+
- ((L=='ja'?a:L=='zh'?z:a+z=='00'?'0':'1')!='0'?'<small class=lbl>Kata yang diberi cara baca</small>'+seg('kfw',S.o.kfw=='baru'?'baru':'semua',[['semua','Semua kata'],['baru','Yang belum hafal']]):'')}
+/* pilihan yang sama dipakai di Pengaturan dan di panel «Aa»; ls = kode bahasa (satu, daftar, atau '' = semua) */
+function kkAtur(ls){const l=ls?[].concat(ls):KKL,seg=(k,c,op)=>`<div class=seg2>${op.map(([v,t])=>`<button data-ses=baca2 data-k=${k} data-v=${v} class="${c==v?'on':''}" aria-pressed=${c==v}>${t}</button>`).join('')}</div>`;
+ return l.map(L=>'<small class=lbl>'+KKB0[L][2]+'</small>'+seg(KKB0[L][0],kkCara(L),KKB0[L][3])).join('')+
+ (l.some(L=>kkCara(L)!='0')?'<small class=lbl>Kata yang diberi cara baca</small>'+seg('kfw',S.o.kfw=='baru'?'baru':'semua',[['semua','Semua kata'],['baru','Yang belum hafal']])+(S.o.kfw=='baru'?'<small class=gsub>Hafal = kartu katanya sudah berjarak ulang 21 hari atau lebih.</small>':''):'')}
 /* permintaan pemilik: pilihan hanya muncul untuk bahasa yang aktif di kartu (filter kosong = semua bahasa aktif) */
 const kkAktif=l=>{const o=S.o,p=o.deck=='g'?[o.gff]:o.deck=='v'?[o.ff]:[o.ff,o.gff];return p.some(a=>!(a||[]).length||a.some(x=>String(x).split(':')[0]==l))};
-const kkKartu=()=>{const j=kkAktif('ja'),z=kkAktif('zh');return!j&&!z?'':`<div class=card><b>${j&&z?'Furigana dan pinyin':j?'Furigana':'Pinyin'}</b><small class=gsub>Cara baca kecil di atas huruf pada kalimat di kartu. Langsung berlaku.</small>${kkAtur(j&&z?'':j?'ja':'zh')}</div>`};
+const kkKartu=()=>{const l=KKL.filter(kkAktif);return l.length?`<div class=card><b>Cara baca</b><small class=gsub>Cara baca kecil di atas huruf, pada kata dan kalimat di kartu. Langsung berlaku.</small>${kkAtur(l)}</div>`:''};
 const kkSuara='<svg viewBox="0 0 24 24" aria-hidden=true><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
 /* simpul teks di dalam el; kotak kosong (.gzb) menjadi □, tombol dan latin dilewati */
 function kkTeks(el){const N=[];let t='';(function jln(e){for(const c of e.childNodes){if(c.nodeType==3){N.push({n:c,a:t.length});t+=c.nodeValue}else if(c.nodeType==1){if(c.classList.contains('gzb')){t+='□';continue}if(c.tagName=='BUTTON'||c.tagName=='SMALL'||c.classList.contains('rom')||c.classList.contains('gl'))continue;jln(c)}}})(el);return{t,N}}
 /* ganti isi simpul teks dengan potongan; bagian = [{a,b,buat(teks,a,b)->simpul}] berurutan */
 function kkBungkus(T,bagian){for(const{n,a}of T.N){const v=n.nodeValue,b=a+v.length,f=document.createDocumentFragment();let p=a;for(const q of bagian){if(q.b<=p||q.a>=b)continue;const x=Math.max(q.a,p),y=Math.min(q.b,b);if(x>p)f.append(v.slice(p-a,x-a));f.append(q.buat(v.slice(x-a,y-a),x,y));p=y}if(p<b)f.append(v.slice(p-a));n.replaceWith(f)}}
 const kkEl=(t,k,d)=>{const e=document.createElement(t);if(k)e.className=k;for(const x in d||{})e.setAttribute(x,d[x]);return e};
+/* bacaan satu ruas Jepang/Mandarin: [[teks,bacaan],…] atau null */
+function kkBacaSeg(s,L){const cr=kkCara(L);if(cr=='0')return null;if(L=='ja'&&s.y&&s.b-s.a==s.s.length)return cr=='r'?[[s.s,kkRo(s.y,s.s)]]:kkRuby(s.s,s.y);
+ if(L=='zh'){if(s.g){const r=vtEnt(s.g.refs[0].k).e,w=r&&String(r[1]||'').split(/\s*[\/~,(]/)[0].trim();if(w&&s.g.refs[0].w.split(/\s*\//)[0]==s.s)return[[s.s,w]]}if(KKZ[s.s])return[[s.s,KKZ[s.s]]]}return null}
 /* ruas dengan bacaan di atasnya; [teks,bacaan] diletakkan hanya bila potongan utuh ada di simpul ini */
-function kkIsi(e,s,L,x,y){const cr=kkCara(L),op={baca:cr!='0'&&!(S.o.kfw=='baru'&&s.g&&vtStat(s.g.refs[0].k)=='m')};let P=null;if(op.baca&&L=='ja'&&s.y&&s.b-s.a==s.s.length)P=cr=='r'?[[s.s,kkRo(s.y,s.s)]]:kkRuby(s.s,s.y);else if(op.baca&&L=='zh'&&s.g){const r=vtEnt(s.g.refs[0].k).e,w=r&&String(r[1]||'').split(/\s*[\/~,(]/)[0].trim();if(w&&s.g.refs[0].w.split(/\s*\//)[0]==s.s)P=[[s.s,w]]}
- if(!P&&op.baca&&L=='zh'&&KKZ[s.s])P=[[s.s,KKZ[s.s]]];
+function kkIsi(e,s,L,x,y){const P=(L=='ja'||L=='zh')&&kkTampil(bcHafalRuas(s))?kkBacaSeg(s,L):null;
  if(!P){e.append(e.dataset.t);return}let p=s.a;for(const[w,k]of P){const q=p+w.length,u=Math.max(p,x),v=Math.min(q,y);if(u<v){const z=w.slice(u-p,v-p);if(k&&u==p&&v==q){const r=kkEl('ruby');r.append(z);const t=kkEl('rt');t.textContent=k;t.setAttribute('aria-hidden','true');r.append(t);e.append(r)}else e.append(z)}p=q}}
+/* baris bacaan lama milik kalimat f (romanisasi, pinyin, atau IPA) */
+function kkBaris(f){if(f.matches('.g1')){const p=f.parentElement;return p.querySelector(':scope>.g2.rom,:scope>.g2>.rom')}
+ if(f.matches('.eo'))return f.parentElement.querySelector(':scope>.rom');
+ if(f.matches('.exf')){const n=f.parentElement.nextElementSibling;return n&&n.matches('.rom')?n:null}
+ let n=f.nextElementSibling;while(n&&n.matches('.gzm,.gzhd'))n=n.nextElementSibling;return n&&n.matches('.rom')?n:null}
+const kkPotongIpa=s=>String(s||'').replace(/[\/\[\]]/g,' ').split(/[\s‿]+/).filter(x=>/\p{L}/u.test(x));
+/* sesudah kata bisa diketuk: pasang bacaan per kata, atur harakat, buang baris lama yang isinya sama */
+function kkBacaKalimat(f,L,Sg){const cr=kkCara(L),ar=L=='ar',T=bcSimpul(f),baris=kkBaris(f);
+ if(ar&&cr=='0'){bcSembunyi(f,0,T.t.length);return}
+ if(cr=='0')return;
+ let semua=!T.t.includes('□'),gab='';
+ if(L=='ja'||L=='zh'){for(const s of Sg){const P=kkBacaSeg(s,L);if(P&&P.every(x=>x[1]||L!='ja'||!KKJ.test(x[0])&&cr!='r'))gab+=P.map(x=>x[1]||x[0]).join('');else semua=false}}
+ else{const toks=[...T.t.matchAll(BCTOK)];
+  /* kalimat yang sudah punya IPA sendiri (contoh kartu, Pustaka) dipakai lebih dulu bila jumlah katanya pas: bacaannya sesuai konteks */
+  let ipa=null;if((L=='fr'||L=='en')&&baris&&semua){const r=kkPotongIpa(baris.textContent);if(r.length==toks.length)ipa=r}
+  const bag=[];toks.map((m,i)=>[m,i]).reverse().forEach(([m,i])=>{const w=m[0],a=m.index,b=a+w.length,angka=/^\p{N}+$/u.test(w);
+   const ruas=Sg.filter(s=>s.g&&s.a<b&&s.b>a),tampil=kkTampil(ruas.length>0&&ruas.every(bcHafalRuas));
+   if(ar){if(!tampil)bcSembunyi(f,a,b);return}
+   const rd=T.t[a-1]=='□'||T.t[b]=='□'?'':ipa?ipa[i].replace(/[.,;:!?]+$/,''):bcKata(L,w);
+   if(rd)gab=rd+gab;else if(angka)gab=w+gab;else semua=false;
+   if(rd&&tampil)bag.unshift([a,b,rd])});
+  bcRuby(f,bag)}
+ if(!ar&&baris&&semua&&gab&&bcNorm(gab,L)==bcNorm(baris.textContent,L))baris.remove()}
+/* teks kata kepala -> [[a,b,bacaan],…] dari kolom bacaan kartu (e[1]) */
+function kkKepalaBagian(el,L,e){const cr=kkCara(L),t=bcSimpul(el).t;let r=String(e[1]||'').trim();
+ if(L=='ja'){const w=t.split(/\s*\//)[0].trim();if(!KKJ.test(w))return[];const a=t.indexOf(w);if(cr=='r')return r?[[a,a+w.length,r]]:[];
+  let p=a;const o=[];for(const[x,k]of kkRuby(w,kkKana(L,e))){if(k)o.push([p,p+x.length,k]);p+=x.length}return o}
+ if(L=='ru')r=r.split('·').pop().trim();if(L=='en'||L=='fr')r=r.replace(/^\/|\/$/g,'').replace(/\/\s*\//g,' / ');if(!r||!t.trim())return[];
+ const W=[...t.matchAll(/[^\s\/]+/g)],R=r.split(/\s+/).filter(x=>x!='/'),pas=L!='zh'&&W.length==R.length;
+ /* artikel yang sedang diburamkan tidak diberi bacaan (membocorkan gender) */
+ const cz=el.querySelector('.cz'),nc=cz?cz.textContent.length:0;
+ if(pas)return W.map((m,i)=>[m.index,m.index+m[0].length,R[i]]).filter(x=>x[0]>=nc);
+ return nc?[]:[[t.length-t.trimStart().length,t.trimEnd().length,r]]}
+/* kata kepala kartu (data-bc = kunci entri): bacaan di atasnya menggantikan baris buram di bawahnya */
+function kkKepala(el){const k=el.getAttribute('data-bc'),L=lang(k),cr=kkCara(L),x=vtEnt(k).e;if(!x)return;const tampil=kkTampil(bcHafal(k));el.lang=L;
+ if(L=='ar'){if(cr=='0'||!tampil)bcSembunyi(el,0,bcSimpul(el).t.length);return}
+ if(cr=='0')return;const baris=el.nextElementSibling&&el.nextElementSibling.matches('.rom')?el.nextElementSibling:null;
+ const n=tampil?bcRuby(el,kkKepalaBagian(el,L,x)):0;if(n)el.classList.add('kkr');if(baris&&(!tampil||n))baris.remove()}
+/* kata jawaban soal rumpang (data-bcj = kunci kartu): bisa bentuk lain dari kata kepala */
+function kkJawab(el){const k=el.getAttribute('data-bcj'),L=lang(k),cr=kkCara(L),x=vtEnt(k).e,T=bcSimpul(el),w=T.t.trim(),lama=el.querySelector('.rom'),tampil=kkTampil(bcHafal(k));el.lang=L;
+ if(L=='ar'){if(cr=='0'||!tampil)bcSembunyi(el,0,T.t.length);return}
+ if(cr=='0')return;const polos=s=>String(s||'').toLowerCase().replace(/^(?:le|la|les|un|une|the|a|an|to)\s+|^l['’]/,'').trim(),sama=x&&polos(x[0])==polos(w);
+ let bag=[];if(sama)bag=kkKepalaBagian(el,L,x);
+ else if(L=='ja'||L=='zh'){for(const s of kkSeg(L,T.t)){let p=s.a;for(const[y,r]of kkBacaSeg(s,L)||[]){if(r)bag.push([p,p+y.length,r]);p+=y.length}}}
+ else bag=[...T.t.matchAll(BCTOK)].map(m=>[m.index,m.index+m[0].length,bcKata(L,m[0])]).filter(y=>y[2]);
+ const n=tampil?bcRuby(el,bag):0;if(n)el.classList.add('kkr');
+ if(lama&&(!tampil||n&&(sama||bcNorm(bag.map(y=>y[2]).join(''),L)==bcNorm(lama.textContent,L))))lama.remove()}
 function kkPasang(f,tr,L,jawab){const T=kkTeks(f);if(!/\p{L}/u.test(T.t)||T.t.length>400)return;const Sg=kkSeg(L,T.t).filter(s=>!s.s.includes('□'));if(!Sg.length)return;const sid=++KKN,X={L,t:T.t,S:Sg,j:[]},CJ=L=='ja'||L=='zh'||L=='ko';
  if(jawab)for(const j of jawab)for(const s of kkSeg(L,j))X.j.push({...s,x:1});
  kkBungkus(T,Sg.map((s,i)=>({a:s.a,b:s.b,buat:(t,x,y)=>{const r=s.g&&s.g.refs[0],e=kkEl('span','kk'+(r?' t'+r.t:' kx')+(r?' s-'+vtStat(r.k):'')+(CJ&&s.s.length>1&&s.s.length<5?' kn':''),{'data-s':sid,'data-i':i,'data-t':t});if(x==s.a){e.tabIndex=0;e.setAttribute('role','button')}kkIsi(e,s,L,x,y);return e}})));
- f.classList.add('kkf');f.lang=L;if(kkOp(L).garis)f.classList.add('kkg');if(kkOp(L).baca&&(L=='ja'||L=='zh')&&f.querySelector('rt'))f.classList.add('kkr');
+ f.classList.add('kkf');f.lang=L;if(kkOp(L).garis)f.classList.add('kkg');if(KKB0[L])try{kkBacaKalimat(f,L,Sg)}catch(e){console.error('baca',e)}if(f.querySelector('rt'))f.classList.add('kkr');
  if(tr){const U=kkTeks(tr);X.it=U.t;X.I=kkId(U.t);const B=[];X.I.forEach((q,j)=>{B.push({a:q.a,b:q.b,buat:t=>{const e=kkEl('span','ki',{'data-s':sid,'data-j':j});e.textContent=t;return e}});const n=X.I[j+1];if(n&&n.a>q.b)B.push({a:q.b,b:n.a,buat:t=>{const e=kkEl('span','ki',{'data-s':sid,'data-g':j});e.textContent=t;return e}})});kkBungkus(U,B)}
  KKM.set(sid,X)}
 /* HTML badan kartu -> HTML yang kata-katanya bisa diketuk. Gagal di satu kalimat tidak merusak kartu. */
@@ -111,6 +165,7 @@ function kkHtml(h,k){if(typeof document=='undefined'||!document.createElement)re
  t.content.querySelectorAll('.gex').forEach(e=>{const f=e.querySelector('.g1');if(f)coba(f,e.querySelector('.g2:not(.rom)'))});
  t.content.querySelectorAll('.gmr').forEach(e=>{const f=e.querySelector('.eo');if(f)coba(f,e.querySelector('.idn'))});
  t.content.querySelectorAll('.lg .ex').forEach(e=>{const f=e.querySelector('.exf');if(f)coba(f,e.querySelector('.exi'))});
+ const bc=(q,fn)=>t.content.querySelectorAll(q).forEach(e=>{try{fn(e)}catch(x){console.error('baca',x)}});bc('[data-bc]',kkKepala);bc('[data-bcj]',kkJawab);
  return t.innerHTML}
 
 /* ---------- 5. Kartu kamus ---------- */
@@ -160,7 +215,7 @@ function kkBuka(e){const s=+e.dataset.s,i=+e.dataset.i;if(!KKM.has(s))return;if(
 
 /* ---------- 6. Peristiwa ---------- */
 if(typeof document!='undefined'&&document.addEventListener){
-document.addEventListener('click',e=>{const T=e.target;if(!T.closest)return;const w=T.closest('.kk');if(w&&w.dataset.s){e.preventDefault();e.stopPropagation();kkBuka(w);return}
+document.addEventListener('click',e=>{const T=e.target;if(!T.closest)return;const w=T.closest('.kk')||T.tagName=='RT'&&T.parentElement.querySelector('.kk');if(w&&w.dataset.s){e.preventDefault();e.stopPropagation();kkBuka(w);return}
  const b=T.closest('#kkp [data-kk]');if(b){e.stopPropagation();const a=b.dataset.kk,v=b.dataset.v;if(!KKB)return;const X=KKM.get(KKB.s),q=X.S[KKB.i];
   if(a=='tutup')kkTutup();else if(a=='tab'){KKB.tab=v;kkGambar()}else if(a=='lain'){KKB.c=+v;kkGambar()}else if(a=='geser'){KKB.i=Math.max(0,Math.min(X.S.length-1,KKB.i+ +v));KKB.c=0;kkGambar()}
   else if(a=='ucap'){try{say(v.split(/\s*\/\s*/)[0],X.L)}catch(x){}}

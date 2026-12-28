@@ -45,11 +45,13 @@ async def jalan():
         b=await p.chromium.launch()
         for nama,url in(('ZIP','http://127.0.0.1:%d/index.html'%sv.server_port),('HTML','file://'+os.path.abspath(html))):
             c=await b.new_context(viewport={'width':360,'height':740},service_workers='block',reduced_motion='reduce');g=await c.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)[:200]));await g.add_init_script(SEED)
-            await g.goto(url);await g.wait_for_function("typeof render=='function'&&!document.querySelector('.skl')&&document.querySelector('.vrob')",timeout=90000)
+            await g.goto(url);await g.wait_for_function("typeof render=='function'&&!document.querySelector('.skl')&&document.querySelector('.lks')",timeout=90000)
+            tanya=await g.evaluate("document.querySelector('.lks').innerHTML");await g.evaluate("document.querySelector('.lks [data-cd=lklewat]').click()")
+            await g.wait_for_function("document.querySelector('.vrob')")
             # ZIP memuat kalimat bawaan bertahap; tunggu lengkap supaya adil
             await g.wait_for_function("typeof GSB_INLINE!='undefined'||gsbAda.size==GSB_LANGS.length",timeout=90000);await g.wait_for_timeout(500)
             o=await g.evaluate(SIDIK);teks=lambda s:g.evaluate("s=>{const e=document.querySelector(s);return e?e.innerHTML.replace(/ style=\"animation[^\"]*\"/g,''):''}",s)
-            o['layar sambutan']=await teks('.vrob');await g.evaluate("document.querySelector('.vrob a').click()");o['layar pilih bahasa']=await teks('.vrob')
+            o['layar tempat simpan']=tanya;o['layar sambutan']=await teks('.vrob');await g.evaluate("document.querySelector('.vrob a').click()");o['layar pilih bahasa']=await teks('.vrob')
             for q in('[data-ob=ko]','[data-ob=ja]','[data-ob=de]','[data-ob=ok]'):await g.evaluate("q=>document.querySelector('.vrob '+q).click()",q)
             o['layar pilih level']=await teks('.vrob');await g.evaluate("document.querySelector('.vrob').remove()")
             for l in await g.evaluate("D.L.map(l=>[l[0],l[4][0]])"):

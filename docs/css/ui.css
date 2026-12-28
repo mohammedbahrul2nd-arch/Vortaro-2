@@ -1172,3 +1172,11 @@ nav button[data-v=hm]{--tc:#7c3aed}
 .lvtj{width:100%;margin:0 0 12px}
 
 .lvum{margin:14px 0 2px;text-align:center}
+
+/* 9.28.0: tempat simpan & penahanan cadangan */
+.lks{position:fixed;inset:0;z-index:9500;display:flex;align-items:flex-end;justify-content:center;background:rgba(10,8,30,.6)}
+.lks .vrobc{max-height:92vh;max-height:92dvh;overflow:auto}
+.lks .filebtn{display:flex!important;align-items:center;justify-content:center;min-height:52px}
+.lks .vrobc>button,.lks .filebtn{display:block;width:100%;margin:8px 0 0;box-sizing:border-box}
+.lks .lksr{white-space:pre-line;color:var(--t);font-weight:600}
+@media(min-width:700px){.lks{align-items:center}.lks .vrobc{border-radius:24px}}
