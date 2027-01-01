@@ -1,5 +1,7 @@
 # Temuan kekurangan (audit 8.12.81)
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
@@ -54,7 +56,7 @@ Jumlah awal: Jepang 448, Esperanto 393. Sisa: Jepang 418 (30 diisi di 8.12.86, l
 ### C. Grammar Prancis & Spanyol (8)
 > Tambah topik grammar [Prancis/Spanyol] level [A1] mengikuti format yang ada. Lewati bila sudah ada di rancangan lain.
 
-Sekarang: Prancis 46, Spanyol 41 topik (A1 lengkap: 15 kalimat, dua warna).
+Sekarang (9.35.0): Prancis 82 (A1, A2), Spanyol 96 (A1, A2, B1); semua 15 kalimat dua warna.
 
 ### D. Pisahkan data per bahasa (2, 5)
 D1 selesai di 8.12.93 (update hanya mengunduh berkas berubah). D2 selesai di 8.12.94 (gsb per bahasa, dimuat setelah aplikasi tampil). D3 selesai di 8.12.95 (data dipecah per bahasa; sumber di tools/data_src/data.js). Bagian D: target buka < 2 detik BELUM diukur di HP.

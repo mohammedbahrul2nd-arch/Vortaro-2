@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
-"""Generator KALIMAT BAWAAN kartu grammar (GSB): python3 tools/gsb_build.py [lang ...]
-Sumber: tools/gsb_src/<lang>_<level>.txt  (mis. zh_HSK1.txt)
-  #<indeks kartu pada daftar D.G bahasa+level itu, mulai 0> judul (komentar)   <- awal blok kartu (node tests/gcl_report.js --list zh "HSK 1")
-  kalimat | arti Indonesia | potongan kunci | sorotan Indonesia
-  - zh: kalimat boleh dipisah spasi per kata (pinyin otomatis dari kamus data; override 咱们{zánmen}); disimpan TANPA spasi.
-  - ja: kolom 5 = romaji (opsional).  de/nl/en/eo: tanpa romanisasi.
+"""Pasang KALIMAT BAWAAN untuk kartu grammar yang sudah ada:
+  python3 tools/gsb_build.py <kode> "<LEVEL>" berkas.txt             -> periksa saja
+  python3 tools/gsb_build.py <kode> "<LEVEL>" berkas.txt --pasang    -> tulis ke docs/database/kalimat/<kode>.json
+Isi berkas:
+  #<nomor kartu pada level itu, mulai 0> judul (komentar)   <- awal blok kartu (daftar: python3 tools/gsb_next.py <kode> "<LEVEL>")
+  kalimat | arti Indonesia | potongan kunci | sorotan arti // sorotan gelap | baca | sorotan kalimat asing
+  - zh: kalimat boleh dipisah spasi per kata (pinyin otomatis; override 咱们{zánmen}); disimpan TANPA spasi.   - ja: kolom 5 = romaji.   - fr: kolom 5 = IPA.
   - kunci: potongan terpendek yang utuh dari kalimat (SATU jawaban wajar); pola terpisah: 'A … B'. Harus muncul TEPAT SEKALI.
-  - sorotan: potongan di kolom arti (salin persis, huruf besar/kecil bebas); pola terpisah 'A … B'; 'kata#2' = hanya kemunculan ke-2; '-' bila tak ada padanan (tidak menyorot apa pun).
-  Maks 15 kalimat per kartu (GSBN). >=15 -> kartu tidak memakai Pustaka lagi.
-Keluaran: docs/js/gsb-all.js (gabungan semua bahasa/level)  + sinkron daftar <script> di docs/index.html dan SHELL di docs/sw.js.
-"""
+  - sorotan: salin persis; pola terpisah 'A … B'; 'kata#2' = hanya kemunculan ke-2; '-' bila tak ada padanan. Kolom 6 WAJIB (dua warna).
+  Maks 15 kalimat per kartu. Blok kartu yang sudah punya kalimat MENGGANTI kalimat lamanya.
+Bahasa baru lebih mudah lewat tools/gram_blok.py (kalimat bertanda {…} dan […])."""
 import sys,os,re,json,glob
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import gcl_build as G
 ROOT=G.ROOT;N=15
 CJ=('zh','ja')
 LEKAT=tuple(re.findall(r"'(\w+)'",re.search(r'const LEKAT=new Set\(\[(.*?)\]\)',open(os.path.join(ROOT,'docs/js/gram.js'),encoding='utf8').read())[1]))  # satu sumber: docs/js/gram.js; akhiran menempel: kunci boleh potongan di dalam kata, «kunci#n» = kemunculan ke-n, spasi dipertahankan
-BARU=sorted({os.path.basename(os.path.dirname(p))[:-4] for p in glob.glob(os.path.join(ROOT,'tools/*_src/kalimat_*.txt'))})  # otomatis; bahasa baru yang sudah punya kalimat (tools/gsb_tanda.py)
+BARU=['ko','ru','tr','tl','pt','ar']
 def cnt_once(t,k,cj):
     if cj: return t.count(k)
     return len(re.findall(r'(?<![^\W_])'+re.escape(k)+r'(?![^\W_])',t,re.I))
@@ -33,7 +33,7 @@ def build(lang,dmp,files):
     out={};errs=[];warn=[];total=0
     cards=dmp['cards'][lang]
     for f in files:
-        lv=re.match(r'^%s_(.+)\.txt$'%lang,os.path.basename(f)).group(1)
+        lv=LVL.replace(' ','')
         lvc=[c for c in cards if c[1].replace(' ','')==lv]
         cur=None;seen={}
         for ln,raw in enumerate(open(f,encoding='utf8'),1):
@@ -96,55 +96,22 @@ def build(lang,dmp,files):
             if lang=='zh': rom=G.pin_tokens(sent,dmp['pin'],errs,ctx)
             if len(out[cur])>=N: errs.append(ctx+' lebih dari %d kalimat untuk kartu ini'%N);continue
             out[cur].append([t,rom,arti,'…'.join(kp) if False else (' … '.join(kp) if len(kp)>1 else kp[0]),hl]+([fh] if fh else []));total+=1
-    if lang in('fr','es'):  # kalimat A1 (dan 2 kartu lama es A2) ditulis sebelum aturan ini: cukup peringatan
-        q=os.path.join(ROOT,'tools/%s_src/gsb_lama_A2.txt'%lang);m=len(open(q,encoding='utf8').read().split('\n')) if os.path.exists(q) else 0
-        lama=lambda w:w.startswith(lang+'_A1') or int(re.match(r'[^:]+:(\d+)',w)[1])<=m+1
-        errs+=[w+' (panjangkan kalimat atau pendekkan {…})' for w in warn if not lama(w)];warn=[w for w in warn if lama(w)]
-    elif lang in BARU:errs+=[w+' (panjangkan kalimat atau pendekkan {…})' for w in warn];warn=[]  # bahasa baru: tiap kalimat wajib bisa jadi soal rumpang
+    if lang in BARU+['fr','es']:errs+=[w+' (panjangkan kalimat atau pendekkan kunci)' for w in warn];warn=[]  # bahasa baru: tiap kalimat wajib bisa jadi soal rumpang
     return out,errs,warn,total
-LOADER="""/* DIBUAT oleh tools/gsb_build.py; jangan edit manual. D2: kalimat bawaan dimuat SETELAH aplikasi tampil, bahasa aktif lebih dulu. */
-const GSB_LANGS=__L__,gsbAda=new Set();let gsbJalan=0;
-function gsbMuat(){
- if(gsbJalan||globalThis.GSB_INLINE)return;
- const akt=(typeof S!='undefined'&&S.o&&S.o.lang)||'',l=[...(typeof aktifLg=='function'&&typeof D!='undefined'?aktifLg():[]),akt,...GSB_LANGS].find(x=>GSB_LANGS.includes(x)&&!gsbAda.has(x));if(!l)return;
- gsbJalan=1;const s=document.createElement('script');s.src='js/gsb-'+l+'.js';
- s.onload=()=>{gsbAda.add(l);gsbJalan=0;if(typeof g4Muat=='function')g4Muat(l);try{GMVER.sigG=null}catch(e){}
-  /* gambar ulang sekali untuk bahasa aktif, kecuali pengguna sedang mengetik atau panel terbuka */
-  if(l==akt){const a=document.activeElement;if(!(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))&&!document.querySelector('.edm'))try{render()}catch(e){}}
-  setTimeout(gsbMuat,60)};
- s.onerror=()=>{s.remove();gsbJalan=0};/* dicoba lagi saat online */
- document.body.appendChild(s)}
-if(typeof window!='undefined')window.addEventListener('online',()=>gsbMuat());
-"""
-def sync(names):
-    """index.html hanya memuat gsb-load.js; berkas per bahasa masuk SHELL sw.js (offline) dan dimuat belakangan."""
-    p=os.path.join(ROOT,'docs','index.html');s=open(p,encoding='utf8').read()
-    s=re.sub(r'(<script src="js/gsb-[^"]+"></script>)+','',s)
-    a='<script src="js/ai-cloze.js"></script>';assert a in s
-    s=s.replace(a,'<script src="js/gsb-load.js"></script>'+a,1);open(p,'w',encoding='utf8').write(s)
-    p=os.path.join(ROOT,'docs','sw.js');s=open(p,encoding='utf8').read()
-    s=re.sub(r"'js/gsb-[^']+',","",s);a="'js/ai-cloze.js',";assert a in s
-    s=s.replace(a,''.join("'js/%s',"%n for n in ['gsb-load.js']+names)+a,1);open(p,'w',encoding='utf8').write(s)
 def main():
-    dmp=G.dump();langs=list(G.OUT)+['fr','es']+BARU;bad=0;chunks={}  # D2: selalu bangun SEMUA bahasa -> satu berkas per bahasa docs/js/gsb-<bahasa>.js
-    for lang in langs:
-        for f in sorted(glob.glob(os.path.join(ROOT,'tools','gsb_src',lang+'_*.txt'))):
-            lv=re.match(r'^%s_(.+)\.txt$'%lang,os.path.basename(f)).group(1)
-            bank,errs,warn,tot=build(lang,dmp,[f])
-            for e in errs[:40]: print('  !',e)
-            for w in warn[:20]: print('  ~',w)
-            if errs: bad+=len(errs)
-            full=sum(1 for v in bank.values() if len(v)>=N)
-            body=',\n'.join(json.dumps(k,ensure_ascii=False)+':'+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in bank.items() if v)
-            fn='gsb-%s-%s.js'%(lang,lv)
-            chunks.setdefault(lang,[]).append('/* Kalimat bawaan kartu grammar (%s %s) — DIBUAT oleh tools/gsb_build.py dari tools/gsb_src/%s_%s.txt; jangan edit manual. Baris: [kalimat, romanisasi, arti, kunci, sorotan Indonesia] */\nObject.assign(GSB,{\n%s\n});\n'%(lang,lv,lang,lv,body))
-            print(fn,len([v for v in bank.values() if v]),'kartu (%d penuh=%d kalimat)'%(full,N),tot,'kalimat',len(errs),'galat')
-    out=os.path.join(ROOT,'docs','js');names=['gsb-%s.js'%l for l in chunks]
-    for fn in os.listdir(out):
-        if fn.startswith('gsb-') and fn not in names+['gsb-load.js']: os.remove(os.path.join(out,fn))
-    for l,c in chunks.items():
-        hdr='/* Kalimat bawaan kartu grammar (%s) — DIBUAT oleh tools/gsb_build.py; jangan edit manual. */\n'%l
-        open(os.path.join(out,'gsb-%s.js'%l),'w',encoding='utf8').write(hdr+''.join(c))
-    open(os.path.join(out,'gsb-load.js'),'w',encoding='utf8').write(LOADER.replace('__L__',json.dumps(list(chunks))))
-    sync(names);sys.exit(1 if bad else 0)
+    global LVL
+    a=[x for x in sys.argv[1:] if x!='--pasang']
+    if len(a)!=3:sys.exit(__doc__)
+    import gramdb as D
+    lang,LVL,f=a;B=D.Bhs(lang);bank,errs,warn,tot=build(lang,G.dump(),[f]);bank={k:v for k,v in bank.items() if v}
+    semua={r[0]:k for k,v in B.kal.items() if k not in bank for r in v}
+    for k,v in bank.items():
+        for r in v:
+            if r[0] in semua:errs.append('kalimat sudah ada di kartu %s: %s'%(semua[r[0]],r[0]))
+            if len(r)<6:errs.append('sorotan kalimat asing (kolom 6) belum ada: '+r[0])
+    for e in errs[:40]:print('  !',e)
+    for w in warn[:20]:print('  ~',w)
+    print(lang,LVL,len(bank),'kartu (%d penuh=%d kalimat)'%(sum(len(v)>=N for v in bank.values()),N),tot,'kalimat',len(errs),'galat')
+    if errs or '--pasang' not in sys.argv:sys.exit(1 if errs else 0)
+    B.kal.update(bank);B.simpan();print('✓ masuk database; lanjut: python3 tools/rakit.py --cek')
 if __name__=='__main__': main()

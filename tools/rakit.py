@@ -3,8 +3,8 @@
   python3 tools/rakit.py "ringkasan perubahan"            -> versi patch+1  (mis. 7.118.0 -> 7.118.1)
   python3 tools/rakit.py "ringkasan perubahan" 7.119.0    -> versi tertentu
   python3 tools/rakit.py --cek                            -> hanya sinkron + bangun + tes (tanpa naik versi / zip)
-Urutan: 1 sinkronkan daftar berkas sw.js dengan index.html (otomatis; tak perlu mengedit sw.js lagi) -> 2 bangun ulang data
-turunan (tools/gcl_build.py, tools/gsb_build.py) -> 3 jalankan semua tes -> 4 naikkan versi (sw.js + gram.js) + CHANGELOG
+Urutan: 1 sinkronkan daftar berkas sw.js dengan index.html (otomatis; tak perlu mengedit sw.js lagi) -> 2 periksa kalimat
+grammar -> 3 jalankan semua tes -> 4 naikkan versi (sw.js + gram.js) + CHANGELOG
 -> 5 buat HTML tunggal + ZIP ke /home/claude/out.
 Berhenti di langkah pertama yang gagal dan mengatakan apa yang harus diperbaiki."""
 import sys,os,re,glob,subprocess,shutil,datetime,hashlib,json
@@ -27,7 +27,8 @@ def sync_shell():
         if not os.path.exists('docs/js/'+f):print('  ! index.html memuat js/%s tetapi berkasnya tidak ada'%f)
     free=sorted(set(os.listdir('docs/js'))-set(js))
     if free:print('  ~ berkas js tidak terdaftar di index.html/sw.js (abaikan bila memang dimuat lewat app.js):',', '.join(free))
-    new=['./','index.html']+[o for o in old if o.startswith('css/')]+['js/'+f for f in js]+[o for o in old if not o.startswith(('js/','css/')) and o not in ('./','index.html')]
+    db=['database/'+f+'.json' for f in subprocess.run(['node','tools/db.js','--berkas'],capture_output=True,text=True,check=True).stdout.split()]
+    new=['./','index.html']+db+[o for o in old if o.startswith('css/')]+['js/'+f for f in js]+[o for o in old if not o.startswith(('js/','css/','database/')) and o not in ('./','index.html')]
     sw2=sw[:m.start(1)]+','.join("'%s'"%x for x in new)+sw[m.end(1):]
     if sw2!=sw:wr('docs/sw.js',sw2);print('✓ sw.js SHELL disinkronkan (%d berkas)'%len(new))
     else:print('✓ sw.js SHELL sudah sinkron (%d berkas)'%len(new))
@@ -41,14 +42,9 @@ def stamp_hash():
 args=[a for a in sys.argv[1:]]
 cek=(args[:1]==['--cek']);summ=None if cek else (args[0] if args else None)
 if not cek and not summ:stop('beri ringkasan: python3 tools/rakit.py "ringkasan perubahan"  (atau --cek)')
-run(['node','tools/data_pecah.js'],'pecah data per bahasa');print('✓ data per bahasa')
+print('✓',run(['node','tools/db.js','--cek'],'keutuhan docs/database').strip())
 sync_shell()
-if glob.glob('tools/gcl_src/*.txt'):run(['python3','tools/gcl_build.py'],'build bank soal Cloze');print('✓ bank soal Cloze')
-run(['python3','tools/gsb_tanda.py'],'kalimat bertanda');print('✓ kalimat bertanda bahasa baru')
 run(['python3','tools/cek_kalimat_baru.py'],'cek kalimat bahasa baru');print('✓ kalimat bahasa baru: lengkap dan warnanya berpasangan')
-for b in('baru_build','fr_build','es_build'):run(['python3','tools/%s.py'%b],b)
-print('✓ data bahasa baru dibangun ulang dari sumber')
-if glob.glob('tools/gsb_src/*.txt'):run(['python3','tools/gsb_build.py'],'build kalimat bawaan grammar');print('✓ kalimat bawaan grammar')
 run(['python3','tools/cek_2warna.py'],'cek sorotan dua tingkat');print('✓ sorotan dua tingkat')
 sync_shell()
 o=run(['node','tests/jalankan.js'],'tes');print('✓',o.strip().splitlines()[-1])

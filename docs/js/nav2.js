@@ -39,7 +39,7 @@ var HELP=[['Ctrl / ⌘ + K  atau  /','Pencarian cepat (menu, bahasa, kata)'],['A
 function help(){var o=document.getElementById('nv2h');if(o){o.remove();return}
  o=document.createElement('div');o.id='nv2h';o.className='n2h';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Pintasan keyboard');
  var names=tabs().map(function(b,i){return '<span><b>'+(i+1)+'</b> '+(b.querySelector('em')||{}).textContent+'</span>'}).join('');
- o.innerHTML='<div class="n2hc"><div class="n2ht"><b>⌨️ Pintasan & navigasi</b><button type="button" class="mini" data-n2="x" aria-label="Tutup">✕</button></div><dl>'+HELP.map(function(r){return '<dt>'+r[0].replace(/[<>&]/g,'')+'</dt><dd>'+r[1]+'</dd>'}).join('')+'</dl><div class="n2tn">'+names+'</div></div>';
+ o.innerHTML='<div class="n2hc"><div class="n2ht"><b>⌨ Pintasan & navigasi</b><button type="button" class="mini" data-n2="x" aria-label="Tutup">✕</button></div><dl>'+HELP.map(function(r){return '<dt>'+r[0].replace(/[<>&]/g,'')+'</dt><dd>'+r[1]+'</dd>'}).join('')+'</dl><div class="n2tn">'+names+'</div></div>';
  document.body.appendChild(o);o.querySelector('button').focus()}
 document.addEventListener('click',function(e){var o=document.getElementById('nv2h');if(!o)return;if(e.target===o||e.target.closest('[data-n2=x]')){e.stopPropagation();o.remove()}},true);
 var gT=0;

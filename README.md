@@ -18,17 +18,17 @@ python3 -m http.server 8000
 ## Struktur
 
 ```
+docs/database/        ISI: kosakata, grammar, kalimat, soal game, clue (JSON, dibaca aplikasi; nanti ke Supabase)
 docs/                 aplikasi (HTML + CSS + JS biasa, tanpa build; berkas JS di docs/js)
   index.html · sw.js · manifest.webmanifest · css/ · icons/
   js/app.js pustaka.js gram.js ai-class.js ...  inti, Pustaka, grammar, Kelas AI
-  js/gamedata-a.js gamedata-b.js                data game (edit langsung)
-  js/gamedata-gcl.js gsb-all.js                 DIBANGUN otomatis dari tools/gcl_src & tools/gsb_src
+  js/gamedata-a.js gamedata-b.js                kode mesin game (soalnya di docs/database/game)
 tests/                semua_tes.txt (semua tes) + jalankan.js (penjalan) + load.js
-tools/                rakit.py (satu perintah penutup), gsb_*, gcl_*, gsk_apply.py
+tools/                rakit.py (satu perintah penutup), pemasang isi (pasang_kosakata, gram_blok, gsb_build)
 prompt/               prompt lanjutan, satu file per tugas (hapus bila tugas tuntas)
 PANDUAN_UPDATE.md     cara menambah game, kartu, soal, fitur
 .github/workflows/    reminder-ntfy.yml (opsional)
 ```
 
-## Data kosakata
-Sumber yang diedit: `tools/data_src/data.js`. Berkas `docs/js/data-{inti,tx,zh,ja,de,eo,nl,en,cek}.js` dibuat oleh `node tools/data_pecah.js` (otomatis lewat `tools/rakit.py`).
+## Data kosakata, grammar, dan kalimat
+Satu-satunya sumber: `docs/database/` (cara mengedit: `docs/database/BACA-SAYA.md`).

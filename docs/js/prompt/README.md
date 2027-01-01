@@ -1,4 +1,4 @@
-# Prompt aplikasi — peta untuk developer (v8.11.7)
+# Prompt aplikasi — peta untuk developer (9.36.0)
 
 Semua fungsi yang **menyusun teks untuk ditempel ke AI** dipisah per **tugas** di folder ini. Tidak ada modul/`import`: berkas-berkas ini adalah skrip klasik, fungsinya global, dan dimuat tepat **setelah** berkas induknya (lihat `index.html` dan `sw.js`). Logika aplikasi (pindai level, pencocokan, penyimpanan, tampilan) tetap di berkas induk.
 
@@ -17,6 +17,7 @@ Semua fungsi yang **menyusun teks untuk ditempel ke AI** dipisah per **tugas** d
 ## Aturan saat mengubah prompt
 1. Format keluaran harus tetap bisa dibaca parser Pustaka (`libParse`): baris `Judul:` dan `Bahasa:` (v8.11.6), paragraf, `[n.m]`, `Romaji:`/`Arti:`/`Kata:`. Baris `Bahasa:`/`Level:` di awal teks menetapkan bahasa dan level Pustaka otomatis.
 2. Batas panjang prompt diuji di `tests/test_adapt.js` (mis. <6200 karakter per bagian untuk Adaptasi Level) — paket AI gratis punya batas pesan.
+2b. Kelas AI: instruksi < 9.800 karakter dan contoh `AITAG` tiap bahasa harus lolos pembaca tag (`test_popup`).
 3. Jangan menaruh logika non-prompt di sini; fungsi di sini hanya merakit string dari data yang sudah dihitung.
 4. Jalankan `node tests/jalankan.js --ekstrak`, ubah tes, lalu `--pak`. Pemuat tes membaca berkas induk + berkas prompt-nya lewat `tests/prompt_parts.js`.
 

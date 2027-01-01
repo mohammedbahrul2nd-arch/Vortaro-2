@@ -12,7 +12,7 @@ posisi={}
 semua=sorted(os.path.relpath(os.path.join(d,f),R) for d,_,fs in os.walk(R) for f in fs if f.endswith(('.js','.css')))
 for f in semua:
     t=rd(f)
-    if f=='sw.js':continue
+    if f in('sw.js','js/db-muat.js'):continue  # db-muat butuh server; di HTML isi database ditanam
     if f.endswith('.css'):
         import base64;t=re.sub(r'url\(\.\./(font/[\w-]+\.woff2)\)',lambda m:'url(data:font/woff2;base64,%s)'%base64.b64encode(open(os.path.join(R,m[1]),'rb').read()).decode(),t)
         if t not in H:bad.append('css berbeda: '+f)
@@ -24,7 +24,9 @@ urut=['js/'+x for x in re.findall(r'<script src="js/([^"]+)"',idx)]
 for a,b in zip(urut,urut[1:]):
     if a in posisi and b in posisi and posisi[a]>posisi[b]:bad.append('urutan muat: %s setelah %s'%(a,b))
 sisa=[b[:70] for i,b in enumerate(blok) if i not in posisi.values()]
-if len(sisa)!=2:bad.append('skrip tambahan di HTML: %s'%sisa)
+import json;tanam={k:v for x in re.findall(r'<script type="application/json" id="vr(?:db|kal)">(.*?)</script>',H,re.S) for k,v in json.loads(x).items()};adb={os.path.relpath(os.path.join(d,f),R+'/database')[:-5]:json.loads(rd(os.path.relpath(os.path.join(d,f),R))) for d,_,fs in os.walk(R+'/database') for f in fs if f.endswith('.json')}
+if tanam!=adb:bad.append('isi database berbeda')
+if len(sisa)!=3:bad.append('skrip tambahan di HTML: %s'%sisa)
 badan=lambda s:re.search(r'<body>(.*?</main>)',s,re.S)[1]
 if badan(idx)!=badan(H):bad.append('kerangka halaman / animasi pembuka berbeda')
 v=re.search(r"VERSION='([\d.]+)'",rd('sw.js'))[1];g=re.search(r"GM_VER='([\d.]+)'",H)[1]

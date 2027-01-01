@@ -1,5 +1,7 @@
 ## TUGAS AKTIF {{VER}} — KALIMAT BAWAAN (GSB) UNTUK SEMUA KARTU GRAMMAR
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
@@ -25,10 +27,10 @@ Untuk Jerman/Jepang/dst: lihat isi kartu lewat `V.D.G.filter(g=>g[1]==L&&g[2]==l
 
 ### ALUR HEMAT TOKEN (tulis langsung, tanpa agen/subagen)
 1. `python3 tools/gsb_next.py zh "HSK 1" 10` → daftar ringkas 10 kartu berikutnya (otomatis mulai dari kartu belum selesai). Jangan membaca ulang berkas sumber/zip/CHANGELOG.
-2. Tulis SEMUA kalimat batch dengan SATU perintah `cat >> tools/gsb_src/<bhs>_<level>.txt <<'EOF' ...` (jangan Read/Edit berkas sumber besar).
+2. Tulis SEMUA kalimat batch ke satu berkas baru di /tmp (format di kepala `tools/gsb_build.py`), periksa dengan `python3 tools/gsb_build.py <bhs> "<LEVEL>" berkas.txt`, lalu ulangi dengan `--pasang`. Kolom 6 (sorotan kalimat asing) wajib.
 3. `python3 tools/gsb_build.py zh | grep -E "!|gsb-"` → perbaiki hanya baris galat (pesan «kalimat ganda = baris N» menunjuk sumber duplikat). Perbaiki banyak baris sekaligus dengan satu skrip python (ganti per nomor baris).
 4. zh: `python3 tools/gsb_lvl.py zh_HSK1.txt <baris_awal_batch>` → hanya kata di luar level; ganti bila tidak wajar.
-5. Tutup batch dengan SATU perintah: `python3 tools/gsb_release.py "<ringkasan batch>"` (build, versi, CHANGELOG, semua tes, perbarui prompt, zip). Lalu SendUserFile zip + prompt dari /home/claude/out/ dan jawab SINGKAT (3–6 kalimat: kartu yang selesai, kartu <15, file).
+5. Tutup batch dengan SATU perintah: `python3 tools/rakit.py "<ringkasan batch>"`, lalu kirim ZIP dan HTML dari /home/claude/out.
 6. Targetkan 10–12 kartu per batch bila token cukup; jangan membuat TaskCreate banyak, jangan narasi panjang, jangan memeriksa browser kecuali diminta.
 
 ### Pelajaran
@@ -92,7 +94,7 @@ Contoh topik «sudah melakukan X» (terang / gelap):
 - Kata Indonesia disalin utuh dari arti. Arti tidak menambah kata yang tak ada di kalimat asing (mis. «mobil baru» untuk *ein Auto*).
 - Romaji/IPA dibaca ulang: 開く «aite» (terbuka sendiri) vs «hiraite» (membuka sesuatu), 空いている «suite», 辛い «karai», 十分 «juppun» (10 menit) vs «jūbun» (cukup), 寝ちゃ «nechaa», kōhī, pātī.
 
-### Format sumber (tools/gsb_src/<bhs>_<level>.txt, mis. zh_HSK1.txt)
+### Format berkas batch
 `#<indeks kartu> judul` lalu 15 baris: `kalimat | arti Indonesia | kunci | terang // gelap (Indonesia) | romaji/IPA (boleh kosong untuk de/nl/en/eo) | terang // gelap (asing)`. Contoh: `Ich kann schwimmen. | Saya bisa berenang. | kann | bisa // berenang |  | kann // schwimmen`. **6 kolom wajib.**
 - zh: tulis dipisah spasi per kata (pinyin otomatis); nama diri/aksara tak dikenal → override `李{Lǐ} 明{Míng}`, `北京{Běijīng}`, `中国{Zhōngguó}`; tambah kata yang sering ke PIN_EXTRA di tools/gcl_build.py. Jangan memakai ？ di tengah kalimat; 儿 menyatu (这儿).
 - Jalankan `python3 tools/gsb_build.py [bhs]` → menulis docs/js/gsb-<bhs>-<level>.js dan menyinkronkan <script> di docs/index.html + SHELL docs/sw.js. Galat (!) harus 0; peringatan (~) soal rumpang boleh (kalimat <5 aksara tak jadi soal rumpang tetapi tetap tampil sebagai contoh).

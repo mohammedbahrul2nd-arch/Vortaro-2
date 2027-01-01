@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Pemenggalan dan cara baca (furigana) semua kata Jepang yang muncul di kalimat Vortaro -> docs/js/furi.js
+"""Pemenggalan dan cara baca (furigana) semua kata Jepang yang muncul di kalimat Vortaro -> docs/database/furigana.json
   pip install --break-system-packages sudachipy sudachidict_core ;  python3 tools/furi_buat.py
-Isi: FURI = "bentuk di teks=baca,kata dasar|…". Bacaan yang bergantung konteks (人: ひと/にん/じん) ditulis sebagai "sebelumnya>bentuk" atau "bentuk<sesudahnya".
+Isi: baris [bentuk di teks, baca, kata dasar]. Bacaan yang bergantung konteks (人: ひと/にん/じん) ditulis sebagai "sebelumnya>bentuk" atau "bentuk<sesudahnya".
 Jalankan ulang bila kalimat Jepang bertambah. Akhir skrip mengukur ketepatan terhadap penganalisisnya."""
 import asyncio,json,os,re,collections,threading,http.server,functools,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -57,8 +57,12 @@ def main():
                 if r==top:continue
                 if pv and A[pv].most_common(1)[0][0]==r and sum(A[pv].values())==A[pv][r]:T[pv+'>'+s]=r
                 elif nx and B[nx].most_common(1)[0][0]==r and sum(B[nx].values())==B[nx][r]:T[s+'<'+nx]=r
-    out='|'.join(k+('='+v if v else '') for k,v in sorted(T.items()))
-    open(R+'/docs/js/furi.js','w',encoding='utf8').write('/* DIBUAT oleh tools/furi_buat.py; jangan edit manual. Pemenggalan, cara baca, dan kata dasar bahasa Jepang di kalimat Vortaro. */\nvar FURI='+json.dumps(out,ensure_ascii=False)+';\n')
-    print(len(T),'bentuk,',ganda,'berbacaan ganda,',len(out.encode())//1024,'KB')
+    B=[]
+    for k,v in sorted(T.items()):
+        r=[k,*v.split(',',1)]
+        while len(r)>1 and not r[-1]:r.pop()
+        B.append(r)
+    sys.path.insert(0,R+'/tools');import gramdb;gramdb.tulis('furigana',{'kolom':['tulisan','baca','dasar'],'baris':B})
+    print(len(T),'bentuk,',ganda,'berbacaan ganda')
     json.dump([[t,[q and q[:3] for q in u]] for t,u in U],open('/tmp/furi_uji.json','w'),ensure_ascii=False);json.dump(W,open('/tmp/furi_kartu.json','w'),ensure_ascii=False)
 main()

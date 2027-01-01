@@ -1,5 +1,7 @@
 # Audit sorotan (highlight) kartu grammar
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
@@ -13,7 +15,7 @@ Lampirkan zip terbaru, `node tests/jalankan.js` harus SEMUA LULUS. Pemilik memak
 Kalimat dan arti sudah benar, tetapi sorotan asing/Indonesia tidak tepat. Perbaiki HANYA sorotan; jangan ubah kalimat atau arti (kalau menemukan salah, laporkan).
 
 ## Data & cara tampil
-- `tools/gsb_src/<bahasa>_<level>.txt`: `kalimat | arti | kunci | sorotan | romanisasi`. Jangan edit gsb-all.js (hasil `tools/gsb_build.py`).
+- `docs/database/kalimat/<kode>.json`: kolom `sorot_arti` dan `sorot_kalimat`, satu baris per kalimat.
 - `gmHLS` (gram.js) menyorot SEMUA kemunculan dan cocok sampai ke potongan di dalam kata.
 - Sorotan "-" (kosong) membuat aplikasi menebak dari glosa (`gzTrH`, app.js), bisa salah sorot.
 
@@ -65,7 +67,7 @@ Contoh topik «sudah melakukan X» (terang / gelap):
 Tahap kerja (urut): 1) kode + tes; 2) isi data per batch (maks 40 kartu), mulai ja N3, lalu bahasa lain. Tanda `[diaudit]` = hanya lolos audit satu tingkat; kartu yang sudah dua tingkat diberi tambahan `[2warna]`, jangan dicek ulang.
 
 ## Juga diperiksa
-Contoh di kartu grammar (D.G), soal rumpang (gcl_src), dan kalimat Pustaka bertag: laporkan dulu sebelum diubah.
+Contoh di kartu grammar (D.G), soal rumpang (`game/soal_grammar.json`), dan kalimat Pustaka bertag: laporkan dulu sebelum diubah.
 
 ## Kartu yang kutemukan sendiri (dahulukan)
 (tulis di sini: bahasa, judul kartu, kalimat)
@@ -90,7 +92,7 @@ Pola baku per jenis kartu: `_template-kalimat-grammar.md` «SOROTAN DUA TINGKAT�
 - BERIKUTNYA: clue pasangan Jepang (387 belum ada; `node tools/jb_cari.js`), lalu cek acak sorotan (5 kalimat per kartu).
 - Batch 9 (8.12.36): ja N5 «kosong» tuntas (45 diisi: ね→ya, よ→lho, なあ→aduh/wah/ah; sisa は・の・を・が・に dll. memang tanpa padanan). ja N5 kartu #0–#39 dibaca SEMUA kalimatnya; 15 sorotan terlalu lebar dirapikan (に→pada, で→di, が→yang).
 - Batch 10 (8.12.37): ja N5 kartu #40–#79 dibaca semua kalimatnya; sorotan diperbaiki: #48 → «lebih … daripada» (15), #60 出かけたり → «kadang … kadang».
-- TANDA AUDIT: kartu yang sudah diaudit diberi `[diaudit]` di baris judul `#n` pada tools/gsb_src (ja N5 #0–#79). JANGAN diperiksa lagi; tandai setiap batch baru.
+- TANDA AUDIT: ID kartu yang sudah diaudit dicatat di `tools/grammar_diaudit.txt`. JANGAN diperiksa lagi; tambahkan setiap batch baru.
 - Batch 11 (8.12.38): ja N3 kartu #0–#39 dibaca semua kalimatnya (atas permintaan pemilik, N3 didahulukan); 84 sorotan terlalu lebar/kurang tepat dirapikan. Tanda `[diaudit]` dipasang.
 - Batch 12 (8.12.39): pemilik mengizinkan kesalahan romaji/kalimat/arti/kunci LANGSUNG diperbaiki (berlaku juga untuk batch berikutnya). Semua temuan laporan batch 10–11 sudah dibetulkan, termasuk romaji sejenis di semua file ja. Ja N3 #40–#79 diaudit (beberapa arti dan sorotan dirapikan).
 - Batch 13 (8.12.40): ja N3 #80–#119 diaudit; sorotan つもりだった dan というより dirapikan, beberapa arti dan fakta usia minum (二十歳) dibetulkan.

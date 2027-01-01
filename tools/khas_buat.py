@@ -1,26 +1,14 @@
 #!/usr/bin/env python3
-"""Buat docs/js/gamedata-khas.js untuk game khas bahasa (games6.js): akar kata Arab, fokus Tagalog, akhiran Turki, dan kasus Rusia.
-Sumber: tools/khas/*.txt (tulis tangan) + kalimat Rusia yang ada di aplikasi (kosakata & kartu grammar).
-Kasus Rusia ditentukan dengan pymorphy3 (pip install pymorphy3) dan hanya dipakai bila kasusnya pasti. Jalankan ulang setelah kalimat Rusia berubah."""
+"""Bangun ulang tabel kasus_rusia di docs/database/game/kasus.json (game kasus Rusia, games6.js) dari kalimat Rusia di database (kosakata & kalimat grammar).
+Kasus ditentukan dengan pymorphy3 (pip install pymorphy3) dan hanya dipakai bila kasusnya pasti. Tanpa pilihan: hitung saja. Tambahkan --pasang untuk menulis (mengganti seluruh tabel).
+Akar kata Arab, fokus Tagalog, dan nomina Turki diedit langsung di docs/database/game/khas.json."""
 import json,os,re,subprocess,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/tools')
-from latin_ar import latin
-def baris(f):return [x.rstrip('\n') for x in open(f'{R}/tools/khas/{f}',encoding='utf8') if x.strip() and x[0]!='#']
-AK=[]
-for x in baris('akar_ar.txt'):
-    a,lv,ks=x.split('|');k=[p.split('=') for p in ks.split(';')];assert len({m for _,m in k})==len(k)>=3,x
-    AK.append([a,lv,[[w,latin(w),m] for w,m in k]])
-FK=[]
-for x in baris('fokus_tl.txt'):
-    r=x.split('|');p,o=r[1].split(','),r[2].split(',');assert len(p)==len(o)==3 and len(r)==7,x;FK.append([r[0],p,o]+r[3:])
-TR=[]
-for x in baris('nomina_tr.txt'):
-    j,ks=x.split('|')
-    for p in ks.split(';'):w,m=p.split('=');TR.append([j,w,m])
+import gramdb
 # ---------- Rusia
 import pymorphy3
 M=pymorphy3.MorphAnalyzer()
-js=r"""process.chdir(process.argv[1]);const V=require(process.argv[1]+'/tests/load.js'),fs=require('fs'),vm=require('vm');const c={GSB:{}};vm.createContext(c);vm.runInContext(fs.readFileSync('docs/js/gsb-ru.js','utf8'),c);
+js=r"""process.chdir(process.argv[1]);const V=require(process.argv[1]+'/tests/load.js'),fs=require('fs'),vm=require('vm');const c={GSB:{}};vm.createContext(c);vm.runInContext(require(process.argv[1]+'/tools/db.js').kal('ru'),c);
 const o=[],s=new Set(),put=(f,i,lv)=>{if(f&&i&&!s.has(f)){s.add(f);o.push([f,i,lv])}};for(const k of V.D.C)for(const e of k[3].ru||[]){const m=/^(.+?)\s*\(([^()]+)\)\s*$/.exec(e[2]||'');if(m)put(m[1].trim(),m[2],e[3])}for(const g of V.D.G)if(g[1]=='ru'&&c.GSB[g[0]])for(const x of c.GSB[g[0]])put(x[0],x[2],g[2]);console.log(JSON.stringify(o))"""
 K=json.loads(subprocess.run(['node','-e',js,R],capture_output=True,text=True,check=True).stdout)
 GOV={}
@@ -84,8 +72,8 @@ for f,arti,lv in K:
     if calon:
         calon.sort(key=lambda x:(x[0],stat.get((lv,x[2][3]),0)));q=calon[0][2];stat[lv,q[3]]=stat.get((lv,q[3]),0)+1;out.append([lv]+q)
 print('kasus Rusia',len(out),dict(sorted(stat.items())))
-open(R+'/docs/js/gamedata-khas.js','w',encoding='utf8').write('/* DIBUAT oleh tools/khas_buat.py; jangan edit manual. Sumber: tools/khas/*.txt dan kalimat Rusia di aplikasi.\n   KHAR akar Arab · KHTL fokus Tagalog · KHTR nomina Turki · KHRU kasus Rusia [level, kalimat, mulai, panjang, kasus, jamak, preposisi, pengecoh, kata dasar] */\n'+''.join(f'const {n}={json.dumps(v,ensure_ascii=False,separators=(",",":"))};\n' for n,v in(('KHAR',AK),('KHTL',FK),('KHTR',TR),('KHRU',out))))
-print('Arab',sum(len(a[2]) for a in AK),'kata',len(AK),'akar; Tagalog',len(FK),'; Turki',len(TR))
+if '--pasang' in sys.argv:
+    T=gramdb.baca('game/kasus_rusia');T['baris']=out;gramdb.tulis('game/kasus_rusia',T)
 if __name__=='__main__' and '--lihat' in sys.argv:
     import random;random.seed(4)
     for r in random.sample(out,70):print(r[0],r[4],r[5],'|',r[1][:r[2]]+'['+r[1][r[2]:r[2]+r[3]]+']'+r[1][r[2]+r[3]:],'|',r[7],'|',next(a for f,a,_ in K if f==r[1]))

@@ -1,6 +1,6 @@
 /* Vortaro — CARA BACA (9.27.0): bacaan per kata untuk ko ru en fr, harakat untuk ar, dan ruby pada kata kepala kartu.
    Fungsi di sini hanya MEMBACA progres. Pilihan tampilan dan pemasang ke kalimat ada di ketuk.js.
-   Korea dan Rusia: aturan yang sama dengan tools/baru_rom.py (diuji test_baca). Inggris/Prancis: tabel BACAAN (tools/bacaan_buat.py). */
+   Korea dan Rusia: aturan yang sama dengan tools/baru_rom.py (diuji test_baca). Inggris/Prancis dan tekanan Rusia: docs/database/bacaan (tools/bacaan_buat.py). */
 
 /* ambang «sudah hafal» KHUSUS cara baca: kartu ulas berjarak minimal 21 hari. Tidak berhubungan dengan FC_DONE atau status Kosakata. */
 const bcHafal=k=>{const c=S.srs[k];return!!(c&&c.t==2&&c.i>=21)};
@@ -34,8 +34,11 @@ function bcRu(w,tekan){let out='',prev=' ',i=0;for(const ch of w){const c=ch.toL
  return out.normalize('NFC')}
 
 /* ---------- tabel per bentuk kata ---------- */
-const BCT={};
-function bcTabel(L){let m=BCT[L];if(m)return m;m=new Map();const raw=typeof BACAAN!='undefined'&&BACAAN[L];if(raw)for(const x of raw.split('|')){const i=x.lastIndexOf('=');m.set(x.slice(0,i),x.slice(i+1))}return BCT[L]=m}
+var BCT=BCT||{},bcJalan={};
+const bcTabel=L=>BCT[L]||(bcAmbil(L),new Map());
+/* diambil sekali saat pertama dibutuhkan; kartu yang sedang tampil digambar ulang setelah datanya ada */
+function bcAmbil(L){if(bcJalan[L]||BCT[L]||!['en','fr','ru'].includes(L)||typeof fetch!='function'||globalThis.GSB_INLINE)return;bcJalan[L]=1;
+ fetch('database/bacaan/'+L+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(t=>{dbBacaan(L,t);if(typeof tab!='undefined'&&tab=='fc'&&fcCur&&fcLg(fcCur)==L&&!nyEl)render()}).catch(()=>{setTimeout(()=>{bcJalan[L]=0},15e3)})}
 /* kata pada teks; harus sama dengan TOK di tools/bacaan_buat.py (ditambah angka) */
 const BCTOK=/[\p{L}\p{M}\p{N}]+(?:['’\-][\p{L}\p{M}\p{N}]+)*/gu;
 /* bacaan satu kata di kalimat; '' = tidak diketahui (jangan ditebak) */

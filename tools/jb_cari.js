@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-/* 8.5.0 — Pencari kartu grammar Jepang yang MUDAH TERTUKAR → tulis docs/js/ja-beda2.js (JBX = kembaran tambahan; JBC = clue pasangan).
-   Sumber: (1) kembaran manual di ja-beda.js (dibuat dua arah), (2) kartu satu bentuk beda makna (mis. ずつ / ずつ（sedikit demi sedikit）),
-           (3) kemiripan teks fungsi/keterangan (TF-IDF) + irisan bentuk Jepang (n-gram kana/kanji), (4) keluarga partikel/pola dasar (SEED).
-   Jalankan dari akar proyek: node tools/jb_cari.js        (clue pasangan dibaca dari tools/jb_clue.json, hasil tulis tangan)  */
+/* Pencari kartu grammar Jepang yang MUDAH TERTUKAR: menghitung ulang docs/database/grammar_mirip.json (kembaran tambahan JBX).
+   Sumber: (1) kembaran manual di grammar_ciri.json, dibuat dua arah, (2) kartu satu bentuk beda makna, (3) kemiripan teks fungsi/keterangan + irisan bentuk Jepang,
+           (4) keluarga partikel/pola dasar (SEED). Pasangan di grammar_beda.json selalu ikut. Clue beda diedit langsung di grammar_beda.json.
+   node tools/jb_cari.js [--tulis] */
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const R=path.join(__dirname,'..');const J=f=>fs.readFileSync(path.join(R,'docs/js',f),'utf8');
-const ctx={};vm.createContext(ctx);vm.runInContext(J('../../tools/data_src/data.js')+'\n'+J('ja-beda.js')+'\nthis.X={D,JB};',ctx);
-const {D,JB}=ctx.X;const ja=D.G.filter(g=>g[1]=='ja'),ID=new Set(ja.map(g=>g[0]));
+const ctx={};vm.createContext(ctx);vm.runInContext(require('./db.js').kode(true)+'\nthis.X={D,JB,JBC};',ctx);
+const {D,JB}=ctx.X,db=require('./db.js');const ja=D.G.filter(g=>g[1]=='ja'),ID=new Set(ja.map(g=>g[0]));
 const LV={N5:5,N4:4,N3:3,N2:2,N1:1};
 const STOP=new Set('yang dan di ke dari untuk dengan adalah atau dalam pada itu ini saya dia kita akan sudah tidak bisa lebih juga sebagai oleh karena saat ketika bentuk kata benda kerja sifat'.split(' '));
 const tok=s=>String(s||'').toLowerCase().split(/[^a-z'-]+/).filter(w=>w.length>2&&!STOP.has(w));
@@ -51,7 +51,7 @@ for(const k of Object.keys(cand).sort()){const c=cur(k);const l=cand[k].filter((
 for(const a of Object.keys(JBX))for(const b of JBX[a]){if(!JBX[b])JBX[b]=[];if(!JBX[b].includes(a)&&!cur(b).has(a))JBX[b].push(a)}
 /* manual yang searah saja → lengkapi arah baliknya lewat JBX */
 for(const k in JB)for(const s of JB[k][1])if(ID.has(s)&&!cur(s).has(k)){JBX[s]=JBX[s]||[];if(!JBX[s].includes(k))JBX[s].push(k)}
-let JBC={};try{JBC=JSON.parse(fs.readFileSync(path.join(__dirname,'jb_clue.json'),'utf8'))}catch(e){}
+const JBC=ctx.X.JBC;
 /* kunci clue boleh pendek: «N3|として||N3|について» (awalan g|ja| ditambahkan otomatis) */
 const fx=k=>k.startsWith('g|')?k:'g|ja|'+k;
 const jbcOK={};for(const k in JBC){const [a0,b0]=k.split('||'),a=fx(a0),b=fx(b0);
@@ -59,9 +59,6 @@ const jbcOK={};for(const k in JBC){const [a0,b0]=k.split('||'),a=fx(a0),b=fx(b0)
   if(!(JB[a]&&JB[a][1].includes(b))&&!(JBX[a]||[]).includes(b))(JBX[a]=JBX[a]||[]).push(b);
   if(!(JB[b]&&JB[b][1].includes(a))&&!(JBX[b]||[]).includes(a))(JBX[b]=JBX[b]||[]).push(a)}
  else console.error('clue: ID tidak ada',k)}
-const q=s=>JSON.stringify(s);
-let out='/* Kartu grammar Jepang tambahan yang mudah tertukar + clue pasangan (8.5.0). DIBUAT OTOMATIS oleh tools/jb_cari.js — jangan diedit langsung.\n   JBX[id] = ID kartu mirip di luar daftar manual JB (dua arah). JBC["a||b"] = clue singkat pembeda (a<b menurut urutan string). */\nconst JBX={\n';
-out+=Object.keys(JBX).sort().map(k=>q(k)+':'+q(JBX[k])).join(',\n')+'\n};\nconst JBC={\n'+Object.keys(jbcOK).sort().map(k=>q(k)+':'+q(jbcOK[k])).join(',\n')+'\n};\n';
-fs.writeFileSync(path.join(R,'docs/js/ja-beda2.js'),out);
+if(process.argv.includes('--tulis')){const t=db.baca('grammar_mirip'),u=db.baca('grammar_beda');t.baris=Object.keys(JBX).sort().map(k=>[k,JBX[k]]);u.baris=Object.keys(jbcOK).sort().map(k=>[...k.split('||'),jbcOK[k]]);db.tulis('grammar_mirip',t);db.tulis('grammar_beda',u)}else console.log('hitung saja; tambah --tulis untuk menulis docs/database/grammar_mirip.json');
 const cover=new Set([...Object.keys(JB),...Object.keys(JBX)]);
 console.log('JBX kartu',Object.keys(JBX).length,'tautan',Object.values(JBX).flat().length,'| kartu ja terliput',cover.size,'/',ja.length,'| clue',Object.keys(jbcOK).length);

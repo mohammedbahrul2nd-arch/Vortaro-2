@@ -114,3 +114,36 @@ html:not([data-ny-kon],[data-ny-wrn]) .kkg .kk.t1{--vc:#2f9e5840}html:not([data-
 .fcf :is(.w,h2,.gzans) rt{font-size:max(.46em,11px);font-weight:500;color:var(--m);line-height:1.15;padding:0 .18em;-webkit-user-select:none;user-select:none}
 .fcf :is(.w,.gzans).kkr{line-height:2!important}
 .fcf rt{overflow-wrap:anywhere}
+
+/* 9.31.0: porsi dan giliran bahasa */
+.bpl{list-style:none;margin:4px 0 0;padding:0}
+.bpl li{padding:12px 0 2px 12px;border-top:1px solid var(--b);border-left:4px solid var(--lc);border-radius:0;margin:0 0 6px}
+.bpl li.kini{background:color-mix(in srgb,var(--lc) 9%,transparent)}
+.bph{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px}
+.bph>span:first-child{flex:1;min-width:0}.bph b{display:block}.bph small{display:block;color:var(--m);line-height:1.4}
+.bpa{display:flex;gap:4px}.bpa button{width:44px;height:44px;min-height:44px;padding:0;display:grid;place-items:center}
+.bpa svg,.bpt svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.bpa button:disabled{opacity:.3}
+.bpt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;margin:12px 0;padding:12px 14px;min-height:56px}.bpt span{flex:1;min-width:0}.bpt b,.bpt small{display:block}.bpt small{color:var(--m);font-weight:500}
+.sesc{flex-wrap:wrap}.bpb{margin-left:auto;padding:4px 10px;min-height:32px;font-size:.82rem;position:relative}.bpb::after{content:"";position:absolute;inset:-7px 0}
+.hibb{display:flex;gap:6px}
+/* 9.31.0: keadaan cadangan */
+.cdz{margin:6px 0 12px;padding:12px 14px;border-radius:14px;border:1px solid var(--b);border-left:5px solid #b45309}.cdz.ok{border-left-color:#3f9142}.cdz b,.cdz small{display:block}.cdz small{color:var(--m);margin-top:2px}
+.lks .cdo{text-align:left}.lks a[role=button]{display:block;padding:14px 0 4px;text-align:center;cursor:pointer}
+.cdo .btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px}.cdo .btns button{min-width:0;border-radius:14px;min-height:44px;white-space:normal}
+.card .filebtn{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px}
+/* 9.32.0: animasi tunggu, kartu huruf 14 bahasa (hanya transform/opacity; muncul setelah 90 md supaya tidak berkedip) */
+.mu{position:fixed;inset:0;z-index:9800;display:grid;place-content:center;justify-items:center;gap:26px;background:rgba(18,35,57,.9);color:#fff;animation:muM .16s .09s both}
+@keyframes muM{from{opacity:0}}
+.mu p{margin:0;font-weight:600}
+.muk{position:relative;width:112px;height:148px;perspective:700px}
+.muk::before,.muk::after{content:"";position:absolute;inset:0;border-radius:18px;background:#ffffff1f;transform:translate(14px,8px) rotate(7deg)}.muk::after{transform:translate(7px,4px) rotate(3.5deg);background:#ffffff33}
+.muk i{position:absolute;inset:0;z-index:1;transform-style:preserve-3d;will-change:transform;transform:translate(-86px,10px) rotateZ(-14deg);animation:muK 9.8s calc(var(--j)*.7s) linear infinite}
+.muk b,.muk u{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-items:center;box-shadow:0 8px 24px #0005}
+.muk b{background:#fff;color:var(--w);font-size:3.5rem;font-weight:800;font-style:normal;line-height:1}
+.muk u{background:var(--w);transform:rotateY(180deg);text-decoration:none}.muk u::after{content:"V";color:#fff;font-size:2.6rem;font-weight:800;font-style:normal}
+/* opacity di sisi kartu, bukan di kartunya: opacity pada kartu meratakan ruang 3D sehingga hurufnya terbalik */
+.muk b,.muk u{opacity:0;animation:muO 9.8s calc(var(--j)*.7s) linear infinite}
+@keyframes muK{0%,.6%{transform:translate(14px,8px) rotateZ(7deg) rotateY(180deg)}3.2%{transform:translateY(-10px) rotateY(0) scale(1.05)}7%{transform:none}9.6%,100%{transform:translate(-86px,10px) rotateZ(-14deg)}}
+@keyframes muO{0%{opacity:0}.01%,7%{opacity:1}9.6%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.muk i,.muk i *{animation:none}.muk i:first-child{transform:none}.muk i:first-child b{opacity:1}}
+.rpk p{margin:6px 0}.rpk ul{margin:4px 0 8px;padding-left:20px}

@@ -55,16 +55,19 @@ function fail(e){V.err=String(e&&e.message||e);if(V.onError)try{V.onError(e)}cat
 /* satu transaksi readwrite: baca rev tersimpan; bila lebih baru dari yang diketahui tab ini → gabung (bukan timpa);
    sekali per hari (V.dayFn) state lama diputar ke state_prev / state_prev2 */
 const commit=(S,force)=>db().then(d=>new Promise((res,rej)=>{
- const t=d.transaction(ST,'readwrite'),st=t.objectStore(ST),g=['rev','state','bakmeta','state_prev'].map(k=>st.get(k));let n=0,nr=0,js='',merged=false;
+ const t=d.transaction(ST,'readwrite'),st=t.objectStore(ST),R={};let nr=0,js='',merged=false;
  t.oncomplete=()=>{V.rev=nr;V.bytes=js.length;post({rev:nr});if(merged&&V.onMerged)try{V.onMerged()}catch(e){}res()};
  t.onerror=()=>rej(t.error);t.onabort=()=>rej(t.error||new Error('transaksi dibatalkan'));
- g.forEach(q=>q.onsuccess=()=>{if(++n<g.length)return;
-  const rev=g[0].result|0,old=g[1].result,bm=g[2].result||{};
-  if(!force&&rev>V.rev&&typeof old=='string'&&V.merge){const o=parse(old);if(o)try{V.merge(o,S);merged=true}catch(e){}}
-  js=JSON.stringify(S);nr=Math.max(rev,V.rev)+1;
-  const day=V.dayFn?V.dayFn(Date.now()):0;
-  if(typeof old=='string'&&bm.day!==day&&!(typeof g[3].result=='string'&&old.length<g[3].result.length/2)){/* 9.28.0: data yang mendadak menyusut tidak menggeser cadangan sehat */if(typeof g[3].result=='string')st.put(g[3].result,'state_prev2');st.put(old,'state_prev');bm.prev2=bm.prev;bm.prev={t:Date.now()};bm.day=day}
-  st.put(js,'state');st.put(nr,'rev');st.put(bm,'bakmeta')})}));
+ const ambil=(ks,f)=>{let n=0;ks.forEach(k=>{const q=st.get(k);q.onsuccess=()=>{R[k]=q.result;if(++n==ks.length)f()}})};
+ /* 9.32.0: state lama (bisa 10 MB) hanya dibaca bila perlu digabung atau tiba waktunya memutar salinan harian */
+ ambil(['rev','bakmeta'],()=>{const rev=R.rev|0,bm=R.bakmeta||{},day=V.dayFn?V.dayFn(Date.now()):0,gabung=!force&&rev>V.rev&&V.merge,putar=bm.day!==day;
+  const tulis=()=>{const old=R.state;
+   if(gabung&&typeof old=='string'){const o=parse(old);if(o)try{V.merge(o,S);merged=true}catch(e){}}
+   js=JSON.stringify(S);nr=Math.max(rev,V.rev)+1;
+   if(putar&&typeof old=='string'&&!(typeof R.state_prev=='string'&&old.length<R.state_prev.length/2)){/* 9.28.0: data yang mendadak menyusut tidak menggeser cadangan sehat */if(typeof R.state_prev=='string')st.put(R.state_prev,'state_prev2');st.put(old,'state_prev');bm.prev2=bm.prev;bm.prev={t:Date.now()};bm.day=day;
+    /* 9.31.0: salinan mingguan */if(!bm.week||Date.now()-bm.week.t>=6048e5||(bm.week.n|0)<old.length/2){st.put(old,'state_week');bm.week={t:Date.now(),n:old.length}}}
+   st.put(js,'state');st.put(nr,'rev');st.put(bm,'bakmeta')};
+  if(putar)ambil(['state','state_prev'],tulis);else if(gabung)ambil(['state'],tulis);else tulis()})}));
 function flush(){
  clearTimeout(timer);timer=0;
  if(!dirty||V.dead)return busy;
@@ -77,7 +80,7 @@ function flush(){
  busy=busy.then(()=>commit(S,force)).then(()=>{V.lastSave=Date.now();V.err=null},fail);
  return busy;
 }
-function save(S){dirty=S;if(V.mode=='ls'){flush();return}clearTimeout(timer);timer=setTimeout(flush,300)}
+function save(S){dirty=S;if(V.mode=='ls'){flush();return}clearTimeout(timer);timer=setTimeout(flush,1200)}/* 9.32.0: dulu 300 ms; menyusun 10 MB di tengah jawaban kartu membuat tombol tersendat. Menutup atau meninggalkan tab tetap menyimpan seketika */
 
 /* tab ditutup / disembunyikan → tulis segera supaya progres terakhir tidak hilang */
 addEventListener('visibilitychange',()=>{if(document.visibilityState=='hidden')flush()});
@@ -109,7 +112,7 @@ function force(){V.forceNext=true}
 function backup(S,tag){if(V.mode!='idb')return Promise.resolve();let js;try{js=JSON.stringify(S)}catch(e){return Promise.resolve()}
  return busy=busy.then(()=>db().then(d=>new Promise((res,rej)=>{const t=d.transaction(ST,'readwrite'),st=t.objectStore(ST),q=st.get('bakmeta');
   q.onsuccess=()=>{const bm=q.result||{};st.put(js,'state_'+tag);bm[tag]={t:Date.now()};st.put(bm,'bakmeta')};t.oncomplete=()=>res();t.onerror=()=>rej(t.error)}))).catch(fail)}
-const BK=[['prev','Kemarin (cadangan harian)'],['prev2','Dua hari lalu'],['pre','Sebelum Hapus/Impor terakhir'],['fix','Sebelum data rusak dibersihkan'],['undo','Sebelum pemulihan terakhir'],['jdw','Sebelum jadwal kartu diperbaiki (9.22.1)'],['dd3','Sebelum rapikan duplikat N3 (v7.111)'],['dd4','Sebelum rapikan duplikat lintas level (v7.125)'],['dd5','Sebelum rapikan duplikat phrasal verb (v7.129)'],['dd6','Sebelum rapikan duplikat phrasal verb gelombang 2 (v7.130)'],['dd7','Sebelum rapikan duplikat phrasal verb gelombang 3 (v7.131)']];
+const BK=[['prev','Kemarin (cadangan harian)'],['prev2','Dua hari lalu'],['week','Minggu lalu'],['pre','Sebelum Hapus/Impor terakhir'],['fix','Sebelum data rusak dibersihkan'],['undo','Sebelum pemulihan terakhir'],['jdw','Sebelum jadwal kartu diperbaiki (9.22.1)'],['dd3','Sebelum rapikan duplikat N3 (v7.111)'],['dd4','Sebelum rapikan duplikat lintas level (v7.125)'],['dd5','Sebelum rapikan duplikat phrasal verb (v7.129)'],['dd6','Sebelum rapikan duplikat phrasal verb gelombang 2 (v7.130)'],['dd7','Sebelum rapikan duplikat phrasal verb gelombang 3 (v7.131)']];
 async function backups(){if(V.mode!='idb')return[];const bm=(await rd('bakmeta'))||{},out=[];
  for(const[k,l]of BK){const s=await rd('state_'+k);if(typeof s!='string')continue;const o=parse(s);if(!o)continue;
   out.push({key:k,label:l,t:(bm[k]&&bm[k].t)||0,cards:Object.keys(o.srs||{}).length,bytes:s.length})}

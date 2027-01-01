@@ -1,0 +1,501 @@
+# ID kartu grammar yang sorotannya sudah diaudit (dulu tanda [diaudit] di tools/gsb_src). Jangan diperiksa lagi.
+g|de|A1|wohnen
+g|de|A1|sein
+g|de|A1|haben
+g|de|A1|werden
+g|de|A1|wissen
+g|de|A1|können
+g|de|A1|müssen
+g|de|A1|txt_Struktur
+g|de|A1|mögen
+g|de|A1|du (kamu)
+g|de|A1|ihr (kalian)
+g|de|A1|Sie (Anda)
+g|de|A1|Maskulin (Laki-laki)
+g|de|A1|Feminin (Perempuan)
+g|de|A1|Neutrum (Netral)
+g|de|A1|Plural (Jamak)
+g|de|A1|Catatan Aturan
+g|de|A1|Maskulin (Laki-laki)#2
+g|de|A1|Feminin (Perempuan)#2
+g|de|A1|Neutrum (Netral)#2
+g|de|A1|Plural (Jamak)#2
+g|de|A1|Fungsi Negasi
+g|de|A1|Maskulin (Laki-laki)#3
+g|de|A1|Feminin (Perempuan)#3
+g|de|A1|Neutrum (Netral)#3
+g|de|A1|Plural (Jamak)#3
+g|de|A1|Orang ke-1 (Tunggal)
+g|de|A1|Orang ke-2 (Tunggal)
+g|de|A1|Orang ke-3 (Maskulin)
+g|de|A1|Orang ke-3 (Feminin)
+g|de|A1|Orang ke-3 (Netral)
+g|de|A1|Orang ke-1 (Jamak)
+g|de|A1|Orang ke-2 (Jamak)
+g|de|A1|Orang ke-3 (Jamak)
+g|de|A1|Formal (Sopan)
+g|de|A1|Kalimat Pernyataan Biasa
+g|de|A1|Kalimat Pernyataan (Variasi Keterangan)
+g|de|A1|Was (Apa)
+g|de|A1|Wer (Siapa)
+g|de|A1|Wo (Di mana)
+g|de|A1|Woher (Dari mana)
+g|de|A1|Wohin (Ke mana)
+g|de|A1|Wie (Bagaimana)
+g|de|A1|Wann (Kapan)
+g|de|A1|Wie viel (Berapa banyak)
+g|de|A1|Wie viele (Berapa banyak - Jamak)
+g|de|A1|Pertanyaan Umum (Konfirmasi)
+g|de|A1|Jawaban Positif
+g|de|A1|Jawaban Negatif
+g|de|A1|Respon Khusus: Doch
+g|de|A1|Angka Dasar (0 - 10)
+g|de|A1|Belasan (11 - 19)
+g|de|A1|Puluhan
+g|de|A1|Pola Gabungan Puluhan
+g|de|A1|Daftar Hari (Jamak: Tage)
+g|de|A1|Bagian Hari
+g|de|A1|Daftar Bulan (Monate)
+g|de|A1|Daftar Musim (Jahreszeiten)
+g|de|A1|Waktu Formal (24 Jam)
+g|de|A1|Ab (Dativ): Sejak / Mulai dari
+g|de|A1|Ab (Dativ): Dari
+g|de|A1|An (Dativ): Pada
+g|de|A1|An (Dativ): Di / Pada
+g|de|A1|An (Akk): Ke / Pada
+g|de|A1|An (Dativ): Di (tepi)
+g|de|A1|Auf (Dativ): Di atas
+g|de|A1|Auf (Akk): Ke atas
+g|de|A1|Aus (Dativ): Dari (dalam)
+g|de|A1|Aus (Dativ): Dari
+g|de|A1|Bei (Dativ): Dekat / Di sekitar
+g|de|A1|Bei (Dativ): Bersama / Di antara
+g|de|A1|Bei (Dativ): Di rumah / Di tempat
+g|de|A1|Bis (Akkusativ): Dari... sampai...
+g|de|A1|Bis (Akkusativ): Sampai ke
+g|de|A1|Durch (Akkusativ): Melalui / Lewat
+g|de|A1|Für (Akkusativ): Selama / Untuk
+g|de|A1|Gegen (Akkusativ): Menabrak / Pada
+g|de|A1|In (Dativ): Pada (bulan) / Di tahun
+g|de|A1|In (Dativ): Di / Di dalam
+g|ja|N3|だけ
+g|ja|N3|だけでなく
+g|ja|N3|くらい / ぐらい
+g|ja|N3|ほど
+g|ja|N3|ほど～ない
+g|ja|N3|ばかりで
+g|ja|N3|ばかりでなく
+g|ja|N3|てばかりいる
+g|ja|N3|さえ
+g|ja|N3|さえ～ば
+g|ja|N3|こそ
+g|ja|N3|ずつ
+g|ja|N3|ごとに
+g|ja|N3|数量 + は
+g|ja|N3|だらけ
+g|ja|N3|っぽい
+g|ja|N3|的な
+g|ja|N3|がち
+g|ja|N3|気味 (gimi)
+g|ja|N3|向け
+g|ja|N3|向き
+g|ja|N3|っぱなし
+g|ja|N3|きり
+g|ja|N3|たて
+g|ja|N3|はもちろん
+g|ja|N3|は～で有名
+g|ja|N3|は別として
+g|ja|N3|上げる
+g|ja|N3|合う
+g|ja|N3|かける
+g|ja|N3|切る
+g|ja|N3|切れない
+g|ja|N3|込む
+g|ja|N3|直す
+g|ja|N3|通す
+g|ja|N3|がたい
+g|ja|N3|てごらん
+g|ja|N3|てしょうがない
+g|ja|N3|て済む
+g|ja|N3|ようがない
+g|ja|N3|ずに
+g|ja|N3|ずにはいられない
+g|ja|N3|ふりをする
+g|ja|N3|に慣れる
+g|ja|N3|ている場合じゃない
+g|ja|N3|中（ちゅう）
+g|ja|N3|最中に
+g|ja|N3|ぶりに
+g|ja|N3|うちに
+g|ja|N3|途中で
+g|ja|N3|ついでに
+g|ja|N3|たびに
+g|ja|N3|たとたん
+g|ja|N3|際に
+g|ja|N3|てはじめて
+g|ja|N3|てからでないと
+g|ja|N3|から～にかけて
+g|ja|N3|にかけて
+g|ja|N3|すでに
+g|ja|N3|しばらく
+g|ja|N3|について
+g|ja|N3|に対して
+g|ja|N3|に比べて
+g|ja|N3|にとって
+g|ja|N3|によって
+g|ja|N3|によると
+g|ja|N3|に関する / に関して
+g|ja|N3|にかわって
+g|ja|N3|を中心に
+g|ja|N3|をはじめ
+g|ja|N3|を込めて
+g|ja|N3|を通じて / を通して
+g|ja|N3|において / における
+g|ja|N3|にしたがって
+g|ja|N3|につれて
+g|ja|N3|と共に
+g|ja|N3|一方だ
+g|ja|N3|上で
+g|ja|N3|上に
+g|ja|N3|ばいい
+g|ja|N3|ばよかった
+g|ja|N3|といい / たらいい
+g|ja|N3|とすれば
+g|ja|N3|もしも～たら
+g|ja|N3|たとえ～ても
+g|ja|N3|ても構わない
+g|ja|N3|ても始まらない
+g|ja|N3|てもしょうがない
+g|ja|N3|どんなに～ても
+g|ja|N3|いくら～ても
+g|ja|N3|ば～ほど
+g|ja|N3|ば～のに
+g|ja|N3|べきだ
+g|ja|N3|べきではない
+g|ja|N3|ないと
+g|ja|N3|てはいけないから
+g|ja|N3|として
+g|ja|N3|つもりだった
+g|ja|N3|つもりで
+g|ja|N3|結果
+g|ja|N3|ために
+g|ja|N3|そのために
+g|ja|N3|せいで
+g|ja|N3|おかげで
+g|ja|N3|ことから
+g|ja|N3|わけだ
+g|ja|N3|わけではない
+g|ja|N3|わけがない
+g|ja|N3|わけにはいかない
+g|ja|N3|こと
+g|ja|N3|ことになっている
+g|ja|N3|ことはない
+g|ja|N3|ことは～が
+g|ja|N3|ということだ
+g|ja|N3|というのは
+g|ja|N3|と言うと
+g|ja|N3|というより
+g|ja|N3|と言えば
+g|ja|N3|といっても
+g|ja|N3|なぜなら
+g|ja|N3|割に
+g|ja|N3|にしては
+g|ja|N3|にしても
+g|ja|N3|ところで
+g|ja|N3|ところが
+g|ja|N3|だけど
+g|ja|N3|それとも
+g|ja|N3|代わりに
+g|ja|N3|あまり
+g|ja|N3|あまりにも
+g|ja|N3|別に～ない
+g|ja|N3|どうしても
+g|ja|N3|ふと
+g|ja|N3|一度に
+g|ja|N3|一体
+g|ja|N3|じゃない
+g|ja|N3|か何か
+g|ja|N3|結局
+g|ja|N3|決して～ない
+g|ja|N3|っけ
+g|ja|N3|くせに
+g|ja|N3|まるで
+g|ja|N3|まさか
+g|ja|N3|めったに～ない
+g|ja|N3|も～ば～も
+g|ja|N3|もしかしたら
+g|ja|N3|むしろ
+g|ja|N3|ながらも
+g|ja|N3|ないことはない
+g|ja|N3|なかなか
+g|ja|N3|なんか/なんて/など
+g|ja|N3|なるべく
+g|ja|N3|んだって
+g|ja|N3|に違いない
+g|ja|N3|に反して
+g|ja|N3|には
+g|ja|N3|のでしょうか
+g|ja|N3|さらに
+g|ja|N3|さて
+g|ja|N3|せいぜい
+g|ja|N4|全然～ない
+g|ja|N4|あまり～ない
+g|ja|N4|なかなか～ない
+g|ja|N4|頃 / ごろ
+g|ja|N4|も
+g|ja|N4|など
+g|ja|N4|とか～とか
+g|ja|N4|そんなに
+g|ja|N4|さっき
+g|ja|N4|急に
+g|ja|N4|やっと
+g|ja|N4|ぜひ
+g|ja|N4|きっと
+g|ja|N4|他動詞 & 自動詞
+g|ja|N4|て / で
+g|ja|N4|てあげる
+g|ja|N4|てくれる
+g|ja|N4|てもらう
+g|ja|N4|ていた
+g|ja|N4|ていく
+g|ja|N4|てくる
+g|ja|N4|てみる
+g|ja|N4|ておく
+g|ja|N4|てしまう / ちゃう
+g|ja|N4|てすみません
+g|ja|N4|てよかった
+g|ja|N4|てほしい
+g|ja|N4|ことができる
+g|ja|N4|ことがある
+g|ja|N4|後で
+g|ja|N4|と思う
+g|ja|N4|な
+g|ja|N4|なさい
+g|ja|N4|し
+g|ja|N4|それに
+g|ja|N4|それでも
+g|ja|N4|または
+g|ja|N4|と
+g|ja|N4|たら
+g|ja|N4|なら
+g|ja|N4|ば
+g|ja|N4|たらどう
+g|ja|N4|たらいいですか
+g|ja|N4|なければいけない
+g|ja|N4|なければならない
+g|ja|N4|が必要
+g|ja|N4|必要がある
+g|ja|N4|より
+g|ja|N4|の中で
+g|ja|N4|は～が... は
+g|ja|N4|こと
+g|ja|N4|のは～だ
+g|ja|N4|ことにする
+g|ja|N4|ことになる
+g|ja|N4|予定だ
+g|ja|N4|意向形
+g|ja|N4|ようと思う
+g|ja|N4|ながら
+g|ja|N4|始める
+g|ja|N4|終わる
+g|ja|N4|続ける
+g|ja|N4|出す
+g|ja|N4|やすい
+g|ja|N4|にくい
+g|ja|N4|づらい
+g|ja|N4|たがる
+g|ja|N4|がる / がっている
+g|ja|N4|がり
+g|ja|N4|そうだ [2]
+g|ja|N4|そうに / そうな
+g|ja|N4|みたいだ
+g|ja|N4|みたいな
+g|ja|N4|みたいに
+g|ja|N4|らしい
+g|ja|N4|ようだ
+g|ja|N4|そうだ [1]
+g|ja|N4|と聞いた
+g|ja|N4|って
+g|ja|N4|はずだ
+g|ja|N4|はずがない
+g|ja|N4|かもしれない
+g|ja|N4|かどうか
+g|ja|N4|ように / ような
+g|ja|N4|ようになる
+g|ja|N4|ようにする
+g|ja|N4|くする
+g|ja|N4|にする
+g|ja|N4|間
+g|ja|N4|間に
+g|ja|N4|までに
+g|ja|N4|まま
+g|ja|N4|ばかり
+g|ja|N4|たばかり
+g|ja|N4|ところ
+g|ja|N4|たところ
+g|ja|N4|ているところ
+g|ja|N4|のに
+g|ja|N4|のに#2
+g|ja|N4|ても
+g|ja|N4|でも
+g|ja|N4|おきに
+g|ja|N4|という
+g|ja|N4|ということ
+g|ja|N4|さ
+g|ja|N4|がする
+g|ja|N4|に見える
+g|ja|N4|に気がつく
+g|ja|N4|受身形
+g|ja|N4|られる
+g|ja|N4|と言われている
+g|ja|N4|させる
+g|ja|N4|させてください
+g|ja|N4|させられる
+g|ja|N4|ていただけませんか
+g|ja|N4|てやる
+g|ja|N4|場合は
+g|ja|N4|だけで
+g|ja|N4|から作る
+g|ja|N4|ではないか
+g|ja|N4|じゃないか
+g|ja|N4|かしら
+g|ja|N4|かい
+g|ja|N4|かな
+g|ja|N4|さすが
+g|ja|N4|と言ってもいい
+g|ja|N4|ございます
+g|ja|N4|でございます
+g|ja|N4|いたします
+g|ja|N4|いらっしゃる
+g|ja|N4|なさる
+g|ja|N4|お～になる
+g|ja|N4|お～ください
+g|ja|N4|にする（membuat jadi）
+g|ja|N4|にする（memperlakukan）
+g|ja|N4|でも（bahkan）
+g|ja|N4|でも（kata tanya + pun）
+g|ja|N4|て / で（urutan）
+g|ja|N4|て / で（penghubung sifat）
+g|ja|N4|と（begitu / penemuan）
+g|ja|N4|たら（setelah）
+g|ja|N4|なら（menanggapi lawan bicara）
+g|ja|N4|頃 / ごろ（masa）
+g|ja|N4|ていく（terus berubah）
+g|ja|N4|てくる（datang / pergi lalu kembali）
+g|ja|N4|やすい（mudah terjadi）
+g|ja|N4|にくい（tidak mudah terjadi）
+g|ja|N4|ようになる（jadi / mulai kebiasaan）
+g|ja|N4|させる（membiarkan）
+g|ja|N4|させる（membuat perasaan / keadaan）
+g|ja|N4|たところ（setelah … ternyata）
+g|ja|N4|みたいだ（perumpamaan）
+g|ja|N4|ても（kata tanya）
+g|ja|N4|そうだ（hampir / akan）
+g|ja|N4|って（kutipan）
+g|ja|N4|のではないか（jangan-jangan）
+g|ja|N4|ことになっている（ketetapan）
+g|ja|N4|ことがある（kadang-kadang）
+g|ja|N4|いらっしゃる（datang / pergi）
+g|ja|N4|でいらっしゃる（keadaan）
+g|ja|N4|てしまう（selesai tuntas）
+g|ja|N4|受身形（pasif merugikan）
+g|ja|N4|受身形（tanpa pelaku）
+g|ja|N5|だ / です
+g|ja|N5|は
+g|ja|N5|か
+g|ja|N5|の
+g|ja|N5|も
+g|ja|N5|と
+g|ja|N5|を
+g|ja|N5|に/へ
+g|ja|N5|に
+g|ja|N5|で
+g|ja|N5|が
+g|ja|N5|い-adjectives
+g|ja|N5|な-adjectives
+g|ja|N5|じゃない
+g|ja|N5|とても
+g|ja|N5|があります
+g|ja|N5|がいます
+g|ja|N5|どんな
+g|ja|N5|どうして
+g|ja|N5|どうやって
+g|ja|N5|をください
+g|ja|N5|お / ご
+g|ja|N5|ませんか
+g|ja|N5|ましょう
+g|ja|N5|ましょうか
+g|ja|N5|そして
+g|ja|N5|それから
+g|ja|N5|しかし
+g|ja|N5|でも
+g|ja|N5|のが好き
+g|ja|N5|のが上手
+g|ja|N5|のが下手
+g|ja|N5|に行く
+g|ja|N5|たい
+g|ja|N5|がほしい
+g|ja|N5|はどうですか
+g|ja|N5|てください
+g|ja|N5|ている
+g|ja|N5|てもいいです
+g|ja|N5|てはいけない
+g|ja|N5|ちゃいけない
+g|ja|N5|てkara
+g|ja|N5|ないでください
+g|ja|N5|もう
+g|ja|N5|まだ
+g|ja|N5|まだ～ていません
+g|ja|N5|一番
+g|ja|N5|は～より...です
+g|ja|N5|より～ほうが
+g|ja|N5|の中で[A]が一番
+g|ja|N5|前に
+g|ja|N5|とき
+g|ja|N5|まで
+g|ja|N5|から
+g|ja|N5|だけ
+g|ja|N5|や
+g|ja|N5|一緒に
+g|ja|N5|いつも
+g|ja|N5|なる
+g|ja|N5|にする
+g|ja|N5|たり～たり
+g|ja|N5|つもり
+g|ja|N5|だろう
+g|ja|N5|でしょう
+g|ja|N5|のです
+g|ja|N5|んです
+g|ja|N5|node
+g|ja|N5|けど
+g|ja|N5|けれども
+g|ja|N5|ね
+g|ja|N5|よ
+g|ja|N5|なあ
+g|ja|N5|ないで
+g|ja|N5|なくてはいけない
+g|ja|N5|なくてはならない
+g|ja|N5|naito ikenai
+g|ja|N5|なくちゃ
+g|ja|N5|なくてもいい
+g|ja|N5|ほうがいい
+g|ja|N5|たことがある
+g|ja|N5|てある
+g|ja|N5|すぎる
+g|ja|N5|方（かた）
+g|ja|N5|か～か
+g|ja|N5|と（bersama）
+g|ja|N5|に（tempat）
+g|ja|N5|に（sasaran orang）
+g|ja|N5|で（alat / sarana）
+g|ja|N5|から（dari / sejak）
+g|ja|N5|が（objek rasa / kemampuan）
+g|ja|N5|ている（kebiasaan）
+g|ja|N5|ている（keadaan）
+g|ja|N5|を（tempat lewat / keluar）
+g|ja|N5|は（kontras）
+g|ja|N5|もう（lagi）
+g|ja|N5|まだ（belum）
+g|ja|N5|にする（membuat jadi）
+g|ja|N5|のですか（bertanya alasan）
+g|ja|N5|んですか（bertanya alasan）

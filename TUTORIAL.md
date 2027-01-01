@@ -58,7 +58,7 @@ vortaro/
 4. **Ekstrak** zip `vortaro.zip` di komputermu, lalu **seret isi foldernya** (`docs`, `.github`, `README.md`, `TUTORIAL.md`, `.gitignore`) ke area unggah di browser.
    - Folder `.github` bernama diawali titik sehingga **tersembunyi** di beberapa sistem. Windows: Explorer → *View* → centang *Hidden items*. Mac: tekan `Cmd + Shift + .` di Finder.
    - Kalau `.github` susah diseret, **lewati saja** — folder ini hanya dipakai untuk pengingat ntfy (bagian 8) dan bisa ditambahkan belakangan.
-5. Tunggu semua file selesai terunggah (file `data.js` ±3 MB, wajar agak lama di sinyal lemah).
+5. Tunggu semua file selesai terunggah (folder `docs` besar, wajar agak lama di sinyal lemah).
 6. Gulir ke bawah, klik tombol hijau **Commit changes**.
 
 Cek: di halaman repositori harus terlihat folder `docs`, dan di dalamnya ada `index.html`, `sw.js`, `css`, `js`, `icons`.
@@ -181,7 +181,7 @@ Progres belajarmu tetap aman, termasuk dari 2.0 maupun 1.0. Bila masih memakai f
 
 ### 9b. Pembaruan biasa
 
-Untuk mengubah sesuatu (mis. menambah kosakata di `docs/js/data.js`):
+Untuk mengubah sesuatu (mis. membetulkan kosakata di `docs/database/kosakata`):
 
 1. Di GitHub, buka file-nya → ikon ✏️ **Edit** (atau **Add file → Upload files** untuk menimpa file).
 2. Klik **Commit changes**. Tunggu 1–3 menit sampai Pages memperbarui situs.
@@ -214,7 +214,7 @@ Lalu lanjut ke bagian 4. Untuk pembaruan berikutnya: ubah file → `git add . &&
 | Gejala | Penyebab & solusi |
 |---|---|
 | Alamat menampilkan **404** | Pages belum aktif atau folder salah. Cek **Settings → Pages**: branch `main`, folder `/docs`. Tunggu 3 menit. |
-| Halaman putih / tulisan kacau | File belum lengkap terunggah. Pastikan `docs/js/data.js`, `app.js`, `css/app.css` ada. Muat ulang paksa (`Ctrl+Shift+R`). |
+| Halaman putih / tulisan kacau | File belum lengkap terunggah. Pastikan folder `docs/database`, `docs/js/app.js`, dan `docs/css/app.css` ada. Muat ulang paksa (`Ctrl+Shift+R`). |
 | Tombol **Pasang Vortaro** tidak muncul | Gunakan Chrome (Android) / Safari (iPhone). Pastikan alamat berawalan `https://`. Jika sudah terpasang, tombol memang tidak tampil. |
 | Notifikasi tidak muncul | **Atur** → lihat daftar status di kartu pengingat. Jika "diblokir": Chrome → ⋮ → *Info situs/Setelan situs* → Notifikasi → Izinkan, lalu aktifkan lagi. Cek juga mode hemat baterai & "Jangan ganggu". |
 | Progres hilang | Data ada di browser. Terhapus jika kamu *clear site data*, ganti browser, atau memakai alamat berbeda. Impor cadangan JSON (bagian 6). |

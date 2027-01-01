@@ -1,13 +1,11 @@
 #!/usr/bin/env python3
-"""Cari KANDIDAT sorotan grammar yang meleset di tools/gsb_src (bukan vonis). Jalankan dari folder vortaro/."""
+"""Cari KANDIDAT sorotan grammar yang meleset di docs/database/kalimat (bukan vonis). Jalankan dari folder vortaro/."""
 import glob,re,collections,os
 C=collections.Counter();ex=collections.defaultdict(list);per=collections.Counter()
-for f in sorted(glob.glob('tools/gsb_src/*.txt')):
-    n=os.path.basename(f)[:-4];card=''
-    for ln,l in enumerate(open(f,encoding='utf8'),1):
-        if l.startswith('#'): card=l.strip();continue
-        c=[x.strip() for x in l.split('|')]
-        if len(c)<4: continue
+import sys;sys.path.insert(0,'tools');import gramdb as D
+for n in D.BAHASA:
+    for ln,r in enumerate(D.baca('kalimat/'+n)['baris'],3):
+        card=r[0];c=[r[2],r[4],r[5],r[6]]
         C['total']+=1;arti,hl=c[1],c[3]
         def add(k):
             C[k]+=1;per[n]+=1

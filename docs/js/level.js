@@ -12,22 +12,7 @@ const GL=[[1,'Pemula','#5b7083'],[3,'Penjelajah kata','#2f7d6b'],[6,'Pengumpul k
 function gelar(l){let i=GL.length-1;while(GL[i][0]>l)i--;const b=l>=150?Math.floor((l-100)/50)+1:0,nx=GL[i+1];return{n:GL[i][1]+(b>1?' '+b:''),c:GL[i][2],i,nx:nx?[nx[0],nx[1]]:[100+Math.max(1,b||1)*50,'Legenda '+(Math.max(1,b||1)+1)]}}
 /* ---------- lencana: [id, ikon, nama, keterangan({n}), kelompok, ambang, terus berlipat?] ---------- */
 const G=[['ingat','Hafalan'],['tekun','Ketekunan'],['bahasa','Kosakata dan grammar'],['lain','Games dan bacaan'],['tantang','Tantangan'],['tema','Koleksi tema'],['lintas','Lintas bahasa'],['hari','Hari dan momen istimewa'],['rahasia','Rahasia']];
-const DF=[
- ['rentet','api','Api semangat','Belajar {n} hari berturut-turut','tekun',[3,7,14,30,60,100,200,365],1],
- ['hari','kal','Hari belajar','Belajar di {n} hari berbeda','tekun',[7,14,30,60,100,200,365],1],
- ['pekan','pekan','Minggu rajin','{n} minggu dengan 5 hari belajar','tekun',[1,4,8,12,26,52],1],
- ['kembali','balik','Bangkit lagi','Kembali belajar {n}× setelah jeda seminggu','tantang',[1,3,5]],
- ['ulasan','ulang','Rajin mengulang','{n} jawaban kartu','ingat',[100,500,1000,2500,5000,10000,25000,50000],1],
- ['matang','pohon','Ingatan kuat','{n} kartu matang','ingat',[10,50,100,250,500,1000,2500,5000],1],
- ['jitu','jitu','Jitu','{n} hari dengan 90% benar (minimal 20 kartu)','ingat',[1,5,10,30,60,100],1],
- ['rekor','kilat','Hari tersibuk','{n} jawaban dalam sehari','tantang',[50,100,200,300,500]],
- ['kosa','buku','Kolektor kata','{n} kosakata dipelajari','bahasa',[25,50,100,250,500,1000,2500,5000,10000],1],
- ['gram','susun','Arsitek kalimat','{n} pola grammar dipelajari','bahasa',[10,25,50,100,250,500,1000]],
- ['poli','bumi','Poliglot','{n} bahasa dengan 50 kosakata','bahasa',[1,2,3,5,7,10,14]],
- ['soal','game','Jago games','{n} soal game dijawab benar','lain',[10,50,100,250,500,1000,2500],1],
- ['duo','duo','Serba bisa','{n} hari mengerjakan kartu dan game','tantang',[1,7,30,100],1],
- ['menit','baca','Pembaca Pustaka','{n} menit membaca dan mendengar','lain',[10,60,300,600,1500,3000],1],
- ['kal','pena','Pelatih kalimat','{n} kalimat latihan selesai','lain',[10,50,100,500,1000],1]].concat(typeof LCD=='undefined'?[]:LCD.DF),DM={};for(const d of DF)DM[d[0]]=d;
+const DF=dbLencana('dasar').concat(typeof LCD=='undefined'?[]:LCD.DF),DM={};for(const d of DF)DM[d[0]]=d;
 const V1=new Set(['rentet','hari','pekan','kembali','ulasan','matang','jitu','rekor','kosa','gram','poli','soal','duo','menit','kal']);/* lencana 9.5.0 */
 const amb=(d,i)=>i<d[5].length?d[5][i]:d[6]?d[5][d[5].length-1]*Math.pow(2,i-d[5].length+1):null;
 const BX=[50,100,200,300,500,750,1000,1500,2000],bonus=(i,d)=>d&&d[5].length==1?150:i<BX.length?BX[i]:2000+(i-8)*500;

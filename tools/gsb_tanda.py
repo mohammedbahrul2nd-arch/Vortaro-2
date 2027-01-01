@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""Ubah kalimat bertanda -> 6 kolom GSB dua tingkat. python3 tools/gsb_tanda.py
-Sumber: tools/<kode>_src/kalimat_<LEVEL>.txt   «저는 [학생]{이에요}.|Saya [siswa].»   {…}=terang (pola & jawaban rumpang), […]=gelap (kata yang ditempeli).
-Blok «#indeks» = urutan kartu pada level itu. Baris «*» = contoh di badan kartu (hanya sorotan; dipakai gram_baru.py -> GHL).
-Hasil: tools/gsb_src/<kode>_<LEVEL>.txt (jangan diedit). «kata#n» dihitung otomatis dan diperiksa dengan aturan yang sama dengan gmHLPos di gram.js."""
+"""Aturan kalimat bertanda dua warna: «저는 [학생]{이에요}.|Saya [siswa].»   {…}=terang (pola & jawaban rumpang), […]=gelap (kata yang ditempeli).
+Pustaka untuk gramdb, gram_blok, gram_pecah, split_umum. «kata#n» dihitung otomatis dengan aturan yang sama dengan gmHLPos di gram.js."""
 import re,os,sys,glob
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W=r'[^\W_]'
-FRES=('fr','es')  # A1 kedua bahasa ini ditulis langsung di gsb_src (6 kolom); A2 ke atas lewat kalimat_<LEVEL>.txt
+FRES=('fr','es')
 def pos(hay,nd,id_,n):
     """Salinan gmHLPos (gram.js): id=True untuk arti Indonesia, False untuk bahasa «lekat» (potongan bebas di dalam kata)."""
     al=[];i=hay.find(nd)
@@ -67,32 +65,3 @@ def kolom(t,mk,id_):
     f=lambda v:' … '.join((label1(t,a,b) if id_=='id1' and v==2 else label(t,a,b,True if id_=='id1' else id_)) for a,b,k in mk if k==v)
     h,d=f(2),f(1)
     return (h or '-')+(' // '+d if d else '')
-def baca(code,lv):
-    """-> [(indeks, bintang, kalimat, arti, kunci, sorot_arti, sorot_asing)]"""
-    out=[];i=None
-    for no,l in enumerate(open(os.path.join(R,f'tools/{code}_src/kalimat_{lv}.txt'),encoding='utf8'),1):
-        l=l.rstrip('\n')
-        if re.fullmatch(r'#\d+',l):i=int(l[1:]);continue
-        if not l or l.startswith('#'):continue
-        st=l.startswith('*');a=l.lstrip('*').split('|');assert len(a)==(3 if code=='fr' else 2) and i is not None,(no,l)
-        (f,mf),(g,mg)=urai(a[0]),urai(a[1]);assert any(k==2 for *_,k in mf),('tanpa terang',no,l)
-        if code in FRES:out.append((i,st,f,g,kunci_kata(f,mf),kolom(g,mg,'id1'),kolom(f,mf,'kata'),a[2] if code=='fr' else ''));continue
-        out.append((i,st,f,g,' … '.join(label(f,x,y,False) for x,y,k in mf if k==2),kolom(g,mg,True),kolom(f,mf,False),''))
-    return out
-def sorot_contoh(code,lv):
-    o={}
-    for i,st,f,g,_,ha,hf,_ in baca(code,lv):
-        if st:o.setdefault(i,[]).append((f,g,ha,hf))
-    return o
-def main():
-    sys.path.insert(0,os.path.join(R,'tools'));import baru_rom
-    for p in sorted(glob.glob(os.path.join(R,'tools/*_src/kalimat_*.txt'))):
-        code,lv=re.search(r'(\w+)_src/kalimat_(.+)\.txt$',p).groups();cur=None;o=[f'// DIBUAT oleh tools/gsb_tanda.py dari tools/{code}_src/kalimat_{lv}.txt; jangan edit manual.'];n=0
-        q=os.path.join(R,f'tools/{code}_src/gsb_lama_{lv}.txt')  # kartu lama yang sudah 6 kolom (es A2 #0-#1)
-        if os.path.exists(q):o+=open(q,encoding='utf8').read().rstrip('\n').split('\n')
-        for i,st,f,g,k,ha,hf,ipa in baca(code,lv):
-            if st:continue
-            if i!=cur:cur=i;o.append(f'#{i} [2warna]')
-            o.append(' | '.join([f,g,k,ha,('/%s/'%ipa.strip('/') if ipa else '' if code in FRES else baru_rom.kalimat(code,f)),hf]));n+=1
-        open(os.path.join(R,f'tools/gsb_src/{code}_{lv}.txt'),'w',encoding='utf8').write('\n'.join(o)+'\n');print(code,lv,n,'kalimat')
-if __name__=='__main__':main()

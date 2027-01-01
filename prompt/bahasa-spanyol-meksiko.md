@@ -1,5 +1,7 @@
 # Bahasa Spanyol Meksiko (es)
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
@@ -7,8 +9,8 @@
 > **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI file prompt ini (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file ini.
 Baca dulu `bahasa-baru-dasar.md`. Kode `es`, suara dan ragam es-MX.
 
-## Kosakata terbaru (8.12.165) — menggantikan angka lama di Progres
-A1 751, A2 725, B1 53. Sumber: `A1_*.txt` + `A2_*.txt` di `tools/es_src` (keduanya dibaca `es_build.py`). Acuan: silabus Cervantes; kata Spanyol diganti padanan Meksiko, bedanya di clue. Lihat `kosakata-level.md`. Kartu grammar A2 baru 2.
+## Kosakata terbaru (8.12.165) — menggantikan angka lama di Progres; diperbarui 9.35.0
+Keadaan 9.35.0: kosakata A1 765, A2 731, B1 692, B2 103; grammar A1 39, A2 37, B1 20. Tambah kata lewat `pasang_kosakata.py`, kartu lewat `gram_blok.py es "<LEVEL>"`. Acuan: silabus Cervantes; kata Spanyol diganti padanan Meksiko, bedanya di clue. Lihat `kosakata-level.md`. 
 
 ## Progres
 - Tampilan tabel verba sudah jadi; imperatif tú/usted dibangkitkan `kjEs` (konjug.js), jangan ditulis di DXS.
@@ -73,3 +75,4 @@ Selesai di v8.12.75. Sisa: uji tampilan manual di HP, game fr/es (di luar lingku
 ## LANJUTAN infrastruktur 2 (mulai v8.12.75)
 - [x] a–d selesai di v8.12.76.
 - [x] e. selesai di v8.12.77 (dari tabel DXF/DXS; imparfait/subjuntivo belum ada di tabel). Sisa: uji tampilan di HP.
+- v9.34.0: grammar B1 20 kartu / 300 kalimat (futuro, condicional, pluscuamperfecto, subjuntivo, dua objek, se, relatif, seguir/llevar + gerundio, por/para, kalimat tak langsung). SISA: B2 (imperfecto de subjuntivo, si + hubiera, voz pasiva), kosakata B2+.

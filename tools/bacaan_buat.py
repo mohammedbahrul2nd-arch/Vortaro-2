@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Cara baca per BENTUK kata yang muncul di kartu -> docs/js/bacaan.js
+"""Cara baca per BENTUK kata yang muncul di kartu -> docs/database/bacaan/{en,fr,ru}.json
   pip install --break-system-packages cmudict playwright ; apt-get install espeak-ng ; python3 tools/bacaan_buat.py
-BACAAN.en / BACAAN.fr = "bentuk=IPA|…" (tanpa garis miring). BACAAN.ru = "kata=letak tekanan|…" (nomor huruf yang bertekanan).
+Baris en/fr = [bentuk, IPA] tanpa garis miring; ru = [kata, letak tekanan] (nomor huruf yang bertekanan).
 Sumber (lisensi: docs/lisensi/bacaan.txt): bacaan kata kartu (kolom e[1]); Inggris: CMU Pronouncing Dictionary; Prancis: eSpeak NG;
 Rusia: tanda tekanan dari e[1] dan tools/ru_src/bentuk_*.txt. Bila tidak yakin, kata DILEWATI (tidak diberi cara baca).
 Jalankan ulang bila kalimat atau kata Inggris, Prancis, atau Rusia bertambah."""
@@ -131,8 +131,7 @@ def main():
         T[L],lewat,perlu=bahasa(L,d[L])
         print(L,len(perlu),'bentuk,',len(T[L]),'diberi bacaan,',len(lewat),'dilewati:',' '.join(lewat[:40]))
     T['ru']=rusia(d['ru']);print('ru',len(T['ru']),'kata bertekanan diketahui')
-    s={L:'|'.join(k+'='+v for k,v in sorted(t.items())) for L,t in T.items()}
-    open(R+'/docs/js/bacaan.js','w',encoding='utf8').write('/* DIBUAT oleh tools/bacaan_buat.py; jangan edit manual. IPA per bentuk kata (en, fr) dan letak tekanan (ru). Lisensi: docs/lisensi/bacaan.txt */\nvar BACAAN='+json.dumps(s,ensure_ascii=False)+';\n')
-    print(os.path.getsize(R+'/docs/js/bacaan.js')//1024,'KB')
+    import sys;sys.path.insert(0,R+'/tools');import gramdb
+    for L,t in T.items():gramdb.tulis('bacaan/'+L,{'kolom':['kata','bacaan'],'baris':[[k,v] for k,v in sorted(t.items())]})
     json.dump({'T':T,'d':{L:d[L] for L in('en','fr')}},open('/tmp/bacaan_uji.json','w'),ensure_ascii=False)
 main()

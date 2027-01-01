@@ -1,4 +1,4 @@
-/* Vortaro — PELAJARAN A0 (9.2.0): huruf + menulis untuk ja zh ko ru ar, sebelum level pertama. Isi: HRF (pemula.js, a0-isi.js); papan tulis: tulis.js.
+/* Vortaro — PELAJARAN A0 (9.2.0): huruf + menulis untuk ja zh ko ru ar, sebelum level pertama. Isi: HRF (docs/database/pemula.json); papan tulis: tulis.js.
    Alur satu kelompok: kenal → tulis dengan contoh → tebak bunyi/huruf → tulis dari ingatan → baca kata. Yang salah diulang di akhir, jadi tidak ada istilah gagal.
    Simpanan (ikut cadangan): S.o.hrf[L][kelompok]=1 lancar; S.o.hrp[L]=[kelompok,bagian] lanjutkan; S.o.hrh[L][huruf]=[benar,salah]. Jadwal kartu tidak disentuh. */
 const A0B=4,A0K={angka:['Angka 1 sampai 10',['O:satu','O:dua','O:tiga','O:empat','O:lima','O:enam','O:tujuh','O:delapan','O:sembilan','O:sepuluh']],sapa:['Sapaan pertama',['O:halo','O:terima kasih','O:ya','O:tidak','O:maaf','O:selamat pagi','O:sampai jumpa','O:saya','O:nama saya','O:tolong']]};

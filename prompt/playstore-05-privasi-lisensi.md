@@ -33,4 +33,5 @@ Nama pengembang, email kontak, username GitHub, asal data kosakata dan kalimat.
 - Akhiri dengan: apa yang berubah, apa yang belum diuji, dan langkah manualku (rujuk prompt/playstore-00-tutorial-manual.md).
 
 ## Progres
-- (belum mulai)
+- Butir 3 sebagian (9.38.0): isi zh ja de eo yang dulu salinan dari berkas belajar pemilik sudah diganti semua (`hak-cipta.md`). SISA: telusuri asal en dan nl.
+- Ikon: Lucide (ISC) dan sebagian kecil Noto Emoji (OFL); teks lisensinya di `docs/lisensi/ikon.txt`.

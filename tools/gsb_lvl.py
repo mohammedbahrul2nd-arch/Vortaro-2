@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Cek tingkat kosakata zh pada sumber GSB (hemat token: hanya menampilkan kata di luar level kartu).
-python3 tools/gsb_lvl.py [zh_HSK1.txt] [dari_baris]   -> daftar kata >level / tak dikenal + nomor baris pertama.
+python3 tools/gsb_lvl.py <berkas batch, namanya memuat HSK1 dst.> [dari_baris]   -> daftar kata >level / tak dikenal + nomor baris pertama.
 Kata dari kamus aplikasi (V.D.C) + semua kata yang sudah dipakai di baris sebelum <dari_baris> (korpus yang sudah disetujui). Kata campuran/angka diabaikan bila semua aksara <=level."""
 import sys,os,re,json,subprocess,collections
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -12,7 +12,7 @@ ch={}
 for w,l in W.items():
     if len(w)==1: ch[w]=min(l,ch.get(w,9))
 bad=collections.OrderedDict();seen=set()
-for n,l in enumerate(open(os.path.join(R,'tools','gsb_src',f),encoding='utf8'),1):
+for n,l in enumerate(open(f,encoding='utf8'),1):
     if l.startswith('#') or '|' not in l: continue
     s=re.sub(r'\{[^}]*\}','',l.split('|')[0])
     if n<start:

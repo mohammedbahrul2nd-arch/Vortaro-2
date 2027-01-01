@@ -10,7 +10,7 @@ function rxLB(s,f){try{return new RegExp(s,f)}catch(e){return new RegExp(String(
       trennbar, zu-Infinitiv, Nebensatz, …) memakai bentuk kata kerja dari kartu verbmu
    6. 5 contoh dari Pustaka saat kartu dibuka
    ============================================================================================= */
-const GM_VER='9.29.0',GM_AT='2026-12-28T08:53:00+07:00';/* satu-satunya nomor versi tampil; tools/gsb_release.py menyamakannya dengan VERSION di sw.js */
+const GM_VER='9.39.0',GM_AT='2027-01-01T16:02:00+07:00';/* satu-satunya nomor versi tampil; tools/rakit.py menyamakannya dengan VERSION di sw.js */
 const gmB={n:0};
 const gmNorm=s=>String(s||'').toLowerCase().normalize('NFC').replace(/[〜～~\s()（）「」『』\[\]【】\/／・…*+,，、.。:：;；!！?？"'’`\-–—]/g,'');
 const gmHan=ch=>/[\u3400-\u9fff]/.test(ch);
@@ -73,10 +73,12 @@ function gmTitleKeys(title,L,lv){let t=String(title||'').trim(),num=0;const nm=t
  return c.slice(0,3)}
 /* lemma -> kunci kartu kosakata */
 const GMWM={};
+/* artikel/penanda infinitif di depan kata kepala: «el papá» dan «papá» satu kartu (9.36.0: tidak hanya de/nl) */
+const GMART={de:/^(?:der|die|das|sich)\s+/,nl:/^(?:de|het|zich)\s+/,es:/^(?:el|la|los|las|un|una)\s+/,pt:/^(?:o|a|os|as|um|uma)\s+/,fr:/^(?:(?:le|la|les|un|une|des)\s+|l['’])/,en:/^(?:the|a|an|to)\s+/,tl:/^(?:ang)\s+/},gmArt=(w,L)=>GMART[L]?w.replace(GMART[L],''):w;
 function gmWordMap(L){if(GMWM[L])return GMWM[L];const m=new Map();
- for(const c of D.C){const es=c[3][L];if(!es)continue;for(const e of es){let w=libLow(libC1(e[0])).replace(/^(?:der|die|das|de|het|sich|zich)\s+/,'');if(L=='ja'||L=='zh')w=w.replace(/\s+/g,'');if(!w)continue;const k=ik(c[0],L);if(!m.has(w))m.set(w,[]);if(!m.get(w).includes(k))m.get(w).push(k)}}
+ for(const c of D.C){const es=c[3][L];if(!es)continue;for(const e of es){let w=gmArt(libLow(libC1(e[0])),L);if(L=='ja'||L=='zh')w=w.replace(/\s+/g,'');if(!w)continue;const k=ik(c[0],L);if(!m.has(w))m.set(w,[]);if(!m.get(w).includes(k))m.get(w).push(k)}}
  return GMWM[L]=m}
-const gmWordKeys0=(w,L)=>{w=libLow(libC1(w)).replace(/^(?:der|die|das|de|het|sich|zich)\s+/,'');if(L=='ja'||L=='zh')w=w.replace(/\s+/g,'');return gmWordMap(L).get(w)||[]};
+const gmWordKeys0=(w,L)=>{w=gmArt(libLow(libC1(w)),L);if(L=='ja'||L=='zh')w=w.replace(/\s+/g,'');return gmWordMap(L).get(w)||[]};
 const gmWordKeys=(w,L)=>{let r=gmWordKeys0(w,L);if(r.length)return r;for(const c of gmLemCands(w)){r=gmWordKeys0(c,L);if(r.length)return r}
  /* 7.127.1 (P4): NFC + tanpa pembungkus kutip/tanda baca akhir */
  const w2=gmSurfClean(String(w).normalize('NFC'));if(w2&&w2!==w){r=gmWordKeys0(w2,L);if(r.length)return r;for(const c of gmLemCands(w2)){r=gmWordKeys0(c,L);if(r.length)return r}}return[]};
@@ -92,7 +94,13 @@ const gmSurfClean=s=>String(s).split(/\s*(?:…|\.{3}|⋯)\s*/).map(x=>{let y=x.
 function gmSurfUse(f,s,L){s=String(s||'').trim();if(!s)return s;if(gmSurfOk0(f,s,L))return s;
  const f2=String(f).normalize('NFC'),s2=s.normalize('NFC');if(s2!==s&&gmSurfOk0(f2,s2,L))return s2;
  const s3=gmSurfClean(s2);if(s3&&s3!==s2&&gmSurfOk0(f2,s3,L))return s3;
- return gmSurfOk0(f2,s2,L)?s2:null}
+ if(gmSurfOk0(f2,s2,L))return s2;
+ return L=='ko'||L=='tr'||L=='ar'?gmSurfLekat(f2,s3||s2,L):null}
+/* 9.36.0: Korea, Turki, Arab menempelkan partikel/akhiran pada kata. AI sering menulis «영화» padahal di kalimat «영화를». Bila potongan itu awal atau akhir SATU kata saja, potongan diperluas menjadi kata utuhnya; bila cocok dengan dua kata berbeda, tetap ditolak. */
+function gmSurfLekat(f,s,L){const T=libTok(f,L),O=[];let p=0;for(const x of s.split(/\s*(?:…|\.{3}|⋯)\s*/).filter(Boolean)){const q=libTok(x,L),n=q.length;if(!n)return null;const hit=[];
+  for(let i=p;i+n<=T.length;i++){let ok=1;for(let j=0;j<n&&ok;j++){const a=T[i+j],b=q[j];if(a==b)continue;const aw=j==n-1&&a.startsWith(b),ak=j==0&&a.endsWith(b);if(!aw&&!ak||b.length<(L=='ko'?1:2)||aw&&b.length*3<a.length)ok=0}if(ok)hit.push(i)}
+  const u=new Set(hit.map(i=>T.slice(i,i+n).join(' ')));if(u.size!=1)return null;O.push([...u][0]);p=hit[0]+n}
+ const r=O.join(' … ');return gmSurfOk0(f,r,L)?r:null}
 const gmSurfOk=(f,s,L)=>gmSurfUse(f,s,L)!==null;
 /* keluarkan tag per kalimat: kembalikan {map:{key:[tag]},drop,unres} */
 /* v7.105.0: tag grammar boleh memuat sorotan terjemahan Indonesia: «Gn: potongan asing >> potongan Indonesia» (potongan Indonesia harus ada di baris Arti) */
@@ -559,19 +567,19 @@ const gmGloss=key=>{const c=K[base(key)];if(!c)return'';const L=lang(key),ex=((c
 const gmIdOk=(i,key)=>!!(i&&K[base(key)]&&gzvIdSpan(i,gmGloss(key),true));
 const gmTagKeys=t=>{const r=[];if(t&&t.t=='v'){if(t.k)r.push(t.k);if(t.ks)for(const k of t.ks)if(k&&!r.includes(k))r.push(k)}return r};
 const gmTagHit=(tg,key,i)=>!!(tg&&tg.some(t=>gmTagKeys(t).includes(key)))&&gmIdOk(i,key);
-function gmVerMap(){const sig=gmSig();if(GMVER.sig==sig)return GMVER.m;const m=new Map();
- const add=(tg,i)=>{if(!tg)return;const s=new Set();for(const t of tg)for(const k of gmTagKeys(t))if(!s.has(k)&&gmIdOk(i,k))s.add(k);for(const k of s)m.set(k,(m.get(k)|0)+1)};
+function gmVerMap(){const sig=gmSig();if(GMVER.sig!=sig)gmVerHitung(sig);return GMVER.m}
+/* 9.32.0: hitungan per kartu dan per entri dikerjakan sekali jalan (dulu dua putaran dengan pemeriksaan arti yang sama) */
+function gmVerHitung(sig){const m=new Map(),mE=new Map();
+ const add=(tg,i)=>{if(!tg)return;const s=new Set(),sE=new Set(),ok=new Map();for(const t of tg)for(const k of gmTagKeys(t)){let y=ok.get(k);if(y===undefined)ok.set(k,y=gmIdOk(i,k));if(!y)continue;s.add(k);const n=gmEnV(t.n),c=K[base(k)],es=c&&c[3][lang(k)]||[];let hit=0;
+   if(n)for(const e of es){const w=gmEnV(e[0]);if(w&&w==n){sE.add(k+'|'+w);hit=1}}
+   if(!hit)for(const e of es){const w=gmEnV(e[0]);if(w)sE.add(k+'|'+w)}}
+  for(const k of s)m.set(k,(m.get(k)|0)+1);for(const x of sE)mE.set(x,(mE.get(x)|0)+1)};
  for(const x of S.sl)add(x.tg,x.i);for(const it of S.lib)for(const p of it.ps)if(p.tg)p.tg.forEach((tg,si)=>add(tg,p.a!==0&&p.i?p.i[si]||'':''));
- GMVER.sig=sig;GMVER.m=m;return m}
+ GMVER.sig=GMVER.sigE=sig;GMVER.m=m;GMVER.mE=mE}
 const gmVerN=k=>GK[k]||!aiVk(k)?0:(gmVerMap().get(ik(base(k),lang(k)))|0);
 /* v7.60: contoh terverifikasi PER ENTRI (kunci kartu~N). Tag {k:kartu,n:kata}: dihitung untuk entri yang kata-nya = n. Kartu satu-entri = hitungan level kartu. */
-function gmVerMapE(){const sig=gmSig();if(GMVER.sigE==sig)return GMVER.mE;const m=new Map();
- /* 7.126: n tag dicocokkan LONGGAR (tanpa bacaan/kurung/artikel) ke entri kartu; bila tak cocok dengan entri mana pun, tag berlaku untuk semua entri kartu itu (sama seperti pemanggilan di flashcard: gmTagEnt = 0) */
- const add=(tg,i)=>{if(!tg)return;const s=new Set();for(const t of tg)for(const k of gmTagKeys(t))if(gmIdOk(i,k)){const n=gmEnV(t.n),c=K[base(k)],es=c&&c[3][lang(k)]||[];let hit=0;
-   if(n)for(const e of es){const w=gmEnV(e[0]);if(w&&w==n){s.add(k+'|'+w);hit=1}}
-   if(!hit)for(const e of es){const w=gmEnV(e[0]);if(w)s.add(k+'|'+w)}}for(const x of s)m.set(x,(m.get(x)|0)+1)};
- for(const x of S.sl)add(x.tg,x.i);for(const it of S.lib)for(const p of it.ps)if(p.tg)p.tg.forEach((tg,si)=>add(tg,p.a!==0&&p.i?p.i[si]||'':''));
- GMVER.sigE=sig;GMVER.mE=m;return m}
+/* n tag dicocokkan LONGGAR (tanpa bacaan/kurung/artikel) ke entri kartu; bila tak cocok dengan entri mana pun, tag berlaku untuk semua entri kartu itu (sama seperti di flashcard: gmTagEnt = 0) */
+function gmVerMapE(){const sig=gmSig();if(GMVER.sigE!=sig)gmVerHitung(sig);return GMVER.mE}
 function gmVerNE(k){if(GK[k]||!aiVk(k))return 0;const c=K[base(k)],es=c&&c[3][lang(k)];if(!es||es.length<2)return gmVerN(k);const e=es[ent(k)];if(!e)return 0;return gmVerMapE().get(ik(base(k),lang(k))+'|'+gmEnV(e[0]))|0}
 const aiVk=k=>String(k).indexOf('@')>=0;
 /* v7.101.0: kartu BARU yang sudah punya contoh kalimat di Pustaka diutamakan di flashcard.
@@ -633,7 +641,7 @@ const GSBN=15,GSB={},GSK={};
 function gsbRows(key){const a=GSB[key];if(!a||!a.length)return[];const no=gmNoSet(key),L=libOfKey(key);
  return a.filter(x=>!(no&&no.has(x[0]))).map(x=>({lv:3,f:x[0],r:x[1]||'',i:x[2]||'',t:'b',tg:[{t:'g',k:key,s:x[3],h:x[5]||'',id:x[4]||''}],L,ver:false,o:null}))}
 const gsbFull=key=>!!GK[key]&&!!GSB[key]&&gsbRows(key).length>0;
-/* v7.109.0: KALIMAT BAWAAN KOSAKATA (GSK, docs/js/gsk-ja-N3.js; dibuat oleh tools/gsk_apply.py). Kunci = kartu kosakata (<konsep>@ja[~indeks]); nilai = daftar kalimat.
+/* v7.109.0: KALIMAT BAWAAN KOSAKATA (GSK, docs/database/kalimat_kosakata/ja.json). Kunci = kartu kosakata (<konsep>@ja[~indeks]); nilai = daftar kalimat.
    Diperlakukan seperti GSB: bila kartu punya GSK, semua kalimat tampil sebagai «📘 Contoh kalimat», Pustaka tidak dipakai untuk kartu itu, dan soal rumpang kosakata
    memakai rotasi gsrPick. Beda dari grammar: TANPA terjemahan dan TANPA kunci/sorotan tersimpan (sorotan kata dihitung otomatis oleh libHL/gzvCands). */
 function gskRows(key){const a=!GK[key]&&GSK[key];if(!a||!a.length)return[];const no=gmNoSet(key),L=libOfKey(key);
@@ -648,7 +656,7 @@ function gmCollect0(key,E){const L=libOfKey(key),isG=!!GK[key],m=gmMin(),out=[],
  return out}
 function gmPick(c,N){const seen=new Set(),sc=x=>(x.klb?-150:0)+x.lv*100+(x.i?12:0)+(x.r||x.L=='de'||x.L=='nl'||x.L=='en'||x.L=='eo'?4:0)-Math.abs(String(x.f).replace(/\s+/g,'').length-(x.L=='ja'||x.L=='zh'?14:60))*.4;
  return c.map(x=>({...x,s:sc(x)})).sort((a,b)=>b.s-a.s).filter(x=>{const k=String(x.f).replace(/\s+/g,'').toLowerCase();if(seen.has(k))return false;seen.add(k);return true}).slice(0,N)}
-const GMSRC={b:'',s:'🔤 Kalimat',r:'📖🎧 Teks',l:'📖🎧 Teks',d:'💬 Dialog'};
+const GMSRC={b:'',s:'🔤 Kalimat',r:'📖 Teks',l:'📖 Teks',d:'💬 Dialog'};
 function gmExamples(key,N){N=N||5;const sig=gmSig()+klSig(key),c=GMEXC.get(key);if(c&&c.sig==sig&&c.N==N)return c.v;
  let v={n:0,rows:[]};try{const all=gmCollect(key,true);v={n:all.length,nv:all.filter(x=>x.ver).length,rows:gmPick(klSaring(key,all),N)}}catch(e){v={n:0,rows:[]}}
  GMEXC.set(key,{sig,N,v});return v}
@@ -693,6 +701,8 @@ function gmUntagAll(key){const rows=gmCollect(key).filter(x=>x.o);if(!rows.lengt
 /* v7.26.0 (B2): hapus satu kalimat contoh dari Pustaka lewat daftar contoh di flashcard */
 function gmDelCaches(){GMVER.sig='';GMVER.sigG='';GMVER.sigE='';GMEXC.clear();gmRoll.key='';gmRoll.rows=[];GZP.c.clear();GZP.sig='';GZV.c.clear();GZV.sig='';
  libSD.clear();libDocs.clear();libAna.clear();libAnaG.clear()}
+/* kalimat bawaan kosakata baru saja dimuat: pilihan soal dihitung ulang, hitungan isi Pustaka (mahal) tetap dipakai */
+function gmGskCaches(){gmRoll.key='';gmRoll.rows=[];GZP.c.clear();GZP.sig='';GZV.c.clear();GZV.sig=''}
 function gmDelSent(key,idx){return gmDelR(key,gmRoll.key==key?gmRoll.rows[idx]:null)}
 function gmDelR(key,r){if(!r||!r.o)return false;
  if(!confirm('Hapus kalimat ini dari Pustaka?\n\n'+String(r.f).slice(0,120)))return false;
@@ -787,6 +797,18 @@ const GZV_ART={de:/(?:^|[^\p{L}\p{N}])((?:der|die|das|den|dem|des|ein|eine|einen
 function gzvExt(p,L,pos){if(pos!='N'||!GZV_ART[L])return p;
  const sp=p.sp.map(([a,b])=>{const m=p.t.slice(0,a).match(GZV_ART[L]);return m?[a-m[1].length,b]:[a,b]});
  return{t:p.t,sp}}
+/* 9.33.0: jawaban rumpang kosakata = kata yang utuh menurut pemenggal kata.
+   zh/ja: 电 di dalam 电脑 bukan kata kartu «listrik», jadi tidak ikut dikosongkan; 折っ diperluas jadi 折って.
+   Kata kerja terpisah (de/nl): kauft … ein dikosongkan/ditandai dua-duanya. null = tidak ada kata utuh, kalimat dilewati. */
+function gzvUtuh(p,L,k,tag){let A;try{A=vtAnn(L,p.t)}catch(e){return p}if(!A||!A.length)return p;const ada=g=>g.refs.some(r=>r.k==k||base(r.k)==base(k));
+ if(L=='zh'||L=='ja'){const out=[];for(const[a,b]of p.sp){const q=A.find(g=>g.a<=a&&g.b>=b&&g.b-g.a>b-a);if(!q){out.push([a,b]);continue}
+   if(ada(q)){out.push(L=='ja'&&q.a==a?[a,q.b]:[a,b]);continue}
+   if(L=='zh'||/^[㐀-鿿々]+$/.test(p.t.slice(q.a,q.b)))continue;out.push([a,b])}
+  return out.length?{t:p.t,sp:out}:null}
+ const g=A.find(x=>x.kind=='sep'&&x.g&&x.refs[0]&&x.refs[0].k==k&&p.sp.some(([a,b])=>a<=x.a&&b>=x.b));if(g){const S=A.filter(x=>x.g==g.g).map(x=>[x.a,x.b]);if(S.length>1)return{t:p.t,sp:S}}
+ /* «speelt voetbal»: voetbal di sini kata benda, bukan «(ik) voetbal» dari voetballen */
+ if(L=='nl'&&!tag&&K[base(k)]&&K[base(k)][1]=='V'&&p.sp.length==1){const[a,b]=p.sp[0],w=p.t.slice(a,b).toLowerCase(),e=vtEnt(k).e;if(e&&/en$/.test(e[0])&&!/(?:en|t|d|de|te)$/.test(w)&&a>0&&!/(?:^|[^\p{L}])(?:ik|je|jij)\s+(?:\p{L}+\s+)?$/iu.test(p.t.slice(0,a))&&!/^\s+(?:ik|je|jij)(?![\p{L}])/iu.test(p.t.slice(b)))return null}
+ return p}
 /* ---------- 6c-2. v7.30: penanda kata Indonesia di terjemahan kalimat ----------
    Arti kartu (K[..][2], mis. "Berlari / Berlari-lari") dicari di kalimat Indonesia dengan toleransi imbuhan (ber-, me-, di-, -kan, -i, -an, -nya ...).
    Dipakai agar sisi depan kartu rumpang menandai kata yang dicari di terjemahan, atau mengosongkannya (arah Indonesia). */
@@ -820,7 +842,7 @@ function gzvCands(k){const sig=gmSig();if(GZV.sig!=sig){GZV.sig=sig;GZV.c.clear(
  let v=GZV.c.get(k);if(v)return v;v=[];
  try{const L=libOfKey(k),c=K[base(k)],pos=c&&c[1],gl=gmGloss(k),seen=new Set();
   for(const x of gmCollect(k,true)){if(x.lv<2)continue;
-   let p=gzvExt(gzpParse(libHL(x.f,k,L,true)),L,pos);
+   let p=gzvUtuh(gzpParse(libHL(x.f,k,L,true)),L,k,!!x.ver);if(!p)continue;p=gzvExt(p,L,pos);
    if(!gzpOk(p,L,false))continue;
    const nk=p.t.replace(/\s+/g,'').toLowerCase();if(seen.has(nk))continue;seen.add(nk);
    const tg=!!x.ver,ix=x.i?gzvIdSpan(x.i,gl,true):null;if(!ix&&x.t!='b')continue;/* 7.30: soal rumpang hanya dari kalimat yang terjemahan Indonesianya cocok dengan arti kartu (anti false-positive) */
@@ -854,7 +876,7 @@ function gzvFront(row){const L=row.L,m=gzvMean(row);
   `<div class=fchint><small>Isi kata yang hilang${row.art?' (artikel + kata benda)':''} · ${row.src=='b'?'📘 kalimat bawaan':'📚 soal dari Pustakamu'}</small></div>`}
 function gzvAns(row){const L=row.L;
  if(row.d=='i'){const a=row.ix?row.i.slice(row.ix[0][0],row.ix[0][1]):gzvMean(row);return`<div class="gzc gzans">${esc(a)}</div>`}
- const w=row.t.slice(row.sp[0][0],row.sp[row.sp.length-1][1]),c=K[base(row.k)],es=(c&&c[3][L])||[],bw=x=>String(x).replace(/^(?:der|die|das|de|het|een|ein)\s+/i,'').toLowerCase(),
+ const w=row.sp.length>1&&row.sp.length<4&&(L=='de'||L=='nl')?row.sp.map(s=>row.t.slice(s[0],s[1])).join(' … '):row.t.slice(row.sp[0][0],row.sp[row.sp.length-1][1]),c=K[base(row.k)],es=(c&&c[3][L])||[],bw=x=>String(x).replace(/^(?:der|die|das|de|het|een|ein)\s+/i,'').toLowerCase(),
   e=es.find(e=>e[1]&&bw(e[0])&&w.toLowerCase().includes(bw(e[0])));
  return`<div class="gzc gzans ${gzpCls(L)}" data-bcj="${esc(row.k)}">${esc(w)}${spk(w,L)}${e&&e[1]?` <span class="r rom">${esc(e[1])}</span>`:''}</div>`}
 function gzvBack(row){const L=row.L;
@@ -877,8 +899,8 @@ function gzpFq(row,box){const r=row.hs&&row.hs.length?gmHLC(row.f,row.hs,row.L):
  let o='',l=0;const s=(a,b)=>gmHLH(row.t.slice(a,b),r.C.slice(a,b)).replace(/<mark>/g,'<mark class=gzh>');
  row.sp.forEach(([a,b],i)=>{o+=s(l,a)+box(row.t.slice(a,b),i);l=b});return o+s(l,row.t.length)}
 function gzpFront(g,row){const L=g[1],base=String(gzFront(g)),m=base.match(/^<div class="gzq[^"]*">[\s\S]*?<\/div>/),
-  fn=m?gzpMask(m[0],row.sp.map(([a,b])=>row.t.slice(a,b))):''+(L=='ja'&&typeof jbFront=='function'?jbFront(g):'');
- return fn+`<div class="gzc ${gzpCls(L)}">${gzpFq(row,(w)=>gzpBox(L,[...w.replace(/\s/g,'')].length))}</div>`+(row.i?`<div class=gzm>${gzpTr(g,row)}</div>`:'')+`<div class=fchint><small>Isi bagian yang hilang &amp; ingat rumus polanya · ${row.src=='b'?'📘 soal':'📚 soal dari Pustakamu'}</small></div>`}
+  fn=m?gzpMask(m[0],row.sp.map(([a,b])=>row.t.slice(a,b))):'';
+ return fn+`<div class="gzc ${gzpCls(L)}">${gzpFq(row,(w)=>gzpBox(L,[...w.replace(/\s/g,'')].length))}</div>`+(row.i?`<div class=gzm>${gzpTr(g,row)}</div>`:'')+`<div class=fchint><small>Isi bagian kosong, lalu ingat rumusnya · ${row.src=='b'?'📘 soal':'📚 soal dari Pustakamu'}</small></div>`}
 function gzpBack(g,row){const L=g[1];
  return`<div class=gzps><small class=gzpl>${row.src=='b'?'📘 Soal':'📚 Soal dari Pustakamu · '+(GMSRC[row.src]||'')+(row.lv==3?' · ✓ ditandai AI':' · terdeteksi otomatis')}</small><div class="gzc ${gzpCls(L)}">${gzpFo(row)}${spk(row.f,L)}</div>${row.i?`<div class=gzm>${gzpTr(g,row)}</div>`:''}${row.r?`<div class="r rom">${esc(row.r)}</div>`:''}</div><hr>`}
 
@@ -925,7 +947,7 @@ function gmImpFiles(files){const fs=[...files];if(!fs.length)return;let done=[],
   if(typeof fcHiBetul=='function')fcHiBetul(S);save();render();if(typeof fcPulihOto=='function')fcPulihOto();toast(done.length?'Dipulihkan: '+done.join(' · ')+(bad?' · '+bad+' file tidak valid':''):'File tidak valid.')})}
 
 /* ---------- 8. Info versi ---------- */
-const GM_NEWS=["Komputer dengan Chrome atau Edge menyimpan ke folder pilihan secara otomatis. Di iPhone dan iPad, progres disimpan ke aplikasi File dengan sekali ketuk, dan Vortaro mengingatkan bila ada yang belum disimpan.","Saat pertama dibuka, Vortaro bertanya di mana pustaka dan progres disimpan. Isinya satu berkas yang selalu diperbarui, dan berkas itu tidak diganti bila isi aplikasi mendadak berkurang.","Kartu grammar kini satu kartu satu makna. Di 8 bahasa baru, 41 kartu dipecah menjadi 103, masing-masing dengan 15 kalimat. Catatan kartu Jepang ditulis ulang dalam bahasa Indonesia. Progres lama tetap ada.","Game khas tiap bahasa: Pilih partikel (Korea), Ubah akhiran (Rusia), Rangkai akhiran (Turki), Siapa yang disorot? (Tagalog), Keluarga kata (Arab), Être atau avoir? (Prancis), Ser atau estar? (Spanyol), dan Gabungkan kata (Portugis). Inggris, Jerman, Belanda, Esperanto, Jepang, dan Mandarin juga mendapat Tebak kata, Kata dalam kalimat, Bentuk kata kerja, Tebak nada, Cara baca kanji, dan Tabel kata Esperanto.","Isi game jauh lebih banyak. Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, dan Arab mendapat Kata dalam kalimat, Pahami kalimat, dan Bentuk kata kerja; lima di antaranya juga Tebak gender dan Bentuk jamak. Pahami kalimat ada di semua bahasa, Susun kalimat bertambah tiga kali lipat, dan Grammar Cloze Esperanto kini terisi.","Kosakata A2 dan TOPIK 2 untuk Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, dan Arab bertambah lebih dari 2.400 kata, lengkap dengan contoh dan bentuk katanya.","Prancis, Spanyol, Portugis, Turki, dan Tagalog dicocokkan ke silabus DELE, DELF, Camões, dan penelitian Turki: 1.100 kata A1 dan A2 ditambahkan, 155 kata pindah level.","Tampilan baru: menu bawah menjadi Beranda, Kartu, Games, Materi, dan Saya. Grammar, Kosakata, dan Pustaka ada di Materi; Statistik dan Pengaturan ada di Saya. Semua fitur tetap ada.","Rencana hari ini: ketuk baris kemajuan di Kartu untuk melihat langkah hari ini, kata yang baru kamu pelajari, dan kilas balik. Jadwal kartu tidak berubah.","Grammar dan Daftar langsung membuka bahasa yang sedang kamu pelajari, lengkap dengan tombol lanjutkan.","Animasi pembuka baru: 14 kartu, satu untuk tiap bahasa di Vortaro. Lengkap sekali sehari; atur di Saya → Pengaturan → Tema, suara & huruf.","Empat game untuk Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, dan Arab: Tebak kata, Lengkapi kalimat, Susun kalimat, dan Angka.","Pustaka dan Kelas AI kini mendukung Korea, Rusia, Turki, Tagalog, Portugis, dan Arab.","Bahasa baru: kata penting seperti Halo, Terima kasih, dan Saya kini muncul lebih dulu. Bisa diatur di Saya → Pengaturan → Pengaturan flashcard.","Kenalan dengan huruf untuk Korea, Rusia, dan Arab: buka dari tab Grammar.","Bahasa yang kamu pelajari tampil paling atas di Games, Grammar, Daftar, dan pencarian.","Kartu grammar yang belum dibuka: kata pasangan di kalimat asing kini ikut berwarna, dan kedua warna lebih mudah dibedakan di mode gelap.","Prancis dan Spanyol Meksiko: semua kalimat latihan dan contoh di kartu grammar kini bersorotan dua warna.","Level terendah semua bahasa baru lengkap: tiap kartu grammar Portugis, Turki, Rusia, Tagalog, Arab, Prancis, dan Spanyol A1 punya 15 kalimat latihan.","Korea TOPIK 1: tiap kartu grammar punya 15 kalimat latihan dengan sorotan dua warna dan soal rumpang.","Kartu grammar tersedia untuk Korea (TOPIK 1–2), Rusia, Turki, Tagalog, Portugis, dan Arab (A1); Prancis dan Spanyol dilengkapi.","Level kosakata Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, dan Arab disesuaikan dengan ujian, dan kata dasar yang kurang ditambahkan.","Baru: tes penempatan saat pertama membuka, dan latihan dengar (nyalakan di Pengaturan flashcard).","Ada tombol «Sudah tahu» di kartu baru dan panduan «Cara pakai» di tab Atur.","Pengguna baru kini bisa memilih target harian: santai, biasa, atau serius.","Kotak kalender di Statistik lebih besar dan mudah diketuk (menampilkan 8 minggu terakhir).","Mengetik di pencarian Daftar tidak lagi tersendat.","Tab Games dan layar Kartu terasa lebih cepat."];
+const GM_NEWS=["Petunjuk di flashcard ditata ulang, untuk kosakata dan grammar. Di depan: nuansanya dan kata mirip yang bukan jawabannya. Di belakang: nuansa, contoh, dan kata yang rawan tertukar, tepat di bawah jawabannya.","Semua ikon kini bergaya garis yang seragam, bukan emoji bawaan HP. Kelas AI (isi Pustaka) dan Adaptasi dibuat ulang menjadi tiga langkah yang mudah diikuti. Contoh kalimat Jerman B1 sampai C1 dan grammar Jepang N1 diganti kalimat buatan Vortaro, dan ejaan 27 kata Jerman diperbaiki.","Kalimat contoh kosakata Mandarin, Jepang, dan Esperanto diganti dengan kalimat buatan Vortaro. Penjelasan grammar Mandarin, Jepang, Esperanto, dan Jerman ditulis ulang supaya lebih singkat dan jelas.","Ketuk kata di 14 bahasa kini hampir selalu menampilkan arti, termasuk gabungan kata. Pustaka menawarkan merapikan kalimat yang salah bahasa, tempelan bahasa keliru ditolak, dan semua prompt AI ditulis ulang supaya lebih singkat dan lebih jarang salah format.","Contoh kedua dan ketiga pada kartu grammar Mandarin, Jepang, Jerman, dan Esperanto juga diganti kalimat buatan Vortaro, lengkap dengan artinya.","Grammar Spanyol B1 tersedia: 20 kartu dengan 300 kalimat. Contoh pertama pada kartu Mandarin, Jepang, Jerman, dan Esperanto diganti kalimat baru buatan Vortaro, lengkap dengan artinya.","Jarak ulang grammar tidak lagi berhenti di 20 hari. Kata di kalimat Mandarin dan Jepang dipotong lebih tepat, arti yang cocok dengan kalimat tampil pertama, dan banyak isi kartu yang salah sudah dibetulkan.","Menjawab kartu dan berpindah menu kembali lancar, juga dengan Pustaka besar. Cadangan otomatis kini ditulis saat kamu sedang tidak menekan apa pun. Kelas AI menampilkan animasi kartu huruf selagi menyiapkan isinya.","Porsi dan giliran bahasa jadi satu: pilih bahasa mana yang lebih sering muncul dan setiap berapa kartu berganti. Bukanya dari Kartu, Beranda, atau Pengaturan. Cara baca kini juga untuk Korea, Rusia, Prancis, Inggris, dan Arab.","Cadangan lebih aman: berkas yang rusak langsung ketahuan, kemajuan dari HP lain digabung dulu, dan ada salinan minggu lalu. Kalau progres di perangkat hilang, Vortaro menawarkan untuk mengambilnya kembali.","Komputer dengan Chrome atau Edge menyimpan ke folder pilihan secara otomatis. Di iPhone dan iPad, progres disimpan ke aplikasi File dengan sekali ketuk, dan Vortaro mengingatkan bila ada yang belum disimpan.","Saat pertama dibuka, Vortaro bertanya di mana pustaka dan progres disimpan. Isinya satu berkas yang selalu diperbarui, dan berkas itu tidak diganti bila isi aplikasi mendadak berkurang.","Kartu grammar kini satu kartu satu makna. Di 8 bahasa baru, 41 kartu dipecah menjadi 103, masing-masing dengan 15 kalimat. Catatan kartu Jepang ditulis ulang dalam bahasa Indonesia. Progres lama tetap ada.","Game khas tiap bahasa: Pilih partikel (Korea), Ubah akhiran (Rusia), Rangkai akhiran (Turki), Siapa yang disorot? (Tagalog), Keluarga kata (Arab), Être atau avoir? (Prancis), Ser atau estar? (Spanyol), dan Gabungkan kata (Portugis). Inggris, Jerman, Belanda, Esperanto, Jepang, dan Mandarin juga mendapat Tebak kata, Kata dalam kalimat, Bentuk kata kerja, Tebak nada, Cara baca kanji, dan Tabel kata Esperanto.","Isi game jauh lebih banyak. Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, dan Arab mendapat Kata dalam kalimat, Pahami kalimat, dan Bentuk kata kerja; lima di antaranya juga Tebak gender dan Bentuk jamak. Pahami kalimat ada di semua bahasa, Susun kalimat bertambah tiga kali lipat, dan Grammar Cloze Esperanto kini terisi.","Kosakata A2 dan TOPIK 2 untuk Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, dan Arab bertambah lebih dari 2.400 kata, lengkap dengan contoh dan bentuk katanya.","Prancis, Spanyol, Portugis, Turki, dan Tagalog dicocokkan ke silabus DELE, DELF, Camões, dan penelitian Turki: 1.100 kata A1 dan A2 ditambahkan, 155 kata pindah level.","Tampilan baru: menu bawah menjadi Beranda, Kartu, Games, Materi, dan Saya. Grammar, Kosakata, dan Pustaka ada di Materi; Statistik dan Pengaturan ada di Saya. Semua fitur tetap ada.","Rencana hari ini: ketuk baris kemajuan di Kartu untuk melihat langkah hari ini, kata yang baru kamu pelajari, dan kilas balik. Jadwal kartu tidak berubah.","Grammar dan Daftar langsung membuka bahasa yang sedang kamu pelajari, lengkap dengan tombol lanjutkan.","Animasi pembuka baru: 14 kartu, satu untuk tiap bahasa di Vortaro. Lengkap sekali sehari; atur di Saya → Pengaturan → Tema, suara & huruf.","Empat game untuk Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, dan Arab: Tebak kata, Lengkapi kalimat, Susun kalimat, dan Angka.","Pustaka dan Kelas AI kini mendukung Korea, Rusia, Turki, Tagalog, Portugis, dan Arab.","Bahasa baru: kata penting seperti Halo, Terima kasih, dan Saya kini muncul lebih dulu. Bisa diatur di Saya → Pengaturan → Pengaturan flashcard.","Kenalan dengan huruf untuk Korea, Rusia, dan Arab: buka dari tab Grammar.","Bahasa yang kamu pelajari tampil paling atas di Games, Grammar, Daftar, dan pencarian.","Kartu grammar yang belum dibuka: kata pasangan di kalimat asing kini ikut berwarna, dan kedua warna lebih mudah dibedakan di mode gelap.","Prancis dan Spanyol Meksiko: semua kalimat latihan dan contoh di kartu grammar kini bersorotan dua warna.","Level terendah semua bahasa baru lengkap: tiap kartu grammar Portugis, Turki, Rusia, Tagalog, Arab, Prancis, dan Spanyol A1 punya 15 kalimat latihan.","Korea TOPIK 1: tiap kartu grammar punya 15 kalimat latihan dengan sorotan dua warna dan soal rumpang.","Kartu grammar tersedia untuk Korea (TOPIK 1–2), Rusia, Turki, Tagalog, Portugis, dan Arab (A1); Prancis dan Spanyol dilengkapi.","Level kosakata Prancis, Spanyol, Korea, Rusia, Turki, Tagalog, Portugis, dan Arab disesuaikan dengan ujian, dan kata dasar yang kurang ditambahkan.","Baru: tes penempatan saat pertama membuka, dan latihan dengar (nyalakan di Pengaturan flashcard).","Ada tombol «Sudah tahu» di kartu baru dan panduan «Cara pakai» di tab Atur.","Pengguna baru kini bisa memilih target harian: santai, biasa, atau serius.","Kotak kalender di Statistik lebih besar dan mudah diketuk (menampilkan 8 minggu terakhir).","Mengetik di pencarian Daftar tidak lagi tersendat.","Tab Games dan layar Kartu terasa lebih cepat."];
 function gmWhen(){const m=GM_AT.match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/);if(!m)return GM_AT;const hr=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],bl=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'],dt=new Date(Date.UTC(+m[1],+m[2]-1,+m[3]));
  return hr[dt.getUTCDay()]+', '+(+m[3])+' '+bl[+m[2]-1]+' '+m[1]+' · pukul '+m[4]+'.'+m[5]+' WIB'}
 function verCard(){return`<div class=card><div class=hd><span><b>Vortaro v${GM_VER}</b></span><span class=bdg>terbaru</span></div><small>Diperbarui ${gmWhen()}</small><ul style="margin:8px 0 0;padding-left:18px;font-size:.85rem;line-height:1.5">${GM_NEWS.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`}

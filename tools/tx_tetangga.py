@@ -3,10 +3,10 @@
 Skor = kosinus tag fn.* (tag induk ikut, bobot IDF per bahasa) + kemiripan judul/arti + kedekatan level. Maks 5 tetangga, bahasa sama.
 Pakai: python3 tools/tx_tetangga.py [--tulis] [--uji]"""
 import json,re,math,sys,os
-P=os.path.join(os.path.dirname(__file__),'..','tools','data_src','data.js')
-t=open(P,encoding='utf8').read();i=t.find('const TX=');j=t.find('\n',i);line=t[i:j]
-TX=json.loads(line[len('const TX='):].rstrip(';'))
-# kartu D.G (id,lang,level,name,gloss) dibaca lewat node agar tak perlu mengurai data.js besar
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import gramdb as D
+BH={l:D.Bhs(l) for l in D.LAMA};short=lambda g:g if g[:3] in('eo-','nl-','en-') else g[3:]
+TX={'G':{r[0]:[r[D.KODE],r[D.TAG]] for B in BH.values() for r in B.G},'N':{short(r[D.KODE]):[short(x) for x in r[D.MIRIP]] for B in BH.values() for r in B.G}}
+# kartu D.G (id,lang,level,name,gloss) dibaca lewat node agar sama dengan aplikasi
 import subprocess
 import subprocess
 HAR=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','tests','adapt_harness.js')
@@ -80,5 +80,8 @@ for L in cards:
         else:left.append(c['id'])
 print('tetangga ditambah:',add,json.dumps(by),'| tetap tanpa tetangga:',len(left),left[:8])
 if '--tulis' in sys.argv:
-    new='const TX='+json.dumps(TX,ensure_ascii=False,separators=(',',':'))+';'
-    open(P,'w',encoding='utf8').write(t[:i]+new+t[j:]);print('data.js ditulis')
+    penuh={short(r[D.KODE]):r[D.KODE] for B in BH.values() for r in B.G}
+    for B in BH.values():
+        for r in B.G:r[D.MIRIP]=[penuh[x] for x in TX['N'].get(short(r[D.KODE]),[])]
+        B.simpan()
+    print('docs/database/grammar ditulis')

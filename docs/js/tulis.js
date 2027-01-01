@@ -1,7 +1,9 @@
 /* Vortaro — LATIHAN MENULIS (9.2.0): menulis dengan jari di layar, diperiksa per goresan (letak, arah, urutan).
-   tlGor(L,huruf) = goresan [[x,y]…] skala 0..100 dari GORES (goresan.js); hangul disusun otomatis dari jamo. tlPasang(el,{L,t,m,ok}) memasang papan tulis di el.
+   tlGor(L,huruf) = goresan [[x,y]…] skala 0..100 dari GORES (docs/database/pemula.json); hangul disusun otomatis dari jamo. tlPasang(el,{L,t,m,ok}) memasang papan tulis di el.
    m: 'ikut' (garis bantu) | 'ingat' (tanpa contoh). Teks tanpa data goresan (mis. kata Arab bersambung) = 'jiplak': bebas, tanpa penilaian. Tidak menyentuh jadwal kartu. */
 const TLB=['ja','zh','ko','ru','ar'];
+/* abjad penyandi koordinat goresan (tools/goresan_buat.py) */
+const GRA="#%'()*+,-./0123456789:;=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz{|}";
 const tlUrai=s=>s.split(' ').map(g=>{const o=[];for(let i=0;i<g.length;i+=2)o.push([GRA.indexOf(g[i])/.85,GRA.indexOf(g[i+1])/.85]);return o});
 /* ---------- hangul: suku kata = jamo yang ditempatkan di kotaknya ---------- */
 const TLH=[['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'],['ㅏ','ㅐ','ㅑ','ㅒ','ㅓ','ㅔ','ㅕ','ㅖ','ㅗ','ㅘ','ㅙ','ㅚ','ㅛ','ㅜ','ㅝ','ㅞ','ㅟ','ㅠ','ㅡ','ㅢ','ㅣ'],['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ','ㄻ','ㄼ','ㄽ','ㄾ','ㄿ','ㅀ','ㅁ','ㅂ','ㅄ','ㅅ','ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ']];

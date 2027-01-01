@@ -1,11 +1,13 @@
 # Peta infrastruktur bahasa (dipelajari dari v8.12.109)
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
 
 Rujukan bersama untuk tugas semua bahasa baru (`ko* tl* ru* tr* pt* ar*`). Bukan tugas tersendiri. Nomor baris bisa bergeser: cari nama simbolnya.
-Baca juga `bahasa-baru-dasar.md` (format data dan aturan sorotan) dan contoh nyata: `tools/fr_src/`, `tools/fr_build.py`, `tools/es_build.py`.
+Baca juga `bahasa-baru-dasar.md` (format data dan aturan sorotan) dan contoh nyata: `docs/database/*/fr.json`.
 
 ## Aturan kerja (menggantikan aturan «Free plan» di file lama)
 - Pemilik memakai Claude Pro. Tetap kerjakan per batch, subagen hanya bila benar-benar perlu.
@@ -14,9 +16,9 @@ Baca juga `bahasa-baru-dasar.md` (format data dan aturan sorotan) dan contoh nya
 - Jangan mengarang isi. Yang ragu dicatat di file tugas untuk ditinjau pemilik atau penutur asli.
 
 ## 1. Database
-- `tools/data_src/data.js` sumber zh ja de en nl eo; dipecah `tools/data_pecah.js` (menolak kode tak dikenal). Bahasa baru TIDAK dimasukkan ke sini.
-- Bahasa baru memakai pola fr/es: `tools/<kode>_src/*.txt` → `tools/<kode>_build.py` → `docs/js/data-<kode>.js` (menambah D.L, D.GL, D.G, D.C[..][3].<kode>, TX, tabel bentuk).
-- Kosakata: konsep `D.C` yang sudah ada `[kunci, jenis, arti, {kode:[[kata, bacaan, "contoh (arti)", level, clue, ipaContoh?]]}]`. Kunci SRS = `konsep@kode[~indeks]`.
+- Semua bahasa memakai berkas berkolom sama: `docs/database/{kosakata,bentuk,grammar,kalimat}/<kode>.json`, ditambah satu baris di `bahasa.json`.
+- `docs/js/data-rakit.js` menyusunnya menjadi D.L, D.GL, D.G, D.C[..][3].<kode>, TX, dan tabel bentuk.
+- Kosakata di memori: konsep `D.C` `[kunci, jenis, arti, {kode:[[kata, bacaan, "contoh (arti)", level, clue, ipaContoh?]]}]`. Kunci SRS = `konsep@kode[~indeks]`.
 - Nama variabel terpakai: fr `DXF`/`DXT`, es `DXS`/`DXST`, de `DX`, nl `DXN`, en `DXE`.
 - `docs/js/konjug.js`: tabel verba de/nl/ru/tl/tr/ja/ko (`kjTbl`) dan imperatif es (`kjEs`). Fungsi `kjDe/kjNl/kjRu/kjTl/kjTr/kjJa/kjKo` juga dipakai ulang untuk highlight; jangan menulis konjugator baru.
 
@@ -25,7 +27,7 @@ Baca juga `bahasa-baru-dasar.md` (format data dan aturan sorotan) dan contoh nya
 ## 2. Tempat kode bahasa harus didaftarkan
 | File | Simbol |
 |---|---|
-| index.html, sw.js (otomatis oleh rakit), tests/load.js | pemuatan `data-<kode>.js` (build_single.py ikut index.html) |
+| docs/database/bahasa.json | satu baris bahasa; pemuat (`db-muat.js`) dan sw.js mengikuti |
 | app.js | wd (artikel), fmx (bentuk), gzFront/gzBack/GZ, TXLG/TXLV/TXLN, peta suara TTS (~1443), editor & simpan edit (~1636–1671), contoh grammar tiga baris (~91) |
 | gram.js | gmBuild, gmWordMap, gmVerbK/gmVerbView, gmPick, gmNounK (regex bahasa) |
 | pustaka.js | LIBL, libNm, LIBHN, LIBSW/libScore, libDetectL, peta nama bahasa (~220), libTok, libForms (`mk`), libRomR/libRomT, pemisah baris romanisasi |
@@ -33,13 +35,12 @@ Baca juga `bahasa-baru-dasar.md` (format data dan aturan sorotan) dan contoh nya
 | speech.js | SRL, angka/jam/tanggal, tombol tes (~328), srAsc |
 | kosabaru.js | XC_FW, XC_LN |
 | adapt.js | AD_FW, AD_GP (pola grammar), pemangkasan akhiran, cjk |
-| ai-class.js | AIP, AIFORM, AIROM |
+| docs/database/prompt_ai.json | AIP, AIFORM, AIROM |
 | ai-gameq.js / ai-cloze.js | AQNUM dan contoh / ACZ (fr/es belum ada di sini) |
 | js/prompt/*.js | cabang per bahasa: ai-kelas-format, adapt-konversi, kosakata-baru |
 | games2.js / games3.js | GXLG / VGIC |
 | campur.js | MAP (level → CEFR) |
-| gsb-load.js | DIBUAT `tools/gsb_build.py`; jangan edit manual |
-| tools | gsb_build (`langs=list(G.OUT)+['fr','es']`), gcl_build (OUT, LVSORT), gcl_dump.js, gsb_next, vclue_build.js (hanya membaca data.js) |
+| tools | gcl_build (OUT, LVSORT); alat lain mengikuti `bahasa.json` |
 
 Sebelum menyatakan selesai, jalankan grep sendiri: cari `'eo'`, `eo:`, `'fr'`, `es:` di docs/js dan tools. Tabel ini bisa belum lengkap.
 

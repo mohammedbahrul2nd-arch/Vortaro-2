@@ -1,5 +1,7 @@
 # Pecah makna grammar (semua bahasa)
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
@@ -34,12 +36,12 @@ ko 13→27, ru 3→10, ar 4→10, pt 4→12, tr 5→12, tl 4→12, es 4→9, fr 
 - pt: ter que / precisar / dever, já / ainda, né / que!, dever / poder (dugaan).
 - tr: geniş zaman (kebiasaan / permintaan), -eyim / -elim, önce / sonra, daha / en, -li / -siz.
 - tl: gusto / ayaw, kailangan / dapat / puwede, mas / pinaka / napaka, yata / pala / nga, sana / sayang, para.
-- es A1 (berkas gsb_src ditulis tangan, belum bisa lewat gram_pecah.py): tener, jam & cuaca, para + inf / orang, creo que / que, esto / aquí; A2: cuando / mientras.
+- es A1 (periksa dulu lewat gram_pecah.py): tener, jam & cuaca, para + inf / orang, creo que / que, esto / aquí; A2: cuando / mientras.
 - fr A1 (sama): avoir, faire, vouloir / pouvoir / devoir, être; A2: avant de / après, à cause de / donc, plus / moins / aussi.
 - Bahasa lama: bagian «BAHASA LAMA» di bawah; eo belum diperiksa.
 
 ### BAHASA LAMA en zh ja de nl (9.16.0) — pemilik SUDAH mengizinkan
-Permintaan pemilik: 1 kartu = 1 pola; kata yang sama dengan konteks berbeda pun dipecah; kalimat dicukupkan 15. Alat: `tools/split_umum.py` (format di kepala alat), isi di `tools/split_umum/<bahasa>-<versi>.txt`. Buat berkas BARU per versi; yang sudah dipasang jangan dipasang ulang. Jepang N5–N3 tetap lewat `split_ja.py`. Sesudah memasang: `python3 tools/tx_tetangga.py --tulis`, `python3 tools/furi_buat.py` (bila ja), `python3 tools/padan_buat.py`, lalu rakit. Bila tetangganya sudah punya kartu, kartu lama cukup DIPERSEMPIT (tanpa kartu baru).
+Permintaan pemilik: 1 kartu = 1 pola; kata yang sama dengan konteks berbeda pun dipecah; kalimat dicukupkan 15. Alat: `tools/split_umum.py` (format di kepala alat), isi di `tools/split_umum/<bahasa>-<versi>.txt`. Buat berkas BARU per versi; yang sudah dipasang jangan dipasang ulang. Jepang N5–N3 juga lewat alat ini. Sesudah memasang: `python3 tools/tx_tetangga.py --tulis`, `python3 tools/furi_buat.py` (bila ja), `python3 tools/padan_buat.py`, lalu rakit. Bila tetangganya sudah punya kartu, kartu lama cukup DIPERSEMPIT (tanpa kartu baru).
 - SELESAI 9.16.0 (43 kartu lama → 94): nl A1 #36 zullen, #60 mereka, #82 jam, #85 op, #86 naar, #87 uit, #88 van, #89 met, #91 bij, #92 voor; nl B1 #70 zodat; zh HSK 1 #10 #20 #24 #28 #40 #42 #43 #44 #47 #50 #58 #65 #86 #96 #101; de A1 #59 jam; de A2 #51 wenn, #55 auf; de B1 #9 innerhalb, #10 außerhalb; de C1 #5; en A1 #29 #30 #53 #54 #57 #102; ja N2 #36 #62 #68 #101 #180.
 - BELUM, sudah dibaca dan jelas bercampur: nl A1 #52–#59 (tiap kartu memuat subjek/objek/milik), #83 (pertanyaan waktu), #94–#97 (salam, perkenalan, sopan santun: satu ungkapan per kartu); nl B1 #3 zou (ingin / akan / maukah), #4 kunnen (kon / zou kunnen); zh HSK 1 #66 (4 arah), #78 没 (tidak / belum), #89, #92, #117; ja N2 #28 一応; en A1 #41 #42 #45 (pembanding: this/that/these/those, some/any).
 - BELUM dibaca kalimatnya (tersaring dari judul/arti): en A1 #5 #6 #12 #23 #24 #43 #44 #46 #58 #100; en A2 #79 #83 #86 #88–#96 #99 #153 dan kartu ringkasan lain; en B1–C2; zh HSK 2 #10 #21 #30 #57 #63 #64 #69 #71 #85 #115 #116 #179 #180 #198 #210; zh HSK 3 #3 #6 #23 #24 #86 #98 #139; zh HSK 4–5; de A2 #14 #41, de B1 #8 dan tabel deklinasi, de C1 #3; nl A2 #97 #119, nl B2 #40 #43 #45 #46 #47 #50 #59 #60, nl C1 #8 #9 #53 #54; ja N2 #1 #79 #83 #109 #110 #161 #186, ja N1 (belum punya kalimat sama sekali).

@@ -1,6 +1,6 @@
 # Vortaro: baca ini dulu
 
-Aplikasi kartu hafalan untuk orang Indonesia. Kode di `docs/`, sumber isi di `tools/`, tugas di `prompt/`.
+Aplikasi kartu hafalan untuk orang Indonesia. Kode di `docs/`, tugas di `prompt/`. **Kosakata, grammar, kalimat, soal game, dan clue: `docs/database/`** (satu-satunya tempat; baca `docs/database/BACA-SAYA.md`). Sisa pemindahan: `prompt/database-supabase.md`.
 
 ## Mulai kerja
 1. `node tests/jalankan.js` harus SEMUA LULUS.
@@ -15,6 +15,7 @@ Aplikasi kartu hafalan untuk orang Indonesia. Kode di `docs/`, sumber isi di `to
 Lalu kirim ZIP dan HTML, dan perbarui Progres prompt.
 
 ## Keputusan pemilik (jangan ditanyakan lagi)
+- **Folder database** (1 Jan 2027): aplikasi membaca isi langsung dari `docs/database` (JSON), tanpa salinan lain; nanti dipindah ke Supabase. Dikerjakan 5 tahap, tiap tahap isinya harus terbukti sama persis. Setelah launching hanya developer yang boleh membuka database. Rinciannya: `prompt/database-supabase.md`.
 - **Bahasa lama** (en nl de eo ja zh) dibuat dengan hati-hati: datanya (kosakata, kartu, kalimat, sorotan) TIDAK diubah tanpa izin. Pengecualian yang sudah diizinkan: memecah kartu grammar (satu kartu = satu pola, `prompt/pecah-makna-grammar.md`). Perbaikan tampilan aplikasi boleh berlaku untuk semua bahasa.
 - **Bahasa baru** (fr es ko ru tr tl pt ar) buatan AI: boleh diperiksa dan dibetulkan. Spanyol = Meksiko, Portugis = Brasil, Arab = MSA.
 - Level mengikuti ujian aslinya (sumber dan cara membukanya: `prompt/kosakata-level.md` §4); yang tidak cocok dibetulkan DAN kata resmi yang belum ada sekalian ditambahkan. Kerjakan **level terendah sampai lengkap di semua bahasa baru dulu**, baru naik level (kosakata A1 dan A2 sudah; grammar A1 dan A2 sudah; berikutnya B1 / TOPIK 3).
@@ -31,7 +32,7 @@ Lalu kirim ZIP dan HTML, dan perbarui Progres prompt.
 - HTML tunggal harus benar-benar sama dengan ZIP (`tools/cek_html.py`, otomatis di rakit).
 - Nama pengaturan jadwal di `S.o` (gr fmin nl rl gi ei se eb hi ni im mx lch xn xr ls rs) TIDAK BOLEH dipakai modul lain. Pada 9.0.0–9.22.0 `S.o.hi` tertimpa Beranda dan merusak jarak ulang; dijaga `test_jadwal_rusak`, dipulihkan `fcPulihOto`.
 - Lencana: sebagian benar-benar tersembunyi sampai didapat (`UMPET`), urutan tampil dari yang paling penting untuk hafalan (`URUT`), keduanya di `docs/js/lencana.js`. Lencana baru yang kebetulan atau hanya menghitung banyaknya jawaban masuk `UMPET`.
-- Lencana hari bahasa (mis. Hari Bahasa Rusia) hanya didapat dengan menjawab kartu bahasa itu di harinya; lencana yang sudah didapat tidak dicabut (`HB` di `docs/js/lencana.js`).
+- Lencana hari bahasa (mis. Hari Bahasa Rusia) hanya didapat dengan menjawab kartu bahasa itu di harinya; lencana yang sudah didapat tidak dicabut (kolom `bahasa` tabel `hari` di `docs/database/lencana.json`).
 - Pengguna baru memilih BEBERAPA bahasa, lalu level untuk masing-masing bahasa.
 - Logo V + bintang hijau tidak diganti; animasi pembuka mewakili semua bahasa.
 - Update hanya diterima bila tidak menimbulkan error dan progres lama tidak hilang.

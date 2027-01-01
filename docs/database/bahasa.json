@@ -1,0 +1,16 @@
+{"kolom":["kode","nama","warna","level_kosakata","level_grammar"],"baris":[
+["zh","Mandarin","#e11d48",["HSK 1","HSK 2","HSK 3","HSK 4","HSK 5","HSK 6","HSK 7-9"],["HSK 1","HSK 2","HSK 3","HSK 4","HSK 5"]],
+["ja","Jepang","#7c3aed",["N5","N4","N3","N2"],["N5","N4","N3","N2","N1"]],
+["de","Jerman","#0d9488",["A1","A2","B1","B2","C1"],["A1","A2","B1","B2","C1"]],
+["eo","Esperanto","#0284c7",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["nl","Belanda","#ea580c",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["en","Inggris","#65a30d",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["fr","Prancis","#c026d3",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["es","Spanyol (Meksiko)","#a16207",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["ko","Korea","#0f766e",["TOPIK 1","TOPIK 2","TOPIK 3","TOPIK 4","TOPIK 5","TOPIK 6"],["TOPIK 1","TOPIK 2","TOPIK 3","TOPIK 4","TOPIK 5","TOPIK 6"]],
+["ru","Rusia","#9f1239",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["tr","Turki","#c2410c",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["tl","Tagalog","#1d4ed8",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["pt","Portugis (Brasil)","#15803d",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]],
+["ar","Arab","#7c2d12",["A1","A2","B1","B2","C1","C2"],["A1","A2","B1","B2","C1","C2"]]
+]}

@@ -3,9 +3,8 @@ import collections,os,re,pymorphy3
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));os.chdir(os.path.join(R,'tools','ru_src'))
 m=pymorphy3.MorphAnalyzer()
 words=collections.defaultdict(set)
-for l in [x for f in ('A1_kosakata.txt','A1_tambahan.txt','A2_kosakata.txt') if os.path.exists(f) for x in open(f,encoding='utf8')]:
-    if not l.startswith('#'):
-        p=l.split('|');words[p[0][0]].add(p[1].replace('\u0301',''))
+import json
+for r in json.load(open(os.path.join(R,'docs/database/kosakata/ru.json'),encoding='utf8'))['baris']:words[r[0][0]].add(r[2])
 def strip(s):return s.replace("'",'')
 def yo(s):return s.replace('ё','е')
 def forms(w,need):

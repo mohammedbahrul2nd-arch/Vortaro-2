@@ -1,4 +1,4 @@
-/* Vortaro 7.111.0 — duplikasi kosakata N3 yang sudah ada di N4/N5 dihapus (tools/dedup_n3.py; jangan edit tabel manual).
+/* Vortaro 7.111.0 — duplikasi kosakata N3 yang sudah ada di N4/N5 dihapus (tabel pemindah progres; jangan diedit).
    Tabel (kunci kartu LAMA):  mv = entri N3 yang dihapus -> kartu N4/N5 tujuan (1–2)
                               rn = kartu yang masih ada tetapi nomor indeks entri jamaknya bergeser (<konsep>@ja~n)
                               cm = konsep yang ikut dibuang -> konsep N4/N5 pengganti (untuk tautan tag Pustaka)

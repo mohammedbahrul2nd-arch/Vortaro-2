@@ -1,7 +1,7 @@
 /* Vortaro — KETUK KATA di kartu (9.0.0): setiap kata pada kalimat rumpang dan contoh di kartu bisa diketuk.
    Yang terjadi saat diketuk: kartu kamus kecil di dekat kalimat + padanannya di arti Indonesia menyala.
    Bagian: 1 pemenggal kata  2 pencocok ke arti Indonesia  3 furigana/pinyin  4 pemasang ke HTML kartu  5 kartu kamus  6 peristiwa.
-   Memakai mesin kosakata Pustaka (vtAnn, vtTokens, vtFWGet di teks.js) dan tabel hasil hitung: padan.js (tools/padan_buat.py), furi.js (tools/furi_buat.py).
+   Memakai mesin kosakata Pustaka (vtAnn, vtTokens, vtFWGet di teks.js) dan tabel hasil hitung: PADAN dan FURI dari docs/database (tools/padan_buat.py, tools/furi_buat.py).
    Berkas ini tidak menulis jadwal hafalan (S.srs). Yang ditulis: status kata lewat vtSetStatus (tombol «Pelajari») dan pilihan tampilan S.o.kf (bacaan), S.o.kg (garis level). */
 
 /* ---------- 1. Pemenggal kata ---------- */
@@ -9,14 +9,14 @@ const kkNorm=(w,L)=>{let x;try{x=vtNorm(w,L)}catch(e){x=String(w).toLowerCase()}
 /* kunci tetap satu ruas (tidak bergantung pada progres pengguna) */
 const kkKunci=(g,L)=>{const a=g.refs.map(r=>String(r.w)).sort((x,y)=>x.length-y.length||(x<y?-1:1));return kkNorm(a[0],L)};
 /* teks -> [{a,b,s,key,g?,r?}]; g = ruas kosakata berkartu, tanpa g = kata fungsi atau di luar kamus */
-function kkSeg(L,text){if(L=='ja'&&typeof FURI=='string')return kkSegJa(text);const out=[];let segs=[];try{segs=vtAnn(L,text)}catch(e){}let p=0;
+function kkSeg(L,text){if(L=='ja'&&typeof FURI!='undefined'&&FURI.length)return kkSegJa(text);const out=[];let segs=[];try{segs=vtAnn(L,text)}catch(e){}let p=0;
  const T=vtTokens(L,text),gap=(a,b)=>{for(const t of T){const x=Math.max(a,t.a),y=Math.min(b,t.b);if(x<y&&/[\p{L}\p{N}]/u.test(text.slice(x,y)))out.push({a:x,b:y,s:text.slice(x,y),key:kkNorm(text.slice(x,y),L)})}};
  segs.forEach((g,i)=>{if(g.a<p||!g.refs||!g.refs.length)return;gap(p,g.a);out.push({a:g.a,b:g.b,s:text.slice(g.a,g.b),key:kkKunci(g,L),g,i});p=g.b});gap(p,text.length);return out}
 
 /* Jepang: potongan dari tabel FURI (tanpa spasi), lalu dicarikan kartunya lewat kata dasarnya */
 function kkSegJa(text){const ix=[];let t='';for(let i=0;i<text.length;i++)if(!/\s/.test(text[i])){ix.push(i);t+=text[i]}
  const O=kkJa(t),F=kkFuri(),I=vtIndex('ja'),out=[];
- O.forEach(([a,b],i)=>{const s=t.slice(a,b),f=F.get(s),d=f&&f[1]||s,pt=KKPT.has(s);let refs=pt?null:vtArr(I.map.get(s));if(!refs||!refs.length)refs=pt?[]:vtArr(I.map.get(d));
+ O.forEach(([a,b],i)=>{const s=t.slice(a,b),f=F.get(s),bt=f||I.map.has(s)?null:kkBtk(s),d=f&&f[1]||bt&&bt.lem||s,pt=KKPT.has(s);let refs=pt?null:vtArr(I.map.get(s));if(!refs||!refs.length)refs=pt?[]:vtArr(I.map.get(d));
   const q={a:ix[a],b:ix[b-1]+1,s,key:d,y:kkBaca(t,O,i),d};if(refs.length)q.g={refs:refs.slice().sort((x,y)=>vtPrio(x,s)-vtPrio(y,s))};out.push(q)});return out}
 
 /* ---------- 2. Pencocok ke arti Indonesia ---------- */
@@ -24,9 +24,9 @@ const KKUTUH=new Set('buku kuku suku laku aku paku saku siku kaku beku baku bang
 /* kata Indonesia; akhiran -ku -mu -nya dipisah supaya «rumahnya» = rumah + nya */
 function kkId(t){const o=[];for(const x of idTok(String(t||''))){const m=/^(.{3,}?)(ku|mu|nya)$/.exec(x.w);if(m&&!KKUTUH.has(x.w)){const k=x.b-m[2].length;o.push({a:x.a,b:k,w:m[1]},{a:k,b:x.b,w:'-'+m[2]})}else o.push({a:x.a,b:x.b,w:x.w})}return o}
 const KKS=[['saya','aku','ku','-ku','gue'],['kamu','anda','engkau','kau','-mu','kalian'],['dia','ia','beliau','-nya'],['kami','kita'],['tidak','tak','bukan','belum','nggak'],['sangat','sekali','amat','banget'],['akan','mau','hendak'],['sudah','telah'],['tapi','tetapi','namun'],['ayah','bapak','papa'],['ibu','mama'],['ingin','mau'],['pergi','ke'],['karena','sebab'],['seperti','kayak'],['orang','seseorang'],['saudari','saudara','kakak','adik'],['punya','memiliki','ada'],['menjadi','jadi'],['melihat','lihat','menonton'],['lagi','kembali']],KKSM=new Map();KKS.forEach(g=>g.forEach(w=>{const s=KKSM.get(w)||new Set();g.forEach(x=>s.add(x));KKSM.set(w,s)}));
-/* tabel padanan: PADAN[bahasa] = "kunci=kata:nilai,kata:nilai|…" (nilai 1–9), diurai sekali per bahasa */
+/* tabel padanan: PADAN=[[bahasa, kunci, "kata:nilai,kata:nilai"], …] (nilai 1–9), dikumpulkan sekali per bahasa */
 const KKP={};
-function kkTabel(L){let m=KKP[L];if(m)return m;m=new Map();const raw=typeof PADAN!='undefined'&&PADAN[L];if(!raw)return m;for(const x of raw.split('|')){const i=x.lastIndexOf('=');if(i>0)m.set(x.slice(0,i),x.slice(i+1))}return KKP[L]=m}
+function kkTabel(L){let m=KKP[L];if(m)return m;m=new Map();if(typeof PADAN=='undefined')return m;for(const r of PADAN)if(r[0]==L)m.set(r[1],r[2]);if(!m.size)return m;return KKP[L]=m}
 function kkArti(s,L){const o=[];if(s.g)for(const r of s.g.refs){if(String(r.k).slice(0,4)=='phv:'){o.push(r.m||'');continue}const c=K[base(r.k)],e=c&&(c[3][L]||[])[ent(r.k)];if(c)o.push(c[2]);if(e&&e[4])o.push('\u0001'+e[4])}
  let f='';try{f=vtFWGet(L,s.s)}catch(e){}if(f)o.push('\u0002'+f);return o}
 /* nilai kecocokan satu ruas asing dengan tiap kata Indonesia: tabel hasil hitung, arti kartu, glosarium kata fungsi */
@@ -54,18 +54,32 @@ function kkPadan(L,S,I){const n=S.length,V=S.map(s=>kkNilai(s,L,I)),R=S.map(()=>
 
 /* ---------- 3. Jepang: pemenggal + bacaan dari tabel FURI ---------- */
 let KKF=null;
-function kkFuri(){if(KKF)return KKF;KKF=new Map();if(typeof FURI=='string')for(const x of FURI.split('|')){const i=x.indexOf('='),v=i<0?'':x.slice(i+1),j=v.indexOf(',');KKF.set(i<0?x:x.slice(0,i),[j<0?v:v.slice(0,j),j<0?'':v.slice(j+1)])}return KKF}
-const KKJ=/[㐀-鿿々]/,KKHI=/^[ぁ-ゖー]+$/,KKPT=new Set('は が を に で の と へ も や か ね よ な だ た て し ば ぞ さ わ ん っ です ます でし まし ませ から まで より など だけ ので のに こと もの よう'.split(' '));
+function kkFuri(){if(KKF)return KKF;KKF=new Map();if(typeof FURI!='undefined')for(const[t,b,d]of FURI)KKF.set(t,[b||'',d||'']);return KKF}
+const KKJ=/[㐀-鿿々]/,KKHI=/^[ぁ-ゖー]+$/,KKPT=new Set('は が を に で の と へ も や か ね よ な だ た て し ば ぞ さ わ ん っ です ます でし まし ませ から まで より など だけ ので のに こと もの よう でしょう でしょうか だろう だろうか でした ました ません ませんでした ましょう じゃない ではない なら だった'.split(' '));
+/* 9.33.0: kata di luar tabel FURI. (1) kata kartu berkanji (主義, 何でも) utuh satu potongan; (2) bentuk kata kerja/sifat dari kartu (折って, 指して, 迎えに→迎え)
+   lewat indeks akar Pustaka (vtIndex.stem; murah, sudah terbangun), bacaannya diturunkan dari kata dasarnya. */
+function kkBtk(s){if(s.length<2||!KKJ.test(s[0])||/する$|[てで](?!も$)[ぁ-ゖ]/.test(s))return null;/* 知って|いる, 指して|ください tetap dua kata */let T;try{T=vtIndex('ja').stem}catch(e){return null}if(!T)return null;
+ for(let n=s.length-1;n>0;n--){const h=T.get(s.slice(0,n));if(!h)continue;const x=vtArr(h).find(y=>{if(y.su||!KKJ.test(y.r.w[0]))return false;const nx=y.nx.indexOf(s[n])>=0,sisa=s.slice(n+(nx?1:0));if(!nx&&!/^(?:て|た|ない|なか|ます|まし|ませ)/.test(sisa))return false;const m=sisa.match(VTJAUX);return!sisa||!!m&&m[0]==sisa});
+  if(x){const w=String(x.r.w).split(/\s*[\/、]\s*/).map(v=>v.replace(/\([^)]*\)|（[^）]*）|\s/g,'')).find(v=>v.startsWith(s.slice(0,n))&&v.length==n+1);if(w)return{lem:w}}}
+ return null}
+const KKKB=new Map();
+/* bacaan kata kartu (kana) dari tabel FURI atau romaji kartunya */
+function kkKanaKartu(w){if(KKKB.has(w))return KKKB.get(w);let v='';const f=kkFuri().get(w);if(f&&f[0])v=f[0];else try{const r=vtArr(vtIndex('ja').map.get(w))[0];if(r){const e=vtEnt(r.k).e;v=(libRomaji2Kana(String(e[1]||'').toLowerCase())||[])[0]||''}}catch(e){}
+ if(v&&kkRuby(w,v).length==1&&/[ぁ-ゖ]/.test(w))v='';KKKB.set(w,v);return v}
+/* bacaan bentuk s dari kata dasar d: 折る/おる + 折って -> おって */
+function kkBacaBtk(s,d){if(/来/.test(d))return'';const k=kkKanaKartu(d);if(!k)return'';const ds=/^[㐀-鿿々]+/.exec(d),ss=/^[㐀-鿿々]+/.exec(s);if(!ds||!ss||ds[0]!=ss[0])return'';const r=kkRuby(d,k)[0];return r[1]&&r[0]==ds[0]?r[1]+s.slice(ss[0].length):''}
 /* potongan terbaik: paling sedikit potongan, huruf di luar tabel dan potongan pendek berbiaya */
 function kkJa(t){let KM=null;try{KM=vtIndex('ja').map}catch(e){}const F=kkFuri(),n=t.length,B=new Array(n+1).fill(1e9),A=new Array(n+1).fill(0);B[0]=0;
  for(let i=0;i<n;i++){if(B[i]>=1e9)continue;if(!/[\p{L}\p{N}々ー]/u.test(t[i])){if(B[i]<B[i+1]){B[i+1]=B[i];A[i+1]=i}continue}
   for(let j=Math.min(n,i+14);j>i;j--){const s=t.slice(i,j);let c;if(F.has(s)||KKPT.has(s))c=1+(KKHI.test(s)&&s.length==1&&!KKPT.has(s)?.9:0)+(KKJ.test(s)?0:KKPT.has(s)?0:.12)-(j-i)*.02;
-    else{const m=/^(?:[ァ-ヺー]+|[A-Za-zＡ-Ｚａ-ｚ]+|[0-9０-９]+)$/.exec(s);if(m&&!/[ァ-ヺーA-Za-z0-9]/.test(t[j]||'')&&!/[ァ-ヺーA-Za-z0-9]/.test(t[i-1]||''))c=1.1;else if(j-i>=3&&!KKJ.test(s)&&KM&&KM.has(s))c=1.15-(j-i)*.02;else if(j==i+1)c=2.6;else continue}
-    if(i&&KKJ.test(t[i])&&KKJ.test(t[i-1]))c+=.35;
+    else{const m=/^(?:[ァ-ヺー]+|[A-Za-zＡ-Ｚａ-ｚ]+|[0-9０-９]+)$/.exec(s);if(m&&!/[ァ-ヺーA-Za-z0-9]/.test(t[j]||'')&&!/[ァ-ヺーA-Za-z0-9]/.test(t[i-1]||''))c=1.1;else if(j-i>=3&&!KKJ.test(s)&&KM&&KM.has(s))c=1.15-(j-i)*.02;else if(j-i>=2&&KKJ.test(s)&&KM&&KM.has(s))c=1.02-(j-i)*.02;else if(kkBtk(s))c=1.04-(j-i)*.02;else if(j==i+1)c=2.6;else continue}
+    if(i&&KKJ.test(t[i])&&KKJ.test(t[i-1]))c+=.35;if(i&&s=='だから'&&/[\p{L}\p{N}]/u.test(t[i-1]))c+=2;/* 夢だから = だ + から, bukan kata sambung «jadi» */
     if(B[i]+c<B[j]){B[j]=B[i]+c;A[j]=i}}}
  const o=[];for(let j=n;j>0;j=A[j])o.unshift([A[j],j]);return o.filter(([a,b])=>/[\p{L}\p{N}]/u.test(t.slice(a,b)))}
+/* akhiran satu kanji sesudah kata majemuk dibaca on: 包装+紙 = し, bukan かみ */
+const KKSU={紙:'し',機:'き',力:'りょく',車:'しゃ',室:'しつ',店:'てん',品:'ひん',費:'ひ',料:'りょう',員:'いん',者:'しゃ',館:'かん',書:'しょ',線:'せん',代:'だい',性:'せい',的:'てき',化:'か',会:'かい',部:'ぶ',証:'しょう',券:'けん',額:'がく',率:'りつ',法:'ほう',官:'かん',局:'きょく',院:'いん',園:'えん',港:'こう',駅:'えき',語:'ご'};
 /* bacaan potongan ke-i, dengan pengecualian menurut kata sebelum/sesudahnya */
-function kkBaca(t,O,i){const F=kkFuri(),g=x=>x?t.slice(x[0],x[1]):'',s=g(O[i]);if(!KKJ.test(s))return'';const a=F.get(g(O[i-1])+'>'+s)||F.get(s+'<'+g(O[i+1]))||F.get(s);return a?a[0]:''}
+function kkBaca(t,O,i){const F=kkFuri(),g=x=>x?t.slice(x[0],x[1]):'',s=g(O[i]);if(!KKJ.test(s))return'';if(KKSU[s]&&i&&O[i-1][1]==O[i][0]&&/^[㐀-鿿々]{2,}$/.test(g(O[i-1]))&&!F.has(g(O[i-1])+'>'+s))return KKSU[s];const a=F.get(g(O[i-1])+'>'+s)||F.get(s+'<'+g(O[i+1]))||F.get(s);if(a)return a[0];const b=kkBtk(s);return b?kkBacaBtk(s,b.lem):kkKanaKartu(s)}
 /* «取り込む»,«とりこむ» -> [[取,と],[り],[込,こ],[む]]; gagal dicocokkan -> seluruh kata */
 function kkRuby(s,k){if(!k||!KKJ.test(s))return[[s]];const P=s.match(/[㐀-鿿々〇]+|[^㐀-鿿々〇]+/g)||[s],hi=x=>x.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
  let re='^';for(const p of P)re+=KKJ.test(p)?'(.+?)':hi(p).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const m=new RegExp(re+'$').exec(k);if(!m)return[[s,k]];let n=1;return P.map(p=>KKJ.test(p)?[p,m[n++]]:[p])}
@@ -80,7 +94,7 @@ const KKB0={ja:['kfj','k','Jepang, di atas kanji',[['k','Furigana'],['r','Romaji
 const KKL=Object.keys(KKB0);
 const kkCara=L=>{const b=KKB0[L];return b?S.o[b[0]]||((L=='ja'||L=='zh')&&S.o.kf===0?'0':b[1]):'0'};
 const kkTampil=hafal=>!(S.o.kfw=='baru'&&hafal);
-const KKZ={把:'bǎ',们:'men',有点儿:'yǒudiǎnr',儿:'er',打:'dǎ',有时:'yǒushí',有些:'yǒuxiē',钥匙:'yàoshi',为:'wèi',并:'bìng',第:'dì',玩:'wán',之:'zhī',批:'pī',事情:'shìqing',首:'shǒu',界:'jiè',谢:'xiè',子:'zi',正:'zhèng',李:'Lǐ',刘:'Liú',陈:'Chén',桌:'zhuō',怪:'guài',夸:'kuā',意:'yì',私:'sī',午:'wǔ',澡:'zǎo',玫瑰:'méigui',明:'míng',业:'yè',习:'xí',州:'zhōu',言:'yán',木:'mù',飘:'piāo',款:'kuǎn',脑:'nǎo',椅:'yǐ',房:'fáng',栋:'dòng',悠:'yōu',盘:'pán'};
+const KKZ={小明:'Xiǎomíng',小红:'Xiǎohóng',小王:'Xiǎowáng',小李:'Xiǎolǐ',小张:'Xiǎozhāng',小刘:'Xiǎoliú',小陈:'Xiǎochén',小丽:'Xiǎolì',小华:'Xiǎohuá',小芳:'Xiǎofāng',小刚:'Xiǎogāng',小强:'Xiǎoqiáng',小军:'Xiǎojūn',小林:'Xiǎolín',小杨:'Xiǎoyáng',小赵:'Xiǎozhào',小周:'Xiǎozhōu',小吴:'Xiǎowú',小美:'Xiǎoměi',小东:'Xiǎodōng',小兰:'Xiǎolán',小玲:'Xiǎolíng',小梅:'Xiǎoméi',小亮:'Xiǎoliàng',小龙:'Xiǎolóng',小宁:'Xiǎoníng',李明:'Lǐ Míng',李红:'Lǐ Hóng',李华:'Lǐ Huá',李丽:'Lǐ Lì',李芳:'Lǐ Fāng',李刚:'Lǐ Gāng',李强:'Lǐ Qiáng',李军:'Lǐ Jūn',李伟:'Lǐ Wěi',李娜:'Lǐ Nà',李静:'Lǐ Jìng',李敏:'Lǐ Mǐn',李亮:'Lǐ Liàng',王明:'Wáng Míng',王红:'Wáng Hóng',王华:'Wáng Huá',王丽:'Wáng Lì',王芳:'Wáng Fāng',王刚:'Wáng Gāng',王强:'Wáng Qiáng',王军:'Wáng Jūn',王伟:'Wáng Wěi',王娜:'Wáng Nà',王静:'Wáng Jìng',王敏:'Wáng Mǐn',王亮:'Wáng Liàng',张明:'Zhāng Míng',张红:'Zhāng Hóng',张华:'Zhāng Huá',张丽:'Zhāng Lì',张芳:'Zhāng Fāng',张刚:'Zhāng Gāng',张强:'Zhāng Qiáng',张军:'Zhāng Jūn',张伟:'Zhāng Wěi',张娜:'Zhāng Nà',张静:'Zhāng Jìng',张敏:'Zhāng Mǐn',张亮:'Zhāng Liàng',刘明:'Liú Míng',刘红:'Liú Hóng',刘华:'Liú Huá',刘丽:'Liú Lì',刘芳:'Liú Fāng',刘刚:'Liú Gāng',刘强:'Liú Qiáng',刘军:'Liú Jūn',刘伟:'Liú Wěi',刘娜:'Liú Nà',刘静:'Liú Jìng',刘敏:'Liú Mǐn',刘亮:'Liú Liàng',陈明:'Chén Míng',陈红:'Chén Hóng',陈华:'Chén Huá',陈丽:'Chén Lì',陈芳:'Chén Fāng',陈刚:'Chén Gāng',陈强:'Chén Qiáng',陈军:'Chén Jūn',陈伟:'Chén Wěi',陈娜:'Chén Nà',陈静:'Chén Jìng',陈敏:'Chén Mǐn',陈亮:'Chén Liàng',赵明:'Zhào Míng',赵红:'Zhào Hóng',赵华:'Zhào Huá',赵丽:'Zhào Lì',赵芳:'Zhào Fāng',赵刚:'Zhào Gāng',赵强:'Zhào Qiáng',赵军:'Zhào Jūn',赵伟:'Zhào Wěi',赵娜:'Zhào Nà',赵静:'Zhào Jìng',赵敏:'Zhào Mǐn',赵亮:'Zhào Liàng',周明:'Zhōu Míng',周红:'Zhōu Hóng',周华:'Zhōu Huá',周丽:'Zhōu Lì',周芳:'Zhōu Fāng',周刚:'Zhōu Gāng',周强:'Zhōu Qiáng',周军:'Zhōu Jūn',周伟:'Zhōu Wěi',周娜:'Zhōu Nà',周静:'Zhōu Jìng',周敏:'Zhōu Mǐn',周亮:'Zhōu Liàng',大卫:'Dàwèi',玛丽:'Mǎlì',安娜:'Ānnà',麦克:'Màikè',约翰:'Yuēhàn',把:'bǎ',们:'men',有点儿:'yǒudiǎnr',儿:'er',打:'dǎ',有时:'yǒushí',有些:'yǒuxiē',钥匙:'yàoshi',为:'wèi',并:'bìng',第:'dì',玩:'wán',之:'zhī',批:'pī',事情:'shìqing',首:'shǒu',界:'jiè',谢:'xiè',子:'zi',正:'zhèng',李:'Lǐ',刘:'Liú',陈:'Chén',桌:'zhuō',怪:'guài',夸:'kuā',意:'yì',私:'sī',午:'wǔ',澡:'zǎo',玫瑰:'méigui',明:'míng',业:'yè',习:'xí',州:'zhōu',言:'yán',木:'mù',飘:'piāo',款:'kuǎn',脑:'nǎo',椅:'yǐ',房:'fáng',栋:'dòng',悠:'yōu',盘:'pán'};
 /* akhiran kata kerja う (思う, 食う) bukan vokal panjang; ん sebelum vokal diberi apostrof */
 const kkRo=(y,s)=>{const u=/[㐀-鿿々]う$/.test(s||'')&&/う$/.test(y);return libKana2Rom((u?y.slice(0,-1):y).replace(/ん(?=[あいうえおやゆよ])/g,'ん’')).replace(/ou|oo/g,'ō').replace(/uu/g,'ū')+(u?'u':'')};
 const kkOp=L=>({baca:kkCara(L)!='0',garis:S.o.kg!==0});
@@ -150,7 +164,20 @@ function kkJawab(el){const k=el.getAttribute('data-bcj'),L=lang(k),cr=kkCara(L),
  else bag=[...T.t.matchAll(BCTOK)].map(m=>[m.index,m.index+m[0].length,bcKata(L,m[0])]).filter(y=>y[2]);
  const n=tampil?bcRuby(el,bag):0;if(n)el.classList.add('kkr');
  if(lama&&(!tampil||n&&(sama||bcNorm(bag.map(y=>y[2]).join(''),L)==bcNorm(lama.textContent,L))))lama.remove()}
-function kkPasang(f,tr,L,jawab){const T=kkTeks(f);if(!/\p{L}/u.test(T.t)||T.t.length>400)return;const Sg=kkSeg(L,T.t).filter(s=>!s.s.includes('□'));if(!Sg.length)return;const sid=++KKN,X={L,t:T.t,S:Sg,j:[]},CJ=L=='ja'||L=='zh'||L=='ko';
+/* 9.36.0: melengkapi ruas dengan (1) tag AI kalimat Pustaka yang artinya cocok, (2) arti yang sesuai terjemahan, (3) kata dasar untuk kata tanpa kartu */
+let KKTG={n:-1};
+function kkTagKal(t){const n=S.sl.length+'|'+S.lib.length+'|'+(S.sl.length?S.sl[S.sl.length-1].id:'');if(KKTG.n!=n){const m=new Map(),ad=(f,i,tg)=>{if(tg&&tg.length)m.set(String(f).replace(/\s+/g,''),[i||'',tg])};S.sl.forEach(x=>ad(x.f,x.i,x.tg));S.lib.forEach(it=>(it.ps||[]).forEach(p=>(p.f||[]).forEach((f,j)=>ad(f,p.i&&p.i[j],p.tg&&p.tg[j]))));KKTG={n,m}}return KKTG.m.get(t.replace(/\s+/g,''))}
+function kkRefK(k){const e=vtEnt(k);if(!e.e)return null;const L=lang(k);return{k,L,lv:e.e[3]||'',t:vtTier(L,e.e[3]),pos:e.c[1],w:e.e[0],m:e.c[2]}}
+function kkLengkap(Sg,L,t,tr){let q=null;try{q=kkTagKal(t)}catch(e){}const i0=tr||q&&q[0]||'';let gid=1000;
+ if(q&&i0)for(const x of q[1]){if(x.t!='v'||!x.s)continue;let ks=gmTagKeys(x);if(!ks.length)ks=gmWordKeys(x.n||'',L);ks=ks.filter(k=>gmIdOk(i0,k)).slice(0,3);if(!ks.length)continue;
+  const P=String(x.s).split(/\s*(?:…|\.{3})\s*/).filter(Boolean),J=[];let p=0,ok=1;for(const s of P){const a=t.indexOf(s,p);if(a<0){ok=0;break}p=a+s.length;let n=0;Sg.forEach((y,j)=>{if(y.a<p&&y.b>a){J.push(j);n+=y.a>=a&&y.b<=p||P.length==1&&y.a>=a-0?1:0}});if(!n)ok=0}
+  if(!ok||!J.length||J.length>5)continue;const R=ks.map(kkRefK).filter(Boolean);if(!R.length)continue;
+  const isi=J.filter(j=>!KKPT.has(Sg[j].s));if(J.length>1&&(isi.length<2||!/[\s]|を|が|に|と/.test(String(R[0].w))&&J.every((j,n)=>!n||j==J[n-1]+1)&&L!='ja'))if(J.length>1&&isi.length<2){const j=isi[0];if(j!=null){const y=Sg[j],o=y.g?y.g.refs.filter(r=>!R.some(z=>z.k==r.k)):[];Sg[j]={...y,g:{...(y.g||{}),refs:R.concat(o)}}}continue}
+  if(J.length==1){const y=Sg[J[0]];if(y.g&&y.g.g)continue;const o=y.g?y.g.refs.filter(r=>!R.some(z=>z.k==r.k)):[];Sg[J[0]]={...y,g:{...(y.g||{}),refs:R.concat(o)}}}
+  else if(!J.some(j=>Sg[j].g&&Sg[j].g.g)){gid++;const sf=J.map(j=>Sg[j].s);J.forEach((j,n)=>{const y=Sg[j],o=y.g?y.g.refs.filter(r=>!R.some(z=>z.k==r.k)):[];Sg[j]={...y,g:{refs:R.concat(o),g:gid,gn:n,gl:J.length,kind:'tag',surf:sf}}})}}
+ Sg.forEach((s,j)=>{if(s.g){if(vtFWUtama(L,s.s)&&!s.g.g&&!(i0&&s.g.refs.some(r=>gmIdOk(i0,r.k)))){const y={...s};delete y.g;Sg[j]=y;return}if(i0&&!s.g.g){const g=vtUrut([s.g],i0,L)[0];if(g!==s.g)Sg[j]={...s,g}}return}
+  if(L=='ja'&&KKPT.has(s.s))return;const o=vtLuar(L,s.s,i0);if(o.g)Sg[j]={...s,g:o.g};else if(o.nm)Sg[j]={...s,nm:o.nm}})}
+function kkPasang(f,tr,L,jawab){const T=kkTeks(f);if(!/\p{L}/u.test(T.t)||T.t.length>400)return;const itr=tr?kkTeks(tr).t:'',Sg=kkSeg(L,T.t).filter(s=>!s.s.includes('□'));if(!Sg.length)return;kkLengkap(Sg,L,T.t,itr);const sid=++KKN,X={L,t:T.t,S:Sg,j:[]},CJ=L=='ja'||L=='zh'||L=='ko';
  if(jawab)for(const j of jawab)for(const s of kkSeg(L,j))X.j.push({...s,x:1});
  kkBungkus(T,Sg.map((s,i)=>({a:s.a,b:s.b,buat:(t,x,y)=>{const r=s.g&&s.g.refs[0],e=kkEl('span','kk'+(r?' t'+r.t:' kx')+(r?' s-'+vtStat(r.k):'')+(CJ&&s.s.length>1&&s.s.length<5?' kn':''),{'data-s':sid,'data-i':i,'data-t':t});if(x==s.a){e.tabIndex=0;e.setAttribute('role','button')}kkIsi(e,s,L,x,y);return e}})));
  f.classList.add('kkf');f.lang=L;if(kkOp(L).garis)f.classList.add('kkg');if(KKB0[L])try{kkBacaKalimat(f,L,Sg)}catch(e){console.error('baca',e)}if(f.querySelector('rt'))f.classList.add('kkr');
@@ -177,8 +204,10 @@ function kkSorot(){const{s,i}=KKB,X=KKM.get(s),r=new Set(kkPas(X)[i]||[]);docume
  document.querySelectorAll(`.ki[data-s="${s}"]`).forEach(e=>{const d=e.dataset;if(d.j!=null?r.has(+d.j):r.has(+d.g)&&r.has(+d.g+1))e.classList.add('on')});return[...r].sort((a,b)=>a-b)}
 /* arti: kartu yang kata dasarnya sama digabung menjadi daftar bernomor */
 function kkEntri(q,L){const R=(q.g?q.g.refs:[]).filter((r,i,a)=>a.findIndex(x=>x.k==r.k)==i),E=[];for(const r of R){let e=E.find(x=>x.w==r.w);if(!e)E.push(e={w:r.w,A:[]});e.A.push(r)}return E}
+/* arti satu kata lepas dari gabungannya */
+function kkSatu(L,s,gab){if(L=='ja'&&KKPT.has(s))return vtFWGet(L,s);const y=kkSeg(L,s)[0];if(y&&y.g){const r=y.g.refs.find(r=>r.w!=gab&&!r.phv);if(r)return String((K[base(r.k)]||[])[2]||r.m||'').split('/').slice(0,2).join('/').trim()}return vtFWGet(L,s)}
 const kkLv=(L,r)=>r.lv?`<span class="kkl t${r.t}">${esc(r.lv)}</span>`:'';
-const kkKana=(L,e)=>{if(L!='ja'||!e||!e[1])return'';const w=String(e[0]).split(/\s*\//)[0].replace(/\s/g,'');if(!KKJ.test(w))return'';const f=kkFuri().get(w);if(f&&f[0])return f[0];try{return(libRomaji2Kana(e[1])||[])[0]||''}catch(x){return''}};
+const kkKana=(L,e)=>{if(L!='ja'||!e||!e[1])return'';const w=String(e[0]).split(/\s*\//)[0].replace(/\s/g,'');if(!KKJ.test(w))return'';const f=kkFuri().get(w);if(f&&f[0])return f[0];try{return(libRomaji2Kana(w.includes('を')?e[1].replace(/(^|\s)o(?=\s)/g,'$1wo'):e[1])||[])[0]||''}catch(x){return''}};
 function kkContoh(L,q,r){const w=q.s,o=[],ad=(f,i)=>{if(f&&o.length<4&&!o.some(x=>x[0]==f))o.push([f,i])};if(r){const x=vtSplitEx((vtEnt(r.k).e||[])[2]);ad(x.f,x.i)}
  const X=KKM.get(KKB.s),re=L=='ja'||L=='zh'?null:new RegExp('(^|[^\\p{L}\\p{M}])'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^\\p{L}\\p{M}])','iu');if(w.length>1||L=='zh')for(const k in GSB){if(k.split('|')[1]!=L)continue;for(const y of GSB[k])if(y[2]&&(re?re.test(y[0]):y[0].includes(w))&&y[0]!=X.t.replace(/\s/g,'')&&y[0]!=X.t){ad(y[0],y[2]);break}if(o.length>3)break}
  return o}
@@ -187,13 +216,14 @@ function kkAksara(L,w){const h=[];for(const c of new Set([...w].filter(x=>KKJ.te
   h.push(`<div class=kkz><b lang=${L}>${c}</b><div>${sd?`<p><em>${esc(String(sd.m).split(' (')[0])}</em> <small>${esc(sd.k[1]||'')}</small></p>`:''}${A.slice(0,4).map(x=>`<p><span lang=${L}>${esc(x.w)}</span> <small>${esc(kkKana(L,x.k)||x.k[1]||'')}</small> ${esc(String(x.m).split(' (')[0])}</p>`).join('')||(sd?'':'<p class=kkc>Belum ada kata lain dengan aksara ini.</p>')}</div></div>`)}return h.join('')}
 function kkGambar(){const{s,i}=KKB,X=KKM.get(s);if(!X)return kkTutup();const L=X.L,q=X.S[i],E=kkEntri(q,L);KKB.c=Math.min(KKB.c||0,Math.max(0,E.length-1));const en=E[KKB.c],r=en&&en.A[0],isP=r&&String(r.k).slice(0,4)=='phv:',e=r&&!isP?vtEnt(r.k).e:null;
  const pas=kkSorot(),ind=pas.map((j,n)=>(n&&(X.I[j].a>X.I[pas[n-1]].b||pas[n-1]!=j-1)?(pas[n-1]==j-1?' ':' … '):'')+X.it.slice(X.I[j].a,X.I[j].b)).join('');
- const w=r?String(r.w):q.s,kana=L=='ja'?(kkKana(L,e)||q.y||''):'',rd=e&&e[1]?String(e[1]):'',fw=r?null:vtOMean(L,q.s);if(fw&&fw.m=='Belum ada di kamus'){const t=(kkTabel(L).get(q.key)||'').split(',').map(x=>x.split(':')).filter(x=>x[1]>=3&&x[0][0]!='-').slice(0,3).map(x=>x[0]);if(t.length){fw.m=t.join(', ');fw.c='Perkiraan dari kalimat lain di Vortaro. Kata ini belum punya kartu.'}}
- const dasar=r&&q.s.toLowerCase()!=w.toLowerCase()&&!w.split(/\s*\/\s*/).includes(q.s)&&!(q.g.surf&&q.g.surf.join(' ').toLowerCase()==w.toLowerCase());
+ const w=r?String(r.w):q.s,kana=L=='ja'?(kkKana(L,e)||q.y||''):'',rd=e&&e[1]?String(e[1]):'',fw=r?null:q.nm?{m:q.nm,c:'Nama orang atau tempat.'}:vtOMean(L,q.s);if(fw&&fw.m=='Belum ada di kamus'){const t=(kkTabel(L).get(q.key)||'').split(',').map(x=>x.split(':')).filter(x=>x[1]>=3&&x[0][0]!='-').slice(0,3).map(x=>x[0]);if(t.length){fw.m=t.join(', ');fw.c='Perkiraan dari kalimat lain di Vortaro. Kata ini belum punya kartu.'}}
+ const dasar=r&&q.s.toLowerCase()!=w.toLowerCase()&&q.s.toLowerCase()!=gmArt(w.toLowerCase(),L)&&!w.split(/\s*\/\s*/).includes(q.s)&&!(q.g.surf&&q.g.surf.join(' ').toLowerCase()==w.toLowerCase());
  let bt='';if(r&&!isP)try{bt=vtForms(r)}catch(x){}const ct=kkContoh(L,q,isP?null:r),ak=(L=='ja'||L=='zh')&&KKJ.test(w)?w.split(/\s*\//)[0]:'';
  const TB=[['arti','Arti'],...(ct.length?[['contoh','Contoh']]:[]),...(ak?[['aksara',L=='ja'?'Kanji':'Hanzi']]:[]),...(bt?[['bentuk','Bentuk']]:[])];if(!TB.some(t=>t[0]==KKB.tab))KKB.tab='arti';
  let b='';
  if(KKB.tab=='arti'){b=r?`<ol class=kka>${en.A.map(x=>{const y=isP?null:vtEnt(x.k).e;return`<li>${en.A.length>1?kkLv(L,x)+' ':''}${esc(isP?x.m:(K[base(x.k)]||[])[2]||x.m||'')}${y&&y[4]?`<small>${esc(y[4])}</small>`:''}</li>`}).join('')}</ol>`:`<p class=kkm>${esc(fw.m)}</p>${fw.m=='Belum ada di kamus'?'':`<p class=kkc>${/^Kata fungsi/.test(fw.c)?'Kata fungsi, tidak punya kartu sendiri.':esc(fw.c)}</p>`}`;
-  if(dasar)b+=`<p class=kkc>Di kalimat ini <b lang=${L} dir=auto>${esc(q.g&&q.g.surf?q.g.surf.join(' … '):q.s)}</b>, bentuk dari <b lang=${L} dir=auto>${esc(w)}</b>.</p>`;
+  if(dasar)b+=`<p class=kkc>Di kalimat ini <b lang=${L} dir=auto>${esc(q.g&&q.g.surf?q.g.surf.join(q.g.kind=='tag'&&(L=='ja'||L=='zh')?'':' … '):q.s)}</b>, ${q.g.akar?'kemungkinan bentuk':'bentuk'} dari <b lang=${L} dir=auto>${esc(w)}</b>.</p>`;
+  if(q.g&&q.g.g&&q.g.surf&&KKB.c==0){const D2=q.g.surf.map(s=>[s,kkSatu(L,s,en.w)]).filter(x=>x[1]);if(D2.length)b+=`<div class=kko><small>Kata demi kata</small>${D2.map(([s,m])=>`<p class=kkc><b lang=${L} dir=auto>${esc(s)}</b> ${esc(m)}</p>`).join('')}</div>`}
   if(X.I)b+=ind?`<p class=kkd><span>Di kalimat ini</span><mark>${esc(ind)}</mark></p>`:'<p class=kkc>Tidak ada padanan satu kata di arti kalimat ini.</p>';
   if(E.length>1)b+=`<div class=kko><small>Bisa juga</small>${E.map((x,n)=>n==KKB.c?'':`<button data-kk=lain data-v=${n}><b lang=${L} dir=auto>${esc(x.w)}</b> ${esc(String((K[base(x.A[0].k)]||[])[2]||x.A[0].m||'').slice(0,40))}</button>`).join('')}</div>`}
  else if(KKB.tab=='contoh')b=ct.map(([f,t])=>`<div class=kke><p lang=${L} dir=auto>${kkTebal(f,q.s)} <button class=kks data-kk=ucap data-v="${esc(f)}" aria-label="Dengarkan contoh">${kkSuara}</button></p>${t?`<p>${esc(t)}</p>`:''}</div>`).join('');

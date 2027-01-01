@@ -1,175 +1,25 @@
-# Clue tulis tangan untuk 8 bahasa baru: bahasa|kata ATAU kunci=kata|clue. Dipasang oleh tools/clue_baru.py ke kolom clue yang masih kosong.
-fr|O:sering=souvent|Kata keterangan: Je lis souvent. Kata sifatnya: fréquent.
-fr|A:sering=fréquent|Kata sifat untuk benda: un problème fréquent. «Sering melakukan» = souvent.
-fr|lire|Kata kerja. Kata bendanya: la lecture.
-fr|revenir|revenir = datang lagi ke sini; retourner = pergi lagi ke sana; rentrer = pulang ke rumah.
-fr|l’étage|Tingkat gedung: au premier étage = lantai dua. Lantai yang diinjak: le sol.
-fr|le sol|Lantai yang diinjak. Tingkat gedung: l’étage.
-fr|ça|Bentuk lisan dan santai; bentuk resminya cela.
-fr|là-bas|Tempat yang jauh dan terlihat. là = di situ, lebih dekat.
-fr|là|Di situ, atau «ada»: Il est là. Lebih jauh: là-bas.
-fr|tu|Akrab: teman, keluarga, anak. Sopan atau lebih dari satu orang: vous.
-fr|vous|Sopan untuk satu orang, dan untuk banyak orang. Akrab: tu.
-fr|le ticket|Karcis kecil: métro, bus, struk. Tiket kereta, pesawat, konser: le billet.
-fr|il|Untuk laki-laki atau benda maskulin. Perempuan: elle.
-fr|elle|Untuk perempuan atau benda feminin. Laki-laki: il.
-fr|ils|Kelompok laki-laki atau campuran. Semua perempuan: elles.
-fr|elles|Hanya bila semuanya perempuan. Campuran: ils.
-fr|le déjeuner|Kata benda. Kata kerjanya: déjeuner, tanpa le.
-fr|dimanche|Nama hari. Tujuh hari = la semaine.
-fr|étudier|Belajar pelajaran dengan membaca. Belajar suatu kebisaan: apprendre.
-fr|la page|Halaman buku. Halaman rumah: la cour.
-fr|la cour|Halaman gedung atau sekolah. Halaman buku: la page.
-fr|pareil|Mirip atau sama saja: C’est pareil. «Yang sama» = le même.
-fr|même|Di depan benda: le même livre = buku yang sama. Juga berarti «bahkan».
-fr|le petit-déjeuner|Kata benda. Kata kerjanya: prendre le petit-déjeuner.
-fr|prendre le petit-déjeuner|Kata kerja. Kata bendanya: le petit-déjeuner.
-fr|rester|Tetap di tempat: Je reste ici. Bertempat tinggal: habiter. Bukan «rest» Inggris.
-fr|la jambe|Seluruh kaki dari paha ke bawah. Telapak kaki: le pied.
-fr|tirer|Menarik benda (lawan pousser). Menarik perhatian: intéressant.
-fr|intéressant|Menarik perhatian. Menarik benda: tirer.
-fr|dans|Diikuti benda: dans la boîte. Tanpa benda sesudahnya: dedans.
-fr|joli|Manis, cantik ringan. Indah sekali: beau, belle.
-fr|peut-être|Kata keterangan: barangkali. Kata sifatnya: possible.
-fr|directement|Kata keterangan: pergi langsung. Kata sifatnya: direct.
-fr|oser|Kata kerja: berani melakukan sesuatu. Kata sifatnya: courageux.
-fr|courageux|Kata sifat: orang yang berani. Kata kerjanya: oser.
-fr|vivre|Kata kerja. Kata sifatnya: vivant. Kata bendanya: la vie.
-fr|vivant|Kata sifat, lawan mort. Kata kerjanya: vivre.
-fr|marié|Status sudah menikah. Kata kerjanya: se marier.
-fr|exactement|Kata keterangan. Kata sifatnya: exact.
-fr|exact|Kata sifat. Kata keterangannya: exactement.
-fr|d’accord|Jawaban singkat «baik, setuju». Kalimat lengkap: être d’accord.
-fr|la culture|Kata benda. Kata sifatnya: culturel.
-fr|assez|Kata keterangan: assez grand, assez de pain. Kata sifatnya: suffisant.
-fr|disparaître|Kata kerja: menghilang. «Hilang, tersesat» = perdu.
-fr|précieux|Bernilai tinggi. «Harganya sekian» = coûter.
-fr|coûter|Menyebut harga: Ça coûte dix euros. Bernilai tinggi: précieux.
-fr|le chocolat|Makanan. Warna cokelat: marron, untuk rambut: brun.
-fr|brun|Warna rambut atau kulit. Benda dan mata: marron.
-fr|le placard|Lemari tanam atau lemari dapur. Lemari baju yang berdiri sendiri: l’armoire.
-fr|l’armoire|Lemari besar yang berdiri sendiri. Lemari tanam: le placard.
-fr|quoi|Dipakai sendiri atau di akhir: C’est quoi ? Di depan kata kerja: que.
-fr|pardon|Singkat, saat menyenggol atau minta jalan. Lebih sopan: excusez-moi.
-fr|excusez-moi|Sopan, untuk menyapa orang asing. Singkat: pardon.
-fr|attendre|Langsung diikuti benda, tanpa pour: J’attends le bus.
-fr|chercher|Langsung diikuti benda, tanpa pour: Je cherche mes clés.
-fr|écouter|Mendengarkan dengan sengaja, tanpa à: écouter la radio. Tak sengaja: entendre.
-fr|entendre|Mendengar tanpa sengaja. Sengaja mendengarkan: écouter.
-fr|regarder|Menonton dengan sengaja, tanpa à. Sekadar melihat: voir.
-fr|téléphoner|Pakai à untuk orangnya: téléphoner à Marie.
-fr|répondre|Pakai à: répondre à la question.
-fr|jouer|jouer à + olahraga atau permainan; jouer de + alat musik.
-fr|penser|penser à = memikirkan; penser de = berpendapat tentang.
-fr|la librairie|Toko buku, bukan perpustakaan. Perpustakaan: la bibliothèque.
-fr|la bibliothèque|Perpustakaan, juga rak buku. Toko buku: la librairie.
-fr|le musée|Maskulin walau berakhir -ée.
-fr|les gens|Selalu jamak. Satu orang: une personne.
-fr|les vacances|Selalu jamak. Satu hari libur nasional: un jour férié.
-fr|les devoirs|Jamak: pekerjaan rumah. Kata kerja devoir = harus.
-fr|connaître|Kenal orang atau tempat. Tahu fakta atau bisa melakukan: savoir.
-fr|comprendre|Mengerti maksud. Mendengar suara: entendre.
-fr|le monde|Dunia. tout le monde = semua orang; du monde = banyak orang.
-fr|tout le monde|Artinya semua orang, tetapi kata kerjanya tunggal: Tout le monde est là.
-fr|le magasin|Toko. Majalah = le magazine.
-fr|le magazine|Majalah. Toko = le magasin.
-fr|la fois|Hitungan kali: deux fois. Waktu secara umum: le temps.
-fr|la fin|Akhir. Mirip bunyi la faim = rasa lapar.
+# Clue tulisan tangan yang BELUM terpasang: bahasa|kata ATAU kunci=kata|clue. Katanya belum ada di aplikasi, atau sudah punya clue lain (clue lama menang).
+# tools/clue_baru.py memasangnya begitu kata itu ada dan kolom catatannya kosong. Yang sudah terpasang ada di docs/database/kosakata.
 fr|le poisson|Ikan. Satu s: le poison = racun.
 fr|la place|Tempat duduk atau alun-alun. Tempat secara umum: l’endroit.
-fr|l’endroit|Tempat secara umum. la place = tempat duduk atau alun-alun.
-fr|partir|Berangkat dari suatu tempat. Pergi ke: aller à. Keluar: sortir de.
-fr|sortir|Keluar dari ruang, juga pergi hangout. Berangkat jauh: partir.
-fr|porter|Memakai baju, juga membawa benda. Menggunakan alat: utiliser.
-fr|utiliser|Menggunakan alat. Memakai baju: porter.
-fr|encore|Masih, atau lagi: encore une fois. pas encore = belum.
-fr|très|Untuk sifat: très bon. Untuk kata kerja dan jumlah: beaucoup.
-fr|beaucoup|Untuk kata kerja dan jumlah: beaucoup de livres. Untuk sifat: très.
-fr|trop|Berlebihan: trop cher = terlalu mahal. Sekadar «sangat»: très.
-fr|le voyage|Perjalanan. Kata kerjanya: voyager.
-fr|demain|Besok. Lusa: après-demain. Kemarin: hier.
-fr|gros|Gemuk atau besar tebal. Tinggi atau besar umum: grand.
-fr|vieux|Di depan bunyi hidup: vieil, misalnya un vieil homme. Feminin: vieille.
 fr|le bureau de poste|Kantor pos. Sehari-hari cukup: la poste.
-fr|offrir|Memberi sebagai hadiah. Memberi biasa: donner.
-fr|donner|Memberi biasa. Memberi hadiah: offrir.
-fr|le journaliste|Laki-laki; perempuan: la journaliste, bentuknya sama.
-fr|prudent|Hati-hati, tidak ceroboh. Seruan «awas!» = Attention !
-fr|la leçon|Satu pelajaran. le cours = kelas atau kursus.
-fr|le cours|Kelas atau kursus, akhiran s tidak dibaca. la cour = halaman.
-fr|la veste|Jaket atau blazer. Rompi: le gilet.
-fr|le manteau|Mantel panjang untuk dingin. Jaket pendek: la veste.
-fr|avant|Untuk waktu: avant midi. Di depan suatu tempat: devant.
-fr|devant|Untuk tempat: devant la maison. Untuk waktu: avant.
-fr|depuis|Mulai dulu dan masih berlangsung: J’habite ici depuis 2020. Sudah selesai: pendant.
-fr|pendant|Lama kejadian yang selesai: pendant deux ans. Masih berlangsung: depuis.
-fr|sur|Di atas sesuatu. sûr dengan topi = yakin, aman.
-fr|où|Dengan aksen = di mana. ou tanpa aksen = atau.
 fr|cher|Diletakkan di belakang benda = mahal; di depan = tersayang.
-fr|le frère|Tidak membedakan kakak dan adik: grand frère = kakak, petit frère = adik.
-fr|la sœur|Tidak membedakan kakak dan adik: grande sœur = kakak, petite sœur = adik.
-es|O:setengah=medio|Di depan benda: medio kilo. Bagian separuhnya: la mitad.
-es|ayudar|Kata kerja, pakai a untuk orang: ayudar a Ana. Kata sifatnya: servicial.
-es|servicial|Kata sifat: orang yang suka membantu. Kata kerjanya: ayudar.
-es|frecuente|Kata sifat untuk benda. «Sering melakukan» = seguido, a menudo.
-es|eléctrico|Kata sifat: coche eléctrico. Kata bendanya: la electricidad.
-es|cierto|Es cierto = itu benar. Di depan benda: cierto día = suatu hari.
-es|la hija|Anak kandung perempuan. Anak kecil perempuan: la niña.
-es|la niña|Anak kecil perempuan. Anak kandung: la hija.
-es|levantarse|Bangkit dari tempat tidur. Membuka mata: despertarse.
-es|el calor|Kata benda: Hace calor = cuaca panas. Benda panas: caliente.
-es|la cena|Kata benda. Kata kerjanya: cenar.
-es|cenar|Kata kerja. Kata bendanya: la cena.
-es|igual|Serupa: Son iguales. «Yang itu juga» = el mismo.
-es|mismo|Benda yang itu juga: el mismo libro. Serupa: igual.
-es|el desayuno|Kata benda. Kata kerjanya: desayunar.
-es|desayunar|Kata kerja. Kata bendanya: el desayuno.
-es|quedarse|Tetap di tempat. Bertempat tinggal: vivir.
-es|la izquierda|Arah: a la izquierda. Kata sifatnya: izquierdo.
-es|el amor|Kata benda. «Aku cinta kamu» = Te quiero atau Te amo.
-es|adecuado|Tepat untuk suatu tujuan. Baju yang pas: quedar bien.
-es|interesante|Menarik perhatian. Menarik benda: jalar.
-es|escalar|Memanjat tebing dengan alat. Jalan di gunung: el senderismo.
-es|el senderismo|Olahraga jalan di alam. Memanjat tebing: escalar.
-es|el ciclismo|Nama olahraganya. Kata kerjanya: andar en bicicleta.
-es|posible|Kata sifat: Es posible. «Barangkali» = quizás.
-es|valiente|Kata sifat: orang berani. «Berani melakukan» = atreverse a.
-es|la industria|Kata benda. Kata sifatnya: industrial.
-es|industrial|Kata sifat. Kata bendanya: la industria.
-es|exactamente|Kata keterangan. Kata sifatnya: exacto.
-es|exacto|Kata sifat. Kata keterangannya: exactamente.
-es|estar de acuerdo|Kalimat lengkap: Estoy de acuerdo. Jawaban singkat: de acuerdo.
-es|de acuerdo|Jawaban singkat. Kalimat lengkap: estar de acuerdo.
-es|bastante|Lumayan atau cukup: bastante caro. «Tidak kurang» = suficiente.
-es|suficiente|Jumlah yang memadai. Lumayan: bastante.
-es|valioso|Bernilai tinggi. «Harganya sekian» = costar.
-es|la gorra|Topi pet. Topi bertepi lebar: el sombrero.
-es|el chocolate|Makanan. Warna cokelat: café.
 es|el agua|Feminin, tetapi el di tunggal: el agua fría, las aguas.
 es|la mano|Feminin walau berakhir -o.
 es|la foto|Feminin walau berakhir -o, singkatan la fotografía.
 es|la moto|Feminin walau berakhir -o, singkatan la motocicleta.
 es|el mapa|Maskulin walau berakhir -a.
 es|el idioma|Maskulin walau berakhir -a.
-es|el idioma extranjero|idioma maskulin walau berakhir -a.
 es|el problema|Maskulin walau berakhir -a.
 es|el programa|Maskulin walau berakhir -a.
 es|el planeta|Maskulin walau berakhir -a.
 es|la gente|Selalu tunggal: La gente es amable.
-es|la librería|Toko buku, bukan perpustakaan. Perpustakaan: la biblioteca.
 es|la biblioteca|Perpustakaan. Toko buku: la librería.
 es|la carta|Surat, juga daftar menu. Kartu: la tarjeta.
-es|la tarjeta|Kartu. Surat: la carta.
-es|el vaso|Gelas minum, bukan vas. Vas bunga: el florero.
-es|la taza|Cangkir bertelinga. Gelas: el vaso.
 es|la carpeta|Map berkas, bukan karpet. Karpet: la alfombra.
 es|largo|Panjang, bukan «large». Besar: grande.
 es|embarazada|Hamil, bukan «embarrassed». Malu: avergonzado.
-es|el éxito|Kesuksesan, bukan pintu keluar. Pintu keluar: la salida.
-es|la salida|Pintu keluar. Kesuksesan: el éxito.
 es|la ropa|Pakaian, selalu tunggal. Bukan tali: la cuerda.
-es|la sopa|Sup, bukan sabun. Sabun: el jabón.
-es|el jabón|Sabun. la sopa = sup.
 es|conocer|Kenal orang atau tempat. Tahu fakta atau bisa melakukan: saber.
 es|saber|Tahu fakta, atau bisa: Sé nadar. Kenal orang: conocer.
 es|por|Sebab, lewat, tukar: gracias por. Tujuan: para.
@@ -177,22 +27,15 @@ es|para|Tujuan atau penerima: para ti. Sebab atau lewat: por.
 es|buscar|Langsung diikuti benda, tanpa por: Busco mis llaves.
 es|esperar|Menunggu, juga berharap. Langsung diikuti benda.
 es|escuchar|Mendengarkan dengan sengaja, tanpa a untuk benda. Tak sengaja: oír.
-es|ver|Melihat atau menonton: ver la tele. Memperhatikan: mirar.
-es|decir|Mengatakan sesuatu: decir la verdad. Berbicara: hablar.
 es|hablar|Berbicara. Mengatakan sesuatu: decir.
-es|poner|Meletakkan atau menyalakan. ponerse = memakai baju.
-es|salir|Keluar, atau pergi berangkat. Dari tempat: salir de.
-es|volver a casa|Pulang ke rumah. volver saja = kembali.
 es|muy|Untuk sifat: muy bueno. Untuk kata kerja dan jumlah: mucho.
 es|mucho|Untuk jumlah dan kata kerja: mucho trabajo. Untuk sifat: muy.
 es|entonces|Jadi, atau pada waktu itu. Kemudian: luego, después.
-es|luego|Kemudian atau nanti. hasta luego = sampai jumpa.
 es|la tarde|Sore. Sebagai keterangan: tarde = terlambat.
 es|la mañana|Pagi. mañana tanpa la = besok.
 es|mañana|Besok. la mañana = pagi.
 es|la hora|Jam sebagai waktu. Benda jam: el reloj. Durasi: una hora.
 es|el tiempo|Waktu, juga cuaca. Hitungan kali: la vez.
-es|la vez|Hitungan kali, jamak veces. Waktu: el tiempo.
 es|el papá|Dengan aksen = ayah. la papa = kentang.
 es|la papa|Kentang; di Spanyol la patata. el papá = ayah.
 es|el camarón|Udang. Di Spanyol: la gamba.
@@ -205,255 +48,45 @@ es|el jitomate|Tomat merah di Meksiko. Di Spanyol: el tomate.
 es|el metro|Kereta bawah tanah, juga satuan meter.
 es|el cuarto|Kamar; juga «seperempat» dan «keempat».
 es|el banco|Bank, juga bangku taman.
-es|nada|Tidak ada apa-apa. De nada = sama-sama.
-es|desde|Titik awal waktu atau tempat: desde ayer. Lamanya: desde hace dos años.
-es|el hermano|Tidak membedakan kakak dan adik: hermano mayor = kakak, menor = adik.
-es|la hermana|Tidak membedakan kakak dan adik: hermana mayor = kakak, menor = adik.
-es|las vacaciones|Selalu jamak. Satu hari libur: el día feriado.
 es|sensible|Peka, bukan «masuk akal». Masuk akal: sensato.
 es|actualmente|Saat ini, bukan «actually». Sebenarnya: en realidad.
-es|en realidad|Sebenarnya. actualmente = saat ini.
 es|asistir|Menghadiri, bukan membantu. Membantu: ayudar.
 es|la dirección|Alamat, juga arah.
 es|el orden|El orden = urutan; la orden = perintah.
 es|el capital|El capital = modal; la capital = ibu kota.
-es|la capital|Ibu kota. el capital = modal.
 es|sentarse|Duduk, dengan me/te/se: me siento. sentirse = merasa, bentuknya juga me siento.
-es|segundo|Kedua, juga detik: el segundo.
-pt|O:setengah=meio|Di depan benda: meio quilo. Bagian separuhnya: a metade.
 pt|a metade|Separuh bagian dari sesuatu. Setengah kilo: meio quilo.
-pt|a metade (hora)|Bagian separuhnya. Di depan benda: meio, meia.
-pt|ajudar|Kata kerja. Orang yang suka membantu: prestativo.
-pt|prestativo|Kata sifat: orang yang suka membantu. Kata kerjanya: ajudar.
-pt|ruim|Kata sifat: jelek mutunya. Jumlah kurang: menos.
-pt|menos|Jumlah kurang, lawan mais. Mutu jelek: ruim.
-pt|muitas vezes|Kata keterangan. Kata sifatnya: frequente.
-pt|frequente|Kata sifat untuk benda. «Sering melakukan» = muitas vezes.
-pt|elétrico|Kata sifat. Kata bendanya: a eletricidade.
-pt|ler|Kata kerja. Kata bendanya: a leitura.
-pt|a leitura|Kata benda. Kata kerjanya: ler.
-pt|bom|Kata sifat untuk benda, feminin boa. Kata keterangan: bem.
-pt|bem|Kata keterangan: Falo bem. Kata sifatnya: bom.
-pt|quente|Kata sifat: benda atau cuaca panas. Panas badan: a febre.
-pt|a febre|Panas badan, demam. Benda panas: quente.
-pt|o almoço|Kata benda. Kata kerjanya: almoçar.
-pt|almoçar|Kata kerja. Kata bendanya: o almoço.
-pt|o café da manhã|Kata benda. Kata kerjanya: tomar café da manhã. Di Portugal: o pequeno-almoço.
-pt|tomar café da manhã|Kata kerja. Kata bendanya: o café da manhã.
-pt|pesado|Kata sifat. Kata bendanya: o peso.
-pt|o peso|Kata benda. Kata sifatnya: pesado.
-pt|o amor|Kata benda. Kata kerjanya: amar.
-pt|adequado|Tepat untuk suatu tujuan. Serasi, cocok dipadukan: combinar.
-pt|interessante|Menarik perhatian secara umum. Memikat sekali: cativante.
-pt|cativante|Memikat, sulit dilepas. Menarik biasa: interessante.
-pt|andar de bicicleta|Kata kerja. Nama olahraganya: o ciclismo.
-pt|o ciclismo|Nama olahraganya. Kata kerjanya: andar de bicicleta.
-pt|talvez|Barangkali. Kata sifatnya: possível.
-pt|possível|Kata sifat. «Barangkali» = talvez.
-pt|direto|Kata sifat. Kata keterangannya: diretamente.
-pt|diretamente|Kata keterangan. Kata sifatnya: direto.
-pt|o começo|Kata benda: permulaan. Pagi-pagi: cedo.
-pt|ousar|Kata kerja: berani melakukan. Kata sifatnya: corajoso.
-pt|corajoso|Kata sifat: orang berani. Kata kerjanya: ousar.
-pt|exatamente|Kata keterangan. Kata sifatnya: exato.
-pt|exato|Kata sifat. Kata keterangannya: exatamente.
-pt|doer|Kata kerja untuk bagian badan: Minha cabeça dói. Orangnya sakit: doente.
-pt|desaparecer|Kata kerja: menghilang. Tersesat atau hilang: perdido.
-pt|o chocolate|Makanan. Warna cokelat: marrom.
-pt|marrom|Warna. Makanannya: o chocolate. Di Portugal: castanho.
-pt|N:cerita=a história|Juga berarti sejarah.
-pt|o dia|Maskulin walau berakhir -a: bom dia.
-pt|a mão|Feminin walau berakhir -ão, jamak as mãos.
-pt|o mapa|Maskulin walau berakhir -a.
-pt|o problema|Maskulin walau berakhir -a.
 pt|o programa|Maskulin walau berakhir -a.
 pt|o idioma|Maskulin walau berakhir -a.
-pt|o clima|Maskulin walau berakhir -a.
-pt|o cinema|Maskulin walau berakhir -a.
-pt|a foto|Feminin walau berakhir -o.
-pt|a moto|Feminin walau berakhir -o.
-pt|a viagem|Kata berakhiran -agem feminin: a viagem, a mensagem.
-pt|a mensagem|Kata berakhiran -agem feminin.
 pt|puxar|Dibaca pushar, tetapi artinya menarik. Mendorong: empurrar.
-pt|empurrar|Mendorong. puxar = menarik, walau bunyinya mirip push.
-pt|a livraria|Toko buku, bukan perpustakaan. Perpustakaan: a biblioteca.
-pt|a biblioteca|Perpustakaan. Toko buku: a livraria.
 pt|esquisito|Aneh, bukan indah. Dalam bahasa Spanyol artinya lezat.
 pt|os parentes|Kerabat. Orang tua: os pais.
-pt|os pais|Orang tua, ayah dan ibu. Kerabat: os parentes.
-pt|o pai|Ayah. Jamak os pais = orang tua. o país dengan aksen = negara.
-pt|o país|Negara, dengan aksen. os pais = orang tua.
-pt|saber|Tahu fakta, atau bisa: Sei nadar. Kenal orang: conhecer.
-pt|conhecer|Kenal orang atau tempat. Tahu fakta: saber.
 pt|por|Sebab, lewat, tukar. Tujuan: para.
-pt|para|Tujuan atau penerima. Sebab atau lewat: por.
 pt|a gente|Lisan: kami atau kita, kata kerjanya tunggal: a gente vai.
-pt|você|Sapaan umum di Brasil, kata kerja seperti ele. Formal: o senhor, a senhora.
-pt|obrigado|Diucapkan laki-laki. Perempuan: obrigada.
 pt|avô|avô, bunyi o tertutup = kakek; avó = nenek.
-pt|o avô|Topi di o = kakek. a avó = nenek.
-pt|a avó|Aksen tajam di o = nenek. o avô = kakek.
-pt|o ônibus|Dipakai di Brasil. Di Portugal: o autocarro.
-pt|o trem|Dipakai di Brasil. Di Portugal: o comboio.
-pt|o celular|Dipakai di Brasil. Di Portugal: o telemóvel.
-pt|o banheiro|Dipakai di Brasil. Di Portugal: a casa de banho.
-pt|a geladeira|Dipakai di Brasil. Di Portugal: o frigorífico.
-pt|o suco|Dipakai di Brasil. Di Portugal: o sumo.
-pt|o sorvete|Dipakai di Brasil. Di Portugal: o gelado.
-pt|a manhã|Pagi. amanhã = besok.
-pt|amanhã|Besok. a manhã = pagi.
-pt|a tarde|Sore. tarde tanpa a = terlambat, larut.
-pt|a hora|Jam sebagai waktu. Benda jam: o relógio.
-pt|o tempo|Waktu, juga cuaca. Hitungan kali: a vez.
-pt|a vez|Hitungan kali, jamak vezes. Waktu: o tempo.
-pt|muito|Untuk sifat, kata kerja, dan jumlah: muito bom, muitos livros.
-pt|ficar|Tetap tinggal, berada, atau menjadi: ficar triste. Bertempat tinggal: morar.
-pt|morar|Bertempat tinggal: moro em. Tetap di tempat: ficar.
-pt|esperar|Menunggu, juga berharap.
-pt|procurar|Mencari. Menemukan: encontrar, achar.
-pt|assistir|Menonton: assistir a um filme. Membantu: ajudar.
-pt|segundo|Kedua, juga detik.
-pt|a segunda-feira|Hari dihitung dari Minggu: segunda = Senin, terça = Selasa.
-pt|o irmão|Tidak membedakan kakak dan adik: irmão mais velho = kakak.
-pt|a irmã|Tidak membedakan kakak dan adik: irmã mais velha = kakak.
-pt|em casa|Di rumah sendiri, tanpa a. Pulang: ir para casa.
-ko|O:setengah=반|Dipakai langsung dengan jam atau satuan: 한 시 반. Bagian separuh: 절반.
-ko|절반|Separuh bagian dari sesuatu. Setengah jam atau kilo: 반.
-ko|돕다|Kata kerja: membantu orang. Sesuatu yang bermanfaat: 도움이 되다.
-ko|도움이 되다|Sesuatu bermanfaat: 책이 도움이 돼요. Membantu orang: 돕다.
-ko|나쁘다|Kata sifat: buruk. Jumlah kurang: 덜.
-ko|덜|Di depan sifat: 덜 매워요 = kurang pedas. Buruk: 나쁘다.
-ko|배고프다|Bentuk sehari-hari dari 배가 고프다: perut lapar.
-ko|좋다|Kata sifat: bagus, dengan 이/가. «Menyukai» = 좋아하다 dengan 을/를.
 ko|좋아하다|Menyukai, dengan 을/를. Bagus: 좋다 dengan 이/가.
-ko|잘|Kata keterangan: 잘해요 = pandai. Kata sifatnya: 좋다.
-ko|년|Tahun kalender atau lamanya: 이 년. Umur: 살.
-ko|N:panas=열|Panas badan atau kalor. Cuaca panas: 덥다. Juga: sepuluh.
-ko|N:demam=열|열이 나다 = demam. Juga: sepuluh.
-ko|O:sepuluh=열|Bilangan asli untuk menghitung benda. Bilangan Tionghoa: 십. Juga: panas badan.
-ko|지금|Tepat saat ini. 이제 = mulai sekarang, ada perubahan.
-ko|똑같다|Sama persis. Sama atau sepertinya: 같다.
-ko|같다|Sama, dengan 와/과. Sama persis: 똑같다. Juga «sepertinya»: 것 같다.
-ko|아침 식사|Kata benda. Kata kerjanya: 아침을 먹다.
-ko|아침을 먹다|Kata kerja. Kata bendanya: 아침 식사.
-ko|무겁다|Kata sifat: berat ditimbang. Kata bendanya: 무게. Berat dijalani: 힘들다.
-ko|왼쪽|Kata sehari-hari untuk kiri. 왼편 lebih jarang dipakai.
-ko|왼편|Sisi kiri, lebih jarang. Sehari-hari: 왼쪽.
-ko|사랑|Kata benda. Kata kerjanya: 사랑하다.
-ko|재미있다|Seru, menyenangkan. Menarik minat: 흥미롭다.
-ko|흥미롭다|Menarik minat, lebih tulis. Seru: 재미있다.
-ko|살아 있다|Masih bernyawa. Kehidupan: 인생.
-ko|인생|Perjalanan hidup seseorang. Hidup sehari-hari: 생활.
-ko|생활|Hidup sehari-hari. Perjalanan hidup: 인생.
-ko|소중하다|Berharga bagi hati. Bernilai uang: 값이 나가다.
-ko|초콜릿|Makanan. Warna cokelat: 갈색.
-ko|지루하다|Bosan karena lama. Tidak seru: 재미없다.
-ko|N:kuda=말|Juga berarti kata, ucapan. Konteksnya menunggang: 말을 타다.
-ko|V:berpikir=생각하다|Memikirkan atau berpendapat. Merasakan: 느끼다.
-ko|V:merasa=생각하다|Di sini «berpendapat». Merasakan dengan hati atau badan: 느끼다.
-ko|N:nama=이름|Nama lengkap. Marga saja: 성.
-ko|N:nama depan=이름|Nama tanpa marga. Marga: 성.
-ko|N:pohon=나무|Juga berarti kayu.
-ko|N:burung=새|Juga berarti «baru» di depan benda: 새 책.
-ko|O:ini=이|Di depan benda: 이 책. Berdiri sendiri: 이것. Juga: gigi, dua.
-ko|V:kenal=알다|Tahu maupun kenal. Kenal orang: 아는 사람. Lawan: 모르다.
-ko|N:perut=배|Juga berarti kapal dan buah pir.
-ko|V:mendapat=받다|Mendapat atau menerima. Lawan: 주다.
-ko|V:menerima=받다|Mendapat atau menerima. Lawan: 주다.
-ko|O:jika=면|Akhiran: 가면 = jika pergi. Kata pembukanya: 만약.
-ko|N:jembatan=다리|Juga berarti kaki, tungkai.
-ko|N:tungkai=다리|Dari paha ke bawah. Telapak kaki: 발. Juga: jembatan.
-ko|V:menghitung=세다|Juga berarti kuat. Kuat secara umum: 강하다.
-ko|A:kuat=세다|Tenaga atau angin yang kuat. Juga berarti menghitung.
-ko|O:jadi=그래서|Akibat dari kalimat sebelumnya. Kemudian: 그리고, 그다음에.
-ko|O:lalu=그래서|Di sini «lalu, akibatnya». Dan kemudian: 그리고.
-ko|N:mata=눈|Juga berarti salju.
-ko|O:ya=네|Sopan. Santai: 응. Juga berarti «-mu».
 ko|아니요|Jawaban tidak. «Bukan» = 아니에요.
-ko|가다|Menjauh dari pembicara. Datang mendekat: 오다.
-ko|오다|Mendekat ke pembicara. Menjauh: 가다.
-ko|듣다|Berubah: 들어요. Mendengar dan mendengarkan sama saja.
-ko|걷다|Berubah: 걸어요. Berjalan kaki.
 ko|덥다|Cuaca panas. Benda panas disentuh: 뜨겁다.
 ko|춥다|Cuaca dingin. Benda dingin disentuh: 차갑다.
 ko|차갑다|Benda dingin disentuh. Cuaca dingin: 춥다.
 ko|뜨겁다|Benda panas disentuh. Cuaca panas: 덥다.
 ko|작다|Kecil ukurannya. Sedikit jumlahnya: 적다.
 ko|적다|Sedikit jumlahnya. Kecil: 작다.
-ko|크다|Besar atau tinggi badan. Banyak: 많다.
 ko|많다|Banyak. Besar: 크다.
-ko|어제|Kemarin. Hari ini: 오늘. Besok: 내일.
 ko|누나|Dipakai laki-laki untuk kakak perempuan. Perempuan memakai 언니.
 ko|언니|Dipakai perempuan untuk kakak perempuan. Laki-laki memakai 누나.
 ko|오빠|Dipakai perempuan untuk kakak laki-laki. Laki-laki memakai 형.
 ko|형|Dipakai laki-laki untuk kakak laki-laki. Perempuan memakai 오빠.
-ko|시간|Waktu, atau lamanya jam: 두 시간. Pukul: 시.
 ko|시|Pukul: 두 시 = pukul dua. Lamanya: 두 시간.
-ko|분|Menit; juga satuan sopan untuk orang.
 ko|타다|Naik kendaraan, dengan 을/를. Juga berarti terbakar.
 ko|쓰다|Menulis; juga memakai, dan pahit.
-ko|바로|Segera, tanpa jeda. Cepat: 빨리.
-ko|가르치다|Mengajar. Menunjuk: 가리키다.
 ko|가리키다|Menunjuk. Mengajar: 가르치다.
-ko|잊어버리다|Lupa. Kehilangan benda: 잃어버리다.
-ko|잃어버리다|Kehilangan benda. Lupa: 잊어버리다.
 ko|다르다|Berbeda. Salah: 틀리다.
 ko|틀리다|Salah. Berbeda: 다르다.
-ru|O:setengah=половина|Separuh bagian: половина яблока. Di depan jam: полчаса.
-ru|пол|Lantai; sebagai awalan = setengah: полчаса.
-ru|плохой|Kata sifat: buruk. Jumlah kurang: меньше. Keterangan: плохо.
-ru|меньше|Jumlah kurang, lawan больше. Mutu buruk: плохой.
-ru|часто|Kata keterangan. Kata sifatnya: частый.
-ru|частый|Kata sifat untuk benda. «Sering melakukan» = часто.
-ru|простите|Meminta maaf yang lebih dalam. Permisi sehari-hari: извините.
-ru|хорошо|Kata keterangan: dengan baik, juga «oke». Kata sifatnya: хороший.
-ru|температура|Suhu; У меня температура = saya demam. Cuaca panas: жарко.
-ru|немного|Sedikit, dengan nada cukup. Terlalu sedikit: мало.
-ru|одинаковый|Dua benda serupa. «Seperti itu juga» = такой же.
-ru|такой же|Seperti itu juga: такая же книга. Benda serupa: одинаковый.
-ru|далёкий|Kata sifat. Kata keterangannya: далеко.
-ru|далеко|Kata keterangan: Он живёт далеко. Kata sifatnya: далёкий.
-ru|завтрак|Kata benda. Kata kerjanya: завтракать.
-ru|завтракать|Kata kerja. Kata bendanya: завтрак.
-ru|тяжёлый|Kata sifat. Kata bendanya: вес.
-ru|вес|Kata benda. Kata sifatnya: тяжёлый.
-ru|левый|Kata sifat: левая рука. Arah: налево.
-ru|любовь|Kata benda. Kata kerjanya: любить.
-ru|обожать|Sangat menyukai, lebih kuat dari любить.
-ru|разный|Bermacam atau tidak sama. Kata kerjanya: отличаться.
-ru|подходящий|Kata sifat. Kata kerjanya: подходить.
-ru|интересный|Menarik secara umum. Sangat memikat: увлекательный.
-ru|увлекательный|Sangat memikat, sulit dilepas. Umum: интересный.
-ru|необходимый|Kata sifat: wajib ada. «Perlu, harus» = надо, нужно.
-ru|начало|Kata benda: permulaan. Pagi-pagi, terlalu cepat: рано.
-ru|точно|Kata keterangan. Kata sifatnya: точный.
-ru|точный|Kata sifat. Kata keterangannya: точно.
-ru|довольно|Lumayan: довольно дорого. Memadai: достаточно.
-ru|ценный|Bernilai tinggi. «Harganya sekian» = стоить.
-ru|стоить|Menyebut harga: Сколько стоит? Bernilai tinggi: ценный.
-ru|шоколад|Makanan. Warna cokelat: коричневый.
-ru|коричневый|Warna. Makanannya: шоколад.
-ru|приходить домой|Pulang, dengan kata kerja. домой saja = ke rumah.
-ru|невозможный|Kata sifat. Seruan «tidak mungkin!» = не может быть.
-ru|O:semua orang=все|все = semua orang; всё = semuanya, segala hal.
-ru|N:nama depan=имя|Nama depan. Nama ayah: отчество. Marga: фамилия.
-ru|O:kalian=вы|Banyak orang, dan juga «Anda». Akrab satu orang: ты.
-ru|N:mobil=машина|Juga berarti mesin.
-ru|N:lengan=рука|Mencakup tangan dan lengan.
-ru|A:mudah=лёгкий|Juga berarti ringan. Lawan «mudah»: трудный.
-ru|N:orang-orang=люди|Jamak dari человек.
-ru|N:manusia=люди|Umat manusia. Satu orang: человек.
-ru|N:lidah=язык|Juga berarti bahasa.
-ru|A:tebal=толстый|Untuk orang berarti gemuk. Lawan tebal: тонкий.
-ru|O:sampai=до|Diikuti genitif: до вечера. Juga «sebelum».
-ru|O:sebelum=до|Diikuti genitif: до обеда. Juga «sampai».
-ru|O:apa=что|Dibaca shto. Juga «bahwa».
-ru|O:bahwa=что|Selalu didahului koma: Я знаю, что… Juga «apa».
 ru|идти|Berjalan kaki sekali jalan. Berulang: ходить. Naik kendaraan: ехать.
 ru|ехать|Pergi naik kendaraan sekali jalan. Berjalan kaki: идти.
 ru|ходить|Pergi berulang atau bolak-balik. Sekali jalan: идти.
 ru|ездить|Pergi naik kendaraan berulang. Sekali jalan: ехать.
-ru|знать|Tahu atau kenal. Bisa melakukan: уметь.
 ru|уметь|Bisa karena belajar: уметь плавать. Bisa karena mungkin: мочь.
 ru|мочь|Bisa karena keadaan memungkinkan. Bisa karena belajar: уметь.
 ru|учиться|Bersekolah, belajar di: учиться в школе. Mempelajari sesuatu: изучать, учить.
@@ -462,222 +95,60 @@ ru|спрашивать|Bertanya. Meminta: просить.
 ru|просить|Meminta. Bertanya: спрашивать.
 ru|слушать|Mendengarkan dengan sengaja. Mendengar: слышать.
 ru|слышать|Mendengar tanpa sengaja. Mendengarkan: слушать.
-ru|смотреть|Menonton atau memandang, dengan на. Melihat: видеть.
 ru|видеть|Melihat. Menonton: смотреть.
 ru|говорить|Berbicara. Mengatakan satu kali: сказать.
 ru|ставить|Meletakkan berdiri. Meletakkan rebah: класть.
 ru|класть|Meletakkan rebah. Meletakkan berdiri: ставить.
 ru|дом|Rumah atau gedung. Di rumah: дома. Ke rumah: домой.
-ru|дома|Di rumah. Ke rumah: домой.
-ru|время|Netral walau berakhir -я: моё время.
 ru|кофе|Maskulin walau berakhir -е: чёрный кофе.
 ru|часы|Selalu jamak: jam tangan atau jam dinding. Satu jam: час.
 ru|деньги|Selalu jamak.
 ru|очки|Selalu jamak: kacamata. Tanpa jamak, очко = poin.
 ru|брюки|Selalu jamak.
 ru|ножницы|Selalu jamak.
-ru|магазин|Toko, bukan majalah. Majalah: журнал.
-ru|журнал|Majalah. Toko: магазин.
 ru|фамилия|Nama keluarga, bukan keluarga. Keluarga: семья.
-ru|семья|Keluarga. Marga: фамилия.
-ru|красивый|Cantik, indah. Merah: красный.
-ru|красный|Merah. Indah: красивый.
 ru|голубой|Biru muda. Biru tua: синий.
 ru|синий|Biru tua. Biru muda: голубой.
 ru|ты|Akrab satu orang. Sopan atau banyak orang: вы.
-ru|брат|Kakak: старший брат. Adik: младший брат.
-ru|сестра|Kakak: старшая сестра. Adik: младшая сестра.
 ru|тоже|Juga, untuk orang atau benda lain yang sama. Selain itu juga: также.
-ru|уже|Sudah. Belum: ещё не.
 ru|ещё|Masih, atau lagi: ещё раз. Sudah: уже.
-ru|урок|Pelajaran sekolah. Kuliah: лекция.
-ru|комната|Kamar atau ruangan. Kamar hotel: номер.
-ru|номер|Nomor, juga kamar hotel.
 ru|артист|Seniman panggung. Pelukis: художник.
-ru|художник|Pelukis, seniman rupa. Seniman panggung: артист.
-ar|O:setengah=نِصْف|Di depan benda: نِصْفُ سَاعَةٍ = setengah jam.
-ar|النِّصْف|Dipakai untuk jam: الوَاحِدَةُ وَالنِّصْفُ = pukul satu lewat tiga puluh.
-ar|سَيِّئ|Kata sifat: buruk. Jumlah kurang: أَقَلّ.
-ar|أَقَلّ|Jumlah kurang, lawan أَكْثَر. Mutu buruk: سَيِّئ.
-ar|كَثِيرًا|Kata keterangan: sering, banyak. Kata sifat «berulang»: مُتَكَرِّر.
-ar|جَيِّد|Kata sifat: bagus. Kata keterangan: جَيِّدًا.
-ar|جَيِّدًا|Kata keterangan: dengan baik. Kata sifatnya: جَيِّد.
-ar|حَارّ|Kata sifat: cuaca atau benda panas. Panas badan: حُمَّى.
-ar|حُمَّى|Demam, panas badan. Cuaca panas: حَارّ.
-ar|نَفْس|Di depan benda: نَفْسُ الكِتَابِ = buku yang sama. «Seperti» = مِثْلَ.
-ar|مِثْلَ|Seperti. «Yang sama» = نَفْس.
-ar|فَطُور|Kata benda. Kata kerjanya: فَطَرَ.
-ar|فَطَرَ|Kata kerja. Kata bendanya: فَطُور.
-ar|ثَقِيل|Kata sifat. Kata bendanya: وَزْن.
-ar|وَزْن|Kata benda. Kata sifatnya: ثَقِيل.
-ar|حُبّ|Kata benda. Kata kerjanya: أَحَبَّ.
-ar|مُنَاسِب|Kata sifat. Kata kerjanya: نَاسَبَ.
-ar|جَذَّاب|Memikat karena rupa atau gaya. Seru: مُمْتِع.
-ar|رُبَّمَا|Barangkali. Kata sifatnya: مُمْكِن.
-ar|بِالتَّأْكِيد|Kata keterangan: pasti, tentu. Kata sifatnya: مُؤَكَّد.
-ar|مُؤَكَّد|Kata sifat: hal yang sudah pasti. Kata keterangan: بِالتَّأْكِيد.
-ar|مُبَاشِر|Kata sifat. Kata keterangannya: مُبَاشَرَةً.
-ar|مُبَاشَرَةً|Kata keterangan. Kata sifatnya: مُبَاشِر.
-ar|وَافَقَ|Menyetujui, dengan عَلَى. Sepakat bersama: اِتَّفَقَ.
-ar|شُوكُولَاتَة|Makanan. Warna cokelat: بُنِّيّ.
-ar|بُنِّيّ|Warna, dari kata بُنّ = biji kopi. Makanannya: شُوكُولَاتَة.
-ar|شَمْس|Feminin walau tanpa ة: الشَّمْسُ جَمِيلَةٌ.
-ar|يَد|Feminin walau tanpa ة, seperti bagian badan yang berpasangan.
-ar|عَيْن|Feminin walau tanpa ة. Juga berarti mata air.
-ar|أُذُن|Feminin walau tanpa ة.
 ar|قَدَم|Feminin walau tanpa ة.
 ar|أَرْض|Feminin walau tanpa ة.
-ar|نَار|Feminin walau tanpa ة.
-ar|رِيح|Feminin walau tanpa ة.
-ar|سُوق|Biasanya feminin walau tanpa ة.
-ar|مَكْتَبَة|Perpustakaan, juga toko buku. Kantor atau meja: مَكْتَب.
-ar|مَكْتَب|Kantor atau meja kerja. Perpustakaan: مَكْتَبَة.
-ar|سَاعَة|Jam: waktu, durasi, dan jam tangan.
-ar|يَوْم|Hari. Hari ini: اليَوْمَ. Jamak: أَيَّام.
-ar|شَهْر|Bulan dalam kalender. Bulan di langit: قَمَر.
 ar|قَمَر|Bulan di langit. Bulan kalender: شَهْر.
-ar|هَذَا|Untuk benda maskulin. Feminin: هَذِهِ.
 ar|هَذِهِ|Untuk benda feminin dan jamak benda. Maskulin: هَذَا.
-ar|أَنْتَ|Untuk laki-laki. Perempuan: أَنْتِ.
 ar|أَنْتِ|Untuk perempuan. Laki-laki: أَنْتَ.
-ar|لَا|Tidak, untuk masa kini. Masa lampau: لَمْ atau مَا. Bukan: لَيْسَ.
-ar|لَيْسَ|Bukan atau tidak, untuk kalimat tanpa kata kerja.
-ar|عَرَفَ|Tahu atau kenal. Memahami: فَهِمَ.
-ar|سَمِعَ|Mendengar. Mendengarkan dengan sengaja: اِسْتَمَعَ إِلَى.
-ar|شَاهَدَ|Menonton. Melihat: رَأَى.
-ar|رَأَى|Melihat. Menonton: شَاهَدَ.
-ar|ذَهَبَ|Kata kerja: pergi, dengan إِلَى. ذَهَب tanpa akhir = emas.
-ar|ذَهَب|Emas. Kata kerja ذَهَبَ = pergi.
-ar|دَرَسَ|Belajar. دَرَّسَ dengan tasydid = mengajar.
-ar|طَالِب|Mahasiswa atau pelajar. Murid sekolah dasar: تِلْمِيذ.
-ar|عِنْدَ|Di sisi; dipakai untuk punya: عِنْدِي = saya punya.
-ar|أَخ|Saudara laki-laki. Kakak: الأَكْبَر. Adik: الأَصْغَر.
-ar|أُخْت|Saudara perempuan. Kakak: الكُبْرَى. Adik: الصُّغْرَى.
-ar|بَيْت|Rumah. Apartemen: شَقَّة.
-ar|كَبِير|Besar; untuk orang juga berarti tua. Lawan: صَغِير.
-ar|جَدِيد|Baru. Lawan: قَدِيم.
-ar|قَدِيم|Lama atau kuno untuk benda. Orang tua: كَبِيرٌ فِي السِّنِّ.
-ar|عَمَل|Pekerjaan atau tindakan. Kata kerjanya: عَمِلَ.
-tr|yardımsever|Kata sifat: orang yang suka membantu. Kata kerjanya: yardım etmek.
-tr|kötü|Kata sifat: buruk. Jumlah kurang: daha az.
-tr|daha az|Jumlah kurang, lawan daha çok. Mutu buruk: kötü.
-tr|sık sık|Kata keterangan: sering melakukan. Kata sifatnya: sık.
-tr|sık|Kata sifat: rapat atau sering. Kata keterangannya: sık sık.
-tr|özür dilerim|Meminta maaf atas kesalahan. Permisi: affedersiniz.
-tr|affedersiniz|Permisi, untuk menyapa atau minta jalan. Maaf atas kesalahan: özür dilerim.
-tr|güzelce|Kata keterangan: dengan baik, rapi. Kata sifatnya: iyi.
-tr|dönmek|Kata kerja: kembali, juga berputar. Kata keterangannya: geri.
-tr|geri|Kata keterangan: geri gel = kembalilah. Kata kerjanya: dönmek.
-tr|sıcak|Cuaca atau benda panas. Hangat: ılık. Panas badan: ateş.
-tr|yüksek ateş|Panas badan tinggi. Cuaca panas: sıcak.
-tr|biraz|Sedikit, dengan nada cukup. Terlalu sedikit: az.
-tr|uyumak|Kata kerja. Kata bendanya: uyku.
-tr|aynı|Di depan benda: aynı kitap. Berdiri sendiri: aynısı.
-tr|aynısı|Berdiri sendiri: yang sama. Di depan benda: aynı.
-tr|yağmur|Kata benda. Kata sifatnya: yağmurlu. Turun hujan: yağmur yağıyor.
-tr|kahvaltı|Kata benda. Kata kerjanya: kahvaltı etmek.
-tr|kahvaltı etmek|Kata kerja. Kata bendanya: kahvaltı.
-tr|ağır|Kata sifat. Kata bendanya: ağırlık.
-tr|ağırlık|Kata benda. Kata sifatnya: ağır.
-tr|sol|Kiri. «Yang di kiri» = soldaki.
-tr|soldaki|Yang di sebelah kiri: soldaki ev. Kiri: sol.
-tr|uygun|Kata sifat. Kata kerjanya: uymak.
-tr|ilginç|Menarik secara umum. Sangat memikat: sürükleyici.
-tr|sürükleyici|Sangat memikat, untuk buku atau film. Umum: ilginç.
-tr|belki|Barangkali. Kata sifatnya: mümkün.
-tr|cesaret etmek|Kata kerja: berani melakukan, dengan -e/-a. Kata sifatnya: cesur.
-tr|cesur|Kata sifat: orang berani. Kata kerjanya: cesaret etmek.
-tr|O:tepat=tam|Pas, tepat: tam zamanında. Juga «penuh, utuh».
-tr|değerli|Bernilai tinggi. «Seharga» = değerinde olmak.
-tr|değerinde olmak|Menyebut nilai harga. Bernilai tinggi: değerli.
-tr|çikolata|Makanan. Warna cokelat: kahverengi.
-tr|kahverengi|Warna, harfiah «warna kopi». Makanannya: çikolata.
-tr|O:kalian=siz|Banyak orang, dan juga Anda sopan. Akrab satu orang: sen.
 tr|sen|Akrab satu orang. Sopan atau banyak orang: siz.
-tr|yok|Tidak ada. Bukan atau tidak untuk sifat: değil.
 tr|değil|Bukan atau tidak, untuk benda dan sifat. Tidak ada: yok.
 tr|var|Ada; dengan akhiran milik = punya: arabam var.
 tr|hayır|Jawaban tidak. Bukan: değil. Tidak ada: yok.
 tr|ağabey|Kakak laki-laki, dibaca abi. Adik tanpa beda jenis kelamin: kardeş.
-tr|abla|Kakak perempuan. Adik: kardeş.
 tr|kardeş|Adik atau saudara. Kakak: ağabey, abla.
 tr|okumak|Membaca, juga kuliah: tıp okuyor. Belajar pelajaran: ders çalışmak.
 tr|çalışmak|Bekerja; ders çalışmak = belajar.
-tr|öğrenmek|Belajar sampai bisa. Mengajar: öğretmek.
 tr|öğretmek|Mengajar. Belajar: öğrenmek.
 tr|bilmek|Tahu fakta, atau bisa: yüzmeyi biliyorum. Kenal: tanımak.
-tr|tanımak|Kenal orang. Tahu fakta: bilmek.
-tr|tanışmak|Berkenalan pertama kali, dengan -le/-la. Sudah kenal: tanımak.
 tr|bakmak|Memandang, dengan -e/-a: bana bak. Melihat: görmek.
 tr|görmek|Melihat. Memandang: bakmak.
 tr|izlemek|Menonton. Memandang: bakmak.
 tr|dinlemek|Mendengarkan dengan sengaja. Mendengar: duymak.
 tr|duymak|Mendengar. Mendengarkan: dinlemek.
 tr|binmek|Naik kendaraan, dengan -e/-a: otobüse bin. Turun: inmek.
-tr|inmek|Turun, dengan -den/-dan: otobüsten in. Naik: binmek.
-tr|sormak|Bertanya, dengan -e/-a untuk orangnya. Meminta: istemek.
-tr|istemek|Ingin, juga meminta. Bertanya: sormak.
-tr|başlamak|Mulai, dengan -e/-a: işe başla.
 tr|korkmak|Takut, dengan -den/-dan: köpekten kork.
 tr|beğenmek|Menyukai saat melihat atau mencoba. Mencintai: sevmek.
 tr|sevmek|Mencintai atau suka. Menyukai saat mencoba: beğenmek.
 tr|kız|Anak perempuan atau gadis. Wanita dewasa: kadın.
-tr|kadın|Wanita dewasa. Gadis: kız.
 tr|erkek|Laki-laki. Anak laki-laki: erkek çocuk, oğul.
 tr|oğul|Anak kandung laki-laki; dengan akhiran: oğlum.
 tr|saat|Jam: waktu, durasi, dan benda jam.
-tr|gün|Hari. Matahari: güneş.
-tr|güneş|Matahari. Hari: gün.
 tr|ay|Bulan, di langit maupun kalender.
 tr|kaç|Untuk benda yang bisa dihitung. Harga atau ukuran: ne kadar.
 tr|ne kadar|Harga atau ukuran. Benda yang dihitung: kaç.
-tr|çünkü|Karena, di awal anak kalimat kedua. Diikuti benda: için.
-tr|için|Untuk atau karena, di belakang benda: senin için.
 tr|ile|Dengan; sering menempel: -le/-la: otobüsle.
-tr|kahve|Kopi; kahverengi = warna cokelat.
-tl|O:setengah=kalahati|Separuh bagian. Untuk jam: y medya, alas-dos y medya.
-tl|medya|Khusus jam: alas-dos y medya. Separuh bagian: kalahati.
-tl|tumulong|Kata kerja. Orang yang suka membantu: matulungin.
-tl|matulungin|Kata sifat. Kata kerjanya: tumulong.
-tl|masama|Kata sifat: buruk, jahat. Jumlah kurang: mas kaunti.
-tl|mas kaunti|Jumlah kurang. Mutu buruk: masama.
-tl|paumanhin|Maaf, lebih resmi. Sehari-hari: pasensya na.
-tl|nang mabuti|Kata keterangan: dengan baik. Kata sifatnya: mabuti.
-tl|uhaw|Haus. nauuhaw = sedang merasa haus.
-tl|nauuhaw|Sedang merasa haus. Bentuk dasarnya: uhaw.
-tl|mainit|Cuaca atau benda panas. Panas badan: lagnat.
-tl|lagnat|Demam, panas badan. Cuaca panas: mainit.
-tl|hapunan|Kata benda. Kata kerjanya: maghapunan.
-tl|pareho|Sama, untuk dua hal: Pareho kami. «Seperti» = kapareho ng.
-tl|kapareho|Sama dengan, diikuti ng. Dua hal sama: pareho.
-tl|almusal|Kata benda. Kata kerjanya: mag-almusal.
-tl|mag-almusal|Kata kerja. Kata bendanya: almusal.
-tl|tokwa|Makanan tahu. Mengetahui: alam.
-tl|mabigat|Kata sifat. Kata bendanya: bigat.
-tl|bigat|Kata benda. Kata sifatnya: mabigat.
-tl|kaliwa|Kiri. «Di sebelah kiri» = nasa kaliwa.
-tl|nasa kaliwa|Menyebut letak: di sebelah kiri. Kata kiri saja: kaliwa.
-tl|pag-ibig|Cinta, kata benda. Gemar: mahilig sa.
-tl|mahilig|Gemar, dengan sa: mahilig sa musika. Cinta: pag-ibig.
-tl|kawili-wili|Menarik minat. Memikat, membuat ikut: nakakaengganyo.
-tl|nakakaengganyo|Memikat, membuat ingin ikut. Menarik biasa: kawili-wili.
-tl|magbisikleta|Kata kerja. Kata bendanya: pagbibisikleta.
-tl|posible|Kata sifat: mungkin terjadi. «Barangkali» = baka, siguro.
-tl|mangahas|Kata kerja: berani melakukan. Kata sifatnya: matapang.
-tl|sumang-ayon|Setuju dengan pendapat. Mengizinkan: pumayag.
-tl|tsokolate|Makanan. Warna cokelat: kayumanggi, kulay-kape.
-tl|kayumanggi|Warna, juga warna kulit sawo matang. Makanannya: tsokolate.
-tl|N:matahari=araw|Juga berarti hari.
-tl|N:waktu=oras|Juga berarti jam.
-tl|N:jam=oras|Lamanya jam, juga waktu. Benda jam: relo, orasan.
-tl|N:minggu=linggo|Tujuh hari. Huruf besar Linggo = hari Minggu.
 tl|O:bahwa=na|Penghubung antar kata, juga -ng sesudah vokal. na juga berarti «sudah».
 tl|tayo|Kita, lawan bicara ikut. Tanpa lawan bicara: kami.
 tl|kami|Kami, lawan bicara tidak ikut. Kita: tayo.
 tl|ikaw|Kamu, di awal kalimat. Di tengah: ka.
-tl|kayo|Kalian, juga sapaan sopan untuk satu orang.
-tl|kuya|Kakak laki-laki. Kakak perempuan: ate.
-tl|ate|Kakak perempuan, dibaca a-te. Kakak laki-laki: kuya.
 tl|kapatid|Saudara kandung tanpa beda jenis kelamin.
 tl|anak|Anak kandung. Anak kecil: bata.
 tl|bata|Anak kecil, juga muda. Anak kandung: anak.
@@ -685,35 +156,15 @@ tl|asawa|Suami atau istri, tanpa beda.
 tl|siya|Dia, laki-laki maupun perempuan.
 tl|may|Ada atau punya, langsung diikuti benda. Dengan jeda: mayroon.
 tl|mayroon|Ada atau punya, boleh disisipi kata: Mayroon akong… Singkat: may.
-tl|wala|Tidak ada atau tidak punya. Tidak: hindi.
 tl|hindi|Tidak atau bukan. Tidak ada: wala. Jangan: huwag.
-tl|huwag|Jangan. Tidak: hindi.
-tl|gusto|Ingin atau suka. Mencintai: mahal.
 tl|mahal|Mahal, juga cinta: Mahal kita.
 tl|marunong|Bisa karena belajar. Bisa karena mungkin: puwede.
-tl|puwede|Boleh atau bisa. Pandai melakukan: marunong.
 tl|alam|Tahu fakta. Kenal orang: kilala.
-tl|kilala|Kenal orang. Tahu fakta: alam.
-tl|gabi|Malam, tekanan di belakang. Tekanan di depan = talas.
 tl|bukas|Besok; bukás dengan tekanan akhir = terbuka.
 tl|bago|Baru, untuk benda. Di awal anak kalimat juga berarti «sebelum».
-tl|dito|Di sini, dekat pembicara. Dekat lawan bicara: diyan. Jauh: doon.
 tl|doon|Di sana, jauh dari keduanya. Di sini: dito.
 tl|ito|Ini. Itu dekat lawan bicara: iyan. Itu jauh: iyon.
 tl|iyon|Itu, jauh dari keduanya. Dekat lawan bicara: iyan.
-tl|kumain|Fokus pelaku: Kumain ako. Fokus makanan: kainin.
-tl|uminom|Fokus pelaku. Fokus minuman: inumin.
 tl|matanda|Tua, untuk orang. Benda lama: luma.
-tl|luma|Lama, untuk benda. Orang tua: matanda.
-tl|maliit|Kecil. Pendek badannya: pandak. Pendek panjangnya: maikli.
-tl|mahaba|Panjang. Tinggi badan: matangkad. Benda tinggi: mataas.
 tl|mataas|Tinggi untuk benda. Orang tinggi: matangkad.
-tl|A:aman=kaligtasan|Kata benda: keselamatan. Kata sifatnya: ligtas.
-tr|A:aman=güvenlik|Kata benda: keamanan. Kata sifatnya: güvenli.
 tl|O:anda=kayo po|po menandai hormat. Kepada teman, banyak orang: kayo.
-ko|V:cinta=아주 좋아하다|Sangat menyukai. Cinta kepada orang: 사랑하다.
-ko|V:berharga=값이 나가다|Bernilai uang. Berharga bagi hati: 소중하다.
-ru|N:nama=имя|Nama depan. Nama keluarga: фамилия. Nama benda: название.
-ar|مُتَكَرِّر|Kata sifat: hal yang berulang. «Sering melakukan»: كَثِيرًا.
-tr|O:anda=Siz|Sopan satu orang, dan juga kalian. Akrab: sen.
-tl|N:hari minggu=Linggo|Huruf besar = hari Minggu. Huruf kecil linggo = tujuh hari.

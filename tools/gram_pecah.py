@@ -1,36 +1,35 @@
 #!/usr/bin/env python3
 """Pecah kartu grammar bermakna ganda: SATU KARTU = SATU MAKNA. Kartu lama tetap ada (progres aman), makna lain jadi kartu baru di akhir level.
   python3 tools/gram_pecah.py <kode> tools/pecah/<kode>.txt            -> periksa saja
-  python3 tools/gram_pecah.py <kode> tools/pecah/<kode>.txt --pasang   -> tulis grammar + kalimat (sekali saja; berkas itu jadi arsip)
+  python3 tools/gram_pecah.py <kode> tools/pecah/<kode>.txt --pasang   -> tulis ke docs/database (sekali saja; berkas itu jadi arsip)
   python3 tools/gram_pecah.py <kode> --lihat "<LEVEL>" 3,8             -> tampilkan kartu + 15 kalimat bernomor sebelum memecah
 Isi berkas:
-  % LEVEL|nomor        kartu yang dipecah (nomor = urutan pada level, mulai 0; es A2 tidak menghitung 2 kartu lama)
+  % LEVEL|nomor        kartu yang dipecah (nomor = urutan pada level, mulai 0)
   = judul|[fn.tag|]fungsi|pola|kasus khusus|kunci=nilai; …     blok PERTAMA = kartu lama yang dipersempit, sisanya kartu baru
   < 1,4,6;2            kalimat lama yang pindah ke sini ; contoh lama yang pindah ke sini
   *contoh|arti         contoh kartu tambahan sampai genap 3       kalimat|arti   kalimat tambahan sampai genap 15 (fr: kolom ketiga IPA)
-ID kartu lama dipertahankan dengan baris «! kunci=judul lama»."""
+ID kartu lama tidak berubah walau judulnya berubah."""
 import os,re,sys
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,os.path.join(R,'tools'));import gsb_tanda as T,gram_blok as GBL
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,os.path.join(R,'tools'));import gsb_tanda as T,gram_blok as GBL,gramdb as D
 rd=lambda p:open(p,encoding='utf8').read()
-def sumber(code):
-    fres=code in T.FRES;p=os.path.join(R,f'tools/{code}_src/'+('A2_grammar.txt' if fres else 'grammar.txt'));L=rd(p).rstrip('\n').split('\n');K={};lv='A2' if fres else ''
-    cat=''
-    for i,l in enumerate(L):
-        if l.startswith('@ '):lv=l[2:].strip()
-        elif l.startswith('# '):cat=l[2:]
-        elif l.startswith('= '):K.setdefault(lv,[]).append([i,cat,l[2:].split('|')])
-    return p,L,K
-def geser(code,lv):
-    q=os.path.join(R,f'tools/{code}_src/gsb_lama_{lv}.txt');return sum(l[0]=='#' for l in open(q,encoding='utf8')) if os.path.exists(q) else 0
-def kal(code,lv):
-    p=os.path.join(R,f'tools/{code}_src/kalimat_{lv.replace(" ","")}.txt');B={};c=None;K=[]
-    for l in rd(p).rstrip('\n').split('\n'):
-        if re.fullmatch(r'#\d+',l):c=int(l[1:])-geser(code,lv);B[c]=[[],[]]
-        elif c is None:K.append(l)
-        elif l and l[0]!='#':B[c][l[0]!='*'].append(l.lstrip('*'))
-    return p,K,B
+def sumber(B):
+    """{level:[[kartu, bagian, [judul,tag,fungsi,pola,kasus khusus,bentuk]]]}"""
+    b=lambda x:x.replace('\u2068','').replace('\u2069','')
+    return {lv:[[r,r[D.BAG],[r[D.JUDUL],r[D.TAG].split(' ')[0],b(r[D.FUNGSI]),b(r[D.POLA]),b((r[D.KHUSUS] or [''])[0]),'; '.join('='.join(x) for x in r[D.BENTUK])]] for r in B.level(lv)] for lv in B.lv if B.level(lv)}
+def kal(B,lv):
+    """{nomor:[contoh bertanda, kalimat bertanda]}; kalimat lama yang tak dapat ditandai ulang persis dipindah apa adanya (B.asli)"""
+    o={}
+    for i,r in enumerate(B.level(lv)):
+        c=[]
+        for e,(ha,hf) in zip(r[D.CONTOH],r[D.SOROT] if len(r)>D.SOROT else []):
+            x=e.split('\n');c.append('|'.join(D.bertanda(B.code,[x[0],x[1] if len(x)>2 else '',x[-1],'',ha,hf])))
+        k=[]
+        for x in B.kal.get(r[D.ID],[]):
+            y='|'.join(D.bertanda(B.code,x)) if len(x)>5 else x[0]+'|'+x[2];k.append(y);B.asli[y]=x
+        o[i]=[c,k]
+    return o
 def lihat(code,lv,ix):
-    _,_,G=sumber(code);_,_,B=kal(code,lv)
+    X=D.Bhs(code);G=sumber(X);B=kal(X,lv)
     for i in ix:
         print(f'#{i}','|'.join(G[lv][i][2]))
         for n,x in enumerate(B[i][0],1):print(f'  *{n}',x)
@@ -50,14 +49,14 @@ def baca(f):
 def main():
     a=[x for x in sys.argv[1:] if x!='--pasang'];code=a[0]
     if a[1]=='--lihat':return lihat(code,a[2],[int(x) for x in a[3].split(',')])
-    o=baca(a[1]);E=[];gp,L,G=sumber(code);KB={lv:kal(code,lv) for lv in G if os.path.exists(os.path.join(R,f'tools/{code}_src/kalimat_{lv.replace(" ","")}.txt'))}
+    o=baca(a[1]);E=[];X=D.Bhs(code);G=sumber(X);KB={lv:kal(X,lv) for lv in G}
     semua={}
-    for lv,(_,_,B) in KB.items():
+    for lv,B in KB.items():
         for i,(c,k) in B.items():
             for x in k:semua[T.urai(x.split('|')[0])[0]]=(lv,i)
     ganti={};sisip={};per={};baru=0
     for s in o:
-        lv,i=s['lv'],s['i'];row,cat,kl=G[lv][i];B=KB[lv][2];pakai=[]
+        lv,i=s['lv'],s['i'];row,cat,kl=G[lv][i];B=KB[lv];pakai=[]
         for n,b in enumerate(s['b']):
             if not b['k'][1].startswith('fn.'):b['k'].insert(1,kl[1])
             t=b['k'][0]
@@ -83,33 +82,8 @@ def main():
     nb=sum(len(p) for p in per.values());print(code,len(o),'kartu dipecah jadi',nb,';',baru,'kalimat baru;',len(E),'masalah')
     for e in E:print(' ',*e)
     if E or '--pasang' not in sys.argv:sys.exit(bool(E))
-    ch=lambda b:['~'.join([T.urai(c[0])[0]]+([c[2].strip()] if len(c)>2 else [])+[T.urai(c[1])[0]]) for c in b['c']]
-    baris={G[lv][i][0]:(lv,i) for lv,i in ganti};out=[];skip=False;tail={}
-    lvl='A2' if code in T.FRES else None
-    def tutup(lv):
-        cat=None
-        for t in sisip.get(lv,[]):
-            b=per[lv][t]
-            if b['bagian']!=cat:cat=b['bagian'];out.append('# '+cat)
-            out.append('= '+b['kartu']);out.extend(ch(b))
-    for n,l in enumerate(L):
-        if l.startswith('@ '):
-            if lvl:tutup(lvl)
-            lvl=l[2:].strip();skip=False
-        if n in baris:
-            lv,i=baris[n];b=per[lv][ganti[lv,i]];tua=G[lv][i][2][0];out+=['= '+b['kartu']]+ch(b)
-            if tua!=b['judul'] and not any(x.startswith('! kunci=') for x in L[n+1:n+7] if x[:2]=='! '):out.append('! kunci='+tua)
-            skip=True;continue
-        if l.startswith(('= ','# ','@ ')):skip=False
-        if skip and not l.startswith('! '):continue
-        out.append(l)
-    tutup(lvl);open(gp,'w',encoding='utf8').write('\n'.join(out)+'\n')
-    for lv,p in per.items():
-        kp,H,B=KB[lv];n=len(G[lv]);g=geser(code,lv)
-        for (l2,i),t in ganti.items():
-            if l2==lv:B[i]=[['|'.join(x) for x in p[t]['c']],['|'.join(x) for x in p[t]['k']]]
-        for k,t in enumerate(sisip.get(lv,[])):B[n+k]=[['|'.join(x) for x in p[t]['c']],['|'.join(x) for x in p[t]['k']]]
-        t=list(H)
-        for i in sorted(B):t+=[f'#{i+g}']+['*'+x for x in B[i][0]]+B[i][1]
-        open(kp,'w',encoding='utf8').write('\n'.join(t)+'\n');print('✓',code,lv,n,'->',len(B),'kartu')
+    for (lv,i),t in ganti.items():D.pasang(X,lv,per[lv][t],G[lv][i][0][D.ID])
+    for lv,ts in sisip.items():
+        for t in ts:D.pasang(X,lv,per[lv][t])
+    X.simpan();print('✓ masuk database:',code,len(ganti),'kartu dipersempit,',sum(map(len,sisip.values())),'kartu baru. Lanjut: node tools/db.js --cek')
 if __name__=='__main__':main()

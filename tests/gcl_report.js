@@ -1,5 +1,5 @@
 /* Laporan cakupan Grammar Cloze: node tests/gcl_report.js [--list] [lang] [level]
-   Tanpa --list: tabel cakupan per bahasa/level + total. Dengan --list: juga kartu yang BELUM punya soal (indeks '#n' = urutan kartu di bahasa+level itu, dipakai tools/gcl_src/*.txt). */
+   Tanpa --list: tabel cakupan per bahasa/level + total. Dengan --list: juga kartu yang BELUM punya soal (indeks '#n' = urutan kartu di bahasa+level itu, dipakai tools/gcl_build.py). */
 const V=require('./load.js');const {D,GCX,GCV,GCLG}=V;
 const a=process.argv.slice(2),list=a.includes('--list'),f=a.filter(z=>!z.startsWith('--')),fl=f[0],fv=f[1];
 let T=0,C=0,Q=0;const miss=[];

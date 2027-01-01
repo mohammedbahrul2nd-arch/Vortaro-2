@@ -1,4 +1,4 @@
-"""Romanisasi Arab berharakat. Dipakai a1_bangun.py dan gram_baru.py."""
+"""Romanisasi Arab berharakat. Dipakai pasang_kosakata.py dan gram_baru.py."""
 import re
 # Romanisasi otomatis (ISO sederhana) dari tulisan berharakat
 H = dict(zip('بتثجحخدذرزسشصضطظعغفقكلمنهوي', ['b','t','th','j','ḥ','kh','d','dh','r','z','s','sh','ṣ','ḍ','ṭ','ẓ','ʿ','gh','f','q','k','l','m','n','h','w','y']))

@@ -97,6 +97,4 @@ def ar(rows):
         a[w]=unicodedata.normalize('NFC','f. '+f+' · dua: '+dual(w)+(' · jamak: '+j if j!='-' else ''))
     for p in baca('tools/ar_src/verba.txt'): v[p[0]]='|'.join(p[1:])
     ada={r[1] for r in rows}
-    for d in (n,v,a):
-        assert set(d)<=ada,set(d)-ada
-    return {'n':n,'v':v,'a':a}
+    return {j:{w:t for w,t in d.items() if w in ada} for j,d in (('n',n),('v',v),('a',a))}

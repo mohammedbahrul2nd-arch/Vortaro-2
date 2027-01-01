@@ -1,4 +1,4 @@
-/* Vortaro 7.125.0 — duplikasi kosakata ANTAR LEVEL (semua bahasa) dihapus; level terendah dipertahankan (tools/dedup_lv.py; jangan edit tabel manual).
+/* Vortaro 7.125.0 — duplikasi kosakata ANTAR LEVEL (semua bahasa) dihapus; level terendah dipertahankan (tabel pemindah progres; jangan diedit).
    Tabel (kunci kartu LAMA, yaitu setelah rapikan N3 v7.111):
                               mv = entri level lebih tinggi yang dihapus -> kartu level terendah yang dipertahankan (1–2)
                               rn = kartu yang masih ada tetapi nomor indeks entri jamaknya bergeser (<konsep>@<bhs>~n)

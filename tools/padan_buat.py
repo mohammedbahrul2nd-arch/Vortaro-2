@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Hitung padanan kata asing -> kata Indonesia dari semua pasangan kalimat Vortaro (dipakai sorotan arti saat kata di kartu diketuk).
-  python3 tools/padan_buat.py          -> docs/js/padan.js
+  python3 tools/padan_buat.py          -> docs/database/padanan.json
 Cara: pemenggal kata aplikasi sendiri (kkSeg, kkId di docs/js/ketuk.js) dijalankan di browser, lalu IBM Model 1 dua arah.
 Jalankan ulang bila kalimat atau kosakata bertambah banyak; tidak ikut rakit karena ±3 menit. Tabelnya hanya petunjuk sorotan, bukan kamus."""
-import asyncio,json,os,collections,threading,http.server,functools,math
+import asyncio,json,os,sys,collections,threading,http.server,functools,math
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LG=['ja','zh','de','nl','en','eo','fr','es','ko','ru','tr','tl','pt','ar']
 JS="""l=>{const P=new Map(),add=(f,i)=>{f=String(f||'').trim();i=String(i||'').trim();if(f&&i&&f.length<200)P.set(f,i)};
@@ -62,4 +62,4 @@ def tabel(P):
 if __name__=='__main__':
     D=asyncio.run(ambil());T={}
     for l in LG:T[l]=tabel(D[l]);print(l,len(D[l]),'pasangan',T[l].count('|')+1,'kata',len(T[l].encode())//1024,'KB')
-    open(R+'/docs/js/padan.js','w',encoding='utf8').write('/* DIBUAT oleh tools/padan_buat.py; jangan edit manual. Padanan kata asing -> Indonesia hasil hitung statistik dari kalimat Vortaro; hanya petunjuk sorotan. */\nvar PADAN='+json.dumps(T,ensure_ascii=False,separators=(',',':'))+';\n')
+    sys.path.insert(0,R+'/tools');import gramdb;gramdb.tulis('padanan',{'kolom':['bahasa','kata','padanan'],'baris':[[l,*x.rsplit('=',1)] for l in LG for x in T[l].split('|') if x]})

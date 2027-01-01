@@ -108,8 +108,8 @@ function vrCard(){
  const c=vrCfg(),perm=vrSup()?Notification.permission:'unsupported',sn=vrSnapNow();
  let st=[];
  if(c.on){
-  st.push(perm=='granted'?'✅ Notifikasi sistem diizinkan':perm=='denied'?'⛔ Notifikasi diblokir — izinkan lewat pengaturan situs/aplikasi di browser, lalu aktifkan lagi':perm=='default'?'⏳ Izin notifikasi belum diberikan':(vrIOS()&&!vrStand()?'ℹ️ Di iPhone/iPad: pasang dulu ke Layar Utama, lalu buka dari ikonnya':'ℹ️ Browser ini tidak mendukung notifikasi — pengingat tampil sebagai banner saat aplikasi terbuka'));
-  st.push(vrPS=='on'?'✅ Pengingat latar belakang aktif (aplikasi tak perlu dibuka)':vrPS=='denied'||(vrPS==''&&vrSup()&&'periodicSync' in ServiceWorkerRegistration.prototype)?'ℹ️ Pengingat latar belakang menunggu: pasang aplikasi ke layar utama & pakai rutin':'ℹ️ Pengingat latar belakang tidak didukung di perangkat ini — notifikasi muncul saat aplikasi terbuka/di-minimize. Lihat tutorial untuk opsi ntfy.');
+  st.push(perm=='granted'?'✅ Notifikasi sistem diizinkan':perm=='denied'?'⛔ Notifikasi diblokir — izinkan lewat pengaturan situs/aplikasi di browser, lalu aktifkan lagi':perm=='default'?'⏳ Izin notifikasi belum diberikan':(vrIOS()&&!vrStand()?'ℹ Di iPhone/iPad: pasang dulu ke Layar Utama, lalu buka dari ikonnya':'ℹ Browser ini tidak mendukung notifikasi — pengingat tampil sebagai banner saat aplikasi terbuka'));
+  st.push(vrPS=='on'?'✅ Pengingat latar belakang aktif (aplikasi tak perlu dibuka)':vrPS=='denied'||(vrPS==''&&vrSup()&&'periodicSync' in ServiceWorkerRegistration.prototype)?'ℹ Pengingat latar belakang menunggu: pasang aplikasi ke layar utama & pakai rutin':'ℹ Pengingat latar belakang tidak didukung di perangkat ini — notifikasi muncul saat aplikasi terbuka/di-minimize. Lihat tutorial untuk opsi ntfy.');
  }
  const d=VR.due(sn,Date.now());
  return`<div class=card><b>🔔 Pengingat hafalan</b><p class=gsub style="margin:4px 0 8px">Hari ini: ${d.a} kartu ulasan + ${d.b} kata baru menunggu.</p>`+

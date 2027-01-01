@@ -21,12 +21,17 @@ skl=re.search(r'<body>(.*?</main>)',idx,re.S).group(1)  # animasi pembuka (#pmb)
 assert 'id="pmb"' in skl and 'id="v"' in skl
 h=[head]+[rd(c) for c in css]+['</style></head><body>'+skl+'<nav id="n"></nav>\n']
 import glob,os
+# isi docs/database ditanam sebagai JSON (bukan lewat db-muat.js, yang butuh server)
+import json,subprocess
+assert 'db-muat.js' in order;order.remove('db-muat.js')
+DB={f:json.loads(rd('database/'+f+'.json')) for f in subprocess.run(['node','tools/db.js','--berkas'],capture_output=True,text=True,check=True).stdout.split()}
+KAL={f:DB.pop(f) for f in list(DB) if f.startswith(('kalimat','bacaan/'))}
+def tanam(id,o):h.append('<script type="application/json" id="%s">'%id+json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+'</script>\n')
 for f in order:
+    if f=='data-rakit.js':tanam('vrdb',DB);h.append("<script>window.VRDB=JSON.parse(document.getElementById('vrdb').textContent);document.getElementById('vrdb').remove();"+re.search(r'^function saatMuat.*$',rd('js/db-muat.js'),re.M)[0]+"</script>\n")
     h.append('<script>'+esc(rd('js/'+f))+'\n</script>\n')
     if f=='gsb-load.js':  # HTML tunggal tetap lengkap: semua bahasa disisipkan, pemuat dimatikan
-        for g in sorted(glob.glob('docs/js/gsb-*.js')):
-            if not g.endswith('gsb-load.js'):h.append('<script>'+esc(rd('js/'+os.path.basename(g)))+'\n</script>\n')
-        h.append('<script>window.GSB_INLINE=1</script>\n')
+        tanam('vrkal',KAL);h.append("<script>{const e=document.getElementById('vrkal'),k=JSON.parse(e.textContent);for(const f in k)f.startsWith('bacaan/')?dbBacaan(f.slice(7),k[f]):(f.startsWith('kalimat_')?dbKalimatKata:dbKalimat)(k[f]);e.remove()}window.GSB_INLINE=1</script>\n")
 for f in tunda:h.append('<script>'+esc(rd('js/'+f))+'\n</script>\n')  # 7.116: sebelumnya back.js tidak ikut HTML tunggal
 h.append('<script type="text/plain" id="vr-app">'+esc(rd('js/app.js'))+'\n</script>\n')
 h.append("<script>/* 7.29.2: vr-app kini SEBELUM skrip ini + tunggu DOM selesai (sebelumnya balapan: boot selesai sebelum #vr-app terurai -> null.textContent) */\nconst vrGo=()=>(window.DATA_OK?VRS.boot(typeof SK!='undefined'?SK:undefined):Promise.reject(new Error('data kosakata tidak lengkap'))).then(()=>{const e=document.getElementById('vr-app');if(!e)throw new Error('vr-app tidak ada (HTML terpotong?)');const s=document.createElement('script');s.textContent=e.textContent;document.body.appendChild(s)}).catch(vrFatal);\nif(document.readyState==='loading')document.addEventListener('DOMContentLoaded',vrGo);else vrGo()</script></body></html>\n")

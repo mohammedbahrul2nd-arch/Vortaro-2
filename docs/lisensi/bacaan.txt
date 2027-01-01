@@ -1,4 +1,4 @@
-Sumber cara baca (docs/js/bacaan.js, dibuat tools/bacaan_buat.py)
+Sumber cara baca (docs/database/bacaan, dibuat tools/bacaan_buat.py)
 
 1. Inggris: CMU Pronouncing Dictionary (cmudict), diubah dari ARPAbet ke IPA.
 Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.

@@ -9,7 +9,7 @@ const BTU=[
  ['Mengganti atau menambah bahasa','Bahasa yang kamu lepas tidak dihapus. Kemajuanmu di sana tetap tersimpan.','Pilih bahasa',()=>vrobBuka('ubah')],
  ['Membesarkan tulisan','Ada empat ukuran, dan langsung terlihat hasilnya.','Atur tulisan',()=>nyBuka()],
  ['Mendapat kartu lebih sedikit atau lebih banyak','Ubah angka Kartu baru per hari. Untuk pemula, 5 sampai 10 sudah cukup.','Buka pengaturan kartu',()=>hiKe('set',null,'Pengaturan flashcard')],
- ['Satu bahasa lebih sering muncul','Atur Porsi bahasa: Sedikit, Biasa, atau Banyak. Muncul bila kamu belajar dua bahasa atau lebih.','Atur porsi',()=>hiKe('set',null,'Pengaturan flashcard')],
+ ['Mengatur bahasa mana yang lebih sering muncul, dan kapan berganti','Pilih porsi tiap bahasa: Sedikit, Biasa, atau Banyak. Bahasa bisa campur, bergiliran setiap beberapa kartu, atau dihabiskan satu per satu.','Atur porsi dan giliran',()=>bpBuka(),()=>bpBisa()],
  ['Mencari sebuah kata','Ketik kata Indonesia atau kata asingnya.','Cari kata',()=>{const b=document.querySelector('[data-hi=cari]');if(b)b.click();else{vrTab('hm');setTimeout(()=>{const c=document.querySelector('[data-hi=cari]');c&&c.click()},150)}}],
  ['Memunculkan suara yang tidak keluar','Naikkan volume media di HP. Kalau tetap diam, HP-mu belum punya suara untuk bahasa itu. Di Android, buka Setelan HP, cari Text-to-speech, lalu pasang suara bahasanya.','Atur suara',()=>hiKe('set',null,'Tema, suara')],
  ['Membuat bacaan dengan bantuan AI','Pilih bahasa dan jenis bacaan. Tekan Salin, buka ChatGPT, Claude, atau Gemini, lalu tempel dan kirim. Salin seluruh jawabannya, kembali ke sini, lalu tempel di langkah 3.','Buka Kelas AI',()=>hiKe('lib','[data-a=libai]')],

@@ -1,5 +1,7 @@
 # ko3 — Korea: grammar TOPIK 1 + kalimat + soal rumpang
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Satu kartu = satu makna dan satu konteks, 3 contoh + 15 kalimat.** Aturan, alat, dan sisa: `pecah-makna-grammar.md`.
@@ -13,7 +15,7 @@
 Tiap kartu selesai menurut `bahasa-sekali-jalan.md` §2–§3 (highlight dua tingkat + TX).
 
 ## Pekerjaan
-Ikuti alur `bahasa-sekali-jalan.md` §2–§3. Level berikutnya: tambah kartu di `tools/ko_src/grammar.txt` (`@ LEVEL`), lalu `kalimat_rangka.py`.
+Ikuti alur `bahasa-sekali-jalan.md` §2–§3. Level berikutnya: tulis berkas blok lalu pasang dengan `tools/gram_blok.py`.
 
 ## Cakupan awal
 이에요/예요; 은/는, 이/가, 을/를; 있다/없다; 에, 에서; -아요/어요; -았/었-; 안, 못; -고 싶다; -(으)세요; -(으)ㄹ 거예요; -고; -아서/어서; bilangan dan kata bantu.

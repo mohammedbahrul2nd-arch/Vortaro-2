@@ -1,5 +1,7 @@
 # kosakata — mengisi dan memeriksa kosakata per level (8 bahasa baru)
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Sebelum mulai:** baca `CLAUDE.md` dan `prompt/SUDAH-ADA.md`. Ini SATU-SATUNYA prompt untuk kosakata fr es ko ru tr tl pt ar; `<kode>2-kosakata.md` hanya memuat kekhasan bahasanya.
@@ -54,7 +56,7 @@ Riwayat: 8.12.142 audit pertama · 8.12.164 A2/TOPIK 2 untuk 8 bahasa (+2.447 ka
 ## 2. Yang belum, urut kepentingan
 1. ~~Kata tata bahasa paling dasar~~ SELESAI 8.12.168 (176 kartu A1/TOPIK 1: penyangkal, kata tunjuk, orang ketiga perempuan, sapaan, menanyakan umur/jam/nama, nama bahasa dan mata uang).
    Sengaja TIDAK dibuat: ru сделать/пойти (sudah tampil sebagai pasangan делать/идти), себя; ko 수 (ada di 수 있다), 두/한 sendirian (diajarkan lewat 한 명, 두 명, 한 번); partikel yang sudah jadi kartu grammar (는/가, ng, sa, ال); homonim yang katanya sudah dipakai (ko 저, 안, 개, 만; tr o).
-   Konsep yang tidak ada di bahasa lama ditulis di `tools/konsep_baru.tsv` (BUKAN di data_src/data.js), dan bila perlu muncul awal ditambahkan ke `UD_KATA` di `docs/js/pemula.js`.
+   Konsep yang tidak ada di bahasa lama didaftarkan di `konsep.txt` pada folder batch (`id|arti`, lihat kepala `tools/pasang_kosakata.py`), dan bila perlu muncul awal ditambahkan ke tabel `kata_awal` (`docs/database/pemula.json`) di `docs/js/pemula.js`.
 2. **pt:** baca bagian A2 Referencial Camões, lalu ulangi pencocokan.
 3. **fr:** cocokkan ke FLELex Beacco (level per kata, paling kuat untuk Prancis).
 4. ~~**ko:** kata 초급~~ SELESAI 9.25.0. **ru/ar:** Kelly A1 ±406/±426 dan A2 ±628/±826 belum; pilih yang berguna, lewati istilah berita, politik, agama, nama orang.
@@ -67,7 +69,7 @@ Riwayat: 8.12.142 audit pertama · 8.12.164 A2/TOPIK 2 untuk 8 bahasa (+2.447 ka
 - Urutan bukti: silabus/daftar resmi bahasa itu → penelitian kata sasaran → silabus bahasa serumpun untuk arti yang sama → level arti itu di bahasa lama → frekuensi. Jangan menebak.
 - Kata yang menurut sumber resmi A1 masuk A1 walau sedang mengerjakan A2. Kata B1 jangan dipaksakan ke A2.
 - **Uji level SEBELUM menulis kalimat**: `tools/cek_level_kata.py` (cara menyiapkan acuan ada di kepala berkas).
-- Pindah level = ubah satu baris di `tools/level_baru.txt` (yang tak tercantum = level terendah). Kata yang sama harus satu level di satu bahasa.
+- Pindah level = ubah kolom level di `docs/database/kosakata/<kode>.json`. Kata yang sama harus satu level di satu bahasa.
 - Es = Meksiko, pt = Brasil, padahal sumbernya ragam Spanyol/Portugal: pakai padanan setempat (jitomate, computadora, celular; celular, cardápio, endereço) dan tulis bedanya di clue.
 
 ## 4. Sumber dan cara membukanya
@@ -94,7 +96,7 @@ Cara memakai halaman sumber: jangan meminta seluruh isinya; kirim daftar kata KI
 3. Cari kunci konsep: `python3 tools/cek_level_kata.py cari <kata Indonesia/Inggris>`. Kunci harus sudah ada, belum terisi bahasa itu, dan artinya cocok persis. Pilih kunci paling sederhana (`N:tenggorokan`, bukan `N:rongga tenggorokan`).
 4. Tulis per bahasa `<kode>.txt`: `kunci|kata|kalimat|arti|clue|level|sumber` + berkas bentuk kata (format di kepala `tools/pasang_kosakata.py`).
    Kalimat 3–8 kata, alami, tata bahasa level itu, beragam. Arti = terjemahan tepat kalimat ITU. Clue hanya bila berguna. fr wajib IPA kata dan kalimat; ru tekanan U+0301; ar harakat lengkap; ko dan ru romanisasi otomatis.
-   Lewati politik, militer, agama, alkohol, seks, dan istilah usang. Konsep khas satu bahasa (눈치, saudade, bayanihan, ofrenda …) BOLEH dan diminta pemilik: daftarkan di `tools/konsep_baru.tsv`, level sesuai saat biasanya diajarkan.
+   Lewati politik, militer, agama, alkohol, seks, dan istilah usang. Konsep khas satu bahasa (눈치, saudade, bayanihan, ofrenda …) BOLEH dan diminta pemilik: daftarkan di `konsep.txt` pada folder batch, level sesuai saat biasanya diajarkan.
 5. Baca ulang SEMUA baris sebagai penutur asli yang teliti.
 6. `python3 tools/pasang_kosakata.py <folder> <kode> …` (periksa), lalu tambah `--pasang`.
 7. Verba baru: lihat tabelnya; yang salah ditambah ke pengecualian `docs/js/konjug.js` + contoh di `test_konjug_arab.js`.
@@ -114,4 +116,4 @@ Cara memakai halaman sumber: jangan meminta seluruh isinya; kirim daftar kata KI
 - Frekuensi infinitif Turki dan verba Tagalog selalu tampak rendah: jangan dipakai menggugurkan kata.
 - Kata gabungan (торговый центр, güneş gözlüğü) tidak ada di daftar mana pun: nilai lewat konsepnya.
 - `node tests/jalankan.js --ekstrak` menimpa suntingan tes yang belum di-`--pak`.
-- `tools/pt_src/terjemahan/` memuat pt DAN ar untuk 863 konsep awal: suntingan di `A1_kosakata.txt` hasil akan tertimpa.
+- Kata, level, dan konsep diedit di `docs/database`. `tools/<kode>_src/` tinggal tabel bentuk kata untuk `pasang_kosakata.py`.

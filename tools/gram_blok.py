@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Pasang kartu grammar + kalimat dua warna SEKALIGUS dari satu berkas blok (sekali tulis, tanpa mengetik contoh dua kali).
   python3 tools/gram_blok.py <kode> "<LEVEL>" berkas.txt ...            -> periksa saja
-  python3 tools/gram_blok.py <kode> "<LEVEL>" berkas.txt ... --pasang   -> tulis grammar + kalimat
+  python3 tools/gram_blok.py <kode> "<LEVEL>" berkas.txt ... --pasang   -> tulis ke docs/database/{grammar,kalimat}/<kode>.json
 Isi berkas:  @# 3. Judul bagian          =judul|fn.tag|fungsi|pola|kasus khusus|kunci=nilai; …   (kartu baru, ditambah di AKHIR level)
              #judul kartu yang sudah ada  *contoh kartu bertanda|arti bertanda (3)   lalu 15 baris kalimat bertanda|arti bertanda
-fr/es: baris boleh berkolom ketiga (IPA). Tujuan: <kode>_src/grammar.txt + kalimat_<LEVEL>.txt; fr/es: <kode>_src/A2_grammar.txt + kalimat_A2.txt."""
+fr: kolom ketiga = IPA. Romanisasi ko ru ar, kode kartu, dan kartu mirip dihitung otomatis. «#judul kartu lama» = ganti contoh dan kalimatnya; ID tetap."""
 import os,re,sys
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,os.path.join(R,'tools'));import gsb_tanda as T,gram_baru as GB
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,os.path.join(R,'tools'));import gsb_tanda as T,gram_baru as GB,gramdb as D
 def urai(files):
     """-> [{judul,kartu|None,bagian,contoh[],kalimat[]}]"""
     o=[];bag='';E=[]
@@ -64,43 +64,12 @@ def main():
     print(code,lv,len(o),'kartu,',sum(len(b['k']) for b in o),'kalimat,',len(E),'masalah')
     for e in E[:60]:print(' ',*e)
     if E or '--pasang' not in sys.argv:sys.exit(bool(E))
-    fres=code in('fr','es');gp=os.path.join(R,f'tools/{code}_src/'+('A2_grammar.txt' if fres else 'grammar.txt'));L=open(gp,encoding='utf8').read().rstrip('\n').split('\n') if os.path.exists(gp) else []
-    # urutan kartu pada level ini
-    ada=[];on=False
-    if not fres:
-        for l in L:
-            if l.startswith('@ '):on=l[2:].strip()==lv
-            elif on and l.startswith('= '):ada.append(l[2:].split('|')[0])
-    else:ada=[l[2:].split('|')[0] for l in L if l.startswith('= ')]
-    contoh=lambda b:['~'.join([bersih(c[0])]+([c[2].strip()] if len(c)>2 else [])+[bersih(c[1])]) for c in b['c']]
-    M={b['judul']:b for b in o};lama=[j for j in M if j in ada];baru=[b for b in o if b['judul'] not in ada]
-    assert all(b['kartu'] for b in baru),('bukan kartu lama dan bukan kartu baru:',[b['judul'] for b in baru if not b['kartu']])
-    out=[];on=fres;skip=False
-    for l in L:                                        # contoh kartu lama disamakan dengan yang bertanda
-        if l.startswith('@ '):on=l[2:].strip()==lv
-        if l.startswith('= ') and on:
-            j=l[2:].split('|')[0];out.append(l);skip=j in M
-            if skip:out+=contoh(M[j])
-            continue
-        if l.startswith(('= ','# ','@ ','! ')):skip=False if not l.startswith('! ') else skip
-        if skip and not l.startswith('! '):continue
-        out.append(l)
-    tb=[];bag=None
-    for b in baru:
-        if b['bagian']!=bag:bag=b['bagian'];tb.append('# '+bag)
-        tb+=['= '+b['kartu']]+contoh(b)
-    if fres:out+=tb
-    else:
-        lvs=[i for i,l in enumerate(out) if l.startswith('@ ')];i=next((i for i in lvs if out[i][2:].strip()==lv),None)
-        if i is None:out+=['@ '+lv]+tb
-        else:
-            n=next((x for x in lvs if x>i),len(out));out[n:n]=tb
-    open(gp,'w',encoding='utf8').write('\n'.join(out)+'\n')
-    urut=ada+[b['judul'] for b in baru];kp=os.path.join(R,f'tools/{code}_src/kalimat_{lv.replace(" ","")}.txt')
-    t=[f'# Kalimat kartu grammar {code} {lv}. {{…}}=terang (pola; juga jawaban rumpang), […]=gelap (kata yang ditempeli). «*» = contoh di badan kartu.','# Diolah tools/gsb_tanda.py -> gsb_src (jangan edit hasilnya).']
-    q=os.path.join(R,f'tools/{code}_src/gsb_lama_{lv}.txt');geser=sum(l[0]=='#' for l in open(q,encoding='utf8')) if os.path.exists(q) else 0
-    for i,j in enumerate(urut,geser):
-        b=M.get(j);assert b,('kartu tanpa kalimat',j)
-        t+=[f'#{i}']+['*'+'|'.join(c) for c in b['c']]+['|'.join(c) for c in b['k']]
-    open(kp,'w',encoding='utf8').write('\n'.join(t)+'\n');print('✓ ditulis:',len(urut),'kartu ->',os.path.basename(gp),os.path.basename(kp))
+    B=D.Bhs(code);ada={b['judul']:B.judul(lv,b['judul']) for b in o}
+    x=[b['judul'] for b in o if not ada[b['judul']] and not b['kartu']];assert not x,('bukan kartu lama dan bukan kartu baru:',x)
+    semua={r[0]:id_ for id_,K in B.kal.items() for r in K};ganti={r[D.ID] for r in ada.values() if r}
+    kembar=[(f,semua[f]) for b in o for c in b['k'] for f in [bersih(c[0])] if f in semua and semua[f] not in ganti]
+    if kembar:print('kalimat sudah dipakai kartu lain:',*kembar[:10],sep='\n  ');sys.exit(1)
+    for b in o:
+        r=ada[b['judul']];D.pasang(B,lv,b,r and r[D.ID])
+    B.simpan();print('✓ masuk database:',len(o),'kartu,',sum(not r for r in ada.values()),'di antaranya baru. Lanjut: node tools/db.js --cek')
 if __name__=='__main__':main()

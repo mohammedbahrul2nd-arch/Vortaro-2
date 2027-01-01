@@ -109,7 +109,7 @@ const ndMake=()=>c=>{const{r,m}=c,a=[...r.p],t=a.map((ch,i)=>ndCari(ch)?i:-1).fi
 /* ---------- Jepang: cara baca ---------- */
 const BCD='かがきぎくぐけげこごさざしじすずせぜそぞただちぢつづてでとどはばひびふぶへべほぼ';
 /* tabel bacaan dimuat belakangan; jangan simpan hasil kosong */
-const bcRows=()=>typeof FURI!='string'?[]:g5Ingat('bc',()=>{const F=kkFuri(),K1=/\p{Script=Han}/u;return g5Urut('ja',g4Kata('ja').filter(x=>K1.test(x.w)&&/^[\p{Script=Han}\p{Script=Hiragana}々]+$/u.test(x.w)).map(x=>{const y=(F.get(x.w)||[''])[0];return y&&/^[ぁ-んー]+$/.test(y)&&y!=x.w&&y.length>1&&{x,y,lv:x.lv,h:x.b}}).filter(Boolean))});
+const bcRows=()=>typeof FURI=='undefined'||!FURI.length?[]:g5Ingat('bc',()=>{const F=kkFuri(),K1=/\p{Script=Han}/u;return g5Urut('ja',g4Kata('ja').filter(x=>K1.test(x.w)&&/^[\p{Script=Han}\p{Script=Hiragana}々]+$/u.test(x.w)).map(x=>{const y=(F.get(x.w)||[''])[0];return y&&/^[ぁ-んー]+$/.test(y)&&y!=x.w&&y.length>1&&{x,y,lv:x.lv,h:x.b}}).filter(Boolean))});
 const bcIdx=()=>g5Ingat('bci',()=>{const m=new Map();for(const r of bcRows())for(const c of r.x.w)if(/\p{Script=Han}/u.test(c))(m.get(c)||m.set(c,[]).get(c)).push(r);return m});
 const bcMake=()=>c=>{const r=c.r,y=r.y,s=new Set(),sah=new Set((bcIdx().get(r.x.w[0])||[]).filter(z=>z.x.w==r.x.w).map(z=>z.y)),ekor=(/[ぁ-ん]+$/.exec(r.x.w)||[''])[0];
  for(let i=0;i<y.length-ekor.length;i++){const k=BCD.indexOf(y[i]);if(k>=0)s.add(y.slice(0,i)+BCD[k^1]+y.slice(i+1));if(/[うっー]/.test(y[i])&&i)s.add(y.slice(0,i)+y.slice(i+1));if(/[おこそとのほもよろごぞどぼょうくすつぬふむゆるゅぐ]/.test(y[i])&&y[i+1]!='う'&&y[i]!='う')s.add(y.slice(0,i+1)+'う'+y.slice(i+1))}

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """PECAH MAKNA kartu grammar bahasa lama (en zh ja de nl): satu kartu = satu pola, 15 kalimat dua warna per kartu.
   python3 tools/split_umum.py tools/split_umum/<berkas>.txt            -> periksa saja
-  python3 tools/split_umum.py tools/split_umum/<berkas>.txt --pasang   -> tulis SEKALI (berkas itu jadi arsip; jangan dipasang ulang)
-Kartu lama: ID tetap, menjadi makna PERTAMA. Kartu lain: ID baru di AKHIR level. Jepang N5-N3 tetap lewat split_ja.py (dibangun ulang dari salinan asli).
+  python3 tools/split_umum.py tools/split_umum/<berkas>.txt --pasang   -> tulis ke docs/database SEKALI (berkas itu jadi arsip; jangan dipasang ulang)
+Kartu lama: ID tetap, menjadi makna PERTAMA. Kartu lain: ID baru di AKHIR level.
 Isi berkas:
   @ <bahasa>|<level>|<indeks>
   = judul|fungsi|pola|arti singkat|petunjuk soal|jawaban terlarang jadi pengecoh (a~b)|catatan ;; catatan|tag taksonomi (opsional)
@@ -10,7 +10,7 @@ Isi berkas:
   kalimat|arti          {…} = terang (pola, juga jawaban rumpang), […] = gelap. zh: kata dipisah spasi, pinyin otomatis; ja: romaji otomatis (cutlet)."""
 import json,re,os,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,os.path.join(R,'tools'))
-import gsb_tanda as T,gcl_build as GC
+import gsb_tanda as T,gcl_build as GC,gramdb as D
 ser=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 def baca(f):
     P=[]
@@ -25,15 +25,17 @@ def baca(f):
         else:
             assert l.count('|')==1,(no,l);P[-1]['b'][-1]['new'].append([x.strip() for x in l.split('|')])
     return P
-def blok(p):
-    B={};c=None;H=[]
-    if not os.path.exists(p):return None,None
-    for l in open(p,encoding='utf8').read().rstrip('\n').split('\n'):
-        m=re.match(r'#(\d+)\b',l)
-        if m:c=int(m[1]);B[c]=[l]
-        elif c is None:H.append(l)
-        elif l.strip():B[c].append(l)
-    return H,B
+def dari_db(X,v):
+    """kalimat satu level dalam bentuk lama: {nomor:['#n judul','kalimat | arti | kunci | sorot arti | baca | sorot kalimat',…]}"""
+    return [],{i:['#%d %s'%(i,r[D.JUDUL])]+[' | '.join([x[0],x[2],x[3],x[4],x[1],x[5] if len(x)>5 else '']) for x in X.kal.get(r[D.ID],[])] for i,r in enumerate(X.level(v))}
+BK=GC.Bank();ASLI={}   # soal lama dipindah apa adanya lewat ASLI[teks]
+def gcl_db(X,v):
+    o={}
+    for i,r in enumerate(X.level(v)):
+        if r[D.ID] in BK.b:
+            o[i]=['#%d %s'%(i,r[D.JUDUL])]
+            for q in BK.b[r[D.ID]]:t=GC.teks(X.code,q);ASLI[t]=q;o[i].append(t)
+    return [],o
 _k=None
 def romaji(s):
     global _k
@@ -45,15 +47,14 @@ def romaji(s):
     for a,b in (('sandō','yamamichi'),('gaikoku go','gaikokugo'),('ichi banchū','hitobanjū'),('toruto','toru to'),('ichi jikan','ichijikan'),(' nan o ',' nani o '),(' nan ga ',' nani ga '),('hiraite imai','aite imai')):r=(' '+r).replace(a,b).strip()
     return r[0].lower()+r[1:]
 def main():
-    P=baca(sys.argv[1]);E=[];dp=os.path.join(R,'tools/data_src/data.js');S=open(dp,encoding='utf8').read().split('\n')
-    dec=json.JSONDecoder().raw_decode;i0=S[0].find('"G":[')+4;G,i1=dec(S[0],i0);j0=S[6].find('"G":{')+4;TG,j1=dec(S[6],j0);TT,_=dec(S[6],S[6].find('"T":{')+4)
-    assert ser(G)==S[0][i0:i1] and ser(TG)==S[6][j0:j1]
+    P=baca(sys.argv[1]);E=[];DBX={l:D.Bhs(l) for l in dict.fromkeys(x['l'] for x in P)}
+    G=[[r[0],l]+r[1:12] for l,X in DBX.items() for r in X.G];TG={r[0]:[r[D.KODE],r[D.TAG]] for X in DBX.values() for r in X.G};TT=D.tag()
     pin=GC.dump()['pin'];F={};per=0;baru=0
     idx=lambda l,v:[n for n,g in enumerate(G) if g[1]==l and g[2]==v]
     awal={}
     for s in P:
         l,v=s['l'],s['v'];awal.setdefault((l,v),idx(l,v));kv='%s_%s'%(l,v.replace(' ',''))
-        if kv not in F:F[kv]=[blok(os.path.join(R,'tools',d,kv+'.txt')) for d in ('gsb_src','gcl_src')]
+        if kv not in F:F[kv]=[dari_db(DBX[l],v),gcl_db(DBX[l],v)]
         old=G[awal[l,v][s['i']]];okey=old[0];(H,B),(QH,Q)=F[kv];rows=B.get(s['i'],[''])[1:];gcl=Q.get(s['i'],[''])[1:] if Q else [];cj=l in('zh','ja');pakai=[]
         ada={re.sub(r'\s','',r.split('|')[0]).lower():k for k,b in B.items() for r in b[1:]}
         for n,b in enumerate(s['b']):
@@ -134,9 +135,32 @@ def main():
     print(len(P),'kartu lama,',per,'kartu baru,',baru,'kalimat baru,',len(E),'masalah')
     for e in E:print(' ',*e)
     if E or '--pasang' not in sys.argv:sys.exit(bool(E))
-    S[0]=S[0][:i0]+ser(G)+S[0][i1:];S[6]=S[6][:j0]+ser(TG)+S[6][j1:];open(dp,'w',encoding='utf8').write('\n'.join(S))
-    for kv,ab in F.items():
-        for d,(H,B) in zip(('gsb_src','gcl_src'),ab):
-            if B is not None:open(os.path.join(R,'tools',d,kv+'.txt'),'w',encoding='utf8').write('\n'.join(H+[x for k in sorted(B) for x in B[k]])+'\n')
+    for l,X in DBX.items():
+        baru_id={g[0]:g for g in G if g[1]==l}
+        for id_,g in baru_id.items():
+            r=X.cari(id_)
+            if r:r[1:12]=g[2:13];r[D.TAG]=TG[id_][1]
+            else:r=X.tambah(g[2],g[3:13]+[TG[id_][1],None]);assert r[0]==id_;r[D.KODE]=TG[id_][0]
+        for v in X.lv:
+            kv='%s_%s'%(l,v.replace(' ',''))
+            if kv not in F:continue
+            for i,r in enumerate(X.level(v)):
+                K=[]
+                for q in F[kv][0][1].get(i,[''])[1:]:
+                    c=[x.strip() for x in q.split('|')]
+                    if l=='zh':
+                        if not c[4]:c[4]=GC.pin_tokens(c[0],pin,E,r[0])
+                        c[0]=re.sub(r'\s+','',re.sub(r'\{[^}]*\}','',c[0]))
+                    K.append([c[0],c[4],c[1],c[2],c[3]]+([c[5]] if c[5] else []))
+                X.kal[r[0]]=K
+        X.simpan()
+    for l,X in DBX.items():
+        for v in X.lv:
+            kv='%s_%s'%(l,v.replace(' ',''))
+            if kv in F:
+                for i,r in enumerate(X.level(v)):
+                    q=F[kv][1][1].get(i,[''])[1:]
+                    if q:BK.b[r[D.ID]]=[ASLI.get(t) or GC.soal(l,t,pin,E,r[D.ID]) for t in q]
+    BK.simpan()
     print('✓ ditulis')
 if __name__=='__main__':main()

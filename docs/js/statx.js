@@ -195,7 +195,7 @@ function status(o){var C=['var(--m)','var(--s1)','var(--k1)','var(--s2)'],tot=o.
 var POSN={N:'Kata benda',A:'Kata sifat',V:'Kata kerja',O:'Lainnya'};
 function posCard(){var T=compData(true),ks=['N','V','A','O'].filter(function(k){return T[k]&&T[k].tot}),mx=Math.max.apply(null,ks.map(function(k){return T[k].tot}).concat([1]));
  var nm=function(k){return typeof PN!='undefined'&&PN[k]?PN[k]:POSN[k]||k};
- return'<div class=card><b>🗂️ Jenis kata</b><p class=gsub style="margin:2px 0 8px">Panjang batang = jumlah entri; warna = tahap hafalan.</p>'+
+ return'<div class=card><b>🗂 Jenis kata</b><p class=gsub style="margin:2px 0 8px">Panjang batang = jumlah entri; warna = tahap hafalan.</p>'+
   ks.map(function(k){var b=T[k];return'<div class=sxlg><div class=sxrow><b>'+E(nm(k))+'</b><span>'+fmt(b.tot-b.n)+' / '+fmt(b.tot)+' · '+pct(b.tot-b.n,b.tot)+'%</span></div><div style="width:'+Math.max(18,b.tot/mx*100).toFixed(1)+'%">'+bar3(b.m,b.y,b.l,b.tot,10,['var(--s2)','var(--k1)','var(--s1)'])+'</div></div>'}).join('')+
   '<div class=leg style="margin-top:10px"><span><i style="background:var(--s2)"></i>Matang</span><span><i style="background:var(--k1)"></i>Muda</span><span><i style="background:var(--s1)"></i>Belajar</span><span><i style="background:var(--c2);border:1px solid var(--b)"></i>Belum</span></div></div>'}
 
@@ -216,7 +216,7 @@ function gram(){var G=gData(),ada=D.GL.map(function(x){return x[0]}).filter(func
   '<div class=sxlg><div class=sxrow><b>Kematangan kartu</b><span>'+fmt(A.seen)+' / '+fmt(A.tot)+' pernah diulas</span></div>'+bar3(A.m,A.y,A.le,A.tot,10,CM)+'<small>Matang '+fmt(A.m)+' · Muda '+fmt(A.y)+' · Belajar '+fmt(A.le)+'</small></div></div>';
  if(pl.lg)return h;
  var S1=st.gk!='m';
- h+='<div class=card><b>🏳️ Grammar per bahasa</b><div class=seg2>'+[['s','Status topik'],['m','Kematangan kartu']].map(function(x){return'<button class="'+((x[0]=='s')==S1?'on':'')+'" data-a=sxgk data-v='+x[0]+'>'+x[1]+'</button>'}).join('')+'</div>'+ls.map(function(l){var b=G.by[l];
+ h+='<div class=card><b>🏳 Grammar per bahasa</b><div class=seg2>'+[['s','Status topik'],['m','Kematangan kartu']].map(function(x){return'<button class="'+((x[0]=='s')==S1?'on':'')+'" data-a=sxgk data-v='+x[0]+'>'+x[1]+'</button>'}).join('')+'</div>'+ls.map(function(l){var b=G.by[l];
   return'<button class="sxlg sxgo" data-a=sxbhs data-v='+l+' style="--lc:'+lgCol(l)+'"><span class=sxrow><b><i></i>'+E(lgNm(l))+'</b><span>'+(S1?b.p[2]+' selesai · '+b.p[1]+' sedang · '+b.tot+' topik':b.seen+' / '+b.tot+' diulas')+' ›</span></span>'+(S1?bar3(b.p[2],b.p[1],b.p[0],b.tot,10,['var(--s2)','var(--s1)','var(--c2)']):bar3(b.m,b.y,b.le,b.tot,10,CM))+'</button>'}).join('')+legK(S1?LGS:LGM)+'</div>';
  /* matriks bahasa × level */
  h+='<div class=card><b>🧱 Peta level</b><p class=gsub style="margin:2px 0 8px">Persen topik selesai atau sedang dipelajari. Pilih satu bahasa di atas untuk peta lengkapnya.</p><div class=sxmx>'+
@@ -269,7 +269,7 @@ function pasangGerak(){if(IOx){IOx.disconnect();IOx=null}var v=document.getEleme
 function page(){try{var v0=document.getElementById('v');if(v0&&/\bfade\b/.test(v0.className))LHT={};queueMicrotask(pasangGerak)}catch(e){}
  var T=st.tab,td=td0(),h=tabs();
  if(T=='lenc'){setTimeout(function(){try{LV.lihat()}catch(e){}},0);return h+LV.page()}
- if(T=='kosa')return h+growth()+card('vprog')+lipat('pos','🗂️','Jenis kata','Benda, kerja, sifat',function(){return card('pos')})+lipat('ivl','📊','Jarak ulasan','Seberapa kuat hafalanmu',function(){return card('ivl')});
+ if(T=='kosa')return h+growth()+card('vprog')+lipat('pos','🗂','Jenis kata','Benda, kerja, sifat',function(){return card('pos')})+lipat('ivl','📊','Jarak ulasan','Seberapa kuat hafalanmu',function(){return card('ivl')});
  if(T=='gram'){var g=card('gram'),pl=pilih(D.GL.map(function(x){return x[0]}));return h+g+(pl.lg?gMap1(pl.lg):'')+lipat('ivg','📊','Jarak ulasan grammar','Seberapa kuat hafalanmu',function(){return card('ivg')})}
  if(T=='anal'){var L=lchItems().length,W=watchData().tot,p=periodStats(td-29,td,{}),b7=bxRange(7);
   return h+sek('Jadwal')+lipat('fcast','📅','Ulasan terjadwal','Kapan kartumu perlu diulang',fcastCard)+lipat('eta','🎯','Perkiraan tuntas','Kapan semua kartu matang',etaCard)+

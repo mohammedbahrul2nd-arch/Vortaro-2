@@ -1,5 +1,7 @@
 # pt2 — Portugis: kosakata (kekhasan bahasa)
 
+> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
 
 > **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
@@ -14,7 +16,7 @@
 Kosakata A1, bentuk kata, dan tabel verba SUDAH jadi. Jangan menerjemahkan, menulis ulang bentuk, atau membuat tampilan baru.
 
 1. Tinjauan penutur asli; perbaiki HANYA yang salah.
-2. Ubah teks di `tools/pt_src/terjemahan/` (berisi pt dan ar), aturan bentuk di `tools/ptar_bentuk.py`; lalu `python3 tools/a1_bangun.py && python3 tools/baru_build.py`.
+2. Ubah teks di `docs/database/kosakata/pt.json` dan bentuk kata di `docs/database/bentuk/pt.json`; lalu `node tools/db.js --cek`.
 3. Kata level kedua: `A2_kosakata.txt`, lihat `kosakata-level.md`.
 
 ## Kasus wajib diperiksa

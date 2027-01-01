@@ -1,6 +1,6 @@
 # Kunci jawaban penggolong Mandarin (量词)
 
-Tingkat: **baku** = standar tulis/pelajaran; **lisan lazim** (l) = umum dipakai lisan tetapi kurang baku (sering 个 sebagai pengganti); **diperdebatkan** (d) = penutur/kamus berbeda pendapat. Tanpa tanda = baku. Koreksi lewat tombol 🚩 di game atau beri tahu aku untuk mengubah `ZCT` di `gamedata.js`.
+Tingkat: **baku** = standar tulis/pelajaran; **lisan lazim** (l) = umum dipakai lisan tetapi kurang baku (sering 个 sebagai pengganti); **diperdebatkan** (d) = penutur/kamus berbeda pendapat. Tanpa tanda = baku. Koreksi lewat tombol 🚩 di game atau beri tahu aku untuk mengubah `ZCT` di `docs/database/game/penggolong.json (tabel penggolong_ragam)`.
 
 ## Kata benda
 

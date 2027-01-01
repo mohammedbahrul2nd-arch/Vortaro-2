@@ -48,6 +48,9 @@ function sxFit(k,rev){const id=k+'|'+(rev?1:0);if(id==sxLast)return;sxLast=id;if
  /* kartu berganti karena pengaturan/filter disentuh, bukan karena kartunya dijawab: jangan dikejar */
  if(typeof fcAtur!='undefined'&&fcAtur||typeof jgE!='undefined'&&jgE&&jgE.at!=null)return;
  setTimeout(()=>{const c=document.querySelector('.fcard');if(!c)return;const d=document.querySelector('.dock'),r=c.getBoundingClientRect(),dt=d?d.getBoundingClientRect().top:innerHeight,top=(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--navh'))||0)+10+(document.querySelector('.ses')?56:0);
+  const E=document.scrollingElement||document.documentElement,mx=E.scrollHeight-innerHeight,tj=(window.scrollY||0)+r.top-top,hl=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+  /* 9.33.0: bila halaman tidak cukup panjang untuk membawa kartu ke atas, jangan berhenti di tengah (baris judul terpotong setengah) */
+  if(!rev&&tj>mx&&(window.scrollY||0)+r.top+Math.min(r.height,420)<=dt){if(window.scrollY)scrollTo({top:0,behavior:hl});return}
   if(r.top<top||r.bottom>dt-4||(r.top+Math.min(r.height,220))>dt)scrollBy({top:r.top-top,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},80)}
 function sxToggle(a){if(a=='fcsxt'){S.o.fbo=sxOpen()?0:1}else if(a=='fcsxq'){sxHelp=!sxHelp}}
 function sxNote(k){const c=S.srs[k];if(!c||!sxMode())return'';const t=[],pr=fcFr=='id';
