@@ -35,7 +35,7 @@ print('isi: %d berkas dibandingkan, versi %s'%(len(semua)-1,v))
 SEED="""(()=>{let s=7;Math.random=()=>{s=(s*16807)%2147483647;return s/2147483647};const D0=Date,t0=D0.UTC(2026,11,25,3,0,0);
 class D1 extends D0{constructor(...a){a.length?super(...a):super(t0)}static now(){return t0}}window.Date=D1;window.__acak=()=>{s=7}})()"""
 SIDIK="""()=>{const h=x=>{let a=5381,b=52711;for(let i=0;i<x.length;i++){const c=x.charCodeAt(i);a=(a*33)^c;b=(b*31)^c}return(a>>>0)+'-'+(b>>>0)+'-'+x.length},o={};
- o.kata=h(JSON.stringify(D.C));o.grammar=h(JSON.stringify(D.G));o.level=h(JSON.stringify([D.L,D.GL]));o.kalimatBawaan=h(JSON.stringify(Object.keys(GSB).sort().map(k=>[k,GSB[k]])));
+ o.kata=h(JSON.stringify(D.C));o.grammar=h(JSON.stringify(D.G));o.level=h(JSON.stringify([D.L,D.GL]));o.sudutPandang=h(JSON.stringify(Object.keys(GPOV).sort().map(k=>[k,GPOV[k]])));o.kalimatBawaan=h(JSON.stringify(Object.keys(GSB).sort().map(k=>[k,GSB[k]])));
  for(const k of Object.getOwnPropertyNames(window).sort()){try{const v=window[k];if(typeof v=='function'&&!/\\[native code\\]/.test(v))o['fn '+k]=h(String(v))}catch(e){}}return o}"""
 async def jalan():
     from playwright.async_api import async_playwright

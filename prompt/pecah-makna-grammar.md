@@ -1,78 +1,41 @@
-# Pecah makna grammar (semua bahasa)
+# Pecah makna: satu kartu = satu makna
 
-> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
+Isi ditulis sendiri, referensi hanya untuk memeriksa: `hak-cipta.md`.
 
-> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+Aturannya ada di `kalimat-grammar.md` «SATU KARTU = SATU MAKNA». Pemilik sudah mengizinkan pemecahan kartu bahasa lama. Kartu ditulis dengan KODE, bukan nomor urut, karena nomor bergeser (A0 menggeser nl, eo, ar di 9.42.0).
 
-> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+## Cara
+**Bahasa baru:** `python3 tools/gram_pecah.py <kode> --lihat "<LEVEL>" 3,8` → tulis berkas di `tools/pecah/<kode>-<versi>.txt` (contoh: `tools/pecah/ko.txt`) → periksa → `--pasang` SEKALI.
+**Bahasa lama:** berkas baru di `tools/split_umum/<kode>-<versi>.txt`, lalu `tools/split_umum.py` (format di kepala alat). Nomor urut kartu: `python3 tools/gsb_next.py` atau hitung dari `grammar/<kode>.json`.
+**Sesudah memasang, selalu:**
+1. `python3 tools/pov_pasang.py <kode>`: isi catatan sudut pandang untuk kartu baru, dan periksa catatan kartu lama yang dipersempit.
+2. Bahasa baru: tambah `ekstra` di `G4ATUR` (games4.js) bila judul kartunya berubah. Kartu en zh ja de nl yang levelnya punya soal isian: 2 soal per kartu baru lewat `tools/gcl_build.py`, soal lama yang maknanya pindah ikut dipindah.
+3. `python3 tools/tx_tetangga.py --tulis`, `python3 tools/furi_buat.py` (bila ja), `python3 tools/padan_buat.py`, lalu rakit.
+- Kartu lama tetap memakai ID lama dan makna pertama. Bila tetangganya sudah punya kartu, kartu lama cukup dipersempit.
+- Berkas yang sudah dipasang jangan dipasang ulang.
 
-> **ATURAN PROMPT:** jika pekerjaan belum selesai, PERBARUI file prompt ini (progres + sisa). JANGAN membuat file prompt baru. Jika tuntas, hapus file ini.
+## Sudah selesai
+ja N5, N4, N3 tuntas. Phrasal verb Inggris B1 (36 kata kerja + kartu kategori COME, GET, GIVE, LOOK, BREAK, PUT, RUN, TAKE) tuntas. Putaran 9.15.0 (bahasa baru) dan 9.16.0 (en zh ja N2 de nl) terpasang.
 
-Lampirkan zip Vortaro terbaru, ekstrak, `node tests/jalankan.js` (harus SEMUA LULUS). Pemilik memakai Claude berbayar: batch boleh besar; subagen hanya bila perlu; tetap tutup tiap batch dengan file yang bisa diunduh. Nomor versi di bawah adalah catatan riwayat.
+## Belum: bahasa baru (calon, baca kalimatnya dulu)
+- ko: topik1-006 은/는 (topik / kontras), topik2-033, topik2-047, topik2-048, topik2-050, topik2-053.
+- ru: a1-002 это/вот, a1-027 instrumental (bersama / alat / profesi), a1-031 hari / bagian hari, a2-004, a2-013.
+- ar: a1-026 لا/ما/لم, a1-030 jam / hari, a2-020 إنّ/أنّ/لكنّ.
+- pt: a1-023 ter que / precisar / dever, a2-008, a2-018 já / ainda, a2-025 né / que!.
+- tr: a1-016 kebiasaan / permintaan, a1-021, a1-025 önce / sonra, a1-027 daha / en, a1-028 -li / -siz.
+- tl: a1-016 gusto / ayaw, a1-017, a1-031, a2-008 para, a2-024, a2-025.
+- es: a1-013 tener, a1-020 jam / cuaca, a1-035, a1-036, a1-039, a2-025.
+- fr: a1-001 être, a1-002 avoir, a1-007, a1-008 faire, a2-017, a2-023, a2-024.
 
-**WAJIB (sorotan dua tingkat):** kalimat baru ditulis 6 kolom (lihat `_template-kalimat-grammar.md` «SOROTAN DUA TINGKAT»), termasuk di berkas `tools/split_ja/*.txt`. `split_ja.py` mempertahankan baris yang sudah diaudit bila kalimat dan kuncinya sama. Kalimat lama yang pindah makna/kunci: sorotan disesuaikan SAAT ITU JUGA. `split_pv.py` menulis ulang en: cek `git`/bandingkan file sebelum-sesudah agar sorotan tidak hilang. Setelahnya `python3 tools/cek_2warna.py`.
+## Belum: bahasa lama, sudah dibaca dan jelas bercampur
+- nl: a1-042 … a1-049 (subjek / objek / milik), a1-070, a1-077 … a1-080 (satu ungkapan per kartu), b1-004 zou, b1-005 kunnen.
+- zh: h1-102 (4 arah), h1-121 没 (tidak / belum), h1-107, h1-109, h1-112.
+- ja: n2-029 一応.
+- en: a1-042, a1-043, a1-046 (pembanding).
 
-## ATURAN WAJIB: SATU KARTU = SATU MAKNA (keputusan pemilik, 9.15.0)
-- Satu kartu grammar hanya menjelaskan SATU konsep: satu makna dalam satu konteks. Bentuk yang sama dengan arti Indonesia berbeda («에» = ke / pada) = kartu berbeda. Dua bentuk dengan fungsi berbeda (sebelum / sesudah, boleh / tidak boleh) = kartu berbeda.
-- Tanda harus dipecah: judul atau artinya memakai «dan», «;», atau koma antar-arti; kotak bentuk berisi arti berbeda; terang di arti Indonesia berbeda-beda; satu aturan hanya berlaku untuk sebagian kalimat.
-- TIDAK dipecah: variasi bentuk dari makna yang sama (이/가, 와/과, akhiran orang, bentuk lampau), sinonim yang bisa saling ganti (надо/нужно), dan kartu yang memang membandingkan dua hal (ser atau estar?). Kartu pembanding hanya boleh ada bila tiap bentuk sudah punya kartunya sendiri.
-- Judul = pola + satu arti: «에: ke (tujuan)». Kasus khusus menyebut kartu tetangganya supaya tidak tertukar.
-- Tiap kartu hasil pecahan: 3 contoh + 15 kalimat, semuanya dengan makna kartu itu, dua warna, tanpa kalimat ganda di bahasa yang sama.
-- Kartu lama tetap ada dengan ID lama dan makna pertama; makna lain menjadi kartu baru di AKHIR level (progres pengguna aman).
-- Jangan menyalin arti, catatan, atau kalimat dari situs lain. Daftar pola boleh dipakai sebagai acuan; penjelasan dan kalimat ditulis sendiri dalam bahasa Indonesia, tanpa terjemahan Inggris.
-
-### Cara memecah (ko ru ar pt tr tl, dan es/fr A2)
-1. `python3 tools/gram_pecah.py <kode> --lihat "<LEVEL>" 3,8` menampilkan kartu dan 15 kalimat bernomor.
-2. Tulis berkas BARU `tools/pecah/<kode>-<versi>.txt` (format di kepala alat; contoh jadi: `tools/pecah/ko.txt`). Blok pertama = kartu lama yang dipersempit. Tulis 1–2 kalimat cadangan: yang kembar atau terlalu pendek dilewati otomatis.
-3. Periksa tanpa `--pasang` sampai «0 masalah», lalu `--pasang` SEKALI. Berkas yang sudah dipasang jangan dipasang ulang.
-4. Awalan judul dipakai `G4ATUR` di `docs/js/games4.js`: tambahkan `ekstra:{'judul':['pengecoh',…]}` agar soal Lengkapi tetap punya pilihan. Lalu `python3 tools/khas_buat.py` dan `rakit.py`.
-
-### Sudah dipecah di 9.15.0 (41 kartu menjadi 103; rinciannya di `tools/pecah/*.txt`)
-ko 13→27, ru 3→10, ar 4→10, pt 4→12, tr 5→12, tl 4→12, es 4→9, fr 4→11.
-### BELUM dipecah (kandidat, belum dikerjakan)
-- ko: 은/는 (topik / kontras), 마다, 처럼 / 만큼, 거나 / (이)나, 기 전에 / (으)ㄴ 후에, -아/어도.
-- ru: это / вот, instrumental (bersama / alat / profesi), hari / bagian hari, после / до / во время, каждый / весь / сам.
-- ar: jam / hari, لا / ما / لم, إنّ / أنّ / لكنّ.
-- pt: ter que / precisar / dever, já / ainda, né / que!, dever / poder (dugaan).
-- tr: geniş zaman (kebiasaan / permintaan), -eyim / -elim, önce / sonra, daha / en, -li / -siz.
-- tl: gusto / ayaw, kailangan / dapat / puwede, mas / pinaka / napaka, yata / pala / nga, sana / sayang, para.
-- es A1 (periksa dulu lewat gram_pecah.py): tener, jam & cuaca, para + inf / orang, creo que / que, esto / aquí; A2: cuando / mientras.
-- fr A1 (sama): avoir, faire, vouloir / pouvoir / devoir, être; A2: avant de / après, à cause de / donc, plus / moins / aussi.
-- Bahasa lama: bagian «BAHASA LAMA» di bawah; eo belum diperiksa.
-
-### BAHASA LAMA en zh ja de nl (9.16.0) — pemilik SUDAH mengizinkan
-Permintaan pemilik: 1 kartu = 1 pola; kata yang sama dengan konteks berbeda pun dipecah; kalimat dicukupkan 15. Alat: `tools/split_umum.py` (format di kepala alat), isi di `tools/split_umum/<bahasa>-<versi>.txt`. Buat berkas BARU per versi; yang sudah dipasang jangan dipasang ulang. Jepang N5–N3 juga lewat alat ini. Sesudah memasang: `python3 tools/tx_tetangga.py --tulis`, `python3 tools/furi_buat.py` (bila ja), `python3 tools/padan_buat.py`, lalu rakit. Bila tetangganya sudah punya kartu, kartu lama cukup DIPERSEMPIT (tanpa kartu baru).
-- SELESAI 9.16.0 (43 kartu lama → 94): nl A1 #36 zullen, #60 mereka, #82 jam, #85 op, #86 naar, #87 uit, #88 van, #89 met, #91 bij, #92 voor; nl B1 #70 zodat; zh HSK 1 #10 #20 #24 #28 #40 #42 #43 #44 #47 #50 #58 #65 #86 #96 #101; de A1 #59 jam; de A2 #51 wenn, #55 auf; de B1 #9 innerhalb, #10 außerhalb; de C1 #5; en A1 #29 #30 #53 #54 #57 #102; ja N2 #36 #62 #68 #101 #180.
-- BELUM, sudah dibaca dan jelas bercampur: nl A1 #52–#59 (tiap kartu memuat subjek/objek/milik), #83 (pertanyaan waktu), #94–#97 (salam, perkenalan, sopan santun: satu ungkapan per kartu); nl B1 #3 zou (ingin / akan / maukah), #4 kunnen (kon / zou kunnen); zh HSK 1 #66 (4 arah), #78 没 (tidak / belum), #89, #92, #117; ja N2 #28 一応; en A1 #41 #42 #45 (pembanding: this/that/these/those, some/any).
-- BELUM dibaca kalimatnya (tersaring dari judul/arti): en A1 #5 #6 #12 #23 #24 #43 #44 #46 #58 #100; en A2 #79 #83 #86 #88–#96 #99 #153 dan kartu ringkasan lain; en B1–C2; zh HSK 2 #10 #21 #30 #57 #63 #64 #69 #71 #85 #115 #116 #179 #180 #198 #210; zh HSK 3 #3 #6 #23 #24 #86 #98 #139; zh HSK 4–5; de A2 #14 #41, de B1 #8 dan tabel deklinasi, de C1 #3; nl A2 #97 #119, nl B2 #40 #43 #45 #46 #47 #50 #59 #60, nl C1 #8 #9 #53 #54; ja N2 #1 #79 #83 #109 #110 #161 #186, ja N1 (belum punya kalimat sama sekali).
-- PELAJARAN: kunci harus muncul sekali saja termasuk DI DALAM kata lain (at ⊂ father, in ⊂ morning, op ⊂ open, auf ⊂ laufen); alat menolaknya. Nomor indeks di atas = urutan kartu pada levelnya (mulai 0).
-
-### TUGAS BARU 7.128 — PECAH MAKNA GRAMMAR (mulai ja N3)
-Permintaan pengguna: bila satu pola grammar punya konteks/makna/arti harfiah Indonesia yang berbeda, pecah jadi kartu terpisah, lalu lengkapi tiap kartu hasil pecahan menjadi 15 kalimat. JANGAN mengganggu progres: kartu lama mempertahankan KUNCI (makna pertama), pecahan baru ditambah di AKHIR daftar level (indeks lama tidak bergeser), kalimat lama dipindah sesuai maknanya.
-- Alat: `tools/split_ja.py N3` (idempoten; format spesifikasi di docstring-nya) membaca `tools/split_ja/ja_N3.txt`; sumber kalimat asli disimpan di `tools/split_ja/orig_ja_N3.txt` (jangan dihapus; N0_N3.txt = 182 kartu asli). Romaji otomatis (pip install --break-system-packages cutlet unidic-lite); kolom ke-5 opsional untuk override. Setelah itu `python3 tools/gsb_build.py` lalu `python3 tools/gsb_release.py "<ringkasan>"`. Tambahkan blok BARU di akhir berkas spesifikasi (urutan menentukan indeks kartu baru).
-- SELESAI (7.128.0, 16 kartu baru, N3 kini 198 kartu): によって(tergantung/pelaku pasif/penyebab/sarana), ために(tujuan/sebab), ように(tujuan/permintaan tak langsung/harapan/seperti), ところで(ganti topik/sekalipun), つい(tanpa sengaja/baru saja), なかなか(～ない/cukup), なんか(meremehkan/など contoh/なんて tak disangka), つもりだった(berniat/mengira sudah), つもりで(anggaplah/dengan niat), ということだ(katanya/berarti), わけだ(pantas saja/berarti).
-- BELUM (sudah dianalisis, kalimat lama sudah dibaca): #101 そのために (sebab: lama 1,2,3,5–15; tujuan «Untuk itu»: lama #4); #127 代わりに (pengganti: lama 1–13; imbalan: lama 14,15; sebaliknya: baru); #131 どうしても (tak bisa: lama 2,4,6,7,8,9,11,12,15; harus/ingin sekali: lama 1,3,5,10,13,14); #180 ようとする (hendak: lama 1,2,3,6,7,8,10,13,14; berusaha: lama 4,5,9,11,12,15); #45 中 (ちゅう sedang = lama; じゅう «seluruh/sepanjang» baru — cek romaji cutlet: 一日中 ichinichijuu, 家中 ieju); #48 うちに (selagi = lama; «tanpa terasa/lama-lama» baru).
-- **ja N4 (mulai 7.128.4)**: `python3 -I tools/split_ja.py N4` membaca `tools/split_ja/ja_N4.txt` (N0_N4.txt = 132 kartu asli; sumber asli di orig_ja_N4.txt, jangan dihapus). SELESAI 7.128.4: にする(memilih/membuat jadi/memperlakukan) dan でも(atau apa/bahkan/kata tanya + pun) → N4 kini 136 kartu. WAJIB per pecahan N4: tambah soal rumpang di `tools/gcl_src/ja_N4.txt` (blok `#<indeks baru> judul`, 2 soal; tes cakupan gcl harus 100%) lalu `python3 tools/gcl_build.py ja`; soal kartu lama yang maknanya pindah harus dipindahkan juga. cutlet TIDAK tersedia tanpa jaringan → tulis romaji manual di kolom ke-5. Tes `tagreport` bersifat acak (kadang 145/150); ulangi `node tests/jalankan.js tagreport` bila gagal. SELESAI 7.128.5 (N4 kini 144 kartu): て/で(sebab/urutan/penghubung sifat), と(hasil alami/begitu·penemuan), たら(andaian/setelah), なら(kalau soal/menanggapi), 頃・ごろ(sekitar jam/masa), ていく(pergi/terus berubah), てくる(mulai berubah/datang·pergi lalu kembali). SELESAI 7.128.11 (N4 kini 162 kartu): てしまう(terlanjur/selesai tuntas), 受身形(langsung/merugikan/tanpa pelaku). Sudah dibaca, satu makna: #15–#17 てあげる/くれる/もらう, #21 てみる, #22 ておく, #24, #26, #36, #41, #42, #54, #55, #74, #79, #80, #102, #105, #108, #109, #114, #116, #117, #124, #125, #127, #129–#131. Tinggal skim: #13, #35, #44–#46, #48–#49, #76, #89, #92, #97, #100, #103, #106, #111–#113, #115, #120–#121, #123, #126. SELESAI 7.128.10 (N4 kini 159 kartu): ことがある(pernah/kadang-kadang), いらっしゃる(berada/datang·pergi/でいらっしゃる keadaan). Sudah dibaca, satu makna: #8 さっき, #9 急に, #10 やっと, #12 きっと, #29 後で, #32 なさい, #56 ようと思う, #59 終わる, #60 続ける, #69 そうに, #71 みたいな, #72 みたいに, #27 ことができる (halus), #122 かな, #40 ば. SELESAI 7.128.9 (N4 kini 156 kartu): ことになる(diputuskan/ことになっている ketetapan). Sudah dibaca, satu makna: #6 とか, #47 より, #51 のは～だ, #81 かどうか, #88 間に, #30 と思う, #65 たがる, #58 始める, #85 くする. SELESAI 7.128.8 (N4 kini 155 kartu): そうだ[2](tampaknya/hampir·akan), って(topik/kutipan), ではないか(bukankah/のではないか jangan-jangan); juga memperbaiki arti #7 そんなに. Sudah dibaca dan tidak perlu dipecah: #75 そうだ[1], #90 まま, #91 ばかり, #31 な, #50 こと, #66 がる, #119 じゃないか (halus). SELESAI 7.128.7 (N4 kini 152 kartu): たところ(baru saja/setelah…ternyata), みたいだ(dugaan/perumpamaan), ても(meskipun/kata tanya). Sudah dibaca dan TIDAK perlu dipecah: #84 ようにする, #87 間, #82 ように/ような, #5 など, #96/#97 のに (sudah terpisah). SELESAI 7.128.6 (N4 kini 149 kartu): やすい(mudah dilakukan/mudah terjadi), にくい(sulit dilakukan/tidak mudah terjadi), ようになる(jadi bisa/jadi·mulai kebiasaan), させる(menyuruh/membiarkan/membuat perasaan).
-- BERIKUTNYA N4 (indeks kartu baru berikutnya = #162). Sudah dibaca dan TIDAK perlu dipecah (satu makna): #33 し, #57 ながら, #61 出す, #78 はずだ, #91 ばかり, #93 ところ, #101 という, #104 がする, #108 られる(potensial), #115 場合は. Kandidat yang masih belum dibaca: #5–#13 (など, とか, そんなに, 急に…), #29–#32, #47–#56 (より, こと, のは, ことにする/になる, ようと思う), #58–#60, #64–#72 (たがる, がる, そうだ[2], みたいだ/な/に: perumpamaan vs dugaan), #74–#77, #79–#82, #84–#90 (ようにする, 間/間に, まま), #92, #94–#98 (たところ, のに: heran vs tujuan, ても: meskipun vs kata tanya+ても), #102–#103, #105–#107, #109, #111–#114, #116–#131. Setiap pecahan N4 WAJIB: 2 soal rumpang di tools/gcl_src/ja_N4.txt (blok #<indeks baru> judul) dan pindahkan soal kartu lama yang maknanya pindah; python3 tools/gcl_build.py ja.
-- **ja N5 (mulai 7.128.5)**: `python3 -I tools/split_ja.py N5` membaca `tools/split_ja/ja_N5.txt` (N0_N5.txt = 84 kartu asli; orig_ja_N5.txt jangan dihapus; cutlet terpasang dengan pip install --break-system-packages cutlet unidic-lite, romaji otomatis). SELESAI 7.128.5 (N5 kini 90 kartu): と(dan/bersama), に(waktu/tempat/sasaran orang), で(tempat tindakan/alat·sarana), から(sebab/dari·sejak), が(subjek/objek rasa·kemampuan). WAJIB juga soal rumpang di tools/gcl_src/ja_N5.txt (2 soal per pecahan). N5: #11, #29, #67 sudah dibaca, satu makna (N5 tinggal #31 のが上手/下手 dan sisa kecil—boleh dianggap tuntas). SELESAI 7.128.9 (N5 kini 99 kartu): んです(penjelasan/んですか bertanya). Sudah dibaca, satu makna: #7 に/へ, #50 前に, #66 ので. SELESAI 7.128.8 (N5 kini 98 kartu): のです(penjelasan/のですか bertanya). Sudah dibaca, satu makna: #4 も, #51 とき, #52 まで, #70 よ. SELESAI 7.128.7 (N5 kini 97 kartu): は(topik/kontras), もう(sudah/lagi), まだ(masih/belum), にする(memilih/membuat jadi). SELESAI 7.128.6 (N5 kini 93 kartu): ている(sedang/kebiasaan/keadaan), を(objek/tempat lewat·keluar). BERIKUTNYA N5 (indeks baru mulai #99): #11 い-adjectives, #29–#31 のが, #67 けど (baca dulu: mungkin pembuka sopan すみませんけど) (#60 たり dan #81 すぎる satu makna: lewati). Baca kalimat lama dulu sebelum memecah; kalau semua kalimat satu makna, lewati.
-
-- Kandidat lain N3 (belum dibaca): くらい(perkiraan/tingkat/remeh/くらいなら), ほど, ずつ(masing-masing/sedikit demi sedikit), っぽい(cenderung/mirip/warna), きり(hanya/sejak itu), 上げる/合う/かける/切る/込む/通す (beberapa arti per verba majemuk), に対して(sasaran/kontras/per), を通じて(media/sepanjang), にしたがって(seiring/mengikuti), と共に(bersama/seiring), 上で(setelah/dalam hal), といい・たらいい(harapan/saran), にしても, まさか, じゃない(menegaskan/menanyakan), だけ(hanya/sebanyak). Lalu N2, N1, level bahasa lain.
-- Aturan: judul pecahan «pola（label Indonesia）» (peta judul gram.js membuang kurung, jadi tag Pustaka berjudul polos tetap cocok semua pecahan); tiap makna 15 kalimat natural, kosakata ≤ level; kunci tepat sekali; sorotan Indonesia ada di arti; 3 catatan singkat per kartu; hitung ulang kartu <15 di CHANGELOG otomatis.
-- nl C2 (nl_C2.txt): #0–#9, #12–#88 selesai (87 kartu); #10 Pelafalan Belgia dan #11 Grammar Belgia sengaja dilewati (pelafalan). LANJUT dari #89: Amsterdam, 's-Gravenhage, 's-Hertogenbosch (nama kota ejaan lama; kunci berapostrof jangan di awal kalimat), #92–#94 notasi angka (titik ribuan, koma desimal, tanggal dd-mm-yyyy; kunci = angka persis di kalimat, mis. «1.250,50»), lalu #95–#104 ejaan/pelafalan (g/ch, ei/ij, ui, ou, ejaan 1947/1954/1995/2005/Witte Boekje, ejaan kreatif) — kemungkinan dilewati seperti #10/#11 dan #96–#99 nl C1. PELAJARAN 8.6.16–8.6.17: kunci substring pendek dites case-sensitive → «eh» hindari geheim/beheer/geheugen; «hoor» hindari hoort/gehoord/hoorn; «zeg» hindari zegt/zeggen/gezegd; «best» hindari beste/bestaan/bestellen; «wel» hindari welke/welkom/wellicht; «dus» hindari industrie; «zeker» hindari zekerheid; «Nederland» ⊂ Nederlands/Nederlandse (jangan pakai kata itu di kalimat kartu Nederland); «Holland» boleh di Noord-/Zuid-Holland tapi hanya SEKALI per kalimat; «ir.» jangan ada kata lain berakhiran «ir.»; kunci berpunctuasi («bijv.», «d.w.z.», «enz.», «o.a.», «t.a.v.») aman bila diikuti spasi/koma/akhir kalimat. Kartu kembar judul (toch #60 konfirmasi, toch #64 kontras) pakai makna berbeda. Tes tagstress memakai seed 4242 sehingga menambah kunci GSB menggeser sampelnya: bila gagal setelah batch baru, periksa dulu apakah kandidat sampel homograf (lemma dimiliki >1 konsep), bukan data baru (P5 sudah ditangani di 8.6.16).
-
-### Catatan 7.129.0 — PECAH MAKNA PHRASAL VERB INGGRIS
-- Spesifikasi: `tools/split_en/pv_B1.txt` (36 phrasal verb → 62 kartu makna, 5 kalimat/kartu; format di kepala berkas). `python3 -I tools/split_pv.py` (idempoten; kartu lama = makna pertama, kunci tetap; pecahan baru di AKHIR level; kartu duplikat B1 «pick on» dihapus karena sudah ada di A2) → `python3 tools/gsb_build.py`.
-- Duplikat kosakata↔grammar: `tools/dedup_pv.py` (sekali jalan; 35 entri kosakata Inggris dihapus, 6 konsep kosong dibuang; migrasi progres `docs/js/dedup-pv.js`, penanda S.o.dd5; laporan `tools/dedup_pv_laporan.csv`).
-- Game phv: `python3 -I tools/phv_add.py` menambah item per makna dari spesifikasi (id = `verba#label`, kolom ke-6 PHV; PHX dikunci id). Menambah makna baru → tulis di pv_B1.txt, jalankan split_pv, gsb_build, phv_add.
-- Belum: kartu kategori «Phrasal verb dengan COME/GET/…» (#149–158 B1) dan kartu preposisi (rely on, depend on, dst.) belum dipecah; sisa phrasal verb di kosakata (±540 entri) tetap kosakata.
-
-### Catatan 7.130.0 — KARTU KATEGORI PHRASAL VERB DIPECAH
-- Kartu «Phrasal verb dengan COME/GET/GIVE/LOOK/BREAK/PUT/RUN/TAKE» (B1 #151–158) → 47 kartu makna (39 baru) di akhir `tools/split_en/pv_B1.txt` (penanda «7.130.0»). Judul kartu lama sudah «verba（label）»; JANGAN ganti judul (key = judul; kartu jadi yatim).
-- Dedup gelombang 2: `tools/dedup_pv2.py` SEKALI JALAN (28 entri kosakata dihapus, 7 konsep dibuang; migrasi `docs/js/dedup-pv2.js`, penanda dd6). Jangan dijalankan lagi.
-- Game phv: 304 item. `tools/split_en/phv_extra.txt` = verba tambahan dari kosakata (format di kepala berkas; verba yang sudah ada di game dilewati otomatis — cek dulu dengan menjalankan `python3 -I tools/phv_add.py`). Sisa ±330 entri kosakata B1 bisa ditambah ±30 per rilis.
-- Dibiarkan (jenis tata bahasa/bukan phrasal verb): B1 #149, #150, #10, #137, #11, #211–215, #278–289. Ditunda fase 2: B2 #84, #86–#90 (buat `tools/gsb_src/en_B2.txt` bila belum ada).
-- Tes `test_tagreport.js` acak (sampel Jerman A1); toleransi dilonggarkan ke exp-5.
-
-Catatan: laporan CSV skrip dedup sekali jalan (dedup_lv, dedup_pv, dedup_pv2, dedup_pv3) digabung utuh di tools/dedup_laporan_semua.txt; prompt lanjutan lama (arsip/) digabung di arsip/ARSIP_PROMPT_LANJUTAN.md.
-
-Catatan berkas: AUDIT_B.md, PROGRES_7.130.md dan rancangan/TEMUAN_PUSTAKA_8.3.md kini digabung utuh di akhir arsip/ARSIP_PROMPT_LANJUTAN.md (rujukan «rancangan/TEMUAN_PUSTAKA_8.3.md» = bagian itu); rancangan/ hanya berisi 3 baseline PNG.
+## Belum: bahasa lama, kalimatnya belum dibaca
+- en: a1-006, 007, 013, 024, 025, 044, 045, 047, 059, 101; a2-080, 084, 087, 089 … 097, 100, 154; B1–C2. B2 phrasal verb yang masih berupa kelompok.
+- zh: h2-010, 021, 028, 051, 054, 071, 072, 108, 130, 175, 180, 185, 190, 202, 211; h3-002, 011, 038, 048, 081, 084, 130; HSK 4–5.
+- de: a2-015, a2-042, b1-009, c1-004, tabel deklinasi B1.
+- nl: a2-075, a2-083, b2-029, 031, 032, 033, 035, 042, 078, 082, c1-009, 010, 027, 028.
+- ja: n2-002, 080, 084, 110, 111, 162, 187; N1 (belum punya kalimat). eo belum diperiksa.

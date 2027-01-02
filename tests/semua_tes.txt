@@ -4,9 +4,9 @@ const fs=require('fs'),vm=require('vm'),path=require('path');const R=f=>fs.readF
 const S={o:{ff:['ja:N5']},srs:{x:{t:2}},lg:{}},ctx={S,console,Math,Map,Set,Object,Array,String,JSON,setTimeout(){},clearTimeout(){},esc:String,save(){},render(){},document:{addEventListener(){}}};vm.createContext(ctx);
 const src=require('./sumber.js').semua+'\nconst K={};D.C.forEach(c=>K[c[0]]=c);const GK={};'+['pemula.js','tulis.js','a0.js'].map(J).join('\n')+';this.X={HRF,GORES,tlGor,tlAda,tlNilai,tlRata,tlTeks,a0Kel,a0Antre,hrSaran,hrPerlu,set(L){hrL=L},mulai(L,k){hrL=L;a0Mulai(k,0)},campur(L){hrL=L;a0Campur()},Q:()=>hrQ,jawab(b){const s=hrQ.u[hrQ.i];if(hrQ.v!=null&&hrQ.op)a0Catat(s.x,b);if(!b)hrQ.u.push(Object.assign({},s,{ul:1}))},terus(){a0Terus()}}';
 vm.runInContext(src,ctx,{filename:'a0'});const X=ctx.X;
-ok(Object.keys(X.HRF).sort().join()=='ar,ja,ko,ru,zh','lima bahasa aksara non-Latin');
+ok(Object.keys(X.HRF).sort().join()=='ar,de,en,eo,es,fr,ja,ko,nl,pt,ru,tl,tr,zh','A0 untuk 14 bahasa');const LAT='de en eo es fr nl pt tl tr'.split(' '),ASLI={ja:15,zh:8,ko:5,ru:5,ar:5};
 const ja=X.HRF.ja.g.flatMap(g=>g[1].map(x=>x[0]));for(const c of 'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン')ok(ja.includes(c),'kana hilang '+c);
-for(const L in X.HRF)for(const g of X.HRF[L].g){ok(g[1].every(x=>x.length==6&&x.every(Boolean)),L+' tidak lengkap');ok(new Set(g[1].map(x=>x[1])).size==g[1].length,L+' '+g[0]+' bunyi kembar');for(const x of g[1])if(!/[a-zü]/i.test(x[0]))ok(X.tlAda(L,x[0]),L+' tanpa goresan '+x[0])}
+for(const L in X.HRF)for(const g of X.HRF[L].g){ok(g[1].every(x=>x.length==6&&x.every(Boolean)),L+' tidak lengkap');ok(new Set(g[1].map(x=>x[1])).size==g[1].length,L+' '+g[0]+' bunyi kembar');for(const x of g[1])if(!LAT.includes(L)&&X.HRF[L].g.indexOf(g)<ASLI[L]&&!/[a-zü]/i.test(x[0]))ok(X.tlAda(L,x[0]),L+' tanpa goresan '+x[0])}
 /* penilaian: goyangan tangan diterima, arah terbalik dan tempat salah ditolak */
 let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647,goyang=(T,a)=>{const dx=(rnd()-.5)*a,dy=(rnd()-.5)*a;return X.tlRata(T,18).map(p=>[p[0]+dx+(rnd()-.5)*4,p[1]+dy+(rnd()-.5)*4])};
 let t=0,g1=0,tb=0,gb=0,jauh=0,gj=0;const pj=P=>P.slice(1).reduce((s,p,i)=>s+Math.hypot(p[0]-P[i][0],p[1]-P[i][1]),0);
@@ -1750,7 +1750,7 @@ for(const r of src){ok((M.get(r[0])[3].es||[]).some(e=>e[0]==r[2]),'kartu tidak 
 ok(new Set(src.map(r=>r[0]+'|'+r[2])).size==src.length,'pasangan ganda');
 for(const r of src){const p=r[0][0].toLowerCase();if(B[p]&&!['mucho gusto','mal'].includes(r[2])&&!(p=='v'&&r[2].includes(' ')))ok(B[p].has(r[2]),'tanpa bentuk kata: '+r[2])}
 for(const[w,t]of B.v)ok(t.split(' · ')[0].split(';').length>=5,'konjugasi tidak lengkap: '+w+' '+t);
-const G=V.D.G.filter(g=>g[1]=='es');ok(G.length==96,'96 kartu grammar es: '+G.length);for(const g of G)ok(g[7].length==3&&g[7].every(e=>e.split('\n').length==2),'contoh kartu: '+g[4]);ok(V.D.GL.some(l=>l[0]=='es'),'GL es');
+const G=V.D.G.filter(g=>g[1]=='es');ok(G.filter(g=>g[2]!='A0').length==146,'146 kartu grammar es: '+G.length);for(const g of G)ok(g[2]=='A0'||g[7].length==3&&g[7].every(e=>e.split('\n').length==2),'contoh kartu: '+g[4]);ok(V.D.GL.some(l=>l[0]=='es'),'GL es');
 console.log(bad?'GAGAL '+bad:'es: '+src.length+' kata lulus');process.exit(bad?1:0);
 
 //#### test_fccdel.js
@@ -2149,7 +2149,7 @@ const TX=vm.runInNewContext(require('../tools/db.js').kode()+';TX',{});
 const MIN={ko:81,ru:37,tr:34,tl:33,pt:34,ar:32,fr:46,es:41},ROM=['ko','ru','ar','fr'];
 for(const b in MIN){const G=V.D.G.filter(g=>g[1]==b),L=V.D.L.find(l=>l[0]==b)[4],GL=V.D.GL.find(l=>l[0]==b);
  ok(GL,'GL '+b);ok(G.length>=MIN[b],b+' kartu '+G.length);ok(new Set(G.map(g=>g[0])).size==G.length,'ID ganda '+b);
- for(const g of G){ok(L.includes(g[2])&&GL[3].includes(g[2]),'level '+g[0]);ok(g[4]&&g[5]&&g[6]&&g[7].length>=2&&g[9].length&&g[10].length,'kartu kurang '+g[0]);
+ for(const g of G){if(g[2]=='A0'){ok(GL[3][0]=='A0'&&g[5]&&g[7].length>=3,'A0 '+g[0]);continue}ok(L.includes(g[2])&&GL[3].includes(g[2]),'level '+g[0]);ok(g[4]&&g[5]&&g[6]&&g[7].length>=2&&g[9].length&&g[10].length,'kartu kurang '+g[0]);
   for(const e of g[7]){const a=e.split('\n');ok(a.length==(ROM.includes(b)?3:2)&&a.every(Boolean),'contoh '+g[0]+' '+a[0]);if(b=='ko'||b=='ru'||b=='ar')ok(!/[\u0400-\u04ff\uac00-\ud7a3\u0600-\u06ff]/.test(a[1]),'romanisasi '+a[1])}}}
 /* dua kartu es pindah ke A2 dengan ID lama; kalimat bawaannya ikut */
 const GSB={};vm.runInNewContext(require('../tools/db.js').kal('es'),{GSB,Object});
@@ -2290,13 +2290,15 @@ stx.act('sxbr',7);stx.act('sxbsel',TD);h=stx.card('hfl');ck(/d20000/.test(h),'ri
 let w=stx.card('wtc');ck(/3<\/b><small>Kartu/.test(w)&&/Hund/.test(w)&&/食べる/.test(w)&&/Dativ/.test(w)&&!/NaN|undefined/.test(w),'wtc isi 3 kartu (ditangguhkan tidak dihitung)');
 ck(/ucap/.test(w),'wtc menandai uji ucap');
 let m=stx.card('hflm');ck(/7 hari/.test(m)&&/kartu dalam pengawasan/.test(m)&&m.indexOf('data-a=sxtab')>0,'hflm ringkas');
-// 3) dock
-S.o.fbm="x";S.o.fbo=1;let c={t:2,i:5,d:TD+5,r:3};
-let d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==8,'8 tombol (nomina de)');ck(/aria-expanded=true/.test(d)&&/fsxq/.test(d),'terbuka default + tombol ?');
-d=X.sxBtns(c,'b@ja',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==7,'7 tombol (bukan nomina)');
-X.sxToggle('fcsxt');d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==4&&/aria-expanded=false/.test(d)&&/pilihan/.test(d),'terlipat: 4 tombol');
-X.sxToggle('fcsxt');X.sxToggle('fcsxq');d=X.sxBtns(c,'a@de',null,NOW);ck(/class=fsxl/.test(d)&&/fcsxst/.test(d),'legenda tampil');
-S.o.fbm='c';d=X.sxBtns(c,'a@de',null,NOW);ck((d.match(/data-a=fcans/g)||[]).length==4&&!/fsxh/.test(d),'klasik: 4 tombol saja');S.o.fbm='x';
+// 3) dock: 4 tombol, lalu daftar «Ingat, tapi ada yang kurang» per kartu (9.40.0)
+S.o.fbm="x";S.o.fbo=1;let c={t:2,i:5,d:TD+5,r:3};const nb=d=>(d.match(/data-a=fcans/g)||[]).length;
+let d=X.sxBtns(c,'a@de',null,NOW);ck(nb(d)==4&&/data-a=fcsxt/.test(d),'bawaan tertutup walau pengaturan lama terbuka');
+X.sxToggle('fcsxt','a@de');d=X.sxBtns(c,'a@de',null,NOW);ck(nb(d)==3&&/Artikelnya salah/.test(d)&&/Belum lancar mengenalinya/.test(d)&&/Batal/.test(d),'nomina de: 3 pilihan');
+ck(!/data-v=5/.test(d),'Sulit di arah ini tidak ditawarkan');
+d=X.sxBtns(c,'b@ja',null,NOW);ck(nb(d)==4&&!/sxp"/.test(d),'kartu lain tetap tertutup');
+X.sxToggle('fcsxt','a@de');X.sxToggle('fcsxt','b@ja');ctx.fcFr='ja';d=X.sxBtns(c,'b@ja',null,NOW);ck(nb(d)==2&&/Belum bisa menyebutkannya/.test(d)&&!/Artikelnya/.test(d),'kata kerja: 2 pilihan, kalimat menurut arah');
+X.sxToggle('fcsxt','b@ja');ctx.fcFr='id';X.sxToggle('fcsxt','g1');d=X.sxBtns(c,'g1',ctx.GK.g1,NOW);ck(nb(d)==1&&/Tertukar/.test(d),'grammar: hanya Tertukar');X.sxToggle('fcsxt','g1');
+S.o.fbm='c';d=X.sxBtns(c,'a@de',null,NOW);ck(nb(d)==4&&!/fcsxt/.test(d),'4 tombol saja');S.o.fbm='x';
 // 4) catatan & pesan
 ctx.fcFr='id';S.srs['x']={t:2,w:'i',pa:2,cf:1,ar:1};let nt=X.sxNote('x');ck((nt.match(/class="fsxi/g)||[]).length==3&&/sisa 2×/.test(nt),'catatan 3 item');
 ctx.fcFr='fo';nt=X.sxNote('x');ck((nt.match(/class="fsxi/g)||[]).length==1,'arah asing: hanya Tertukar');
@@ -2488,7 +2490,7 @@ const fs=require('fs'),vm=require('vm'),path=require('path'),R=f=>fs.readFileSyn
 const A=R('js/app.js'),pot=(a,b)=>{const i=A.indexOf(a),j=A.indexOf(b,i);if(i<0||j<0)throw a;return A.slice(i,j)};
 class W extends Date{constructor(...a){a.length?super(...a):super(W.t)}static now(){return W.t}}W.t=0;
 const S={o:{ls:'1 10',rs:'10',gi:1,ei:4,se:250,eb:130,hi:120,ni:0,im:100,mx:36500,nl:9,rl:99,fbm:'x'},srs:{},sd:{d:0,n:0,r:0}};
-const ctx={S,GK:{'g|1':['g|1','ja','N3']},K:{a:['a','V']},D:{},Math,JSON,Object,String,Number,Set,Infinity,Array,parseFloat,Date:W,VRS:{},BL:['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'],LT:()=>({}),GCAP:20,lang:()=>'ja',base:k=>k.split('@')[0],fcQV:0,fcFr:'id',fcMixNew:x=>x,udUrut:x=>x,fcPool:()=>Object.keys(S.srs),innerHeight:900,window:{}};
+const ctx={S,GK:{'g|1':['g|1','ja','N3']},K:{a:['a','V']},D:{},Math,JSON,Object,String,Number,Set,Infinity,Array,parseFloat,Date:W,VRS:{},BL:['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'],LT:()=>({}),GCAP:20,lang:()=>'ja',base:k=>k.split('@')[0],fcQV:0,fcFr:'id',fcMixNew:x=>x,udUrut:x=>x,fcPool:()=>Object.keys(S.srs),innerHeight:900,window:{},esc:s=>String(s)};
 vm.createContext(ctx);vm.runInContext(pot('const fcDay=','function fcAL(')+pot('const fcRoOn=','const fcMin=')+pot('function gCap(','function gSrs(')+R('js/srsx.js')+';this.X={fcQ,fcHasil,fcCalc,fcJam,fcSaat,fcKapan,fcFmtD,fcFmt,fcDay,sxBtns}',ctx);const X=ctx.X,H=36e5,q=()=>{ctx.fcQV++;return X.fcQ()};
 /* contoh pemilik: belajar tepat sebelum ganti hari (04.00), jadwal +1 hari -> 24 jam kemudian */
 for(const jam of [3.98,4.02,12,22.92,23.99]){const t0=new Date(2026,11,26,0,0).getTime()+jam*H;W.t=t0;S.srs={a:X.fcHasil({t:1,s:1,e:250,i:0,d:t0,l:0,r:1},'a',3,t0)};const c=S.srs.a;ok(c.t==2&&c.i==1&&c.at==t0+24*H,'at 24 jam '+jam);
@@ -2502,6 +2504,31 @@ for(let i=1;i<200;i+=3)for(const k of ['a','g|1']){const c={t:2,s:0,e:170+i%9*20
  let ps=0;for(let r=2;r<5;r++){const z=X.fcHasil(c,k,r,W.t),y=X.fcHasil(c,k,r,W.t);ok(z.d==y.d&&b[r-1][1]==X.fcFmtD(z.d-td)&&b[r-1][2]==X.fcKapan(z.at,W.t),'tombol = jadwal '+k+i+r);ok(z.d>ps&&(k=='a'||z.i==X.fcHasil(c,k,r,W.t).i&&(i<30||z.i>20)),'urut/batas '+k+i+r);ps=z.d}ok(b[0][1]=='10 menit'&&b[0][2]=='09.10','Lagi')}
 const V=A.slice(A.indexOf('function fcView('),A.indexOf('function fcStatsCard('));ok(!/todayNext|vrPromo/.test(V)&&!A.includes('todayNext'),'Lanjutkan');ok(!R('js/ui.js').includes('Alat belajar</span>')&&!R('js/beranda.js').includes('Alat belajar'),'Alat belajar');
 console.log(n+' cek 24 jam, '+bad+' gagal');process.exit(bad?1:0);
+
+//#### test_jawab.js
+/* 9.41.0: menjawab flashcard dengan mengetik atau bicara (jawab.js, bagian murni): penyeragaman, variasi entri, penilaian, dan persentase. */
+const fs=require('fs'),vm=require('vm'),path=require('path'),R=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');let n=0,bad=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+const gr=R('gram.js'),a=gr.indexOf('const IDSTOP='),b=gr.indexOf('/* -> [[a,b]] posisi kata Indonesia'),pu=R('pustaka.js'),p=pu.indexOf('function libKana2Rom(');
+const ctx={S:{o:{}},console,GK:{},K:{},D:{L:[],C:[['a','V','',{zh:[['睡觉','shuìjiào']]}],['b','O','',{zh:[['他','tā'],['她','tā']]}]]},LN:{de:'Jerman'},esc:s=>String(s).replace(/</g,'&lt;'),sxOk:()=>true};vm.createContext(ctx);
+vm.runInContext(R('speech.js')+'\n'+gr.slice(a,b)+'\n'+pu.slice(p,pu.indexOf('\nfunction ',p+10)>0?pu.indexOf('\nfunction ',p+10):p+4000).split('\n/*')[0]+'\n'+R('jawab.js')+';this.X={jwN,jwVar,jwNilai,jwUndi,jwBeda,jwRata,jwAtur,jwRomJa,set(j){JW=j},jwHasil}',ctx);const X=ctx.X;
+const q=(L,ans,x)=>Object.assign({L,ans,bag:[],lem:[],rom:[],kal:''},x),s=(t,Q,m)=>X.jwNilai([].concat(t),Q,m?1:0);
+const v=(w,...h)=>ok(JSON.stringify(X.jwVar(w).slice().sort())==JSON.stringify(h.slice().sort()),'variasi '+w+' = '+X.jwVar(w));
+v('弟弟 / 弟','弟弟','弟');v('nah(e)','nah','nahe');v('el metro (medida)','el metro');v('(으)로','로','으로');v('solo/sola','solo','sola');ok(X.jwVar('der/die Manager/in').includes('die Managerin'),'Manager/in');ok(X.jwVar('auf jeden/keinen Fall').length==2,'jeden/keinen');
+const H=q('de',['der Hund']);ok(s('der hund',H).s=='ok','huruf besar');ok(s('die Hund',H).art&&s('die Hund',H).s=='hm','artikel salah');ok(s('Hund',H).s=='hm','tanpa artikel');ok(s('die Katze',H).s=='no','kata lain');ok(s('Haus',H).s=='no','Haus');
+ok(s('Madchen',q('de',['Mädchen'])).why=='aksen','aksen');ok(s('Maedchen',q('de',['Mädchen'])).p==100,'ae = ä');ok(s('mangxi',q('eo',['manĝi'])).p==100,'sistem x');
+ok(s('écoler',q('fr',['école'])).s=='hm','salah ketik');ok(s('ja',q('nl',['nee'])).s=='no','kata pendek');ok(s('إبن',q('ar',['اِبْن'])).s=='ok','harakat & hamzah');ok(s('go',q('en',['to go'])).s=='ok','to');
+ok(s('gegangen',q('de',['gehe'],{lem:['gegangen']})).why=='bentuk','bentuk dasar');
+ok(s('stehe auf',q('de',['stehe auf'],{bag:['stehe','auf'],kal:'Ich stehe um sechs auf.'})).s=='ok','dua bagian');ok(s('ich stehe um sechs auf',q('de',['stehe auf'],{bag:['stehe','auf'],kal:'Ich stehe um sechs auf.'}),1).s=='ok','sekalimat lewat suara');ok(s(['ich sehe um sechs aus'],q('de',['stehe auf'],{bag:['stehe','auf'],kal:'Ich stehe um sechs auf.'}),1).s!='ok','sekalimat salah');
+ok(s('她',q('zh',['他']),1).s=='ok','bunyi sama lewat suara');ok(s('她',q('zh',['他'])).why=='huruf','bunyi sama diketik');ok(s('shui jiao',q('zh',['睡觉'],{rom:['shuìjiào']})).s=='ok','pinyin');ok(s('たべる',q('ja',['たべる'])).s=='ok','kana');ok(s('taberu',q('ja',['食べる'],{rom:['Taberu']})).s=='ok','romaji');ok(X.jwRomJa('shimbun')==X.jwRomJa('sinbun')&&X.jwRomJa('tōkyō')==X.jwRomJa('toukyou'),'ejaan romaji');ok(s('3',q('de',['drei']),1).s=='ok','angka dari mikrofon');
+ctx.S.o.jwL=0;ok(s('shuijiao',q('zh',['睡觉'],{rom:['shuìjiào']})).s=='no','Latin dimatikan');delete ctx.S.o.jwL;
+ctx.S.o.jwK=100;ok(s('Madchen',q('de',['Mädchen'])).s=='hm','100% = persis');delete ctx.S.o.jwK;
+const I=q('id',[],{gl:[['belajar'],['jalan','kaki']],tampil:'Belajar / Jalan kaki'});ok(s('belajarnya',I).s=='ok'&&s('berjalan kaki',I).s=='ok','imbuhan');ok(s('makan',I).s=='no'&&s('jalan',I).s=='hm','arti salah / sebagian');ok(s('belajr',I).s!='no','salah ketik arti');
+ok(JSON.stringify(X.jwRata('<div class="gzc gzen">Ich <span class="gzb gze" style="--n:3">&nbsp;</span> nach <b>Hause</b>.</div>',['x','Ich gehe nach Hause.']).bag)=='["gehe"]','ambil jawaban dari soal');
+ok(/<u>/.test(X.jwBeda('Hand','Hund','de'))&&!/<u>/.test(X.jwBeda('hund','Hund','de')),'huruf beda ditandai');
+for(const[t,z]of[[30,20],[100,0],[0,10],[50,50]]){const c={t:0,s:0,'':0};for(let i=0;i<1000;i++)c[X.jwUndi(t,z)]++;ok(Math.abs(c.t-t*10)<30&&Math.abs(c.s-z*10)<30,'persen '+t+'/'+z+' -> '+JSON.stringify(c));if(!t)ok(!c.t,'0% tidak pernah muncul');for(let i=0;i<0;i++);vm.runInContext('jwAk=[0,0,0]',ctx)}
+ok(/Mati/.test(X.jwAtur())&&!/jwKs/.test(X.jwAtur()),'pengaturan ringkas saat mati');ctx.S.o.jwT=30;ctx.S.o.jwS=20;ok(/30 diketik, 20 diucapkan, 50 seperti biasa/.test(X.jwAtur())&&/jwKs/.test(X.jwAtur())&&!/undefined|NaN/.test(X.jwAtur()),'ringkasan pengaturan');
+ok(!/S\.srs\[[^\]]*\]\s*=/.test(R('jawab.js')),'jawab.js tidak menyentuh jadwal');
+console.log('test_jawab: '+n+' cek, '+bad+' gagal');process.exit(bad?1:0);
 
 //#### test_jcn.js
 /* v7.71: game Penghitung Jepang (jcn) — tabel bacaan 1–10 + 何, penilaian (kanji/kana/suara/ketik), sel & soal, integrasi mesin */
@@ -2721,7 +2748,7 @@ console.log(fail?'GAGAL '+fail+'/'+n:'ketuk: '+n+' LULUS');process.exit(fail?1:0
 /* 9.39.0: petunjuk flashcard (klu.js): penguraian, tidak membocorkan jawaban, letak */
 const fs=require('fs'),vm=require('vm'),path=require('path'),J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');const{D}=require('./sumber.js').data?require('./sumber.js').data():{};
 const DD=D||require('./load.js').D;let bad=0;const ok=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
-const ctx={D:DD,S:{o:{}},esc:s=>String(s),fcxKey:s=>String(s||'').toLowerCase().replace(/\s+/g,' ').trim(),KM:{},TX:{K:[]},console};vm.createContext(ctx);vm.runInContext(J('klu.js')+'\nthis.X={kluUrai,kluDepan,kluBelakang,kluSaudara,kluSisip,kluBocor}',ctx);const X=ctx.X;
+const ctx={D:DD,S:{o:{}},esc:s=>String(s),fcxKey:s=>String(s||'').toLowerCase().replace(/\s+/g,' ').trim(),KM:{},TX:{K:[]},console};vm.createContext(ctx);vm.runInContext(J('klu.js')+'\nthis.X={kluUrai,kluDepan,kluBelakang,kluSaudara,kluSisip,kluBocor,kluPoin}',ctx);const X=ctx.X;
 let u=X.kluUrai('Drogerie = toko kosmetik (obat bebas terbatas). Apotheke = apotek (obat resep).','de','die Drogerie');
 ok(u.n[0]=='Toko kosmetik (obat bebas terbatas)'&&u.b[0].w=='Apotheke'&&/^apotek/.test(u.b[0].a),'urai Drogerie '+JSON.stringify(u));
 u=X.kluUrai('Cinta / sangat suka: 我爱你. Beda 喜欢: suka biasa.','zh','爱');ok(u.c[0]=='我爱你'&&u.b[0].w=='喜欢','urai zh '+JSON.stringify(u));
@@ -2730,6 +2757,8 @@ u=X.kluUrai('Lawannya: tarde','pt','cedo');ok(u.l[0]&&u.l[0].v=='tarde','urai la
 ok(!/wiederhol/i.test(X.kluDepan('wiederholen = mengulang: Ich wiederhole.','de','wiederholen','Mengulang','',['repetieren'])),'depan tidak bocor');
 ok(/repetieren/.test(X.kluDepan('','de','wiederholen','Mengulang','',['repetieren'])),'tanpa clue: kata lain yang artinya sama');
 ok(X.kluSisip('<p>a</p><div class=fchint>x</div>','K')=='<p>a</p>K<div class=fchint>x</div>','letak: sebelum ajakan');
+u=X.kluUrai('Angka biasa, bukan hitungan benda (hitungan benda: 八つ)','ja','八');ok(u.n[0]=='Angka biasa, bukan hitungan benda'&&u.l[0]&&u.l[0].v=='八つ','urai kurung '+JSON.stringify(u));
+{const q=X.kluPoin;ok(q('Selalu la. Tidak ada «sebuah».').length==2&&q('A (mis. B. C) saja').length==1&&q('Shall I …? = «mau?»').length==1&&q('pukul 5.30 pagi').length==1&&q('abang = kakak; adik = muda').length==2,'satu poin satu baris')}
 let n=0,bc=0,kos=0;for(const c of DD.C)for(const L in c[3])for(const e of c[3][L]){if(!e[4])continue;n++;const d=X.kluDepan(e[4],L,e[0],c[2],e[1],[]),t=d.replace(/<[^>]+>/g,' ');
  if(/undefined|NaN|\[object/.test(d+X.kluBelakang(e[4],L,e[0],[])))ok(false,'rusak '+c[0]+' '+L);const w=String(e[0]).replace(/^(der|die|das|de|het|el|la|le|los|las|o|a)\s+/,'');
  if(w.length>=4&&!/[\s\/()]/.test(w)&&new RegExp('(^|[^\\p{L}])'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^\\p{L}]|$)','iu').test(t)){bc++;if(bc<4)console.log('  bocor:',L,e[0],'|',t)}}
@@ -2745,6 +2774,8 @@ const DXA=vm.runInNewContext(require('../tools/db.js').kode()+';DXA',{});
 let bad=0;const N=x=>x.normalize('NFC'),eq=(a,b)=>{if(N(a)!==N(b)){bad++;console.log('GAGAL',a,'!=',b)}};
 const R=w=>K.kjAr(w,DXA.v[w]).r;/* urutan: أنا نحن أنتَ أنتِ أنتما أنتم أنتن هو هي هما هما(pr) هم هن */
 eq(R('كَتَبَ')[12][2],'يَكْتُبْنَ');eq(R('قَالَ')[0][1],'قُلْتُ');eq(R('قَالَ')[12][2],'يَقُلْنَ');eq(R('عَدَّ')[6][3],'اُعْدُدْنَ');eq(R('مَشَى')[11][1],'مَشَوْا');eq(R('سَكَنَ')[12][2],'يَسْكُنَّ');eq(R('غَنَّى')[5][2],'تُغَنُّونَ');eq(R('قَرَأَ')[11][2],'يَقْرَؤُونَ');
+/* 9.44.0: ganda wazan VII/VIII memecah dengan kasra; kata ganti pemilik di ekor ikut pelakunya, kata kerja berakhir ه tidak tersentuh */
+eq(R('اِنْضَمَّ')[12][2],'يَنْضَمِمْنَ');eq(R('اِحْتَجَّ')[6][2],'تَحْتَجِجْنَ');eq(R('اِسْتَغَلَّ')[12][2],'يَسْتَغْلِلْنَ');eq(R('خَلَعَ ثِيَابَهُ')[0][1],'خَلَعْتُ ثِيَابِي');eq(R('خَلَعَ ثِيَابَهُ')[11][2],'يَخْلَعُونَ ثِيَابَهُمْ');eq(R('اِسْتَمْتَعَ بِوَقْتِهِ')[8][1],'اِسْتَمْتَعَتْ بِوَقْتِهَا');eq(K.kjAr('اِنْتَهَى',DXA.v['اِنْتَهَى']).x[1][1],'لَا تَنْتَهِ');eq(R('خَافَ')[0][1],'خِفْتُ');
 for(const w in DXA.v){const r=R(w);if(r.length!=13||r.some(x=>x.join('').includes('undefined'))){bad++;console.log('GAGAL tabel',w)}}
 eq(K.kjPt('ficar').r[0][2],'fiquei');eq(K.kjPt('cair').r[0][1],'caio');eq(K.kjPt('mentir').r[0][1],'minto');eq(K.kjPt('construir').r[3][1],'constroem');
 {const k=w=>K.kjKo(w).r[0][1];eq(k('하얗다'),'하얘요');eq(k('젓다'),'저어요');eq(k('갖다'),'가져요');eq(k('받아쓰다'),'받아써요');eq(k('바쁘다'),'바빠요');eq(k('모으다'),'모아요');eq(k('푸르다'),'푸르러요');eq(k('푸다'),'퍼요');eq(k('꼽다'),'꼽아요');eq(k('머물다'),'머물러요');eq(k('서툴다'),'서툴러요');eq(k('찾아뵙다'),'찾아봬요');eq(K.kjKo('갖다').r[2][1],'가질 거예요');eq(k('붓다'),'부어요');eq(k('씻다'),'씻어요');eq(k('빨갛다'),'빨개요');eq(k('노랗다'),'노래요');eq(k('까맣다'),'까매요');eq(k('피다'),'피어요');eq(k('시다'),'셔요');eq(k('좋다'),'좋아요');eq(k('넣다'),'넣어요');eq(k('어렵다'),'어려워요');eq(k('잘생기다'),'잘생겼어요');eq(K.kjKo('하얗다').r[2][1],'하얄 거예요')}
@@ -2925,6 +2956,20 @@ ok(/Teks/.test(X.ltStatCard())&&/2 kalimat/.test(X.ltStatCard().replace(/<[^>]+>
 ok(X.ltO().ltMS==0&&X.ltO().ltRec==0,'Media Session & rekam suara default mati');
 console.log(fail?'ADA GAGAL '+fail:'ok '+n);process.exit(fail?1:0);
 
+//#### test_layar.js
+/* 9.39.1: alamat layar (tab) tidak boleh rusak. Dulu ketukan di jendela arti kata (#kkp, data-ke=a/b) mengisi tab='a'/'b': kartu terlempar ke Beranda dan Materi terkunci. */
+const fs=require('fs'),path=require('path'),vm=require('vm'),J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');let bad=0;const ok=(c,m)=>{if(!c){bad++;console.log('GAGAL:',m)}};
+const b=J('beranda.js'),i=b.indexOf('const MNU='),j=b.indexOf('/* dipakai alat uji');const c={tab:'hm'};vm.createContext(c);
+vm.runInContext(b.slice(i,j).replace(/const /g,'var '),c);const h=b.slice(b.lastIndexOf("document.addEventListener('click'",b.indexOf('[data-dl][data-ke]')),b.indexOf('},true);',b.indexOf('[data-dl][data-ke]'))+8);
+let F;c.document={addEventListener:(t,f)=>{F=f}};vm.runInContext(h,c);
+const el=(sel,ke)=>({target:{closest:s=>s=='[data-dl][data-ke]'?(sel?{dataset:{ke}}:null):{dataset:{ke}}}});
+c.tab='fc';F(el(0,'b'));ok(c.tab=='fc'&&!c.mnuAkhir.mt,'ketukan di jendela arti kata tidak mengubah layar');
+F(el(1,'zzz'));ok(c.tab=='fc','alamat tak dikenal ditolak');F(el(1,'list'));ok(c.tab=='list'&&c.mnuAkhir.mt=='list','tombol «Kata» di Beranda tetap jalan');
+c.tab='fc';c.mnuAkhir.mt='b';const mt=c.MNU.find(m=>m[0]=='mt');ok(c.mnuKe(mt)=='gr','ingatan menu yang rusak diabaikan');c.tab='b';c.mnuSub();ok(!Object.values(c.mnuAkhir).includes('b')||c.mnuKe(mt)=='gr','alamat rusak tidak dicatat');
+for(const f of fs.readdirSync(path.join(__dirname,'..','docs','js')).filter(f=>f.endsWith('.js'))){const t=J(f);ok(!/closest\('\[data-ke\]'\)/.test(t),f+': penangkap [data-ke] terlalu luas')}
+const a=J('app.js');ok(/tab=T\[lastTab\]\?lastTab:'hm'/.test(a),'render: alamat rusak tetap di layar sekarang');ok(/layarAman\(T\[tab\]\[1\]\)/.test(a),'render: layar gagal tidak mengunci menu');
+console.log(bad?'test_layar GAGAL '+bad:'test_layar LULUS');process.exit(bad?1:0);
+
 //#### test_level.js
 /* level (EXP) & lencana: tanpa batas, makin mahal, progres lama terhitung, tidak dobel, gabung aman, urungkan */
 const fs=require('fs'),vm=require('vm'),path=require('path'),A=require('assert');let TD0=20000,simpan=0;
@@ -3023,6 +3068,25 @@ ok(a1.ver==0,'tanpa Pustaka belum ada yang terverifikasi');
 ok(/kata sudah punya contoh/.test(X.aiLvCountHtml({lvC:a1})),'html tampil');
 const cv=X.aiCoverage(L);ok(cv.lvC&&cv.lvC.tot==a1.tot,'aiCoverage membawa lvC');
 console.log('test_lvcount OK',n,'(de',lvs[0],a1.tot,'dari',all.tot,')');
+
+//#### test_materi.js
+const fs=require('fs'),vm=require('vm'),path=require('path');const J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8')+require('./prompt_parts.js')(f);
+let fail=0,n=0;const ok=(c,m)=>{n++;if(!c){fail++;console.log('GAGAL:',m)}};
+const PRE=String.raw`const K={};D.C.forEach(c=>K[c[0]]=c);const GK={};D.G.forEach(g=>GK[g[0]]=g);const LN={};D.L.forEach(l=>LN[l[0]]=l[1]);const SEP='@',base=k=>{const i=String(k).indexOf(SEP);return i<0?k:k.slice(0,i)},lang=k=>{const i=String(k).indexOf(SEP);return i<0?'':k.slice(i+1).replace(/~\d+$/,'')},ent=k=>{const m=/~(\d+)$/.exec(String(k));return m?+m[1]:0};const ik=(k,l)=>k+SEP+l;const esc=x=>String(x);function phAll(){return[]}`;
+const S={o:{},lib:[],sl:[],srs:{},p:{},ed:{g:{},v:{}}},ctx={S,console,Math,Date,JSON,Set,Map,Object,Array,String,Number,RegExp,parseInt,isFinite,Float32Array,Intl,setTimeout,clearTimeout,localStorage:{getItem:()=>null},document:{addEventListener(){},querySelector:()=>null,querySelectorAll:()=>[],body:{classList:{toggle(){},add(){},remove(){}},dataset:{}},getElementById:()=>null},addEventListener(){},navigator:{}};ctx.window=ctx;vm.createContext(ctx);
+const src=require('./sumber.js').semua+'\n'+PRE+'\n'+['pustaka.js','bentuk.js','gram.js','teks.js','konjug.js','baca.js','ketuk.js','rapi.js','sesi.js'].map(J).join('\n')+'\nlet KKBx;let tab="fc",fcRevd=true;const txFn=()=>[],st=k=>S.p[k]|0,gLvs=l=>(D.GL.find(x=>x[0]==l)||[0,0,0,[]])[3];'+J('materi.js')+'\n;this.X={kkSeg,kkId,kkPadan,kkRuby,kkJa,kkFuri,kkTabel,ikon,IKS,mtCari,mtTautan,mtGrup,mtPolaIdx,mtSum:MTSUM,D,GK,PADAN,kkCara,kkRo,kkAtur,kkAktif,kkKartu,kkOp,KKZ};';
+vm.runInContext(src,ctx,{filename:'materi'});const X=ctx.X;
+/* 9.48.0 Materi: pencarian topik, kelompok, dan tautan pola dari popup kosakata */
+const T=(L,f,w,k)=>{const Sg=X.kkSeg(L,f),i=Sg.findIndex(s=>s.s==w),O={L,t:f,S:Sg,j:[]};if(i<0){ok(0,'kata tidak ada: '+w+' di '+f);return''}return X.mtTautan(O,i,k||'').g.map(o=>X.GK[o.k][4]).join(' | ')};
+const ada=(L,f,w,re)=>{const r=T(L,f,w);ok(re.test(r),L+' «'+w+'» di '+f+': '+r)},tak=(L,f,w,re)=>{const r=T(L,f,w);ok(!re.test(r),L+' «'+w+'» di '+f+' tidak boleh: '+r)};
+ada('pt','Quero que você venha comigo.','que',/querer que/);ada('pt','Falo alto para que você ouça.','para',/para que/);tak('pt','O professor pede que a gente leia.','que',/o que/);
+ada('ja','日本へ行ったことがあります。','こと',/ことがある/);ada('ja','音楽を聞きながら勉強します。','ながら',/ながら/);tak('ja','雨が降っているので、家にいます。','降って',/^って|\| って/);
+ada('zh','完成任务让他很有成就感。','有',/有/);ada('de','Auf dem Markt zahlt man bar.','Auf',/Auf/);ada('es','Su novio es de Monterrey.','es',/ser/);ada('tl','May gas station malapit sa tulay.','sa',/\bsa\b/);
+for(const l of ['pt','en','ja'])ok(X.mtCari(l,'zzzqqq').flat().length==0,'cari kosong '+l);
+let R=X.mtCari('pt','supaya');ok(/para que/.test(R[0][0][4]),'cari arti Indonesia');ok(X.mtCari('pt','querer que')[0].some(g=>/^querer que/.test(g[4])),'cari pola');ok(new Set(R.flat()).size==R.flat().length,'hasil tidak ganda');
+for(const l of X.D.GL.map(x=>x[0])){const P=X.D.G.filter(g=>g[1]==l),G=X.mtGrup(P,1);ok(G.reduce((a,o)=>a+o.a.length,0)==P.length,'kelompok memuat semua topik '+l);ok(new Set(G.map(o=>o.k)).size==G.length,'kunci kelompok unik '+l);ok(X.mtPolaIdx(l).size>5,'indeks pola '+l)}
+{const g=X.D.G.find(g=>g[1]=='pt'&&g[2]=='A2'&&(g[8]||[]).some(x=>/^Level:/.test(x))),h=X.mtSum;ok(g&&h.test(g[8].find(x=>/^Level:/.test(x))),'catatan sumber level dikenali');ok(!h.test('Kenali dulu bunyinya.')&&!h.test('Levelnya sama'),'catatan belajar tidak ikut dilipat')}
+console.log(fail?'test_materi GAGAL '+fail:'test_materi OK '+n);process.exit(fail?1:0);
 
 //#### test_modes.js
 /* A4: uji semua sel soal Jerman/Belanda (semua mode x kasus): tanpa error, tanpa undefined/NaN. node tests/test_modes.js */
@@ -3127,7 +3191,7 @@ L.grammar=JSON.parse(rd('tests/kartu_lama.json')).grammar;ada.grammar=new Set(X.
 for(const l in L){const h=L[l].split('\n'),hl=h.filter(k=>!ada[l].has(k));ok(!hl.length,l+': '+hl.length+' ID kartu lama hilang, mis. '+hl.slice(0,3))}
 const sw=rd('docs/sw.js');ok(idx.every(f=>sw.includes("'"+f.slice(5)+"'"))&&db.daftar().every(f=>sw.includes("'database/"+f+".json'")),'SHELL sw.js tidak memuat semua berkas data (rakit.py --cek)');
 /* daftar di pemuat halaman = isi folder */
-const mu=vm.runInNewContext(rd('docs/js/db-muat.js').match(/const DB_BERKAS=.*/)[0]+';DB_BERKAS',{});ok([...mu].sort().join()==db.daftar().filter(f=>!/^(kalimat|bacaan)/.test(f)).sort().join(),'DB_BERKAS di db-muat.js beda dari isi docs/database');
+const mu=vm.runInNewContext(rd('docs/js/db-muat.js').match(/const DB_BERKAS=.*/)[0]+';DB_BERKAS',{});ok([...mu].sort().join()==db.daftar().filter(f=>!/^(kalimat|bacaan|grammar_pov|poliglot)/.test(f)).sort().join(),'DB_BERKAS di db-muat.js beda dari isi docs/database');
 /* satu berkas hilang atau terpotong -> penjaga menolak */
 for(const h of ['kosakata/ja','kosakata/ko','konsep','grammar/ja','grammar/ar','tag_grammar','grammar_tertukar','clue_kosakata','game/soal_grammar','game/kasus','pemula','furigana','padanan','lencana','prompt_ai']){const m=db.mentah();delete m[h];let c={};try{c=muat(m,idx)}catch(e){}ok(!c.DATA_OK,'penjaga lolos tanpa '+h)}
 {const m=db.mentah();m['kosakata/zh'].baris.length=100;ok(!muat(m,idx).DATA_OK,'penjaga lolos dengan zh terpotong')}
@@ -3150,7 +3214,7 @@ for(const L of ['zh','ja','de','nl','en','eo']){const P=pool([L]);ok(X.udUrut(P)
 S.o.ord='rand';const R=pool(['ko']);ok(X.udUrut(R)===R,'acak tidak boleh diubah');S.o.ord='seq';
 S.o.ff=['ko:TOPIK 1'];ok(X.lgDulu(V.D.L)[0][0]=='ko'&&X.lgDulu(V.D.L).length==V.D.L.length,'bahasa pilihan harus pertama');
 const hit={ko:21,ru:33,ar:28};for(const L in X.HRF)X.HRF[L].g.forEach(g=>g[1].forEach(x=>ok(x.length==6&&x.every(Boolean),L+' huruf tidak lengkap '+x[0])));
-ok(new Set(X.HRF.ru.g.flatMap(g=>g[1].map(x=>x[0]))).size==33,'huruf Kiril harus 33');ok(new Set(X.HRF.ar.g.flatMap(g=>g[1].map(x=>x[0])).filter(x=>x.length==1&&x!='ء')).size==28,'huruf Arab harus 28');
+ok(new Set(X.HRF.ru.g.slice(0,5).flatMap(g=>g[1].map(x=>x[0]))).size==33,'huruf Kiril harus 33');ok(new Set(X.HRF.ar.g.flatMap(g=>g[1].map(x=>x[0])).filter(x=>x.length==1&&x!='ء')).size==28,'huruf Arab harus 28');
 for(const L in X.HRF)X.HRF[L].g.forEach(g=>{ok(new Set(g[1].map(x=>x[1])).size>=4,L+' '+g[0]+': pilihan kurang');ok(new Set(g[1].map(x=>x[1])).size==g[1].length,L+' '+g[0]+': bunyi kembar')});
 console.log(n+' cek pemula'+(bad?', '+bad+' GAGAL':' lulus'));process.exit(bad?1:0);
 
@@ -3330,6 +3394,58 @@ S.o={pb:{zh:4,ko:1}};N=X.udUrut(G);A.deepEqual(hit(N,28),{zh:16,en:8,ko:4});N=X.
 S.o={pb:{zh:4,ko:1}};let P=V.slice(),j={};for(let i=0;i<42;i++){const k=X.udUrut(P)[0];X.udCatat(k,1);S.o.fcn=k;j[lg(k)]=(j[lg(k)]|0)+1;P=P.filter(x=>x!=k)}A(Math.abs(j.zh-24)<=1&&Math.abs(j.en-12)<=1&&Math.abs(j.ko-6)<=1,JSON.stringify(j));
 const cd=R('cadang.js');A(/\.\.\.gmProg\(\)/.test(cd)&&/lib:S\.lib,sl:S\.sl/.test(cd));
 console.log('test_porsi OK');
+
+//#### test_poliglot.js
+/* 9.55.0: «Useful for polyglot»: data utuh, terpasang di kartu dan Materi, urutan bahasa, kawan palsu, dan tahan tanpa data */
+const fs=require('fs'),path=require('path'),vm=require('vm'),R=path.join(__dirname,'..'),rd=f=>fs.readFileSync(path.join(R,f),'utf8'),db=require('../tools/db.js');let n=0,bad=0;const ok=(c,t)=>{n++;if(!c){bad++;console.log('GAGAL',t)}};
+const V=require('./load.js'),D=V.D,GK={},K={};for(const g of D.G)GK[g[0]]=g;for(const c of D.C)K[c[0]]=c;
+const c={D,GK,K,S:{o:{}},esc:s=>String(s),spk:()=>'',kluBaris:s=>s,aktifLg:()=>c.ak,ak:[],vtSplitEx:s=>{const m=/^(.*) \((.*)\)$/.exec(s);return m?{f:m[1],i:m[2]}:{f:s,i:''}}};vm.createContext(c);
+vm.runInContext(rd('docs/js/klu.js').match(/const kluArt=.*/)[0]+'\n'+rd('docs/js/gsb-load.js').match(/var PGD=.*/)[0]+'\n'+rd('docs/js/poliglot.js')+';this.X={pgKata,pgGram,dbPoliglot}',c);
+const kt=(k,l,i=0)=>c.X.pgKata(K[k],l,K[k][3][l][i]);
+ok(kt('N:bunga','es')===''&&c.X.pgGram(D.G[0][0])==='','tanpa data harus kosong, tidak galat');
+c.X.dbPoliglot(JSON.parse(rd('docs/database/poliglot.json')));
+let h=kt('N:sekolah','ja');ok(h.includes('Useful for polyglot')&&h.includes('学校')&&h.includes('학교')&&h.includes('Huruf Han'),'学校 zh ja ko');
+c.ak=['es','pt'];h=kt('N:bunga','es');ok(h.indexOf('Portugis')>0&&h.indexOf('Portugis')<h.indexOf('Prancis'),'bahasa yang dipelajari didahulukan');ok(h.includes('Bahasa lain'),'bahasa lain dilipat');
+h=kt('N:sekolah','en');ok(!/<b lang=en[^>]*>school</.test(h),'kata kartu sendiri tidak diulang');
+const fl=D.C.find(x=>(x[3].de||[]).some(e=>e[0]=='das Gift'));ok(fl&&c.X.pgKata(fl,'de',fl[3].de.find(e=>e[0]=='das Gift')).includes('beda arti'),'kawan palsu Gift');
+c.ak=['ja','ko'];const gj=D.G.find(g=>g[1]=='ja'&&/^は（topik/.test(g[4]));h=c.X.pgGram(gj[0]);ok(h.includes('저는')&&h.includes('data-a=gopen'),'grammar は dan 는');
+c.S.o.pg='off';ok(kt('N:sekolah','ja')==='','bisa dimatikan');
+const T=s=>db.baca('poliglot/'+s).baris;ok(T('kata').length>9000&&T('palsu').length>1000&&T('grammar').length>=245,'jumlah isi');
+c.S.o.pg='on';{const r=T('kata').find(r=>r[2].some(a=>a[0]=='ko'&&a[1]=='학생')&&r[2].some(a=>a[0]=='ja'&&a[1]=='学生'));ok(r,'学生 dan 학생 satu kelompok walau beda konsep');const q=T('kata').find(r=>r[1]=='q');ok(q&&c.X.pgKata(K[q[0]],'zh',K[q[0]][3].zh.find(e=>e[0]==q[2][0][1])).includes('Ada huruf Han yang sama'),'sebagian huruf Han sama')}
+ok(T('palsu').every(r=>/^[ps]$/.test(r[0])&&r[1].length>1&&r[1].every(a=>a[1]&&a[2])),'kawan palsu lengkap');
+/* contoh grammar tidak boleh kembar bahasa dalam satu kelompok */
+ok(T('grammar').every(r=>new Set(r[3].map(a=>a[0])).size==r[3].length),'satu baris per bahasa');
+ok(/pgKata\(c,id,e\)/.test(rd('docs/js/app.js'))&&/pgKata\(c,L,e\)/.test(rd('docs/js/materi.js'))&&/pgGram\(k\)/.test(rd('docs/js/materi.js'))&&/pgGram\(k\)/.test(rd('docs/js/klu.js')),'terpasang di flashcard dan Materi');
+ok(/pgMuat\(\)/.test(rd('docs/js/gsb-load.js'))&&/dbPoliglot\(/.test(rd('build_single.py')),'pemuat ZIP dan HTML');
+console.log(bad?bad+' gagal':n+' cek poliglot lolos');if(bad)process.exit(1);
+
+//#### test_pov.js
+/* Catatan sudut pandang Indonesia: tiap kartu grammar punya satu, tampil di kotak kartu dan Materi, ikut HTML tunggal. node tests/test_pov.js */
+const fs=require('fs'),path=require('path'),vm=require('vm'),db=require('../tools/db.js'),rd=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
+let bad=0;const ok=(c,m)=>{if(!c){bad++;console.log('GAGAL',m)}};
+const P={},L=db.baca('bahasa').baris.map(b=>b[0]);for(const l of L){const g=db.baca('grammar/'+l).baris,p=db.baca('grammar_pov/'+l).baris;ok(g.length==p.length&&g.every((r,i)=>r[0]==p[i][0]),l+': catatan tidak satu per kartu');
+ for(const[k,c]of p){P[k]=c;ok((c.match(/«/g)||[]).length==(c.match(/»/g)||[]).length,'tanda petik '+k);ok(!/[<>|]|\s$|^\s|\bTODO\b/.test(c),'isi '+k)}}
+const c={GPOV:{}};vm.createContext(c);vm.runInContext(rd('docs/js/gsb-load.js').match(/const dbPov=.*/)[0].replace('const ','var ')+rd('docs/js/klu.js').match(/const gpovHtml=.*/)[0].replace('const ','var ')+';var kluBaris=s=>esc(s)'+';var esc=s=>String(s).replace(/</g,"&lt;")',c);
+const k0=Object.keys(P)[0];ok(c.gpovHtml(k0)==='','tanpa data harus kosong');for(const l of L)c.dbPov(db.baca('grammar_pov/'+l));ok(Object.keys(c.GPOV).length==Object.keys(P).length,'jumlah terpasang');ok(c.gpovHtml(k0).includes('sudut pandang')&&c.gpovHtml('kartu sendiri')==='','tampilan');
+ok(/gpovHtml\(k\)/.test(rd('docs/js/klu.js'))&&/gpovHtml\(g\[0\]\)/.test(rd('docs/js/app.js')),'belum dipasang di kartu dan Materi');ok(/ambil\('grammar_pov'\)\.catch/.test(rd('docs/js/gsb-load.js'))&&/dbPov\(/.test(rd('build_single.py')),'pemuat');
+console.log(bad?bad+' GAGAL':Object.keys(P).length+' catatan lengkap');process.exit(bad?1:0);
+
+//#### test_prompt.js
+/* Panduan di prompt/ tidak boleh menyebut berkas, alat, tes, atau kode kartu yang sudah tidak ada: itu sebab utama kerja dua kali. node tests/test_prompt.js */
+const fs=require('fs'),path=require('path'),R=path.join(__dirname,'..'),rd=f=>fs.readFileSync(path.join(R,f),'utf8'),ada=f=>fs.existsSync(path.join(R,f));
+let bad=0,n=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+const P=fs.readdirSync(path.join(R,'prompt')).filter(f=>f.endsWith('.md')&&f!='arsip-prompt-lama.md'),F=[...P.map(f=>'prompt/'+f),'CLAUDE.md','PANDUAN_UPDATE.md','README.md','docs/database/BACA-SAYA.md'];
+const JS=fs.readdirSync(path.join(R,'docs/js')),TES=new Set([...rd('tests/semua_tes.txt').matchAll(/^\/\/#### (test_\w+)\.js/gm)].map(m=>m[1]).concat(fs.readdirSync(__dirname).map(f=>f.replace(/\.js$/,''))));
+const db=require('../tools/db.js'),K=new Set(db.baca('bahasa').baris.flatMap(b=>db.baca('grammar/'+b[0]).baris.map(r=>r[12])));
+for(const f of F){const s=rd(f);
+ for(const m of s.matchAll(/(?:tools|docs|tests|prompt)\/[\w./-]*[\w]/g)){const x=m[0],ek=s[m.index+x.length]||'';if('<{*…'.includes(ek)||/[<{*]/.test(s.slice(m.index,m.index+x.length+2))||/baru|nama|-$/.test(x)||f.startsWith('prompt/playstore'))continue;ok(ada(x)||ada(x+'.js')||ada('docs/js/'+x),f+': '+x+' tidak ada')}
+ for(const m of s.matchAll(/`([\w-]+\.md)`/g))ok(ada('prompt/'+m[1])||ada(m[1])||ada('docs/database/'+m[1]),f+': '+m[1]+' tidak ada');
+ for(const m of s.matchAll(/`([a-z][\w-]*\.js)`/g))ok(JS.includes(m[1])||ada('tools/'+m[1])||ada('tests/'+m[1])||TES.has(m[1].slice(0,-3))||ada('docs/'+m[1])||ada('docs/js/prompt/'+m[1]),f+': '+m[1]+' tidak ada');
+ for(const m of s.matchAll(/`(test_\w+)(?:\.js)?`/g))ok(TES.has(m[1]),f+': tes '+m[1]+' tidak ada')}
+{const s=rd('prompt/pecah-makna-grammar.md');for(const m of s.matchAll(/^- (zh|ja|de|nl|en|ko|ru|ar|pt|tr|tl|es|fr): (.*)$/gm)){for(const q of m[2].matchAll(/\b((?:[abc]\d|[hn]\d|topik\d)-\d{3})\b/g))ok(K.has(m[1]+'-'+q[1]),'pecah-makna: kartu '+m[1]+'-'+q[1]+' tidak ada')}}
+{const L=rd('prompt/README.md'),x=P.filter(f=>f!='README.md'&&!f.startsWith('playstore')&&!L.includes(f));ok(!x.length,'prompt yang tidak terdaftar di prompt/README.md: '+x)}
+ok(/status\.js/.test(rd('tools/rakit.py')),'rakit.py harus menulis STATUS.md');
+console.log(bad?bad+' GAGAL dari '+n:n+' rujukan di panduan masih ada');process.exit(bad?1:0);
 
 //#### test_pv.js
 /* Uji game Preposisi Verba & Adjektiva (pve/pvd/pvn): node tests/test_pv.js */
@@ -3525,7 +3641,7 @@ const fs=require('fs'),path=require('path'),R=path.join(__dirname,'..');let bad=
 const db=require('../tools/db.js');
 for(const l of['ko','ru','ar','pt','tr','tl','es','fr']){const G=db.baca('grammar/'+l).baris,jml={},seen=new Map(),dobel=new Set(['No conozco a nadie aquí.','Las luces están apagadas.','Tengo un amigo que habla japonés.']);/* tiga kalimat es yang sejak dulu dipakai dua kartu */
  ok(G.filter(r=>r[0]!='g|'+l+'|'+r[1]+'|'+r[3]).length>=3,l+': kartu yang judulnya dipersempit harus tetap memakai ID lama');
- for(const r of db.baca('kalimat/'+l).baris){jml[r[0]]=(jml[r[0]]||0)+1;ok(!seen.has(r[2])||dobel.has(r[2]),l+' kalimat ganda: '+r[2]+' ('+seen.get(r[2])+', '+r[0]+')');seen.set(r[2],r[0])}for(const g of G)ok(jml[g[0]]==15,g[0]+' = '+jml[g[0]]+' kalimat')}
+ for(const r of db.baca('kalimat/'+l).baris){jml[r[0]]=(jml[r[0]]||0)+1;ok(!seen.has(r[2])||dobel.has(r[2]),l+' kalimat ganda: '+r[2]+' ('+seen.get(r[2])+', '+r[0]+')');seen.set(r[2],r[0])}for(const g of G)ok(g[1]=='A0'||jml[g[0]]==15,g[0]+' = '+jml[g[0]]+' kalimat')}
 const ja=rd('docs/database/grammar/ja.json'),C=JSON.parse(rd('tools/tulis_ulang/catatan_ja.json'));for(const k in C)for(const[,a,z]of C[k]){ok(!ja.includes(JSON.stringify(a)),'catatan lama masih ada '+k+': '+a);ok(ja.includes(JSON.stringify(z)),'catatan baru hilang '+k)}
 console.log(bad?bad+' GAGAL dari '+n:'satu makna lulus: '+n);process.exit(bad?1:0);
 
@@ -3802,8 +3918,8 @@ const fs=require('fs'),path=require('path'),V=require('./load.js'),D=V.D;let n=0
 const dir=path.join(__dirname,'..','tools','split_umum'),db=require('../tools/db.js'),KAL={};
 for(const f of fs.readdirSync(dir)){let L=null,b=null;for(const l of fs.readFileSync(path.join(dir,f),'utf8').split('\n')){
  if(l[0]=='@'){const[a,v,i]=l.slice(1).split('|').map(x=>x.trim());L={a,v,i:+i,n:0,c:D.G.filter(g=>g[1]==a&&g[2]==v)};if(!KAL[a]){KAL[a]={};for(const r of db.baca('kalimat/'+a).baris)(KAL[a][r[0]]=KAL[a][r[0]]||[]).push([r[2],0,0,0,0,r[7]])}L.b=L.c.map(g=>KAL[a][g[0]]||[])}
- else if(l[0]=='='){const j=l.slice(1).split('|')[0].trim(),i=L.c.findIndex(g=>g[4]==j),m=L.a+' '+L.v+' '+j;T(i>=0,'kartu ada '+m);if(i<0)continue;
-  T(L.n?i>L.i:i==L.i,'urutan '+m);L.n++;const r=L.b[i]||[];T(r.length==15,'15 kalimat '+m+' '+r.length);T(r.every(x=>(x[5]||'').trim()),'dua warna '+m);T(L.c[i][7].length==3,'3 contoh '+m);T(new Set(r.map(x=>x[0].trim())).size==r.length,'kalimat kembar '+m)}}}
+ else if(l[0]=='='){const j=l.slice(1).split('|')[0].trim(),i=L.c.findIndex(g=>g[4]==j)+(L.a=='nl'&&L.v=='A1'?22:0)/* 22 kartu bunyi pindah ke A0 (9.42.0) */,m=L.a+' '+L.v+' '+j;const o=L.a=='nl'&&L.v=='A1'?22:0;T(i>=o,'kartu ada '+m);if(i<o)continue;
+  T(L.n?i>L.i:i==L.i,'urutan '+m);L.n++;const r=L.b[i-o]||[];T(r.length==15,'15 kalimat '+m+' '+r.length);T(r.every(x=>(x[5]||'').trim()),'dua warna '+m);T(L.c[i-o][7].length==3,'3 contoh '+m);T(new Set(r.map(x=>x[0].trim())).size==r.length,'kalimat kembar '+m)}}}
 console.log(n+' cek, '+bad+' gagal');if(bad)process.exitCode=1;
 
 //#### test_srsx.js
@@ -4314,6 +4430,17 @@ ok(sp('Saya membuka payung karena hujan.','Menggunakan payung')=='payung','longg
 ok(sp('Memang hebat ya.','Menancapkan~ menyorot')===null,'tak cocok -> null');
 console.log(fail?'ADA GAGAL '+fail:'test_tagverify: lolos');process.exit(fail?1:0)
 
+//#### test_tata_a0.js
+/* 9.42.0: level A0 di grammar 14 bahasa, kartu bunyi lama pindah tanpa ganti id, saringan lama ikut membuka A0, dan isi pelajaran lengkap. */
+const fs=require('fs'),path=require('path'),vm=require('vm'),V=require('./load.js'),D=V.D,J=f=>fs.readFileSync(path.join(__dirname,'..','docs','js',f),'utf8');let n=0,bad=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+ok(D.GL.length==14,'14 bahasa');for(const l of D.GL){ok(l[3][0]=='A0',l[0]+' punya A0');const G=D.G.filter(g=>g[1]==l[0]&&g[2]=='A0');ok(G.length>=5,l[0]+' kartu A0 '+G.length);for(const g of G){ok(g[5],'aturan '+g[0]);if(g[0].includes('|A0|')){ok(g[7].length==4&&g[7].every(e=>e.split('\n').length==3&&e.split('\n').every(Boolean)),'contoh '+g[0]);ok(g[6],'bunyi '+g[0])}}}
+for(const[l,x]of[['nl',23],['eo',6],['ar',6]])ok(D.G.filter(g=>g[1]==l&&g[2]=='A0').length==x,l+' '+x+' kartu A0');ok(D.G.some(g=>g[0]=='g|nl|A1|ui'&&g[2]=='A0'),'id lama tetap');
+const ap=J('app.js'),i=ap.indexOf('function a0Saring('),f=ap.slice(i,ap.indexOf('a0Saring();',i+30)),GK={};D.G.forEach(g=>GK[g[0]]=g);
+const uji=(o,srs,gf)=>{const S={o,srs:srs||{},gf:gf||[]};new Function('S','GK','D','lang',f+';a0Saring();a0Saring()')(S,GK,D,k=>k.split('@')[1]);return S};
+let S=uji({gff:['nl:A1','nl:B1','de:B1','fr:A1']});ok(JSON.stringify(S.o.gff)=='["nl:A0","nl:A1","nl:B1","de:B1","fr:A0","fr:A1"]','saringan '+S.o.gff);
+const srs={};for(let j=0;j<50;j++)srs['N:'+j+'@fr']={t:2};ok(uji({gff:['fr:A1','nl:A1']},srs).o.gff.join()=='fr:A1,nl:A0,nl:A1','yang sudah mahir tidak dibanjiri kartu A0');ok(!uji({gff:[]}).o.gff.length,'saringan kosong tetap kosong');
+ok(!/A0/.test(J('ai-class.js').match(/fg\.push/)?'':'A0'),'');console.log('test_tata_a0: '+n+' cek, '+bad+' gagal');process.exitCode=bad?1:0;
+
 //#### test_teks.js
 /* v8.0.0: Teks terpadu (Reading+Listening), garis bawah level, kata kerja terpisah, popup. Jalankan: node tests/test_teks.js */
 const fs=require('fs'),vm=require('vm'),path=require('path');
@@ -4385,7 +4512,7 @@ ok(!/Listening/.test(v)&&/Teks/.test(v),'libView: tab Teks (tanpa Listening)');
 const row=X.libRow(rd,null,null);ok(/data-a=libdet/.test(row)&&/data-a=libplay/.test(row)&&/data-a=libr/.test(row)&&/data-a=libh/.test(row),'libRow Teks: Baca + Putar + dua penanda');
 ok(!/class=lbd/.test(row)&&/data-a=libmenu/.test(row)&&/lbact/.test(row),'libRow: tanpa detail inline (baca = Studio), ada menu ⋯ kelola');
 const tb=X.libView();ok(((tb.match(/<input[^>]*type=search/g)||[]).length)==1&&!/data-l=fq/.test(tb),'libView: hanya SATU kolom cari (judul + isi + kartu)');
-ok(((tb.match(/data-l=srt/g)||[]).length)==1,'libView: urutan dipilih di satu tempat');
+ok(((tb.match(/data-l=srt/g)||[]).length)==0&&((tb.match(/data-lbsar/g)||[]).length)==1,'libView: saringan dan urutan dilipat di satu tombol');ok(((require('fs').readFileSync(require('path').join(process.env.VDOCS||'docs','js/pustaka.js'),'utf8').match(/<select data-l=srt/g)||[]).length)==1,'urutan dipilih di satu tempat');
 /* simpan: 'l' → 'r' */
 const r=X.libParse('=== TEKS DEUTSCH ===\n[1.1] Ich stehe auf.\n\n=== TERJEMAHAN INDONESIA ===\n[1.1] Aku bangun.',{L:'de',title:'',fmt:'auto'});
 const l0=S.lib.length;X.libSaveR(r,'l',0,true);ok(S.lib.length==l0+1&&S.lib[0].k=='r','libSaveR dengan jenis lama "l" disimpan sebagai Teks');

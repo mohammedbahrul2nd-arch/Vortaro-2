@@ -119,7 +119,7 @@ async function cdMingguan(f){const c=S.o.cdO;if(!c||!c.f||Date.now()-(c.m||0)<60
 function cdGabung(d,diam){const baru=!diam&&!Object.keys(S.srs).length&&!Object.keys(S.lg).length;
  const x=JSON.parse(JSON.stringify(d));if(x.o){delete x.o.cdO;delete x.o.lok}
  VRS.backup(S,'pre');gmImpData(x,baru);if(x.legacy2)S.legacy2=Object.assign({},x.legacy2,S.legacy2||{});
- if(typeof fcHiBetul=='function')fcHiBetul(S);if(!diam)fcCur=null;fcQV++;save();if(!diam||!fcCur)render();if(typeof fcPulihOto=='function')fcPulihOto();
+ if(typeof fcHiBetul=='function')fcHiBetul(S);if(typeof a0Saring=='function')a0Saring(baru&&d.o&&!d.o.a0m);if(!diam)fcCur=null;fcQV++;save();if(!diam||!fcCur)render();if(typeof fcPulihOto=='function')fcPulihOto();
  const t=cdCatatan(),isi=cdIsi();if(!t||!cdBanding(t,isi).length)cdCatat(isi)}
 /* sambungkan satu berkas: isi lamanya SELALU diambil dulu, baru ditulis */
 async function cdSambung(h,nama,sumber,dir){const t=await(await(sumber||h).getFile()).text();let d=null;
@@ -213,7 +213,7 @@ async function cdPeriksa(files){const A=await Promise.all([...files].map(async f
   (B.some(x=>x.d.o)?'<button type=button class=pri data-cd=pulih data-v=1>Pulihkan progres dan pengaturan</button><button type=button data-cd=pulih data-v=0>Progres saja</button>':'<button type=button class=pri data-cd=pulih data-v=0>Pulihkan</button>')+'<a role=button tabindex=0 data-cd=tutup>Batal</a>')}
 async function cdPulihkan(setel){const A=cdPilihan;cdPilihan=null;cdTutupLayar();if(!A)return;const out=[];await VRS.backup(S,'pre');
  try{for(const d of A){gmImpData(d,!!setel).forEach(x=>out.push(x));if(d.legacy2)S.legacy2=Object.assign({},d.legacy2,S.legacy2||{})}}catch(e){toast('Sebagian berkas tidak bisa dibaca.')}
- if(typeof fcHiBetul=='function')fcHiBetul(S);fcCur=null;fcQV++;save();render();if(typeof fcPulihOto=='function')fcPulihOto();if(out.length)toast('Dipulihkan ✓ Untuk membatalkan: Cadangan, lalu Salinan di perangkat ini.')}
+ if(typeof fcHiBetul=='function')fcHiBetul(S);if(typeof a0Saring=='function')a0Saring(setel&&A.some(d=>d.o&&!d.o.a0m));fcCur=null;fcQV++;save();render();if(typeof fcPulihOto=='function')fcPulihOto();if(out.length)toast('Dipulihkan ✓ Untuk membatalkan: Cadangan, lalu Salinan di perangkat ini.')}
 /* ---------- hapus semua: tawarkan simpan dulu ---------- */
 let cdHapusYa=0;
 function cdHapusTanya(){const r=cdRingkas(cdIsi()),an=n=>n.toLocaleString('id-ID');cdLayar(`<h2>Hapus semua progres?</h2><p>${an(r.srs.length)} kartu, ${an(r.lg.length)} hari belajar, dan ${an(r.xp.length)} lencana akan hilang. Pustaka tidak dihapus.</p><button type=button class=pri data-cd=simpan>Simpan cadangan dulu</button><button type=button data-cd=hapusya>Hapus semua progres</button><a role=button tabindex=0 data-cd=tutup>Batal</a>`)}

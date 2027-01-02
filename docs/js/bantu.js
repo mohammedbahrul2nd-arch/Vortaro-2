@@ -4,7 +4,7 @@ const BTU=[
  ['Mulai belajar','Tekan Mulai belajar. Lihat kartunya, coba ingat artinya, lalu tekan Tampilkan jawaban. Terakhir, pilih seberapa ingat kamu.','Mulai belajar',()=>vrTab('fc')],
  ['Tahu arti tombol Lagi, Sulit, Baik, Mudah','Lagi: kamu lupa. Sulit: ingat, tapi susah. Baik: ingat. Mudah: langsung ingat. Tidak ada jawaban yang salah; aplikasi hanya memakai pilihanmu untuk menentukan kapan kartu muncul lagi.','Baca cara pakai',()=>hiKe('set',null,'Cara pakai')],
  ['Membetulkan tombol yang salah tekan','Tekan panah melengkung di atas kartu. Kartu tadi kembali dan kamu bisa memilih lagi.'],
- ['Belajar huruf dan cara menulisnya','Untuk Jepang, Mandarin, Korea, Rusia, dan Arab ada Pelajaran A0. Kamu mengenal huruf sedikit demi sedikit, lalu menulisnya dengan jari di layar.','Buka Pelajaran A0',()=>a0Pilih()],
+ ['Belajar huruf dan cara bacanya','Semua bahasa punya level A0: huruf, bunyi, dan aturan baca. Untuk Jepang, Mandarin, Korea, Rusia, dan Arab ada juga latihan menulis dengan jari di layar.','Buka Pelajaran A0',()=>a0Pilih()],
  ['Menampilkan atau menghilangkan cara baca (furigana, pinyin, IPA, Latin, harakat)','Cara baca kecil di atas huruf bisa dinyalakan atau dimatikan per bahasa, atau hanya untuk kata yang belum hafal. Untuk Arab: harakat ditampilkan atau disembunyikan.','Atur cara baca',()=>hiKe('set',null,'Cara baca'),()=>KKL.some(kkAktif)],
  ['Mengganti atau menambah bahasa','Bahasa yang kamu lepas tidak dihapus. Kemajuanmu di sana tetap tersimpan.','Pilih bahasa',()=>vrobBuka('ubah')],
  ['Membesarkan tulisan','Ada empat ukuran, dan langsung terlihat hasilnya.','Atur tulisan',()=>nyBuka()],

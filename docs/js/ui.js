@@ -68,15 +68,20 @@ function O(){try{return S.o}catch(_){return null}}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function icon(t){for(var i=0;i<IC.length;i++)if(t.indexOf(IC[i][0])>=0)return IC[i][1];return'\u25AB\uFE0F'}
 function label(t){t=t.replace(/^[^A-Za-z]+/,'');if(t.indexOf('Vortaro v')===0)return'Versi & pembaruan';if(t.indexOf('Penyimpanan')===0)return'Penyimpanan';return t.replace(/\s+/g,' ').slice(0,40)}
+/* satu baris keterangan atau nilai sekarang, supaya tahu isinya tanpa membuka */
+function ket(k){try{var o=S.o,n=0;switch(k){case'carapakai':return'Arti tombol dan cara kartu diulang';case'fs':return(o.nl|0)+' kartu baru, '+(o.rl|0)+' ulasan per hari';case'porsidangiliranbah':return'Bahasa mana yang lebih sering muncul';case'lockin':return o.lkEnd?'Sedang berjalan':'Waktu fokus tanpa gangguan';
+case'editketerangan':for(var t in S.ed||{})n+=Object.keys(S.ed[t]||{}).length;return n?n+' keterangan kamu ubah':'Belum ada yang kamu ubah';case'personal':return'Nama, kepadatan, dan animasi';case'temasuarahuruf':return({light:'Terang',dark:'Gelap'}[o.th]||'Ikut HP')+(o.tts===0?', tanpa suara':', suara menyala');case'carabaca':return'Furigana, pinyin, dan huruf Latin';case'kenyamanan':return'Huruf besar, kontras, buta warna';
+case'pengingathafalan':return'Notifikasi untuk belajar';case'cadanganpenyimpana':return cdStatus().t;case'aplikasivortaro':return'Pasang di HP, pakai tanpa internet';case'versipembaruan':return typeof GM_VER!='undefined'?'Versi '+GM_VER:''}}catch(_){}return''}
+function ketH(k){var x=ket(k);return x?'<small>'+esc(x)+'</small>':''}
 function key(t){return label(t).toLowerCase().replace(/[^a-z0-9]+/g,'').slice(0,18)}
 function st(){return vrSess().sg}
 function wrap(v){var kids=[].slice.call(v.children);
 kids.forEach(function(el){if(el.matches('h1,.vrsq,.vrg,p,.warn,.vrb'))return;var isDet=el.tagName==='DETAILS',t;
 if(el.matches('.vrp'))t='\u2728 Tampilan & Personalisasi';else if(isDet){var sm=el.querySelector(':scope>summary');t=sm?sm.textContent:'Pengaturan'}else{var b=el.querySelector('b');if(!b)return;t=b.textContent}
 var k=el.matches('.vrp')?'personal':(isDet&&el.dataset.d?el.dataset.d:key(t)),lab=el.matches('.vrp')?'Tampilan & Personalisasi':label(t);
-if(isDet){el.classList.add('vrg');el.dataset.vk=k;var sm2=el.querySelector(':scope>summary');if(sm2&&!sm2.querySelector('.vrgi')){sm2.innerHTML='<span class=vrgi>'+ikon(icon(t))+'</span><span class=vrgl>'+esc(lab)+'</span>'+(sm2.querySelector('.cnt')?sm2.querySelector('.cnt').outerHTML:'')}var s0=st();el.open=s0[k]!=null?!!s0[k]:false;el.addEventListener('toggle',function(){if(el.dataset.sq)return;var s3=st(),n3=el.open?1:0;if(s3[k]!==n3){s3[k]=n3;try{save()}catch(_){}}});return}
+if(isDet){el.classList.add('vrg');el.dataset.vk=k;var sm2=el.querySelector(':scope>summary');if(sm2&&!sm2.querySelector('.vrgi')){sm2.innerHTML='<span class=vrgi>'+ikon(icon(t))+'</span><span class=vrgt><span class=vrgl>'+esc(lab)+'</span>'+ketH(k)+'</span>'+(sm2.querySelector('.cnt')?sm2.querySelector('.cnt').outerHTML:'')}var s0=st();el.open=s0[k]!=null?!!s0[k]:false;el.addEventListener('toggle',function(){if(el.dataset.sq)return;var s3=st(),n3=el.open?1:0;if(s3[k]!==n3){s3[k]=n3;try{save()}catch(_){}}});return}
 var d=document.createElement('details');d.className='vrg';d.dataset.vk=k;var s=st(),op=s[k]!=null?!!s[k]:false;if(op)d.open=true;
-d.innerHTML='<summary><span class=vrgi>'+ikon(el.matches('.vrp')?'\u2728':icon(t))+'</span><span class=vrgl>'+esc(lab)+'</span></summary>';
+d.innerHTML='<summary><span class=vrgi>'+ikon(el.matches('.vrp')?'\u2728':icon(t))+'</span><span class=vrgt><span class=vrgl>'+esc(lab)+'</span>'+ketH(k)+'</span></summary>';
 el.parentNode.insertBefore(d,el);var body=document.createElement('div');body.className='vrgb';body.appendChild(el);d.appendChild(body);
 var fe=el.firstElementChild;if(fe&&fe.tagName==='B')el.classList.add('vrdup');
 d.addEventListener('toggle',function(){if(d.dataset.sq)return;var s2=st(),n=d.open?1:0;if(s2[k]!==n){s2[k]=n;try{save()}catch(_){}}})})}

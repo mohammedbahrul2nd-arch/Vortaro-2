@@ -1,40 +1,34 @@
 # Folder prompt: cara pakai
 
-> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
+Di chat baru, lampirkan ZIP proyek terbaru lalu tulis saja keinginanmu dengan kalimat biasa, atau **«buka folder prompt, lalu kerjakan …»** dengan kode di bawah.
 
-> Keputusan pemilik dan perintah rilis: `CLAUDE.md` di folder utama.
+Untuk Claude: baca `CLAUDE.md` (keputusan pemilik), `SUDAH-ADA.md` (yang sudah ada), `STATUS.md` (angka terbaru), lalu berkas tugasnya. Skrip siap pakai: `tools/pembuat/BACA-SAYA.md`. Kerjakan, lalu perbarui «Sisa» di berkas itu. Jangan membuat berkas prompt baru bila tugasnya sudah punya tempat.
 
-> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
-
-Di chat baru, lampirkan ZIP proyek terbaru lalu tulis: **«buka folder prompt, lalu kerjakan ko1»** (ganti ko1 dengan kode di bawah).
-
-Untuk Claude: kode = awalan nama file di folder ini. Baca file itu dan file rujukan yang disebutnya, kerjakan satu batch, perbarui Progres.
-Sebelum mengerjakan apa pun soal bentuk kata, baca `bahasa-sekali-jalan.md` §5–6: tabel verba sudah ada di `docs/js/konjug.js`.
-
-| Kode | Isi |
+| Permintaan pemilik | Berkas |
 |---|---|
-| ko1 → ko4 | Bahasa Korea: infrastruktur, kosakata, grammar, pelengkap |
-| tl1 → tl4 | Bahasa Tagalog: infrastruktur, kosakata, grammar, pelengkap |
-| ru1 → ru4 | Bahasa Rusia |
-| tr1 → tr4 | Bahasa Turki |
-| pt1 → pt4 | Bahasa Portugis (Brasil) |
-| ar1 → ar4 | Bahasa Arab (MSA) |
-| **database-supabase** | memindahkan semua isi ke `docs/database`, lalu Supabase; tahap 1–5 selesai; tulis «siapkan Supabase» bila mau launching |
-| **kosakata-level** | kosakata per level semua bahasa baru: keadaan, sumber resmi, alur, temuan. Cukup tulis «buatkan kosakata level X di bahasa Y» |
-| **game-baru** | «kembangkan game X di bahasa Y»: cukup tulis kalimat itu, tidak perlu kode |
-| **hak-cipta** | aturan memakai referensi, wajib untuk semua tugas isi |
-| playstore-01 → 07 | Menuju Play Store (tutorial manual: playstore-00) |
+| «buatkan kosakata level X», «cocokkan dengan ujian» | `kosakata-level.md` |
+| «+1.000 kosakata di bahasa paling sedikit», «kosakata khas» | `kosakata-level.md` §1c |
+| «+50 grammar di bahasa paling sedikit» | `bahasa-sekali-jalan.md` §3 butir d5 |
+| «tambah grammar level X di bahasa Y» | `bahasa-sekali-jalan.md` §2–§3, lalu `bahasa-<Y>.md` |
+| «lanjutkan kalimat grammar» bahasa lama (en nl de eo ja zh) | `kalimat-grammar.md` |
+| «perbaiki warna sorotan» | `audit-grammar.md` |
+| «pecah kartu grammar» | `pecah-makna-grammar.md` |
+| «tambah clue», «jangan tertukar» | `clue-kosakata.md` |
+| «lanjutkan polyglot», «tambah kawan palsu» | `poliglot.md` |
+| «kembangkan game X di bahasa Y» | `game-baru.md` |
+| «siapkan Supabase» | `database-supabase.md` |
+| «apa yang masih kurang?» | `temuan-kekurangan.md`, `STATUS.md` |
+| Play Store | `playstore-00-tutorial-manual.md` (bagian pemilik), `playstore-01` … `07` |
+| Bahasa baru ke-15, atau kode per bahasa | `bahasa-peta-infrastruktur.md` |
+| Memakai sumber luar apa pun | `hak-cipta.md` (wajib) |
 
-## Status dan urutan berikutnya (9.38.0)
-SELESAI di 8 bahasa baru: kosakata A1 dan A2 / TOPIK 1 dan 2 (levelnya sudah dicocokkan ke sumber, isinya belum ditinjau penutur), grammar A1 DAN A2 / TOPIK 1 DAN 2 dengan 15 kalimat dua warna per kartu, 4 game, Pustaka, Kelas AI. Korea juga TOPIK 3 dan 4; Spanyol juga B1 (20 kartu).
-Contoh dan penjelasan zh ja de eo sudah ditulis ulang semua (9.38.0). Kerjakan lebih dulu: asal isi en dan nl (`playstore-05-privasi-lisensi.md` butir 3), karena menahan penjualan.
-Sesudah itu:
-1. **kosakata-level** §2 butir 1: kata tata bahasa paling dasar yang belum punya kartu (ru не она это, ko 것 나 아니다, tr daha lütfen, tl ang mga).
-2. Tinjauan penutur asli untuk kartu A2 (daftar kartu dan sumbernya: `DAFTAR-GRAMMAR-A2.md`).
-3. Level berikutnya (B1 untuk fr ru tr tl pt ar, B2 untuk es, TOPIK 5 untuk ko): catat dulu nama pola dan levelnya dari sumber ujian (hanya nama, `hak-cipta.md`), baru tulis penjelasan dan kalimat sendiri. Alat: `tools/gram_blok.py`.
-4. Soal GCL level terendah.
-Cek terbaru: `python3 tools/cek_kalimat_baru.py --status`; angka kosakata: `kosakata-level.md` §1.
+Per bahasa: `bahasa-korea.md`, `bahasa-rusia.md`, `bahasa-turki.md`, `bahasa-tagalog.md`, `bahasa-portugis.md`, `bahasa-arab.md`, `bahasa-prancis.md`, `bahasa-spanyol-meksiko.md`. Kode lama ko1–ko4, ru1–ru4, dan seterusnya sudah digabung ke sini; tahap 1 sampai 3 semuanya selesai.
 
-`bahasa-sekali-jalan` dan `bahasa-peta-infrastruktur` = rujukan wajib semua bahasa baru.
+## Urutan berikutnya
+1. Asal isi en dan nl (`playstore-05-privasi-lisensi.md` butir 3): menahan penjualan. Perlu keterangan pemilik.
+2. «Jangan tertukar» untuk grammar 8 bahasa baru (sudah ditawarkan ke pemilik).
+3. Grammar level berikutnya: B2 untuk fr es ru tr pt ar (tl batch kedua), TOPIK 5 untuk ko. B1 sudah ada di semuanya. «Useful for polyglot» berikutnya: level 4.
+4. Bahasa lama: kalimat ja N1, kalimat yang kurang dari 15, warna sorotan, lalu en A2–C2.
+5. Soal Grammar Cloze 8 bahasa baru. 6. Tinjauan penutur asli.
 
-File lain (`bahasa-*`, `audit-grammar`, dll.) adalah tugas lama atau rujukan.
+`arsip-prompt-lama.md` hanya riwayat; tidak perlu dibaca. Prompt yang digabung di 9.43.1 masih ada utuh di ZIP 9.43.0.

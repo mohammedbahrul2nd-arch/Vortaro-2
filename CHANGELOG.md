@@ -1,3 +1,69 @@
+## 9.59.0
+- Useful for polyglot level 3 (B1, HSK 3, N3, TOPIK 3): kata serumpun, kawan palsu, 58 pola grammar; semua panduan di prompt diperbarui; alat pembuat isi disimpan di tools/pembuat
+
+## 9.58.0
+- Kosakata +3.000: Portugis, Arab, Rusia masing-masing +1.000
+
+## 9.57.0
+- Grammar +150 (fr B1, es B1, tl B2) dan 400 kosakata khas di 8 bahasa baru
+
+## 9.56.0
+- Useful for polyglot: dua level terendah diperiksa ulang, kata lintas konsep, kata Korea dari huruf Han, kawan palsu, dan hampir seratus pola grammar tambahan
+
+## 9.55.0
+- Useful for polyglot: kata serumpun, kawan palsu, dan pola grammar antarbahasa di flashcard dan Materi, mulai level dasar
+
+## 9.54.0
+- Grammar Inggris ditulis ulang dengan kata sendiri (penjelasan, contoh, soal, kelompok topik); kosakata Tagalog, Spanyol, Turki masing-masing +1.000
+
+## 9.53.0
+- Konfirmasi sendiri, hapus bisa diurungkan, Pengaturan berketerangan, layar baca lebih lega, Tebak Gender seragam, gerak jawaban.
+
+## 9.52.0
+- Layar game penuh, ringkasan sesi, Beranda/Pustaka/Statistik lebih ringkas, satu skala huruf.
+
+## 9.51.0
+- Turki, Arab, dan Rusia: level B1, masing-masing 50 kartu grammar baru.
+
+## 9.50.0
+- Kosakata Prancis +1.000; penjelasan satu poin satu baris; Games per bahasa; Beranda mendahulukan rencana; huruf dan bidang sentuh lebih besar
+
+## 9.49.0
+- Grammar dan Kosakata ditata ulang untuk belajar: halaman topik berurutan, Uji diri, daftar kata ringkas, sembunyikan arti
+
+## 9.48.0
+- Materi lebih nyaman: cari dan kelompok topik grammar, halaman topik dengan tombol bawah, Pustaka lebih ringkas, tautan popup kata ke Grammar dan Pustaka
+
+## 9.47.0
+- Portugis level B1: 50 kartu grammar baru dengan 750 kalimat latihan, penjelasan sudut pandang Indonesia, dan soal Lengkapi kalimat
+
+## 9.46.0
+- Kosakata Rusia bertambah 1.000 kata (A1 sampai B2) dengan tanda tekanan, cara baca, contoh, dan bentuk kata
+
+## 9.45.0
+- Tagalog level B1: 50 kartu grammar baru dengan 750 kalimat latihan, penjelasan sudut pandang Indonesia, dan soal Lengkapi kalimat
+
+## 9.44.0
+- Kosakata Arab bertambah 1.000 kata (A1 sampai B2) dengan contoh, cara baca, dan bentuk kata; tabel kata kerja Arab dibetulkan untuk beberapa pola
+
+## 9.43.1
+- Panduan di folder prompt dirapikan: satu berkas per bahasa, angka isi otomatis, dan penjaga agar tidak menyebut alat yang sudah dihapus
+
+## 9.43.0
+- Setiap kartu grammar (4.916, 14 bahasa) punya penjelasan dari sudut pandang orang Indonesia, di flashcard dan Materi
+
+## 9.42.0
+- Level A0 untuk 14 bahasa (abjad, bunyi, aturan baca) dan tata letak baru kartu grammar
+
+## 9.41.0
+- Flashcard bisa dijawab dengan mengetik atau bicara, persentasenya bisa diatur
+
+## 9.40.0
+- Flashcard lebih ringkas: Ingat tapi ada yang kurang, Lainnya untuk kartu ini, aman dari ketukan ganda
+
+## 9.39.1
+- Perbaikan flashcard terlempar ke Beranda, menu Materi, dan simpan Kelas AI yang membeku
+
 ## 9.39.0
 - Petunjuk flashcard kosakata dan grammar ditata ulang
 

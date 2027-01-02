@@ -1,0 +1,1576 @@
+# pasangan serumpun yang lolos pemeriksaan tetapi di bawah ambang hitungan: konsep|bahasa:kata ; bahasa:kata
+A:putih|en:white ; nl:wit
+A:putih|nl:wit ; de:weiß
+O:seratus|fr:cent ; es:cien
+O:seratus|fr:cent ; pt:cem
+O:seratus|es:cien ; pt:cem
+O:tidak|nl:niet ; de:nicht
+N:hidangan|es:platillo ; pt:prato
+O:sering|en:often ; de:oft
+V:keluar|es:salir ; pt:sair
+V:memukul|nl:slaan ; de:schlagen
+V:membuka|en:open ; de:öffnen
+V:menunggu|en:wait ; nl:wachten
+V:menunggu|en:wait ; de:warten
+V:menunggu|nl:wachten ; de:warten
+N:tempat|en:place ; nl:plaats
+N:bioskop|es:cine ; pt:cinema
+O:semua|fr:tout ; es:todo
+O:semua|es:todo ; pt:todos
+O:dua|fr:deux ; pt:dois
+N:kamar|nl:kamer ; de:Zimmer
+N:rumah|en:home ; de:Heim
+V:terbang|en:fly ; de:fliegen
+V:terbang|fr:voler ; pt:voar
+O:sangat|es:muy ; pt:muito
+A:kering|en:dry ; nl:droog
+A:tinggi|en:high ; nl:hoog
+N:pekerja|fr:travailleur ; es:trabajador
+V:menutup|en:shut ; nl:sluiten
+V:menutup|nl:sluiten ; de:schließen
+A:mahal|nl:duur ; de:teuer
+A:baik|en:good ; de:gut
+V:kembali|es:volver ; pt:voltar
+V:menjawab|en:answer ; nl:antwoorden
+V:melihat|nl:kijken ; de:gucken
+O:sembilan|fr:neuf ; es:nueve
+V:merasa|en:feel ; nl:voelen
+V:merasa|en:feel ; de:fühlen
+A:haus|en:thirsty ; nl:dorstig
+N:pelajaran|en:lesson ; nl:les
+A:tua|en:old ; de:alt
+N:guru|nl:leraar ; de:Lehrerin
+A:dingin|en:cold ; nl:koud
+A:dingin|en:cold ; nl:kil
+A:dingin|fr:froid ; es:frío
+O:enam|en:six ; nl:zes
+A:sibuk|en:busy ; nl:bezig
+A:sibuk|fr:occupé ; es:ocupado
+N:pintu|nl:deur ; de:Tür
+N:nama|fr:nom ; es:nombre
+N:pria|fr:homme ; es:hombre
+N:pria|fr:homme ; pt:homem
+N:selatan|en:south ; de:Süden
+N:tahun|nl:jaar ; de:Jahr
+N:teman|fr:ami ; es:amigo
+O:tujuh|en:seven ; nl:zeven
+A:panas|nl:heet ; de:heiß
+A:panas|es:caliente ; pt:quente
+N:tanggal|en:date ; nl:datum
+O:sepuluh|fr:dix ; es:diez
+V:mencoba|nl:proberen ; de:ausprobieren
+N:toko buku|nl:boekhandel ; de:Buchhandlung
+N:pohon|fr:arbre ; es:árbol
+V:berbicara|en:speak ; nl:spreken
+V:berbicara|fr:parler ; pt:falar
+O:empat|en:four ; nl:vier
+O:dia|en:her ; de:ihr
+N:cuaca|nl:weer ; de:Wetter
+N:teman sekelas|en:classmate ; nl:klasgenoot
+O:lima|fr:cinq ; es:cinco
+V:mencuci|en:wash ; de:abwaschen
+V:mencuci|en:wash ; de:auswaschen
+V:menulis|fr:écrire ; es:escribir
+O:terima kasih|en:thank you ; de:danke
+A:baru|nl:nieuw ; de:neu
+N:minggu|en:Sunday ; de:Sonntag
+V:beristirahat|en:rest ; nl:uitrusten
+N:sekolah|en:school ; de:Schule
+O:beberapa|en:some ; nl:sommige
+O:beberapa|nl:paar ; de:ein paar
+A:terkenal|nl:beroemd ; de:berühmt
+A:berguna|nl:nuttig ; de:nützlich
+O:lagi|nl:weer ; de:wieder
+O:ini|en:this ; de:dies-
+O:ini|en:this ; nl:dit
+O:ini|en:these ; nl:deze
+O:ini|nl:dit ; de:dies-
+V:tahu|nl:weten ; de:wissen
+V:tahu|fr:savoir ; es:saber
+N:pengetahuan|nl:kennis ; de:Kenntnisse
+V:duduk|en:sit ; de:setzen
+V:duduk|es:sentarse ; pt:sentar
+A:tenang|nl:rustig ; de:ruhig
+A:aman|fr:sûr ; es:seguro
+A:berbeda|nl:verschillend ; de:verschieden
+N:bagian|nl:deel ; de:Teil
+A:umum|nl:algemeen ; de:allgemein
+N:kamus|nl:woordenboek ; de:Wörterbuch
+V:bekerja|fr:travailler ; pt:trabalhar
+V:membawa|en:bring ; de:mitbringen
+V:jatuh|en:fall ; de:umfallen
+V:jatuh|es:caerse ; pt:cair
+A:rendah|fr:bas ; pt:baixo
+A:pendek|en:short ; nl:kort
+V:mengirim|en:send ; nl:verzenden
+V:membagi|nl:delen ; de:teilen
+O:baru saja|en:just ; nl:zojuist
+N:liburan|fr:vacances ; es:vacaciones
+V:bertemu|fr:rencontrer ; pt:encontrar-se
+N:kaki|en:foot ; nl:voet
+N:kaki|en:foot ; de:Fuß
+N:kaki|fr:pied ; es:pie
+N:ruang kelas|en:classroom ; nl:klaslokaal
+V:menerima|es:aceptar ; pt:aceitar
+V:menyalakan|nl:aanzetten ; de:anstellen
+N:udara|nl:lucht ; de:Luft
+N:contoh|fr:exemple ; es:ejemplo
+V:berlatih|nl:oefenen ; de:üben
+V:berlatih|nl:trainen ; de:trainieren
+A:sejuk|en:cool ; de:kühl
+V:bepergian|nl:reizen ; de:verreisen
+A:hijau|en:green ; nl:groen
+A:penuh|en:full ; nl:vol
+A:puas|nl:tevreden ; de:zufrieden
+N:burung|es:pájaro ; pt:pássaro
+V:menyentuh|nl:aanraken ; de:anrühren
+N:remaja|en:teenager ; nl:tiener
+A:ringan|en:light ; de:leicht
+A:cerah|en:sunny ; nl:zonnig
+A:cerah|fr:ensoleillé ; pt:ensolarado
+A:cerah|es:soleado ; pt:ensolarado
+A:ramah|fr:sympa ; es:simpático
+N:pintu masuk|nl:ingang ; de:Eingangstür
+V:menghitung|fr:compter ; es:contar
+V:menghitung|nl:berekenen ; de:rechnen
+V:menghitung|nl:uitrekenen ; de:rechnen
+N:matahari|fr:soleil ; es:sol
+N:sikap|nl:houding ; de:Haltung
+V:mendengarkan|fr:écouter ; pt:escutar
+N:gambar|fr:image ; es:imagen
+V:mendorong|es:empujar ; pt:empurrar
+N:mesin cuci|fr:machine à laver ; pt:máquina de lavar
+V:memilih|en:choose ; nl:kiezen
+V:memilih|nl:stemmen ; de:abstimmen
+N:salju|nl:sneeuw ; de:Schnee
+N:warna|es:color ; pt:cor
+N:malam|en:night ; nl:nacht
+O:karena|fr:parce que ; es:porque
+A:kotor|es:sucio ; pt:sujo
+V:berdiri|en:stand up ; nl:staan
+V:berdiri|nl:staan ; de:stehen
+N:karangan|fr:rédaction ; pt:redação
+N:pekerjaan rumah|en:homework ; nl:huiswerk
+V:mengatur|nl:regelen ; de:regulieren
+V:menyimpan|nl:bewaren ; de:aufbewahren
+N:selimut|fr:couverture ; pt:cobertor
+O:menuju|fr:en direction de ; pt:em direção a
+N:kemeja|fr:chemise ; es:camisa
+N:awal|en:beginning ; nl:begin
+N:desa|fr:village ; pt:vila
+N:kesalahan|en:fault ; nl:fout
+N:kesalahan|es:error ; pt:erro
+N:pisau|nl:mes ; de:Messer
+O:di bawah|en:under ; nl:onderaan
+O:di bawah|en:underneath ; nl:onderaan
+V:berpisah|fr:séparer ; es:separarse
+N:penyanyi|fr:chanteur ; pt:cantor
+N:penyanyi|es:cantante ; pt:cantor
+V:menggantung|en:hang ; nl:ophangen
+V:memperhatikan|fr:faire attention ; es:poner atención
+N:rapat|nl:vergadering ; de:Versammlung
+N:api|nl:vuur ; de:Feuer
+A:tepat waktu|en:punctual ; de:pünktlich
+O:sekali|es:una vez ; pt:vez
+A:kuat|en:strong ; nl:sterk
+O:hampir|nl:bijna ; de:beinahe
+V:berakhir|en:end up ; de:enden
+V:berakhir|nl:eindigen ; de:enden
+N:emas|en:gold ; nl:goud
+A:luar biasa|fr:merveilleux ; es:maravilloso
+A:segar|en:fresh ; nl:vers
+V:mulai|fr:commencer ; pt:começar
+A:mengantuk|en:sleepy ; nl:slaperig
+N:kekuatan|fr:force ; pt:força
+N:naga|en:dragon ; nl:draak
+V:merekam|nl:opnemen ; de:aufnehmen
+N:kuda|fr:cheval ; pt:cavalo
+O:setiap|nl:iedere ; de:jed-
+N:isi|nl:inhoud ; de:Inhalt
+A:gemuk|fr:gros ; es:gordo
+N:kulit|nl:huid ; de:Haut
+N:jembatan|en:bridge ; nl:brug
+N:pasir|es:arena ; pt:areia
+V:naik|nl:instappen ; de:einsteigen
+V:naik|nl:stijgen ; de:einsteigen
+A:dalam|nl:diep ; de:tief
+A:dalam|es:hondo ; pt:fundo
+V:menang|en:win ; de:gewinnen
+N:dunia|nl:wereld ; de:Welt
+N:kecelakaan|nl:ongeval ; de:Unfall
+N:ibu kota|nl:hoofdstad ; de:Hauptstadt
+V:mengikuti|nl:volgen ; de:verfolgen
+N:gula|es:azúcar ; pt:açúcar
+A:manis|en:sweet ; nl:zoet
+A:manis|es:dulce ; pt:doce
+V:melompat|fr:sauter ; es:saltar
+O:biasanya|nl:meestal ; de:meist
+V:setuju|fr:être d’accord ; es:estar de acuerdo
+N:otak|nl:hersenen ; de:Hirn
+O:di luar|es:afuera ; pt:fora
+N:mainan|fr:jouet ; es:juguete
+V:berharap|fr:espérer ; es:esperar que
+O:cukup|nl:tamelijk ; de:ziemlich
+N:domba|en:sheep ; nl:schaap
+N:domba|en:sheep ; de:Schaf
+N:domba|nl:schaap ; de:Schaf
+O:sejak|en:since ; nl:sinds
+N:permainan|es:juego ; pt:jogo
+N:majalah|nl:tijdschrift ; de:Zeitschrift
+O:akhirnya|nl:uiteindelijk ; de:endlich
+N:bibi|en:aunt ; nl:tante
+N:es|es:hielo ; pt:gelo
+V:menyalin|en:copy ; nl:kopiëren
+V:tenggelam|nl:zinken ; de:versinken
+O:kebanyakan|en:most ; de:zumeist
+N:kartun|fr:dessin animé ; pt:desenho animado
+N:rumah tangga|en:household ; de:Haushalt
+N:istri|fr:épouse ; es:esposa
+N:tangga|fr:escalier ; pt:escada
+V:bermimpi|en:dream ; de:träumen
+V:bermimpi|es:soñar ; pt:sonhar
+V:menggambarkan|fr:décrire ; es:describir
+V:menggambarkan|nl:beschrijven ; de:beschreiben
+V:memotong|nl:afsnijden ; de:schneiden
+V:mengonfirmasi|nl:bevestigen ; de:bestätigen
+N:bahan bakar|nl:brandstof ; de:Kraftstoff
+V:meyakinkan|nl:overtuigen ; de:überzeugen
+V:berpikir|nl:denken ; de:nachdenken
+V:mengisi|en:fill ; nl:vullen
+V:memberi makan|en:feed ; nl:voeden
+A:asin|fr:salé ; es:salado
+N:koper|es:maleta ; pt:mala
+N:sikat gigi|es:cepillo de dientes ; pt:escova de dentes
+N:jarum|en:needle ; de:Nadel
+N:kaca|fr:verre ; es:vidrio
+N:perbedaan|nl:onderscheid ; de:Unterschied
+V:mengganggu|nl:verstoren ; de:stören
+O:semua orang|fr:tout le monde ; es:todo el mundo
+N:ketinggian|nl:hoogte ; de:Höhe
+O:di depan|nl:vooraan ; de:voraus
+V:mengingat|nl:herinneren ; de:erinnern
+N:bahu|en:shoulder ; nl:schouder
+N:gunting|nl:schaar ; de:Schere
+N:ruang tamu|nl:woonkamer ; de:Wohnzimmer
+N:ruang tamu|fr:salon ; es:sala
+N:tetangga|en:neighbor ; de:Nachbar
+A:datar|en:flat ; de:flach
+V:menasihati|es:aconsejar ; pt:aconselhar
+N:gurun|nl:woestijn ; de:Wüste
+V:menembak|nl:schieten ; de:schießen
+N:badai|fr:tempête ; pt:tempestade
+V:mencuri|fr:dérober ; es:robar
+A:lembut|en:soft ; nl:zacht
+N:pemandu|fr:guide ; es:guía
+V:menggigit|nl:bijten ; de:beißen
+N:minuman|nl:drankje ; de:Getränk
+N:kebenaran|fr:vérité ; pt:verdade
+V:mengakhiri|nl:beëindigen ; de:beenden
+A:mabuk|nl:dronken ; de:betrunken
+V:memegang|en:hold ; nl:houden
+N:ruang bawah tanah|en:cellar ; de:Keller
+N:gereja|es:iglesia ; pt:igreja
+A:malas|fr:paresseux ; pt:preguiçoso
+N:pemimpin|en:leader ; de:Leiterin
+V:menutupi|nl:bedekken ; de:decken
+A:sangat besar|en:enormous ; nl:enorm
+N:rasa sakit|es:dolor ; pt:dor
+A:asing|fr:étranger ; pt:estrangeiro
+A:asing|es:extranjero ; pt:estrangeiro
+N:ratu|fr:reine ; pt:rainha
+N:kembang api|en:fireworks ; nl:vuurwerk
+N:pagi|en:morning ; de:Morgen
+O:kapan|en:when ; de:wann
+O:kapan|nl:wanneer ; de:wann
+N:jaket|en:jacket ; de:Jacke
+N:orang asing|nl:buitenlander ; de:Ausländer
+N:belanja|es:compras ; pt:fazer compras
+N:sabun|nl:zeep ; de:Seife
+A:sempit|en:narrow ; nl:nauw
+O:siapa|es:quién ; pt:quem
+N:mentega|es:mantequilla ; pt:manteiga
+N:perjalanan|fr:voyage ; pt:viagem
+N:tas tangan|en:handbag ; nl:handtas
+V:bersinar|nl:schijnen ; de:scheinen
+N:lengan|fr:bras ; pt:braço
+V:merebus|es:hervir ; pt:ferver
+A:berikutnya|en:next ; de:nächste~ -er~ -es
+A:berikutnya|fr:prochain ; es:próximo
+N:sepeda motor|en:motorbike ; nl:motor
+N:mata pelajaran|fr:matière ; es:materia
+N:perkemahan|en:camp ; nl:camping
+N:paku|en:nail ; de:Nagel
+N:sisir|en:comb ; de:Kamm
+N:sisir|es:peine ; pt:pente
+N:jus|nl:sap ; de:Saft
+N:karpet|nl:tapijt ; de:Teppich
+N:pilihan|en:choice ; nl:keuze
+N:kelahiran|en:birth ; nl:geboorte
+N:kelahiran|fr:naissance ; pt:nascimento
+N:kedatangan|nl:aankomst ; de:Ankunft
+N:truk|fr:camion ; pt:caminhão
+N:siku|en:elbow ; nl:elleboog
+N:pagar tanaman|en:hedge ; nl:heg
+N:objek wisata|nl:bezienswaardigheid ; de:Sehenswürdigkeit
+N:demam|fr:fièvre ; es:fiebre
+V:menyenangkan|nl:bevallen ; de:gefallen
+O:kemarin|fr:hier ; es:ayer
+O:di belakang|en:behind ; de:hinten
+O:melalui|nl:door ; de:durch
+O:tanpa|fr:sans ; es:sin
+N:tukang roti|es:panadero ; pt:padeiro
+N:musisi|en:musician ; nl:muzikant
+N:paskah|en:Easter ; de:Ostern
+N:januari|es:enero ; pt:janeiro
+N:maret|en:March ; nl:maart
+N:senin|en:Monday ; de:Montag
+N:selasa|fr:mardi ; es:martes
+N:jumat|en:Friday ; de:Freitag
+A:pirang|en:blond hair ; de:blond
+A:mengerikan|nl:verschrikkelijk ; de:schrecklich
+N:burger|en:burger ; nl:hamburger
+O:semoga|nl:hopelijk ; de:hoffentlich
+N:kosmetik|fr:maquillage ; pt:maquiagem
+V:mengemas|en:pack ; nl:inpakken
+V:merenovasi|en:renovate ; de:renovieren
+V:menyanyi|fr:chanter ; es:cantar
+N:voli|en:volley ; de:Volleyball
+V:menggambar|nl:tekenen ; de:zeichnen
+N:lemon|es:limón ; pt:limão
+O:di sisi lain|en:on the other hand ; nl:aan de andere kant
+V:melayani|nl:dienen ; de:bedienen
+A:pertama|fr:premier ; pt:primeiro
+N:ladang|fr:champ ; es:campo
+N:pesawat|fr:avion ; pt:avião
+O:baik|fr:bien ; pt:bem
+N:madu|en:honey ; de:Honig
+N:batuk|fr:toux ; es:tos
+N:wortel|es:zanahoria ; pt:cenoura
+N:bibir|es:labios ; pt:lábio
+A:bersalah|nl:schuldig ; de:schuld
+V:tersesat|fr:perdre ; pt:perder-se
+V:mengetik|nl:typen ; de:eintippen
+N:tetes|en:drop ; de:Tropfen
+V:menimbang|en:weigh ; nl:wegen
+V:menimbang|nl:wegen ; de:abwiegen
+V:menyiapkan|nl:bereiden ; de:zubereiten
+N:dahi|en:forehead ; nl:voorhoofd
+N:telapak tangan|nl:handpalm ; de:Handfläche
+N:daerah tropis|en:tropics ; de:Tropen
+N:paus|en:whale ; de:Wal
+A:berongga|en:hollow ; nl:hol
+N:ceri|en:cherry ; nl:kersen
+N:persik|fr:pêche ; pt:pêssego
+N:rubah|en:fox ; nl:vos
+N:laba-laba|fr:araignée ; es:araña
+N:laba-laba|es:araña ; pt:aranha
+O:tiga puluh|en:thirty ; nl:dertig
+O:empat puluh|en:forty ; nl:veertig
+O:enam puluh|fr:soixante ; es:sesenta
+O:delapan puluh|es:ochenta ; pt:oitenta
+O:keduanya|fr:deux ; pt:dois
+N:penjual bunga|en:florist ; nl:bloemist
+N:termos|en:thermos ; nl:thermosfles
+N:wastafel|en:washbasin ; nl:wasbak
+O:dekat|fr:près ; pt:perto
+O:jauh|en:far ; nl:ver
+O:jauh|fr:loin ; pt:longe
+N:rekening bank|en:bank account ; nl:bankrekening
+A:bersyukur|en:thankful ; nl:dankbaar
+N:timun|en:cucumber ; nl:komkommer
+V:berolahraga|es:hacer ejercicio ; pt:fazer exercício
+N:sirup|en:syrup ; nl:stroop
+O:lima belas|en:fifteen ; nl:vijftien
+A:terjaga|en:awake ; nl:wakker
+N:lemari pakaian|en:wardrobe ; nl:garderobe
+N:pasta|fr:pâtes ; es:pasta
+N:spons|en:sponge ; nl:spons
+N:duda|es:viudo ; pt:viúvo
+N:cangkir besar|en:mug ; nl:mok
+N:kaleng biskuit|en:biscuit tin ; nl:beschuitblik
+N:kaleng biskuit|en:biscuit tin ; nl:beschuitbus
+N:bakso|en:meatball ; nl:gehaktbal
+N:sarang laba-laba|en:spider web ; nl:spinnenweb
+N:papan catur|en:chess board ; nl:schaakbord
+N:papan catur|en:chessboard ; nl:schaakbord
+N:tinju|en:boxing ; nl:boksen
+N:kacang mete|en:cashew ; nl:cashewnoot
+N:biji kopi|en:coffee beans ; nl:koffiebonen
+N:mesin cuci piring|es:lavaplatos ; pt:lava-louças
+V:mendengkur|en:snore ; nl:snurken
+O:setengah|es:medio ; pt:meio
+N:mahasiswa|nl:student ; de:Studis
+O:terlalu|es:demasiado ; pt:demais
+N:cinta|nl:liefde ; de:Liebe
+V:menyebut|nl:noemen ; de:nennen
+O:kembali|nl:terug ; de:zurück
+N:tempat kerja|fr:lieu de travail ; pt:local de trabalho
+N:tempat kerja|es:lugar de trabajo ; pt:local de trabalho
+A:bahagia|nl:gelukkig ; de:glücklich
+O:begitu|es:así ; pt:assim
+N:tempat duduk|nl:zitplaats ; de:Platz
+N:gedung|nl:gebouw ; de:Gebäude
+N:mimpi|nl:droom ; de:Traum
+V:tersenyum|fr:sourire ; es:sonreír
+V:menandatangani|fr:signer ; pt:assinar
+A:miring|nl:scheef ; de:schief
+N:persimpangan|nl:kruispunt ; de:Kreuzung
+N:latihan|es:ejercicio ; pt:exercício
+N:terjemahan|fr:traduction ; pt:tradução
+O:sendiri|nl:zelf ; de:selber
+N:spidol|nl:stift ; de:Filzstift
+N:sambungan|nl:aansluiting ; de:Anschluss
+N:penawaran|nl:aanbod ; de:Angebot
+N:roti kecil|nl:broodje ; de:Brötchen
+V:berlangsung|nl:duren ; de:dauern
+O:berapa banyak|nl:hoeveel ; de:wie viel
+O:tidak ada|nl:geen ; de:kein
+O:tidak ada|nl:geen ; de:kein~ e
+O:dulu|nl:vroeger ; de:früher
+O:nanti|nl:later ; de:später
+O:nanti|fr:plus tard ; es:más tarde
+A:oranye|nl:oranje ; de:orange
+O:ke sini|nl:hierheen ; de:her
+N:asuransi kesehatan|nl:zorgverzekering ; de:Krankenversicherung
+N:lapangan olahraga|nl:sportveld ; de:Sportplatz
+N:keterlambatan|nl:vertraging ; de:Verspätung
+N:bengkel|nl:werkplaats ; de:Werkstatt
+A:hadir|nl:aanwezig ; de:anwesend
+N:bukit kecil|nl:heuvel ; de:Hügel
+V:menjahit|fr:coudre ; es:coser
+N:keadaan darurat|nl:noodgeval ; de:Notfall
+N:pemilik|es:dueño ; pt:dono
+N:ritme|nl:ritme ; de:Rhythmus
+A:tidak perlu|nl:overbodig ; de:überflüssig
+O:milik siapa|es:quién ; pt:quem
+V:makan siang|es:almorzar ; pt:almoçar
+O:kesembilan|fr:neuvième ; es:noveno
+O:kesepuluh|fr:dixième ; es:décimo
+N:zebra cross|fr:passage piéton ; es:paso de peatones
+O:sampai besok|fr:à demain ; pt:até amanhã
+V:bercerai|fr:divorcer ; es:divorciarse
+V:kenal|fr:connaître ; pt:conhecer
+V:pulang|es:volver a casa ; pt:voltar para casa
+V:peduli|es:importar ; pt:importar-se
+N:nama depan|fr:prénom ; pt:primeiro nome
+A:lebih baik|fr:meilleur ; es:mejor
+A:lebih baik|fr:meilleur ; pt:melhor
+O:setuju|fr:d’accord ; es:acuerdo
+O:setuju|fr:d’accord ; pt:concordar
+O:kemarin lusa|fr:avant-hier ; es:antier
+V:menginginkan|fr:désirer ; es:desear
+O:kurang|fr:moins ; es:menos
+O:sama|fr:même ; es:mismo
+O:berapa|es:cuánto ; pt:quantos
+V:lahir|fr:naître ; es:nacer
+N:permukaan|fr:surface ; es:superficie
+O:setiap minggu|fr:chaque semaine ; es:cada semana
+A:putih|tr:beyaz ; ar:أَبْيَض
+V:membantu|en:help out ; eo:helpi
+A:salah|de:falsch ; fr:faux
+V:makan|fr:manger ; eo:manĝi
+N:tempat|de:Lokal ; eo:loko
+N:tempat|es:lugar ; eo:loko
+N:tempat|es:lugar ; tl:lugar
+N:peta|ru:карта ; tr:harita
+N:titik|tr:nokta ; ar:نُقْطَة
+N:listrik|fr:électricité ; tr:elektrik
+N:televisi|nl:televisie ; ar:تِلْفَاز
+N:bioskop|pt:cinema ; tl:sinehan
+V:bergerak|en:move ; es:moverse
+A:benar|de:wahr ; eo:vera
+A:benar|fr:vrai ; ru:верный
+A:benar|eo:vera ; ru:верный
+A:banyak|en:numerous ; fr:nombreux
+N:restoran|eo:restoracio ; ru:ресторан
+N:kamar|fr:chambre ; eo:ĉambro
+N:lagu|pt:canção ; eo:kanto
+N:pekerjaan|de:Arbeit ; ru:работа
+V:mencatat|nl:noteren ; fr:noter
+V:melihat|eo:vidi ; ru:видеть
+V:masuk|en:enter ; eo:eniri
+O:nol|es:cero ; ar:صِفْر
+N:lantai|nl:etage ; ru:этаж
+N:ibu|es:madre ; ru:мать
+O:segera|en:promptly ; es:pronto
+N:pintu|en:door ; ru:дверь
+N:mi|en:noodles ; fr:nouilles
+N:susu|fr:lait ; eo:lakto
+N:susu|es:leche ; eo:lakto
+A:sulit|en:difficult ; fr:difficile
+N:anak perempuan|fr:fille ; eo:filino
+N:wanita|en:woman ; ja:ウーマン
+N:bola|en:ball ; fr:ballon
+N:orang|en:person ; pt:pessoa
+N:gunung|es:montaña ; eo:monto
+O:sepuluh|fr:dix ; eo:dek
+N:ponsel|en:cell phone ; eo:poŝtelefono
+N:ponsel|nl:mobiel ; ru:мобильный
+N:ponsel|de:Mobiltelefon ; eo:poŝtelefono
+N:ponsel|eo:poŝtelefono ; tr:cep telefonu
+N:dikte|en:dictation ; es:dictado
+N:teman sekelas|en:classmate ; eo:klasamiko
+N:teman sekelas|eo:klasamiko ; ru:одноклассник
+N:makan malam|en:dinner ; fr:dîner
+N:makan siang|en:lunch ; ja:ランチ
+N:barat|en:west ; es:oeste
+N:toilet|en:toilet ; ja:トイレ
+N:jam|de:Uhr ; es:hora
+N:sekolah dasar|en:primary school ; es:primaria
+V:menulis|de:schreiben ; eo:skribi
+N:kakek|en:grandfather ; fr:grand-père
+O:satu|en:one ; es:uno
+A:sama|en:equal ; es:igual
+A:sama|fr:pareil ; tl:pareho
+A:terkenal|es:famoso ; eo:fama
+N:hujan|fr:pluie ; eo:pluvo
+N:hujan|es:lluvia ; eo:pluvo
+O:lagi|pt:novo ; eo:denove
+V:mencari|en:search ; fr:chercher
+N:tiongkok|tr:Çin ; tl:Tsina
+A:berat|es:pesado ; eo:peza
+V:duduk|en:sit ; ru:сидеть
+V:mendaftar|en:enroll ; tl:mag-enroll
+V:mendaftar|nl:inschrijven ; fr:s’inscrire
+V:mendaftar|nl:inschrijven ; pt:inscrever-se
+V:muncul|es:aparecer ; eo:aperi
+N:kamus|de:Wörterbuch ; eo:vortaro
+V:bekerja|de:arbeiten ; ru:работать
+V:mencetak|en:print ; tl:mag-print
+V:membawa|en:carry ; pt:carregar
+N:pelafalan|en:pronunciation ; pt:pronúncia
+N:derajat|en:degree ; fr:degré
+N:derajat|nl:graad ; pt:grau
+N:derajat|tr:derece ; ar:دَرَجَة
+A:pendek|nl:kort ; ru:короткий
+N:paragraf|en:paragraph ; es:párrafo
+N:surat|en:letter ; fr:lettre
+O:baru saja|en:just ; eo:ĵus
+N:bus|en:bus ; pt:ônibus
+N:bus|en:bus ; tr:otobüs
+N:bus|pt:ônibus ; tr:otobüs
+N:kilogram|en:kilogram ; ja:キロ
+N:perusahaan|tr:şirket ; ar:شَرِكَة
+N:pantai|fr:plage ; ru:пляж
+V:berteriak|en:cry out ; fr:crier
+A:hitam|fr:noir ; eo:nigra
+N:pelukis|en:painter ; fr:peintre
+N:kesempatan|en:occasion ; eo:okazo
+N:ayam|de:Poulet ; es:pollo
+N:tingkat|en:level ; eo:nivelo
+N:tingkat|de:Niveau ; eo:nivelo
+N:tingkat|fr:niveau ; eo:nivelo
+A:palsu|en:false ; ru:фальшивый
+N:acara|en:event ; fr:événement
+N:manajer|en:manager ; ru:менеджер
+V:mengangkat|en:elevate ; es:levantar
+N:bola basket|en:basketball ; fr:basket
+N:hadiah|nl:cadeau ; fr:cadeau
+N:wajah|fr:visage ; eo:vizaĝo
+V:berlatih|nl:trainen ; fr:s’entraîner
+N:penumpang|nl:passagier ; fr:passager
+V:bepergian|fr:voyager ; eo:vojaĝi
+A:penuh|eo:plena ; ru:полный
+N:tujuan|de:Ziel ; eo:celo
+A:muda|de:jung ; eo:juna
+N:bola voli|en:volleyball ; fr:volley
+V:menyentuh|en:touch ; fr:toucher
+N:botol|es:botella ; ru:бутылка
+V:bersepeda|es:andar en bicicleta ; tl:magbisikleta
+N:remaja|en:teenager ; tl:tinedyer
+N:remaja|nl:tiener ; tl:tinedyer
+N:lapangan bola|en:football pitch ; eo:futbalejo
+A:ramah|en:amiable ; eo:afabla
+N:orang-orang|de:Leute ; ru:люди
+N:pintu masuk|en:entry ; fr:entrée
+N:pintu masuk|en:entry ; eo:enirejo
+N:suara|en:voice ; fr:voix
+A:matang|fr:mûr ; eo:matura
+N:angka|nl:cijfer ; fr:chiffre
+N:angka|nl:cijfer ; eo:ĉifro
+N:angka|fr:chiffre ; eo:ĉifro
+V:menjelaskan|en:clear up ; eo:klarigi
+O:meskipun|fr:malgré ; eo:malgraŭ
+N:nyonya|nl:dame ; fr:madame
+N:olahraga|en:sport ; ja:スポーツ
+N:stadion|en:stadium ; fr:stade
+V:mendengarkan|pt:escutar ; eo:aŭskulti
+N:tempat parkir|fr:parking ; ru:парковка
+V:menyelesaikan|en:finish ; fr:finir
+V:menyelesaikan|en:resolve ; eo:solvi
+O:sepenuhnya|en:completely ; fr:complètement
+O:untuk|es:para ; tl:para sa
+N:rasa|fr:goût ; eo:gusto
+V:percaya|es:creer ; eo:kredi
+N:kepala sekolah|de:Direktor ; ru:директор школы
+N:berita|en:news ; ru:новость
+N:berita|nl:nieuws ; ja:ニュース
+V:memilih|en:elect ; es:elegir
+N:warna|fr:couleur ; tl:kulay
+N:pil|en:pill ; fr:pilule
+N:malam|pt:noite ; eo:nokto
+N:kursi|en:chair ; pt:cadeira
+N:musik|en:music ; ar:مُوسِيقَى
+N:bahasa inggris|en:English ; tr:İngilizce
+N:bahasa|en:language ; pt:língua
+N:halaman|en:page ; pt:página
+N:halaman|fr:cour ; eo:korto
+N:halaman|tr:sayfa ; ar:صَفْحَة
+V:berdiri|nl:staan ; eo:stari
+V:berdiri|de:stehen ; eo:stari
+N:kertas|nl:papier ; fr:papier
+V:menyewa|fr:louer ; eo:lui
+V:menekan|en:press ; eo:premi
+V:melindungi|eo:protekti ; tl:protektahan
+O:sebenarnya|en:in fact ; fr:en fait
+N:kemampuan|en:capability ; eo:kapablo
+A:perlu|fr:nécessaire ; eo:necesa
+N:judul|en:title ; fr:titre
+N:formulir|en:form ; fr:formulaire
+V:melengkapi|fr:compléter ; tl:kumpletuhin
+N:desa|en:village ; eo:vilaĝo
+N:desa|pt:vila ; eo:vilaĝo
+V:mencapai|en:attain ; eo:atingi
+O:tentu saja|nl:natuurlijk ; eo:nature
+V:memesan|fr:commander ; eo:mendi
+V:terjadi|de:passieren ; fr:passer
+N:kepribadian|nl:persoonlijkheid ; pt:personalidade
+N:penonton|en:spectator ; eo:spektanto
+N:anggur|en:wine ; eo:vinbero
+N:api|de:Feuer ; eo:fajro
+N:mesin|en:engine ; ja:エンジン
+N:pelatih|pt:treinador ; eo:trejnisto
+N:pemandangan|es:vista ; ru:вид
+N:polisi|en:policeman ; eo:policano
+O:tepat|fr:exactement ; eo:ekzakte
+N:kopi|nl:koffie ; ja:コーヒー
+N:kopi|tr:kahve ; ar:قَهْوَة
+N:kopi|tr:kahve ; ja:コーヒー
+N:ac|tl:aircon ; ko:에어컨
+N:kuda|es:caballo ; tl:kabayo
+N:pedesaan|fr:campagne ; eo:kamparo
+N:petani|en:farmer ; eo:farmisto
+N:bir|nl:bier ; fr:bière
+N:rok|en:skirt ; ja:スカート
+O:di atas|es:sobre ; eo:super
+N:masyarakat|en:society ; es:sociedad
+N:masyarakat|en:society ; eo:socio
+A:dalam|pt:fundo ; eo:profunda
+N:pasar|nl:markt ; fr:marché
+V:memasukkan|es:meter ; eo:enmeti
+N:panggung|en:stage ; ja:ステージ
+N:panggung|fr:scène ; ru:сцена
+N:gula|es:azúcar ; tl:asukal
+V:menari|nl:dansen ; pt:dançar
+V:menari|eo:danci ; ru:танцевать
+O:biasanya|en:normally ; es:normalmente
+N:otak|fr:cerveau ; eo:cerbo
+N:artikel|tr:makale ; ar:مَقَالَة
+O:cukup|pt:suficiente ; eo:sufiĉe
+N:asap|en:fumes ; eo:fumo
+N:asap|pt:fumaça ; eo:fumo
+N:keinginan|es:deseo ; eo:deziro
+A:nyata|eo:reala ; ru:реальный
+V:merapikan|es:ordenar ; eo:ordigi
+O:akhirnya|en:finally ; eo:fine
+O:akhirnya|fr:enfin ; eo:fine
+O:akhirnya|es:por fin ; eo:finfine
+V:menangkap|en:capture ; eo:kapti
+N:paket|fr:colis ; tr:koli
+N:bayi|fr:bébé ; tr:bebek
+N:es|es:hielo ; tl:yelo
+N:kulkas|en:fridge ; eo:fridujo
+N:tentara|en:soldier ; ru:солдат
+V:mengukur|de:messen ; eo:mezuri
+V:menyalin|nl:kopiëren ; ru:копировать
+N:penggaris|nl:liniaal ; ru:линейка
+N:jendela|fr:fenêtre ; eo:fenestro
+N:tahu|ar:تُوفُو ; ko:두부
+N:hukum|es:ley ; eo:leĝo
+N:hakim|en:judge ; fr:juge
+V:bersantai|en:relax ; es:relajarse
+V:bersantai|en:relax ; tl:magrelaks
+N:akar|fr:racine ; eo:radiko
+N:aturan|de:Regelung ; eo:regulo
+V:mengumpulkan|en:collect ; tl:mangolekta
+A:bersemangat|eo:energia ; ru:энергичный
+N:energi|nl:energie ; tr:enerji
+A:lebar|fr:large ; eo:larĝa
+A:pedas|en:spicy ; fr:épicé
+N:kesenangan|es:placer ; eo:plezuro
+N:handuk|en:towel ; es:toalla
+N:handuk|es:toalla ; ja:タオル
+V:bermimpi|es:soñar ; eo:sonĝi
+V:bermimpi|pt:sonhar ; eo:sonĝi
+V:menggambarkan|nl:beschrijven ; eo:priskribi
+A:mendesak|tr:acil ; ar:عَاجِل
+N:balon|en:balloon ; pt:balão
+A:dangkal|es:poco profundo ; eo:malprofunda
+N:cokelat|tr:çikolata ; tl:tsokolate
+A:lemah|en:feeble ; fr:faible
+N:puisi|en:poetry ; fr:poésie
+N:daun|pt:folha ; eo:folio
+N:sikat|tr:fırça ; ar:فُرْشَاة
+A:tampan|en:handsome ; ja:ハンサムな
+N:yogurt|en:yogurt ; fr:yaourt
+N:raja|es:rey ; eo:reĝo
+A:asin|en:salty ; fr:salé
+A:asin|en:salty ; es:salado
+N:koper|en:suitcase ; ja:スーツケース
+V:membayangkan|fr:imaginer ; eo:imagi
+N:saudara laki-laki|en:brother ; ru:брат
+N:saudara laki-laki|fr:frère ; eo:frato
+N:gigi|nl:tand ; fr:dent
+A:serius|es:serio ; eo:serioza
+N:keberanian|en:courage ; eo:kuraĝo
+N:kantor pos|en:post office ; tr:postane
+N:kantor pos|nl:postkantoor ; tr:postane
+N:kantor pos|de:Post ; ru:почта
+N:kantor pos|de:Post ; tr:postane
+N:atlet|de:Sportler ; fr:sportif
+N:atlet|de:Sportlerin ; fr:sportif
+N:perangkat|fr:appareil ; eo:aparato
+N:hidung|de:Nase ; es:nariz
+N:virus|es:virus ; ja:ウイルス
+N:virus|es:virus ; ko:바이러스
+N:garpu|ja:フォーク ; ko:포크
+N:dapur|en:kitchen ; ru:кухня
+N:dapur|tr:mutfak ; ar:مَطْبَخ
+V:menghukum|en:punish ; eo:puni
+N:aula|pt:salão ; tr:salon
+A:penakut|en:timid ; eo:timema
+V:menyadari|nl:merken ; eo:rimarki
+V:bertepuk tangan|nl:applaudisseren ; eo:aplaŭdi
+N:kunci|nl:slot ; eo:ŝlosilo
+N:panci|fr:casserole ; ru:кастрюля
+N:panci|ja:なべ ; ko:냄비
+N:kumis|en:mustache ; fr:moustache
+N:kumis|pt:barba ; tl:balbas
+A:licin|fr:glissant ; eo:glita
+N:gunting|en:scissors ; fr:ciseaux
+N:gunting|tr:makas ; ar:مِقَصّ
+A:sopan|en:polite ; fr:poli
+N:pir|nl:peer ; tl:peras
+N:pir|de:Birne ; eo:piro
+N:tetangga|de:Nachbarin ; eo:najbaro
+V:memerintah|nl:regeren ; eo:regni
+N:pelabuhan|nl:haven ; eo:haveno
+N:fotografer|nl:fotograaf ; tr:fotoğrafçı
+N:kedalaman|es:profundidad ; eo:profundo
+N:video|en:video ; ar:فِيدْيُو
+N:tikus|nl:rat ; es:ratón
+N:kentang|de:Kartoffel ; ru:картошка
+N:kelinci|nl:konijn ; es:conejo
+N:kelinci|es:conejo ; tl:kuneho
+N:kelinci|eo:kuniklo ; tl:kuneho
+N:tomat|en:tomato ; tr:domates
+N:tomat|tr:domates ; tl:kamatis
+N:tomat|tl:kamatis ; ar:طَمَاطِم
+N:sosis|en:sausage ; fr:saucisse
+N:pemandu|nl:gids ; fr:guide
+N:kolam renang|en:pool ; ja:プール
+N:kebenaran|en:veracity ; pt:verdade
+N:kebenaran|fr:vérité ; eo:vero
+O:sampai|es:hasta ; ar:حَتَّى
+N:album|en:album ; ja:アルバム
+V:menghias|en:decorate ; fr:décorer
+A:ungu|de:violett ; ru:фиолетовый
+A:ungu|es:morado ; tr:mor
+N:cacat|en:defect ; fr:défaut
+V:merencanakan|en:plan ; tl:magplano
+N:koki|fr:cuisinier ; tl:kusinero
+N:jalan besar|en:avenue ; pt:avenida
+N:pulau|de:Insel ; es:isla
+N:ruang bawah tanah|de:Keller ; eo:kelo
+N:selai|en:jam ; tl:diyam
+N:samudra|en:ocean ; ru:океан
+N:saus|nl:saus ; es:salsa
+N:jejak kaki|en:footprint ; fr:empreinte
+N:gereja|tr:kilise ; ar:كَنِيسَة
+V:menutupi|en:cover up ; eo:kovri
+N:tinta|en:ink ; ko:잉크
+N:layar|en:screen ; fr:écran
+N:layar|nl:scherm ; ja:スクリーン
+N:kentang goreng|de:Pommes frites ; fr:frites
+N:menara|en:tower ; fr:tour
+A:lokal|en:local ; eo:loka
+N:sandal rumah|en:slipper ; ja:スリッパ
+N:jantung|pt:coração ; eo:koro
+N:pesisir|en:coast ; fr:côte
+A:berisik|fr:bruyant ; eo:bruema
+N:kafe|es:cafetería ; eo:kafejo
+N:kompor|nl:fornuis ; eo:forno
+N:sendok|fr:cuillère ; eo:kulero
+N:sendok|es:cuchara ; eo:kulero
+N:sendok|es:cuchara ; tl:kutsara
+N:sabun|es:jabón ; tl:sabon
+N:rokok|es:cigarro ; ar:سِيجَارَة
+O:apa|fr:quoi ; eo:kio
+N:kartu pos|de:Postkarte ; es:postal
+N:kartu pos|es:postal ; tr:kartpostal
+N:mentega|nl:boter ; ko:버터
+N:perjalanan|fr:voyage ; eo:vojaĝo
+N:perjalanan|es:viaje ; eo:vojaĝo
+N:asia|en:Asia ; ja:アジア
+N:keamanan|en:security ; es:seguridad
+N:geografi|fr:géographie ; ar:جُغْرَافِيَا
+N:eskalator|en:escalator ; ja:エスカレーター
+N:eskalator|ja:エスカレーター ; ko:에스컬레이터
+V:bersinar|de:brillieren ; eo:brili
+N:benang|de:Faden ; eo:fadeno
+N:percakapan|en:conversation ; pt:conversa
+N:tenggorokan|fr:gorge ; eo:gorĝo
+N:kasir|nl:kassa ; ru:кассир
+N:kasir|de:Kasse ; pt:caixa
+N:kasir|eo:kasisto ; ru:кассир
+N:salad|en:salad ; ru:салат
+N:penjelasan|fr:explication ; eo:ekspliko
+N:undangan|tr:davet ; ar:دَعْوَة
+O:misalnya|tr:mesela ; ar:مَثَلًا
+V:menukar|en:exchange ; fr:échanger
+N:reservasi|nl:reservering ; fr:réservation
+N:es krim|de:Glace ; eo:glaciaĵo
+N:sepupu|eo:kuzo ; tr:kuzen
+N:sepeda motor|en:motorbike ; tl:motorsiklo
+N:ilmu pengetahuan|fr:science ; eo:scienco
+N:ilmu pengetahuan|tr:bilim ; ar:عِلْم
+N:permen karet|en:gum ; ko:껌
+N:harapan|fr:espoir ; eo:espero
+N:harapan|pt:esperança ; eo:espero
+N:perkemahan|nl:camping ; es:campamento
+N:paduan suara|eo:koruso ; tr:koro
+N:jurnalis|pt:jornalista ; ja:ジャーナリスト
+N:lampu lalu lintas|en:traffic light ; eo:trafiklumo
+N:lampu lalu lintas|en:traffic light ; tr:trafik ışığı
+N:lampu lalu lintas|eo:trafiklumo ; tr:trafik ışığı
+N:jadwal|tl:iskedyul ; ja:スケジュール
+N:pramugari|nl:stewardess ; ja:スチュワーデス
+N:kebaikan|es:bondad ; eo:bonteco
+N:kebisingan|fr:bruit ; eo:bruo
+N:pemakaman|en:cemetery ; fr:cimetière
+N:mata uang|fr:monnaie ; eo:monunuo
+N:tenda|eo:tendo ; tl:tolda
+N:kedatangan|en:arrival ; fr:arrivée
+N:resleting|en:zipper ; eo:zipo
+N:wajan|en:frying pan ; ja:フライパン
+N:mikrofon|nl:microfoon ; fr:micro
+N:anggaran|nl:budget ; tl:badyet
+N:kode|en:code ; es:código
+N:pagar tanaman|en:hedge ; eo:heĝo
+N:jeruk|en:orange ; eo:oranĝo
+N:jeruk|tr:portakal ; ar:بُرْتُقَالَة
+N:bea cukai|nl:douane ; eo:dogano
+N:pendaftaran|nl:inschrijving ; fr:inscription
+N:janji temu|fr:rendez-vous ; tr:randevu
+V:berharga|en:cost ; fr:coûter
+V:membutuhkan|tr:ihtiyacı olmak ; ar:اِحْتَاجَ
+O:milik kami|nl:ons ; pt:nosso
+O:kedua|en:secondly ; es:en segundo lugar
+A:mati|fr:mort ; ru:мёртвый
+A:menikah|en:married ; fr:marié
+O:kira-kira|en:approximately ; eo:proksimume
+O:sayangnya|tr:maalesef ; ar:لِلْأَسَفِ
+N:pelayan|fr:serveur ; tl:serbidor
+N:pelayan|pt:garçom ; tr:garson
+N:pelayan|eo:servisto ; tl:serbidor
+N:musisi|es:músico ; ar:مُوسِيقِيّ
+N:musisi|nl:muzikant ; es:músico
+A:merah muda|de:rosa ; ru:розовый
+N:paskah|es:Pascua ; tr:Paskalya
+N:mei|en:May ; tr:mayıs
+N:juni|pt:junho ; ru:июнь
+N:juni|nl:juni ; tl:Hunyo
+N:juli|pt:julho ; ru:июль
+N:juli|en:July ; tl:Hulyo
+N:september|es:septiembre ; ru:сентябрь
+N:november|es:noviembre ; ru:ноябрь
+N:desember|pt:dezembro ; ru:декабрь
+V:mengunci|de:abschließen ; eo:ŝlosi
+N:pancuran|nl:douche ; fr:douche
+A:mengerikan|en:horrible ; fr:terrible
+A:mengerikan|fr:terrible ; eo:terura
+A:internasional|en:international ; eo:internacia
+N:rantai|en:chain ; fr:chaîne
+N:rantai|en:chain ; es:cadena
+A:gugup|de:nervös ; ru:нервный
+N:pizza|en:pizza ; ko:피자
+N:pizza|eo:pico ; ru:пицца
+V:menyanyi|en:sing ; fr:chanter
+O:mungkin besar|en:probably ; es:probablemente
+N:sirkus|en:circus ; ko:서커스
+N:balet|tr:bale ; ar:بَالِيه
+N:kursi berlengan|fr:fauteuil ; eo:fotelo
+N:pesawat|en:plane ; tl:eroplano
+N:forum|en:forum ; es:foro
+N:bantal|nl:kussen ; eo:kuseno
+N:mesin fotokopi|en:copy machine ; tr:fotokopi makinesi
+N:mesin fotokopi|de:Kopierer ; es:copiadora
+N:mesin fotokopi|fr:photocopieuse ; tr:fotokopi makinesi
+A:fisik|fr:physique ; ru:физический
+N:bibir|en:lips ; es:labios
+N:daftar|tr:liste ; tl:listahan
+O:di tengah|nl:midden ; eo:meze
+N:kabut|es:neblina ; eo:nebulo
+N:opera|tr:opera ; ar:أُوبِرَا
+N:jamur|es:hongo ; eo:fungo
+N:tukang pos|en:postman ; tr:postacı
+N:tukang pos|eo:poŝtisto ; tr:postacı
+N:kuitansi|en:receipt ; tl:resibo
+V:bercukur|de:rasieren ; es:rasurarse
+O:selama|nl:gedurende ; es:durante
+A:setia|en:faithful ; eo:fidela
+V:mengeringkan|es:secar ; eo:sekigi
+N:penerjemah|es:traductor ; eo:tradukisto
+N:seragam|en:uniform ; ru:форма
+N:pasta gigi|de:Zahnpasta ; ru:зубная паста
+N:keputusan|pt:decisão ; eo:decido
+N:ilmuwan|en:scientist ; fr:scientifique
+N:ilmuwan|en:scientist ; eo:sciencisto
+N:kadal|en:lizard ; eo:lacerto
+N:pesan|eo:mesaĝo ; tr:mesaj
+A:mengesankan|en:impressive ; es:impresionante
+N:croissant|nl:croissant ; tr:kruvasan
+N:jahe|nl:gember ; pt:gengibre
+N:jahe|nl:gember ; ru:имбирь
+N:serigala|en:wolf ; ru:волк
+N:serigala|es:lobo ; eo:lupo
+N:lumba-lumba|en:dolphin ; pt:golfinho
+N:violet|en:violet ; eo:violo
+N:ceri|nl:kersen ; fr:cerise
+N:persik|nl:perzik ; pt:pêssego
+N:stroberi|fr:fraise ; eo:frago
+N:bawang|en:onion ; fr:oignon
+N:kenari|es:nuez ; eo:nukso
+N:mangga|fr:mangue ; ar:مَانْجُو
+N:celana|en:pants ; es:pantalones
+N:petang|eo:vespero ; ru:вечер
+N:kebahagiaan|es:felicidad ; eo:feliĉo
+N:janda|en:widow ; eo:vidvino
+V:mengunyah|en:chew ; ru:жевать
+N:kerah|en:collar ; eo:kolumo
+N:surel|eo:retpoŝto ; tr:e-posta
+O:tiga puluh|pt:trinta ; ru:тридцать
+O:enam puluh|en:sixty ; fr:soixante
+A:ganda|en:dual ; eo:duobla
+N:simpul|en:knot ; eo:nodo
+N:tukang listrik|nl:elektricien ; tr:elektrikçi
+N:penari|eo:dancisto ; ru:танцовщица
+N:bangau|es:cigüeña ; eo:cikonio
+N:anak kucing|en:kitten ; tl:kuting
+N:kelapa|en:coconut ; eo:kokoso
+N:kelapa|es:coco ; eo:kokoso
+N:bayam|en:spinach ; ar:سَبَانِخ
+N:bayam|fr:épinards ; eo:spinaco
+N:matahari terbit|en:sunrise ; eo:sunleviĝo
+N:potongan|es:pedazo ; tl:piraso
+N:pasang|en:pair ; fr:paire
+N:apoteker|nl:apotheker ; eo:apotekisto
+N:alergi|en:allergy ; tr:alerji
+N:perapian|fr:cheminée ; ru:камин
+N:microwave|en:microwave ; ru:микроволновка
+N:gua|en:cave ; es:cueva
+N:gua|en:cave ; pt:caverna
+N:gua|en:cave ; tl:kuweba
+N:anting|en:earring ; eo:orelringo
+N:bersepeda|en:cycling ; fr:cyclisme
+A:medis|nl:medisch ; eo:medicina
+N:sarden|en:sardine ; tr:sardalya
+N:tuna|nl:tonijn ; fr:thon
+N:tuna|en:tuna ; eo:tinuso
+N:tuna|eo:tinuso ; ru:тунец
+N:cabai|en:chili ; tl:sili
+N:badak|en:rhinoceros ; es:rinoceronte
+N:badak|es:rinoceronte ; eo:rinocero
+N:badak|eo:rinocero ; tl:rhinoceros
+N:timun|nl:komkommer ; fr:concombre
+N:lobak|es:rábano ; tl:labanos
+V:berolahraga|en:exercise ; pt:fazer exercício
+V:berolahraga|nl:sporten ; tr:spor yapmak
+N:sweter|es:suéter ; ko:스웨터
+N:obral|en:sale ; ko:세일
+N:senter|en:flashlight ; tl:plaslayt
+O:-ku|pt:meu ; ru:мой
+N:topi kasket|en:cap ; ru:кепка
+N:piyama|es:piyama ; ru:пижама
+N:janggut|en:beard ; fr:barbe
+N:pramuniaga|fr:vendeur ; tl:tindera
+N:penjaga|en:guard ; fr:gardien
+N:montir|fr:mécanicien ; ar:مِيكَانِيكِيّ
+N:selotip|en:tape ; ko:테이프
+N:buku komik|en:comic book ; es:cómic
+N:serbet|nl:servet ; ru:салфетка
+N:inggris|fr:Angleterre ; ru:Англия
+N:doa|en:prayer ; fr:prière
+N:malaikat|en:angel ; fr:ange
+N:gym|ru:спортзал ; tr:spor salonu
+N:blok apartemen|en:apartment block ; tr:apartman
+N:hamburger|pt:hambúrguer ; ko:햄버거
+N:kue pastri|en:pastry ; fr:pâtisserie
+N:bra|en:bra ; es:brasier
+N:sopir taksi|en:taxi driver ; tr:taksi şoförü
+N:sopir taksi|nl:taxichauffeur ; tr:taksi şoförü
+N:sopir taksi|es:taxista ; tr:taksi şoförü
+N:luar negeri|es:extranjero ; eo:eksterlando
+N:cinta|de:Liebe ; ru:любовь
+N:cinta|es:amor ; eo:amo
+N:catatan|de:Notiz ; es:nota
+N:tempat kerja|es:lugar de trabajo ; tl:lugar ng trabaho
+N:tempat kerja|pt:local de trabalho ; tl:lugar ng trabaho
+N:kartu|tl:kard ; ja:カード
+N:kehidupan|tr:hayat ; ar:حَيَاة
+V:parkir|de:parken ; tl:mag-park
+V:parkir|ru:парковаться ; tr:park etmek
+O:pada saat yang sama|pt:ao mesmo tempo ; eo:samtempe
+V:mandi|nl:douchen ; fr:doucher
+V:mandi|de:duschen ; tr:duş almak
+V:mandi|de:baden ; eo:baniĝi
+V:mandi|es:bañarse ; eo:baniĝi
+N:arti|de:Sinn ; fr:sens
+N:arti|es:significado ; eo:signifo
+V:memotret|fr:photographier ; tr:fotoğraf çekmek
+V:melukai|de:verwunden ; eo:vundi
+N:tanah|de:Grundstück ; eo:grundo
+V:melatih|fr:entraîner ; eo:trejni
+N:air mineral|nl:mineraalwater ; eo:mineralakvo
+N:hak|fr:droit ; eo:rajto
+V:menandatangani|es:firmar ; tl:pumirma
+N:tarian|nl:dans ; pt:dança
+N:kuku|fr:ongle ; eo:ungo
+V:melukis|es:pintar ; tl:magpinta
+N:pertandingan|fr:match ; tr:maç
+N:peron|pt:plataforma ; ja:プラットホーム
+N:latihan|nl:oefening ; ja:トレーニング
+N:jenggot|nl:baard ; eo:barbo
+N:bau|es:olor ; eo:odoro
+N:kunjungan|fr:visite ; ru:визит
+N:laporan|nl:rapport ; ja:レポート
+V:mendidih|nl:borrelen ; eo:boli
+N:plum|es:ciruela ; tl:sirwelas
+N:loket|fr:guichet ; tr:gişe
+V:mengklik|de:anklicken ; tl:mag-click
+N:poin|nl:punt ; tr:puan
+N:kebohongan|es:mentira ; eo:mensogo
+V:berbohong|fr:mentir ; eo:mensogi
+N:lapangan olahraga|nl:sportveld ; eo:sportejo
+N:lapangan olahraga|eo:sportejo ; tr:spor sahası
+N:lalat|es:mosca ; eo:muŝo
+N:rempah|nl:specerij ; ru:специя
+V:menjahit|fr:coudre ; eo:kudri
+V:menyisir|nl:kammen ; eo:kombi
+O:kesepuluh|es:décimo ; ru:десятый
+V:berdiskusi|nl:discussiëren ; eo:diskuti
+N:euro|ru:евро ; tr:avro
+N:pot bunga|nl:bloempot ; eo:florpoto
+N:buku telepon|nl:telefoonboek ; eo:telefonlibro
+N:tenis meja|ru:настольный теннис ; tr:masa tenisi
+O:berkat|nl:dankzij ; eo:dank al
+O:apa kabar?|es:cómo estás ; tl:kumusta ka
+N:buku agenda|nl:agenda ; tr:ajanda
+O:juta|nl:miljoen ; pt:milhão
+N:cangkir kopi|nl:koffiekop ; ja:コーヒーカップ
+O:paling|fr:plus ; eo:plej
+N:kali|fr:fois ; eo:fojo
+A:dekat|fr:proche ; eo:proksima
+N:perabotan|fr:meuble ; eo:meblaro
+N:perabotan|es:mueble ; tl:muwebles
+N:garis|de:Linie ; fr:ligne
+N:benih|eo:semo ; ru:семена
+V:lulus|pt:passar ; tl:pumasa
+V:memberi hadiah|es:regalar ; tl:magregalo
+O:milik kalian|fr:votre ; ru:ваш
+N:mekanik|de:Mechanikerin ; eo:mekanikisto
+O:bahasa prancis|de:Französisch ; fr:français
+V:berselancar|de:surfen ; tr:sörf yapmak
+V:berselancar|de:surfen ; tl:mag-surf
+N:durasi|de:Dauer ; fr:durée
+A:yunani|de:griechisch ; eo:greka
+V:bosan|fr:s’ennuyer ; eo:enui
+V:berkemah|fr:camper ; tr:kamp yapmak
+N:ungkapan|es:expresión ; eo:esprimo
+V:turun hujan|es:llover ; eo:pluvi
+N:ekor|eo:vosto ; ru:хвост
+N:sumur|fr:puits ; eo:puto
+N:sumur|es:pozo ; eo:puto
+O:setiap minggu|fr:chaque semaine ; eo:ĉiusemajne
+N:dolar|tr:dolar ; ko:달러
+N:orang indonesia|fr:Indonésien ; ko:인도네시아 사람
+N:orang indonesia|es:indonesio ; tl:taga-Indonesia
+N:kerja paruh waktu|ja:バイト ; ko:아르바이트
+A:berlebihan|nl:overdreven ; de:übertrieben
+A:berlebihan|nl:overtollig ; de:überschüssig
+A:berlebihan|nl:overtollig ; tr:abartılı
+A:buatan|en:artificial ; eo:artefarita
+A:buatan|nl:kunstmatig ; de:künstlich
+A:bulan|en:lunar ; eo:luna
+A:dasar|en:basic ; eo:baza
+A:diinginkan|nl:gewenst ; de:erwünscht
+A:dramatis|en:dramatic ; ar:دْرَامِيّ
+A:dramatis|tl:madrama ; ar:دْرَامِيّ
+A:emosional|en:emotional ; fr:émotif
+A:emosional|fr:émotif ; eo:emocia
+A:emosional|eo:emocia ; ru:эмоциональный
+A:esensial|en:essential ; eo:esenca
+A:kewalahan|en:overwhelmed ; nl:overweldigd
+A:kompleks|en:complex ; es:complejo
+A:kompleks|es:complejo ; pt:complexo
+A:konservatif|tr:muhafazakâr ; ar:مُحَافِظ
+A:kronis|nl:chronisch ; ru:хронический
+A:mampu|fr:capable ; es:capaz
+A:mampu|es:capaz ; eo:kapabla
+A:memuaskan|en:satisfying ; fr:satisfaisant
+A:mencurigakan|en:suspicious ; pt:suspeito
+A:mendalam|nl:diepgaand ; de:tiefgreifend
+A:menentukan|nl:doorslaggevend ; de:ausschlaggebend
+A:mental|en:mental ; eo:mensa
+A:mental|nl:geestelijk ; de:geistig
+A:menyakitkan|fr:douloureux ; es:doloroso
+A:menyeluruh|nl:alomvattend ; de:umfassend
+A:modis|nl:modieus ; es:de moda
+A:modis|nl:mondain ; ru:модный
+A:modis|fr:à la mode ; es:de moda
+A:modis|fr:à la mode ; pt:na moda
+A:modis|es:de moda ; pt:na moda
+A:modis|es:de moda ; ru:модный
+A:murni|nl:onbedorven ; de:unverdorben
+A:objektif|es:objetivo ; tl:obhetibo
+A:organik|en:organic ; ru:органический
+A:organik|ru:органический ; tr:organik
+A:pelit|nl:gierig ; de:geizig
+A:pelupa|nl:vergeetachtig ; de:vergesslich
+A:religius|tr:dindar ; ar:دِينِيّ
+A:sadar|en:conscious ; pt:consciente
+A:sensitif|en:sensitive ; pt:sensível
+A:sia-sia|nl:vergeefs ; de:vergeblich
+A:stres|en:stressed ; nl:gestrest
+A:suci|en:holy ; nl:heilig
+A:tegang|nl:gespannen ; de:angespannt
+A:teliti|fr:minutieux ; pt:minucioso
+A:terpisah|fr:séparé ; es:separado
+A:tropis|eo:tropika ; ru:тропический
+A:tropis|ru:тропический ; tr:tropikal
+N:akibat|nl:het gevolg ; de:die Folge
+N:amplas|en:sandpaper ; nl:het schuurpapier
+N:amplas|nl:het schuurpapier ; de:das Sandpapier
+N:ancaman|nl:de bedreiging ; de:die Drohung
+N:ancaman|nl:de dreiging ; de:die Bedrohung
+N:asuransi|es:el seguro ; tr:sigorta
+N:asuransi|tr:sigorta ; tl:seguro
+N:batas|en:limit ; tl:limitasyon
+N:beban|fr:la charge ; es:la carga
+N:benteng|en:fort ; es:la fortaleza
+N:benteng|en:fort ; eo:fortikaĵo
+N:benteng|en:fortress ; pt:o forte
+N:berang-berang|nl:de bever ; ru:бобр
+N:berang-berang|ru:бобр ; tl:beaver
+N:bit|en:beetroot ; eo:beto
+N:bonus|en:bonus ; es:el bono
+N:bonus|es:el bono ; pt:o bônus
+N:bor|nl:de boor ; tl:barena
+N:bor|tr:matkap ; ar:مِثْقَاب
+N:citra|de:das Image ; tr:imaj
+N:citra|tr:imaj ; tl:imahe
+N:data|en:data ; eo:datumo
+N:data|en:data ; tl:datos
+N:data|fr:les données ; ru:данные
+N:data|fr:les données ; tl:datos
+N:data|eo:datumo ; tl:datos
+N:demokrasi|nl:de democratie ; ar:دِيمُقْرَاطِيَّة
+N:depresi|en:depression ; eo:deprimo
+N:depresi|eo:deprimo ; tr:depresyon
+N:deskripsi|en:description ; pt:a descrição
+N:dewi|en:goddess ; nl:de godin
+N:dukungan|fr:le soutien ; eo:subteno
+N:emosi|nl:de emotie ; pt:a emoção
+N:esai|en:essay ; eo:eseo
+N:esai|es:el ensayo ; tl:sanaysay
+N:fasilitas|fr:l’installation ; pt:a instalação
+N:fondasi|en:foundation ; nl:de fundering
+N:fondasi|fr:les fondations ; ru:фундамент
+N:fondasi|nl:de fundering ; fr:les fondations
+N:fondasi|nl:de fundering ; ru:фундамент
+N:fondasi|nl:het fundament ; fr:les fondations
+N:genre|nl:het genre ; ru:жанр
+N:gizi|en:nutrition ; pt:a nutrição
+N:gizi|pt:a nutrição ; tl:nutrisyon
+N:gorengan|en:fritter ; eo:fritaĵo
+N:gudang|pt:o depósito ; tr:depo
+N:hantu|en:ghost ; de:der Geist
+N:harpa|en:harp ; ru:арфа
+N:hukuman|en:punishment ; fr:la punition
+N:humor|en:humor ; ru:юмор
+N:imajinasi|en:imagination ; pt:a imaginação
+N:imajinasi|pt:a imaginação ; tl:imahinasyon
+N:intuisi|nl:de intuïtie ; eo:intuo
+N:investasi|en:investment ; nl:de investering
+N:investasi|nl:de investering ; de:die Investition
+N:investasi|de:die Investition ; es:la inversión
+N:investasi|es:la inversión ; eo:investo
+N:isyarat|en:gesture ; fr:le geste
+N:isyarat|fr:le geste ; ru:жест
+N:jangkar|en:anchor ; ru:якорь
+N:jenius|en:genius ; de:das Genie
+N:juri|en:jury ; es:el jurado
+N:juri|en:jury ; ru:жюри
+N:juri|es:el jurado ; pt:o júri
+N:juri|es:el jurado ; tl:hurado
+N:kardigan|en:cardigan sweater ; eo:kardigano
+N:kasino|en:casino ; de:das Spielcasino
+N:keahlian|en:expertise ; es:la pericia
+N:keajaiban|fr:le miracle ; es:el milagro
+N:kebangkrutan|en:bankruptcy ; eo:bankroto
+N:kebangkrutan|en:bankruptcy ; ru:банкротство
+N:kebangkrutan|eo:bankroto ; ru:банкротство
+N:keberatan|nl:de bedenking ; de:das Bedenken
+N:kebijaksanaan|fr:la sagesse ; eo:saĝeco
+N:kecerdasan|tr:zekâ ; ar:ذَكَاء
+N:kecukupan|en:sufficiency ; eo:sufiĉo
+N:kecurigaan|en:suspicion ; pt:a suspeita
+N:kegagalan|en:failure ; nl:het falen
+N:kegunaan|en:utility ; de:die Usability
+N:kegunaan|en:utility ; es:la utilidad
+N:kegunaan|de:die Usability ; fr:l’utilité
+N:kehamilan|tr:hamilelik ; ar:حَمْل
+N:kekacauan|en:chaos ; fr:le chaos
+N:kekacauan|fr:le chaos ; es:el caos
+N:kekecewaan|en:dismay ; tl:pagkadismaya
+N:kekecewaan|fr:la déception ; pt:a decepção
+N:kelemahan|nl:de zwakheid ; de:die Schwäche
+N:kelimpahan|en:abundance ; eo:abundo
+N:kelimpahan|nl:de overvloed ; de:der Überfluss
+N:kemangi|nl:de basilicum ; tr:fesleğen
+N:kemarahan|en:indignation ; eo:indigno
+N:kemiskinan|en:poverty ; fr:la pauvreté
+N:kemiskinan|en:poverty ; es:la pobreza
+N:kemiskinan|fr:la pauvreté ; es:la pobreza
+N:kenyataan|en:reality ; es:la realidad
+N:kenyataan|fr:la réalité ; ru:реальность
+N:kenyataan|es:la realidad ; ru:реальность
+N:kenyataan|ru:реальность ; tl:realidad
+N:kepuasan|en:contentment ; eo:kontento
+N:kepulauan|ru:архипелаг ; ar:أَرْخَبِيل
+N:kerucut|en:cone ; eo:konuso
+N:kesalahpahaman|en:misunderstanding ; nl:het misverstand
+N:kesetaraan|fr:l’égalité ; es:la igualdad
+N:kesetaraan|es:la igualdad ; eo:egaleco
+N:kesetiaan|en:loyalty ; es:la lealtad
+N:ketegangan|en:tension ; pt:a tensão
+N:ketegangan|pt:a tensão ; tl:tensiyon
+N:ketenaran|tr:şöhret ; ar:شُهْرَة
+N:keterampilan|fr:l’habileté ; es:la habilidad
+N:ketidakpuasan|es:el descontento ; eo:malkontento
+N:ketua|nl:de voorzitter ; de:der Vorsitzende
+N:keyakinan|es:la creencia ; pt:a crença
+N:kimia|tr:kimya ; tl:kimika
+N:kimia|nl:de chemie ; ru:химия
+N:kimia|fr:la chimie ; tr:kimya
+N:kimia|pt:a química ; tr:kimya
+N:kimia|ru:химия ; tr:kimya
+N:kolektor|en:collector ; eo:kolektanto
+N:komponis|nl:de componist ; es:el compositor
+N:komponis|es:el compositor ; eo:komponisto
+N:konsumsi|de:der Konsum ; tl:pagkonsumo
+N:kritik|en:criticism ; nl:de kritiek
+N:kritik|nl:de kritiek ; tl:kritisismo
+N:kuburan|es:la tumba ; pt:o túmulo
+N:kutipan|en:citation ; nl:het citaat
+N:kutipan|nl:het citaat ; fr:la citation
+N:kutipan|nl:het citaat ; pt:a citação
+N:lampiran|nl:het aanhangsel ; de:der Anhang
+N:larangan|en:prohibition ; pt:a proibição
+N:lowongan|nl:de vacature ; es:la vacante
+N:lowongan|fr:le poste vacant ; es:la vacante
+N:marmot|de:das Murmeltier ; eo:marmoto
+N:mediasi|nl:de bemiddeling ; de:die Vermittlung
+N:mitos|en:myth ; de:der Mythos
+N:mitos|en:myth ; ru:миф
+N:mitos|de:der Mythos ; fr:le mythe
+N:mitos|ru:миф ; tl:mito
+N:musang|en:mongoose ; eo:mangusto
+N:naskah|en:manuscript ; nl:het script
+N:naskah|ru:сценарий ; tr:senaryo
+N:neraca|en:balance sheet ; de:die Bilanz
+N:niat|tr:niyet ; ar:نِيَّة
+N:novelis|nl:de romanschrijver ; pt:o romancista
+N:oase|en:oasis ; eo:oazo
+N:omzet|nl:de omzet ; de:der Umsatz
+N:optimisme|en:optimism feeling ; eo:optimismo
+N:papan|es:la tabla ; pt:a tábua
+N:papan|pt:a tábua ; tl:tabla
+N:pelaku|nl:de dader ; de:die Täterin
+N:pemberitahuan|fr:la notification ; pt:a notificação
+N:pemerintah|en:government ; pt:o governo
+N:pemilih|en:electorate ; pt:o eleitor
+N:pemulihan|en:recovery ; pt:a recuperação
+N:pemulihan|es:la recuperación ; pt:a recuperação
+N:penangkapan|nl:de arrestatie ; ru:арест
+N:pencegahan|en:prevention ; pt:a prevenção
+N:pendapatan|en:income ; nl:de inkomsten
+N:pendapatan|nl:de inkomsten ; de:das Einkommen
+N:pendengar|es:el oyente ; pt:o ouvinte
+N:penemuan|nl:de uitvinding ; de:die Erfindung
+N:pengaruh|nl:de invloed ; fr:l’influence
+N:pengaruh|de:die Beeinflussung ; fr:l’influence
+N:pengeluaran|en:expense ; fr:la dépense
+N:pengeluaran|en:expense ; eo:elspezo
+N:pengeluaran|nl:de uitgave ; de:die Ausgabe
+N:pengeluaran|fr:la dépense ; pt:a despesa
+N:pengeluaran|pt:a despesa ; eo:elspezo
+N:pengepungan|en:siege ; eo:sieĝo
+N:pengiriman|en:delivery ; eo:livero
+N:pengiriman|nl:de levering ; eo:livero
+N:pengukuran|nl:de meting ; de:die Vermessung
+N:peningkatan|nl:de toename ; de:die Zunahme
+N:perabot|nl:het meubilair ; eo:meblo
+N:peradaban|en:civilization ; pt:a civilização
+N:peradaban|en:civilization ; ru:цивилизация
+N:peradaban|pt:a civilização ; ru:цивилизация
+N:peradaban|pt:a civilização ; tl:sibilisasyon
+N:peradaban|ru:цивилизация ; tl:sibilisasyon
+N:peralatan|pt:o equipamento ; eo:ekipaĵo
+N:perbandingan|fr:la comparaison ; pt:a comparação
+N:perbandingan|nl:de vergelijking ; de:der Vergleich
+N:perbuatan|nl:de daad ; de:die Tat
+N:perceraian|nl:de echtscheiding ; de:die Scheidung
+N:perintah|fr:l’ordre ; es:la orden
+N:perkembangan|fr:le développement ; pt:o desenvolvimento
+N:persahabatan|fr:l’amitié ; pt:a amizade
+N:persahabatan|es:la amistad ; eo:amikeco
+N:persaingan|en:rivalry ; fr:la rivalité
+N:persaingan|de:die Konkurrenz ; eo:konkuro
+N:persaingan|es:la competencia ; tl:kumpetisyon
+N:persaingan|eo:konkuro ; ru:конкуренция
+N:persentase|es:el porcentaje ; ru:процент
+N:pertumbuhan|fr:la croissance ; pt:o crescimento
+N:peserta|nl:de deelnemer ; de:die Teilnehmerin
+N:petinju|en:boxer ; eo:boksisto
+N:petinju|eo:boksisto ; ru:боксёр
+N:pinjaman|fr:le prêt ; es:el préstamo
+N:politikus|en:politician ; tr:politikacı
+N:politikus|fr:l’homme politique ; es:el político
+N:posisi|nl:de positie ; pt:a posição
+N:posisi|pt:a posição ; ru:позиция
+N:potret|en:portrait ; es:el retrato
+N:potret|es:el retrato ; ru:портрет
+N:prasangka|en:prejudice ; fr:le préjugé
+N:prasangka|fr:le préjugé ; es:el prejuicio
+N:prasmanan|en:buffet ; es:el bufé
+N:prasmanan|en:buffet ; ar:بُوفِيه
+N:prasmanan|es:el bufé ; eo:bufedo
+N:prasmanan|es:el bufé ; ar:بُوفِيه
+N:privasi|en:privacy ; de:die Privatsphäre
+N:privasi|de:die Privatsphäre ; pt:a privacidade
+N:properti|en:property ; es:la propiedad
+N:prosedur|en:procedure ; pt:o procedimento
+N:prosedur|pt:o procedimento ; tr:prosedür
+N:rata-rata|nl:de doorsnee ; de:der Durchschnitt
+N:rata-rata|es:el promedio ; pt:a média
+N:rekaman|nl:de opname ; de:die Aufnahme
+N:rekomendasi|nl:de aanbeveling ; de:die Empfehlung
+N:remah|en:crumb ; nl:de kruimel
+N:robot|en:robot ; pt:o robô
+N:robot|pt:o robô ; eo:roboto
+N:saringan|en:filter ; eo:filtrilo
+N:sel|en:cell ; fr:la cellule
+N:semen|ru:цемент ; tr:çimento
+N:semen|tr:çimento ; tl:semento
+N:sensor|en:censorship ; nl:de sensor
+N:sketsa|en:sketch ; de:die Skizze
+N:speaker|de:der Lautsprecher ; tl:ispiker
+N:standar|en:standard ; es:el estándar
+N:standar|es:el estándar ; ru:стандарт
+N:suaka|en:asylum ; de:das Asyl
+N:suku|tr:kabile ; ar:قَبِيلَة
+N:tabel|de:die Tabelle ; ru:таблица
+N:takdir|tr:kader ; ar:قَدَر
+N:tang|en:pliers ; tl:plais
+N:tang|es:las pinzas ; tr:pense
+N:tantangan|fr:le défi ; es:el desafío
+N:tekanan|en:pressure ; fr:la pression
+N:tekanan|en:pressure ; pt:a pressão
+N:tekanan|fr:la pression ; pt:a pressão
+N:tekanan|pt:a pressão ; tl:presyon
+N:teknik|en:engineering ; es:la ingeniería
+N:tragedi|en:tragedy ; tr:trajedi
+N:tragedi|tr:trajedi ; tl:trahedya
+N:tulisan|de:das Schreiben ; eo:skribaĵo
+N:tulisan|de:das Schreiben ; eo:skribo
+N:turnamen|en:tournament ; fr:le tournoi
+N:turnamen|es:el torneo ; ru:турнир
+N:turnamen|pt:o torneio ; tr:turnuva
+N:turnamen|ru:турнир ; tr:turnuva
+N:turnamen|ru:турнир ; tl:torneo
+N:turnamen|tr:turnuva ; tl:torneo
+N:utang|en:debt ; pt:a dívida
+N:utang|fr:la dette ; es:la deuda
+N:utang|es:la deuda ; pt:a dívida
+N:visa|en:visa ; nl:het visum
+N:visa|nl:het visum ; fr:le visa
+N:warisan|en:heritage ; eo:heredaĵo
+O:akibatnya|en:consequently ; fr:par conséquent
+O:akibatnya|en:consequently ; es:en consecuencia
+O:akibatnya|en:consequently ; pt:consequentemente
+O:akibatnya|en:as a result ; ru:в результате
+O:akibatnya|fr:par conséquent ; es:en consecuencia
+O:mundur|en:backward ; de:rückwärts
+O:relatif|en:relatively ; fr:relativement
+O:relatif|tr:nispeten ; ar:نِسْبِيًّا
+O:rupanya|en:apparently ; fr:apparemment
+O:terbalik|en:reverse ; fr:à l’envers
+O:terbalik|fr:à l’envers ; es:al revés
+O:termasuk|en:including ; nl:inclusief
+O:terus-menerus|en:constantly ; fr:constamment
+O:umumnya|en:generally ; es:generalmente
+V:beradaptasi|en:adapt ; es:adaptarse
+V:beradaptasi|es:adaptarse ; ru:адаптироваться
+V:berani|en:dare ; nl:durven
+V:bereaksi|en:react ; fr:réagir
+V:bereaksi|en:react ; tl:mag-react
+V:bereaksi|nl:reageren ; fr:réagir
+V:bereaksi|fr:réagir ; ru:реагировать
+V:berfungsi|nl:fungeren ; de:funktionieren
+V:berfungsi|de:funktionieren ; es:funcionar
+V:berfungsi|de:funktionieren ; eo:funkcii
+V:berfungsi|es:funcionar ; ru:функционировать
+V:berfungsi|eo:funkcii ; ru:функционировать
+V:bergantung|en:hinge ; nl:afhangen
+V:bergaul|nl:omgaan ; de:umgehen
+V:bergetar|de:vibrieren ; es:vibrar
+V:bergumam|en:mumble ; nl:mompelen
+V:berkomentar|en:comment ; ru:комментировать
+V:berkomentar|en:comment ; tl:magkomento
+V:berlangganan|en:subscribe ; es:suscribirse
+V:berlangganan|de:abonnieren ; eo:aboni
+V:berlangganan|eo:aboni ; tr:abone olmak
+V:bernegosiasi|en:negotiate ; fr:négocier
+V:bersaksi|en:testify ; eo:atesti
+V:bersembunyi|fr:se cacher ; eo:kaŝiĝi
+V:gemetar|fr:trembler ; pt:tremer
+V:kabur|es:escaparse ; pt:escapar
+V:melebih-lebihkan|nl:overschatten ; de:überschätzen
+V:meluncurkan|nl:lanceren ; tl:ilunsad
+V:memaksa|fr:forcer ; pt:forçar
+V:memalsukan|en:falsify ; de:fälschen
+V:memalsukan|de:verfälschen ; eo:falsi
+V:memancarkan|nl:uitstralen ; de:ausstrahlen
+V:memasok|en:supply ; tl:magsuplay
+V:memata-matai|de:ausspionieren ; eo:spioni
+V:mematuk|nl:pikken ; es:picotear
+V:membahayakan|es:poner en peligro ; pt:pôr em perigo
+V:membaik|es:mejorar ; pt:melhorar
+V:membangkitkan|nl:opwekken ; de:erwecken
+V:membatasi|nl:begrenzen ; de:eingrenzen
+V:membatasi|fr:limiter ; tl:limitahan
+V:membeku|fr:geler ; pt:congelar
+V:membeku|fr:geler ; tl:magyelo
+V:membeku|es:congelarse ; pt:congelar
+V:membenarkan|en:justify ; eo:justigi
+V:membingungkan|en:confuse ; es:confundir
+V:membongkar|en:dismantle ; nl:ontmantelen
+V:membongkar|fr:démonter ; eo:malmunti
+V:membuktikan|en:prove ; pt:comprovar
+V:membuktikan|pt:comprovar ; eo:pruvi
+V:membusuk|en:rot ; nl:verrotten
+V:membusuk|es:pudrirse ; pt:apodrecer
+V:memengaruhi|en:influence ; de:beeinflussen
+V:memengaruhi|en:affect ; tl:makaapekto
+V:memengaruhi|de:beeinflussen ; fr:influencer
+V:memenuhi|en:fulfill ; de:erfüllen
+V:memeras|nl:afpersen ; de:erpressen
+V:memeras|de:erpressen ; pt:espremer
+V:memikat|en:fascinate ; es:fascinar
+V:memikat|nl:lokken ; de:anlocken
+V:memodifikasi|en:modify ; nl:modificeren
+V:memodifikasi|nl:modificeren ; eo:modifi
+V:memperbanyak|fr:multiplier ; eo:multigi
+V:memperbesar|nl:vergroten ; de:vergrößern
+V:memperbesar|de:zoomen ; pt:dar zoom
+V:memperkirakan|en:estimate ; fr:estimer
+V:memperkuat|en:fortify ; es:fortalecer
+V:memperkuat|nl:versterken ; de:stärken
+V:memperlakukan|es:tratar ; tl:tratuhin
+V:memperpanjang|nl:verlengen ; de:verlängern
+V:memperpanjang|nl:verlengen ; fr:prolonger
+V:memperpanjang|nl:prolongeren ; de:verlängern
+V:mempraktikkan|de:praktizieren ; eo:praktiki
+V:memprediksi|en:predict ; es:predecir
+V:memuaskan|en:satiate ; es:satisfacer
+V:memuat|es:cargar ; tl:magkarga
+V:menafsirkan|nl:duiden ; de:deuten
+V:menaklukkan|en:conquer ; es:conquistar
+V:menaklukkan|nl:veroveren ; de:erobern
+V:menaklukkan|es:conquistar ; eo:konkeri
+V:menakut-nakuti|nl:afschrikken ; de:abschrecken
+V:menantang|es:desafiar ; eo:defii
+V:mencakup|nl:omvatten ; de:umfassen
+V:mencerminkan|nl:spiegelen ; de:widerspiegeln
+V:mencerminkan|nl:afspiegelen ; de:widerspiegeln
+V:menculik|nl:ontvoeren ; de:entführen
+V:mendasarkan|nl:baseren ; eo:bazi
+V:mendelegasikan|en:delegate ; nl:delegeren
+V:mendengus|en:snort ; nl:knorren
+V:menembus|nl:doorboren ; de:durchbohren
+V:menentang|en:oppose ; fr:s’opposer
+V:menentang|en:oppose ; pt:opor-se
+V:mengaku|en:avow ; fr:avouer
+V:mengamankan|en:secure ; de:sichern
+V:mengatasi|en:overcome ; nl:overwinnen
+V:mengejar|en:pursue ; es:perseguir
+V:mengelilingi|nl:omringen ; de:umrunden
+V:mengelilingi|pt:cercar ; eo:ĉirkaŭi
+V:mengendus|en:sniff ; nl:snuffelen
+V:mengendus|nl:snuffelen ; de:erschnüffeln
+V:mengerem|fr:freiner ; pt:frear
+V:mengerem|fr:freiner ; tr:fren yapmak
+V:mengevaluasi|en:evaluate ; fr:évaluer
+V:menggarisbawahi|de:unterstreichen ; eo:substreki
+V:menghambat|en:hinder ; de:behindern
+V:menghancurkan|nl:vernietigen ; de:vernichten
+V:menghina|en:insult ; tl:insultuhin
+V:menghindar|nl:uitwijken ; de:ausweichen
+V:mengidentifikasi|en:identify ; de:identifizieren
+V:mengidentifikasi|de:identifizieren ; fr:identifier
+V:menginspirasi|tr:ilham vermek ; ar:أَلْهَمَ
+V:mengkhianati|en:betray ; pt:trair
+V:mengkritik|nl:kritiseren ; fr:critiquer
+V:mengolah|es:procesar ; tl:magproseso
+V:mengoperasi|de:operieren ; ru:оперировать
+V:mengoperasikan|en:operate ; es:operar
+V:mengunggah|en:upload ; tl:mag-upload
+V:meningkat|en:escalate ; nl:escaleren
+V:meniru|en:imitate ; fr:imiter
+V:menjamin|de:garantieren ; tl:garantiyahan
+V:menuduh|en:accuse ; tl:akusahan
+V:menyangkal|nl:loochenen ; de:leugnen
+V:menyaring|es:colar ; pt:coar
+V:menyatukan|en:unite ; fr:unir
+V:menyatukan|en:unify ; fr:unir
+V:menyatukan|nl:verenigen ; de:vereinen (mit + D.)
+V:menyederhanakan|eo:simpligi ; tl:pasimplehin
+V:menyederhanakan|nl:vereenvoudigen ; de:vereinfachen
+V:menyediakan|fr:fournir ; pt:fornecer
+V:menyegarkan|en:freshen ; eo:refreŝigi
+V:menyembur|en:spurt ; eo:ŝpruci
+V:menyerah|en:surrender ; es:rendirse
+V:menyiarkan|nl:uitzenden ; eo:dissendi
+V:menyimpang|en:deviate ; eo:devii
+V:menyiratkan|en:imply ; nl:impliceren
+V:menyita|es:confiscar ; tl:magkumpiska
+V:menyortir|en:sort ; de:aussortieren
+V:menyulam|nl:borduren ; eo:brodi
+V:meragukan|fr:douter ; es:dudar
+V:meragukan|es:dudar ; pt:duvidar
+V:meragukan|es:dudar ; tl:magduda
+V:merakit|nl:monteren ; eo:munti
+V:merakit|eo:munti ; tr:monte etmek
+V:merampok|de:ausrauben ; eo:rabi
+V:mereda|fr:se calmer ; es:calmarse
+V:meregangkan|en:stretch ; eo:streĉi
+V:merekrut|nl:werven ; de:anwerben
+V:meresepkan|nl:voorschrijven ; de:verschreiben
+V:merugikan|nl:benadelen ; de:benachteiligen
+V:merujuk|en:refer ; es:referirse
+V:mewarisi|nl:beërven ; de:erben
+V:muntah|fr:vomir ; es:vomitar
+V:muntah|es:vomitar ; eo:vomi
+V:pensiun|en:retire ; tl:magretiro
+V:tersandung|es:tropezarse ; pt:tropeçar

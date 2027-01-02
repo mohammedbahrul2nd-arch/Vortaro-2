@@ -21,7 +21,7 @@ function index(){var sig=JSON.stringify([D.C.length,typeof xcCV=='number'?xcCV:0
  if(!IX||IX.sig!==sig){var a=[];D.C.forEach(function(c){var v=vis(c,1);if(!v)return;var h=[c[2]];for(var l in v)v[l].forEach(function(e){h.push(e[0]+e[1]+(e[4]||''))});a.push([c,v,h.join('\n').toLowerCase()])});IX={sig:sig,a:a}}
  return IX.a}
 function view(){
- var h=(foc&&K[foc]?'<div class=gsub style="margin:0 0 6px">Dibuka dari bagian lain · <button class="lnk" data-a=wclose>tutup</button></div>'+card(foc,1):''),t=q.toLowerCase();
+ var h=(foc&&K[foc]?'<div class=gsub style="margin:0 0 6px">Dibuka dari bagian lain · <button class="lnk" data-a=wclose>tutup</button></div>'+card(foc,1,1):''),t=q.toLowerCase();
  if(!P.lg){ /* tahap 1: pilih bahasa (pencarian global tetap ada) */
   if(q){var r=index().filter(function(x){return x[2].indexOf(t)>=0});
    var rk=function(x){var id=x[0][2].toLowerCase();if(id===t||id.split(/\s*\/\s*/).indexOf(t)>=0)return 0;
@@ -45,20 +45,19 @@ function view(){
  var lvn=P.lv==='all'?'Semua level':P.lv,top='<div class=card><div class="gcr dua"><button class=mini data-dl=up>‹ Ganti level</button><button class=mini data-dl=top>‹ Bahasa</button><b>'+nm+' · '+esc(lvn)+'</b></div></div>';
  if(mix){var out;try{out=vrMix.view({lv:P.lv,q:q,lim:lim})}catch(e){console.error(e);out='<div class=card>Mode Campur gagal dimuat. Pilih bahasa tunggal atau muat ulang aplikasi.</div>'}return h+top+sbar(0)+out}
  var res=[];D.C.forEach(function(c){var es=c[3][P.lg];if(!es)return;var e2=P.lv==='all'?es:es.filter(function(e){return e[3]===P.lv});if(!e2.length)return;
-  if(fs!==''&&st(ik(c[0],P.lg))!=fs)return;
   if(t&&!(c[2].toLowerCase().indexOf(t)>=0||e2.some(function(e){return(e[0]+e[1]+(e[4]||'')).toLowerCase().indexOf(t)>=0})))return;
   var v={};v[P.lg]=e2;res.push([c,v])});
  /* bahasa baru: kata penting di atas, sama dengan urutan kartu */
  if(!t&&UD_BARU.indexOf(P.lg)>=0&&S.o.udh!='off')res=res.map(function(x,i){return[udRank(x[0][0]),i,x]}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1]}).map(function(x){return x[2]});
- return h+top+sbar(1)+'<small>'+res.length+' kartu'+((q||fs!=='')?' · <button class=lnk data-a=lreset>reset filter</button>':'')+'</small>'+res.slice(0,lim).map(function(x){return row(x[0],x[1])}).join('')+more(res.length)}
+ return h+mtKosa(P,nm,L[4].filter(function(v){return counts()[P.lg][v]}),res,t)}
 function reset(){P.lg='';P.lv='';q='';fs='';lim=50}
 document.addEventListener('click',function(e){var b=e.target&&e.target.closest&&e.target.closest('[data-dl]');if(!b)return;
  var a=b.dataset.dl,v=b.dataset.v;
- if(a==='go'){var gv=v.split('|');P.lg=gv[0];P.lv=gv[1]}else if(a==='lg'){P.lg=v;P.lv=''}else if(a==='lv'){P.lv=v}else if(a==='up'){P.lv=''}else if(a==='top'){P.lg='';P.lv=''}else return;
+ if(a==='go'){var gv=v.split('|');P.lg=gv[0];P.lv=gv[1]}else if(a==='lg'){P.lg=v;P.lv=v==='mix'?'':'all'}else if(a==='fs'){fs=v;lim=50;try{render()}catch(_){}return}else if(a==='lv'){var pl=P.lv;P.lv=v;if(pl&&P.lg!=='mix'){lim=50;try{render()}catch(_){}return}}else if(a==='up'){P.lv=''}else if(a==='top'){P.lg='';P.lv=''}else return;
  q='';fs='';lim=50;try{render();window.scrollTo(0,0)}catch(_){}});
 /* tombol back Android: satu langkah mundur di dalam Daftar; true bila ada yang ditutup */
 function back(){if(typeof tab==='undefined'||tab!=='list')return false;if(foc){foc='';render();return true}if(q&&!P.lg){q='';render();return true}
- if(P.lv){P.lv='';q='';fs='';lim=50;render();return true}if(P.lg){P.lg='';q='';fs='';lim=50;render();return true}return false}
+ if(P.lv&&P.lg==='mix'){P.lv='';q='';fs='';lim=50;render();return true}if(P.lg){P.lg='';P.lv='';q='';fs='';lim=50;render();return true}return false}
 var api={view:view,reset:reset,back:back,_p:P};
 try{window.vrDaftar=api}catch(_){}
 })();

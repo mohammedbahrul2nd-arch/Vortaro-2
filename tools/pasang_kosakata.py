@@ -42,7 +42,7 @@ for l in a[1:]:
         if v not in lv:e(i,'level tak dikenal: '+v)
         if not ex or not ar or re.search(r'[()]',w+ar):e(i,'kalimat/arti kosong atau memakai kurung: '+w)
         if l=='fr' and len(ipa.get(w,[]))!=2:e(i,'IPA belum ada: '+w)
-        if l=='ru' and '\u0301' not in w and 'ё' not in w and len(re.findall('[аеиоуыэюя]',w.lower()))>1:e(i,'tekanan belum ada: '+w)
+        if l=='ru' and '\u0301' not in w and 'ё' not in w and any(len(re.findall('[аеиоуыэюя]',q))>1 for q in re.split('[ -]',w.lower()) if q not in('то','есть')):e(i,'tekanan belum ada: '+w)
         kk.add(k);ada[w0]=(k,v)
     for b,_,p in BENTUK.get(l,[]):
         punya={x.split('|')[0] for x in rd(F+b+'.txt')}

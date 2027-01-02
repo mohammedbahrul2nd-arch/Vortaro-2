@@ -483,7 +483,7 @@ const GCLN={s:'Pendek',m:'Sedang',l:'Panjang'},GCLT={zh:[6,8],ja:[9,15],de:[4,6]
 function gcLen(q,L){const t=String(q[0]).replace(/___/g,' X '),n=(L=='zh'||L=='ja')?t.replace(/[\s　。，！？、…・,.!?;；:：“”"'‘’「」『』（）()—-]/g,'').length:t.split(/\s+/).filter(w=>/[\p{L}\p{N}]/u.test(w)).length,th=GCLT[L]||GCLT.def;return n<=th[0]?'s':n<=th[1]?'m':'l'}
 let GCI=null;
 function gcCards(){if(!GCI){GCI={};for(const g of D.G){(GCI[g[1]]||(GCI[g[1]]=[])).push(g)}}return GCI}
-const gcLv=g=>String(g[2]);
+const gcLv=g=>g[2]=='A0'?(GCV[g[1]]||['A1'])[0]:String(g[2]);/* soal kartu bunyi (A0) tetap ikut level pertama */
 function gcLvCount(L){const uq=gcUq(L),n={};GCV[L].forEach(v=>n[v]=0);for(const c of(gcCards()[L]||[])){const v=gcLv(c);if(v in n)n[v]+=((GCX[c[0]]||[]).length)+((uq[c[0]]||[]).length)}return GCV[L].map(v=>v+' '+n[v]).join(' · ')}
 const gcNGap=s=>(String(s).match(/___/g)||[]).length;
 /* jawaban per celah: array (celah) of array (alternatif); alternatif pertama = utama */

@@ -18,12 +18,14 @@ function lockDlg(rem){
 function onBack(){
  try{if(typeof kkTutup==='function'&&kkTutup())return}catch(_){}
  try{if(typeof nyTutup==='function'&&nyTutup())return}catch(_){}
+ if(clk('.dock.sxp [data-a=fcsxt]'))return;
  if(document.getElementById('vrbk')){document.getElementById('vrbk').remove();return}
  var lk=document.querySelector('.lks [data-cd=lklewat],.lks [data-cd=tutup]');if(lk){lk.click();return}
  var ob=document.querySelector('.vrob');if(ob){if(window.vrobMundur)vrobMundur();else ob.remove();return}
  try{if(typeof hrMundur==='function'&&hrMundur())return}catch(_){}
  try{if(typeof hiMundur==='function'&&hiMundur())return}catch(_){}
  if(dlgOpen()){closeDlg();return}
+ try{if(typeof mtBalik==='function'&&mtBalik())return}catch(_){}
  try{if(window.vrDaftar&&vrDaftar.back())return}catch(_){}
  if(clk('[data-a=ggxsrx]')||clk('[data-a=ggxhome]')||clk('[data-a=glist]')||clk('[data-a=gtolv]')||clk('[data-a=gback]')||clk('[data-a=kpi]'))return;
  var cur=document.querySelector('nav [aria-current=page]');

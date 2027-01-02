@@ -22,6 +22,7 @@ def main():
         for c in D.BAHASA:
             B=D.Bhs(c)
             for lv in B.lv:
+                if lv=='A0':continue  # aturan baca, sengaja tanpa kalimat latihan
                 K=B.level(lv);x=sum(not B.kal.get(r[0]) for r in K)
                 if K:print(f'{c} {lv:8} {len(K):3} kartu ','lengkap' if not x else f'{x} BELUM punya kalimat -> python3 tools/gsb_next.py {c} "{lv}"')
         return
@@ -32,6 +33,7 @@ def main():
         if c not in('fr','es') and f"'{c}'" not in lekat:E.append(f'{c}: belum ada di LEKAT (docs/js/gram.js)')
         if not re.search(rf'\b{c}:',gz):E.append(f'{c}: belum ada di GZ (docs/js/app.js)')
         for r in B.G:
+            if '|A0|' in r[0]:continue  # aturan baca: contohnya kata, tanpa kalimat latihan
             K=B.kal.get(r[0],[]);S=r[D.SOROT] if len(r)>D.SOROT else []
             if len(K)!=15:E.append(f'{r[0]}: {len(K)} kalimat (harus 15)')
             if not(len(r[D.CONTOH])==len(S) and (len(S)==3 or len(S)==2 and r[0].startswith('g|fr|A1|'))):E.append(f'{r[0]}: {len(r[D.CONTOH])} contoh, {len(S)} berwarna (harus 3)')

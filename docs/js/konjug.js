@@ -87,7 +87,7 @@ const kjTrL=s=>[...s].reverse().find(c=>KJ_TRV.includes(c));
 const KJ_TRP={'saçını':'saçımı saçını saçını saçımızı saçınızı saçlarını','üstünü':'üstümü üstünü üstünü üstümüzü üstünüzü üstlerini','dişlerini':'dişlerimi dişlerini dişlerini dişlerimizi dişlerinizi dişlerini'};
 function kjTr(w){const d=w.split(' '),l=d.pop();if(w[0]=='-'||/^(ait|aynı fikirde) olmak$|^kar yağmak$/.test(w)||!/(mak|mek)$/.test(l))return null;
  let s=l.slice(0,-3);const pre=d.length?d.join(' ')+' ':'';if(!s)return null;
- const soft=/^(git|et|tat|güt)$/.test(s)||/(seyret|hisset|affet|kaybet|bahset|reddet|kaydet|keşfet)$/.test(s);
+ const soft=/^(git|et|tat|güt)$/.test(s)||/(seyret|hisset|affet|kaybet|bahset|reddet|kaydet|keşfet|fethet|hükmet)$/.test(s);
  const last=s.slice(-1);let pr;
  if('ae'.includes(last)){const b=s.slice(0,-1),pv=kjTrL(b)||(last=='a'?'ı':'i');pr=b+kjTr4(pv)+'yor'}
  else if(KJ_TRV.includes(last))pr=s+'yor';
@@ -228,7 +228,7 @@ function kjAr(w,s){if(!s)return null;let[pres,amr,akar,hiya,hum,af,am,ap]=kjaN(s
  if(/\u0650\u0651?ي$/.test(body)){pf=body+'نَ';jus=body.slice(0,-1)}
  else if(/\u064e\u0651?ى$/.test(body)){pf=st+'\u064eيْنَ';jus=body.slice(0,-1)}
  else if(/\u064fو$/.test(body)){pf=body+'نَ';jus=body.slice(0,-1)}
- else if(/\u0651$/.test(st)){pf=st.replace(/(.)([\u064e\u064f\u0650])(.)\u0651$/,'$1\u0652$3$2$3')+'\u0652نَ';jus=st+'\u064e'}
+ else if(/\u0651$/.test(st)){pf=(/\u0652.\u064e.\u0651$/.test(st)?st.replace(/(.)\u0651$/,'$1\u0650$1'):st.replace(/(.)([\u064e\u064f\u0650])(.)\u0651$/,'$1\u0652$3$2$3'))+'\u0652نَ';jus=st+'\u064e'}
  else{const pd=st.replace(/(\u064eا|\u064fو|\u0650ي)(.)$/,(m,l,c)=>l[0]+c).replace(/\u0650\u0621$/,'\u0650ئ');pf=pd+'\u0652نَ';jus=pd+'\u0652'}
  let imp='';
  if(amr&&amr!='-')imp=ap||(/\u0650\u0651?ي$/.test(body)?amr+'ينَ':/\u064e\u0651?ى$/.test(body)?amr+'يْنَ':/\u064fو$/.test(body)?amr+'ونَ':kjaB(amr)+'\u0652نَ');
@@ -238,4 +238,6 @@ function kjAr(w,s){if(!s)return null;let[pres,amr,akar,hiya,hum,af,am,ap]=kjaN(s
   ['أَنْتَ',suf('ت\u064e'),T+one,amr=='-'?'':amr],['أَنْتِ',suf('ت\u0650'),T+fs,imf],['أَنْتُمَا (2)',suf('ت\u064fم\u064eا'),T+du,imd],['أَنْتُمْ',suf('ت\u064fمْ'),T+mp,imm],['أَنْتُنَّ (pr)',suf('ت\u064fن\u0651\u064e'),T+pf,imp],
   ['هُوَ',mad,Y+one,''],['هِيَ',hiya,T+one,''],['هُمَا (2)',huma,Y+du,''],['هُمَا (2 pr)',hiyaD,T+du,''],['هُمْ',hum,Y+mp,''],['هُنَّ (pr)',suf('ن\u064e'),Y+pf,'']];
  if(mad=='يَجِبُ')return null;
- return{h:['الماضي<br><small>lampau</small>','المضارع<br><small>kini</small>','الأمر<br><small>perintah</small>'],r:r.map(x=>[x[0],t(x[1]),t(x[2]),t(x[3])]),x:[['akan','سَـ / سَوْفَ + '+t(Y+one)],...(amr&&amr!='-'?[['larangan (أنتَ)','لَا '+t(T+jus)]]:[]),['ket.','(2) = dua orang · (pr) = perempuan']]}}
+ /* kata ganti pemilik di ekor ikut orangnya: خَلَعَ ثِيَابَهُ → خَلَعْتُ ثِيَابِي */
+ const KG=['ِي','نَا','كَ','كِ','كُمَا','كُمْ','كُنَّ','هُ','هَا','هُمَا','هُمَا','هُمْ','هُنَّ'],G=(y,i)=>!ekor?y:y.replace(ekor,ekor.replace(/([\u064e\u0650])ه[\u064f\u0650](?= |$)/,(m,v)=>!i?KG[0]:v+(v=='\u0650'?KG[i].replace(/^ه\u064f/,'ه\u0650'):KG[i])));
+ return{h:['الماضي<br><small>lampau</small>','المضارع<br><small>kini</small>','الأمر<br><small>perintah</small>'],r:r.map((x,i)=>[x[0],...x.slice(1).map(y=>G(t(y),i))]),x:[['akan','سَـ / سَوْفَ + '+t(Y+one)],...(amr&&amr!='-'?[['larangan (أنتَ)',G('لَا '+t(T+jus),2)]]:[]),['ket.','(2) = dua orang · (pr) = perempuan']]}}

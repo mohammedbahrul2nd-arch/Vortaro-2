@@ -1,0 +1,1893 @@
+# kata yang sama artinya walau tercatat di konsep berbeda: bahasa:konsep>kata ; ...
+fr:O:seratus>cent ; eo:O:seratus>cent
+es:A:salah>falso ; pt:A:palsu>falso
+en:V:membuka>open ; nl:A:terbuka>open
+es:A:tinggi>alto ; pt:A:tinggi>alto ; eo:N:tinggi>alto
+pt:A:gembira>alegre ; es:A:ceria>alegre
+en:O:per>per ; nl:O:per>per ; de:O:per>per
+nl:N:negara>het land ; de:N:negara>das Land
+nl:N:anak>het kind ; de:N:anak>das Kind
+pt:V:menjawab>responder ; es:V:membalas>responder
+en:N:suvenir>souvenir ; nl:N:suvenir>het souvenir ; de:N:cinderamata>das Souvenir
+es:V:melihat>ver ; pt:V:melihat>ver
+fr:V:merasa>sentir ; es:V:merasa>sentir ; pt:V:merasakan>sentir
+pt:V:merasa>pensar ; es:V:berpikir>pensar
+fr:A:cepat>rapide ; eo:O:dengan cepat>rapide
+pt:N:guru>o professor ; en:N:profesor>professor ; de:N:profesor>der Professor
+fr:A:lelah>fatigué ; en:N:kelelahan>fatigue
+es:N:matahari>el sol ; pt:N:matahari>o sol
+fr:N:jalan raya>l’avenue ; en:N:jalan besar>avenue
+es:N:jalan raya>la avenida ; pt:N:jalan besar>a avenida
+en:N:panci>pan ; nl:N:panci>de pan
+es:N:paman>el tío ; pt:N:paman>o tio
+en:N:pria>man ; nl:N:pria>de man
+es:N:tahun>el año ; pt:N:tahun>o ano
+de:N:wanita>die Dame ; nl:N:nyonya>de dame
+fr:N:teman>l’ami ; eo:V:menyayangi>ami
+pt:O:ke>para ; es:O:untuk>para
+es:N:pir>la pera ; pt:N:pir>a pera
+fr:N:bola>le ballon ; nl:N:balon>de ballon
+en:N:tanggal>date ; fr:N:tanggal>la date
+pt:N:waktu>o tempo ; eo:N:waktu>tempo
+es:V:mengantar>entregar ; pt:V:menyerahkan>entregar
+es:N:makan siang>la comida ; pt:N:makanan>a comida
+tl:N:toilet>banyo ; tr:N:kamar mandi>banyo
+en:N:siswa>student ; nl:N:mahasiswa>de student ; de:N:mahasiswa>der Student
+eo:N:siswa>alumno ; es:N:murid>el alumno
+en:A:sama>same ; eo:O:sama>same
+es:N:bulan>el mes ; pt:N:bulan>o mês
+es:N:bulan>la luna ; eo:A:bulan>luna
+en:N:stasiun>station ; nl:N:stasiun>het station ; de:N:stasiun>die Station ; fr:N:halte>la station
+nl:O:di sini>hier ; de:O:di sini>hier
+es:N:meja>la mesa ; pt:N:meja>a mesa ; tl:N:meja>mesa
+nl:A:panjang>lang ; de:A:panjang>lang
+en:V:berangkat>depart ; fr:N:keberangkatan>le départ
+tr:N:taksi>taksi ; tl:N:taksi>taksi
+es:N:kapal>el barco ; pt:N:perahu>o barco
+en:N:orang dewasa>adult ; de:A:dewasa>adult
+en:N:alam>nature ; fr:N:alam>la nature
+nl:N:kereta bawah tanah>de metro ; fr:N:kereta bawah tanah>le métro ; tr:N:kereta bawah tanah>metro
+pt:V:mengirim>enviar ; es:V:mengirimkan>enviar
+nl:N:surat>de brief ; de:N:surat>der Brief
+fr:N:kilogram>le kilo ; es:N:kilogram>el kilo ; tr:N:kilogram>kilo ; tl:N:kilogram>kilo ; en:N:kilo>kilo ; nl:N:kilo>het kilo ; de:O:kilogram>das Kilo(gramm)
+en:N:kilometer>kilometer ; nl:N:kilometer>de kilometer ; de:O:kilometer>der Kilometer
+de:N:perusahaan>die Firma ; nl:N:firma>de firma
+fr:N:pelanggan>le client ; nl:N:klien>de cliënt
+es:N:keluarga>la familia ; pt:N:keluarga>a família ; eo:A:keluarga>familia
+es:A:sehat>sano ; eo:N:kesehatan>sano
+es:A:imut>lindo ; pt:A:cantik>lindo
+pt:N:tamu>a visita ; es:N:kunjungan>la visita
+nl:A:terang>licht ; de:N:cahaya>das Licht
+pt:A:terang>claro ; es:O:tentu>claro
+tl:A:puas>kontento ; eo:N:kepuasan>kontento
+en:V:bercakap>chat ; es:N:obrolan>el chat
+tl:N:bintang>artista ; es:N:seniman>el artista ; pt:N:seniman>o artista
+es:N:tujuan>la meta ; pt:N:target>a meta
+en:N:bola voli>volleyball ; de:N:voli>der Volleyball
+fr:N:bola voli>le volley ; en:N:voli>volley
+es:A:cantik>bonito ; pt:A:tampan>bonito
+fr:A:biasa>banal ; en:A:klise>banal
+en:A:ramah>sociable ; fr:A:mudah bergaul>sociable ; es:A:mudah bergaul>sociable
+fr:N:pengusaha>l’entrepreneur ; en:N:wirausahawan>entrepreneur
+fr:N:gambar>l’image ; en:N:citra>image ; de:N:citra>das Image
+en:O:halo>hello ; tl:O:halo di telepon>hello
+pt:V:percaya>confiar ; es:V:mempercayai>confiar
+pt:N:novel>o romance ; en:N:roman>romance
+fr:A:utama>principal ; es:A:utama>principal ; pt:A:utama>principal
+fr:N:kepala sekolah>le directeur ; nl:N:direktur>de directeur
+fr:N:perasaan>le sentiment ; en:N:sentimen>sentiment ; nl:N:sentimen>het sentiment
+en:N:selai>jam ; nl:N:selai>de jam
+en:N:bank>bank ; nl:N:bank>de bank ; de:N:bank>die Bank
+en:N:turis>tourist ; de:N:wisatawan>der Tourist
+en:N:halaman>page ; fr:O:halaman>la page
+es:N:halaman>el patio ; en:N:teras>patio
+en:N:solo>solo ; de:N:solo>das Solo ; eo:N:solo>solo
+fr:A:bebas>libre ; es:A:bebas>libre ; tl:A:gratis>libre
+pt:V:memutar>girar ; es:V:berputar>girar
+de:V:menghasilkan>verdienen ; nl:V:mendapatkan>verdienen
+pt:V:berhasil>conseguir ; es:V:mendapatkan>conseguir
+de:N:awal>der Start ; en:V:mulai>start
+es:N:kesalahan>el error ; en:N:galat>error
+nl:O:sekitar>circa ; de:O:kira-kira>circa
+de:N:email>die E-Mail ; nl:N:surel>de e-mail ; fr:N:surel>l’e-mail ; pt:N:surel>o e-mail
+es:N:industri>la industria ; pt:N:industri>a indústria ; eo:A:industrial>industria
+de:A:tegas>streng ; nl:A:ketat>streng
+es:A:segar>fresco ; pt:A:segar>fresco
+en:A:mutlak>absolute ; eo:O:benar-benar>absolute
+fr:N:kopi>le café ; es:A:cokelat>café ; pt:N:kopi>o café
+nl:V:mulai>beginnen ; de:V:dimulai>beginnen
+de:V:mulai>starten ; nl:V:memulai>starten
+fr:N:bos>le patron ; tr:N:bos>patron
+nl:N:rekor>het record ; fr:N:rekor>le record ; es:N:rekor>el récord
+en:A:aneh>strange ; eo:O:dengan aneh>strange
+es:N:sup>la sopa ; pt:N:sup>a sopa
+eo:O:di atas>super ; de:A:super>super
+es:V:naik>subir ; pt:V:naik>subir
+en:V:merancang>design ; de:N:desain>das Design
+es:A:hidup>vivo ; pt:V:hidup>vivo
+en:N:ibu kota>capital ; es:N:ibu kota>la capital ; pt:N:ibu kota>a capital
+nl:N:panggung>het podium ; en:N:podium>podium
+fr:A:modern>moderne ; de:N:era modern>die Moderne
+pt:O:cukup>suficiente ; es:A:cukup>suficiente
+pt:N:konser>o show ; en:N:pertunjukan>show ; de:N:pertunjukan>die Show
+en:N:seni>art ; fr:N:seni>l’art
+nl:N:seni>de kunst ; de:O:seni>die Kunst
+es:N:bibi>la tía ; pt:N:bibi>a tia
+nl:N:beban>de last ; de:N:beban>die Last
+pt:A:bersemangat>animado ; es:A:riang>animado
+es:N:energi>la energía ; pt:N:energi>a energia
+fr:N:akhir>la fin ; es:N:akhir>el fin
+eo:V:menyapu>balai ; fr:N:sapu>le balai
+fr:A:baik hati>gentil ; es:A:lemah lembut>gentil ; pt:A:lemah lembut>gentil
+de:N:berat badan>das Gewicht ; nl:N:berat>het gewicht
+en:V:mengunduh>download ; nl:N:unduhan>de download
+es:N:ruang tamu>la sala ; tl:N:ruang tamu>sala
+es:N:minat>el interés ; tl:N:kepentingan>interes
+nl:N:jagung>de maïs ; fr:N:jagung>le maïs ; tl:N:jagung>mais
+pt:N:tema>o tema ; tr:N:tema>tema ; tl:N:tema>tema ; es:N:topik>el tema
+de:N:kamar mandi>das Bad ; nl:N:bak mandi>het bad
+pt:N:kumis>a barba ; es:N:janggut>la barba
+en:N:komik>comic ; de:N:komik>der Comic ; es:N:buku komik>el cómic
+pt:N:rencana>o plano ; eo:N:rencana>plano ; tl:N:rencana>plano
+pt:N:ular>a cobra ; en:N:kobra>cobra
+es:A:lembut>suave ; en:A:luwes>suave
+en:N:kotak surat>mailbox ; de:N:kotak suara>die Mailbox
+pt:V:mengundang>convidar ; es:V:menjamu>convidar
+fr:A:ungu>violet ; en:N:violet>violet
+en:N:koki>chef ; pt:N:koki>o chef
+en:N:trem>tram ; de:N:trem>das Tram ; nl:N:trem kota>de tram
+es:N:saus>la salsa ; en:N:salsa>salsa
+fr:A:parah>grave ; es:A:parah>grave
+en:N:sandwich>sandwich ; nl:N:sandwich>de sandwich ; fr:N:roti lapis>le sandwich ; es:N:roti lapis>el sándwich ; tl:N:roti lapis>sandwich
+nl:A:sangat besar>enorm ; de:A:luar biasa besar>enorm
+tr:N:paduan suara>koro ; tl:N:paduan suara>koro
+en:N:agama>religion ; fr:N:agama>la religion ; es:N:agama>la religión ; de:O:agama>die Religion
+fr:N:permen>le bonbon ; tr:N:permen>bonbon ; nl:N:bonbon>de bonbon
+en:N:belanja>shopping ; pt:N:pusat perbelanjaan>o shopping
+eo:N:kompor>forno ; pt:N:oven>o forno
+es:O:seribu>mil ; pt:O:seribu>mil ; eo:O:seribu>mil
+en:N:setengah>half ; nl:O:setengah>half
+fr:N:perjalanan>le voyage ; en:N:pelayaran>voyage
+en:N:percakapan>conversation ; fr:N:obrolan>la conversation
+en:N:steak>steak ; fr:N:steak>le steak ; de:N:bistik>das Steak
+de:N:sepupu>die Cousine ; fr:N:sepupu perempuan>la cousine
+es:N:penggunaan>el uso ; pt:N:penggunaan>o uso
+nl:N:kimia>de chemie ; de:O:kimia>die Chemie
+en:N:kelaparan>hunger ; de:N:lapar>der Hunger
+nl:N:perkemahan>de camping ; fr:N:perkemahan>le camping ; en:N:berkemah>camping
+nl:N:ketakutan>de angst ; de:N:takut>die Angst
+es:V:menuangkan>servir ; fr:V:melayani>servir ; pt:V:melayani>servir
+nl:O:permisi>pardon ; fr:O:permisi>pardon ; en:O:maaf?>pardon
+de:O:sekarang>nun ; eo:O:sekarang>nun
+en:N:jurnalis>journalist ; nl:N:jurnalis>de journalist ; de:N:wartawan>der Journalist
+fr:N:kondektur>le contrôleur ; nl:N:pemeriksa>de controleur
+es:N:lampu lalu lintas>el semáforo ; pt:N:lampu lalu lintas>o semáforo ; eo:N:lampu sinyal>semaforo
+en:N:band>band ; de:N:grup musik>die Band
+es:O:lebih banyak>más ; tl:O:lebih>mas
+es:O:sesuatu>algo ; pt:O:sesuatu>algo
+fr:N:kalung>le collier ; de:N:kalung mewah>das Collier
+es:N:cat>la pintura ; tl:N:cat>pintura ; pt:N:lukisan>a pintura
+en:N:transportasi>transport ; fr:N:transportasi>le transport ; de:N:pengangkutan>der Transport
+es:N:eropa>Europa ; tl:N:eropa>Europa ; de:O:eropa>das Europa
+en:N:liter>liter ; de:O:liter>der Liter
+fr:A:hati-hati>prudent ; en:A:bijaksana>prudent
+de:O:kedua>beide ; nl:O:keduanya>beide
+en:O:melalui>via ; nl:O:melalui>via
+es:N:mei>mayo ; tl:N:mei>Mayo
+nl:N:burger>de hamburger ; de:N:burger>der Hamburger ; tl:N:burger>hamburger ; en:N:hamburger>hamburger ; fr:N:hamburger>le hamburger ; tr:N:hamburger>hamburger
+tl:N:kosmetik>makeup ; en:N:riasan>makeup
+nl:N:perahu>de boot ; de:N:perahu>das Boot
+es:V:mematahkan>quebrar ; pt:V:patah>quebrar
+en:N:makanan penutup>dessert ; de:N:makanan penutup>das Dessert ; fr:N:makanan penutup>le dessert ; nl:N:hidangan penutup>het dessert
+nl:N:lorong>de gang ; de:N:lorong>der Gang
+es:A:penasaran>curioso ; pt:A:ingin tahu>curioso
+en:N:golf>golf ; de:N:golf>das Golf
+pt:V:memanjat>escalar ; es:V:mendaki>escalar
+en:N:steker>plug ; de:N:plug>der Plug
+en:A:total>total ; de:A:sangat>total ; es:N:jumlah total>el total
+en:N:cello>cello ; de:N:cello>das Cello ; tr:N:cello>çello ; tl:N:cello>cello ; nl:N:selo>de cello
+en:V:mengirim sms>text ; de:N:teks>der Text
+es:N:sekop>la pala ; tl:N:sekop>pala
+en:N:kandang>cage ; fr:N:sangkar>la cage
+es:V:berhemat>economizar ; pt:V:menabung>economizar
+en:N:beranda>homepage ; de:N:halaman web>die Homepage
+en:N:pencetak>printer ; nl:N:printer>de printer
+fr:N:wastafel>le lavabo ; es:N:wastafel>el lavabo ; eo:N:wastafel>lavabo ; tr:N:bak cuci>lavabo
+en:A:daring>online ; nl:A:daring>online ; tl:A:daring>online ; de:O:online>online
+fr:N:vanila>la vanille ; nl:N:vanili>de vanille
+nl:A:tambahan>extra ; de:O:tambahan>extra
+en:V:bermain ski>ski ; de:N:ski>der Ski ; fr:N:ski>le ski ; tl:N:ski>ski
+nl:N:biologi>de biologie ; fr:N:biologi>la biologie ; de:O:biologi>die Biologie
+en:A:maaf>sorry ; nl:O:maaf>sorry
+en:N:kaos oblong>T-shirt ; nl:N:kaus>het t-shirt ; de:N:kaos>das T-Shirt
+en:N:jin>jeans ; es:N:jin>los jeans ; de:N:jeans>die Jeans
+en:V:pas>fit ; nl:A:bugar>fit
+en:N:barbekyu>barbecue ; nl:N:barbeku>de barbecue
+en:N:malaikat>angel ; es:N:malaikat>el ángel
+nl:N:alarm>het alarm ; de:N:alarm>der Alarm
+fr:O:dengan buruk>mal ; pt:O:dengan buruk>mal ; es:A:kurang>mal
+nl:N:koma>de komma ; de:N:tanda koma>das Komma
+en:N:agenda>agenda ; fr:N:agenda>l’agenda ; es:N:agenda>la agenda ; nl:N:buku agenda>de agenda
+es:A:kemungkinan besar>probable ; eo:O:kemungkinan besar>probable
+en:N:sopir pribadi>chauffeur ; nl:N:sopir>de chauffeur ; fr:N:sopir>le chauffeur
+en:N:bemper>bumper ; nl:N:bumper>de bumper
+en:N:kamera web>webcam ; nl:N:webcam>de webcam
+nl:V:mengenal>kennen ; de:V:kenal>kennen
+fr:O:sebentar>un moment ; nl:N:momen>het moment ; de:N:momen>der Moment
+es:O:sebentar>un momento ; pt:O:sebentar>um momento ; eo:N:saat>momento
+de:V:mandi>baden ; nl:V:mandi berendam>baden
+es:N:panas>el calor ; pt:N:cuaca panas>o calor
+nl:A:gratis>gratis ; es:A:gratis>gratis ; pt:A:gratis>grátis ; de:O:gratis>gratis
+fr:N:barisan>le rang ; de:N:peringkat>der Rang
+nl:O:tidak seorang pun>niemand ; de:O:tidak ada seorangpun>niemand
+nl:N:euro>de euro ; fr:N:euro>l’euro ; es:N:euro>el euro ; eo:N:euro>eŭro ; de:O:euro>der Euro
+es:N:langkah>el paso ; eo:N:langkah>paŝo
+nl:O:segala macam>allerlei ; de:A:berbagai macam>allerlei
+nl:V:jogging>joggen ; de:V:lari pagi>joggen
+nl:N:serial>de serie ; fr:N:serial>la série ; es:N:serial>la serie ; de:N:seri>die Serie
+nl:V:mengirim e-mail>mailen ; de:V:mengirim email>mailen
+nl:V:berbau busuk>stinken ; de:V:bau>stinken
+nl:N:teater musikal>de musical ; de:N:musikal>das Musical ; es:N:musikal>el musical
+zh:A:putih>白 ; ja:N:putih>白
+zh:A:besar>大 ; ja:O:besar>大
+zh:N:bumi>地 ; ja:N:tanah~ bumi>地
+zh:N:tempat>场 ; ja:N:tempat~ kesempatan>場
+zh:N:kendaraan>车 ; ja:N:mobil>車
+zh:A:benar>正确 ; ja:A:akurat~ tepat>正確
+zh:O:justru>正 ; ja:N:benar~ positif>正
+zh:N:nasi>饭 ; ja:N:nasi~ makanan>飯
+zh:N:menit>分 ; ja:N:menit~ bagian>分
+zh:V:melewati>通过 ; ja:N:melewati>通過
+zh:V:menjawab>回答 ; ja:N:jawaban~ tanggapan>回答
+zh:V:menjawab>答 ; ja:N:jawaban>答
+zh:V:merasa>感觉 ; ja:N:indera~ rasa>感覚
+zh:N:pelajaran>课 ; ja:N:bagian~ bab~ pelajaran>課
+zh:N:jalan>道路 ; ja:N:jalan raya>道路
+zh:N:nama>名 ; ja:N:nama~ reputasi>名
+zh:A:laki-laki>男 ; ja:N:pria>男
+zh:A:perempuan>女 ; ja:N:wanita>女
+zh:A:panas>热 ; ja:N:panas>熱
+zh:N:urusan>事 / 事情 ; ja:N:hal~ urusan>事
+zh:A:kecil>小 ; ja:N:kecil>小
+zh:V:belajar>学 ; ja:N:pembelajaran~ ilmu>学
+zh:V:belajar>学习 ; ja:N:belajar~ pembelajaran>学習
+zh:N:siswa>学生 ; ja:N:mahasiswa>学生
+zh:A:sama>同样 ; ja:A:sama~ serupa>同様
+zh:V:menggunakan>使用 ; ja:N:penggunaan>使用
+zh:N:karakter>字 ; ja:N:huruf>字
+zh:A:aman>安全 ; ja:N:keamanan>安全
+zh:N:sisi>边 ; ja:N:sekitar>辺
+zh:V:ikut serta>参加 ; ja:N:partisipasi>参加
+zh:A:umum>一般 ; ja:N:umum>一般
+zh:V:melebihi>超过 ; ja:N:kelebihan>超過
+zh:N:nilai>成绩 ; ja:N:nilai~ hasil>成績
+zh:V:berangkat>出发 ; ja:N:berangkat>出発
+zh:N:alasan>原因 ; ja:N:penyebab>原因
+zh:N:metode>方法 ; ja:N:cara~ metode>方法
+zh:N:aspek>方面 ; ja:N:arah~ bidang>方面
+zh:A:hitam>黑 ; ja:N:hitam>黒
+zh:N:papan tulis>黑板 ; ja:N:papan tulis hitam>黒板
+zh:N:tingkat>级 ; ja:N:tingkat~ kelas>級
+zh:A:sehat>健康 ; ja:N:kesehatan~ sehat>健康
+zh:N:sudut>角度 ; ja:N:sudut~ sudut pandang>角度
+zh:V:bepergian>旅行 ; ja:N:perjalanan>旅行
+zh:A:hijau>绿 ; ja:N:hijau>緑
+zh:A:biasa>普通 ; ja:N:biasanya>普通
+zh:A:seluruh>全 ; ja:O:seluruh>全
+zh:A:ramah>亲切 ; ja:N:ramah>親切
+zh:N:penduduk>人口 ; ja:N:populasi>人口
+zh:A:sebenarnya>实际 ; ja:N:kenyataan~ sebenarnya>実際
+zh:V:mewujudkan>实现 ; ja:N:terealisasi>実現
+zh:V:menghitung>数 ; ja:N:jumlah~ angka>数
+zh:V:menjelaskan>说明 ; ja:N:penjelasan>説明
+zh:N:kondisi>条件 ; ja:N:syarat>条件
+zh:N:semester>学期 ; ja:N:semester~ tahun ajaran>学期
+zh:N:penampilan>样子 ; ja:N:keadaan~ situasi>様子
+zh:A:malam>晚 ; ja:N:malam>晩
+zh:N:pusat>中心 ; ja:N:pusat~ inti>中心
+zh:A:bebas>自由 ; ja:N:kebebasan>自由
+zh:N:kelompok>组 ; ja:N:kelompok~ pasangan>組
+zh:N:penulis>作家 ; ja:N:penulis~ pengarang>作家
+zh:A:perlu>必要 ; ja:N:perlu>必要
+zh:N:awalnya>最初 ; ja:N:awal>最初
+zh:V:menentang>反对 ; ja:N:lawan>反対
+zh:A:rumit>复杂 ; ja:N:rumit>複雑
+zh:N:industri>工业 ; ja:N:industri manufaktur>工業
+zh:N:pegawai negeri>公务员 ; ja:N:pns>公務員
+zh:V:menghubungi>联络 ; ja:N:hubungan>連絡
+zh:V:memperhatikan>注意 ; ja:N:perhatian>注意
+zh:V:menikah>结婚 ; ja:N:pernikahan>結婚
+zh:V:memanfaatkan>利用 ; ja:N:pemanfaatan>利用
+zh:N:kehidupan>生活 ; ja:N:hidup>生活
+zh:A:berbahaya>危险 ; ja:N:bahaya>危険
+zh:A:tepat>适当 ; ja:N:pantas>適当
+zh:N:aturan>规则 ; ja:N:peraturan>規則
+zh:V:gagal>失败 ; ja:N:gagal>失敗
+zh:V:bersaing>竞争 ; ja:N:kompetisi>競争
+zh:A:tidak nyaman>不便 ; ja:N:tidak nyaman>不便
+zh:N:kerusakan>故障 ; ja:N:rusak>故障
+zh:V:tidak suka>嫌 ; ja:A:tidak suka>嫌
+zh:N:ribu>千 ; ja:O:seribu>千
+zh:O:siapa?>谁 ; ja:O:siapa>誰
+zh:O:setengah>半 ; ja:N:setengah>半
+zh:N:setiap tahun>每年 ; ja:O:setiap tahun>毎年
+zh:V:suntik>注射 ; ja:N:suntikan>注射
+zh:N:zaman>时代 ; ja:N:era>時代
+zh:V:bersiap>准备 ; ja:N:persiapan>準備
+zh:N:akhir-akhir ini>最近 ; ja:O:baru-baru ini>最近
+zh:N:pendidik>教育 ; ja:N:pendidikan>教育
+zh:V:reservasi>预约 ; ja:N:reservasi>予約
+zh:V:mempengaruhi>影响 ; ja:N:pengaruh>影響
+zh:V:mencintai>爱 ; ja:N:cinta~ kasih sayang>愛
+zh:N:lokasi>地点 ; ja:N:titik~ lokasi>地点
+zh:N:gerakan>动作 ; ja:N:gerakan~ tindakan~ tingkah laku>動作
+zh:N:cinta>爱情 ; ja:N:cinta~ kasih sayang>愛情
+zh:A:tidak puas>不满 ; ja:A:ketidakpuasan>不満
+zh:V:berterima kasih>感谢 ; ja:N:terima kasih~ rasa syukur>感謝
+zh:V:menyambut>欢迎 ; ja:N:penyambutan~ sambutan>歓迎
+zh:N:kegiatan>活动 ; ja:N:kegiatan~ aktivitas>活動
+zh:V:parkir>停车 ; ja:N:pemberhentian kendaraan~ memberhentikan kendaraan>停車
+zh:O:pada saat yang sama>同时 ; ja:N:bersamaan>同時
+zh:V:bertindak>行动 ; ja:N:tindakan>行動
+zh:V:jalan-jalan>散步 ; ja:N:jalan-jalan>散歩
+zh:V:latihan>练习 ; ja:N:latihan>練習
+zh:N:poin utama>重点 ; ja:N:titik berat>重点
+zh:O:pertama>第一 ; ja:N:pertama~ utama>第一
+zh:V:memberitahu>通知 ; ja:N:pemberitahuan>通知
+zh:O:khususnya>特别 ; ja:N:khusus>特別
+zh:V:masuk sekolah>入学 ; ja:N:masuk sekolah>入学
+zh:N:belakang>后 ; ja:N:nanti>後
+zh:N:setiap bulan>每月 ; ja:O:setiap bulan>毎月
+zh:V:ber nama keluarga>姓 ; ja:N:marga>姓
+zh:N:hari cerah>晴天 ; ja:N:cuaca cerah>晴天
+zh:N:kedokteran>医学 ; ja:N:ilmu kedokteran>医学
+zh:V:hadir>出席 ; ja:N:hadir>出席
+zh:V:turun dari kendaraan>下车 ; ja:N:turun>下車
+zh:N:sekarang>现在 ; ja:N:sekarang~ saat ini>現在
+zh:N:saat itu>当时 ; ja:N:waktu itu>当時
+zh:N:seluruh>全体 ; ja:N:keseluruhan>全体
+zh:N:sepanjang hidup>一生 ; ja:N:seumur hidup>一生
+zh:N:karakter hanzi>汉字 ; ja:N:huruf kanji>漢字
+zh:N:warna kuning>黄色 ; ja:N:kuning>黄色
+zh:N:sepuluh ribu>万 ; ja:O:sepuluh ribu>万
+zh:N:mahasiswa internasional>留学生 ; ja:N:mahasiswa asing>留学生
+zh:O:kali lipat>倍 ; ja:N:kali lipat>倍
+zh:N:di atas>以上 ; ja:N:lebih dari>以上
+zh:N:dalam perjalanan>途中 ; ja:N:di tengah jalan>途中
+zh:V:mempelajari terlebih dahulu>预习 ; ja:N:belajar sebelumnya>予習
+zh:N:setelah itu>以后 ; ja:N:selanjutnya~ sesudah>以後
+zh:N:sebelumnya>以前 ; ja:N:dulu~ sebelumnya>以前
+zh:V:mungkin>可能 ; ja:A:mungkin~ memungkinkan>可能
+zh:V:terharu>感动 ; ja:N:terharu~ terkesan>感動
+zh:N:dari sekarang>今后 ; ja:N:dari sekarang~ masa depan>今後
+zh:N:minuman beralkohol>酒 ; ja:N:sake~ minuman keras>酒
+zh:N:nasional>全国 ; ja:N:seluruh negeri>全国
+zh:N:bagian tengah>中间 ; ja:N:tengah~ perantara>中間
+zh:N:paruh baya>中年 ; ja:N:usia paruh baya>中年
+zh:V:membaca buku>读书 ; ja:N:membaca buku>読書
+zh:A:sama rata>平等 ; ja:A:setara~ sederajat>平等
+zh:N:siswa sekolah menengah>中学生 ; ja:N:siswa smp>中学生
+zh:N:pintu>门 ; ja:N:pintu gerbang>門
+zh:A:populer>流行 ; ja:N:tren~ mode>流行
+zh:O:tidak>不 ; ja:O:tidak~ non>不
+zh:N:buku harian>日记 ; ja:N:jurnal>日記
+zh:N:ide>理想 ; ja:N:ideal~ cita-cita>理想
+zh:A:ramah>友好 ; ja:N:persahabatan>友好
+zh:A:rajin>努力 ; ja:N:usaha keras>努力
+zh:V:menyelesaikan>完成 ; ja:N:penyelesaian~ lengkap>完成
+zh:O:sepenuhnya>完全 ; ja:A:sempurna~ lengkap>完全
+zh:V:mempedulikan>关心 ; ja:N:ketertarikan>関心
+zh:A:mudah>便利 ; ja:A:nyaman>便利
+zh:N:keluarga>家庭 ; ja:N:rumah tangga>家庭
+# sekeluarga, artinya berdekatan (benda dan kerjanya), dan kata Korea dari huruf Han yang sama
+en:O:seratus>hundred ; nl:O:ratusan>honderden
+en:V:membantu>help ; eo:N:bantuan>helpo
+en:A:lapar>hungry ; de:N:lapar>der Hunger
+nl:A:lapar>hongerig ; en:N:kelaparan>hunger
+de:N:rumah>das Heim ; eo:O:di rumah>hejme
+tr:O:masih>hâlâ ; ar:O:segera>حَالًا
+es:N:rumah sakit>el hospital ; en:N:ranjang rumah sakit>hospital bed
+de:O:di sini>hier ; nl:O:ke sini>hierheen
+fr:N:rumput>l’herbe ; eo:N:padang rumput>herbejo
+en:A:keras>hard ; de:N:kekerasan>die Härte
+en:A:keras>hard ; nl:O:dengan suara keras>hardop
+de:N:anjing>der Hund ; eo:N:anak anjing>hundido
+de:V:berhenti>halten ; eo:V:menghentikan>haltigi
+nl:V:menggantung>hangen ; en:N:gantungan baju>hanger
+en:N:pemanas>heater ; eo:N:pemanas ruangan>hejtilo
+de:N:pemanas>die Heizung ; en:N:pemanasan>heating
+en:N:setengah>half ; nl:N:setengah jam>het halfuur
+en:N:setengah>half ; de:A:setengah>halb
+ja:N:tas tangan>ハンドバッグ ; ko:N:tas tangan wanita>핸드백
+nl:N:batuk>de hoest ; de:V:batuk>husten
+fr:N:rasa malu>la honte ; eo:V:malu>honti
+tl:N:selang taman>hose ; en:N:selang>hose
+en:N:penata rambut>hairdresser ; tl:N:pengering rambut>hair dryer
+en:N:helm>helmet ; ja:N:pelindung kepala~ helm>ヘルメット
+en:N:penolong>helper ; nl:V:menolong>helpen
+en:N:halaman beranda>home page ; de:N:halaman web>die Homepage
+nl:O:setengah>half ; de:A:setengah>halb
+nl:V:menolong>helpen ; eo:A:suka menolong>helpema
+es:N:buku catatan>la libreta ; eo:N:buku>libro
+eo:N:pekerjaan>laboro ; en:N:tenaga kerja>labor
+nl:N:negara>het land ; eo:A:negara>landa
+eo:N:susu>lakto ; es:N:produk susu>el lácteo
+eo:N:buku>libro ; es:N:rak buku>el librero
+fr:N:toko buku>la librairie ; es:N:rak buku>el librero
+en:N:makan siang>lunch ; nl:V:makan siang>lunchen
+de:V:belajar>lernen ; eo:N:pembelajaran>lernado
+de:V:belajar>lernen ; eo:N:kemauan belajar>lernemo
+de:V:belajar>lernen ; eo:N:alat bantu belajar>lernilo
+en:A:panjang>long ; eo:N:panjang>longo
+pt:N:lampu>a lâmpada ; en:N:kap lampu>lampshade
+eo:A:bebas>libera ; fr:N:kebebasan>la liberté
+es:A:bebas>libre ; eo:V:terbebas>liberi
+eo:A:bebas>libera ; es:V:membebaskan>liberar
+pt:V:memimpin>liderar ; en:N:pemimpin>leader
+es:V:membersihkan>limpiar ; pt:A:bersih>limpo
+en:V:membebaskan>liberate ; eo:N:kebebasan>libereco
+de:A:ungu>lila ; en:N:ungu muda>lilac
+nl:N:murid>de leerling ; de:N:murid magang>der Lehrling
+de:A:terakhir>letzt- ; nl:O:terakhir>laatste
+de:A:kiri>link- ; nl:O:kiri>links
+tr:N:daftar>liste ; nl:N:daftar kecil>het lijstje
+en:N:tenaga kerja>labor ; eo:N:tempat kerja>laborejo
+fr:N:sayur>le légume ; eo:N:sayuran>legomo
+fr:N:membaca>la lecture ; es:N:pembaca>el lector
+fr:N:membaca>la lecture ; de:N:bacaan>die Lektüre
+en:N:bahasa latin>latin ; de:O:bahasa latin>das Latein
+ru:V:mencintai>любить ; de:N:cinta>die Liebe
+de:O:bahasa latin>das Latein ; eo:A:latin>latina
+de:N:fase belajar>die Lernphase ; eo:N:pembelajaran>lernado
+nl:N:tempat>de plaats ; de:N:tempat duduk>der Platz
+es:N:titik>el punto ; nl:N:poin>het punt
+fr:N:titik>le point ; ja:N:nilai~ titik>ポイント
+nl:A:mahal>prijzig ; en:N:harga>price
+pt:V:merasa>pensar ; eo:N:proses berpikir>pensado
+fr:N:pintu>la porte ; pt:N:gerbang>o portão
+fr:V:bertanya>demander ; eo:N:pertanyaan>demando
+eo:N:hujan>pluvo ; fr:V:turun hujan>pleuvoir
+fr:N:bagian>la partie ; nl:N:porsi>de portie
+fr:N:bagian>la partie ; en:O:sebagian>partly
+fr:V:ikut serta>participer ; es:N:peserta>el participante
+es:N:pelukis>el pintor ; pt:N:lukisan>a pintura
+fr:N:pelukis>le peintre ; es:V:melukis>pintar
+pt:N:burung>o pássaro ; eo:N:burung pipit>pasero
+en:N:masalah>problem ; de:A:tanpa masalah>problemlos
+en:O:mungkin>possibly ; tl:A:mungkin>posible
+es:N:halaman>el patio ; tl:N:halaman dalam>patyo
+eo:V:melindungi>protekti ; en:A:melindungi>protective
+nl:N:harga>de prijs ; eo:V:menghargai>prezi
+fr:A:dalam>profond ; eo:N:kedalaman>profundo
+fr:A:dalam>profond ; en:A:mendalam>profound
+es:V:kehilangan>perder ; fr:A:hilang>perdu
+es:A:sempurna>perfecto ; en:O:dengan sempurna>perfectly
+pt:A:mirip>parecido ; es:V:mirip>parecerse
+eo:N:bukti>pruvo ; fr:V:membuktikan>prouver
+pt:N:babi>o porco ; en:N:daging babi>pork
+de:N:paket>das Paket ; eo:N:paket kecil>paketo
+es:A:miskin>pobre ; pt:N:kemiskinan>a pobreza
+fr:V:berpikir>penser ; eo:N:proses berpikir>pensado
+en:N:plastik>plastic ; nl:N:kantong plastik>de plasticzak
+en:N:plastik>plastic ; de:A:plastik>plastisch
+nl:N:presiden>de president ; en:N:kepresidenan>presidency
+tr:V:membungkus>paketlemek ; en:N:bungkus>packet
+fr:N:pinjaman>le prêt ; es:V:meminjamkan>prestar
+nl:N:kesabaran>het geduld ; de:A:sabar>geduldig
+eo:N:kedalaman>profundo ; en:A:mendalam>profound
+nl:A:pribadi>persoonlijk ; en:O:secara pribadi>personally
+nl:A:pribadi>persoonlijk ; de:N:data pribadi>die Personalien
+en:N:kentang>potato ; nl:N:kentang goreng>de patat
+eo:V:mengizinkan>permesi ; fr:N:izin>le permis
+en:V:merencanakan>plan ; nl:N:rencana>het plan
+en:V:merencanakan>plan ; ja:N:rencana~ rancangan>プラン
+eo:V:berjanji>promesi ; fr:N:janji>la promesse
+de:N:pasangan>der Partner ; en:N:kemitraan>partnership
+de:N:program>das Programm ; eo:V:membuat program>programi
+fr:N:program>le programme ; de:V:memprogram>programmieren
+en:N:pensiun>pension ; ru:N:pensiunan>пенсионер
+en:N:teka-teki>puzzle ; nl:N:teka-teki susun>de puzzel
+fr:A:hati-hati>prudent ; en:N:kehati-hatian>prudence
+es:N:toko roti>la panadería ; tl:N:tukang roti>panadero
+tl:A:mungkin>posible ; fr:N:kemungkinan>la possibilité
+en:A:merah muda>pink ; ja:N:merah muda>ピンク
+en:N:kedekatan>proximity ; eo:V:mendekat>proksimiĝi
+en:N:kedekatan>proximity ; eo:O:di dekat>proksime
+en:N:kedekatan>proximity ; eo:A:dekat>proksima
+en:O:mungkin besar>probably ; es:A:kemungkinan besar>probable
+tr:N:protes>protesto ; nl:V:memprotes>protesteren
+es:V:berjalan-jalan>pasear ; pt:N:jalan-jalan>passear
+es:V:mengusulkan>proponer ; eo:N:usul>propono
+en:N:celana>pants ; ja:N:celana dalam~ celana pendek>パンツ
+fr:V:berjalan santai>se promener ; eo:N:jalan-jalan>promeno
+fr:V:berjalan santai>se promener ; eo:N:jalan promenade>promenejo
+fr:V:berjalan santai>se promener ; eo:N:kegiatan jalan-jalan>promenado
+en:N:lada>pepper ; nl:N:merica>de peper
+en:O:melewati>past ; eo:A:lampau>pasinta
+en:V:lebih suka>prefer ; eo:V:lebih menyukai>preferi
+nl:O:bersulang>proost ; de:O:selamat bersulang>Prost
+en:O:maaf?>pardon ; es:O:maaf>perdón
+en:O:ditambah>plus ; eo:V:bertambah>pliiĝi
+pt:N:lukisan>a pintura ; eo:V:melukis>pentri
+de:N:rencana>der Plan ; ja:N:rencana~ rancangan>プラン
+nl:N:kantong plastik>de plasticzak ; de:A:plastik>plastisch
+nl:N:praktik>de praktijk ; de:N:praktik dokter>die Praxis
+fr:N:jalan-jalan>la promenade ; eo:N:jalan promenade>promenejo
+fr:N:jalan-jalan>la promenade ; eo:N:kegiatan jalan-jalan>promenado
+nl:N:istirahat>de pauze ; ru:N:jeda>пауза
+de:N:praktik dokter>die Praxis ; eo:V:mempraktikkan>praktiki
+de:O:persen>das Prozent ; eo:N:persen>procento
+es:O:enam>seis ; fr:O:enam belas>seize
+en:O:tujuh>seven ; nl:O:ketujuh>zevende
+nl:V:tidur>slapen ; de:N:tidur>der Schlaf
+de:V:berbicara>sprechen ; nl:N:pembicara>de spreker
+de:N:minggu>der Sonntag ; nl:N:hari minggu>de zondag
+fr:N:minggu>la semaine ; eo:A:mingguan>semajna
+en:V:belajar>study ; eo:V:mempelajari>studi
+en:N:siswa>student ; de:A:bersifat mahasiswa>studentisch
+eo:A:aman>sekura ; fr:N:keamanan>la sécurité
+eo:A:aman>sekura ; en:V:mengamankan>secure
+en:A:pendek>short ; tr:N:celana pendek>şort
+eo:V:mengirim>sendi ; en:V:mengirimkan>send off
+en:V:cukup>suffice ; eo:O:cukup>sufiĉe
+en:N:cerita>story ; ja:N:cerita~ kisah>ストーリー
+de:N:potong>das Stück ; nl:N:potongan kecil>het stukje
+fr:A:puas>satisfait ; es:V:memuaskan>satisfacer
+es:A:puas>satisfecho ; pt:N:kepuasan>a satisfação
+nl:N:bintang>de ster ; eo:A:bintang>stela
+en:N:olahraga>sport ; nl:V:berolahraga>sporten
+en:N:olahraga>sport ; eo:N:lapangan olahraga>sportejo
+en:V:berhenti>stop ; de:N:perintah berhenti>der Stopp
+en:V:berhenti>stop ; ja:N:berhenti>ストップ
+eo:N:perasaan>sento ; pt:V:merasakan>sentir
+eo:N:perasaan>sento ; ja:N:cita rasa>センス
+en:N:salju>snow ; nl:V:bersalju>sneeuwen
+ja:N:pusat>センター ; ko:N:pusat layanan>센터
+es:N:pusat>el centro ; en:A:pusat>central
+fr:A:pasti>certain ; en:N:kepastian>certainty
+eo:V:berhasil>sukcesi ; en:N:kesuksesan>success
+pt:V:berpisah>separar-se ; es:A:terpisah>separado
+de:N:penyanyi>der Sänger ; nl:N:penyanyi pria>de zanger
+de:N:penyanyi>der Sänger ; nl:N:penyanyi wanita>de zangeres
+de:A:kuat>stark ; nl:O:semoga kuat>sterkte
+tl:A:sederhana>simple ; en:O:sederhana>simply
+eo:A:aneh>stranga ; en:O:anehnya>strangely
+fr:N:pasir>le sable ; eo:A:berpasir>sabla
+nl:N:batu>de steen ; eo:A:batu>ŝtona
+es:V:melompat>saltar ; eo:N:lompat>salto
+pt:O:cukup>suficiente ; en:N:kecukupan>sufficiency
+pt:O:cukup>suficiente ; en:O:secukupnya>sufficiently
+fr:N:darah>le sang ; eo:V:berdarah>sangi
+eo:N:makna>senco ; fr:N:arti>le sens
+eo:V:bernapas>spiri ; es:V:menghela napas>suspirar
+eo:N:cermin>spegulo ; nl:V:mencerminkan>spiegelen
+en:N:sentimeter>centimeter ; de:O:sentimeter>das Zentimeter
+en:V:bermimpi>dream ; nl:N:mimpi>de droom
+nl:A:lemah>zwak ; de:N:kelemahan>die Schwäche
+fr:N:pusat kota>le centre-ville ; en:A:pusat>central
+es:N:sikat>el cepillo ; tl:N:sikat gigi>sipilyo
+de:N:kaus kaki>der Strumpf ; eo:N:kaos kaki>ŝtrumpo
+en:N:syal>scarf ; ja:N:syal~ kerudung>スカーフ
+de:N:kotak>die Schachtel ; eo:N:kotak kecil>skatolo
+de:A:serius>seriös ; eo:O:dengan serius>serioze
+en:N:badai>storm ; nl:V:badai>stormen
+en:N:badai>storm ; de:V:berbadai>stürmen
+en:N:badai>storm ; eo:N:badai kecil>ŝtormeto
+nl:V:mencuri>stelen ; eo:N:pencurian>ŝtelo
+en:A:lembut>soft ; ja:N:lunak>ソフト
+es:V:berarti>significar ; pt:N:arti>o significado
+de:N:kolam renang>der Swimmingpool ; en:N:renang>swimming
+tr:N:kejutan>sürpriz ; fr:A:terkejut>surpris
+nl:N:sandal>de sandaal ; ko:N:sandal bertali>샌들
+es:N:salam>el saludo ; eo:V:memberi salam>saluti
+de:N:gangguan>die Störung ; nl:A:mengganggu>storend
+fr:N:pelayan wanita>la serveuse ; en:V:melayani>serve
+fr:N:pelayan wanita>la serveuse ; de:N:layanan>der Service
+en:N:sabtu>Saturday ; nl:N:hari sabtu>de zaterdag
+fr:N:pelayan>le serveur ; en:V:melayani>serve
+eo:N:pelayan>servisto ; de:N:layanan>der Service
+en:V:menyanyi>sing ; nl:V:bernyanyi>zingen
+en:N:stres>stress ; de:A:penuh stres>stressig
+de:N:stres>der Stress ; en:A:stres>stressed
+de:N:stres>der Stress ; en:V:membuat stres>stress out
+de:N:stres>der Stress ; ja:N:perasaan tertekan~ stres>ストレス
+en:V:melayani>serve ; de:N:layanan>der Service
+en:N:pesepeda>cyclist ; fr:N:bersepeda>le cyclisme
+nl:A:bersalah>schuldig ; de:A:berhutang>schuldig
+de:N:taman bermain>der Spielplatz ; nl:N:tempat bermain>de speelplaats
+es:N:kecurigaan>la sospecha ; eo:V:mencurigai>suspekti
+fr:A:mencurigakan>suspect ; eo:V:mencurigai>suspekti
+en:A:stres>stressed ; de:A:penuh stres>stressig
+nl:N:kandang>de stal ; en:N:kandang kuda>stable
+es:O:enam puluh>sesenta ; pt:O:tujuh puluh>setenta
+eo:A:sunyi>silenta ; en:A:hening>silent
+nl:V:berolahraga>sporten ; eo:N:lapangan olahraga>sportejo
+nl:O:jarang>zelden ; de:A:jarang>selten
+en:N:spons>sponge ; eo:N:sponsa>spongo
+en:V:bermain seluncur>skate ; nl:V:bermain ice skating>schaatsen
+en:V:bermain seluncur>skate ; ja:N:seluncur es>スケート
+es:N:keponakan laki-laki>el sobrino ; pt:N:keponakan perempuan>a sobrinha
+en:A:hening>silent ; eo:N:keheningan>silento
+en:N:aliran sungai>stream ; nl:N:arus>de stroom
+en:N:kerangka>skeleton ; eo:N:rangka>skeleto
+en:N:ayunan>swing ; eo:V:mengayun>svingi
+en:V:melunakkan>soften ; ja:N:lunak>ソフト
+en:O:dengan lembut>softly ; ja:N:lunak>ソフト
+en:O:anehnya>strangely ; eo:O:dengan aneh>strange
+en:O:dengan diam>silently ; eo:V:diam>silenti
+nl:N:anggar>het schermen ; eo:N:olahraga anggar>skermado
+en:V:mengkhususkan>specialize ; nl:A:khusus>speciaal
+nl:N:mahasiswa>de student ; de:A:bersifat mahasiswa>studentisch
+nl:V:menabung>sparen ; eo:N:kebiasaan menabung>ŝparado
+nl:N:buku tulis>het schrift ; de:N:tulisan>die Schrift
+ko:N:layanan>서비스 ; ja:N:layanan~ pelayanan>サービス
+ru:N:rempah>специя ; eo:V:membumbui>spici
+ru:N:rempah>специя ; eo:N:wadah rempah>spicujo
+ru:N:rempah>специя ; eo:N:campuran rempah>spicaĵo
+pt:V:merasakan>sentir ; ja:N:cita rasa>センス
+de:O:swiss>die Schweiz ; eo:A:swiss>svisa
+de:N:hutang>die Schulden ; eo:V:berhutang>ŝuldi
+de:A:berhutang>schuldig ; eo:V:berhutang>ŝuldi
+tl:N:listrik>kuryente ; eo:N:arus listrik>kurento
+nl:N:kamar>de kamer ; en:N:ruangan>chamber
+tl:N:lagu>kanta ; eo:N:gubahan lagu>kantaĵo
+en:A:mahal>costly ; nl:V:berharga>kosten
+en:A:mahal>costly ; eo:V:berharga ...>kosti
+en:A:dingin>cold ; de:N:hawa dingin>die Kälte
+pt:V:membeli>comprar ; es:N:pembelian>la compra
+en:N:teman>companion ; es:N:teman sekelas>el compañero
+pt:N:tubuh>o corpo ; eo:N:badan>korpo
+pt:N:tubuh>o corpo ; eo:A:tubuh>korpa
+eo:A:marah>kolera ; fr:N:kemarahan>la colère
+pt:N:teman sekelas>o colega ; en:N:rekan>colleague
+pt:N:teman sekelas>o colega ; de:N:rekan kerja>der Kollege
+fr:O:beberapa>quelques ; eo:A:beberapa>kelke(j)
+en:A:tenang>calm ; nl:N:ketenangan>de kalmte
+nl:A:tenang>kalm ; en:O:dengan tenang>calmly
+eo:V:memeriksa>kontroli ; nl:N:pemeriksaan>de controle
+de:V:memeriksa>kontrollieren ; nl:N:pemeriksa>de controleur
+nl:V:mendapat>krijgen ; de:V:mendapatkan>kriegen
+en:A:berawan>cloudy ; nl:N:awan>de cloud
+en:N:kilogram>kilogram ; de:O:kilogram>das Kilogramm
+fr:N:pelanggan>le client ; tl:N:klien>kliyente
+en:N:ayam>chicken ; eo:N:ayam betina>kokino
+de:N:kucing>die Katze ; eo:N:anak kucing>katido
+eo:A:jelas>klara ; de:V:menjelaskan>klären
+de:A:jelas>klar ; eo:N:penjelasan>klarigo
+eo:N:kebiasaan>kutimo ; en:N:adat>custom
+eo:N:kemampuan>kapablo ; fr:A:mampu>capable
+fr:V:melengkapi>compléter ; eo:O:secara lengkap>komplete
+fr:V:melengkapi>compléter ; de:A:lengkap>komplett
+nl:N:biaya>de kosten ; en:V:berharga>cost
+en:V:melanjutkan>continue ; fr:V:berlanjut>continuer
+fr:V:membangun>construire ; eo:N:bangunan>konstruaĵo
+en:V:berkomunikasi>communicate ; pt:N:komunikasi>a comunicação
+es:V:menikah>casarse ; pt:A:menikah>casar-se
+en:V:berkonsultasi>consult ; es:N:konsultasi>la consulta
+en:N:kuantitas>quantity ; fr:N:jumlah>la quantité
+en:N:budaya>culture ; nl:A:bersifat budaya>cultureel
+en:N:budaya>culture ; de:A:budaya>kulturell
+nl:N:budaya>de cultuur ; eo:N:kebudayaan>kulturo
+en:N:konser>concert ; nl:N:gedung konser>de concertzaal
+en:N:kompetisi>competition ; nl:N:kompetisi liga>de competitie
+en:N:komik>comic ; nl:A:komik>komisch
+en:N:koridor>corridor ; ru:N:lorong>коридор
+pt:N:komunikasi>a comunicação ; eo:N:sarana komunikasi>komunikilo
+es:N:kafe>la cafetería ; nl:N:teras kafe>het caféterras
+en:N:kartu pos>card ; tl:N:kartu>kard
+nl:N:kasir>de kassa ; eo:N:loket kasir>kasejo
+pt:N:kasir>o caixa ; fr:N:meja kasir>la caisse
+eo:N:kimia>kemio ; de:O:kimia>die Chemie
+de:N:lilin>die Kerze ; nl:N:lilin kecil>het kaarsje
+en:V:berharga>cost ; eo:V:berharga ...>kosti
+es:O:melawan>contra ; eo:A:berlawanan>kontra
+de:N:bilik>die Kabine ; nl:N:kabin>de cabine
+eo:N:bantal>kuseno ; en:N:bantal sofa>cushion
+en:N:klik>click ; fr:V:mengklik>cliquer
+nl:N:salinan>de kopie ; ja:N:salinan~ fotokopi>コピー
+de:N:salib>das Kreuz ; es:N:persimpangan>el cruce
+fr:N:rasa ingin tahu>la curiosité ; pt:A:ingin tahu>curioso
+eo:N:bingkai>kadro ; tl:N:bingkai foto>kuwadro
+fr:N:kemarahan>la colère ; eo:V:marah>koleri
+ru:N:setelan>костюм ; fr:N:setelan jas>le costume
+en:N:rekan>colleague ; fr:N:rekan kerja>le collègue
+en:N:kompas>compass ; ja:N:jangka~ kompas>コンパス
+en:N:pekemah>camper ; fr:V:berkemah>camper
+en:N:burung gagak>crow ; eo:N:gagak>korvo
+ru:N:kontes>конкурс ; ja:N:kontes~ sayembara>コンクール
+de:A:lengkap>komplett ; eo:O:secara lengkap>komplete
+fr:N:kantor polisi>le commissariat ; de:N:komisaris polisi>die Kommissarin
+es:A:persegi>cuadrado ; de:N:persegi>das Quadrat
+nl:A:bersifat budaya>cultureel ; de:A:budaya>kulturell
+nl:A:bersifat budaya>cultureel ; eo:N:kebudayaan>kulturo
+nl:O:seperempat>kwart ; fr:N:seperempat>le quart
+nl:N:saringan kopi>het koffiefilter ; de:N:filter kopi>der Kaffeefilter
+fr:V:kenal>connaître ; eo:A:dikenal>konata
+de:A:budaya>kulturell ; eo:N:kebudayaan>kulturo
+nl:V:makan>eten ; de:N:makanan>das Essen
+fr:N:listrik>l’électricité ; eo:N:tukang listrik>elektristo
+tr:N:listrik>elektrik ; en:V:mengalirkan listrik>electrify
+tr:N:listrik>elektrik ; en:A:listrik>electric
+tr:N:listrik>elektrik ; eo:N:pembangkit listrik>elektrejo
+fr:V:masuk>entrer ; en:N:pintu masuk>entry
+es:O:mereka>ellas ; pt:O:mereka perempuan>elas
+en:A:sama>equal ; de:A:sama saja>egal
+en:N:ahli>expert ; nl:N:keahlian>de expertise
+fr:V:meminjam>emprunter ; pt:V:meminjamkan>emprestar
+fr:N:contoh>l’exemple ; en:V:mencontohkan>exemplify
+es:N:pintu masuk>la entrada ; de:N:masuk>der Eintritt
+fr:V:menjelaskan>expliquer ; eo:N:penjelasan>ekspliko
+en:N:bahasa inggris>English ; de:O:bahasa inggris>das Englisch
+fr:V:mengungkapkan>exprimer ; eo:N:ungkapan>esprimo
+es:N:ekonomi>la economía ; en:N:ilmu ekonomi>economics
+es:N:ekonomi>la economía ; en:N:ekonom>economist
+es:N:ekonomi>la economía ; nl:A:ekonomis>economisch
+es:N:ekonomi>la economía ; eo:A:terkait ekonomi>ekonomia
+fr:N:pengalaman>l’expérience ; es:V:mengalami>experimentar
+eo:O:tepat>ekzakte ; en:A:tepat>exact
+eo:O:di luar>ekster ; en:N:bagian luar>exterior
+eo:O:di luar>ekster ; pt:N:luar negeri>o exterior
+fr:V:berharap>espérer ; eo:N:harapan>espero
+nl:N:energi>de energie ; en:V:memberi energi>energize
+fr:A:listrik>électrique ; nl:N:tukang listrik>de elektricien
+en:A:listrik>electric ; eo:N:pembangkit listrik>elektrejo
+fr:A:listrik>électrique ; en:V:mengalirkan listrik>electrify
+es:N:bangunan>el edificio ; en:N:bangunan megah>edifice
+de:A:pertama>erster- ; nl:O:pertama>eerste
+eo:A:luar>ekstera ; pt:N:luar negeri>o exterior
+eo:A:luar>ekstera ; en:N:bagian luar>exterior
+nl:N:tukang listrik>de elektricien ; eo:N:pembangkit listrik>elektrejo
+nl:A:tambahan>extra ; de:N:tambahan>das Extra
+en:N:khatulistiwa>equator ; eo:N:garis khatulistiwa>ekvatoro
+en:O:sama rata>equally ; de:A:sama saja>egal
+en:N:bagian luar>exterior ; pt:N:luar negeri>o exterior
+en:N:bagian luar>exterior ; fr:N:luar>l’extérieur
+en:V:mengalirkan listrik>electrify ; eo:N:pembangkit listrik>elektrejo
+pt:N:luar negeri>o exterior ; fr:N:luar>l’extérieur
+pt:N:luar negeri>o exterior ; eo:O:ke arah luar>eksteren
+fr:N:luar>l’extérieur ; eo:O:ke arah luar>eksteren
+es:A:benar>verdadero ; pt:N:kebenaran>a verdade
+nl:N:angin>de wind ; en:A:berangin>windy
+fr:N:angin>le vent ; eo:N:angin badai>ventego
+nl:N:pekerjaan>het werk ; en:V:bekerja>work
+nl:V:memperkenalkan>voorstellen ; de:V:memperkenalkan diri>sich vorstellen
+de:A:sedikit>wenig ; nl:O:sedikit>weinig
+de:A:sedikit>wenig ; nl:O:sedikit orang>weinigen
+eo:N:pakaian>vesto ; fr:N:jaket>la veste
+es:O:sungguh>de verdad ; pt:N:kebenaran>a verdade
+en:N:musim dingin>winter ; nl:N:jaket musim dingin>de winterjas
+de:V:mengubah>sich verändern ; nl:V:berubah>veranderen
+pt:V:bepergian>viajar ; es:N:perjalanan>el viaje
+fr:V:menjual>vendre ; es:N:penjualan>la venta
+en:N:bola voli>volleyball ; de:N:voli>Volleyball
+de:O:sepenuhnya>völlig ; nl:O:lengkap>volledig
+nl:O:mungkin>waarschijnlijk ; de:O:mungkin besar>wahrscheinlich
+eo:N:hubungan>rilato ; en:V:menghubungkan>relate
+en:N:anggur>wine ; eo:N:kebun anggur>vinujo
+en:A:hangat>warm ; de:N:kehangatan>die Wärme
+en:A:hangat>warm ; eo:V:menghangatkan>varmigi
+nl:A:hangat>warm ; en:O:dengan hangat>warmly
+eo:N:keinginan>deziro ; fr:V:menginginkan>désirer
+nl:V:melarang>verbieden ; de:N:larangan>das Verbot
+nl:V:melarang>verbieden ; de:A:dilarang>verboten
+pt:N:kaca>o vidro ; eo:A:kaca>vitra
+nl:O:di depan>vooraan ; de:O:depan>vorn(e)
+nl:V:menghubungkan>verbinden ; de:N:koneksi>die Verbindung
+nl:V:menghubungkan>verbinden ; de:A:terhubung>verbunden (mit + D.)
+de:N:luka>die Wunde ; eo:V:melukai>vundi
+de:N:luka>die Wunde ; eo:V:terluka>vundiĝi
+en:O:di mana>where ; de:O:dari mana>woher
+nl:O:selamat datang>welkom ; de:A:selamat datang>willkommen
+nl:N:larangan>het verbod ; de:A:dilarang>verboten
+fr:V:menuangkan>verser ; eo:V:menuang>verŝi
+nl:A:hati-hati>voorzichtig ; de:N:hati-hati>die Vorsicht
+de:A:berangin>windig ; eo:N:angin badai>ventego
+de:V:jatuh cinta>sich verlieben ; nl:A:jatuh cinta>verliefd
+eo:N:kehangatan>varmo ; en:O:dengan hangat>warmly
+nl:O:melewati>voorbij ; de:O:lewat>vorbei
+nl:V:mengasuransikan>verzekeren ; de:A:diasuransikan>versichert
+nl:N:pintu depan>de voordeur ; de:O:depan>vorder-
+nl:N:vegetarian>de vegetariër ; fr:A:vegetarian>végétarien
+nl:O:di bagian depan>voorin ; de:O:depan>vorn(e)
+ru:N:gerbong>вагон ; eo:N:rangkaian gerbong>vagonaro
+de:N:telepon>das Telefon ; nl:N:panggilan telepon singkat>het telefoontje
+en:V:minum>drink ; nl:N:minuman>het drankje
+es:O:tiga>tres ; pt:O:tiga belas>treze
+fr:N:waktu>le temps ; eo:N:berlalunya waktu>tempopaso
+ar:N:siswa>طَالِب ; tr:N:murid>talebe
+es:O:juga>también ; pt:O:juga tidak>também não
+tl:N:tiongkok>Tsina ; eo:N:orang tiongkok>ĉino
+es:A:tenang>tranquilo ; eo:V:menjadi tenang>trankviliĝi
+fr:N:papan tulis>le tableau ; es:N:papan>la tabla
+pt:V:berlatih>treinar ; eo:V:melatih>trejni
+de:V:berlatih>trainieren ; nl:N:pelatih>de trainer
+pt:V:berlatih>treinar ; de:N:peserta program pelatihan kerja>der Trainee
+pt:V:berlatih>treinar ; eo:N:kegiatan latihan>trejnado
+fr:A:sedih>triste ; es:N:kesedihan>la tristeza
+fr:A:sedih>triste ; eo:V:bersedih>tristiĝi
+en:N:tenis>tennis ; nl:V:bermain tenis>tennissen
+en:V:menyiarkan>broadcast ; tl:N:siaran>brodkast
+fr:V:berakhir>se terminer ; en:V:mengakhiri>terminate
+fr:V:menari>danser ; nl:N:tarian>de dans
+eo:V:menerjemahkan>traduki ; pt:N:terjemahan>a tradução
+en:N:kereta>train ; eo:N:kereta api>trajno
+fr:A:terlambat>tardif ; es:O:terlambat>tarde
+fr:N:trem>le tramway ; eo:N:jalur trem>tramvojo
+en:N:teko>teapot ; nl:N:teko teh>de theepot
+en:N:ketenangan>tranquility ; eo:V:menjadi tenang>trankviliĝi
+es:N:penerjemah>el traductor ; fr:N:terjemahan>la traduction
+en:N:penjahit>tailor ; eo:N:rumah jahit>tajlorejo
+fr:N:kesedihan>la tristesse ; eo:V:bersedih>tristiĝi
+en:N:daerah tropis>tropics ; eo:A:tropis>tropika
+en:V:memanggang roti>toast ; tr:N:roti panggang isi>tost
+en:N:bahasa turki>turkish ; tr:N:turki>Türkiye
+eo:V:melatih>trejni ; de:N:peserta program pelatihan kerja>der Trainee
+de:N:kue tart>die Torte ; eo:N:kue besar>torto
+de:N:latihan>das Training ; ru:N:pelatihan>тренинг
+nl:N:roti panggang isi>de tosti ; ja:N:alat panggang>トースター
+de:N:orang turki>der Türke ; tr:N:turki>Türkiye
+de:O:turki>die Türkei ; tr:N:turki>Türkiye
+tr:N:orang>insan ; ar:N:manusia>إِنْسَان
+fr:A:penting>important ; en:O:yang penting>importantly
+fr:A:penting>important ; en:N:pentingnya>importance
+pt:V:menarik>interessante ; nl:A:menarik>interessant
+ru:V:menarik>интересный ; fr:V:menarik minat>intéresser
+en:N:ide>idea ; eo:N:ideal>idealo
+fr:N:gambar>l’image ; tl:N:citra>imahe
+fr:N:informasi>l’information ; de:A:bersifat informasi>informationell
+eo:N:informasi>informo ; de:V:mencari informasi>sich informieren
+eo:A:menarik>interesa ; fr:V:menarik minat>intéresser
+eo:V:menunjukkan>indiki ; fr:V:menunjuk>indiquer
+ru:N:alat>инструмент ; de:N:alat musik>das Instrument
+en:N:industri>industry ; es:A:industri>industrial
+en:O:di dalam>inside ; de:N:orang dalam>der Insider
+fr:V:menunjuk>indiquer ; eo:N:penanda>indikilo
+es:N:identitas>la identidad ; de:N:identitas → identität>die Identität
+de:N:minat>das Interesse ; fr:V:menarik minat>intéresser
+es:N:minat>el interés ; de:V:berminat>sich interessieren
+nl:N:kecerdasan>de intelligentie ; de:A:cerdas>intelligent
+ar:N:pemadam kebakaran>إِطْفَائِيّ ; tr:N:stasiun pemadam kebakaran>itfaiye
+fr:V:mengundang>inviter ; eo:N:undangan>invito
+fr:N:kebun>le jardin ; es:N:tukang kebun>el jardinero
+de:N:wawancara>das Interview ; en:N:pewawancara>interviewer
+de:N:wawancara>das Interview ; eo:V:mewawancarai>intervjui
+eo:A:italia>itala ; en:N:italia>Italy
+en:N:infeksi>infection ; nl:V:menginfeksi>infecteren
+eo:N:kecemburuan>ĵaluzo ; en:A:cemburu>jealous
+nl:V:menarik minat>interesseren ; de:V:berminat>sich interessieren
+fr:N:indonesia>l’Indonésie ; es:N:orang indonesia>el indonesio
+ko:N:indonesia>인도네시아 ; en:A:orang indonesia>Indonesian
+en:A:orang indonesia>Indonesian ; fr:N:orang indonesia>l’Indonésien
+fr:A:salah>faux ; eo:O:sebenarnya>fakte
+en:N:film>film ; nl:V:merekam film>filmen
+en:N:film>film ; ja:N:film roll>フィルム
+ru:N:buah>фрукты ; eo:V:berbuah>frukti
+en:V:lupa>forget ; eo:V:melupakan>forgesi
+eo:N:lapangan bola>futbalejo ; en:N:sepak bola>football
+ru:N:foto>фотография ; de:V:memfoto>fotografieren
+de:A:bebas>frei ; en:O:dengan bebas>freely
+eo:N:dasar>fundo ; nl:V:mendasari>funderen
+fr:A:kuat>fort ; eo:N:kekuatan>forto
+pt:N:pasar>a feira ; eo:N:pasar tahunan>foiro
+fr:N:bentuk>la forme ; en:V:memformat>format
+fr:N:bentuk>la forme ; de:N:format>das Format
+nl:V:merumuskan>formuleren ; es:N:rumus>la fórmula
+fr:N:sepak bola>le football ; en:N:pesepak bola>footballer
+eo:A:bangga>fiera ; fr:N:kebanggaan>la fierté
+nl:N:pesta>het feest ; en:N:pesta makan>feast
+nl:N:pesta>het feest ; eo:N:tempat pesta>festejo
+de:N:pesta>das Fest ; nl:N:pesta kecil>het feestje
+pt:N:sumber>a fonte ; eo:N:sumber air>fonto
+fr:A:lemah>faible ; en:N:kelemahan kecil>foible
+eo:A:teguh>firma ; en:O:dengan teguh>firmly
+pt:V:menggoreng>fritar ; en:N:kentang goreng>fries
+eo:V:menggoreng>friti ; en:N:gorengan>fritter
+nl:N:kentang goreng>de frietjes ; de:V:menggoreng dalam minyak banyak>frittieren
+es:N:filsafat>la filosofía ; de:O:filsafat>die Philosophie
+fr:V:meleleh>fondre ; eo:V:melelehkan>fandi
+en:N:embun beku>frost ; eo:V:membekukan>frostigi
+en:N:embun beku>frost ; eo:N:pembeku>frostujo
+en:N:embun beku>frost ; eo:A:seding es>frosta
+eo:N:demam>febro ; pt:N:panas>a febre
+eo:N:kebahagiaan>feliĉo ; es:A:bahagia>feliz
+eo:A:prancis>franca ; ru:N:prancis>Франция
+en:N:kepalan>fist ; de:N:kepalan tangan>die Faust
+ru:N:prancis>Франция ; de:O:bahasa prancis>das Französisch
+fr:N:fisika>la physique ; de:O:fisika>die Physik
+nl:V:merekam film>filmen ; ja:N:film roll>フィルム
+nl:V:membuka>openen ; de:A:terbuka>offen
+fr:A:rapi>ordonné ; es:V:merapikan>ordenar
+eo:A:resmi>oficiala ; en:O:secara resmi>officially
+es:N:urutan>el orden ; de:V:mengurutkan>ordnen
+ko:N:sepeda motor>오토바이 ; ja:N:motor>オートバイ
+eo:V:menawarkan>oferti ; nl:N:penawaran harga>de offerte
+es:V:menawarkan>ofrecer ; fr:N:penawaran>l’offre
+eo:V:mengamati>observi ; nl:N:observasi>de observatie
+de:N:bunga>die Blume ; en:N:bunga mekar>bloom
+de:N:roti>das Brot ; nl:N:roti kecil>het broodje
+de:A:terkenal>bekannt ; nl:N:orang terkenal>de bekende
+en:V:berteman>befriend ; nl:A:berteman>bevriend
+tr:V:bersepeda>bisiklet sürmek ; es:N:sepeda>la bicicleta
+en:N:bank>bank ; fr:N:bangku>le banc
+es:N:sepeda>la bicicleta ; eo:N:bersepeda>biciklado
+nl:V:memutuskan>besluiten ; de:N:keputusan>der Beschluss
+en:N:kebutuhan>necessity ; es:V:membutuhkan>necesitar
+tr:N:pom bensin>benzin istasyonu ; eo:N:pompa bensin>benzinostacio
+nl:V:mengikat>binden ; en:N:ikatan>bond
+nl:A:pahit>bitter ; en:O:dengan pahit>bitterly
+nl:A:lebar>breed ; de:N:lebar>die Breite
+nl:N:bensin>de benzine ; eo:N:tangki bensin>benzinujo
+fr:N:biskuit>le biscuit ; en:N:kaleng biskuit>biscuit tin
+pt:N:kumis>a barba ; eo:N:jenggot>barbo
+fr:N:minuman>la boisson ; nl:N:botol minum sepeda>de bidon
+en:N:buddha>Buddhist ; de:A:bersifat buddha>buddhistisch
+nl:V:berkontribusi>bijdragen ; de:N:kontribusi>der Beitrag
+fr:O:selamat datang>bienvenue ; eo:N:selamat datang>bonveno
+en:N:tukang cukur>barber ; pt:V:bercukur>barbear-se
+es:N:kamar mandi>el baño ; eo:V:mandi>baniĝi
+en:N:tukang roti>baker ; de:N:produk roti>die Backwaren
+tl:N:ransel>backpack ; en:N:pelancong ransel>backpacker
+tr:N:balet>bale ; ja:N:tarian balet>バレエ
+en:N:bangku>bench ; eo:N:bangku kecil>benketo
+fr:N:bangku>le banc ; tr:N:bangku taman>bank
+nl:A:buta>blind ; en:O:secara buta>blindly
+eo:A:beraneka warna>bunta ; de:A:warna-warni>bunt
+es:N:bangku kecil>el banquito ; ja:N:bangku taman>ベンチ
+en:N:petinju>boxer ; nl:N:tinju>het boksen
+fr:N:biologi>la biologie ; en:N:ahli biologi>biologist
+en:N:pengasuh>baby sitter ; de:N:pengasuh bayi>der Babysitter
+en:N:band>band ; de:N:gerombolan>die Bande
+en:N:band>band ; ja:N:band musik~ sabuk>バンド
+nl:N:tinju>het boksen ; eo:N:olahraga tinju>bokso
+en:N:ahli biologi>biologist ; de:O:biologi>die Biologie
+de:N:kunjungan>der Besuch ; nl:N:kunjungan singkat>het bezoekje
+nl:V:membahas>bespreken ; de:N:pembahasan>die Besprechung
+de:N:grup musik>die Band ; ja:N:band musik~ sabuk>バンド
+fr:N:buket bunga>le bouquet ; eo:N:karangan bunga>bukedo
+pt:A:gembira>alegre ; es:N:kegembiraan>la alegría
+de:N:pekerja>der Arbeiter ; ja:N:kerja paruh waktu>アルバイト
+de:N:pekerjaan>die Arbeit ; ja:N:kerja paruh waktu>アルバイト
+pt:V:menjawab>responder ; eo:N:jawaban>respondo
+ar:O:kamu>أَنْتَ ; ja:O:anda>あなた
+es:N:teman>el amigo ; eo:A:bersahabat>amika
+en:N:urusan>affair ; eo:N:hal>afero
+de:V:mencuci>abwaschen ; nl:V:mencuci piring>afwassen
+ru:N:ruang kelas>аудитория ; es:N:ruang kuliah>el auditorio
+fr:N:remaja>l’adolescent ; de:N:masa remaja>die Adoleszenz
+es:N:makanan>el alimento ; pt:V:memberi makan>alimentar
+fr:N:bahasa inggris>l’anglais ; ru:N:inggris>Англия
+nl:N:apel>de appel ; de:N:seruan>der Appell
+nl:V:membatalkan>afzeggen ; de:N:penolakan>die Absage
+ru:A:aktif>активный ; en:O:secara aktif>actively
+eo:A:otomatis>aŭtomata ; nl:N:mesin otomatis>de automaat
+en:N:alamat>address ; eo:N:buku alamat>adresaro
+en:O:sendirian>alone ; nl:O:sendiri>alleen
+eo:A:asam>acida ; en:N:asam>acid
+en:A:cemas>anxious ; fr:N:kecemasan>l’anxiété
+eo:V:bertepuk tangan>aplaŭdi ; es:N:tepuk tangan>el aplauso
+nl:O:lain>ander ; de:A:lain>ander-
+en:N:apartemen>apartment ; tr:N:blok apartemen>apartman
+tr:N:amerika>Amerika ; en:A:amerika>American
+en:N:aksen>accent ; ja:N:aksen~ tekanan kata>アクセント
+pt:N:berkas>o arquivo ; nl:N:arsip>het archief
+es:N:australia>Australia ; en:A:australia>Australian
+pt:V:cinta>amar ; es:N:cinta>el amor
+ru:N:inggris>Англия ; eo:A:inggris>angla
+nl:O:orang lain>anderen ; de:A:lain>ander-
+de:A:sendiri>allein ; nl:O:sendiri>alleen
+eo:V:memberitahukan>avizi ; es:V:memberitahu>avisar
+eo:V:memberitahukan>avizi ; tl:N:pemberitahuan>abiso
+es:V:memberitahu>avisar ; tl:N:pemberitahuan>abiso
+en:A:enak>delicious ; es:A:lezat>delicioso
+en:A:sulit>difficult ; fr:N:kesulitan>la difficulté
+es:V:bangun>despertarse ; pt:V:membangunkan>despertar
+fr:V:tidur>dormir ; eo:N:kamar tidur>dormo
+nl:N:dikte>het dictee ; eo:V:mendiktekan>dikti
+es:N:dikte>el dictado ; en:V:mendikte>dictate
+nl:O:terima kasih>dank u wel ; de:A:berterima kasih>dankbar
+de:O:terima kasih>danke ; eo:V:berterima kasih>danki
+eo:O:terima kasih>dankon ; de:N:terima kasih>der Dank
+pt:V:beristirahat>descansar ; es:N:istirahat>el descanso
+fr:A:berbeda>différent ; en:O:secara berbeda>differently
+tr:N:gambar>resim ; ar:V:menggambar>رَسَمَ
+en:O:pasti>definitely ; es:A:pasti>definitivo
+de:A:langsung>direkt ; tl:O:langsung>direkta
+en:V:merancang>design ; ja:N:rancangan~ desain>デザイン
+de:A:mendesak>dringend ; nl:A:memaksa>dwingend
+en:V:membenci>detest ; fr:V:benci>détester
+fr:V:menghias>décorer ; nl:N:dekorasi>het decor
+es:N:rasa sakit>el dolor ; eo:V:sakit>dolori
+fr:N:dokter gigi>le dentiste ; en:N:praktik dokter gigi>dentist's
+pt:N:diskon>o desconto ; de:N:toko diskon>der Discounter
+en:N:pencernaan>digestion ; eo:V:mencerna>digesti
+es:N:permintaan maaf>la disculpa ; pt:A:maaf>desculpe
+es:N:permintaan maaf>la disculpa ; pt:O:maaf>desculpe
+de:N:selasa>der Dienstag ; nl:N:hari selasa>de dinsdag
+en:N:toko obat>drugstore ; nl:N:toko obat dan kosmetik>de drogisterij
+eo:A:ganda>duobla ; nl:O:ganda>dubbel
+nl:A:bersyukur>dankbaar ; de:A:berterima kasih>dankbar
+en:N:lusin>dozen ; nl:O:lusin>dozijn
+eo:V:berterima kasih>danki ; de:N:terima kasih>der Dank
+nl:N:valuta asing>de deviezen ; tr:N:mata uang asing>döviz
+nl:N:tarian>de dans ; fr:N:tari>la danse
+nl:N:rasa haus>de dorst ; de:N:haus>der Durst
+pt:V:bercerai>divorciar-se ; es:A:cerai>divorciado
+de:N:durasi>die Dauer ; eo:N:lama>daŭro
+ja:N:pantang makan~ makanan yang diatur~ diet>ダイエット ; ko:N:diet menurunkan berat>다이어트
+nl:N:derajat>de graad ; de:O:derajat>das Grad
+en:N:gram>gram ; de:O:gram>das Gramm
+nl:N:tamu>de gast ; eo:V:menjadi tamu>gasti
+nl:A:biasa>gewoon ; de:V:membiasakan>gewöhnen
+en:N:kelompok>group ; nl:N:kelompok kecil>het groepje
+es:N:kelompok>el grupo ; de:N:grup>die Gruppe
+de:N:emas>das Gold ; en:A:keemasan>golden
+de:O:cukup>genug ; nl:A:cukup>genoeg
+nl:A:cukup>genoeg ; de:V:mencukupi>genügen
+fr:A:kasar>grossier ; pt:A:tebal>grosso
+ko:N:pemandu wisata>가이드 ; en:N:pemandu>guide
+es:N:pom bensin>la gasolinera ; pt:N:bensin>a gasolina
+fr:N:senam>la gymnastique ; en:N:pesenam>gymnast
+en:N:pemandu>guide ; ja:N:pedoman~ pemandu wisata>ガイド
+de:V:mengucapkan selamat>gratulieren ; eo:V:memberi ucapan selamat>gratuli
+en:N:geografi>geography ; de:O:geografi>die Geografie
+nl:N:kelahiran>de geboorte ; de:A:dilahirkan>geboren
+nl:N:kelahiran>de geboorte ; de:A:kelahiran>gebürtig
+de:A:global>global ; en:N:bola dunia>globe
+eo:N:biji-bijian>greno ; fr:N:biji>la graine
+eo:A:jerman>germana ; en:N:jerman>Germany
+fr:N:lemari pakaian>la garde-robe ; de:N:tempat pakaian>die Garderobe
+en:N:penjaga>guard ; eo:V:menjaga>gardi
+en:N:bahasa yunani>greek ; eo:A:yunani>greka
+nl:N:kelompok kecil>het groepje ; de:N:grup>die Gruppe
+de:N:orang yunani>der Grieche ; eo:A:yunani>greka
+de:N:utara>der Norden ; eo:A:utara>norda
+de:N:utara>der Norden ; eo:O:di sebelah utara>norde
+fr:N:utara>le nord ; de:N:laut utara>die Nord-/Ostsee
+de:N:alam>die Natur ; eo:A:alami>natura
+nl:N:malam>de nacht ; de:O:setiap malam>nachts
+nl:N:malam>de nacht ; eo:O:pada malam hari>nokte
+en:N:sarang>nest ; nl:V:bersarang>nestelen
+pt:N:kelahiran>o nascimento ; en:A:baru lahir>nascent
+en:A:berkabut>misty ; nl:N:kabut>de mist
+nl:A:gugup>nerveus ; en:O:dengan gugup>nervously
+eo:N:kabut>nebulo ; nl:N:kabut tipis>de nevel
+eo:A:utara>norda ; de:N:laut utara>die Nord-/Ostsee
+fr:N:keponakan perempuan>la nièce ; es:N:cucu perempuan>la nieta
+nl:O:tidak di mana pun>nergens ; de:O:tidak di mana-mana>nirgends
+eo:O:di sebelah utara>norde ; de:N:laut utara>die Nord-/Ostsee
+de:O:setiap malam>nachts ; eo:V:malam turun>noktiĝi
+fr:N:penyakit>la maladie ; ar:V:jatuh sakit>مَرِضَ
+ar:N:penyakit>مَرَض ; fr:A:sakit>malade
+ar:N:pasien>مَرِيض ; fr:A:sakit>malade
+fr:V:makan>manger ; eo:V:memberi makan>manĝigi
+es:N:guru>el maestro ; nl:N:guru laki-laki>de meester
+tl:A:dingin>malamig ; eo:V:mendinginkan>malvarmigi
+nl:N:susu>de melk ; de:V:memerah susu>melken
+en:N:uang>money ; fr:N:mata uang>la monnaie
+en:N:uang>money ; eo:N:dompet uang>monujo
+fr:N:dokter>le médecin ; eo:N:ilmu kedokteran>medicino
+en:N:bulan>month ; eo:O:per bulan>monate
+de:V:membawa>mitbringen ; nl:V:membawa serta>meebrengen
+fr:N:mesin cuci>la machine à laver ; de:A:secara mesin>maschinell
+de:N:obat>das Medikament ; ru:N:obat-obatan>медикаменты
+fr:N:obat>le médicament ; de:A:dengan obat-obatan>medikamentös
+en:N:musik>music ; eo:N:kegiatan bermusik>muzikado
+en:N:musik>music ; eo:N:pemutar musik>muzikilo
+fr:V:menunjukkan>montrer ; eo:N:penunjuk>montrilo
+de:N:mesin>die Maschine ; ja:N:mesin jahit>ミシン
+eo:N:mesin>maŝino ; de:A:secara mesin>maschinell
+en:V:membuat>make ; ja:N:pabrik~ pembuat>メーカー
+fr:N:dunia>le monde ; eo:A:dunia>monda
+en:O:kebanyakan>most ; nl:A:paling>meest
+de:N:topi>die Mütze ; nl:N:topi kupluk>de muts
+eo:V:mengingatkan>memorigi ; en:N:ingatan>memory
+eo:V:mengingat>memori ; en:N:ingatan>memory
+en:N:kotak surat>mailbox ; de:N:kotak suara>die Mobilbox
+es:N:selai>la mermelada ; eo:N:selai jeruk>marmelado
+fr:N:pagi>le matin ; eo:O:pada pagi hari>matene
+eo:N:pagi>mateno ; fr:N:pagi hari>la matinée
+pt:N:matematika>a matemática ; de:O:matematika>die Mathematik
+en:N:logam>metal ; eo:A:logam>metala
+pt:N:kematian>a morte ; fr:A:mati>mort
+fr:N:kematian>la mort ; eo:V:mati>morti
+fr:N:mata uang>la monnaie ; eo:N:dompet uang>monujo
+fr:A:mati>mort ; eo:V:mati>morti
+nl:O:saat ini>momenteel ; de:N:momen>der Moment
+nl:O:saat ini>momenteel ; eo:N:saat>momento
+de:N:senin>der Montag ; nl:N:hari senin>de maandag
+tr:N:miliar>milyar ; nl:O:miliar>miljard
+tr:N:pangsit>mantı ; ko:N:pangsit Korea>만두
+ja:N:catatan>メモ ; ko:N:catatan singkat>메모
+es:N:obat-obatan>los medicamentos ; de:A:dengan obat-obatan>medikamentös
+fr:N:kebohongan>le mensonge ; eo:V:berbohong>mensogi
+nl:A:musikal>muzikaal ; es:N:musikal>el musical
+nl:N:perabot>het meubel ; fr:N:perabotan>le meuble
+fr:N:pagi hari>la matinée ; eo:O:pada pagi hari>matene
+tr:N:alat musik>müzik aleti ; eo:N:kegiatan bermusik>muzikado
+tr:N:alat musik>müzik aleti ; eo:N:pemutar musik>muzikilo
+de:O:meter>der Meter ; ja:N:meter>メートル
+de:O:musik>die Musik ; eo:N:kegiatan bermusik>muzikado
+de:O:musik>die Musik ; eo:N:pemutar musik>muzikilo
+fr:V:kembali>revenir ; eo:N:kepulangan>reveno
+pt:V:menjawab>responder ; en:V:menanggapi>respond
+en:A:cepat>rapid ; eo:O:dengan cepat>rapide
+en:V:mendaftar>register ; nl:V:mendaftarkan>registreren
+fr:V:mengulang>répéter ; eo:V:mengulangi>ripeti
+eo:N:cerita>rakonto ; fr:V:menceritakan>raconter
+ru:N:iklan>реклама ; eo:V:mengiklankan>reklami
+en:N:sungai>river ; eo:N:sungai kecil>rivereto
+eo:N:hasil>rezulto ; nl:V:berakhir dengan>resulteren
+tl:N:hadiah>regalo ; es:V:memberi hadiah>regalar
+nl:V:menghitung>rekenen ; de:V:mengantisipasi>rechnen (mit + D.)
+de:V:mencium>riechen ; nl:V:mencium bau>ruiken
+fr:N:novel>le roman ; eo:N:novel panjang>romano
+pt:N:obat>o remédio ; en:N:obat penawar>remedy
+nl:V:mengatur>regelen ; de:N:aturan>die Regel
+nl:V:mengatur>regelen ; es:A:teratur>regular
+nl:V:melaporkan>rapporteren ; eo:N:laporan>raporto
+en:V:memesan>reserve ; fr:V:memesan tempat>réserver
+eo:A:kaya>riĉa ; fr:N:kekayaan>la richesse
+fr:A:mirip>ressemblant ; en:N:kemiripan>resemblance
+en:A:nyata>real ; pt:N:real>o real
+eo:N:aturan>regulo ; es:A:teratur>regular
+fr:V:bernapas>respirer ; pt:N:napas>a respiração
+en:V:mengambil kembali>retrieve ; fr:V:menemukan kembali>retrouver
+en:V:menanggapi>respond ; eo:N:jawaban>respondo
+fr:A:terhormat>respectable ; eo:V:menghormati>respekti
+en:O:baru-baru ini>recently ; nl:A:baru-baru ini>recent
+en:N:pisau cukur>razor ; de:V:bercukur>sich rasieren
+de:N:sisa>der Rest ; nl:N:sisa makanan>het restje
+fr:N:resep>la recette ; tl:N:resep dokter>reseta
+nl:N:resep>het recept ; de:N:formula>die Rezeptur
+de:N:ransel>der Rucksack ; nl:N:ransel kecil>het rugzakje
+de:N:daftar>das Register ; nl:V:mendaftarkan>registreren
+nl:O:secara teratur>regelmatig ; de:O:teratur>regelmäßig
+en:N:berlari>running ; ja:N:lari~ baju tank top>ランニング
+en:N:rasa hormat>respect ; eo:V:menghormati>respekti
+eo:V:menghormati>respekti ; de:N:hormat>der Respekt
+eo:V:menghormati>respekti ; de:A:penuh hormat>respektvoll
+fr:V:menceritakan>raconter ; eo:N:kegiatan bercerita>rakontado
+nl:O:kanan>rechts ; de:A:kanan>recht
+en:O:di bawah>under ; de:O:awalan 'di bawah'>unter-
+tr:N:seragam>üniforma ; en:O:seragam>uniformly
+fr:N:keadaan darurat>l’urgence ; es:N:gawat darurat>las urgencias
+ja:N:siang hari>昼間 ; ko:N:mingguan>주간
+ja:N:kelas>授業 ; ko:N:pelajaran>수업
+ja:N:buku catatan>手帳 ; ko:N:buku saku>수첩
+zh:V:keluar>外出 ; ko:N:keluar rumah>외출
+ja:N:universitas>大学 ; ko:N:perguruan tinggi>대학
+ja:N:tempat>場所 ; ko:N:lokasi>장소
+zh:N:tempat>地方 ; ko:N:daerah luar ibu kota>지방
+ja:N:telepon>電話 ; ko:V:menelepon>전화하다
+zh:N:komputer>计算机 ; ko:N:kalkulator>계산기
+zh:A:benar>正确 ; ko:A:tepat>정확하다
+zh:A:banyak>大量 ; ko:N:jumlah besar>대량
+zh:O:sangat>非常 ; ko:N:keadaan darurat>비상
+zh:N:negara>国家 ; ko:N:negara resmi>국가
+zh:V:melewati>过去 ; ko:N:masa lalu>과거
+zh:V:melewati>通过 ; ko:V:lolos melewati>통과하다
+ja:N:bandara>飛行場 ; ko:N:lapangan terbang>비행장
+zh:V:merasa>感觉 ; ko:N:kepekaan indra>감각
+ja:N:guru>教師 ; ko:N:guru sebutan profesi>교사
+zh:N:jalan>道路 ; ko:N:jalan raya untuk kendaraan>도로
+ja:N:pria>男性 ; ko:N:kaum pria>남성
+ja:N:wanita>女性 ; ko:N:kaum wanita>여성
+ja:N:hari>曜日 ; ko:N:nama hari>요일
+zh:N:toko>商店 ; ko:N:toko tulisan>상점
+zh:N:tubuh>身体 ; ko:A:fisik>신체적이다
+ja:N:waktu>時間 ; ko:N:jam>시간
+ja:N:jam>時計 ; ko:N:jam dinding>시계
+zh:V:beristirahat>休息 ; ko:N:rehat>휴식
+zh:V:belajar>学习 ; ko:N:pembelajaran>학습
+zh:N:meja>桌子 ; ko:N:meja kecil>탁자
+ja:N:kantor>事務所 ; ko:N:kantor layanan>사무소
+zh:V:harus>必须 ; ko:N:wajib>필수
+zh:V:harus>必须 ; ko:A:mutlak diperlukan>필수적이다
+zh:V:menyatakan>表示 ; ko:N:tanda>표시
+zh:V:menyatakan>表示 ; ko:V:memberi tanda>표시하다
+zh:N:bagian>部分 ; ko:N:sebagian saja>부분적
+zh:V:mengunjungi>访问 ; ko:N:kunjungan>방문
+zh:V:ikut serta>参加 ; ko:V:berpartisipasi>참가하다
+zh:V:memeriksa>检查 ; ko:N:pemeriksaan>검사
+zh:A:umum>一般 ; ko:N:umum>일반
+zh:A:umum>一般 ; ko:A:umumnya begitu>일반적이다
+zh:N:ekspor>出口 ; ko:N:pintu keluar>출구
+zh:V:muncul>出现 ; ko:N:penampakan>출현
+ja:N:sebagian besar>大部分 ; ko:O:kebanyakan>대부분
+zh:N:mayoritas>大多数 ; ko:N:sebagian besar orang>대다수
+zh:V:memahami>理解 ; ko:V:mengerti>이해하다
+ja:A:nyaman>便利 ; ko:A:praktis dan mudah>편리하다
+zh:N:metode>方法 ; ko:N:cara>방법
+zh:N:aspek>方面 ; ko:N:jurusan atau arah>방면
+zh:N:pandangan>观点 ; ko:N:sudut>관점
+ja:N:pantai>海岸 ; ko:N:garis pantai>해안
+zh:N:tingkat>程度 ; ko:N:kira-kira sebanyak>정도
+zh:A:sehat>健康 ; ko:N:kesehatan>건강
+zh:V:menerima>接受 ; ko:N:loket pendaftaran>접수
+zh:V:melaksanakan>进行 ; ko:V:menjalankan acara>진행하다
+zh:N:ide>理想 ; ko:A:ideal>이상적이다
+zh:A:populer>流行 ; ko:A:modis>유행하다
+zh:A:populer>流行 ; ko:N:mode>유행
+zh:A:rajin>努力 ; ko:N:usaha>노력
+zh:A:rajin>努力 ; ko:V:berusaha>노력하다
+zh:A:biasa>普通 ; ko:O:biasanya>보통
+zh:V:meminta>要求 ; ko:V:menuntut>요구하다
+zh:A:ramah>热情 ; ko:A:antusias>열정적이다
+zh:A:ramah>热情 ; ko:N:gairah>열정
+ja:N:pintu masuk>玄関 ; ko:N:beranda masuk>현관
+zh:N:anak muda>少年 ; ko:N:anak laki-laki remaja>소년
+zh:A:sebenarnya>实际 ; ko:A:nyata>실제적이다
+zh:V:mewujudkan>实现 ; ko:N:terwujudnya>실현
+zh:N:makanan>食品 ; ko:N:produk pangan>식품
+zh:N:matahari>太阳 ; ko:N:surya>태양
+zh:V:mendiskusikan>讨论 ; ko:V:berdebat>토론하다
+zh:V:mengajukan>提出 ; ko:V:menyerahkan dokumen>제출하다
+ja:N:olahraga>運動 ; ko:V:berolahraga>운동하다
+zh:V:menyelesaikan>完成 ; ko:V:menuntaskan karya>완성하다
+zh:N:perasaan>心情 ; ko:N:perasaan hati keadaan>심정
+zh:N:perilaku>行为 ; ko:N:tindakan perbuatan>행위
+zh:N:penampilan>模样 ; ko:N:bentuk>모양
+zh:O:selamanya>永远 ; ko:A:abadi>영원하다
+ja:A:langsung>直接 ; ko:O:secara langsung>직접
+zh:A:langsung>直接 ; ko:A:bersifat langsung>직접적이다
+ja:N:pusat>中央 ; ko:N:pusat tengah>중앙
+zh:N:tuan rumah>主人 ; ko:N:pemilik>주인
+zh:N:fungsi>作用 ; ko:N:kerja suatu zat>작용
+zh:A:perlu>必要 ; ko:V:membutuhkan>필요하다
+ja:N:awal>最初 ; ko:N:pertama kali dalam sejarah>최초
+ja:O:tentu saja>勿論 ; ko:O:tentu>물론
+ja:N:lawan>反対 ; ko:V:menentang>반대하다
+ja:N:alat>道具 ; ko:N:alat perkakas>도구
+zh:N:anggur>葡萄 ; ko:N:anggur buah>포도
+ja:N:teknologi>技術 ; ko:N:keterampilan>기술
+zh:V:melanjutkan>继续 ; ko:O:terus>계속
+ja:N:masa depan>将来 ; ko:N:masa depan seseorang>장래
+zh:V:menikah>结婚 ; ko:A:menikah>결혼하다
+ja:N:ekonomi>経済 ; ko:A:hemat atau ekonomis>경제적이다
+zh:N:pemandangan>风景 ; ko:N:pemandangan seperti lukisan>풍경
+ja:N:ac>冷房 ; ko:N:pendingin ruangan>냉방
+zh:N:periode>期间 ; ko:N:jangka waktu>기간
+ja:N:masyarakat>社会 ; ko:N:bersifat sosial>사회적
+ja:N:dunia>世界 ; ko:A:global>세계적이다
+zh:N:fakta>事实 ; ko:O:sebenarnya>사실
+ja:N:gula>砂糖 ; ko:N:permen>사탕
+ja:N:budaya>文化 ; ko:N:bersifat budaya>문화적
+zh:N:karyawan>职员 ; ko:N:pekerja>직원
+zh:A:alami>自然 ; ko:N:alam>자연
+ja:N:hukum>法律 ; ko:N:perundang-undangan>법률
+ja:N:sejarah>歴史 ; ko:N:bersejarah>역사적
+zh:N:kereta>列车 ; ko:N:kereta api>열차
+ja:N:pemanas>暖房 ; ko:N:pemanas ruangan>난방
+ja:N:kantin>食堂 ; ko:N:restoran>식당
+zh:N:koper>箱子 ; ko:N:kotak>상자
+zh:N:pengantin pria>新郎 ; ko:N:mempelai pria>신랑
+ja:N:minat>興味 ; ko:N:ketertarikan korea>흥미
+zh:V:berdandan>化妆 ; ko:N:riasan wajah>화장
+ja:N:kompetisi>競争 ; ko:N:persaingan>경쟁
+zh:N:minuman>饮料 ; ko:N:minuman umum, menu>음료
+zh:O:sementara>暂时 ; ko:O:sebentar>잠시
+zh:V:berwisata>观光 ; ko:V:mengunjungi>관광하다
+zh:A:tidak normal>异常 ; ko:A:aneh>이상하다
+ja:N:saudara kandung>兄弟 ; ko:N:saudara laki-laki>형제
+ja:N:masakan>料理 ; ko:N:hidangan>요리
+ja:N:masakan>料理 ; ko:V:memasak>요리하다
+ja:N:persiapan>準備 ; ko:A:siap>준비되다
+ja:N:persiapan>準備 ; ko:V:menyiapkan>준비하다
+ja:N:percakapan>会話 ; ko:N:percakapan pelajaran>회화
+ja:N:peraturan>規則 ; ko:A:teratur>규칙적이다
+ja:N:pendidikan>教育 ; ko:V:mendidik>교육하다
+ja:N:perkenalan>紹介 ; ko:V:memperkenalkan>소개하다
+ja:N:undangan>招待 ; ko:V:mengundang>초대하다
+ja:N:kelulusan>卒業 ; ko:V:lulus sekolah>졸업하다
+ja:N:renang>水泳 ; ko:V:berenang>수영하다
+ja:N:ketertarikan>関心 ; ko:N:minat>관심
+ja:N:ketegangan>緊張 ; ko:A:gugup>긴장되다
+ja:N:lingkungan sekitar>周囲 ; ko:N:sekeliling>주위
+ja:N:pembersihan>清掃 ; ko:V:membersihkan>청소하다
+ja:N:kedatangan>到着 ; ko:V:tiba>도착하다
+zh:N:halaman dalam>庭院 ; ko:N:taman rumah>정원
+zh:V:menelepon>通话 ; ko:N:percakapan telepon>통화
+ja:N:luar negeri>海外 ; ko:N:negara asing>해외
+zh:N:luar negeri>国外 ; ko:N:luar wilayah negara>국외
+zh:V:mengenal>认识 ; ko:V:menyadari pentingnya>인식하다
+zh:N:kekasih>爱人 ; ko:N:pacar>애인
+zh:N:catatan>笔记 ; ko:N:catatan tulis tangan>필기
+zh:A:tidak puas>不满 ; ko:N:keluhan>불만
+zh:V:menyambut>欢迎 ; ko:V:menyambut dengan hangat>환영하다
+zh:N:kegiatan>活动 ; ko:A:aktif suka bergerak>활동적이다
+ja:N:rencana>計画 ; ko:V:merencanakan>계획하다
+ja:N:rencana>予定 ; ko:N:direncanakan>예정
+zh:N:rencana>计划 ; ko:V:merencanakan>계획하다
+zh:A:bahagia>幸福 ; ko:N:kebahagiaan>행복
+zh:O:pada saat yang sama>同时 ; ko:N:waktu bersamaan>동시
+zh:V:bertindak>行动 ; ko:V:berperilaku>행동하다
+ja:N:arti>意味 ; ko:N:makna>의미
+zh:V:mempengaruhi>影响 ; ko:N:pengaruh dampak>영향
+ja:O:diri sendiri>自身 ; ko:N:diri sendiri>자신
+ja:N:gedung>建物 ; ko:N:bangunan>건물
+ja:N:tahun ajaran>学年 ; ko:N:tingkat kelas>학년
+ja:N:gempa bumi>地震 ; ko:N:gempa>지진
+ja:N:pertandingan>試合 ; ko:N:pertandingan adu>시합
+ja:N:hari selasa>火曜日 ; ko:N:selasa>화요일
+ja:N:hari jumat>金曜日 ; ko:N:jumat>금요일
+ja:N:hari senin>月曜日 ; ko:N:senin>월요일
+ja:N:hari rabu>水曜日 ; ko:N:rabu>수요일
+ja:N:hari sabtu>土曜日 ; ko:N:sabtu>토요일
+ja:N:hari kamis>木曜日 ; ko:N:kamis>목요일
+ja:N:latihan>練習 ; ko:V:berlatih>연습하다
+ja:N:ulangan>復習 ; ko:N:mengulang pelajaran>복습
+ja:N:terjemahan>翻訳 ; ko:V:menerjemahkan>번역하다
+ja:N:siaran>放送 ; ko:V:menyiarkan>방송하다
+ja:N:produksi>生産 ; ko:V:menghasilkan>생산하다
+ja:N:janji>約束 ; ko:V:berjanji>약속하다
+ja:N:gedung teater>劇場 ; ko:N:teater>극장
+ja:N:pesanan>注文 ; ko:V:memesan>주문하다
+zh:O:pertama>第一 ; ko:O:paling>제일
+zh:V:menjamu>招待 ; ko:N:undangan>초대
+ja:N:paket pos>小包 ; ko:N:paket kiriman>소포
+ja:N:pesawat terbang>飛行機 ; ko:N:pesawat>비행기
+zh:A:tingkat tinggi>高级 ; ko:N:tingkat atas>고급
+zh:O:khususnya>特别 ; ko:A:istimewa>특별하다
+zh:N:konser musik>音乐会 ; ko:N:konser musik klasik>음악회
+ja:N:wartawan>記者 ; ko:N:jurnalis>기자
+zh:V:bertekad>决心 ; ko:N:tekad>결심
+zh:V:mengajukan permohonan>申请 ; ko:V:mendaftar>신청하다
+ja:N:sayuran>野菜 ; ko:N:sayur-sayuran>야채
+zh:V:mengulang pelajaran>复习 ; ko:N:mengulang pelajaran>복습
+ja:N:di dalam>以内 ; ko:N:dalam batas>이내
+zh:O:perlahan-lahan>渐渐 ; ko:O:semakin>점점
+ja:N:laki-laki~ anak laki-laki>男子 ; ko:N:pria>남자
+zh:N:hari ulang tahun>生日 ; ko:N:ulang tahun>생일
+zh:V:hadir>出席 ; ko:N:kehadiran di kelas>출석
+ja:N:negara asing>外国 ; ko:N:luar negeri>외국
+zh:V:turun dari kendaraan>下车 ; ko:N:turun dari kendaraan>하차
+zh:N:sekarang>现在 ; ko:O:saat ini>현재
+zh:N:pintu gerbang>大门 ; ko:N:gerbang>대문
+zh:V:bersulang>干杯 ; ko:O:bersulang>건배
+ja:N:sains>科学 ; ko:A:ilmiah>과학적이다
+ja:N:semua>全部 ; ko:O:seluruhnya>전부
+ja:N:di bawah>以下 ; ko:N:ke bawah batas>이하
+zh:N:diri sendiri>自己 ; ko:N:dirinya sendiri>자기
+ja:N:kedutaan besar>大使館 ; ko:N:kedutaan besar korea>대사관
+zh:V:belajar di luar negeri>留学 ; ko:N:kuliah di luar negeri>유학
+ja:N:keseluruhan>全体 ; ko:N:keseluruhan satu kesatuan>전체
+zh:N:pasangan suami istri>夫妇 ; ko:N:suami istri>부부
+ja:N:kepala bagian>課長 ; ko:N:kepala seksi>과장
+ja:N:pos polisi>警察署 ; ko:N:kantor polisi>경찰서
+ja:N:pr>宿題 ; ko:N:pekerjaan rumah>숙제
+ja:N:cuci baju>洗濯 ; ko:N:pencucian baju>세탁
+ja:N:satu bulan>一月 ; ko:N:januari>일월
+ja:N:pakaian barat>洋服 ; ko:N:setelan jas>양복
+ja:N:lega>安心 ; ko:N:rasa lega>안심
+ja:N:galeri seni>美術館 ; ko:N:museum karya seni>미술관
+ja:N:tidak nyaman>不便 ; ko:A:tidak nyaman>불편하다
+ja:N:kos>下宿 ; ko:N:indekos dengan makan>하숙
+ja:N:industri manufaktur>工業 ; ko:N:industri pabrik>공업
+ja:N:tidak mungkin>無理 ; ko:N:memaksakan diri>무리
+ja:N:masuk rumah sakit>入院 ; ko:N:rawat inap>입원
+ja:N:pemanfaatan>利用 ; ko:V:memanfaatkan>이용하다
+ja:N:hotel tradisional jepang>旅館 ; ko:N:losmen>여관
+ja:N:negara barat>西洋 ; ko:N:dunia Barat>서양
+ja:N:presiden direktur>社長 ; ko:N:bos>사장
+ja:N:perusahaan koran>新聞社 ; ko:N:kantor surat kabar>신문사
+ja:N:gagal>失敗 ; ko:N:kegagalan>실패
+ja:N:keluar rumah sakit>退院 ; ko:N:keluar dari rumah sakit>퇴원
+ja:N:pantas>適当 ; ko:A:pas jumlah atau ukuran>적당하다
+ja:N:pegawai toko>店員 ; ko:N:pramuniaga>점원
+ja:N:di tengah jalan>途中 ; ko:N:di tengah jalan proses>도중
+ja:N:mengemudi>運転 ; ko:V:mengemudi>운전하다
+ja:N:belajar sebelumnya>予習 ; ko:N:belajar sebelum kelas>예습
+ja:N:selanjutnya~ sesudah>以後 ; ko:N:sesudah itu>이후
+ja:N:dulu~ sebelumnya>以前 ; ko:N:sebelum itu>이전
+ja:N:drama~ teater>演劇 ; ko:N:pertunjukan teater>연극
+ja:N:kue~ permen>菓子 ; ko:N:biskuit>과자
+ja:N:ingatan~ memori>記憶 ; ko:V:ingat>기억하다
+ja:N:ingatan~ memori>記憶 ; ko:N:kenangan>기억
+ja:N:cabang olahraga~ pertandingan>競技 ; ko:N:pertandingan>경기
+ja:N:acara~ kegiatan>行事 ; ko:N:acara>행사
+ja:N:keputusan~ memutuskan>決定 ; ko:V:memutuskan>결정하다
+ja:A:tertinggi~ terbaik>最高 ; ko:N:yang terbaik>최고
+ja:N:bahan~ materi>材料 ; ko:N:bahan>재료
+ja:N:sekitar~ sekitarnya>周辺 ; ko:O:sekitar>주변
+ja:N:dinas luar>出張 ; ko:N:perjalanan dinas>출장
+ja:N:jenis~ macam>種類 ; ko:N:jenis>종류
+ja:N:produk~ barang>商品 ; ko:N:produk>상품
+ja:N:pekerjaan~ profesi>職業 ; ko:N:profesi>직업
+ja:N:wanita~ perempuan>女子 ; ko:N:wanita>여자
+ja:N:sukses>成功 ; ko:V:berhasil>성공하다
+ja:N:penataan~ manajemen>整理 ; ko:V:merapikan>정리하다
+ja:N:atlet~ pemain>選手 ; ko:N:pemain>선수
+ja:N:turnamen~ pertemuan besar>大会 ; ko:N:lomba>대회
+ja:N:tengah~ perantara>中間 ; ko:N:titik pertengahan>중간
+ja:N:parkir>駐車 ; ko:V:parkir>주차하다
+ja:N:menabung>貯金 ; ko:V:menabung>저금하다
+ja:N:membaca buku>読書 ; ko:N:membaca buku hobi>독서
+ja:N:pendakian gunung>登山 ; ko:V:mendaki>등산하다
+ja:N:isi~ konten>内容 ; ko:N:isi>내용
+ja:N:ibu ~ nyonya>夫人 ; ko:N:nyonya>부인
+ja:N:gratis>無料 ; ko:A:gratis>무료
+ja:N:biaya~ tarif>料金 ; ko:N:tarif>요금
+ja:N:tempat penyeberangan jalan>横断歩道 ; ko:N:zebra cross>횡단보도
+ja:N:ilmu kedokteran bagian dalam>内科 ; ko:N:poli penyakit dalam>내과
+ja:O:kalau-kalau~ seandainya~ dalam hal>万一 ; ko:O:kalau-kalau>만일
+ja:N:sanak saudara~ famili>親戚 ; ko:N:kerabat>친척
+ja:N:pegawai perusahaan>会社員 ; ko:N:pegawai>회사원
+ja:N:pengacara~ advokat>弁護士 ; ko:N:pengacara>변호사
+ja:N:pegawai~ karyawan~ pekerja>従業員 ; ko:N:pelayan>종업원
+ja:N:pengemudi~ sopir>運転士 ; ko:N:sopir>운전사
+ja:N:prioritas~ pengutamaan~ memprioritaskan~ mengutamakan>優先 ; ko:O:terlebih dahulu>우선
+zh:V:pergi ke luar negeri>出国 ; ko:N:berangkat ke luar negeri>출국
+zh:N:saat itu>当时 ; ko:N:pada waktu itu>당시
+zh:V:dialog>对话 ; ko:N:percakapan>대화
+zh:V:terharu>感动 ; ko:A:mengharukan>감동적이다
+zh:V:terharu>感动 ; ko:N:rasa haru>감동
+zh:V:mungkin>可能 ; ko:N:kemungkinan bisa>가능
+zh:N:di bawah nol>零下 ; ko:N:di bawah nol derajat>영하
+zh:A:sama rata>平等 ; ko:N:kesetaraan>평등
+zh:N:nasional>全国 ; ko:N:seluruh negeri>전국
+zh:N:nasional>全国 ; ko:N:berskala nasional>전국적
+zh:N:seluruh>全体 ; ko:N:secara keseluruhan>전체적
+zh:V:magang>实习 ; ko:N:magang>실습
+zh:A:semua>所有 ; ko:V:memiliki>소유하다
+zh:N:sebagian>一部分 ; ko:N:satu bagian kecil>일부분
+zh:N:sepanjang hidup>一生 ; ko:N:sepanjang hayat>일생
+zh:A:ternyata>原来 ; ko:O:dari awalnya>원래
+zh:N:kuliah umum>讲座 ; ko:N:kursus>강좌
+zh:N:penyakit dalam>内科 ; ko:N:poli penyakit dalam>내과
+zh:N:abu-abu>灰色 ; ko:A:abu-abu>회색
+zh:N:makanan dan minuman>饮食 ; ko:N:makanan>음식
+zh:N:keluar masuk>出入 ; ko:N:keluar masuk orang>출입
+zh:N:kota metropolitan>都市 ; ko:N:kota>도시
+zh:N:amerika serikat>美国 ; ko:N:amerika>미국
+zh:N:korea selatan>韩国 ; ko:N:korea>한국
+zh:N:korea selatan>韩国 ; ko:N:bernuansa Korea>한국적
+ar:N:konstruksi>بِنَاء ; tr:N:bangunan>bina
+ar:V:menghafal>حَفِظَ ; tr:N:ingatan>hafıza
+ar:N:udara>هَوَاء ; tr:N:cuaca>hava
+ar:A:jarang>نَادِر ; tr:A:langka>nadir
+ar:N:zaman>زَمَن ; tr:N:waktu>zaman
+ar:N:tagihan>فَاتُورَة ; tr:N:faktur>fatura
+ar:N:manusia>إِنْسَان ; tr:N:orang>insan
+nl:N:karyawisata>de excursie ; ru:N:tamasya>экскурсия
+ru:N:setelan>костюм ; tl:N:kostum>kostyum
+tr:N:pangsit>mantı ; ko:N:pangsit Korea>만두
+ar:V:menggambar>رَسَمَ ; tr:N:gambar>resim
+es:V:suka>gustar ; tl:V:ingin>gusto
+ru:N:tujuan>цель ; eo:V:membidik>celi
+ru:N:pusat>центр ; eo:A:sentral>centra
+fr:V:menarik minat>intéresser ; tl:N:kepentingan>interes
+en:V:mengunjungi>visit ; fr:N:kunjungan>la visite
+en:V:mengunjungi>visit ; pt:N:tamu>a visita
+en:N:tes>test ; de:V:menguji>testen
+en:N:tanaman>plant ; nl:V:menanam>planten
+en:N:bagian>part ; fr:N:bagian>la partie
+en:N:musik>music ; es:N:musisi>el músico
+en:V:menyalin>copy ; nl:N:salinan>de kopie
+en:V:menyalin>copy ; ja:N:salinan~ fotokopi>コピー
+en:V:membantu>help ; nl:V:menolong>helpen
+en:N:ahli>expert ; eo:N:pakar>eksperto
+fr:V:mendiskusikan>discuter ; eo:V:berdiskusi>diskuti
+en:N:fotografer>photographer ; nl:V:memotret>fotograferen
+de:N:flu>die Grippe ; eo:N:influenza>gripo
+de:N:alat>der Apparat ; nl:N:perangkat>het apparaat
+de:N:rekan kerja>der Kollege ; eo:N:kolega>kolego
+ja:N:tangga>階段 ; ko:N:tangga>계단
+pt:V:menyanyi>cantar ; tl:N:lagu>kanta
+es:V:kehilangan>perder ; fr:V:kehilangan>perdre
+eo:O:banyak>multe ; es:O:banyak>mucho
+tl:N:jalan>ruta ; es:N:rute>la ruta
+es:N:obat>la medicina ; eo:A:medis>medicina
+de:V:melaporkan>vermelden ; nl:V:menyebutkan>vermelden
+fr:N:unit>l’unité ; en:V:menyatukan>unite
+es:N:lawan>el rival ; en:N:saingan>rival
+es:N:pegawai negeri>el funcionario ; pt:N:pegawai>o funcionário
+fr:N:semangat>l’enthousiasme ; nl:N:antusiasme>het enthousiasme
+es:N:teori>la teoría ; pt:N:teori>a teoria ; eo:A:teoretis>teoria
+de:O:bagaimanapun>sowieso ; nl:O:bagaimanapun juga>sowieso
+de:N:kecurigaan>der Verdacht ; nl:A:mencurigakan>verdacht
+es:A:berharga>valioso ; pt:V:berharga>valioso
+fr:N:pengadilan>le tribunal ; pt:N:pengadilan>o tribunal ; en:N:mahkamah>tribunal
+eo:A:bersemangat>energia ; es:N:energi>la energía ; pt:N:energi>a energia
+en:N:katering>catering ; de:N:jasa katering>das Catering
+en:V:menganalisis>analyse ; nl:N:analisis>de analyse ; fr:N:analisis>l’analyse
+en:V:memperbarui>update ; nl:N:pembaruan>de update
+de:N:saluran>der Kanal ; tr:N:saluran>kanal ; tl:N:kanal>kanal
+es:A:negatif>negativo ; pt:A:negatif>negativo ; eo:N:negatif>negativo
+nl:A:sombong>arrogant ; de:A:sombong>arrogant ; en:A:arogan>arrogant
+en:N:kolom>column ; nl:N:kolom opini>de column
+fr:N:filsafat>la philosophie ; de:O:filsafat>die Philosophie
+es:N:wol>la lana ; tl:N:wol>lana ; eo:A:wol>lana
+pt:V:membeku>congelar ; es:V:membekukan>congelar
+nl:N:imajinasi>de fantasie ; de:N:fantasi>die Fantasie
+fr:N:penilaian>l’évaluation ; en:N:evaluasi>evaluation
+fr:N:jaminan>la garantie ; nl:N:garansi>de garantie ; de:N:garansi>die Garantie
+es:N:eropa>Europa ; pt:N:eropa>a Europa ; tl:N:eropa>Europa ; de:O:eropa>das Europa
+en:O:terpisah>apart ; nl:A:terpisah>apart
+pt:N:buku panduan>o manual ; es:N:panduan>el manual
+en:N:percobaan>experiment ; nl:N:eksperimen>het experiment ; de:N:eksperimen>das Experiment
+tl:N:percobaan>eksperimento ; eo:N:eksperimen>eksperimento
+en:N:peramban>browser ; nl:N:peramban>de browser ; de:N:peramban web>der Browser
+en:N:tenggat>deadline ; nl:N:tenggat waktu>de deadline
+en:N:crepe>crepe ; fr:N:dadar tipis prancis>la crêpe
+en:N:marinasi>marinade ; nl:N:marinade>de marinade
+en:N:tekila>tequila ; es:N:minuman agave>el tequila
+en:N:jamak>plural ; de:A:jamak>plural
+en:N:agenda>agenda ; fr:N:agenda>l’agenda ; es:N:agenda>la agenda ; pt:N:agenda>a agenda ; nl:N:buku agenda>de agenda
+en:V:mendiagnosis>diagnose ; nl:N:diagnosis>de diagnose
+en:N:peladen>server ; nl:N:server>de server ; de:N:server>der Server
+es:N:jenis>el tipo ; pt:N:jenis>o tipo ; eo:N:tipe>tipo
+de:N:laporan>die Reportage ; nl:N:reportase>de reportage
+nl:A:teoretis>theoretisch ; de:A:teoritis>theoretisch
+nl:A:bersejarah>historisch ; de:A:historis>historisch
+zh:V:membuka>开放 ; ja:N:membuka>開放
+zh:A:besar>伟大 ; ja:A:agung~ besar>偉大
+zh:A:besar>重大 ; ja:A:serius~ besar>重大
+zh:V:bergerak>移动 ; ja:N:perpindahan>移動
+zh:V:terbang>飞行 ; ja:N:penerbangan>飛行
+zh:A:tinggi>高等 ; ja:N:tingkat tinggi>高等
+zh:V:mencatat>记录 ; ja:N:catatan~ rekor>記録
+zh:N:ibu>母亲 ; ja:N:ibu~ orang tua perempuan>母親
+zh:N:tahun>年代 ; ja:N:era~ dekade~ usia>年代
+zh:N:uang>金钱 ; ja:N:uang tunai>金銭
+zh:N:saat>时刻 ; ja:N:waktu>時刻
+zh:V:mencoba>体验 ; ja:N:pengalaman~ coba-coba>体験
+zh:N:buah>果实 ; ja:N:buah-buahan>果実
+zh:N:pakaian>服装 ; ja:N:pakaian~ baju~ kostum>服装
+zh:A:sama>同一 ; ja:A:identik~ sama>同一
+zh:V:menemukan>发明 ; ja:N:penemuan baru~ menemukan [sesuatu yang baru]>発明
+zh:A:tenang>冷静 ; ja:A:tenang~ kepala dingin>冷静
+zh:N:cara>手段 ; ja:N:cara~ sarana>手段
+zh:V:mengunjungi>访问 ; ja:N:kunjungan>訪問
+zh:A:umum>通用 ; ja:N:berlaku~ umum>通用
+zh:V:mencetak>印刷 ; ja:N:pencetakan>印刷
+zh:V:mengirim>派出 ; ja:N:pengutusan~ pengiriman>派出
+zh:V:mengubah>变换 ; ja:N:pergantian~ pertukaran~ mengganti~ menukar>変換
+zh:A:adil>公正 ; ja:N:keadilan~ ketulusan>公正
+zh:N:kepentingan>利益 ; ja:N:keuntungan>利益
+zh:V:menambah>增加 ; ja:N:peningkatan>増加
+zh:N:orang tua>父母 ; ja:N:ayah dan ibu~ orang tua>父母
+zh:V:lalu lintas>通行 ; ja:N:lalu lintas>通行
+zh:V:melaksanakan>实行 ; ja:N:pelaksanaan>実行
+zh:N:hotel>旅馆 ; ja:N:hotel tradisional jepang>旅館
+zh:V:memperjelas>明确 ; ja:A:jelas>明確
+zh:V:menghitung>计算 ; ja:N:perhitungan>計算
+zh:V:menjelaskan>解释 ; ja:N:interpretasi~ tafsiran>解釈
+zh:V:menjelaskan>解说 ; ja:N:penjelasan~ komentar>解説
+zh:N:sikap>立场 ; ja:N:sudut pandang~ posisi>立場
+zh:V:mendiskusikan>议论 ; ja:N:perdebatan~ diskusi>議論
+zh:N:ciri khas>特征 ; ja:N:ciri~ karakteristik>特徴
+zh:N:kondisi>状况 ; ja:N:situasi>状況
+zh:V:berhenti>停止 ; ja:N:berhenti>停止
+zh:N:gambar>画面 ; ja:N:layar~ gambar~ tampilan>画面
+zh:N:perasaan>感情 ; ja:N:emosi~ perasaan>感情
+zh:A:percaya diri>自信 ; ja:N:kepercayaan diri>自信
+zh:V:memilih>选择 ; ja:N:pilihan>選択
+zh:V:memilih>投票 ; ja:N:pemungutan suara>投票
+zh:O:pasti>一定 ; ja:N:tetap~ pasti>一定
+zh:N:ucapan>言语 ; ja:N:bahasa>言語
+zh:V:tumbuh>成长 ; ja:N:pertumbuhan>成長
+zh:N:kelompok>团体 ; ja:N:kelompok~ organisasi>団体
+zh:V:menyusun>构成 ; ja:N:konstitusi~ komposisi>構成
+zh:N:penulis>作者 ; ja:N:penulis~ pencipta>作者
+zh:V:menyimpan>保存 ; ja:N:penyimpanan>保存
+zh:V:melindungi>保护 ; ja:N:perlindungan~ penjagaan~ melindungi~ menjaga>保護
+zh:V:mempertahankan>维持 ; ja:N:pemeliharaan>維持
+zh:V:melaporkan>报告 ; ja:N:laporan>報告
+zh:O:sebenarnya>本来 ; ja:O:asalnya~ sebenarnya>本来
+zh:V:menunjukkan>表现 ; ja:N:ekspresi>表現
+zh:A:gelisah>不安 ; ja:A:gelisah~ cemas>不安
+zh:A:dasar>基本 ; ja:N:dasar>基本
+zh:V:menangani>处理 ; ja:N:pengolahan~ penyelesaian>処理
+zh:V:ada>存在 ; ja:N:keberadaan>存在
+zh:V:memecahkan>解决 ; ja:N:penyelesaian~ solusi>解決
+zh:V:mewakili>代表 ; ja:N:perwakilan>代表
+zh:O:tentu saja>当然 ; ja:A:tentu saja~ sudah pasti~ memang seharusnya>当然
+zh:V:mempublikasikan>发表 ; ja:N:pengumuman~ publikasi>発表
+zh:A:maju>发达 ; ja:N:perkembangan>発達
+zh:V:terjadi>发生 ; ja:N:kejadian>発生
+zh:V:mengembangkan>发展 ; ja:N:perkembangan~ kemajuan>発展
+zh:V:mengembangkan>展开 ; ja:N:perkembangan>展開
+zh:V:mencegah>防止 ; ja:N:pencegahan>防止
+zh:V:mencegah>预防 ; ja:N:pencegahan>予防
+zh:A:kaya>丰富 ; ja:A:melimpah>豊富
+zh:V:menyangkal>否定 ; ja:N:penolakan~ pengingkaran>否定
+zh:V:mengakui>承认 ; ja:N:persetujuan>承認
+zh:V:merombak>改造 ; ja:N:modifikasi~ renovasi>改造
+zh:N:kepribadian>个性 ; ja:N:kepribadian~ karakter>個性
+zh:O:masing-masing>各自 ; ja:N:setiap orang masing-masing>各自
+zh:N:dasar>基础 ; ja:N:dasar~ fondasi>基礎
+zh:A:bersama>共同 ; ja:N:kerja sama~ bersama>共同
+zh:V:mengelola>管理 ; ja:N:manajemen~ pengelolaan>管理
+zh:V:mengelola>经营 ; ja:N:manajemen~ pengelolaan>経営
+zh:N:cahaya>光线 ; ja:N:sinar>光線
+zh:O:memang>确实 ; ja:A:pasti~ tentu>確実
+zh:V:berkumpul>集中 ; ja:N:konsentrasi>集中
+zh:V:berkumpul>集合 ; ja:N:berkumpul>集合
+zh:V:melanjutkan>继续 ; ja:N:kelanjutan~ meneruskan>継続
+zh:V:mempercepat>加速 ; ja:N:akselerasi~ percepatan>加速
+zh:V:memperkuat>强化 ; ja:N:penguatan>強化
+zh:A:sederhana>单纯 ; ja:A:sederhana~ polos>単純
+zh:V:membangun>建设 ; ja:N:konstruksi>建設
+zh:V:berkomunikasi>交流 ; ja:N:pertukaran~ interaksi>交流
+zh:V:berkomunikasi>通信 ; ja:N:komunikasi>通信
+zh:V:mendekati>接近 ; ja:N:mendekat>接近
+zh:V:menggabungkan>联合 ; ja:N:gabungan~ serikat>連合
+zh:V:maju>进步 ; ja:N:kemajuan>進歩
+zh:A:tidak normal>异常 ; ja:A:luar biasa>異常な
+zh:A:luar biasa>优秀 ; ja:A:unggul>優秀
+zh:N:semangat>精神 ; ja:N:semangat~ jiwa>精神
+zh:N:pemandangan>场面 ; ja:N:adegan~ situasi~ pemandangan>場面
+zh:V:memutuskan>决定 ; ja:N:keputusan~ memutuskan>決定
+zh:V:mulai>开始 ; ja:N:awal~ mulai>開始
+zh:V:mengatasi>克服 ; ja:N:mengatasi>克服
+zh:N:kesulitan>困难 ; ja:N:kesulitan~ kesusahan>困難
+zh:N:kekuatan>实力 ; ja:N:kemampuan nyata>実力
+zh:V:memuaskan>满足 ; ja:N:puas>満足
+zh:N:rakyat>民间 ; ja:N:swasta~ sipil>民間
+zh:N:bangsa>民族 ; ja:N:bangsa~ suku>民族
+zh:N:pedesaan>农村 ; ja:N:desa pertanian>農村
+zh:V:menilai>判断 ; ja:N:penilaian~ keputusan>判断
+zh:V:mengkritik>批评 ; ja:N:kritik>批評
+zh:V:mengevaluasi>评价 ; ja:N:penilaian>評価
+zh:V:mempopulerkan>普及 ; ja:N:penyebaran>普及
+zh:N:periode>期间 ; ja:N:periode~ jangka waktu>期間
+zh:N:periode>时期 ; ja:N:periode~ musim>時期
+zh:V:menekankan>强调 ; ja:N:penekanan>強調
+zh:V:membedakan>区别 ; ja:N:perbedaan~ diskriminasi>区別
+zh:V:membatalkan>取消 ; ja:N:pembatalan>取り消し
+zh:V:menentukan>测定 ; ja:N:pengukuran>測定
+zh:N:hidup>人生 ; ja:N:kehidupan>人生
+zh:N:peralatan>设备 ; ja:N:fasilitas>設備
+zh:V:merancang>设计 ; ja:N:desain~ rancangan>設計
+zh:V:bertahan hidup>生存 ; ja:N:kelangsungan hidup>生存
+zh:V:membuat>制造 ; ja:N:manufaktur>製造
+zh:V:membuat>制作 ; ja:N:produksi>製作
+zh:N:fakta>事实 ; ja:N:fakta~ kenyataan>事実
+zh:N:panggung>舞台 ; ja:N:panggung~ adegan>舞台
+zh:V:menyesuaikan>调整 ; ja:N:penyesuaian>調整
+zh:V:setuju>同意 ; ja:N:persetujuan>同意
+zh:V:setuju>赞成 ; ja:N:setuju>賛成
+zh:V:memperluas>扩大 ; ja:N:pembesaran~ perluasan>拡大
+zh:V:berharap>希望 ; ja:N:harapan~ keinginan>希望
+zh:V:berharap>期待 ; ja:N:harapan>期待
+zh:N:tempat kejadian>现场 ; ja:N:lokasi~ tempat kejadian>現場
+zh:A:modern>现代 ; ja:N:modern~ masa kini>現代
+zh:O:cukup>相当 ; ja:O:cukup~ setara>相当
+zh:N:bentuk>形式 ; ja:N:format~ bentuk>形式
+zh:V:memperbaiki>改善 ; ja:N:perbaikan>改善
+zh:V:memperbaiki>修理 ; ja:N:perbaikan>修理
+zh:N:pemain>选手 ; ja:N:atlet~ pemain>選手
+zh:N:tekanan>压力 ; ja:N:tekanan~ dorongan~ paksaan~ desakan>圧力
+zh:O:sejak>以来 ; ja:O:sejak itu>以来
+zh:N:makna>意义 ; ja:N:arti~ makna>意義
+zh:N:kesan>感想 ; ja:N:kesan~ pendapat>感想
+zh:A:efektif>有效 ; ja:A:efektif~ sah>有効
+zh:A:nyata>真实 ; ja:A:jujur~ lurus>真実な
+zh:V:membuktikan>证明 ; ja:N:bukti~ pembuktian>証明
+zh:N:profesi>职业 ; ja:N:pekerjaan~ profesi>職業
+zh:V:menunjuk>指定 ; ja:N:penunjukan>指定
+zh:A:aktif>活跃 ; ja:N:kegiatan aktif~ sukses>活躍
+zh:V:menganjurkan>主张 ; ja:N:pendapat~ argumen>主張
+zh:V:menangkap>逮捕 ; ja:N:penangkapan>逮捕
+zh:N:keadaan>状态 ; ja:N:kondisi~ keadaan>状態
+zh:A:otomatis>自动 ; ja:N:otomatis>自動
+zh:A:alami>天然 ; ja:A:alamiah~ polos>天然
+zh:N:ekspresi>表情 ; ja:N:ekspresi wajah>表情
+zh:N:tentara>军队 ; ja:N:pasukan militer>軍隊
+zh:V:mengoperasikan>操作 ; ja:N:pengoperasian>操作
+zh:V:merangsang>刺激 ; ja:N:rangsangan>刺激
+zh:A:bangga>得意 ; ja:A:jago~ bangga>得意
+zh:N:status>地位 ; ja:N:kedudukan~ status>地位
+zh:A:khas>典型 ; ja:N:tipe~ contoh khas>典型
+zh:A:mandiri>独立 ; ja:N:kemerdekaan>独立
+zh:N:kebijakan>方针 ; ja:N:kebijakan~ pedoman>方針
+zh:V:bernapas>呼吸 ; ja:N:pernapasan~ irama>呼吸
+zh:V:melarang>禁止 ; ja:N:larangan>禁止
+zh:A:klasik>古典 ; ja:N:klasik~ sastra lama>古典
+zh:N:energi>活力 ; ja:N:vitalitas~ energi>活力
+zh:A:raksasa>巨大 ; ja:A:raksasa~ sangat besar>巨大
+zh:N:pesta>宴会 ; ja:N:perjamuan~ pesta~ resepsi>宴会
+zh:A:sementara>临时 ; ja:A:sementara~ luar biasa>臨時
+zh:N:skripsi>论文 ; ja:N:makalah~ tesis>論文
+zh:N:akhir>最终 ; ja:N:terakhir>最終
+zh:V:mengonfirmasi>确认 ; ja:N:konfirmasi~ memastikan>確認
+zh:V:menghargai>尊重 ; ja:N:menghargai>尊重
+zh:A:praktis>实用 ; ja:N:kegunaan praktis>実用
+zh:N:kerajinan>工艺 ; ja:N:kerajinan tangan>工芸
+zh:N:data>资料 ; ja:N:materi~ data>資料
+zh:V:menyatukan>统一 ; ja:N:persatuan>統一
+zh:V:menunda>延期 ; ja:N:penundaan>延期
+zh:N:posisi>位置 ; ja:N:posisi~ tempat>位置
+zh:V:salah paham>误解 ; ja:N:kesalahpahaman>誤解
+zh:V:menyerap>吸收 ; ja:N:penyerapan>吸収
+zh:V:membayangkan>想象 ; ja:N:imajinasi>想像
+zh:V:memperpanjang>延长 ; ja:N:perpanjangan>延長
+zh:A:konsisten>一致 ; ja:N:cocok~ sepakat>一致
+zh:N:keraguan>疑问 ; ja:N:keraguan~ pertanyaan>疑問
+zh:V:memprediksi>预测 ; ja:N:prediksi>予測
+zh:N:perangkat>装置 ; ja:N:perangkat~ alat>装置
+zh:N:editor>编辑 ; ja:N:penyuntingan>編集
+zh:N:konflik>冲突 ; ja:N:tabrakan~ konflik>衝突
+zh:V:menerbitkan>出版 ; ja:N:penerbitan>出版
+zh:V:menerbitkan>发行 ; ja:N:penerbitan~ penerbitan tiket>発行
+zh:N:agen>代理 ; ja:N:perwakilan~ wakil>代理
+zh:V:meluncurkan>发射 ; ja:N:peluncuran~ penembakan>発射
+zh:V:memperbesar>增大 ; ja:N:pembesaran>増大
+zh:V:menganalisis>分析 ; ja:N:analisis>分析
+zh:N:ketinggian>高度 ; ja:A:tingkat tinggi>高度な
+zh:N:rumus>公式 ; ja:N:resmi~ formula>公式
+zh:A:tidak langsung>间接 ; ja:N:tidak langsung>間接
+zh:V:membebaskan>解放 ; ja:N:pembebasan>解放
+zh:V:memperingatkan>警告 ; ja:N:peringatan>警告
+zh:N:naskah asli>原稿 ; ja:N:naskah>原稿
+zh:V:memerintah>命令 ; ja:N:perintah>命令
+zh:A:ajaib>奇妙 ; ja:A:aneh~ aneh>奇妙
+zh:A:tertentu>特定 ; ja:N:menentukan khusus>特定
+zh:V:melanggar>违反 ; ja:N:pelanggaran>違反
+zh:N:materi>物质 ; ja:N:zat~ materi>物質
+zh:N:kinerja>性能 ; ja:N:performa>性能
+zh:V:mengizinkan>许可 ; ja:N:izin>許可
+zh:A:asli>原始 ; ja:N:asal-usul~ primitif>原始
+zh:N:kesehatan>保健 ; ja:N:kesehatan~ kebersihan>保健
+zh:V:meletus>爆发 ; ja:N:ledakan>爆発
+zh:N:cacat>缺陷 ; ja:N:cacat~ kekurangan>欠陥
+zh:V:menyerang>攻击 ; ja:N:serangan>攻撃
+zh:V:melawan>抵抗 ; ja:N:perlawanan>抵抗
+zh:V:memasok>供给 ; ja:N:pasokan~ penyediaan>供給
+zh:V:berkontribusi>贡献 ; ja:N:kontribusi>貢献
+zh:V:berkaitan>关联 ; ja:N:hubungan~ keterkaitan>関連
+zh:V:berwisata>观光 ; ja:N:wisata>観光
+zh:N:parlemen>国会 ; ja:N:parlemen jepang>国会
+zh:N:samudra>海洋 ; ja:N:lautan~ samudra>海洋
+zh:N:fokus>焦点 ; ja:N:titik fokus>焦点
+zh:V:cenderung>倾向 ; ja:N:kecenderungan>傾向
+zh:N:unsur>要素 ; ja:N:unsur~ faktor>要素
+zh:O:bersamaan>一齐 ; ja:O:serentak>一斉
+zh:N:hambatan>障碍 ; ja:N:hambatan~ cacat>障害
+zh:V:melakukan kejahatan>犯罪 ; ja:N:kejahatan>犯罪
+zh:N:geografi>地理学 ; ja:N:geografi~ ilmu bumi>地理学
+zh:V:berjabat tangan>握手 ; ja:N:jabat tangan>握手
+zh:V:bantuan>援助 ; ja:N:bantuan>援助
+zh:V:menerapkan>应用 ; ja:N:aplikasi>応用
+zh:N:hubungan luar negeri>外交 ; ja:N:diplomasi>外交
+zh:A:nervous>紧张 ; ja:N:ketegangan>緊張
+zh:N:realita>现实 ; ja:N:kenyataan>現実
+zh:V:bertukar>交换 ; ja:N:pertukaran>交換
+zh:V:mereferensi>参考 ; ja:N:referensi>参考
+zh:V:pengeluaran>支出 ; ja:N:pengeluaran>支出
+zh:V:menganggur>失业 ; ja:N:pengangguran>失業
+zh:V:membimbing>指导 ; ja:N:bimbingan>指導
+zh:V:kematian>死亡 ; ja:N:kematian>死亡
+zh:N:sekitar>周围 ; ja:N:lingkungan sekitar>周囲
+zh:V:memperkecil>缩小 ; ja:N:penyusutan>縮小
+zh:V:konsumsi>消费 ; ja:N:konsumsi>消費
+zh:N:daratan>大陆 ; ja:N:benua>大陸
+zh:V:lahir>诞生 ; ja:N:kelahiran>誕生
+zh:N:daerah>地区 ; ja:N:distrik>地区
+zh:V:menghitung statistik>统计 ; ja:N:statistik>統計
+zh:A:tidak cukup>不足 ; ja:A:kekurangan>不足
+zh:V:rata-rata>平均 ; ja:N:rata-rata>平均
+zh:V:menjamin>保证 ; ja:N:jaminan>保証
+zh:V:menggesek>摩擦 ; ja:N:gesekan>摩擦
+zh:V:mempersiapkan>预备 ; ja:N:cadangan>予備
+zh:N:alam semesta>宇宙 ; ja:N:luar angkasa>宇宙
+zh:N:akhir cerita>结局 ; ja:O:akhirnya~ pada akhirnya>結局
+zh:N:barang>货物 ; ja:N:barang muatan>貨物
+zh:V:berubah>变化 ; ja:N:perubahan>変化
+zh:V:melukis>绘画 ; ja:N:lukisan>絵画
+zh:N:kehidupan>生命 ; ja:N:nyawa>生命
+zh:N:tempat tinggal>住宅 ; ja:N:perumahan>住宅
+zh:V:mengamati>观察 ; ja:N:observasi~ pengamatan>観察
+zh:V:menolong>救助 ; ja:N:pertolongan~ penyelamatan>救助
+zh:A:konkret>具体 ; ja:N:konkret~ konkret>具体
+zh:N:jenis>种类 ; ja:N:jenis~ macam>種類
+zh:O:berturut-turut>连续 ; ja:N:kesinambungan~ berturut-turut>連続
+zh:A:menyeluruh>彻底 ; ja:N:menyeluruh>徹底
+zh:N:manusia>人类 ; ja:N:umat manusia>人類
+zh:A:sehari-hari>日常 ; ja:N:kehidupan sehari-hari>日常
+zh:V:memproduksi>生产 ; ja:N:produksi>生産
+zh:V:berlaku>适用 ; ja:N:penerapan>適用
+zh:V:mencerminkan>反映 ; ja:N:pemantulan~ pengaruh>反映
+zh:V:merugikan>损害 ; ja:N:kerusakan~ kerugian>損害
+zh:V:melatih>训练 ; ja:N:latihan~ pelatihan>訓練
+zh:V:menerapkan>实施 ; ja:N:pelaksanaan>実施
+zh:V:mengoreksi>改正 ; ja:N:revisi~ perbaikan>改正
+zh:N:lembaga>机关 ; ja:N:lembaga~ mesin>機関
+zh:A:khusus>特殊 ; ja:A:khusus~ istimewa>特殊
+zh:A:transparan>透明 ; ja:A:tembus pandang>透明
+zh:N:tokoh>人物 ; ja:N:tokoh~ orang>人物
+zh:A:satu-satunya>唯一 ; ja:N:satu-satunya>唯一
+zh:O:sekaligus>一旦 ; ja:O:sekali~ untuk sementara>一旦
+zh:V:menghormati>尊敬 ; ja:N:hormat>尊敬
+zh:A:kacau>混乱 ; ja:N:kekacauan~ bingung>混乱
+zh:N:pengetahuan umum>常识 ; ja:N:akal sehat>常識
+zh:N:menang kalah>胜负 ; ja:N:pertandingan>勝負
+zh:N:gedung pertunjukan>剧场 ; ja:N:gedung teater>劇場
+zh:V:eksperimen>实验 ; ja:N:eksperimen>実験
+zh:V:mendiagnosa>诊断 ; ja:N:diagnosis>診断
+zh:N:komponen>成分 ; ja:N:komposisi>成分
+zh:V:bercerai>离婚 ; ja:N:perceraian>離婚
+zh:A:tingkat tinggi>高级 ; ja:N:kelas atas~ mahal>高級
+zh:N:daerah>地带 ; ja:N:zona~ sabuk>地帯
+zh:A:jangka pendek>短期 ; ja:N:jangka pendek>短期
+zh:N:objek>对象 ; ja:N:objek~ target>対象
+zh:N:kejadian>事件 ; ja:N:kejadian~ insiden>事件
+zh:N:tulisan>文字 ; ja:N:huruf~ karakter>文字
+zh:O:khusus>专门 ; ja:N:spesialis~ jurusan>専門
+zh:V:mengajukan permohonan>申请 ; ja:N:permohonan~ aplikasi>申請
+zh:N:basis>基地 ; ja:N:pangkalan>基地
+zh:N:grup>集团 ; ja:N:kelompok~ massa>集団
+zh:V:mengendalikan>支配 ; ja:N:penguasaan~ kontrol>支配
+zh:O:selesai>完了 ; ja:N:rampung~ selesai~ merampungkan~ menyelesaikan>完了
+zh:V:mengasuh anak>育儿 ; ja:N:pengasuhan anak>育児
+zh:N:zaman modern>近代 ; ja:N:era modern>近代
+zh:V:panen>收获 ; ja:N:hasil panen>収穫
+zh:V:menghasilkan listrik>发电 ; ja:N:pembangkit listrik>発電
+zh:V:belajar tambahan>补习 ; ja:N:pelajaran tambahan>補習
+zh:V:mengobati>治疗 ; ja:N:pengobatan~ mengobati>治療
+zh:N:jalur>线路 ; ja:N:rel kereta>線路
+zh:N:warga negara>国民 ; ja:N:rakyat~ warga negara>国民
+zh:N:pasangan suami istri>夫妇 ; ja:N:suami istri>夫婦
+zh:N:suami istri>夫妻 ; ja:N:pasangan suami istri>夫妻
+zh:A:publik>公共 ; ja:N:umum~ publik>公共
+zh:N:harta>财产 ; ja:N:harta~ aset>財産
+zh:N:kawasan>区域 ; ja:N:wilayah~ area>区域
+zh:N:perampok>强盗 ; ja:N:perampok~ perampokan>強盗
+zh:N:lapisan tinggi>高层 ; ja:N:tinggi>高層
+zh:N:seni dan sastra>文艺 ; ja:N:kesusastraan>文芸
+zh:N:pemikiran>思想 ; ja:N:ideologi~ pikiran>思想
+zh:N:seni rupa>美术 ; ja:N:seni~ kesenian>美術
+zh:V:bangkrut>破产 ; ja:N:bangkrut>破産
+zh:N:pribadi>个人 ; ja:N:individu>個人
+zh:A:tidak terduga>意外 ; ja:A:tak terduga~ kejutan>意外
+zh:A:kelas satu>一流 ; ja:N:kelas satu~ utama>一流
+zh:N:medis>医疗 ; ja:N:perawatan medis>医療
+zh:V:berbisnis>营业 ; ja:N:usaha~ penjualan>営業
+zh:V:pertunjukan>演奏 ; ja:N:pertunjukan musik>演奏
+zh:N:eksternal>外部 ; ja:N:pihak luar~ eksternal>外部
+zh:N:sarjana>学者 ; ja:N:sarjana~ cendekiawan>学者
+zh:N:akademis>学术 ; ja:N:akademis~ keilmuan>学術
+zh:N:berbagai daerah>各地 ; ja:N:berbagai tempat>各地
+zh:N:disiplin ilmu>学科 ; ja:N:jurusan~ mata pelajaran>学科
+zh:N:memori>记忆 ; ja:N:ingatan~ memori>記憶
+zh:O:di udara>空中 ; ja:N:di udara>空中
+zh:N:situasi sekarang>现状 ; ja:N:kondisi saat ini>現状
+zh:A:kecepatan tinggi>高速 ; ja:N:kecepatan tinggi>高速
+zh:N:lahan garapan>耕地 ; ja:N:tanah garapan>耕地
+zh:A:bersifat asam>酸性 ; ja:N:sifat asam>酸性
+zh:V:bunuh diri>自杀 ; ja:N:bunuh diri>自殺
+zh:V:masuk lapangan>出场 ; ja:N:tampil>出場
+zh:O:atas dan bawah>上下 ; ja:N:atas bawah>上下
+zh:A:buatan manusia>人工 ; ja:N:buatan manusia>人工
+zh:V:berkarya>创作 ; ja:N:penciptaan>創作
+zh:V:didirikan>成立 ; ja:N:terbentuk>成立
+zh:N:sebelum dan sesudah>前后 ; ja:N:sekitar~ depan belakang>前後
+zh:V:maju ke depan>前进 ; ja:N:maju>前進
+zh:N:otokrasi>专制 ; ja:N:kediktatoran>専制
+zh:V:propaganda>宣传 ; ja:N:propaganda~ iklan>宣伝
+zh:N:sepenuh tenaga>全力 ; ja:N:kekuatan penuh>全力
+zh:O:saling>相互 ; ja:N:saling~ timbal balik>相互
+zh:V:berlawanan>对立 ; ja:N:oposisi~ konflik>対立
+zh:N:panjang pendek>长短 ; ja:N:panjang pendek~ plus minus>長短
+zh:V:menetapkan harga>定价 ; ja:N:harga tetap>定価
+zh:N:berkala>定期 ; ja:N:periodik~ tiket bulanan>定期
+zh:N:utara dan selatan>南北 ; ja:N:selatan dan utara>南北
+zh:N:tahunan>年度 ; ja:N:tahun anggaran>年度
+zh:N:jangkauan>范围 ; ja:N:jangkauan~ lingkup>範囲
+zh:V:komentar>评论 ; ja:N:kritik sastra>評論
+zh:N:harga barang>物价 ; ja:N:harga barang-barang>物価
+zh:O:saya sendiri>本人 ; ja:N:orang itu sendiri>本人
+zh:A:dengan hati-hati>用心 ; ja:N:hati-hati~ kewaspadaan>用心
+zh:V:merekam suara>录音 ; ja:N:perekaman>録音
+zh:V:cuti kuliah>休学 ; ja:V:cuti kuliah/sekolah>休学する
+zh:V:tantangan>挑战 ; ja:N:tantangan~ cobaan~ menantang~ mencoba>挑戦
+zh:N:tionghoa>中华 ; ja:N:tiongkok~ china>中華
+zh:N:sumber listrik>电源 ; ja:N:sumber tenaga listrik>電源
+zh:N:spp>学费 ; ja:N:uang sekolah>学費
+zh:N:latar belakang pendidikan>学历 ; ja:N:riwayat pendidikan~ latar belakang akademik>学歴
+zh:N:setelah kejadian>事后 ; ja:N:setelah [suatu kejadian]>事後
+zh:N:topik penelitian>课题 ; ja:N:①judul ②tugas~ masalah~ pokok persoalan>課題
+zh:N:peralatan elektronik rumah>家电 ; ja:N:peralatan elektronik keluarga>家電
+zh:V:keluar dari sekolah>退学 ; ja:N:keluar dari sekolah~ drop-out>退学
+zh:N:kekuatan fisik>体力 ; ja:N:stamina~ kekuatan tubuh>体力
+zh:O:didahulukan>优先 ; ja:N:prioritas~ pengutamaan~ memprioritaskan~ mengutamakan>優先

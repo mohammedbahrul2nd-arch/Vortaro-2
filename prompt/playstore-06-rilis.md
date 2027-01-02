@@ -1,6 +1,6 @@
 # Tugas: siapkan rilis ke Play Store
 
-> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
+Isi ditulis sendiri, referensi hanya untuk memeriksa: `hak-cipta.md`.
 
 ## Tujuan
 AAB bertanda tangan dan semua bahan listing. Prasyarat: tugas 01 sampai 05 selesai dan lulus uji di HP.
@@ -17,16 +17,13 @@ AAB bertanda tangan dan semua bahan listing. Prasyarat: tugas 01 sampai 05 seles
 - AAB berhasil dibangun dan diterima Play Console.
 - Listing dan formulir siap disalin.
 
-## Aturan kerja (wajib)
-- Proyek: PWA Vortaro (vanilla HTML/CSS/JS, tanpa build; kode di docs/, tes di tests/). Ekstrak ZIP terlampir, baca README.md dan PANDUAN_UPDATE.md, jalankan `node tests/jalankan.js` sebelum mengubah apa pun.
-- Aku memakai Claude paket gratis dan bekerja dari HP: batch kecil, tanpa subagen, jangan membaca berkas data besar (data-*.js, gsb-*.js, gamedata-*.js).
-- Jangan ubah ID kartu, awalan SRS, kunci S.o.*, atau nama DB/kunci di vr-store.js.
-- Berkas JS baru didaftarkan di docs/index.html (sebelum vr-store.js). Rilis lewat `python3 tools/rakit.py "ringkasan"`; semua tes harus lulus; tambahkan tes untuk logika baru.
+## Aturan kerja
+Baca `CLAUDE.md` dan `PANDUAN_UPDATE.md` dulu; itu yang menang. Tambahan khusus tugas ini:
 - Versi web (PWA) harus tetap berfungsi seperti sekarang; kode khusus Android dibungkus pengecekan `window.Capacitor?.isNativePlatform()`.
+- Jangan ubah ID kartu, awalan jadwal, kunci `S.o.*`, atau nama penyimpanan di vr-store.js. Logika baru wajib punya tes.
 - Periksa dokumentasi resmi terbaru sebelum memilih versi paket atau API. Jangan menebak.
-- Jangan minta atau menulis rahasia (keystore, sandi, service_role key). Pakai GitHub Secrets.
-- Setelah tiap batch kirim ZIP proyek + file prompt ini yang sudah diperbarui (bagian Progres). Bila tugas tuntas, hapus file prompt ini dari ZIP.
-- Akhiri dengan: apa yang berubah, apa yang belum diuji, dan langkah manualku (rujuk prompt/playstore-00-tutorial-manual.md).
+- Jangan minta atau menulis rahasia (keystore, sandi, `service_role` key). Pakai GitHub Secrets.
+- Pemilik bekerja dari HP: akhiri dengan apa yang berubah, apa yang belum diuji, dan langkah manualnya (rujuk `playstore-00-tutorial-manual.md`). Perbarui Progres di berkas ini; tuntas = hapus berkas ini dan barisnya di `README.md`.
 
 ## Progres
 - (belum mulai)

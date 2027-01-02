@@ -16,6 +16,18 @@ function kluPotong(t){const o=[];let d=0,b='';const s=[...String(t).replace(/\s+
  s.forEach((c,i)=>{b+=c;if('(（'.includes(c))d++;else if(')）'.includes(c))d=Math.max(0,d-1);if(d)return;
   const n=s[i+1],m=s[i+2];if(';；'.includes(c)||'。！？'.includes(c)||('.!?'.includes(c)&&n==' '&&m&&m!='='&&!/(?:^|[\s(])(?:mis|dll|dsb|dst|bhs|spt|adj|adv|no|st|av|dr|p|note)\.$/i.test(b))){o.push(b);b=''}});if(b.trim())o.push(b);
  return o.map(x=>x.replace(/[;；.。\s]+$/,'').trim()).filter(Boolean)}
+/* 9.50.0: satu poin = satu baris. Penjelasan yang terdiri dari beberapa kalimat (atau dipisah «;») dipecah; isi kurung dan kutipan utuh.
+   Potongan yang sangat pendek («Salah.») menempel ke kalimat berikutnya. Dipakai semua keterangan di kartu dan di Materi. */
+function kluPoin(t){const s=String(t==null?'':t).replace(/[ \t]+/g,' ').trim(),o=[];let d=0,b='';const A=[...s],put=()=>{const x=b.trim();if(x)o.push(x);b=''};
+ A.forEach((c,i)=>{if(c=='\n'){put();return}b+=c;if('(（«「“['.includes(c))d++;else if(')）»」”]'.includes(c))d=Math.max(0,d-1);if(d)return;const n=A[i+1],m=A[i+2];if(n!=' '&&!'。！？'.includes(c))return;
+  if(';；'.includes(c)){b=b.slice(0,-1);put()}
+  else if('。！？'.includes(c)||'.!?'.includes(c)&&A[i-1]!='.'&&A[i+1]==' '&&m&&!/[\p{Ll}=→+.…,/]/u.test(m)&&!/(^|[\s(])(?:\p{L}|\d+|mis|dll|dsb|dst|bhs|spt|no|hlm|vs|qn|qc|sb|jmd|etw|iem)\.$/iu.test(b))put()});put();
+ for(let i=0;i<o.length-1;i++)if(o[i].length<9||/[:,]$/.test(o[i])){o[i+1]=o[i]+' '+o[i+1];o.splice(i--,1)}
+ return o.map(kluBesar1)}
+const kluBesar1=s=>/^\p{Ll}\p{L}* /u.test(s)&&!/[=→:+]/.test(s)&&kluIndo(s)>=.3?kluBesar(s):s;
+const kluBaris=t=>{const P=kluPoin(t);return P.length<2?esc(t):P.map(x=>`<span class=poin>${esc(x)}</span>`).join('')};
+/* teks polos di elemen yang sudah jadi; elemen yang berisi sorotan tidak disentuh */
+const kluPecahEl=e=>{if(e&&!e.children.length){const t=e.textContent;if(kluPoin(t).length>1)e.innerHTML=kluBaris(t.trim())}};
 /* kata Indonesia = kata yang muncul di arti kartu, ditambah kata tugas; dipakai membedakan keterangan dari contoh */
 let KLU_I=null;function kluIndo(t){if(!KLU_I){KLU_I=new Set('yang dan atau juga untuk bisa dengan bukan berarti kata dari di ke pada lebih sangat secara biasanya hanya tanpa dalam oleh karena jika tetapi sering memakai dipakai bentuk jamak tunggal maskulin feminin adalah seperti'.split(' '));try{for(const c of D.C)(String(c[2]).toLowerCase().match(/\p{L}+/gu)||[]).forEach(x=>{if(x.length>2)KLU_I.add(x)})}catch(e){}}
  const a=String(t).toLowerCase().match(/\p{L}+/gu)||[];return a.length?a.filter(x=>KLU_I.has(x)).length/a.length:1}
@@ -24,6 +36,8 @@ function kluUrai(t,L,w){const r={n:[],c:[],b:[],l:[]};if(!t)return r;const SC=KL
  const beda=(x,a)=>{x=x.replace(/^(?:beda(?: dari| dengan)?|bandingkan)\s+/i,'').trim();a=kecil(a.replace(/[«»]/g,'').trim());if(x&&a&&x.toLowerCase()==a.toLowerCase())return;if(x&&a&&!sama(x)){if(!r.b.some(y=>y.w==x&&y.a==a))r.b.push({w:x,a})}else if(a)r.n.push(a)};
  const P=kluPotong(t),berpola=P.some(s=>(SC?sama(s.split(' ')[0]):s.split(' ')[0]===String(w).replace(/^(?:der|die|das|de|het|el|la|los|las|le|o|a)\s+/,''))&&/^\S+ [^=:]+$/.test(s)),kep=[],utuh=new Set();
  for(let s of P){let m;
+  /* «A (B: X)» dengan X bahasa asing: keterangan A, lalu B = X; dulu terpotong di dalam kurung */
+  if((m=/^([^():：]{3,}?)\s*\(([^():：]{2,40})[:：]\s*([^()]+)\)$/.exec(s))&&(SC?SC.test(m[3])&&!SC.test(m[2]):kluAsing(m[3],L))){r.n.push(m[1]);r.l.push({k:kluBesar(m[2]),v:m[3].trim()});continue}
   if(m=/^penulisan (kana|kanji) dari kata yang sama dengan (.+?)(?:, artinya sama)?$/i.exec(s)){r.n.push('Ditulis dengan '+m[1].toLowerCase());r.l.push({k:'Bentuk lain',v:m[2]});continue}if(/^artinya sama$/i.test(s))continue;
   if((m=/^(beda|mirip|sama dengan|sinonim)\s+([^:=]+)$/i.exec(s))&&(SC?SC.test(m[2])&&!/\p{Script=Latin}{3}/u.test(m[2]):kluAsing(m[2],L))){r.l.push({k:/^beda/i.test(m[1])?'Bedakan':'Mirip',v:m[2].trim()});continue}
   if(m=/^lawan(?:nya)?\s*«[^»]*»\s*[:=]\s*(.+)$/i.exec(s)){r.l.push({k:'Lawan',v:m[1]});continue}
@@ -95,8 +109,32 @@ let KLU_G=null;function kluGSama(g){const f=x=>x[1]+'|'+String(x[5]).toLowerCase
 /* belakang, selain Jepang (Jepang: jbBack): kartu dalam kelompok tertukar yang sama; yang sedang dipelajari dulu */
 function kluGBelakang(g){if(!g||g[1]=='ja'||(S.o.jb||'on')=='off')return'';const o=new Map();let me='';
  try{for(const i of KM[g[0]]||[]){for(const[s,n]of TX.K[i][1]){const k=txK(s);if(!k||!GK[k])continue;if(k==g[0]){me=me||kluKet(n);continue}if(!o.has(k))o.set(k,kluKet(n))}}}catch(e){return''}
- if(!o.size)return'';const A=[...o].sort((a,b)=>jbLearning(b[0])-jbLearning(a[0])),br=([k,n])=>`<div class=gzbr><b data-a=gopen data-k="${esc(k)}">${esc(GK[k][4])}</b> <small>${esc(GK[k][2])}</small><div class=gzbs>${esc(n||GK[k][5])}</div></div>`;
- return`<details class="gzd gzbk"${A.some(x=>jbLearning(x[0]))?' open':''}><summary>Jangan tertukar (${A.length})</summary>${me?`<div class="gzbr me"><b>${esc(g[4])}</b> <small>kartu ini</small><div class=gzbs>${esc(me)}</div></div>`:''}${A.slice(0,3).map(br).join('')}${A.length>3?`<details class=gzbo><summary>${A.length-3} pola lain</summary>${A.slice(3).map(br).join('')}</details>`:''}</details>`}
+ if(!o.size)return'';const A=[...o].sort((a,b)=>jbLearning(b[0])-jbLearning(a[0])),br=([k,n])=>`<div class=gzbr><b data-a=gopen data-k="${esc(k)}">${esc(GK[k][4])}</b> <small>${esc(GK[k][2])}</small><div class=gzbs>${kluBaris(n||GK[k][5])}</div></div>`;
+ return`<details class="gzd gzbk"${A.some(x=>jbLearning(x[0]))?' open':''}><summary>Jangan tertukar (${A.length})</summary>${me?`<div class="gzbr me"><b>${esc(g[4])}</b> <small>kartu ini</small><div class=gzbs>${kluBaris(me)}</div></div>`:''}${A.slice(0,3).map(br).join('')}${A.length>3?`<details class=gzbo><summary>${A.length-3} pola lain</summary>${A.slice(3).map(br).join('')}</details>`:''}</details>`}
 /* petunjuk disisipkan tepat sebelum baris ajakan, yaitu sesudah soal dan artinya */
 const kluSisip=(h,x)=>{if(!x)return h;const i=h.lastIndexOf('<div class=fchint>');return i<0?h+x:h.slice(0,i)+x+h.slice(i)};
 const kluSisipB=(h,x)=>{if(!x)return h;const i=h.indexOf('<details class=gzd>');return i<0?h+x:h.slice(0,i)+x+h.slice(i)};
+
+/* ---------- 9.42.0: urutan sisi belakang kartu grammar, sama untuk semua bahasa ----------
+   soal → nama + rumus + kapan dipakai + yang perlu diingat (satu kotak) → 2 contoh → jangan tertukar → contoh lain (dilipat).
+   Dulu keterangannya terlipat di bawah contoh, dan belasan contoh mendorong semuanya ke bawah. */
+/* 9.43.0: penjelasan dari sudut pandang orang Indonesia, di kotak kartu dan di Materi */
+const gpovHtml=k=>typeof GPOV!='undefined'&&GPOV[k]?`<div class="gkr gkp"><span class=gkh>Dari sudut pandang orang Indonesia</span><div class=gkpt>${kluBaris(GPOV[k])}</div></div>`:'';
+const GKLV=/^(?:Level|Alasan level|Sumber)\s*:/i;
+function gkTata(h,k){if(typeof document=='undefined'||!document.createElement)return h;const R=document.createElement('div');R.innerHTML=h;const t=R.querySelector('.gzt1');if(!t)return h;const P=t.parentElement,A=[...P.children],cr=s=>A.filter(e=>e.matches(s)),el=(c,x)=>{const e=document.createElement('div');e.className=c;if(x!=null)e.innerHTML=x;return e};
+ const box=el('gkb'),gb=el('gkl'),hr=R.querySelector(':scope>hr');box.append(t);cr('.gzp').forEach(e=>{const w=el('gkr','<span class=gkh>'+(GK[k]&&GK[k][2]=='A0'?'Bunyi':'Rumus')+'</span>');w.append(e);box.append(w)});
+ cr('.gzf').forEach(e=>{if(!e.textContent.trim())return e.remove();const w=el('gkr','<span class=gkh>'+(GK[k]&&GK[k][2]=='A0'?'Aturan':'Kapan dipakai')+'</span>');kluPecahEl(e);w.append(e);box.append(w)});cr('.gzk').forEach(e=>box.append(e));
+ /* keterangan pendek langsung terlihat (paling banyak 2), sisanya dilipat */
+ const kt=cr('details.gzd').filter(e=>!e.classList.contains('gzbk')),N=kt.flatMap(d=>[...d.querySelectorAll('.gnt')]).filter(n=>{const g=n.querySelector('.gl'),x=(g?n.textContent.slice(g.textContent.length):n.textContent).trim();return x&&!GKLV.test(x)});kt.forEach(d=>d.remove());
+ /* keterangan kartu yang tidak ditampilkan oleh fungsi bahasanya (Jerman, Belanda) */
+ {const g=GK[k],rp=x=>String(x).replace(/\s+/g,' ').trim(),ada=rp(R.textContent+' '+N.map(x=>x.textContent).join(' '));for(const c of g?(g[8]||[]).concat(g[9]||[]):[])if(!GKLV.test(c)&&!ada.includes(rp(c)))N.push(el('gnt',esc(c)))}
+ if(N.length){let n=0;const pd=[],ln=[];N.forEach(x=>{const g=x.querySelector('.gl');if(g)g.remove();kluPecahEl(x);(pd.length<2&&(n+=x.textContent.length)<=260||!pd.length&&N.length==1?pd:ln).push(x)});const w=el('gkr gki','<span class=gkh>Ingat</span>');pd.forEach(x=>w.append(x));if(ln.length){const d=document.createElement('details');d.className='gzd';d.innerHTML=`<summary>${pd.length?'Keterangan lain':'Keterangan'} (${ln.length})</summary>`;ln.forEach(x=>d.append(x));w.append(d)}box.append(w)}
+ {const x=gpovHtml(k);if(x){const w=document.createElement('div');w.innerHTML=x;box.append(w.firstChild)}}
+ const ex=cr('.gex'),gm=cr('.gmx')[0],bk=cr('details.gzbk')[0],o=cr('.a0o')[0],u=el('gku'),soal=(R.querySelector('.gzps .gzc')||{textContent:''}).textContent.replace(/[^\p{L}\p{N}]/gu,''),A0=GK[k]&&GK[k][2]=='A0',mx=A0?9:2;
+ ex.sort((a,b)=>{const s=e=>{const g=e.querySelector('.g1');return g&&soal&&g.textContent.replace(/[^\p{L}\p{N}]/gu,'')==soal?1:0};return s(a)-s(b)});
+ const lihat=ex.slice(0,mx),sisa=ex.slice(mx),mr=gm?[...gm.querySelectorAll(':scope>.gmr')]:[];
+ if(lihat.length||mr.length){u.append(el('gkh','Contoh'));lihat.forEach(x=>u.append(x));if(!lihat.length){const w=el('gmx');mr.splice(0,2).forEach(x=>w.append(x));u.append(w)}}
+ if(sisa.length||mr.length){const d=document.createElement('details');d.className='gzd gkc';d.innerHTML=`<summary>Contoh lain (${sisa.length+mr.length})</summary>`;sisa.forEach(x=>d.append(x));if(gm)d.append(gm);gb.append(d)}else if(gm&&gm.textContent.trim()&&!gm.querySelector('.gmr')&&!/^\W*Contoh/.test(gm.textContent))gb.append(gm);
+ /* «Jangan tertukar» terbuka sendiri hanya untuk kartu yang memang ditandai Tertukar */
+ if(bk){const c=S.srs[k];if(c&&c.cf>0)bk.setAttribute('open','');else bk.removeAttribute('open')}
+ P.textContent='';P.classList.add('gkx');P.append(box,u);{const x=typeof pgGram=='function'?pgGram(k):'';if(x){const w=document.createElement('div');w.innerHTML=x;P.append(w.firstChild)}}if(bk)P.append(bk);P.append(gb);if(o)P.append(o);if(hr)hr.remove();return R.innerHTML}

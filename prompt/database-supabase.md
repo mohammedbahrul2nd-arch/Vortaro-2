@@ -2,8 +2,6 @@
 
 > **Hak cipta (wajib):** aturan lengkap di `hak-cipta.md`.
 
-> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md` dan `docs/database/BACA-SAYA.md`.
-
 Kelima tahap selesai. Tulis «siapkan Supabase» bila mau launching.
 
 ## Keputusan pemilik (1 Jan 2027)
@@ -11,7 +9,7 @@ Kelima tahap selesai. Tulis «siapkan Supabase» bila mau launching.
 - Semua yang bisa dipindah ikut pindah: juga furigana, goresan, padanan sorotan, teks prompt AI, isi lencana. Di `js` tinggal kode.
 - Hanya memindahkan, tidak menambah atau mengubah isi.
 - ID kartu dan urutan tetap. Satu tabel per jenis untuk semua bahasa; game yang bentuk soalnya berbeda punya tabel sendiri.
-- Sekarang masa pengembangan, akses bebas. SETELAH launching hanya developer yang boleh membuka database. Belum diputuskan: data ditarik ke aplikasi saat rilis (disarankan, tetap offline) atau pengguna login dan mengambil dari Supabase.
+- Sekarang masa pengembangan, akses bebas (ditegaskan lagi pemilik). SETELAH launching hanya developer yang boleh membuka database. Belum diputuskan: data ditarik ke aplikasi saat rilis (disarankan, tetap offline) atau pengguna login dan mengambil dari Supabase.
 
 ## Tahap
 1. [x] Kosakata dan bentuk kata (9.26.0).
@@ -22,10 +20,9 @@ Kelima tahap selesai. Tulis «siapkan Supabase» bila mau launching.
 
 Cara membuktikan tiap tahap: potret data akhir versi sebelumnya (semua variabel global data) harus sama persis dengan hasil baru, lalu `rakit.py` (membandingkan tampilan 14 bahasa).
 
-## Keadaan lama yang ditemukan, belum dibetulkan (tugas isi, bukan tugas ini)
-- 19 kartu fr A1 hanya berisi 2 contoh. 3 kalimat es dipakai dua kartu (daftarnya di `tools/cek_kalimat_baru.py`).
-- 790 kartu grammar belum punya kalimat: `python3 tools/cek_kalimat_baru.py --status`.
-- 2.652 kartu masih satu warna: `tools/sorot_belum.txt`.
+## Sesudah pemindahan
+- Tabel baru: `grammar_pov` (9.43.0). Setiap tabel baru didaftarkan di `tools/db.js` (`daftar`, `cek`), `schema.sql`, `tools/db_csv.py`, `BACA-SAYA.md`; yang dimuat belakangan juga di `gsb-load.js` dan `build_single.py`.
+- Kekurangan isi: `STATUS.md` dan `temuan-kekurangan.md`.
 
 ## Yang sengaja tersisa di tools
 - `<kode>_src/` (ar es fr pt ru tl): tabel bentuk kata yang dibaca dan ditambah `pasang_kosakata.py`. `goresan_src/tangan.json`: goresan buatan sendiri.

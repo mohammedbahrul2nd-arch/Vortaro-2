@@ -48,6 +48,7 @@ def kata(w, akhir):
     return s
 def latin(t, verba=False):
     t = t.replace('لِلهِ', 'lillāh')
+    t = re.sub(r'(?<![\u0621-\u0670])الله([\u064e\u064f\u0650]?)(?![\u0621-\u0670])', lambda m: 'Allāh' + V.get(m[1], ''), t)
     b = re.split(r'(\s+|\.\.\.|[.،؟!])', t); hasil = []
     for k, x in enumerate(b):
         if not x: continue
@@ -57,7 +58,8 @@ def latin(t, verba=False):
         else: hasil.append(x.translate(str.maketrans('،؟', ',?')))
     t = ''.join(hasil)
     t = re.sub(r'\bbāl(sh|th|dh|[^aiuāīū])\1', r'bi\1-\1', t); t = re.sub(r'\bbāl(?=[^aiuāīū])', 'bil-', t)  # بِال → bil- / bit-
+    t = re.sub(r'\bwabālʾ?(?=[^aiuāīū]|[iau])', 'wabil-', t); t = re.sub(r'\bbā(?=ntiẓ|stimr|khti|ḥti|ʿti|htim|qti|rti)', 'bi-', t)
     t = re.sub(r'ūā\b', 'ū', t)  # alif akhir pada ـوا tidak dibaca
-    for a, b in (('hadh', 'hādh'), ('dhalik', 'dhālik'), ('lakin', 'lākin')): t = re.sub(r'\b' + a, b, t)
+    for a, b in (('hadh(?!dh)', 'hādh'), ('((?:wa)?li|wa)hadhā', r'\1hādhā'), ('((?:wa)?)hakadhā', r'\1hākadhā'), ('dhalik', 'dhālik'), ('lakin', 'lākin')): t = re.sub(r'\b' + a, b, t)
     return t
 

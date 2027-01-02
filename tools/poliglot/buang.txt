@@ -1,0 +1,56 @@
+# kecocokan kebetulan: konsep|bahasa yang dikeluarkan dari kelompok
+A:putih|de tr
+A:mahal|tr
+O:kamu|ar
+A:sedikit|de
+N:waktu|de
+N:uang|tr
+O:saya|ko es
+A:sederhana|de
+A:gelap|ar tl
+A:bodoh|ko pt
+N:cuka|ko
+V:mati|ar
+N:petang|fr
+A:licik|nl
+N:pipi|ru en
+N:perban|ru
+N:sedotan|es tr
+V:menggaruk|ru tr
+V:mendorong|ru tl
+N:asap|ru tr tl
+N:tujuan|nl de
+O:siapa|pt tr
+N:tanah|ko
+N:ekor|ko
+O:anda|ja
+O:hebat|pt ar
+A:hebat|pt ar
+V:melukai|tr ar
+N:gorden|ru ar
+V:tampak|ar ko
+V:berbunyi|de
+O:bisa|en
+N:berpakaian|id
+N:mimpi|ru pt
+N:serbet|en ko
+O:berapa|eo ar
+O:semakin|nl eo
+O:miliknya|nl fr
+O:-ku|en es
+V:menduduki|
+V:mencicipi|nl pt
+N:tong|en eo
+V:mengandung|de
+N:kerak|ru
+A:indah sekali|de
+V:merampok|ru
+N:taruhan|en de
+N:kuartal|de
+N:pertengkaran|ru ar
+N:kecantikan|tl
+V:ternyata|en
+V:berdoa atau memohon|ko
+V:menderu|nl
+V:menggeram|es
+V:membelah|de

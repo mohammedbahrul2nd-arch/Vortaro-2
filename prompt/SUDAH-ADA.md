@@ -1,17 +1,26 @@
-# Yang SUDAH ADA — baca sebelum mengerjakan apa pun
+# Yang SUDAH ADA: baca sebelum mengerjakan apa pun
 
-> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
-
-> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
-
-> Keputusan pemilik dan cara menutup kerja: `CLAUDE.md` di folder utama.
-
-Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
+Tujuan: tidak ada kerja dua kali. Keputusan pemilik: `CLAUDE.md`. Angka isi: `STATUS.md`. Kolom database: `docs/database/BACA-SAYA.md`. Hak cipta: `hak-cipta.md`.
 
 ## Cara kerja
-1. Cek tabel di bawah dan bagian Progres prompt yang dikerjakan. Cari juga di kode dengan grep sebelum membuat sesuatu yang baru.
+1. Cari dulu di tabel ini, di `STATUS.md`, dan di kode dengan grep.
 2. Sudah ada: PAKAI ULANG atau PERLUAS berkasnya. Jangan membuat tabel, skrip, atau tampilan tandingan.
-3. Selesai: perbarui Progres (ganti baris lama). Bila membuat fitur, skrip, atau modul baru, TAMBAHKAN barisnya di sini.
+3. Selesai: fitur, skrip, atau modul baru WAJIB mendapat satu baris di tabel ini (ganti baris lama bila berubah, jangan menambah catatan versi di bawah). Keputusan pemilik yang baru masuk ke `CLAUDE.md`. Sisa pekerjaan masuk ke prompt tugasnya atau `temuan-kekurangan.md`.
+4. Sebut kartu dengan KODE (`nl-a1-042`), bukan nomor urut: nomor bergeser.
+
+Alat isi yang berlaku: `tools/pasang_kosakata.py`, `tools/gram_blok.py`, `tools/gram_pecah.py`, `tools/split_umum.py`, `tools/gsb_next.py` + `tools/gsb_build.py`, `tools/gcl_build.py`, `tools/pov_pasang.py`, `tools/vclue_cari.js` + `tools/vclue_tambah.py`, `tools/clue_baru.py`, `tools/rakit.py`, dan semua di `tools/pembuat/` (daftar: `tools/pembuat/BACA-SAYA.md`). Alat lain yang disebut CHANGELOG atau arsip lama sudah dihapus; jangan dibuat ulang.
+
+## Menambah isi: yang harus ikut dikerjakan
+| Yang ditambah | Sekalian |
+|---|---|
+| Kata | contoh + arti, level yang diuji, bentuk kata, clue bila rawan tertukar; verba: baca tabel konjugasinya |
+| Kartu grammar | 3 contoh, 15 kalimat dua warna, catatan sudut pandang Indonesia, kartu mirip, `G4ATUR` bila pengecohnya sama-sama benar |
+| Kartu A0 | contoh, catatan sudut pandang Indonesia (tanpa 15 kalimat) |
+| Kalimat ja | `tools/furi_buat.py`, lalu `tools/padan_buat.py` |
+| Kalimat en fr ru | `tools/bacaan_buat.py`; semua bahasa bila banyak: `tools/padan_buat.py` |
+| Tabel database baru | `tools/db.js` (daftar + cek), `docs/database/schema.sql`, `tools/db_csv.py`, `docs/database/BACA-SAYA.md`; bila dimuat belakangan: `docs/js/gsb-load.js`, `build_single.py` |
+| Berkas js baru | satu baris `<script>` di `docs/index.html`, satu baris di tabel di bawah |
+| Pengaturan baru | nama `S.o.*` yang belum dipakai (daftar terlarang di `CLAUDE.md`) |
 
 ## Fitur dan modul
 | Kebutuhan | Sudah ditangani | Untuk produk baru cukup |
@@ -21,6 +30,7 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Kosakata dan bentuk kata SEMUA bahasa | `docs/database/{konsep,kosakata/<kode>,bentuk/<kode>}.json`, pembaca `tools/db.js`, pemuat `docs/js/db-muat.js` + `data-rakit.js`, dijaga `test_pecah` | edit barisnya, `node tools/db.js --cek`; aturan di `docs/database/BACA-SAYA.md` |
 | CSV dan skema untuk Supabase | `tools/db_csv.py <folder>`, `docs/database/schema.sql` | jalankan ulang setelah isi berubah |
 | Bentuk pt & ar (nomina, adjektiva, verba) | `tools/ptar_bentuk.py`, `tools/ar_src/{nomina,adjektiva,verba}.txt`, `kjPt`/`kjAr` | isi baris, lalu `pasang_kosakata.py` |
+| Kosakata Arab format padat → empat berkas masukan, verba lemah otomatis (9.44.0) | `tools/ar_susun.py <folder>` | lalu `pasang_kosakata.py <folder> ar` |
 | Tabel konjugasi verba (de nl ru tl tr ja ko pt ar), imperatif es | `docs/js/konjug.js` | otomatis; hanya tambah pengecualian tak teratur |
 | Lencana (287 jenis, 28 rahasia; trivia hadiah: tabel `trivia`, hanya fakta mapan dan hanya bila relevan; rincian = jendela `buka()` di `level.js`, bukan lipatan: permintaan pemilik) | daftar: `docs/database/lencana.json`; hitungan kata: `docs/js/lencana.js` (`U2` umum, `X2` lintas, `B2` per bahasa dengan pola kata, `U3` `X3` `TM` tema kata, `T2` `T3` tanggal, `HB` hari yang wajib kartu bahasanya, `Z` rahasia + petunjuk); hitungan harian: `tambahan()` di `docs/js/level.js` | tambah baris di daftar; id dan ambang lama jangan diubah; lencana baru masukkan ke himpunan baru seperti `BARU` dan naikkan `S.xp.v` supaya tidak dirayakan beramai-ramai; cek `tools/cek_lencana.py` |
 | Bentuk pokok de/nl/en, jamak | `docs/database/bentuk/{de,nl,en}.json` | tambah baris |
@@ -28,11 +38,23 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Bentuk ru | `tools/ru_src/bentuk_*.txt` + `ru_cek_bentuk.py` | isi baris, jalankan pemeriksa |
 | Aspek verba tl | `tools/tl_bentuk.py` | tambah ke daftar di skrip |
 | Urutan kata baru untuk pemula | tabel `kata_awal` di `docs/database/pemula.json` (bahasa baru; opsi `udh` di Pengaturan flashcard) | tambah/pindah barisnya; data dan ID kartu tidak disentuh |
-| Pelajaran A0: huruf + menulis (ja zh ko ru ar) (9.2.0) | isi `docs/database/pemula.json` (tabel `huruf_pelajaran`, `huruf_butir`), layar `a0.js`, `test_a0` | bahasa berhuruf lain: tambah barisnya + goresannya. Kelompok baru HANYA di akhir (progres memakai nomor kelompok) |
+| Pelajaran A0 semua bahasa (9.42.0); menulis hanya untuk ja zh ko ru ar | isi `docs/database/pemula.json` (tabel `huruf_pelajaran`, `huruf_butir`), layar `a0.js` (`a0Latin` = tanpa latihan menulis), `test_a0`, `test_tata_a0` | lihat «Level A0» di bawah. Kelompok baru HANYA di akhir (progres memakai nomor kelompok) |
 | Papan tulis: periksa letak, arah, urutan goresan (9.2.0) | `tlPasang`, `tlNilai`, `tlGor` di `docs/js/tulis.js`; tombol «Tulis» di kartu `tlTombol` | hangul disusun dari jamo; teks tanpa data goresan (kata Arab) otomatis jadi «jiplak» |
 | Data urutan goresan (9.2.0) | `docs/database/pemula.json` tabel `huruf_goresan` dibuat `tools/goresan_buat.py` (kanji N5 + hanzi HSK 1 + huruf); goresan buatan sendiri di `tools/goresan_src/tangan.json` | level lebih tinggi: tambah level di skrip, unduh `pip download kanjivg` dan `npm pack hanzi-writer-data`. Lisensi: `docs/lisensi/` dan Cara pakai |
 | Bahasa yang dipelajari tampil dulu | `aktifLg()`, `lgDulu()` di `docs/js/pemula.js` | pakai untuk setiap daftar bahasa baru |
 | Daftar, uji otomatis, dan cetak pilihan jawaban game | `tools/cek_game.py` (`--status`, `<id>`, `--pilihan <id>`) | jangan menulis skrip Playwright baru |
+| Angka keadaan isi semua bahasa (9.43.1) | `node tools/status.js` → `prompt/STATUS.md`, otomatis di rakit | jangan menyalin angkanya ke prompt lain |
+| Prompt tidak menyebut alat atau berkas yang sudah dihapus (9.43.1) | `test_prompt` | sebut berkas dengan nama lengkapnya di antara tanda petik miring |
+| Pembuat isi massal: calon kata, pt ar ru, kata khas, IPA Prancis, cek clue, polyglot, rilis (9.59.0) | `tools/pembuat/` | baca `tools/pembuat/BACA-SAYA.md` sebelum menulis skrip apa pun untuk isi |
+| «Useful for polyglot» (9.55.0, level 3 di 9.59.0): kata serumpun, kawan palsu, pola grammar antarbahasa | data `docs/database/poliglot.json`, pembuat `tools/poliglot_buat.py`, tampil lewat `pgKata` dan `pgGram` di `docs/js/poliglot.js`, `test_poliglot` | panduan: `prompt/poliglot.md`; jalankan ulang pembuatnya sesudah kosakata berubah |
+| Penjelasan sudut pandang orang Indonesia (9.43.0) | isi `docs/database/grammar_pov/<kode>.json`, pemasang `tools/pov_pasang.py`, tampil lewat `gpovHtml` (klu.js) di kotak kartu dan Materi, `test_pov` | WAJIB satu per kartu grammar |
+| Sisi belakang kartu grammar (9.42.0) | `gkTata` di `docs/js/klu.js`: nama, rumus, kapan dipakai, ingat, sudut pandang, 2 contoh, jangan tertukar, contoh lain | satu-satunya tempat mengatur urutan; jangan menata di tiap fungsi bahasa |
+| Jawab kartu dengan mengetik atau bicara (9.41.0) | `docs/js/jawab.js`, `test_jawab`; `S.o.jwT/jwS` persen kartu, `jwK/jwKs` kemiripan minimal, `jwB jwL jwO`; bawaan mati, selalu ada tombol lewati | `jwSoal(k)` mengambil jawaban kartu yang tampil; `jwNilai` hanya MENYARANKAN tombol, jadwal tetap lewat `fcAns` |
+| «Ingat, tapi ada yang kurang» (9.40.0) | `docs/js/srsx.js` (`sxBuka`), satu baris di bawah 4 tombol | kondisi 5 tidak ditawarkan lagi, data lamanya tetap dihitung |
+| Tindakan kartu (hapus, edit, tandai) (9.40.0) | lipatan «Lainnya untuk kartu ini» (`.fcm`); Urungkan hanya di bilah atas | tombol baru masuk ke sini, bukan ke kartu |
+| Ketukan ganda tidak sengaja (9.40.0) | `fcKt` di app.js: ketukan kedua dalam 350 ms diabaikan | pakai untuk tombol jawaban baru |
+| Layar gagal digambar, menu salah tujuan (9.39.1) | `layarAman` (kartu «Coba lagi»), `tabSah` (kode layar yang sah) | popup memakai `data-ke` untuk posisi; jangan memakai atribut menu |
+| Simpan Kelas AI dan Pustaka tidak membeku (9.39.1) | `gmVerCount`, `gmVerRows`, `gmPromptCards`, `gmIdOk` diingat; persen «kata dikenal» dihitung bertahap | hitungan baru atas seluruh Pustaka harus diingat juga |
 | Menu game yang bisa dibuat + aturan soal | `prompt/game-baru.md` | satu-satunya daftar rencana game |
 | Game khas bahasa & tambahan bahasa lama (9.14.0): `pl_ko` `ku_ru` `ra_tr` `fk_tl` `kl_ar` `ea_fr` `se_es` `gk_pt`; `tk_ kk_` (en de nl eo ja zh), `kj_` (en de nl eo ja), `nd_zh` `bc_ja` `kr_eo` | `docs/js/games6.js`; data `docs/database/game/khas.json`; `kasus_rusia` dibangun `tools/khas_buat.py` (butuh `pip install pymorphy3`); tes `test_game6.js` | tambah baris di `khas.json`; kalimat Rusia berubah → jalankan ulang |
 | Game tambahan (9.13.0): Kata dalam kalimat `kk`, Pahami kalimat `pk`, Bentuk kata kerja `kj`, Tebak gender `gd`, Bentuk jamak `jm`, Susun kalimat diperluas `sk` | `docs/js/games5.js`, tes `test_game5.js` | semua soal otomatis dari kosakata, contoh, dan tabel bentuk; kata baru langsung ikut |
@@ -65,6 +87,12 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Adaptasi: aturan khas dan contoh per bahasa (9.1.0) | `AD_RAG`, `AD_MINI` di `docs/database/prompt_ai.json`; `adLema` di `docs/js/adapt.js` | bahasa baru: satu entri di masing-masing; bentuk kata tak beraturan di `BT*_O` (`bentuk.js`), kata fungsi di `VTFWS` (`teks.js`) |
 | Tampilan versi 9 (warna logo, bidang datar) | `docs/css/v9.css`, dimuat paling akhir | ubah tampilan di sini, bukan di app.css/ui.css |
 | Navigasi 5 menu, submenu, Beranda, ubin Alat | `MNU`, `SNV`, `beranda()`, `HIF` di `docs/js/beranda.js`; pindah layar dari kode: `vrTab('gr')`, buka fitur: `hiKe(layar, tombol, lipatan)` | layar baru: tambah kodenya ke `MNU` dan `T` di `render` |
+| Satu poin satu baris di semua keterangan kartu (9.50.0) | `kluPoin`, `kluBaris`, `kluPecahEl` di `docs/js/klu.js`; diuji `test_klu` | tulis keterangan sebagai kalimat biasa dengan titik atau «;»: pemecahannya otomatis, jangan menyisipkan baris baru |
+| Games per bahasa, ubin satu warna; Beranda: rencana hari ini tepat di bawah tombol utama; status di Materi bisa diurungkan (9.50.0) | `gxB` + `.gxsek` di `docs/js/games2.js`, urutan di `beranda()`, `vtNote` di `docs/js/materi.js`; skala huruf dan jarak di akhir `v9.css` | huruf terkecil 12px, bidang sentuh 44px |
+| Materi, halaman belajar satu topik dan Kosakata (9.49.0): kegunaan → rumus → sudut pandang Indonesia → contoh → perlu diingat → latihan («Baca»/«Uji diri») → seberapa paham; Kosakata satu baris per kata, dibuka di tempat, arti bisa disembunyikan | `mtBadan`, `mtLatih`, `mtKosa`, `mtKataIsi` di `docs/js/materi.js`; dipanggil `daftar.js` | catatan sumber ditulis diawali «Level:» atau «Sumber:» supaya otomatis masuk lipatan; catatan belajar jangan memakai awalan itu |
+| Layar menjawab game penuh (`body.main`), ringkasan akhir sesi singkat, saringan Pustaka dilipat, «Alat lain» di Beranda, Statistik kosong yang menjelaskan, satu skala huruf (9.52.0) | `gxLayar` di `docs/js/games2.js`; `sesRingkas` di `docs/js/sesi.js`; `libSar` di `docs/js/pustaka.js`; `hiAlat` di `docs/js/beranda.js`; token `--f12` sampai `--f32` di awal `docs/css/app.css` | ukuran huruf baru WAJIB memakai token, jangan menulis rem. Semua game memakai tata letak ini |
+| Konfirmasi milik aplikasi, hapus lalu bisa diurungkan, keterangan di tiap bagian Pengaturan, gerak jawaban benar/salah (9.53.0) | `window.confirm` diganti di akhir `docs/js/nyaman.js`; `libHapus` di `docs/js/pustaka.js`; `ket()` di `docs/js/ui.js`; `body.gxbaru` di `v9.css` | tetap tulis `if(confirm('Hapus …? (akibatnya)'))`: kata pertama jadi nama tombol, kode sebelum `confirm` dijalankan dua kali jadi jangan mengubah data di sana |
+| Materi: daftar topik Grammar (cari, kelompok, status), halaman satu topik dengan tombol bawah, tautan popup kata → Grammar/Pustaka, pil «Kembali ke kartu» (9.48.0) | `docs/js/materi.js` (`mtDaftar`, `mtCari`, `mtKartu`, `mtPola`/`mtTautan`, `mtPindah`/`mtBalik`), gaya di akhir `v9.css`; diuji `test_materi` | bahasa baru otomatis: pola dicari dari nama topik sebelum «:», jadi tulis kata aslinya di sana; nama dengan «+» tidak ditautkan, hanya bisa dicari. Nama pola kartu yang sedang diuji tidak tampil sebelum jawaban dibuka |
 | HTML tunggal = ZIP | `tools/cek_html.py` (isi + perilaku), otomatis di `rakit.py`; HTML dibuat dari `docs/index.html` oleh `build_single.py` | jangan menulis kepala/daftar skrip HTML dengan tangan |
 | Uji progres lama | `tools/cek_progres.py <folder docs versi lama>` | jalankan bila menyentuh penyimpanan, `S`, atau migrasi |
 | Animasi pembuka | `docs/js/pembuka.js` + `#pmb` di index.html dan ui.css | hanya transform/opacity; durasi `lama` |
@@ -83,8 +111,8 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Clue kata mirip | `docs/database/clue_kosakata.json`; `vclue_cari.js`, `vclue_tambah.py` | tambah entri |
 | Soal game dan soal isian grammar | `docs/database/game/*.json`; `gcl_build.py` untuk isian grammar | tambah baris di akhir |
 | Clue 8 bahasa baru | `tools/clue_tangan.txt`, `tools/clue_baru.py`, tes `test_clue_baru.js` | tambah baris, jalankan `--pasang` |
-| Pecah kartu grammar bermakna ganda (satu kartu = satu makna) | `tools/gram_pecah.py` + `tools/pecah/<kode>.txt`; ID lama tetap otomatis | aturan + sisa: `pecah-makna-grammar.md`; berkas yang sudah dipasang jangan dipasang ulang |
-| Pecah kartu grammar bahasa lama en zh ja(N2, N1) de nl | `tools/split_umum.py` + `tools/split_umum/*.txt`, dijaga `test_split_umum` | sisa: `pecah-makna-grammar.md` bagian «BAHASA LAMA» |
+| Pecah kartu grammar bermakna ganda (satu kartu = satu makna) | `tools/gram_pecah.py` + `tools/pecah/<kode>.txt`; ID lama tetap otomatis | cara + sisa: `pecah-makna-grammar.md`; berkas yang sudah dipasang jangan dipasang ulang |
+| Pecah kartu grammar bahasa lama en zh ja(N2, N1) de nl | `tools/split_umum.py` + `tools/split_umum/*.txt`, dijaga `test_split_umum` | sisa: `pecah-makna-grammar.md` |
 | Jadwal per 24 jam dan durasi di tombol nilai (9.17.0) | `fcHasil`, `fcJam`, `fcSaat`, `fcKapan` di `docs/js/app.js`; `S.srs[k].at` = saat tepat (ms), `d` tetap nomor hari; `test_jam24` | setiap kode yang mengubah jadwal kartu ulas WAJIB memanggil `fcJam(n,now)` atau menghapus `at`. Game masih per hari |
 | Kalimat Pustaka sesuai level yang aktif (9.17.0) | `klSaring`, `klBeban`, `klLevel` di `docs/js/gram.js` (penilai: `vtAnn`, `adGram`); `test_kalimat_level` | bahasa baru otomatis; kalimat bawaan grammar tidak disaring |
 | Porsi dan giliran bahasa (9.31.0) | tampilan `docs/js/porsi.js` (kartu Pengaturan + lembar `bpBuka`), logika `fcPick`, `fcLgN`, `fcPorsiAcak` di `app.js`, `udPorsi` di `pemula.js`; `S.o.lgm/lgn/lgu/pb`; tes `test_urutan_bahasa`, `test_porsi` | satu tempat saja: pintu lain memanggil `bpBuka()`. `lgn` = rata-rata kartu per giliran, porsi memanjangkan atau memendekkannya |
@@ -100,32 +128,12 @@ Tujuan: tidak ada kerja dua kali, untuk kata, level, bahasa, atau fitur baru.
 | Highlight dua warna | `tools/cek_2warna.py`, `audit_sorot.py` | jalankan pemeriksa |
 | Pisah data, sinkron sw, versi, CHANGELOG, tes, ZIP dan HTML | `python3 tools/rakit.py "ringkasan"` (memeriksa `docs/database` lebih dulu) | jangan dikerjakan manual |
 
-## Status bahasa baru (satu-satunya tempat ringkasan; perbarui bila berubah)
-863 konsep awal + 75 konsep dasar tambahan + kata level kedua yang memakai konsep lain di `konsep.json`. Semuanya draf AI, belum ditinjau penutur. Jumlah kata, dasar level, dan sisa pekerjaan: `prompt/kosakata-level.md` §1–2. B1 / TOPIK 3 ke atas masih sisa kata, belum disusun.
+## Level A0 (9.42.0)
+- `level_grammar` semua bahasa diawali `A0`. Kartu baru ber-id `g|<bahasa>|A0|…`, kode `<bahasa>-a0-NNN`. Kartu bunyi lama nl (22), eo (6), ar (3) pindah ke A0 tetapi id dan kodenya tetap `A1`.
+- A0 TIDAK ikut level kata dan teks (`xcLevels`, `vtLevels`), prompt AI, soal rumpang, atau rekomendasi grammar. Saringan lama pengguna dipindah sekali oleh `a0Saring`, juga saat memulihkan cadangan.
+- Kartu: `a0Kartu`, ringkasan pelajaran: `a0Ringkas` (`docs/js/a0.js`). Kelompok pelajaran baru hanya di akhir: progres memakai nomor kelompok.
 
-| Kode | Kosakata + TTS | Tabel verba | Nomina / adjektiva | Grammar, Pustaka, game | Sumber isi |
-|---|---|---|---|---|---|
-| ko | ada | ada | kata satuan | kartu grammar 81; kalimat GSB dua warna TOPIK 1 lengkap (36 × 15); TOPIK 2, game (tk lk sk ak), Pustaka, Kelas AI ada (8.12.154); soal GCL belum | `docs/database/*/ko.json` |
-| ru | ada | ada | ada (DXR) | kartu grammar 37; kalimat GSB dua warna A1 lengkap (15 per kartu); game (tk lk sk ak), Pustaka, Kelas AI ada (8.12.154); soal GCL belum | `docs/database/*/ru.json` |
-| tr | ada | ada | belum (hanya yang tak teratur) | kartu grammar 34; kalimat GSB dua warna A1 lengkap (15 per kartu); game (tk lk sk ak), Pustaka, Kelas AI ada (8.12.154); soal GCL belum | `docs/database/*/tr.json` |
-| tl | ada | ada | tidak perlu | kartu grammar 33; kalimat GSB dua warna A1 lengkap (15 per kartu); game (tk lk sk ak), Pustaka, Kelas AI ada (8.12.154); soal GCL belum | `docs/database/*/tl.json` |
-| pt | ada | ada (`kjPt`) | ada (DXP) | kartu grammar 34; kalimat GSB dua warna A1 lengkap (15 per kartu); game (tk lk sk ak), Pustaka, Kelas AI ada (8.12.154); soal GCL belum | `docs/database/*/pt.json` |
-| ar | ada | ada, 13 kata ganti (`kjAr`) | gender, dua, jamak (DXA) | kartu grammar 32; kalimat GSB dua warna A1 lengkap (15 per kartu); game (tk lk sk ak), Pustaka, Kelas AI ada (8.12.154); soal GCL belum | `docs/database/*/ar.json` |
-
-## Menambah bahasa BARU (hanya kosakata): urutan sekali jalan
-1. Satu baris di `docs/database/bahasa.json`, lalu berkas `kosakata/<kode>.json` (dan `bentuk/`, `grammar/`, `kalimat/`) berkolom sama seperti bahasa lain, boleh tanpa baris.
-2. Isi katanya lewat `tools/pasang_kosakata.py`; romanisasi dan bentuk kata: cabang di `tools/baru_build.py`.
-3. `node tools/db.js --cek`; level di `ORD` (tests/semua_tes.txt, test_dedup_lv).
-4. Suara: `TL` di app.js dan `SRL` di speech.js.
-5. Tabel verba di `konjug.js` + cabang di `kjTbl`; syarat tampil di `fmx`/`fmxPA`.
-6. `python3 tools/rakit.py` (sw.js disinkronkan sendiri). Lihat kartu di lebar 360.
-
-## Cakupan saat ini
-- Kata satuan: Mandarin HSK 1 – 7-9, Jepang N5 – N2, Korea TOPIK 1.
-- Verba: Konj. II hanya sein/haben/werden/modal. Bentuk tambahan Jepang (ou, potensial, pasif, kausatif), imperatif nl/fr, dan aorist tr TIDAK dibuat kecuali diminta pemilik.
-- Jumlah kartu sekarang: Prancis 82 (A1 46, A2 36), Spanyol 96 (A1 39, A2 37, B1 20). Catatan lama, Prancis (46) dan Spanyol (41): 7 + 8 kartu terakhir dan semua kartu lama punya kalimat GSB dua warna. Kartu es «estar + gerundio» dan «más … que» kini level A2 dengan ID lama (memuat |A1|).
-
-## Grammar A2 bahasa baru (9.3.0)
-- Jumlah sesudah pemecahan 9.15.0: fr 36, es 35 (+2 kartu lama), ko TOPIK 2 60, ru 31, tr 31, tl 28, pt 26, ar 36 kartu A2 (A1: ko TOPIK 1 44, ru 41, tr 38, tl 38, pt 41, ar 35); masing-masing 3 contoh + 15 kalimat, dua warna di kalimat asing dan artinya. Daftar + sumber: `DAFTAR-GRAMMAR-A2.md`.
-- Alat `tools/gram_blok.py`: satu berkas blok (kepala kartu + kalimat) -> diperiksa -> dipasang. fr/es juga memakainya mulai A2 (fr berkolom ketiga IPA).
-- Game «Lengkapi kalimat»: aturan pengecoh kartu A2 ada di `G4ATUR` (docs/js/games4.js): `setara`, `lewat`, `aman`, `ekstra`.
+## Sengaja tidak dibuat (kecuali pemilik meminta)
+- Verba: bentuk tambahan Jepang (ou, potensial, pasif, kausatif), imperatif nl dan fr, aorist Turki; Konj. II hanya sein, haben, werden, modal. Arab: maṣdar, wazan.
+- Kata satuan yang kosong memang tidak lazim dihitung. Tes dan pengecoh jangan dilonggarkan supaya lolos.
+- Data dipecah per bahasa untuk mempercepat unduhan (alasan: `temuan-kekurangan.md`).

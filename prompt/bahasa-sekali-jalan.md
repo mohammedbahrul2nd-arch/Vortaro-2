@@ -1,12 +1,6 @@
-# Aturan SEKALI JALAN (wajib dibaca semua tugas ko / tl / ru / tr / pt / ar)
+# Aturan SEKALI JALAN untuk isi (wajib, semua bahasa)
 
-> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
-
-> **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
-
-> **Sebelum mulai:** baca `prompt/SUDAH-ADA.md`. Pakai ulang yang sudah ada; daftarkan di sana bila membuat yang baru.
-
-Rujukan, bukan tugas. Tujuan: tidak ada isi yang harus disisir ulang. Lebih ketat daripada file lain bila bertentangan.
+Rujukan, bukan tugas. Tujuan: tidak ada isi yang harus disisir ulang. Hak cipta: `hak-cipta.md` menang atas semua aturan. Kode dan bentuk data: `bahasa-peta-infrastruktur.md`.
 
 ## 1. Satu KATA selesai bila semua ini ada
 kata · bacaan/tekanan (bila bahasanya perlu) · bentuk (tabel DX*) · contoh · arti Indonesia contoh dalam kurung · romanisasi contoh (ko, ru) · level yang sudah DIUJI ke sumber (`kosakata-level.md` §3–4) · **clue** bila rawan tertukar (`docs/database/clue_kosakata.json`, lewat vclue_tambah.py) · arti dan konsep tanpa duplikat.
@@ -16,22 +10,29 @@ Tidak ada tahap «clue belakangan» atau «arti contoh belakangan».
 0. **Satu kartu = satu makna dan satu konteks**; bila ada makna lain, buat kartu lain (tanda dan cara: `pecah-makna-grammar.md`). Penjelasan dan kalimat ditulis sendiri, tidak disalin dari situs lain.
 1. Kartu di `docs/database/grammar/<kode>.json` (lewat `gram_blok.py`): penjelasan, pola, catatan, tabel, TX, 3 contoh.
 2. 15 kalimat dua warna + 3 contoh kartu dua warna (§3), ditulis dan ditandai SEKALIGUS.
-3. Lolos `rakit.py` (otomatis: jumlah, warna berpasangan, bisa jadi soal rumpang, sisi depan dan belakang di browser).
-Tahap berikutnya, dikerjakan terpisah: soal GCL (minimal 2 per kartu), pasangan rawan tertukar, tinjauan penutur.
+3. **Satu catatan sudut pandang orang Indonesia** lewat `tools/pov_pasang.py` (gaya ada di kepala berkasnya). Tanpa ini `node tools/db.js --cek` gagal.
+4. Lolos `rakit.py` (otomatis: jumlah, warna berpasangan, bisa jadi soal rumpang, sisi depan dan belakang di browser).
+Kartu A0 (aturan baca) tidak perlu 15 kalimat, tetapi tetap perlu catatan sudut pandang.
+
+Tahap berikutnya, dikerjakan terpisah: soal Grammar Cloze (minimal 2 per kartu), kelompok «Jangan tertukar» (`grammar_tertukar.json`), tinjauan penutur.
 
 ## 3. Menulis kalimat dua warna: alur sekali jalan
-Untuk ko ru tr tl pt ar dan bahasa baru lain. (fr/es juga.)
+Untuk 8 bahasa baru. Bahasa lama (en nl de eo ja zh): `kalimat-grammar.md`, aturan warnanya sama.
 
 **Level yang kartunya BELUM ada (cara tercepat, dipakai untuk A2):**
 a0. Saat mencatat daftar, tulis satu baris per MAKNA, bukan per bentuk («에 ke», «에 pada» = dua baris = dua kartu × 15 kalimat).
-a. Catat dulu NAMA SEMUA pola grammar level itu dari sumber ujiannya, tanpa penjelasan dan contoh sumbernya (`hak-cipta.md`), di satu daftar (contoh: `DAFTAR-GRAMMAR-A2.md`); buang yang sudah ada di level bawah; yang tidak ada di sumber jangan dibuat.
+a. Catat dulu NAMA SEMUA pola grammar level itu dari sumber ujiannya, tanpa penjelasan dan contoh sumbernya (`hak-cipta.md`), di satu daftar sementara di /tmp; buang yang sudah ada di level bawah; yang tidak ada di sumber jangan dibuat.
 b. Tulis satu berkas blok (format di kepala `tools/gram_blok.py`): kepala kartu `=…`, 3 contoh `*`, 15 kalimat.
-c. `python3 tools/gram_blok.py <kode> "<LEVEL>" berkas.txt` sampai 0 masalah, lalu tambah `--pasang`.
+c0. Sumber nama pola yang sudah dipakai: ko topikguide.com dan analisis soal TOPIK; ru standar TORFL; tr program Maarif; pt Referencial Camões dan CILP; ar Cambridge IGCSE 0544; tl silabus Elementary Filipino; es Plan Curricular Cervantes; fr irisan Aix-Marseille, Jenewa, CASNAV.
+c. `python3 tools/gram_blok.py <kode> "<LEVEL>" berkas.txt` sampai 0 masalah, lalu tambah `--pasang`. Langsung sesudahnya: `python3 tools/pov_pasang.py <kode>` mencetak kartu yang belum punya catatan; tulis, periksa, `--pasang`.
 d. Kalimat minimal 5–6 kata (fr/es: 4 kata) dan jawaban paling banyak separuh kalimat, supaya bisa jadi soal rumpang.
 d2. Pelajaran Spanyol B1 (9.34.0): yang paling sering ditolak pemeriksa = jawaban 3 kata di kalimat 5 kata (es necesario que …). Tulis minimal 7 kata bila jawabannya 3 kata.
 d3. Kartu PERTAMA di level baru keluar tanpa kartu mirip: isi kolom `mirip`-nya dengan kartu kedua, dan perbarui jumlah kartu di `test_<kode>`.
+d4. Pelajaran 9.57.0 (fr, es, tl): jangan memakai pola yang jawabannya lebih dari separuh kalimat; kata tanya dan «yang» yang ditandai harus punya pasangan warna di artinya; kalimat umum yang sama di dua kartu ditolak, jadi ganti subjek dan bendanya sejak awal. Jumlah kartu yang dihitung di `test_<kode>` ikut diperbarui. Nomor di `lihat_kartu.py` tidak boleh melebihi jumlah kartu level itu.
+d5. «+50 grammar di 3 bahasa paling sedikit»: lihat jumlah kartu di `STATUS.md`, ambil level berikutnya dari «Sisa» di `bahasa-<Y>.md`, tulis 50 blok dalam dua berkas berisi 25, lalu catatan sudut pandang dalam satu berkas.
+e0. Level baru wajib diberi pengecoh di `G4ATUR` (docs/js/games4.js, `hanya` / `ekstra` / `lewat`), kalau tidak `test_game4` gagal «soal lengkapi terlalu sedikit». Periksa dengan `python3 tools/cek_game.py --pilihan lk_<kode> 120`.
 e. Lihat pengecoh game: kata yang sama-sama benar masuk `setara` di `G4ATUR` (docs/js/games4.js).
-IPA Prancis: `pip download espeakng-loader`, buka di folder sementara (bukan di proyek), lalu rapikan suku kata dan liaison; periksa dengan mata.
+IPA Prancis untuk satu berkas blok: `python3 tools/pembuat/fr_ipa_blok.py berkas.txt`, lalu periksa dengan mata.
 
 **Level yang kartunya sudah ada tetapi belum punya kalimat:**
 1. `python3 tools/cek_kalimat_baru.py --status` → pilih level terendah yang BELUM.
@@ -97,6 +98,6 @@ Kata satuan (zh 量词, ja 助数詞, ko): daftar manual di `docs/js/satuan.js`.
 ## 6. Cegah kerja dua kali
 1. Sebelum menulis apa pun, baca bagian Progres prompt yang dikerjakan dan cari di `docs/database/*/<kode>.json`. Yang sudah ada JANGAN ditulis ulang.
 2. Kata baru hanya menambah baris; skrip, tabel, dan pemeriksa yang ada dipakai ulang, bukan dibuat baru.
-3. Skrip pemeriksa yang berguna disimpan di `tools/`, bukan di /tmp.
+3. Skrip yang berguna disimpan di `tools/` atau `tools/pembuat/`, bukan di /tmp: isi /tmp hilang di chat berikutnya.
 4. Selesai satu batch: perbarui Progres (ganti baris lama, jangan hanya menambah di bawahnya).
 

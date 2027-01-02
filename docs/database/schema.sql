@@ -658,3 +658,38 @@ create table if not exists public.bacaan (
   primary key (bahasa, kata)
 );
 alter table public.bacaan enable row level security;
+
+-- Penjelasan tiap kartu grammar dari sudut pandang orang Indonesia (bahasa dan sosial budaya).
+create table if not exists public.grammar_pov (
+  kartu text primary key references public.grammar (id),
+  bahasa text not null references public.bahasa (kode),
+  catatan text not null
+);
+create index if not exists grammar_pov_bahasa on public.grammar_pov (bahasa);
+alter table public.grammar_pov enable row level security;
+
+-- «Useful for polyglot»: kata serumpun, kawan palsu, dan pola grammar yang sama antarbahasa.
+create table if not exists public.poliglot_kata (
+  nomor integer primary key,
+  konsep text not null references public.konsep (id),
+  jenis text not null check (jenis in ('h','q','b')),
+  anggota jsonb not null,
+  petunjuk jsonb not null default '[]'
+);
+create index if not exists poliglot_kata_konsep on public.poliglot_kata (konsep);
+alter table public.poliglot_kata enable row level security;
+create table if not exists public.poliglot_palsu (
+  nomor integer primary key,
+  jenis text not null check (jenis in ('p','s')),
+  anggota jsonb not null,
+  catatan text not null default ''
+);
+alter table public.poliglot_palsu enable row level security;
+create table if not exists public.poliglot_grammar (
+  nomor integer primary key,
+  judul text not null,
+  sama text not null,
+  beda text not null,
+  anggota jsonb not null
+);
+alter table public.poliglot_grammar enable row level security;

@@ -296,7 +296,7 @@ document.addEventListener('click',e=>{const m=document.getElementById('aim');
  else if(a=='copy'||a=='copy1')aiCopy(1);
  else if(a=='copy2')aiCopy(2);
  else if(a=='lppaste')aiPasteRead();
- else if(a=='lpadd'){aiPasteAdd();const eb=m&&m.querySelector('.edb'),d=eb&&eb.querySelector('.aidest');if(aiDone&&d)d.scrollIntoView({block:'nearest'})}
+ else if(a=='lpadd'){aiSimpanKlik(b,e);const eb=m&&m.querySelector('.edb'),d=eb&&eb.querySelector('.aidest');if(aiDone&&d)d.scrollIntoView({block:'nearest'})}
  else if(a=='lpsame'){aiPaste.L=aiCtx.L;aiPasteUpd()}
  else if(a=='next'){aiDone=null;aiSent={};aiLast=1;if(!aiCtx.cov){const x=m&&m.querySelector('[data-ai=reroll]');if(x){x.click();return}}aiPanel();const eb=m&&m.querySelector('.edb');if(eb)eb.scrollTop=0}
  else if(a=='share'){const t=aiText(1);try{navigator.share({title:'Prompt Kelas AI',text:t}).catch(()=>{})}catch(x){}}
@@ -339,16 +339,16 @@ function aiCovCands(L){const o=aiO(),act=aiLvAct(L),sc=act.set,inSc=lv=>!sc.size
  /* v7.60: kandidat kosakata PER ENTRI (kunci kartu~N), bukan per arti: tiap kata punya hitungan contoh & barisnya sendiri di prompt */
  const entOk=(k,es)=>{const e=es[ent(k)];return!!e&&es.findIndex(x=>x[0]==e[0])==ent(k)},eKey=(c,i)=>ik(c[0],L)+(i>0?'~'+i:'');
  Object.keys(S.srs).concat(Object.keys(S.p)).forEach(k=>{if(seen.has(k))return;seen.add(k);const c=S.srs[k];if(c&&c.z)return;
-  if(GK[k]){if(GK[k][1]==L&&(!act.exp||inSc(GK[k][2]))){g.push(k);pro.add(k)}}
+  if(GK[k]){if(GK[k][1]==L&&GK[k][2]!='A0'&&(!act.exp||inSc(GK[k][2]))){g.push(k);pro.add(k)}}
   else if(aiIsV(k)&&lang(k)==L){const cc=K[base(k)],es=cc&&cc[3][L];if(es&&es.length&&entOk(k,es)&&(!act.exp||inSc(es[ent(k)][3]))){w.push(k);pro.add(k)}}});
  const freshW=(fn)=>{for(const c of D.C){const es=c[3][L];if(!es||!es.length)continue;es.forEach((e,i)=>{if(es.findIndex(x=>x[0]==e[0])!=i||!inSc(e[3]))return;const k=eKey(c,i);if(seen.has(k))return;fn({k,r:aiRank(L,e[3])})})}};
  if(aiNewOn(o)){
   freshW(x=>fw.push(x))
-  for(const x of D.G){if(x[1]!=L||seen.has(x[0])||!inSc(x[2]))continue;fg.push({k:x[0],r:aiRank(L,x[2])})}}
+  for(const x of D.G){if(x[1]!=L||x[2]=='A0'||seen.has(x[0])||!inSc(x[2]))continue;fg.push({k:x[0],r:aiRank(L,x[2])})}}
  else{
   if(w.length<60){const f=[];freshW(x=>f.push(x));
    f.sort((a,b)=>a.r-b.r);f.slice(0,160-w.length).forEach(x=>w.push(x.k))}
-  if(g.length<24){const f=[];for(const x of D.G){if(x[1]!=L||seen.has(x[0])||!inSc(x[2]))continue;f.push({k:x[0],r:aiRank(L,x[2])})}
+  if(g.length<24){const f=[];for(const x of D.G){if(x[1]!=L||x[2]=='A0'||seen.has(x[0])||!inSc(x[2]))continue;f.push({k:x[0],r:aiRank(L,x[2])})}
    f.sort((a,b)=>a.r-b.r);f.slice(0,44-g.length).forEach(x=>g.push(x.k))}}
  /* v7.27.0 (B3): kartu yang sedang tampil di flashcard (juga yang belum diungkap) selalu jadi kandidat, apa pun filter tingkat/batas pengisi */
  for(const cur of aiPinsRaw().reverse()){
@@ -367,7 +367,7 @@ function aiCoverage(L){const o=aiO(),sig=(typeof fcCur!='undefined'&&fcCur||'')+
  if(aiCovC[L]&&aiCovC[L].sig==sig)return aiCovC[L];
  const d=aiLibCorpus(L),cd=aiCovCands(L),W=[],G=[],F=[],FG=[],cnt=k=>{if(!d.sents.length)return 0;try{return libCountKey(d,k,true)}catch(e){return 0}};
  /* 7.30.0: yang dihitung sebagai 'contoh' HANYA kalimat terverifikasi (bertag V:/K: asli dari AI); hasil deteksi otomatis tidak ikut (a = info saja) */
- const cv2=k=>{let v=gmVerNE(k);const c0=cnt(k);if(c0>v&&gmNounK(k)){try{v=Math.max(v,gmCollect(k,true).filter(x=>x.ver).length)}catch(e){}}return{n:v,v,a:Math.max(0,c0-v)}};
+ const cv2=k=>{let v=gmVerNE(k);const c0=cnt(k);if(c0>v&&gmNounK(k)){try{v=Math.max(v,gmVerCount(k))}catch(e){}}return{n:v,v,a:Math.max(0,c0-v)}};
  cd.w.forEach(k=>{const c=K[base(k)];if(!c)return;const q=cv2(k),n=q.n,s0=aiState(k,0);W.push({E:1,k,c,n,v:q.v,a:q.a,st:s0?s0.s:-1,pr:cd.pro.has(k)?1:0,pos:c[1]})});
  cd.g.forEach(k=>{const g=GK[k];if(!g)return;let n=0;try{n=d.sents.length?gmCount(d,k):0}catch(e){}const s0=aiState(k,1);G.push({k,g,n,st:s0?s0.s:-1,pr:cd.pro.has(k)?1:0})});
  cd.fw.forEach(x=>{const c=K[base(x.k)];if(!c)return;const q=cv2(x.k);F.push({E:1,k:x.k,c,n:q.n,v:q.v,a:q.a,st:-1,pr:0,fr:1,r:x.r,pos:c[1]})});
@@ -422,8 +422,10 @@ function aiPasteRead(){
 const aiTry=k=>(S.o.aiTry&&S.o.aiTry[k])|0;
 function aiTryNote(r,c,raw){try{const z=gmTagReport(r,c.text||'',raw,c.L);if(!z)return;const t=S.o.aiTry=S.o.aiTry||{};
  const bad=[...z.unv,...z.miss.filter(m=>m.att)];bad.forEach(m=>{t[m.k]=(t[m.k]|0)+1});
- const bs=new Set(bad.map(m=>m.k));/* terverifikasi / tidak dicoba: yang lolos dihapus */
- (z.n-bad.length>0)&&Object.keys(t).forEach(k=>{if(!bs.has(k)&&t[k]&&!z.miss.some(m=>m.k==k)&&!z.unv.some(m=>m.k==k)&&gmPromptCards(c.text||'',c.L).some(x=>x.k==k))delete t[k]})}catch(e){}}
+ const bs=new Set(bad.map(m=>m.k)),pc=new Set(gmPromptCards(c.text||'',c.L).map(x=>x.k));/* terverifikasi / tidak dicoba: yang lolos dihapus */
+ (z.n-bad.length>0)&&Object.keys(t).forEach(k=>{if(!bs.has(k)&&t[k]&&!z.miss.some(m=>m.k==k)&&!z.unv.some(m=>m.k==k)&&pc.has(k))delete t[k]})}catch(e){}}
+/* ketukan sungguhan: tombol menjadi "Menyimpan…" dulu, baru bekerja (HP lemah butuh beberapa detik) dan tidak bisa terketuk dua kali */
+function aiSimpanKlik(b,e){if(!e||!e.isTrusted)return aiPasteAdd();if(b.disabled)return;const t=b.textContent;b.disabled=true;b.textContent='Menyimpan…';requestAnimationFrame(()=>setTimeout(()=>{try{aiPasteAdd()}finally{if(b.isConnected){b.disabled=false;b.textContent=t}}},0))}
 function aiPasteAdd(){const c=aiCtx,o=aiO(),lt=c&&c.cov?(o.aiLT||'read'):'sent';if(!c||(!c.cov&&o.aiT!='acc'))return;const r=aiPasteParse(c,lt),ce=r&&!r.err?aiPasteCheck(lt,aiPaste.t):'';const sb=r&&!r.err&&typeof rpTolak=='function'?rpTolak(c.L,r):'';if(!r||r.err||ce||sb){toast(ce||sb||(r&&r.err)||'Tempel output dulu.');return}
  if(aiPaste.L&&aiPaste.L!=c.L){aiPasteUpd();return}
  let z=null;try{z=gmTagReport(r,c.text||'',aiPaste.t,c.L)}catch(e){}

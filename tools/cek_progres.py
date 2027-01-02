@@ -38,6 +38,6 @@ async def main():
         async with g.expect_download() as d:await g.evaluate("()=>{document.querySelectorAll('.vrob').forEach(e=>e.remove());vrTab('set');const b=document.querySelector('[data-a=expp]');b.click()}")
         await (await d.value).save_as(T+'/cadangan.json');await c.close()
         c,g=await buka(T+'/b');g.on('dialog',lambda x:asyncio.ensure_future(x.accept()));await g.evaluate("()=>{document.querySelectorAll('.vrob').forEach(e=>e.remove());vrTab('set')}")
-        await g.set_input_files('input[data-i=imp]',T+'/cadangan.json');await g.wait_for_timeout(2500);banding('impor cadangan ke pemasangan baru',await st(g),g.er);await c.close()
+        await g.set_input_files('input[data-i=imp]',T+'/cadangan.json');await g.wait_for_timeout(1500);await g.evaluate("()=>document.querySelector('[data-cd=pulih]')?.click()");await g.wait_for_timeout(2500);banding('impor cadangan ke pemasangan baru',await st(g),g.er);await c.close()
     shutil.rmtree(T,ignore_errors=True);print('PROGRES AMAN' if not bad else 'GAGAL');return 1 if bad else 0
 sys.exit(asyncio.run(main()))

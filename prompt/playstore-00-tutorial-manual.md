@@ -30,7 +30,7 @@ Cara memakai prompt: buka chat baru, lampirkan ZIP proyek terbaru, lalu tempel s
 - Username GitHub: ______
 - Target usia: 13+ atau 18+ (saran: jangan menyasar anak, aturannya jauh lebih ketat)
 - Kuota: 15 kartu baru gratis per hari, +15 per iklan, ulasan selalu gratis (ubah bila mau)
-- Asal data kosakata, grammar, dan kalimat: ______ (ditulis AI, disalin dari buku/situs/dek Anki, atau lainnya; yang disalin harus diganti dulu, lihat `hak-cipta.md`)
+- Asal data: zh ja de eo sudah ditulis ulang, bahasa baru buatan AI. Yang masih kamu perlu ingat-ingat: asal kalimat Inggris dan Belanda ______ (lihat `hak-cipta.md`)
 
 ## B. Akun Google Play Console
 
@@ -53,7 +53,7 @@ Pindahkan progres dari PWA lama: di PWA, Atur > Cadangan & ekspor > unduh. Di ap
 
 - [ ] Buka dalam mode pesawat
 - [ ] Suara tiap bahasa (14 bahasa); catat yang bisu
-- [ ] Latihan bicara dan rekam suara (izin mikrofon muncul)
+- [ ] Latihan bicara, jawab kartu dengan bicara, dan rekam suara (izin mikrofon muncul)
 - [ ] Pengingat muncul saat aplikasi ditutup dan setelah HP dinyalakan ulang
 - [ ] Tombol back
 - [ ] Ekspor lalu impor cadangan

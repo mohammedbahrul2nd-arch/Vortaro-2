@@ -10,6 +10,7 @@ Satu-satunya tempat isi Vortaro: kosakata, grammar, kalimat, soal game, clue, pe
 | `bentuk/<kode>.json` | jamak, konjugasi, bentuk sifat | jenis (n/v/a), kata, bentuk |
 | `grammar/<kode>.json` | kartu grammar | id, level, bagian, judul, fungsi, pola, contoh, catatan, kasus_khusus, bentuk, judul_fungsi, judul_catatan, kode, tag, mirip, urut_saran, sorot_contoh |
 | `kalimat/<kode>.json` | kalimat latihan tiap kartu grammar | kartu, urut, kalimat, baca, arti, kunci, sorot_arti, sorot_kalimat |
+| `grammar_pov/<kode>.json` | penjelasan tiap kartu dari sudut pandang orang Indonesia; wajib satu per kartu, 12–260 huruf, urut seperti `grammar/` | kartu, catatan |
 | `kalimat_kosakata/ja.json` | kalimat tambahan kosakata N3 | kartu, urut, kalimat |
 | `tag_grammar.json` | fungsi grammar (kemampuan, sebab, waktu …) | id, induk, nama |
 | `grammar_hubungan.json`, `grammar_tertukar.json`, `grammar_prasyarat.json` | pasangan yang dibandingkan, kelompok yang sering tertukar, kartu yang perlu dikuasai dulu | memakai kolom `kode` kartu |
@@ -20,6 +21,7 @@ Satu-satunya tempat isi Vortaro: kosakata, grammar, kalimat, soal game, clue, pe
 | `padanan.json` | padanan kata asing dan Indonesia untuk sorotan arti; dibuat `tools/padan_buat.py` | bahasa, kata, padanan (`arti:nilai`) |
 | `bacaan/<kode>.json` | cara baca per bentuk kata: IPA (en, fr), nomor huruf bertekanan (ru); dibuat `tools/bacaan_buat.py`, diambil aplikasi hanya bila fiturnya menyala. Sumber: `docs/lisensi/bacaan.txt` | kata, bacaan |
 | `prompt_ai.json` | keterangan tiap bahasa, aturan, dan contoh untuk prompt AI | bagian, kunci, isi |
+| `poliglot.json` | «Useful for polyglot»: tabel `kata` (kata serumpun; unsur ketiga anggota = konsep asalnya bila berbeda), `palsu` (mirip tetapi beda arti), `grammar` (pola yang sama antarbahasa); dibuat `tools/poliglot_buat.py` | |
 | `pemula.json`, `lencana.json` | beberapa tabel (di bawah) | |
 | `game/*.json` | soal game (tabel di bawah) | |
 | `schema.sql` | tabel untuk Supabase | |
@@ -29,8 +31,8 @@ Kerangka kalimat prompt AI ada di `docs/js/prompt/`, karena berupa kode yang men
 ## Isi `pemula.json`
 | Tabel | Isi |
 |---|---|
-| `huruf_pelajaran` | nama dan keterangan pelajaran huruf (ko ru ar ja zh) |
-| `huruf_butir` | huruf tiap kelompok. Kelompok baru HANYA di akhir: progres memakai nomor kelompok |
+| `huruf_pelajaran` | nama dan keterangan pelajaran A0 (14 bahasa) |
+| `huruf_butir` | huruf dan bunyi tiap kelompok. Kelompok baru HANYA di akhir: progres memakai nomor kelompok |
 | `huruf_goresan` | urutan goresan untuk latihan menulis; dibuat `tools/goresan_buat.py` |
 | `kata_awal` | kata yang didahulukan untuk pemula, dari yang paling penting |
 
@@ -71,6 +73,7 @@ Baris baru ditambahkan di akhir kelompoknya; jangan menghapus atau mengacak bari
 - **Jangan mengubah `id` dan `kode` kartu grammar**, walau judulnya diganti.
 - Warna kalimat: `terang // gelap`; `kata#2` = kemunculan kedua. Jangan ditulis tangan; pakai alat di bawah dengan kalimat bertanda `{terang}` `[gelap]`.
 - Kartu grammar baru + kalimatnya (bahasa baru): `tools/gram_blok.py`. Memecah kartu: `tools/gram_pecah.py` (bahasa baru), `tools/split_umum.py` (en zh ja de nl).
+- Catatan sudut pandang Indonesia: `tools/pov_pasang.py` (wajib untuk kartu baru). Keadaan semua isi: `prompt/STATUS.md`.
 - Kalimat untuk kartu yang belum punya: `tools/gsb_next.py` (daftar), `tools/gsb_build.py` (pasang).
 - Soal isian grammar: `tools/gcl_build.py`. Clue kosakata: `tools/vclue_cari.js` (calon), `tools/vclue_tambah.py` (pasang). Soal game lain: edit barisnya langsung.
 - Setelah mengedit: `node tools/db.js --cek`, lalu `python3 tools/rakit.py --cek`.

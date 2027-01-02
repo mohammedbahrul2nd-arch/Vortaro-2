@@ -1,4 +1,4 @@
-/* Vortaro 7.124.0 — srsx.js: tombol jawaban 8 kondisi (dock 4 utama + 4 «Ingat, tapi…» yang bisa dilipat, legenda ?, pencatatan S.bx) (pengembangan SRS ala Anki/SM-2).
+/* Vortaro 7.124.0 — srsx.js: tombol jawaban (4 utama + daftar «Ingat, tapi…» yang dibuka per kartu, pencatatan S.bx) (pengembangan SRS ala Anki/SM-2).
    Prinsip aman: tombol 1–4 (Lagi/Sulit/Baik/Mudah) tetap memakai fcCalc APA ADANYA; modul ini hanya menambah tombol 5–8
    dan field OPSIONAL pada S.srs[kunci]: w ('i'|'f' = arah yang harus diuji berikutnya: i = sisi depan Indonesia, f = sisi depan asing),
    pa (sisa uji produksi: ucapkan / eja / tulis), cf (sisa uji pembeda), ar (sisa uji artikel). Kartu lama tanpa field ini berperilaku persis seperti sebelumnya.
@@ -40,8 +40,10 @@ function sxFront(k){const c=S.srs[k],w=c&&(c.w||(c.ar>0?'i':''));if(!w||GK[k])re
 /* ---------- 7.124: tampilan tombol & catatan kartu ---------- */
 const sxD=o=>fcFr=='id'?(o?'asing → Indonesia':'Indonesia → asing'):(o?'Indonesia → asing':'asing → Indonesia');
 const SXN={5:['➡','Sulit di arah ini'],8:['↩','Sulit di arah lain'],7:['🔀','Tertukar'],6:['🏷','Salah artikel']};
-let sxHelp=false;
-const sxOpen=()=>S.o.fbo==null?(typeof innerHeight=='undefined'||innerHeight>=800):S.o.fbo!==0;
+/* 9.40.0: «Ingat, tapi…» dibuka per kartu (sxBuka = kartu yang daftarnya terbuka) lalu menutup sendiri, tidak lagi memakan tempat di tiap kartu.
+   Kondisi 5 (Sulit di arah ini) tidak ditawarkan lagi karena sama artinya dengan tombol Sulit; hitungan, catatan, dan statistik lamanya tetap berlaku. */
+let sxBuka='';
+const sxOpen=k=>!!sxBuka&&sxBuka===k&&sxMode();
 let sxLast='';
 /* pastikan kartu tidak tertutup dock: gulir kartu ke atas layar saat kartu baru muncul / jawaban dibuka */
 function sxFit(k,rev){const id=k+'|'+(rev?1:0);if(id==sxLast)return;sxLast=id;if(typeof document=='undefined')return;
@@ -52,7 +54,7 @@ function sxFit(k,rev){const id=k+'|'+(rev?1:0);if(id==sxLast)return;sxLast=id;if
   /* 9.33.0: bila halaman tidak cukup panjang untuk membawa kartu ke atas, jangan berhenti di tengah (baris judul terpotong setengah) */
   if(!rev&&tj>mx&&(window.scrollY||0)+r.top+Math.min(r.height,420)<=dt){if(window.scrollY)scrollTo({top:0,behavior:hl});return}
   if(r.top<top||r.bottom>dt-4||(r.top+Math.min(r.height,220))>dt)scrollBy({top:r.top-top,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},80)}
-function sxToggle(a){if(a=='fcsxt'){S.o.fbo=sxOpen()?0:1}else if(a=='fcsxq'){sxHelp=!sxHelp}}
+function sxToggle(a,k){sxBuka=sxBuka||!k?'':k}
 function sxNote(k){const c=S.srs[k];if(!c||!sxMode())return'';const t=[],pr=fcFr=='id';
  const it=(r,x,n)=>t.push(`<div class="fsxi t${r}"><span class=ic>${SXN[r][0]}</span><span class=tx>${x}</span>${n>0?`<b>sisa ${n}×</b>`:''}</div>`);
  if(c.w&&((c.w=='i')==pr)){if(c.pa>0)it(5,'Ucapkan lantang, eja, atau tulis dulu — baru buka jawaban',c.pa);else it(8,'Arah ini ('+sxD(0)+') sebelumnya sulit — uji lagi',0)}
@@ -60,22 +62,24 @@ function sxNote(k){const c=S.srs[k];if(!c||!sxMode())return'';const t=[],pr=fcFr
  if(c.cf>0)it(7,'Sering tertukar — perhatikan konteks &amp; bedanya',c.cf);
  return t.length?`<div class=fsxn>${t.join('')}</div>`:''}
 const sxTag=c=>!c||c.z||!sxMode()?'':(c.w?(c.pa>0?' · 🗣 ucap':' · ↔ arah'):'')+(c.cf>0?' · 🔀 mirip':'')+(c.ar>0?' · 🏷 artikel':'');
-const SXB=[[5,'Sulit di arah ini','➡',()=>'Arah ini ('+sxD(0)+') terasa sulit. Arah yang sama diuji lagi besok'+(fcFr=='id'?' — diucapkan / dieja / ditulis':'')+'.'],[8,'Sulit di arah lain','↩',()=>'Arah ini ('+sxD(0)+') lancar, tapi arah lain ('+sxD(1)+') sulit. Arah itu diuji besok'+(fcFr=='id'?'':' — diucapkan / dieja / ditulis')+'.'],[7,'Tertukar','🔀','Tercampur dengan kata/pola yang mirip. Diulang lebih cepat dengan petunjuk konteks.'],[6,'Salah artikel','🏷','Artinya benar, artikelnya salah (der/die/das, de/het, le/la, el/la). Diulang lebih cepat dengan menyebut artikel + kata.']];
+const sxLN=()=>{const L=typeof fcCur!='undefined'&&fcCur?lang(fcCur):'';return LN[L]||'bahasa asing'};
+/* [kondisi, kalimat pilihan, akibatnya]. Kondisi 8 dirumuskan menurut arah yang baru diuji: dari asing = belum bisa memproduksi, dari Indonesia = belum lancar mengenali */
+const SXB=[[8,()=>fcFr=='id'?'Belum lancar mengenalinya':'Belum bisa menyebutkannya',()=>fcFr=='id'?'Berikutnya diuji dari '+sxLN()+'.':'Berikutnya diuji dari Indonesia: ucapkan, eja, atau tulis.'],
+ [7,()=>'Tertukar dengan yang mirip',()=>'Diulang lebih cepat, dengan petunjuk pembeda.'],
+ [6,()=>'Artikelnya salah',()=>'Berikutnya sebutkan artikel dan katanya.']];
 function sxBtns(c,k,g,now){
  /* 9.17.0: durasi + waktu muncul kembali, dari hitungan yang sama dengan jawabannya (fcHasil) */
  const hs=r=>typeof fcHasil=='function'?fcHasil(c,k,r,now):fcCalcX(c,r,now,false),lama=n=>n.t==2?fcFmtD(Math.max(1,n.d-fcDay(now))):fcFmt(n.d-now),kpn=n=>typeof fcKapan=='function'?fcKapan(n.t==2?n.at:n.d,now):'',kb=r=>`<kbd aria-hidden=true>${r}</kbd>`;
+ const xs=sxMode()?SXB.filter(x=>sxOk(x[0],k)):[];
+ if(xs.length&&sxOpen(k))return'<div class="dock sxp" role=group aria-label="Ingat, tapi apa yang kurang?"><div class=sxph><b>Ingat, tapi apa yang kurang?</b><button type=button data-a=fcsxt data-k="'+esc(k)+'">Batal</button></div>'+xs.map(([r,t,d])=>`<button type=button class="sxpb t${r}" data-a=fcans data-v=${r} aria-keyshortcuts=${r}><span><b>${t()}</b><small>${d()}</small></span><em>${lama(hs(r))}</em></button>`).join('')+'</div>';
  let h='<div class=dock><div class=fcb>'+[1,2,3,4].map(r=>{const n=hs(r),nm=['Lagi','Sulit','Baik','Mudah'][r-1];return`<button class="fb fb${r}" data-a=fcans data-v=${r} aria-keyshortcuts=${r}>${nm} <span class=fbd>${lama(n)}</span> <span class=fbk>${kpn(n)}</span>${kb(r)}</button>`}).join('')+'</div>';
- if(sxMode()){const xs=SXB.filter(x=>sxOk(x[0],k)).map(x=>[x[0],x[1],x[2],typeof x[3]=='function'?x[3]():x[3]]),op=sxOpen();
-  if(xs.length){
-   h+=`<div class=fsxh><button type=button class=fsxt data-a=fcsxt aria-expanded=${op}><span>Ingat, tapi…</span><em>${op?'Sembunyikan':xs.length+' pilihan'}</em><i aria-hidden=true>${op?'▾':'▸'}</i></button>${op?`<button type=button class="fsxq${sxHelp?' on':''}" data-a=fcsxq aria-pressed=${sxHelp} aria-label="Penjelasan tombol">?</button>`:''}</div>`;
-   if(op){h+=`<div class="fcb fsx" style="--n:${xs.length}">`+xs.map(([r,t,i,d])=>{const n=hs(r);return`<button class="fb fb${r}" data-a=fcans data-v=${r} aria-keyshortcuts=${r} aria-label="${t}, ${d}">${kb(r)}<span class=fi>${i}</span><span class=fl>${t}</span><small>${lama(n)}</small></button>`}).join('')+'</div>';
-    if(sxHelp)h+='<div class=fsxl>'+xs.map(([r,t,i,d])=>`<div class="t${r}"><b>${i} ${t}</b><span>${d}</span></div>`).join('')+'<button type=button class=fsxs data-a=fcsxst>📊 Lihat statistik hafalan</button></div>'}}}
+ if(xs.length)h+=`<button type=button class=sxpt data-a=fcsxt data-k="${esc(k)}" aria-expanded=false>Ingat, tapi ada yang kurang</button>`;
  return h+(typeof hiPandu=='function'?hiPandu():'')+'</div>'}
 /* ---------- 7.124: pencatatan pemakaian tombol (S.bx = {hari:[c1..c8]}) untuk grafik Statistik ---------- */
 function sxLog(r,td){if(!(r>=1&&r<=8))return;const X=S.bx||(S.bx={}),a=X[td]||(X[td]=[0,0,0,0,0,0,0,0]);a[r-1]=(a[r-1]|0)+1;for(const d in X)if(+d<td-400)delete X[d]}
 function sxUnlog(r,td){const a=S.bx&&S.bx[td];if(!a||!(r>=1&&r<=8))return;if(a[r-1]>0)a[r-1]--;if(!a.some(v=>v>0))delete S.bx[td]}
 function sxMsg(r,n,now){if(r<5)return'';const w=n.w=='i'?' (ucap/eja/tulis)':'';
- if(r==5)return'➡ Sulit di arah ini — diuji lagi besok'+w;
- if(r==8)return'↩ Sulit di arah lain — diuji besok'+w;
- if(r==7)return'🔀 Tertukar — diulang ≤'+Math.max(1,n.i|0)+' hari dengan petunjuk konteks';
- return'🏷 Salah artikel — diulang ≤'+Math.max(1,n.i|0)+' hari, sebut artikel + kata'}
+ if(r==5)return'Sulit di arah ini, diuji lagi besok'+w;
+ if(r==8)return n.t==2?'Arah sebaliknya diuji besok'+w:'Berikutnya diuji dari arah sebaliknya'+w;
+ if(r==7)return'Tertukar: diulang lebih cepat dengan petunjuk pembeda';
+ return'Artikel salah: berikutnya sebutkan artikel dan katanya'}

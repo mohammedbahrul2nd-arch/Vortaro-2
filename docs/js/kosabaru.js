@@ -20,7 +20,7 @@ function xcAdd1(D,x){const m=xcIdx(D),pos=XC_POS[x.p]?x.p:'N',key=pos+'|'+String
 function xcApply(D,S){const xc=S&&Array.isArray(S.xc)?S.xc:[];let n=0;xc.forEach(x=>{try{if(x&&x.w&&x.n&&x.L){const r=xcAdd1(D,x);if(r&&r.id&&x.id!==r.id)x.id=r.id;n++}}catch(e){}});return n}
 const xcNorm=w=>String(w||'').trim().toLowerCase().replace(/^(to|der|die|das|de|het|een|ein|eine|la|le)\s+/,'');
 function xcFind(L,w){const nw=xcNorm(w);for(const c of D.C){const es=c[3][L];if(!es)continue;for(let j=0;j<es.length;j++)if(xcNorm(es[j][0])==nw)return{c,e:es[j],j}}return null}
-function xcLevels(L){const a=(D.GL.find(x=>x[0]==L)||[0,0,0,[]])[3]||[],b=(D.L.find(x=>x[0]==L)||[0,0,0,0,[]])[4]||[];return Array.from(new Set(a.concat(b)))}
+function xcLevels(L){const a=(D.GL.find(x=>x[0]==L)||[0,0,0,[]])[3]||[],b=(D.L.find(x=>x[0]==L)||[0,0,0,0,[]])[4]||[];/* A0 = huruf & bunyi, bukan level kata atau teks */return Array.from(new Set(a.concat(b))).filter(x=>x!='A0')}
 function xcLv(L,v){const t=String(v||'').replace(/\s+/g,'').toUpperCase();return xcLevels(L).find(x=>x.replace(/\s+/g,'').toUpperCase()==t)||''}
 const xcIsL=l=>D.L.some(x=>x[0]==l);
 function xcLangs(){return D.L.map(l=>[l[0],l[1]])}

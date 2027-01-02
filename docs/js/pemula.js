@@ -43,11 +43,15 @@ function udUrut(N){const o=S.o;if(o.ord=='rand')return N;const G=[],by=new Map()
 /* [huruf, bunyi, petunjuk, kata contoh, cara baca, arti] */
 const HRF=dbHRF();
 const HR_PUTUS='ادذروزء';
+/* bahasa berhuruf Latin: tanpa latihan menulis, nama huruf diucapkan dari hurufnya */
+const a0Latin=L=>!['ja','zh','ko','ru','ar'].includes(L);
 const hrSt=L=>{const o=S.o.hrf||(S.o.hrf={});return o[L]||(o[L]={})};
 const hrBeres=L=>HRF[L].g.filter((g,i)=>hrSt(L)[i]).length;
 /* layar pelajaran: a0.js; papan tulis: tulis.js */
 /* tombol masuk: tab Grammar (selalu) dan bagian «Lanjutkan» di Kartu (selama belum tuntas) */
-const hrTombol=L=>HRF[L]?`<button class=hrbk data-hrbuka=${L}><b>Pelajaran A0: huruf dan menulis</b><small>${esc(HRF[L].n)} · ${hrBeres(L)} dari ${HRF[L].g.length} pelajaran selesai</small></button>`:'';
+const hrTombol=L=>HRF[L]?`<button class=hrbk data-hrbuka=${L}><b>Pelajaran A0: ${a0Latin(L)?'huruf dan pengucapan':'huruf, bunyi, dan menulis'}</b><small>${esc(HRF[L].n)} · ${hrBeres(L)} dari ${HRF[L].g.length} pelajaran selesai</small></button>`:'';
 /* disarankan hanya kepada yang belajar dari level paling dasar dan belum banyak hafal; yang sudah mahir tidak diganggu */
 function hrPerlu(L){if(!HRF[L]||hrBeres(L)>=HRF[L].g.length)return false;if(hrBeres(L)||(S.o.hrp||{})[L])return true;const d=(typeof D!='undefined'&&D.L.find(x=>x[0]==L)||[])[4]||[],f=(S.o.ff||[]).filter(x=>x.startsWith(L+':'));if(d.length&&f.length&&!f.includes(L+':'+d[0]))return false;let n=0;for(const k in S.srs)if(k.endsWith('@'+L)&&S.srs[k].t==2&&++n>=40)return false;return true}
-const hrSaran=()=>aktifLg().filter(hrPerlu).slice(0,2).map(hrTombol).join('');
+/* beberapa bahasa = satu kartu dengan satu baris per bahasa, bukan kartu bertumpuk */
+const hrSaran=()=>{const a=aktifLg().filter(hrPerlu).filter(L=>HRF[L]);if(a.length<2)return a.map(hrTombol).join('');
+ return`<div class="card hra0"><div class=hih><b>Pelajaran A0: huruf dan bunyi</b></div>${a.slice(0,4).map(L=>`<button data-hrbuka=${L}><b>${esc(LN[L]||HRF[L].n)}</b><small>${hrBeres(L)} dari ${HRF[L].g.length} pelajaran</small><span aria-hidden=true>›</span></button>`).join('')}</div>`};

@@ -19,7 +19,7 @@ async def main():
         if await pg.locator('.vrob').count():
             for t in ('[data-ob=ko]','[data-ob=ja]','.pri','[data-ob="l:ja:N4"]','.pri'):await pg.locator('.vrob >> '+t).click()
             ff=await pg.evaluate("S.o.ff.join()+'|'+S.o.gff.join()")
-            if ff!='ko:TOPIK 1,ja:N5,ja:N4|ko:TOPIK 1,ja:N5,ja:N4':print('GAGAL pilihan bahasa+level sambutan:',ff);sys.exit(1)
+            if ff!='ko:TOPIK 1,ja:N5,ja:N4|ko:A0,ko:TOPIK 1,ja:A0,ja:N5,ja:N4':print('GAGAL pilihan bahasa+level sambutan:',ff);sys.exit(1)
             for t in ('text=Kembali','text=Kembali'):await pg.locator('.vrob >> '+t).click()
         for t in ('text=Pilih semua bahasa','.pri','text=/^Semua level$/','.pri'):
             if await pg.locator('.vrob').count():await pg.locator('.vrob >> '+t).click()

@@ -67,3 +67,17 @@ function nyBaca(){try{if(!('speechSynthesis'in window)||nyDiam())return;const c=
  const s=c.querySelector('.gzps')||c;ad(c.querySelector('.mean'),'id');if(!fcRevd)ad(c.querySelector('.gzq'),'id');const f=s.querySelector('.kkf.gzc');ad(f||c.querySelector('.fcp .w'),L);ad(s.querySelector('.gzm'),'id');if(fcRevd&&!f)ad(c.querySelector('.lg .w'),L);
  speechSynthesis.cancel();for(const[t,l]of Q){const u=new SpeechSynthesisUtterance(l=='id'?t:ttsClean(t,l));if(l=='id'){u.lang='id-ID';const z=speechSynthesis.getVoices().find(x=>/^id/i.test(x.lang));if(z)u.voice=z}else{const r=ttsVoice(l);u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v}u.rate=ttsRate();speechSynthesis.speak(u)}}catch(e){}}
 let nyBk='';function nyOtomatis(){if(!NY.bc||tab!='fc'||!fcCur)return;const k=fcCur+'|'+fcRevd;if(k==nyBk)return;nyBk=k;setTimeout(nyBaca,250)}
+
+/* ---------- 9.53.0: konfirmasi milik aplikasi ----------
+   Kode lama tetap menulis if(confirm('…')). Saat dipanggil di tengah ketukan, lembar sendiri dibuka dan confirm menjawab «tidak» dulu;
+   setelah disetujui, tombol yang sama ditekan ulang dan confirm menjawab «ya» satu kali. Di luar ketukan (mis. sesudah membaca berkas) tetap memakai bawaan browser. */
+let ykOk=null,ykT=null;
+function ykPecah(m){m=String(m).trim();const i=m.search(/\?(\s|$)/),j=i<0?m.length:i+1,t=m.slice(0,j),d=m.slice(j).trim().replace(/^\(([\s\S]*)\)$/,'$1').replace(/([^.!?»"])$/,'$1.');
+ const k=/Tetap simpan/.test(m)?'Tetap simpan':(/^(Hapus|Lepas|Kembalikan|Pulihkan|Lanjut)/.exec(t)||[])[1]||'Ya, lanjutkan';return{t,d,k,bahaya:/^(Hapus|Yakin)/.test(t)}}
+const ykHtml=m=>{const x=ykPecah(m);return`<div class=yk><h2 id=nyj>${esc(x.t)}</h2>${x.d?`<p>${esc(x.d).replace(/\n+/g,'<br>')}</p>`:''}<div class=ykb><button type=button data-yk=ya class="${x.bahaya?'ykh':'pri'}">${x.k}</button><button type=button data-yk=batal>Batal</button></div></div>`};
+if(typeof window!='undefined'&&typeof window.confirm=='function'&&typeof document!='undefined'){const asli=window.confirm.bind(window);
+ window.confirm=m=>{if(ykOk===m){ykOk=null;return true}const e=window.event;if(!e||e.type!='click'||!e.target||!e.target.closest||!document.body||typeof esc!='function')return asli(m);
+  const b=e.target.closest('button,a,[data-a],[role=button]')||e.target;ykT={m,b,f:document.activeElement};setTimeout(()=>{if(!ykT||ykT.m!==m)return;nyBuka(ykHtml(m));const t=document.querySelector('[data-yk=batal]');if(t)t.focus({preventScroll:true})},0);return false};
+ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-yk]');if(!t)return;e.stopPropagation();const x=ykT;ykT=null;nyTutup();if(t.dataset.yk!='ya'||!x)return;
+  let b=x.b;if(!b.isConnected){const s=b.tagName.toLowerCase()+[...b.attributes].filter(a=>a.name.startsWith('data-')).map(a=>`[${a.name}="${CSS.escape(a.value)}"]`).join('');b=document.querySelector(s);if(!b){b=x.b.cloneNode(true);b.style.display='none';document.body.appendChild(b);setTimeout(()=>b.remove(),0)}}
+  ykOk=x.m;try{b.click()}finally{ykOk=null}},true)}

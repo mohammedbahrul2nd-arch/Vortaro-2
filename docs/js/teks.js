@@ -11,7 +11,7 @@
 /* ---------------------------------------------------------------------------------------------
    1. LEVEL -> TIER 1..6 (warna & gaya garis)
    --------------------------------------------------------------------------------------------- */
-function vtTier(L,lv){const s=String(lv||'').trim();let m;
+function vtTier(L,lv){const s=String(lv||'').trim();if(s=='A0')return 1;let m;
  if(L=='zh'){m=s.match(/HSK\s*(\d)/i);return m?Math.min(6,Math.max(1,+m[1])):0}
  if(L=='ja'){m=s.match(/N\s*([1-5])/i);return m?6-+m[1]:0}
  if(L=='ko'){m=s.match(/TOPIK\s*([1-6])/i);return m?+m[1]:0}
@@ -262,7 +262,7 @@ function vtLinks(L,text,tr){const O=vtO();if(O.vtM=='off'||!O.vtSp||(L!='de'&&L!
 /* ---------------------------------------------------------------------------------------------
    3b. LEGENDA + TOMBOL PENGATURAN (dipakai di Pustaka dan pemutar)
    --------------------------------------------------------------------------------------------- */
-function vtLevels(L){return(D.GL.find(x=>x[0]==L)||[0,0,0,[]])[3]||[]}
+function vtLevels(L){return((D.GL.find(x=>x[0]==L)||[0,0,0,[]])[3]||[]).filter(x=>x!='A0')}
 function vtLegend(L){const O=vtO(),lv=vtLevels(L),big=L=='zh'?['HSK 1','HSK 2','HSK 3','HSK 4','HSK 5','HSK 6']:lv;
  return`<div class=vtleg role=group aria-label="Level kosakata">`+big.map(x=>{const t=vtTier(L,x);return`<button class="vtlg t${t}${O.vtH.indexOf(t)>=0?' off':''}" data-vt-a=tier data-v=${t} aria-pressed=${O.vtH.indexOf(t)<0} title="${esc(VTTN[t]||'')} — ketuk untuk ${O.vtH.indexOf(t)>=0?'menampilkan':'menyembunyikan'}"><i></i>${esc(x)}</button>`}).join('')+`</div>`}
 function vtBar(L,open){const O=vtO(),sg=(n,ops)=>`<div class=seg2>${ops.map(([v,t])=>`<button class="${O[n]==v?'on':''}" data-vt-a=opt data-o=${n} data-v="${v}">${t}</button>`).join('')}</div>`;

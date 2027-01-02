@@ -26,11 +26,11 @@
 <script src="js/campur.js"></script>
 <script src="js/daftar.js"></script>
 <script src="js/statx.js"></script><script src="js/lencana.js"></script><script src="js/level.js"></script><script src="js/cadang.js"></script>
-<script src="js/srsx.js"></script>
-<script src="js/teks.js"></script><script src="js/klu.js"></script>
+<script src="js/srsx.js"></script><script src="js/jawab.js"></script>
+<script src="js/teks.js"></script><script src="js/klu.js"></script><script src="js/poliglot.js"></script>
 <script src="js/baca.js"></script><script src="js/ketuk.js"></script><script src="js/porsi.js"></script><script src="js/rapi.js"></script>
 <script src="js/kosabaru.js"></script><script src="js/prompt/kosakata-baru.js"></script><script src="js/adapt.js"></script><script src="js/prompt/adapt-konversi.js"></script><script src="js/prompt/adapt-naik-turun.js"></script><script src="js/prompt/adapt-perbaikan.js"></script>
-<script src="js/pemula.js"></script><script src="js/tulis.js"></script><script src="js/a0.js"></script><script src="js/sesi.js"></script><script src="js/beranda.js"></script><script src="js/bantu.js"></script><script src="js/konjug.js"></script><script src="js/satuan.js"></script>
+<script src="js/pemula.js"></script><script src="js/tulis.js"></script><script src="js/a0.js"></script><script src="js/sesi.js"></script><script src="js/beranda.js"></script><script src="js/materi.js"></script><script src="js/bantu.js"></script><script src="js/konjug.js"></script><script src="js/satuan.js"></script>
 <script src="js/vr-store.js"></script>
 <script>/* muat data dari IndexedDB dulu (migrasi otomatis dari localStorage), baru jalankan aplikasi */
 (window.DATA_OK?VRS.boot(typeof SK!='undefined'?SK:undefined):Promise.reject(new Error('data kosakata tidak lengkap, muat ulang saat online'))).then(()=>{const s=document.createElement('script');s.src='js/app.js';s.onload=()=>window.pembukaUsai?pembukaUsai(gsbMuat):gsbMuat();s.onerror=()=>vrFatal(new Error('app.js gagal dimuat (jaringan/cache)'));document.body.appendChild(s)}).catch(vrFatal)</script>

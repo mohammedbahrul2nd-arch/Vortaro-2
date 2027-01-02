@@ -33,14 +33,16 @@ for f in sorted(glob.glob(DB+'/kalimat/*.json')):
     l=kode(f);tulis(f'8_kalimat/{l}.csv',['kartu','urut','bahasa','kalimat','baca','arti','kunci','sorot_arti','sorot_kalimat'],[r[:2]+[l]+(r[2:]+[''])[:6] for r in rd('kalimat/'+l+'.json')])
 for f in sorted(glob.glob(DB+'/kalimat_kosakata/*.json')):
     l=kode(f);tulis(f'9_kalimat_kosakata/{l}.csv',['kartu','urut','kalimat'],rd('kalimat_kosakata/'+l+'.json'))
+for f in sorted(glob.glob(DB+'/grammar_pov/*.json')):
+    l=kode(f);tulis(f'8_grammar_pov/{l}.csv',['kartu','bahasa','catatan'],[[r[0],l,r[1]] for r in rd('grammar_pov/'+l+'.json')])
 for f in sorted(glob.glob(DB+'/bacaan/*.json')):
     l=kode(f);tulis(f'9_bacaan/{l}.csv',['bahasa','kata','bacaan'],[[l]+r for r in rd('bacaan/'+l+'.json')])
 def isi(t,j):
     n=len(j['kolom']);tulis('10_'+t+'.csv',['nomor']+j['kolom'],[[i]+[js(x) if isinstance(x,(list,dict)) else x for x in r]+['']*(n-len(r)) for i,r in enumerate(j['baris'])])
 for f in sorted(glob.glob(DB+'/game/*.json')):
     for t,j in json.load(open(f,encoding='utf8'))['tabel'].items():isi('game_'+t,j)
-for f in('pemula','lencana'):
-    for t,j in json.load(open(os.path.join(DB,f+'.json'),encoding='utf8'))['tabel'].items():isi(t if f=='pemula' else 'lencana_'+t,j)
+for f in('pemula','lencana','poliglot'):
+    for t,j in json.load(open(os.path.join(DB,f+'.json'),encoding='utf8'))['tabel'].items():isi(t if f=='pemula' else f+'_'+t,j)
 j=json.load(open(os.path.join(DB,'prompt_ai.json'),encoding='utf8'));tulis('10_prompt_ai.csv',['nomor']+j['kolom'],[[i,r[0],r[1],js(r[2])] for i,r in enumerate(j['baris'])])
 for t in('furigana','padanan','kata_bantu','clue_kosakata','grammar_ciri','grammar_mirip','grammar_beda'):isi(t,json.load(open(os.path.join(DB,t+'.json'),encoding='utf8')))
 shutil.copy(DB+'/schema.sql',O)

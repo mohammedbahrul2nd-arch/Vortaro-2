@@ -5,7 +5,7 @@ const hiTd=()=>fcDay(Date.now());
 const hiSafe=(f,d)=>{try{return f()}catch(e){console.error(e);return d}};
 /* bahasa yang dikerjakan: filter aktif; bila «semua», bahasa yang dipelajari 14 hari terakhir */
 function hiLgs(){const a=aktifLg();if(a.length)return a;const n={},td=hiTd(),X=S.lgl||{};for(const d in X)if(+d>td-14)for(const l in X[d])n[l]=(n[l]|0)+(X[d][l][0]|0);return Object.keys(n).sort((x,y)=>n[y]-n[x])}
-const hiLv=(l,G)=>{const all=((G?D.GL:D.L).find(x=>x[0]==l)||[])[G?3:4]||[],f=(G&&(S.o.gff||[]).length?S.o.gff:[]).concat(S.o.ff||[]).filter(x=>x.startsWith(l+':')).map(x=>x.slice(l.length+1)),v=all.filter(x=>f.includes(x));return v.length?v:all.slice(0,1)};
+const hiLv=(l,G)=>{const all=((G?D.GL:D.L).find(x=>x[0]==l)||[])[G?3:4]||[],f=(G&&(S.o.gff||[]).length?S.o.gff:[]).concat(S.o.ff||[]).filter(x=>x.startsWith(l+':')).map(x=>x.slice(l.length+1)),v=all.filter(x=>f.includes(x));return v.length?v:all.slice(0,G?2:1)};
 const hiNm=l=>LN[l]||l;
 function hiTopik(l){const lv=hiLv(l,1);let T=D.G.filter(g=>g[1]==l&&lv.includes(g[2]));if(!T.length){const v=(D.G.find(g=>g[1]==l)||[])[2];T=D.G.filter(g=>g[1]==l&&g[2]==v)}const n=T.filter(g=>st(g[0])==2).length,sd=T.filter(g=>st(g[0])==1).length;return{T,n,sd,lv:[...new Set(T.map(g=>g[2]))],nx:T.find(g=>st(g[0])==0)||T.find(g=>st(g[0])==1)||null}}
 function hiGame(){const ls=hiLgs(),g=S.gxd&&S.gxd.d==hiTd()?S.gxd.g:{};let n=0;for(const i in g)n+=g[i].a|0;const O=gxOrdered();let m=null;for(const l of ls)if(m=O.find(z=>z.lg==l))break;m=m||O[0];return{n,m}}
@@ -65,9 +65,10 @@ const hiPandu=()=>{let n=0;for(const d in S.lg)n+=S.lg[d][0]|0;return n<8?'<p cl
 const MNU=[['hm','Beranda',['hm']],['fc','Kartu',['fc']],['gm','Games',['gm']],['mt','Materi',['gr','list','lib']],['sy','Saya',['stats','set']]];
 const mnuDari=t=>MNU.find(m=>m[2].includes(t))||MNU[0],mnuAkhir={};
 /* layar yang dibuka bila menu ditekan: yang terakhir dipakai di menu itu */
-const mnuKe=m=>m[2].includes(tab)?tab:mnuAkhir[m[0]]||m[2][0];
+const tabSah=t=>MNU.some(m=>m[2].includes(t));
+const mnuKe=m=>m[2].includes(tab)?tab:m[2].includes(mnuAkhir[m[0]])?mnuAkhir[m[0]]:m[2][0];
 const SNV={gr:'Grammar',list:'Kosakata',lib:'Pustaka',stats:'Statistik',set:'Pengaturan'};
-function mnuSub(){const m=mnuDari(tab);mnuAkhir[m[0]]=tab;return m[2].length<2?'':`<div class=snav role=tablist aria-label="${m[1]}">${m[2].map(t=>`<button role=tab data-a=tab data-v=${t} aria-selected=${t==tab}${t==tab?' class=on':''}>${SNV[t]}</button>`).join('')}</div>`}
+function mnuSub(){const m=mnuDari(tab);if(m[2].includes(tab))mnuAkhir[m[0]]=tab;return m[2].length<2?'':`<div class=snav role=tablist aria-label="${m[1]}">${m[2].map(t=>`<button role=tab data-a=tab data-v=${t} aria-selected=${t==tab}${t==tab?' class=on':''}>${SNV[t]}</button>`).join('')}</div>${typeof mtPil=='function'?mtPil():''}`}
 /* dipakai alat uji dan tombol lain: pindah layar dengan kodenya */
 function vrTab(t){hiAksi('tab',t)}
 function hiAksi(a,x,k){const b=document.createElement('button');b.dataset.a=a;if(x!=null)b.dataset.v=x;if(k!=null)b.dataset.k=k;b.style.display='none';document.body.appendChild(b);b.click();b.remove()}
@@ -88,17 +89,19 @@ function hiUtama(){const q=fcQ(),nn=Math.min(q.Nw.length,q.nL),rr=Math.min(q.R.l
  return`<div class=hiu1><div class=hiu2><span>${ikon('🔥')}${sk.run?sk.run+' hari beruntun':Object.keys(S.lg).length?'Selamat datang kembali':'Hari pertama'}</span><span>${ikon('✅')}${dj} dijawab hari ini</span></div><b>${jd}</b><small>${kt}</small>${sisa?`<button data-hi=kartu>${dj?'Lanjutkan belajar':'Mulai belajar'}</button>${sisa>5?`<button class=hisg data-ses=mulai data-v=${sisa>50?10:5}>${sisa>50?'Tidak perlu sekaligus: 10 kartu dulu':'Sebentar saja: 5 kartu'}</button>`:''}`:nx?`<button data-hi=${nx.a} data-v="${esc(nx.v||'')}">${esc(nx.t)}</button>`:`<button data-hi=kartu>Tambah kartu</button>`}</div>`}
 /* sekali saja, untuk yang sudah terbiasa dengan 7 tab lama */
 function hiPindah(){if(S.o.nav5||!Object.keys(S.srs).length)return'';return`<div class="card hinv"><b>Menu sekarang lebih ringkas</b><p class=gsub><b>Grammar, Daftar, Pustaka</b> ada di <b>Materi</b>. <b>Statistik dan Atur</b> ada di <b>Saya</b>. Semua fitur dan progresmu tetap ada.</p><button data-hi=paham>Mengerti</button></div>`}
-function beranda(){return`<div class=hihd><b class=hisp>${esc(hiSapa())}</b><button class=hibt1 data-bt=buka>Bantuan</button><button class=hics data-hi=cari aria-label="Pencarian cepat"><svg viewBox="0 0 24 24" aria-hidden=true><circle cx=11 cy=11 r=6.5 /><path d="M16 16l4.5 4.5"/></svg></button></div>`+hiSafe(hiPindah,'')+hiSafe(hiUtama,'')+hiSafe(LV.strip,'')+expBanner()+hiSafe(hrSaran,'')+hiSafe(hiRencana,'')+hiSafe(hiBhs,'')+
- `<div class=card><div class=hih><b>Alat</b></div><div class=hial>${HIF.map((x,i)=>`<button data-hi=alat data-v=${i}><span aria-hidden=true>${ikon(x[0])}</span><b>${x[1]}</b><small>${typeof x[2]=='function'?hiSafe(x[2],''):x[2]}</small></button>`).join('')}</div></div>`}
+function beranda(){return`<div class=hihd><b class=hisp>${esc(hiSapa())}</b><button class=hibt1 data-bt=buka>Bantuan</button><button class=hics data-hi=cari aria-label="Pencarian cepat"><svg viewBox="0 0 24 24" aria-hidden=true><circle cx=11 cy=11 r=6.5 /><path d="M16 16l4.5 4.5"/></svg></button></div>`+hiSafe(hiPindah,'')+hiSafe(hiUtama,'')+hiSafe(hiRencana,'')+hiSafe(LV.strip,'')+expBanner()+hiSafe(hrSaran,'')+hiSafe(hiBhs,'')+
+ `<div class=card><div class=hih><b>Alat</b></div><div class=hial>${HIF.slice(0,hiAlat?HIF.length:4).map((x,i)=>`<button data-hi=alat data-v=${i}><span aria-hidden=true>${ikon(x[0])}</span><b>${x[1]}</b><small>${typeof x[2]=='function'?hiSafe(x[2],''):x[2]}</small></button>`).join('')}</div><button class=hials data-hi=alatsemua aria-expanded=${!!hiAlat}>${hiAlat?'Ringkas':'Alat lain: '+HIF.slice(4).map(x=>x[1].toLowerCase()).join(', ')}</button></div>`}
+let hiAlat=0;
 /* ---------- Kartu: pilihan deck dan filter dilipat ke satu baris ---------- */
 let fcAtur=0;
 function fcApa(){const o=S.o,dk={v:'Kosakata',g:'Grammar',all:'Kosakata + grammar',b:'Kosakata + grammar'}[o.deck]||'Kartu',f=(o.deck=='g'?o.gff:o.ff)||[],a=[...new Set(f.map(x=>x.split(':')[0]))],s=!f.length?'semua bahasa':a.length==1?hiNm(a[0])+' '+(f.length<3?f.map(x=>x.split(':')[1]).join(', '):f.length+' level'):a.slice(0,3).map(hiNm).join(', ')+(a.length>3?' +'+(a.length-3):'');
  return`<button class=fcapa data-hi=atur aria-expanded=${!!fcAtur}><span><b>${dk}</b> ${esc(s)}</span><em>${fcAtur?'Tutup':'Ubah'}</em></button>`+(fcAtur?fcDeckBar()+fcFilt():'')}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-hi]');if(!b)return;const a=b.dataset.hi,v=b.dataset.v;
  if(a=='cari')vrCP();else if(a=='paham'){S.o.nav5=1;save();render()}else if(a=='alat')hiSafe(HIF[+v][3]);
+ else if(a=='alatsemua'){hiAlat=hiAlat?0:1;const y=scrollY;render();scrollTo(0,y)}
  else if(a=='bahasa')vrobBuka('ubah');
  else if(a=='atur'){fcAtur=fcAtur?0:1;render()}
  else if(a=='filter'){fcAtur=1;hiKe('fc');render();const d=document.querySelector('#v details[data-d=ff]');if(d)d.open=true;scrollTo(0,0)}
  else if(a=='main'){const m=gxOrdered().find(m=>m.lg==v);if(m){hiPergi('gm');gxAct('ggxopen',m.id);save();render();scrollTo(0,0)}}});
 /* tombol «Kata» di Beranda: pindah ke Kosakata dulu, daftar.js lalu membuka levelnya */
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ke]');if(b&&tab!=b.dataset.ke){tab=b.dataset.ke;mnuAkhir.mt=tab}},true);
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-dl][data-ke]');/* 9.39.1: jendela arti kata juga punya data-ke (letak a/b); dulu ikut tertangkap dan merusak alamat layar */if(b&&tabSah(b.dataset.ke)&&tab!=b.dataset.ke){tab=b.dataset.ke;mnuAkhir.mt=tab}},true);

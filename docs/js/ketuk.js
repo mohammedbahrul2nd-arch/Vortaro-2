@@ -177,14 +177,15 @@ function kkLengkap(Sg,L,t,tr){let q=null;try{q=kkTagKal(t)}catch(e){}const i0=tr
   else if(!J.some(j=>Sg[j].g&&Sg[j].g.g)){gid++;const sf=J.map(j=>Sg[j].s);J.forEach((j,n)=>{const y=Sg[j],o=y.g?y.g.refs.filter(r=>!R.some(z=>z.k==r.k)):[];Sg[j]={...y,g:{refs:R.concat(o),g:gid,gn:n,gl:J.length,kind:'tag',surf:sf}}})}}
  Sg.forEach((s,j)=>{if(s.g){if(vtFWUtama(L,s.s)&&!s.g.g&&!(i0&&s.g.refs.some(r=>gmIdOk(i0,r.k)))){const y={...s};delete y.g;Sg[j]=y;return}if(i0&&!s.g.g){const g=vtUrut([s.g],i0,L)[0];if(g!==s.g)Sg[j]={...s,g}}return}
   if(L=='ja'&&KKPT.has(s.s))return;const o=vtLuar(L,s.s,i0);if(o.g)Sg[j]={...s,g:o.g};else if(o.nm)Sg[j]={...s,nm:o.nm}})}
-function kkPasang(f,tr,L,jawab){const T=kkTeks(f);if(!/\p{L}/u.test(T.t)||T.t.length>400)return;const itr=tr?kkTeks(tr).t:'',Sg=kkSeg(L,T.t).filter(s=>!s.s.includes('□'));if(!Sg.length)return;kkLengkap(Sg,L,T.t,itr);const sid=++KKN,X={L,t:T.t,S:Sg,j:[]},CJ=L=='ja'||L=='zh'||L=='ko';
+function kkPasang(f,tr,L,jawab){const T=kkTeks(f);if(!/\p{L}/u.test(T.t)||T.t.length>400)return;const itr=tr?kkTeks(tr).t:'',Sg=kkSeg(L,T.t).filter(s=>!s.s.includes('□'));if(!Sg.length)return;kkLengkap(Sg,L,T.t,itr);const sid=++KKN,X={L,t:T.t,S:Sg,j:[],k:KKKR},CJ=L=='ja'||L=='zh'||L=='ko';
  if(jawab)for(const j of jawab)for(const s of kkSeg(L,j))X.j.push({...s,x:1});
  kkBungkus(T,Sg.map((s,i)=>({a:s.a,b:s.b,buat:(t,x,y)=>{const r=s.g&&s.g.refs[0],e=kkEl('span','kk'+(r?' t'+r.t:' kx')+(r?' s-'+vtStat(r.k):'')+(CJ&&s.s.length>1&&s.s.length<5?' kn':''),{'data-s':sid,'data-i':i,'data-t':t});if(x==s.a){e.tabIndex=0;e.setAttribute('role','button')}kkIsi(e,s,L,x,y);return e}})));
  f.classList.add('kkf');f.lang=L;if(kkOp(L).garis)f.classList.add('kkg');if(KKB0[L])try{kkBacaKalimat(f,L,Sg)}catch(e){console.error('baca',e)}if(f.querySelector('rt'))f.classList.add('kkr');
  if(tr){const U=kkTeks(tr);X.it=U.t;X.I=kkId(U.t);const B=[];X.I.forEach((q,j)=>{B.push({a:q.a,b:q.b,buat:t=>{const e=kkEl('span','ki',{'data-s':sid,'data-j':j});e.textContent=t;return e}});const n=X.I[j+1];if(n&&n.a>q.b)B.push({a:q.b,b:n.a,buat:t=>{const e=kkEl('span','ki',{'data-s':sid,'data-g':j});e.textContent=t;return e}})});kkBungkus(U,B)}
  KKM.set(sid,X)}
+let KKKR='';/* kartu yang sedang digambar: dibaca mtTautan (materi.js) */
 /* HTML badan kartu -> HTML yang kata-katanya bisa diketuk. Gagal di satu kalimat tidak merusak kartu. */
-function kkHtml(h,k){if(typeof document=='undefined'||!document.createElement)return h;kkTutup();if(KKM.size>600)KKM.clear();const L=GK[k]?GK[k][1]:lang(k);if(!L||!VTLG.has(L))return h;
+function kkHtml(h,k){if(typeof document=='undefined'||!document.createElement)return h;kkTutup();if(KKM.size>600)KKM.clear();const L=GK[k]?GK[k][1]:lang(k);if(!L||!VTLG.has(L))return h;KKKR=k;
  const t=document.createElement('template');if(!t.content)return h;t.innerHTML=h;const row=GK[k]?gzpRow(k):gzvRow(k),jw=row&&row.sp?row.sp.map(([a,b])=>row.t.slice(a,b)):null,coba=(f,tr,j)=>{try{kkPasang(f,tr,L,j)}catch(e){console.error('ketuk',e)}};
  const sdr=(e,c)=>{let n=e.nextElementSibling;while(n&&!n.matches(c)){if(!n.matches('.rom,.gzhd'))return null;n=n.nextElementSibling}return n};
  t.content.querySelectorAll('.gzc:not(.gzans):not(.gzpb)').forEach(f=>{if(f.classList.contains('gzfo')){coba(f,f.previousElementSibling);return}if(f.nextElementSibling&&f.nextElementSibling.classList.contains('gzfo'))return;
@@ -219,9 +220,9 @@ function kkGambar(){const{s,i}=KKB,X=KKM.get(s);if(!X)return kkTutup();const L=X
  const w=r?String(r.w):q.s,kana=L=='ja'?(kkKana(L,e)||q.y||''):'',rd=e&&e[1]?String(e[1]):'',fw=r?null:q.nm?{m:q.nm,c:'Nama orang atau tempat.'}:vtOMean(L,q.s);if(fw&&fw.m=='Belum ada di kamus'){const t=(kkTabel(L).get(q.key)||'').split(',').map(x=>x.split(':')).filter(x=>x[1]>=3&&x[0][0]!='-').slice(0,3).map(x=>x[0]);if(t.length){fw.m=t.join(', ');fw.c='Perkiraan dari kalimat lain di Vortaro. Kata ini belum punya kartu.'}}
  const dasar=r&&q.s.toLowerCase()!=w.toLowerCase()&&q.s.toLowerCase()!=gmArt(w.toLowerCase(),L)&&!w.split(/\s*\/\s*/).includes(q.s)&&!(q.g.surf&&q.g.surf.join(' ').toLowerCase()==w.toLowerCase());
  let bt='';if(r&&!isP)try{bt=vtForms(r)}catch(x){}const ct=kkContoh(L,q,isP?null:r),ak=(L=='ja'||L=='zh')&&KKJ.test(w)?w.split(/\s*\//)[0]:'';
- const TB=[['arti','Arti'],...(ct.length?[['contoh','Contoh']]:[]),...(ak?[['aksara',L=='ja'?'Kanji':'Hanzi']]:[]),...(bt?[['bentuk','Bentuk']]:[])];if(!TB.some(t=>t[0]==KKB.tab))KKB.tab='arti';
+ const TB=[['arti','Arti'],...(ct.length?[['contoh','Contoh']]:[]),...(ak?[['aksara',L=='ja'?'Kanji':'Hanzi']]:[]),...(bt?[['bentuk','Bentuk']]:[])],tt=mtTautan(X,i,X.k);if(KKB.tab!='gram'||!tt.g.length)if(!TB.some(t=>t[0]==KKB.tab))KKB.tab='arti';
  let b='';
- if(KKB.tab=='arti'){b=r?`<ol class=kka>${en.A.map(x=>{const y=isP?null:vtEnt(x.k).e;return`<li>${en.A.length>1?kkLv(L,x)+' ':''}${esc(isP?x.m:(K[base(x.k)]||[])[2]||x.m||'')}${y&&y[4]?`<small>${esc(y[4])}</small>`:''}</li>`}).join('')}</ol>`:`<p class=kkm>${esc(fw.m)}</p>${fw.m=='Belum ada di kamus'?'':`<p class=kkc>${/^Kata fungsi/.test(fw.c)?'Kata fungsi, tidak punya kartu sendiri.':esc(fw.c)}</p>`}`;
+ if(KKB.tab=='gram')b=mtGramHtml(tt);else if(KKB.tab=='arti'){b=r?`<ol class=kka>${en.A.map(x=>{const y=isP?null:vtEnt(x.k).e;return`<li>${en.A.length>1?kkLv(L,x)+' ':''}${esc(isP?x.m:(K[base(x.k)]||[])[2]||x.m||'')}${y&&y[4]?`<small>${esc(y[4])}</small>`:''}</li>`}).join('')}</ol>`:`<p class=kkm>${esc(fw.m)}</p>${fw.m=='Belum ada di kamus'?'':`<p class=kkc>${/^Kata fungsi/.test(fw.c)?'Kata fungsi, tidak punya kartu sendiri.':esc(fw.c)}</p>`}`;
   if(dasar)b+=`<p class=kkc>Di kalimat ini <b lang=${L} dir=auto>${esc(q.g&&q.g.surf?q.g.surf.join(q.g.kind=='tag'&&(L=='ja'||L=='zh')?'':' … '):q.s)}</b>, ${q.g.akar?'kemungkinan bentuk':'bentuk'} dari <b lang=${L} dir=auto>${esc(w)}</b>.</p>`;
   if(q.g&&q.g.g&&q.g.surf&&KKB.c==0){const D2=q.g.surf.map(s=>[s,kkSatu(L,s,en.w)]).filter(x=>x[1]);if(D2.length)b+=`<div class=kko><small>Kata demi kata</small>${D2.map(([s,m])=>`<p class=kkc><b lang=${L} dir=auto>${esc(s)}</b> ${esc(m)}</p>`).join('')}</div>`}
   if(X.I)b+=ind?`<p class=kkd><span>Di kalimat ini</span><mark>${esc(ind)}</mark></p>`:'<p class=kkc>Tidak ada padanan satu kata di arti kalimat ini.</p>';
@@ -233,9 +234,9 @@ function kkGambar(){const{s,i}=KKB,X=KKM.get(s);if(!X)return kkTutup();const L=X
  p.innerHTML=`<div class=kkh><div class=kkw><b lang=${L} dir=auto>${esc(w)}</b>${kana||rd?`<span>${kana?`<i lang=ja>${esc(kana)}</i> `:''}${esc(rd)}</span>`:''}</div><button class=kks data-kk=ucap data-v="${esc(w)}" aria-label="Dengarkan">${kkSuara}</button><button class=kks data-kk=tutup aria-label=Tutup><svg viewBox="0 0 24 24" aria-hidden=true><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <div class=kkt>${r?kkLv(L,r):''}<span>${isP?'Phrasal verb':r?esc(VTPOS[r.pos]||''):esc(LN[L]||'')}</span>${r&&!isP?`<span>${['Belum dipelajari','Sedang dipelajari','Hafal'][st]}</span>`:''}</div>
 ${TB.length>1?`<div class=kkb role=tablist>${TB.map(t=>`<button role=tab aria-selected=${t[0]==KKB.tab} data-kk=tab data-v=${t[0]}>${t[1]}</button>`).join('')}</div>`:''}
-<div class=kkn>${b}</div>
-<div class=kkq><button data-kk=geser data-v=-1 aria-label="Kata sebelumnya"${i?'':' disabled'}><svg viewBox="0 0 24 24" aria-hidden=true><path d="M15 5l-7 7 7 7"/></svg></button>${r&&!isP?`<button class="kkj${st?' on':''}" data-kk=belajar>${st?'Dipelajari':'Pelajari'}</button><button data-kk=kartu>Buka kartu</button>`:`<button class=kkj data-kk=ucap data-v="${esc(q.s)}">Dengarkan</button>`}<button data-kk=geser data-v=1 aria-label="Kata berikutnya"${i<n-1?'':' disabled'}><svg viewBox="0 0 24 24" aria-hidden=true><path d="M9 5l7 7-7 7"/></svg></button></div><i class=kkv aria-hidden=true></i>`;
- kkLetak()}
+<div class=kkn>${b}</div>${mtTautHtml(tt)}
+<div class=kkq><button data-kk=geser data-v=-1 aria-label="Kata sebelumnya"${i?'':' disabled'}><svg viewBox="0 0 24 24" aria-hidden=true><path d="M15 5l-7 7 7 7"/></svg></button>${r&&!isP?`<button class="kkj${st?' on':''}" data-kk=belajar>${st?'Dipelajari':'Pelajari'}</button><button data-kk=kartu aria-label="Buka kartu">Kartu</button>`:`<button class=kkj data-kk=ucap data-v="${esc(q.s)}">Dengarkan</button>`}<button data-kk=geser data-v=1 aria-label="Kata berikutnya"${i<n-1?'':' disabled'}><svg viewBox="0 0 24 24" aria-hidden=true><path d="M9 5l7 7-7 7"/></svg></button></div><i class=kkv aria-hidden=true></i>`;
+ kkLetak();mtHitung(tt,L,()=>{const e=document.getElementById('kklib');if(e&&KKB&&KKB.s==s&&KKB.i==i)e.textContent=tt.lib||tt.kal?mtLibTeks(tt):'Cari kata ini'})}
 /* di bawah arti kalimat bila muat, kalau tidak di atas kalimat; kalimat dan artinya tidak pernah tertutup */
 function kkLetak(){const p=document.getElementById('kkp');if(!p||!KKB)return;const on=document.querySelector('.kk.on');if(!on)return;const f=on.closest('.kkf'),ki=document.querySelector(`.ki[data-s="${KKB.s}"]`),tr=ki&&ki.parentElement.closest('.gzm,.g2,.idn,.exi,.gzc')||f,vw=document.documentElement.clientWidth,vh=innerHeight,W=Math.min(vw-20,420),atas=(document.querySelector('.ses')?56:0)+8;
  const u=()=>{const a=f.getBoundingClientRect(),b=tr.getBoundingClientRect();return{t:Math.min(a.top,b.top),b:Math.max(a.bottom,b.bottom)}};p.style.width=W+'px';p.style.maxHeight='';let r=u(),h=p.offsetHeight;const bw=()=>vh-r.b-18,at=()=>r.t-atas-10;let ke='b';
@@ -248,9 +249,10 @@ if(typeof document!='undefined'&&document.addEventListener){
 document.addEventListener('click',e=>{const T=e.target;if(!T.closest)return;const w=T.closest('.kk')||T.tagName=='RT'&&T.parentElement.querySelector('.kk');if(w&&w.dataset.s){e.preventDefault();e.stopPropagation();kkBuka(w);return}
  const b=T.closest('#kkp [data-kk]');if(b){e.stopPropagation();const a=b.dataset.kk,v=b.dataset.v;if(!KKB)return;const X=KKM.get(KKB.s),q=X.S[KKB.i];
   if(a=='tutup')kkTutup();else if(a=='tab'){KKB.tab=v;kkGambar()}else if(a=='lain'){KKB.c=+v;kkGambar()}else if(a=='geser'){KKB.i=Math.max(0,Math.min(X.S.length-1,KKB.i+ +v));KKB.c=0;kkGambar()}
+  else if(a=='gram'||a=='gcari'||a=='pustaka')mtAksi(a,v,X,KKB.i);
   else if(a=='ucap'){try{say(v.split(/\s*\/\s*/)[0],X.L)}catch(x){}}
   else{const r=kkEntri(q,X.L)[KKB.c].A[0];if(a=='belajar'){const k=r.k,s0=S.p[k]|0;vtSetStatus(k,s0?0:1);kkGambar();vtNote(s0?'Dikembalikan ke Belum':'Dipelajari: '+r.w,()=>{vtSetStatus(k,s0);if(KKB)kkGambar()})}
-   else if(a=='kartu'){kkTutup();vtGoCard({r})}}return}
+   else if(a=='kartu'){kkTutup();mtPindah(()=>vtGoCard({r}))}}return}
  if(T.closest('#kkp')){e.stopPropagation();return}
  if(KKB){kkTutup();if(T.closest('.fcard')&&!T.closest('button,summary,a')){e.stopPropagation();e.preventDefault()}return}
  /* sisi depan: ketukan yang meleset di sela kata tidak membuka jawaban */

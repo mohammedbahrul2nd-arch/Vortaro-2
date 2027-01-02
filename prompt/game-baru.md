@@ -1,10 +1,6 @@
 # GAME: buat atau kembangkan satu game di satu bahasa
 
-> **Lokasi isi (9.30.0):** semua isi ada di `docs/database`; arti tiap kolom dan cara mengedit di `docs/database/BACA-SAYA.md`. Sumber lama di `tools/` (`data_src`, `gsb_src`, `gcl_src`, `*_kosakata.txt`, `grammar.txt`, `kalimat_*.txt`, `vclue_<kode>.json`) dan alat yang membacanya (`gsb_release.py`, `split_ja.py`, `split_pv.py`, `vclue_build.js`, `kalimat_rangka.py`, `a1_bangun.py`, `dedup_*.py`, dan sejenisnya) SUDAH DIHAPUS. Bila masih disebut di bawah, itu catatan riwayat: jangan dicari atau dibuat ulang. Alat sekarang: `pasang_kosakata.py`, `gram_blok.py`, `gram_pecah.py`, `split_umum.py`, `gsb_next.py` + `gsb_build.py`, `gcl_build.py`, `vclue_cari.js` + `vclue_tambah.py`, rilis lewat `rakit.py`.
-
 > **Hak cipta (wajib):** referensi hanya untuk memeriksa kata, pola, dan level. Kalimat, penjelasan, clue, dan soal ditulis sendiri dari nol. Aturan lengkap: `hak-cipta.md`.
-
-> **Sebelum mulai:** `CLAUDE.md`, lalu `prompt/SUDAH-ADA.md`.
 
 Perintah pemilik: **«kembangkan game X di bahasa Y»**. Bentuk lain yang sama artinya: «buat game X untuk Y», «game X di semua bahasa baru», «game apa yang cocok untuk Y?».
 Kalimat itu sudah cukup. Jangan minta rincian; ambil keputusan dengan aturan di bawah dan sebutkan keputusannya di laporan.
@@ -40,8 +36,8 @@ Sumber «otomatis» berarti soal dibuat dari data yang sudah ada, tanpa menulis 
 | Bentuk jamak `jm` | sudah ada | fr es pt ru ar | `games5.js`; kata berjamak ganda dilewati (`G5JGN`) |
 | Pasangan mirip `pm` | dua kata yang sering tertukar dalam kalimat | semua | clue di aplikasi = kolom ke-5 tiap kata (`e[4]`; banyak di de ja nl ko ru tr, sedikit di tl pt ar) + kalimat baru |
 | Dikte `dk` | dengar → ketik; tanda baca dan harakat dimaafkan | semua | otomatis: kalimat GSB |
-| Jam & tanggal `dt`, Harga `px`, Menyebutkan nomor `num` | dengar / lihat → jawab | dipindahkan ke 8 bahasa baru | mesin VG `games3.js`; angka dari `G4ANG` |
-| Shadowing `shd` | tirukan kalimat | dipindahkan ke 8 bahasa baru | mesin yang ada + GSB |
+| Jam & tanggal `dt`, Harga `px`, Menyebutkan nomor `num` | dengar / lihat → jawab | ada di 6 bahasa lama; BELUM di 8 bahasa baru | mesin VG `games3.js`; angka dari `G4ANG` |
+| Shadowing `shd` | tirukan kalimat | ada di 6 bahasa lama; BELUM di 8 bahasa baru | mesin yang ada + GSB |
 | Percakapan `pc` | pilih balasan yang wajar menurut situasi | semua | bank baru, 60 situasi per level |
 
 ### Khas satu bahasa (kesulitan utamanya di ujian)
@@ -118,4 +114,6 @@ Laporan ke pemilik, singkat: game apa, melatih apa, berapa soal dan level mana, 
 | Susun kalimat `sk` | juga en de nl eo | semua level yang ada | – |
 | Khas: partikel `pl_ko`, kasus `ku_ru`, akhiran `ra_tr`, fokus `fk_tl`, akar `kl_ar`, être/avoir `ea_fr`, ser/estar `se_es`, gabungan `gk_pt` | satu bahasa | selesai 9.14.0 | usulan berikut yang belum dibuat: kata satuan & tingkat sopan ko, aspek & verba gerak ru, harmoni vokal tr, kesesuaian sifat & al- ar, partitif & huruf bisu fr, por/para & Meksiko–Spanyol es, ser/estar/ficar pt |
 | Bahasa lama: `tk kk kj nd bc kr` | en de nl eo ja zh | selesai 9.14.0 | – |
-| Grammar Cloze `gcl` | zh ja de nl en eo | lihat `--status` | eo A1 selesai (105 soal), lanjut A2 |
+| Grammar Cloze `gcl` | zh ja de nl en eo | kolom «isian» di `STATUS.md` | mulai dari level terendah yang kosong; 8 bahasa baru belum punya (`GCLG` di gamedata-b.js) |
+
+Jawab flashcard dengan mengetik atau bicara (9.41.0) BUKAN game: `docs/js/jawab.js`.

@@ -25,7 +25,7 @@ docs/                 aplikasi (HTML + CSS + JS biasa, tanpa build; berkas JS di
   js/gamedata-a.js gamedata-b.js                kode mesin game (soalnya di docs/database/game)
 tests/                semua_tes.txt (semua tes) + jalankan.js (penjalan) + load.js
 tools/                rakit.py (satu perintah penutup), pemasang isi (pasang_kosakata, gram_blok, gsb_build)
-prompt/               prompt lanjutan, satu file per tugas (hapus bila tugas tuntas)
+prompt/               panduan tugas: README (daftar), SUDAH-ADA (yang sudah ada), STATUS (angka otomatis)
 PANDUAN_UPDATE.md     cara menambah game, kartu, soal, fitur
 .github/workflows/    reminder-ntfy.yml (opsional)
 ```

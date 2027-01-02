@@ -1,0 +1,1325 @@
+# judul|sama (apa yang sama)|beda (apa yang harus diwaspadai), lalu baris  bahasa:kode[,kode]=contoh singkat|arti
+## Kalimat tanpa «adalah»|Kata «adalah» tidak diucapkan, persis seperti «Saya siswa» dalam bahasa Indonesia.|Di Turki, «saya» dan «kamu» tetap menempel sebagai akhiran; di Arab, sifatnya ikut jenis kelamin.
+ru:a1-001=Я студент.|Saya mahasiswa.
+ar:a1-015=أَنَا طَالِبٌ.|Saya mahasiswa.
+tr:a1-004=Ben öğrenciyim.|Saya mahasiswa.
+tl:a1-001=Estudyante ako.|Saya mahasiswa.
+## Kata kerja «adalah» yang wajib|Benda = benda selalu butuh kata penghubung, dan bentuknya berubah menurut pelaku. Ist, is, est, es, é berasal dari akar yang sama.|Mandarin 是 tidak berubah bentuk dan tidak dipakai sebelum kata sifat.
+en:a1-029,a1-034,a1-080,a1-081=I am tired.|Saya lelah.
+de:a1-002=Ich bin müde.|Saya lelah.
+nl:a1-019=Ik ben moe.|Saya lelah.
+fr:a1-001=Je suis étudiant.|Saya mahasiswa.
+es:a1-001=Soy estudiante.|Saya mahasiswa.
+pt:a1-001=Sou estudante.|Saya mahasiswa.
+zh:h1-001,h1-047=我是学生。|Saya siswa.
+## «Adalah» di ujung kalimat|Kata «adalah» menempel di belakang benda, di akhir kalimat. 学生です dan 학생이에요 bisa dipetakan kata per kata.|Korea mengubah bentuknya menurut bunyi akhir bendanya; Jepang tidak.
+ja:n5-001=学生です。|Saya siswa.
+ko:topik1-001,topik1-002=학생이에요.|Saya siswa.
+tr:a1-004=Öğrenciyim.|Saya mahasiswa.
+## Dua kata untuk «adalah»: sifat dan keadaan|Ser untuk jati diri, estar untuk keadaan sementara. Aturan dasarnya sama di kedua bahasa.|Letak bangunan: Spanyol memakai estar, Portugis lebih sering ficar atau ser.
+es:a1-001,a1-002,a1-017=Es alto, pero está cansado.|Dia tinggi, tapi sedang lelah.
+pt:a1-001,a1-002,a1-003=Ele é alto, mas está cansado.|Dia tinggi, tapi sedang lelah.
+## Topik di depan, diberi penanda|は dan 은/는 sama-sama berarti «kalau soal …». Keduanya juga dipakai untuk membandingkan dua hal.|Korea punya dua bentuk menurut bunyi akhir kata (은 sesudah konsonan, 는 sesudah vokal).
+ja:n5-002,n5-094=私は学生です。|Kalau saya, siswa.
+ko:topik1-006=저는 학생이에요.|Kalau saya, siswa.
+tl:a1-002,a1-007=Ako ay estudyante.|Saya ini mahasiswa.
+## Penanda pelaku が dan 이/가|Menunjuk pelaku yang baru disebut atau menjawab «siapa?». Bunyinya pun mirip: ga dan ga.|Korea memakai 이 sesudah konsonan.
+ja:n5-011=誰が来ましたか。|Siapa yang datang?
+ko:topik1-007=누가 왔어요?|Siapa yang datang?
+## Objek diberi penanda|Benda yang dikenai diberi tanda, jadi urutan katanya lebih bebas daripada bahasa Indonesia.|Turki hanya menandai benda tertentu. Jerman mengubah artikelnya, bukan bendanya. Rusia dan Esperanto mengubah ujung bendanya.
+ja:n5-007=本を読みます。|Saya membaca buku.
+ko:topik1-008=책을 읽어요.|Saya membaca buku.
+tr:a1-009=Kitabı okuyorum.|Saya sedang membaca buku itu.
+ru:a1-020=Я читаю книгу.|Saya membaca buku.
+eo:a1-015,a1-027=Mi legas libron.|Saya membaca buku.
+de:a2-033=Ich lese den Text.|Saya membaca teks itu.
+## Kata kerja di akhir kalimat|Susunannya pelaku, objek, lalu kata kerja. Sesudah terbiasa di satu bahasa, yang lain terasa sama.|Jerman dan Belanda hanya begini di anak kalimat dan sesudah kata bantu.
+ja:n5-007=私は水を飲みます。|Saya minum air.
+ko:topik1-016=저는 물을 마셔요.|Saya minum air.
+tr:a1-015=Ben su içiyorum.|Saya sedang minum air.
+## Kata kerja selalu nomor dua|Apa pun yang ditaruh di depan, kata kerjanya tetap di tempat kedua: «Hari ini pergi saya …».|Sesudah weil dan omdat, kata kerjanya pindah ke paling akhir.
+de:a1-036,a1-037=Heute gehe ich nach Hause.|Hari ini saya pulang.
+nl:a1-054,a1-055=Vandaag ga ik naar huis.|Hari ini saya pulang.
+## Kata bantu di depan, kata kerja asli di ujung|«Saya bisa … berbicara»: kata bantu nomor dua, kata kerja asli bentuk kamus paling akhir.|Inggris tidak memisahkan keduanya.
+de:a1-006,a1-008,a2-008=Ich kann gut kochen.|Saya bisa memasak dengan baik.
+nl:a1-023,a1-056,a2-028=Ik kan goed koken.|Saya bisa memasak dengan baik.
+en:a1-057=I can cook well.|Saya bisa memasak dengan baik.
+## Anak kalimat: kata kerja lari ke ujung|Sesudah «karena», «bahwa», dan «kalau», kata kerjanya pindah ke akhir.|Denn dan want juga berarti «karena», tetapi tidak mengubah susunan.
+de:a2-050,a2-051,a2-052=Ich bleibe, weil es regnet.|Saya tinggal karena hujan.
+nl:a2-058,a2-059,a2-060=Ik blijf, omdat het regent.|Saya tinggal karena hujan.
+## Kata kerja yang terbelah|Awalannya lepas dan pindah ke ujung: «saya bangun … -lah». Auf dan op seakar.|Di Inggris awalannya tetap berupa kata terpisah: get up.
+de:a2-001,a2-002,a2-003=Ich stehe um sechs auf.|Saya bangun jam enam.
+nl:a2-001,a2-002,a2-003=Ik sta om zes uur op.|Saya bangun jam enam.
+## Lampau dengan «punya» + bentuk ketiga|Have, haben, hebben, avoir, haber: semuanya kata «punya» yang menjadi kata bantu lampau.|Di Jerman, Belanda, dan Prancis lisan ini lampau biasa. Di Inggris dan Spanyol hanya kalau masih ada hubungannya dengan sekarang.
+de:a2-035,a2-036,a2-038,a2-039=Ich habe gegessen.|Saya sudah makan.
+nl:a2-030=Ik heb gegeten.|Saya sudah makan.
+fr:a1-040=J’ai mangé.|Saya sudah makan.
+es:a2-001,a2-002=He comido.|Saya sudah makan.
+## Lampau dengan «adalah» untuk kata kerja gerak|Pergi, datang, dan pulang memakai sein, zijn, être, bukan «punya».|Di Prancis bentuk ketiganya ikut jenis kelamin: elle est partie.
+de:a2-037=Ich bin nach Hause gegangen.|Saya sudah pulang.
+nl:a2-030=Ik ben naar huis gegaan.|Saya sudah pulang.
+fr:a1-041,a2-008=Je suis allé à la maison.|Saya sudah pulang.
+## Akan = «pergi» + kata kerja|Kata «pergi» dipakai untuk rencana, seperti «going to».|Spanyol menyisipkan a; Prancis dan Portugis tidak.
+fr:a1-006=Je vais manger.|Saya akan makan.
+es:a1-012=Voy a comer.|Saya akan makan.
+pt:a1-016=Vou comer.|Saya akan makan.
+nl:a2-010=Ik ga eten.|Saya akan makan.
+en:a1-126=I'm going to eat.|Saya akan makan.
+## Baru saja|Pola «datang dari» atau «menyelesaikan dari» + kata kerja.|Spanyol dan Portugis memakai acabar de, Prancis venir de.
+fr:a1-039=Je viens de manger.|Saya baru saja makan.
+es:a2-020=Acabo de comer.|Saya baru saja makan.
+pt:a1-021=Acabei de comer.|Saya baru saja makan.
+## Sedang berlangsung|Kata bantu «berada» + bentuk khusus kata kerja, sepadan dengan «sedang …».|Jerman, Prancis, dan Rusia cukup memakai bentuk kini biasa.
+en:a1-031=I am eating.|Saya sedang makan.
+es:a1-030=Estoy comiendo.|Saya sedang makan.
+pt:a1-017=Estou comendo.|Saya sedang makan.
+ja:n5-038=食べています。|Saya sedang makan.
+ko:topik2-011=먹고 있어요.|Saya sedang makan.
+zh:h1-031,h1-081,h1-112=我正在吃饭。|Saya sedang makan.
+tr:a1-015=Yemek yiyorum.|Saya sedang makan.
+## Dua macam lampau: kejadian dan latar|Satu bentuk untuk kejadian yang selesai, satu lagi untuk kebiasaan atau suasana waktu itu.|Di Prancis kejadiannya memakai passé composé, bukan satu kata.
+es:a2-003,a2-006,a2-007=Llovía cuando llegué.|Waktu saya tiba, sedang hujan.
+pt:a1-018,a1-020,a2-002=Chovia quando cheguei.|Waktu saya tiba, sedang hujan.
+fr:a1-040,a2-001,a2-002=Il pleuvait quand je suis arrivé.|Waktu saya tiba, sedang hujan.
+## Benda punya jenis kelamin|Setiap benda maskulin atau feminin, dan kata sandang serta sifatnya ikut. Benda serapan sering berjenis sama di ketiga bahasa Roman.|Ada yang berbeda: la sal (Spanyol) tetapi o sal (Portugis), le sel (Prancis).
+fr:a1-010,a1-011,a1-013=la maison, le livre|rumah, buku
+es:a1-004=la casa, el libro|rumah, buku
+pt:a1-006=a casa, o livro|rumah, buku
+ar:a1-005=البَيْتُ، المَدْرَسَةُ|rumah, sekolah
+## Tiga jenis benda|Maskulin, feminin, netral. Rusia bisa ditebak dari huruf akhirnya; Jerman sebaiknya dihafal bersama artikelnya.|Jenis benda yang sama tidak selalu cocok antarbahasa.
+de:a1-013,a1-014,a1-015=der Tisch, die Lampe, das Buch|meja, lampu, buku
+ru:a1-003=стол, лампа, окно|meja, lampu, jendela
+## Dua kelompok kata sandang Belanda dan Jerman|Kata het hampir selalu das, kata de hampir selalu der atau die.|Perkecualian perlu dihafal: de auto tetapi das Auto.
+nl:a1-031,a1-032,a1-040,a1-041=het huis, de tafel|rumah, meja
+de:a1-013,a1-014,a1-015=das Haus, der Tisch|rumah, meja
+## Kata sifat ikut benda|Ujung kata sifat berubah menurut jenis dan jumlah bendanya.|Prancis, Spanyol, Portugis, dan Arab biasanya menaruh sifat di belakang benda, seperti bahasa Indonesia.
+fr:a1-015,a1-016=une maison blanche|rumah putih
+es:a1-016=una casa blanca|rumah putih
+pt:a1-008=uma casa branca|rumah putih
+ru:a1-007=белый дом|rumah putih
+ar:a1-006=بَيْتٌ أَبْيَضُ|rumah putih
+eo:a1-009,a1-012=blankaj domoj|rumah-rumah putih
+## Preposisi dan kata sandang melebur|Dua kata pendek wajib menjadi satu.|Spanyol hanya punya dua gabungan (al, del); Portugis paling banyak.
+fr:a1-014=au cinéma, du pain|ke bioskop, roti
+es:a1-023=al cine, del norte|ke bioskop, dari utara
+pt:a1-009=ao cinema, do norte|ke bioskop, dari utara
+de:a2-032=ins Kino, im Norden|ke bioskop, di utara
+## Penggolong: benda dihitung dengan kata satuan|Angka tidak langsung bertemu benda, seperti «tiga ekor kucing» dan «dua orang teman». 本, 枚, 杯 dan 권, 잔 berasal dari kebiasaan Tionghoa yang sama.|Satuannya tidak selalu sama: buku memakai 本 di Mandarin, 冊 di Jepang, 권 di Korea.
+zh:h1-023,h1-043,h1-044=三本书|tiga buah buku
+ko:topik1-033=책 세 권|tiga buah buku
+## Partikel tanya di ujung kalimat|Kalimat berita + satu suku kata = pertanyaan. Seperti menambah «kah», hanya letaknya di akhir.|Turki mengikuti harmoni vokal: mi, mı, mu, mü.
+zh:h1-004,h1-055,h1-104=你好吗？|Apa kabar?
+ja:n5-003=元気ですか。|Apa kabar?
+tr:a1-006=İyi misin?|Apa kamu baik-baik saja?
+tl:a1-024=Mabuti ka ba?|Apa kamu baik-baik saja?
+## Kata tanya di depan kalimat|Satu kata di awal yang berarti «apakah».|Inggris tidak punya: urutan katanya yang dibalik.
+fr:a1-022=Est-ce que tu viens ?|Apakah kamu datang?
+eo:a1-020=Ĉu vi venas?|Apakah kamu datang?
+ar:a1-023=هَلْ تَأْتِي؟|Apakah kamu datang?
+## Bertanya dengan membalik urutan|Kata kerja atau kata bantu pindah ke depan pelaku.|Inggris butuh do untuk kata kerja biasa; Jerman dan Belanda langsung membalik kata kerjanya.
+en:a1-040=Are you tired?|Apa kamu lelah?
+de:a1-047=Bist du müde?|Apa kamu lelah?
+nl:a1-059=Ben je moe?|Apa kamu lelah?
+fr:a2-028=Es-tu fatigué ?|Apa kamu lelah?
+## Kata tanya ditaruh di tempat jawabannya|Seperti «Kamu makan apa?»: kata tanyanya tidak perlu pindah ke depan.|Jepang, Korea, dan Turki tetap menutup kalimat dengan kata kerja.
+zh:h1-002,h1-008,h1-057,h1-131=你吃什么？|Kamu makan apa?
+ja:n5-003=何を食べますか。|Kamu makan apa?
+ko:topik1-035=뭐 먹어요?|Kamu makan apa?
+tr:a1-033=Ne yiyorsun?|Kamu sedang makan apa?
+## Kata tanya W dan Q|Keluarga Inggris, Belanda, dan Jerman berawalan w; keluarga Prancis, Spanyol, dan Portugis berawalan qu. Kedua kelompok itu berasal dari akar purba yang sama.|Jebakan: wer = siapa, tetapi where = di mana; wo = di mana, tetapi who = siapa.
+en:a1-037,a1-039,a1-086,a1-092=what, who, where|apa, siapa, di mana
+de:a1-038,a1-039,a1-040,a1-044=was, wer, wo|apa, siapa, di mana
+nl:a1-057,a1-058=wat, wie, waar|apa, siapa, di mana
+fr:a1-023=quoi, qui, où|apa, siapa, di mana
+es:a1-010=qué, quién, dónde|apa, siapa, di mana
+pt:a1-027=o que, quem, onde|apa, siapa, di mana
+## Dua kata «tidak»|Satu kata untuk menyangkal benda («bukan»), satu untuk perbuatan («tidak»). Orang Indonesia sudah punya perasaan ini.|Di Mandarin yang dibedakan adalah waktunya: 不 untuk kini dan kebiasaan, 没 untuk yang belum atau tidak terjadi.
+ko:topik1-003,topik1-018=학생이 아니에요. 안 가요.|Bukan siswa. Tidak pergi.
+ar:a1-025,a1-026=لَسْتُ طَالِبًا. لَا أَذْهَبُ.|Saya bukan mahasiswa. Saya tidak pergi.
+tr:a1-005=Öğrenci değilim.|Saya bukan mahasiswa.
+zh:h1-012,h1-120,h1-121=不去。没去。|Tidak mau pergi. Tidak jadi pergi.
+## Kein dan geen: menyangkal benda|«Tidak ada satu pun»: dipakai untuk benda tanpa kata sandang tentu. Kata lain memakai nicht dan niet.|Kein ikut kasus dan jenis benda; geen tidak berubah.
+de:a1-022,a1-023,a1-024,a1-025,a1-026=Ich habe kein Geld.|Saya tidak punya uang.
+nl:a1-060,a1-061=Ik heb geen geld.|Saya tidak punya uang.
+## Doch dan jawel|«Siapa bilang? Iya, kok.» Khusus membantah pertanyaan negatif. Prancis punya si.|Inggris dan Spanyol tidak punya kata khusus ini.
+de:a1-050=Kommst du nicht? – Doch!|Kamu tidak datang? – Datang, kok!
+nl:a1-062=Kom je niet? – Jawel!|Kamu tidak datang? – Datang, kok!
+## Menyangkal dua kali itu benar|«Tidak melihat tidak apa-apa»: kedua kata negatif dipakai bersama dan artinya tetap satu kali «tidak».|Di Inggris, Jerman, dan Belanda baku, cukup satu.
+es:a2-018=No veo nada.|Saya tidak melihat apa-apa.
+pt:a1-028=Não vejo nada.|Saya tidak melihat apa-apa.
+fr:a1-021,a2-016=Je ne vois rien.|Saya tidak melihat apa-apa.
+ru:a1-033,a2-014=Я ничего не вижу.|Saya tidak melihat apa-apa.
+## Ada = punya|Satu kata dipakai untuk «ada» sekaligus «punya», mirip «ada uang?» dalam percakapan kita.|Jepang membedakan benda mati (ある) dan makhluk hidup (いる).
+zh:h1-021,h1-048,h1-130=我有时间。|Saya punya waktu.
+ko:topik1-004,topik1-037=시간이 있어요.|Saya ada waktu.
+ja:n5-016,n5-017=時間があります。|Saya ada waktu.
+tl:a1-013=May oras ako.|Saya punya waktu.
+tr:a1-007,a1-035=Zamanım var.|Saya punya waktu.
+pt:a1-004,a1-036=Tenho tempo. Tem tempo.|Saya punya waktu. Ada waktu.
+## Punya tanpa kata «punya»|Yang dipakai adalah «pada saya ada …».|Rusia mengubah bendanya kalau tidak ada: нет времени.
+ru:a1-025=У меня есть время.|Saya punya waktu.
+ar:a1-014=عِنْدِي وَقْتٌ.|Saya punya waktu.
+tr:a1-035=Vaktim var.|Saya punya waktu.
+ja:n5-016=時間があります。|Saya punya waktu.
+## Umur dengan kata «punya»|«Saya punya 20 tahun», bukan «saya adalah 20».|Inggris, Jerman, dan Belanda memakai «adalah»: I am 20.
+fr:a1-002=J’ai vingt ans.|Umur saya 20 tahun.
+es:a1-013=Tengo veinte años.|Umur saya 20 tahun.
+pt:a1-035=Tenho vinte anos.|Umur saya 20 tahun.
+## Ungkapan «ada» yang bentuknya beku|Satu bentuk untuk satu maupun banyak benda.|Inggris dan Belanda berubah untuk jamak: there are, er zijn.
+fr:a1-024=Il y a un problème.|Ada masalah.
+es:a1-003=Hay un problema.|Ada masalah.
+pt:a1-036=Há um problema.|Ada masalah.
+ar:a1-028=هُنَاكَ مُشْكِلَةٌ.|Ada masalah.
+en:a1-002=There is a problem.|Ada masalah.
+nl:a1-063,a1-092=Er is een probleem.|Ada masalah.
+## Suka = «menyenangkan bagi saya»|Yang disukai menjadi pelaku kalimat, orangnya menjadi penerima.|Portugis berbeda: gostar de memakai saya sebagai pelaku.
+es:a1-008=Me gusta el café.|Saya suka kopi.
+ru:a1-040=Мне нравится кофе.|Saya suka kopi.
+## Dua tingkat «kamu»|Satu untuk teman, satu untuk orang yang dihormati, seperti «kamu» dan «Anda». Tu, tú, du, ты seakar.|Vous dan вы juga berarti «kalian»; usted dan u memakai kata kerja orang ketiga.
+fr:a1-020=tu / vous|kamu / Anda
+es:a1-022=tú / usted|kamu / Anda
+de:a1-010,a1-012=du / Sie|kamu / Anda
+nl:a1-028,a1-029=jij / u|kamu / Anda
+ru:a1-005=ты / вы|kamu / Anda
+zh:h1-039=你 / 您|kamu / Anda
+## Sopan santun di ujung kata kerja|Tingkat hormat ditentukan oleh akhiran kata kerja, bukan hanya oleh kata gantinya.|Tagalog cukup menyelipkan po.
+ja:n5-001,n5-022=行きます。|Saya pergi. (sopan)
+ko:topik1-016,topik1-017=가요. 갑니다.|Saya pergi. (sopan, resmi)
+tl:a1-027=Aalis na po ako.|Saya pamit dulu. (sopan)
+## Partikel milik di tengah|«Saya の buku»: pemilik dulu, baru bendanya. 的, の, dan 의 menempati tempat yang sama.|Korea lisan sering membuang 의. Urutannya terbalik dari bahasa Indonesia.
+zh:h1-010,h1-076=我的书|buku saya
+ja:n5-004=私の本|buku saya
+ko:topik1-014=제 책|buku saya
+## Milik sebagai akhiran|Kata gantinya menempel di belakang benda, seperti «bukuku» dan «bukumu».|Turki boleh menambah kata ganti di depan (benim kitabım) sebagai penegas.
+tr:a1-013=kitabım|bukuku
+ar:a1-011=كِتَابِي|bukuku
+## Dua benda berdampingan = milik|Dua kata benda ditaruh berurutan tanpa «dari», seperti «buku guru».|Arab: benda dulu seperti bahasa Indonesia. Turki: pemilik dulu dan keduanya diberi akhiran.
+ar:a1-013=كِتَابُ المُعَلِّمِ|buku guru
+tr:a1-014=öğretmenin kitabı|buku guru
+## «Dari» untuk milik|De dan van menghubungkan benda dengan pemiliknya: «buku dari guru».|Inggris lebih suka ’s untuk orang.
+fr:a1-014=le livre de Paul|buku Paul
+es:a1-023=el libro de Pablo|buku Pablo
+pt:a1-011=o livro do Paulo|buku Paulo
+eo:a1-038=la libro de Paŭlo|buku Paul
+nl:a1-095=het boek van Paul|buku Paul
+## Ini, itu, dan itu yang jauh|Tiga jarak: dekat saya, dekat kamu, jauh dari keduanya. Bahasa Indonesia cuma punya dua.|Di Portugis lisan, este dan esse sering bercampur.
+ja:=この・その・あの|ini, itu, itu (jauh)
+ko:topik1-036=이, 그, 저|ini, itu, itu (jauh)
+es:a1-019,a1-039=este, ese, aquel|ini, itu, itu (jauh)
+pt:a1-010=este, esse, aquele|ini, itu, itu (jauh)
+tr:a1-008=bu, şu, o|ini, itu, itu (jauh)
+tl:a1-012=ito, iyan, iyon|ini, itu, itu (jauh)
+## Dua kata untuk «tahu»|Satu untuk fakta atau keterampilan, satu untuk kenal orang dan tempat.|Inggris memakai know untuk keduanya.
+fr:a1-009=savoir / connaître|tahu / kenal
+es:a1-025=saber / conocer|tahu / kenal
+pt:a1-040,a1-041=saber / conhecer|tahu / kenal
+de:a1-005=wissen / kennen|tahu / kenal
+## Jam setengah menunjuk jam berikutnya|Halb drei dan half drie = setengah tiga = 02.30, persis seperti di Indonesia.|Half past three di Inggris justru 03.30.
+de:a1-060=halb drei|setengah tiga (02.30)
+nl:a1-101=half drie|setengah tiga (02.30)
+ru:a1-030=половина третьего|setengah tiga (02.30)
+## Satuan dibaca sebelum puluhan|Einundzwanzig = «satu dan dua puluh». Ketiganya membaca satuan sebelum puluhan.|Saat menulis angka yang didengar, tunggu sampai puluhannya disebut.
+de:a1-054=einundzwanzig|dua puluh satu
+nl:a1-066=eenentwintig|dua puluh satu
+ar:a2-029=وَاحِدٌ وَعِشْرُونَ|dua puluh satu
+## Angka Tionghoa|一 二 三, いち に さん, 일 이 삼 berasal dari satu sistem yang sama. Puluhan disusun «dua-sepuluh».|Jepang dan Korea juga punya angka asli untuk menghitung benda.
+zh:h1-042=二十三|dua puluh tiga
+ko:topik1-032=이십삼|dua puluh tiga
+## Puluhan dibaca sebelum satuan|Sama seperti «dua puluh tiga» dalam bahasa Indonesia.|Prancis berubah aneh mulai 70: soixante-dix.
+tr:a1-031=yirmi üç|dua puluh tiga
+es:a1-040=veintitrés|dua puluh tiga
+pt:a1-034=vinte e três|dua puluh tiga
+fr:a1-045=vingt-trois|dua puluh tiga
+## Lebih … daripada|Satu kata «lebih» di depan sifat: plus, más, mais, pli, mas, daha.|Inggris, Jerman, dan Belanda menempelkan -er pada sifat pendek: kleiner, kleiner, smaller.
+fr:a2-017=plus grand que|lebih besar daripada
+es:a1-033=más grande que|lebih besar daripada
+pt:a1-030=mais alto do que|lebih tinggi daripada
+eo:a2-020=pli granda ol|lebih besar daripada
+tl:a1-031=mas malaki kaysa|lebih besar daripada
+tr:a1-027=-den daha büyük|lebih besar daripada
+## Pembanding menempel pada patokannya|«Dari kucing, anjing besar»: patokannya disebut dulu lalu diberi penanda.|Mandarin memakai 比 di depan patokannya.
+ja:n5-048=犬は猫より大きいです。|Anjing lebih besar daripada kucing.
+ko:topik2-028=개가 고양이보다 커요.|Anjing lebih besar daripada kucing.
+tr:a1-027=Köpek kediden büyük.|Anjing lebih besar daripada kucing.
+zh:h1-078,h1-079=狗比猫大。|Anjing lebih besar daripada kucing.
+## Sama … seperti|Dua kata mengapit sifatnya.|Prancis memakai aussi … que, Jerman so … wie.
+fr:a2-017=aussi grand que|sebesar
+es:a2-015=tan grande como|sebesar
+pt:a2-016=tão grande quanto|sebesar
+nl:a2-050=even groot als|sebesar
+## Ingin + kata kerja bentuk dasar|«Mau» diikuti langsung kata kerja kamus. Vouloir, willen, wollen seakar.|Jerman ich will terdengar menuntut; yang sopan ich möchte.
+fr:a1-007=Je veux dormir.|Saya mau tidur.
+es:a1-026=Quiero dormir.|Saya mau tidur.
+nl:a1-024,a2-029=Ik wil slapen.|Saya mau tidur.
+de:a2-013=Ich will schlafen.|Saya mau tidur.
+ru:a1-018=Я хочу спать.|Saya mau tidur.
+zh:h1-065,h1-129=我想睡觉。|Saya ingin tidur.
+## Ingin sebagai akhiran|Keinginan ditempelkan pada kata kerjanya.|Di Jepang dan Korea, untuk orang lain dipakai bentuk berbeda (たがる, -고 싶어 하다).
+ja:n5-034=寝たいです。|Saya ingin tidur.
+ko:topik1-027=자고 싶어요.|Saya ingin tidur.
+tr:a1-022=Uyumak istiyorum.|Saya ingin tidur.
+## Harus: «ada yang harus di-»|Tener que dan ter que dibangun dari «punya»; hay que dan il faut tidak menyebut orangnya.|Deber dan devoir juga berarti «berutang».
+es:a2-021=Tengo que trabajar.|Saya harus bekerja.
+pt:a1-023=Tenho que trabalhar.|Saya harus bekerja.
+fr:a1-007,a1-044=Je dois travailler.|Saya harus bekerja.
+## Müssen, moeten, must|Seakar dan berarti «harus».|Nicht müssen = tidak perlu, sama dengan niet hoeven; tetapi must not = dilarang!
+de:a1-007,a2-011=Ich muss gehen.|Saya harus pergi.
+nl:a1-025,a2-085=Ik moet gaan.|Saya harus pergi.
+## Harus: «kalau tidak …, tidak jadi»|Jepang dan Korea membangun «harus» dari syarat.|Jepang dua kali menyangkal (なければならない), Korea satu kali syarat (-아야 되다).
+ja:n5-074,n5-075,n4-044,n4-045=行かなければなりません。|Saya harus pergi.
+ko:topik2-008=가야 돼요.|Saya harus pergi.
+## Tolong: «lakukan untukku»|Kata kerja + «beri». 주다 dan くれる/ください sama-sama berasal dari «memberi».|Turki memakai verba + misin: Açar mısın?
+ja:n5-021,n5-037=待ってください。|Tolong tunggu.
+ko:topik1-030,topik1-044=기다려 주세요.|Tolong tunggu.
+## Mencoba = «lakukan dan lihat»|みる dan 보다 berarti «melihat», dipakai di belakang kata kerja untuk «coba …».|Mandarin mengulang kata kerjanya atau menambah 看: 试试看.
+ja:n4-022=食べてみてください。|Coba dimakan.
+ko:topik2-012=먹어 보세요.|Coba dimakan.
+## Pernah = «ada pengalaman»|«Hal pernah makan itu ada»: susunannya sama persis.|Mandarin cukup menambah 过.
+ja:n5-080=行ったことがあります。|Saya pernah pergi.
+ko:topik2-013,topik2-059=간 적이 있어요.|Saya pernah pergi.
+## Bisa = «ada caranya»|こと が できる dan -(으)ㄹ 수 있다 sama-sama menjadikan kata kerja benda dulu.|Korea memakai «ada/tidak ada», Jepang memakai «jadi bisa».
+ja:n4-028=泳ぐことができます。|Saya bisa berenang.
+ko:topik1-028=수영할 수 있어요.|Saya bisa berenang.
+## Boleh dan tidak boleh|«Walau … tidak apa-apa» dan «kalau … tidak jadi».|てもいい = -아도 되다; てはいけない = -(으)면 안 되다.
+ja:n5-039,n5-040=入ってもいいですか。|Boleh masuk?
+ko:topik2-065,topik2-058=들어가도 돼요?|Boleh masuk?
+## Sambil|ながら dan -(으)면서 menempel pada kegiatan pertama; kegiatan utama di belakang.|Pelakunya harus sama.
+ja:n4-058=音楽を聞きながら勉強します。|Belajar sambil mendengar musik.
+ko:topik2-017=음악을 들으면서 공부해요.|Belajar sambil mendengar musik.
+tr:a2-009=Müzik dinleyerek çalışıyorum.|Belajar sambil mendengar musik.
+## Keterangan panjang di depan benda|«Kemarin-beli buku» = buku yang dibeli kemarin. Tidak ada kata «yang», dan urutannya terbalik dari bahasa Indonesia.|Mandarin tetap memakai 的 sebagai penghubung.
+ja:=昨日買った本|buku yang dibeli kemarin
+ko:topik2-026=어제 산 책|buku yang dibeli kemarin
+zh:h1-075,h1-076=昨天买的书|buku yang dibeli kemarin
+tr:a2-012=gelen adam|orang yang datang
+## Yang = que|Satu kata untuk orang dan benda. Urutannya sama dengan bahasa Indonesia.|Prancis membedakan qui (pelaku) dan que (yang dikenai).
+es:a1-036,a2-028=el libro que leo|buku yang saya baca
+pt:a2-013=o livro que leio|buku yang saya baca
+fr:a2-012=le livre que je lis|buku yang saya baca
+## Bahwa = que, dass, dat, that, ke, что|Kata kecil pembuka isi pikiran atau ucapan.|Inggris boleh membuang that; yang lain tidak.
+fr:a2-012=Je pense que oui.|Saya kira iya.
+es:a1-036=Creo que sí.|Saya kira iya.
+pt:a2-019=Acho que sim.|Saya kira iya.
+de:a2-051=Ich glaube, dass er kommt.|Saya kira dia datang.
+nl:a2-059=Ik denk dat hij komt.|Saya kira dia datang.
+eo:a1-042=Mi pensas, ke li venos.|Saya kira dia akan datang.
+## Kalau: si, se, se|Syarat nyata memakai bentuk kini: «kalau hujan, …».|Portugis memakai se untuk «kalau» dan untuk «diri»; Turki punya akhiran -se dengan arti «kalau», kebetulan mirip.
+es:a2-026=Si llueve, me quedo.|Kalau hujan, saya tinggal.
+pt:a2-020=Se chover, eu fico.|Kalau hujan, saya tinggal.
+tr:a2-005=Yağmur yağarsa kalırım.|Kalau hujan, saya tinggal.
+## Kalau ditempel di belakang|Syaratnya berupa akhiran, bukan kata di depan.|Jepang punya empat bentuk (と, ば, たら, なら); Korea cukup -(으)면.
+ja:n4-038,n4-039,n4-041=雨が降ったら、行きません。|Kalau hujan, saya tidak pergi.
+ko:topik1-026=비가 오면 안 가요.|Kalau hujan, saya tidak pergi.
+tr:a2-005=Yağmur yağarsa gitmem.|Kalau hujan, saya tidak pergi.
+## Kata kerja untuk diri sendiri|Mandi, bangun, dan bernama memakai kata ganti diri: se laver, lavarse, sich waschen.|Rusia menempelkannya di ujung: мыться. Portugis Brasil sering membuangnya.
+fr:a1-031,a2-007=Je me lave.|Saya mandi.
+es:a1-015=Me lavo.|Saya membasuh diri.
+pt:a1-025=Eu me lavo.|Saya membasuh diri.
+de:a2-014,a2-015=Ich wasche mich.|Saya membasuh diri.
+nl:a2-007,a2-008=Ik was me.|Saya membasuh diri.
+ru:a1-012=Я моюсь.|Saya membasuh diri.
+eo:a1-028,a1-030=Mi lavas min.|Saya membasuh diri.
+## Akar tiga huruf|Kata-kata sekeluarga dibangun dari akar yang sama: k-t-b melahirkan buku, penulis, dan perpustakaan. Indonesia dan Turki menyerap banyak hasilnya.|Kata serapannya bisa bergeser arti: مَكْتَب = kantor.
+ar:a1-016,a2-016,a2-017=كِتَابٌ، كَاتِبٌ، مَكْتَبَةٌ|buku, penulis, perpustakaan
+tr:=kitap, kâtip, mektup|buku, juru tulis, surat
+id:=kitab, katib, maktab|serapan Arab
+## Kata menempel akhiran demi akhiran|Satu kata bisa menjadi satu kalimat, dan tiap akhiran punya satu tugas.|Turki dan Korea menyesuaikan vokalnya dengan kata di depannya.
+tr:a1-001,a1-011,a1-012=evlerimizde|di rumah-rumah kami
+ko:topik1-010,topik1-016=학교에서만|hanya di sekolah
+ja:n5-010,n5-055=学校でだけ|hanya di sekolah
+## Di dan ke memakai akhiran atau partikel|Tujuan: に, 에, -e. Tempat kegiatan: で, 에서, -de.|Turki memakai -de untuk semua «di»; Jepang dan Korea membedakan berada dan berkegiatan.
+ja:n5-008,n5-010,n5-086=学校に行く。学校で食べる。|Pergi ke sekolah. Makan di sekolah.
+ko:topik1-009,topik1-010=학교에 가요. 학교에서 먹어요.|Pergi ke sekolah. Makan di sekolah.
+tr:a1-010,a1-011=Okula gidiyorum. Okulda yiyorum.|Pergi ke sekolah. Makan di sekolah.
+## Satu preposisi, dua kasus: ke atau di|Gerak menuju memakai akusatif, berada memakai kasus lain.|Kasus untuk «berada»: Jerman datif, Rusia preposisional.
+de:a1-080,a1-081,a2-033,a2-034=in die Schule / in der Schule|ke sekolah / di sekolah
+ru:a1-021,a1-022=в школу / в школе|ke sekolah / di sekolah
+## Preposisi sekeluarga|In, mit/met, für/voor/for, von/van, über/over, unter/onder/under seakar dan pemakaiannya sering sejajar.|Jebakan: auf Deutsch = in het Duits = in German; nach Hause = naar huis, tetapi bij ≠ by.
+de:a1-077,a1-080,a1-082,a1-090=in, mit, für, unter|di, dengan, untuk, di bawah
+nl:a1-071,a1-075,a1-097,a2-096=in, met, voor, onder|di, dengan, untuk, di bawah
+en:a1-051,a1-095,a1-101=in, for, under|di, untuk, di bawah
+## Preposisi Roman|En, de, con, para, por dipakai hampir sama di Spanyol dan Portugis.|Por dan para juga dibedakan: por = sebab atau lewat, para = tujuan. Prancis memakai par dan pour.
+es:a1-021,a1-035=en, de, con, para|di, dari, dengan, untuk
+pt:a1-032=em, de, com, para|di, dari, dengan, untuk
+fr:a1-028,a2-025=en, de, avec, pour|di, dari, dengan, untuk
+## Dan, tetapi, atau|Kata sambung paling dasar; hafal satu kali, tebak yang lain.|Aber, pero, но berdiri sendiri. Jangan tertukar: Belanda of = atau, Inggris of = dari.
+en:a1-064,a1-108,a1-109=and, but, or|dan, tetapi, atau
+de:a2-045,a2-046,a2-048=und, aber, oder|dan, tetapi, atau
+nl:a2-053,a2-054,a2-055=en, maar, of|dan, tetapi, atau
+fr:a1-036=et, mais, ou|dan, tetapi, atau
+es:a1-028=y, pero, o|dan, tetapi, atau
+pt:a1-029=e, mas, ou|dan, tetapi, atau
+tl:a1-029=at, pero, o|dan, tetapi, atau
+eo:a1-045,a1-047,a1-041=kaj, sed, aŭ|dan, tetapi, atau
+## Ve dan wa: kata hubung Arab|Ve berasal dari وَ. Banyak kata hubung Turki lain juga dari Arab atau Persia: ama (أَمَّا), çünkü, hem.|Di Turki lisan, «dan» lebih sering ile.
+tr:a1-030=sen ve ben|kamu dan aku
+ar:a1-031=أَنْتَ وَأَنَا|kamu dan aku
+## Juga|Ditempel sesudah kata yang dimaksud, menggantikan penanda topik atau pelaku.|も dan 도 tidak pernah di awal kalimat, sama seperti din di Tagalog dan de di Turki.
+ja:n5-005=私も行きます。|Saya juga pergi.
+ko:topik1-011=저도 가요.|Saya juga pergi.
+tl:a1-028=Ako rin.|Saya juga.
+## Hanya + kalimat negatif|«Selain … tidak ada»: しか…ない dan 밖에…없다.|Bentuk biasa tanpa penyangkal: だけ dan 만.
+ko:topik1-012,topik2-034=하나만 있어요.|Cuma ada satu.
+ja:n5-055=一つだけあります。|Cuma ada satu.
+## Sudah, belum, masih|Dua kata pendek yang bekerja berpasangan seperti «sudah» dan «belum».|Tagalog: na = sudah, pa = masih, hindi pa = belum. Jepang: もう dan まだ.
+tl:a1-026,a1-034,a1-035=Kumain na ako.|Saya sudah makan.
+ja:n5-044,n5-045,n5-096=もう食べました。|Saya sudah makan.
+pt:a2-018=Já comi.|Saya sudah makan.
+zh:h1-032,h1-082=我吃了。|Saya sudah makan.
+## Jangan|Kata larangan khusus di depan kata kerja, seperti «jangan».|Arab memakai لا + bentuk khusus; Turki menyisipkan -me- di dalam kata kerja.
+zh:h1-036,h1-054=别走！|Jangan pergi!
+tl:a1-015=Huwag kang umalis!|Jangan pergi!
+ar:a2-012=لَا تَذْهَبْ!|Jangan pergi!
+ko:topik2-010=가지 마세요!|Jangan pergi!
+## Ayo|Bentuk «kita» dari kata kerja menjadi ajakan.|Jepang ましょう = Korea -(으)ㅂ시다; ませんか = -(으)ㄹ까요? lebih halus.
+ja:n5-024,n5-023=行きましょう。|Ayo pergi.
+ko:topik2-002,topik2-001=갑시다.|Ayo pergi.
+fr:a1-033=Allons-y !|Ayo pergi!
+tr:a1-021=Gidelim.|Ayo pergi.
+nl:a1-027=Zullen we gaan?|Yuk, pergi?
+## Jamak tidak wajib|Cukup dari konteks atau angkanya, seperti «tiga buku», bukan «tiga buku-buku».|Turki dan Tagalog punya -ler dan mga, tetapi Turki tidak memakainya sesudah angka.
+ja:=本が三冊|tiga buku
+ko:topik1-033=책 세 권|tiga buku
+zh:h1-023=三本书|tiga buku
+tr:a1-003=üç kitap|tiga buku
+tl:a1-008=tatlong libro|tiga buku
+## Jamak dengan -s|Tinggal tambah -s, atau -es sesudah konsonan.|Di Prancis -s ditulis tetapi tidak dibunyikan; Belanda lebih sering -en.
+en:a1-024=books|buku-buku
+fr:a1-013=livres|buku-buku
+es:a1-005=libros|buku-buku
+pt:a1-007=livros|buku-buku
+nl:a1-035,a1-036=tafels, boeken|meja-meja, buku-buku
+## Nisbah -i|Akhiran -i pada asal-usul sama dengan «duniawi», «insani», dan «Islami» yang kita serap.|Perempuan di Arab: -iyyah.
+ar:a1-009=إِسْلَامِيٌّ، دُنْيَوِيٌّ|Islami, duniawi
+id:=Islami, duniawi|Islami, duniawi
+## Akhiran kecil dan sayang|-je, -chen, -ito, dan -inho membuat benda jadi mungil atau akrab. Di Belanda, Spanyol, dan Portugis ini sangat sering dipakai.|Di Belanda dan Jerman hasilnya selalu netral: het huisje, das Häuschen.
+nl:a1-039=het huisje|rumah mungil
+de:=das Häuschen|rumah mungil
+es:=la casita|rumah mungil
+pt:=a casinha|rumah mungil
+## Aspek lebih penting daripada waktu|Yang ditandai adalah selesai atau belum, bukan kapan. Dekat dengan «sudah» dan «sedang» kita.|Rusia memakai pasangan kata kerja, Mandarin memakai partikel, Tagalog mengulang suku kata.
+zh:h1-032,h1-083=我吃了。|Sudah kumakan.
+ru:a1-015=Я съел.|Sudah kumakan habis.
+tl:a1-018=Kumain ako.|Saya sudah makan.
+## Perhatikan huruf w, v, dan f|Jerman w dibaca v, v sering dibaca f. Belanda di tengah-tengah.|Karena itu Wasser berbunyi «vasser», padahal water Inggris «woter».
+de:a0-005=Wasser, Vater|air, ayah
+nl:a1-009,a1-090=water, vader|air, ayah
+## Konsonan akhir kehilangan suara|d dibaca t dan b dibaca p di ujung kata, sama seperti «abad» dan «sebab» di lidah Indonesia.|Hurufnya muncul lagi kalau ada akhiran: Hund, Hunde.
+de:a0-006=Hund|anjing
+ru:a0-003=хлеб|roti
+tr:a1-002=kitap, kitabı|buku, bukunya
+## Vokal depan bulat|ü, ö Jerman dan Turki sama bunyinya; Prancis menulisnya u dan eu, Belanda uu dan eu, Mandarin ü.|Bulatkan bibir seperti «u» lalu ucapkan «i».
+de:a0-003=über, schön|di atas, indah
+tr:a0-004=üç, göz|tiga, mata
+fr:a0-004=lune, peu|bulan, sedikit
+nl:a1-083,a1-003=uur, neus|jam, hidung
+zh:a0-006=女|perempuan
+## Vokal lewat hidung|Huruf n atau m sesudah vokal tidak diucapkan sebagai konsonan.|Portugis menandainya dengan ã dan õ.
+fr:a0-002=bon, pain|bagus, roti
+pt:a0-001=bom, pão|bagus, roti
+## Tekanan dan vokal yang melemah|Vokal o tanpa tekanan terdengar lain: Rusia menjadi a, Portugis menjadi u.|Spanyol dan Esperanto menjaga semua vokal tetap utuh.
+ru:a0-001=молоко («malako»)|susu
+pt:a0-002=leite («leiti»)|susu
+## Kata ganti orang sebagai pelaku|Setiap orang punya kata sendiri, dan kata kerja mengikutinya.|Di Spanyol, Portugis, Turki, dan Arab kata ganti sering dihilangkan, karena akhiran kata kerja sudah menunjukkan orangnya.
+en:a1-006,a1-066,a1-007=I, you, he, she, we, they|saya, kamu, dia, kami, mereka
+nl:a1-030,a1-091,a1-042..050=ik, jij, hij, zij, wij, zij|saya, kamu, dia, kami, mereka
+de:a1-027..035,a1-011=ich, du, er, sie, wir, sie|saya, kamu, dia, kami, mereka
+pt:a1-012=eu, você, ele, ela, nós, eles|saya, kamu, dia, kami, mereka
+eo:a1-022=mi, vi, li, ŝi, ni, ili|saya, kamu, dia, kami, mereka
+ar:a1-010=أَنَا، أَنْتَ، هُوَ، هِيَ، نَحْنُ، هُمْ|saya, kamu, dia, kami, mereka
+tl:a1-009=ako, ikaw, siya, kami, sila|saya, kamu, dia, kami, mereka
+zh:h1-115,h1-116,h1-142=我、你、他、她、我们、他们|saya, kamu, dia, kami, mereka
+## Kata ganti berubah kalau menjadi objek|Saya sebagai pelaku dan saya sebagai objek memakai kata yang berbeda. Dalam bahasa Indonesia, «saya» tetap «saya».|Prancis, Spanyol, dan Portugis menaruh objek di depan kata kerja; Inggris, Belanda, dan Jerman di belakangnya.
+en:a1-003,a1-067..071=She sees me.|Dia melihat saya.
+nl:a1-114,a1-115=Ze ziet mij.|Dia melihat saya.
+de:a2-021..029=Sie sieht mich.|Dia melihat saya.
+fr:a2-009=Elle me voit.|Dia melihat saya.
+es:a1-034=Ella me ve.|Dia melihat saya.
+pt:a2-010=Ela me vê.|Dia melihat saya.
+ar:a2-007=هِيَ تَرَانِي.|Dia melihat saya.
+## Objek «kepadaku»: me, te, le, lui|Penerima juga punya kata ganti sendiri, dan letaknya di depan kata kerja.|Orang ketiga berbeda: le di Spanyol, lui di Prancis, lhe di Portugis. Orang Brasil lebih sering berkata «para ele».
+fr:a2-010=Il me parle.|Dia berbicara kepadaku.
+es:a2-011=Él me habla.|Dia berbicara kepadaku.
+pt:a2-011=Ele me disse tudo.|Dia memberitahuku semuanya.
+## Kata ganti sesudah kata depan|Sesudah kata depan dipakai bentuk khusus, bukan bentuk pelaku.|«Denganku» punya bentuk yang menyatu di Spanyol (conmigo) dan Portugis (comigo).
+fr:a1-034=C’est pour moi.|Ini untukku.
+es:a1-032=Es para mí.|Ini untukku.
+pt:a2-012=É para mim.|Ini untukku.
+tl:a1-011=Para sa akin ito.|Ini untukku.
+## Milikku, milikmu: kata di depan benda|Kata milik berdiri di depan benda, kebalikan dari «buku saya».|Di bahasa Roman, Jerman, dan Rusia kata milik ikut jenis atau jumlah bendanya. Di Inggris dan Belanda hampir tidak berubah.
+en:a1-008,a1-044,a1-072..076,a2-047=my book|buku saya
+nl:a1-116=mijn boek|buku saya
+fr:a1-017=mon livre|buku saya
+es:a1-018=mi libro|buku saya
+eo:a1-032=mia libro|buku saya
+ru:a1-006=моя книга|buku saya
+tl:a1-010,a1-011=ang aking libro|buku saya
+## Milikku tanpa bendanya|Kalau bendanya sudah jelas, cukup satu kata: «punyaku».|Turki memakai akhiran -ki; Esperanto dan Rusia memakai kata yang sama dengan «-ku».
+en:a2-003,a2-159..163=This is mine.|Ini punyaku.
+tr:a2-023=Bu benimki.|Ini punyaku.
+eo:a1-034=Ĉi tiu estas mia.|Ini punyaku.
+ru:a1-006=Это моё.|Ini punyaku.
+## Milik pelakunya sendiri|Ada kata khusus untuk «miliknya sendiri», jadi tidak tertukar dengan milik orang lain.|Rusia memakainya untuk semua orang, Esperanto hanya untuk orang ketiga.
+eo:a1-033,a1-029=Li amas sian patrinon.|Dia menyayangi ibunya sendiri.
+ru:a2-012=Он любит свою маму.|Dia menyayangi ibunya sendiri.
+## Ini dan itu: dua jarak|Cukup dua kata: yang dekat dan yang jauh, seperti «ini» dan «itu».|Di Jerman dan Prancis sehari-hari jaraknya sering tidak dibedakan.
+en:a1-009,a1-010,a1-042,a1-043,a1-077..079,a2-007=this, that|ini, itu
+zh:h1-011,h1-040,h1-088,h1-139,h1-140,h1-144=这，那|ini, itu
+ru:a1-002,a1-009=этот, тот|ini, itu
+ar:a1-012,a2-004=هَذَا، ذَلِكَ|ini, itu
+eo:a2-001,a2-002,a2-005,a2-056=ĉi tiu, tiu|ini, itu
+fr:a1-018=cet homme-ci, cet homme-là|pria ini, pria itu
+## Di sini dan di sana|Kata tempat dibuat dari keluarga kata yang sama dengan «ini» dan «itu».|Jepang dan Tagalog punya tiga jarak: dekat saya, dekat kamu, jauh dari keduanya.
+en:a1-104,a1-105=here, there|di sini, di sana
+zh:h1-087,h1-143=这儿，那儿|di sini, di sana
+eo:a2-014,a2-058=ĉi tie, tie|di sini, di sana
+nl:a2-073=hier, daar|di sini, di sana
+## Sangat dan terlalu|Kata penguat berdiri tepat di depan sifat, seperti «sangat besar».|Muy, très, dan zeer hanya untuk sifat. Untuk «makan banyak» pakai mucho, beaucoup, veel.
+en:a1-062,a2-107,a2-108,a2-049=very big; too big|sangat besar; terlalu besar
+nl:a2-078,a2-117..119=heel groot; te groot|sangat besar; terlalu besar
+fr:a1-037=très grand; trop grand|sangat besar; terlalu besar
+es:a1-027,a2-017=muy grande; demasiado grande|sangat besar; terlalu besar
+pt:a1-031=muito grande; grande demais|sangat besar; terlalu besar
+zh:h1-068,h1-123..124,h1-027,h2-188=很大；太大了|besar; terlalu besar
+ja:n5-015,n5-082=とても大きい、大きすぎる|sangat besar, terlalu besar
+## Paling|Tingkat tertinggi: satu kata di depan sifat, atau bentuk sifat yang berubah.|Mandarin, Jepang, Korea, Turki, dan Rusia menaruh satu kata di depan dan sifatnya tetap. Jerman, Belanda, dan Inggris mengubah akhirannya.
+en:a2-117,a2-123=the biggest|yang paling besar
+nl:a2-052=de grootste|yang paling besar
+fr:a2-020=le plus grand|yang paling besar
+pt:a2-015=o maior|yang paling besar
+eo:a2-060,a2-021=la plej granda|yang paling besar
+zh:h1-125,h2-002=最大的|yang paling besar
+ja:n5-047,n5-050=一番大きい|paling besar
+ar:a1-032,a1-035=أَكْبَرُ بَيْتٍ|rumah paling besar
+## Lebih baik, lebih buruk: bentuk khusus|«Lebih baik» tidak dibuat dari kata «baik» dengan cara biasa. Bentuknya harus dihafal sendiri.|Better, beter, besser sekeluarga; meilleur, mejor, melhor juga sekeluarga.
+en:a2-119=good, better|baik, lebih baik
+nl:a2-046=goed, beter|baik, lebih baik
+fr:a2-019=bon, meilleur|baik, lebih baik
+es:a2-016=bueno, mejor|baik, lebih baik
+ru:a2-015=хороший, лучше|baik, lebih baik
+## Kata keterangan dengan akhiran -mente|Kata sifat bentuk feminin ditambah -mente atau -ment menjadi kata keterangan.|Di Inggris akhirannya -ly, di Esperanto -e. Fungsinya sama.
+fr:a2-026=lentement|dengan lambat
+pt:a2-017=lentamente|dengan lambat
+en:a2-105,a2-112=slowly|dengan lambat
+eo:a2-025,a2-011=malrapide|dengan lambat
+## Selalu, sering, kadang, tidak pernah|Kata kekerapan membentuk satu tangga dari 100 persen ke 0 persen. Hafal satu tangga, lalu cocokkan di bahasa lain.|Di Prancis, Spanyol, Portugis, Rusia, dan Turki, «tidak pernah» tetap memerlukan kata «tidak».
+en:a1-061,a2-036,a2-199=always, often, sometimes, never|selalu, sering, kadang, tidak pernah
+nl:a2-076,a2-108..111=altijd, vaak, soms, nooit|selalu, sering, kadang, tidak pernah
+fr:a1-046,a2-015,a2-031=toujours, souvent, parfois, jamais|selalu, sering, kadang, tidak pernah
+es:a1-041=siempre, a menudo, a veces, nunca|selalu, sering, kadang, tidak pernah
+tr:a1-034=her zaman, sık sık, bazen, hiç|selalu, sering, kadang, tidak pernah
+zh:h1-033,h1-073,h1-114,h2-141=总是、常常、有时、从不|selalu, sering, kadang, tidak pernah
+ja:n5-058=いつも、よく、時々、全然|selalu, sering, kadang, sama sekali tidak
+ar:a2-031=دَائِمًا، أَحْيَانًا، أَبَدًا|selalu, kadang, tidak pernah
+## Jam: «lewat» dan «kurang»|Menit dihitung lewat dari jam sebelumnya atau kurang ke jam berikutnya.|Inggris, Belanda, Jerman menyebut menit dulu. Prancis dan Spanyol menyebut jam dulu.
+en:a1-111,a1-112,a2-079=a quarter past two; a quarter to three|dua lewat seperempat; tiga kurang seperempat
+nl:a1-069,a1-102,a1-103=kwart over twee; kwart voor drie|dua lewat seperempat; tiga kurang seperempat
+de:a1-103,a1-104=Viertel nach zwei; Viertel vor drei|dua lewat seperempat; tiga kurang seperempat
+fr:a1-025=deux heures et quart; trois heures moins le quart|dua lewat seperempat; tiga kurang seperempat
+es:a1-020=las dos y cuarto; cuarto para las tres|dua lewat seperempat; tiga kurang seperempat
+tr:a1-032=ikiyi çeyrek geçiyor; üçe çeyrek var|dua lewat seperempat; tiga kurang seperempat
+ar:a1-030,a2-036=اَلثَّانِيَةُ وَالرُّبْعُ؛ اَلثَّالِثَةُ إِلَّا رُبْعًا|dua lewat seperempat; tiga kurang seperempat
+zh:h1-107,h1-108=两点一刻；差一刻三点|dua lewat seperempat; tiga kurang seperempat
+## Jam: angka lalu penanda «jam» dan «menit»|Urutannya angka + jam + angka + menit. 時, 시 berasal dari huruf Han yang sama, begitu juga 分 dan 분.|Korea memakai angka asli untuk jam dan angka Tionghoa untuk menit. Mandarin memakai 点, bukan 时.
+zh:h1-029,h1-107,h1-030=两点十分|pukul dua lewat sepuluh menit
+ko:topik1-034=두 시 십 분|pukul dua lewat sepuluh menit
+ja:=二時十分|pukul dua lewat sepuluh menit
+## Tanggal dari besar ke kecil|Tahun, bulan, tanggal: selalu dari yang besar ke yang kecil, kebalikan dari bahasa Indonesia.|Huruf 年, 月, 日 sama di Mandarin dan Jepang; 년, 월, 일 adalah bacaan Koreanya.
+zh:h1-024,h1-059,h1-025=2027年1月2日|2 Januari 2027
+ja:=2027年1月2日|2 Januari 2027
+ko:=2027년 1월 2일|2 Januari 2027
+## Nama hari dan bulan|Nama bulan hampir sama di seluruh Eropa karena berasal dari Latin. Nama hari di Inggris, Belanda, dan Jerman sekeluarga.|Huruf besar hanya di Inggris dan Jerman. Prancis, Spanyol, Portugis, Belanda, dan Rusia memakai huruf kecil.
+en:a1-123,a1-122=on Monday, in January|pada hari Senin, pada bulan Januari
+nl:a1-067,a1-068,a1-104=op maandag, in januari|pada hari Senin, pada bulan Januari
+de:a1-055,a1-057,a1-063,a1-079=am Montag, im Januar|pada hari Senin, pada bulan Januari
+fr:a1-026=lundi, en janvier|hari Senin, pada bulan Januari
+es:a1-029=el lunes, en enero|pada hari Senin, pada bulan Januari
+pt:a1-033=na segunda-feira, em janeiro|pada hari Senin, pada bulan Januari
+ru:a1-031,a2-010=в понедельник, в январе|pada hari Senin, pada bulan Januari
+## Hari dihitung dengan angka|Hari Senin adalah «hari satu». Portugis juga menghitung, tetapi mulai dari dua.|Di Mandarin Senin = 1. Di Portugis Senin = «kedua», karena hitungannya mulai dari Minggu. Di Arab Minggu = «satu».
+zh:h1-106,h1-141=星期一|hari Senin
+pt:a1-033=segunda-feira|hari Senin
+ar:a1-030=يَوْمُ الِاثْنَيْنِ|hari Senin
+## Urutan: pertama, kedua, ketiga|«Pertama» hampir selalu kata khusus; dari «kedua» atau «ketiga» barulah mengikuti pola.|Mandarin cukup menaruh 第 di depan angka, seperti awalan «ke-».
+en:a1-119..121,a1-045=first, second, third|pertama, kedua, ketiga
+nl:a2-080=eerste, tweede, derde|pertama, kedua, ketiga
+ru:a2-021=первый, второй, третий|pertama, kedua, ketiga
+ar:a2-030=الأَوَّلُ، الثَّانِي، الثَّالِثُ|pertama, kedua, ketiga
+zh:h2-029,h2-117=第一、第二、第三|pertama, kedua, ketiga
+## Banyak dan sedikit: bisa dihitung atau tidak|Kata untuk benda yang bisa dihitung berbeda dari kata untuk benda yang tidak bisa dihitung.|Di Belanda veel dipakai untuk keduanya. Di Spanyol dan Portugis katanya sama, hanya ikut jenis dan jumlah.
+en:a1-090,a1-091,a2-044,a2-045,a2-048,a2-170..179=many books, much water|banyak buku, banyak air
+de:a1-045,a1-046=viele Bücher, viel Wasser|banyak buku, banyak air
+eo:a2-048,a2-068,a2-046=multaj libroj, multe da akvo|banyak buku, banyak air
+nl:a2-047,a2-087=veel boeken, veel water|banyak buku, banyak air
+## Sedikit air, sepotong roti: kata «dari» sesudah jumlah|Sesudah kata jumlah ada penghubung yang tidak ada di bahasa Indonesia.|Prancis memakai de, Esperanto da, Inggris of. Belanda dan Jerman langsung tanpa penghubung: een glas water, ein Glas Wasser.
+fr:a1-012,a2-030=un verre d’eau|segelas air
+eo:a2-044,a2-045,a2-067=glaso da akvo|segelas air
+en:a2-022=a glass of water|segelas air
+## Seseorang, sesuatu, tidak seorang pun|Kata untuk orang dan benda yang tidak disebut namanya berpasangan: someone dan no one, alguém dan ninguém.|Di Prancis dan Portugis, «tidak seorang pun» tetap memakai kata «tidak» kalau letaknya sesudah kata kerja.
+en:a2-005,a2-006,a2-164..169=someone, no one|seseorang, tidak seorang pun
+pt:a2-014=alguém, ninguém|seseorang, tidak seorang pun
+fr:a2-033=quelqu’un, personne|seseorang, tidak seorang pun
+## Setiap dan semua|«Setiap» diikuti benda tunggal, «semua» diikuti benda jamak.|Di Mandarin 每 sering berpasangan dengan 都. Di Korea 마다 menempel di belakang benda.
+en:a2-165,a2-207=every day|setiap hari
+nl:a2-084=elke dag|setiap hari
+fr:a2-014=chaque jour|setiap hari
+ru:a2-013=каждый день|setiap hari
+zh:h2-005=每天|setiap hari
+ko:topik2-048=날마다|setiap hari
+## Orang pada umumnya: on, oni, man|Ada satu kata untuk «orang» tanpa menunjuk siapa pun.|On di Prancis juga berarti «kita» sehari-hari.
+fr:a1-038=On mange ici.|Orang makan di sini. / Kita makan di sini.
+eo:a1-043=Oni manĝas ĉi tie.|Orang makan di sini.
+## Kalimat cuaca tanpa pelaku|Cuaca tidak punya pelaku. Ada bahasa yang memberi pelaku kosong, ada yang membiarkannya kosong.|Inggris, Belanda, Jerman, dan Prancis wajib memakai it, het, es, il. Spanyol, Portugis, Esperanto, dan Rusia tidak memakai apa-apa.
+en:a1-013,a1-069=It is raining.|Sedang hujan.
+fr:a1-008=Il pleut.|Sedang hujan.
+es:a1-020=Está lloviendo.|Sedang hujan.
+eo:a1-039=Pluvas.|Sedang hujan.
+ru:a1-037=Идёт дождь.|Sedang hujan.
+## Akan dengan satu kata bantu|Satu kata bantu di depan kata kerja dasar sudah cukup, seperti «akan».|Zullen Belanda dan shall Inggris sekeluarga. Will Inggris mirip wil Belanda, padahal wil berarti «mau».
+en:a2-027,a2-031,a2-032,a2-089..092=I will call.|Saya akan menelepon.
+nl:a1-100,a2-011=Ik zal bellen.|Saya akan menelepon.
+ru:a1-014=Я буду звонить.|Saya akan menelepon.
+zh:h1-132,h1-147,h2-001=我要打电话。|Saya akan menelepon.
+## Akan sebagai akhiran atau awalan|Waktu «akan» menempel pada kata kerja, bukan kata terpisah.|Arab menempelkannya di depan (سَـ), bahasa lain di belakang. Tagalog mengulang suku pertama.
+fr:a2-003=je parlerai|saya akan berbicara
+tr:a1-019=konuşacağım|saya akan berbicara
+eo:a1-044=mi parolos|saya akan berbicara
+ar:a1-019=سَأَتَكَلَّمُ|saya akan berbicara
+tl:a2-011=magsasalita ako|saya akan berbicara
+## Lampau cukup dengan satu akhiran|Kejadian yang sudah lewat ditandai di ujung kata kerja, tidak perlu kata «sudah».|Inggris dan Belanda punya banyak kata kerja tak beraturan. Esperanto tidak punya satu pun.
+en:a1-059,a2-086,a2-133,a2-134=I worked.|Saya (sudah) bekerja.
+nl:a2-033,a2-012..018=Ik werkte.|Saya (sudah) bekerja.
+eo:a1-025=Mi laboris.|Saya (sudah) bekerja.
+tr:a1-017=Çalıştım.|Saya (sudah) bekerja.
+ru:a1-013=Я работал.|Saya (sudah) bekerja.
+ko:topik1-021=일했어요.|Saya (sudah) bekerja.
+es:a2-004=Comí.|Saya (sudah) makan.
+## Keadaan yang masih bertahan|Kegiatannya sudah selesai, tetapi keadaannya masih ada: pintu terbuka, duduk, memakai baju.|Mandarin 着 menempel di belakang kata kerja, seperti ている dan 아/어 있다.
+zh:h2-037,h2-077,h2-115=门开着。|Pintunya terbuka.
+ja:n5-092,n5-081=ドアが開いている。|Pintunya terbuka.
+ko:topik2-014=문이 열려 있어요.|Pintunya terbuka.
+es:a2-022=La puerta está abierta.|Pintunya terbuka.
+tl:a2-015=Nakabukas ang pinto.|Pintunya terbuka.
+## Boleh: kata bantu, lalu kata kerja dasar|Kata bantu langsung diikuti kata kerja dasar tanpa penghubung, persis seperti «boleh pergi».|Want to di Inggris memakai to, tetapi can, may, dan must tidak.
+nl:a1-026,a2-086=Je mag gaan.|Kamu boleh pergi.
+de:a2-007=Du darfst gehen.|Kamu boleh pergi.
+en:a2-069,a2-074,a2-076=You may go.|Kamu boleh pergi.
+zh:h2-196=你可以走。|Kamu boleh pergi.
+## Ingin dengan sopan|Bentuk «andai» melunakkan keinginan. Lebih sopan daripada «mau».|Jerman möchte dan Inggris would like sudah menjadi cara baku memesan makanan.
+en:a2-070,a2-071=I would like a coffee.|Saya ingin kopi.
+de:a2-010=Ich möchte einen Kaffee.|Saya ingin kopi.
+fr:a2-004=Je voudrais un café.|Saya ingin kopi.
+pt:a2-004=Eu queria um café.|Saya ingin kopi.
+## Sebaiknya|Saran halus, bukan perintah.|Jepang dan Korea memakai pola «… lebih baik».
+en:a2-072,a2-073=You should rest.|Kamu sebaiknya istirahat.
+zh:h2-046=你应该休息。|Kamu sebaiknya istirahat.
+ja:n5-079=休んだほうがいいです。|Sebaiknya istirahat.
+ko:topik2-062=쉬는 게 좋겠어요.|Sebaiknya istirahat.
+## Menawarkan bantuan|Bertanya «perlukah saya …?» dengan satu pola tetap.|Shall dan zal sekeluarga. Jepang ましょうか dan Korea ㄹ까요 menempel pada kata kerja.
+en:a2-095,a1-058,a1-125=Shall I help?|Perlu saya bantu?
+nl:a1-099=Zal ik helpen?|Perlu saya bantu?
+ja:n5-025=手伝いましょうか。|Perlu saya bantu?
+ko:topik2-055=도와 드릴까요?|Perlu saya bantu?
+## Perintah: kata kerja tanpa pelaku|Perintah memakai bentuk kata kerja yang paling pendek, seperti «Datang!».|Bentuk untuk orang yang dihormati berbeda, kecuali di Inggris dan Belanda.
+en:a1-032=Come!|Datanglah!
+es:a2-008,a2-009=¡Ven!|Datanglah!
+pt:a1-026=Venha!|Datanglah!
+tr:a1-020=Gel!|Datanglah!
+ru:a1-017=Приходи!|Datanglah!
+ar:a1-021=تَعَالَ!|Datanglah!
+zh:h1-067=来吧！|Datanglah!
+## Silakan dan tolong yang sopan|Ada bentuk khusus untuk meminta dengan hormat kepada tamu atau orang yang lebih tua.|Menempel di kata kerja di Korea dan Tagalog; kata tersendiri di depan di Mandarin.
+ko:topik1-029=앉으세요.|Silakan duduk.
+ja:n4-132=お座りください。|Silakan duduk.
+zh:h2-177=请坐。|Silakan duduk.
+tl:a1-023,a2-016=Pakiupo po.|Silakan duduk.
+## Tidak bisa: kata «tidak» yang khusus|Ketidakmampuan punya bentuk sendiri, bukan «tidak» + «bisa» biasa.|Korea menaruh 못 di depan kata kerja. Turki menyisipkan -eme-. Inggris menyatukan can dan not.
+ko:topik1-020=못 가요.|Saya tidak bisa pergi.
+tr:a2-007=Gidemem.|Saya tidak bisa pergi.
+en:a1-056=I can’t go.|Saya tidak bisa pergi.
+## Tahu caranya = bisa|«Bisa berenang» berarti tahu caranya. Kata kerjanya «tahu», bukan «mampu».|Mandarin membedakan 会 (sudah belajar) dan 能 (keadaan memungkinkan).
+pt:a1-022=Sei nadar.|Saya bisa berenang.
+zh:h1-066,h1-133=我会游泳。|Saya bisa berenang.
+ko:topik2-040=수영할 줄 알아요.|Saya bisa berenang.
+## Dengan: teman dan alat|Satu kata dipakai untuk orang yang menemani dan alat yang dipakai, seperti «dengan».|Rusia membedakan: с + instrumental untuk teman, instrumental saja untuk alat. Jepang と untuk teman, で untuk alat.
+en:a1-100,a2-192=with a friend|dengan teman
+nl:a1-110=met een vriend|dengan teman
+de:a2-072=mit einem Freund|dengan teman
+eo:a2-016,a2-022=kun amiko|dengan teman
+tr:a1-026,a1-037,a1-038=arkadaşımla|dengan temanku
+ru:a1-027=с другом|dengan teman
+ja:n5-085,n5-006,n5-088=友達と|dengan teman
+ko:topik1-013,topik1-040=친구하고|dengan teman
+zh:h1-034,h1-063=跟朋友|dengan teman
+## Tanpa|Satu kata di depan benda, seperti «tanpa».|Turki membaliknya: akhiran -siz di belakang benda. Zonder Belanda dan ohne Jerman tidak sekeluarga, harus dihafal masing-masing.
+nl:a1-096=zonder suiker|tanpa gula
+de:a2-075=ohne Zucker|tanpa gula
+tr:a1-028=şekersiz|tanpa gula
+## Untuk siapa|Penerima atau tujuan disebut dengan satu kata depan.|Turki, Korea, dan Jepang menaruhnya di belakang benda.
+en:a2-062=for you|untukmu
+nl:a1-076=voor jou|untukmu
+de:a2-064..066=für dich|untukmu
+eo:a2-040=por vi|untukmu
+tr:a1-036=senin için|untukmu
+ko:topik2-046=너를 위해서|demi kamu
+zh:h2-072,h1-038=为你|untukmu
+## Supaya, untuk melakukan sesuatu|Tujuan disebut dengan «untuk» + kata kerja dasar.|Belanda dan Jerman menaruh kata kerjanya di ujung. Turki, Korea, dan Jepang menaruh penandanya di belakang kata kerja.
+en:a2-110,a2-135=to learn|untuk belajar
+pt:a2-023=para aprender|untuk belajar
+eo:a2-043,a2-065=por lerni|untuk belajar
+ru:a2-024=чтобы учиться|untuk belajar
+ar:a2-013=لِكَيْ أَتَعَلَّمَ|supaya saya belajar
+tr:a1-024,a2-014=öğrenmek için|untuk belajar
+ko:topik2-006,topik2-046=배우려고|untuk belajar
+tl:a2-008=para matuto|untuk belajar
+## Pergi untuk melakukan|Tujuan pergi ditempel langsung ke kata kerja «pergi».|Urutan Jepang dan Korea sama persis: tujuan + penanda + pergi.
+ja:n5-033=食べに行く|pergi makan
+ko:topik2-054=먹으러 가다|pergi makan
+## Sebelum dan sesudah|Sepasang kata waktu yang sebaiknya dihafal bersama.|Jepang, Korea, Turki, dan Mandarin menaruhnya di belakang kejadian: «makan sebelum».
+en:a2-141,a2-196=before, after|sebelum, sesudah
+nl:a2-062,a2-070,a2-088,a2-089,a2-097,a1-113=voor, na|sebelum, sesudah
+de:a1-083,a2-084,a2-086,a2-073=vor, nach|sebelum, sesudah
+fr:a2-023=avant, après|sebelum, sesudah
+ru:a2-004=до, после|sebelum, sesudah
+ar:a2-023,a2-034=قَبْلَ، بَعْدَ|sebelum, sesudah
+tr:a1-025=-meden önce, -dikten sonra|sebelum, sesudah
+tl:a2-001=bago, pagkatapos|sebelum, sesudah
+zh:h2-091,h2-157..159=以前，以后|sebelum, sesudah
+ja:n5-051,n4-030=前に、後で|sebelum, sesudah
+ko:topik2-053=전에, 후에|sebelum, sesudah
+eo:a2-042,a2-066=antaŭ ol|sebelum
+## Ketika|Anak kalimat waktu.|Belanda toen dan Jerman als hanya untuk kejadian lampau. Mandarin, Jepang, dan Korea menaruh «ketika» di belakang.
+en:a2-141=when I was little|ketika saya kecil
+nl:a2-061=toen ik klein was|ketika saya kecil
+es:a2-025=cuando era niño|ketika saya kecil
+pt:a2-021=quando eu era criança|ketika saya kecil
+tl:a2-005,a2-027=noong bata ako|ketika saya kecil
+zh:h1-035,h2-011=我小的时候|ketika saya kecil
+ja:n5-052=子供のとき|ketika saya kecil
+ko:topik2-016=어릴 때|ketika saya kecil
+## Selama dan sementara|«Selama» untuk benda, «sementara» untuk kejadian: dua kata yang berbeda.|Durante, during, tijdens hanya diikuti benda. Mientras, while, terwijl diikuti kalimat.
+en:a2-216=while you sleep|sementara kamu tidur
+nl:a2-098,a2-062=terwijl je slaapt|sementara kamu tidur
+es:a2-025,a2-035=mientras duermes|sementara kamu tidur
+pt:a2-021,a2-026=enquanto você dorme|sementara kamu tidur
+eo:a2-041=dum vi dormas|sementara kamu tidur
+tl:a2-004=habang natutulog ka|sementara kamu tidur
+ja:n4-088=寝ている間|sementara tidur
+## Sejak: kejadian masih berlangsung|Untuk sesuatu yang mulai dulu dan masih berjalan, banyak bahasa memakai kala kini, seperti «sudah dua tahun tinggal».|Inggris berbeda: harus I have lived, bukan I live.
+fr:a2-021=J’habite ici depuis 2020.|Saya tinggal di sini sejak 2020.
+es:a2-024=Vivo aquí desde 2020.|Saya tinggal di sini sejak 2020.
+de:a1-102=Ich wohne seit 2020 hier.|Saya tinggal di sini sejak 2020.
+nl:a2-071,a2-100=Ik woon hier sinds 2020.|Saya tinggal di sini sejak 2020.
+ar:a2-024=أَسْكُنُ هُنَا مُنْذُ ٢٠٢٠.|Saya tinggal di sini sejak 2020.
+en:a2-080,a2-215=I have lived here since 2020.|Saya tinggal di sini sejak 2020.
+## Yang lalu|«Dua tahun yang lalu» sering dibuat dengan kata kerja «ada» atau «membuat».|Prancis, Spanyol, dan Portugis menaruhnya di depan; Inggris, Belanda, dan Turki di belakang; Jerman di depan dengan vor.
+fr:a2-022=il y a deux ans|dua tahun yang lalu
+es:a2-023=hace dos años|dua tahun yang lalu
+de:a2-085=vor zwei Jahren|dua tahun yang lalu
+eo:a2-036=antaŭ du jaroj|dua tahun yang lalu
+## Dari … sampai …|Sepasang kata untuk awal dan akhir, baik waktu maupun tempat.|Jepang, Korea, dan Turki menaruhnya di belakang kata.
+de:a1-074,a2-088=von eins bis zwei|dari pukul satu sampai dua
+nl:a2-071=van één tot twee|dari pukul satu sampai dua
+zh:h1-146=从一点到两点|dari pukul satu sampai dua
+ja:n5-053,n5-054,n5-089=一時から二時まで|dari pukul satu sampai dua
+ko:topik1-015=한 시부터 두 시까지|dari pukul satu sampai dua
+en:a1-052=from one to two|dari pukul satu sampai dua
+tr:a2-030=birden ikiye kadar|dari pukul satu sampai dua
+## Depan, belakang, atas, bawah|Kata letak hidup berpasangan. Hafal langsung berpasangan di tiap bahasa.|Di bahasa Asia Timur dan Turki, kata letak ada di belakang benda: «meja atas». Di Eropa dan Arab ada di depan, seperti «di atas meja».
+en:a2-056,a1-096..098,a2-180..184=behind, in front of|di belakang, di depan
+nl:a2-068,a2-069,a2-093..095=achter, voor|di belakang, di depan
+de:a1-095,a1-100,a1-067,a1-098,a1-085=hinter, vor|di belakang, di depan
+ru:a2-009=за, перед|di belakang, di depan
+ar:a2-006=خَلْفَ، أَمَامَ|di belakang, di depan
+zh:h1-045,h1-099..101,h1-145=后边，前边|di belakang, di depan
+## Tentang|Topik pembicaraan disebut dengan satu kata depan.|Katanya sering punya arti lain: over dan über juga «di atas», about juga «sekitar».
+en:a2-064=about music|tentang musik
+nl:a2-105=over muziek|tentang musik
+de:a2-079=über Musik|tentang musik
+ru:a1-023=о музыке|tentang musik
+## Mendengarkan dan melihat ke|Kata kerja mendengar dan melihat memakai kata depan yang harus dihafal satu paket.|Kata depannya berbeda: listen to, luisteren naar. Jangan diterjemahkan kata demi kata.
+en:a2-061,a2-063,a2-228=listen to music|mendengarkan musik
+nl:a1-107,a1-106=luisteren naar muziek|mendengarkan musik
+## Pergi ke kota dan ke negara|Kata depan untuk «ke» bergantung pada tujuannya.|Jerman dan Belanda memakai nach dan naar untuk kota dan negara. Prancis memakai à untuk kota, en atau au untuk negara.
+nl:a1-073=naar Jakarta|ke Jakarta
+de:a1-084,a2-074=nach Jakarta|ke Jakarta
+fr:a1-029=à Jakarta|ke Jakarta
+## Karena|Kalimat sebab.|Jerman dan Belanda punya dua kata: weil dan omdat (kata kerja ke ujung), denn dan want (urutan biasa). Turki, Jepang, dan Korea menaruh «karena» di belakang.
+en:a2-140,a2-214=because it rains|karena hujan
+nl:a2-056=want het regent|karena hujan
+de:a2-047=denn es regnet|karena hujan
+eo:a2-029=ĉar pluvas|karena hujan
+ja:n5-067,n5-054=雨だから|karena hujan
+ko:topik1-025,topik2-021,topik2-022=비가 오니까|karena hujan
+## Jadi, oleh karena itu|Kata penghubung akibat di awal kalimat kedua.|Banyak yang berarti harfiah «untuk itu»: por eso, por isso, لِذَلِكَ, seperti «oleh karena itu».
+en:a2-139=so|jadi
+nl:a2-057=dus|jadi
+fr:a2-024=donc, alors|jadi
+es:a2-027=por eso, así que|oleh karena itu, jadi
+pt:a2-022=por isso, então|oleh karena itu, jadi
+ar:a2-025=لِذَلِكَ|oleh karena itu
+tl:a2-006=kaya|jadi
+## Karena …, maka …: dua kata berpasangan|Kedua bagian kalimat masing-masing mendapat kata hubung, seperti «karena … maka …».|Mandarin sering memasang keduanya. Di Eropa cukup satu.
+zh:h2-018,h2-208=因为下雨，所以我不去。|Karena hujan, maka saya tidak pergi.
+eo:a2-029,a2-064=Tial ke pluvas, mi ne iras.|Karena hujan, saya tidak pergi.
+## Meskipun|Pertentangan dalam satu kalimat.|Mandarin menambah 但是 di bagian kedua. Jepang dan Korea memakai bentuk kata kerja, bukan kata tersendiri.
+zh:h2-041,h2-155,h2-205=虽然下雨，但是我去。|Meskipun hujan, saya pergi.
+ja:n4-099,n4-097=雨が降っても行きます。|Meskipun hujan, saya pergi.
+ko:topik2-047=비가 와도 가요.|Meskipun hujan, saya pergi.
+tl:a2-007=Kahit umuulan, pupunta ako.|Meskipun hujan, saya pergi.
+## Tetapi yang menempel di kata kerja|«Tetapi» menempel pada akhir kalimat pertama, bukan di awal kalimat kedua.|けど dan 지만 juga dipakai untuk melembutkan ucapan.
+ja:n5-068,n5-069=安いけど、いいです。|Murah, tetapi bagus.
+ko:topik1-024,topik2-030=싸지만 좋아요.|Murah, tetapi bagus.
+## Lalu: menyambung kegiatan dengan akhiran|Beberapa kegiatan disambung dengan akhiran pada kata kerja, hanya yang terakhir mendapat waktu.|Urutannya sama di tiga bahasa ini.
+ja:n4-137,n4-015,n5-042=食べて、寝ました。|Makan, lalu tidur.
+ko:topik1-023,topik1-042,topik2-018=먹고 잤어요.|Makan, lalu tidur.
+tr:a2-008=Yiyip uyudum.|Makan, lalu tidur.
+## Baik … maupun, tidak … maupun|Kata yang sama diulang dua kali.|Turki hem … hem, ne … ne. Esperanto kaj … kaj, nek … nek.
+tr:a2-015,a2-016=hem çay hem kahve|baik teh maupun kopi
+eo:a1-016,a1-021,a1-046=kaj teo kaj kafo|baik teh maupun kopi
+## Bukan hanya …, tetapi juga|Dua bagian yang selalu berpasangan.|Susunannya sama persis di ketiga bahasa ini.
+ru:a2-028=не только хороший, но и дешёвый|bukan hanya bagus, tetapi juga murah
+tr:a2-022=sadece iyi değil, aynı zamanda ucuz|bukan hanya bagus, tetapi juga murah
+zh:h2-203=不但好，而且便宜|bukan hanya bagus, tetapi juga murah
+## Makin … makin|Kata yang sama diulang di dua bagian, seperti «makin … makin».|Mandarin 越来越 berarti «makin lama makin».
+nl:a2-051=hoe meer, hoe beter|makin banyak, makin baik
+eo:a2-030=ju pli, des pli bone|makin banyak, makin baik
+zh:h2-088=越来越好|makin lama makin baik
+## Kalau …, akan …: syarat yang mungkin terjadi|«Kalau» dengan kala kini, akibatnya dengan kala akan.|Di Inggris jangan memakai will sesudah if. Turki, Rusia, dan Arab punya aturan sendiri.
+en:a2-144,a2-150,a2-143=If it rains, I will stay.|Kalau hujan, saya akan tinggal.
+ru:a2-023=Если будет дождь, я останусь.|Kalau hujan, saya akan tinggal.
+ar:a2-019=إِذَا نَزَلَ الْمَطَرُ، سَأَبْقَى.|Kalau hujan, saya akan tinggal.
+tl:a2-002,a2-003=Kung uulan, mananatili ako.|Kalau hujan, saya akan tinggal.
+zh:h2-154,h2-206,h2-079,h2-207=如果下雨，我就不去。|Kalau hujan, saya tidak pergi.
+## Apakah di tengah kalimat|«Saya tidak tahu apakah dia datang»: pertanyaan di dalam kalimat memakai kata khusus.|Tagalog kung juga berarti «kalau». Belanda of juga berarti «atau».
+nl:a2-063,a2-090=Ik weet niet of hij komt.|Saya tidak tahu apakah dia datang.
+ru:a2-027=Я не знаю, придёт ли он.|Saya tidak tahu apakah dia datang.
+tl:a2-026=Hindi ko alam kung darating siya.|Saya tidak tahu apakah dia datang.
+ja:n4-082=来るかどうか分かりません。|Saya tidak tahu apakah dia datang.
+ko:topik2-041=올지 모르겠어요.|Saya tidak tahu apakah dia datang.
+## Katanya: menyampaikan kabar|Ada bentuk khusus untuk hal yang didengar dari orang lain, bukan dilihat sendiri.|Turki memakai akhiran -miş, Jepang そうだ sesudah bentuk biasa.
+tr:a2-001,a2-002=Gelmiş.|Katanya dia sudah datang.
+ja:n4-076,n4-077=来たそうです。|Katanya dia sudah datang.
+## Sepertinya|Dugaan berdasarkan apa yang terlihat.|Semuanya diletakkan di ujung kalimat, kecuali Mandarin 好像 di depan.
+ja:n4-071,n4-075,n4-074=雨みたいです。|Sepertinya hujan.
+ko:topik2-029=비가 오는 것 같아요.|Sepertinya hujan.
+tl:a2-024=Umuulan yata.|Sepertinya hujan.
+zh:h2-145=好像下雨了。|Sepertinya hujan.
+## Mungkin|Kata «mungkin» berdiri sendiri dan tidak mengubah kata kerja.|Jepang かもしれない ada di ujung kalimat.
+en:a2-195=He might come.|Dia mungkin datang.
+zh:h2-045,h2-147,h2-034=他可能会来。|Dia mungkin datang.
+tr:a2-025=Belki gelir.|Mungkin dia datang.
+ja:n4-081=来るかもしれません。|Dia mungkin datang.
+## Menjadi|Perubahan keadaan punya kata sendiri, berbeda dari «adalah».|Jerman werden juga dipakai untuk «akan» dan pasif. Inggris get dan become.
+de:a1-004=Es wird kalt.|Cuaca menjadi dingin.
+pt:a1-005,a1-037=Ficou frio.|Cuaca menjadi dingin.
+ja:n5-059=寒くなりました。|Cuaca menjadi dingin.
+ko:topik2-043=추워졌어요.|Cuaca menjadi dingin.
+zh:h1-103=天气冷了。|Cuaca menjadi dingin.
+## Mulai dan berhenti melakukan|«Mulai» + kata kerja dasar.|Bahasa Roman memakai kata depan di tengah: empezar a, commencer à, dejar de. Jepang dan Korea menempelkannya di belakang.
+es:a2-019,a2-032=empezar a leer|mulai membaca
+fr:a2-027=commencer à lire|mulai membaca
+ru:a2-017=начать читать|mulai membaca
+ja:n4-059,n4-060=読み始める|mulai membaca
+ko:topik2-063=읽기 시작하다|mulai membaca
+## Mudah dan sulit untuk dilakukan|Penilaian ditempel di belakang kata kerja.|Jepang menempel langsung, Korea membendakan kata kerjanya dulu dengan 기.
+ja:n4-063,n4-064,n4-145,n4-146=読みやすい|mudah dibaca
+ko:topik2-051=읽기 쉽다|mudah dibaca
+## Kegiatan sebagai benda|Kata kerja diubah menjadi benda supaya bisa menjadi pokok kalimat, seperti «berenang itu menyenangkan».|Inggris memakai -ing, Jepang の atau こと, Korea 는 것, Arab masdar.
+en:a2-127=Swimming is fun.|Berenang itu menyenangkan.
+ja:n5-030,n4-051=泳ぐのは楽しい。|Berenang itu menyenangkan.
+ko:topik2-027=수영하는 것은 재미있어요.|Berenang itu menyenangkan.
+ar:a2-014=السِّبَاحَةُ مُمْتِعَةٌ.|Berenang itu menyenangkan.
+tr:a1-023=Yüzmek eğlenceli.|Berenang itu menyenangkan.
+## Suka melakukan|«Suka» + kegiatan.|Inggris boleh like to atau -ing. Portugis wajib memakai de. Mandarin dan Tagalog langsung.
+en:a1-020,a2-127,a2-249=I like reading.|Saya suka membaca.
+fr:a1-043=J’aime lire.|Saya suka membaca.
+pt:a1-024=Gosto de ler.|Saya suka membaca.
+tr:a1-023=Okumayı severim.|Saya suka membaca.
+ja:n5-030=読むのが好きです。|Saya suka membaca.
+## Dengan senang: graag dan gern|Belanda dan Jerman tidak memakai kata kerja «suka» untuk kegiatan, cukup menambah graag atau gern.|Kata kerjanya tetap kegiatan itu sendiri: ik lees graag, harfiah «saya membaca dengan senang».
+nl:a2-048=Ik lees graag.|Saya suka membaca.
+de:=Ich lese gern.|Saya suka membaca.
+## Kata kerja pasif: di-|Pelaku tidak disebut atau tidak penting, seperti awalan «di-».|Arab cukup mengubah vokalnya. Jepang juga memakai pasif untuk kejadian yang merugikan.
+ar:a2-015=كُتِبَ|ditulis
+ja:n4-108,n4-162=書かれた|ditulis
+tl:a1-022=isinulat|ditulis
+## Menyuruh dan membiarkan|Orang pertama membuat orang kedua melakukan sesuatu.|Mandarin memakai 让 di tengah. Jepang せる dan Tagalog magpa- menempel pada kata kerja.
+zh:h2-025,h2-178=妈妈让我去。|Ibu menyuruh saya pergi.
+ja:n4-111,n4-148=母は私を行かせた。|Ibu menyuruh saya pergi.
+tl:a2-013=Nagpagupit ako.|Saya minta dipotong rambut.
+## Sudah selesai dikerjakan: hasil|Kata kecil di belakang kata kerja menyatakan hasilnya: tuntas, habis, salah.|Mandarin paling kaya; Jepang てしまう juga memuat rasa menyesal.
+zh:h2-027,h2-093,h2-165=吃完了|sudah habis dimakan
+ja:n4-024,n4-160=食べてしまった|sudah habis dimakan
+## Datang dan pergi sebagai penunjuk arah|Kata «datang» dan «pergi» di belakang kata kerja menunjukkan arah ke pembicara atau menjauh.|Mandarin 来 dan 去, Jepang てくる dan ていく: pasangannya sama. Jerman memakai her dan hin.
+zh:h2-094,h2-171=拿来，拿去|bawa ke sini, bawa ke sana
+ja:n4-021,n4-020,n4-144=持ってくる、持っていく|bawa ke sini, bawa ke sana
+## Memberi dan menerima bantuan|Kebaikan disebut dengan kata kerja «memberi» di belakang kegiatan.|Jepang membedakan arah: てくれる (untuk saya), てあげる (untuk orang lain).
+ja:n4-016,n4-017,n4-018=手伝ってくれた|dia membantu saya
+ko:topik2-052=도와 드렸어요|saya membantu beliau
+## Bentuk hormat untuk pelakunya|Kata kerja berubah kalau pelakunya orang yang dihormati, mirip «makan» dan «bersantap».|Korea menyisipkan 시. Jepang punya kata khusus dan pola お～になる.
+ko:topik2-036=읽으시다|membaca (beliau)
+ja:n4-131,n4-130,n4-129=お読みになる|membaca (beliau)
+## Kan? di ujung kalimat|Kata kecil di ujung untuk meminta persetujuan.|Né Portugis dan ね Jepang kebetulan berbunyi dan berarti sama, padahal tidak berkerabat.
+pt:a2-025=Está frio, né?|Dingin, ya?
+ja:n5-070=寒いですね。|Dingin, ya?
+ko:topik2-038=춥지요?|Dingin, kan?
+eo:a2-012=Estas malvarme, ĉu ne?|Dingin, kan?
+zh:h2-124,h2-193,h2-123=很冷吧？|Dingin, ya?
+## Betapa! Kalimat seru|Kalimat seru dimulai dengan kata tanya «apa» atau «betapa».|Mandarin memakai 太 … 了 atau 多 … 啊.
+es:a2-029=¡Qué bonito!|Cantik sekali!
+pt:a2-025=Que bonito!|Cantik sekali!
+zh:h1-027,h2-190,h1-080=太漂亮了！|Cantik sekali!
+ko:topik2-037,topik2-049=예쁘네요!|Cantik sekali!
+## Kata diulang|Kata diulang untuk menambah rasa, seperti «pelan-pelan» dan «lihat-lihat».|Di Mandarin, mengulang kata kerja berarti «sebentar» atau «coba». Di Turki, mengulang sifat menjadikannya kata keterangan.
+zh:h2-026,h2-048,h2-126..128,h2-052,h2-017=看看|lihat-lihat sebentar
+tr:a2-024=yavaş yavaş|pelan-pelan
+tl:a2-028=kain nang kain|makan terus
+## Sifat langsung menjadi sebutan|Kata sifat tidak butuh «adalah» sebelum menjadi sebutan, sama seperti «rumah itu besar».|Mandarin tetap membutuhkan 很. Di Jepang dan Korea sifatnya sendiri berubah seperti kata kerja.
+zh:h1-005,h1-053=房子很大。|Rumahnya besar.
+ja:n5-012=家が大きい。|Rumahnya besar.
+ru:a1-008=Он рад.|Dia senang.
+tl:a1-030=Malaki ang bahay.|Rumahnya besar.
+## Berada di suatu tempat|Keberadaan di suatu tempat memakai kata kerja khusus, bukan «adalah».|Mandarin 在, Tagalog nasa, Portugis ficar (untuk bangunan).
+zh:h1-016,h1-061=他在家。|Dia di rumah.
+tl:a1-005=Nasa bahay siya.|Dia di rumah.
+ko:topik1-005=집에 있어요.|Dia di rumah.
+## Kata kerja dengan dan tanpa objek berpasangan|Membuka dan terbuka adalah dua kata kerja yang berpasangan, seperti «me-» dan «ter-».|Harus dihafal berdua. Jepang punya banyak pasangan seperti ini.
+ja:n4-014=開ける、開く|membuka, terbuka
+en:a2-131,a2-132=raise, rise|menaikkan, naik
+## Di tempat kegiatan dan di tempat berada|Ada dua penanda «di»: satu untuk tempat kegiatan, satu untuk tempat berada.|で dan 에서 untuk kegiatan, に dan 에 untuk berada.
+ja:n5-009=図書館で読む|membaca di perpustakaan
+ko:topik1-005,topik1-039=도서관에서 읽다|membaca di perpustakaan
+## Atau yang bertanya dan atau yang biasa|Ada dua kata «atau»: satu hanya untuk pertanyaan pilihan.|Mandarin 还是 dan 或者, Arab أَمْ dan أَوْ.
+zh:h1-122,h1-069,h1-070,h2-073=茶还是咖啡？|Teh atau kopi?
+ko:topik2-033=차나 커피|teh atau kopi
+ja:n5-084=お茶かコーヒーか|teh atau kopi
+## Ya-tidak dengan mengulang kata kerja|Bertanya dengan menyebut kata kerja dan lawannya, jawabannya cukup mengulang kata kerja itu.|Di Mandarin 去不去, mirip «pergi tidak?». Jawabannya 去 atau 不去, bukan kata «ya».
+zh:h1-019,h1-134..136,h1-071=你去不去？|Kamu pergi tidak?
+id:=Kamu pergi tidak?|Kamu pergi tidak?
+## Kata turunan: orang yang melakukan|Satu akhiran mengubah kata kerja menjadi pelakunya, seperti «pe-».|-er di Inggris, Belanda, dan Jerman sama. Di Prancis -eur, di Spanyol dan Portugis -or.
+en:a2-024,a2-256..259=write, writer|menulis, penulis
+nl:=schrijven, schrijver|menulis, penulis
+de:=schreiben, Schreiber|menulis, penulis
+## Tempat dan alat dari kata kerja|Satu imbuhan mengubah kegiatan menjadi tempat atau alatnya, seperti «pe-…-an».|Tagalog -an untuk tempat dan pang- untuk alat paling dekat dengan Indonesia.
+tl:a2-021,a2-020=aklatan|perpustakaan
+eo:a2-055,a2-008=lernejo|sekolah (tempat belajar)
+## Jamak tak beraturan yang sekeluarga|Kata tua mengubah vokalnya, bukan menambah akhiran.|Inggris foot, feet dan Jerman Fuß, Füße mengikuti perubahan yang sama. Di Arab, jamak pun sering mengubah bagian dalam kata.
+en:a2-025=foot, feet|kaki (satu, banyak)
+de:a1-016,a1-017=Fuß, Füße|kaki (satu, banyak)
+ar:a1-008=كِتَابٌ، كُتُبٌ|buku (satu, banyak)
+## Huruf e di ujung kata hampir tidak terdengar|Huruf e di akhir kata tidak dibaca seperti e Indonesia.|Di Inggris e membuat vokal sebelumnya panjang; di Prancis e membuat konsonan sebelumnya terdengar; di Jerman dan Belanda dibaca lemah seperti e pada «enam».
+en:a0-002=name|nama
+fr:a0-003,a0-001=petite|kecil (feminin)
+## Vokal pendek dan panjang mengubah arti|Panjang pendek vokal membedakan kata. Dalam bahasa Indonesia tidak ada pengaruhnya.|Jepang menulisnya dengan huruf tambahan, Belanda dan Jerman dengan vokal ganda atau satu konsonan, Arab dengan huruf panjang.
+en:a0-004=ship, sheep|kapal, domba
+nl:a0-001,a1-001,a1-081,a1-082=man, maan|pria, bulan
+de:a0-001=Stadt, Staat|kota, negara
+ja:a0-002=おばさん、おばあさん|bibi, nenek
+ar:a0-001=كَتَبَ، كَاتَبَ|menulis, berkirim surat
+## Tekanan membedakan arti|Suku yang ditekan bisa mengubah arti kata.|Spanyol menuliskan tekanannya dengan tanda. Rusia dan Tagalog biasanya tidak menuliskannya.
+es:a0-007=papa, papá|kentang, ayah
+tl:a0-003=baba, babâ|dagu, turun
+ru:=за́мок, замо́к|istana, gembok
+en:a0-007=record, record|catatan, merekam
+## Tekanan selalu di tempat tetap|Tidak perlu menghafal tekanan kata satu per satu.|Prancis dan Turki di suku terakhir, Esperanto di suku kedua dari belakang, sama seperti kebiasaan Indonesia.
+fr:a0-007=chocolat|cokelat
+tr:a0-003=çikolata|cokelat
+eo:a1-006=ĉokolado|cokelat
+## Bunyi ny dan ly|Satu bunyi, tulisan berbeda: ñ, nh, gn untuk «ny»; ll dan lh untuk «ly».|Bunyi ny sudah ada di Indonesia, jadi tinggal menghafal tulisannya.
+es:a0-004=montaña|gunung
+pt:a0-004=montanha|gunung
+fr:a0-006=montagne|gunung
+## Huruf sama, bunyi beda: j, c, g|Huruf j, c, dan g dibaca berbeda di tiap bahasa. Ini sumber salah baca paling umum.|J dibaca h keras di Spanyol, zh di Prancis, Portugis, dan Turki, y di Jerman dan Belanda. C Turki dibaca j Indonesia.
+es:a0-002,a0-003=jugo|jus
+tr:a0-005,a0-001=cam|kaca
+fr:a0-006=jour|hari
+en:a0-001=job|pekerjaan
+## Konsonan dengan dan tanpa hembusan|P, t, k punya dua versi: dengan hembusan napas dan tanpa. Bunyi Indonesia mirip yang tanpa hembusan.|Korea punya jenis ketiga yang ditegangkan.
+zh:a0-005=爸，怕|ayah, takut
+ko:a0-004=불, 풀, 뿔|api, rumput, tanduk
+## Seandainya: mengandaikan yang tidak nyata|Kata kerjanya mundur satu langkah ke bentuk lampau, padahal yang dibicarakan sekarang. Inggris, Belanda, Jerman, Prancis, Rusia, dan Jepang sama-sama begitu.|Spanyol dan Portugis memakai bentuk subjuntivo lampau, bukan lampau biasa. Di Prancis jangan memakai -rais sesudah si.
+en:b1-188,b1-199=If I had time, I would come.|Seandainya saya punya waktu, saya datang.
+nl:b1-038,b1-069=Als ik tijd had, zou ik komen.|Seandainya saya punya waktu, saya datang.
+de:b1-040,b1-042=Wenn ich Zeit hätte, würde ich kommen.|Seandainya saya punya waktu, saya datang.
+fr:b1-003=Si j’avais le temps, je viendrais.|Seandainya saya punya waktu, saya datang.
+es:b1-024=Si tuviera tiempo, iría.|Seandainya saya punya waktu, saya pergi.
+pt:b1-022=Se eu tivesse tempo, iria.|Seandainya saya punya waktu, saya pergi.
+ru:b1-024=Если бы у меня было время, я бы пришёл.|Seandainya saya punya waktu, saya datang.
+tr:b1-040=Vaktim olsaydı gelirdim.|Seandainya saya punya waktu, saya datang.
+tl:b1-033=Kung may oras lang sana ako, pupunta ako.|Seandainya saya punya waktu, saya pergi.
+ar:b1-017=لَوْ كَانَ عِنْدِي وَقْتٌ لَجِئْتُ.|Seandainya saya punya waktu, saya datang.
+ja:n3-092=時間があれば行くのに。|Seandainya ada waktu, saya pergi.
+ko:topik3-037=시간이 있다면 갈 거예요.|Seandainya ada waktu, saya pergi.
+## Seandainya dulu: penyesalan|Dua-duanya memakai bentuk «sudah»: seandainya sudah tahu, pasti sudah datang.|Spanyol dan Portugis tetap subjuntivo di bagian «seandainya».
+en:b2-104=If I had known, I would have come.|Seandainya saya tahu, saya pasti datang.
+nl:b1-040,b1-070=Als ik het had geweten, was ik gekomen.|Seandainya saya tahu, saya pasti datang.
+es:b1-025=Si hubiera sabido, habría venido.|Seandainya saya tahu, saya pasti datang.
+pt:b1-023=Se eu tivesse sabido, teria vindo.|Seandainya saya tahu, saya pasti datang.
+fr:b1-004=J’aurais dû venir.|Seharusnya dulu saya datang.
+ja:n3-081=行けばよかった。|Mestinya tadi saya pergi.
+ko:topik3-036=갈걸 그랬어요.|Mestinya tadi saya pergi.
+## Sudah selesai sebelum kejadian lain|«Punya» atau «adalah» dalam bentuk lampau, lalu bentuk ketiga. Arab dan Turki juga menaruh «dulu» di depan atau di belakang bentuk selesai.|Belanda, Jerman, dan Prancis memakai «adalah» untuk kata kerja gerak; Spanyol, Portugis, dan Inggris selalu «punya».
+en:b1-088,b1-093=She had already left.|Dia sudah pergi waktu itu.
+nl:b1-034=Ze was al vertrokken.|Dia sudah pergi waktu itu.
+de:b1-015,b1-016,b1-017=Sie war schon gegangen.|Dia sudah pergi waktu itu.
+fr:b1-001=Elle était déjà partie.|Dia sudah pergi waktu itu.
+es:b1-003=Ya había salido.|Dia sudah pergi waktu itu.
+eo:b1-024=Ŝi jam estis foririnta.|Dia sudah pergi waktu itu.
+tr:b1-035=Çoktan gitmişti.|Dia sudah pergi waktu itu.
+ar:b1-010=كَانَتْ قَدْ ذَهَبَتْ.|Dia sudah pergi waktu itu.
+## Mau supaya orang lain …|Begitu pelakunya orang lain, kata kerja kedua berubah ke bentuk subjonctif. Pemicunya sama di tiga bahasa: mau, minta, lebih suka.|Kalau pelakunya sama, pakai kata kerja dasar: quiero ir, bukan quiero que vaya.
+fr:b1-009=Je veux que tu viennes.|Saya mau kamu datang.
+es:b1-006=Quiero que vengas.|Saya mau kamu datang.
+pt:b1-001=Quero que você venha.|Saya mau kamu datang.
+tr:b1-022=Gelmeni istiyorum.|Saya mau kamu datang.
+## Senang, takut, sayang bahwa …|Perasaan di depan, lalu que + subjonctif di tiga bahasa Roman.|Espero que dan j’espère que berbeda: Spanyol dan Portugis memakai subjuntivo, Prancis tidak.
+fr:b1-010=Je suis content que tu sois là.|Saya senang kamu ada di sini.
+es:b1-007=Me alegra que estés aquí.|Saya senang kamu ada di sini.
+pt:b1-006=Que bom que você está aqui.|Syukurlah kamu ada di sini.
+## Kurasa tidak: ragu memakai bentuk khusus|Yakin = bentuk biasa, ragu = subjonctif. Batasnya sama di tiga bahasa.|Dalam percakapan Portugis Brasil, bentuk biasa sering terdengar juga.
+fr:b1-011=Je ne pense pas qu’il vienne.|Kurasa dia tidak datang.
+es:b1-008=No creo que venga.|Kurasa dia tidak datang.
+pt:b1-005=Não acho que ele venha.|Kurasa dia tidak datang.
+## Penting, harus, lebih baik bahwa …|Penilaian tanpa pelaku + que + subjonctif.|Prancis memakai il faut que untuk «harus», yang di Spanyol cukup tener que.
+fr:b1-008=Il faut que tu partes.|Kamu harus berangkat.
+es:b1-009=Es importante que descanses.|Penting kamu beristirahat.
+pt:b1-004=É importante que você descanse.|Penting kamu beristirahat.
+## Supaya orang lain …|«Untuk» + «bahwa»: pour que, para que, para que. Jepang dan Korea memakai ように dan 도록.|Kalau pelakunya sama, cukup pour, para, um … zu + kata kerja dasar.
+fr:b1-012=Je parle lentement pour que tu comprennes.|Saya bicara pelan supaya kamu paham.
+es:b1-011=Hablo despacio para que entiendas.|Saya bicara pelan supaya kamu paham.
+pt:b1-008=Falo devagar para que você entenda.|Saya bicara pelan supaya kamu paham.
+nl:b1-053,b1-078=Ik praat langzaam, zodat je het begrijpt.|Saya bicara pelan supaya kamu paham.
+en:b2-146=I speak slowly so that you understand.|Saya bicara pelan supaya kamu paham.
+ja:n3-178=分かるようにゆっくり話します。|Saya bicara pelan supaya kamu paham.
+ko:topik3-032=이해하도록 천천히 말해요.|Saya bicara pelan supaya kamu paham.
+## Nanti kalau sudah …|Untuk masa depan, Spanyol memakai subjuntivo dan Portugis memakai bentuk khususnya sendiri. Prancis memakai bentuk «akan» di kedua bagian.|Jangan memakai bentuk «akan» sesudah cuando, when, als, atau wenn.
+es:b1-010=Cuando llegues, llámame.|Nanti kalau sudah sampai, telepon saya.
+pt:b1-017=Quando você chegar, me liga.|Nanti kalau sudah sampai, telepon saya.
+en:=When you arrive, call me.|Nanti kalau sudah sampai, telepon saya.
+fr:=Quand tu arriveras, appelle-moi.|Nanti kalau sudah sampai, telepon saya.
+## Sebelum (pelakunya berbeda)|Avant que, antes de que, antes que: selalu subjonctif, karena kejadiannya belum terjadi.|Jepang juga memakai bentuk «belum lampau» sebelum 前に, walaupun ceritanya lampau.
+fr:b1-013=Pars avant qu’il pleuve.|Pergilah sebelum hujan.
+es:b1-029=Vete antes de que llueva.|Pergilah sebelum hujan.
+pt:b1-010=Vá antes que chova.|Pergilah sebelum hujan.
+ru:b1-031=Уйди, прежде чем начнётся дождь.|Pergilah sebelum hujan mulai.
+ja:=雨が降る前に帰って。|Pulanglah sebelum hujan turun.
+## Sampai hal itu terjadi|Batas akhirnya sebuah kejadian. Rusia harus menambah «tidak»: пока не, harfiah «selama belum».|Kata «tidak» di Rusia tidak diterjemahkan.
+fr:b1-016=Attends jusqu’à ce que je revienne.|Tunggu sampai saya kembali.
+es:b1-029=Espera hasta que vuelva.|Tunggu sampai saya kembali.
+pt:b1-011=Espere até que eu volte.|Tunggu sampai saya kembali.
+nl:b1-079,b1-080=Wacht tot ik terugkom.|Tunggu sampai saya kembali.
+ru:b1-029=Подожди, пока я не вернусь.|Tunggu sampai saya kembali.
+tr:b1-007=Ben dönene kadar bekle.|Tunggu sampai saya kembali.
+ar:b1-005=اِنْتَظِرْ حَتَّى أَعُودَ.|Tunggu sampai saya kembali.
+## Asalkan|Satu syarat yang cukup.|Di Roman selalu diikuti subjonctif. As long as di Inggris juga bisa berarti «selama».
+en:b1-261,b1-262=You can go as long as you call.|Kamu boleh pergi asalkan menelepon.
+fr:b1-015=Je viens à condition que tu appelles.|Saya datang asalkan kamu menelepon.
+es:b1-031=Puedes ir con tal de que llames.|Kamu boleh pergi asalkan menelepon.
+pt:b1-015=Você pode ir desde que ligue.|Kamu boleh pergi asalkan menelepon.
+tl:b1-040=Puwede kang umalis basta tumawag ka.|Kamu boleh pergi asalkan menelepon.
+ja:n3-010=電話さえすれば行ってもいい。|Asalkan menelepon, kamu boleh pergi.
+## Kecuali kalau|À moins que, a menos que, a não ser que: «kurang dari bahwa». Inggris, Belanda, dan Jerman punya satu kata: unless, tenzij, es sei denn.|Sesudahnya jangan menambah «tidak» lagi.
+fr:b1-015=Je viens, à moins qu’il pleuve.|Saya datang, kecuali kalau hujan.
+es:b1-031=Voy, a menos que llueva.|Saya pergi, kecuali kalau hujan.
+pt:b1-014=Vou, a não ser que chova.|Saya pergi, kecuali kalau hujan.
+nl:b1-055=Ik kom, tenzij het regent.|Saya datang, kecuali kalau hujan.
+en:=I’ll come unless it rains.|Saya datang, kecuali kalau hujan.
+## Kalau tidak …|Peringatan dulu, akibat buruk menyusul.|Di Turki yoksa juga berarti «atau» dalam pertanyaan.
+ru:b1-039=Поторопись, иначе опоздаешь.|Cepat, kalau tidak nanti terlambat.
+tr:b1-016=Acele et, yoksa geç kalırsın.|Cepat, kalau tidak nanti terlambat.
+ar:b1-020=أَسْرِعْ وَإِلَّا تَأَخَّرْتَ.|Cepat, kalau tidak nanti terlambat.
+## Seolah-olah|«Seperti» + «kalau»: as if, als of, como si, como se. Kata kerjanya bentuk lampau karena tidak nyata.|Belanda memakai als of, Jerman als ob: kalau tertukar terdengar asing.
+en:=He talks as if he knew everything.|Dia bicara seolah-olah tahu segalanya.
+nl:=Hij praat alsof hij alles weet.|Dia bicara seolah-olah tahu segalanya.
+de:=Er redet, als ob er alles wüsste.|Dia bicara seolah-olah tahu segalanya.
+es:b1-028=Habla como si lo supiera todo.|Dia bicara seolah-olah tahu segalanya.
+pt:b1-024=Ele fala como se soubesse tudo.|Dia bicara seolah-olah tahu segalanya.
+ru:b1-037=Он говорит, как будто всё знает.|Dia bicara seolah-olah tahu segalanya.
+tr:b1-043=Her şeyi biliyormuş gibi konuşuyor.|Dia bicara seolah-olah tahu segalanya.
+ar:b1-023=يَتَكَلَّمُ كَأَنَّهُ يَعْرِفُ كُلَّ شَيْءٍ.|Dia bicara seolah-olah tahu segalanya.
+ja:n3-142=まるで全部知っているように話す。|Dia bicara seolah-olah tahu segalanya.
+## Andai saja, semoga|Satu kata harapan di depan kalimat. Ojalá Spanyol berasal dari bahasa Arab: «jika Allah menghendaki».|Ojalá dan tomara que diikuti subjuntivo.
+es:b1-027=¡Ojalá venga!|Semoga dia datang!
+pt:b1-002=Tomara que ele venha!|Semoga dia datang!
+tr:b1-041=Keşke gelse!|Andai saja dia datang!
+ar:b1-021=لَيْتَهُ يَأْتِي!|Andai saja dia datang!
+en:b1-191=I wish he were here.|Andai saja dia di sini.
+ja:n3-082=来るといいな。|Semoga dia datang.
+## Begitu …, langsung|Dua kejadian berurutan rapat. As soon as, sobald, zodra, dès que: satu kata hubung saja.|Jepang, Korea, dan Turki menempelkannya di kata kerja pertama.
+en:a2-217=Call me as soon as you arrive.|Telepon saya begitu sampai.
+nl:b1-054=Bel me zodra je er bent.|Telepon saya begitu sampai.
+de:=Ruf mich an, sobald du da bist.|Telepon saya begitu sampai.
+fr:b1-042=Appelle-moi dès que tu arrives.|Telepon saya begitu sampai.
+es:b1-030=Llámame en cuanto llegues.|Telepon saya begitu sampai.
+pt:b1-019=Me liga assim que chegar.|Telepon saya begitu sampai.
+ru:b1-027=Позвони, как только приедешь.|Telepon begitu sampai.
+tr:b1-004=Varır varmaz beni ara.|Telepon saya begitu sampai.
+tl:b1-015=Pagkarating mo, tawagan mo ako.|Begitu sampai, telepon saya.
+ar:b1-006=اِتَّصِلْ بِي بِمُجَرَّدِ أَنْ تَصِلَ.|Telepon saya begitu sampai.
+ja:n3-053=着いたとたん、雨が降った。|Begitu sampai, langsung hujan.
+ko:topik3-004=도착하자마자 전화해 주세요.|Telepon saya begitu sampai.
+## Setiap kali|Kejadian yang selalu berulang bersama.|كُلَّمَا dan -dikçe juga dipakai untuk «makin … makin».
+tr:b1-005=Seni gördükçe gülüyorum.|Setiap kali melihatmu, saya tertawa.
+ar:b1-003=كُلَّمَا رَأَيْتُكَ ابْتَسَمْتُ.|Setiap kali melihatmu, saya tersenyum.
+ja:n3-052=会うたびに笑う。|Setiap kali bertemu, tertawa.
+en:b1-178=I smile whenever I see you.|Setiap kali melihatmu, saya tersenyum.
+## Sambil: kata kerja jadi keterangan|Kata kerja pertama diberi akhiran dan menjadi keterangan. Gérondif, gerundio, dan gerundium Rusia bekerja sama.|Pelaku kedua kegiatan harus sama.
+fr:b1-017=Il lit en mangeant.|Dia membaca sambil makan.
+es:=Lee comiendo.|Dia membaca sambil makan.
+ru:b1-005=Он читает, сидя у окна.|Dia membaca sambil duduk di dekat jendela.
+ar:b1-044=عَادَ ضَاحِكًا.|Dia pulang sambil tertawa.
+## Sesudah melakukan …|«Sesudah» + bentuk selesai. Pelakunya sama.|Prancis memakai après avoir atau après être; Spanyol cukup después de + kata kerja dasar.
+fr:b1-019=Après avoir mangé, il est parti.|Sesudah makan, dia pergi.
+es:b1-035=Después de comer, se fue.|Sesudah makan, dia pergi.
+ru:b1-006=Поев, он ушёл.|Sesudah makan, dia pergi.
+ja:n3-078=よく考えた上で決めます。|Saya memutuskan setelah berpikir baik-baik.
+## Tanpa melakukan|«Tanpa» + kata kerja dasar. Ohne … zu dan zonder te adalah pasangan persis.|Inggris memakai -ing: without saying.
+en:=He left without saying anything.|Dia pergi tanpa berkata apa-apa.
+nl:b1-022=Hij ging weg zonder iets te zeggen.|Dia pergi tanpa berkata apa-apa.
+de:b1-073=Er ging, ohne etwas zu sagen.|Dia pergi tanpa berkata apa-apa.
+fr:b1-018=Il est parti sans rien dire.|Dia pergi tanpa berkata apa-apa.
+es:b1-033=Se fue sin decir nada.|Dia pergi tanpa berkata apa-apa.
+pt:b1-043=Ele saiu sem dizer nada.|Dia pergi tanpa berkata apa-apa.
+ja:n3-041=何も言わずに帰った。|Dia pulang tanpa berkata apa-apa.
+## Alih-alih, daripada|«Di tempat»: in plaats van, instead of, statt, en lugar de, em vez de, au lieu de. Gambarannya sama: menempati tempat yang lain.|Jerman dan Belanda memakai zu dan te di depan kata kerja.
+en:=Instead of working, he sleeps.|Alih-alih bekerja, dia tidur.
+nl:=In plaats van te werken slaapt hij.|Alih-alih bekerja, dia tidur.
+de:b1-072,b1-009=Statt zu arbeiten, schläft er.|Alih-alih bekerja, dia tidur.
+fr:b1-045=Au lieu de travailler, il dort.|Alih-alih bekerja, dia tidur.
+es:b1-064=En lugar de trabajar, duerme.|Alih-alih bekerja, dia tidur.
+pt:b1-044=Em vez de trabalhar, ele dorme.|Alih-alih bekerja, dia tidur.
+ru:b1-035=Вместо того чтобы работать, он спит.|Alih-alih bekerja, dia tidur.
+tr:b1-015=Çalışmak yerine uyuyor.|Alih-alih bekerja, dia tidur.
+tl:b1-037=Sa halip na magtrabaho, natutulog siya.|Alih-alih bekerja, dia tidur.
+ar:b1-033=يَنَامُ بَدَلًا مِنَ الْعَمَلِ.|Dia tidur alih-alih bekerja.
+ja:n3-128=働く代わりに寝ている。|Alih-alih bekerja, dia tidur.
+ko:topik3-043=일하는 대신에 자요.|Alih-alih bekerja, dia tidur.
+## Meskipun ada …|Diikuti kata benda, bukan kalimat.|Despite tidak memakai of; in spite of memakai.
+en:=Despite the rain, we went out.|Meskipun hujan, kami keluar.
+de:b1-008=Trotz des Regens gingen wir raus.|Meskipun hujan, kami keluar.
+fr:b1-045=Malgré la pluie, on est sortis.|Meskipun hujan, kami keluar.
+es:b1-064=A pesar de la lluvia, salimos.|Meskipun hujan, kami keluar.
+pt:b1-050=Apesar da chuva, saímos.|Meskipun hujan, kami keluar.
+ru:b1-026=Несмотря на дождь, мы вышли.|Meskipun hujan, kami keluar.
+tr:b1-012=Yağmura rağmen çıktık.|Meskipun hujan, kami keluar.
+ar:b1-031=خَرَجْنَا رَغْمَ الْمَطَرِ.|Kami keluar meskipun hujan.
+## Berkat dan gara-gara|Bahasa membedakan sebab baik dan sebab buruk, persis seperti «berkat» dan «gara-gara».|Jangan memakai kata «berkat» untuk kejadian buruk, kecuali menyindir.
+ru:b1-040=Благодаря тебе я сдал экзамен.|Berkat kamu saya lulus ujian.
+tr:b1-010,b1-011=Senin sayende geçtim.|Berkat kamu saya lulus.
+ar:b1-029,b1-030=نَجَحْتُ بِفَضْلِكَ.|Saya berhasil berkat kamu.
+ja:n3-103,n3-104=あなたのおかげで合格した。|Berkat kamu saya lulus.
+ko:topik3-013=선생님 덕분에 합격했어요.|Berkat Bapak/Ibu Guru saya lulus.
+## Sejak kejadian itu|«Sejak» + kalimat, bukan tanggal.|Prancis, Spanyol, dan Portugis memakai bentuk sekarang bila keadaannya masih berlangsung.
+fr:b1-043=Depuis qu’il est parti, je suis seul.|Sejak dia pergi, saya sendirian.
+ru:b1-030=С тех пор как он уехал, я один.|Sejak dia pergi, saya sendirian.
+tr:b1-006=O gideli yalnızım.|Sejak dia pergi, saya sendirian.
+ar:b1-007=أَنَا وَحِيدٌ مُنْذُ أَنْ ذَهَبَ.|Saya sendirian sejak dia pergi.
+tl:b1-035=Mula nang umalis siya, mag-isa na ako.|Sejak dia pergi, saya sendirian.
+zh:h3-022=自从他走了，我一个人住。|Sejak dia pergi, saya tinggal sendirian.
+## Sedangkan, di sisi lain|Membandingkan dua orang atau dua keadaan.|While di Inggris bisa berarti «sementara» atau «sedangkan»; whereas hanya «sedangkan».
+en:b1-259,b1-260=She is tall, whereas her brother is short.|Dia tinggi, sedangkan adiknya pendek.
+fr:b1-044=Elle est grande, alors que son frère est petit.|Dia tinggi, sedangkan adiknya pendek.
+ar:b1-002=هِيَ طَوِيلَةٌ بَيْنَمَا أَخُوهَا قَصِيرٌ.|Dia tinggi, sedangkan saudaranya pendek.
+tl:b1-036=Matangkad siya, samantalang maliit ang kapatid niya.|Dia tinggi, sedangkan adiknya pendek.
+ja:n3-218=姉は背が高いのに対して、弟は低い。|Kakak tinggi, sedangkan adik pendek.
+ko:topik3-041=언니는 키가 큰 반면에 동생은 작아요.|Kakak tinggi, sedangkan adik pendek.
+## Melainkan|Sesudah «tidak» ada kata khusus untuk membetulkan, berbeda dari «tetapi» biasa.|Spanyol: sino, bukan pero. Jerman: sondern, bukan aber.
+de:=Nicht heute, sondern morgen.|Bukan hari ini, melainkan besok.
+es:b1-062=No hoy, sino mañana.|Bukan hari ini, melainkan besok.
+tl:b1-041=Hindi ngayon, kundi bukas.|Bukan sekarang, melainkan besok.
+ar:b1-034=لَيْسَ الْيَوْمَ بَلْ غَدًا.|Bukan hari ini, melainkan besok.
+zh:=不是今天，而是明天。|Bukan hari ini, melainkan besok.
+## Begitu … sampai …|Kata penguat di depan sifat, lalu «bahwa»: so … that, so … dass, zo … dat, si … que, tan … que, tão … que.|Di depan benda katanya berganti: such, tanto, tellement de.
+en:=It’s so hot that I can’t sleep.|Begitu panas sampai saya tidak bisa tidur.
+nl:=Het is zo warm dat ik niet kan slapen.|Begitu panas sampai saya tidak bisa tidur.
+de:=Es ist so heiß, dass ich nicht schlafen kann.|Begitu panas sampai saya tidak bisa tidur.
+fr:b1-041=Il fait si chaud que je ne dors pas.|Begitu panas sampai saya tidak tidur.
+es:b1-061=Hace tanto calor que no duermo.|Begitu panas sampai saya tidak tidur.
+pt:b1-047=Está tão quente que não durmo.|Begitu panas sampai saya tidak tidur.
+ru:b1-034=Так жарко, что я не сплю.|Begitu panas sampai saya tidak tidur.
+ja:n3-004,n3-207=眠れないほど暑い。|Panas sampai tidak bisa tidur.
+ko:topik3-025=잠을 못 잘 정도로 더워요.|Panas sampai tidak bisa tidur.
+## Makin lama makin|Kata pembanding diulang, atau ditambah «setiap kali».|Jangan mengulang dua kali di Spanyol dan Portugis: cukup cada vez más.
+en:=It’s getting hotter and hotter.|Makin lama makin panas.
+nl:=Het wordt steeds warmer.|Makin lama makin panas.
+fr:b1-040=Il fait de plus en plus chaud.|Makin lama makin panas.
+es:b1-060=Hace cada vez más calor.|Makin lama makin panas.
+pt:=Está cada vez mais quente.|Makin lama makin panas.
+zh:=天气越来越热。|Cuaca makin lama makin panas.
+ko:topik3-009=점점 더워져 가요.|Makin lama makin panas.
+## Hampir saja|Kejadiannya tidak jadi.|Rusia menambah «tidak» (чуть не), dan kata itu tidak diterjemahkan.
+tl:b1-050=Muntik na akong mahulog.|Saya hampir saja jatuh.
+ar:b1-016=كِدْتُ أَسْقُطُ.|Saya hampir jatuh.
+ko:topik3-022=넘어질 뻔했어요.|Saya hampir jatuh.
+ru:=Я чуть не упал.|Saya hampir jatuh.
+## Baru mau …|Sebentar lagi terjadi.|Spanyol dan Portugis memakai «berada di titik» atau «siap»; Prancis être sur le point de sama gambarannya.
+en:=I’m about to leave.|Saya baru mau pergi.
+fr:b1-024=Je suis sur le point de partir.|Saya baru mau pergi.
+es:b1-038=Estoy a punto de salir.|Saya baru mau pergi.
+pt:b1-034=Estou prestes a sair.|Saya baru mau pergi.
+ko:topik3-034=나가려던 참이에요.|Saya baru mau pergi.
+ja:n3-181=出かけようとしたら、電話が来た。|Baru mau pergi, telepon berdering.
+## Tadinya mau|Niat di masa lalu yang tidak jadi.|Inggris cukup was going to.
+tr:b1-038=Gelecektim ama hastalandım.|Tadinya mau datang, tetapi saya sakit.
+ja:n3-098=行くつもりだったが、病気になった。|Tadinya mau pergi, tetapi saya sakit.
+ko:topik3-035=가려다가 말았어요.|Tadinya mau pergi, tetapi tidak jadi.
+en:=I was going to come, but I got sick.|Tadinya mau datang, tetapi saya sakit.
+## Biasanya: satu kata kerja khusus|Soler dan costumar adalah kata kerja, bukan keterangan. Korea memakai -곤 하다.|Inggris memakai used to hanya untuk kebiasaan lama yang sudah berhenti.
+es:b1-037=Suelo correr por la mañana.|Saya biasanya lari pagi.
+pt:b1-033=Costumo correr de manhã.|Saya biasanya lari pagi.
+ko:topik3-007=아침에 달리곤 해요.|Saya biasa lari pagi.
+## Dulu biasa|Kebiasaan lama yang sekarang sudah berhenti.|Prancis, Spanyol, dan Portugis cukup memakai lampau «latar» (imparfait, imperfecto).
+en:b1-097,b1-103=I used to smoke.|Dulu saya merokok.
+tr:b1-037=Eskiden sigara içerdim.|Dulu saya merokok.
+ar:b1-009=كُنْتُ أُدَخِّنُ.|Dulu saya merokok.
+ja:n3-163=よくここで遊んだものだ。|Dulu sering main di sini.
+ko:topik3-010=자주 가던 카페예요.|Ini kafe yang dulu sering saya datangi.
+## Masih terus melakukan|«Mengikuti» atau «melanjutkan» + kata kerja -ndo.|Di Prancis memakai à atau de: continuer à.
+es:b1-017=Sigo trabajando.|Saya masih bekerja.
+pt:b1-029=Continuo trabalhando.|Saya masih bekerja.
+tr:b1-026=Çalışmaya devam ediyorum.|Saya terus bekerja.
+ar:b1-012=مَا زِلْتُ أَعْمَلُ.|Saya masih bekerja.
+## Tidak lagi|Dulu ya, sekarang tidak.|Spanyol ya no, Portugis não … mais, Prancis ne … plus: letak kata «lagi» berbeda.
+en:b1-222=I no longer live here.|Saya tidak tinggal di sini lagi.
+nl:=Ik woon hier niet meer.|Saya tidak tinggal di sini lagi.
+de:=Ich wohne nicht mehr hier.|Saya tidak tinggal di sini lagi.
+fr:=Je n’habite plus ici.|Saya tidak tinggal di sini lagi.
+es:b1-063=Ya no vivo aquí.|Saya tidak tinggal di sini lagi.
+pt:=Não moro mais aqui.|Saya tidak tinggal di sini lagi.
+ar:b1-013=لَمْ أَعُدْ أَسْكُنُ هُنَا.|Saya tidak tinggal di sini lagi.
+## Terpaksa, mau tidak mau|Keharusan karena keadaan.|Jepang しかない dan Korea 수밖에 없다 sama persis susunannya: «tidak ada selain».
+ru:b1-012=Мне пришлось ждать.|Saya terpaksa menunggu.
+tr:b1-023=Beklemek zorunda kaldım.|Saya terpaksa menunggu.
+zh:h3-120=我只好等。|Saya terpaksa menunggu.
+ja:n3-182=待つしかない。|Mau tidak mau harus menunggu.
+ko:topik3-045=기다릴 수밖에 없어요.|Mau tidak mau harus menunggu.
+ar:b1-025=لَا بُدَّ مِنَ الِانْتِظَارِ.|Mau tidak mau harus menunggu.
+## Dijual, dibicarakan: «se» tanpa pelaku|Kata kerja untuk diri sendiri dipakai sebagai pasif tanpa pelaku. Rusia memakai -ся dengan cara yang sama.|Bendanya jadi pokok kalimat, jadi kata kerjanya ikut jamak: se venden casas.
+fr:b1-021=Ça se mange froid.|Ini dimakan dingin.
+es:b1-015=Se habla español.|Di sini berbahasa Spanyol.
+pt:b1-038=Vende-se esta casa.|Rumah ini dijual.
+ru:b1-007=Дом строится.|Rumahnya sedang dibangun.
+## Pasif: di- … oleh|«Adalah» atau «menjadi» + bentuk ketiga + oleh. By, door, von, par, por, tarafından.|Belanda dan Jerman memakai «menjadi» (worden, werden) untuk kejadiannya dan «adalah» untuk hasilnya.
+en:b1-190,b1-193=The house was built by my father.|Rumah itu dibangun oleh ayah saya.
+nl:b1-001,b1-002,b1-008=Het huis werd door mijn vader gebouwd.|Rumah itu dibangun oleh ayah saya.
+de:b1-050,b1-051,b1-053,b1-058=Das Haus wurde von meinem Vater gebaut.|Rumah itu dibangun oleh ayah saya.
+fr:b1-020=La maison a été construite par mon père.|Rumah itu dibangun oleh ayah saya.
+es:b1-047=La casa fue construida por mi padre.|Rumah itu dibangun oleh ayah saya.
+pt:b1-037=A casa foi construída pelo meu pai.|Rumah itu dibangun oleh ayah saya.
+eo:b1-055,b1-056,b2-017=La domo estis konstruita de mia patro.|Rumah itu dibangun oleh ayah saya.
+tr:b1-030,b1-031=Ev babam tarafından yapıldı.|Rumah itu dibangun oleh ayah saya.
+zh:h3-121=房子被卖了。|Rumahnya dijual.
+ja:n3-183=この家は父によって建てられた。|Rumah ini dibangun oleh ayah.
+ko:topik3-057=문이 열렸어요.|Pintunya terbuka.
+## Yang … dengannya, yang … di dalamnya|Kata depannya pindah ke depan «yang»: avec lequel, con el que, com quem, mit dem. Jangan ditinggal di belakang.|Hanya Inggris yang suka menaruhnya di ujung: the friend I live with. Belanda menggabungkannya: waarmee.
+en:b1-010=the friend I live with|teman yang tinggal dengan saya
+nl:b1-016,b1-060=de vriend met wie ik woon|teman yang tinggal dengan saya
+de:b1-067=der Freund, mit dem ich wohne|teman yang tinggal dengan saya
+fr:b1-029=l’ami avec lequel j’habite|teman yang tinggal dengan saya
+es:b1-054=el amigo con el que vivo|teman yang tinggal dengan saya
+pt:b1-045=o amigo com quem moro|teman yang tinggal dengan saya
+## Yang …-nya|Satu kata berarti «yang» dan «milik» sekaligus: whose, wiens, dessen, dont, cuyo, kies.|Cuyo ikut bendanya (cuya casa), dont tidak berubah.
+en:b2-007=a man whose car is red|orang yang mobilnya merah
+de:b1-066=ein Mann, dessen Auto rot ist|orang yang mobilnya merah
+fr:b1-027=un homme dont la voiture est rouge|orang yang mobilnya merah
+es:b1-053=un hombre cuyo coche es rojo|orang yang mobilnya merah
+eo:b1-033=viro, kies aŭto estas ruĝa|orang yang mobilnya merah
+## Hal yang …|«Itu» + «yang» untuk hal, bukan orang: ce que, lo que, o que, то что, wat.|Inggris cukup what: what I want.
+en:=What I want is time.|Yang saya mau adalah waktu.
+nl:b1-014=Wat ik wil, is tijd.|Yang saya mau adalah waktu.
+de:=Was ich will, ist Zeit.|Yang saya mau adalah waktu.
+fr:b1-028=Ce que je veux, c’est du temps.|Yang saya mau adalah waktu.
+es:b1-016=Lo que quiero es tiempo.|Yang saya mau adalah waktu.
+pt:=O que eu quero é tempo.|Yang saya mau adalah waktu.
+ru:b1-036=Я рад тому, что ты здесь.|Saya senang (akan hal) kamu di sini.
+## Menerangkan benda dengan kata kerja, bukan dengan «yang»|Kata kerjanya berubah bentuk dan berdiri seperti kata sifat.|Di Rusia bentuk ini lebih tertulis; lisan memakai который.
+ru:b1-001,b1-002=читающий мальчик|anak yang sedang membaca
+tr:b1-018,b1-019=okuduğum kitap|buku yang saya baca
+ko:topik3-011=어제 읽었던 책|buku yang saya baca kemarin
+## Kata dia …: waktunya ikut mundur|Kalau «kata dia» berbentuk lampau, isinya ikut mundur satu langkah. Sama di Inggris, Prancis, Spanyol, dan Portugis.|Rusia dan Esperanto tidak mundur: waktunya tetap seperti ucapan aslinya.
+en:b1-195=He said he was tired.|Dia bilang dia lelah.
+fr:b1-038=Il a dit qu’il était fatigué.|Dia bilang dia lelah.
+es:b1-020=Dijo que estaba cansado.|Dia bilang dia lelah.
+pt:b1-049=Ele disse que estava cansado.|Dia bilang dia lelah.
+eo:a2-003=Li diris, ke li estas laca.|Dia bilang dia lelah.
+## Menyampaikan perintah dan ajakan orang lain|Korea punya empat akhiran: kata dia, suruh, ajak, tanya. Jepang memakai ように untuk perintah.|Di Spanyol perintah orang lain memakai subjuntivo.
+ko:topik3-053,topik3-054,topik3-055=오라고 했어요.|Dia menyuruh datang.
+ja:n3-187=来るように言われた。|Saya disuruh datang.
+es:b1-070=Me dijo que viniera.|Dia menyuruh saya datang.
+en:b1-196=He told me to come.|Dia menyuruh saya datang.
+## Membiarkan dan menyuruh: satu kata kerja lagi di belakang|Faire, hacer, laten, lassen + kata kerja dasar langsung, tanpa kata depan.|Belanda laten dan Jerman lassen berarti menyuruh sekaligus membiarkan.
+nl:b1-019=Ik laat mijn haar knippen.|Saya potong rambut (di tukang cukur).
+de:=Ich lasse mir die Haare schneiden.|Saya potong rambut (di tukang cukur).
+fr:b1-022,b1-023=Il fait rire tout le monde.|Dia membuat semua orang tertawa.
+es:b1-049,b1-050=Me hace reír.|Dia membuat saya tertawa.
+pt:b1-039,b1-040=Deixe a criança brincar.|Biarkan anak itu bermain.
+en:b1-013=She made me laugh.|Dia membuat saya tertawa.
+tr:b1-032=Beni güldürdü.|Dia membuat saya tertawa.
+ko:topik3-058,topik3-059=아이를 웃게 했어요.|Saya membuat anak itu tertawa.
+## Saling|Satu kata untuk «satu sama lain», atau imbuhan di kata kerja.|Turki, Tagalog, dan Arab menempelkannya di kata kerja.
+en:=They help each other.|Mereka saling membantu.
+nl:=Ze helpen elkaar.|Mereka saling membantu.
+de:=Sie helfen einander.|Mereka saling membantu.
+ru:b1-044=Они помогают друг другу.|Mereka saling membantu.
+zh:h3-018,h3-107=他们互相帮助。|Mereka saling membantu.
+tr:b1-033=Mektuplaşıyorlar.|Mereka saling berkirim surat.
+tl:b1-004=Nagtulungan sila.|Mereka saling membantu.
+ar:b1-041=يَتَعَاوَنُونَ.|Mereka saling bekerja sama.
+ja:n3-029=助け合う。|Saling membantu.
+## Siapa saja, apa saja, di mana saja|Kata tanya + sedikit tambahan = «mana pun».|Tagalog kahit sino dan Turki kim … sin bermakna «siapa pun».
+fr:b1-035=n’importe qui|siapa saja
+es:b1-057=cualquiera|siapa saja
+tl:b1-043=kahit sino|siapa saja
+ar:b1-028=مَهْمَا قُلْتَ|apa pun yang kamu katakan
+zh:h3-007=谁都可以。|Siapa saja boleh.
+ja:n3-089=どんなに高くても買う。|Semahal apa pun saya beli.
+en:b2-004,b2-119=whoever, whatever|siapa pun, apa pun
+## Menurut …|Menyebut sumber kabar.|Spanyol según dan Portugis segundo serumpun; Prancis selon.
+en:=According to the news, it will rain.|Menurut berita akan hujan.
+es:b1-067=Según las noticias, va a llover.|Menurut berita akan hujan.
+pt:=Segundo o jornal, vai chover.|Menurut koran akan hujan.
+fr:=Selon le journal, il va pleuvoir.|Menurut koran akan hujan.
+tl:b1-045=Ayon sa balita, uulan.|Menurut berita akan hujan.
+ja:n3-066=ニュースによると、雨が降るそうだ。|Menurut berita akan hujan.
+ko:topik3-061=뉴스에 따르면 비가 온대요.|Menurut berita akan hujan.
+## Selain, kecuali|Satu kata untuk dua arti: «kecuali» dan «di samping itu juga». Lihat sisa kalimatnya.|Mandarin membedakannya dengan 都 (kecuali) dan 还 (selain juga).
+ru:b1-041=Все, кроме меня.|Semua kecuali saya.
+tr:b1-045=Benden başka herkes geldi.|Semua datang kecuali saya.
+tl:b1-038=Lahat maliban sa akin.|Semua kecuali saya.
+ar:b1-037=بِالْإِضَافَةِ إِلَى الْعَرَبِيَّةِ|selain bahasa Arab
+zh:h3-038=除了我，大家都去。|Semua pergi kecuali saya.
+## Layak dicoba|Sesuatu bernilai cukup untuk dilakukan.|Inggris: worth + -ing.
+en:=It’s worth seeing.|Layak dilihat.
+ru:b1-013=Стоит посмотреть.|Layak ditonton.
+ko:topik3-027=볼 만해요.|Layak ditonton.
+## Ternyata|Hal yang baru diketahui.|Di Turki makna ini ada di akhiran -miş.
+ru:b1-014=Оказывается, он прав.|Ternyata dia benar.
+ko:topik3-023=맛있더라고요.|Ternyata enak.
+## -nya saja yang …: menonjolkan satu hal|«Ini» + hal yang penting + «yang». C’est … qui, It is … that, het is … die.|Spanyol dan Portugis cukup memindahkan urutan kata.
+fr:b1-047=C’est lui qui a payé.|Dialah yang membayar.
+en:=It was him who paid.|Dialah yang membayar.
+nl:=Hij is het die betaald heeft.|Dialah yang membayar.
+zh:=是他付的钱。|Dialah yang membayar.
+## Memang …, tapi …|Mengakui dulu, lalu membantah.|Jepang dan Korea mengulang kata yang sama: ことは … が, -기는 … 지만.
+ja:n3-113=高いことは高いが、いい。|Memang mahal, tapi bagus.
+ko:topik3-040=비싸기는 하지만 좋아요.|Memang mahal, tapi bagus.
+zh:h3-068=贵是贵，不过很好。|Memang mahal, tapi bagus.
+## Pura-pura|«Membuat gaya» + lakukan.|Jepang ふり dan Korea 척 sama-sama kata benda yang didahului kalimat.
+ja:n3-043=寝ているふりをする。|Pura-pura tidur.
+ko:topik3-048=자는 척해요.|Pura-pura tidur.
+## Lakukan dulu untuk nanti|Kata kerja + «taruh»: ておく dan 아/어 두다.|Keduanya juga berarti «dibiarkan begitu».
+ja:=買っておく。|Membeli dulu untuk persediaan.
+ko:topik3-046,topik3-047=사 두었어요.|Saya sudah beli dulu untuk persediaan.
+## Terlanjur, sampai habis|Kata kerja + «selesai» atau «buang»: てしまう dan 아/어 버리다.|Nadanya bisa lega atau menyesal.
+ja:=全部食べてしまった。|Sudah terlanjur kumakan semua.
+ko:topik3-001=다 먹어 버렸어요.|Sudah kumakan habis.
+## Membuat kata benda dari sifat|Akhiran yang sepadan: -heid, -heit, -ness; -té, -dad, -dade; -lik; ka-…-an.|Imbuhan ke-…-an Indonesia dan ka-…-an Tagalog serumpun: kagandahan, keindahan.
+en:=beauty, kindness|keindahan, kebaikan
+nl:=schoonheid|keindahan
+de:=Schönheit|keindahan
+es:=bondad|kebaikan
+pt:=bondade|kebaikan
+eo:b2-030=beleco|keindahan
+tr:b1-049=güzellik|keindahan
+tl:b1-016=kagandahan|keindahan
