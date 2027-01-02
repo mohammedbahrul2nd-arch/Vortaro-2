@@ -1,0 +1,12 @@
+# 9.68.0: dua keluarga kata yang mirip tetapi akarnya berbeda; baris yang memuat keduanya dipecah. Anggota yang tidak disebut ikut sisi kanan
+en:song ; nl:zingen ; de:der Song ; en:sing ; de:singen || fr:la chanson ; fr:chanter ; es:la canción ; es:cantar ; pt:a canção ; pt:cantar ; eo:kanto ; eo:kanti ; eo:kantaĵo
+nl:de stad ; de:die Stadt || en:city ; es:la ciudad ; pt:a cidade
+en:other ; nl:ander ; nl:andere ; nl:anders ; de:ander- ; de:anders || fr:autre ; es:otro ; pt:outro
+nl:laten ; de:lassen || fr:laisser ; es:dejar ; pt:deixar
+en:fire ; nl:het vuur ; de:das Feuer ; eo:fajro || fr:le feu ; es:el fuego ; pt:o fogo
+en:before ; nl:voordat ; de:vor ; de:bevor || fr:pour ; es:para ; pt:para (alguém) ; eo:por
+nl:braden ; de:braten || en:fry ; fr:frire ; es:freír ; pt:fritar ; en:fritter ; fr:les frites ; eo:fritaĵo ; de:die Pommes frites
+fr:parler ; eo:paroli ; eo:parolo || es:hablar ; pt:falar
+fr:gros || es:gordo ; pt:gordo
+es:atar || en:attach ; fr:attacher
+pt:a asa || fr:l’aile ; es:el ala

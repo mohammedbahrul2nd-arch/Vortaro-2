@@ -2156,3 +2156,348 @@ ko:조각=potongan, patung ; ja:彫刻=patung
 ko:기도=doa ; zh:企图=berusaha (niat buruk) ; zh:祈祷=berdoa
 ko:동기=motivasi ; zh:同期=periode yang sama ; ja:動機=motivasi ; zh:动机=motivasi
 ko:시각=sudut pandang, waktu ; ja:時刻=waktu ; zh:时刻=saat
+# 9.67.0: per rumpun (Jermanik, Roman), terutama kata kerja
+de:absprechen=menyangkal, menyepakati ; nl:afspreken=membuat janji|Keduanya dari «berbicara». Membuat janji di Jerman: sich verabreden.
+de:abmachen=menyepakati, melepas ; nl:afmaken=menyelesaikan
+de:anmachen=menyalakan ; nl:aanmaken=membuat (akun, api)
+de:aufführen=mementaskan ; nl:opvoeren=meningkatkan, juga mementaskan
+de:aufhalten=menahan, menghambat ; nl:ophouden=berhenti ; en:hold up=menunda
+de:aufladen=mengisi daya ; nl:opladen=mengisi daya ; en:upload=mengunggah|Mengunggah: hochladen di Jerman, uploaden di Belanda.
+de:ausfallen=batal, tidak jadi ; en:fall out=bertengkar
+de:ausdrucken=mencetak ; nl:uitdrukken=mengungkapkan|Mengungkapkan di Jerman memakai ü: ausdrücken.
+de:auskommen=hidup dengan seadanya, rukun ; nl:uitkomen=terbit, menjadi nyata
+de:ausmachen=mematikan, berjumlah ; nl:uitmaken=menentukan, putus (pacaran) ; en:make out=memahami, melihat samar
+de:ausstellen=memamerkan, menerbitkan ; nl:uitstellen=menunda
+de:brechen=mematahkan, muntah ; nl:braken=muntah ; nl:breken=mematahkan ; en:break=mematahkan
+de:bestreiten=menyangkal ; nl:bestrijden=memerangi
+de:einschlafen=tertidur ; nl:inslapen=tertidur ; en:sleep in=bangun kesiangan
+de:enthalten=berisi, mengandung ; nl:onthouden=mengingat|Kalau memakai sich atau zich, keduanya berarti menahan diri.
+de:entnehmen=mengambil dari ; nl:ontnemen=merampas
+de:fordern=menuntut ; de:fördern=mendukung ; nl:vorderen=maju, menagih
+de:klarmachen=menjelaskan ; nl:klaarmaken=menyiapkan
+de:leihen=meminjam, meminjamkan ; nl:lenen=meminjam, meminjamkan ; en:lend=meminjamkan|Inggris membedakan arahnya: borrow = meminjam, lend = meminjamkan. Jerman dan Belanda memakai satu kata.
+de:merken=menyadari, mengingat (sich) ; nl:merken=menyadari ; en:mark=menandai
+de:nachlassen=berkurang, mereda ; nl:nalaten=lalai melakukan, mewariskan
+de:opfern=mengorbankan ; nl:offeren=mempersembahkan kurban ; en:offer=menawarkan
+de:ordnen=mengurutkan ; nl:ordenen=mengurutkan ; en:order=memesan
+de:pflegen=merawat ; nl:plegen=melakukan (kejahatan)
+de:schildern=menggambarkan (dengan kata) ; nl:schilderen=melukis, mengecat
+de:schlagen=memukul ; nl:slagen=berhasil, lulus
+de:begeben=pergi menuju (sich begeben) ; nl:begeven=rusak, tidak kuat lagi
+de:sich durchsetzen=berhasil menang ; nl:doorzetten=bertahan, tidak menyerah
+de:unterhalten=mengobrol (sich), menghibur ; nl:onderhouden=memelihara
+de:sich verhören=salah dengar ; nl:verhoren=menginterogasi|Tanpa sich, verhören di Jerman juga berarti menginterogasi.
+de:spenden=menyumbang ; nl:spenderen=membelanjakan ; en:spend=membelanjakan
+de:trauen=percaya, menikahkan ; nl:trouwen=menikah
+de:tönen=berbunyi ; nl:tonen=menunjukkan
+de:untergehen=tenggelam ; nl:ondergaan=menjalani, terbenam ; en:undergo=menjalani
+de:unterschreiben=menandatangani ; nl:onderschrijven=menyetujui (pendapat)|Menandatangani di Belanda: ondertekenen.
+de:unterstellen=menuduhkan ; nl:onderstellen=mengandaikan
+de:verbauen=menghalangi dengan bangunan ; nl:verbouwen=merenovasi, menanam
+de:verführen=menggoda ; nl:vervoeren=mengangkut
+de:verlagern=memindahkan ; nl:verlagen=menurunkan
+de:verlangen=menuntut, meminta ; nl:verlangen=merindukan ; de:verlängern=memperpanjang|Memperpanjang di Belanda: verlengen.
+de:verschonen=membiarkan selamat ; nl:verschonen=mengganti (popok, seprai)
+de:versetzen=memindahkan ; nl:verzetten=menggeser, melawan (zich)
+de:verwehren=melarang, menolak ; nl:verweren=membela diri (zich)
+de:vorkommen=terjadi, muncul ; nl:voorkomen=mencegah, muncul|Dibedakan dari tekanannya: vóórkomen = muncul, voorkómen = mencegah.
+de:zahlen=membayar ; de:zählen=menghitung ; nl:tellen=menghitung ; en:tell=memberi tahu
+de:übergeben=menyerahkan, muntah (sich) ; nl:overgeven=muntah, menyerah (zich)
+de:überholen=menyalip ; nl:overhalen=membujuk ; en:overhaul=merombak|Menyalip di Belanda: inhalen.
+de:überlegen=berpikir, menimbang ; nl:overleggen=berunding
+de:übersehen=tidak melihat, terlewat ; en:oversee=mengawasi ; nl:overzien=melihat seluruhnya
+de:überwiegen=lebih dominan ; nl:overwegen=mempertimbangkan
+de:befürchten=mengkhawatirkan ; nl:bevruchten=membuahi|Mirip hanya kebetulan: furcht = takut, vrucht = buah.
+de:einleuchten=masuk akal ; nl:inlichten=memberi informasi
+de:eilen=bergegas ; nl:ijlen=mengigau
+nl:aankomen=tiba ; de:ankommen=tiba ; en:come on=ayo
+nl:bevallen=menyenangkan, melahirkan ; de:befallen=menyerang (penyakit) ; en:befall=menimpa
+nl:oplichten=menipu ; en:light up=menyala
+nl:opmerken=memperhatikan ; en:mark up=menaikkan harga
+nl:opvolgen=menggantikan ; en:follow up=menindaklanjuti
+nl:uitleggen=menjelaskan ; de:auslegen=menafsirkan, menalangi ; en:lay out=menata
+nl:uitvinden=menemukan (ciptaan) ; en:find out=mencari tahu
+nl:rondkomen=cukup untuk hidup ; en:come round=siuman, mampir
+nl:strijken=menyetrika ; de:streichen=mengecat, mencoret ; en:strike=memukul
+nl:opschieten=bergegas ; en:shoot up=melonjak
+nl:bijkomen=siuman, istirahat ; en:come by=mampir, mendapatkan
+nl:dopen=membaptis ; de:taufen=membaptis ; en:dip=mencelup
+nl:storten=menyetor, runtuh ; de:stürzen=jatuh ; en:start=mulai
+de:absichtlich=sengaja ; nl:afzichtelijk=menjijikkan, buruk rupa|Sengaja di Belanda: opzettelijk.
+de:angesichts=mengingat ; nl:aangezien=karena
+de:aufrecht=tegak ; nl:oprecht=tulus ; en:upright=tegak, jujur
+de:dankbar=bersyukur ; nl:denkbaar=terbayangkan|Bersyukur di Belanda: dankbaar.
+de:das Lesezeichen=pembatas buku ; nl:het leesteken=tanda baca
+de:das Verhalten=perilaku ; nl:de verhouding=hubungan, perbandingan
+de:der Anbau=budidaya, bangunan tambahan ; nl:de aanbouw=bangunan tambahan
+de:der Ausflug=tamasya ; nl:de uitvlucht=dalih|Tamasya di Belanda: het uitstapje.
+de:die Ausfahrt=jalan keluar (mobil) ; nl:de uitvaart=pemakaman
+de:der Beistand=bantuan, pendampingan ; nl:de bijstand=bantuan sosial ; en:bystander=orang yang kebetulan lewat
+de:der Einspruch=keberatan ; nl:de inspraak=hak ikut bersuara
+de:der Eifer=semangat ; nl:de ijver=kerajinan
+de:der Gegenstand=benda ; nl:de tegenstander=lawan|Lawan di Jerman: der Gegner.
+de:der Laster=truk ; nl:de last=beban ; en:last=terakhir
+de:der Onkel=paman ; nl:de oom=paman ; en:uncle=paman ; nl:de enkel=pergelangan kaki ; de:der Enkel=cucu
+de:der Schirm=payung, layar ; nl:het scherm=layar ; en:screen=layar
+de:der Schlag=pukulan ; nl:de slager=tukang daging ; de:der Schlager=lagu populer
+de:der Schauspieler=aktor ; nl:het schouwspel=tontonan
+de:der Unterhalt=nafkah ; nl:het onderhoud=perawatan
+de:der Vorgang=proses, kejadian ; nl:de voorganger=pendahulu, pendeta
+de:der Vorstand=dewan direksi ; nl:de voorstander=pendukung
+de:der Wirt=inang, pemilik kedai ; nl:de waard=pemilik kedai
+de:die Ablösung=pergantian ; nl:de aflossing=pelunasan, pergantian
+de:die Absprache=kesepakatan ; nl:de afspraak=janji temu
+de:die Angabe=keterangan ; nl:de aangifte=laporan ke polisi
+de:die Anleitung=petunjuk ; nl:de aanleiding=alasan, pemicu
+de:die Ausgabe=pengeluaran, edisi ; nl:de uitgave=pengeluaran, edisi ; nl:de uitgever=penerbit
+de:die Auskunft=informasi ; nl:de uitkomst=hasil ; en:outcome=hasil
+de:die Bahn=kereta, jalur ; nl:de baan=pekerjaan, jalur
+de:die Kürzung=pemotongan ; nl:de korting=diskon
+de:die Steuer=pajak ; de:das Steuer=setir ; nl:het stuur=setir
+de:die Verfügung=ketersediaan, keputusan ; nl:de vervoeging=konjugasi
+de:die Vertiefung=pendalaman ; nl:de verdieping=lantai (gedung)
+de:die Wanderung=pendakian, jalan kaki jauh ; nl:de wandeling=jalan-jalan
+de:die Schüssel=mangkuk ; nl:de schotel=piring kecil, cawan ; nl:de sleutel=kunci ; de:der Schlüssel=kunci
+de:falls=jika, seandainya ; nl:vals=palsu ; en:false=salah
+de:faul=malas, busuk ; nl:vuil=kotor ; en:foul=busuk
+de:fest=kuat, erat ; nl:vast=pasti, tetap ; en:fast=cepat
+de:furchtbar=mengerikan ; nl:vruchtbaar=subur|Subur di Jerman: fruchtbar.
+de:gelassen=tenang ; nl:gelaten=pasrah
+de:gespannt=penasaran ; nl:gespannen=tegang
+de:glatt=licin ; nl:glad=licin ; en:glad=senang
+de:hell=terang ; nl:helder=jernih, jelas ; en:hell=neraka ; nl:de hel=neraka
+de:kürzlich=baru-baru ini ; en:shortly=sebentar lagi
+de:lästig=mengganggu ; nl:lastig=sulit, merepotkan
+de:mutig=berani ; nl:moedig=berani ; en:moody=mudah murung
+de:der Mut=keberanian ; nl:de moed=keberanian ; en:the mood=suasana hati
+de:satt=kenyang ; nl:zat=muak, mabuk ; en:sad=sedih
+de:schlecht=buruk ; nl:slecht=buruk ; en:slight=sedikit ; nl:slechts=hanya
+de:stolz=bangga ; nl:stout=nakal ; nl:trots=bangga ; de:trotz=meskipun
+de:stumm=bisu ; nl:stom=bodoh, bisu
+de:dumm=bodoh ; nl:dom=bodoh ; en:dumb=bisu, bodoh
+de:toll=hebat ; nl:dol=gila, tergila-gila ; en:dull=membosankan
+de:treu=setia ; nl:trouw=setia ; en:true=benar
+de:unsicher=tidak yakin, tidak aman ; nl:onzeker=kurang percaya diri, tidak pasti
+de:weil=karena ; nl:terwijl=sementara ; en:while=sementara ; nl:wijlen=almarhum
+de:wegen=karena ; nl:wegens=karena ; nl:wegen=menimbang, jalan-jalan (jamak)
+de:das Zimmer=kamar ; en:timber=kayu balok ; nl:timmeren=bertukang kayu
+de:das Messer=pisau ; nl:het mes=pisau ; de:die Messe=pameran, misa ; en:mess=berantakan
+de:der Tisch=meja ; nl:de dis=hidangan (kuno) ; en:dish=hidangan, piring
+de:der Herbst=musim gugur ; nl:de herfst=musim gugur ; en:harvest=panen
+de:der Stoff=kain, bahan ; nl:de stof=kain, bahan ; nl:het stof=debu ; en:stuff=barang
+de:die Zeit=waktu ; nl:de tijd=waktu ; en:tide=pasang surut
+de:die Kraft=tenaga ; nl:de kracht=tenaga ; en:craft=kerajinan
+de:die Pflicht=kewajiban ; nl:de plicht=kewajiban ; en:plight=keadaan sulit
+de:der Raub=perampokan ; nl:de roof=perampokan ; en:roof=atap
+de:die Flucht=pelarian ; nl:de vlucht=penerbangan, pelarian ; de:der Flug=penerbangan
+de:die Leiter=tangga ; de:der Leiter=pemimpin ; nl:de leider=pemimpin ; nl:de ladder=tangga
+de:die Taube=merpati ; de:taub=tuli ; nl:doof=tuli ; de:doof=bodoh ; en:deaf=tuli
+de:die Naht=jahitan ; nl:de naad=jahitan ; nl:na=setelah
+de:die Spur=jejak ; nl:het spoor=jejak, rel ; en:spur=taji
+de:sondern=melainkan ; nl:zonder=tanpa
+nl:de kool=kubis, arang ; de:der Kohl=kubis ; de:die Kohle=arang ; en:coal=arang
+nl:de kraan=keran, derek ; de:der Kran=derek ; en:crane=derek, burung jenjang
+nl:de tuin=kebun ; de:der Zaun=pagar ; en:town=kota kecil|Asalnya satu kata: tempat yang dipagari.
+nl:de schilder=pelukis ; de:der Schild=perisai ; de:das Schild=papan tanda ; en:shield=perisai
+nl:de graaf=bangsawan ; de:der Graf=bangsawan ; nl:het graf=kuburan ; en:grave=kuburan
+nl:de duik=selam ; nl:de eend=bebek ; en:duck=bebek ; nl:de duif=merpati
+nl:handzaam=praktis ; en:handsome=tampan
+nl:ongelijk=keliru, tidak setara ; en:unlike=tidak seperti
+nl:haar=miliknya (perempuan) ; nl:het haar=rambut ; en:hair=rambut ; en:her=miliknya (perempuan)
+fr:demander=bertanya, meminta ; es:demandar=menuntut ; en:demand=menuntut
+fr:prendre=mengambil ; es:prender=menyalakan (Meksiko) ; pt:prender=menangkap
+fr:rester=tinggal ; es:restar=mengurangi ; pt:restar=tersisa ; en:rest=beristirahat
+fr:quitter=meninggalkan ; es:quitar=mengambil, melepas ; pt:quitar=melunasi ; en:quit=berhenti
+es:quitarse=melepas (pakaian) ; pt:quitar=melunasi ; fr:quitter=meninggalkan
+es:sacar=mengeluarkan ; pt:sacar=menarik uang, paham
+es:pegar=menempel, memukul ; pt:pegar=mengambil, memegang ; es:pagar=membayar
+es:lograr=berhasil ; pt:lograr=memperdaya, berhasil
+es:mirar=melihat, menonton ; pt:mirar=membidik ; fr:mirer=menerawang (telur)
+es:guardar=menyimpan ; pt:guardar=menyimpan ; fr:garder=menjaga, menyimpan ; fr:regarder=melihat
+es:firmar=menandatangani ; fr:fermer=menutup ; pt:firmar=meneguhkan|Menutup: cerrar di Spanyol, fechar di Portugis.
+es:acordar=menyepakati ; pt:acordar=bangun tidur ; fr:accorder=memberikan, menyetem
+es:regalar=menghadiahkan ; fr:régaler=menjamu ; en:regale=menghibur
+es:criar=membesarkan anak ; pt:criar=menciptakan, membesarkan ; es:crear=menciptakan ; fr:créer=menciptakan ; fr:crier=berteriak
+es:despedir=memecat, melepas pergi ; es:despedirse=berpamitan ; pt:despedir=memecat ; pt:despedir-se=berpamitan
+es:extrañar=merindukan (Meksiko) ; pt:estranhar=merasa aneh
+es:acostarse=berbaring ; pt:encostar-se=bersandar
+es:procurar=berusaha ; pt:procurar=mencari ; fr:procurer=menyediakan
+es:ligar=menggoda, mengikat ; pt:ligar=menelepon, menyalakan ; fr:lier=mengikat
+es:latir=berdenyut ; pt:latir=menggonggong
+pt:puxar=menarik ; en:push=mendorong ; es:empujar=mendorong|Di pintu Brasil: puxe = tarik, empurre = dorong.
+pt:machucar=menyakiti ; es:machacar=menumbuk
+pt:segurar=memegang ; es:asegurar=memastikan ; en:secure=aman, mengamankan ; fr:s’assurer=memastikan
+pt:despejar=menuangkan, mengusir penyewa ; es:despejar=mengosongkan, menjadi cerah
+pt:precisar=membutuhkan ; es:precisar=merinci ; fr:préciser=merinci ; en:precise=tepat
+pt:provar=mencicipi, membuktikan ; es:probar=mencicipi, membuktikan ; fr:prouver=membuktikan ; en:prove=membuktikan
+pt:repreender=memarahi ; es:reprender=memarahi ; fr:reprendre=melanjutkan, mengambil lagi
+pt:inverter=membalik ; es:invertir=berinvestasi, membalik ; en:invert=membalik ; en:invest=berinvestasi
+pt:fechar=menutup ; es:fechar=membubuhkan tanggal
+pt:colar=menempel ; es:colar=menyaring ; fr:couler=mengalir
+pt:enxugar=mengeringkan, mengelap ; es:enjuagar=membilas ; pt:enxaguar=membilas
+pt:perceber=menyadari ; es:percibir=merasakan, menerima gaji ; en:perceive=merasakan
+pt:apelar=naik banding, memohon ; es:apelar=naik banding ; fr:appeler=memanggil ; en:appeal=memohon
+pt:ficar=tinggal, menjadi ; es:fijar=menetapkan ; fr:fixer=menetapkan
+pt:largar=melepaskan ; es:alargar=memanjangkan ; fr:élargir=memperlebar
+pt:apontar=menunjuk ; es:apuntar=mencatat, membidik
+pt:decorar=menghafal, menghias ; es:decorar=menghias ; fr:décorer=menghias
+pt:reparar=menyadari, memperbaiki ; es:reparar=memperbaiki ; fr:réparer=memperbaiki
+fr:déjeuner=makan siang ; es:desayunar=sarapan|Asalnya sama: «memutus puasa». Sarapan di Prancis: le petit-déjeuner.
+fr:dîner=makan malam ; en:dine=makan malam ; pt:jantar=makan malam ; es:la cena=makan malam ; pt:a cena=adegan
+fr:s’ennuyer=bosan ; es:enojarse=marah ; en:annoy=mengganggu ; pt:enjoar=mual
+fr:décevoir=mengecewakan ; en:deceive=menipu ; es:la decepción=kekecewaan ; en:deception=penipuan
+fr:nager=berenang ; es:nadar=berenang ; es:navegar=berlayar, menjelajah
+fr:supporter=menanggung, tahan ; en:support=mendukung ; es:soportar=menanggung, tahan
+fr:rendre=mengembalikan ; es:rendirse=menyerah ; en:render=menjadikan
+fr:crier=berteriak ; en:cry=menangis ; es:gritar=berteriak
+fr:raser=mencukur ; es:arrasar=meratakan ; en:raise=menaikkan
+fr:salir=mengotori ; es:salir=keluar ; pt:sair=keluar
+fr:propre=bersih, sendiri ; es:propio=sendiri ; pt:próprio=sendiri ; en:proper=pantas
+es:rojo=merah ; pt:roxo=ungu ; fr:roux=berambut merah|Merah di Portugis: vermelho.
+fr:sale=kotor ; en:sale=penjualan ; es:salir=keluar
+es:débil=lemah ; pt:débil=lemah ; fr:débile=bodoh, konyol
+es:bravo=galak, berani ; pt:bravo=marah ; fr:brave=baik hati, berani ; en:brave=berani
+es:raro=aneh, langka ; pt:raro=langka ; fr:rare=langka ; en:rare=langka
+es:el polvo=debu ; pt:o polvo=gurita ; es:el pulpo=gurita ; pt:o pó=debu
+es:el escritorio=meja tulis ; pt:o escritório=kantor ; es:la oficina=kantor ; pt:a oficina=bengkel ; en:office=kantor
+es:el vaso=gelas ; pt:o vaso=pot, vas ; fr:le vase=vas ; en:vase=vas
+es:el rato=sebentar, beberapa saat ; pt:o rato=tikus ; fr:le rat=tikus
+fr:pourtant=namun ; pt:portanto=jadi, oleh karena itu
+es:apenas=hampir tidak, baru saja ; pt:apenas=hanya ; fr:à peine=hampir tidak
+es:cerca=dekat ; pt:a cerca=pagar ; pt:cerca de=sekitar
+es:el vino=anggur ; es:vino=dia datang ; pt:o vinho=anggur
+fr:l’épaule=bahu ; es:la espalda=punggung ; pt:as costas=punggung
+fr:le bois=kayu, hutan kecil ; es:el bosque=hutan ; pt:o bosque=hutan kecil
+fr:la tête=kepala ; pt:a testa=dahi
+fr:la monnaie=uang kembalian, mata uang ; es:la moneda=koin ; en:money=uang ; pt:a moeda=koin
+fr:la pièce=koin, ruangan ; en:piece=potongan ; es:la pieza=potongan, suku cadang
+fr:le raisin=anggur ; en:raisin=kismis
+fr:la prune=plum ; en:prune=plum kering
+fr:la caution=uang jaminan ; en:caution=kehati-hatian
+es:la carpeta=map ; en:carpet=karpet ; pt:a carpete=karpet
+es:la constancia=surat keterangan ; en:constancy=keteguhan
+es:el cajón=laci ; pt:o caixão=peti mati ; fr:la caisse=kasir, peti
+es:la cola=ekor, lem, antrean ; pt:a cola=lem ; fr:la colle=lem
+es:el saco=jas ; pt:o saco=kantong ; fr:le sac=tas
+es:el vaso=gelas ; en:vessel=bejana, kapal
+# 9.67.0: cara kedua (hukum bunyi dan asal kata), dibaca satu per satu
+de:verbrauchen=menghabiskan, memakai sampai habis ; nl:gebruiken=memakai| Padanan gebruiken di Jerman: gebrauchen, benutzen.
+de:verantworten=mempertanggungjawabkan ; nl:antwoorden=menjawab ; en:answer=menjawab| Jawab di Jerman: antworten.
+de:verschlafen=bangun kesiangan ; nl:inslapen=tertidur
+de:besorgen=membelikan, mengurus sebentar ; nl:verzorgen=merawat
+de:versprechen=berjanji ; nl:afspreken=membuat janji temu| Janji temu di Jerman: sich verabreden.
+de:vererben=mewariskan ; nl:erven=mewarisi| Mewarisi di Jerman: erben.
+de:entkalken=menghilangkan kerak kapur ; nl:verkalken=mengapur| Awalan ent- dan ont- berarti menghilangkan; ver- berarti menjadi.
+de:anmelden=mendaftar ; nl:afmelden=membatalkan pendaftaran| Mendaftar di Belanda: aanmelden.
+de:aussehen=kelihatan ; en:see=melihat
+de:bestehen=lulus, terdiri dari ; en:stand=berdiri
+de:schaffen=berhasil, mencapai ; nl:aanschaffen=membeli
+de:übertreffen=melampaui ; nl:betreffen=menyangkut| Melampaui di Belanda: overtreffen.
+de:erkennen=mengenali ; nl:bekennen=mengaku| Mengenali di Belanda: herkennen.
+en:blink=berkedip ; nl:blinken=berkilau
+en:crash=bertabrakan ; nl:crashen=jatuh (pesawat), macet (komputer)
+en:serve=melayani ; nl:serveren=menyajikan makanan
+nl:assisteren=membantu ; fr:assister=menghadiri
+en:chant=melantunkan berulang ; fr:chanter=menyanyi ; es:cantar=menyanyi
+en:require=mewajibkan, membutuhkan ; es:querer=ingin, sayang
+en:pay=membayar ; es:apagar=mematikan ; es:pagar=membayar
+fr:payer=membayar ; es:apagar=mematikan
+en:supply=memasok ; es:suplicar=memohon ; fr:supplier=memohon
+en:decry=mengecam ; fr:crier=berteriak
+fr:trinquer=bersulang ; de:trinken=minum
+de:probieren=mencoba ; pt:provar=mencicipi, membuktikan ; es:probar=mencoba, mencicipi
+en:collect=mengumpulkan ; fr:cueillir=memetik ; pt:colher=memanen
+fr:goûter=mencicipi ; es:gustar=disukai ; pt:gostar=suka| Me gusta el café, tetapi eu gosto de café.
+fr:élever=membesarkan ; es:llevar=membawa ; pt:levar=membawa
+fr:tourner=berbelok, memutar ; es:turnarse=bergantian
+es:cargar=memuat, mengisi daya ; en:charge=menagih, mengisi daya ; pt:carregar=membawa, mengisi daya
+es:costar=berharga ; pt:as costas=punggung ; fr:la côte=pesisir, rusuk
+es:mejorar=membaik ; pt:melhor=lebih baik
+es:el cuento=cerita ; pt:a conta=tagihan ; es:la cuenta=tagihan
+es:el recuerdo=kenangan ; pt:o recorde=rekor ; fr:le record=rekor ; es:recordar=ingat| Rekor di Spanyol: el récord.
+es:el concierto=konser ; pt:o conserto=perbaikan ; pt:o concerto=konser
+es:la caballa=ikan makerel ; pt:o cavalo=kuda ; es:el caballo=kuda ; pt:a cavala=ikan makerel
+es:el acento=aksen ; pt:o assento=tempat duduk ; es:el asiento=tempat duduk
+es:la pasta=pasta, adonan ; pt:a pasta=map, tas kerja ; fr:la pâte=adonan
+es:el asunto=urusan ; pt:o assunto=topik
+es:el prado=padang rumput ; pt:o prato=piring
+fr:le violon=biola ; pt:o violão=gitar ; es:el violín=biola
+fr:le casque=helm ; pt:a casca=kulit buah ; es:la cáscara=kulit buah
+fr:la canette=kaleng minuman ; pt:a caneta=pulpen
+fr:le rein=ginjal ; es:la reina=ratu ; fr:la reine=ratu
+fr:le manteau=mantel ; es:el mantel=taplak meja
+fr:la campagne=pedesaan, kampanye ; es:la campaña=kampanye ; pt:a campanha=kampanye
+fr:l’avis=pendapat ; pt:o aviso=peringatan, pemberitahuan ; es:avisar=memberi tahu
+fr:l’humeur=suasana hati ; pt:o humor=humor, suasana hati
+fr:exprès=dengan sengaja ; en:express=kilat ; es:expreso=kilat, espreso
+fr:le dessert=makanan penutup ; es:el desierto=gurun ; fr:le désert=gurun
+fr:la phrase=kalimat ; en:phrase=frasa ; es:la frase=kalimat, frasa ; pt:a frase=kalimat
+fr:les médias=media ; es:las medias=stoking ; pt:a média=rata-rata
+fr:attacher=mengikat ; es:atacar=menyerang ; fr:attaquer=menyerang
+fr:chercher=mencari ; es:cerca=dekat
+fr:maintenir=mempertahankan ; es:mantener=memelihara, mempertahankan
+fr:fondre=meleleh ; fr:fonder=mendirikan ; es:fundar=mendirikan ; es:el fondo=dasar, dana
+es:grave=parah ; pt:gravar=merekam ; es:grabar=merekam
+fr:la marque=merek ; es:el marco=bingkai ; pt:a marca=merek
+fr:la nouvelle=kabar, cerita pendek ; es:la novela=novel ; pt:a novela=sinetron
+fr:midi=tengah hari ; pt:a mídia=media
+pt:perder-se=tersesat ; fr:perdre=kehilangan ; fr:se perdre=tersesat ; es:perderse=tersesat
+es:pararse=berdiri ; pt:parar=berhenti ; es:parar=berhenti
+# 9.68.0: per rumpun, kata benda, sifat, dan jenis lain
+de:aktuell=terkini ; en:actual=sebenarnya ; fr:actuel=saat ini ; es:actual=saat ini
+de:eventuell=mungkin ; en:eventual=pada akhirnya ; fr:éventuel=mungkin
+de:die Mappe=map, tas dokumen ; en:map=peta ; es:el mapa=peta
+de:die Folie=plastik pembungkus, slide ; fr:la folie=kegilaan ; en:folly=kebodohan
+de:die Not=kesulitan, keadaan darurat ; en:not=tidak
+de:der Ton=nada, tanah liat ; en:ton=ton ; fr:le thon=ikan tuna
+de:tasten=meraba ; en:taste=mencicipi
+nl:de winkel=toko ; de:der Winkel=sudut
+nl:het beest=binatang ; en:best=terbaik ; en:beast=binatang buas
+nl:rot=busuk ; de:rot=merah
+nl:de worst=sosis ; en:worst=terburuk
+nl:raar=aneh ; en:rare=langka ; de:rar=langka
+nl:aardig=ramah ; de:artig=patuh
+nl:het konijn=kelinci ; de:der König=raja
+nl:de kost=biaya, makanan ; en:coast=pesisir
+nl:zeldzaam=langka ; de:seltsam=aneh
+nl:eerlijk=jujur ; de:ehrlich=jujur ; en:early=awal
+nl:het slot=kunci, istana, akhir ; en:slot=celah
+fr:le car=bus antarkota ; en:car=mobil
+fr:la chair=daging ; en:chair=kursi ; fr:la chaise=kursi
+fr:la cheminée=perapian, cerobong ; en:chimney=cerobong
+fr:gentil=baik hati ; en:gentle=lembut
+fr:l’entrée=pintu masuk, hidangan pembuka ; en:entrée=hidangan utama
+fr:l’histoire=sejarah, cerita ; en:history=sejarah
+fr:le médecin=dokter ; en:medicine=obat ; es:la medicina=obat
+es:sano=sehat ; en:sane=waras
+es:la propina=tip ; pt:a propina=suap
+es:la copa=gelas berkaki ; pt:o copo=gelas ; fr:la coupe=potongan, piala
+es:el sobrenombre=julukan ; pt:o sobrenome=nama keluarga
+es:el taller=bengkel ; pt:o talher=alat makan
+es:el ladrillo=batu bata ; pt:o ladrilho=ubin
+es:la rata=tikus besar ; pt:o rato=tikus ; es:el rato=sebentar
+es:el pelo=rambut ; pt:pelo=oleh, melalui
+zh:检讨=mengkritik diri ; ja:検討=pertimbangan ; ko:검토=peninjauan
+zh:看病=berobat ; ja:看病=merawat orang sakit
+zh:质问=menuntut penjelasan ; ja:質問=pertanyaan ; ko:질문=pertanyaan
+zh:告诉=memberi tahu ; ja:告訴=gugatan pidana ; ko:고소=gugatan
+zh:迷惑=membingungkan ; ja:迷惑=gangguan ; ko:미혹=godaan
+zh:经理=manajer ; ja:経理=akuntansi ; ko:경리=pembukuan
+zh:放心=tenang, tidak khawatir ; ja:放心=melamun ; ko:방심=lengah
+zh:爱人=suami atau istri ; ja:愛人=selingkuhan ; ko:애인=pacar
+zh:地道=asli, khas ; ja:地道な=tekun, sederhana
+zh:精神=semangat, jiwa ; ja:精神=jiwa ; ko:정신=pikiran sadar, jiwa
+zh:便宜=murah ; ja:便宜=kemudahan ; ko:편의=kemudahan
+zh:学长=kakak kelas ; ja:学長=rektor ; ko:학장=dekan
+zh:先生=tuan ; ja:先生=guru ; ko:선생=guru
+zh:高校=perguruan tinggi ; ja:高校=SMA ; ko:고교=SMA
+zh:平生=seumur hidup ; ja:平生=sehari-hari ; ko:평생=seumur hidup
+zh:东西=barang ; ja:東西=timur dan barat ; ko:동서=timur dan barat
+zh:出世=lahir ; ja:出世=naik jabatan ; ko:출세=sukses dalam karier
+zh:合同=kontrak ; ja:合同=gabungan ; ko:합동=gabungan
+zh:地方=tempat ; ja:地方=daerah ; ko:지방=daerah
+zh:表示=menyatakan ; ja:表示=tampilan ; ko:표시=tanda
+zh:以外=selain ; zh:意外=kecelakaan, tak terduga ; ja:意外=tak terduga ; ko:의외=tak terduga
+zh:格式=format ; ja:格式=martabat ; ko:격식=tata krama
+zh:无理=tidak masuk akal ; ja:無理=mustahil, memaksakan diri ; ko:무리=memaksakan diri
+zh:服务=layanan ; ja:服務=kedinasan ; ko:복무=masa dinas

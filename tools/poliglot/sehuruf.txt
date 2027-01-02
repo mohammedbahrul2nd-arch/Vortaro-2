@@ -1,0 +1,1164 @@
+# 9.67.0: kata Asia Timur yang berbagi huruf Han dan artinya berdekatan, juga di konsep lain (支える, 支持, 지지하다). Dicari dengan tools/pembuat/poliglot_sehuruf.py, lalu dibaca dan disaring.
+ja:V:makan>食べる ; zh:N:makanan>食物 ; ko:N:makanan>음식
+ja:V:tiba>着く ; ko:V:tiba>도착하다
+ja:N:tempat>所 ; ko:N:lokasi>장소
+ja:V:membaca>読む ; ko:N:pembaca>독자
+ja:A:benar>正しい ; ko:A:tepat>정확하다
+ja:A:mahal>高価な ; zh:N:harga>价 ; ko:N:harga>가격
+ja:N:negara>国 ; ko:N:negara resmi>국가
+ja:N:negara>国立 ; ko:N:negara resmi>국가
+ja:V:minum>飲む ; zh:N:minuman>饮料 ; ko:N:minuman umum, menu>음료
+ja:V:menjawab>答える ; ko:V:menjawab>대답하다
+ja:A:cepat>速い ; ko:N:kecepatan>속도
+ja:A:dingin>冷たい ; ko:A:dingin sikap>냉정하다
+ja:N:jalan>自転車道 ; zh:N:jalan>道
+ja:N:jalan>車道 ; zh:N:jalan>道
+ja:N:susu>牛乳 ; zh:N:susu sapi>牛奶
+ja:N:pria>男 ; ko:N:pria>남자
+ja:N:pria>男性 ; ko:N:pria>남자
+ja:N:pria>男の人 ; ko:N:pria>남자
+ja:N:wanita>女 ; ko:N:wanita>여자
+ja:N:wanita>女性 ; ko:N:wanita>여자
+ja:N:teman>友達 ; ko:N:persahabatan>우정
+ja:N:teman>友 ; ko:N:persahabatan>우정
+ja:N:mobil>車 ; ko:N:mobil>자동차
+ja:N:uang>お金 ; ko:N:keuangan perbankan>금융
+ja:N:uang>金 ; ko:N:keuangan perbankan>금융
+ja:V:pergi>行く ; zh:V:berjalan>运行
+ja:N:gunung>山崩れ ; zh:N:gunung>山 ; ko:N:gunung>산
+ja:N:toko>店 ; ko:N:toko tulisan>상점
+ja:N:waktu>時間 ; ko:N:momen>순간
+ja:V:mencoba>試す ; ko:V:mencoba cara baru>시도하다
+ja:N:buku>書籍 ; ko:N:buku istilah perpustakaan>도서
+ja:V:tidur>眠る ; zh:N:tidur>睡眠 ; ko:N:tidur istilah medis>수면
+ja:N:jam>時計 ; ko:N:jam>시간
+ja:N:siswa>生徒 ; ko:N:siswa>학생
+ja:N:dokter>医者 ; ko:N:dokter>의사
+ja:O:sedikit>少し ; zh:A:sedikit>少
+ja:V:menggunakan>使う ; ko:V:menggunakan>사용하다
+ja:V:menemukan>見つける ; zh:V:melihat>见 ; ko:N:penemuan yang sudah ada>발견
+ja:V:tahu>知る ; ko:N:pengetahuan>지식
+ja:N:tengah>真中 ; ko:N:titik pertengahan>중간
+ja:V:muncul>湧く ; zh:V:bermunculan>涌现
+ja:N:kamus>辞書 ; ko:N:kamus>사전
+ja:N:mayoritas>過半数 ; ko:N:mayoritas>다수
+ja:N:orang dewasa>大人 ; ko:N:orang dewasa resmi>성인
+ja:V:mengubah>変える ; ko:V:berubah>변하다
+ja:N:sma>高校 ; ko:N:sma>고등학교
+ja:N:pantai>海岸 ; ko:N:pantai>해변
+ja:N:kerugian>損 ; ko:N:kerugian uang>손해
+ja:N:lalu lintas>通行 ; ko:N:lalu lintas>교통
+ja:V:melaksanakan>行う ; ko:V:melaksanakan>실행하다
+ja:V:menjual>売る ; ko:N:penjualan>판매
+ja:V:mengeluarkan>引き出す ; ko:N:pengeluaran>지출
+ja:V:menyentuh>触る ; zh:V:mengontak>接触
+ja:V:menyentuh>触れる ; zh:V:mengontak>接触
+ja:N:makanan>食べ物 ; ko:N:makanan>음식
+ja:N:kota>市 ; ko:N:kota>도시
+ja:N:kota>都市 ; zh:N:kota>市
+ja:N:ciri khas>特色 ; ko:N:ciri khas>특징
+ja:V:berhenti>止まる ; ko:N:berhenti rambu>정지
+ja:V:berhenti>止める ; ko:N:berhenti rambu>정지
+ja:V:berhenti>止む ; zh:V:berhenti>止 ; ko:N:berhenti rambu>정지
+ja:V:memilih>選ぶ ; ko:N:pilihan>선택
+ja:N:obat>漢方薬 ; ko:N:obat>약
+ja:N:ulang tahun>誕生日 ; ko:N:ulang tahun>생일
+ja:O:sebenarnya>実は ; ko:O:sebenarnya>사실
+ja:V:membandingkan>比べる ; ko:V:membandingkan>비교하다
+ja:N:judul>題名 ; ko:N:judul>제목
+ja:V:menunjukkan>示す ; zh:V:menyatakan>表示 ; ko:N:instruksi>지시
+ja:N:desa>村 ; ko:N:pedesaan>농촌
+ja:V:menggantikan>代える ; ko:V:menggantikan>대신하다
+ja:V:menyelidiki>調べる ; ko:V:menyelidiki>조사하다
+ja:V:berpisah>別れる ; ko:N:perpisahan>이별
+ja:N:keberuntungan>運 ; ko:N:keberuntungan>행운
+ja:V:membayar>払う ; ko:V:membayar resmi>지불하다
+ja:V:membayar>支払う ; ko:V:membayar resmi>지불하다
+ja:V:berkumpul>集まる ; ko:N:kumpulan massa>집단
+ja:V:melanjutkan>続ける ; ko:V:melanjutkan>계속하다
+ja:A:kuat>強い ; ko:V:memperkuat>강화하다
+ja:V:membangun>建てる ; ko:N:arsitektur>건축
+ja:V:mendirikan>立てる ; ko:V:mendirikan>설립하다
+ja:N:masa depan>将来 ; ko:N:masa depan>미래
+ja:A:ketat>厳しい ; ko:A:ketat atau tegas>엄격하다
+ja:N:pemandangan>景色 ; ko:N:pemandangan seperti lukisan>풍경
+ja:N:polisi>警官 ; ko:N:polisi>경찰
+ja:V:memutuskan>決める ; ko:V:memutuskan>결정하다
+ja:N:waktu luang>暇 ; ko:N:waktu luang>여가
+ja:N:petani>農家 ; ko:N:pertanian>농업
+ja:N:petani>農民 ; ko:N:pertanian>농업
+ja:V:meninggal>亡くなる ; ko:V:meninggal bahasa berita>사망하다
+ja:V:membuat>作る ; ko:N:pembuatan film, produk>제작
+ja:N:dunia>世間 ; ko:N:dunia>세계
+ja:A:berbahaya>危ない ; ko:A:berbahaya>위험하다
+ja:N:uang tunai>金銭 ; zh:N:uang tunai>现金 ; ko:N:uang tunai>현금
+ja:O:cukup>大分 ; ko:O:cukup>충분하다
+ja:N:bentuk>形 ; ko:N:format>형식
+ja:V:berenang>泳ぐ ; ko:V:berenang>수영하다
+ja:A:menguntungkan>有利 ; ko:N:keuntungan atau laba>이익
+ja:V:meramalkan>占う ; zh:V:meramal>占卜
+ja:V:menunjuk>指す ; ko:N:instruksi>지시
+ja:N:serangga>虫 ; ko:N:serangga>곤충
+ja:N:hukum>法律 ; ko:N:hukum>법
+ja:N:hakim>判事 ; zh:V:menghakimi>判
+ja:N:pengadilan>裁判 ; zh:V:mengadili>审判
+ja:V:menerjemahkan>訳す ; ko:V:menerjemahkan>번역하다
+ja:N:perawat>看護婦 ; ko:N:perawat>간호사
+ja:V:mempertimbangkan>考える ; ko:V:mempertimbangkan>고려하다
+ja:N:ruang>間 ; ko:N:ruang>공간
+ja:N:kualitas>質 ; ko:N:kualitas>품질
+ja:A:antusias>熱心 ; ko:A:antusias>열정적이다
+ja:N:payung>傘 ; ko:N:payung>우산
+ja:N:fasilitas>設備 ; ko:N:peralatan>장비
+ja:N:benda>物 ; ko:N:benda yang ada di sekitar>사물
+ja:N:urutan>順 ; ko:N:urutan>순서
+ja:N:urutan>順番 ; ko:N:urutan>순서
+ja:N:raja>国王 ; ko:N:raja>왕
+ja:N:kotak>箱 ; ko:N:kotak>상자
+ja:N:prinsip>原理 ; ko:N:prinsip>원칙
+ja:V:menghibur>慰める ; ko:V:menghibur>위로하다
+ja:V:membungkus>包む ; ko:V:membungkus>포장하다
+ja:N:pinjaman>貸し ; ko:N:pinjaman>대출
+ja:V:mengundang>招く ; ko:V:mengundang>초대하다
+ja:N:minuman>飲み物 ; ko:N:minuman>음료수
+ja:N:persahabatan>友好 ; zh:N:persahabatan>友谊 ; ko:N:persahabatan>우정
+ja:V:menghias>飾る ; ko:N:hiasan>장식
+ja:V:terbuka>開く ; zh:A:terbuka>公开
+ja:V:menyerang>攻める ; ko:V:menyerang>공격하다
+ja:N:penginapan>宿 ; ko:N:menginap>숙박
+ja:N:kerabat>親類 ; ko:N:kerabat>친척
+ja:N:luka>傷 ; ko:N:cedera>부상
+ja:N:pajak>課税 ; ko:N:pajak>세금
+ja:N:pajak>税 ; ko:N:pajak>세금
+ja:N:komunikasi>通信 ; ko:V:berkomunikasi>소통하다
+ja:V:meminjamkan>貸す ; zh:N:pinjaman>贷款 ; ko:N:pinjaman>대출
+ja:N:pertanyaan>質問 ; zh:V:bertanya>问
+ja:N:pertanyaan>問い ; zh:V:bertanya>问 ; ko:N:pertanyaan>질문
+ja:A:menyenangkan>楽しい ; zh:N:kesenangan>乐趣
+ja:O:apa>何 ; zh:O:mengapa>为何
+ja:N:setengah>半分 ; zh:O:setengah>半
+ja:N:perjalanan>旅 ; zh:V:bepergian>旅行 ; ko:N:perjalanan>여행
+ja:N:perhatian>注意 ; ko:N:perhatian waspada>주의
+ja:N:perhatian>注目 ; zh:V:memperhatikan>关注 ; ko:N:perhatian waspada>주의
+ja:V:berdoa>祈る ; ko:N:doa>기도
+ja:V:terburu-buru>急ぐ ; zh:A:terburu-buru>急
+ja:N:bulu>毛 ; zh:N:uang kecil>毛（名）
+ja:O:baru-baru ini>最近 ; zh:N:baru-baru ini>近期
+ja:V:melipat>折る ; zh:V:patah>折
+ja:N:perkenalan>紹介 ; zh:V:memperkenalkan>介绍
+ja:N:kelulusan>卒業 ; zh:V:lulus>毕业
+ja:V:meluncur>滑る ; zh:A:licin>滑
+ja:O:misalnya>例えば ; zh:V:misalnya>例如
+ja:V:menukar>換える ; zh:V:bertukar>交换 ; ko:V:menukar>교환하다
+ja:N:penerimaan>受付 ; zh:V:menerima>受
+ja:V:pindah>移る ; zh:V:memindahkan>移 ; ko:N:perpindahan>이동
+ja:V:bergoyang>揺れる ; zh:V:menggoyangkan>摇
+ja:N:permintaan>需要 ; zh:N:kebutuhan>需求
+ja:N:pensiun>引退 ; zh:V:pensiun>退休 ; ko:V:pensiun>은퇴하다
+ja:N:fakultas>学部 ; zh:N:institut>学院
+ja:N:kemenangan>勝ち ; ko:N:kemenangan>승리
+ja:N:harapan>望み ; zh:V:berharap>希望 ; ko:N:harapan>희망
+ja:N:paku>釘 ; zh:V:memaku>钉
+ja:V:hancur>砕ける ; zh:A:hancur>碎
+ja:V:membeku>凍える ; zh:V:membekukan>冻
+ja:N:partisipasi>参加 ; zh:V:berpartisipasi>参与
+ja:N:penyusutan>縮小 ; zh:V:menyusut>萎缩
+ja:N:sahabat>親友 ; zh:N:teman>朋友 ; ko:N:persahabatan>우정
+ja:V:merekomendasikan>薦める ; ko:V:merekomendasikan>추천하다
+ja:N:pembersihan>清掃 ; zh:V:membersihkan>打扫
+ja:N:kebaikan>善 ; zh:V:memperbaiki>改善 ; ko:N:perbaikan>개선
+ja:N:pengukuran>測定 ; zh:V:mengukur>测
+ja:N:pertempuran>戦い ; ko:N:pertempuran>전투
+ja:N:wilayah>地域 ; zh:N:daerah>地区
+ja:N:distrik>地区 ; zh:N:area>区
+ja:N:mata uang>通貨 ; ko:N:mata uang>화폐
+ja:N:kelelahan>疲れ ; zh:A:lelah>疲倦
+ja:V:menyala>点く ; zh:V:menyalakan>点燃
+ja:N:penurunan>低下 ; zh:N:bawah>下
+ja:N:penyerahan>提出 ; zh:V:menyerahkan>提交
+ja:N:kedatangan>到着 ; zh:V:kedatangan>到来
+ja:V:melarutkan>溶く ; zh:N:larutan>溶液
+ja:N:sabtu>土曜 ; ko:N:sabtu>토요일
+ja:N:permulaan>始まり ; zh:V:mulai>开始 ; ko:V:mulai>시작하다
+ja:N:penemuan>発見 ; zh:V:melihat>见
+ja:N:perbandingan>比較 ; zh:O:dibandingkan>比
+ja:N:kritik>批判 ; zh:V:mengkritik>批（动）
+ja:N:kritik>批評 ; ko:N:kritik>비판
+ja:N:penilaian>評価 ; zh:V:menilai>评
+ja:N:jaminan>保証 ; ko:N:jaminan>보장
+ja:V:mempercayakan>任せる ; zh:V:percaya>信任
+ja:N:cucu>孫 ; ko:N:cucu>손자
+ja:V:mengarahkan>向ける ; zh:N:arah>方向 ; ko:N:arah>방향
+ja:N:transportasi>輸送 ; zh:V:transportasi>运输
+ja:N:perpisahan>別れ ; zh:V:berpisah>分别 ; ko:N:perpisahan>이별
+ja:N:perempatan>十字路 ; zh:N:persimpangan jalan>路口
+ja:N:kantor pusat>本社 ; ko:N:kantor pusat>본부
+ja:N:hujan deras>大雨 ; ko:N:hujan deras>폭우
+ja:A:tidak sehat>不健康 ; zh:A:buruk>不良
+ja:N:keturunan>遺伝 ; zh:V:mengirimkan>传
+ja:N:penambahan>増額 ; zh:V:bertambah>增
+ja:V:menghafal>暗記する ; zh:V:mengingat dengan kokoh>记住
+ja:N:pemula>初心者 ; zh:A:dasar>初级
+ja:V:bernyanyi>歌う ; ko:N:penyanyi>가수
+ja:N:hari minggu>日曜 ; ko:N:hari minggu>일요일
+ja:O:bersama-sama>共に ; zh:O:bersama>共 ; ko:N:bersama-sama milik>공동
+ja:N:cinta>恋 ; zh:V:pacaran>恋爱
+ja:N:lukisan>絵画 ; ko:N:pelukis>화가
+ja:A:bahagia>幸せ ; ko:A:bahagia>행복하다
+ja:A:bahagia>幸せな ; ko:A:bahagia>행복하다
+ja:V:mendaki>登る ; ko:V:mendaki>등산하다
+ja:V:mandi>浴びる ; ko:V:mandi>목욕하다
+ja:N:produk>製品 ; ko:N:produk>상품
+ja:N:jawaban>答 ; ko:N:jawaban>대답
+ja:N:jawaban>解答 ; ko:N:jawaban>대답
+ja:N:jawaban>答え ; ko:N:jawaban>대답
+ja:V:menanam>植える ; ko:N:tanaman>식물
+ja:N:kebakaran>火事 ; ko:N:kebakaran resmi>화재
+ja:V:mengajarkan>教える ; zh:V:mengajar>教
+ja:O:setiap hari>毎日 ; zh:N:setiap hari>每天
+ja:V:rusak>壊れる ; zh:A:rusak>坏
+ja:N:kunjungan>訪問 ; zh:V:berkunjung>出访
+ja:V:menginap>泊まる ; ko:N:menginap>숙박
+ja:V:berlanjut>続く ; zh:V:melanjutkan>继续 ; ko:V:melanjutkan>계속하다
+ja:N:janji>約束 ; zh:V:janji>约
+ja:V:menghangatkan>温める ; zh:A:hangat>温暖
+ja:V:menghangatkan>暖める ; zh:A:hangat>暖
+ja:N:penjualan>売上 ; zh:V:menjual>卖 ; ko:N:penjualan>판매
+ja:N:penjualan>売行 ; zh:V:menjual>卖 ; ko:N:penjualan>판매
+ja:N:penjualan>発売 ; zh:V:menjual>卖 ; ko:N:penjualan>판매
+ja:N:senyuman>笑顔 ; zh:N:senyum>笑容 ; ko:N:senyum>미소
+ja:N:pidato>演説 ; zh:V:berpidato>演讲
+ja:N:pembubaran>解散 ; zh:V:mengevakuasi>疏散
+ja:N:istirahat>休憩 ; zh:V:beristirahat>休息
+ja:V:menambahkan>加える ; zh:V:menambah>加 ; ko:N:tambahan>추가
+ja:N:rangsangan>刺激 ; ko:N:rangsangan>자극
+ja:N:pelaksanaan>実施 ; zh:V:melaksanakan>实行 ; ko:V:melaksanakan>실행하다
+ja:N:pembayaran>支払い ; zh:V:membayar>支付 ; ko:V:membayar resmi>지불하다
+ja:N:batasan>制限 ; zh:A:terbatas>有限
+ja:N:kepunahan>絶滅 ; zh:V:punah>灭绝
+ja:N:peningkatan>増加 ; zh:V:bertambah>增
+ja:V:diam>黙る ; zh:A:diam>沉默
+ja:N:penelitian>調査 ; zh:V:riset>调研
+ja:N:tambahan>追加 ; zh:V:menambah>加
+ja:N:perubahan>変更 ; ko:N:perubahan>변화
+ja:N:kereta api>汽車 ; ko:N:kereta api>열차
+ja:A:tingkat tinggi>高度な ; zh:A:tingkat tinggi>高级
+ja:O:khususnya>特に ; ko:N:khusus istimewa>특수
+ja:V:hidup>生きる ; zh:N:kehidupan>生活 ; ko:N:kehidupan>생활
+ja:V:kelihatan>見える ; zh:V:melihat>见
+ja:V:bertambah>増える ; ko:V:meningkat>증가하다
+ja:V:memberi hadiah>贈る ; zh:V:menghadiahkan>赠
+ja:O:pertama kali>初めて ; ko:N:pertama kali dalam sejarah>최초
+ja:V:mengatakan>言う ; zh:V:berbicara>发言
+ja:V:pulang>帰る ; zh:V:kembali>归
+ja:N:buah-buahan>果物 ; zh:N:buah>水果
+ja:V:mati>死ぬ ; zh:V:kematian>死亡
+ja:V:tertutup>閉まる ; zh:V:menutup>闭
+ja:V:dimulai>始まる ; zh:V:mulai>开始 ; ko:V:mulai>시작하다
+ja:N:sayuran>野菜 ; zh:N:hidangan>菜
+ja:N:kepala departemen>部長 ; ko:N:kepala departemen korea>부장
+ja:N:pencemaran>汚染 ; ko:V:mencemari>오염시키다
+ja:N:peminjaman>貸し出し ; zh:N:pinjaman>贷款 ; ko:N:pinjaman>대출
+ja:N:tinggal>滞在 ; zh:V:tertinggal>滞后
+ja:N:kelanjutan>続き ; zh:V:melanjutkan>继续 ; ko:V:melanjutkan>계속하다
+ja:N:aliran>流れ ; zh:V:mengalir>流
+ja:N:masuk>入場 ; zh:V:masuk>入
+ja:N:istilah>用語 ; zh:N:kata-kata>词语
+ja:N:perlindungan lingkungan>環境保護 ; zh:A:perlindungan lingkungan>环保
+ja:N:bawahan>部下 ; zh:N:bawah>下
+ja:N:tahun lalu>去年 ; ko:N:tahun lalu>작년
+ja:V:lahir>生まれる ; ko:N:kelahiran agung>탄생
+ja:V:terbiasa>慣れる ; zh:N:kebiasaan>习惯 ; ko:N:kebiasaan>습관
+ja:N:laki-laki~ anak laki-laki>男子 ; zh:A:laki-laki>男
+ja:N:daftar nama>名簿 ; ko:N:daftar nama>명단
+ja:N:nama lengkap>氏名 ; ko:N:nama lengkap>성명
+ja:N:suami istri>夫婦 ; zh:N:suami istri>夫妻
+ja:N:penjumlahan>加減 ; zh:V:mengurangi>减
+ja:N:tinggi>高層 ; zh:A:tinggi>高
+ja:N:penjelasan~ komentar>解説 ; ko:V:menjelaskan>설명하다
+ja:N:tren~ mode>流行 ; zh:N:tren>潮流
+ja:A:jujur~ lurus>真実な ; zh:A:jujur>老实
+ja:A:rindu~ kangen>懐かしい ; zh:V:merindukan>怀念
+ja:N:bahan pangan>食料 ; ko:N:bahan pangan>식량
+ja:N:diri sendiri>自分 ; ko:N:diri sendiri>자신
+ja:V:lari>逃げる ; ko:N:pelarian>도망
+ja:N:keseluruhan>全般 ; zh:A:menyeluruh>全面 ; ko:N:keseluruhan satu kesatuan>전체
+ja:N:sekitar>辺 ; ko:O:sekitar>주변
+ja:N:sekitar>周り ; ko:O:sekitar>주변
+ja:N:pasangan suami istri>夫妻 ; zh:N:pasangan suami istri>夫妇
+ja:V:rugi>損をする ; zh:V:merugi>亏损 ; ko:N:kerugian uang>손해
+ja:V:merespons>応じる ; ko:N:respons>응답
+ja:N:sehari>一日 ; zh:N:hari>日 ; ko:N:nama hari>요일
+ja:N:kamar kecil>お手洗い ; zh:N:toilet>洗手间
+ja:N:kuning>黄色 ; zh:A:kuning>黄
+ja:V:kesulitan>困る ; zh:N:kesulitan>困难
+ja:V:mengisap>吸う ; zh:V:menghirup>吸
+ja:N:membersihkan>掃除 ; zh:V:membersihkan>打扫 ; ko:V:membersihkan>청소하다
+ja:V:lelah>疲れる ; zh:A:lelah>疲倦
+ja:N:sakit>病気 ; zh:N:penyakit>病 ; ko:N:penyakit resmi>질병
+ja:N:libur>休み ; zh:V:beristirahat>休息
+ja:N:libur>休暇 ; zh:V:beristirahat>休息
+ja:V:kosong>空く ; zh:A:kosong>空
+ja:N:bermain>遊び ; zh:N:permainan>游戏
+ja:N:melihat>拝見 ; zh:V:melihat>见
+ja:N:penuh>満員 ; zh:A:penuh>满
+ja:N:cukup>十分 ; ko:O:cukup>충분하다
+ja:N:pulang>帰り ; zh:V:kembali>归
+ja:N:ruang riset>研究室 ; zh:N:laboratorium>实验室
+ja:V:diputuskan>決る ; zh:V:memutuskan>决定 ; ko:V:memutuskan>결정하다
+ja:V:merusakkan>壊す ; zh:A:rusak>坏
+ja:V:ditemukan>見つかる ; zh:V:melihat>见 ; ko:N:penemuan yang sudah ada>발견
+ja:N:mengerti>承知 ; ko:V:menyetujui>승인하다
+ja:N:makan>食事 ; zh:N:makanan>食物 ; ko:N:makanan>음식
+ja:V:lewat>過ぎる ; zh:V:melewati>过
+ja:V:lewat>通る ; zh:V:melewati>通
+ja:V:menjadi longgar>空く ; zh:A:kosong>空
+ja:N:keluar rumah sakit>退院 ; zh:V:keluar rumah sakit>出院
+ja:N:untuk>為 ; zh:O:untuk>为
+ja:N:pasti>確か ; zh:V:menentukan>确定
+ja:N:jauh>遠く ; zh:A:jauh>远
+ja:N:cinta~ kasih sayang>愛 ; zh:N:cinta>爱情 ; ko:N:kasih sayang>애정
+ja:N:kekosongan~ lowongan>空き ; zh:A:kosong>空
+ja:N:sekitar~ daerah>辺り ; ko:O:sekitar>주변
+ja:N:perkumpulan~ kumpulan>集まり ; zh:N:kumpulan>集 ; ko:N:kumpulan massa>집단
+ja:O:kasar~ kira-kira>粗 ; zh:A:kasar>粗
+ja:A:baru~ segar>新た ; zh:A:baru>新 ; ko:A:segar>신선하다
+ja:O:atau~ mungkin>或いは ; zh:O:atau>或
+ja:V:menyesuaikan~ menggabungkan>合わせる ; zh:V:kombinasi>组合 ; ko:N:penggabungan>결합
+ja:N:rencana~ ide>案 ; zh:N:rencana>方案
+ja:N:menghafal>暗記 ; zh:V:mengingat dengan kokoh>记住
+ja:N:stabil>安定 ; zh:A:stabil>稳定
+ja:N:arti~ makna>意義 ; ko:N:makna>의미
+ja:N:niat~ kehendak>意思 ; ko:N:niat>의도
+ja:V:memeluk~ mendekap>抱く ; zh:V:memeluk>抱
+ja:N:pindah>移転 ; zh:V:memindahkan>转移 ; ko:N:perpindahan>이동
+ja:N:perpindahan>移動 ; zh:V:memindahkan>移
+ja:N:nyawa~ kehidupan>命 ; zh:N:nyawa>命（名） ; ko:N:kehidupan nyawa>생명
+ja:N:lahir~ asal>生まれ ; zh:V:melahirkan>生 ; ko:N:kelahiran agung>탄생
+ja:V:mengubur~ mengisi>埋める ; zh:V:mengubur>埋
+ja:A:iri~ kagum>羨ましい ; zh:V:iri>羡慕
+ja:V:menggambar~ melukis>描く ; zh:V:menggambarkan>描写
+ja:N:drama~ teater>演劇 ; zh:N:drama>剧 ; ko:N:teater>극장
+ja:V:mengancam~ menakuti>脅かす ; zh:V:mengancam>威胁 ; ko:N:ancaman>위협
+ja:O:utamanya~ terutama>主に ; zh:A:utama>主要 ; ko:A:utama>주요하다
+ja:N:libur~ istirahat>お休み ; zh:V:beristirahat>休息
+ja:N:kerugian~ bahaya>害 ; zh:V:merugikan>害 ; ko:N:kerugian uang>손해
+ja:N:penyelesaian~ solusi>解決 ; zh:V:menyelesaikan>解
+ja:N:awal~ mulai>開始 ; ko:V:mulai>시작하다
+ja:N:revisi~ perbaikan>改正 ; zh:V:mengubah>改 ; ko:N:perbaikan>개선
+ja:N:jawaban~ tanggapan>回答 ; ko:N:jawaban>대답
+ja:V:memeluk~ memikul>抱える ; zh:V:memeluk>抱
+ja:V:bercahaya~ bersinar>輝く ; zh:N:cahaya>光辉
+ja:V:menggantung~ memakan>掛かる ; zh:V:menggantung>挂
+ja:V:berkaitan~ terlibat>関わる ; zh:A:berkaitan>相关 ; ko:N:kaitan>관련
+ja:V:membatasi~ terbatas>限る ; zh:A:terbatas>有限 ; ko:N:batas>한계
+ja:N:pembelajaran~ ilmu>学 ; ko:N:pembelajaran>학습
+ja:A:pasti~ tentu>確実 ; zh:V:menentukan>确定
+ja:N:perluasan~ pengembangan>拡充 ; zh:V:memperluas>扩大 ; ko:N:perluasan>확장
+ja:N:pembesaran~ perluasan>拡大 ; ko:N:perluasan>확장
+ja:N:bayangan ~ sisi tersembunyi>陰 ; zh:N:bayangan>阴影
+ja:V:pecah~ kurang>欠ける ; zh:V:kekurangan>缺
+ja:N:kelalaian~ kesalahan>過失 ; zh:N:kesalahan>失误
+ja:N:tempat~ titik>個所 ; zh:O:tempat>所（名、量） ; ko:N:lokasi>장소
+ja:N:jumlah~ angka>数 ; ko:N:angka>숫자
+ja:N:akselerasi~ percepatan>加速 ; ko:N:kecepatan>속도
+ja:N:model~ pola>型 ; zh:N:model>型号
+ja:N:pemanfaatan~ konjugasi>活用 ; ko:V:memanfaatkan>이용하다
+ja:N:dewa~ tuhan>神 ; zh:N:dewa>神
+ja:N:kosong>空っぽ ; zh:A:kosong>空
+ja:N:kulit~ kulit pohon>皮 ; zh:N:kulit>皮 ; ko:N:kulit tubuh>피부
+ja:V:menyayangi~ mengasihi>可愛がる ; zh:V:menyayangi>爱护
+ja:A:lucu~ imut>可愛らしい ; zh:A:imut>可爱
+ja:V:haus>渇く ; zh:A:haus>渴
+ja:N:observasi~ pengamatan>観測 ; zh:V:mengamati>观察 ; ko:N:pengamatan>관찰
+ja:N:apresiasi~ penghargaan>鑑賞 ; zh:V:menghargai>赏
+ja:A:sempurna~ lengkap>完全 ; zh:A:sempurna>完善
+ja:N:hubungan~ keterkaitan>関連 ; zh:N:hubungan>关系 ; ko:N:hubungan>관계
+ja:N:pantai~ tepi>岸 ; zh:N:pantai>岸
+ja:A:berharga~ langka>貴重 ; zh:A:mahal>贵
+ja:O:bekas~ lama>旧 ; zh:A:lama>旧
+ja:N:pertolongan~ penyelamatan>救助 ; ko:V:menyelamatkan>구하다
+ja:N:batas~ perbatasan>境界 ; zh:N:batas>界 ; ko:N:batas>한계
+ja:N:batas~ perbatasan>境 ; zh:N:perbatasan>边境
+ja:N:pasokan~ penyediaan>供給 ; zh:V:menyediakan>供应 ; ko:V:menyediakan>제공하다
+ja:N:kesamaan~ umum>共通 ; zh:O:bersama>共
+ja:A:kuat~ tangguh>強力 ; zh:A:kuat>强 ; ko:N:kekuatan pengaruh>세력
+ja:N:biro~ stasiun>局 ; zh:N:biro>局（名）
+ja:N:potongan~ pecahan>切れ ; zh:V:memotong>切
+ja:A:cantik~ bersih>綺麗 ; zh:A:cantik>美丽
+ja:N:catatan~ rekor>記録 ; zh:N:catatan>笔记
+ja:N:wilayah~ area>区域 ; ko:N:daerah>지역
+ja:A:bau~ anyir>臭い ; zh:A:bau>臭
+ja:V:menyusun~ merangkai>組む ; zh:V:menyusun>组成
+ja:N:kesusahan~ kerja keras>苦労 ; zh:A:pahit>苦
+ja:A:rinci~ mengetahui detail>詳しい ; zh:A:rinci>详细
+ja:N:militer~ tentara>軍 ; zh:N:tentara>军人 ; ko:N:tentara>군인
+ja:N:rencana~ ukuran>計 ; zh:N:rencana>计划 ; ko:N:rencana>계획
+ja:N:pemajangan~ pengumuman>掲示 ; zh:N:pengumuman>告示
+ja:N:drama~ sandiwara>劇 ; zh:N:drama>剧 ; ko:N:teater>극장
+ja:A:asap~ pengap>煙い ; zh:N:asap>烟
+ja:N:pendapat~ sudut pandang>見解 ; zh:N:pendapat>意见 ; ko:N:pendapat>의견
+ja:A:sangat hati-hati~ ketat>厳重 ; zh:A:ketat>严 ; ko:A:ketat atau tegas>엄격하다
+ja:N:rendah hati>謙遜 ; zh:A:rendah hati>谦虚
+ja:N:lokasi~ tempat kejadian>現場 ; ko:N:lokasi>장소
+ja:N:bahasa~ kata>語 ; zh:N:bahasa>语言 ; ko:N:bahasa>언어
+ja:A:pekat~ kental~ kuat>濃い ; zh:A:kental>浓
+ja:V:memohon~ meminta>請う ; zh:V:silakan>请 ; ko:V:memohon tolong>청하다
+ja:N:kuliah umum~ pidato>講演 ; zh:V:berpidato>演讲 ; ko:N:pidato>연설
+ja:N:kelas atas~ mahal>高級 ; zh:A:kelas atas>高档
+ja:N:persilangan~ silang>交差 ; zh:N:garpu>叉
+ja:N:tingkat tinggi~ ketinggian>高度 ; zh:N:ketinggian>高度
+ja:N:tingkat tinggi>高等 ; zh:A:tingkat tinggi>高级
+ja:N:pengumuman~ publikasi>公表 ; ko:V:mengumumkan>발표하다
+ja:N:pengumuman~ publikasi>発表 ; zh:V:mengumumkan>发布
+ja:N:butir~ item>項目 ; zh:N:butir>项
+ja:N:pinggang~ pinggul>腰 ; zh:N:pinggang>腰
+ja:O:sebelum ini~ kemarin lalu>この前 ; zh:N:sebelum ini>此前
+ja:N:salinan~ fotokopi>複写 ; zh:V:mengfotokopi>复印
+ja:N:perbedaan~ selisih>差 ; zh:N:perbedaan>差别 ; ko:N:perbedaan>차이
+ja:A:tertinggi~ terbaik>最高 ; zh:A:tinggi>高
+ja:V:merobek~ memecah belah>裂く ; zh:V:merobek>撕裂
+ja:O:kemarin~ tahun lalu>昨 ; zh:N:kemarin>昨天 ; ko:N:tahun lalu>작년
+ja:N:penulis~ pencipta>作者 ; ko:N:penulis>작가
+ja:N:pembuatan>作成 ; ko:N:pembuatan film, produk>제작
+ja:N:sake~ minuman keras>酒 ; zh:N:alkohol>酒精
+ja:V:menopang~ mendukung>支える ; zh:V:mendukung>支持 ; ko:V:mendukung>지지하다
+ja:N:penulis~ pengarang>筆者 ; ko:N:pengarang>저자
+ja:N:upacara~ formula>式 ; zh:N:upacara>仪式 ; ko:N:upacara>의식
+ja:N:periode~ musim>時期 ; ko:N:jangka waktu>기간
+ja:N:pembayaran~ pasokan>支給 ; zh:V:membayar>支付
+ja:N:segera~ mendesak>至急 ; zh:A:darurat>紧急 ; ko:A:mendesak>급하다
+ja:N:barang~ kualitas>品 ; zh:N:barang>品（工艺品） ; ko:N:kualitas>품질
+ja:O:sebentar~ lama tidak>暫く ; ko:O:sebentar>잠시
+ja:N:pondasi~ tanah>地盤 ; zh:N:bumi>地
+ja:N:rapat~ perkumpulan>集会 ; zh:N:kumpulan>集 ; ko:N:kumpulan massa>집단
+ja:N:berkumpul>集合 ; ko:N:kumpulan massa>집단
+ja:N:koreksi~ revisi>修正 ; zh:V:merevisi>修订
+ja:N:menjabat>就任 ; zh:V:menjabat>担任
+ja:N:sekitar~ sekitarnya>周辺 ; zh:N:sekitar>周围
+ja:O:berurutan>順々 ; zh:N:urutan>顺序 ; ko:N:urutan>순서
+ja:A:polos~ murni>純情 ; zh:A:murni>纯 ; ko:A:murni>순수하다
+ja:A:pasif~ negatif>消極的 ; zh:A:negatif>消极 ; ko:A:pasif kurang inisiatif>소극적이다
+ja:O:sedikit~ sebentar>少々 ; zh:A:sedikit>少
+ja:V:terjadi~ timbul>生ずる ; zh:V:menghasilkan>产生 ; ko:V:menghasilkan>생산하다
+ja:N:bisnis~ perdagangan>商売 ; zh:N:perdagangan>商业
+ja:N:pekerjaan~ jabatan>職 ; zh:N:profesi>职业 ; ko:N:profesi>직업
+ja:N:kabar~ pemberitahuan>知らせ ; zh:V:memberitahu>通知
+ja:N:swasta>私立 ; zh:A:pribadi>私人
+ja:N:pengadilan~ wasit>審判 ; zh:V:mengadili>审判
+ja:N:gambar~ diagram>図 ; zh:N:gambar>图
+ja:N:standar~ taraf>水準 ; zh:N:standar>标准 ; ko:N:standar>기준
+ja:N:akhir~ ujung>末 ; zh:N:akhir>末
+ja:V:unggul~ hebat>優れる ; zh:N:keunggulan>优势
+ja:N:otot~ urat~ garis>筋 ; ko:N:otot>근육
+ja:N:sifat~ jenis kelamin>性 ; ko:N:jenis kelamin>성별
+ja:A:akurat~ tepat>的確な ; zh:A:akurat>准确 ; ko:A:tepat>정확하다
+ja:N:penataan~ manajemen>整理 ; zh:V:mengelola>管理 ; ko:V:mengelola>관리하다
+ja:A:aktif~ positif>積極的 ; zh:A:positif>积极
+ja:V:mendekat~ mendesak>迫る ; zh:A:mendesak>迫切
+ja:O:seluruh>全 ; ko:O:seluruhnya>전부
+ja:N:ujung~ puncak>先端 ; zh:N:ujung>端
+ja:N:terdepan>先頭 ; zh:N:depan>前头
+ja:N:spesialis~ jurusan>専門 ; zh:N:jurusan>专业 ; ko:N:jurusan>전공
+ja:V:menyediakan~ mempersiapkan>備える ; zh:V:bersiap>准备 ; ko:V:menyiapkan>준비하다
+ja:N:lawan~ versus>対 ; zh:N:lawan>对手
+ja:N:judul~ topik>題 ; zh:N:judul>标题 ; ko:N:judul>제목
+ja:N:udara~ atmosfer>大気 ; zh:N:udara>气 ; ko:N:udara>공기
+ja:N:harga~ ongkos>代金 ; zh:N:harga>代价
+ja:N:langkah~ strategi>対策 ; zh:N:strategi>策略
+ja:N:sistem~ struktur>体制 ; zh:N:sistem>制度 ; ko:N:sistem>체계
+ja:A:rata~ datar>平ら ; zh:A:rata>平
+ja:O:tetapi~ namun>但し ; zh:O:namun>但是
+ja:N:lebih kurang~ sedikit>多少 ; zh:A:sedikit>少
+ja:N:benih~ jenis>種 ; zh:N:jenis>种 ; ko:N:jenis>종류
+ja:N:tahapan>段階 ; zh:N:tahap>阶段
+ja:O:hanya~ semata-mata>単に ; zh:A:tunggal>单
+ja:V:memendekkan>縮める ; zh:V:memperpendek>缩短
+ja:N:tengah~ perantara>中間 ; zh:N:tengah>中
+ja:N:kondisi~ nada>調子 ; zh:N:nada>声调
+ja:N:puncak~ titik tertinggi>頂点 ; zh:N:puncak>顶
+ja:N:tissue~ kertas>ちり紙 ; zh:N:kertas>纸
+ja:V:menjabat~ melayani>務める ; zh:V:pelayanan>服务
+ja:N:dosa~ kejahatan>罪 ; zh:N:dosa>罪 ; ko:N:kejahatan>범죄
+ja:A:tegas~ kuat>強気 ; zh:A:kuat>强 ; ko:V:memperkuat>강화하다
+ja:A:tepat~ akurat>的確 ; zh:A:akurat>准确 ; ko:A:tepat>정확하다
+ja:A:tepat~ sesuai>適切 ; zh:A:tepat>贴切
+ja:N:tipe~ contoh khas>典型 ; zh:N:tipe>型 ; ko:N:tipe>유형
+ja:N:pertanyaan~ query>問い合わせ ; zh:V:bertanya>问 ; ko:N:masalah>문제
+ja:V:menyelesaikan~ mengurai>解く ; zh:V:menyelesaikan>解
+ja:N:ciri~ karakteristik>特徴 ; zh:N:karakteristik>特性 ; ko:N:ciri>특성
+ja:V:terlepas~ terpecahkan>解ける ; zh:V:melepaskan>解开
+ja:V:menginapkan>泊める ; ko:N:menginap>숙박
+ja:A:tidak ada>無い ; zh:V:tidak ada>无
+ja:V:mengalirkan~ membilas>流す ; zh:V:mengalir>流
+ja:N:setengah~ tengah>半ば ; zh:O:setengah>半
+ja:N:ombak~ gelombang>波 ; zh:N:ombak>波浪
+ja:O:apapun~ semuanya>何でも ; zh:O:apapun>任何
+ja:N:siang hari~ siang bolong>日中 ; zh:N:siang hari>中午
+ja:V:mencabut~ menghilangkan>抜く ; zh:V:mencabut>拔
+ja:N:permohonan~ keinginan>願い ; zh:V:mau>愿 ; ko:V:menginginkan>원하다
+ja:A:antusias~ rajin>熱心 ; ko:A:antusias>열정적이다
+ja:N:tahunan~ periode setahun>年間 ; zh:N:tahun>年 ; ko:N:tahun penanggalan>연도
+ja:N:era~ dekade~ usia>年代 ; zh:N:usia>年纪 ; ko:N:era>시대
+ja:N:tahun anggaran>年度 ; zh:N:tahun ajaran>学年
+ja:N:kemampuan~ drama noh>能 ; zh:V:dapat>能够 ; ko:N:bakat>재능
+ja:V:menghapus~ mengecualikan>除く ; zh:V:menghapus>删除 ; ko:V:mengecualikan>제외하다
+ja:N:tempat~ kesempatan>場 ; ko:N:lokasi>장소
+ja:N:tepi~ ujung>端 ; zh:N:ujung>端
+ja:A:miring~ serong>斜め ; zh:A:miring>斜
+ja:N:perkembangan~ kemajuan>発展 ; zh:A:maju>发达
+ja:V:menjauh~ terpisah>離れる ; zh:V:memisahkan>分离 ; ko:V:memisahkan>분리하다
+ja:V:lepas~ bebas>放れる ; zh:V:menaruh>放
+ja:V:mengurangi~ menghemat>省く ; zh:V:menghemat>省
+ja:V:populer~ merebak>流行る ; zh:A:populer>流行
+ja:N:kerugian~ korban>被害 ; zh:V:merugikan>害 ; ko:N:korban>피해자
+ja:V:menahan~ mencegah>引き止める ; zh:V:mencegah>防止 ; ko:N:pencegahan>방지
+ja:N:gema~ suara>響き ; zh:N:suara>响声
+ja:V:memperluas~ membuka>広げる ; zh:A:luas>广
+ja:N:luasnya>広さ ; zh:A:luas>广
+ja:V:memasukkan~ termasuk>含める ; ko:V:termasuk>포함하다
+ja:V:tersumbat~ penuh>塞がる ; zh:V:menyumbat>塞
+ja:O:sekali lagi~ kembali>再び ; zh:O:sekali lagi>再次
+ja:N:tepi~ kerang>縁 ; zh:N:tepi>边缘
+ja:N:kalimat~ tulisan>文 ; ko:N:kalimat>문장
+ja:N:letusan>噴火 ; zh:V:meletus>喷发
+ja:O:tidak terlalu~ khususnya>別に ; zh:O:khususnya>特别
+ja:N:hukum~ metode>法 ; zh:N:hukum>法 ; ko:N:hukum>법
+ja:V:melempar~ membuang>放る ; zh:V:membuang>排放
+ja:A:ceria~ terang>朗らか ; zh:A:ceria>开朗
+ja:N:kesehatan~ kebersihan>保健 ; ko:N:kesehatan>건강
+ja:N:penerimaan~ pengumpulan>募集 ; zh:V:mengumpulkan>收集
+ja:V:menguraikan~ memecahkan>解く ; zh:V:memecahkan>解决
+ja:V:melilit~ menggulung>巻く ; zh:V:menggulung>卷
+ja:A:serius~ rajin>真面目 ; zh:A:sungguh-sungguh>认真
+ja:O:lurus~ langsung>真っ直ぐ ; zh:A:lurus>直
+ja:V:melindungi~ menjaga>守る ; zh:V:menjaga>守
+ja:A:rahasia~ padat>密 ; zh:N:rahasia>秘密 ; ko:N:rahasia>비밀
+ja:V:mengakui~ mengakui>認める ; ko:V:mengakui>인정하다
+ja:V:mengikat~ menghubungkan>結ぶ ; zh:V:mengikat>结 ; ko:V:menghubungkan>연결하다
+ja:N:dada~ hati>胸 ; zh:N:dada>胸部
+ja:N:muka~ permukaan>面 ; ko:N:permukaan>표면
+ja:N:izin~ sim>免許 ; zh:V:mengizinkan>许可 ; ko:N:izin>허가
+ja:V:menyediakan~ mendirikan>設ける ; zh:V:mendirikan>设立 ; ko:V:mendirikan>설립하다
+ja:N:kayu~ bahan bangunan>木材 ; zh:N:kayu>木头
+ja:V:menyelam~ menyusup>潜る ; zh:V:menyelam>潜水
+ja:N:huruf~ karakter>文字 ; zh:N:karakter>字
+ja:V:mencari~ meminta>求める ; zh:V:meminta>要求 ; ko:V:menuntut>요구하다
+ja:N:pola~ corak>模様 ; zh:N:pola>模式
+ja:N:peran~ tugas>役 ; ko:N:peran>역할
+ja:O:kira-kira~ sekitar>約 ; zh:V:janji>约
+ja:O:agak~ sedikit>稍 ; zh:O:sedikit>稍
+ja:A:efektif~ sah>有効 ; ko:A:efektif>효과적이다
+ja:N:keberadaan~ arah>行方 ; ko:N:arah>방향
+ja:A:kaya~ melimpah>豊か ; zh:A:kaya>丰富 ; ko:A:melimpah>풍부하다
+ja:N:permintaan~ tuntutan>要求 ; zh:N:kebutuhan>需求
+ja:A:lebih~ berlebihan>余計 ; zh:N:surplus>盈余
+ja:V:mengirim~ mengantarkan>寄越す ; zh:V:mengirim>寄
+ja:V:karena~ disebabkan>因る ; zh:N:penyebab>因 ; ko:N:penyebab>원인
+ja:N:datang ~ masa depan>来 ; zh:V:datang>来 ; ko:N:masa depan>미래
+ja:N:jumlah~ kuantitas>量 ; zh:N:kuantitas>数量 ; ko:N:kuantitas>수량
+ja:N:contoh~ kebiasaan>例 ; zh:N:contoh>例子
+ja:N:gabungan~ serikat>連合 ; ko:N:penggabungan>결합
+ja:N:lingkaran~ roda>輪 ; zh:N:roda>轮
+ja:V:membagi~ memisahkan>分ける ; zh:V:memisahkan>分开 ; ko:V:memisahkan>분리하다
+ja:O:sedikit~ hanya>僅か ; zh:O:hanya>仅
+ja:V:membangunkan~ menyebabkan>起こす ; zh:V:menyebabkan>引起
+ja:N:tingkat~ batas>程 ; zh:N:tingkat>程度
+ja:O:terlalu~ sisa>余り ; zh:N:sisanya>其余
+ja:N:gedung~ bangunan>館 ; zh:N:venue>场馆
+ja:N:jalan lurus>直進 ; zh:O:terus>一直
+ja:N:gang~ lorong~ jalan kecil>路地 ; zh:N:jalur>线路
+ja:A:rendah hati~ sederhana>謙虚な ; ko:A:rendah hati>겸손하다
+ja:A:aktif~ agresif>積極的な ; zh:A:positif>积极
+ja:A:terus terang~ jujur>素直な ; ko:N:kejujuran>정직
+ja:O:berkeringat>汗をかく ; zh:V:berkeringat>出汗
+ja:O:sakit kepala>頭が痛い ; ko:N:sakit kepala>두통
+ja:V:bengkak>腫れる ; zh:A:bengkak>肿
+ja:O:demam~ sakit panas>熱がある ; ko:N:demam>열
+ja:N:ilmu bahasa~ linguistik>言語学 ; zh:N:linguistik>语言学
+ja:N:ilmu kejiwaan~ psikologi>心理学 ; ko:N:psikologi>심리
+ja:N:tempat usaha~ kantor>営業所 ; ko:N:kantor layanan>사무소
+ja:N:pangkat~ jabatan>役職、肩書き ; zh:N:jabatan>职位
+ja:V:turun~ merosot>下回る ; zh:N:bawah>下
+ja:N:terbuka>開けっ放し ; zh:A:terbuka>公开
+ja:O:mengadakan>会を開く ; zh:V:mengadakan>召开
+ja:O:naik kendaraan>車に乗る ; zh:V:naik kendaraan>乘车 ; ko:N:naik kendaraan>승차
+ja:V:sampai~ tiba>到着する ; zh:V:tiba>到
+ja:N:karbon dioksida~ co2>二酸化炭素 ; zh:N:karbon dioksida>二氧化碳
+ja:O:berbuah>実がなる ; zh:N:buah>果实
+ja:N:ekor~ buntut>尾 ; zh:N:ekor>尾巴
+ja:N:tahun baru~ awal musim semi>新春 ; zh:N:tahun baru>新年
+ja:N:hiburan~ bersenang-senang>行楽 ; zh:N:hiburan>娱乐 ; ko:N:hiburan>오락
+ja:A:tidak cukup~ tidak memadai>不十分 ; zh:A:tidak cukup>不够
+ja:A:tidak tepat~ tidak benar>不正確 ; zh:A:salah>不对
+ja:A:tidak ada hubungan~ tidak relevan>無関係 ; zh:V:tidak ada hubungan>无关
+ja:A:praktis~ mudah>安易な ; zh:A:mudah>容易
+ja:A:aneh~ ganjil~ mencurigakan>怪しい ; zh:A:aneh>怪（形、副）
+ja:A:adil~ sama-rata>平等な ; zh:A:adil>公平
+ja:A:rasional~ masuk akal>合理的な ; zh:A:masuk akal>合理 ; ko:A:masuk akal>합리적이다
+ja:A:murni~ asli>純粋な ; zh:A:murni>纯
+ja:A:penting~ serius>重大な ; zh:A:penting>重要 ; ko:A:penting>중요하다
+ja:A:nyaman~ menyenangkan>快適な ; zh:A:nyaman>舒适
+ja:A:berlebihan~ keterlaluan>過剰な ; zh:V:melebihi>超过
+ja:A:pasti~ bisa dipercaya>確実な ; zh:V:menentukan>确定
+ja:A:berharga~ bernilai tinggi>貴重な ; zh:A:mahal>贵
+ja:A:mahal~ berharga>高価な ; zh:N:harga>价 ; ko:N:harga>가격
+ja:A:pokok~ utama~ penting>主な ; zh:A:utama>主要 ; ko:A:utama>주요하다
+ja:A:disayangkan~ disesalkan>惜しい ; zh:A:sayang>可惜
+ja:A:beruntung~ mujur>幸いな ; zh:A:beruntung>幸运
+ja:A:jujus~ ikhlas~ bersungguh-sungguh>誠実な ; zh:A:sungguh-sungguh>实在
+ja:A:aktif~ agresif~ ambisius>積極的な ; zh:A:positif>积极
+ja:A:jujur~ lurus~ sejati>真実な ; zh:A:sungguhan>真正
+ja:A:lurus~ patuh~ terus terang~ apa adanya>素直な ; zh:A:lurus>直
+ja:A:cukup~ tepat~ pas>適度な ; zh:A:tepat>适当 ; ko:A:pas jumlah atau ukuran>적당하다
+ja:A:istimewa~ khusus~ unik>特殊な ; zh:A:khusus>特殊
+ja:A:tembus pandang~ transparan~ bening>透明な ; zh:A:transparan>透明
+ja:V:merasakan~ mencicipi>味わう ; zh:N:rasa>味道
+ja:V:bersisa~ berlebih>余る ; zh:N:sisanya>其余
+ja:V:memperbarui~ memperbaiki>改める ; zh:V:mengubah>改 ; ko:N:perbaikan>개선
+ja:V:menderita~ mengalami>遭う ; zh:V:menderita>遭到
+ja:V:keliru~ salah~ menyesatkan>誤る ; zh:V:salah>误
+ja:V:menyusut~ menciut>縮まる ; zh:V:menyusut>萎缩
+ja:V:susut~ ciut>縮む ; zh:V:menyusut>萎缩
+ja:V:berserakan~ berpencaran~ tersebar>散らばる ; zh:V:menyebar>散
+ja:V:menggelembungkan~ mengembangkan>膨らす ; zh:V:mengembang>膨胀
+ja:V:mencegah~ menghalangi>防ぐ ; zh:V:mencegah>防 ; ko:N:pencegahan>방지
+ja:V:mengukur~ menimbang>測る ; zh:V:mengukur>测
+ja:V:melompat~ melambung>跳ねる ; zh:V:melompat>跳
+ja:V:bertentangan~ berlawanan>反する ; zh:V:menentang>反对 ; ko:V:menentang>반대하다
+ja:V:menarik~ menyeret>引っ張る ; zh:V:menarik>引
+ja:V:kekurangan~ lalai>欠かす ; zh:V:kekurangan>缺
+ja:V:bersedih~ berduka>悲しむ ; zh:A:berduka>悲痛
+ja:V:memperkokoh~ menyatukan>固める ; zh:A:kokoh>坚固
+ja:V:mengiris~ menggores~ mengukir>刻む ; zh:V:mengukir>刻（动）
+ja:V:membeku~ menjadi es>凍る ; zh:V:membekukan>冻
+ja:V:berbeda~ berlainan>異なる ; zh:N:perbedaan>差异 ; ko:N:perbedaan>차이
+ja:V:memecahkan~ menghancurkan>碎く ; zh:A:hancur>碎
+ja:V:menyusun~ merakit>組み立てる ; zh:V:menyusun>组成
+ja:V:menderita~ merasakan sakit>苦しむ ; zh:A:pahit>苦 ; ko:V:menderita>고생하다
+ja:V:bertambah~ bergabung>加わる ; zh:V:menambah>加 ; ko:V:bergabung>가입하다
+ja:V:menyesali~ bersedih>悔やむ ; zh:V:menyesal>后悔 ; ko:N:penyesalan>후회
+ja:V:kacau~ berantakan>乱れる ; zh:A:berantakan>乱
+ja:V:berbuah~ berhasil>実る ; zh:N:buah>果实
+ja:V:menggunakan~ memakai>用いる ; zh:V:menggunakan>用 ; ko:V:menggunakan>사용하다
+ja:V:menjemput~ menyambut>出迎える ; zh:V:menyambut>欢迎
+ja:V:meremas~ menguleni~ melatih>練る ; zh:V:berlatih>练 ; ko:N:latihan>연습
+ja:V:mengancam~ menakut-nakuti>脅す ; zh:V:mengancam>威胁 ; ko:N:ancaman>위협
+ja:V:menambah~ menutupi kekurangan>補う ; zh:V:melengkapi>补充
+ja:V:mengejar~ menguber>追いかける ; zh:V:mengejar>追
+ja:V:melampaui~ melewati~ tersusul>追い越す ; zh:V:melampaui>超越
+ja:V:melanggar~ menyerbu>侵す ; zh:V:melanggar>侵犯
+ja:V:mengamankan~ memerintah~ mengatur>治める ; zh:V:mengobati>治 ; ko:V:mengobati>치료하다
+ja:V:melemah~ mundur~ menurun>衰える ; zh:A:lemah>衰弱
+ja:V:mengunjungi~ bertamu~ tiba>訪れる ; zh:V:mengunjungi>访问
+ja:V:menanggung~ mengalami~ menderita>負う ; zh:V:menanggung>负
+ja:V:bergaul~ berhubungan~ melayani>接する ; zh:V:menghubungkan>连接
+ja:V:mengikuti~ mematuhi>従う ; zh:V:mematuhi>服从
+ja:V:meredakan~ menenangkan>静める ; zh:A:tenang>静
+ja:V:menghasilkan~ membuahkan~ menimbulkan>生む ; zh:V:menghasilkan>产生 ; ko:V:menghasilkan>생산하다
+ja:V:melampirkan~ menambahkan>添える ; zh:V:menambah>添 ; ko:V:melampirkan>첨부하다
+ja:V:diwarnai~ disepuh~ dipengaruhi>染まる ; zh:V:mewarnai>染
+ja:V:mewarnai~ menyepuh~ mempengaruhi>染める ; zh:V:mewarnai>染
+ja:V:mempersiapkan~ melengkapi>整える ; zh:A:utuh>整
+ja:V:dipersiapkan~ dilengkapi>整う ; zh:A:utuh>整
+ja:V:dapat disamakan>足る ; zh:V:cukup>足
+ja:V:tembus pandang~ transparan>透き通る ; zh:A:transparan>透明
+ja:V:berlalu~ lewat>経つ ; zh:V:melewati>经过
+ja:V:berangkat~ meninggalkan>発つ ; zh:V:berangkat>出发 ; ko:V:berangkat>출발하다
+ja:V:mengandalkan~ mempercayakan>頼る ; zh:V:mengandalkan>赖
+ja:V:sesuai~ cocok>適する ; zh:A:cocok>合适
+ja:V:menerangi~ menyinari>照らす ; zh:V:menyinari>照耀
+ja:V:terang~ bersinar~ bercahaya>照る ; zh:V:menyinari>照耀
+ja:V:menghapus~ membatalkan>取り消す ; zh:V:membatalkan>取消 ; ko:V:membatalkan>취소하다
+ja:V:membereskan~ merapikan>整える ; zh:A:rapi>整齐 ; ko:V:merapikan>정리하다
+ja:V:beres~ rapi~ serasi>整う ; zh:A:rapi>整齐 ; ko:V:merapikan>정리하다
+ja:V:menanyakan~ mempertanyakan>問う ; zh:V:bertanya>问 ; ko:N:masalah>문제
+ja:V:mewarisi~ melanjutkan~ menambah>継ぐ ; zh:V:melanjutkan>继续 ; ko:V:melanjutkan>계속하다
+ja:V:berlanjut~ selanjutnya~ setelah>次ぐ ; zh:O:selanjutnya>其次
+ja:V:memboroskan~ menghabiskan>費やす ; zh:N:biaya>费 ; ko:N:biaya>비용
+ja:V:mengapungkan~ menimbulkan>浮かべる ; zh:V:mengapung>浮
+ja:V:mengapung~ terapung~ timbul>浮かぶ ; zh:V:mengapung>浮
+ja:V:menerima~ mendapat~ memahami>受け取る ; zh:V:menerima>受
+ja:V:mendendam~ membenci>恨む ; zh:V:membenci>恨
+ja:V:menipis~ menjadi encer>薄まる ; zh:A:tipis>薄
+ja:V:menipis~ menjadi encer>薄れる ; zh:A:tipis>薄
+ja:V:menipiskan~ mengencerkan>薄める ; zh:A:tipis>薄
+ja:V:mencurigai~ meragukan>疑う ; zh:N:keraguan>疑问 ; ko:V:meragukan>의심하다
+ja:V:menembak~ menyerang>撃つ ; zh:V:menembak>射击 ; ko:V:menyerang>공격하다
+ja:V:menyelak~ menyalib~ menyeberang>横切る ; zh:A:horizontal>横
+ja:V:termasuk~ tergolong>属する ; zh:V:boleh dibilang>属
+ja:V:menumpukkan ke atas~ menimbun>積み上げる ; zh:V:menimbun>囤积
+ja:V:menyatukan~ mengkombinasikan>組み合わせる ; zh:V:menyatu>融合
+ja:V:memastikan~ menanyakan>問い合わせる ; zh:V:bertanya>问 ; ko:N:masalah>문제
+ja:V:meminjamkan~ menyewakan>貸し出す ; zh:V:menyewakan>出租 ; ko:N:pinjaman>대출
+ja:V:memasukkan uang~ membayar>払い込む ; ko:V:membayar resmi>지불하다
+ja:O:apapun~ segalanya>何もかも ; zh:O:apapun>任何
+ja:O:kemudian~ sesudah itu>後(に) ; zh:N:kemudian>后来 ; ko:N:sesudah itu>이후
+ja:O:apapun ~ betapa>何とも ; zh:O:apapun>任何
+ja:O:saling~ timbal balik satu sama lain>相互に ; zh:O:saling>互相
+ja:O:bersemangat~ segar~ hidup>生き生き ; zh:N:kehidupan>生活 ; ko:N:kehidupan>생활
+ja:O:kebetulan~ tanpa sengaja>偶然 ; ko:N:kebetulan>우연
+ja:N:penyebaran~ distribusi>分布 ; zh:V:distribusi>分布 ; ko:N:persebaran>분포
+ja:N:undian~ lotre>抽選 ; zh:V:undian>抽奖
+ja:N:jaminan sosial~ kesejahteraan>福祉 ; zh:N:kesejahteraan>福利
+ja:N:penurunan~ kemunduran~ kemerosotan>減退 ; zh:V:mundur>退 ; ko:V:menurun jumlah>감소하다
+ja:N:distribusi~ pembagian>配布 ; zh:V:membagikan>分配
+ja:N:penutupan~ pelarangan>閉鎖 ; zh:V:menutup>闭
+ja:N:pembetulan~ perbaikan~ reparasi>改修 ; zh:V:mengubah>修改 ; ko:N:perbaikan>개선
+ja:N:kering~ kekeringan>乾燥 ; zh:A:kering>干旱
+ja:N:kupon~ tiket>券 ; zh:N:tiket>券
+ja:N:bencana~ malapetaka>災害 ; zh:N:bencana>灾
+ja:N:bencana~ mala petaka>災難 ; zh:N:bencana>灾
+ja:N:penanganan~ tindakan>措置 ; zh:N:tindakan>措施
+ja:N:pemakaian~ pengurangan~ aus~ erosi>消耗 ; zh:V:susut>损耗
+ja:N:pengumpulan~ koleksi>収集 ; zh:V:mengumpulkan>收集
+ja:N:pembetulan~ revisi~ koreksi>訂正 ; zh:V:merevisi>修订 ; ko:N:revisi>수정
+ja:N:jalan kaki>徒歩 ; zh:V:jalan kaki>步行
+ja:N:penambahan pemasukan>増収 ; zh:N:penghasilan>收入
+ja:N:bumbu / penyedap>調味料 ; zh:N:bumbu>调料
+ja:V:menggendong di depan / memeluk>抱っこする ; zh:V:memeluk>抱
+ja:V:menyesuaikan / mengatur>調整する ; zh:V:menyesuaikan>调整
+ja:V:berangkat (kendaraan)>発車する ; zh:V:berangkat>出发 ; ko:V:berangkat>출발하다
+ja:V:cocok (dipakai)>似合う ; zh:A:cocok>合适
+ja:V:menyerahkan, mengumpulkan>提出する ; zh:V:menyerahkan>提交
+ja:V:mengirim (pesan)>送信する ; zh:V:mengirim>发送
+ja:V:meneruskan (pesan)>転送する ; zh:V:meneruskan>转发
+ja:V:memasukkan (teks/data)>入力する ; zh:V:memasukkan>输入
+ja:N:asal (daerah/negara/sekolah)>ご出身 ; ko:N:asal daerah, sekolah>출신
+ja:A:sopan, tahu tata krama>礼儀正しい ; zh:N:kesopanan>礼貌
+ja:A:negatif, pasif>消極的な ; zh:A:negatif>消极 ; ko:A:pasif kurang inisiatif>소극적이다
+ja:N:penyambutan, penjemputan>出迎え ; zh:V:menyambut>欢迎
+ja:N:pendaftaran, permohonan>申し込み ; ko:V:mendaftar>신청하다
+ja:N:penerimaan, tanda terima>受け取り ; zh:V:menerima>受
+ja:V:gugup, tegang>緊張する ; zh:A:nervous>紧张
+ja:V:bertengkar~ mengadu~ bersaing~ berdebat~ berjuang~ berebut>争う ; zh:V:memperebutkan>争 ; ko:N:persaingan>경쟁
+ja:V:tampak~ muncul~ tampil>現れる・表れる ; zh:V:muncul>出现
+ja:V:mempertunjukkan~ memperlihatkan~ mengungkapkan>現す ; zh:V:mencerminkan>体现 ; ko:V:mengungkapkan>표현하다
+ja:V:hangat~ ramah>温まる ; zh:A:hangat>温暖
+ja:V:hangat>暖まる ; zh:A:hangat>暖
+ja:N:busa~ buih~ gelembung>泡 ; zh:V:merendam>泡
+ja:V:terburu-buru~ tergesa-gesa~ panik~ gugup~ bingung>慌てる ; zh:A:panik>慌 ; ko:V:panik>당황하다
+ja:N:geografi~ ilmu bumi>地理学 ; ko:N:geografi>지리
+ja:N:masak~ memasak>調理 ; ko:V:memasak>요리하다
+ja:N:tiongkok~ china>中華 ; ko:N:tiongkok>중국
+ja:V:mendapatkan~ memperoleh~ menuai>得る ; zh:V:mendapat>得
+ja:V:mengandung~ mencakup~ termasuk~ berisikan>含む ; zh:V:mengandung>含 ; ko:V:termasuk>포함하다
+ja:N:tutup~ penutup>蓋 ; zh:V:menutup>盖
+ja:V:menambah~ memperbanyak>増やす ; zh:V:bertambah>增
+ja:V:melepas [genggaman]~ menjauhkan~ memisahkan~ melerai>離す ; zh:V:memisahkan>分离 ; ko:V:memisahkan>분리하다
+ja:V:menumbuhkan~ memelihara>生やす ; zh:V:tumbuh>生长
+ja:N:pergantian~ pertukaran~ mengganti~ menukar>変換 ; zh:V:mengganti>换 ; ko:V:menukar>교환하다
+ja:N:biaya kamar/ruangan>部屋代 ; zh:N:kamar>屋子
+ja:V:membentang~ meluas~ menyebar>広がる ; zh:A:luas>广
+ja:V:tersebar luas~ meluas>広まる ; zh:A:luas>广
+ja:V:menyebar-luaskan~ memperluas>広める ; zh:A:luas>广
+ja:N:kemarahan~ kegusaran~ kemurkaan>怒り ; zh:A:marah>愤怒
+ja:N:mendesak~ genting>急ぎ ; zh:A:darurat>紧急 ; ko:A:mendesak>급하다
+ja:N:①judul ②tugas~ masalah~ pokok persoalan>課題 ; zh:N:masalah>问题 ; ko:N:masalah>문제
+ja:V:menyembunyikan~ bersembunyi>隠す ; zh:V:menyembunyikan>隐藏
+ja:N:pinjaman~ hutang>借り ; zh:V:meminjam>借
+ja:A:keras~ kuat~ kokoh>固い・硬い ; zh:A:keras>硬
+ja:V:mengeringkan~ menjemur>乾かす ; zh:V:mengering>干涸
+ja:V:tertukar>換わる ; zh:V:bertukar>交换 ; ko:V:menukar>교환하다
+ja:V:berganti~ mewakilkan>代わる ; zh:V:mewakili>代表 ; ko:V:mewakili>대표하다
+ja:N:hiasan~ perhiasan~ dekorasi>飾り ; zh:V:menghias>装饰 ; ko:N:hiasan>장식
+ja:V:menghitung~ mengkalkulasi>数える ; zh:V:menghitung>数
+ja:N:mesin penjual karcis/tiket>券売機 ; zh:N:tiket>券
+ja:N:pembuat bangunan~ arsitek>建築家 ; zh:N:arsitek>建筑师
+ja:A:pada dasarnya>基本的 ; zh:O:pada dasarnya>基本上
+ja:O:saling~ satu sama lainnya>互いに ; zh:O:saling>互相
+ja:V:meninggi~ naik~ bertambah>高まる ; zh:A:tinggi>高
+ja:V:meninggikan~ menaikkan~ menambahkan>高める ; zh:N:ketinggian>高度
+ja:V:menjatuhkan~ menggulingkan~ merobohkan~ menumbangkan>倒す ; zh:V:jatuh>倒
+ja:A:kurang~ tidak cukup>足りない ; zh:A:tidak cukup>不足
+ja:V:tertolong~ terselamatkan~ terbantu>助かる ; zh:V:bantuan>援助
+ja:V:menolong~ menyelamatkan~ membantu>助ける ; zh:V:membantu>帮助
+ja:V:menerbangkan>飛ばす ; ko:N:penerbangan>비행
+ja:V:melewati~ melalui [dari satu titik menuju titik lainnya]>通り過ぎる ; zh:V:melewati>通过
+ja:V:tertangkap~ ditahan>捕まる ; zh:V:menangkap>捕
+ja:V:bertumpuk~ bertimbun>積もる ; zh:V:menimbun>囤积
+ja:V:memuat~ menumpukkan~ menimbun>積む ; zh:V:menimbun>囤积
+ja:V:tersebar-luas~ diteruskan>伝わる ; ko:N:penerusan>전달
+ja:N:lorong~ koridor~ gang>通路 ; zh:N:jalur>线路
+ja:V:menguat~ meningkat>強まる ; zh:V:meningkatkan>增强
+ja:V:memperkuat~ meningkatkan>強める ; zh:A:kuat>强 ; ko:V:memperkuat>강화하다
+ja:V:menggerakkan~ memindahkan~ menggeser>動かす ; zh:V:bergerak>动 ; ko:N:perpindahan>이동
+ja:V:bertelur~ menimbulkan~ menghasilkan>産む ; zh:V:menghasilkan>产生
+ja:V:memindahkan~ menularkan>移す ; zh:V:memindahkan>移 ; ko:N:perpindahan>이동
+ja:V:terbagi~ terbelah~ terpecah>分かれる ; zh:N:bagian>部分 ; ko:N:bagian>부분
+ja:V:menodai~ mengotori~ mencemari>汚す ; ko:V:mencemari>오염시키다
+ja:V:memperlemah~ melemahkan>弱める ; zh:A:lemah>弱
+ja:V:menggoyangkan~ mengayunkan>揺らす ; zh:V:menggoyangkan>摇
+ja:N:teman~ kawan~ kolega>友人 ; zh:N:teman>朋友
+ja:V:mengalah~ menghibahkan>譲る ; ko:V:mengalah>양보하다
+ko:N:listrik>전기 ; zh:N:listrik>电
+ko:N:pekerja>직원 ; zh:N:profesi>职业
+ko:V:memperkenalkan>소개하다 ; zh:V:memperkenalkan>介绍
+ko:N:ujian>시험 ; zh:N:ujian>考试
+ko:N:rumah sakit>병원 ; zh:N:rumah sakit>医院
+ko:V:mengunjungi>관광하다 ; zh:V:mengunjungi>参观
+ko:N:kereta bawah tanah>지하철 ; zh:N:kereta bawah tanah>地铁
+ko:V:menghabiskan>소비하다 ; zh:V:menghabiskan>花费
+ko:N:keluarga>가족 ; zh:N:keluarga>家庭
+ko:V:berlatih>연습하다 ; zh:V:berlatih>练
+ko:N:dinding>벽 ; zh:N:dinding>墙壁
+ko:N:kondisi>상태 ; zh:N:kondisi>状况
+ko:N:tempat parkir>주차장 ; zh:N:tempat parkir>停车场
+ko:N:sepeda>자전거 ; zh:N:sepeda>自行车
+ko:N:fungsi>기능 ; zh:N:fungsi>功能
+ko:N:pabrik>공장 ; zh:N:pabrik>工厂
+ko:V:memperlakukan>대하다 ; zh:V:memperlakukan>对待
+ko:V:menyangkal>부인하다 ; zh:V:menyangkal>否定
+ko:N:penonton>관객 ; zh:N:penonton>观众
+ko:V:memiliki>소유하다 ; zh:V:memiliki>具有
+ko:V:memuaskan>만족시키다 ; zh:V:memuaskan>满足
+ko:V:mengkritik>비판하다 ; zh:V:mengkritik>批（动）
+ko:N:situasi>상황 ; zh:N:situasi>情况
+ko:N:otak>뇌 ; zh:N:otak>头脑
+ko:V:berpartisipasi>참가하다 ; zh:V:berpartisipasi>参与
+ko:V:merangsang>자극하다 ; zh:V:merangsang>刺激
+ko:N:hakim>판사 ; zh:V:menghakimi>判
+ko:N:kontrak>계약 ; zh:N:kontrak>合约
+ko:V:mengabaikan>무시하다 ; zh:V:mengabaikan>忽视
+ko:N:pernikahan>결혼 ; zh:N:pernikahan>婚礼
+ko:N:keterampilan>기술 ; zh:N:keterampilan>技巧
+ko:N:saudara perempuan>자매 ; zh:N:saudara perempuan>姐妹
+ko:N:identitas>신분 ; zh:N:identitas>身份
+ko:V:meyakinkan>설득하다 ; zh:V:meyakinkan>说服
+ko:N:kesalahpahaman>오해 ; zh:N:kesalahpahaman>误会
+ko:V:membatasi>제한하다 ; zh:V:membatasi>限制
+ko:N:taman kanak-kanak>유치원 ; zh:N:taman kanak-kanak>幼儿园
+ko:N:tata bahasa>문법 ; zh:N:tata bahasa>语法
+ko:N:kecerdasan>지능 ; zh:N:kecerdasan>智力
+ko:V:menyampaikan>전하다 ; zh:V:menyampaikan>传达
+ko:N:presiden>대통령 ; zh:N:presiden>总统
+ko:N:aula>강당 ; zh:N:aula>礼堂
+ko:V:menyerah>포기하다 ; zh:V:menyerah>放弃
+ko:N:hari kerja>평일 ; zh:N:hari kerja>工作日
+ko:N:pinggiran kota>교외 ; zh:N:pinggiran kota>郊区
+ko:V:mengizinkan>허락하다 ; zh:V:mengizinkan>许可
+ko:V:meledak>폭발하다 ; zh:V:meledak>爆炸
+ko:V:berjanji>약속하다 ; zh:V:berjanji>约定
+ko:N:gairah>열정 ; zh:N:gairah>激情
+ko:N:gereja>교회 ; zh:N:gereja>教堂
+ko:N:taktik>작전 ; zh:N:taktik>战术
+ko:N:permen>사탕 ; zh:N:permen>糖果
+ko:N:percakapan>대화 ; zh:V:ngobrol>谈话
+ko:N:riset>연구 ; zh:V:riset>调研
+ko:O:baru-baru ini>최근 ; zh:N:baru-baru ini>近期
+ko:N:perawatan>간호 ; zh:N:perawat>护士
+ko:N:perbandingan>비교 ; zh:O:dibandingkan>比
+ko:N:penilaian>평가 ; zh:V:menilai>评
+ko:N:gerbang>대문 ; zh:N:pintu>门
+ko:N:pendaftaran>등록 ; zh:V:mendaftar>登记
+ko:N:pesawat>비행기 ; zh:N:pesawat terbang>飞机
+ko:N:protes>항의 ; zh:V:protes>抗议
+ko:N:penjahat>범인 ; zh:N:penjahat>罪犯
+ko:N:penghuni>주민 ; zh:N:penghuni>住户
+ko:V:menghadiri>참석하다 ; zh:V:hadir>出席
+ko:N:fondasi>기초 ; zh:N:fondasi>地基
+ko:O:terlebih dahulu>우선 ; zh:O:terlebih dahulu>先
+ko:V:parkir>주차하다 ; zh:V:parkir>停车
+ko:N:tindakan>행동 ; zh:N:tindakan>举动
+ko:N:atasan>상사 ; zh:N:atasan>上级
+ko:O:setiap hari>매일 ; zh:N:setiap hari>每天
+ko:N:kunjungan>방문 ; zh:V:berkunjung>出访
+ko:N:kenangan>기억 ; zh:V:mengingat>回忆
+ko:A:realistis>현실적이다 ; zh:A:realistis>写实
+ko:N:obat pereda nyeri>진통제 ; zh:N:obat pereda nyeri>止痛药
+ko:V:menjamu>대접하다 ; zh:V:menjamu>招待
+ko:N:pengangkutan>운반 ; zh:V:mengangkut>运
+ko:N:buku pelajaran>교과서 ; zh:N:buku pelajaran>教材
+ko:N:tahun depan>내년 ; zh:N:tahun depan>明年
+ko:N:sore hari>오후 ; zh:N:sore hari>下午
+ko:N:suami istri>부부 ; zh:N:suami istri>夫妻
+ko:N:akhir bulan>월말 ; zh:N:akhir bulan>月底
+ko:N:jembatan penyeberangan>육교 ; zh:N:jembatan penyeberangan>天桥
+ko:N:tahap>단계 ; zh:N:tahap>阶段
+ko:N:sayur-sayuran>야채 ; zh:N:sayur-sayuran>蔬菜
+ko:N:hasil pertanian>농산물 ; zh:N:hasil pertanian>农产品
+ko:N:ruang riset>연구실 ; zh:N:laboratorium>实验室
+ko:N:tingkat kelas>학년 ; zh:N:tingkat kelas>年级
+ko:N:jumlah orang>인원 ; zh:N:jumlah orang>人数
+ko:A:sudah sewajarnya>당연하다 ; zh:O:sudah sewajarnya>理所当然
+ko:N:kestabilan>안정 ; zh:A:stabil>稳定
+ko:N:keluar rumah>외출 ; zh:V:keluar rumah>出门
+ko:N:sekeliling>주위 ; zh:O:sekeliling>四周
+ko:N:alat perkakas>도구 ; zh:N:alat>工具
+ko:N:jalan raya untuk kendaraan>도로 ; zh:N:jalan raya>马路
+ko:N:fotokopi>복사 ; zh:V:mengfotokopi>复印
+ko:N:tempat duduk kendaraan, teater>좌석 ; zh:N:tempat duduk>座
+ko:N:menonton pertunjukan>관람 ; zh:N:penonton>观众
+ko:N:pemandangan peristiwa>광경 ; zh:N:pemandangan>景
+ko:A:berharga bernilai tinggi>귀중하다 ; zh:A:mahal>贵
+ko:N:jurusan atau arah>방면 ; zh:N:arah>方向
+ko:N:naik turun>변동 ; zh:V:naik turun>波动
+ko:N:penggolongan>분류 ; zh:N:jenis>类
+ko:N:terbentuknya>성립 ; zh:V:membentuk>形成
+ko:N:penghafalan>암기 ; zh:V:mengingat dengan kokoh>记住
+ko:N:istilah bidang>용어 ; zh:N:kata-kata>词语
+ko:N:pembayaran oleh pihak resmi>지급 ; zh:V:membayar>支付
+ko:N:melanjutkan sekolah>진학 ; zh:V:naik kelas>升学
+ko:V:berada dalam kesulitan>처하다 ; zh:V:berada dalam>处在
+ko:N:orang lain tulisan>타인 ; zh:O:orang lain>别人
+ko:N:wajib>필수 ; zh:A:wajib>必修
+ko:A:aktif suka bergerak>활동적이다 ; zh:A:aktif>主动
+ko:N:percakapan pelajaran>회화 ; zh:V:ngobrol>谈话
+ko:N:kering udara, cucian>건조 ; zh:A:kering>干旱
+# 9.68.0: kata Korea dari huruf Han yang belum berpasangan
+ja:N:utara>北 ; ko:N:utara>북쪽
+ja:N:titik>点 ; ko:N:poin>점수
+ja:N:timur>東 ; ko:N:timur>동쪽
+ja:N:guru>先生 ; ko:N:guru>선생님
+ja:N:selatan>南 ; ko:N:selatan>남쪽
+ja:O:sepuluh>十 ; ko:O:puluhan>수십
+ja:N:barat>西 ; ko:N:barat>서쪽
+ja:N:sekolah dasar>小学校 ; ko:N:sekolah dasar>초등학교
+ja:A:nyaman>便利 ; ko:A:nyaman>편하다
+ja:N:surat>手紙 ; ko:N:surat>편지
+ja:N:perusahaan>企業 ; ko:N:pengusaha>기업가
+ja:N:danau>湖 ; ko:N:danau>호수
+ja:N:pertemuan>会 ; zh:N:rapat>会议 ; ko:N:rapat>회의
+ja:V:bertemu>会う ; ko:N:rapat>회의
+ja:N:festival>お祭り ; ko:N:festival>축제
+ja:N:festival>祭 ; ko:N:festival>축제
+ja:O:selalu>常に ; ko:O:selalu>항상
+ja:N:hadiah>贈り物 ; ko:N:hadiah>선물
+ja:N:tujuan>目的 ; ko:N:tujuan>목적
+ja:A:jelas>明確 ; ko:A:jelas>분명하다
+ja:N:lelucon>冗談 ; ko:N:lelucon>농담
+ja:N:perasaan>気 ; ko:N:suasana hati>기분
+ja:N:perasaan>気分 ; ko:N:suasana hati>기분
+ja:N:perasaan>気持ち ; ko:N:suasana hati>기분
+ja:N:kepercayaan diri>自信 ; ko:N:kepercayaan diri>자신감
+ja:N:lawan>反対 ; ko:N:lawan>상대
+ja:N:insinyur>技師 ; ko:N:insinyur>기술자
+ja:N:gaji>給料 ; ko:N:gaji>월급
+ja:N:rapat>会議 ; ko:N:rapat>회의
+ja:N:gula>砂糖 ; ko:N:gula>설탕
+ja:A:sakit>痛い ; ko:A:menyakitkan>고통스럽다
+ja:N:amplop>封筒 ; ko:N:amplop>봉투
+ja:N:harta karun>宝 ; ko:N:harta karun>보물
+ja:N:jendela>窓 ; ko:N:jendela>창문
+ja:N:pemanas>暖房 ; ko:N:kompor>난로
+ja:N:cokelat>茶色 ; ko:A:cokelat>갈색
+ja:A:lemah>弱い ; ko:N:kelemahan>약점
+ja:N:kantor pos>郵便局 ; ko:N:kantor pos>우체국
+ja:N:pameran>展覧会 ; ko:N:pameran>전시회
+ja:N:baterai>電池 ; ko:N:baterai>건전지
+ja:N:kewarganegaraan>国籍 ; ko:N:kewarganegaraan>국적
+ja:N:kotak surat>郵便受け ; ko:N:kotak surat>우체통
+ja:N:saham>株 ; ko:N:saham>주식
+ja:N:demokrasi>民主 ; ko:N:demokrasi>민주주의
+ja:N:lembah>谷 ; ko:N:lembah>계곡
+ja:N:rasa sakit>痛み ; ko:N:rasa sakit>통증
+ja:N:setengah>半 ; ko:N:setengah>절반
+ja:N:setengah>半分 ; ko:N:setengah>절반
+ja:V:terburu-buru>急ぐ ; ko:O:terburu-buru>급히
+ja:N:kuliah>講義 ; ko:N:kuliah>강의
+ja:N:kelulusan>卒業 ; ko:N:lulusan>졸업생
+ja:N:keperluan>用 ; ko:N:keperluan>용건
+ja:N:persetujuan>同意 ; ko:N:persetujuan>동의
+ja:N:aktris>女優 ; ko:N:aktris>여배우
+ja:N:lampu lalu lintas>信号 ; ko:N:lampu lalu lintas>신호등
+ja:N:imajinasi>想像 ; ko:N:imajinasi>상상력
+ja:N:kelelahan>疲れ ; ko:A:lelah>피곤하다
+ja:N:matahari terbenam>日の入り ; ko:N:matahari terbenam>일몰
+ja:A:kekurangan>不足 ; ko:N:kekurangan>부족
+ja:N:kebakaran hutan>森林火災 ; ko:N:kebakaran hutan>산불
+ja:N:kebakaran hutan>山火事 ; ko:N:kebakaran hutan>산불
+ja:N:tagihan>請求書 ; ko:N:tagihan>계산서
+ja:N:langit-langit>天井 ; ko:N:langit-langit>천장
+ja:N:pemula>初心者 ; ko:N:pemula>초보자
+ja:N:barang>品物 ; ko:N:benda>물건
+ja:N:jalan-jalan>散歩 ; ko:N:jalan-jalan>산책
+ja:N:trotoar>歩道 ; ko:N:trotoar>인도
+ja:V:memberitahu>知らせる ; ko:N:pemberitahuan>공지
+ja:N:pemberitahuan>通知 ; ko:N:pemberitahuan>공지
+ja:V:marah>怒る ; ko:N:kemarahan>분노
+ja:N:sayuran>野菜 ; ko:N:sayur>채소
+ja:N:jadwal pelajaran>時間割 ; ko:N:jadwal pelajaran>시간표
+ja:V:menyikat gigi>歯をみがく ; ko:N:menyikat gigi>양치질
+ja:N:siswa sd>小学生 ; ko:N:siswa sd>초등학생
+ja:N:siswa sma>高校生 ; ko:N:siswa sma>고등학생
+ja:N:hari libur nasional>祭日 ; ko:N:hari libur nasional>공휴일
+ja:N:kehidupan sehari-hari>日常 ; ko:N:kehidupan sehari-hari>일상생활
+ja:N:kota besar>都会 ; ko:N:kota besar>대도시
+ja:N:salju lebat>大雪 ; ko:N:salju lebat>폭설
+ja:N:bunga krisan>菊 ; ko:N:bunga krisan>국화
+ja:N:sekarang>今 ; ko:N:sekarang>지금
+ja:N:kepala bagian>課長 ; ko:N:menteri>장관
+ja:V:lelah>疲れる ; ko:A:lelah>피곤하다
+ja:N:kereta listrik>電車 ; ko:N:kereta listrik>전철
+ja:N:hijau>緑 ; ko:A:hijau>초록색
+ja:N:libur>休み ; ko:N:liburan>휴가
+ja:N:libur>休暇 ; ko:N:liburan>휴가
+ja:N:partner~ lawan bicara>相手 ; ko:N:lawan bicara>상대방
+ja:N:jelas~ terang>明らか ; zh:O:jelas>明明 ; ko:A:jelas>분명하다
+ja:N:libur~ istirahat>お休み ; ko:N:liburan>휴가
+ja:N:penyelesaian~ solusi>解決 ; ko:N:solusi>해결책
+ja:N:pertemuan~ rapat>会合 ; zh:V:rapat>开会 ; ko:N:rapat>회의
+ja:O:tiap~ masing-masing>各～ ; zh:O:berbagai>各 ; ko:O:masing-masing>각각
+ja:N:kelalaian~ kesalahan>過失 ; ko:N:kesalahan>실수
+ja:N:terima kasih~ rasa syukur>感謝 ; zh:O:terima kasih>谢谢 ; ko:O:terima kasih>감사합니다
+ja:A:sempurna~ lengkap>完全 ; ko:A:sempurna>완벽하다
+ja:N:gaji~ tunjangan>給与 ; ko:N:gaji>월급
+ja:N:kesamaan~ umum>共通 ; ko:N:kesamaan>공통점
+ja:N:kerja sama~ bersama>共同 ; ko:N:kesamaan>공통점
+ja:A:mewah~ megah>豪華 ; ko:A:mewah>화려하다
+ja:N:jasa~ prestasi>功績 ; zh:N:nilai>成绩 ; ko:N:nilai>성적
+ja:N:prestasi~ rekam jejak>実績 ; zh:N:nilai>成绩 ; ko:N:nilai>성적
+ja:N:kabar~ pemberitahuan>知らせ ; ko:N:pemberitahuan>공지
+ja:N:nilai~ hasil>成績 ; ko:N:nilai>성적
+ja:N:lawan~ versus>対 ; ko:N:lawan>상대
+ja:N:titik~ lokasi>地点 ; ko:N:poin>점수
+ja:N:setengah~ tengah>半ば ; ko:N:setengah>절반
+ja:N:ombak~ gelombang>波 ; ko:N:ombak>파도
+ja:A:ketidakpuasan>不満 ; ko:N:ketidakpuasan>불만족
+ja:A:ceria~ terang>朗らか ; ko:A:ceria>명랑하다
+ja:O:kalau~ seandainya>若し ; ko:O:kalau>만약
+ja:N:contoh~ kebiasaan>例 ; ko:N:contoh>예문
+ja:N:belok kiri>左折 ; ko:N:belok kiri>좌회전
+ja:N:belok kanan>右折 ; ko:N:belok kanan>우회전
+ja:N:sehari sebelumnya>前の日 ; ko:N:sehari sebelumnya>전날
+ja:N:sehari sebelumnya>前日 ; ko:N:sehari sebelumnya>전날
+ja:A:tidak perhatian~ lalai~ ceroboh>不注意 ; zh:O:ceroboh>粗心大意 ; ko:A:ceroboh>부주의하다
+ja:A:jelas~ nyata>明らかな ; zh:O:jelas>明明 ; ko:A:jelas>분명하다
+ja:A:mewah~ indah~ mahal>豪華な ; ko:A:mewah>화려하다
+ja:A:ganjil~ ajaib~ aneh>奇妙な ; zh:A:ajaib>奇妙 ; ko:N:keajaiban>기적
+ja:A:anak-anak~ kekanak-kanakan>幼い ; ko:A:kekanak-kanakan>유치하다
+ja:A:beruntung~ mujur>幸いな ; ko:O:untungnya>다행히
+ja:N:khayalan~ imajinasi~ fantasi>空想 ; zh:V:asosiasi>联想 ; ko:N:imajinasi>상상력
+ja:N:leluhur~ nenek moyang>祖先 ; ko:N:nenek moyang>조상
+ja:N:minyak goreng (minyak salad)>サラダ油 ; ko:N:minyak goreng (minyak salad)>식용유
+ja:N:sim (surat izin mengemudi)>運転免許証 ; ko:N:sim>면허증
+ja:N:menyikat gigi / pasta gigi>歯みがき ; ko:N:pasta gigi>치약
+ja:V:menggores, melukai>傷をつける ; zh:V:melukai>伤 ; ko:N:luka>상처
+ja:O:di luar dugaan~ dengan tak diduga-duga>案外 ; ko:O:di luar dugaan>의외로
+ja:N:tukang masak~ koki>調理師 ; zh:N:koki>厨师 ; ko:N:koki>요리사
+ja:N:pasta gigi~ odol>歯磨き ; ko:N:pasta gigi>치약
+ja:N:pasta gigi~ odol>歯磨き粉 ; ko:N:pasta gigi>치약
+ja:N:kemarahan~ kegusaran~ kemurkaan>怒り ; ko:N:kemarahan>분노
+ja:N:telepon genggam~ hp>携帯電話 ; ko:N:ponsel>휴대폰
+ja:A:kurang~ tidak cukup>足りない ; ko:N:kekurangan>부족
+ja:N:tempat pemberhentian~ halte>停留所 ; ko:N:halte>정류장
+ja:V:memperlemah~ melemahkan>弱める ; ko:N:kelemahan>약점
+ko:N:universitas>대학교 ; zh:N:universitas>大学
+ko:N:kantor>사무실 ; zh:N:kantor>办公室
+ko:N:aspek>측면 ; zh:N:aspek>方面
+ko:N:porsi>인분 ; zh:N:bagian>部分
+ko:N:papan tulis>칠판 ; zh:N:papan tulis>黑板
+ko:N:ahli>전문가 ; zh:N:ahli>专家
+ko:N:orang tua>부모님 ; zh:N:orang tua>父母
+ko:N:bola basket>농구 ; zh:N:bola basket>篮球
+ko:N:sepatu olahraga>운동화 ; zh:N:sepatu olahraga>运动鞋
+ko:N:stadion>경기장 ; zh:N:stadion>体育场
+ko:N:mesin cuci>세탁기 ; zh:N:mesin cuci>洗衣机
+ko:N:apotek>약국 ; zh:N:apotek>药店
+ko:O:selamanya>영원히 ; zh:O:selamanya>永远
+ko:N:turis>관광객 ; zh:N:turis>游客
+ko:N:proporsi>비율 ; zh:N:proporsi>比例
+ko:A:kaya>부자 ; zh:A:kaya>富
+ko:N:pemandangan>경치 ; zh:N:pemandangan>景
+ko:N:takdir>운명 ; zh:N:takdir>命运
+ko:N:petani>농부 ; zh:N:petani>农民
+ko:N:bir>맥주 ; zh:N:bir>啤酒
+ko:N:sepak bola>축구 ; zh:N:sepak bola>足球
+ko:N:bibi>이모 ; zh:N:bibi>姨妈
+ko:N:pom bensin>주유소 ; zh:N:pom bensin>加油站
+ko:N:akuntan>회계사 ; zh:N:akuntan>会计
+ko:N:sumber>원천 ; zh:N:sumber>来源
+ko:N:kereta>기차 ; zh:N:kereta>列车
+ko:N:handuk>수건 ; zh:N:handuk>毛巾
+ko:N:kata sandi>비밀번호 ; zh:N:kata sandi>密码
+ko:N:kartu nama>명함 ; zh:N:kartu nama>名片
+ko:N:bensin>휘발유 ; zh:N:bensin>汽油
+ko:A:akrab>친하다 ; zh:A:akrab>亲密
+ko:N:kalender>달력 ; zh:N:kalender>日历
+ko:N:fasilitas>시설 ; zh:N:fasilitas>设施
+ko:N:pusat kota>시내 ; zh:N:pusat kota>市区
+ko:N:penjual>판매원 ; zh:N:penjual>卖家
+ko:N:pengantin wanita>신부 ; zh:N:pengantin wanita>新娘
+ko:N:atlet>운동선수 ; zh:N:atlet>运动员
+ko:A:pasif>수동적이다 ; zh:A:pasif>被动
+ko:N:kaca>유리 ; zh:N:kaca>玻璃
+ko:N:hantu>귀신 ; zh:N:hantu>鬼
+ko:N:asrama>기숙사 ; zh:N:asrama>宿舍
+ko:N:kamar tidur>침실 ; zh:N:kamar tidur>卧室
+ko:N:kolam renang>수영장 ; zh:N:kolam renang>游泳池
+ko:N:sertifikat>자격증 ; zh:N:sertifikat>证书
+ko:N:hewan peliharaan>애완동물 ; zh:N:hewan peliharaan>宠物
+ko:N:cuka>식초 ; zh:N:cuka>醋
+ko:N:pemimpin>지도자 ; zh:V:memimpin>领导
+ko:N:flu>감기 ; zh:N:flu>流感
+ko:N:koridor>복도 ; zh:N:koridor>楼道
+ko:N:keseimbangan>균형 ; zh:N:keseimbangan>平衡
+ko:N:surga>천국 ; zh:N:surga>天堂
+ko:N:komunikasi>의사소통 ; zh:N:komunikasi>通讯
+ko:N:murid>제자 ; zh:N:murid>徒弟
+ko:N:jiwa>영혼 ; zh:N:jiwa>心灵
+ko:N:seniman>예술가 ; zh:N:seniman>艺人
+ko:N:faktor>요인 ; zh:N:faktor>因素
+ko:N:privasi>사생활 ; zh:N:privasi>隐私
+ko:N:tokoh utama>주인공 ; zh:N:tokoh utama>主角
+ko:N:pemakaman>묘지 ; zh:N:pemakaman>墓葬
+ko:N:kebanggaan>자부심 ; zh:A:bangga>自豪
+ko:A:merah muda>분홍색 ; zh:A:merah muda>粉
+ko:N:kemungkinan>가능성 ; zh:V:mungkin>可能
+ko:N:pengawasan>감시 ; zh:V:mengawasi>监督
+ko:N:penipuan>사기 ; zh:V:menipu>欺骗
+ko:N:ilmuwan>과학자 ; zh:N:ilmuwan>科学家
+ko:N:peneliti>연구자 ; zh:V:meneliti>研究
+ko:N:harga diri>자존심 ; zh:N:harga diri>自尊
+ko:A:murung>우울하다 ; zh:A:murung>郁闷
+ko:A:mampu>유능하다 ; zh:V:dapat>能够
+ko:N:tisu>휴지 ; zh:N:tisu>纸巾
+ko:N:keramik>도자기 ; zh:N:keramik>陶瓷
+ko:N:tisu toilet>화장지 ; zh:N:tisu toilet>卫生纸
+ko:N:pertunangan>약혼 ; zh:V:bertunangan>订婚
+ko:N:pejalan kaki>보행자 ; zh:N:pejalan kaki>行人
+ko:N:jalan tol>고속도로 ; zh:N:jalan tol>高速公路
+ko:N:akhir tahun>연말 ; zh:N:akhir tahun>年底
+ko:N:denda>벌금 ; zh:N:denda>罚款
+ko:N:pengguna>사용자 ; zh:N:pengguna>用户
+ko:N:hari libur>휴일 ; zh:N:hari libur>假日
+ko:N:daur ulang>재활용 ; zh:V:regenerasi>再生
+ko:N:tenis meja>탁구 ; zh:N:tenis meja>乒乓球
+ko:O:ribuan>수천 ; zh:N:ribu>千
+ko:O:ratusan>수백 ; zh:O:seratus>百
+ko:N:kemudahan>편의 ; zh:A:mudah>便利
+ko:N:penyutradaraan>연출 ; zh:N:sutradara>导演
+ko:N:mimpi buruk>악몽 ; zh:V:mimpi buruk>做噩梦
+ko:N:bahasa asing>외국어 ; zh:N:bahasa asing>外语
+ko:N:pendidik>교육자 ; zh:N:pendidik>教育
+ko:N:pihak lawan>상대편 ; zh:N:pihak lawan>对方
+ko:N:tanah air>고국 ; zh:N:tanah air>祖国
+ko:N:stempel>도장 ; zh:N:stempel>印章
+ko:N:makanan laut>해물 ; zh:N:makanan laut>海鲜
+ko:N:daftar riwayat hidup>이력서 ; zh:N:daftar riwayat hidup>简历
+ko:N:minimarket>편의점 ; zh:N:minimarket>便利店
+ko:N:penanggung jawab>책임자 ; zh:N:penanggung jawab>负责人
+ko:N:hari raya>명절 ; zh:N:hari raya>节日
+ko:N:obat tetes mata>안약 ; zh:N:obat tetes mata>眼药水
+ko:N:lampu jalan>가로등 ; zh:N:lampu jalan>路灯
+ko:N:biaya parkir>주차료 ; zh:N:biaya parkir>停车费
+ko:N:siswa laki-laki>남학생 ; zh:N:siswa laki-laki>男生
+ko:N:siswa perempuan>여학생 ; zh:N:siswa perempuan>女生
+ko:N:sebagian>일부 ; zh:N:sebagian>一部分
+ko:A:repot>번거롭다 ; zh:A:repot>麻烦
+ko:N:kedua sisi>양쪽 ; zh:N:kedua sisi>两边
+ko:N:kertas ujian>시험지 ; zh:N:kertas ujian>试卷
+ko:N:menang kalah>승패 ; zh:N:menang kalah>胜负
+ko:N:penyandang disabilitas>장애인 ; zh:N:penyandang disabilitas>残疾人
+ko:N:cara pakai>사용법 ; zh:N:cara pakai>用法
+ko:N:obat flu>감기약 ; zh:N:obat flu>感冒药
+ko:N:sisa saldo>잔액 ; zh:N:sisa saldo>余额
+ko:N:tajuk rencana>사설 ; zh:N:tajuk rencana>社论
+ko:N:benda cagar budaya>문화재 ; zh:N:benda cagar budaya>文物
+ko:N:situs peninggalan>유적 ; zh:N:situs peninggalan>遗址
+ko:N:pola pikir korea>사고방식 ; zh:N:berpikir>思维
+ko:O:biasanya atau terutama>주로 ; zh:A:utama>主要
+ko:N:bibi saudara ayah>고모 ; zh:N:bibi>姑姑
+ko:N:usia hormat>연세 ; zh:O:tahun>岁
+ko:N:rumah makan>음식점 ; zh:N:restoran>饭店
+ko:N:biasanya hari biasa>평소 ; zh:A:biasa>平常

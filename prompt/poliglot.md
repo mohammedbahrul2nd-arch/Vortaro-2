@@ -14,11 +14,18 @@ Bagian di sisi belakang flashcard (kosakata dan grammar) dan di Materi. Judulnya
 | Kata serumpun di bawah ambang hitungan, sudah diperiksa | `tools/poliglot/tambah.txt` |
 | Sama atau berdekatan artinya tetapi tercatat di konsep lain (学生 mahasiswa, 학생 siswa) | `tools/poliglot/setara.txt`; aplikasi menampilkan artinya bila berbeda |
 | Sebagian huruf Han sama (明天, 明日) | dihitung, jenis `q` |
+| Huruf Han sama di konsep mana pun | `tools/poliglot/sehuruf.txt` |
+| Petunjuk kata kerja (bentuk lampau, kata kerja terbelah, golongan -ar/-er/-ir) | `kerja()` di `tools/poliglot_buat.py`, dihitung dari tabel bentuk |
+| Akhiran sepadan, jamak tidak biasa, bentuk feminin, bentuk «lebih» | `tambahan()` di `tools/poliglot_buat.py` |
+| Dua akar berbeda dalam satu baris | dipecah lewat `tools/poliglot/pisah.txt` |
+| Anggota yang akarnya ternyata lain | dilepas lewat `tools/poliglot/lepas.txt` (`konsep\|bahasa:kata`) |
 | Pola bunyi, akhiran sepadan, jenis benda yang berbeda | aturan di `tools/poliglot_buat.py` (`petunjuk`, `sino`, `gender`) |
 | Mirip tetapi beda arti, dan kembar sejati | ditulis tangan: `tools/poliglot/palsu.txt` |
 | Pola grammar yang sama | ditulis tangan: `tools/poliglot/grammar.txt` |
 
 ## Sudah
+- 9.68.0: **kata benda, kata sifat, dan jenis lain dengan pola 9.67.0**. Jermanik dan Roman dibaca per rumpun, Korea ditambah 543 kata dengan huruf Hannya (`hanja_ko.txt`) lalu dicocokkan `tools/pembuat/poliglot_sehuruf.py`, serapan Inggris di Jepang dan Korea dipasangkan. Pemeriksaan kedua: `tools/pembuat/poliglot_cekakar.py` (leluhur kata). Hasilnya sebelas pasang keluarga kata dipecah (`pisah.txt`), misalnya stad dan city, sing dan chanter. Petunjuk baru dihitung `tambahan()`.
+- 9.67.0: **per rumpun, kata kerja didahulukan**, lalu diperiksa lagi dengan cara kedua. Cara pertama: awalan + akar + akhiran untuk Jermanik (`poliglot_rumpun.py`, akar di `jermanik.txt`), huruf Han yang sama di konsep mana pun untuk Asia Timur, pasangan dibaca satu per satu untuk Roman. Cara kedua (`tools/pembuat/poliglot_luas.py`): hukum bunyi Latin, akar sama dengan awalan berbeda, dan leluhur kata dari paket pip `ety` (hanya pemeriksa, datanya tidak disalin). Cara kedua juga menemukan 15 anggota lama yang keliru (rustig dan ruhig, overcome dan überwinden). Serumpun yang ikut terpasang, kata kerja: de 36%, nl 33%, en 15%, zh 28%, ja 27%, ko 19%, fr 54%, es 69%, pt 72%. Sisanya kebanyakan memang beda akar; jangan dipaksa.
 - 9.62.0: **semua level atas** (B2, C1, C2, HSK 4 ke atas, N2, N1, TOPIK 4 ke atas). `LEVEL` di `tools/poliglot_buat.py` sekarang 7, artinya tanpa batas: kosakata baru level apa pun langsung ikut dihitung. Kelompok yang mencurigakan, pasangan di bawah ambang, huruf Han dan kata Korea di konsep lain sudah dibaca sampai level tertinggi. Grammar +91 kelompok. Yang masih sendirian kebanyakan memang khas satu bahasa: idiom dan ejaan Belanda C2, phrasal verb Inggris, awalan Esperanto, pola N1 yang jarang. Sesudah ini cukup jalankan alatnya untuk kata baru.
 - 9.61.0: **A1 dan A2 (dan setaranya) diperdalam** dengan cara yang sama seperti level 3, atas permintaan pemilik: «tetap antara A1 dan B1». Kartu grammar A1 dan A2 yang belum berpasangan dipasangkan, kawan palsu A1–A2 ditambah. Rentang A1–B1 sekarang sudah disisir dari semua arah di bawah; **jangan diulang**. 
 - 9.60.0: **level 3 diperdalam** atas permintaan pemilik: kata mirip di konsep berbeda, kata Korea dari huruf Han di konsep berbeda, kata seasal yang bunyinya sudah jauh (Arab, Turki, Spanyol, Indonesia, Tagalog, Jermanik, Roman), serapan katakana, kawan palsu yang hampir sama ejaannya, dan kartu grammar B1 yang belum berpasangan. Yang belum berpasangan di en B1 kebanyakan phrasal verb dan kata depan: tidak punya padanan antarbahasa.

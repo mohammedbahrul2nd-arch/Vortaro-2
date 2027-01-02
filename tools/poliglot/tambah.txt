@@ -2134,3 +2134,775 @@ V:mendalilkan|en:postulate ; de:postulieren
 V:mendigitalkan|en:digitize ; de:digitalisieren
 V:menyeduh|nl:brouwen ; de:brühen
 N:skuadron|en:squadron ; nl:het eskader
+# 9.67.0: per rumpun (Jermanik, Roman), terutama kata kerja
+V:bermain|fr:jouer ; es:jugar
+V:lupa|fr:oublier ; es:olvidar
+V:mengangkat|fr:lever ; es:levantar ; pt:levantar
+V:melukai|es:herir ; pt:ferir
+V:memanaskan|es:calentar ; pt:esquentar ; fr:chauffer ; en:heat
+V:meludah|es:escupir ; pt:cuspir
+V:menginjak|es:pisar ; pt:pisar em
+V:menenun|es:tejer ; pt:tecer
+V:meluncur|es:deslizarse ; pt:deslizar
+V:meleleh|es:derretirse ; pt:derreter
+V:membilas|es:enjuagar ; pt:enxaguar
+V:mengelap|pt:enxugar ; fr:essuyer
+V:mengkhianati|es:traicionar ; pt:trair ; en:betray
+V:mengaduk|pt:misturar ; en:mix
+V:bergabung|fr:rejoindre ; pt:juntar-se
+V:melarikan diri|fr:s’enfuir ; es:huir ; pt:fugir
+V:mengikuti|fr:suivre ; es:seguir ; pt:seguir
+V:membuka|fr:ouvrir ; es:abrir ; pt:abrir
+V:bisa|fr:pouvoir ; es:poder ; pt:poder
+V:menyewa|fr:louer ; pt:alugar
+V:mendinginkan|fr:refroidir ; es:enfriar ; pt:esfriar
+V:berdarah|fr:saigner ; pt:sangrar
+V:mengeringkan|fr:sécher ; es:secar ; pt:secar
+V:memasak|pt:cozinhar ; en:cook
+V:mengosongkan|es:vaciar ; pt:esvaziar
+V:menyangkal|fr:nier ; es:negar ; pt:negar ; en:deny
+V:membayar|fr:payer ; es:pagar ; pt:pagar ; en:pay
+V:berani|fr:oser ; pt:ousar
+V:berkeringat|es:sudar ; pt:suar ; en:sweat
+V:datang|es:venir ; pt:vir ; fr:venir
+V:mendengar|es:oír ; pt:ouvir
+V:mengancam|es:amenazar ; pt:ameaçar ; fr:menacer
+V:mengasah|es:afilar ; pt:afiar
+V:berpura-pura|pt:fingir ; en:feign
+V:menyusut|es:encogerse ; pt:encolher
+V:merangkak|es:gatear ; pt:engatinhar
+V:menembak|fr:tirer sur ; pt:atirar
+V:memperhatikan|fr:faire attention ; pt:prestar atenção
+V:mengisi|fr:remplir ; es:llenar
+A:tinggi|fr:haut ; es:alto ; pt:alto
+A:muda|fr:jeune ; es:joven ; pt:jovem
+A:kosong|es:vacío ; pt:vazio ; fr:vide
+A:lunak|fr:mou ; pt:mole
+A:miskin|fr:pauvre ; es:pobre ; pt:pobre ; en:poor
+A:buruk|es:malo ; fr:mauvais
+A:ringan|es:ligero ; fr:léger
+A:cemburu|es:celoso ; pt:ciumento ; fr:jaloux ; en:jealous
+A:bersyukur|es:agradecido ; en:grateful
+O:lain|fr:autre ; es:otro ; pt:outro
+O:jauh|fr:loin ; es:lejos ; pt:longe
+O:sedikit|fr:un peu ; es:poco ; pt:um pouco
+O:tidak|fr:non ; es:no ; pt:não ; en:no
+O:dan|fr:et ; es:y ; pt:e
+O:saya|fr:je ; es:yo ; pt:eu
+O:satu|fr:un ; es:uno ; pt:um
+O:dia|fr:il ; es:él ; pt:ele
+O:ya|es:sí ; pt:sim
+O:besok|fr:demain ; es:mañana ; pt:amanhã
+O:hari ini|fr:aujourd’hui ; es:hoy ; pt:hoje
+O:milik kami|es:nuestro ; pt:nosso ; fr:notre
+O:-ku|es:mi ; pt:meu ; fr:mon
+O:-mu|es:tu ; fr:ton
+O:di bawah|es:debajo de ; pt:embaixo de
+O:kedelapan|fr:huitième ; es:octavo ; pt:oitavo
+O:sudah|fr:déjà ; es:ya ; pt:já
+O:setiap bulan|es:cada mes ; pt:todo mês ; fr:chaque mois
+O:di mana|fr:où ; es:dónde ; pt:onde
+O:siapa|fr:qui ; es:quién ; pt:quem ; en:who
+O:apa|fr:quoi ; es:qué ; pt:o que
+O:setelah|fr:après ; es:después
+O:sebelum|fr:avant ; es:antes
+O:sekali lagi|es:una vez más ; pt:mais uma vez
+O:setiap kali|es:cada vez que ; fr:chaque fois
+O:di luar ruangan|es:al aire libre ; pt:ao ar livre ; fr:en plein air
+O:selamat malam|es:buenas noches ; pt:boa noite ; fr:bonsoir
+O:selamat siang|es:buenas tardes ; pt:boa tarde
+O:atas nama|es:en nombre de ; pt:em nome de ; fr:au nom de
+O:sampai jumpa|es:hasta luego ; pt:até logo ; fr:à bientôt
+O:nama saya|es:me llamo ; fr:je m’appelle
+N:air|fr:l’eau ; es:el agua ; pt:a água
+N:dokter|fr:le médecin ; es:el médico ; pt:o médico
+N:kali|fr:la fois ; es:la vez ; pt:a vez
+N:kehidupan|fr:la vie ; es:la vida ; pt:a vida
+N:rambut|fr:les cheveux ; pt:o cabelo
+N:minyak|fr:l’huile ; pt:o óleo ; en:oil
+N:karya|fr:l’œuvre ; es:la obra ; pt:a obra
+N:tulang|fr:l’os ; es:el hueso ; pt:o osso
+N:jarum|fr:l’aiguille ; es:la aguja ; pt:a agulha
+N:jiwa|fr:l’âme ; es:el alma ; pt:a alma
+N:sayap|fr:l’aile ; es:el ala ; pt:a asa
+N:paku|fr:le clou ; es:el clavo
+N:juli|fr:juillet ; es:julio ; pt:julho ; en:July
+N:kamis|fr:jeudi ; es:el jueves
+N:jumat|fr:vendredi ; es:el viernes
+N:sabtu|fr:samedi ; es:el sábado ; pt:o sábado ; de:der Samstag
+N:bawang putih|fr:l’ail ; es:el ajo ; pt:o alho
+N:kambing|fr:la chèvre ; es:la cabra ; pt:a cabra
+N:katak|fr:la grenouille ; es:la rana
+N:kelinci|es:el conejo ; pt:o coelho
+N:tiram|fr:l’huître ; es:el ostión ; pt:a ostra ; en:oyster
+N:guntur|fr:le tonnerre ; es:el trueno ; pt:o trovão
+N:akar|fr:la racine ; es:la raíz ; pt:a raiz
+N:anak perempuan|fr:la fille ; es:la hija ; pt:a filha
+N:panen|es:la cosecha ; pt:a colheita ; fr:la récolte
+N:mimpi|es:el sueño ; pt:o sonho
+N:beruang|es:el oso ; pt:o urso ; fr:l’ours
+N:leher|fr:le cou ; es:el cuello
+N:kaki|fr:le pied ; es:el pie ; pt:o pé
+N:tangan|fr:la main ; es:la mano ; pt:a mão
+N:langit|fr:le ciel ; es:el cielo ; pt:o céu
+A:alot|nl:taai ; en:tough
+A:kosong|de:leer ; nl:leeg
+A:lelah|de:müde ; nl:moe
+A:lemah lembut|de:sanftmütig ; nl:zachtmoedig
+A:lemah|de:schwach ; en:weak
+A:lemah|nl:zwak ; en:weak
+A:mengerikan|nl:gruwelijk ; en:gruesome
+A:mentah|de:roh ; en:raw
+A:mentah|de:roh ; nl:rauw
+A:pemalu|nl:schuw ; en:shy
+A:setia|de:treu ; nl:trouw
+A:tahan lama|de:haltbar ; nl:houdbaar
+N:agenda rapat|de:die Tagesordnung ; nl:de dagorde
+N:aturan|de:die Regel ; en:rule
+N:aturan|nl:de regel ; en:rule
+N:barisan|de:die Reihe ; nl:de rij
+N:bayangan|de:der Schatten ; en:shadow
+N:bayangan|de:der Schatten ; nl:de schaduw
+N:berat badan|de:das Gewicht ; en:weight
+N:buku harian|de:das Tagebuch ; nl:het dagboek
+N:es|nl:het ijs ; en:ice
+N:gergaji|de:die Säge ; en:saw
+N:gergaji|nl:de zaag ; en:saw
+N:hujan es|nl:de hagel ; en:hail
+N:ilmu pengetahuan|de:die Wissenschaft ; nl:de wetenschap
+N:jam|de:die Uhr ; nl:het uur
+N:jam|nl:het uur ; en:hour
+N:jari kaki|nl:de teen ; en:toe
+N:kayu|de:das Holz ; nl:het hout
+N:keberanian|de:der Mut ; nl:de moed
+N:kecepatan|de:die Schnelligkeit ; nl:de snelheid
+N:kelemahan|nl:de zwakheid ; en:weakness
+N:kematian|de:der Tod ; en:death
+N:kerugian|de:der Nachteil ; nl:het nadeel
+N:komunitas|de:die Gemeinschaft ; nl:de gemeenschap
+N:latihan|de:die Übung ; nl:de oefening
+N:laut|de:die See ; en:sea
+N:laut|nl:de zee ; en:sea
+N:minyak|de:das Öl ; en:oil
+N:minyak|de:das Öl ; nl:de olie
+N:minyak|nl:de olie ; en:oil
+N:mulut|de:der Mund ; en:mouth
+N:mulut|nl:de mond ; en:mouth
+N:pandangan|de:die Auffassung ; nl:de opvatting
+N:paruh waktu|de:die Teilzeit ; nl:de deeltijd
+N:pemandangan|de:die Landschaft ; nl:het landschap
+N:pemuda|de:die Jugend ; en:youth
+N:pendaftaran|de:die Einschreibung ; nl:de inschrijving
+N:penerbangan|de:der Flug ; nl:de vlucht
+N:penerimaan|de:die Zulassung ; nl:de toelating
+N:perasaan|de:das Gefühl ; nl:het gevoel
+N:rantai|de:die Kette ; en:chain
+N:rem|de:die Bremse ; nl:de rem
+N:rumah tangga|de:der Haushalt ; nl:het huishouden
+N:rumah tangga|nl:het huishouden ; en:household
+N:saksi|de:der Zeuge ; nl:de getuige
+N:salam|de:der Gruß ; en:greeting
+N:sapi|de:die Kuh ; en:cow
+N:sapi|de:die Kuh ; nl:de koe
+N:sapi|nl:de koe ; en:cow
+N:sepatu|de:der Schuh ; en:shoes
+N:sepatu|de:der Schuh ; nl:de schoen
+N:sepatu|nl:de schoen ; en:shoes
+N:sisi gelap|de:die Schattenseite ; nl:de schaduwzijde
+N:sudut|de:die Ecke ; nl:de hoek
+N:teka-teki|de:das Rätsel ; en:riddle
+N:teka-teki|nl:het raadsel ; en:riddle
+N:telinga|de:das Ohr ; en:ear
+N:telinga|de:das Ohr ; nl:het oor
+N:telinga|nl:het oor ; en:ear
+N:telur|de:das Ei ; en:egg
+N:telur|nl:het ei ; en:egg
+N:tengah malam|de:die Mitternacht ; en:midnight
+N:topi|de:der Hut ; nl:de hoed
+N:ubin|nl:de tegel ; en:tile
+N:wanita|de:die Frau ; nl:de vrouw
+O:dengan senang hati|de:gern ; nl:graag
+O:dengan senang hati|de:gern(e) ; nl:graag
+O:ke atas|de:aufwärts ; en:upward
+O:lain|nl:ander ; en:other
+O:lain|nl:andere ; en:other
+O:lima|nl:vijf ; en:five
+O:pagi|de:früh ; nl:vroeg
+O:sangat|nl:hogelijk ; en:highly
+O:sebelas|nl:elf ; en:eleven
+O:sembilan|nl:negen ; en:nine
+O:sendiri|de:selbst ; nl:zelf
+O:sepenuhnya|de:völlig ; en:fully
+V:bangun|de:aufwachen ; en:wake up
+V:bernapas|de:atmen ; nl:ademen
+V:bersantai|de:entspannen ; nl:ontspannen
+V:berteriak|de:schreien ; nl:schreeuwen
+V:harus|de:müssen ; nl:moeten
+V:harus|nl:moeten ; en:must
+V:kembali|de:zurückkehren ; nl:terugkeren
+V:kembali|nl:terugkomen ; en:come back
+V:matang|de:reifen ; en:ripen
+V:mekar|de:blühen ; nl:bloeien
+V:melarikan diri|de:fliehen ; en:flee
+V:melihat|de:sehen ; en:see
+V:melipat|nl:vouwen ; en:fold
+V:memanggil|de:rufen ; nl:roepen
+V:memasang|de:einbauen ; nl:inbouwen
+V:membangun|de:aufbauen ; nl:opbouwen
+V:membangun|de:bauen ; nl:bouwen
+V:membawa serta|nl:meebrengen ; en:bring along
+V:membeli|de:kaufen ; nl:kopen
+V:membobol|de:einbrechen ; en:break in
+V:membobol|nl:inbreken ; en:break in
+V:memilih|de:(sich etwas) aussuchen ; nl:uitzoeken
+V:memimpin|de:führen ; nl:voeren
+V:meminjam|de:leihen ; nl:lenen
+V:memperbaiki|de:verbessern ; nl:verbeteren
+V:memutar|de:drehen ; nl:draaien
+V:mencolok|de:auffallen ; nl:opvallen
+V:mencuci|de:waschen ; en:wash
+V:mencuci|de:waschen ; nl:wassen
+V:menembak|de:schießen ; en:shoot
+V:menembak|nl:schieten ; en:shoot
+V:menerobos|nl:doorbreken ; en:break through
+V:mengancam|nl:dreigen ; en:threaten
+V:menganggap berasal dari|de:zuschreiben ; nl:toeschrijven
+V:mengecualikan|de:ausschließen ; nl:uitsluiten
+V:mengembalikan|nl:terugbrengen ; en:bring back
+V:mengerem|de:bremsen ; nl:remmen
+V:mengeringkan|de:trocknen ; nl:drogen
+V:menghitung|de:berechnen ; nl:berekenen
+V:menghitung|de:zählen ; nl:tellen
+V:mengikuti|de:folgen ; en:follow
+V:mengikuti|nl:volgen ; en:follow
+V:mengirim|de:liefern ; nl:leveren
+V:mengisi|nl:invullen ; en:fill in
+V:mengizinkan|de:zulassen ; nl:toelaten
+V:mengulang|de:wiederholen ; nl:herhalen
+V:menimbang|de:abwiegen ; nl:afwegen
+V:meninggalkan|de:hinterlassen ; nl:achterlaten
+V:menjalankan|de:ausüben ; nl:uitoefenen
+V:menyalin|de:abschreiben ; nl:afschrijven
+V:menyelam|de:tauchen ; nl:duiken
+V:menyelinap|de:schleichen ; nl:sluipen
+V:menyimpang|de:abweichen ; nl:afwijken
+V:merasa|de:fühlen ; en:feel
+V:merasa|de:fühlen ; nl:voelen
+V:merayakan|de:feiern ; nl:vieren
+V:meyakinkan|de:überzeugen ; nl:overtuigen
+V:percaya|de:glauben ; en:believe
+V:percaya|de:glauben ; nl:geloven
+V:percaya|nl:geloven ; en:believe
+V:pergi|de:gehen ; en:go
+V:tampil|de:auftreten ; nl:optreden
+V:tidur sepuasnya|de:ausschlafen ; nl:uitslapen
+# 9.67.0: cara kedua (hukum bunyi dan asal kata), dibaca satu per satu
+N:jeruk|de:die Orange ; es:la naranja
+N:penggemar|de:der Fan ; pt:o fã
+O:pasti|de:sicherlich ; es:seguramente
+V:bersenang-senang|de:sich amüsieren ; fr:s’amuser
+A:kosong|en:vacuous ; es:vacío ; pt:vazio
+A:rendah hati|en:humble ; es:humilde
+N:badai topan|en:hurricane ; nl:de orkaan
+N:kadal|en:lizard ; pt:o lagarto
+N:kota|en:city ; pt:a cidade
+N:miliar|en:billion ; pt:o bilhão
+N:pemimpin|en:leader ; es:el líder ; pt:o líder
+N:pilihan|en:choice ; fr:le choix
+N:tautan|en:hyperlink ; nl:de link
+O:baru-baru ini|en:recently ; es:recientemente
+O:dengan cepat|en:rapidly ; es:rápidamente
+V:menyarankan|en:suggest ; es:sugerir
+V:merusak|en:damage ; es:dañar
+A:bersalah|es:culpable ; pt:culpado
+A:mewah|es:lujoso ; pt:luxuoso
+A:sedang|es:mediano ; pt:médio
+N:bangau|es:la cigüeña ; pt:a cegonha
+N:bangku kecil|es:el banquito ; pt:o banquinho
+N:batu bara|es:el carbón ; pt:o carvão
+N:dada|es:el pecho ; pt:o peito
+N:gairah|es:la pasión ; pt:a paixão
+N:jalan pintas|es:el atajo ; pt:o atalho
+N:kamar mandi|es:el baño ; pt:o banheiro
+N:kata depan|en:preposition ; es:la preposición ; pt:a preposição
+N:kelelawar|es:el murciélago ; pt:o morcego
+N:mercusuar|es:el faro ; pt:o farol
+N:napas|es:la respiración ; pt:a respiração
+N:pagi|es:la mañana ; pt:a manhã
+N:rem|es:el freno ; pt:o freio
+N:saudara laki-laki|es:el hermano ; pt:o irmão
+N:sekop|es:la pala ; pt:a pá
+N:sumur|es:el pozo ; pt:o poço
+N:tindakan|es:la acción ; pt:a ação
+O:banyak|es:mucho ; pt:muitos
+O:delapan belas|es:dieciocho ; pt:dezoito
+O:situ|es:ahí ; pt:aí
+A:basah|es:mojado ; fr:mouillé ; pt:molhado
+A:botak|es:calvo ; fr:chauve
+A:damai|es:pacífico ; fr:paisible ; pt:pacífico
+A:hangat|es:tibio ; fr:tiède
+A:ketiga|es:tercero ; fr:troisième
+A:membantu|es:servicial ; fr:serviable
+A:panas|es:caliente ; fr:chaud
+A:rapi|es:ordenado ; fr:ordonné
+A:seluruh|fr:entier ; pt:inteiro
+N:ahli bedah|es:el cirujano ; fr:le chirurgien ; pt:o cirurgião
+N:amarah|fr:la fureur ; pt:a fúria
+N:ancaman|es:la amenaza ; fr:la menace ; pt:a ameaça
+N:awan|es:la nube ; fr:le nuage ; pt:a nuvem
+N:ayah|es:el padre ; fr:le père ; pt:o pai
+N:bab|de:das Kapitel ; es:el capítulo ; fr:le chapitre ; pt:o capítulo
+N:bak mandi|fr:la baignoire ; pt:a banheira
+N:bangsa|es:la nación ; fr:la nation ; pt:a nação
+N:barang|es:la mercancía ; fr:la marchandise ; pt:a mercadoria
+N:batu|es:la piedra ; fr:la pierre ; pt:a pedra
+N:ekspor|fr:l’exportation ; pt:a exportação
+N:emas|es:el oro ; fr:l’or ; pt:o ouro
+N:fakta|en:fact ; es:el hecho ; fr:le fait ; pt:o fato
+N:gelembung|fr:la bulle ; pt:a bolha
+N:geraham|es:la muela ; fr:la molaire
+N:ginjal|fr:le rein ; pt:o rim
+N:hubungan|es:la relación ; fr:la relation ; pt:a relação
+N:iga|es:la costilla ; fr:la côtelette ; pt:a costela
+N:impor|es:la importación ; fr:l’importation ; pt:a importação
+N:jahe|fr:le gingembre ; pt:o gengibre
+N:jam|en:hour ; es:la hora ; fr:l’heure ; pt:a hora
+N:jempol|es:el pulgar ; fr:le pouce ; pt:o polegar
+N:kanan|es:la derecha ; fr:la droite ; pt:a direita
+N:kastil|es:el castillo ; fr:le château ; pt:o castelo
+N:kecantikan|es:la belleza ; fr:la beauté ; pt:a beleza
+N:kembar|es:el gemelo ; fr:le jumeau ; pt:o gêmeo
+N:kerja sama|es:la cooperación ; fr:la coopération ; pt:a cooperação
+N:ketinggian|es:la altura ; fr:la hauteur ; pt:a altura
+N:kewajiban|es:la obligación ; fr:l’obligation ; pt:a obrigação
+N:kuitansi|es:el recibo ; fr:le reçu ; pt:o recibo
+N:luar negeri|es:el extranjero ; fr:l’étranger
+N:masa lalu|es:el pasado ; fr:le passé ; pt:o passado
+N:menantu laki-laki|es:el yerno ; fr:le gendre ; pt:o genro
+N:misi|es:la misión ; fr:la mission ; pt:a missão
+N:musim dingin|es:el invierno ; fr:l’hiver ; pt:o inverno
+N:natal|fr:Noël ; pt:o Natal
+N:nelayan|es:el pescador ; fr:le pêcheur ; pt:o pescador
+N:nyamuk|es:el mosquito ; fr:le moustique
+N:otak|es:el cerebro ; fr:le cerveau ; pt:o cérebro
+N:padang rumput|es:el prado ; fr:la prairie
+N:pemberi kerja|fr:l’employeur ; pt:o empregador
+N:pemilihan umum|fr:l’élection ; pt:a eleição
+N:pendidikan|es:la educación ; fr:l’éducation ; pt:a educação
+N:penerbangan|es:el vuelo ; fr:le vol ; pt:o voo
+N:pengecualian|es:la excepción ; fr:l’exception ; pt:a exceção
+N:perhatian|en:attention ; es:la atención ; fr:l’attention ; pt:a atenção
+N:pernyataan|es:la declaración ; fr:la déclaration ; pt:a declaração
+N:persiapan|es:la preparación ; fr:la préparation ; pt:a preparação
+N:renang|es:la natación ; fr:la natation ; pt:a natação
+N:salam|fr:la salutation ; pt:a saudação
+N:sarang|es:el nido ; fr:le nid ; pt:o ninho
+N:selada|es:la lechuga ; fr:la laitue
+N:selatan|es:el sur ; fr:le sud
+N:senyum|es:la sonrisa ; fr:le sourire ; pt:o sorriso
+N:setengah|es:la mitad ; fr:la moitié ; pt:a metade (hora)
+N:singa|es:el león ; fr:le lion ; pt:o leão
+N:sosis|fr:la saucisse ; pt:a salsicha
+N:sutra|fr:la soie ; pt:a seda
+N:tawa|es:la risa ; fr:le rire ; pt:o riso
+N:telapak tangan|es:la palma ; fr:la paume
+N:teluk|es:la bahía ; fr:la baie ; pt:a baía
+N:tembaga|es:el cobre ; fr:le cuivre ; pt:o cobre
+N:udara|es:el aire ; fr:l’air ; pt:o ar
+N:usaha|es:el esfuerzo ; fr:l’effort ; pt:o esforço
+N:wol|es:la lana ; fr:la laine ; pt:a lã
+O:di sana|es:allá ; fr:là
+O:jika tidak|fr:sinon ; pt:senão
+O:kesembilan|es:noveno ; fr:neuvième ; pt:nono
+V:bergoyang|es:balancearse ; fr:se balancer ; pt:balançar
+V:berkata|fr:dire ; pt:dizer
+V:berkumpul|es:reunirse ; fr:se réunir ; pt:reunir-se
+V:mekar|es:florecer ; fr:fleurir
+V:memastikan|es:asegurarse ; fr:s’assurer
+V:membusuk|es:pudrirse ; fr:pourrir
+V:memecahkan|es:resolver ; fr:résoudre ; pt:resolver
+V:memperoleh|es:obtener ; fr:obtenir ; pt:obter
+V:mengunyah|es:masticar ; fr:mâcher
+N:penawaran|de:das Angebot ; nl:de aanbieding
+N:pembangunan kembali|de:der Wiederaufbau ; nl:de wederopbouw
+N:kepahitan|nl:de verbittering ; en:bitterness
+V:memperlambat|de:ausbremsen ; nl:afremmen
+V:terbakar habis|nl:afbranden ; en:burn down
+N:ancaman|de:die Drohung ; nl:de dreiging ; en:threat
+V:mengancam|de:bedrohen ; nl:bedreigen ; en:threaten
+N:kepemilikan|de:das Eigentum ; en:ownership
+N:warisan|de:das Erbe ; nl:de erfenis
+N:serangan|de:der Befall ; nl:de aanval
+N:perayaan|de:die Feier ; nl:de viering
+N:nelayan|nl:de visser ; en:fisherman
+O:akibatnya|de:folglich ; nl:bijgevolg
+O:menurut|de:zufolge ; nl:ingevolge
+N:kebebasan|de:die Freiheit ; nl:de vrijheid ; en:freedom
+V:membeku|nl:bevriezen ; en:freeze up
+V:menyegarkan|nl:opfrissen ; en:freshen
+V:menambahkan|de:hinzufügen ; nl:toevoegen
+V:merasa|de:fühlen ; nl:voelen ; en:feel
+N:perasaan|de:das Gefühl ; nl:het gevoel ; en:feeling
+N:pelaksanaan|de:die Durchführung ; nl:de uitvoering
+A:dapat dilaksanakan|de:durchführbar ; nl:uitvoerbaar
+V:mengisi|de:ausfüllen ; nl:invullen ; en:fill in
+N:bakat|de:die Begabung ; nl:de gave
+N:keuntungan|de:der Gewinn ; nl:de winst
+V:menyiram|de:gießen ; nl:begieten
+N:anggota|de:das Mitglied ; nl:het lid
+N:latar belakang|de:der Hintergrund ; nl:de achtergrond ; en:background
+V:menyapa|de:grüßen ; nl:begroeten ; en:greet
+N:barang|de:das Gut ; nl:de goederen
+N:pelestarian|de:die Erhaltung ; nl:het behoud
+N:hubungan|de:das Verhältnis ; nl:de verhouding
+A:praktis|de:handlich ; nl:handzaam ; en:handy
+V:menyerahkan|de:aushändigen ; nl:overhandigen ; en:hand over
+A:tergesa-gesa|de:hastig ; nl:gehaast
+N:kemeja|de:das Hemd ; nl:het overhemd
+N:otak|de:das Gehirn ; nl:de hersenen
+O:semoga|de:hoffentlich ; nl:hopelijk ; en:hopefully
+N:harapan|de:die Hoffnung ; nl:de hoop
+V:menyalip|de:überholen ; nl:inhalen
+V:menjemput|de:abholen ; nl:ophalen
+N:pendengaran|de:das Gehör ; nl:het gehoor ; en:hearing
+N:pengetahuan|de:die Kenntnis ; nl:de kennis
+N:pakaian|de:die Kleidung ; nl:de kleding ; en:clothes
+O:segera|nl:binnenkort ; en:shortly
+V:mendingin|nl:afkoelen ; en:cool down
+V:mengunduh|de:herunterladen ; en:download
+V:membongkar muatan|de:entladen ; nl:ontladen ; en:unload
+N:luar negeri|de:das Ausland ; nl:het buitenland
+A:asing|de:ausländisch ; nl:buitenlands
+V:meringankan|nl:verlichten ; en:lighten
+V:meminjamkan|nl:uitlenen ; en:lend
+V:menggiling|de:mahlen ; nl:vermalen
+A:tak terhindarkan|de:unvermeidbar ; nl:onvermijdelijk
+V:mengurangi|de:mindern ; nl:verminderen
+V:memberi semangat|de:ermutigen ; nl:bemoedigen
+O:hampir|de:beinahe ; nl:bijna ; en:nearly
+O:sekali lagi|de:erneut ; nl:opnieuw
+V:memanfaatkan|de:ausnutzen ; nl:benutten
+V:membuka|de:eröffnen ; nl:openen ; en:open
+A:gelisah|nl:onrustig ; en:restless
+V:merampok|de:rauben ; nl:beroven ; en:rob
+V:memperkaya|de:bereichern ; nl:verrijken
+V:mencabut|de:widerrufen ; nl:herroepen
+V:membatalkan|de:absagen ; nl:opzeggen
+A:asin|de:salzig ; nl:gezouten ; en:salty
+V:mengumpulkan|de:sammeln ; nl:verzamelen
+V:melunakkan|nl:verzachten ; en:soften
+N:pembelian|de:die Anschaffung ; nl:de aanschaf
+V:muncul|de:erscheinen ; nl:verschijnen
+N:keputusan|de:der Entschluss ; nl:het besluit
+N:perlindungan|de:der Schutz ; nl:de beschutting
+V:melemahkan|nl:verzwakken ; en:weaken
+V:mengawasi|de:beaufsichtigen ; en:oversee
+A:bermakna|de:sinnvoll ; nl:zinnig
+N:rekonsiliasi|de:die Aussöhnung ; nl:de verzoening
+V:mencerminkan|de:widerspiegeln ; nl:afspiegelen
+V:salah paham|de:missverstehen ; en:misunderstand
+V:mengerti|de:verstehen ; en:understand
+V:menyetujui|de:zustimmen ; nl:instemmen
+N:gangguan|de:die Störung ; nl:de verstoring
+V:memperdalam|de:vertiefen ; nl:verdiepen ; en:deepen
+V:bergabung|de:beitreten ; nl:toetreden
+A:setia|de:treu ; nl:getrouw
+A:menipu|de:trügerisch ; nl:bedrieglijk
+V:terbangun|de:erwachen ; nl:ontwaken
+O:ke bawah|de:abwärts ; en:downward
+V:menimbang|de:abwiegen ; nl:afwegen ; en:weigh
+V:membuktikan|de:nachweisen ; nl:bewijzen
+N:petunjuk|de:der Hinweis ; nl:de aanwijzing
+A:teliti|de:gewissenhaft ; nl:gewetensvol
+N:kebiasaan|de:die Gewohnheit ; nl:de gewoonte
+A:tidak diinginkan|de:unerwünscht ; nl:ongewenst
+V:menghargai|de:würdigen ; nl:waarderen
+V:membayar|de:zahlen ; nl:betalen
+N:pembayaran|de:die Zahlung ; nl:de betaling
+# 9.68.0: per rumpun, kata benda, sifat, dan jenis lain
+N:kendaraan|de:das Fahrzeug ; nl:het voertuig
+N:anak perempuan|de:das Mädchen ; nl:het meisje
+N:daging|de:das Fleisch ; nl:het vlees ; en:flesh body
+N:ponsel|de:das Mobiltelefon ; nl:de mobiel
+N:mayoritas|de:die Mehrheit ; nl:de meerderheid
+N:pekerjaan rumah|de:die Hausaufgabe ; nl:het huiswerk
+N:bakat|de:die Begabung ; nl:de begaafdheid
+N:hati|de:die Leber ; nl:de lever ; en:liver organ
+N:laboratorium|de:das Labor ; nl:het laboratorium ; en:laboratory
+N:gantungan baju|nl:de kledinghanger ; en:clothes hanger
+N:penerbangan|de:der Flug ; nl:de vlucht ; en:flight
+N:perawat|de:der Pfleger ; nl:de verpleegkundige
+N:kesenangan|de:das Vergnügen ; nl:het genoegen
+N:kerusakan|de:die Schädigung ; nl:de schade
+N:jumlah uang|de:der Geldbetrag ; nl:het bedrag
+N:utang|de:die Steuerschuld ; nl:de schuld
+N:dokter gigi|de:der Zahnarzt ; nl:de tandarts
+N:es krim|de:das Eis ; nl:het ijsje ; en:ice cream
+N:ibu rumah tangga|de:die Hausfrau ; en:housewife
+N:perbaikan|de:die Verbesserung ; nl:de verbetering ; en:betterment
+N:praktik dokter|de:die Praxis ; nl:de dokterspraktijk
+N:teknisi|de:der Techniker ; en:technician
+N:kanselir|de:der Bundeskanzler ; nl:de kanselier ; en:chancellor
+N:kacang|de:die Bohne ; en:bean
+N:singa|de:der Löwe ; nl:de leeuw ; en:lion
+N:kekhawatiran|de:die Sorge ; nl:de bezorgdheid
+N:rasa ingin tahu|de:die Neugier ; nl:de nieuwsgierigheid
+N:terobosan|de:der Durchbruch ; nl:de doorbraak ; en:breakthrough
+N:pengisi waktu|de:der Zeitvertreib ; nl:het tijdverdrijf
+N:minyak zaitun|de:das Olivenöl ; nl:de olijfolie ; en:olive oil
+N:rasa malu|de:das Schamgefühl ; nl:de schaamte ; en:shame
+N:pandangan dunia|de:das Weltbild ; nl:het wereldbeeld ; en:worldview
+N:karya seni|de:das Kunstwerk ; nl:het kunstwerk ; en:artwork
+N:telapak tangan|nl:de handpalm ; en:palm hand
+N:kelelawar|nl:de vleermuis ; de:die Fledermaus
+N:paus|de:der Wal ; nl:de walvis ; en:whale
+N:cakar|de:die Klaue ; en:claw
+N:basis data|de:die Datenbank ; nl:de databank ; en:database
+N:relasi kekuasaan|de:das Machtverhältnis ; nl:de machtsverhouding
+N:kesalahan berpikir|de:der Denkfehler ; nl:de denkfout
+N:rasa bersalah|de:das Schuldgefühl ; nl:het schuldgevoel
+N:paha|nl:de dij ; en:thigh
+N:lumpur|nl:de modder ; en:mud
+N:pelangi|nl:de regenboog ; en:rainbow
+N:catatan kaki|nl:de voetnoot ; en:footnote text
+N:alis|nl:de wenkbrauw ; en:eyebrow
+N:perapian|nl:de haardstede ; en:hearth
+N:jalan setapak|nl:het pad ; en:footpath
+N:buah beri|nl:de bessen ; en:berry
+N:duda|nl:de weduwnaar ; en:widower
+N:keset|nl:de deurmat ; en:mat
+N:permen lolipop|nl:de lolly ; en:lollipop
+N:epos|nl:het epos ; en:epic
+N:pohon apel|nl:de appelboom ; en:apple tree
+N:roti pita|nl:het pitabroodje ; en:pita
+N:mahakarya|nl:het meesterwerk ; en:masterpiece
+N:buku sketsa|nl:het schetsboek ; en:sketchbook
+N:permadani dinding|nl:het wandtapijt ; en:tapestry
+N:pandai emas|nl:de edelsmid ; en:goldsmith
+N:tempat berlabuh|nl:de ankerplaats ; en:anchorage
+N:tempat parkir|nl:de parkeerplaats ; en:car park
+N:sumpah|nl:de eed ; en:oath
+N:persik|nl:de perzik ; en:peach
+N:laba-laba|nl:de spin ; en:spider
+N:aplikasi|nl:de applicatie ; en:app
+N:pertumbuhan|nl:de groei ; en:growth
+O:semua|nl:alle ; en:all
+O:satu|de:ein- ; nl:een ; en:one
+O:di sana|de:da ; nl:daar ; en:there
+O:kami|de:wir ; en:we
+O:kami|de:wir ; nl:wij / we ; en:we
+O:saya|nl:mij ; en:me
+O:terima kasih|de:danke ; nl:dank je wel ; en:thank you
+O:juga|de:auch ; nl:ook
+A:adil|de:gerecht ; nl:rechtvaardig
+A:tidak adil|de:ungerecht ; nl:onrechtvaardig
+A:adil|de:fair ; en:fair-minded
+O:sebelum|de:bevor ; nl:voordat ; en:before
+O:di bawah|de:unten ; nl:onder ; en:under
+O:di atas|de:oben ; nl:boven ; en:above
+O:di luar|de:außen ; en:outside
+O:sekali|de:einmal ; nl:eenmaal ; en:once
+O:ke samping|de:beiseite ; en:aside
+O:ke samping|nl:zijwaarts ; en:sideways
+O:selama|de:solange ; nl:zolang ; en:as long as
+O:melalui|de:durch ; nl:door ; en:through
+O:siapa|de:wer ; nl:wie ; en:who
+O:di mana|de:wo ; nl:waar ; en:where
+O:pergi|de:weg ; en:away
+O:pada|de:um ; nl:om
+O:sekarang|de:nun ; nl:nu ; en:now
+A:kasar|de:rau ; nl:ruw ; en:rough
+O:di tengah|de:mitten ; nl:midden ; en:amidst
+A:egois|de:selbstsüchtig ; nl:zelfzuchtig ; en:selfish
+A:etis|de:ethisch ; nl:ethisch ; en:ethical
+A:tidak memihak|de:unparteiisch ; nl:onpartijdig
+A:tidak berdasar|de:unbegründet ; nl:ongegrond
+A:dapat dipercaya|de:glaubhaft ; nl:geloofwaardig
+A:tak terduga|de:unerwartet ; nl:onverwacht
+A:tidak biasa|de:ungewöhnlich ; nl:ongewoon
+A:sederhana|de:einfach ; nl:eenvoudig
+A:sehari-hari|de:alltäglich ; nl:alledaags
+A:damai|de:friedlich ; nl:vreedzaam
+A:ragu-ragu|de:unentschlossen ; nl:besluiteloos
+A:hidup|de:lebendig ; nl:levendig ; en:alive
+A:menjijikkan|de:abstoßend ; nl:afstotelijk
+O:delapan|nl:acht ; en:eight
+O:delapan belas|nl:achttien ; en:eighteen
+O:tiga belas|nl:dertien ; en:thirteen
+O:empat belas|nl:veertien ; en:fourteen
+O:enam belas|nl:zestien ; en:sixteen
+O:sembilan belas|nl:negentien ; en:nineteen
+O:enam puluh|nl:zestig ; en:sixty
+O:sembilan puluh|nl:negentig ; en:ninety
+A:palsu|nl:vals ; en:fake
+O:ke depan|nl:vooruit ; en:forward
+A:berlumpur|nl:modderig ; en:muddy
+O:tidak termasuk|nl:exclusief ; en:excluding
+O:tidak|de:nein ; nl:nee ; en:no
+N:tahun baru|fr:le Nouvel An ; es:el Año Nuevo ; pt:o Ano Novo
+N:pengetahuan|fr:la connaissance ; es:el conocimiento ; pt:o conhecimento
+N:tengah|fr:le milieu ; pt:o meio
+N:kebun binatang|fr:le zoo ; es:el zoológico ; pt:o zoológico
+N:perusahaan|fr:l’entreprise ; es:la empresa ; pt:a empresa
+N:pemuda|fr:la jeunesse ; es:la juventud ; pt:a juventude
+N:pejalan kaki|fr:le piéton ; es:el peatón ; pt:o pedestre
+N:pekerjaan rumah|fr:les devoirs ; pt:o dever de casa
+N:tempat duduk|fr:le siège ; es:el asiento ; pt:o assento
+N:kain|fr:le tissu ; es:la tela ; pt:o tecido
+N:pegawai negeri|fr:le fonctionnaire ; es:el funcionario ; pt:o funcionário público
+N:cahaya|fr:la lumière ; es:la luz ; pt:a luz
+N:pemandangan|fr:la vue ; es:la vista ; pt:a vista
+N:manusia|fr:l’être humain ; es:el ser humano ; pt:o ser humano
+N:panggung|fr:la scène ; es:el escenario
+N:kabar|fr:la nouvelle ; pt:a novidade
+N:alamat|fr:l’adresse ; es:la dirección ; pt:o endereço
+N:pom bensin|es:la gasolinera ; pt:o posto de gasolina
+N:saudara perempuan|es:la hermana ; pt:a irmã
+N:beasiswa|fr:la bourse ; pt:a bolsa de estudos
+N:pemanas|es:el calentador ; pt:o aquecedor
+N:dongeng|fr:le conte ; pt:o conto de fadas
+N:kaus kaki|fr:la chaussette ; es:los calcetines
+N:kotak|es:la caja ; pt:a caixa
+N:dada|fr:la poitrine ; es:el pecho ; pt:o peito
+N:imigran|fr:l’immigré ; es:el inmigrante ; pt:o imigrante
+N:kantor pos|es:la oficina de correos ; pt:o correio
+N:huruf|fr:la lettre de l’alphabet ; es:la letra ; pt:a letra
+N:gunting|es:las tijeras ; pt:a tesoura
+N:ruang tamu|fr:le salon ; es:la sala ; pt:a sala de estar
+N:kekuasaan|fr:le pouvoir ; pt:o poder
+N:minuman|fr:la boisson ; es:la bebida ; pt:a bebida
+N:pengguna|fr:l’utilisateur ; es:el usuario ; pt:o usuário
+N:printer|fr:l’imprimante ; es:la impresora ; pt:a impressora
+N:teko|fr:la théière ; es:la tetera
+N:produk susu|fr:le produit laitier ; pt:o laticínio
+N:kentang goreng|fr:les frites ; es:las papas fritas ; pt:a batata frita
+N:privasi|fr:la vie privée ; pt:a privacidade
+N:persimpangan|es:el cruce ; pt:o cruzamento
+N:salam|fr:la salutation ; es:el saludo ; pt:a saudação
+N:keamanan|fr:la sécurité ; es:la seguridad ; pt:a segurança pública
+N:siaran|fr:l’émission ; es:la transmisión
+N:wawancara|fr:l’interview ; es:la entrevista ; pt:a entrevista
+N:peringatan|fr:l’avertissement ; es:la advertencia
+N:natal|fr:Noël ; es:la Navidad ; pt:o Natal
+N:pembayaran|fr:le paiement ; es:el pago ; pt:o pagamento
+N:keberangkatan|fr:le départ ; pt:a partida
+N:penggunaan|fr:l’utilisation ; es:el uso ; pt:o uso
+N:tanda tangan|fr:la signature ; pt:a assinatura
+N:penyesuaian|fr:l’ajustement ; es:el ajuste ; pt:o ajuste
+N:tenda|fr:la tente ; es:la tienda de campaña
+N:truk|fr:le camion ; es:el camión de carga ; pt:o caminhão
+N:penilaian|fr:l’évaluation ; es:la evaluación ; pt:a avaliação
+N:rata-rata|fr:la moyenne ; pt:a média
+N:debu|fr:la poussière ; es:el polvo ; pt:a poeira
+N:atap|fr:le toit ; es:el techo ; pt:o telhado
+N:kamar mandi|fr:la salle de bains ; es:el baño
+N:roti kecil|fr:le petit pain ; pt:o pãozinho
+N:demam|fr:la fièvre ; es:la fiebre ; pt:a febre alta
+N:lapar|fr:avoir faim ; pt:a fome
+N:kotoran|es:la suciedad ; pt:a sujeira
+N:mesin fotokopi|fr:la photocopieuse ; es:la copiadora ; pt:a copiadora
+N:bibir|fr:les lèvres ; es:los labios ; pt:o lábio
+N:sudut pandang|fr:le point de vue ; es:el punto de vista ; pt:o ponto de vista
+N:saksi|fr:le témoin ; es:el testigo ; pt:a testemunha
+N:perubahan iklim|fr:le changement climatique ; es:el cambio climático
+N:kekeringan|fr:la sécheresse ; es:la sequía ; pt:a seca
+N:kutipan|fr:la citation ; es:la cita textual ; pt:a citação
+N:kampanye|fr:la campagne de sensibilisation ; es:la campaña ; pt:a campanha
+N:donasi|fr:le don ; es:el donativo ; pt:a doação
+N:minyak zaitun|es:el aceite de oliva ; pt:o azeite
+N:telapak tangan|fr:la paume ; es:la palma ; pt:a palma da mão
+N:tenaga kerja|fr:la main-d’œuvre ; es:la mano de obra ; pt:a mão de obra
+N:surat keterangan|fr:l’attestation ; pt:o atestado
+N:pendengaran|es:el oído ; pt:a audição
+N:jam tangan|es:el reloj ; pt:o relógio de pulso
+N:situs web|fr:le site web ; es:el sitio web ; pt:o site
+N:liburan musim panas|fr:les vacances d’été ; es:las vacaciones de verano
+N:kembang api|fr:le feu d’artifice ; es:los fuegos artificiales ; pt:os fogos de artifício
+N:buku tulis|fr:le cahier ; es:el cuaderno ; pt:o caderno
+N:matematika|fr:les maths ; es:las matemáticas ; pt:a matemática
+N:steak|fr:le steak ; es:el bistec ; pt:o bife
+N:fakultas|es:la facultad ; pt:a faculdade de direito
+N:pelangi|fr:l’arc-en-ciel ; es:el arcoíris ; pt:o arco-íris
+N:siku|fr:le coude ; es:el codo ; pt:o cotovelo
+N:jam sibuk|es:la hora pico ; pt:o horário de pico
+N:pelancong|fr:le voyageur ; es:el viajero ; pt:o viajante
+N:kepiting|es:el cangrejo ; pt:o caranguejo
+N:kegelapan|fr:l’obscurité ; es:la oscuridad ; pt:a escuridão
+N:kelapa|fr:la noix de coco ; es:el coco ; pt:o coco
+N:alis|fr:le sourcil ; es:la ceja ; pt:a sobrancelha
+N:apoteker|fr:le pharmacien ; es:el farmacéutico ; pt:o farmacêutico
+N:kaldu|es:el caldo ; pt:o caldo de galinha
+N:tenis meja|fr:le tennis de table ; pt:o tênis de mesa
+N:kecemburuan|es:los celos ; pt:o ciúme
+N:lowongan|fr:le poste vacant ; es:la vacante ; pt:a vaga
+N:baju renang|fr:le maillot de bain ; pt:o maiô
+N:malaikat|fr:l’ange ; es:el ángel ; pt:o anjo
+N:tanda baca|es:el signo de puntuación ; pt:a pontuação
+N:sopir taksi|fr:le chauffeur de taxi ; es:el taxista ; pt:o taxista
+N:sabuk pengaman|fr:la ceinture de sécurité ; es:el cinturón de seguridad ; pt:o cinto de segurança
+N:bumi|es:la Tierra ; pt:o planeta Terra
+N:kepercayaan diri|es:la confianza en sí mismo ; pt:a autoconfiança
+N:rompi|fr:le gilet ; es:el chaleco
+N:pakaian dalam|es:la ropa interior ; pt:a roupa íntima
+N:biaya hidup|fr:le coût de la vie ; es:el costo de vida ; pt:o custo de vida
+N:tepuk tangan|fr:les applaudissements ; es:el aplauso ; pt:o aplauso
+N:saku|es:la bolsa del pantalón ; pt:o bolso
+N:eskalator|fr:l’escalier roulant ; es:la escalera eléctrica ; pt:a escada rolante
+N:jabat tangan|es:el apretón de manos ; pt:o aperto de mão
+N:celemek|es:el delantal ; pt:o avental
+N:petang|es:el atardecer ; pt:o fim da tarde
+N:lada|es:la pimienta ; pt:a pimenta-do-reino
+N:kelopak mata|es:el párpado ; pt:a pálpebra
+N:gempa|fr:le tremblement de terre ; es:el terremoto ; pt:o terremoto
+N:daging domba|es:el cordero ; pt:a carne de cordeiro
+N:minggu lalu|fr:la semaine dernière ; es:la semana pasada ; pt:a semana passada
+N:bulan lalu|fr:le mois dernier ; es:el mes pasado ; pt:o mês passado
+A:benar|fr:vrai ; es:verdadero
+O:di sana|fr:là-bas ; es:allá ; pt:lá
+O:kami|fr:nous ; es:nosotros ; pt:nós
+O:sungguh|fr:vraiment ; es:de verdad
+O:sungguh-sungguh|es:en serio ; pt:a sério
+O:jika|fr:si ; es:si ; pt:se
+A:rendah|fr:bas ; es:bajo ; pt:baixo
+A:merah|fr:rouge ; es:rojo
+A:ringan|fr:léger ; es:ligero ; pt:leve
+O:kapan saja|es:en cualquier momento ; pt:a qualquer hora
+O:hanya|fr:seulement ; es:solo ; pt:só
+A:dapat diandalkan|fr:fiable ; pt:confiável
+O:di dalam|fr:dans ; pt:dentro de
+O:bagaimana|fr:comment ; es:cómo ; pt:como
+O:sejak|fr:depuis ; es:desde ; pt:desde
+O:akhirnya|es:por fin ; pt:finalmente
+A:tetap|fr:fixe ; es:fijo
+A:berani|fr:courageux ; pt:corajoso
+A:percaya diri|fr:sûr de soi ; es:seguro de sí mismo
+O:pertama kali|fr:la première fois ; es:por primera vez ; pt:pela primeira vez
+O:lurus|fr:tout droit ; es:derecho
+O:sejak itu|es:desde entonces ; pt:desde então
+A:pelit|fr:avare ; pt:avarento
+O:setidaknya|fr:au moins ; es:al menos ; pt:pelo menos
+A:merah muda|fr:rose ; es:rosa ; pt:cor-de-rosa
+O:hampir tidak|fr:à peine ; es:apenas
+O:di tengah|es:en medio de ; pt:no meio de
+O:setelah|es:después ; pt:depois de
+O:satu sama lain|fr:l’un l’autre ; es:uno al otro ; pt:um ao outro
+A:sah|fr:valable ; es:válido ; pt:válido
+O:kalian|es:ustedes ; pt:vocês
+O:terlebih dahulu|es:antes que nada ; pt:antes de mais nada
+A:aman|fr:sûr ; es:seguro ; pt:a segurança
+O:pada saat yang sama|fr:en même temps ; es:al mismo tiempo ; pt:ao mesmo tempo
+O:pada akhirnya|es:al final ; pt:no final das contas
+A:kuno|fr:ancien ; es:antiguo ; pt:antigo
+O:kebetulan|es:por casualidad ; pt:por acaso
+O:setiap hari|fr:tous les jours ; es:todos los días ; pt:todos os dias
+A:persegi|fr:carré ; es:cuadrado ; pt:quadrado
+A:bersyukur|es:agradecido ; pt:grato
+O:berapa lama|fr:combien de temps ; es:cuánto tiempo ; pt:quanto tempo
+O:sembilan belas|fr:dix-neuf ; es:diecinueve ; pt:dezenove
+O:tujuh belas|fr:dix-sept ; es:diecisiete ; pt:dezessete
+A:beragam|fr:varié ; es:variado ; pt:variado
+# 9.68.0: serapan Inggris di Jepang dan Korea
+N:supermarket|ja:スーパー ; ko:슈퍼마켓
+N:kemeja|ja:シャツ ; ko:셔츠
+N:cat|ja:ペンキ ; ko:페인트
+N:tim|ja:チーム ; ko:팀

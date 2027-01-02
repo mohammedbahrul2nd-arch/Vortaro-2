@@ -1,3 +1,9 @@
+## 9.68.0
+- Useful for polyglot untuk kata benda, kata sifat, dan jenis lain diperluas per rumpun; petunjuk jamak, bentuk feminin, dan akhiran sepadan; pasangan yang akarnya berbeda dipisah
+
+## 9.67.0
+- Useful for polyglot diperluas per rumpun bahasa, terutama kata kerja, dengan petunjuk bentuk lampau; 15 anggota lama yang keliru dilepas
+
 ## 9.66.0
 - Kartu ulas muncul tepat di harinya (sebelumnya sekitar setengah kartu telat sehari tanpa antrean). Kata dan contoh asing di Useful for polyglot bisa dipencet untuk melihat artinya.
 

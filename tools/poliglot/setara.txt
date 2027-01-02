@@ -3685,3 +3685,647 @@ zh:V:menyesal>后悔 ; ko:N:penyesalan>후회
 ko:V:terlalu bersemangat>흥분하다 ; zh:A:bersemangat>兴奋
 zh:V:mengorbankan>牺牲 ; ko:N:pengorbanan>희생
 zh:V:konsumsi>消费 ; ko:N:konsumsi>소비
+# 9.67.0: per rumpun (Jermanik, Roman), terutama kata kerja
+de:V:meredakan>abbauen ; nl:V:mengurangi bertahap>afbouwen
+de:V:menjemput>abholen ; nl:V:mengambil>afhalen
+de:V:membebaskan diri>ablegen ; nl:V:menempuh>afleggen
+de:V:mengurangi>abnehmen ; nl:V:berkurang>afnemen
+de:V:menghubungkan>anschließen ; nl:V:menyambung>aansluiten
+de:V:menegur>ansprechen ; nl:V:menyapa>aanspreken
+de:V:menyegarkan kembali>auffrischen ; nl:V:menyegarkan>opfrissen
+de:V:mengangkat>aufheben ; nl:V:membubarkan>opheffen
+de:V:melarutkan>auflösen ; nl:V:memecahkan>oplossen
+de:V:memperhatikan>aufpassen ; nl:V:berhati-hati>oppassen
+de:V:merapikan>aufräumen ; nl:V:membereskan>opruimen
+de:V:menyerukan>aufrufen (zu + D.) ; nl:V:memanggil>oproepen
+de:V:menetapkan>aufstellen (Regeln) ; nl:V:menyusun>opstellen
+de:V:mengekspor>ausführen ; nl:V:melaksanakan>uitvoeren
+de:V:mengeluarkan>ausgeben ; nl:V:menghabiskan uang>uitgeven
+de:V:meminjam>ausleihen ; nl:V:meminjamkan>uitlenen
+de:V:membuka>auspacken ; nl:V:membongkar isi>uitpakken
+de:V:melafalkan>aussprechen ; nl:V:mengucapkan>uitspreken
+de:V:mengulurkan>ausstrecken ; nl:V:membentang>uitstrekken
+de:V:menyebarkan>austeilen ; nl:V:membagikan>uitdelen
+de:V:mempertimbangkan>bedenken ; nl:V:memikirkan>bedenken
+de:V:menyambut>begrüßen ; nl:V:menyapa>begroeten
+de:V:memperlakukan>behandeln ; nl:V:merawat>behandelen
+de:V:mengakui>bekennen ; nl:V:mengaku>bekennen
+de:V:menegaskan>bekräftigen ; nl:V:memperkuat>bekrachtigen
+de:V:menggunakan>benutzen ; nl:V:memanfaatkan>benutten
+de:V:merampas>berauben ; nl:V:merampok>beroven
+de:V:menyelamatkan>bergen ; nl:V:menyimpan>bergen
+de:V:melaporkan>berichten ; nl:V:mengabarkan>berichten
+de:V:mendiskusikan>besprechen ; nl:V:membahas>bespreken
+de:V:memanjat>besteigen ; nl:V:mendaki>bestijgen
+de:V:menentukan>bestimmen ; nl:V:menetapkan>bestemmen
+de:V:menjalankan>betreiben ; nl:V:melakukan>bedrijven
+de:V:mengusahakan>bewerkstelligen ; nl:V:mewujudkan>bewerkstelligen
+de:V:menutupi>decken ; nl:V:menata>dekken
+de:V:melaksanakan>durchführen ; nl:V:menerapkan>doorvoeren
+de:V:menyampaikan>durchgeben ; nl:V:meneruskan>doorgeven
+de:V:menyinari>durchleuchten ; nl:V:memeriksa menyeluruh>doorlichten
+de:V:memperkenalkan>einführen ; nl:V:memasukkan>invoeren
+de:V:masuk campur>eingreifen ; nl:V:campur tangan>ingrijpen
+de:V:mengejar>einholen ; nl:V:menyalip>inhalen
+de:V:belanja>einkaufen ; nl:V:membeli>inkopen
+de:V:menggenapi>einlösen ; nl:V:menebus>inlossen
+de:V:membungkus>einpacken ; nl:V:mengemas>inpakken
+de:V:menempatkan>einsetzen ; nl:V:mengerahkan>inzetten
+de:V:melarikan diri>entkommen ; nl:V:lolos>ontkomen
+de:V:mengetahui>erfahren ; nl:V:mengalami>ervaren
+de:V:mengenali>erkennen ; nl:V:mengakui>erkennen
+de:V:berpegangan>festhalten ; nl:V:menggenggam>vasthouden
+de:V:menyimpulkan>feststellen ; nl:V:menetapkan>vaststellen
+de:V:mengepang>flechten ; nl:V:menganyam>vlechten
+de:V:kedinginan>frieren ; nl:V:membeku>vriezen
+de:V:memberi makan>füttern ; nl:V:memimpin>voeren
+de:V:menyiram>gießen ; nl:V:menuang>gieten
+de:V:meraih>greifen ; nl:V:menangkap>grijpen
+de:V:menganugerahkan>gönnen ; nl:V:merelakan>gunnen
+de:V:berhenti>halten ; nl:V:memegang>houden
+de:V:bersorak>jubeln ; nl:V:bersorak gembira>jubelen
+de:V:mengikat>knüpfen (an) ; nl:V:mengikat simpul>knopen
+de:V:berjuang>kämpfen ; nl:V:bergulat>kampen
+de:V:menggunjing>lästern ; nl:V:memfitnah>lasteren
+de:V:menyelesaikan>lösen ; nl:V:membongkar muatan>lossen
+de:V:membawa>mitnehmen ; nl:V:membawa serta>meenemen
+de:V:memberitahu>mitteilen ; nl:V:memberitahukan>mededelen
+de:V:memberitahu>mitteilen ; nl:V:memberitahukan>meedelen
+de:V:ikut berperan>mitwirken ; nl:V:bekerja sama>meewerken
+de:V:berpikir>nachdenken ; nl:V:memikirkan>nadenken
+de:V:bertanya lebih lanjut>nachfragen ; nl:V:menanyakan>navragen
+de:V:memenuhi>nachkommen ; nl:V:menepati>nakomen
+de:V:membangun jejaring>netzwerken ; nl:V:berjejaring>netwerken
+de:V:mengemas>packen ; nl:V:mengambil>pakken
+de:V:naik kuda>reiten ; nl:V:mengendarai>rijden
+de:V:mendorong>schieben ; nl:V:menggeser>schuiven
+de:V:menilai>schätzen ; nl:V:memperkirakan>schatten
+de:V:mengguncang>schütteln ; nl:V:mengocok>schudden
+de:V:menempatkan>setzen ; nl:V:menaruh>zetten
+de:V:mengungkapkan diri>sich ausdrücken ; nl:V:mengungkapkan>uitdrukken
+de:V:menyesuaikan diri>sich einstellen (auf + A.) ; nl:V:mengatur>instellen
+de:V:mengembangkan diri>sich entfalten ; nl:V:membentangkan>ontvouwen
+de:V:menabrak>sich stoßen ; nl:V:membentur>stoten
+de:V:bertengkar>sich streiten ; nl:V:berjuang>strijden
+de:V:menerjunkan diri>sich stürzen (in) ; nl:V:menyetor>storten
+de:V:bertemu>sich treffen ; nl:V:mengenai>treffen
+de:V:bertemu>treffen ; nl:V:mengenai>treffen
+de:V:berbalik>sich umdrehen ; nl:V:membalik>omdraaien
+de:V:peduli>sorgen ; nl:V:merawat>zorgen
+de:V:menancapkan>stecken ; nl:V:menusuk>steken
+de:V:meningkatkan>steigern ; nl:V:naik>stijgen
+de:V:mengendalikan>steuern ; nl:V:mengirim>sturen
+de:V:menanggung>tragen (ein Risiko tragen) ; nl:V:membawa>dragen
+de:V:menenangkan>trösten ; nl:V:menghibur>troosten
+de:V:jatuh>umfallen ; nl:V:roboh>omvallen
+de:V:mengungkapkan dengan kata lain>umschreiben ; nl:V:menguraikan>omschrijven
+de:V:melaksanakan>umsetzen ; nl:V:mengubah>omzetten
+de:V:menginterupsi>unterbrechen ; nl:V:menyela>onderbreken
+de:V:menempatkan>unterbringen ; nl:V:menampung>onderbrengen
+de:V:menekan>unterdrücken ; nl:V:menindas>onderdrukken
+de:V:melakukan kegiatan>unternehmen ; nl:V:melakukan>ondernemen
+de:V:memeriksa>untersuchen ; nl:V:meneliti>onderzoeken
+de:V:memantapkan>verankern ; nl:V:mengakarkan>verankeren
+de:V:bertanggung jawab atas>verantworten ; nl:V:mempertanggungjawabkan>verantwoorden
+de:V:tetap>verbleiben ; nl:V:menginap>verblijven
+de:V:menyempurnakan>verfeinern ; nl:V:memperhalus>verfijnen
+de:V:mengikuti>verfolgen ; nl:V:menuntut>vervolgen
+de:V:memberikan>vergeben ; nl:V:memaafkan>vergeven
+de:V:menganugerahkan>verleihen ; nl:V:memberikan>verlenen
+de:V:membungkus>verpacken ; nl:V:mengemas>verpakken
+de:V:menyediakan>verschaffen ; nl:V:memberikan>verschaffen
+de:V:menunda>verschieben ; nl:V:bergeser>verschuiven
+de:V:memastikan>versichern ; nl:V:mengasuransikan>verzekeren
+de:V:menjual>versilbern ; nl:V:menguangkan>verzilveren
+de:V:menyediakan>versorgen ; nl:V:merawat>verzorgen
+de:V:membagikan>verteilen ; nl:V:membagi>verdelen
+de:V:terbengkalai>verwahrlosen ; nl:V:menelantarkan>verwaarlozen
+de:V:mengubah>verändern ; nl:V:berubah>veranderen
+de:V:menyerahkan>vorlegen ; nl:V:mengajukan>voorleggen
+de:V:mewajibkan>vorschreiben ; nl:V:meresepkan>voorschrijven
+de:V:menyadari>wahrnehmen ; nl:V:mengamati>waarnemen
+de:V:mengganti>wechseln ; nl:V:menukar>wisselen
+de:V:mempromosikan>werben ; nl:V:merekrut>werven
+de:V:melambaikan tangan>winken ; nl:V:memberi isyarat>wenken
+de:V:bertambah>zunehmen ; nl:V:meningkat>toenemen
+de:V:menyerang>überfallen ; nl:V:menyergap>overvallen
+de:V:melampaui>überflügeln ; nl:V:mengungguli>overvleugelen
+de:V:menyelimuti>überkommen ; nl:V:menimpa>overkomen
+de:V:menyerahkan pada>überlassen ; nl:V:menyerahkan>overlaten
+de:V:menurunkan>überliefern ; nl:V:menyerahkan>overleveren
+de:V:memindahkan>übertragen ; nl:V:menyerahkan>overdragen
+de:V:berlebihan>übertreiben ; nl:V:melebih-lebihkan>overdrijven
+de:V:mengunci>abschließen ; nl:V:menutup>afsluiten
+de:V:melengkapi>abrunden ; nl:V:menyelesaikan>afronden
+de:V:menyatakan>angeben ; nl:V:melaporkan>aangeven
+de:V:menginvestasikan>anlegen ; nl:V:membangun>aanleggen
+de:V:memulai>antreten ; nl:V:mulai bertugas>aantreden
+de:V:memutus>abbrechen ; nl:V:membongkar>afbreken
+de:V:memilih>abstimmen ; nl:V:menyelaraskan>afstemmen
+de:V:menyerahkan>aufgeben ; nl:V:menyerah>opgeven
+de:V:menunjuk>berufen ; nl:V:mengacu>beroepen
+de:V:menerangi>beleuchten ; nl:V:menyoroti>belichten
+de:V:singgah>verweilen ; nl:V:berdiam>verwijlen
+de:V:memutus>abbrechen ; en:V:memutuskan>break off
+de:V:mengisi>ausfüllen ; en:V:mengisi formulir>fill out
+de:V:pergi jalan-jalan>ausgehen ; en:V:keluar>go out
+de:V:menahan>aushalten ; en:V:bertahan>hold out
+de:V:terbakar>brennen ; en:V:membakar>burn
+de:V:memikirkan matang-matang>durchdenken ; en:V:memikirkan matang>think through
+de:V:mempunyai>haben ; en:V:punya>have
+de:V:berhenti>halten ; en:V:memegang>hold
+de:V:hidup>leben ; en:V:tinggal>live
+de:V:memimpin>leiten ; en:V:menyebabkan>lead to
+de:V:mencintai>lieben ; en:V:cinta>love
+de:V:mengirim>liefern ; en:V:mengantar>deliver
+de:V:terletak>liegen ; en:V:berbaring>lie
+de:V:menyelesaikan>lösen ; en:V:mengendurkan>loosen
+de:V:berpendapat>meinen ; en:V:berarti>mean
+de:V:membawa>mitbringen ; en:V:membawa serta>bring along
+de:V:ikut datang>mitkommen ; en:V:ikut>come along
+de:V:menghitung>rechnen ; en:V:mengira>reckon
+de:V:naik kuda>reiten ; en:V:menunggang>ride
+de:V:heran>sich wundern ; en:V:bertanya-tanya>wonder
+de:V:mengharapkan>sich wünschen ; en:V:berharap>wish
+de:V:menginginkan>wünschen ; en:V:berharap>wish
+de:V:mendorong>treiben ; en:V:mengemudi>drive
+de:V:memberikan>vergeben ; en:V:memaafkan>forgive
+de:V:berasal>zurückgehen ; en:V:kembali>go back
+de:V:menerima>einlassen (sich) ; en:V:membiarkan masuk>let in
+de:V:mencampur>mischen ; en:V:mengaduk>mix
+de:V:bangun tidur>aufstehen ; en:V:berdiri>stand up
+de:V:menahan>aufhalten ; en:V:menunda>hold up
+de:V:melengkapi>abrunden ; en:V:menutup>round off
+de:V:menyumbangkan>einbringen ; en:V:mendatangkan>bring in
+nl:V:membongkar>afbreken ; en:V:memutuskan>break off
+nl:V:menyelesaikan>afronden ; en:V:menutup>round off
+nl:V:terbakar>branden ; en:V:membakar>burn
+nl:V:mempunyai>hebben ; en:V:punya>have
+nl:V:bergegas>haasten ; en:V:mempercepat>hasten
+nl:V:mengganggu>hinderen ; en:V:menghambat>hinder
+nl:V:merangkak>kruipen ; en:V:merayap>creep
+nl:V:menyilang>kruisen ; en:V:menyeberang>cross
+nl:V:memimpin>leiden ; en:V:menyebabkan>lead to
+nl:V:mengirim>leveren ; en:V:mengantar>deliver
+nl:V:terletak>liggen ; en:V:berbaring>lie
+nl:V:meletakkan>neerleggen ; en:V:menetapkan>lay down
+nl:V:menghangatkan>opwarmen ; en:V:memanaskan>warm up
+nl:V:memasang>opzetten ; en:V:mendirikan>set up
+nl:V:menghabiskan makanan>opeten ; en:V:menghabiskan>eat up
+nl:V:menguraikan>uitwerken ; en:V:berolahraga>work out
+nl:V:berlari pergi>wegrennen ; en:V:kabur>run away
+nl:V:melewati>passeren ; en:V:mengoper>pass
+nl:V:mengendarai>rijden ; en:V:menunggang>ride
+nl:V:menghitung>rekenen ; en:V:mengira>reckon
+nl:V:meluncurkan>uitrollen ; en:V:menggilas>roll out
+nl:V:menahan>aanhouden ; en:V:tunggu>hold on
+nl:V:keluar>uitkomen ; en:V:terbit>come out
+nl:V:mengambil>pakken ; en:V:mengemas>pack
+nl:V:mengepak>fladderen ; en:V:berkibar>flutter
+nl:V:membongkar muatan>lossen ; en:V:mengendurkan>loosen
+nl:V:mau>willen ; en:V:akan>will
+de:O:berbeda>anders ; nl:O:lain>ander
+de:A:sibuk>besetzt ; nl:A:terisi>bezet
+de:O:dalam jangka>binnen ; nl:O:di dalam>binnen
+de:A:coklat>braun ; nl:A:cokelat>bruin
+de:A:sipil>bürgerlich ; nl:A:borjuis>burgerlijk
+de:N:pertumbuhan>das Anwachsen ; nl:N:pertambahan>de aanwas
+de:N:gambar>das Bild ; nl:N:patung>het beeld
+de:N:naskah film>das Drehbuch ; nl:N:skenario pelaksanaan acara>het draaiboek
+de:N:kepemilikan>das Eigentum ; nl:N:milik>het eigendom
+de:N:pendapatan>das Einkommen ; nl:N:penghasilan>het inkomen
+de:N:es krim>das Eis ; nl:N:es>het ijs
+de:N:materi genetik>das Erbgut ; nl:N:warisan budaya>het erfgoed
+de:N:raket>das Fach ; nl:N:mata pelajaran>het vak
+de:N:pesawat terbang>das Flugzeug ; nl:N:pesawat>het vliegtuig
+de:N:makanan>das Gericht ; nl:N:hidangan>het gerecht
+de:N:tanda>das Kennzeichen ; nl:N:pelat nomor kendaraan>het kenteken
+de:N:penanda buku>das Lesezeichen ; nl:N:tanda baca>het leesteken
+de:N:alat>das Mittel ; nl:N:sarana>het middel
+de:N:pasangan>das Paar ; nl:O:beberapa>paar
+de:N:binatang buas>das Raubtier ; nl:N:pemangsa>de roofdier
+de:N:kekaisaran>das Reich ; nl:A:kaya>rijk
+de:N:tepi>das Ufer ; nl:N:tepi sungai>de oever
+de:N:panutan>das Vorbild ; nl:N:contoh>het voorbeeld
+de:N:pabrik>das Werk ; nl:N:pekerjaan>het werk
+de:N:ijazah>das Zeugnis ; nl:N:kesaksian>het getuigenis
+de:N:pendekatan>der Ansatz ; nl:N:dorongan awal>de aanzet
+de:N:bagian>der Anteil ; nl:N:saham>het aandeel
+de:N:pasar kerja>der Arbeitsmarkt ; nl:N:pasar tenaga kerja>de arbeidsmarkt
+de:N:pembangunan>der Aufbau ; nl:N:struktur>de opbouw
+de:N:pesanan>der Auftrag ; nl:N:tugas>de opdracht
+de:N:pemberi pesanan>der Auftraggeber ; nl:N:pemberi tugas>de opdrachtgever
+de:N:komponen>der Baustein ; nl:N:batu bangunan>de bouwsteen
+de:N:laporan>der Bericht ; nl:N:pesan>het bericht
+de:N:pekerjaan>der Beruf ; nl:N:profesi>het beroep
+de:N:unsur>der Bestandteil ; nl:N:bahan>het bestanddeel
+de:N:jumlah>der Betrag ; nl:N:jumlah uang>het bedrag
+de:N:kilat>der Blitz ; nl:N:petir>de bliksem
+de:N:lantai>der Boden ; nl:N:dasar>de bodem
+de:N:kamis>der Donnerstag ; nl:N:hari kamis>de donderdag
+de:N:komitmen>der Einsatz ; nl:N:kesungguhan>de inzet
+de:N:jumat>der Freitag ; nl:N:hari jumat>de vrijdag
+de:N:hantu>der Geist ; nl:N:roh>de geest
+de:N:kesedihan>der Kummer ; nl:N:kesusahan>de kommer
+de:N:speaker>der Lautsprecher ; nl:N:pengeras suara>de luidspreker
+de:N:materi belajar>der Lernstoff ; nl:N:materi pelajaran>de leerstof
+de:N:karung>der Sack ; nl:N:kantong>de zak
+de:N:rasa sakit>der Schmerz ; nl:N:kesedihan mendalam>de smart
+de:N:stasiun tv>der Sender ; nl:N:saluran>de zender
+de:N:film fiksi panjang>der Spielfilm ; nl:N:film layar lebar>de speelfilm
+de:N:status>der Stand ; nl:N:posisi>de stand
+de:N:sudut pandang>der Standpunkt ; nl:N:pendirian>het standpunt
+de:N:debu>der Staub ; nl:N:bahan>de stof
+de:N:kain>der Stoff ; nl:N:bahan>de stof
+de:N:pensil>der Stift ; nl:N:spidol>de stift
+de:N:asal mula>der Ursprung ; nl:N:asal-usul>de oorsprong
+de:N:kemunduran>der Verfall ; nl:N:kemerosotan>het verval
+de:N:kontrak>der Vertrag ; nl:N:perjanjian>het verdrag
+de:N:persaingan>der Wettstreit ; nl:N:pertandingan>de wedstrijd
+de:N:kaitan>der Zusammenhang ; nl:N:keterkaitan>de samenhang
+de:A:rapat>dicht ; nl:A:tutup>dicht
+de:N:pemungutan suara>die Abstimmung ; nl:N:koordinasi>de afstemming
+de:N:persyaratan>die Auflage ; nl:N:oplah>de oplage
+de:N:pengucapan>die Aussprache ; nl:N:ucapan>de uitspraak
+de:N:kenaikan jabatan>die Beförderung ; nl:N:promosi>de bevordering
+de:N:hadiah>die Belohnung ; nl:N:imbalan>de beloning
+de:N:kesadaran>die Besinnung ; nl:N:perenungan>de bezinning
+de:N:pemesanan>die Bestellung ; nl:N:pesanan>de bestelling
+de:N:jaminan>die Deckung ; nl:N:cakupan>de dekking
+de:N:lembaga>die Einrichtung ; nl:N:penataan>de inrichting
+de:N:penilaian>die Einschätzung ; nl:N:perkiraan>de inschatting
+de:N:warna>die Farbe ; nl:N:cat>de verf
+de:N:temuan>die Feststellung ; nl:N:penetapan>de vaststelling
+de:N:dasar>die Grundlage ; nl:N:landasan>de grondslag
+de:N:cuaca panas>die Hitze ; nl:N:panas>de hitte
+de:N:perguruan tinggi>die Hochschule ; nl:N:sekolah tinggi>de hogeschool
+de:N:pemuda>die Jugend ; nl:N:masa muda>de jeugd
+de:N:bilik>die Kammer ; nl:N:kamar>de kamer
+de:N:rantai>die Kette ; nl:N:kalung>de ketting
+de:N:jenjang karier>die Laufbahn ; nl:N:jalur karier>de loopbaan
+de:N:tenaga pendidik>die Lehrkraft ; nl:N:tenaga pengajar>de leerkracht
+de:N:panjang>die Länge ; nl:N:tinggi badan>de lengte
+de:N:waktu makan>die Mahlzeit ; nl:N:hidangan makan>de maaltijd
+de:N:tembok>die Mauer ; nl:N:dinding>de muur
+de:N:tengah>die Mitte ; nl:O:di tengah>midden
+de:N:aturan>die Ordnung ; nl:N:ketertiban>de orde
+de:N:prem>die Pflaume ; nl:N:plum>de pruim
+de:N:kantor pos>die Post ; nl:N:pos>de post
+de:N:latihan>die Probe ; nl:N:percobaan>de proef
+de:N:aturan>die Regelung ; nl:N:peraturan>de regeling
+de:N:putaran>die Runde ; nl:O:sekitar>rond
+de:N:barang>die Sache ; nl:N:urusan>de zaak
+de:N:kesalahan>die Schuld ; nl:N:utang>de schuld
+de:N:hutang>die Schulden ; nl:N:utang>de schuld
+de:N:ujung>die Spitze ; nl:N:jam sibuk>de spits
+de:N:ketimpangan>die Ungleichheit ; nl:N:ketidaksetaraan>de ongelijkheid
+de:N:tempat menginap>die Unterkunft ; nl:N:tempat bernaung>het onderkomen
+de:N:sertifikat>die Urkunde ; nl:N:piagam>de oorkonde
+de:N:tanggung jawab>die Verantwortung ; nl:N:pertanggungjawaban>de verantwoording
+de:N:pengejaran>die Verfolgung ; nl:N:penuntutan>de vervolging
+de:N:bayaran>die Vergütung ; nl:N:ganti rugi>de vergoeding
+de:N:penundaan>die Verschiebung ; nl:N:pergeseran>de verschuiving
+de:N:keheranan>die Verwunderung ; nl:N:ketakjuban>de verwondering
+de:N:apartemen>die Wohnung ; nl:N:tempat tinggal>de woning
+de:N:akar>die Wurzel ; nl:N:wortel>de wortel
+de:N:penginapan>die Übernachtung ; nl:N:menginap>de overnachting
+de:N:rasa malu>die Scheu ; nl:A:pemalu>schuw
+de:A:dua kali>doppelt ; nl:O:ganda>dubbel
+de:A:tembus pandang>durchsichtig ; nl:A:transparan>doorzichtig
+de:A:keras kepala>eigensinnig ; nl:A:berkemauan sendiri>eigenzinnig
+de:A:halus>fein ; nl:A:menyenangkan>fijn
+de:A:lembab>feucht ; nl:A:lembap>vochtig
+de:A:sekilas>flüchtig ; nl:A:sepintas>vluchtig
+de:A:bebas>frei ; nl:O:cukup>vrij
+de:A:sukarela>freiwillig ; nl:N:relawan>de vrijwilliger
+de:A:asing>fremd ; nl:A:aneh>vreemd
+de:A:gembira>froh ; nl:A:ceria>vrolijk
+de:O:pagi>früh ; nl:O:dulu>vroeger
+de:O:terhadap>gegen ; nl:O:melawan>tegen
+de:O:bersama>gemeinsam ; nl:O:akrab>gemeenzaam
+de:A:nyaman>gemütlich ; nl:A:ramah>gemoedelijk
+de:A:sedikit>gering ; nl:A:kecil>gering
+de:A:terbiasa>gewohnt ; nl:A:biasa>gewoon
+de:A:kredibel>glaubwürdig ; nl:A:dapat dipercaya>geloofwaardig
+de:O:bersamaan>gleichzeitig ; nl:O:secara bersamaan>gelijktijdig
+de:A:abu-abu>grau ; nl:A:abu-abu pucat>grauw
+de:O:terutama>hauptsächlich ; nl:A:terutama>hoofdzakelijk
+de:O:hari ini>heute ; nl:N:masa kini>het heden
+de:A:mengenai isi>inhaltlich ; nl:A:isi>inhoudelijk
+de:O:lama>lange ; nl:A:panjang>lang
+de:A:baik>lieb ; nl:A:manis>lief
+de:A:tidak berdaya>machtlos ; nl:A:tak berdaya>machteloos
+de:O:setiap pagi>morgens ; nl:O:besok>morgen
+de:A:laki-laki>männlich ; nl:A:maskulin>mannelijk
+de:A:tanpa susah payah>mühelos ; nl:A:tanpa usaha>moeiteloos
+de:A:bijaksana>ratsam ; nl:A:disarankan>raadzaam
+de:A:kanan>recht ; nl:N:hak>het recht
+de:A:bulat>rund ; nl:O:sekitar>rond
+de:O:tampaknya>scheinbar ; nl:A:tampaknya>schijnbaar
+de:A:berbahaya>schädlich ; nl:A:merugikan>schadelijk
+de:A:mandiri>selbstständig ; nl:N:pekerja mandiri>de zelfstandige
+de:A:runcing>spitz ; nl:N:jam sibuk>de spits
+de:A:diam>still ; nl:A:tenang>stil
+de:A:setiap hari>täglich ; nl:O:setiap hari>dagelijks
+de:A:komprehensif>umfangreich ; nl:A:besar>omvangrijk
+de:A:tidak lazim>ungebräuchlich ; nl:A:tidak biasa>ongebruikelijk
+de:A:tidak masuk akal>unglaublich ; nl:A:luar biasa>ongelofelijk
+de:A:tidak kredibel>unglaubwürdig ; nl:A:tidak dapat dipercaya>ongeloofwaardig
+de:A:tidak yakin>unsicher ; nl:A:tidak pasti>onzeker
+de:A:berbeda>verschieden ; nl:A:berbagai>verscheiden
+de:A:banyak>viel ; nl:O:banyak>veel
+de:A:penuh dengan>voller ; nl:A:penuh>vol
+de:O:seluruh dunia>weltweit ; nl:A:di seluruh dunia>wereldwijd
+de:A:sedikit>wenig ; nl:O:sedikit>weinig
+de:A:bernilai>wert ; nl:N:nilai>de waarde
+de:A:tak bernilai>wertlos ; nl:A:tidak berharga>waardeloos
+de:A:awal>zeitig ; nl:A:tepat waktu>tijdig
+de:A:kebetulan>zufällig ; nl:O:kebetulan>toevallig
+de:A:teratur>übersichtlich ; nl:A:jelas>overzichtelijk
+de:A:objektif>sachlich ; nl:A:bisnis>zakelijk
+de:N:keponakan>der Neffe ; nl:N:sepupu laki-laki>de neef
+de:O:sayang>schade ; nl:N:kerusakan>de schade
+de:A:jelas>offenbar ; nl:A:umum>openbaar
+de:N:hak>das Recht ; nl:N:hakim>de rechter
+de:N:es krim>das Eis ; en:N:es>ice
+de:N:pakan>das Futter ; en:N:pakan ternak>fodder
+de:N:gelas>das Glas ; en:N:kaca>glass
+de:N:barang>das Gut ; en:A:baik>good
+de:N:gaun>das Kleid ; en:N:pakaian>clothes
+de:N:gaun>das Kleid ; en:N:kain>cloth
+de:N:kehidupan>das Leben ; en:N:hidup>life
+de:N:alat>das Mittel ; en:N:tengah>middle
+de:N:hak>das Recht ; en:A:benar>right
+de:N:bangsa>das Volk ; en:N:rakyat>folk
+de:N:kesejahteraan>das Wohl ; en:O:dengan baik>well
+de:N:pecahnya>der Ausbruch ; en:N:wabah>outbreak
+de:N:lantai>der Boden ; en:N:dasar>bottom
+de:N:pelabuhan>der Hafen ; en:N:tempat aman>haven
+de:N:topi>der Hut ; en:N:tudung>hood
+de:N:anak laki-laki>der Junge ; en:A:muda>young
+de:N:keponakan>der Neffe ; en:N:keponakan laki-laki>nephew
+de:N:ruangan>der Raum ; en:N:kamar>room
+de:N:punggung>der Rücken ; en:N:punggung bukit>ridge
+de:N:kursi>der Stuhl ; en:N:bangku kecil>stool
+de:N:kematian>der Tod ; en:A:mati>dead
+de:N:panci>der Topf ; en:N:periuk>pot
+de:N:nilai>der Wert ; en:A:bernilai>worth
+de:N:bentuk>die Form ; en:N:formulir>form
+de:N:ketinggian>die Höhe ; en:N:tinggi badan>height
+de:N:bilik>die Kammer ; en:N:ruangan>chamber
+de:N:persimpangan>die Kreuzung ; en:N:penyeberangan>crossing
+de:N:kedekatan>die Nähe ; en:O:dekat>near
+de:N:barisan>die Reihe ; en:N:baris>row
+de:N:peran>die Rolle ; en:N:gulungan>roll
+de:N:putaran>die Runde ; en:A:bulat>round
+de:N:rasa malu>die Scheu ; en:A:pemalu>shy
+de:N:kelemahan>die Schwäche ; en:A:lemah>weak
+de:N:halaman>die Seite ; en:N:sisi>side
+de:N:kekhawatiran>die Sorge ; en:N:kesedihan>sorrow
+de:N:genderang>die Trommel ; en:N:drum>drum
+de:N:tang>die Zange ; en:N:penjepit>tongs
+de:A:dua kali>doppelt ; en:A:dobel>double
+de:A:halus>fein ; en:A:baik-baik saja>fine
+de:O:pulang>heim ; en:N:rumah>home
+de:A:berongga>hohl ; en:N:lubang>hole
+de:O:lama>lange ; en:A:panjang>long
+de:O:lebih>mehr ; en:O:lebih banyak>more
+de:O:biasanya>meist(ens) ; en:O:kebanyakan>most
+de:O:setiap pagi>morgens ; en:N:pagi>morning
+de:A:dekat>nah(e) ; en:O:dekat>near
+de:A:kanan>recht ; en:A:benar>right
+de:A:tidur nyenyak>schlaflos ; en:A:tanpa tidur>sleepless
+de:A:sempit>schmal ; en:A:kecil>small
+de:A:mahal>teuer ; en:A:tersayang>dear
+de:A:penuh dengan>voller ; en:A:penuh>full
+de:O:seluruh dunia>weltweit ; en:O:di seluruh dunia>worldwide
+de:A:tak bernilai>wertlos ; en:A:tak berharga>worthless
+de:A:indah sekali>wundervoll ; en:A:luar biasa>wonderful
+de:A:jauh>weit ; en:A:lebar>wide
+de:O:baik>wohl ; en:O:dengan baik>well
+de:N:pendapat>die Meinung ; en:N:makna>meaning
+nl:O:berbeda>anders ; en:O:lain>other
+nl:O:di dalam>binnen ; en:A:dalam>inner
+nl:N:patahan>de breuk ; en:N:pelanggaran>breach
+nl:N:roh>de geest ; en:N:hantu>ghost
+nl:N:ikan mas koki>de goudvis ; en:N:ikan mas>goldfish
+nl:N:pelabuhan>de haven ; en:N:tempat aman>haven
+nl:N:topi>de hoed ; en:N:tudung>hood
+nl:N:ketinggian>de hoogte ; en:N:tinggi badan>height
+nl:N:tanduk>de hoorn ; en:N:klakson>horn
+nl:N:masa muda>de jeugd ; en:N:pemuda>youth
+nl:N:anak laki-laki>de jongen ; en:A:muda>young
+nl:N:kalung>de ketting ; en:N:rantai>chain
+nl:N:persimpangan>de kruising ; en:N:penyeberangan>crossing
+nl:N:pendapat>de mening ; en:N:makna>meaning
+nl:N:kuku>de nagel ; en:N:paku>nail
+nl:N:sepupu laki-laki>de neef ; en:N:keponakan laki-laki>nephew
+nl:N:kegelisahan>de onrust ; en:N:kerusuhan>unrest
+nl:N:toples>de pot ; en:N:periuk>pot
+nl:N:plum>de pruim ; en:N:prem>plum
+nl:N:tulang rusuk>de rib ; en:N:iga>rib
+nl:N:barisan>de rij ; en:N:baris>row
+nl:N:peran>de rol ; en:N:gulungan>roll
+nl:N:punggung>de rug ; en:N:punggung bukit>ridge
+nl:N:kursi>de stoel ; en:N:bangku kecil>stool
+nl:N:tang>de tang ; en:N:penjepit>tongs
+nl:N:genderang>de trommel ; en:N:drum>drum
+nl:N:anak kembar>de tweeling ; en:N:kembar>twin
+nl:N:hasil>de uitkomst ; en:N:hasil akhir>outcome
+nl:N:pemain sepak bola>de voetballer ; en:N:pesepak bola>footballer
+nl:N:bentuk>de vorm ; en:N:formulir>form
+nl:N:isian>de vulling ; en:N:tambalan>filling
+nl:N:nilai>de waarde ; en:A:bernilai>worth
+nl:N:kantong>de zak ; en:N:karung>sack
+nl:N:kepedulian>de zorg ; en:N:kesedihan>sorrow
+nl:O:ganda>dubbel ; en:A:dobel>double
+nl:A:mahal>duur ; en:A:tersayang>dear
+nl:A:menyenangkan>fijn ; en:A:baik-baik saja>fine
+nl:A:bahagia>gelukkig ; en:A:beruntung>lucky
+nl:N:hutan>het bos ; en:N:semak>bush
+nl:N:cahaya siang>het daglicht ; en:N:siang hari>daylight
+nl:N:kepercayaan>het geloof ; en:N:keyakinan>belief
+nl:N:gelas>het glas ; en:N:kaca>glass
+nl:N:penghasilan>het inkomen ; en:N:pendapatan>income
+nl:N:kehidupan>het leven ; en:N:hidup>life
+nl:N:sarana>het middel ; en:N:tengah>middle
+nl:N:berita>het nieuws ; en:A:baru>new
+nl:N:hak>het recht ; en:A:benar>right
+nl:A:berongga>hol ; en:N:lubang>hole
+nl:A:tinggi>hoog ; en:N:tinggi badan>height
+nl:A:penuh harapan>hoopvol ; en:A:penuh harap>hopeful
+nl:O:tiap tahun>jaarlijks ; en:O:setiap tahun>yearly
+nl:A:terang>licht ; en:A:ringan>light
+nl:A:manis>liefelijk ; en:A:indah>lovely
+nl:O:besok>morgen ; en:N:pagi>morning
+nl:O:setelah>na ; en:O:dekat>near
+nl:O:beberapa>paar ; en:N:pasang>pair
+nl:O:sekitar>rond ; en:A:bulat>round
+nl:A:luas>ruim ; en:N:kamar>room
+nl:A:sempit>smal ; en:A:kecil>small
+nl:A:setia>trouw ; en:A:benar>true
+nl:O:cukup>vrij ; en:A:bebas>free
+nl:A:kotor>vuil ; en:A:busuk>foul
+nl:A:tidak berharga>waardeloos ; en:A:tak berharga>worthless
+nl:A:bijak>wijs ; en:A:bijaksana>wise
+nl:A:seperti setan>duivels ; en:N:iblis>devil
+nl:O:ribuan>duizenden ; en:O:seribu>thousand
+fr:V:membiarkan>laisser ; es:V:membiarkan>dejar ; pt:V:meletakkan>deixar
+fr:V:berdiri>se lever ; es:V:bangun>levantarse
+fr:V:menekan>appuyer ; pt:V:mendukung>apoiar
+fr:V:bersandar>s’appuyer ; es:V:bersandar>apoyarse ; pt:V:mendukung>apoiar
+es:V:membawa>llevar ; pt:V:mengantar>levar
+es:V:mencari>buscar ; pt:V:menjemput>buscar
+es:V:membalik>voltear ; pt:V:kembali>voltar
+es:V:berbalik>voltearse ; pt:V:kembali>voltar
+es:V:membungkus>envolver ; pt:V:melibatkan>envolver
+es:V:memuat>cargar ; pt:V:membawa>carregar
+es:V:memaksa>obligar ; en:V:mewajibkan>oblige
+es:V:menyumbangkan>donar ; pt:V:menyumbangkan>doar ; fr:V:memberi>donner ; en:V:menyumbang>donate
+es:V:menuju>dirigirse ; pt:V:mengemudi>dirigir ; fr:V:memimpin>diriger ; en:A:langsung>direct
+es:V:menghentikan>detener ; en:V:menahan>detain
+pt:V:menggarisbawahi>sublinhar ; fr:V:menekankan>souligner ; en:V:menggarisbawahi>underline
+es:V:terasa sakit>doler ; pt:A:sakit>doer
+es:V:menjemput>recoger ; pt:V:memanen>colher ; fr:V:memetik>cueillir
+es:V:mengaduk>mezclar ; pt:V:mencampur>mesclar ; fr:V:mengaduk>mélanger
+es:V:mengumpulkan>juntar ; pt:V:bergabung>juntar-se ; fr:V:melampirkan>joindre ; en:V:bergabung>join
+fr:V:bocor>fuir ; es:V:melarikan diri>huir ; pt:V:melarikan diri>fugir
+fr:V:meletakkan>mettre ; es:V:memasukkan>meter
+fr:V:memegang>tenir ; es:V:punya>tener ; pt:V:punya>ter
+fr:V:memiliki>appartenir ; pt:V:milik>pertencer
+fr:V:mendukung>soutenir ; es:V:memegang>sostener ; en:V:menopang>sustain
+fr:V:berteriak>crier ; es:V:berteriak>gritar ; pt:V:berteriak>gritar ; en:V:menangis>cry
+fr:V:mengalahkan>battre ; pt:V:memukul>bater ; en:V:menghantam>batter
+fr:V:mematuhi>obéir ; es:V:mematuhi>obedecer ; pt:V:mematuhi>obedecer ; en:V:menurut>obey
+fr:V:menetapkan>fixer ; en:V:memperbaiki>fix
+fr:V:kabur>s’échapper ; pt:V:kabur>escapar ; en:V:melarikan diri>escape
+pt:V:memaafkan>perdoar ; en:O:maaf?>pardon
+fr:V:menceritakan>raconter ; es:V:menghitung>contar ; pt:V:menghitung>contar
+fr:V:mencukur>se raser ; es:V:bercukur>rasurarse ; de:V:bercukur>sich rasieren
+fr:V:menyenangkan>plaire ; es:N:kesenangan>el placer ; en:O:tolong>please
+fr:V:membesarkan>élever ; en:V:mengangkat>elevate
+fr:V:mengusir>chasser ; en:V:mengejar>chase
+fr:V:merancang>concevoir ; en:V:membayangkan>conceive
+fr:V:memasukkan>introduire ; en:V:memperkenalkan>introduce
+fr:V:mempertimbangkan>réfléchir ; es:V:mempertimbangkan>reflexionar ; pt:V:berpikir>refletir ; en:V:merefleksikan>reflect
+fr:V:menyelam>plonger ; en:V:terjun>plunge
+fr:V:melompat>sauter ; es:V:melewatkan>saltarse
+es:V:turun>bajar ; pt:V:mengunduh>baixar
+es:V:mengunduh>descargar ; en:V:memulangkan>discharge
+es:V:lulus>aprobar ; pt:V:menyetujui>aprovar ; fr:V:menyetujui>approuver ; en:V:menyetujui>approve
+es:V:membuktikan>demostrar ; en:V:memperagakan>demonstrate
+es:V:menabur>sembrar ; fr:N:laut>la mer
+es:V:memeriksa>revisar ; pt:V:mengulang pelajaran>revisar ; fr:V:mengulang pelajaran>réviser ; en:V:merevisi>revise
+es:V:pindah rumah>mudarse ; pt:V:berubah>mudar
+es:V:bertemu>conocer ; pt:V:kenal>conhecer ; fr:V:kenal>connaître
+fr:V:berkenalan>faire connaissance ; pt:V:berkenalan>conhecer alguém ; es:V:bertemu>conocer
+es:V:berpakaian>vestirse ; pt:V:memakai>vestir
+es:V:berbunyi>sonar ; pt:V:terdengar>soar ; fr:V:berbunyi>sonner ; en:V:terdengar>sound
+pt:V:mengintip>espiar ; en:N:mata-mata>spy
+es:V:memboroskan>desperdiciar ; pt:V:membuang-buang>desperdiçar
+pt:V:melanjutkan>prosseguir ; fr:V:mengejar>poursuivre ; en:V:mengejar>pursue
+es:V:mempunyai>poseer ; pt:V:memiliki>possuir ; fr:V:mempunyai>posséder ; en:V:memiliki>possess
+pt:V:merancang>projetar ; en:N:proyek>project
+es:V:tumbuh>crecer ; pt:V:tumbuh>crescer ; en:V:meningkat>increase
+fr:V:hidup>vivre ; es:V:tinggal>vivir
+fr:V:mengikat>attacher ; es:V:mengikat>atar ; en:V:melampirkan>attach
+fr:V:mendapat>recevoir ; es:V:mendapat>recibir ; pt:V:mendapat>receber ; en:V:menerima>receive
+fr:V:memanjat>monter ; es:V:menunggang>montar ; pt:V:menunggang>montar
+fr:V:melepas>enlever ; es:V:membawa>llevar ; pt:V:mengantar>levar
+fr:V:turun>descendre ; es:V:menuruni>descender ; pt:V:turun>descer ; en:V:menuruni>descend
+fr:V:menukar>échanger ; es:V:berubah>cambiar ; en:V:menukar>exchange
+fr:V:berubah>changer ; es:V:berubah>cambiar ; en:V:mengubah>change
+fr:V:melukis>peindre ; es:V:melukis>pintar ; pt:V:melukis>pintar ; en:N:cat>paint
+fr:V:mulai>commencer ; pt:V:mulai>começar ; en:V:memulai>commence
+fr:A:hidup>vivant ; es:A:hidup>vivo ; pt:V:hidup>vivo
+fr:A:lembut>doux ; es:A:manis>dulce ; pt:A:manis>doce
+es:A:enak>rico ; pt:A:kaya>rico ; fr:A:kaya>riche ; en:A:kaya>rich
+es:A:satu-satunya>único ; pt:A:unik>único ; fr:A:unik>unique ; en:A:unik>unique
+es:A:liar>salvaje ; pt:A:liar>selvagem ; fr:A:liar>sauvage ; en:A:buas>savage
+pt:A:bijaksana>sábio ; fr:A:bijaksana>sage ; en:N:sage>sage
+fr:A:sempit>étroit ; pt:A:sempit>estreito ; en:N:selat>strait
+fr:N:hak>le droit ; es:O:lurus>derecho ; pt:N:hak>o direito
+fr:A:matang>mûr ; es:A:matang>maduro ; pt:A:matang>maduro ; en:A:dewasa>mature
+fr:A:mentah>cru ; es:A:pengar sakit sehabis mabuk>crudo ; pt:A:mentah>cru ; en:A:kasar>crude
+fr:O:dengan demikian>ainsi ; es:O:begitu>así ; pt:O:begitu>assim
+fr:O:semua>tout ; es:O:semua>todo ; pt:O:segalanya>tudo
+es:O:menurut>según ; pt:A:kedua>segundo
+fr:O:dia>elle ; es:O:dia>ella ; pt:O:dia perempuan>ela
+es:O:miliknya>su ; pt:O:-mu>seu (de você) ; fr:O:miliknya>son
+es:O:melalui>por ; fr:O:untuk>pour
+es:O:anda>usted ; pt:O:kamu>você
+es:O:setelah>después ; pt:O:kemudian>depois
+fr:O:seperti>comme ; es:O:seperti>como ; pt:O:bagaimana>como
+pt:O:lagi>de novo ; fr:O:kembali>de nouveau
+es:O:sedikit demi sedikit>poco a poco ; fr:O:perlahan-lahan>peu à peu
+es:O:selamat pagi>buenos días ; pt:O:selamat pagi>bom dia ; fr:O:halo>bonjour
+fr:N:rumput>l’herbe ; en:N:herba>herb
+fr:N:berat badan>le poids ; es:N:berat>el peso ; pt:N:berat>o peso
+fr:N:benih>la semence ; es:N:biji>la semilla ; pt:N:biji>a semente
+es:N:kuku jari>la uña ; pt:N:kuku>a unha ; fr:N:kuku>l’ongle
+es:N:desa>el pueblo ; en:N:orang-orang>people
+es:N:pulpen>la pluma ; fr:N:bulu>la plume
+fr:N:kepala>la tête ; pt:N:dahi>a testa
+# 9.67.0: cara kedua (hukum bunyi dan asal kata), dibaca satu per satu
+en:A:ketat>strict ; fr:A:sempit>étroit ; pt:A:sempit>estreito
+en:N:pak>sir ; es:N:tuan>el señor ; pt:N:tuan>senhor
+en:N:status>status ; fr:N:keadaan>l’état
+en:O:halo>hello ; fr:O:halo di telepon>allô
+es:N:bank>el banco ; fr:N:bangku>le banc
+es:N:bangku>la banca ; fr:N:bank>la banque
+de:N:garis>die Linie ; fr:N:garis>la ligne ; pt:N:benang>a linha
+en:N:penduduk>population ; es:N:populasi>la población ; fr:N:penduduk>la population ; pt:N:penduduk>a população
+es:N:perjanjian>el tratado ; fr:N:perjanjian>le traité ; pt:N:kesepakatan>o trato
+es:N:gerbang>el portón ; pt:N:pintu>a porta
+es:N:pintu>la puerta ; pt:N:gerbang>o portão
+fr:N:gerbang>le portail ; es:N:pintu>la puerta
+fr:N:gerbang>le portail ; pt:N:pintu>a porta
+fr:N:pintu>la porte ; es:N:gerbang>el portón
+es:N:bumi>la Tierra ; fr:N:tanah>la terre ; pt:N:tanah>a terra
+es:V:mencintai>amar ; fr:V:suka>aimer ; pt:V:mencintai>amar
+de:V:mempersingkat>abkürzen ; nl:V:memperpendek>bekorten ; en:V:memperpendek>shorten
+de:V:mengakhiri>beenden ; nl:V:berakhir>eindigen ; en:N:akhir>end
+de:V:menguat>erstarken ; nl:V:memperkuat>versterken
+de:V:milik>gehören ; nl:V:termasuk>behoren
+de:V:menyangkal>widerlegen ; nl:V:membantah>weerleggen
+de:V:menyambut dengan sorak>umjubeln ; nl:V:menyambut dengan sukacita>bejubelen
+de:V:meninggal dunia>versterben ; nl:V:meninggal>sterven
+de:V:mengupayakan>anstreben ; nl:V:mengejar>nastreven
+de:V:mengeringkan>trocknen ; nl:V:mengeringkan>drogen ; en:A:kering>dry
+nl:V:roboh>omvallen ; en:V:jatuh>fall over
+de:V:memblokir>blockieren ; en:N:blok>block
+# 9.68.0: per rumpun, kata benda, sifat, dan jenis lain
+de:O:sebelum>vor ; nl:O:untuk>voor ; en:O:sebelum>before
+de:A:suram>düster ; nl:A:gelap>duister
+nl:O:dekat>nabij ; en:O:dekat>near ; de:A:dekat>nah(e)
+fr:O:sendirian>seul ; es:O:hanya>solo ; pt:O:sendirian>sozinho
+# 9.68.0: serapan Inggris di Jepang dan Korea
+ja:N:tv>テレビ ; ko:N:televisi>텔레비전
+ja:N:ac (pendingin ruangan)>エアコン ; ko:N:ac>에어컨
+ja:N:jalur~ kursus>コース ; ko:N:rute>코스
+ja:N:citra~ bayangan>イメージ ; ko:N:citra>이미지
+ja:N:elevator>エレベーター ; ko:N:lift>엘리베이터
+ja:N:gaya~ postur>スタイル ; ko:N:gaya>스타일
+ja:N:serambi~ teras~ beranda>ベランダ ; ko:N:balkon>베란다
+ja:N:sandal rumah>スリッパ ; ko:N:sandal>슬리퍼
+ja:N:perancang~ desainer>デザイナー ; ko:N:desainer>디자이너
+ja:N:pembaca berita>アナウンサー ; ko:N:penyiar>아나운서
+ja:N:gorden>カーテン ; ko:N:tirai>커튼
+ja:N:tanda tangan~ tanda>サイン ; ko:N:tanda tangan>사인
+ja:N:shower>シャワー ; ko:N:pancuran>샤워기
+ja:N:digital>デジタル ; ko:A:digital>디지털이다
+ja:N:pemantau~ monitor>モニター ; ko:N:monitor>모니터
+ja:N:arsip~ file>ファイル ; ko:N:berkas>파일
+ja:N:email>メール ; ko:N:surel>이메일
+ja:N:email>メール ; ko:N:surel sehari-hari>메일
+ja:N:marathon>マラソン ; ko:N:maraton>마라톤
+ja:N:sweater>セーター ; ko:N:sweter>스웨터
+ja:N:obral~ sale>セール ; ko:N:obral>세일
+ja:N:pita kasete>テープ ; ko:N:selotip>테이프
+ja:N:kaus kaki panjang>ストッキング ; ko:N:stoking>스타킹
+ja:N:jadwal>スケジュール ; ko:N:agenda>스케줄
+ja:N:supermarket>スーパー ; ko:N:toko kelontong>슈퍼
+ja:N:olahraga>スポーツ ; ko:N:olahraga cabang>스포츠
+ja:N:pengering>ドライヤー ; ko:N:pengering rambut>드라이어
+ja:N:supermarket>スーパー ; ko:N:toko kelontong>슈퍼
+ja:N:gas>ガス ; ko:N:kompor gas>가스레인지

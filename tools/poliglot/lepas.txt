@@ -1,0 +1,21 @@
+# anggota yang dilepas dari barisnya karena akarnya ternyata berbeda: konsep|bahasa:kata
+# 9.67.0: ketahuan lewat pemeriksaan kedua (kata yang huruf dan artinya mirip, tetapi asalnya lain)
+N:kamar|de:das Zimmer
+N:ruangan|de:das Zimmer
+V:membeli|de:ankaufen
+A:tenang|nl:rustig
+V:menyatakan|nl:betuigen
+V:menyalakan|de:anstellen
+V:memperkuat|en:strong
+A:kuat|en:strong
+O:semoga kuat|en:strong
+V:mengatasi|en:overcome
+V:tenggelam|nl:verdrinken
+V:mencuri|nl:ontvreemden
+V:tidak lulus|en:fail
+V:mengelilingi|nl:omringen
+N:permohonan|nl:de aanvraag
+# 9.68.0: inversión dari invertere, investimento dari investire
+N:investasi|es:la inversión
+V:berinvestasi|es:invertir
+N:api|ru:огонь

@@ -3420,13 +3420,22 @@ h=kt('N:sekolah','en');ok(!/<b [^>]*lang=en[^>]*>school</.test(h.split('Awas, mi
 const fl=D.C.find(x=>(x[3].de||[]).some(e=>e[0]=='das Gift'));ok(fl&&c.X.pgKata(fl,'de',fl[3].de.find(e=>e[0]=='das Gift')).includes('beda arti'),'kawan palsu Gift');
 c.ak=['ja','ko'];const gj=D.G.find(g=>g[1]=='ja'&&/^は（topik/.test(g[4]));h=c.X.pgGram(gj[0]);ok(h.includes('저는')&&h.includes('data-a=gopen'),'grammar は dan 는');
 c.S.o.pg='off';ok(kt('N:sekolah','ja')==='','bisa dimatikan');
-const T=s=>db.baca('poliglot/'+s).baris;ok(T('kata').length>12000&&T('palsu').length>2050&&T('grammar').length>=510,'jumlah isi');
+const T=s=>db.baca('poliglot/'+s).baris;ok(T('kata').length>15400&&T('palsu').length>2460&&T('grammar').length>=510,'jumlah isi');
 c.S.o.pg='on';{const r=T('kata').find(r=>r[2].some(a=>a[0]=='ko'&&a[1]=='학생')&&r[2].some(a=>a[0]=='ja'&&a[1]=='学生'));ok(r,'学生 dan 학생 satu kelompok walau beda konsep');const q=T('kata').find(r=>r[1]=='q');ok(q&&c.X.pgKata(K[q[0]],'zh',K[q[0]][3].zh.find(e=>e[0]==q[2][0][1])).includes('Ada huruf Han yang sama'),'sebagian huruf Han sama')}
 ok(T('palsu').every(r=>/^[ps]$/.test(r[0])&&r[1].length>1&&r[1].every(a=>a[1]&&a[2])),'kawan palsu lengkap');
 /* contoh grammar tidak boleh kembar bahasa dalam satu kelompok */
 ok(T('grammar').every(r=>new Set(r[3].map(a=>a[0])).size==r[3].length),'satu baris per bahasa');
 ok(/pgKata\(c,id,e\)/.test(rd('docs/js/app.js'))&&/pgKata\(c,L,e\)/.test(rd('docs/js/materi.js'))&&/pgGram\(k\)/.test(rd('docs/js/materi.js'))&&/pgGram\(k\)/.test(rd('docs/js/klu.js')),'terpasang di flashcard dan Materi');
 ok(/pgMuat\(\)/.test(rd('docs/js/gsb-load.js'))&&/dbPoliglot\(/.test(rd('build_single.py')),'pemuat ZIP dan HTML');
+/* 9.67.0: petunjuk kata kerja, dan pasangan yang akarnya lain tidak boleh kembali */
+ok(T('kata').filter(r=>r[0][0]=='V'&&r[3].length).length>850,'petunjuk kata kerja');
+for(const x of rd('tools/poliglot/lepas.txt').split('\n').filter(x=>x&&x[0]!='#')){const[k,a]=x.split('|'),i=a.indexOf(':');ok(!T('kata').some(r=>r[0]==k&&r[2].some(b=>b[0]==a.slice(0,i)&&b[1]==a.slice(i+1)&&b.length==2)),'lepas '+x)}
+/* 9.68.0: petunjuk kata benda, sifat, dan jenis lain; dua akar berbeda tidak boleh satu baris */
+{const P=x=>T('kata').filter(r=>r[3].some(t=>t.startsWith(x)));ok(P('Bentuk «lebih»').length>10&&P('Jamaknya tidak biasa').length>15&&P('Untuk kata benda feminin').length>100&&P('な di Jepang').length>25,'petunjuk jenis lain')}
+for(const x of rd('tools/poliglot/pisah.txt').split('\n').filter(x=>x&&x[0]!='#')){const[a,b]=x.split(' || ').map(s=>new Set(s.split(' ; '))),g=r=>r[2].map(m=>m[0]+':'+m[1]);ok(!T('kata').some(r=>r[1]=='b'&&g(r).some(m=>a.has(m))&&g(r).some(m=>b.has(m))),'pisah '+x.slice(0,40))}
+ok(T('kata').every(r=>r[3].length<=3),'petunjuk paling banyak tiga');
+ok(!T('kata').some(r=>r[2].some(a=>a[1]=='uitspreken')&&r[3].some(x=>/ss atau ß/.test(x))),'pola ss = t hanya di tempat yang sama');
+ok(T('kata').some(r=>r[3].some(x=>/urutan hurufnya terbalik/.test(x))),'urutan huruf Han terbalik');
 console.log(bad?bad+' gagal':n+' cek poliglot lolos');if(bad)process.exit(1);
 
 //#### test_pov.js
