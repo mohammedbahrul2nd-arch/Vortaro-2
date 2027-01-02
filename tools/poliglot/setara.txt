@@ -1891,3 +1891,1797 @@ zh:N:peralatan elektronik rumah>家电 ; ja:N:peralatan elektronik keluarga>家�
 zh:V:keluar dari sekolah>退学 ; ja:N:keluar dari sekolah~ drop-out>退学
 zh:N:kekuatan fisik>体力 ; ja:N:stamina~ kekuatan tubuh>体力
 zh:O:didahulukan>优先 ; ja:N:prioritas~ pengutamaan~ memprioritaskan~ mengutamakan>優先
+ko:N:dibuka untuk umum>개방 ; zh:V:membuka>开放
+ko:N:dibuka untuk umum>개방 ; ja:N:membuka>開放
+ko:A:agung>위대하다 ; zh:A:besar>伟大
+ko:A:agung>위대하다 ; ja:A:agung~ besar>偉大
+ko:N:dunia Timur>동양 ; ja:N:timur>東洋
+ko:N:milik negara>국립 ; ja:N:negara>国立
+ko:V:mencatat sebagai data>기록하다 ; zh:V:mencatat>记录
+ko:N:pengalaman langsung>체험 ; zh:V:mencoba>体验
+ko:N:buku istilah perpustakaan>도서 ; ja:N:buku>図書
+ko:N:penemuan>발명 ; zh:V:menemukan>发明
+ko:N:penemuan>발명 ; ja:N:penemuan baru~ menemukan [sesuatu yang baru]>発明
+ko:N:cara atau gaya>방식 ; zh:N:cara>方式
+ko:N:nilai penting>가치 ; zh:N:nilai>价值
+ko:N:mendapat pekerjaan>취업 ; zh:V:bekerja>就业
+ko:N:orang dewasa resmi>성인 ; ja:N:orang dewasa>成人
+ko:N:orang dewasa resmi>성인 ; zh:N:orang dewasa>成人
+ko:A:alami>자연스럽다 ; ja:N:alam>自然
+ko:N:secara alami>자연적 ; ja:N:alam>自然
+ko:N:secara alami>자연적 ; zh:A:alami>自然
+ko:A:nyaman dan segar>쾌적하다 ; ja:A:nyaman>快適
+ko:V:mengubah rencana>변경하다 ; ja:V:mengubah>変更する
+ko:V:mengubah rencana>변경하다 ; ja:N:perubahan>変更
+ko:N:korporasi>기업 ; ja:N:perusahaan>企業
+ko:N:keuntungan atau laba>이익 ; ja:N:keuntungan>利益
+ko:N:keuntungan atau laba>이익 ; zh:N:kepentingan>利益
+ko:V:meningkat>증가하다 ; zh:V:menambah>增加
+ko:V:meningkat>증가하다 ; ja:N:peningkatan>増加
+ko:N:ayah dan ibu>부모 ; ja:N:ayah dan ibu~ orang tua>父母
+ko:N:lalu lintas orang>통행 ; ja:N:lalu lintas>通行
+ko:N:hasil kerja>성과 ; zh:N:hasil>成果
+ko:N:sektor>부문 ; zh:N:departemen>部门
+ko:N:penjualan>판매 ; ja:V:menjual>販売する
+ko:O:cukup>충분하다 ; zh:A:penuh>充分
+ko:A:jelas dan tegas>명확하다 ; ja:A:jelas>明確
+ko:A:jelas dan tegas>명확하다 ; zh:V:memperjelas>明确
+ko:N:penghuni>주민 ; ja:N:penduduk>住民
+ko:V:menghitung biaya atau membayar>계산하다 ; zh:V:menghitung>计算
+ko:V:menghitung biaya atau membayar>계산하다 ; ja:N:perhitungan>計算
+ko:N:penafsiran>해석 ; zh:V:menjelaskan>解释
+ko:N:penafsiran>해석 ; ja:N:interpretasi~ tafsiran>解釈
+ko:N:berhenti rambu>정지 ; zh:V:berhenti>停止
+ko:N:berhenti rambu>정지 ; ja:N:berhenti>停止
+ko:N:emosi>감정 ; zh:N:perasaan>感情
+ko:N:emosi>감정 ; ja:N:emosi~ perasaan>感情
+ko:N:diri sendiri>자신 ; ja:N:kepercayaan diri>自信
+ko:N:diri sendiri>자신 ; zh:A:percaya diri>自信
+ko:V:bertumbuh>성장하다 ; zh:V:tumbuh>成长
+ko:V:bertumbuh>성장하다 ; ja:N:pertumbuhan>成長
+ko:V:bertumbuh>성장하다 ; ja:V:tumbuh berkembang>成長する
+ko:O:kebetulan>우연히 ; zh:A:kebetulan>偶然
+ko:O:kebetulan>우연히 ; ja:O:kebetulan~ tanpa sengaja>偶然
+ko:N:rombongan kelompok resmi>단체 ; zh:N:kelompok>团体
+ko:N:rombongan kelompok resmi>단체 ; ja:N:kelompok~ organisasi>団体
+ko:N:pengarang>저자 ; ja:N:penulis>著者
+ko:N:pengerjaan>작업 ; zh:N:pekerjaan rumah>作业
+ko:N:pengerjaan>작업 ; ja:N:pekerjaan~ tugas>作業
+ko:N:ketentuan>규정 ; zh:V:mengatur>规定
+ko:V:memasang>설치하다 ; ja:N:pembentukan~ pemasangan~ instalasi>設置
+ko:N:pelestarian>보존 ; zh:V:menyimpan>保存
+ko:V:melestarikan>보존하다 ; zh:V:menyimpan>保存
+ko:N:perlindungan>보호 ; zh:V:melindungi>保护
+ko:N:perlindungan>보호 ; ja:N:perlindungan~ penjagaan~ melindungi~ menjaga>保護
+ko:N:pemberitaan>보도 ; zh:V:melaporkan>报道
+ko:O:aslinya>본래 ; zh:O:sebenarnya>本来
+ko:O:aslinya>본래 ; ja:O:asalnya~ sebenarnya>本来
+ko:O:relatif>비교적 ; ja:V:membandingkan>比較する
+ko:O:relatif>비교적 ; zh:V:membandingkan>比较
+ko:N:standar baku>표준 ; ja:N:standar>標準
+ko:N:standar baku>표준 ; zh:N:standar>标准
+ko:V:mengungkapkan>표현하다 ; ja:N:ekspresi>表現
+ko:V:menambah yang kurang>보충하다 ; zh:V:melengkapi>补充
+ko:A:cemas>불안하다 ; ja:A:gelisah~ cemas>不安
+ko:N:kepala departemen korea>부장 ; zh:N:menteri>部长
+ko:N:kesuksesan>성공 ; zh:V:berhasil>成功
+ko:N:kesuksesan>성공 ; ja:N:sukses>成功
+ko:A:sukses>성공적이다 ; zh:V:berhasil>成功
+ko:A:sukses>성공적이다 ; ja:N:sukses>成功
+ko:N:tingkat dasar>초급 ; zh:A:dasar>初级
+ko:N:dasar hal pokok>기본 ; zh:A:dasar>基本
+ko:N:dasar hal pokok>기본 ; ja:N:dasar>基本
+ko:A:mendasar hal pokok>기본적이다 ; zh:A:dasar>基本
+ko:A:mendasar hal pokok>기본적이다 ; ja:N:dasar>基本
+ko:N:legenda cerita rakyat>전설 ; zh:N:legenda>传说
+ko:N:kreasi>창조 ; zh:V:menciptakan>创造
+ko:N:penyelesaian masalah>해결 ; zh:V:memecahkan>解决
+ko:N:penyelesaian masalah>해결 ; ja:N:penyelesaian~ solusi>解決
+ko:A:paling mewakili>대표적이다 ; zh:V:mewakili>代表
+ko:A:paling mewakili>대표적이다 ; ja:N:perwakilan>代表
+ko:A:sudah sewajarnya>당연하다 ; ja:A:tentu saja~ sudah pasti~ memang seharusnya>当然
+ko:N:pesanan>주문 ; ja:V:memesan>注文する
+ko:V:mengumumkan>발표하다 ; ja:N:pengumuman~ publikasi>発表
+ko:N:perkembangan kemampuan, teknologi>발달 ; ja:N:perkembangan>発達
+ko:V:terjadi resmi>발생하다 ; zh:V:terjadi>发生
+ko:V:terjadi resmi>발생하다 ; ja:N:kejadian>発生
+ko:N:perkembangan>발전 ; zh:V:mengembangkan>发展
+ko:N:perkembangan>발전 ; ja:N:perkembangan~ kemajuan>発展
+ko:V:berkembang maju>발전하다 ; zh:V:mengembangkan>发展
+ko:V:berkembang maju>발전하다 ; ja:N:perkembangan~ kemajuan>発展
+ko:N:jalan cerita>전개 ; zh:V:mengembangkan>展开
+ko:N:jalan cerita>전개 ; ja:N:perkembangan>展開
+ko:V:mengulang>반복하다 ; zh:O:berulang kali>反复
+ko:N:reaksi>반응 ; zh:V:bereaksi>反应
+ko:V:mencegah penyakit atau bahaya>예방하다 ; zh:V:mencegah>预防
+ko:V:mencegah penyakit atau bahaya>예방하다 ; ja:N:pencegahan>予防
+ko:A:negatif>부정적이다 ; zh:V:menyangkal>否定
+ko:A:negatif>부정적이다 ; ja:N:penolakan~ pengingkaran>否定
+ko:V:menyetujui>승인하다 ; ja:N:persetujuan>承認
+ko:N:keunikan pribadi>개성 ; zh:N:kepribadian>个性
+ko:O:tiap-tiap orang>각자 ; zh:O:masing-masing>各自
+ko:O:tiap-tiap orang>각자 ; ja:N:setiap orang masing-masing>各自
+ko:A:mendasar>근본적이다 ; zh:N:dasar>根本
+ko:N:fondasi>기초 ; ja:N:dasar~ fondasi>基礎
+ko:V:membuka untuk umum>공개하다 ; zh:A:terbuka>公开
+ko:N:bersama-sama milik>공동 ; zh:A:bersama>共同
+ko:N:bersama-sama milik>공동 ; ja:N:kerja sama~ bersama>共同
+ko:N:pengelolaan usaha>경영 ; zh:V:mengelola>经营
+ko:N:pengelolaan usaha>경영 ; ja:N:manajemen~ pengelolaan>経営
+ko:O:benar saja atau apakah benar>과연 ; zh:O:memang>果然
+ko:A:pasti benar>확실하다 ; zh:O:memang>确实
+ko:A:pasti benar>확실하다 ; ja:A:pasti~ tentu>確実
+ko:A:pasti benar>확실하다 ; ja:A:pasti~ bisa dipercaya>確実な
+ko:A:aktif dan antusias>적극적이다 ; zh:A:positif>积极
+ko:V:berkonsentrasi>집중하다 ; zh:V:berkumpul>集中
+ko:V:berkonsentrasi>집중하다 ; ja:N:konsentrasi>集中
+ko:A:terpusat>집중적이다 ; zh:V:berkumpul>集中
+ko:A:terpusat>집중적이다 ; ja:N:konsentrasi>集中
+ko:A:sederhana tidak rumit>단순하다 ; zh:A:sederhana>单纯
+ko:A:sederhana tidak rumit>단순하다 ; ja:A:sederhana~ polos>単純
+ko:A:sederhana tidak rumit>단순하다 ; ja:A:sederhana~ naif>単純な
+ko:N:pembangunan konstruksi>건설 ; zh:V:membangun>建设
+ko:N:pertukaran budaya atau ilmu>교류 ; ja:N:pertukaran~ interaksi>交流
+ko:N:telekomunikasi>통신 ; zh:V:berkomunikasi>通信
+ko:N:telekomunikasi>통신 ; ja:N:komunikasi>通信
+ko:N:akses>접근 ; zh:V:mendekati>接近
+ko:N:akses>접근 ; ja:N:mendekat>接近
+ko:N:penggabungan>결합 ; zh:V:menggabungkan>结合
+ko:N:aliansi>연합 ; zh:V:menggabungkan>联合
+ko:N:aliansi>연합 ; ja:N:gabungan~ serikat>連合
+ko:N:keadaan darurat>비상 ; ja:A:darurat>非常
+ko:N:darurat>긴급 ; zh:A:darurat>紧急
+ko:N:pikiran atau semangat>정신 ; zh:N:semangat>精神
+ko:N:pikiran atau semangat>정신 ; zh:A:segar>精神
+ko:N:pikiran atau semangat>정신 ; ja:N:semangat~ jiwa>精神
+ko:N:bersifat batin>정신적 ; zh:N:semangat>精神
+ko:N:bersifat batin>정신적 ; zh:A:segar>精神
+ko:N:bersifat batin>정신적 ; ja:N:semangat~ jiwa>精神
+ko:N:pemandangan peristiwa>광경 ; ja:N:pemandangan>光景
+ko:N:adegan>장면 ; zh:N:pemandangan>场面
+ko:N:adegan>장면 ; ja:N:adegan~ situasi~ pemandangan>場面
+ko:N:keputusan>결정 ; zh:V:memutuskan>决定
+ko:N:keputusan>결정 ; ja:N:keputusan~ memutuskan>決定
+ko:N:keputusan>결정 ; ja:V:menetapkan~ memutuskan>決定する
+ko:O:sama sekali jangan>절대 ; zh:A:mutlak>绝对
+ko:N:kompetensi>실력 ; zh:N:kekuatan>实力
+ko:N:kompetensi>실력 ; ja:N:kemampuan nyata>実力
+ko:A:memuaskan>만족스럽다 ; zh:V:memuaskan>满足
+ko:A:memuaskan>만족스럽다 ; ja:N:puas>満足
+ko:N:kepuasan>만족 ; zh:V:memuaskan>满足
+ko:N:kepuasan>만족 ; ja:N:puas>満足
+ko:N:sarana media>매체 ; zh:N:media>媒体
+ko:N:usia resmi>연령 ; ja:N:usia>年齢
+ko:N:kaum tani>농민 ; ja:N:petani>農民
+ko:N:kaum tani>농민 ; zh:N:petani>农民
+ko:V:menilai lalu menyimpulkan>판단하다 ; zh:V:menilai>判断
+ko:V:menilai lalu menyimpulkan>판단하다 ; ja:N:penilaian~ keputusan>判断
+ko:N:kulit tubuh>피부 ; ja:N:kulit>皮膚
+ko:N:kulit tubuh>피부 ; zh:N:kulit>皮肤
+ko:V:menghancurkan>파괴하다 ; zh:V:merusak>破坏
+ko:N:penyebaran pemakaian>보급 ; ja:N:penyebaran>普及
+ko:V:mengamankan persediaan>확보하다 ; zh:V:memastikan>确保
+ko:A:positif>긍정적이다 ; ja:N:penegasan~ afirmasi~ positif>肯定
+ko:V:mengakui>인정하다 ; zh:V:memastikan>认定
+ko:N:misi>임무 ; zh:N:tugas>任务
+ko:N:perniagaan>상업 ; ja:N:perdagangan>商業
+ko:N:perniagaan>상업 ; zh:N:perdagangan>商业
+ko:V:naik suhu atau harga>상승하다 ; zh:V:naik>上升
+ko:A:serius atau parah>심각하다 ; zh:A:dalam>深刻
+ko:A:serius atau parah>심각하다 ; ja:A:serius>深刻
+ko:A:serius atau parah>심각하다 ; ja:A:parah~ serius>深刻な
+ko:N:kemenangan>승리 ; zh:V:menang>胜利
+ko:N:pembuatan film, produk>제작 ; zh:V:membuat>制作
+ko:N:pembuatan film, produk>제작 ; ja:N:produksi>製作
+ko:N:pembuatan film, produk>제작 ; ja:N:produksi~ pembuatan>製作
+ko:N:proses administrasi>수속 ; zh:N:prosedur>手续
+ko:O:setuju>찬성하다 ; zh:V:setuju>赞成
+ko:O:setuju>찬성하다 ; ja:N:setuju>賛成
+ko:N:otak kecerdasan>두뇌 ; zh:N:otak>头脑
+ko:N:harapan>희망 ; zh:V:berharap>希望
+ko:N:harapan>희망 ; ja:N:harapan~ keinginan>希望
+ko:V:mengharapkan>기대하다 ; zh:V:berharap>期待
+ko:V:mengharapkan>기대하다 ; ja:N:harapan>期待
+ko:N:lokasi kejadian>현장 ; zh:N:tempat kejadian>现场
+ko:N:lokasi kejadian>현장 ; ja:N:lokasi~ tempat kejadian>現場
+ko:A:cukup besar>상당하다 ; zh:O:cukup>相当
+ko:A:cukup besar>상당하다 ; ja:O:cukup~ setara>相当
+ko:A:efektif>효과적이다 ; ja:N:efek>効果
+ko:A:efektif>효과적이다 ; zh:N:efek>效果
+ko:N:pembentukan>형성 ; zh:V:membentuk>形成
+ko:N:format>형식 ; zh:N:bentuk>形式
+ko:N:format>형식 ; ja:N:format~ bentuk>形式
+ko:N:keberuntungan>행운 ; zh:A:beruntung>幸运
+ko:N:bernilai seni>예술적 ; ja:N:seni>芸術
+ko:N:bernilai seni>예술적 ; zh:N:seni>艺术
+ko:A:mengesankan>인상적이다 ; ja:N:kesan>印象
+ko:A:mengesankan>인상적이다 ; zh:N:kesan>印象
+ko:N:prakiraan>예보 ; zh:V:meramalkan>预报
+ko:N:kebenaran>진실 ; zh:A:nyata>真实
+ko:N:kebenaran>진실 ; ja:A:jujur~ lurus>真実な
+ko:N:kebenaran>진실 ; ja:A:jujur~ lurus~ sejati>真実な
+ko:N:resmi>정식 ; ja:A:resmi>正式
+ko:N:resmi>정식 ; zh:A:resmi>正式
+ko:N:resmi>정식 ; ja:A:resmi~ formil>正式な
+ko:V:berpendapat kuat>주장하다 ; zh:V:menganjurkan>主张
+ko:V:berpendapat kuat>주장하다 ; ja:N:pendapat~ argumen>主張
+ko:N:kondisi>상태 ; ja:N:kondisi~ keadaan>状態
+ko:V:termasuk>포함하다 ; zh:V:mengandung>包含
+ko:N:wajib militer>군대 ; ja:N:pasukan militer>軍隊
+ko:N:kejujuran>정직 ; ja:A:jujur>正直
+ko:N:kejujuran>정직 ; ja:A:jujur>正直な
+ko:A:tradisional>전통적이다 ; ja:N:tradisi>伝統
+ko:A:tradisional>전통적이다 ; zh:N:tradisi>传统
+ko:N:puncak gunung>정상 ; ja:N:puncak>頂上
+ko:N:persidangan>재판 ; ja:N:pengadilan>裁判
+ko:A:sangat besar>거대하다 ; zh:A:raksasa>巨大
+ko:A:sangat besar>거대하다 ; ja:A:raksasa~ sangat besar>巨大
+ko:N:sementara darurat>임시 ; zh:A:sementara>临时
+ko:N:sementara darurat>임시 ; ja:A:sementara~ luar biasa>臨時
+ko:N:makalah ilmiah atau skripsi>논문 ; zh:N:skripsi>论文
+ko:N:makalah ilmiah atau skripsi>논문 ; ja:N:makalah~ tesis>論文
+ko:N:deskripsi>묘사 ; zh:V:menggambarkan>描写
+ko:V:memeriksa>확인하다 ; zh:V:mengonfirmasi>确认
+ko:V:memeriksa>확인하다 ; ja:N:konfirmasi~ memastikan>確認
+ko:O:rajin>열심히 ; ja:A:antusias>熱心
+ko:O:rajin>열심히 ; zh:A:antusias>热心
+ko:O:rajin>열심히 ; ja:A:antusias~ rajin>熱心
+ko:N:misteri>신비 ; zh:A:misterius>神秘
+ko:N:jantung kota>도심 ; ja:N:pusat kota>都心
+ko:N:benda yang ada di sekitar>사물 ; zh:N:benda>事物
+ko:V:mengoperasi>수술하다 ; ja:N:operasi>手術
+ko:V:mengoperasi>수술하다 ; zh:N:operasi>手术
+ko:N:berat badan resmi>체중 ; ja:N:berat badan>体重
+ko:N:berat badan resmi>체중 ; zh:N:berat badan>体重
+ko:N:dongeng anak>동화 ; zh:N:dongeng>童话
+ko:V:berada>위치하다 ; zh:N:posisi>位置
+ko:V:berada>위치하다 ; ja:N:posisi~ tempat>位置
+ko:A:efisien>효율적이다 ; zh:N:efisiensi>效率
+ko:N:bersifat kejiwaan>심리적 ; ja:N:psikologi>心理
+ko:A:menarik>흥미롭다 ; ja:N:minat>興味
+ko:N:riset>연구 ; zh:V:meneliti>研究
+ko:A:wajib>의무적이다 ; ja:N:kewajiban>義務
+ko:N:prinsip kerja>원리 ; ja:N:prinsip>原理
+ko:N:ketua organisasi>회장 ; zh:N:ketua>会长
+ko:N:gabungan menyeluruh>종합 ; ja:N:gabungan~ perpaduan>総合
+ko:N:motivasi>동기 ; zh:N:motif>动机
+ko:N:motivasi>동기 ; ja:N:motivasi~ pendorong>動機
+ko:V:pulih>회복하다 ; zh:V:memulihkan>恢复
+ko:A:aktif>활발하다 ; zh:A:lincah>活泼
+ko:A:aktif>활발하다 ; ja:A:lincah~ aktif~ bersemangat>活発な
+ko:V:menolak permintaan>거절하다 ; zh:V:menolak>拒绝
+ko:N:padang pasir>사막 ; ja:N:gurun>砂漠
+ko:N:merek>상표 ; zh:N:merek dagang>商标
+ko:N:polusi>오염 ; zh:V:mencemari>污染
+ko:N:simbol>상징 ; zh:V:melambangkan>象征
+ko:V:meledak>폭발하다 ; zh:V:meletus>爆发
+ko:V:meledak>폭발하다 ; ja:N:ledakan>爆発
+ko:N:guncangan>충격 ; zh:V:menyerang>冲击
+ko:N:kaitan>관련 ; zh:V:berkaitan>关联
+ko:N:kaitan>관련 ; ja:N:hubungan~ keterkaitan>関連
+ko:N:sutradara>감독 ; ja:N:sutradara~ pelatih~ supervisor>監督
+ko:N:keuangan perbankan>금융 ; ja:N:keuangan>金融
+ko:N:telekomunikasi>통신 ; zh:N:komunikasi>通讯
+ko:N:ancaman>위협 ; zh:V:mengancam>威胁
+ko:A:religius>종교적이다 ; ja:N:agama>宗教
+ko:A:religius>종교적이다 ; zh:N:agama>宗教
+ko:V:menaruh perhatian>주목하다 ; ja:N:perhatian>注目
+ko:A:bebas>자유롭다 ; ja:N:kebebasan>自由
+ko:V:melanggar>위반하다 ; ja:N:pelanggaran>違反
+ko:N:permintaan pasar>수요 ; ja:N:permintaan>需要
+ko:N:wawancara kerja>면접 ; ja:N:wawancara>面接
+ko:N:gizi>영양 ; ja:N:nutrisi>栄養
+ko:V:menyemangati tim>응원하다 ; ja:N:dukungan>応援
+ko:N:pemandian air panas alami>온천 ; ja:N:mata air panas>温泉
+ko:N:reparasi>수리 ; ja:N:perbaikan>修理
+ko:V:pulih>회복하다 ; ja:N:pemulihan>回復
+ko:N:mata pelajaran sekolah>과목 ; ja:N:mata pelajaran>科目
+ko:V:memperingati>기념하다 ; ja:N:peringatan>記念
+ko:N:rasa ngeri>공포 ; ja:N:ketakutan>恐怖
+ko:V:bekerja sama>협력하다 ; ja:N:kerja sama>協力
+ko:N:kecenderungan umum>경향 ; ja:N:kecenderungan>傾向
+ko:A:realistis>현실적이다 ; ja:N:kenyataan>現実
+ko:A:realistis>현실적이다 ; zh:N:realita>现实
+ko:N:pencemaran lingkungan korea>공해 ; ja:N:polusi>公害
+ko:V:menukar>교환하다 ; ja:N:pertukaran>交換
+ko:V:menukar>교환하다 ; zh:V:bertukar>交换
+ko:V:mendiskriminasi>차별하다 ; ja:N:diskriminasi>差別
+ko:V:merujuk>참고하다 ; ja:N:referensi>参考
+ko:V:meninggal bahasa berita>사망하다 ; ja:N:kematian>死亡
+ko:V:menghabiskan>소비하다 ; ja:N:konsumsi>消費
+ko:V:menghabiskan>소비하다 ; zh:V:konsumsi>消费
+ko:N:tanda tangan resmi>서명 ; ja:N:tanda tangan>署名
+ko:N:sinyal>신호 ; ja:N:lampu lalu lintas>信号
+ko:V:merekomendasikan>추천하다 ; ja:N:rekomendasi>推薦
+ko:N:kelahiran agung>탄생 ; ja:N:kelahiran>誕生
+ko:N:daerah>지역 ; ja:N:wilayah>地域
+ko:V:mengusulkan>제안하다 ; ja:N:usulan>提案
+ko:V:menyerahkan dokumen>제출하다 ; ja:N:penyerahan>提出
+ko:V:menyerahkan dokumen>제출하다 ; ja:V:menyerahkan, mengumpulkan>提出する
+ko:N:elektronik>전자 ; ja:N:elektron>電子
+ko:N:elektronik>전자 ; zh:N:elektron>电子
+ko:N:penemuan yang sudah ada>발견 ; ja:N:penemuan>発見
+ko:V:introspeksi>반성하다 ; ja:N:introspeksi>反省
+ko:V:mengkritik>비판하다 ; ja:N:kritik>批判
+ko:N:kemenangan juara>우승 ; ja:N:juara>優勝
+ko:V:mempertimbangkan>고려하다 ; ja:N:pertimbangan>考慮
+ko:V:memiliki>소유하다 ; ja:N:kepemilikan>所有
+ko:V:mencapai>달성하다 ; ja:N:pencapaian>達成
+ko:N:surat tagihan>청구서 ; ja:N:tagihan>請求書
+ko:V:menghapus berkas>삭제하다 ; ja:V:menghapus>削除する
+ko:N:penghafalan>암기 ; ja:V:menghafal>暗記する
+ko:N:penghafalan>암기 ; ja:N:menghafal>暗記
+ko:O:pada akhirnya hasil>결국 ; zh:N:akhir cerita>结局
+ko:O:pada akhirnya hasil>결국 ; ja:O:akhirnya~ pada akhirnya>結局
+ko:N:sepasang kekasih>연인 ; ja:N:kekasih>恋人
+ko:N:satuan ukuran>단위 ; zh:N:tempat kerja>单位
+ko:N:satuan ukuran>단위 ; ja:N:satuan~ kredit>単位
+ko:N:kehidupan nyawa>생명 ; zh:N:kehidupan>生命
+ko:N:tempat duduk kendaraan, teater>좌석 ; ja:N:tempat duduk>座席
+ko:N:pengamatan>관찰 ; zh:V:mengamati>观察
+ko:N:pengamatan>관찰 ; ja:N:observasi~ pengamatan>観察
+ko:N:berturut-turut>연속 ; zh:O:berturut-turut>连续
+ko:N:berturut-turut>연속 ; ja:N:kesinambungan~ berturut-turut>連続
+ko:N:jalan>노선 ; zh:N:rute>路线
+ko:A:manusiawi>인간적이다 ; ja:N:manusia>人間
+ko:N:rutinitas>일상 ; zh:A:sehari-hari>日常
+ko:N:rutinitas>일상 ; ja:N:kehidupan sehari-hari>日常
+ko:N:produk buatan>제품 ; ja:N:produk>製品
+ko:V:menghasilkan>생산하다 ; zh:V:memproduksi>生产
+ko:V:menerapkan>적용하다 ; ja:N:penerapan>適用
+ko:N:sistem aturan>제도 ; ja:N:sistem>制度
+ko:N:sistem aturan>제도 ; zh:N:sistem>制度
+ko:N:khalayak ramai>대중 ; zh:N:publik>大众
+ko:N:senyum>미소 ; zh:V:tersenyum>微笑
+ko:N:kecerdasan>지능 ; zh:N:kecerdasan buatan>智能
+ko:N:kebakaran resmi>화재 ; ja:N:kebakaran>火災
+ko:N:rasa hormat>존경 ; zh:V:menghormati>尊敬
+ko:N:rasa hormat>존경 ; ja:N:hormat>尊敬
+ko:N:kapten>선장 ; zh:N:kapten kapal>船长
+ko:N:pengetahuan umum>상식 ; ja:N:akal sehat>常識
+ko:N:selera makan>식욕 ; zh:N:nafsu makan>食欲
+ko:N:rasa percaya>신뢰 ; ja:N:kepercayaan>信頼
+ko:N:proyek bangunan>공사 ; ja:N:pekerjaan konstruksi>工事
+ko:N:percobaan>실험 ; ja:N:eksperimen>実験
+ko:N:percobaan>실험 ; zh:V:eksperimen>实验
+ko:N:pelaksanaan program>실시 ; ja:N:pelaksanaan>実施
+ko:N:penetapan>지정 ; ja:N:penunjukan>指定
+ko:N:asal daerah, sekolah>출신 ; ja:N:asal usul>出身
+ko:N:tepat di depan>정면 ; ja:N:bagian depan>正面
+ko:V:membatasi>제한하다 ; ja:N:batasan>制限
+ko:V:memesan>주문하다 ; ja:N:pesanan>注文
+ko:V:menyelidiki>조사하다 ; ja:N:penelitian>調査
+ko:N:penerjemahan lisan>통역 ; ja:N:penerjemah lisan>通訳
+ko:N:penerjemahan lisan>통역 ; ja:V:menerjemahkan secara lisan>通訳する
+ko:N:penjahat>범인 ; ja:N:pelaku>犯人
+ko:N:prakiraan>예보 ; ja:N:ramalan cuaca>予報
+ko:N:selera makan>식욕 ; ja:N:nafsu>食欲
+ko:N:wasit>심판 ; ja:N:pengadilan~ wasit>審判
+ko:N:jalan kereta api>철도 ; ja:N:kereta api>鉄道
+ko:N:anak-anak resmi>아동 ; ja:N:anak-anak>児童
+ko:N:putra-putri>자녀 ; zh:N:anak-anak>子女
+ko:A:berkelas>고급스럽다 ; ja:N:kelas atas~ mahal>高級
+ko:N:daerah luar ibu kota>지방 ; ja:N:daerah>地方
+ko:N:jangka pendek korea>단기 ; zh:A:jangka pendek>短期
+ko:N:jangka pendek korea>단기 ; ja:N:jangka pendek>短期
+ko:N:sasaran>대상 ; zh:N:objek>对象
+ko:N:sasaran>대상 ; ja:N:objek~ target>対象
+ko:N:kasus kejadian>사건 ; zh:N:kejadian>事件
+ko:N:kasus kejadian>사건 ; ja:N:kejadian~ insiden>事件
+ko:N:penggerakan rencana>추진 ; zh:V:mendorong maju>推进
+ko:N:SMS atau aksara>문자 ; zh:N:tulisan>文字
+ko:A:profesional>전문적이다 ; zh:O:khusus>专门
+ko:A:profesional>전문적이다 ; ja:N:spesialis~ jurusan>専門
+ko:N:tanaman>식물 ; ja:N:tumbuhan>植物
+ko:N:tanaman>식물 ; zh:N:tumbuhan>植物
+ko:N:tidur istilah medis>수면 ; ja:N:tidur>睡眠
+ko:N:tugas pekerjaan>업무 ; zh:N:urusan bisnis>业务
+ko:N:pintu keluar>출구 ; ja:N:jalan keluar>出口
+ko:N:peralatan>장비 ; zh:N:perlengkapan>装备
+ko:N:polusi>오염 ; ja:N:pencemaran>汚染
+ko:N:zaman modern awal>근대 ; ja:N:era modern>近代
+ko:N:bahasa nasional pelajaran>국어 ; ja:N:bahasa nasional>国語
+ko:N:urusan kantor>사무 ; ja:N:administrasi>事務
+ko:V:memberikan suara>투표하다 ; ja:N:pemungutan suara>投票
+ko:N:istilah bidang>용어 ; ja:N:istilah>用語
+ko:N:kerja atau perburuhan>노동 ; ja:N:kerja>労働
+ko:N:bahan ajar>교재 ; zh:N:buku pelajaran>教材
+ko:N:pengobatan>치료 ; zh:V:mengobati>治疗
+ko:N:pengobatan>치료 ; ja:N:pengobatan~ mengobati>治療
+ko:V:bertugas menangani>담당하다 ; ja:N:penanggung jawab>担当
+ko:V:tetap terjaga>유지되다 ; ja:N:pemeliharaan>維持
+ko:N:publik umum>공공 ; zh:A:publik>公共
+ko:N:publik umum>공공 ; ja:N:umum~ publik>公共
+ko:N:harta kekayaan>재산 ; zh:N:harta>财产
+ko:N:harta kekayaan>재산 ; ja:N:harta~ aset>財産
+ko:N:bertingkat tinggi>고층 ; ja:N:tinggi>高層
+ko:N:ulasan penjelasan>해설 ; ja:N:penjelasan~ komentar>解説
+ko:N:jarak antara>간격 ; ja:N:selang~ jarak>間隔
+ko:N:kantor pemadam kebakaran>소방서 ; ja:N:stasiun pemadam kebakaran>消防署
+ko:A:bermutu tinggi>우수하다 ; ja:A:unggul>優秀
+ko:N:final terakhir>최종 ; ja:N:terakhir>最終
+ko:A:jangka panjang>장기적이다 ; ja:N:jangka panjang>長期
+ko:A:jangka panjang>장기적이다 ; zh:N:jangka panjang>长期
+ko:N:topik hangat>화제 ; ja:N:topik pembicaraan>話題
+ko:N:topik hangat>화제 ; zh:N:topik pembicaraan>话题
+ko:A:pribadi>개인적이다 ; zh:N:pribadi>个人
+ko:N:perorangan>개인 ; ja:N:individu>個人
+ko:N:perorangan>개인 ; zh:N:pribadi>个人
+ko:N:kantor pusat>본부 ; ja:N:markas besar>本部
+ko:N:kasih sayang>애정 ; ja:N:cinta~ kasih sayang>愛情
+ko:N:kestabilan>안정 ; ja:N:stabil>安定
+ko:N:tak disangka>의외 ; ja:A:tak terduga~ kejutan>意外
+ko:N:tak disangka>의외 ; zh:A:tidak terduga>意外
+ko:A:aneh>이상하다 ; ja:N:keabnormalan>異常
+ko:A:hanya sesaat>일시적이다 ; ja:N:jam satu~ sesaat>一時
+ko:N:sejenis>일종 ; ja:N:satu jenis>一種
+ko:O:untuk sementara ini>일단 ; ja:O:sekali~ untuk sementara>一旦
+ko:V:cocok sama persis>일치하다 ; ja:N:cocok~ sepakat>一致
+ko:N:operasional usaha>영업 ; ja:N:usaha~ penjualan>営業
+ko:N:permainan musik>연주 ; ja:N:pertunjukan musik>演奏
+ko:N:budi baik>은혜 ; ja:N:nikmat~ budi>恩恵
+ko:V:lulus ujian>합격하다 ; ja:N:lulus>合格
+ko:V:lulus ujian>합격하다 ; zh:A:lulus>合格
+ko:N:pihak atau bagian luar>외부 ; ja:N:pihak luar~ eksternal>外部
+ko:N:kesiapan mental>각오 ; ja:N:siap~ tekad>覚悟
+ko:N:cendekia peneliti>학자 ; ja:N:sarjana~ cendekiawan>学者
+ko:V:memperbesar>확대하다 ; ja:N:pembesaran~ perluasan>拡大
+ko:N:nilai penting>가치 ; ja:N:nilai~ harga>価値
+ko:N:jurusan kuliah>학과 ; ja:N:jurusan~ mata pelajaran>学科
+ko:A:aktif suka bergerak>활동적이다 ; ja:N:kegiatan~ aktivitas>活動
+ko:V:memanfaatkan dengan baik>활용하다 ; ja:N:pemanfaatan~ konjugasi>活用
+ko:N:menikmati karya seni>감상 ; ja:N:apresiasi~ penghargaan>鑑賞
+ko:O:sepenuhnya>완전히 ; ja:A:sempurna~ lengkap>完全
+ko:N:papan nama toko>간판 ; ja:N:papan nama~ tanda>看板
+ko:N:lembaga>기관 ; ja:N:lembaga~ mesin>機関
+ko:N:artikel berita>기사 ; ja:N:artikel~ berita>記事
+ko:A:berharga bernilai tinggi>귀중하다 ; ja:A:berharga~ langka>貴重
+ko:N:donasi>기부 ; ja:N:donasi~ sumbangan>寄付
+ko:N:keraguan tanda tanya>의문 ; ja:N:keraguan~ pertanyaan>疑問
+ko:O:secara drastis>급격히 ; ja:A:mendadak~ drastis>急激
+ko:O:dengan pesat>급속히 ; ja:A:cepat~ pesat>急速
+ko:N:batas wilayah>경계 ; ja:N:batas~ perbatasan>境界
+ko:N:yang sama-sama dimiliki>공통 ; ja:N:kesamaan~ umum>共通
+ko:N:wawasan umum>교양 ; ja:N:pendidikan~ budaya>教養
+ko:N:zona>구역 ; ja:N:wilayah~ area>区域
+ko:N:kombinasi>조합 ; ja:N:serikat~ koperasi>組合
+ko:N:kombinasi>조합 ; zh:V:kombinasi>组合
+ko:O:terus>계속 ; ja:N:kelanjutan~ meneruskan>継続
+ko:N:turun dari kendaraan>하차 ; ja:N:turun>下車
+ko:N:riasan wajah>화장 ; ja:N:rias wajah~ dandanan>化粧
+ko:N:pandangan>견해 ; ja:N:pendapat~ sudut pandang>見解
+ko:N:kunjungan belajar>견학 ; ja:N:kunjungan studi>見学
+ko:N:kesehatan>건강 ; ja:N:kesehatan~ sehat>健康
+ko:A:rendah hati>겸손하다 ; ja:N:rendah hati>謙遜
+ko:N:peninjauan>검토 ; ja:N:pertimbangan~ pembahasan>検討
+ko:N:pengajar kursus>강사 ; ja:N:pengajar~ dosen>講師
+ko:N:bersifat resmi>공식 ; ja:N:resmi~ formula>公式
+ko:V:tersusun dari>구성되다 ; ja:N:konstitusi~ komposisi>構成
+ko:V:mengganti yang lama>교체하다 ; ja:N:penggantian~ shift>交替
+ko:N:pernapasan>호흡 ; ja:N:pernapasan~ irama>呼吸
+ko:N:karya klasik>고전 ; ja:N:klasik~ sastra lama>古典
+ko:N:fotokopi>복사 ; ja:N:salinan~ fotokopi>複写
+ko:N:berstatus pelajar aktif>재학 ; ja:N:terdaftar di sekolah>在学
+ko:N:terendah>최저 ; ja:A:terendah~ terburuk>最低
+ko:V:menyusun tulisan>작성하다 ; ja:N:pembuatan>作成
+ko:N:penciptaan lagu>작곡 ; ja:N:komposisi musik>作曲
+ko:N:masa tertentu>시기 ; ja:N:periode~ musim>時期
+ko:N:pembayaran oleh pihak resmi>지급 ; ja:N:pembayaran~ pasokan>支給
+ko:N:sikap tubuh>자세 ; ja:N:sikap~ postur>姿勢
+ko:N:situasi genting>사태 ; ja:N:situasi~ keadaan>事態
+ko:N:terasa nyata>실감 ; ja:N:perasaan nyata>実感
+ko:V:mendominasi>지배하다 ; ja:N:penguasaan~ kontrol>支配
+ko:N:revisi>수정 ; ja:N:koreksi~ revisi>修正
+ko:N:kumpulan massa>집단 ; ja:N:kelompok~ massa>集団
+ko:N:sarana>수단 ; ja:N:cara~ sarana>手段
+ko:N:usia hidup>수명 ; ja:N:umur harapan hidup>寿命
+ko:N:momen>순간 ; ja:N:momen~ sekejap>瞬間
+ko:N:disabilitas>장애 ; ja:N:hambatan~ cacat>障害
+ko:N:uang hadiah>상금 ; ja:N:hadiah uang>賞金
+ko:N:gadis>소녀 ; ja:N:gadis remaja>少女
+ko:N:fokus>초점 ; ja:N:titik fokus>焦点
+ko:V:bertabrakan>충돌하다 ; ja:N:tabrakan~ konflik>衝突
+ko:N:produk pangan>식품 ; ja:N:produk makanan>食品
+ko:N:bahan pangan>식량 ; ja:N:perbekalan makanan>食糧
+ko:N:milik swasta>사립 ; ja:N:swasta>私立
+ko:N:melanjutkan sekolah>진학 ; ja:N:lanjut sekolah>進学
+ko:V:memeriksa pasien>진찰하다 ; ja:N:pemeriksaan medis>診察
+ko:A:berhati-hati memutuskan>신중하다 ; ja:A:hati-hati~ hemat>慎重
+ko:N:tokoh orang>인물 ; ja:N:tokoh~ orang>人物
+ko:N:arah karier>진로 ; ja:N:jurusan~ jalan hidup>進路
+ko:N:tingkat>수준 ; ja:N:standar~ taraf>水準
+ko:N:pembuatan film, produk>제작 ; ja:N:penciptaan>制作
+ko:N:penciptaan karya>창작 ; ja:N:penciptaan>創作
+ko:N:penciptaan karya>창작 ; zh:V:berkarya>创作
+ko:N:terbentuknya>성립 ; ja:N:terbentuk>成立
+ko:A:mutlak>절대적이다 ; ja:O:mutlak~ pasti>絶対
+ko:O:sama sekali jangan>절대 ; ja:O:mutlak~ pasti>絶対
+ko:N:pengoperasian alat>조작 ; ja:N:pengoperasian>操作
+ko:N:kerugian uang>손해 ; ja:N:kerusakan~ kerugian>損害
+ko:N:langkah penanganan>대책 ; ja:N:langkah~ strategi>対策
+ko:N:wakil pengganti>대리 ; ja:N:perwakilan~ wakil>代理
+ko:N:pertentangan>대립 ; ja:N:oposisi~ konflik>対立
+ko:N:posisi sikap>입장 ; ja:N:sudut pandang~ posisi>立場
+ko:N:orang lain tulisan>타인 ; ja:N:orang lain>他人
+ko:N:tahap>단계 ; ja:N:tahapan>段階
+ko:N:kedudukan>지위 ; ja:N:kedudukan~ status>地位
+ko:N:tepat sesudah>직후 ; ja:N:segera setelah>直後
+ko:A:berkala>정기적이다 ; zh:N:berkala>定期
+ko:N:kira-kira sebanyak>정도 ; ja:N:tingkat~ derajat>程度
+ko:A:tepat guna>적절하다 ; ja:A:tepat~ sesuai>適切
+ko:O:secara saksama>철저히 ; ja:N:menyeluruh>徹底
+ko:A:identik>동일하다 ; ja:A:identik~ sama>同一
+ko:N:pada hari itu juga>당일 ; ja:N:hari itu>当日
+ko:N:khusus istimewa>특수 ; ja:A:khusus~ istimewa>特殊
+ko:N:tertentu>특정 ; ja:N:menentukan khusus>特定
+ko:V:mulai bekerja di perusahaan>입사하다 ; ja:N:masuk kerja>入社
+ko:N:per tahun>연간 ; ja:N:tahunan~ periode setahun>年間
+ko:N:tahun penanggalan>연도 ; ja:N:tahun anggaran>年度
+ko:N:penerbitan>발행 ; ja:N:penerbitan~ penerbitan tiket>発行
+ko:N:cakupan>범위 ; ja:N:jangkauan~ lingkup>範囲
+ko:N:cakupan>범위 ; zh:N:jangkauan>范围
+ko:N:daerah sekitar>부근 ; ja:N:sekitar~ dekat>付近
+ko:O:dengan selamat>무사히 ; ja:A:selamat~ baik-baik saja>無事
+ko:N:harga barang kebutuhan>물가 ; ja:N:harga barang-barang>物価
+ko:N:zat>물질 ; ja:N:zat~ materi>物質
+ko:N:bersifat materi>물질적 ; ja:N:zat~ materi>物質
+ko:N:bidang>분야 ; ja:N:bidang~ lapangan>分野
+ko:A:damai>평화롭다 ; ja:N:damai>平和
+ko:V:merekrut anggota>모집하다 ; ja:N:penerimaan~ pengumpulan>募集
+ko:N:yang bersangkutan>본인 ; ja:N:orang itu sendiri>本人
+ko:N:identitas>신분 ; ja:N:status sosial>身分
+ko:N:di bawah batas>미만 ; ja:N:kurang dari>未満
+ko:V:mengabaikan>무시하다 ; ja:N:mengabaikan>無視
+ko:N:izin resmi mengemudi>면허 ; ja:N:izin~ sim>免許
+ko:N:peran>역할 ; ja:N:tugas~ peran>役割
+ko:N:satu-satunya yang ada>유일 ; ja:N:satu-satunya>唯一
+ko:V:menuntut>요구하다 ; ja:N:permintaan~ tuntutan>要求
+ko:N:komponen>요소 ; ja:N:unsur~ faktor>要素
+ko:N:ruang gerak>여유 ; ja:N:kelonggaran~ sisa waktu>余裕
+ko:V:mengerti>이해하다 ; ja:N:pemahaman~ pengertian>理解
+ko:N:kuliah di luar negeri>유학 ; ja:N:belajar di luar negeri>留学
+ko:A:dingin sikap>냉정하다 ; ja:A:tenang~ kepala dingin>冷静
+ko:N:rekaman suara>녹음 ; zh:V:merekam suara>录音
+ko:N:perdebatan sengit>논쟁 ; ja:N:kontroversi~ perdebatan>論争
+ko:V:memutuskan>결정하다 ; ja:V:menetapkan~ memutuskan>決定する
+ko:N:bayaran>임금 ; ja:N:gaji~ upah>賃金
+ko:V:tiba>도착하다 ; ja:V:sampai~ tiba>到着する
+ko:V:bertugas di tempat kerja>근무하다 ; ja:V:bekerja~ bertugas>勤務する
+ko:V:bertugas di tempat kerja>근무하다 ; ja:N:kerja~ tugas~ dinas~ bekerja~ bertugas~ berdinas>勤務
+ko:N:pertumbuhan>성장 ; ja:V:tumbuh berkembang>成長する
+ko:N:mahasiswa baru>신입생 ; ja:N:murid baru>新入生
+ko:N:banjir>홍수 ; ja:N:banjir~ air bah>洪水
+ko:N:korban>피해자 ; ja:N:korban yang menderita kerugian>被害者
+ko:N:kesetaraan>평등 ; ja:A:adil~ sama-rata>平等な
+ko:A:unik>독특하다 ; ja:A:khas~ unik~ khusus>独特な
+ko:A:murni>순수하다 ; ja:A:murni~ asli>純粋な
+ko:N:tingkat atas>고급 ; ja:A:berkelas~ bermutu tinggi>高級な
+ko:A:utama>주요하다 ; ja:A:pokok~ utama>主要な
+ko:A:nyata>실제적이다 ; ja:O:sesungguhnya~ kenyataannya>実際に
+ko:N:tayangan gambar>영상 ; ja:N:gambar pada layar>映像
+ko:N:beban>부담 ; ja:N:beban~ tanggung-jawab>負担
+ko:N:koleksi>수집 ; ja:N:pengumpulan~ koleksi>収集
+ko:N:penyedap rasa>조미료 ; ja:N:bumbu / penyedap>調味料
+ko:N:penyesuaian>조정 ; ja:V:menyesuaikan / mengatur>調整する
+ko:N:simpanan bank>예금 ; ja:V:menyimpan uang di bank>預金する
+ko:V:masuk sekolah>입학하다 ; ja:V:masuk sekolah/universitas>入学する
+ko:N:kehadiran di kelas>출석 ; ja:V:hadir, masuk (kelas)>出席する
+ko:N:ketidakhadiran>결석 ; ja:V:tidak hadir, absen>欠席する
+ko:N:jurusan>전공 ; ja:V:mengambil jurusan, memperdalam>専攻する
+ko:N:cuti kuliah>휴학 ; ja:V:cuti kuliah/sekolah>休学する
+ko:V:menerjemahkan>번역하다 ; ja:V:menerjemahkan (tulisan)>翻訳する
+ko:N:barang bekas pakai>중고 ; ja:N:barang bekas>中古
+ko:V:merapikan>정리하다 ; ja:V:merapikan, mengatur>整理する
+ko:N:pemasukan data>입력 ; ja:V:memasukkan (teks/data)>入力する
+ko:N:pertama kali dalam sejarah>최초 ; ja:O:pertama-tama, mulanya>最初に
+ko:N:ketegangan>긴장 ; ja:V:gugup, tegang>緊張する
+ko:A:gugup>긴장되다 ; ja:V:gugup, tegang>緊張する
+ko:N:penata rambut>미용사 ; ja:N:perias kecantikan>美容師
+ko:N:pengolahan makanan>조리 ; ja:N:masak~ memasak>調理
+ko:N:tantangan>도전 ; ja:N:tantangan~ cobaan~ menantang~ mencoba>挑戦
+ko:V:menantang diri>도전하다 ; ja:N:tantangan~ cobaan~ menantang~ mencoba>挑戦
+ko:N:sumber listrik>전원 ; ja:N:sumber tenaga listrik>電源
+ko:N:waktu bersamaan>동시 ; ja:O:bersamaan~ serempak>同時に
+ko:N:riwayat pendidikan>학력 ; ja:N:riwayat pendidikan~ latar belakang akademik>学歴
+ko:N:layar>화면 ; ja:N:layar~ gambar~ tampilan>画面
+ko:N:pos polisi>파출소 ; ja:N:tempat pengutusan/pengiriman>派出所
+ko:N:awak kabin>승무원 ; ja:N:awak pesawat [kapal~ kereta]>乗務員
+ko:N:tugas kuliah>과제 ; ja:N:①judul ②tugas~ masalah~ pokok persoalan>課題
+ko:N:perawatan>간호 ; ja:N:perawatan [orang sakit]~ merawat>看護
+ko:N:membawa serta>휴대 ; ja:N:bawa~ membawa>携帯
+ko:N:pulang ke tanah air>귀국 ; ja:N:pulang ke negeri sendiri~ pulang kampung>帰国
+ko:N:stamina>체력 ; ja:N:stamina~ kekuatan tubuh>体力
+ko:V:berhenti kerja atau purnatugas>퇴직하다 ; ja:N:pengunduran diri dari pekerjaan~ mengundurkan diri dari pekerjaan>退職
+ko:V:melampirkan>첨부하다 ; ja:N:lampiran~ melampirkan>添付
+ko:N:biaya administrasi>수수료 ; ja:N:uang jasa~ komisi>手数料
+ko:N:pendaftaran>등록 ; ja:N:registrasi~ pendaftaran~ meregistrasi>登録
+ko:V:memperkirakan>예상하다 ; ja:N:bayangan~ perkiraan~ membayangkan~ memperkirakan>予想
+ko:N:wilayah utara>북부 ; zh:N:bagian utara>北部
+ko:N:wilayah tengah>중부 ; zh:N:bagian tengah>中部
+ko:A:siap>준비되다 ; zh:V:bersiap>准备
+ko:V:mendaki>등산하다 ; zh:V:mendaki gunung>登山
+ko:N:keamanan sistem>보안 ; zh:N:satpam>保安
+ko:N:wilayah timur>동부 ; zh:N:bagian timur>东部
+ko:O:aneka>각종 ; zh:O:berbagai macam>各种
+ko:N:potong rambut pria>이발 ; zh:V:potong rambut>理发
+ko:N:wilayah selatan>남부 ; zh:N:bagian selatan>南部
+ko:N:sumber daya manusia unggul>인재 ; zh:N:talenta>人才
+ko:N:jumlah orang>인원 ; zh:N:personel>人员
+ko:N:wilayah barat>서부 ; zh:N:bagian barat>西部
+ko:N:cucu>손자 ; zh:N:cucu laki-laki>孙子
+ko:V:berinvestasi>투자하다 ; zh:V:investasi>投资
+ko:N:ekspor>수출 ; zh:V:output>输出
+ko:V:memprotes>항의하다 ; zh:V:protes>抗议
+ko:N:pemilihan umum>선거 ; zh:V:pemilihan>选举
+ko:A:cemburu>질투하다 ; zh:V:cemburu>嫉妒
+ko:N:keuangan>재정 ; zh:N:keuangan negara>财政
+eo:N:kecemburuan>ĵaluzo ; en:A:cemburu>jealous
+es:N:kecemburuan>los celos ; tl:A:cemburu>seloso
+tl:N:kecemburuan>selos ; es:A:cemburu>celoso
+pt:N:padang rumput>o pasto ; eo:N:padang penggembalaan>paŝtejo
+de:V:memosisikan>positionieren ; fr:N:posisi>la position
+en:O:dengan sukses>successfully ; nl:A:sukses>succesvol
+eo:A:indah seperti lukisan>pitoreska ; nl:A:indah bagai lukisan>pittoresk
+eo:V:menganggukkan>balanci ; fr:V:bergoyang>se balancer
+nl:V:merebus sebentar>blancheren ; en:V:menyeduh sebentar>blanch
+es:V:mengosongkan>vaciar ; pt:A:kosong>vazio
+en:O:dengan tekun>diligently ; eo:A:tekun>diligenta
+en:N:ketekunan>diligence ; eo:A:tekun>diligenta
+nl:N:perdagangan>de handel ; de:N:pedagang>der Händler
+en:N:pusat>centre ; de:A:pusat>zentral
+de:N:pusat>das Zentrum ; en:A:pusat>central
+en:V:memusatkan>centralize ; de:A:pusat>zentral
+nl:N:karya klasik>de klassieker ; en:A:klasik>classic ; de:N:karya klasik>der Klassiker ; ru:N:karya klasik>классика
+eo:N:kemenangan gemilang>triumfo ; en:N:kemenangan>triumph ; de:N:kemenangan>der Triumph
+eo:V:meraih kemenangan gemilang>triumfi ; en:N:kemenangan>triumph ; de:N:kemenangan>der Triumph
+en:N:penolong>helper ; eo:A:suka menolong>helpema
+nl:O:setengah>helft ; de:N:setengah>die Hälfte
+nl:N:kembang>de bloesem ; en:N:bunga mekar>blossom
+en:V:menghujat>blaspheme ; nl:N:penghujatan>de blasfemie
+fr:V:menyebabkan>causer ; en:N:penyebab>cause ; es:N:penyebab>la causa ; pt:N:penyebab>a causa ; eo:N:penyebab>kaŭzo ; es:V:menyebabkan>causar ; fr:N:penyebab>la cause ; pt:V:menyebabkan>causar ; eo:V:menyebabkan>kaŭzi
+nl:V:menulis>schrijven ; eo:N:tulisan>skribaĵo ; eo:N:tulisan>skribo
+fr:N:keamanan>la sécurité ; eo:A:aman>sekura
+en:V:mengamankan>secure ; fr:N:keamanan>la sécurité
+eo:N:kegiatan menulis>skribado ; nl:N:buku tulis>het schrift
+pt:N:karnaval brasil>o Carnaval ; en:N:karnaval>carnival ; es:N:karnaval>el carnaval ; eo:N:karnaval>karnevalo ; ru:N:karnaval>карнавал ; tr:N:karnaval>karnaval ; tl:N:karnaval>karnabal ; ar:N:karnaval>كَرْنَفَال
+eo:V:terbebas>liberi ; en:N:kebebasan>liberty ; fr:N:kebebasan>la liberté
+en:V:meliberalkan>liberalize ; de:A:liberal>liberal
+nl:N:kaum liberal>de liberaal ; de:A:liberal>liberal
+en:N:tenaga kerja>labor ; eo:A:pekerja keras>laborema
+en:N:sejarah>history ; nl:A:bersejarah>historisch ; pt:A:bersejarah>histórico ; es:N:sejarah>la historia ; pt:N:sejarah>a história
+en:O:berpotensi>potentially ; nl:N:potensi>het potentieel ; de:N:potensi>das Potenzial
+en:O:dengan gairah>passionately ; nl:A:penuh gairah>passioneel
+de:V:mengubah>sich verändern ; nl:N:perubahan>de verandering
+nl:N:tanggung jawab>de verantwoordelijkheid ; de:A:bertanggung jawab>verantwortlich
+de:N:tanggung jawab>die Verantwortung ; nl:A:bertanggung jawab>verantwoordelijk ; nl:A:bertanggung jawab>verantwoord
+en:N:tanggung jawab>responsibility ; fr:A:bertanggung jawab>responsable ; es:A:bertanggung jawab>responsable ; tl:A:bertanggung jawab>responsable ; fr:N:tanggung jawab>la responsabilité ; en:A:bertanggung jawab>responsible ; pt:A:bertanggung jawab>responsável ; es:N:tanggung jawab>la responsabilidad ; pt:N:tanggung jawab>a responsabilidade ; tl:N:tanggung jawab>responsibilidad
+nl:V:berubah>veranderen ; de:N:perubahan>die Veränderung
+en:V:mengenkripsi>encrypt ; nl:N:enkripsi>de encryptie
+de:V:menjual>verkaufen ; nl:N:penjualan>de verkoop
+fr:V:menjual>vendre ; pt:N:penjualan>a venda ; es:V:menjual>vender ; eo:V:menjual>vendi
+de:V:memalsukan>fälschen ; en:A:palsu>false ; eo:V:memalsukan>falsi ; pt:A:palsu>falso
+en:V:memalsukan>falsify ; ru:A:palsu>фальшивый
+en:V:memperbaiki>fix ; fr:A:tetap>fixe ; eo:A:tetap>fiksa
+eo:V:menetapkan>fiksi ; fr:A:tetap>fixe
+fr:V:menetapkan>fixer ; eo:A:tetap>fiksa
+en:V:menganalisis>analyze ; fr:N:analisis>l’analyse ; pt:N:analisis>a análise ; eo:N:analisis>analizo ; ru:N:analisis>анализ ; tr:N:analisis>analiz ; en:V:menganalisis>analyse ; fr:V:menganalisis>analyser ; en:N:analisis>analysis ; pt:V:menganalisis>analisar ; eo:V:menganalisis>analizi
+fr:N:petani>l’agriculteur ; en:N:pertanian>agriculture ; es:N:pertanian>la agricultura ; pt:N:pertanian>a agricultura ; tl:N:pertanian>agrikultura ; pt:N:petani>o agricultor ; fr:N:pertanian>l’agriculture
+de:N:orang yunani>der Grieche ; en:N:bahasa yunani>greek
+de:N:politik>die Politik ; nl:A:politik>politiek ; eo:N:politik>politiko ; tl:N:politik>politika ; de:A:politik>politisch
+fr:N:pintu>la porte ; pt:N:gerbang>o portão
+es:V:ikut serta>participar ; pt:N:peserta>o participante
+pt:V:ikut serta>participar ; es:N:peserta>el participante
+en:V:melindungi>protect ; fr:N:perlindungan>la protection ; pt:N:perlindungan>a proteção ; eo:N:perlindungan>protektado ; fr:V:melindungi>protéger ; es:V:melindungi>proteger ; eo:V:melindungi>protekti ; en:N:perlindungan>protection ; tl:V:melindungi>protektahan ; es:N:perlindungan>la protección
+en:V:mengoperasikan>operate ; nl:N:operasi>de operatie ; eo:N:operasi>operacio ; ru:N:operasi>операция
+fr:N:perlindungan>la protection ; en:A:melindungi>protective ; eo:N:perlindungan>protektado
+en:V:berdarah>bleed ; nl:N:darah>het bloed
+eo:V:berdarah>sangi ; pt:N:darah>o sangue
+pt:V:berdarah>sangrar ; eo:N:darah>sango
+en:O:sering>frequently ; nl:A:sering>frequent ; de:A:sering>frequent ; fr:A:sering>fréquent ; es:A:sering>frecuente ; pt:A:sering>frequente
+es:V:gagal>fracasar ; pt:N:kegagalan>o fracasso
+pt:V:gagal>fracassar ; es:N:kegagalan>el fracaso
+eo:O:di luar>ekstere ; en:N:bagian luar>exterior
+pt:V:menghukum>castigar ; es:N:hukuman>el castigo
+nl:V:menghukum>straffen ; de:N:hukuman>die Strafe
+eo:O:ke arah luar>eksteren ; en:A:luar>external
+en:V:menenangkan>tranquilize ; es:A:tenang>tranquilo ; pt:A:tenang>tranquilo
+es:V:menenangkan>calmar ; en:A:tenang>calm ; nl:A:tenang>kalm ; fr:A:tenang>calme
+eo:V:mengubah bentuk>transformi ; en:V:mengubah>transform
+nl:V:berlatih>trainen ; de:N:pelatih>der Trainer
+de:V:berlatih>trainieren ; nl:N:pelatih>de trainer
+es:V:menyiarkan>transmitir ; pt:N:siaran>a transmissão
+pt:V:menyiarkan>transmitir ; es:N:siaran>la transmisión
+pt:N:pelatih>o treinador ; eo:N:kegiatan latihan>trejnado
+en:N:tirani>tyranny ; eo:N:tiran>tirano ; nl:N:tirani>de tyrannie
+es:V:mengangkut>transportar ; de:N:pengangkutan>der Transport ; pt:V:mengangkut>transportar ; eo:V:mengangkut>transporti
+nl:V:bertakhta>tronen ; eo:N:takhta>trono
+pt:N:saksi>a testemunha ; en:N:kesaksian>testimony
+de:V:menghubungkan>verbinden ; nl:N:hubungan>het verband
+nl:N:hubungan>het verband ; de:A:terhubung>verbunden (mit + D.)
+de:V:memperbaiki>sich verbessern ; nl:N:perbaikan>de verbetering
+en:V:memperbaiki>ameliorate ; fr:N:perbaikan>l’amélioration
+nl:V:melarang>verbieden ; de:N:larangan>das Verbot
+de:V:melarang>verbieten ; nl:N:larangan>het verbod
+en:V:melarang>interdict ; fr:N:larangan>l’interdiction
+nl:N:lukisan fresko>het fresco ; en:N:lukisan dinding>fresco
+pt:N:minyak zaitun>o azeite ; es:N:minyak>el aceite
+en:V:berkomunikasi>communicate ; fr:N:komunikasi>la communication ; es:N:komunikasi>la comunicación ; pt:N:komunikasi>a comunicação ; fr:V:berkomunikasi>communiquer
+en:V:berkomunikasi>communicate ; eo:N:sarana komunikasi>komunikilo ; fr:V:berkomunikasi>communiquer ; es:V:berkomunikasi>comunicarse
+fr:V:berkomentar>commenter ; en:N:komentar>commentary ; es:V:berkomentar>comentar ; pt:V:berkomentar>comentar ; ru:V:berkomentar>комментировать ; en:V:berkomentar>comment ; nl:N:komentar>het commentaar ; de:N:komentar>der Kommentar ; es:N:komentar>el comentario ; pt:N:komentar>o comentário ; ru:N:komentar>комментарий ; tl:N:komentar>komento
+nl:O:untuk sementara>voorlopig ; de:A:sementara>vorläufig
+en:O:di seluruh dunia>worldwide ; nl:A:di seluruh dunia>wereldwijd
+pt:O:pasti>certamente ; en:N:kepastian>certainty
+en:V:memperpendek>shorten ; ru:N:celana pendek>шорты
+es:V:menggunakan>usar ; de:N:pengguna>der User ; pt:N:pengguna>o usuário ; pt:V:menggunakan>usar ; es:N:pengguna>el usuario
+pt:V:berkeringat>suar ; fr:N:keringat>la sueur
+en:V:berkeringat>sweat ; eo:N:keringat>ŝvito ; nl:V:berkeringat>zweten ; de:V:berkeringat>schwitzen
+ru:N:format>формат ; de:N:bentuk>die Form ; fr:N:bentuk>la forme ; pt:N:bentuk>a forma ; eo:N:bentuk>formo
+eo:V:berfermentasi>fermenti ; nl:N:fermentasi>de fermentatie
+en:V:memukul>strike ; eo:V:melakukan mogok kerja>striki
+nl:V:menyetor>storten ; de:V:jatuh>stürzen
+de:V:memperkuat>stärken ; nl:A:kuat>sterk
+de:V:memperkuat>stärken ; nl:O:semoga kuat>sterkte
+en:O:dengan ketat>strictly ; nl:A:ketat>strikt ; de:A:ketat>strikt
+de:N:kaus kaki>der Strumpf ; eo:N:calcetin pendek>ŝtrumpeto
+eo:N:astronomi>astronomio ; en:N:astronom>astronomer ; en:N:astronom>astronomer's
+de:V:menatap tajam>starren ; en:V:menatap>stare
+en:V:mengasingkan>estrange ; pt:A:asing>estrangeiro
+en:V:mengasingkan>estrange ; pt:N:orang asing>o estrangeiro
+en:A:stres>stressed ; fr:A:menegangkan>stressant
+de:N:stres>der Stress ; en:A:stres>stressed
+nl:N:hukuman>de straf ; ru:N:denda>штраф ; de:N:hukuman>die Strafe
+de:N:arus listrik>der Strom ; nl:N:arus>de stroom
+de:V:berbadai>stürmen ; nl:V:badai>stormen
+nl:V:badai>stormen ; eo:N:badai kecil>ŝtormeto
+de:V:mogok kerja>streiken ; eo:V:melakukan mogok kerja>striki
+eo:V:melakukan mogok kerja>striki ; de:N:mogok kerja>der Streik
+fr:V:memukul>frapper ; eo:N:pukulan>frapo
+en:N:wali kota>mayor ; fr:N:balai kota>la mairie
+nl:N:perbatasan>de grens ; de:N:batas>die Grenze
+eo:N:butiran>grajno ; fr:N:biji>la graine
+en:O:secara universal>universally ; nl:A:universal>universeel ; de:A:universal>universell
+nl:V:membobol>inbreken ; de:N:pembobolan>der Einbruch
+fr:V:memisahkan>séparer ; es:A:terpisah>separado ; pt:A:terpisah>separado ; es:V:memisahkan>separar ; pt:V:memisahkan>separar ; eo:V:memisahkan>separi
+nl:V:menyebarkan>spreiden ; en:V:menyebar>spread
+fr:V:berpisah>se séparer ; es:A:terpisah>separado ; pt:A:terpisah>separado ; es:V:berpisah>separarse
+en:N:semangat>spirit ; eo:N:roh>spirito
+es:V:mengatasi>superar ; eo:O:di atas>super ; eo:O:di atas>supre ; pt:V:mengatasi>superar
+de:V:menyemburkan>spritzen ; eo:V:menyembur>ŝpruci
+en:N:semprotan>spray ; de:N:penyemprot grafiti>der Sprayer
+de:V:menyemburkan>spritzen ; eo:N:semburan>ŝpruco
+es:N:semangat>el entusiasmo ; fr:A:bersemangat>enthousiaste ; ru:N:semangat>энтузиазм
+en:N:semangat>fervor ; eo:A:bersemangat>fervora
+nl:V:bersantai>ontspannen ; de:A:santai>entspannt
+pt:V:bersantai>relaxar ; en:A:santai>relaxed
+fr:N:polisi>le policier ; pt:N:petugas polisi>o policial ; es:N:polisi>el policía
+nl:N:pergelangan tangan>de pols ; en:N:denyut nadi>pulse ; pt:N:pergelangan tangan>o pulso ; de:N:denyut nadi>der Puls ; eo:N:denyut nadi>pulso
+en:O:secara lokal>locally ; nl:A:lokal>lokaal ; fr:A:lokal>local ; es:A:lokal>local ; pt:A:lokal>local ; tl:A:lokal>lokal
+en:O:secara tidak langsung>indirectly ; nl:A:tidak langsung>indirect ; fr:A:tidak langsung>indirect
+tr:O:jarang>nadiren ; ar:A:jarang>نَادِر
+en:V:mengkritik>criticize ; tl:N:kritik>kritisismo
+fr:V:mengkritik>critiquer ; nl:N:kritik>de kritiek ; de:N:kritik>die Kritik ; es:N:kritik>la crítica ; pt:N:kritik>a crítica ; ru:N:kritik>критика ; es:V:mengkritik>criticar ; fr:N:kritik>la critique ; pt:V:mengkritik>criticar ; eo:V:mengkritik>kritiki ; ru:V:mengkritik>критиковать
+en:O:secara kritis>critically ; fr:A:kritis>critique ; es:A:kritis>crítico ; pt:A:kritis>crítico ; tl:A:kritis>kritikal
+es:N:kebun buah>el huerto ; pt:N:kebun>a horta
+es:V:melukis>pintar ; fr:N:pelukis>le peintre ; pt:V:melukis>pintar
+es:N:tukang listrik>el electricista ; en:N:listrik>electricity ; eo:N:tukang listrik>elektristo
+ru:N:tukang listrik>электрик ; eo:N:listrik>elektro ; tr:N:listrik>elektrik
+eo:N:susu>lakto ; es:N:produk susu>el lácteo
+ru:N:tukang listrik>электрик ; en:A:listrik>electric ; es:A:listrik>eléctrico
+eo:N:pembangkit listrik>elektrejo ; en:A:listrik>electric
+en:V:mengalirkan listrik>electrify ; nl:N:tukang listrik>de elektricien ; ru:N:tukang listrik>электрик
+ru:N:tukang listrik>электрик ; eo:N:pembangkit listrik>elektrejo
+en:N:alternatif>alternative ; de:A:alternatif>alternativ ; nl:N:alternatif>het alternatief ; fr:N:alternatif>l’alternative ; pt:N:alternatif>a alternativa ; ru:N:alternatif>альтернатива ; tr:N:alternatif>alternatif ; tl:N:alternatif>alternatibo
+nl:V:menelepon>telefoneren ; eo:N:buku telepon>telefonlibro ; de:V:menelepon>telefonieren
+de:V:menelepon>telefonieren ; nl:N:nomor telepon>het telefoonnummer
+es:V:membeli>comprar ; pt:N:pembelian>a compra
+pt:V:membeli>comprar ; es:N:pembelian>la compra
+eo:V:berkemah>kampi ; en:N:perkemahan>camp ; tr:N:perkemahan>kamp ; tl:N:perkemahan>kampo
+nl:N:daya komputasi>de rekenkracht ; de:N:daya hitung>die Rechenkraft
+eo:V:memerintahkan>ordoni ; es:N:perintah>la orden
+en:O:tepat>exactly ; fr:A:tepat>exact ; es:A:tepat>exacto
+en:O:secara eksklusif>exclusively ; de:A:eksklusif>exklusiv
+en:N:air terjun kecil>cascade ; fr:N:air terjun>la cascade ; es:N:air terjun>la cascada
+nl:N:kram otot>de kramp ; en:N:kram>cramp ; de:N:kram>der Krampf
+nl:V:memeriksa>controleren ; de:N:pemeriksaan>die Kontrolle
+de:V:memeriksa>kontrollieren ; nl:N:pemeriksaan>de controle
+eo:V:memuaskan>kontentigi ; tl:A:puas>kontento
+fr:V:memuaskan>satisfaire ; en:A:puas>satisfied ; es:V:memuaskan>satisfacer ; pt:V:memuaskan>satisfazer ; en:V:memuaskan>satisfy ; fr:A:puas>satisfait ; es:A:puas>satisfecho ; pt:A:puas>satisfeito
+en:N:kuantitas>quantity ; pt:N:jumlah uang>a quantia
+nl:V:mengontrak>contracteren ; en:N:kontrak>contract ; eo:N:kontrak>kontrakto
+pt:N:jumlah uang>a quantia ; fr:N:jumlah>la quantité
+en:V:berkontribusi>contribute ; fr:N:kontribusi>la contribution ; es:N:kontribusi>la contribución ; pt:N:kontribusi>a contribuição ; tl:N:kontribusi>kontribusyon ; fr:V:berkontribusi>contribuer ; es:V:berkontribusi>contribuir
+de:N:pemeriksaan>die Kontrolle ; nl:N:pemeriksa>de controleur
+en:O:dengan benar>correctly ; de:A:benar>korrekt
+eo:V:mengoreksi>korekti ; nl:N:koreksi>de correctie ; de:N:koreksi>die Korrektur
+nl:O:ke arah>richting ; de:N:arah>die Richtung
+en:V:bereaksi>react ; ru:N:reaksi>реакция
+fr:V:bereaksi>réagir ; eo:N:reaksi>reago ; pt:V:bereaksi>reagir
+es:V:bereaksi>reaccionar ; tl:N:reaksi>reaksiyon
+nl:N:tersangka>de verdachte ; de:N:sangkaan>die Verdacht
+nl:N:tersangka>de verdachte ; de:N:sangka>der Verdacht
+en:V:ditakdirkan>destine ; fr:N:takdir>le destin ; es:N:takdir>el destino ; pt:N:takdir>o destino
+fr:V:membedakan>distinguer ; en:A:berbeda jelas>distinct ; es:V:membedakan>distinguir ; pt:V:membedakan>distinguir ; eo:V:membedakan>distingi
+ru:N:kebenaran>правда ; eo:A:benar>prava
+en:V:mencegah>prevent ; pt:N:pencegahan>a prevenção
+eo:V:membuktikan>pruvi ; fr:N:bukti>la preuve
+en:V:membuktikan>prove ; eo:N:bukti>pruvo ; fr:V:membuktikan>prouver
+de:V:membuktikan>beweisen ; nl:N:bukti>het bewijs
+nl:V:membuktikan>bewijzen ; de:N:bukti>der Beweis
+de:N:kehidupan pribadi>das Privatleben ; en:A:pribadi>private
+en:O:secara pribadi>privately ; de:A:pribadi>privat ; eo:A:pribadi>privata
+en:O:secara pribadi>privately ; de:N:kehidupan pribadi>das Privatleben
+nl:V:menggantung>hangen ; en:V:bergantung>hinge ; de:V:menggantung>hängen
+en:V:menangkap>arrest ; ru:N:penangkapan>арест ; eo:V:menangkap>aresti
+en:N:perdagangan>commerce ; eo:N:barang dagangan>komercaĵo ; fr:N:perdagangan>le commerce ; es:N:perdagangan>el comercio ; pt:N:perdagangan>o comércio
+en:V:melambangkan>symbolize ; de:N:simbol>das Symbol ; fr:N:simbol>le symbole ; es:N:simbol>el símbolo ; pt:N:simbol>o símbolo ; eo:N:simbol>simbolo ; tl:N:simbol>simbolo
+eo:V:terbang>flugi ; de:N:penerbangan>der Flug
+tl:N:balai kota>munisipyo ; en:A:kota praja>municipal
+eo:V:berbohong>mensogi ; fr:N:kebohongan>le mensonge
+fr:N:kebohongan>le mensonge ; eo:A:bohong>mensoga
+fr:N:kesedihan>la tristesse ; eo:A:sedih>trista ; es:N:kesedihan>la tristeza ; pt:N:kesedihan>a tristeza
+de:V:hujan es>hageln ; nl:N:hujan es>de hagel
+eo:O:dengan serius>serioze ; en:A:serius>serious
+eo:V:melukai>vundi ; de:N:luka>die Wunde
+de:N:tenaga angin>die Windkraft ; nl:N:kekuatan angin>de windkracht
+en:V:menyiapkan>prepare ; pt:N:persiapan>a preparação ; fr:V:menyiapkan>préparer ; es:V:menyiapkan>preparar ; eo:V:menyiapkan>prepari
+en:V:mengusulkan>propose ; pt:N:usulan>a proposta
+eo:N:kutu lompat>pulgo ; es:N:kutu>la pulga ; pt:N:kutu>a pulga
+en:V:meluncur>glide ; nl:A:licin>glad
+eo:V:meluncur>gliti ; de:A:licin>glatt
+ar:N:kegembiraan>فَرَح ; de:A:gembira>froh
+nl:V:membandingkan>vergelijken ; de:N:pembanding>der Vergleich
+en:V:menghina>insult ; eo:N:penghinaan>insulto ; fr:V:menghina>insulter ; pt:V:menghina>insultar
+nl:V:menyambung>aansluiten ; de:N:sambungan>der Anschluss
+nl:V:bernyanyi>zingen ; de:N:lagu>der Song
+en:V:memuji>laud ; eo:N:pujian>laŭdo
+fr:N:keberuntungan>la chance ; tr:A:beruntung>şanslı
+de:N:perancangan>die Konzeption ; fr:N:konsep>le concept ; es:N:konsep>el concepto ; tl:N:konsep>konsepto
+eo:V:menyetujui>konsenti ; en:N:persetujuan>consent
+en:V:berkonsultasi>consult ; pt:N:nasihat>o conselho ; eo:N:nasihat>konsilo ; fr:V:berkonsultasi>consulter ; es:V:berkonsultasi>consultar
+fr:V:berkonsultasi>consulter ; es:N:konsultasi>la consulta ; pt:N:konsultasi>a consulta ; es:V:berkonsultasi>consultar
+tl:V:membatalkan>kanselahin ; en:N:pembatalan>cancellation
+fr:N:kesadaran>la conscience ; en:A:sadar>conscious ; pt:A:sadar>consciente ; es:N:kesadaran>la conciencia
+en:V:menghibur>console ; eo:N:penghiburan>konsolo ; fr:V:menghibur>consoler ; es:V:menghibur>consolar ; pt:V:menghibur>consolar
+en:V:mengonsumsi>consume ; de:N:konsumsi>der Konsum ; es:N:konsumsi>el consumo ; pt:N:konsumsi>o consumo ; de:V:mengonsumsi>konsumieren ; fr:V:mengonsumsi>consommer ; es:V:mengonsumsi>consumir ; pt:V:mengonsumsi>consumir ; eo:V:mengonsumsi>konsumi
+de:V:mengonsumsi>konsumieren ; nl:V:mengkonsumsi>consumeren ; es:V:mengonsumsi>consumir ; pt:V:mengonsumsi>consumir ; eo:V:mengonsumsi>konsumi
+nl:V:berkonsentrasi>zich concentreren ; pt:N:konsentrasi>a concentração ; de:V:berkonsentrasi>sich konzentrieren ; fr:V:berkonsentrasi>se concentrer ; es:V:berkonsentrasi>concentrarse
+nl:V:mengkonsumsi>consumeren ; de:N:konsumsi>der Konsum ; es:N:konsumsi>el consumo ; pt:N:konsumsi>o consumo
+en:O:akibatnya>consequently ; de:N:akibat>die Konsequenz
+en:O:cukup banyak>considerably ; fr:A:cukup besar>considérable ; es:A:cukup besar>considerable ; pt:A:cukup besar>considerável
+en:V:menyimpulkan>conclude ; nl:N:kesimpulan>de conclusie ; fr:V:menyimpulkan>conclure ; es:V:menyimpulkan>concluir ; pt:V:menyimpulkan>concluir ; eo:V:menyimpulkan>konkludi ; pt:N:kesimpulan>a conclusão ; nl:V:menyimpulkan>concluderen ; eo:N:kesimpulan>konkludo
+nl:V:bersaing>concurreren ; eo:N:persaingan>konkuro ; de:V:bersaing>konkurrieren
+en:V:menghubungkan>connect ; pt:N:koneksi>a conexão ; es:V:menghubungkan>conectar ; en:N:koneksi>connection ; pt:V:menghubungkan>conectar
+fr:N:pesaing>le concurrent ; nl:N:persaingan>de concurrentie ; pt:N:pesaing>o concorrente ; ru:N:pesaing>конкурент ; nl:N:pesaing>de concurrent ; de:N:persaingan>die Konkurrenz ; pt:N:persaingan>a concorrência ; ru:N:persaingan>конкуренция
+nl:V:mengekspor>exporteren ; en:N:ekspor>export ; de:N:ekspor>der Export ; pt:N:ekspor>a exportação ; ru:N:ekspor>экспорт
+fr:V:menjelaskan>expliquer ; pt:N:penjelasan>a explicação ; es:V:menjelaskan>explicar ; eo:V:menjelaskan>ekspliki
+en:V:mengungkapkan>express ; fr:N:ekspresi>l’expression ; pt:N:ekspresi>a expressão ; tl:N:ekspresi>ekspresyon ; es:V:mengungkapkan>expresar ; en:N:ekspresi>expression ; pt:V:mengungkapkan>expressar
+en:O:kecuali>except ; fr:N:pengecualian>l’exception ; es:O:kecuali>excepto ; en:N:pengecualian>exception
+es:V:menjelajahi>explorar ; en:N:penjelajah>explorer ; pt:V:menjelajahi>explorar
+de:V:bereksperimen>experimentieren ; eo:N:eksperimen>eksperimento
+eo:V:menghargai>prezi ; en:N:hadiah>prize
+en:V:menekan>press ; pt:N:tekanan>a pressão
+es:V:menekan>presionar ; fr:N:tekanan>la pression ; tl:N:tekanan>presyon
+nl:V:menekan>drukken ; de:N:tekanan>der Druck
+en:N:kepribadian>personality ; nl:A:pribadi>persoonlijk ; de:A:pribadi>persönlich ; fr:A:pribadi>personnel ; es:A:pribadi>personal ; tl:A:pribadi>personal
+en:O:secara pribadi>personally ; pt:N:kepribadian>a personalidade
+eo:V:menghargai>prezi ; en:N:harga>price ; es:N:harga>el precio
+fr:V:melestarikan>préserver ; pt:N:pelestarian>a preservação
+es:A:licik>astuto ; en:A:cerdik>astute
+en:N:statistik>statistics ; de:A:statistik>statistisch ; fr:N:statistik>la statistique ; ru:N:statistik>статистика
+en:N:statistik>statistics ; de:N:ahli statistik>der Statistiker
+de:N:potongan pakaian>das Kleidungsstück ; nl:N:pakaian>het kledingstuk
+nl:N:kondisi fisik>de conditie ; en:N:kondisi>condition ; fr:N:kondisi>la condition
+eo:N:warga kota>urbano ; en:A:perkotaan>urban ; de:A:perkotaan>urban
+nl:N:pelanggan>de abonnee ; eo:N:langganan>abono
+fr:N:isyarat>le geste ; de:N:gerak isyarat>die Geste ; es:N:isyarat>el gesto ; pt:N:isyarat>o gesto
+eo:N:gerak tangan>gesto ; de:N:gerak isyarat>die Geste
+eo:V:menyuntik vaksin>vaksini ; en:N:vaksin>vaccine ; nl:N:vaksin>het vaccin
+en:V:mengukur>measure ; eo:N:ukuran>mezuro ; fr:V:mengukur>mesurer
+fr:V:mengukur>mesurer ; eo:N:kegiatan mengukur>mezurado
+fr:V:masuk>entrer ; en:N:pintu masuk>entry ; es:V:masuk>entrar ; pt:V:masuk>entrar
+en:N:alam>nature ; fr:A:alami>naturel ; es:A:alami>natural ; pt:A:alami>natural ; eo:A:alami>natura ; es:N:alam>la naturaleza ; en:A:alami>natural ; pt:N:alam>a natureza ; eo:N:alam>naturo
+en:O:secara alami>naturally ; es:N:alam>la naturaleza
+en:N:usaha>enterprise ; fr:N:perusahaan>l’entreprise
+eo:N:perusahaan>entrepreno ; fr:N:pengusaha>l’entrepreneur
+eo:V:tertarik>interesi ; ru:V:menarik>интересный
+es:V:tertarik>interesarse ; nl:A:menarik>interessant
+en:O:secara alami>naturally ; fr:A:alami>naturel ; es:A:alami>natural ; pt:A:alami>natural ; tl:A:alami>natural
+en:V:melarang>interdict ; de:A:dilarang>untersagt
+es:V:tertarik>interesarse ; nl:V:menarik minat>interesseren ; eo:V:tertarik>interesi ; fr:V:menarik minat>intéresser
+es:V:menenangkan>calmar ; nl:N:ketenangan>de kalmte
+nl:V:patah>breken ; de:V:mematahkan>brechen
+de:V:mematahkan>brechen ; nl:N:patahan>de breuk
+eo:V:menyaring>filtri ; en:N:saringan>filter
+eo:V:merusak>difekti ; nl:A:rusak>defect ; de:A:rusak>defekt
+nl:V:berdiskusi>discussiëren ; de:N:diskusi>die Diskussion
+nl:V:mengembalikan>retourneren ; en:V:kembali>return
+fr:V:mengembangkan>développer ; en:N:pengembang>developer
+eo:N:juri>ĵurio ; de:N:dewan juri>die Jury
+de:V:mengembangkan>entwickeln ; nl:N:perkembangan>de ontwikkeling
+fr:N:tanggung jawab>la responsabilité ; pt:N:penanggung jawab>o responsável
+en:A:terhormat>respectable ; de:A:penuh hormat>respektvoll ; fr:A:terhormat>respectable ; pt:A:terhormat>respeitável
+nl:V:menghormati>respecteren ; fr:A:terhormat>respectable ; de:V:menghormati>respektieren
+de:A:awalnya>ursprünglich ; nl:A:asli>oorspronkelijk
+en:N:rasa hormat>respect ; de:N:hormat>der Respekt ; fr:N:rasa hormat>le respect ; eo:N:hormat>respekto ; es:N:rasa hormat>el respeto ; pt:N:rasa hormat>o respeito
+es:V:menghormati>respetar ; fr:N:rasa hormat>le respect ; pt:V:menghormati>respeitar ; fr:V:menghormati>respecter ; es:N:rasa hormat>el respeto ; pt:N:rasa hormat>o respeito
+eo:V:menghormati>respekti ; de:N:hormat>der Respekt
+nl:V:melaporkan>rapporteren ; eo:N:laporan>raporto
+eo:V:melaporkan>raporti ; nl:N:laporan>het rapport
+en:V:mewakili>represent ; eo:N:perwakilan>reprezentanto ; fr:V:mewakili>représenter ; es:N:perwakilan>el representante ; pt:N:perwakilan>o representante ; es:V:mewakili>representar ; pt:V:mewakili>representar ; eo:V:mewakili>reprezenti
+en:V:mengisi ulang>recharge ; es:V:mengisi daya>recargar
+en:V:menyerang>attack ; ru:N:serangan>атака ; fr:V:menyerang>attaquer ; es:V:menyerang>atacar ; pt:V:menyerang>atacar ; eo:V:menyerang>ataki
+eo:N:naluri>instinkto ; nl:A:naluri>instinctief
+eo:N:naluri>instinkto ; de:A:berdasarkan naluri>instinktiv
+de:V:memastikan>versichern ; nl:N:asuransi>de verzekering
+en:N:versi>version ; eo:N:bait>versio ; de:N:versi>die Version
+en:N:bait puisi>verse ; eo:N:bait>versio
+fr:V:iri>envier ; eo:N:iri hati>envio ; pt:V:iri>invejar
+eo:N:uang pensiun>pensio ; en:N:pensiun>pension ; nl:N:pensiun>het pensioen ; de:N:pensiun>die Pension ; es:N:pensiun>la pensión ; ru:N:pensiun>пенсия ; tl:N:pensiun>pensiyon
+ru:N:pensiunan>пенсионер ; de:N:pensiun>die Pension
+fr:V:turun>descendre ; en:N:penurunan>descent
+fr:V:turun>descendre ; en:V:menuruni>descend ; es:V:menuruni>descender
+es:V:menuruni>descender ; en:N:penurunan>descent
+de:A:autentik>authentisch ; fr:A:asli>authentique ; pt:A:asli>autêntico
+en:N:perhatian>attention ; eo:A:patut diperhatikan>atentinda ; fr:N:perhatian>l’attention
+en:N:keuntungan>profit ; eo:A:menguntungkan>profita
+nl:V:mengambil keuntungan>profiteren ; eo:N:keuntungan>profito
+de:V:mengambil untung>profitieren ; eo:N:keuntungan>profito
+nl:V:mengambil keuntungan>profiteren ; eo:A:menguntungkan>profita
+de:V:mengambil untung>profitieren ; eo:A:menguntungkan>profita
+es:V:memperdalam>profundizar ; pt:N:kedalaman>a profundidade ; eo:N:kedalaman>profundo ; eo:N:kedalaman>profundeco
+eo:V:mengkhianati>perfidi ; en:N:pengkhianatan>perfidy
+nl:N:lemari rendah>het dressoir ; en:N:lemari berlaci>dresser
+de:N:kemewahan>der Luxus ; fr:A:mewah>luxueux ; pt:A:mewah>luxuoso
+en:N:pesta makan>feast ; nl:N:pesta kecil>het feestje
+eo:N:hari raya>festotago ; nl:N:hari libur>de feestdag
+eo:N:tempat pesta>festejo ; nl:N:pesta kecil>het feestje
+eo:V:mempercepat>rapidigi ; en:A:cepat>rapid
+eo:O:dengan cepat>rapide ; en:A:cepat>rapid
+en:O:dengan cepat>rapidly ; eo:A:cepat>rapida
+eo:V:menyikat>brosi ; fr:N:sikat>la brosse
+de:A:tidak bermakna>sinnlos ; nl:A:tak bermakna>zinloos
+ar:V:menyederhanakan>بَسَّطَ ; tr:A:sederhana>basit
+eo:V:menyederhanakan>simpligi ; fr:A:sederhana>simple ; pt:A:sederhana>simples ; tl:A:sederhana>simple
+de:N:formulir pesanan>das Bestellformular ; nl:N:formulir pemesanan>het bestelformulier
+en:N:kepraktisan>practicality ; tl:A:praktis>praktikal
+es:N:magang>las prácticas ; de:N:anak magang>der Praktikant
+fr:V:menerjemahkan>traduire ; pt:N:terjemahan>a tradução ; eo:N:terjemahan>traduko ; es:V:menerjemahkan>traducir ; pt:V:menerjemahkan>traduzir
+en:O:secara tradisional>traditionally ; de:A:tradisional>traditionell ; fr:A:tradisional>traditionnel ; es:A:tradisional>tradicional ; pt:A:tradisional>tradicional ; tl:A:tradisional>tradisyonal
+fr:N:terjemahan>la traduction ; es:N:penerjemah>el traductor
+de:O:mungkin>vermutlich ; nl:O:diduga>vermoedelijk
+de:N:kehangatan>die Wärme ; en:A:hangat>warm
+en:N:kehangatan>warmth ; de:A:hangat>warm ; eo:A:hangat>varma
+en:O:mendesak>urgently ; nl:A:mendesak>urgent ; fr:A:mendesak>urgent ; es:A:mendesak>urgente ; pt:A:mendesak>urgente
+eo:N:aslinya>originalo ; de:A:asli>original
+de:N:kesombongan>die Arroganz ; nl:A:sombong>arrogant
+en:V:mengorganisir>organize ; nl:N:organisasi>de organisatie ; pt:N:organisasi>a organização ; eo:N:organisasi>organizaĵo ; nl:V:mengorganisir>organiseren ; de:V:mengorganisir>organisieren
+eo:N:topan>uragano ; ru:N:badai topan>ураган
+eo:N:aslinya>originalo ; de:N:asli>das Original
+nl:O:dengan sadar>bewust ; de:A:sadar>bewusst
+ru:N:kumis>борода ; nl:N:jenggot>de baard
+en:V:menderita>suffer ; eo:N:penderitaan>sufero ; fr:V:menderita>souffrir ; es:V:menderita>sufrir ; pt:V:menderita>sofrer
+eo:N:saffron>safrano ; en:N:kunyit saffron>saffron
+es:V:memberi semangat>animar ; pt:N:semangat>o ânimo
+ru:N:kedokteran>медицина ; eo:N:ilmu kedokteran>medicino
+en:V:mengizinkan>permit ; fr:N:izin>le permis
+fr:V:berjanji>promettre ; es:N:janji>la promesa ; pt:N:janji>a promessa ; eo:N:janji>promeso ; es:V:berjanji>prometer ; fr:N:janji>la promesse ; pt:V:berjanji>prometer
+en:O:secara permanen>permanently ; de:A:permanen>permanent ; fr:A:permanen>permanent ; es:A:permanen>permanente ; pt:A:permanen>permanente ; tl:A:permanen>permanente
+en:N:promosi>promotion ; nl:N:kenaikan jabatan>de promotie ; fr:N:promosi>la promotion
+nl:N:kenaikan jabatan>de promotie ; de:N:gelar doktor>die Promotion
+de:O:pada prinsipnya>prinzipiell ; nl:N:prinsip>het principe ; fr:N:prinsip>le principe ; pt:N:prinsip>o princípio ; tl:N:prinsip>prinsipyo
+es:N:umat manusia>la humanidad ; nl:N:kemanusiaan>de humaniteit ; pt:N:umat manusia>a humanidade
+de:N:panjang>die Länge ; eo:A:panjang>longa
+tl:N:sutradara>direktor ; en:N:arah>direction ; en:N:sutradara>director ; fr:N:arah>la direction ; eo:N:arah>direkto
+en:O:dengan intens>intensely ; nl:A:intens>intens
+es:V:menghasilkan>producir ; en:N:hasil kali>product ; pt:V:menghasilkan>produzir
+en:N:periode>period ; eo:N:jangka waktu>periodo ; nl:N:periode>de periode ; de:N:periode>die Periode ; ru:N:periode>период
+eo:V:memproduksi>produkti ; nl:N:produksi>de productie ; de:N:produksi>die Produktion ; fr:N:produksi>la production ; pt:N:produksi>a produção
+eo:N:proses produksi>produktado ; nl:N:produksi>de productie ; de:N:produksi>die Produktion ; fr:N:produksi>la production ; pt:N:produksi>a produção
+pt:N:lawan>o adversário ; en:A:bersifat lawan>adversarial
+nl:O:berbagai>diverse ; fr:A:berbagai>divers ; es:A:berbagai>diverso ; pt:A:berbagai>diverso
+fr:N:perceraian>le divorce ; es:A:cerai>divorciado ; pt:N:perceraian>o divórcio
+fr:V:bercerai>divorcer ; es:N:perceraian>el divorcio ; pt:N:perceraian>o divórcio
+nl:N:program>het programma ; en:N:pemrogram>programmer ; de:N:program>das Programm ; fr:N:program>le programme ; es:N:program>el programa ; pt:N:program>o programa ; eo:N:program>programo ; ru:N:program>программа ; tr:N:program>program ; tl:N:program>programa
+eo:V:berkembang maju>progresi ; en:N:kemajuan>progress ; fr:N:kemajuan>le progrès ; es:N:kemajuan>el progreso ; pt:N:kemajuan>o progresso ; ru:N:kemajuan>прогресс ; tl:N:kemajuan>progreso
+en:N:pemrogram>programmer ; nl:N:bahasa pemrograman>de programmeertaal
+eo:V:membuat program>programi ; en:N:pemrogram>programmer
+en:N:bahan kimia>chemical ; de:N:ahli kimia>der Chemiker
+en:N:rokok>cigarette ; ru:N:asap>сигарета
+pt:N:ibu mertua>a sogra ; es:N:ayah mertua>el suegro
+es:N:ibu mertua>la suegra ; pt:N:ayah mertua>o sogro
+fr:N:buku pelajaran>le manuel ; pt:N:buku panduan>o manual
+nl:N:teater musikal>de musical ; de:A:musikal>musikalisch
+en:N:keluarga>family ; de:A:bersifat kekeluargaan>familiär ; nl:N:keluarga>de familie ; es:N:keluarga>la familia ; pt:N:keluarga>a família ; eo:N:keluarga>familio
+eo:A:keluarga>familia ; de:A:bersifat kekeluargaan>familiär
+nl:V:memanggang>grillen ; en:N:panggangan>grill ; de:V:memanggang>grillen
+en:V:menghibur>amuse ; eo:N:taman hiburan>amuzejo
+fr:V:membagi>diviser ; pt:N:pembagian>a divisão
+en:V:menasihati>advise ; nl:N:penasihat>de adviseur
+nl:A:manja>verwend ; de:A:dimanjakan>verwöhnt
+eo:N:kebanggaan>fiero ; fr:A:bangga>fier
+en:N:surat suara>ballot ; eo:N:pemungutan suara>baloto
+eo:N:tempat pemungutan suara>balotejo ; en:N:surat suara>ballot
+ru:N:sekrup>болт ; en:N:baut>bolt
+fr:V:bersaing>rivaliser ; en:N:saingan>rival ; nl:N:saingan>de rivaal
+en:N:saingan>rival ; fr:N:persaingan>la rivalité ; nl:N:saingan>de rivaal
+fr:N:kekecewaan>la déception ; es:A:kecewa>decepcionado ; pt:A:kecewa>decepcionado ; es:N:kekecewaan>la decepción
+pt:V:mengecewakan>decepcionar ; es:A:kecewa>decepcionado
+es:V:mengecewakan>decepcionar ; pt:A:kecewa>decepcionado
+es:V:mengecewakan>decepcionar ; fr:N:kekecewaan>la déception ; pt:V:mengecewakan>decepcionar ; es:N:kekecewaan>la decepción
+eo:V:mengasingkan>ekzili ; en:N:pengasingan>exile
+nl:N:keseriusan>de ernst ; en:A:sungguh-sungguh>earnest
+de:A:sungguh-sungguh>ernstlich ; nl:A:serius>ernstig
+ar:V:menginspirasi>أَلْهَمَ ; tr:N:inspirasi>ilham
+fr:V:menginspirasi>inspirer ; nl:N:inspirasi>de inspiratie ; pt:N:inspirasi>a inspiração ; es:V:menginspirasi>inspirar ; pt:V:menginspirasi>inspirar
+de:V:menggabungkan>bündeln ; nl:N:penggabungan>de bundeling
+es:N:kebaikan>la bondad ; pt:A:baik hati>bondoso
+en:V:berlimpah>abound ; eo:N:kelimpahan>abundo
+en:V:berlimpah>abound ; eo:A:berlimpah>abunda
+es:V:menyembunyikan>esconder ; pt:A:tersembunyi>escondido
+es:V:bersembunyi>esconderse ; pt:A:tersembunyi>escondido
+eo:N:muatan kargo>kargo ; en:N:kargo>cargo
+eo:N:muatan kargo>kargo ; tl:N:muatan>karga
+pt:N:kepentingan>a importância ; en:A:penting>important ; fr:A:penting>important ; es:A:penting>importante
+en:N:kesan>impression ; es:A:mengesankan>impresionante ; fr:N:kesan>l’impression ; pt:A:mengesankan>impressionante ; es:N:kesan>la impresión ; fr:A:mengesankan>impressionnant ; tl:N:kesan>impresyon
+pt:N:kesan>a impressão ; en:A:mengesankan>impressive
+en:V:mengesankan>impress ; fr:N:kesan>l’impression ; es:N:kesan>la impresión ; pt:N:kesan>a impressão ; tl:N:kesan>impresyon
+nl:V:mengimpor>importeren ; de:N:impor>der Import ; pt:V:mengimpor>importar
+en:O:yang penting>importantly ; pt:N:kepentingan>a importância
+fr:V:menyederhanakan>simplifier ; en:O:sederhana>simply ; eo:V:menyederhanakan>simpligi
+de:N:kecelakaan besar>das Unglück ; nl:N:kecelakaan>het ongeluk
+nl:A:tidak bisa tidur>slapeloos ; en:A:tanpa tidur>sleepless
+nl:V:mengirim>leveren ; eo:N:pengiriman>livero
+de:V:menggoreng dalam minyak banyak>frittieren ; nl:V:menggoreng>frituren
+fr:N:kentang goreng>les frites ; en:N:gorengan>fritter
+de:V:menggoreng dalam minyak banyak>frittieren ; en:N:gorengan>fritter
+en:O:secara dramatis>dramatically ; fr:A:dramatis>dramatique ; es:A:dramatis>dramático ; pt:A:dramatis>dramático ; ru:A:dramatis>драматический ; tr:A:dramatis>dramatik
+nl:O:sedemikian rupa>dermate ; de:O:sedemikian>dermaßen
+fr:V:berbicara>parler ; eo:N:perkataan>parolo
+en:V:memerintah>govern ; pt:N:pemerintah>o governo ; fr:V:memerintah>gouverner
+es:V:mengetik>teclear ; pt:N:papan ketik>o teclado
+es:V:mengalahkan>derrotar ; pt:N:kekalahan>a derrota
+pt:V:mengalahkan>derrotar ; es:N:kekalahan>la derrota
+en:N:kerapuhan>fragility ; es:A:rapuh>frágil ; pt:A:rapuh>frágil ; eo:A:rapuh>fragila
+en:V:mengurangi>diminish ; fr:V:berkurang>diminuer ; pt:V:berkurang>diminuir
+en:N:komedian>comedian ; nl:N:komedi>de komedie ; fr:N:komedi>la comédie ; es:N:komedi>la comedia ; pt:N:komedi>a comédia ; eo:N:komedi>komedio ; ru:N:komedi>комедия ; tl:N:komedi>komedya
+pt:N:jeruk mandarin>a tangerina ; en:N:jeruk keprok>tangerine
+nl:N:pekerja lepas>de freelancer ; en:A:lepas>freelance
+en:N:kotak pasir>sandbox ; nl:N:bak pasir>de zandbak
+ar:V:membentuk>شَكَّلَ ; tr:N:bentuk>şekil
+en:N:pesepeda>cyclist ; fr:N:bersepeda>le cyclisme ; es:N:bersepeda>el ciclismo ; pt:N:bersepeda>o ciclismo ; fr:N:pesepeda>le cycliste
+fr:N:manfaat>le bénéfice ; en:A:bermanfaat>beneficial ; es:N:manfaat>el beneficio ; pt:N:manfaat>o benefício
+eo:N:zaman>epoko ; de:N:era>die Epoche
+en:N:kecerdasan>intelligence ; de:A:cerdas>intelligent ; fr:A:cerdas>intelligent ; es:A:cerdas>inteligente ; pt:A:cerdas>inteligente ; nl:N:kecerdasan>de intelligentie ; en:A:cerdas>intelligent ; de:N:kecerdasan>die Intelligenz ; nl:A:cerdas>intelligent ; fr:N:kecerdasan>l’intelligence ; es:N:kecerdasan>la inteligencia ; pt:N:kecerdasan>a inteligência
+en:V:menambah>augment ; fr:V:bertambah>augmenter
+nl:V:menggunakan>gebruiken ; de:A:terpakai>gebraucht
+de:V:menggunakan>gebrauchen ; nl:N:penggunaan>het gebruik
+fr:N:penemuan>l’invention ; en:N:penemu>inventor ; es:N:penemuan>el invento ; eo:N:penemuan>invento
+en:V:merangsang>stimulate ; eo:N:rangsangan>stimulo ; nl:V:merangsang>stimuleren ; fr:V:merangsang>stimuler
+eo:V:menghargai>estimi ; en:N:penghargaan>esteem
+ar:N:payung pantai>شَمْسِيَّة ; tr:N:payung>şemsiye
+eo:V:kurang>manki ; fr:N:kekurangan>le manque
+pt:V:membunyikan klakson>buzinar ; tl:N:klakson>busina
+tr:N:samovar turki>semaver ; ru:N:samovar>самовар
+tl:N:setengah>medya ; pt:A:sedang>médio
+fr:N:tengah hari>midi ; pt:A:sedang>médio
+en:V:mengintegrasikan>integrate ; de:N:integrasi>die Integration
+en:V:menari>dance ; nl:N:penari>de danser
+es:A:puas>satisfecho ; en:A:memuaskan>satisfying
+pt:N:kepuasan>a satisfação ; es:A:puas>satisfecho
+en:V:memuaskan>satisfy ; pt:N:kepuasan>a satisfação ; fr:V:memuaskan>satisfaire ; es:V:memuaskan>satisfacer
+eo:N:naskah skenario>scenaro ; ru:N:naskah>сценарий
+en:N:kepuasan>satisfaction ; es:A:memuaskan>satisfactorio ; fr:N:kepuasan>la satisfaction
+en:N:psikologi>psychology ; eo:N:psikolog>psikologo ; es:N:psikologi>la psicología ; en:N:psikolog>psychologist ; nl:N:psikolog>de psycholoog ; pt:N:psikolog>o psicólogo ; ru:N:psikolog>психолог ; tr:N:psikolog>psikolog ; pt:N:psikologi>a psicologia ; es:N:psikolog>el psicólogo ; eo:N:psikologi>psikologio ; ru:N:psikologi>психология ; tr:N:psikologi>psikoloji
+es:V:menemukan>encontrar ; pt:N:pertemuan>o encontro
+pt:V:menemukan>encontrar ; es:N:pertemuan>el encuentro
+en:V:meniup>blow ; eo:V:bertiup>blovi
+en:N:gulai hungaria>goulash ; nl:N:gulai daging hongaria>de goulash
+en:O:secara efisien>efficiently ; nl:A:efisien>efficiënt ; es:A:efisien>eficiente ; pt:A:efisien>eficiente
+nl:N:burung pegar>de fazant ; eo:N:burung fasān>fazano
+ar:N:lapangan>مَيْدَان ; tr:N:alun-alun>meydan
+en:V:berinvestasi>invest ; eo:N:investasi>investo ; nl:V:berinvestasi>investeren ; de:V:berinvestasi>investieren ; fr:V:berinvestasi>investir ; pt:V:berinvestasi>investir
+fr:N:perbedaan>la différence ; en:A:berbeda>different ; es:N:perbedaan>la diferencia ; pt:N:perbedaan>a diferença ; en:N:perbedaan>difference ; fr:A:berbeda>différent ; es:A:berbeda>diferente ; pt:A:berbeda>diferente
+de:N:selisih>die Differenz ; en:A:berbeda>different ; fr:A:berbeda>différent ; es:A:berbeda>diferente ; pt:A:berbeda>diferente
+en:V:membedakan>differentiate ; fr:A:berbeda>différent ; es:A:berbeda>diferente ; pt:A:berbeda>diferente
+de:N:selisih>die Differenz ; en:N:perbedaan>difference ; fr:N:perbedaan>la différence ; es:N:perbedaan>la diferencia ; pt:N:perbedaan>a diferença
+en:O:secara berbeda>differently ; fr:N:perbedaan>la différence ; es:N:perbedaan>la diferencia
+en:O:secara berbeda>differently ; de:N:selisih>die Differenz
+nl:N:kesabaran>het geduld ; de:A:sabar>geduldig
+de:N:kesabaran>die Geduld ; nl:A:sabar>geduldig
+tr:N:kesabaran>sabır ; ar:A:sabar>صَبُور
+en:N:padang rumput luas>prairie ; fr:N:padang rumput>la prairie ; nl:N:padang rumput luas>de prairie
+eo:N:ilmu bedah>kirurgio ; nl:N:ahli bedah>de chirurg
+de:N:bedah>die Chirurgie ; eo:N:ahli bedah>kirurgo
+eo:N:ahli bedah>kirurgo ; de:A:secara bedah>chirurgisch
+eo:N:ilmu bedah>kirurgio ; de:N:bedah>die Chirurgie
+eo:N:ilmu bedah>kirurgio ; de:A:secara bedah>chirurgisch
+es:V:mewarisi>heredar ; eo:N:warisan>heredaĵo
+en:N:batas>limit ; fr:A:terbatas>limité ; es:N:batas>el límite ; pt:N:batas>o limite ; es:A:terbatas>limitado ; fr:N:batas>la limite ; pt:A:terbatas>limitado ; tl:A:terbatas>limitado
+en:N:keterbatasan>limitation ; tl:N:batas>limitasyon
+nl:A:wajib>verplicht ; de:A:berkewajiban>verpflichtet
+nl:V:mewajibkan>verplichten ; de:A:berkewajiban>verpflichtet
+fr:N:kekerasan>la violence ; en:A:keras>violent ; es:N:kekerasan>la violencia ; pt:N:kekerasan>a violência
+de:N:kecemerlangan>die Brillanz ; en:A:cemerlang>brilliant
+fr:V:meringkas>résumer ; de:N:ringkasan>das Resümee ; es:V:meringkas>resumir ; pt:V:meringkas>resumir
+ar:N:kehamilan>حَمْل ; tr:A:hamil>hamile
+es:V:tumbuh>crecer ; eo:N:pertumbuhan>kresko ; pt:V:tumbuh>crescer
+fr:N:rasa ingin tahu>la curiosité ; pt:A:ingin tahu>curioso
+nl:V:menguburkan>begraven ; de:V:mengubur>begraben
+es:N:kabut>la neblina ; de:A:berkabut>neblig ; pt:N:kabut>a neblina
+pt:V:percaya>confiar ; en:V:mempercayakan>confide ; eo:V:mempercayakan>konfidi
+en:N:kepercayaan diri>confidence ; fr:N:kepercayaan>la confiance ; es:N:kepercayaan>la confianza
+es:A:dapat dipercaya>confiable ; pt:A:dapat diandalkan>confiável
+fr:N:kepercayaan>la confiance ; en:A:percaya diri>confident ; es:N:kepercayaan>la confianza ; pt:A:percaya diri>confiante
+en:V:mempercayakan>confide ; es:V:mempercayai>confiar ; eo:V:mempercayakan>konfidi
+pt:N:kebingungan>a confusão ; en:A:bingung>confused ; eo:N:kebingungan>konfuzo ; fr:A:bingung>confus ; fr:N:kebingungan>la confusion ; pt:A:bingung>confuso
+eo:V:membuat bingung>konfuzi ; en:A:bingung>confused ; fr:A:bingung>confus ; pt:A:bingung>confuso
+eo:V:membuat bingung>konfuzi ; en:N:kebingungan>confusion ; fr:N:kebingungan>la confusion ; pt:N:kebingungan>a confusão
+fr:V:bertahan hidup>survivre ; en:N:kelangsungan hidup>survival
+en:V:melayani>serve ; fr:N:pelayan>le serveur
+de:N:pesimis>der Pessimist ; nl:A:pesimis>pessimistisch ; eo:A:pesimis>pesimisma
+ar:N:keadilan>عَدَالَة ; tr:A:adil>adil
+eo:N:ideal>idealo ; nl:A:ideal>ideaal ; de:A:ideal>ideal ; fr:A:ideal>idéal ; es:A:ideal>ideal ; tr:A:ideal>ideal
+en:O:dengan pahit>bitterly ; de:A:pahit>bitter
+en:N:kecukupan>sufficiency ; fr:A:cukup>suffisant ; es:A:cukup>suficiente
+eo:V:mengambil risiko>riziki ; en:N:risiko>risk ; nl:N:risiko>het risico ; de:N:risiko>das Risiko ; fr:N:risiko>le risque ; pt:N:risiko>o risco ; ru:N:risiko>риск ; tr:N:risiko>risk
+nl:V:mendaur ulang>recyclen ; fr:N:daur ulang>le recyclage ; es:N:daur ulang>el reciclaje
+ar:N:pandangan>نَظْرَة ; tr:N:mata jahat>nazar
+eo:V:memanen>rikolti ; fr:N:panen>la récolte
+fr:N:panen>la récolte ; eo:N:hasil panen>rikolto
+eo:N:arkeologi>arkeologio ; nl:N:arkeolog>de archeoloog
+nl:N:publik>het publiek ; eo:A:publik>publika
+en:V:mengumumkan>announce ; fr:N:pengumuman>l’annonce ; tl:N:pengumuman>anunsiyo ; fr:V:mengumumkan>annoncer ; es:V:mengumumkan>anunciar ; pt:V:mengumumkan>anunciar ; tl:V:mengumumkan>ianunsiyo
+es:V:maju>avanzar ; fr:A:maju>avancé
+fr:V:maju>avancer ; es:A:maju>avanzado
+de:V:menginginkan>wünschen ; nl:N:keinginan>de wens
+nl:N:ketegangan>de spanning ; de:A:menegangkan>spannend
+de:N:ketegangan>die Spannung ; nl:A:menegangkan>spannend
+nl:V:menyimpan>deponeren ; eo:N:gudang penyimpanan>deponejo
+de:N:kelemahan>die Schwäche ; nl:A:lemah>zwak
+nl:N:kelemahan>de zwakte ; de:A:lemah>schwach
+pt:V:menggantikan>substituir ; en:V:mengganti>substitute
+en:V:menyubsidi>subsidize ; nl:N:subsidi>de subsidie
+en:O:secara substansial>substantially ; nl:A:substansial>substantieel
+fr:V:mengganti>remplacer ; es:N:pengganti>el reemplazo
+en:N:bola dunia>globe ; de:A:global>global
+en:V:mengglobalkan>globalize ; pt:A:global>global
+en:N:moral>moral ; eo:A:moral>morala ; nl:N:moral>de moraal ; ru:N:moral>мораль
+eo:N:moral>moralo ; nl:A:moral>moreel ; de:A:moral>moralisch
+eo:N:burung merlo>merlo ; nl:N:burung hitam>de merel
+eo:V:bertemu>renkonti ; fr:N:pertemuan>la rencontre
+fr:V:bertemu>rencontrer ; eo:N:pertemuan>renkontiĝo
+de:V:melibatkan>involvieren ; en:A:terlibat>involved
+eo:V:berhenti>halti ; de:O:sih>halt
+de:O:sih>halt ; eo:N:perhentian>haltejo
+fr:V:menghancurkan>détruire ; eo:N:penghancuran>detruo
+en:N:teknisi>technician ; de:A:teknis>technisch
+en:N:tukan>toucan ; pt:N:burung tukan>o tucano
+eo:V:mengurangkan>subtrahi ; pt:N:pengurangan>a subtração
+de:N:kolam renang>das Schwimmbad ; nl:N:ban renang>de zwemband
+en:O:tak terelakkan>inevitably ; fr:A:tak terelakkan>inévitable ; es:A:tak terelakkan>inevitable ; pt:A:tak terelakkan>inevitável
+fr:N:kemampuan>la capacité ; es:A:mampu>capaz ; pt:A:mampu>capaz
+eo:N:kemampuan>kapablo ; en:A:mampu>capable
+de:V:mengatur>regeln ; nl:N:peraturan>de regeling
+de:V:mengatur>regulieren ; ru:O:secara teratur>регулярно
+fr:O:secara teratur>régulièrement ; nl:N:peraturan>het reglement ; es:O:secara teratur>regularmente ; pt:O:secara teratur>regularmente ; fr:N:peraturan>le règlement ; es:N:peraturan>el reglamento ; pt:N:peraturan>o regulamento
+nl:V:mengatur dengan peraturan>reglementeren ; fr:N:peraturan>le règlement ; es:N:peraturan>el reglamento ; pt:N:peraturan>o regulamento
+ru:O:secara teratur>регулярно ; en:A:teratur>regular ; en:O:secara teratur>regularly ; ru:A:teratur>регулярный ; tl:A:teratur>regular
+en:N:sumbangan>donation ; nl:N:donasi>de donatie
+es:N:rasa sakit>el dolor ; pt:A:menyakitkan>doloroso ; eo:N:rasa sakit>doloro ; es:A:menyakitkan>doloroso
+eo:V:sakit>dolori ; es:A:menyakitkan>doloroso ; pt:A:menyakitkan>doloroso
+eo:V:memberi sinyal>signali ; en:N:sinyal>signal ; nl:N:sinyal>het signaal ; de:N:sinyal>das Signal ; fr:N:sinyal>le signal ; ru:N:sinyal>сигнал ; tl:N:sinyal>signal
+fr:N:makna>la signification ; es:N:arti>el significado ; pt:N:arti>o significado
+nl:O:katanya>zogenaamd ; de:A:yang disebut>sogenannt
+en:O:dengan lembut>gently ; es:A:lemah lembut>gentil ; pt:A:lemah lembut>gentil
+eo:V:bertempur>batali ; en:N:pertempuran>battle ; fr:N:pertempuran>la bataille ; es:N:pertempuran>la batalla ; pt:N:pertempuran>a batalha
+en:O:jelas>evidently ; nl:A:jelas>evident
+eo:A:jelas terlihat>evidenta ; nl:A:jelas>evident
+en:O:jelas>evidently ; eo:A:jelas terlihat>evidenta
+de:N:bukti ilmiah>die Evidenz ; en:N:bukti>evidence
+de:A:solid>solide ; eo:A:kokoh>solida
+en:N:pesepak bola>footballer ; eo:N:lapangan bola>futbalejo
+en:N:tongkat estafet>baton ; fr:N:tongkat>le bâton
+en:N:kelemahan kecil>foible ; fr:N:kelemahan>la faiblesse
+ru:V:menghemat>экономить ; fr:A:hemat>économe ; pt:A:hemat>econômico
+ru:V:menghemat>экономить ; es:V:berhemat>economizar
+nl:N:ekonomi>de economie ; de:A:ekonomis>ökonomisch
+es:V:berhemat>economizar ; fr:A:hemat>économe ; en:V:berhemat>economize ; pt:A:hemat>econômico
+en:N:ilmu ekonomi>economics ; de:A:ekonomis>ökonomisch
+en:N:ekonom>economist ; nl:A:ekonomis>economisch
+eo:A:terkait ekonomi>ekonomia ; de:A:ekonomis>ökonomisch
+en:V:merekomendasikan>recommend ; pt:N:rekomendasi>a recomendação ; fr:V:merekomendasikan>recommander ; es:V:merekomendasikan>recomendar ; eo:V:merekomendasikan>rekomendi ; ru:V:merekomendasikan>рекомендовать ; eo:N:rekomendasi>rekomendo ; pt:V:merekomendasikan>recomendar
+ru:N:wilayah>территория ; de:A:bersifat wilayah>territorial
+de:V:melangkah berat-berat>stapfen ; nl:V:melangkah>stappen
+pt:V:berfungsi>funcionar ; es:N:fungsi>la función
+de:V:berfungsi>funktionieren ; en:N:fungsi>function ; fr:N:fungsi>la fonction
+eo:V:berfungsi>funkcii ; ru:N:fungsi>функция
+en:N:final>finale ; de:A:final>final ; en:N:final>final ; nl:N:final>de finale ; es:N:final>la final ; pt:N:final>a final ; ru:N:final>финал ; tr:N:final>final ; tl:N:final>finals
+nl:V:memutuskan>besluiten ; de:N:keputusan>der Beschluss ; nl:V:memutuskan>beslissen
+de:V:memutuskan>beschließen ; nl:N:keputusan>het besluit
+nl:O:mutlak>absoluut ; en:A:mutlak>absolute ; de:A:mutlak>absolut ; fr:A:mutlak>absolu ; es:A:mutlak>absoluto ; pt:A:mutlak>absoluto ; ru:A:mutlak>абсолютный
+de:N:komisaris polisi>der Kommissar ; fr:N:kantor polisi>le commissariat
+en:O:mungkin>possibly ; fr:N:kemungkinan>la possibilité
+fr:N:kemungkinan>la possibilité ; en:A:mungkin>possible ; es:A:mungkin>posible ; tl:A:mungkin>posible
+en:O:berlebihan>excessively ; de:A:berlebihan>exzessiv
+en:N:kelelahan>exhaustion ; pt:A:kelelahan>exausto
+fr:V:membela>défendre ; en:N:pemain bertahan>defender ; eo:V:membela>defendi
+fr:V:membela>défendre ; en:N:pertahanan>defense ; nl:N:pertahanan>de defensie ; es:V:membela>defender ; pt:V:membela>defender ; eo:V:membela>defendi
+de:V:mengvonis>verurteilen (zu + D.) ; nl:V:menghukum>veroordelen
+en:O:secara radikal>radically ; nl:A:radikal>radicaal ; de:A:radikal>radikal
+nl:N:rindu kampung halaman>het heimwee ; de:N:rindu kampung>das Heimweh
+de:N:komuter>die Pendlerin ; nl:N:kereta komuter>de pendeltrein
+en:O:relatif>relatively ; de:A:relatif>relativ
+nl:V:merelatifkan>relativeren ; en:O:relatif>relatively ; de:V:merelatifkan>relativieren
+de:N:realita>die Realität ; en:N:kenyataan>reality ; fr:N:kenyataan>la réalité
+nl:V:merelatifkan>relativeren ; de:A:relatif>relativ
+en:O:secara efektif>effectively ; de:A:efektif>effektiv ; ru:A:efektif>эффективный
+fr:N:kelembapan>l’humidité ; eo:A:lembap>humida
+pt:V:menyalahkan>culpar ; eo:N:kesalahan>kulpo
+es:N:rasa bersalah>la culpa ; eo:N:kesalahan>kulpo ; pt:N:rasa bersalah>a culpa
+pt:V:menyalahkan>culpar ; eo:A:bersalah>kulpa
+pt:V:menyalahkan>culpar ; es:N:rasa bersalah>la culpa
+fr:N:rasa bersalah>la culpabilité ; en:A:bersalah>culpable ; es:A:bersalah>culpable
+es:N:rasa bersalah>la culpa ; eo:A:bersalah>kulpa ; pt:N:rasa bersalah>a culpa
+eo:N:pihak yang bersalah>kulpulo ; es:A:bersalah>culpable
+fr:V:mengamati>observer ; pt:N:pengamatan>a observação ; es:V:mengamati>observar ; eo:V:mengamati>observi
+en:V:memperdebatkan>debate ; nl:V:berdebat>debatteren ; fr:V:berdebat>débattre ; pt:V:berdebat>debater
+en:V:memperdebatkan>debate ; eo:N:debat>debato
+nl:V:berdebat>debatteren ; de:N:debat>die Debatte ; eo:N:debat>debato ; ru:N:debat>дебаты ; fr:V:berdebat>débattre ; nl:N:debat>het debat ; pt:V:berdebat>debater
+de:V:menangani>anpacken ; nl:N:cara menangani>de aanpak
+en:V:menyangkal>refute ; eo:V:membantah>refuti
+eo:V:mengejutkan>surprizi ; en:N:kejutan>surprise ; ru:N:kejutan>сюрприз
+pt:V:mengejutkan>surpreender ; fr:N:kejutan>la surprise ; fr:V:mengejutkan>surprendre ; es:N:kejutan>la sorpresa ; pt:N:kejutan>a surpresa ; es:V:mengejutkan>sorprender ; tr:N:kejutan>sürpriz ; tl:N:kejutan>sorpresa
+en:N:kejutan>surprise ; fr:A:terkejut>surpris ; pt:A:terkejut>surpreso
+fr:V:mengejutkan>surprendre ; en:A:terkejut>surprised ; es:A:terkejut>sorprendido ; pt:A:terkejut>surpreso ; es:V:mengejutkan>sorprender ; pt:V:mengejutkan>surpreender ; fr:A:terkejut>surpris
+nl:N:kepedulian>de zorg ; de:N:kekhawatiran>die Sorge
+de:V:peduli>sorgen ; nl:N:kepedulian>de zorg ; eo:V:peduli>zorgi
+ar:N:hummus olesan kacang arab>حُمُّص ; en:N:hummus>hummus
+en:N:suasana>atmosphere ; eo:N:atmosfer>atmosfero ; ru:N:suasana>атмосфера ; nl:N:atmosfer>de atmosfeer ; de:N:atmosfer>die Atmosphäre ; tr:N:suasana>atmosfer
+eo:N:dialek>dialekto ; de:A:bersifat dialek>dialektal
+en:N:buku resep>cookbook ; nl:N:buku masak>het kookboek
+en:V:bertepuk tangan>applaud ; eo:N:tepuk tangan>aplaŭdo ; es:V:bertepuk tangan>aplaudir ; pt:V:bertepuk tangan>aplaudir
+es:V:mempengaruhi>influir ; de:N:pengaruh>der Einfluss ; eo:V:mempengaruhi>influi ; eo:N:pengaruh>influo
+fr:V:memengaruhi>influencer ; es:N:pengaruh>la influencia ; pt:N:pengaruh>a influência
+de:N:epidemi → epidemie>die Epidemie ; eo:N:epidemi>epidemio
+de:V:menyesuaikan diri>anpassen (sich) ; nl:V:menyesuaikan>aanpassen
+en:N:kebersihan>hygiene ; eo:N:higienis>higieno ; de:N:kebersihan>die Hygiene
+nl:V:mereformasi>reformeren ; de:N:reformasi>die Reform
+en:N:kejujuran>honesty ; es:A:jujur>honesto ; pt:A:jujur>honesto ; eo:A:jujur>honesta
+en:O:dengan jujur>honestly ; es:A:jujur>honesto ; pt:A:jujur>honesto ; eo:A:jujur>honesta
+nl:N:ulasan buku>de boekbespreking ; de:N:resensi buku>die Buchbesprechung
+de:N:weker>der Wecker ; nl:N:jam weker>de wekker
+en:V:mengkategorikan>categorize ; fr:N:kategori>la catégorie ; es:N:kategori>la categoría ; pt:N:kategori>a categoria ; eo:N:kategori>kategorio ; ru:N:kategori>категория ; tr:N:kategori>kategori ; tl:N:kategori>kategorya
+en:V:menghias>decorate ; de:N:dekorasi>die Dekoration
+es:V:melipat>doblar ; eo:O:dua kali lipat>duoble
+eo:V:menghormati>honori ; en:N:kehormatan>honor ; fr:N:kehormatan>l’honneur ; es:N:kehormatan>el honor ; pt:N:kehormatan>a honra
+en:A:tanpa harapan>hopeless ; nl:A:putus harapan>hopeloos
+en:O:tanpa harapan>hopelessly ; nl:A:putus harapan>hopeloos
+eo:N:racun>veneno ; es:A:beracun>venenoso ; pt:A:beracun>venenoso
+en:V:membuang busa>skim ; nl:V:berbusa>schuimen
+de:O:keuangan>finanziell ; en:N:keuangan>finance ; fr:N:keuangan>les finances ; ru:N:keuangan>финансы ; tr:N:keuangan>finans
+de:V:membiayai>finanzieren ; nl:N:pembiayaan>de financiering
+de:V:menjaga>bewachen ; nl:N:penjaga>de bewaker
+eo:A:acuh tak acuh>indiferenta ; en:A:acuh>indifferent
+es:N:minyak>el aceite ; pt:N:minyak zaitun>o azeite
+fr:N:nasi>le riz ; de:N:beras>der Reis
+en:N:lada>pepper ; nl:N:merica>de peper ; de:N:merica>der Pfeffer
+tr:N:pengemudi>şoför ; fr:N:sopir>le chauffeur ; ru:N:sopir>шофёр ; nl:N:sopir>de chauffeur ; tl:N:pengemudi>tsuper
+tr:N:stasiun>istasyon ; fr:N:halte>la station ; es:N:stasiun>la estación
+tr:N:mode>moda ; ru:N:tren~ mode>мода
+ru:N:akuntan>бухгалтер ; nl:N:pegawai pembukuan>de boekhouder
+ru:N:anak laki-laki>сын ; en:N:anak laki-laki>son ; de:N:anak laki-laki>der Sohn ; nl:N:putra>de zoon
+ru:N:anak perempuan>дочь ; en:N:anak perempuan>daughter ; de:N:anak perempuan>die Tochter ; nl:N:putri>de dochter
+ru:V:berdiri>стоять ; en:V:berdiri>stand ; de:V:berdiri>stehen ; nl:V:berdiri>staan ; es:V:berada>estar
+es:V:melakukan>hacer ; fr:V:melakukan>faire ; eo:V:membuat>fari
+es:N:lapar>el hambre ; fr:N:kelaparan>la faim
+es:N:piring>el plato ; pt:N:hidangan>o prato
+es:N:atap>el techo ; pt:N:langit-langit>o teto
+es:O:banyak>mucho ; pt:O:sangat>muito
+fr:V:belajar>étudier ; en:V:belajar>study ; eo:V:mempelajari>studi ; de:V:kuliah>studieren
+es:N:perut>el estómago ; pt:N:lambung>o estômago ; fr:N:lambung>l’estomac ; en:N:perut>stomach ; eo:N:lambung>stomako
+es:A:asing>extranjero ; en:N:orang asing>stranger
+en:N:spons>sponge ; eo:N:sponsa>spongo
+fr:N:minggu>dimanche ; es:N:hari minggu>el domingo ; pt:N:hari minggu>o domingo ; tl:N:hari minggu>Linggo
+pt:N:gelas>o copo ; en:N:cangkir>cup ; nl:N:cangkir kecil>het kopje
+nl:N:panci>de pan ; de:N:wajan>die Pfanne ; en:N:panci>pan
+en:N:sekrup>screw ; eo:N:baut>ŝraŭbo ; nl:N:sekrup>de schroef
+nl:N:kue tart>de taart ; de:N:kue tart>die Torte ; ru:N:kue tart>торт ; eo:N:kue besar>torto
+fr:N:kartu>la carte ; en:N:kartu pos>card ; ru:N:peta>карта ; de:N:kartu>die Karte
+en:V:memberi tahu>tell ; nl:V:menceritakan>vertellen ; de:V:menceritakan>erzählen
+en:V:membantu>help ; de:V:membantu>helfen ; nl:V:menolong>helpen
+en:V:membuka>open ; de:A:terbuka>offen ; nl:A:terbuka>open
+en:N:buku>book ; de:N:buku>das Buch ; nl:N:buku>het boek ; ru:N:huruf>буква
+en:V:memecahkan>break ; de:V:mematahkan>brechen ; nl:V:patah>breken
+en:V:bermimpi>dream ; de:N:mimpi>der Traum ; nl:N:mimpi>de droom
+en:A:kurus>thin ; de:A:tipis>dünn ; nl:A:tipis>dun
+en:N:guntur>thunder ; de:N:petir>der Donner ; nl:N:guntur>de donder
+en:N:jempol>thumb ; de:N:ibu jari>der Daumen ; nl:N:ibu jari>de duim
+de:N:kamar mandi>das Bad ; nl:N:bak mandi>het bad
+en:V:tinggal>live ; de:N:kehidupan>das Leben ; nl:N:kehidupan>het leven
+en:N:kebun>garden ; de:N:taman>der Garten ; fr:N:kebun>le jardin ; pt:N:taman bunga>o jardim
+en:V:berkata>say ; de:V:mengatakan>sagen ; nl:V:berkata>zeggen
+de:V:meletakkan>legen ; nl:V:menaruh>leggen
+en:V:benci>hate ; de:V:membenci>hassen ; nl:V:membenci>haten
+en:N:janggut>beard ; de:N:jenggot>der Bart ; nl:N:jenggot>de baard
+en:N:surga>heaven ; de:N:langit>der Himmel ; nl:N:langit>de hemel
+de:V:mati>sterben ; nl:V:meninggal>sterven
+fr:N:pesta>la fête ; en:N:pesta makan>feast ; tl:N:festival>pista ; es:N:pesta>la fiesta
+fr:N:pesisir>la côte ; en:N:pesisir>coast ; de:N:pantai>die Küste ; nl:N:pantai>de kust
+es:N:biaya>el costo ; en:V:berharga>cost ; nl:V:berharga>kosten
+fr:N:rasa>le goût ; eo:N:rasa>gusto ; tl:V:ingin>gusto
+es:N:guru>el maestro ; en:N:ahli>master ; nl:N:guru laki-laki>de meester ; eo:N:maestro>majstro
+fr:V:menyanyi>chanter ; eo:V:bernyanyi>kanti
+fr:A:mahal>cher ; eo:A:tersayang>kara
+fr:N:surat>la lettre ; es:N:huruf>la letra ; en:N:surat>letter ; eo:N:huruf>litero
+fr:N:tubuh>le corps ; eo:N:badan>korpo
+fr:V:punya>avoir ; eo:V:mempunyai>havi ; es:V:ada>haber
+pt:N:cabai>a pimenta ; es:N:lada>la pimienta
+en:N:buah ara>fig ; eo:N:ara>figo
+ar:V:merasa>فَكَّرَ ; tr:N:ide>fikir
+ar:N:gudang>مَخْزَن ; fr:N:toko>le magasin ; ru:N:toko>магазин
+fr:O:baik>bien ; es:A:baik>bueno
+eo:N:kehangatan>varmo ; en:A:hangat>warm
+eo:N:kekuatan>forto ; pt:A:kuat>forte
+nl:N:mesin otomatis>de automaat ; de:A:otomatis>automatisch
+eo:N:panjang>longo ; de:A:panjang>lang
+es:N:celana pendek>los shorts ; en:A:pendek>short ; ru:N:celana pendek>шорты
+pt:N:prancis>a França ; en:A:prancis>French
+ar:N:papa>بَابَا ; tr:N:ayah>baba
+fr:N:inggris>l’Angleterre ; es:N:bahasa inggris>el inglés ; pt:N:bahasa inggris>o inglês ; tl:N:bahasa inggris>Ingles
+nl:N:cangkir kecil>het kopje ; tr:N:cangkir besar>kupa
+nl:V:berdarah>bloeden ; en:N:darah>blood
+es:N:tukang listrik>el electricista ; ru:N:listrik>электричество ; nl:N:listrik>de elektriciteit
+nl:N:olahraga>de sport ; eo:N:lapangan olahraga>sportejo
+nl:V:berolahraga>sporten ; tr:N:olahraga>spor
+es:V:bekerja>trabajar ; tl:N:pekerjaan>trabaho ; pt:V:bekerja>trabalhar
+eo:V:berpendapat>opinii ; pt:N:pendapat>a opinião
+es:N:perusahaan>la empresa ; pt:N:pengusaha>o empresário
+pt:N:perusahaan>a empresa ; es:N:pengusaha>el empresario
+nl:N:polisi>de politie ; eo:N:kepolisian>polico ; ru:N:polisi>полиция
+es:O:setengah>medio ; tl:N:setengah>medya
+eo:V:menyisir>kombi ; en:N:sisir>comb
+nl:V:menanam>planten ; es:N:tanaman>la planta ; fr:V:menanam>planter ; pt:V:menanam>plantar ; pt:N:tanaman>a planta ; es:V:menanam>plantar ; nl:N:tanaman>de plant ; fr:N:tanaman>la plante
+de:V:menelepon>telefonieren ; nl:N:telepon>de telefoon ; fr:V:menelepon>téléphoner ; pt:V:menelepon>telefonar ; eo:V:menelepon>telefoni ; nl:V:menelepon>telefoneren ; de:N:telepon>das Telefon ; fr:N:telepon>le téléphone ; es:N:telepon>el teléfono ; pt:N:telepon>o telefone ; eo:N:telepon>telefono ; ru:N:telepon>телефон ; tr:N:telepon>telefon
+es:O:setengah>medio ; fr:N:tengah hari>midi
+nl:N:tukang roti>de bakker ; en:N:toko roti>bakery ; en:N:tukang roti>baker ; nl:N:toko roti>de bakkerij ; de:N:tukang roti>der Bäcker ; de:N:toko roti>die Bäckerei
+es:N:tukang roti>el panadero ; tl:N:toko roti>panaderya
+tr:O:juta>milyon ; eo:N:sejuta>miliono ; fr:O:juta>le million ; es:O:juta>el millón ; ru:O:juta>миллион ; tl:O:juta>milyon ; ar:O:juta>مِلْيُون
+es:O:tiga belas>trece ; fr:O:tiga>trois ; pt:O:tiga belas>treze ; fr:O:tiga belas>treize ; es:O:tiga>tres ; pt:O:tiga>três
+en:O:tiga puluh>thirty ; ru:A:ketiga>третий
+nl:V:bepergian>reizen ; de:N:perjalanan>die Reise
+de:V:bepergian>reisen ; nl:N:perjalanan>de reis
+de:V:terasa enak>schmecken ; nl:V:berasa>smaken
+de:V:berhenti>halten ; eo:N:perhentian>haltejo
+nl:V:bermain>spelen ; de:N:permainan>das Spiel
+es:V:bertanya>preguntar ; pt:N:pertanyaan>a pergunta
+pt:V:bertanya>perguntar ; es:N:pertanyaan>la pregunta
+pt:V:memakai>vestir ; eo:N:busana>vestaĵo
+nl:V:memperbaiki>repareren ; de:N:perbaikan>die Reparatur
+en:V:menari>dance ; fr:N:penari>le danseur
+fr:V:menelepon>téléphoner ; nl:N:panggilan telepon singkat>het telefoontje ; pt:V:menelepon>telefonar ; eo:V:menelepon>telefoni
+de:V:mengunjungi>besuchen ; nl:N:kunjungan>het bezoek
+nl:V:mengunjungi>bezoeken ; de:N:kunjungan>der Besuch
+de:V:mengunjungi>besuchen ; nl:N:kunjungan singkat>het bezoekje
+en:V:menikah>marry ; fr:A:menikah>marié
+nl:V:menjawab>antwoorden ; de:N:jawaban>die Antwort
+de:V:menjawab>antworten ; nl:N:jawaban>het antwoord
+eo:V:menutup>fermi ; fr:A:tertutup>fermé
+de:V:minum>trinken ; eo:N:minuman>trinkaĵo
+en:O:langsung>directly ; fr:A:langsung>direct ; es:A:langsung>directo
+ru:N:daging babi>свинина ; de:N:babi>das Schwein
+eo:V:berdiskusi>diskuti ; nl:N:diskusi>de discussie
+ar:N:kanada>كَنَدَا ; en:A:kanada>Canadian
+pt:V:menginginkan>desejar ; es:N:keinginan>el deseo
+es:V:menginginkan>desear ; pt:N:keinginan>o desejo
+fr:N:kejutan>la surprise ; en:A:terkejut>surprised ; pt:A:terkejut>surpreso ; es:N:kejutan>la sorpresa ; fr:A:terkejut>surpris ; pt:N:kejutan>a surpresa
+es:N:keponakan perempuan>la sobrina ; pt:N:keponakan laki-laki>o sobrinho
+eo:V:melukai>vundi ; nl:N:luka>de wond
+es:N:makaroni>los macarrones ; eo:N:makaroni>makarono ; tl:N:makaroni>makaroni
+fr:V:berkemah>camper ; tr:N:perkemahan>kamp
+es:N:pesepeda>el ciclista ; fr:N:bersepeda>le cyclisme ; pt:N:bersepeda>o ciclismo ; pt:N:pesepeda>o ciclista ; es:N:bersepeda>el ciclismo
+pt:N:pinggang>a cintura ; es:N:ikat pinggang>el cinturón ; tl:N:ikat pinggang>sinturon
+eo:V:memotong>tranĉi ; fr:N:potong>la tranche
+es:V:menyikat>cepillar ; tl:N:sikat gigi>sipilyo
+es:V:berarti>significar ; eo:N:arti>signifo ; pt:V:berarti>significar ; es:N:arti>el significado
+eo:V:berjanji>promesi ; es:N:janji>la promesa ; pt:N:janji>a promessa
+pt:V:berkonsultasi>consultar ; es:N:konsultasi>la consulta
+pt:V:kehilangan>perder ; fr:A:hilang>perdu
+eo:V:memanggang>rosti ; en:N:daging panggang>roast
+nl:V:menari>dansen ; fr:N:tari>la danse
+fr:V:menawarkan>proposer ; eo:N:usul>propono
+en:V:menjelaskan>explain ; eo:N:penjelasan>ekspliko ; es:V:menjelaskan>explicar ; pt:V:menjelaskan>explicar
+en:V:menyewa>rent ; es:N:sewa>la renta
+de:N:rumah>das Heim ; eo:A:rumahan>hejma
+de:N:sepeda motor>das Motorrad ; nl:N:pengendara motor>de motorrijder
+nl:V:menggoreng>frituren ; en:N:gorengan>fritter
+zh:N:warna kuning>黄色 ; ja:A:kuning>黄色い
+zh:A:imut>可爱 ; ja:A:lucu>可愛い
+nl:N:sikap acuh santai>de nonchalance ; en:A:acuh tak acuh>nonchalant
+de:N:berlebihan>der Exzess ; fr:A:berlebihan>excessif
+ru:N:apartemen bersama zaman soviet>коммуналка ; en:A:bersama>communal
+de:V:bertanggung jawab atas>verantworten ; nl:A:bertanggung jawab>verantwoord
+nl:A:prosais>prozaïsch ; en:A:biasa>prosaic
+de:A:dapat diperhitungkan>berechenbar ; nl:A:dapat dihitung>berekenbaar
+de:N:keterhitungan>die Berechenbarkeit ; nl:A:dapat dihitung>berekenbaar
+en:N:kefasihan>eloquence ; nl:A:fasih>eloquent
+de:A:tanpa henti>rastlos ; en:A:gelisah>restless
+nl:A:keras>gewelddadig ; de:A:bersifat kekerasan>gewalttätig
+nl:N:kelangkaan>de schaarste ; en:A:langka>scarce
+fr:N:kelembapan>l’humidité ; en:A:lembap>humid
+en:N:kelimpahan>abundance ; fr:A:melimpah>abondant ; es:A:melimpah>abundante ; pt:A:melimpah>abundante
+de:V:mencurigai>verdächtigen ; nl:A:mencurigakan>verdacht
+nl:A:merusak>destructief ; de:A:destruktif>destruktif
+nl:N:otonomi>de autonomie ; en:A:otonom>autonomous ; en:N:otonomi>autonomy ; nl:A:otonom>autonoom ; de:A:otonom>autonom
+fr:N:kemandirian>l’autonomie ; en:A:otonom>autonomous ; es:N:kemandirian>la autonomía ; pt:N:kemandirian>a autonomia ; nl:A:otonom>autonoom ; de:A:otonom>autonom
+en:N:kerendahan hati>humility ; es:A:rendah hati>humilde ; pt:A:rendah hati>humilde
+en:N:kerentanan>vulnerability ; fr:A:rentan>vulnérable ; es:A:rentan>vulnerable
+en:A:sendirian>solitary ; nl:A:menyendiri>solitair
+nl:A:tidak kompeten>incompetent ; en:A:tak kompeten>incompetent ; de:A:tidak kompeten>inkompetent
+nl:A:tidak relevan>irrelevant ; en:A:tak relevan>irrelevant
+de:A:tidak terpikirkan>undenkbar ; nl:A:tak terpikirkan>ondenkbaar
+de:N:panutan>das Vorbild ; nl:A:teladan>voorbeeldig
+en:A:teladan>exemplary ; nl:A:menjadi teladan>exemplarisch
+fr:A:teliti>minutieux ; nl:A:sangat teliti>minutieus
+de:V:menghormati>respektieren ; nl:A:terhormat>respectabel
+nl:V:menghormati>respecteren ; de:A:terhormat>respektabel
+en:N:keterkenalan>prominence ; de:A:terkenal>prominent
+nl:N:patologi>de pathologie ; en:N:ahli patologi>pathologist
+nl:N:antropologi>de antropologie ; en:N:antropolog>anthropologist ; de:N:antropolog>der Anthropologe ; de:N:antropolog>die Anthropologin ; de:N:antropologi>die Anthropologie ; en:N:antropologi>anthropology
+nl:N:bantuan sosial>de bijstand ; de:N:bantuan>der Beistand
+nl:N:belas kasihan>de barmhartigheid ; de:N:belas kasih>die Barmherzigkeit
+tl:N:bencana alam>kalamidad ; en:N:bencana>calamity
+de:N:ciri khas>das Charakteristikum ; en:N:ciri>characteristic ; fr:N:ciri>la caractéristique ; es:N:ciri>la característica ; pt:N:ciri>a característica
+nl:N:disiplin>de discipline ; en:A:disiplin>disciplined ; de:N:disiplin>die Disziplin ; fr:N:disiplin>la discipline ; es:N:disiplin>la disciplina ; pt:N:disiplin>a disciplina ; tr:N:disiplin>disiplin ; tl:N:disiplin>disiplina
+nl:N:gelar doktor>het doctoraat ; es:N:doktor>el doctorado ; tr:N:doktor>doktora ; tl:N:doktor>doktorado ; en:N:doktor>doctorate
+en:N:fanatik>fanatic ; nl:A:fanatik>fanatiek
+nl:N:frustrasi>de frustratie ; de:A:frustrasi → frustriert>frustriert
+en:N:gairah>passion ; nl:A:penuh gairah>passioneel ; fr:N:gairah>la passion ; es:N:gairah>la pasión
+en:N:gengsi>prestige ; nl:A:bergengsi>prestigieus
+en:N:hibrida>hybrid ; nl:A:hibrida>hybride
+en:V:berhipotesis>hypothesize ; nl:N:hipotesis>de hypothese ; fr:N:hipotesis>l’hypothèse ; es:N:hipotesis>la hipótesis ; pt:N:hipotesis>a hipótese ; tr:N:hipotesis>hipotez ; tl:N:hipotesis>hipotesis ; de:N:hipotesis>die Hypothese
+de:V:mengimpor>importieren ; en:N:impor>import ; nl:N:impor>de import ; pt:V:mengimpor>importar ; ru:N:impor>импорт
+es:V:berinteraksi>interactuar ; en:N:interaksi>interaction ; en:V:berinteraksi>interact ; de:N:interaksi>die Interaktion ; fr:N:interaksi>l’interaction ; pt:N:interaksi>a interação ; fr:V:berinteraksi>interagir
+en:V:mengisolasi>isolate ; nl:N:isolasi>de isolatie
+de:N:psike>die Psyche ; en:N:jiwa>psyche
+de:N:restu>die Gunst ; nl:N:kebaikan>de gunst
+nl:N:rasa tak nyaman>het onbehagen ; de:N:kegelisahan>das Unbehagen
+en:N:kehadiran>presence ; de:A:hadir>präsent
+de:N:kekurangan>das Defizit ; en:N:defisit>deficit ; nl:N:defisit>het deficit
+en:N:kelebihan>excess ; de:A:berlebihan>exzessiv ; fr:A:berlebihan>excessif
+en:N:kelebihan>excess ; de:N:berlebihan>der Exzess
+en:V:menyeimbangkan>balance ; nl:N:keseimbangan>de balans ; de:N:keseimbangan>die Balance ; nl:V:menyeimbangkan>balanceren ; tl:N:keseimbangan>balanse
+fr:V:menyeimbangkan>équilibrer ; en:N:keseimbangan>equilibrium ; es:V:menyeimbangkan>equilibrar ; pt:V:menyeimbangkan>equilibrar ; fr:N:keseimbangan>l’équilibre ; es:N:keseimbangan>el equilibrio ; pt:N:keseimbangan>o equilíbrio
+tr:N:setia kepada yang berjasa>vefa ; ar:N:kesetiaan>وَفَاء
+en:N:kewajiban>obligation ; fr:A:wajib>obligatoire
+nl:N:konjungtur>de conjunctuur ; de:N:kondisi ekonomi>die Konjunktur
+en:V:berkonsentrasi>concentrate ; de:N:konsentrasi>die Konzentration ; fr:N:konsentrasi>la concentration ; es:N:konsentrasi>la concentración ; pt:N:konsentrasi>a concentração ; tr:N:konsentrasi>konsantrasyon
+nl:V:kontras>contrasteren ; en:N:kontras>contrast
+en:V:berkorelasi>correlate ; nl:N:korelasi>de correlatie
+de:N:pelari cepat>der Sprinter ; en:N:lari cepat>sprint
+de:V:melaser>lasern ; en:N:laser>laser
+nl:V:melegitimasi>legitimeren ; en:N:legitimasi>legitimacy
+de:N:lelang>die Auktion ; en:N:juru lelang>auctioneer
+nl:V:memberi nuansa>nuanceren ; en:N:nuansa>nuance ; de:N:nuansa>die Nuance
+en:N:sudut pandang>perspective ; es:N:pandangan>la perspectiva
+nl:N:paradoks>de paradox ; de:A:paradoks>paradox ; en:N:paradoks>paradox
+en:N:pematung>sculptor ; nl:N:patung>de sculptuur
+eo:V:berlangganan>aboni ; nl:N:pelanggan>de abonnee
+nl:N:pelawak kabaret>de cabaretier ; de:N:kabaret>das Kabarett
+fr:N:penilaian>l’évaluation ; nl:N:evaluasi>de evaluatie
+en:N:pentingnya>importance ; pt:N:kepentingan>a importância
+nl:N:peraturan daerah>de verordening ; de:N:peraturan>die Verordnung
+nl:N:selisih>de discrepantie ; en:N:perbedaan>discrepancy
+en:N:pertahanan>defense ; nl:A:defensif>defensief
+en:N:perwakilan>representative ; de:N:keterwakilan>die Repräsentativität
+en:N:racun>toxin ; fr:A:beracun>toxique
+es:N:racun>el veneno ; pt:A:beracun>venenoso
+pt:N:racun>o veneno ; es:A:beracun>venenoso
+en:V:merefleksikan>reflect ; nl:N:refleksi>de reflectie ; de:V:merefleksikan>reflektieren ; nl:V:merefleksikan>reflecteren ; en:N:refleksi>reflection
+de:V:mereformasi>reformieren ; en:N:reformasi>reform ; es:N:reformasi>la reforma ; pt:N:reformasi>a reforma ; ru:N:reformasi>реформа ; tr:N:reformasi>reform
+eo:V:menyiksa>turmenti ; en:N:siksaan>torment
+en:N:skeptis>skeptic ; de:A:skeptis → skeptisch>skeptisch (gegenüber + D.)
+en:V:menyoroti>highlight ; de:N:sorotan>das Highlight
+en:N:stereotip>stereotype ; nl:A:stereotip>stereotiep ; de:N:stereotip>der Stereotyp ; fr:N:stereotip>le stéréotype ; ru:N:stereotip>стереотип
+de:N:suku>der Stamm ; nl:N:batang kata>de stam
+pt:N:tekad>a determinação ; en:A:bertekad>determined
+en:N:urutan>sequence ; de:A:berurutan>sequenziell
+nl:V:berusaha>streven ; de:N:usaha>das Streben
+nl:N:wasiat>het testament ; de:N:surat wasiat>das Testament
+nl:O:dengan ini>hierbij ; de:O:dalam hal ini>hierbei
+nl:O:sepenuhnya>volkomen ; de:A:sepenuhnya>vollkommen
+nl:V:berdesir>ruisen ; de:N:desiran>das Rauschen
+en:V:bereaksi>react ; nl:N:reaksi>de reactie
+en:V:beredar>circulate ; nl:N:sirkulasi>de circulatie
+en:V:berpartisipasi>participate ; nl:N:partisipasi>de participatie ; de:N:partisipasi>die Partizipation ; fr:N:partisipasi>la participation ; es:N:partisipasi>la participación ; pt:N:partisipasi>a participação
+zh:V:berpartisipasi>参与 ; ko:N:partisipasi>참여
+en:V:bersimpati>sympathize ; de:N:simpati>die Sympathie ; tl:N:simpati>simpatiya
+de:V:gagal>misslingen ; nl:N:kegagalan>de mislukking
+en:V:membangun>construct ; de:A:konstruktif>konstruktiv
+en:V:membatasi>restrict ; nl:N:pembatasan>de restrictie
+nl:V:membiayai>financieren ; de:N:pembiayaan>die Finanzierung
+de:V:membobol>einbrechen ; nl:N:pembobolan>de inbraak
+en:V:membuat frustrasi>frustrate ; nl:N:frustrasi>de frustratie ; fr:N:frustrasi>la frustration ; es:N:frustrasi>la frustración ; pt:N:frustrasi>a frustração
+en:V:membuat frustrasi>frustrate ; de:A:frustrasi → frustriert>frustriert
+en:V:memikat>fascinate ; de:N:daya tarik>die Faszination
+nl:V:mengonsolidasi>consolideren ; en:V:memperkuat>consolidate
+nl:V:memperkuat>versterken ; de:A:diperkuat>verstärkt
+nl:V:mempersingkat>verkorten ; de:A:dipersingkat>verkürzt
+en:V:menafsirkan>interpret ; de:N:penafsir>der Interpret
+es:V:menantang>desafiar ; pt:N:tantangan>o desafio
+pt:V:menantang>desafiar ; es:N:tantangan>el desafío
+en:V:menemukan lokasi>locate ; nl:N:lokasi>de locatie
+nl:V:menerbitkan>publiceren ; en:N:penerbit>publisher
+en:V:mengawasi>supervise ; es:N:pengawasan>la supervisión
+en:V:mengeksploitasi>exploit ; nl:N:eksploitasi>de exploitatie
+de:V:mengembangkan>entwickeln ; nl:N:pengembang>de ontwikkelaar
+en:V:mengevaluasi>evaluate ; nl:N:evaluasi>de evaluatie
+en:V:menggambarkan>portray ; nl:N:potret>het portret ; ru:N:potret>портрет ; tr:N:potret>portre ; de:N:potret>das Portrait
+en:V:mengganti rugi>compensate ; ru:N:ganti rugi>компенсация
+nl:V:menghadapkan>confronteren ; en:V:menghadapi>confront ; de:V:menghadapkan>konfrontieren
+en:V:menghitung>calculate ; de:N:perhitungan>die Kalkulation
+nl:V:mengintegrasikan>integreren ; de:A:terintegrasi>integriert
+en:V:mengoordinasi>coordinate ; de:N:koordinasi>die Koordination
+en:V:meniru>imitate ; nl:N:tiruan>de imitatie
+en:V:meniru>imitate ; de:N:peniru>der Imitator
+en:V:menyepelekan>trivialize ; es:A:sepele>trivial ; nl:A:sepele>triviaal
+en:V:menyesuaikan>conform ; de:A:sesuai>konform
+eo:V:sesuai>konformi ; en:V:menyesuaikan>conform
+en:V:menyumbang>donate ; nl:N:donasi>de donatie ; es:N:donasi>el donativo
+nl:V:merekayasa>ensceneren ; de:V:mementaskan>inszenieren
+en:V:merenovasi>renovate ; nl:N:renovasi>de renovatie
+de:V:merevolusi>revolutionieren ; en:N:revolusi>revolution
+en:V:merevolusi>revolutionize ; de:N:revolusi>die Revolution
+nl:V:meringankan beban>ontlasten ; de:V:meringankan>entlasten
+eo:N:orang biadab>barbaro ; nl:A:biadab>barbaars
+nl:A:jahat>malicieus ; en:A:berniat jahat>malicious
+en:N:kelesuan>lethargy ; nl:A:lesu>lethargisch
+nl:N:ortodoksi>de orthodoxie ; en:A:ortodoks>orthodox
+nl:A:rendah mutunya>minderwaardig ; de:A:berkualitas rendah>minderwertig
+en:N:kesesuaian>conformity ; de:A:sesuai>konform
+eo:V:sesuai>konformi ; de:A:sesuai>konform
+nl:A:singkat dan dingin>laconiek ; en:A:singkat>laconic
+de:N:orang skeptis>der Skeptiker ; en:A:skeptis>skeptical
+en:N:skeptis>skeptic ; de:A:skeptis>skeptisch
+en:N:buku pegangan>handbook ; de:N:buku panduan>das Handbuch
+en:N:bunker pasir>bunker ; de:N:bunker>der Bunker
+nl:N:dampak balik>de repercussie ; en:N:dampak>repercussion
+en:N:dunia akademis>academia ; de:A:akademis>akademisch
+en:N:epilepsi>epilepsy ; de:A:bersifat epilepsi>epileptisch ; nl:N:epilepsi>de epilepsie
+en:N:hakim pengadilan negeri>magistrate ; nl:N:hakim>de magistraat
+de:N:penganut hedonisme>der Hedonist ; en:N:hedonisme>hedonism ; nl:N:hedonisme>het hedonisme
+nl:N:kegagalan besar>het debacle ; en:N:kegagalan>debacle
+nl:N:pelaku kenakalan>de delinquent ; de:N:kenakalan>die Delinquenz
+eo:V:sesuai>konformi ; en:N:kesesuaian>conformity
+nl:N:kriminologi>de criminologie ; de:A:secara kriminologi>kriminologisch
+nl:N:kriminologi>de criminologie ; de:N:kriminolog>der Kriminologe ; de:N:kriminolog>die Kriminologin
+nl:N:puncak kejayaan>de apotheose ; en:N:puncak>apotheosis
+en:V:merehabilitasi>rehabilitate ; nl:N:rehabilitasi>de rehabilitatie
+en:N:skeptis>skeptic ; de:N:orang skeptis>der Skeptiker
+en:V:berspekulasi>speculate ; de:N:spekulasi>die Spekulation
+de:N:spesimen>das Exemplar ; eo:N:eksemplar>ekzemplero
+en:N:tabu>taboo ; de:A:tabu>tabu ; nl:N:tabu>het taboe
+nl:N:tiruan>de imitatie ; de:N:peniru>der Imitator
+nl:N:toko buku bekas langka>het antiquariaat ; de:N:toko buku bekas>das Antiquariat
+en:V:berkhotbah moral>moralize ; de:A:moral>moralisch
+en:V:meliberalkan>liberalize ; nl:N:kaum liberal>de liberaal
+en:V:mempercepat>expedite ; de:A:cepat dan efisien>expeditiv
+en:V:mengamortisasi>amortize ; nl:N:amortisasi>de amortisatie
+en:V:mengglobalkan>globalize ; de:A:mengglobal>globalisiert
+en:N:rasa muak>aversion ; nl:N:rasa antipati>de aversie
+en:N:stoisisme>stoicism ; nl:N:penganut stoisisme>de stoïcijn
+zh:N:harga tinggi>高价 ; ja:A:mahal>高価な
+zh:N:tahun baru>元旦 ; ja:N:hari pertama tahun baru>元旦
+zh:V:mengatur>设置 ; ja:N:pembentukan~ pemasangan~ instalasi>設置
+zh:V:mengatur>调节 ; ja:N:pengawasan~ pengaturan>調節
+zh:V:mencapai>达成 ; ja:N:pencapaian>達成
+zh:V:mengembangkan>发挥 ; ja:N:yang dipertunjukkan>発揮
+ja:N:hati~ liver>肝臓 ; zh:N:hati>肝脏
+ja:V:turun~ merosot>下降する ; zh:V:turun>下降
+zh:N:dana>经费 ; ja:N:biaya operasional~ pengeluaran>経費
+ja:A:jujus~ ikhlas~ bersungguh-sungguh>誠実な ; zh:A:jujur>诚实
+ja:N:beban~ tanggung-jawab>負担 ; zh:N:beban>负担
+zh:V:mempertimbangkan>考虑 ; ja:N:pertimbangan>考慮
+zh:V:bersimpati>同情 ; ja:N:simpati~ perasaan iba>同情
+zh:N:psikologi>心理学 ; ja:N:ilmu kejiwaan~ psikologi>心理学
+zh:V:mewarisi>遗传 ; ja:N:keturunan>遺伝
+zh:V:mengintegrasikan>综合 ; ja:N:gabungan~ perpaduan>総合
+ja:A:tidak bahagia>不幸せ ; zh:A:malang>不幸
+zh:V:menetapkan>设定 ; ja:N:pengaturan~ pengadaan~ penentuan>設定
+ja:N:hujan badai>暴風雨 ; zh:N:badai>暴风雨
+ja:A:rendah hati~ sederhana>謙虚な ; zh:A:rendah hati>谦虚
+zh:V:melawan>反抗 ; ja:N:perlawanan~ pemberontakan>反抗
+zh:V:mengonsumsi>消耗 ; ja:N:pemakaian~ pengurangan~ aus~ erosi>消耗
+zh:V:reformasi>改革 ; ja:N:reformasi>改革 ; ko:N:reformasi>개혁
+zh:V:mencerna>消化 ; ja:N:pencernaan>消化 ; ko:N:pencernaan>소화
+ja:N:kerugian~ tekor>赤字 ; zh:N:defisit>赤字
+zh:N:rute>路线 ; ja:N:jalur bis~ rute bis>バス路線
+ja:N:bencana~ malapetaka>災害 ; zh:N:bencana alam>灾害
+zh:N:malapetaka>灾难 ; ja:N:bencana~ mala petaka>災難
+ja:N:ilmu alam~ fisika>物理学 ; zh:N:fisika>物理学
+ja:N:dialek~ logat>方言 ; zh:N:dialek>方言
+zh:N:kehutanan>林业 ; ja:N:industri perhutanan>林業
+ja:N:salju lebat>大雪 ; zh:N:salju besar>大雪
+ja:O:buku petunjuk yang rinci>くわしい説明書 ; zh:N:buku petunjuk>说明书
+ja:N:ilmu farmasi~ farmakologi>薬学 ; zh:N:farmasi>药学
+ja:V:bersosialisasi~ bergaul>交際する ; zh:N:sosialisasi>交际
+zh:N:festival qixi>七夕 ; ja:N:festival bintang tanggal 7 juli>七夕
+zh:V:mengontak>接触 ; ja:N:bersenggolan~ berserempetan>接触
+ja:A:tidak sengaja~ tidak menyadari>無意識 ; zh:A:tak sadar>无意识
+zh:V:terputus>中断 ; ja:N:penghentian~ penangguhan~ skors>中断
+zh:V:menular>传染 ; ja:N:penularan~ infeksi>伝染
+zh:V:berjalan kaki jarak jauh>徒步 ; ja:N:jalan kaki>徒歩
+zh:V:terpilih>当选 ; ja:N:yang terpilih>当選
+ja:N:pendapat umum~ opini publik>世論 ; zh:N:opini publik>舆论
+zh:V:meningkatkan produksi>增产 ; ja:N:penambahan produksi>増産
+zh:N:nilai-nilai hidup>价值观 ; ko:N:nilai hidup>가치관
+ko:V:ikut campur>간섭하다 ; zh:V:campur tangan>干涉
+ko:V:menurun jumlah>감소하다 ; zh:V:mengurangi>减少
+ja:V:mengadakan>開催する ; ko:N:penyelenggaraan>개최
+ja:N:kering~ kekeringan>乾燥 ; ko:N:kering udara, cucian>건조
+ko:N:ongkos kegiatan>경비 ; zh:N:dana>经费
+ko:N:ongkos kegiatan>경비 ; ja:N:biaya operasional~ pengeluaran>経費
+ko:N:titik awal pemicu>계기 ; zh:N:momentum>契机
+ja:A:berkelas~ bermutu tinggi>高級な ; ko:A:berkelas>고급스럽다
+ko:N:kesendirian>고독 ; zh:A:kesepian>孤独
+ko:N:dibuat tetap>고정 ; zh:A:tetap>固定
+ko:N:kekeraskepalaan>고집 ; zh:A:keras kepala>固执
+ko:N:putri raja>공주 ; zh:N:putri>公主
+zh:N:pelajaran>教训 ; ko:N:hikmah>교훈
+zh:V:membeli>购买 ; ko:N:pembelian>구매
+ko:V:membedakan golongan>구분하다 ; zh:V:membedakan>区分
+ko:N:buatan dalam negeri>국산 ; zh:A:produksi dalam negeri>国产
+ja:A:berharga~ bernilai tinggi>貴重な ; ko:A:berharga bernilai tinggi>귀중하다
+zh:O:berdasarkan>根据 ; ko:N:dasar alasan>근거
+zh:O:akhir-akhir ini>近来 ; ko:N:belakangan tahun terakhir>근래
+ja:N:penambahan dengan cepat dan tiba-tiba>急増 ; ko:N:lonjakan>급증
+zh:V:berdoa>祈祷 ; ko:N:doa>기도
+ko:V:merancang acara>기획하다 ; ja:N:perencanaan>企画
+zh:N:internal>内部 ; ko:N:bagian dalam gedung, organisasi>내부
+zh:V:bekerja>劳动 ; ko:N:kerja atau perburuhan>노동
+ko:N:tunggal atau sendiri>단독 ; zh:A:sendiri>单独
+ko:O:kurang lebih>대강 ; zh:N:garis besar>大纲
+zh:V:berkorespondensi>对应 ; ko:N:tanggapan atas situasi>대응
+ko:N:berukuran besar>대형 ; zh:A:besar>大型
+ja:N:pencurian>盗難 ; ko:N:kecurian>도난
+ko:N:kemandirian>독립 ; zh:A:mandiri>独立
+ko:N:sebangsa di perantauan>동포 ; zh:N:saudara sebangsa>同胞
+zh:V:mendaftar>登记 ; ko:N:pos tercatat>등기
+zh:N:reputasi>名誉 ; ko:N:kehormatan>명예
+ko:N:penggalangan dana>모금 ; ja:N:dana bantuan>募金
+ko:N:ketidakpedulian>무관심 ; ja:A:tidak peduli~ tidak acuh>無関心
+zh:V:tidak ada hubungan>无关 ; ko:A:tidak ada sangkut paut>무관하다
+ko:N:ketiadaan makna>무의미 ; ja:A:tidak berarti~ tanpa arti>無意味
+ko:N:tidak bertanggung jawab>무책임 ; ja:A:tidak bertanggung-jawab>無責任
+zh:O:diam-diam>默默 ; ko:O:dalam diam>묵묵히
+zh:V:konfigurasi>配置 ; ko:N:tata letak>배치
+zh:V:perubahan>变动 ; ko:N:naik turun>변동
+ko:V:menyimpan dengan baik>보관하다 ; zh:V:menyimpan>保管
+zh:V:mengganti kerugian>补偿 ; ko:N:ganti rugi>보상
+zh:N:tunjangan>补助 ; ko:N:bantuan pendukung>보조
+ko:N:sifat>본질 ; zh:N:hakikat>本质
+zh:N:dekat>附近 ; ko:N:daerah sekitar>부근
+zh:N:beban>负担 ; ko:A:terasa membebani>부담스럽다
+ja:N:beban~ tanggung-jawab>負担 ; ko:A:terasa membebani>부담스럽다
+ko:N:bagian tubuh>부위 ; zh:N:bagian>部位
+zh:V:mengklasifikasikan>分类 ; ko:N:penggolongan>분류
+zh:V:distribusi>分布 ; ko:N:persebaran>분포
+ko:N:ketidakteraturan>불규칙 ; ja:A:tidak teratur>不規則
+ko:N:ketidaksempurnaan>불완전 ; ja:A:tidak lengkap~ tidak sempurna>不完全
+ko:N:ketidakramahan>불친절 ; ja:A:tidak ramah>不親切
+ko:N:ketidaksetaraan>불평등 ; ja:A:tidak adil~ tidak sama-rata>不平等
+ko:N:ketidakbahagiaan>불행 ; zh:A:malang>不幸
+ko:N:ketidakpastian>불확실 ; ja:A:tidak pasti~ tidak jelas>不確実
+ja:V:membandingkan>比較する ; ko:N:perbandingan>비교
+zh:N:perumpamaan>比喻 ; ko:N:kiasan>비유
+zh:N:proporsi>比重 ; ko:N:bobot>비중
+ko:N:padang pasir>사막 ; zh:N:gurun>沙漠
+ko:N:urusan sangkut paut>상관 ; zh:A:berkaitan>相关
+ja:V:naik~ melonjak>上昇する ; ko:V:naik suhu atau harga>상승하다
+ko:V:naik suhu atau harga>상승하다 ; ja:N:kenaikan~ lonjakan>上昇
+zh:V:tayang>上映 ; ko:N:penayangan film>상영
+ko:V:melewatkan bagian>생략하다 ; ja:N:penghapusan~ singkat>省略
+ko:V:mengatur setelan>설정하다 ; zh:V:menetapkan>设定
+ko:V:mengatur setelan>설정하다 ; ja:N:pengaturan~ pengadaan~ penentuan>設定
+zh:V:mengatur>设置 ; ko:V:memasang>설치하다
+zh:A:matang>成熟 ; ko:A:dewasa pikirannya>성숙하다
+ko:A:rajin dan bertanggung jawab>성실하다 ; zh:A:jujur>诚实
+ko:A:rajin dan bertanggung jawab>성실하다 ; ja:A:jujus~ ikhlas~ bersungguh-sungguh>誠実な
+ko:N:tabiat atau sifat zat>성질 ; zh:N:sifat>性质
+ko:N:kekuatan pengaruh>세력 ; zh:N:kekuasaan>势力
+ko:N:waktu tahun-tahun>세월 ; zh:N:tahun-tahun>岁月
+ko:A:pasif kurang inisiatif>소극적이다 ; zh:A:negatif>消极
+zh:V:mendesinfeksi>消毒 ; ko:N:sterilisasi>소독
+ko:N:poli anak>소아과 ; ja:N:ilmu kedokteran kesehatan anak-anak>小児科
+ko:N:berukuran kecil>소형 ; zh:A:kecil>小型
+ja:A:terus terang~ apa adanya>率直な ; ko:A:jujur>솔직하다
+zh:V:butuh>需要 ; ko:N:permintaan pasar>수요
+ja:N:momen~ sekejap>瞬間 ; ko:N:bersifat sesaat>순간적
+zh:V:menyembah>崇拜 ; ko:V:memuja>숭배하다
+ja:V:naik kendaraan>乗車する ; ko:N:naik kendaraan>승차 ; zh:V:naik kendaraan>乘车
+ja:N:waktu>時刻 ; ko:N:sudut pandang>시각
+ko:N:sudut pandang>시각 ; zh:N:saat>时刻
+ko:N:masa tertentu>시기 ; zh:N:kesempatan>时机
+ko:V:mencoba cara baru>시도하다 ; zh:V:mencoba>试图
+zh:N:wawasan>视野 ; ko:N:jangkauan pandang>시야
+ko:A:ajaib dan mengherankan>신기하다 ; zh:A:ajaib>神奇
+ja:A:hati-hati>慎重な ; ko:A:berhati-hati memutuskan>신중하다
+ko:N:kekecewaan>실망 ; zh:A:kecewa>失望
+zh:N:praktik>实践 ; ko:N:pengamalan>실천
+ko:N:poli mata>안과 ; ja:N:ilmu kedokteran mata>眼科
+ko:A:ketat atau tegas>엄격하다 ; zh:A:ketat>严格
+zh:A:serius>严肃 ; ko:A:khidmat suasana>엄숙하다
+zh:V:pacaran>恋爱 ; ko:N:pacaran>연애
+ko:N:bidang atau wilayah>영역 ; zh:N:bidang>领域
+ko:N:makan di luar>외식 ; ja:N:kegiatan makan di luar rumah>外食
+ko:N:mantel luar>외투 ; zh:N:mantel>外套
+zh:N:keinginan>欲望 ; ko:N:gelora>욕망
+ko:N:kebetulan>우연 ; zh:A:kebetulan>偶然
+zh:V:mengoperasikan>运营 ; ko:N:pengoperasian usaha>운영
+zh:V:berjalan>运行 ; ko:N:beroperasinya kendaraan>운행
+zh:A:sempurna>圆满 ; ko:A:rukun lancar>원만하다
+ja:A:mulia~ agung>偉大な ; ko:A:agung>위대하다
+ko:N:keriangan>유쾌 ; zh:A:senang>愉快
+zh:V:beredar>流通 ; ko:N:peredaran barang>유통
+ko:N:semangat berkarya>의욕 ; ja:N:gairah~ kemauan~ nafsu>意欲
+zh:N:di dalam>以内 ; ko:N:dalam batas>이내
+ko:N:imigrasi pindah negara>이민 ; zh:N:imigran>移民
+ko:N:poli THT>이비인후과 ; ja:N:ilmu kedokteran tht>耳鼻咽喉科
+ko:N:martabat pribadi>인격 ; zh:N:kepribadian>人格
+zh:N:tenaga manusia>人力 ; ko:N:tenaga kerja>인력
+ko:N:kawasan sekitarnya>일대 ; zh:N:kawasan>一带
+zh:N:sementara>一时 ; ko:A:hanya sesaat>일시적이다
+zh:N:satu rombongan>一行 ; ko:N:rombongan perjalanan>일행
+ko:N:upacara penerimaan siswa>입학식 ; ja:N:upacara masuk sekolah>入学式
+ko:N:teks film>자막 ; zh:N:subtitle>字幕
+zh:V:bertempur>作战 ; ko:N:taktik>작전
+ko:N:panjang umur>장수 ; zh:A:panjang umur>长寿
+zh:V:menghias>装饰 ; ko:N:hiasan>장식
+zh:V:regenerasi>再生 ; ko:N:daur ulang atau pemutaran>재생
+zh:V:menyampaikan>传达 ; ko:N:penerusan>전달
+zh:V:menampilkan>展示 ; ko:V:memamerkan karya>전시하다
+ko:N:khusus untuk>전용 ; zh:A:khusus>专用
+ko:N:keputusasaan>절망 ; zh:A:putus asa>绝望
+zh:V:mengontak>接触 ; ko:N:kontak sentuhan>접촉
+zh:V:membatasi>制约 ; ko:N:keterbatasan syarat>제약
+ko:N:potongan kue, kertas>조각 ; ja:N:pahatan>彫刻
+zh:V:memahat>雕刻 ; ko:N:potongan kue, kertas>조각
+zh:N:tahap awal>早期 ; ko:N:dini>조기
+ko:V:menyetel>조절하다 ; zh:V:mengatur>调节
+ko:V:menyetel>조절하다 ; ja:N:pengawasan~ pengaturan>調節
+ja:N:upacara kelulusan~ wisuda>卒業式 ; ko:N:upacara kelulusan>졸업식
+zh:V:mengintegrasikan>综合 ; ko:N:gabungan menyeluruh>종합
+zh:N:sekitar>左右 ; ko:N:kiri dan kanan>좌우
+ko:N:dapur restoran>주방 ; zh:N:dapur>厨房
+zh:V:terputus>中断 ; ko:V:menghentikan sementara>중단하다
+ko:N:jalan lurus terus>직진 ; ja:N:jalan lurus>直進
+zh:V:getaran>振动 ; ko:N:getaran>진동
+ko:N:kebenaran hakiki>진리 ; zh:N:kebenaran>真理
+ko:N:obat pereda nyeri>진통제 ; ja:N:obat penawar rasa sakit>鎮痛剤
+ko:N:penyakit resmi>질병 ; zh:N:penyakit>疾病
+ko:N:jalur kendaraan>차도 ; ja:N:jalan>車道
+ko:V:mendiskriminasi>차별하다 ; zh:N:perbedaan>差别
+ko:N:loket>창구 ; zh:N:jendela>窗口
+zh:V:menghukum>处罚 ; ko:N:hukuman>처벌
+ko:V:menebak-nebak>추측하다 ; ja:N:perkiraan~ dugaan>推測
+ko:N:kebisuan>침묵 ; zh:A:diam>沉默
+ja:A:nyaman~ menyenangkan>快適な ; ko:A:nyaman dan segar>쾌적하다
+zh:V:investasi>投资 ; ko:N:investasi>투자
+zh:N:karakteristik>特性 ; ko:N:ciri>특성
+ko:N:khusus istimewa>특수 ; ja:A:istimewa~ khusus~ unik>特殊な
+zh:V:hanya makan makanan tertentu>偏食 ; ko:N:pilih-pilih makanan>편식
+zh:N:hujan lebat>暴雨 ; ko:N:hujan deras>폭우
+zh:N:kebiasaan>风俗 ; ko:N:adat zaman dulu>풍속
+ko:N:kerusakan akibat bencana>피해 ; ja:N:kerugian~ korban>被害
+zh:N:pengetahuan>学问 ; ko:N:ilmu pengetahuan>학문
+zh:V:membantu>协助 ; ko:V:bekerja sama membantu>협조하다
+ko:N:wujud bentuk>형태 ; zh:N:bentuk>形态
+ko:V:menyebar luas>확산되다 ; zh:V:menyebar>扩散
+zh:V:berekspansi>扩张 ; ko:N:perluasan>확장
+zh:V:fantasi>幻想 ; ko:N:khayalan indah>환상
+zh:V:fantasi>幻想 ; ko:A:fantastis>환상적이다
+zh:V:pembicaraan>会谈 ; ko:N:perundingan resmi>회담
+zh:V:memulihkan>恢复 ; ko:N:pemulihan>회복
+zh:V:menyesal>后悔 ; ko:N:penyesalan>후회
+ko:V:terlalu bersemangat>흥분하다 ; zh:A:bersemangat>兴奋
+zh:V:mengorbankan>牺牲 ; ko:N:pengorbanan>희생
+zh:V:konsumsi>消费 ; ko:N:konsumsi>소비

@@ -411,7 +411,7 @@ function vtSwipe(dx,dy,st){if(!VP)return false;const ax=Math.abs(dx),ay=Math.abs
  if(ax>56&&ax>ay*1.5){vtStep(dx<0?1:-1);return'h'}
  if(dy>70&&ay>ax*1.5&&!st){if((VP.z||1)>1)vtSz(VP.z-1);else vtClose();return'v'}return false}
 function vtSay(t,L,slow){if(!slow){try{say(t,L)}catch(e){}return}
- try{if(!canSay())return toast('Perangkat ini belum mendukung suara.');const r=ttsVoice(L);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance((typeof ttsClean=='function'?ttsClean(t,L):String(t)).replace(/[~〜]/g,'').trim());u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=Math.max(.35,+(ttsRate()*.6).toFixed(2));speechSynthesis.speak(u)}catch(e){}}
+ try{if(!canSay())return toast('Perangkat ini belum mendukung suara.');const r=ttsVoice(L);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance((typeof ttsUcap=='function'?ttsUcap(t,L,r):String(t)));u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=Math.max(.35,+(ttsRate()*.6).toFixed(2));speechSynthesis.speak(u)}catch(e){}}
 function vtSheet(t,h){vtSheetClose();const d=document.createElement('div');d.id='vtl';d.className='vtl';d.setAttribute('role','dialog');d.setAttribute('aria-label',t);d.innerHTML=`<div class=vtlh><button class=vtbk data-vt-a=sback>← Kembali</button><b>${esc(t)}</b></div><div class=vtlb>${h}</div>`;document.body.appendChild(d)}
 function vtSheetClose(){try{const d=document.getElementById('vtl');if(d)d.remove()}catch(e){}}
 function vtHitRows(k,L,max){const rows=[];(S.lib||[]).forEach(it=>{if(it.L!=L)return;let H=[];try{H=libHits(it,k)}catch(e){}if(H.length)rows.push({it,H})});rows.sort((a,b)=>b.H.length-a.H.length);return rows}

@@ -130,3 +130,6 @@ html:is([data-ny-uk="2"],[data-ny-uk="3"]) .fct{display:grid;grid-template-colum
 .fcard :is(.gzc,.gzm,.gzq)~.fchint{text-align:center}
 /* layar sedang disiapkan */
 .tunggu{opacity:.45;transition:opacity .12s}
+
+/* 9.62.0: cek suara */
+.tck{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;text-align:left;margin:0 0 8px}.tck span{display:grid;gap:2px;min-width:0}.tck small{overflow-wrap:anywhere;color:var(--m)}.tck i{font-style:normal;font-weight:700}.tck.tk0 i{color:#d14343}.tckb{width:100%;min-height:48px;margin:8px 0}

@@ -23,7 +23,7 @@ function pgKata(c,L,e){if(!pgOn())return'';const w=e[0],I=PGI,o=[],me=pgInti(L,w
  return pgKotak(o.join(''))}
 /* arti disebut hanya bila anggota berasal dari konsep lain dan artinya tidak persis sama */
 const pgArti=(c,k)=>{const g=k&&K[k]&&K[k][2]||'',n=s=>String(s).replace(/\(.*?\)/g,'').split(/[~/]/).map(x=>x.trim()).filter(Boolean),a=n(g),b=n(c[2]).map(x=>x.toLowerCase());return a.some(x=>b.includes(x.toLowerCase()))?'':a.slice(0,2).join(', ')};
-const pgJudul=(c,r)=>{const d=r[2].some(a=>pgArti(c,a[2]));return r[1]=='q'?'Ada huruf Han yang sama':r[1]=='h'?(d?'Huruf Han sama, artinya berdekatan':'Huruf Han dan artinya sama'):d?'Sekeluarga, artinya sama atau berdekatan':'Bentuk, bunyi, dan artinya mirip'};
+const pgJudul=(c,r)=>{const d=r[2].some(a=>pgArti(c,a[2]));return r[1]=='q'?'Ada huruf Han yang sama':r[1]=='h'?(d?'Huruf Han sama, artinya berdekatan':'Huruf Han dan artinya sama'):d?'Mirip atau seasal, artinya berdekatan':'Mirip atau seasal, artinya sama'};
 function pgBaris(c0,a){const[l,w]=a,c=a[2]&&K[a[2]]||c0,at=pgArti(c0,a[2]),e=l=='id'?null:(c[3][l]||[]).find(x=>x[0]==w),x=e&&e[2]?vtSplitEx(e[2]):null,b=`<b lang=${l} dir=auto>${esc(w)}</b>${e&&e[1]?`<small>${esc(e[1])}</small>`:''}${at?`<small class=pgm>«${esc(at)}»</small>`:''}`;
  return`<div class=pgr><span class=pgl>${esc(pgNama(l))}</span>${x&&x.f?`<details class=pgi><summary>${b}</summary><div class=pge><span lang=${l} dir=auto>${esc(x.f)}</span>${x.i?`<small>${esc(x.i)}</small>`:''}</div></details>`:`<div class=pgi>${b}</div>`}${l=='id'?'':spk(w,l)}</div>`}
 function pgGram(k){if(!pgOn())return'';const G=PGI.g.get(k);if(!G||!G.length)return'';const L=String(k).split('|')[1];

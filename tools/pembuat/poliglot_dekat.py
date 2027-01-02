@@ -6,7 +6,7 @@ for i,(k,a,g) in enumerate(G):
 o=[]
 for k,M in H.SEMUA.items():
     M=[m for m in M if m[0]!='id']
-    if min((m[4] for m in M),default=9)!=3:continue
+    if min((m[4] for m in M),default=9)!=LV:continue
     M=[m for m in M if m[0] not in('zh','ja','ko')]
     for a,b in itertools.combinations(M,2):
         if a[0]==b[0]:continue

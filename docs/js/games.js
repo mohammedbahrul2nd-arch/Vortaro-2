@@ -49,7 +49,7 @@ function ggGenView(){const o=ggO(),L=o.ggl,q=ggQ();
   (r?`<div class="ggr ${r.ok?'ok':'bad'}"><b>${r.ok?'✓ Benar':'✗ Belum tepat'}</b> — ${esc(x.art+' '+x.w)}<small>Muncul lagi: ${esc(r.next)}</small>${x.e[2]?`<div class=ex>${esc(x.e[2])}</div>`:''}</div><div class=dock><button class=pri data-a=ggnext>Lanjut</button></div>`:'')+`</div>`;
  return h}
 /* hasil game tampil di sisi jawaban flashcard utama */
-function ggInfo(k){const L=lang(k);if(!GGL[L])return'';const x=ggAll(L).find(z=>z.k==k);if(!x)return'';const c=S.gg&&S.gg[k],td=fcDay(Date.now());
+function ggInfo(k){const L=lang(k);if(!GGL[L])return'';const x=ggAll(L).find(z=>z.k==k);const c=S.gg&&S.gg[k];if(!x||!c||!c.t)return'';const td=fcDay(Date.now());
  let st;if(!c||!c.t)st='belum dimainkan';else{const d=c.t==2?c.d-td:0;st=c.t==2?`Ulas · ${c.i} hr · ${d<=0?'hari ini':d==1?'besok':'+'+d+' hr'}`:'Belajar'}
  const acc=c&&c.gn?` · ${c.go|0}/${c.gn} benar`:'';
  return `<div class=ggi><span>🎮 Tebak gender</span><b>${esc(x.art)}</b><small>${st}${acc}</small></div>`}

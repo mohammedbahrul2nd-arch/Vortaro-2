@@ -83,7 +83,7 @@ const ORD={new:[0],rev:[1,2,0],mix:[0,1,2]};
 function choose(P){const m=S.o.mode,V=new Map(),vv=c=>{let x=V.get(c);if(x===undefined){x=GK[c[0]]?{}:vis(c)||{};V.set(c,x)}return x};
 if(m=='new')P=P.filter(c=>GK[c[0]]?!st(c[0])&&!S.s[c[0]]:cnew(c,vv(c)));else if(m=='rev')P=P.filter(c=>GK[c[0]]?st(c[0])||S.s[c[0]]:cknown(c,vv(c)));
 for(const s of ORD[m]){const g=P.filter(c=>cs(c,vv(c))==s);if(g.length){const r=g[Math.random()*g.length|0][0];markSeen(r);return r}}return null}
-const pick=(p,ex)=>choose(pool(p).filter(c=>c[0]!=ex)),gp=()=>D.G.filter(g=>(!S.gf.length||S.gf.includes(g[1]+':'+g[2]))&&txOk(g[0]));
+const pick=(p,ex)=>choose(pool(p).filter(c=>c[0]!=ex)),gp=()=>{const P=D.G.filter(g=>(!S.gf.length||S.gf.includes(g[1]+':'+g[2]))&&txOk(g[0]));return S.gf.length&&S.gf.every(x=>GA1.includes(x.slice(x.indexOf(':')+1)))?P.sort((a,b)=>gUrut(a[0])-gUrut(b[0])):P};
 const msel=()=>'<small>Mode belajar</small><select data-i=mode>'+[['mix','Campur (prioritas Belum)'],['new','Hafalan baru'],['rev','Mengingat kembali']].map(([v,x])=>`<option value=${v}${S.o.mode==v?' selected':''}>${x}</option>`).join('')+'</select>';
 function card(k,full,terang){const c=K[k],v=c&&vis(c,full);if(!v)return'<div class=card>Tidak ada kata yang cocok dengan filter saat ini.</div>';const ls=Object.keys(v),dn=ls.filter(l=>st(ik(k,l))==2).length;
 /* sensor per item: tiap bagian yang diblur punya penanda sendiri (data-rv) dan hanya bagian yang diketuk yang terbuka */
@@ -358,7 +358,7 @@ function jbBack(g){if(!jbHas(g))return'';const all=jbSim(g);if(!all.length)retur
  const row=(x,me,auto)=>{const j=typeof JB!='undefined'&&JB[x[0]],h=j&&j[0]?j[0].map(c=>`<span class=gzbc>${esc(c)}</span>`).join(''):'',cl=me?'':jbClue(g[0],x[0]);
   return`<div class="gzbr${me?' me':''}"><b>${esc(x[4])}</b> <small>${esc(x[2])}</small>${auto?' <small class=gzbx>kemungkinan tertukar</small>':''}<div class=gzbs>${esc(x[5])}</div>${h?`<div class=gzbd>${h}</div>`:''}${cl?`<div class=gzbl>💡 ${esc(cl)}</div>`:''}</div>`};
  const stt=k=>{const c=S.srs[k];return c&&c.t==2&&c.i>=FC_DONE||!(c&&c.t)&&st(k)==2?'selesai':'belum dipelajari'};
- let h=`<details class="gzd gzbk"${L.length?' open':''}><summary>Jangan tertukar (${all.length})</summary>`;
+ let h=`<details class="gzd gzbk"${L.length?' open':''}><summary><span class=flj>Jangan tertukar <i>${all.length}</i></span></summary>`;
  h+=L.length?row(g,1)+L.map(x=>row(GK[x.k],0,x.auto)).join(''):'';
  if(O.length)h+=`<details class=gzbo${L.length?'':' open'}><summary>${L.length?'Pola mirip lainnya':'Pola mirip yang belum kamu pelajari'} (${O.length})</summary>${O.map(x=>`<div class=gzbt>${stt(x.k)}</div>`+row(GK[x.k],0,x.auto)).join('')}</details>`;
  return h+'</details>'}
@@ -983,12 +983,18 @@ function fcPool(){const o=S.o;let a=[];
  return a.filter(k=>!(S.srs[k]&&S.srs[k].z))}
 /* v7.112: mode "Hanya review" per bahasa — bahasa yang aktif tidak memunculkan kartu baru (hanya kartu belajar/ulasan) */
 const fcRoOn=l=>!!(S.o.ro&&S.o.ro[l]),fcRoNew=N=>S.o.ro&&Object.keys(S.o.ro).some(l=>S.o.ro[l])?N.filter(k=>!fcRoOn(GK[k]?GK[k][1]:lang(k))):N;
+/* 9.63.0: urutan belajar grammar (kolom urut_saran; tingkat pertama disusun di tools/urut_a1.txt). Bila grammar yang dipilih hanya tingkat pertama (A0, A1, HSK 1, N5, TOPIK 1),
+   kartu barunya selalu berurutan, juga saat «Acak» dipilih, dan tidak digeser oleh kartu yang punya contoh di Pustaka. */
+const GA1=['A0','A1','HSK 1','N5','TOPIK 1'];let gUrM=null;
+const gUrut=k=>{if(!gUrM)gUrM=new Map(Object.keys(TX.G).map((x,i)=>[x,i]));const i=gUrM.get(k);return i==null?1e6:i};
+const fcGA1=()=>S.o.deck!='v'&&S.o.gff.length>0&&S.o.gff.every(x=>GA1.includes(x.slice(x.indexOf(':')+1)));
+const gUrutN=N=>{const a=fcGA1();if(S.o.ord=='rand'&&!a)return N;const G=N.filter(k=>GK[k]).sort((x,y)=>gUrut(x)-gUrut(y));let i=0;const R=N.map(k=>GK[k]?G[i++]:k);return a&&S.o.ord=='rand'?R.filter(k=>!GK[k]).concat(udGrammar(G)):R};
 let fcQC=null;
 function fcQ(){fcRoll();const now=Date.now(),td=fcDay(now),o=S.o,sd=S.sd;
  if(!fcQC||fcQC.v!==fcQV||fcQC.td!==td){const R=[],Nw=[],lrn=[],nt=[];let tm=0;
   const P0=fcPool();for(const k of P0){const c=S.srs[k];if(!c||!c.t){Nw.push(k);continue}
    if(c.t==2){if(c.d<=td){if(fcSaat(c)>now)nt.push(k);else R.push(k)}else if(c.d==td+1){tm++;if(fcSaat(c))nt.push(k)}}else lrn.push(k)}
-  fcQC={v:fcQV,td,R,Nw:fcMixNew(udUrut(fcRoNew(Nw))),tm,lrn,nt,ps:new Set(P0)}}
+  fcQC={v:fcQV,td,R,Nw:fcMixNew(udUrut(gUrutN(fcRoNew(Nw)))),tm,lrn,nt,ps:new Set(P0)}}
  /* kartu ulas yang jamnya belum tiba: masuk antrean tepat pada waktunya */
  let nextR=0,nR=0;if(fcQC.nt.length)fcQC.nt=fcQC.nt.filter(k=>{const c=S.srs[k],t=fcSaat(c);if(c.d<=td&&t<=now){fcQC.R.push(k);return false}if(c.d<=td)nR++;if(t&&(!nextR||t<nextR))nextR=t;return true});
  const L=[],ah=[];let next=0;
@@ -1038,7 +1044,7 @@ function fcPick1(q){const last=S.o.fcn,ok=k=>!fcTw(last,k),L=q.L.filter(ok);if(L
  return fcPickNR(q,ok,nn,rr)||(q.ah.length?fcMin(q.ah):null)}
 function fcPickNR(q0,ok,hasN,hasR){const o=S.o,q=hasN&&o.ord=='rand'?{...q0,Nw:fcPorsiAcak(q0.Nw)}:q0;
  const nn=Math.min(q.Nw.length,q.nL),rr=Math.min(q.R.length,q.rL);
- const any=A=>{let k;for(let i=0;i<8;i++){k=A[Math.random()*A.length|0];if(ok(k))return k}return A.find(ok)||k},rp=A=>{const v=A.filter(k=>gmHasEx(k));return any(v.some(ok)||!A.some(ok)?(v.length?v:A):A)},pn=()=>{if(o.ord!='rand')return q.Nw.find(ok)||q.Nw[0];if(o.deck=='all'){const G=q.Nw.filter(k=>GK[k]),V=q.Nw.filter(k=>!GK[k]);if(G.length&&V.length){const A=Math.random()<(o.gr==null?25:o.gr)/100?G:V;return rp(A.some(ok)?A:q.Nw)}}return rp(q.Nw)},pr=()=>any(q.R);
+ const any=A=>{let k;for(let i=0;i<8;i++){k=A[Math.random()*A.length|0];if(ok(k))return k}return A.find(ok)||k},rp=A=>{const v=A.filter(k=>gmHasEx(k));return any(v.some(ok)||!A.some(ok)?(v.length?v:A):A)},pn=()=>{if(o.ord!='rand')return q.Nw.find(ok)||q.Nw[0];if(o.deck=='all'){const G=q.Nw.filter(k=>GK[k]),V=q.Nw.filter(k=>!GK[k]);if(G.length&&V.length){const A=Math.random()<(o.gr==null?25:o.gr)/100?G:V;if(A===G&&fcGA1())return G[0];return rp(A.some(ok)?A:q.Nw)}}if(fcGA1()){const g=q.Nw.find(k=>GK[k]);if(g&&q.Nw.every(k=>GK[k]))return g}return rp(q.Nw)},pr=()=>o.deck=='g'&&fcGA1()?q.R.reduce((x,y)=>gUrut(x)<=gUrut(y)?x:y):any(q.R);
  if(hasN&&hasR){const useN=o.no=='before'||(o.no=='mix'&&Math.random()<nn/(nn+rr));return useN?pn():pr()}
  if(hasN)return pn();if(hasR)return pr();return null}
 /* v7.110: status Selesai = interval ulasan tersimpan ≥ 90 hari. Hanya dihitung ulang saat kartu diulas (interval tersimpan, bukan sisa hari ke jadwal berikutnya). */
@@ -1161,7 +1167,7 @@ function fcBody(k,rev){const g=GK[k];
  if(g){if(g[2]=='A0')return a0Kartu(g,rev);if(gzOn(g)){const pl=typeof gzpRow=='function'?gzpRow(k):null;return rev?(pl?gzpBack(g,pl):'')+kluSisipB(gzBack(g,k),kluGBelakang(g)):kluSisip(pl?gzpFront(g,pl):gzFront(g),kluGDepan(g))}const t=(g[3]?`<div class=gsub>${esc(g[3])}</div>`:'')+`<div class=mean>${esc(g[4])}</div>`;return rev?t+'<hr><div style="text-align:left">'+gbody(g)+gmExBlock(k)+'</div>':t}
  const b=base(k),L=lang(k),c=K[b],v0=fcVisE(c,k)||{},v=v0[L]?{[L]:v0[L]}:v0,f=fcFr,mean=`<div class=mean>${esc(fcMean(k))}</div>`;
  const lc=id=>D.L.find(l=>l[0]==id),ch=(n,col)=>`<span class=fch style="--lc:${col}">${esc(n)}</span>`;
- const blk=(ids,full)=>'<div class=grid>'+D.L.filter(l=>ids.includes(l[0])).map(([id,n,col])=>`<div class=lg style="--lc:${col}"><small>${n}</small>`+v[id].map(e=>`<div class=w data-bc="${esc(fcKunci(c,id,e))}">${wd(e[0],c[1],'F',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${full?kluBelakang(e[4],id,e[0],kluSaudara(c,id,e[0]),c[2]+' '+fcMean(k)):''}${full?fmx(e,c[1],id):''}${full&&e[2]?(x=>`<div class=ex><div class=exf lang=${id} dir=auto>${esc(x.f)}${spk(x.f,id)}</div>${x.i?`<div class=exi>${esc(x.i)}</div>`:''}</div>`)(vtSplitEx(e[2])):''}${full&&e[5]?`<div class="r rom">${esc(e[5])}</div>`:''}${full&&typeof pgKata=='function'?pgKata(c,id,e):''}`).join('')+'</div>').join('')+'</div>';
+ const blk=(ids,full)=>'<div class=grid>'+D.L.filter(l=>ids.includes(l[0])).map(([id,n,col])=>`<div class=lg style="--lc:${col}"><small>${n}</small>`+v[id].map(e=>`<div class=w data-bc="${esc(fcKunci(c,id,e))}">${wd(e[0],c[1],'F',id)}${spk(e[0],id)}</div>${e[1]?`<div class="r rom">${esc(e[1])}</div>`:''}${full?kluKartu(e[4],id,e[0],kluSaudara(c,id,e[0]),c[2]+' '+fcMean(k)):''}${full?fmx(e,c[1],id):''}${full&&e[2]?(x=>`<div class=ex><div class=exf lang=${id} dir=auto>${esc(x.f)}${spk(x.f,id)}</div>${x.i?`<div class=exi>${esc(x.i)}</div>`:''}</div>`)(vtSplitEx(e[2])):''}${full&&e[5]?`<div class="r rom">${esc(e[5])}</div>`:''}${full&&typeof pgKata=='function'?pgKata(c,id,e):''}`).join('')+'</div>').join('')+'</div>';
  const vr=typeof gzvRow=='function'?gzvRow(k):null;
  if(rev)return mean+(vr?gzvBack(vr):'')+'<hr>'+blk(Object.keys(v),1)+ggInfo(k)+gmExBlock(k);
  let p,t;
@@ -1178,7 +1184,7 @@ function fcSett(){const o=S.o,sz=Object.values(S.srs).filter(c=>c.z).length;
  fcS('fct','Jenis flashcard (kosakata &amp; grammar)',[['rumpang','Flashcard kalimat rumpang (bila ada kalimat)'],['biasa','Flashcard biasa'],['campur','Campur (acak per kartu)']])+fcS('fd','Sisi depan kartu (kosakata)',[['id','Bahasa Indonesia'],['fo','Bahasa asing (acak)'],['mix','Campur Indonesia & asing']])+fcS('ld','Latihan dengar (suara dulu)',[[0,'Mati'],[1,'Nyala']])+
  (typeof jwAtur=='function'?dtag('fj')+'<summary>Jawab dengan mengetik atau bicara</summary>'+jwAtur()+'</details>':'')+
  dtag('fu')+'<summary>Urutan kartu</summary>'+
- fcS('ord','Urutan kartu baru',[['seq','Berurutan'],['rand','Acak']])+fcS('udh','Kata penting muncul lebih dulu',[['baru','Hanya bahasa baru (Prancis–Arab)'],['semua','Semua bahasa'],['off','Mati']])+fcS('no','Kartu baru vs ulasan',[['after','Baru setelah ulasan'],['before','Baru sebelum ulasan'],['mix','Campur']])+
+ fcS('ord','Urutan kartu baru',[['seq','Berurutan'],['rand','Acak']])+'<small>Grammar tingkat pertama (A1, HSK 1, N5, TOPIK 1) selalu berurutan bila hanya itu yang dipilih.</small>'+fcS('udh','Kata penting muncul lebih dulu',[['baru','Hanya bahasa baru (Prancis–Arab)'],['semua','Semua bahasa'],['off','Mati']])+fcS('no','Kartu baru vs ulasan',[['after','Baru setelah ulasan'],['before','Baru sebelum ulasan'],['mix','Campur']])+
  fcN('xn','Tambahan kartu baru saat target selesai (per ketukan)',1,200)+fcN('xr','Tambahan ulasan saat target selesai (per ketukan)',1,500)+'</details>'+
  dtag('fl')+'<summary>Bentuk soal dan tombol</summary>'+
  fcS('fbm','Tombol jawaban',[['x','4 tombol + «Ingat, tapi ada yang kurang»'],['c','4 tombol saja']])+fcS('pg','Useful for polyglot (sisi belakang)',[['on','Tampilkan'],['off','Jangan tampilkan']])+fcS('jb','Petunjuk pembeda di kartu grammar',[['on','Tampilkan (disarankan)'],['off','Jangan tampilkan']])+fcS('gz','Sisi depan kartu grammar (Mandarin, Inggris, Jepang, Jerman, Belanda, Esperanto, Prancis &amp; Spanyol)',[['cloze','Soal rumpang + fungsi (disarankan)'],['fn','Fungsi saja'],['old','Judul (tampilan lama)']])+fcS('gzp','Sumber soal rumpang grammar',[['pl','Pustaka (acak) · cadangan contoh kartu'],['mix','Campur Pustaka &amp; contoh kartu'],['off','Contoh kartu saja']])+fcS('gzq','Kalimat Pustaka yang dipakai',[['auto','Bertag AI + terdeteksi otomatis'],['tag','Hanya yang bertag AI']])+fcS('klv','Kalimat Pustaka sesuai level yang aktif',[['on','Ya, hanya yang bisa kamu baca (disarankan)'],['off','Tidak, tampilkan semua']])+fcS('gzv','Soal rumpang kartu kosakata dari Pustaka (Jerman/Belanda: artikel + kata benda)',[['on','Aktif (bila ada kalimat Pustaka)'],['off','Mati']])+fcS('gzd','Arah soal rumpang kosakata',[['mix','Acak: kosongkan kata asing / kata Indonesia'],['f','Kosongkan kata asing (arti Indonesia ditandai)'],['i','Kosongkan kata Indonesia (kata asing ditandai)']])+fcS('fcx','Petunjuk konteks di sisi depan kosakata',[['auto','Otomatis (arti kembar / ada beberapa kata)'],['on','Selalu, bila ada'],['off','Jangan tampilkan']])+'</details>'+
@@ -1224,7 +1230,7 @@ function fcView(){const q=fcQ(),o=S.o,now=Date.now();
  if(fcCur&&sesCukup())return sesiHabis();
  if(fcCur){const k=fcCur,c=S.srs[k],g=GK[k],rev=fcRevd,jw=!rev&&typeof jwAktif=='function'&&jwAktif(k),sr=rev&&typeof jwSaran=='function'&&JW.k===k?jwSaran():0;
   const hd=g?`${LN[g[1]]||'Jerman'} ${g[2]} · Grammar`:PN[K[base(k)][1]]+' · '+(LN[lang(k)]||'')+(()=>{try{const v=fcVisE(K[base(k)],k),e=v&&v[lang(k)]&&v[lang(k)][0];return e&&e[3]?' '+e[3]:''}catch(x){return''}})();
-  h+=`<div class="card fcard"${rev||jw?'':' data-a=fcshow'}><div class=hd><span>${esc(hd)}</span><span class=${c&&c.t?(c.t==2?'k3':'k2'):'k1'}>${!c||!c.t?'Baru':c.t==2?(c.i>0?'Diulang tiap '+c.i+' hari':'Ulasan'):c.t==3?'Belajar ulang':'Sedang dihafal'}</span></div>${sr?jwHasil(k):''}${typeof sxNote=='function'?sxNote(k):''}${!rev&&!g&&fcDengar(k)||!rev&&!g&&S.o.ld==1&&fcDgOpen===k&&`<div class=fcf>${kkHtml(`<h2 data-bc="${esc(k)}">${esc(vtEnt(k).e[0])}</h2>`,k)}${spk(vtEnt(k).e[0],lang(k))}</div>`||`<div class=fcf>${kkHtml(g&&rev?gkTata(fcBody(k,rev),k):fcBody(k,rev),k)}</div>`}${rev?'<div class=blurhint>👆 Ketuk bagian buram untuk melihat</div>':''}</div>`;
+  h+=`<div class="card fcard"${rev||jw?'':' data-a=fcshow'}><div class=hd><span>${esc(hd)}</span><span class=${c&&c.t?(c.t==2?'k3':'k2'):'k1'}>${!c||!c.t?'Baru':c.t==2?(c.i>0?'Diulang tiap '+c.i+' hari':'Ulasan'):c.t==3?'Belajar ulang':'Sedang dihafal'}</span></div>${sr?jwHasil(k):''}${typeof sxNote=='function'?sxNote(k):''}${!rev&&!g&&fcDengar(k)||!rev&&!g&&S.o.ld==1&&fcDgOpen===k&&`<div class=fcf>${kkHtml(`<h2 data-bc="${esc(k)}">${esc(vtEnt(k).e[0])}</h2>`,k)}${spk(vtEnt(k).e[0],lang(k))}</div>`||`<div class=fcf>${kkHtml(!rev?fcBody(k,rev):g?gkTata(fcBody(k,rev),k):vkTata(fcBody(k,rev),k),k)}</div>`}${rev?'<div class=blurhint>👆 Ketuk bagian buram untuk melihat</div>':''}</div>`;
   if(typeof sxFit=='function')sxFit(k,rev);
   h+=jw?jwDock(k,!(c&&c.t)):rev?(typeof sxBtns=='function'?sxBtns(c,k,g,now).replace('<div class=dock>',sr?'<div class=dock data-saran='+sr+'>':'<div class=dock>'):`<div class=dock><div class=fcb>${[1,2,3,4].map(r=>{const n=fcCalc(c,r,now,false);return`<button class="fb fb${r}" data-a=fcans data-v=${r}>${['Lagi','Sulit','Baik','Mudah'][r-1]}<small>${n.t==2?fcFmtD(n.i):fcFmt(n.d-now)}</small></button>`}).join('')}</div></div>`):'<div class=dock>'+(typeof hiPandu0=='function'?hiPandu0():'')+'<button class=pri data-a=fcshow>Tampilkan jawaban</button>'+(c&&c.t?'':'<button data-a=fcskip style="width:100%;margin-top:8px" title="Tidak memakai jatah kartu baru; muncul lagi 90 hari">Sudah tahu</button>')+'</div>';
   h+=`<div class="fct fcu">${aiBtn(k,'Kelas AI')}${isLch(k)?`<button class=on data-ai=leech data-k="${esc(k)}">🧠 Mnemonik</button>`:''}${!NY.bc||!canSay()?'':'<button data-ses=baca>Bacakan</button>'}${rev&&typeof tlTombol=='function'?tlTombol(k):''}</div><details class="vrmore fcm"><summary>Lainnya untuk kartu ini</summary><div class=fct>${S.lib.some(t=>t.L==(g?g[1]:lang(k)))?`<button data-a=libfind data-k="${esc(k)}">📚 Teks</button>`:''}<button class="${S.ed[g?'g':'v'][g?k:base(k)]?'on':''}" data-a=edit data-k="${esc(g?k:base(k))}" data-v=${g?'g':'v'}>✎ ${S.ed[g?'g':'v'][g?k:base(k)]?'Diedit':'Edit'}</button><button data-lapor="${esc(k)}" data-v=${g?'g':'v'}>⚑ Lapor salah</button>${c&&c.t?`<button data-a=fcforget data-k="${esc(k)}">Reset kartu</button>`:''}${(()=>{try{const n=(S.lib.length||S.sl.length)?gmExamples(k,10).n:0;return n?`<button data-a=fcxuntagall data-k="${esc(k)}" title="Lepas semua tag kalimat yang berkaitan dengan kartu ini (kalimat tetap di Pustaka)">🏷✕ Lepas tag kalimat (${n})</button>`:''}catch(e){return''}})()}<button data-a=fcsusp data-k="${esc(k)}">Tangguhkan</button>${rev?fcQBtns(k):''}</div>${c&&c.t?`<p class=fcdt>Jadwal: ${fcInfo(c)}</p>`:''}</details>`}
@@ -1562,8 +1568,8 @@ try{const lv=()=>{VZ=speechSynthesis.getVoices()};lv();speechSynthesis.addEventL
 const canSay=()=>!(typeof nyDiam=='function'&&nyDiam())&&'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
 function say(t,l){if(!canSay())return toast('Perangkat ini belum mendukung suara.');
  const code=TL[l];if(!code)return;const r=ttsVoice(l);
- if(!r.v&&VZ.length){return toast('Suara '+(LN[l]||l)+' belum terpasang di perangkat ini.')}
- try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance((typeof ttsClean=='function'?ttsClean(t,l):String(t)).replace(/[~〜]/g,'').trim());u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=ttsRate();speechSynthesis.speak(u)}catch(e){}}
+ if(!r.v&&VZ.length){return toast('Suara '+(LN[l]||l)+' belum terpasang di perangkat ini. Lihat Pengaturan, Cek suara.')}
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance((typeof ttsUcap=='function'?ttsUcap(t,l,r):String(t)));u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=ttsRate();speechSynthesis.speak(u)}catch(e){}}
 const spk=(t,l)=>S.o.tts&&canSay()&&TL[l]?`<button class=spk data-a=say data-k="${esc(t)}" data-v=${l} title="Dengarkan" aria-label="Dengarkan">🔊</button>`:'';
 function fcAuto(){if(!S.o.ttsa||!fcCur||GK[fcCur])return;const L=lang(fcCur),c=K[base(fcCur)],v=c&&fcVisE(c,fcCur);if(v&&v[L]&&v[L][0])say(v[L][0][0],L)}
 
@@ -1714,7 +1720,7 @@ function uiCard(){const o=S.o,seg=(k,op)=>`<div class=seg2>${op.map(([v,t])=>`<b
  return`<div class=card><b>Tema, suara &amp; huruf</b><small class=lbl>Tema</small>`+seg('th',[['auto','Otomatis'],['light','Terang'],['dark','Gelap']])+(typeof pembukaPilih=='function'?pembukaPilih():'')+
  `<small class=lbl>Warna aksen</small><div class=swatches>${Object.entries(ACC).map(([n,a])=>`<button class="sw${(o.ac||'indigo')==n?' on':''}" data-a=ui data-k=ac data-v=${n} style="--sw:${a?a[0]:'#2c5fa8'}" aria-label="Aksen ${n}" title="${n}"></button>`).join('')}</div>`+
  `<small class=lbl>Ukuran huruf kata</small>`+seg('fz',[['m','Normal'],['l','Besar'],['xl','Sangat besar']])+
- `<small class=lbl>Kecepatan suara 🔊 &amp; pemutar</small>`+seg('ttsr',[['.5','0.5×'],['.7','0.7×'],['.9','0.9×'],['1','1×'],['1.2','1.2×']])+ck('tts','Tampilkan tombol suara 🔊 di samping kata')+ck('ttsa','Ucapkan otomatis saat jawaban dibuka')+ck('hap','Getar halus saat menilai kartu (HP)')+ck('nowk','Izinkan layar mati sendiri saat belajar (hemat baterai)')+
+ `<small class=lbl>Kecepatan suara 🔊 &amp; pemutar</small>`+seg('ttsr',[['.5','0.5×'],['.7','0.7×'],['.9','0.9×'],['1','1×'],['1.2','1.2×']])+`<button type=button class=tckb data-tck=buka>Cek suara semua bahasa</button>`+ck('tts','Tampilkan tombol suara 🔊 di samping kata')+ck('ttsa','Ucapkan otomatis saat jawaban dibuka')+ck('hap','Getar halus saat menilai kartu (HP)')+ck('nowk','Izinkan layar mati sendiri saat belajar (hemat baterai)')+
  `</div>`}
 
 /* ===== Filter deck flashcard (kosakata / grammar / keduanya) ===== */
@@ -1737,7 +1743,7 @@ function fcPoolV(al){if(al)return fcPoolVRaw(al);const o=S.o,sig=JSON.stringify(
 function fcPoolVRaw(al){al=al||fcAL();const o=S.o,a=[];for(const c of D.C){if(o.sp.length&&!o.sp.includes(c[1]))continue;const v=fcVis(c,al);if(v)for(const l in v){const all=c[3][l]||[];v[l].forEach(e=>{const i=all.indexOf(e);a.push(ik(c[0],l)+(i>0?'~'+i:''))})}}return a}
 function fcGOk(g){const f=S.o.gff;return!f.length||f.includes(g[1]+':'+g[2])}
 function fcGP(){return D.G.filter(fcGOk)}
-function fcMixNew(N){const o=S.o;N=gmVerFirst(N);if(o.deck!='all')return N;
+function fcMixNew(N){const o=S.o;N=fcGA1()?gmVerFirst(N.filter(k=>!GK[k])).concat(N.filter(k=>GK[k])):gmVerFirst(N);if(o.deck!='all')return N;
  const g=[],v=[];for(const k of N)(GK[k]?g:v).push(k);if(!g.length||!v.length)return N;
  const p=Math.min(1,Math.max(0,(o.gr==null?25:o.gr)/100)),out=[];let gi=0,vi=0,acc=0;
  while(gi<g.length||vi<v.length){acc+=p;if(vi>=v.length||(acc>=1&&gi<g.length)){acc=Math.max(0,acc-1);out.push(g[gi++])}else out.push(v[vi++])}

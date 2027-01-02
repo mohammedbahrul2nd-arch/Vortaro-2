@@ -1,0 +1,596 @@
+es:azúcar pt:açúcar ar:سكر tr:şeker ru:сахар en:sugar fr:sucre de:Zucker nl:suiker tl:asukal eo:sukero
+ar:زيت es:aceite pt:azeite
+ar:قطن es:algodón pt:algodão en:cotton fr:coton nl:katoen id:katun
+es:almohada pt:almofada ar:مخدة
+ar:أرز es:arroz pt:arroz en:rice fr:riz de:Reis nl:rijst ru:рис eo:rizo
+ar:زيتون es:aceituna pt:azeitona tr:zeytin id:zaitun
+ar:حتى es:hasta pt:até tr:hatta
+ar:ليمون es:limón tr:limon ru:лимон en:lemon pt:limão id:limau
+ar:قهوة tr:kahve en:coffee fr:café es:café pt:café de:Kaffee nl:koffie ru:кофе id:kopi tl:kape ja:コーヒー ko:커피 eo:kafo
+ar:مخزن es:almacén pt:armazém fr:magasin ru:магазин
+ar:صفر es:cero pt:zero en:zero fr:zéro tr:sıfır
+ar:شراب es:jarabe pt:xarope fr:sirop en:syrup tr:şurup
+ar:قميص es:camisa pt:camisa fr:chemise id:kemeja
+ar:سبانخ es:espinaca pt:espinafre en:spinach fr:épinards de:Spinat nl:spinazie tr:ıspanak ru:шпинат
+ar:باذنجان es:berenjena pt:berinjela fr:aubergine en:aubergine nl:aubergine de:Aubergine tr:patlıcan ru:баклажан
+ar:جرة es:jarra pt:jarra en:jar fr:jarre
+ar:زرافة es:jirafa pt:girafa en:giraffe fr:girafe de:Giraffe nl:giraf tr:zürafa ru:жираф tl:giraffe
+ar:مومياء en:mummy fr:momie
+ar:تعريفة es:tarifa fr:tarif pt:tarifa de:Tarif nl:tarief ru:тариф id:tarif en:tariff tr:tarife
+ar:كيمياء en:chemistry es:química fr:chimie ru:химия de:Chemie nl:chemie tr:kimya id:kimia pt:química
+ar:جبر en:algebra es:álgebra ru:алгебра
+ar:كمون en:cumin fr:cumin tr:kimyon
+ar:كراوية es:alcaravea
+ar:مرآة fr:miroir
+ar:فول es:frijol
+ar:برتقال tr:portakal ru:португалия
+ar:شطرنج tr:satranç es:ajedrez pt:xadrez
+ar:سلام tr:selam id:salam
+ar:دقيقة tr:dakika
+ar:ساعة tr:saat id:saat
+ar:دفتر tr:defter
+ar:كتاب tr:kitap id:kitab
+ar:كلمة tr:kelime id:kalimat
+ar:جملة tr:cümle
+ar:قلم tr:kalem
+ar:طبيب tr:tabip id:tabib
+ar:حاضر tr:hazır id:hadir
+ar:دنيا tr:dünya id:dunia
+ar:عالم tr:âlem id:alam
+ar:عمر tr:ömür id:umur
+ar:وقت tr:vakit id:waktu
+ar:زمان tr:zaman id:zaman
+ar:خبر tr:haber id:kabar
+ar:حق tr:hak id:hak
+ar:فكر tr:fikir id:pikir
+ar:قوة tr:kuvvet id:kuat
+ar:قرار tr:karar
+ar:سبب tr:sebep id:sebab
+ar:نتيجة tr:netice
+ar:شركة tr:şirket id:serikat
+ar:مكتب id:maktab tr:mektep
+ar:سفر tr:sefer
+ar:سلامة tr:selamet id:selamat
+ar:مسافر tr:misafir id:musafir
+ar:ولد tr:evlat
+ar:حكومة tr:hükûmet id:hukum
+ar:دولة tr:devlet
+ar:مجتمع tr:cemiyet id:masyarakat
+ar:حياة tr:hayat
+ar:موت tr:ölüm
+ar:مفتاح tr:miftah
+ar:صابون tr:sabun es:jabón pt:sabão fr:savon id:sabun tl:sabon en:soap de:Seife nl:zeep eo:sapo
+ar:بطاطا es:patata en:potato tr:patates
+ar:شاي tr:çay ru:чай pt:chá ja:茶 zh:茶 ko:차 id:teh en:tea fr:thé es:té de:Tee nl:thee tl:tsaa eo:teo
+ar:شال en:shawl
+ar:حرير tr:ipek
+ar:كبريت tr:kibrit
+ar:أمير en:admiral
+ar:دكان tr:dükkân
+ar:بريد tr:posta
+ar:حمام tr:hamam
+ar:ماكينة en:machine fr:machine es:máquina pt:máquina tr:makine ru:машина de:Maschine nl:machine tl:makina id:mesin ja:ミシン
+ar:بنك en:bank fr:banque es:banco pt:banco tr:banka ru:банк de:Bank nl:bank tl:bangko id:bank eo:banko ja:バンク
+ar:سيارة tr:seyahat
+tr:karpuz ru:арбуз
+tr:sandık ru:сундук ar:صندوق
+tr:pabuç ru:башмак
+tr:bulut
+tr:kral ru:король
+tr:çanta
+tr:fırın ar:فرن ru:печь es:horno fr:four pt:forno tl:hurno eo:forno
+tr:kiraz ar:كرز en:cherry fr:cerise es:cereza pt:cereja de:Kirsche nl:kers eo:ĉerizo
+tr:fındık ar:بندق
+tr:biber en:pepper nl:peper de:Pfeffer fr:poivre eo:pipro ru:перец
+tr:iskele fr:échelle
+tr:lokanta
+tr:gazete fr:gazette ru:газета
+tr:müze fr:musée en:museum es:museo ru:музей
+tr:kuaför fr:coiffeur
+tr:bilet fr:billet ru:билет es:boleto eo:bileto pt:bilhete
+tr:valiz fr:valise
+tr:bagaj fr:bagage en:baggage ru:багаж id:bagasi
+tr:bavul es:baúl
+tr:randevu fr:rendez-vous
+tr:garson fr:garçon
+tr:şoför fr:chauffeur ru:шофёр nl:chauffeur id:sopir tl:tsuper
+tr:kuzen fr:cousin en:cousin de:Cousin
+tr:asansör fr:ascenseur es:ascensor
+tr:plaj fr:plage ru:пляж es:playa pt:praia
+tr:kolye fr:collier
+tr:eşarp fr:écharpe ru:шарф en:scarf de:Schal
+tr:fular fr:foulard
+tr:etek
+tr:bluz fr:blouse ru:блузка nl:bloes ja:ブラウス
+tr:garaj fr:garage ru:гараж
+tr:abone fr:abonné eo:abono nl:abonnement de:Abonnement fr:abonnement ru:абонемент
+tr:mesaj fr:message es:mensaje pt:mensagem tl:mensahe
+tr:masaj fr:massage ru:массаж ja:マッサージ
+tr:makyaj fr:maquillage es:maquillaje pt:maquiagem ru:макияж
+tr:tuvalet fr:toilettes ru:туалет id:toilet pt:toalete
+tr:kalite fr:qualité
+tr:sürpriz fr:surprise ru:сюрприз
+tr:fuar fr:foire es:feria pt:feira
+tr:deprem
+tr:kravat fr:cravate ru:галстук es:corbata de:Krawatte pt:gravata
+tr:pantolon fr:pantalon es:pantalón tl:pantalon
+tr:palto ru:пальто fr:paletot
+tr:jeton
+tr:peron fr:perron ru:перрон nl:perron id:peron
+tr:istasyon fr:station ru:станция es:estación pt:estação id:stasiun tl:istasyon
+tr:vapur fr:vapeur
+tr:moda fr:mode ru:мода es:moda
+tr:balkon fr:balcon ru:балкон
+tr:şans fr:chance ru:шанс
+tr:klima fr:climatisation
+tr:kablo fr:câble
+tr:enerji fr:énergie ru:энергия
+tr:kampanya fr:campagne ru:кампания es:campaña pt:campanha
+tr:eczane
+tr:hastane
+ru:шкаф de:Schaff
+ru:бутерброд de:Butterbrot nl:boterham
+ru:почтамт de:Postamt
+ru:галстук de:Halstuch nl:halsdoek
+ru:рюкзак de:Rucksack nl:rugzak en:rucksack
+ru:фартук de:Vortuch
+ru:парикмахер de:Perückenmacher
+ru:циферблат de:Zifferblatt
+ru:шлагбаум de:Schlagbaum nl:slagboom
+ru:картофель de:Kartoffel
+ru:кухня de:Küche en:kitchen nl:keuken fr:cuisine es:cocina pt:cozinha eo:kuirejo tl:kusina
+ru:бухгалтер de:Buchhalter nl:boekhouder
+ru:вокзал en:Vauxhall
+ru:зонтик nl:zonnetent nl:zonnescherm
+ru:флаг nl:vlag en:flag de:Flagge eo:flago
+ru:каюта nl:kajuit
+ru:апельсин nl:sinaasappel de:Apfelsine
+ru:брюки nl:broek
+ru:стул de:Stuhl nl:stoel en:stool
+ru:молоко en:milk de:Milch nl:melk
+ru:нос en:nose de:Nase nl:neus fr:nez es:nariz pt:nariz eo:nazo
+ru:сестра en:sister de:Schwester nl:zus fr:sœur
+ru:брат en:brother de:Bruder nl:broer fr:frère eo:frato
+ru:сын en:son de:Sohn nl:zoon
+ru:дочь en:daughter de:Tochter nl:dochter
+ru:мать en:mother de:Mutter nl:moeder fr:mère es:madre pt:mãe eo:patrino
+ru:три en:three de:drei nl:drie fr:trois es:tres pt:três eo:tri
+ru:два en:two nl:twee de:zwei fr:deux es:dos pt:dois eo:du
+ru:шесть en:six de:sechs nl:zes fr:six es:seis pt:seis eo:ses
+ru:семь en:seven fr:sept es:siete pt:sete eo:sep nl:zeven de:sieben
+ru:десять fr:dix es:diez pt:dez eo:dek
+ru:снег en:snow de:Schnee nl:sneeuw fr:neige es:nieve pt:neve eo:neĝo
+ru:ночь en:night de:Nacht nl:nacht fr:nuit es:noche pt:noite eo:nokto
+ru:день es:día pt:dia
+ru:солнце fr:soleil es:sol pt:sol en:sun de:Sonne nl:zon eo:suno
+ru:месяц en:month de:Monat nl:maand fr:mois es:mes pt:mês
+ru:вода en:water de:Wasser nl:water
+ru:вино en:wine de:Wein nl:wijn fr:vin es:vino pt:vinho eo:vino tl:alak
+ru:соль en:salt de:Salz nl:zout fr:sel es:sal pt:sal eo:salo
+ru:мясо
+ru:яблоко en:apple de:Apfel nl:appel id:apel
+ru:новый en:new de:neu nl:nieuw fr:nouveau es:nuevo pt:novo eo:nova
+ru:полный en:full de:voll nl:vol fr:plein es:lleno pt:cheio eo:plena
+ru:дверь en:door de:Tür nl:deur
+ru:дерево en:tree
+ru:видеть fr:voir es:ver pt:ver eo:vidi
+ru:стоять en:stand de:stehen nl:staan eo:stari es:estar pt:estar
+ru:сидеть en:sit de:sitzen nl:zitten fr:s’asseoir es:sentarse pt:sentar-se eo:sidi
+ru:дать fr:donner es:dar pt:dar eo:doni
+ru:имя en:name de:Name nl:naam fr:nom es:nombre pt:nome eo:nomo id:nama ja:名前
+ru:сердце en:heart de:Herz nl:hart fr:cœur es:corazón pt:coração eo:koro
+ru:глаз
+ru:волк en:wolf de:Wolf nl:wolf
+ru:мышь en:mouse de:Maus nl:muis eo:muso
+ru:гость en:guest de:Gast nl:gast eo:gasto
+ru:гусь en:goose de:Gans nl:gans eo:ansero
+ru:вдова en:widow de:Witwe nl:weduwe fr:veuve es:viuda pt:viúva eo:vidvino
+ru:ветер en:wind de:Wind nl:wind fr:vent es:viento pt:vento eo:vento
+ru:огонь es:fuego
+ru:дом
+ru:мёд
+ru:море de:Meer nl:zee fr:mer es:mar pt:mar eo:maro
+es:hacer fr:faire pt:fazer eo:fari
+es:hablar pt:falar
+es:hijo pt:filho fr:fils eo:filo
+es:hoja pt:folha fr:feuille eo:folio
+es:hambre pt:fome fr:faim
+es:hierro pt:ferro fr:fer eo:fero
+es:hilo pt:fio fr:fil
+es:hada pt:fada fr:fée eo:feino en:fairy
+es:harina pt:farinha fr:farine eo:faruno
+es:humo pt:fumaça fr:fumée eo:fumo
+es:hongo
+es:huir pt:fugir fr:fuir
+es:hermoso pt:formoso
+es:hormiga pt:formiga fr:fourmi eo:formiko
+es:higo pt:figo fr:figue eo:figo en:fig
+es:hígado pt:fígado fr:foie
+es:halcón pt:falcão fr:faucon en:falcon
+es:lluvia pt:chuva fr:pluie eo:pluvo
+es:llave pt:chave fr:clé
+es:llamar pt:chamar
+es:llegar pt:chegar
+es:llorar pt:chorar fr:pleurer eo:plori
+es:lleno pt:cheio fr:plein eo:plena
+es:llama pt:chama fr:flamme eo:flamo en:flame
+es:llover pt:chover fr:pleuvoir eo:pluvi
+es:plato pt:prato fr:plat eo:telero en:plate
+es:playa pt:praia fr:plage
+es:plaza pt:praça fr:place en:place de:Platz nl:plein
+es:leche pt:leite fr:lait eo:lakto
+es:ocho pt:oito fr:huit eo:ok
+es:derecho pt:direito fr:droit
+es:noche pt:noite fr:nuit
+es:techo pt:teto fr:toit eo:tegmento
+es:mucho pt:muito
+es:cuchillo pt:faca fr:couteau tl:kutsilyo
+es:cuchara pt:colher fr:cuillère tl:kutsara eo:kulero
+es:mujer pt:mulher
+es:ojo pt:olho fr:œil eo:okulo
+es:oreja pt:orelha fr:oreille eo:orelo
+es:trabajo pt:trabalho fr:travail en:travel
+es:viejo pt:velho fr:vieux
+es:abeja pt:abelha fr:abeille eo:abelo
+es:oveja pt:ovelha
+es:consejo pt:conselho fr:conseil eo:konsilo
+es:espejo pt:espelho eo:spegulo nl:spiegel de:Spiegel
+es:rodilla pt:joelho fr:genou eo:genuo de:Knie nl:knie en:knee
+es:iglesia pt:igreja fr:église id:gereja tr:kilise
+es:escuela pt:escola fr:école eo:lernejo en:school de:Schule nl:school id:sekolah ru:школа tl:eskuwela
+es:estrella pt:estrela fr:étoile eo:stelo en:star de:Stern nl:ster
+es:escribir pt:escrever fr:écrire eo:skribi de:schreiben nl:schrijven
+es:estudiar pt:estudar fr:étudier eo:studi en:study de:studieren nl:studeren
+es:esposa pt:esposa fr:épouse eo:edzino
+es:espada pt:espada fr:épée eo:glavo
+es:estómago pt:estômago fr:estomac en:stomach eo:stomako
+es:estado pt:estado fr:état eo:ŝtato en:state de:Staat nl:staat
+es:extranjero pt:estrangeiro fr:étranger en:stranger
+es:esponja pt:esponja fr:éponge en:sponge eo:spongo
+es:escalera pt:escada fr:escalier eo:ŝtuparo
+es:perro
+es:mesa pt:mesa id:meja  tl:mesa
+pt:janela id:jendela
+pt:armário id:lemari es:armario fr:armoire
+pt:sapato id:sepatu es:zapato tl:sapatos ja:靴
+pt:garfo id:garpu
+pt:roda id:roda es:rueda fr:roue eo:rado de:Rad nl:rad
+pt:bola id:bola es:bola tl:bola
+pt:boneca id:boneka
+pt:bandeira id:bendera es:bandera tl:bandila
+pt:manteiga id:mentega es:mantequilla tl:mantikilya
+pt:queijo id:keju es:queso tl:keso de:Käse nl:kaas en:cheese
+pt:toalha id:tuala es:toalla tl:tuwalya en:towel
+pt:camisa id:kemeja es:camisa tl:kamisadentro
+pt:tempo fr:temps es:tiempo eo:tempo
+pt:tinta id:tinta es:tinta eo:inko tl:tinta
+pt:domingo id:minggu es:domingo fr:dimanche tl:Linggo eo:dimanĉo
+pt:natal id:natal
+pt:fita id:pita
+pt:prego
+pt:pão ja:パン es:pan fr:pain ko:빵 eo:pano
+pt:tabaco ja:タバコ es:tabaco fr:tabac ru:табак ko:담배 id:tembakau tr:tütün
+pt:copo ja:コップ ko:컵 en:cup nl:kopje
+nl:kantoor id:kantor ru:контора
+nl:handdoek id:handuk
+nl:bioscoop id:bioskop
+nl:koelkast id:kulkas
+nl:apotheek id:apotek de:Apotheke ru:аптека tr:apotek
+nl:rekening id:rekening de:Rechnung
+nl:gordijn id:gorden en:curtain fr:rideau es:cortina pt:cortina tl:kurtina
+nl:knalpot id:knalpot
+nl:spoor
+nl:schokbreker
+nl:pan id:panci de:Pfanne en:pan
+nl:strijkijzer id:setrika
+nl:krant id:koran
+nl:schroef id:sekrup de:Schraube en:screw eo:ŝraŭbo
+nl:schrift
+nl:buis id:bus
+nl:asbak id:asbak
+nl:verf
+nl:wortel id:wortel
+nl:boontjes id:buncis
+nl:kool id:kol de:Kohl
+nl:aardappel
+nl:bier id:bir de:Bier en:beer fr:bière tr:bira ar:بيرة ja:ビール eo:biero
+nl:brievenbus
+nl:koffer id:koper de:Koffer
+nl:tas id:tas de:Tasche
+nl:trottoir id:trotoar fr:trottoir ru:тротуар
+nl:taart id:tar de:Torte ru:торт fr:tarte tl:tarta es:tarta eo:torto
+nl:rem id:rem
+nl:dokter id:dokter
+nl:gang id:gang de:Gang
+nl:pakket id:paket
+nl:kaart id:kartu de:Karte en:card fr:carte ru:карта ko:카드 ja:カード
+nl:oom id:om de:Onkel
+nl:tante id:tante de:Tante fr:tante
+nl:gratis id:gratis
+nl:kamer id:kamar ru:камера
+nl:bon id:bon
+nl:sigaret id:sigaret
+tl:guro id:guru
+tl:mukha id:muka
+tl:balita id:berita
+tl:salita id:cerita
+tl:asawa
+tl:anak id:anak
+tl:bato id:batu
+tl:langit id:langit
+tl:ulan id:hujan
+tl:buwan id:bulan
+tl:bituin id:bintang
+tl:mata id:mata
+tl:ilong id:hidung
+tl:dila id:lidah
+tl:ngipin id:gigi
+tl:buhok id:rambut
+tl:dugo id:darah
+tl:buto
+tl:bahay id:balai
+tl:pinto id:pintu
+tl:daan id:jalan
+tl:isda id:ikan
+tl:manok id:manuk
+tl:itlog id:telur
+tl:baboy id:babi
+tl:kambing id:kambing
+tl:kalabaw id:kerbau
+tl:ahas
+tl:langaw id:lalat
+tl:langgam
+tl:sibuyas es:cebolla pt:cebola de:Zwiebel
+tl:bawang id:bawang
+tl:luya id:jahe
+tl:asin id:asin
+tl:lima id:lima
+tl:anim id:enam
+tl:dalawa id:dua
+tl:tatlo id:tiga
+tl:walo id:delapan
+tl:siyam id:sembilan
+tl:sampu id:sepuluh
+tl:inom id:minum
+tl:uminom id:minum
+tl:kumain id:makan
+tl:tumakbo
+tl:lumangoy id:berenang
+tl:umiyak id:menangis
+tl:tumawa id:tertawa
+tl:bumili id:membeli
+tl:tanghali
+tl:hangin id:angin
+tl:apoy id:api
+tl:lupa id:lupa
+tl:dagat id:laut
+tl:bago id:baru
+tl:mura id:murah
+tl:mahal id:mahal
+tl:bulaklak
+tl:sakit id:sakit
+tl:payong id:payung
+tl:sulat id:surat
+tl:aso id:anjing
+tl:pusa
+tl:bibig id:bibir
+tl:tuhod id:lutut
+tl:taon id:tahun
+tl:araw id:hari
+tl:gabi
+tl:lalaki id:laki-laki
+tl:babae
+tl:puti id:putih
+tl:pula id:merah
+tl:dilaw
+tl:kanan id:kanan
+tl:suka id:cuka
+tl:mangga id:mangga en:mango es:mango
+tl:langka id:nangka
+tl:niyog id:nyiur
+tl:tubo id:tebu
+tl:saging id:pisang
+tl:alaala
+tl:kuko id:kuku
+tl:balikat
+tl:katawan
+tl:sulok
+tl:bantay
+tl:utang id:utang
+tl:tanda id:tanda
+tl:akyat
+tl:tulong id:tolong
+tl:tanong
+tl:sabi
+tl:halaga id:harga
+tl:basag
+tl:sinta id:cinta
+tl:mukha id:muka
+ko:구두 ja:靴
+ko:가방 ja:鞄
+ko:돈까스 ja:トンカツ
+en:window
+en:daughter
+en:bread de:Brot nl:brood
+en:time de:Zeit nl:tijd
+en:tooth de:Zahn nl:tand fr:dent es:diente pt:dente eo:dento
+en:tongue de:Zunge nl:tong fr:langue es:lengua pt:língua
+en:town de:Zaun nl:tuin
+en:animal
+en:deer de:Tier nl:dier
+en:tell nl:vertellen de:erzählen
+en:ten de:zehn nl:tien
+en:tame de:zahm nl:tam
+en:sign de:Zeichen nl:teken en:token
+en:pepper de:Pfeffer nl:peper
+en:pipe de:Pfeife nl:pijp
+en:plum de:Pflaume nl:pruim
+en:pole de:Pfahl nl:paal
+en:path de:Pfad nl:pad
+en:plant de:Pflanze nl:plant
+en:plaster de:Pflaster nl:pleister
+en:plow de:Pflug nl:ploeg
+en:pound de:Pfund nl:pond
+en:sleep de:schlafen nl:slapen
+en:ape de:Affe nl:aap
+en:ship de:Schiff nl:schip
+en:sharp de:scharf nl:scherp
+en:help de:helfen nl:helpen
+en:hope de:hoffen nl:hopen
+en:open de:offen nl:open
+en:deep de:tief nl:diep
+en:ripe de:reif nl:rijp
+en:book de:Buch nl:boek ru:буква
+en:cook de:kochen nl:koken
+en:make de:machen nl:maken
+en:break de:brechen nl:breken
+en:week de:Woche nl:week
+en:speak de:sprechen nl:spreken
+en:seek de:suchen nl:zoeken
+en:weak de:weich nl:week
+en:oak de:Eiche nl:eik
+en:day de:Tag nl:dag
+en:dance de:tanzen nl:dansen
+en:drink de:trinken nl:drinken
+en:dream de:Traum nl:droom
+en:do de:tun nl:doen
+en:dead de:tot nl:dood
+en:deaf de:taub nl:doof
+en:dove de:Taube nl:duif
+en:dough de:Teig nl:deeg
+en:thing de:Ding nl:ding
+en:think de:denken nl:denken
+en:thank de:danken nl:danken
+en:thick de:dick nl:dik
+en:thin de:dünn nl:dun
+en:thorn de:Dorn nl:doorn
+en:thief de:Dieb nl:dief
+en:thunder de:Donner nl:donder
+en:thumb de:Daumen nl:duim
+en:earth de:Erde nl:aarde
+en:bath de:Bad nl:bad
+en:feather de:Feder nl:veer
+en:leather de:Leder nl:leer
+en:weather de:Wetter nl:weer
+en:brother de:Bruder nl:broer
+en:seven de:sieben nl:zeven
+en:give de:geben nl:geven
+en:love de:Liebe nl:liefde
+en:live de:leben nl:leven
+en:over de:über nl:over
+en:wife de:Weib nl:wijf
+en:knife
+en:half de:halb nl:half
+en:yellow de:gelb nl:geel
+en:yesterday de:gestern nl:gisteren
+en:yard de:Garten
+en:garden de:Garten nl:tuin fr:jardin es:jardín pt:jardim eo:ĝardeno
+en:yarn de:Garn nl:garen
+en:way de:Weg nl:weg
+en:say de:sagen nl:zeggen
+en:lay de:legen nl:leggen
+en:rain de:Regen nl:regen
+en:nail de:Nagel nl:nagel
+en:sail de:Segel nl:zeil
+en:eye de:Auge nl:oog
+en:fly de:fliegen nl:vliegen
+en:lie de:lügen nl:liegen
+en:honey de:Honig nl:honing
+en:church de:Kirche nl:kerk
+en:chin de:Kinn nl:kin
+en:cheese de:Käse nl:kaas
+en:chalk de:Kalk nl:krijt
+en:eat de:essen nl:eten
+en:hate de:hassen nl:haten
+en:water de:Wasser nl:water
+en:better de:besser nl:beter
+en:white de:weiß nl:wit
+en:hot de:heiß nl:heet
+en:foot de:Fuß nl:voet
+en:street de:Straße nl:straat
+en:nut de:Nuss nl:noot
+en:sweat de:schwitzen nl:zweten
+en:sweet de:süß nl:zoet
+en:great de:groß nl:groot
+en:forget de:vergessen nl:vergeten
+en:measure de:messen nl:meten
+en:let de:lassen nl:laten
+en:write
+en:hundred de:hundert nl:honderd
+en:tear de:Träne nl:traan
+en:beard de:Bart nl:baard
+en:heaven de:Himmel nl:hemel
+en:bone de:Bein nl:been
+en:head de:Haupt nl:hoofd
+en:starve de:sterben nl:sterven
+en:hound de:Hund nl:hond
+en:fowl de:Vogel nl:vogel
+en:stool de:Stuhl nl:stoel
+en:sky
+en:flesh de:Fleisch nl:vlees
+en:game
+en:wait
+fr:fenêtre de:Fenster nl:venster eo:fenestro
+fr:forêt en:forest de:Forst pt:floresta
+fr:hôpital es:hospital en:hospital pt:hospital eo:hospitalo tl:ospital ru:госпиталь
+fr:île es:isla pt:ilha en:island eo:insulo de:Insel tl:isla
+fr:fête es:fiesta pt:festa en:feast eo:festo de:Fest nl:feest tl:pista id:pesta
+fr:tête es:cabeza
+fr:côte es:costa pt:costa en:coast de:Küste nl:kust
+fr:hôte es:huésped
+fr:août es:agosto pt:agosto en:August eo:aŭgusto
+fr:coût es:costo pt:custo en:cost de:Kosten nl:kosten eo:kosto
+fr:goût es:gusto pt:gosto eo:gusto tl:gusto
+fr:croûte en:crust
+fr:bête es:bestia pt:besta en:beast
+fr:maître es:maestro pt:mestre en:master de:Meister nl:meester eo:majstro
+fr:arrêter es:arrestar en:arrest
+fr:vêtement pt:veste eo:vesto en:vest
+fr:honnête es:honesto pt:honesto en:honest
+fr:enquête es:encuesta pt:enquete nl:enquête
+fr:guerre es:guerra pt:guerra en:war
+fr:garde es:guardia en:guard en:ward
+fr:gâteau
+fr:guêpe es:avispa pt:vespa en:wasp de:Wespe nl:wesp eo:vespo
+fr:gagner es:ganar pt:ganhar
+fr:chat es:gato pt:gato en:cat de:Katze nl:kat eo:kato ru:кошка tr:kedi ar:قطة
+fr:cheval es:caballo pt:cavalo eo:ĉevalo tl:kabayo
+fr:chien pt:cão
+fr:chambre es:cámara en:chamber nl:kamer
+fr:champ es:campo pt:campo
+fr:chanter es:cantar pt:cantar eo:kanti
+fr:chaud es:cálido
+fr:chaise en:chair
+fr:cher es:caro pt:caro eo:kara
+fr:chose es:cosa pt:coisa
+fr:bouche es:boca pt:boca eo:buŝo
+fr:vache es:vaca pt:vaca eo:bovino tl:baka
+fr:sec es:seco pt:seco eo:seka
+fr:lettre es:letra pt:letra en:letter de:Letter nl:letter eo:litero
+fr:semaine es:semana pt:semana eo:semajno
+fr:plume en:plume
+fr:poisson es:pescado pt:peixe eo:fiŝo
+fr:pont es:puente pt:ponte eo:ponto
+fr:mort es:muerte pt:morte eo:morto
+fr:corps es:cuerpo pt:corpo eo:korpo
+fr:fort es:fuerte pt:forte eo:forta
+fr:neuf es:nueve pt:nove eo:naŭ
+fr:œuf es:huevo pt:ovo eo:ovo
+fr:jeu es:juego pt:jogo
+fr:feu es:fuego pt:fogo eo:fajro
+fr:lieu es:lugar pt:lugar
+fr:savoir es:saber pt:saber
+fr:avoir es:haber pt:haver eo:havi
+fr:boire es:beber pt:beber eo:trinki
+fr:croire es:creer pt:crer eo:kredi
+fr:moi es:mí pt:mim
+fr:roi es:rey pt:rei eo:reĝo
+fr:loi es:ley pt:lei eo:leĝo
+fr:froid es:frío pt:frio eo:frida
+fr:doigt es:dedo pt:dedo eo:fingro
+fr:noir es:negro pt:negro eo:nigra
+fr:voix es:voz pt:voz eo:voĉo en:voice
+fr:croix es:cruz pt:cruz eo:kruco en:cross de:Kreuz nl:kruis
+fr:mois es:mes pt:mês
+fr:poire es:pera pt:pera en:pear de:Birne nl:peer eo:piro
+fr:poivre es:pimienta pt:pimenta

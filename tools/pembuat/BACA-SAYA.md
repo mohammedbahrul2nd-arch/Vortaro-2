@@ -11,7 +11,7 @@ Semua skrip yang dulu hanya ada di folder sementara. Folder kerja: `/tmp/kerja` 
 | `khas.py`, `khas_fr.py` | kata khas 8 bahasa dari `/tmp/kerja/khas/<kode>.txt` → siap pasang |
 | `fr_ipa.py` (`kata`, `kalimat`), `fr_ipa_blok.py <berkas>` | IPA Prancis untuk kata, kalimat, dan berkas blok grammar |
 | `clue_cek.js` | kartu 8 bahasa baru yang masih butuh clue, dan kalimat yang dipakai dua kartu |
-| `poliglot_beda.py <level>`, `poliglot_sus.py`, `poliglot_dekat.py <level>`, `poliglot_han.py <level>`, `poliglot_palsu.py <level>`, `poliglot_pasangpalsu.py`, `poliglot_cekgram.py` | memperluas «Useful for polyglot», urutannya di `prompt/poliglot.md` |
+| `poliglot_beda.py <level>`, `poliglot_sus.py`, `poliglot_dekat.py <level>`, `poliglot_han.py <level>`, `poliglot_palsu.py <level>`, `poliglot_silang.py <level>`, `poliglot_korea.py <level>`, `poliglot_kognat.py <berkas>`, `poliglot_pasangpalsu.py`, `poliglot_pasang_baris.py`, `poliglot_cekgram.py` | memperluas «Useful for polyglot», urutannya di `prompt/poliglot.md` |
 | `rilis.sh "<ringkasan>" <versi>` | seluruh langkah rilis, jalankan di latar belakang |
 
 Bahan: Kelly ru dan ar (`kelly/ru_m3.xls`, `kelly/ar_m3.xls`) dan `russian-dictionary/` dari GitHub, `ipa-dict/` dari GitHub open-dict-data. Alamatnya di `prompt/kosakata-level.md` §4.

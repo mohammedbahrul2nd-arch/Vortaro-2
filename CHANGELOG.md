@@ -1,3 +1,15 @@
+## 9.63.0
+- Sisi belakang flashcard diringkas: keterangan pendek, contoh grammar dan contoh dari bacaan masuk ke lipatan. Grammar A1 (HSK 1, N5, TOPIK 1) di 14 bahasa disusun dari yang paling dasar, dan selalu berurutan di flashcard bila hanya level itu yang dipilih.
+
+## 9.62.0
+- «Useful for polyglot» untuk semua level atas (B2 sampai C2, HSK 4 ke atas, N2, N1, TOPIK 4): 91 kelompok grammar baru, kata serumpun dan kawan palsu. Suara di 14 bahasa diperiksa dan diperbaiki, ditambah Cek suara semua bahasa.
+
+## 9.61.0
+- «Useful for polyglot» diperdalam di A1 dan A2 (HSK 1-2, N5-N4, TOPIK 1-2): 417 baris kawan palsu baru, 77 kelompok grammar baru, 180 contoh bahasa ditambahkan ke kelompok lama, dan kata mirip di konsep lain.
+
+## 9.60.0
+- Useful for polyglot level 3 diperdalam: kata seasal, kawan palsu, 101 pola grammar, kartu grammar lama dipasangkan
+
 ## 9.59.0
 - Useful for polyglot level 3 (B1, HSK 3, N3, TOPIK 3): kata serumpun, kawan palsu, 58 pola grammar; semua panduan di prompt diperbarui; alat pembuat isi disimpan di tools/pembuat
 

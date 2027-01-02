@@ -19,7 +19,10 @@ Bagian di sisi belakang flashcard (kosakata dan grammar) dan di Materi. Judulnya
 | Pola grammar yang sama | ditulis tangan: `tools/poliglot/grammar.txt` |
 
 ## Sudah
-- 9.59.0: **level 3** (B1, HSK 3, N3, TOPIK 3) dari empat arah, ditambah kelompok grammar B1. Berikutnya **level 4** (B2, HSK 4, N2, TOPIK 4). Pemilik minta urut dari level paling bawah, jangan melompat.
+- 9.62.0: **semua level atas** (B2, C1, C2, HSK 4 ke atas, N2, N1, TOPIK 4 ke atas). `LEVEL` di `tools/poliglot_buat.py` sekarang 7, artinya tanpa batas: kosakata baru level apa pun langsung ikut dihitung. Kelompok yang mencurigakan, pasangan di bawah ambang, huruf Han dan kata Korea di konsep lain sudah dibaca sampai level tertinggi. Grammar +91 kelompok. Yang masih sendirian kebanyakan memang khas satu bahasa: idiom dan ejaan Belanda C2, phrasal verb Inggris, awalan Esperanto, pola N1 yang jarang. Sesudah ini cukup jalankan alatnya untuk kata baru.
+- 9.61.0: **A1 dan A2 (dan setaranya) diperdalam** dengan cara yang sama seperti level 3, atas permintaan pemilik: «tetap antara A1 dan B1». Kartu grammar A1 dan A2 yang belum berpasangan dipasangkan, kawan palsu A1–A2 ditambah. Rentang A1–B1 sekarang sudah disisir dari semua arah di bawah; **jangan diulang**. 
+- 9.60.0: **level 3 diperdalam** atas permintaan pemilik: kata mirip di konsep berbeda, kata Korea dari huruf Han di konsep berbeda, kata seasal yang bunyinya sudah jauh (Arab, Turki, Spanyol, Indonesia, Tagalog, Jermanik, Roman), serapan katakana, kawan palsu yang hampir sama ejaannya, dan kartu grammar B1 yang belum berpasangan. Yang belum berpasangan di en B1 kebanyakan phrasal verb dan kata depan: tidak punya padanan antarbahasa.
+- 9.59.0: **level 3** (B1, HSK 3, N3, TOPIK 3) dari empat arah, ditambah kelompok grammar B1. Pemilik minta urut dari level paling bawah, jangan melompat.
 - 9.56.0: dua level itu diperiksa ulang dari empat arah: pasangan di bawah ambang, kata di konsep lain, kata Korea dari huruf Han, dan ejaan sama beda arti. Grammar dilengkapi.
 - 9.55.0: kosakata yang di salah satu bahasa berlevel A1-A2 (HSK 1-2, N5-N4, TOPIK 1-2); grammar A0, A1, dan sebagian A2.
 
@@ -28,9 +31,11 @@ Alatnya sudah ada di `tools/pembuat` (ganti 4 dengan level yang dikerjakan; `mkd
 1. **Kelompok baru**: `poliglot_beda.py 4`, lalu `poliglot_sus.py` → `/tmp/kerja/sus.txt`. Baca semuanya; yang hanya kebetulan mirip masuk `buang.txt` (`konsep|bahasa`).
 2. **Di bawah ambang**: `poliglot_dekat.py 4`. Yang benar serumpun masuk `tambah.txt`.
 3. **Huruf Han sama, konsep beda**: `poliglot_han.py 4`. Artinya sama (hanya beda jenis kata) → barisnya langsung ke `setara.txt`. Artinya lain (输入 memasukkan data, 輸入 impor) → `palsu.txt`. Lewati yang kebetulan sama karena kana dibuang (男子, 男の子).
+3b. **Mirip di konsep lain**: `poliglot_silang.py 4` (Eropa; bagian «seakar» ke `setara.txt`, sisanya calon kawan palsu) dan `poliglot_korea.py 4` (Korea dengan huruf Han). Arah ini paling banyak hasilnya.
+3c. **Seasal tetapi bunyinya jauh** (azúcar dan سُكَّر, jabón dan sabun): tulis sendiri seperti `kognat_contoh.txt`, lalu `poliglot_kognat.py`. Hapus yang tidak benar-benar seasal; «menteri» dan minister hanya kebetulan mirip.
 4. **Ejaan sama, arti lain**: `poliglot_palsu.py 4`. Tulis `l:kata=arti ; l:kata=arti` di `/tmp/kerja/palsu_baru.txt`, lalu `poliglot_pasangpalsu.py` membuang yang sudah ada.
    Naikkan `LEVEL` di `tools/poliglot_buat.py` paling akhir.
-5. Grammar: tambah kelompok di `grammar.txt`. Kode kartu boleh kosong bila bahasa itu tidak punya kartunya. Rentang kode boleh ditulis `a1-067..071`. Satu baris per bahasa per kelompok, contoh pendek, dan artinya tepat. Periksa dengan `poliglot_cekgram.py`.
+5. Grammar: tambah kelompok di `grammar.txt`. Kode kartu boleh kosong bila bahasa itu tidak punya kartunya. Rentang kode boleh ditulis `a1-067..071`. Satu baris per bahasa per kelompok, contoh pendek, dan artinya tepat. Mulai dari kartu yang belum berpasangan; menambah baris ke kelompok lama: `poliglot_pasang_baris.py`. Periksa dengan `poliglot_cekgram.py`.
 6. Jalankan `pip install hanja opencc`, lalu `python3 tools/poliglot_buat.py`. Ulangi setiap kali kosakata diubah; `node tools/db.js --cek` gagal bila ada kata yang sudah tidak ada.
 7. Tes: `test_poliglot` (naikkan batas jumlahnya). Baca 70 baris baru secara acak sebelum rilis.
 

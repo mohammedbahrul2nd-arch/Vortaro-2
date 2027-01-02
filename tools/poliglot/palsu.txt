@@ -1,45 +1,46 @@
 # kawan palsu: bentuk sama atau mirip, arti berbeda.  bahasa:kata=arti ; bahasa:kata=arti | catatan (boleh kosong)
+# 9.56.0: kata yang ejaannya sama di dua bahasa tetapi konsepnya berbeda, dari dua level terendah
+# pilihan tangan dari pemeriksaan ulang dua level terendah
 zh:手纸=tisu toilet ; ja:手紙=surat
 zh:娘=ibu ; ja:娘=anak perempuan
-zh:汽车=mobil ; ja:汽車=kereta uap
+zh:汽车=mobil ; ja:汽車=kereta uap ; ko:기차=kereta ; zh:火车=kereta ; ja:火事=kebakaran
 zh:老婆=istri ; ja:老婆=nenek tua
 zh:勉强=terpaksa ; ja:勉強=belajar
-zh:丈夫=suami ; ja:丈夫=kuat, kokoh | 大丈夫 di Jepang: tidak apa-apa.
-zh:走=berjalan ; ja:走る=berlari | 走 lama memang berarti lari.
-zh:汤=sup ; ja:湯=air panas | お湯: air panas.
-zh:新闻=berita ; ja:新聞=koran ; ko:신문=koran | 新聞 dibaca shinbun dan sinmun.
+zh:丈夫=suami ; ja:丈夫=kuat, kokoh ; ja:大丈夫=tidak apa-apa| 大丈夫 di Jepang: tidak apa-apa.
+zh:走=berjalan ; ja:走る=berlari ; zh:跑=berlari ; zh:跑步=berlari| 走 lama memang berarti lari.
+zh:汤=sup ; ja:湯=air panas| お湯: air panas.
+zh:新闻=berita ; ja:新聞=koran ; ko:신문=koran ; zh:报纸=koran| 新聞 dibaca shinbun dan sinmun.
 zh:床=tempat tidur ; ja:床=lantai
-zh:先生=tuan, bapak ; ja:先生=guru, dokter ; ko:선생님=guru
-zh:爱人=suami atau istri ; ja:愛人=selingkuhan | Jangan dipakai sembarangan.
+zh:先生=tuan, bapak ; ja:先生=guru, dokter ; ko:선생님=guru ; zh:老师=guru
+zh:爱人=suami atau istri ; ja:愛人=selingkuhan| Jangan dipakai sembarangan.
 zh:东西=barang ; ja:東西=timur dan barat
 zh:告诉=memberi tahu ; ja:告訴=menggugat ke polisi
 zh:经理=manajer ; ja:経理=bagian keuangan
-zh:工夫=waktu luang, usaha ; ja:工夫=akal, cara cerdik ; ko:공부=belajar
+zh:工夫=waktu luang, usaha ; ja:工夫=akal, cara cerdik ; ko:공부=belajar ; ko:공부하다=belajar
 zh:猪=babi ; ja:猪=babi hutan
 zh:大家=semua orang ; ja:大家=pemilik rumah sewa
 zh:结束=selesai ; ja:結束=bersatu, kompak
-zh:约束=membatasi ; ja:約束=janji ; ko:약속=janji
+zh:约束=membatasi ; ja:約束=janji ; ko:약속=janji ; ko:약속하다=berjanji
 zh:学长=kakak kelas ; ja:学長=rektor
 zh:放心=tenang, tidak khawatir ; ja:放心=melamun, bengong
-zh:小心=hati-hati ; ja:小心=penakut ; ko:조심=hati-hati
-zh:点心=camilan ; ko:점심=makan siang | Keduanya dari 點心.
+zh:小心=hati-hati ; ja:小心=penakut ; ko:조심=hati-hati ; zh:粗心=ceroboh
+zh:点心=camilan ; ko:점심=makan siang| Keduanya dari 點心.
 zh:爱情=cinta ; ko:애정=kasih sayang
 ko:팬티=celana dalam ; en:panties=celana dalam perempuan
 ja:マンション=apartemen ; en:mansion=rumah besar mewah
 ja:バイキング=prasmanan ; en:viking=orang Viking
 ja:スマート=langsing ; en:smart=pintar
-ja:あなた=kamu ; id:anda=kamu (sopan) | Mirip kebetulan. Di Jepang, あなた sering terdengar kurang sopan; pakai nama + さん.
+ja:あなた=kamu ; id:anda=kamu (sopan)| Mirip kebetulan. Di Jepang, あなた sering terdengar kurang sopan; pakai nama + さん.
 en:gift=hadiah ; de:das Gift=racun
 en:become=menjadi ; de:bekommen=mendapat ; nl:bekomen=pulih, cocok di badan
 en:also=juga ; de:also=jadi, kalau begitu
 en:who=siapa ; de:wo=di mana ; nl:hoe=bagaimana
 en:where=di mana ; de:wer=siapa ; nl:waar=di mana
-en:chef=koki ; de:der Chef=bos ; fr:le chef=pemimpin, koki ; es:el jefe=bos
-en:handy=praktis ; de:das Handy=ponsel
+en:chef=koki ; de:der Chef=bos ; fr:le chef=pemimpin, koki ; es:el jefe=bos ; pt:o chef=koki
+en:handy=praktis ; de:das Handy=ponsel ; nl:handig=praktis
 en:fast=cepat ; de:fast=hampir ; nl:vast=tetap, pasti
 en:bad=buruk ; de:das Bad=kamar mandi ; nl:het bad=bak mandi
 en:mist=kabut ; de:der Mist=kotoran, sialan ; nl:de mist=kabut
-en:art=seni ; de:die Art=jenis, cara
 en:rat=tikus besar ; de:der Rat=nasihat ; nl:de rat=tikus besar
 en:brave=berani ; de:brav=penurut ; nl:braaf=penurut ; fr:brave=baik hati ; es:bravo=galak
 en:hell=neraka ; de:hell=terang
@@ -48,83 +49,76 @@ en:rock=batu karang ; de:der Rock=rok ; nl:de rok=rok ; id:rok=rok
 en:wand=tongkat sihir ; de:die Wand=dinding ; nl:de wand=dinding
 en:meaning=arti ; de:die Meinung=pendapat ; nl:de mening=pendapat
 en:eventually=akhirnya ; de:eventuell=mungkin ; nl:eventueel=mungkin ; fr:éventuellement=mungkin ; es:eventualmente=sesekali, mungkin
-en:actually=sebenarnya ; de:aktuell=terkini ; nl:actueel=terkini ; fr:actuellement=saat ini ; es:actualmente=saat ini ; pt:atualmente=saat ini | Artinya selalu «sekarang», kecuali di Inggris.
-en:sensible=bijak ; de:sensibel=peka ; fr:sensible=peka ; es:sensible=peka ; pt:sensível=peka
+en:actually=sebenarnya ; de:aktuell=terkini ; nl:actueel=terkini ; fr:actuellement=saat ini ; es:actualmente=saat ini ; pt:atualmente=saat ini| Artinya selalu «sekarang», kecuali di Inggris.
+en:sensible=bijak ; de:sensibel=peka ; fr:sensible=peka ; es:sensible=peka ; pt:sensível=peka ; en:sensitive=sensitif
 en:sympathetic=penuh pengertian ; de:sympathisch=menyenangkan ; nl:sympathiek=menyenangkan ; fr:sympathique=menyenangkan ; es:simpático=menyenangkan ; pt:simpático=menyenangkan
 en:library=perpustakaan ; fr:la librairie=toko buku ; es:la librería=toko buku ; pt:a livraria=toko buku
-en:embarrassed=malu ; es:embarazada=hamil ; pt:embaraçado=malu | Salah satu jebakan Spanyol yang paling terkenal.
-en:exit=jalan keluar ; es:el éxito=sukses ; pt:o êxito=sukses
-en:carpet=karpet ; es:la carpeta=map ; id:karpet=karpet
+en:embarrassed=malu ; es:embarazada=hamil ; pt:embaraçado=malu| Salah satu jebakan Spanyol yang paling terkenal.
+en:exit=jalan keluar ; es:el éxito=sukses ; pt:o êxito=sukses ; pt:exato=tepat
+en:carpet=karpet ; es:la carpeta=map ; id:karpet=karpet ; es:la alfombra=karpet
 en:large=besar ; es:largo=panjang ; fr:large=lebar ; pt:largo=lebar
-en:rope=tali ; es:la ropa=pakaian ; pt:a roupa=pakaian
+en:rope=tali ; es:la ropa=pakaian ; pt:a roupa=pakaian ; fr:la robe=gaun ; en:robe=jubah
 en:constipated=sembelit ; es:constipado=pilek
 en:parents=orang tua ; es:los parientes=kerabat ; pt:os parentes=kerabat ; fr:les parents=orang tua, kerabat
-en:assist=membantu ; es:asistir=menghadiri ; fr:assister à=menghadiri ; pt:assistir=menonton, menghadiri
+en:assist=membantu ; es:asistir=menghadiri ; fr:assister à=menghadiri ; pt:assistir=menonton, menghadiri ; fr:assister=menghadiri
 en:attend=menghadiri ; fr:attendre=menunggu ; es:atender=melayani ; pt:atender=melayani, mengangkat telepon
 en:pretend=berpura-pura ; es:pretender=bermaksud ; pt:pretender=bermaksud ; fr:prétendre=mengaku, mengklaim
-en:realize=menyadari ; es:realizar=melaksanakan ; fr:réaliser=mewujudkan ; pt:realizar=melaksanakan
+en:realize=menyadari ; es:realizar=melaksanakan ; fr:réaliser=mewujudkan ; pt:realizar=melaksanakan ; nl:realiseren=mewujudkan ; de:realisieren=mewujudkan
 en:lecture=kuliah ; fr:la lecture=bacaan ; es:la lectura=bacaan ; pt:a leitura=bacaan
 en:coin=koin ; fr:le coin=sudut, pojok ; id:koin=koin
 en:chair=kursi ; fr:la chair=daging (tubuh)
-en:pain=rasa sakit ; fr:le pain=roti
-en:journey=perjalanan ; fr:la journée=seharian ; es:la jornada=hari kerja
+en:pain=rasa sakit ; fr:le pain=roti ; en:paint=mengecat ; es:el pan=roti
+en:journey=perjalanan ; fr:la journée=seharian ; es:la jornada=hari kerja ; fr:le journal=koran
 en:college=perguruan tinggi ; fr:le collège=SMP ; es:el colegio=sekolah ; pt:o colégio=sekolah
 en:deception=penipuan ; fr:la déception=kekecewaan ; es:la decepción=kekecewaan ; pt:a decepção=kekecewaan
 en:location=lokasi ; fr:la location=penyewaan ; id:lokasi=lokasi
 en:rest=istirahat ; fr:rester=tinggal, tetap
-en:travel=bepergian ; fr:le travail=pekerjaan ; es:el trabajo=pekerjaan
-en:sale=obral ; fr:sale=kotor
+en:sale=obral ; fr:sale=kotor ; es:sale=oke ; tl:sale=obral
 en:four=empat ; fr:le four=oven
-en:main=utama ; fr:la main=tangan
 en:injury=luka ; fr:l’injure=hinaan ; es:la injuria=hinaan
-en:cargo=muatan ; es:el cargo=jabatan
-en:soap=sabun ; es:la sopa=sup ; pt:a sopa=sup ; id:sop=sup
-en:fabric=kain ; de:die Fabrik=pabrik ; nl:de fabriek=pabrik ; es:la fábrica=pabrik ; fr:la fabrique=pabrik kecil ; id:pabrik=pabrik
-en:novel=novel ; de:die Novelle=cerita panjang ; es:la novela=novel, sinetron ; pt:a novela=sinetron
-en:push=dorong ; pt:puxar=menarik | Di pintu Brasil: PUXE = tarik!
+en:soap=sabun ; es:la sopa=sup ; pt:a sopa=sup ; id:sop=sup ; id:sofa=kursi empuk
+en:fabric=kain ; de:die Fabrik=pabrik ; nl:de fabriek=pabrik ; es:la fábrica=pabrik ; fr:la fabrique=pabrik kecil ; id:pabrik=pabrik ; pt:a fábrica=pabrik
+en:novel=novel ; de:die Novelle=cerita panjang ; es:la novela=novel, sinetron ; pt:a novela=sinetron ; eo:novelo=cerita pendek
+en:push=dorong ; pt:puxar=menarik| Di pintu Brasil: PUXE = tarik!
 es:el vaso=gelas ; pt:o vaso=pot bunga ; fr:le vase=vas bunga
 es:exquisito=lezat ; pt:esquisito=aneh ; en:exquisite=indah sekali
 es:el apellido=nama keluarga ; pt:o apelido=nama panggilan ; tl:apelyido=nama keluarga
 es:la oficina=kantor ; pt:a oficina=bengkel ; tl:opisina=kantor
-es:largo=panjang ; pt:largo=lebar
 es:el polvo=debu ; pt:o polvo=gurita
-es:la cena=makan malam ; pt:a cena=adegan
-es:rojo=merah ; pt:roxo=ungu
+es:la cena=makan malam ; pt:a cena=adegan ; en:scene=adegan ; fr:la scène=adegan, panggung
+es:rojo=merah ; pt:roxo=ungu ; es:flojo=malas
 es:acordar=menyepakati ; pt:acordar=bangun tidur
-es:el cachorro=anak hewan ; pt:o cachorro=anjing
+es:el cachorro=anak hewan ; pt:o cachorro=anjing ; es:el perro=anjing
 es:todavía=masih, belum ; pt:todavia=namun
 es:la borracha=perempuan mabuk ; pt:a borracha=karet, penghapus
 es:la tienda=toko ; pt:a tenda=tenda ; id:tenda=tenda
 es:el saco=jas ; pt:o saco=kantong ; en:sack=karung
 es:brincar=melompat ; pt:brincar=bermain
 es:ligar=menggoda (santai) ; pt:ligar=menelepon, menyalakan
-es:pegar=menempelkan, memukul ; pt:pegar=mengambil
+es:pegar=menempelkan, memukul ; pt:pegar=mengambil ; pt:pagar=membayar
 es:salir=keluar, pergi ; fr:salir=mengotori
 es:subir=naik ; fr:subir=mengalami ; pt:subir=naik
 es:quitar=melepas ; fr:quitter=meninggalkan
 es:entender=mengerti ; fr:entendre=mendengar ; pt:entender=mengerti
-es:nombre=nama ; fr:nombre=jumlah | Nama dalam bahasa Prancis: le nom.
+es:nombre=nama ; fr:nombre=jumlah| Nama dalam bahasa Prancis: le nom.
 es:gato=kucing ; fr:le gâteau=kue ; pt:o gato=kucing
 es:la cola=ekor, antrean ; pt:a cola=lem
-es:seguro=yakin, aman ; tl:siguro=mungkin | Serapan Spanyol yang artinya berbalik di Tagalog.
+es:seguro=yakin, aman ; tl:siguro=mungkin| Serapan Spanyol yang artinya berbalik di Tagalog.
 es:la silla=kursi ; tl:silya=kursi
 es:mira=lihat! ; tl:mira=lihat
 nl:bellen=menelepon ; de:bellen=menggonggong ; id:bel=bel
-nl:mogen=boleh ; de:mögen=suka
 nl:willen=mau ; en:will=akan ; de:wollen=mau
-nl:de zee=laut ; de:der See=danau | Die See (feminin) di Jerman juga berarti laut.
-nl:het meer=danau ; de:das Meer=laut
+nl:de zee=laut ; de:der See=danau ; en:sea=laut ; de:die See=laut ; nl:het meer=danau ; de:das Meer=laut| Die See (feminin) di Jerman juga berarti laut.
 nl:doof=tuli ; de:doof=bodoh
-nl:klaar=siap, selesai ; de:klar=jelas ; en:clear=jelas
+nl:klaar=siap, selesai ; de:klar=jelas ; en:clear=jelas ; nl:helder=jelas
 nl:slim=pintar ; en:slim=langsing ; de:schlimm=buruk, parah
-nl:durven=berani ; de:dürfen=boleh
-nl:huren=menyewa ; de:die Hure=kata kasar | Jangan tertukar saat bicara di Jerman.
-nl:verzoeken=meminta ; de:versuchen=mencoba
+nl:durven=berani ; de:dürfen=boleh ; nl:duren=berlangsung ; nl:mogen=boleh
+nl:huren=menyewa ; de:die Hure=kata kasar| Jangan tertukar saat bicara di Jerman.
+nl:verzoeken=meminta ; de:versuchen=mencoba ; nl:bezoeken=mengunjungi ; de:besuchen=mengunjungi
 nl:of=atau ; en:of=dari ; de:ob=apakah
 nl:dom=bodoh ; de:der Dom=katedral ; ru:дом=rumah
 nl:de brief=surat ; en:brief=singkat ; de:der Brief=surat
-nl:raar=aneh ; en:rare=langka ; es:raro=aneh, langka
-ru:магазин=toko ; en:magazine=majalah ; fr:le magasin=toko ; nl:het magazijn=gudang
+ru:магазин=toko ; en:magazine=majalah ; fr:le magasin=toko ; nl:het magazijn=gudang ; ar:مَخْزَن=gudang ; ru:журнал=majalah
 ru:фамилия=nama keluarga ; en:family=keluarga ; de:die Familie=keluarga
 ru:аккуратный=rapi ; en:accurate=akurat ; id:akurat=akurat
 ru:артист=seniman panggung ; en:artist=seniman ; id:artis=selebritas
@@ -143,43 +137,38 @@ tr:aile=keluarga ; ar:عَائِلَة=keluarga ; fr:l’aile=sayap
 tr:ana=ibu, utama ; id:ana=saya (serapan Arab) ; ar:أَنَا=saya
 tr:hala=bibi dari ayah ; ar:خَالَة=bibi dari ibu ; tr:hâlâ=masih
 tr:para=uang ; es:para=untuk ; tl:para=untuk, supaya ; id:para=penanda jamak orang
-ar:كُرْسِيّ=kursi ; id:kursi=kursi | Sama persis bunyi dan artinya.
+ar:كُرْسِيّ=kursi ; id:kursi=kursi| Sama persis bunyi dan artinya.
 ar:وَقْت=waktu ; id:waktu=waktu ; tr:vakit=waktu
-ar:سَاعَة=jam ; id:saat=saat ; tr:saat=jam | Di Indonesia maknanya menyempit menjadi «ketika».
+ar:سَاعَة=jam ; id:saat=saat ; tr:saat=jam| Di Indonesia maknanya menyempit menjadi «ketika».
 ar:خَبَر=berita ; id:kabar=kabar ; tr:haber=berita
 ar:حَال=keadaan ; id:hal=perkara ; tr:hal=keadaan
-ar:كَلِمَة=kata ; id:kalimat=kalimat ; tr:kelime=kata | Di Arab dan Turki berarti satu kata, bukan satu kalimat.
+ar:كَلِمَة=kata ; id:kalimat=kalimat ; tr:kelime=kata| Di Arab dan Turki berarti satu kata, bukan satu kalimat.
 ar:جُمْلَة=kalimat ; id:jumlah=jumlah ; tr:cümle=kalimat
 ar:عَالَم=dunia ; id:alam=alam ; tr:âlem=dunia, semesta
 ar:أَهْل=keluarga, warga ; id:ahli=pakar
 ar:طَبِيب=dokter ; id:tabib=penyembuh tradisional
 ar:رِزْق=nafkah ; id:rezeki=rezeki
-ar:مُدَرِّس=guru ; id:madrasah=sekolah Islam | Seakar: d-r-s.
+ar:مُدَرِّس=guru ; id:madrasah=sekolah Islam| Seakar: d-r-s.
 ar:عَقْل=akal ; id:akal=akal ; tr:akıl=akal
 ar:جَوَاب=jawaban ; id:jawab=jawab ; tr:cevap=jawaban
-tl:bukas=besok ; id:buka=membuka | Bukas juga berarti «buka» (tekanan berbeda).
-tl:anak=anak (kandung) ; id:anak=anak | Anak kecil pada umumnya: bata.
+tl:bukas=besok ; id:buka=membuka| Bukas juga berarti «buka» (tekanan berbeda).
+tl:anak=anak (kandung) ; id:anak=anak| Anak kecil pada umumnya: bata.
 tl:bata=anak kecil ; id:bata=batu bata
-tl:mura=murah ; id:murah=murah | Lawannya juga kembar: mahal = mahal.
+tl:mura=murah ; id:murah=murah| Lawannya juga kembar: mahal = mahal.
 tl:mahal=mahal, juga cinta ; id:mahal=mahal
-tl:sila=mereka ; id:sila=silakan, dasar
-tl:kami=kami ; id:kami=kami | Tayo = kita. Bedanya sama persis dengan bahasa Indonesia.
+tl:kami=kami ; id:kami=kami| Tayo = kita. Bedanya sama persis dengan bahasa Indonesia.
 tl:ikaw=kamu ; id:engkau=engkau
-tl:mukha=wajah ; id:muka=wajah
 tl:kanan=kanan ; id:kanan=kanan
-tl:sakit=sakit ; id:sakit=sakit
 tl:lambat=jaring ; id:lambat=pelan
 tl:tulong=bantuan ; id:tolong=tolong
-tl:utang=utang ; id:utang=utang
 tl:lalaki=laki-laki ; id:lelaki=laki-laki
-tl:bunga=buah, hasil ; id:bunga=bunga | Bunga di Tagalog: bulaklak.
+tl:bunga=buah, hasil ; id:bunga=bunga| Bunga di Tagalog: bulaklak.
 tl:balik=kembali ; id:balik=kembali
 tl:taon=tahun ; id:tahun=tahun
 tl:gulay=sayur ; id:gulai=masakan gulai
-tl:pinto=pintu ; id:pintu=pintu
 tl:payong=payung ; id:payung=payung
-ko:나라=negara ; id:negara=negara ; ja:奈良=Nara | Mirip kebetulan.
-ko:구두=sepatu kulit ; ja:靴=sepatu | 구두 dan kutsu berkerabat lewat serapan.
+ko:나라=negara ; id:negara=negara ; ja:奈良=Nara| Mirip kebetulan.
+ko:구두=sepatu kulit ; ja:靴=sepatu| 구두 dan kutsu berkerabat lewat serapan.
 ko:가방=tas ; ja:かばん=tas
 ko:가족=keluarga ; ja:家族=keluarga ; zh:家族=marga, klan
 ko:기분=perasaan ; ja:気分=perasaan ; zh:气氛=suasana
@@ -188,16 +177,14 @@ ko:방학=libur sekolah ; zh:放学=pulang sekolah
 ko:휴가=cuti ; ja:休暇=cuti ; zh:休假=berlibur
 ko:약방=apotek ; zh:药房=apotek
 ko:차=teh, mobil ; zh:茶=teh ; ja:茶=teh ; zh:车=mobil
-eo:la=si/sang (kata sandang) ; fr:la=kata sandang feminin ; es:la=kata sandang feminin | La Esperanto tidak berjenis kelamin.
+eo:la=si/sang (kata sandang) ; fr:la=kata sandang feminin ; es:la=kata sandang feminin| La Esperanto tidak berjenis kelamin.
 eo:nur=hanya ; de:nur=hanya ; tr:nur=cahaya
 eo:foresto=ketidakhadiran ; en:forest=hutan
 eo:akurata=tepat waktu ; en:accurate=akurat
-# 9.56.0: kata yang ejaannya sama di dua bahasa tetapi konsepnya berbeda, dari dua level terendah
 nl:acht=delapan ; de:die Acht=penghormatan
 tr:baba=ayah ; tl:baba=dagu
 tl:ama=ayah ; tr:ama=tetapi
 nl:wit=putih ; en:wit=kecerdasan humor
-nl:blank=putih ; en:blank=kosong
 pt:branco=putih ; eo:branĉo=dahan
 es:cien=seratus ; eo:ĉien=ke segala arah
 nl:de tas=tas ; tr:taş=batu
@@ -206,15 +193,13 @@ en:notebook=buku catatan ; pt:o notebook=laptop
 tr:hasta=pasien ; es:hasta=sampai
 tl:mali=salah ; tr:mali=finansial
 en:not=tidak ; tr:not=nilai
-de:nicht=tidak ; nl:de nicht=sepupu perempuan
+de:nicht=tidak ; nl:de nicht=sepupu perempuan ; de:die Nacht=malam ; nl:zacht=lembut ; en:night=malam
 tl:hindi=tidak ; en:hindi=bahasa hindi
-nl:het gerecht=hidangan ; de:gerecht=adil
 pt:sair=keluar ; tr:şair=penyair
 nl:van=dari ; en:van=van
 eo:bati=memukul ; tr:batı=barat
-en:place=tempat ; fr:la place=alun-alun
 es:leer=membaca ; de:leer=kosong
-eo:multa=banyak ; es:la multa=denda ; tl:multa=denda
+eo:multa=banyak ; es:la multa=denda ; tl:multa=denda ; eo:multe=banyak ; pt:a multa=denda ; tl:multo=hantu
 en:boy=anak laki-laki ; tr:boy=tinggi badan
 en:son=anak laki-laki ; tr:son=terakhir ; fr:son=miliknya
 es:dos=dua, keduanya ; fr:le dos=punggung
@@ -227,9 +212,8 @@ eo:kanto=lagu ; tl:kanto=persimpangan
 fr:donner=memberi ; de:der Donner=petir
 es:dar=memberi ; pt:dar=memberi ; tr:dar=sempit
 tr:ile=dengan ; fr:l’île=pulau
-nl:het werk=pekerjaan ; de:das Werk=karya, pabrik
+nl:het werk=pekerjaan ; de:das Werk=karya, pabrik ; en:work=pekerjaan
 nl:het land=negara ; de:das Land=negara ; en:land=mendarat
-en:still=masih ; de:still=diam
 de:noch=masih ; nl:noch=maupun
 fr:bon=baik ; nl:de bon=struk
 tl:sira=rusak ; tr:sıra=baris
@@ -238,17 +222,17 @@ en:see=melihat ; de:der See=danau
 en:look=melihat ; tl:look=teluk
 es:ver=melihat ; nl:ver=jauh
 pt:a aula=pelajaran ; de:die Aula=aula
-nl:de mond=mulut ; de:der Mond=bulan
+nl:de mond=mulut ; de:der Mond=bulan ; fr:le monde=dunia ; de:der Mund=mulut ; nl:de maan=bulan (di langit)
 de:alt=tua ; tr:alt=bagian bawah
 nl:kil=dingin ; tr:kil=tanah liat
 eo:ses=enam ; tr:ses=suara
-de:der Stock=lantai ; en:stock=saham
+de:der Stock=lantai ; en:stock=saham ; en:stick=tongkat ; en:stack=tumpukan
 fr:le sol=lantai ; es:el sol=matahari ; tr:sol=kiri
 es:el piso=lantai ; tl:piso=peso
 tr:kat=lantai ; nl:de kat=kucing
 de:die Mutter=ibu ; en:mutter=menggumam
 de:bald=segera ; en:bald=botak
-es:pronto=segera ; pt:pronto=siap
+es:pronto=segera ; pt:pronto=siap ; eo:ponto=jembatan ; es:el puente=jembatan ; pt:a ponte=jembatan
 en:door=pintu ; nl:door=melalui
 de:die Tür=pintu ; tr:tür=jenis
 tl:pinto=pintu ; eo:pinto=puncak
@@ -265,39 +249,31 @@ nl:de bal=bola ; tr:bal=madu
 tr:top=bola ; en:top=puncak
 nl:de dag=hari, selamat tinggal ; tr:dağ=gunung
 tr:gün=hari ; en:gun=senjata api
-pt:a data=tanggal ; en:data=data
+pt:a data=tanggal ; en:data=data ; en:date=tanggal
 eo:dato=tanggal ; es:el dato=data
 en:store=toko ; fr:le store=tirai
 fr:le magasin=toko ; tl:magasin=majalah
 nl:tien=sepuluh ; fr:le tien=milikmu
-pt:o tempo=waktu ; de:das Tempo=kecepatan
-fr:le livre=buku ; pt:livre=bebas
 nl:de boom=pohon ; en:boom=ledakan
 tl:puno=penuh, pohon ; eo:puno=hukuman
-de:reden=berbicara ; nl:de reden=alasan
+de:reden=berbicara ; nl:de reden=alasan ; nl:redden=menyelamatkan
 tr:dört=empat ; de:dort=sana
 en:her=dia ; tr:her=setiap
 nl:hen=mereka ; en:hen=ayam betina
 en:ask=bertanya ; tr:aşk=cinta
 en:want=ingin ; nl:want=karena
-tl:gusto=ingin ; eo:gusto=rasa
 en:rest=beristirahat ; de:der Rest=sisa
 tl:damit=pakaian ; de:damit=dengan itu
 fr:ensemble=bersama ; nl:het ensemble=ansambel
 es:el mes=bulan ; pt:o mês=bulan ; nl:het mes=pisau
-nl:hier=di sini ; de:hier=di sini ; fr:hier=kemarin
+nl:hier=di sini ; de:hier=di sini ; fr:hier=kemarin ; fr:l’hiver=musim dingin ; en:here=di sini
 fr:le milieu=tengah ; de:das Milieu=lingkungan ; nl:het milieu=lingkungan hidup
 nl:de tafel=meja ; de:die Tafel=papan tulis
 eo:tablo=meja ; tr:tablo=lukisan
-tr:masa=meja ; es:la masa=adonan ; tl:masa=adonan
-nl:stil=tenang ; de:der Stil=gaya
-fr:le bureau=kantor ; nl:het bureau=meja kerja
 fr:le journal=koran ; en:journal=jurnal
 tl:relo=jam tangan ; eo:relo=rel
-es:el pasto=rumput ; eo:pasto=adonan
 nl:lang=panjang ; de:lang=panjang ; tl:lang=hanya
 tl:marka=nilai ; tr:marka=merek
-tr:taksi=taksi ; eo:taksi=menilai
 de:hart=keras ; nl:het hart=jantung
 de:der Mantel=mantel ; es:el mantel=taplak meja ; tl:mantel=taplak meja
 en:fall=jatuh ; de:der Fall=kasus
@@ -305,38 +281,33 @@ nl:als=jika ; de:als=ketika
 fr:bas=rendah ; tr:baş=kepala
 fr:le métro=kereta bawah tanah ; eo:metro=meter
 pt:o grau=derajat ; de:grau=abu-abu
-en:short=pendek ; fr:le short=celana pendek
-fr:court=pendek ; en:court=pengadilan ; tl:court=lapangan olahraga
+en:short=pendek ; fr:le short=celana pendek ; de:der Sport=olahraga ; nl:de soort=jenis ; en:shirt=kemeja
+fr:court=pendek ; en:court=pengadilan ; tl:court=lapangan olahraga ; fr:le cours=pelajaran ; fr:la cour=halaman
 de:legen=meletakkan ; tr:leğen=baskom
-en:alter=mengubah ; de:das Alter=usia
+en:alter=mengubah ; de:das Alter=usia ; nl:het altaar=altar
 nl:net=baru saja ; en:net=jaring
 eo:ĵus=baru saja ; fr:le jus=jus
 es:el camión=bus ; fr:le camion=truk
-de:die Firma=perusahaan ; eo:firma=teguh ; es:la firma=tanda tangan
-nl:het plein=alun-alun ; fr:plein=penuh
+de:die Firma=perusahaan ; eo:firma=teguh ; es:la firma=tanda tangan ; eo:firmao=firma ; en:firm=kokoh, firma ; id:firma=perusahaan ; nl:de firma=perusahaan
+nl:het plein=alun-alun ; fr:plein=penuh ; de:klein=kecil ; en:clean=bersih ; en:plain=polos, biasa
 en:red=merah ; es:la red=jaringan
 de:rot=merah ; en:rot=membusuk
 es:rojo=merah ; eo:rojo=anak sungai
-en:chance=kesempatan ; fr:la chance=keberuntungan
-eo:sana=sehat ; tl:sana=semoga
+en:chance=kesempatan ; fr:la chance=keberuntungan ; en:change=mengubah
 es:el pie=kaki ; en:pie=pai
 fr:se lever=bangun, berdiri ; nl:de lever=hati
 fr:la phrase=kalimat ; de:die Phrase=frasa
-fr:content=senang ; en:content=isi
 nl:eng=menakutkan ; de:eng=sempit
-eo:gasto=tamu ; es:el gasto=pengeluaran
 en:pull=menarik ; fr:le pull=sweter
 fr:le basket=bola basket ; en:basket=keranjang
 eo:luma=terang ; tl:luma=usang
 nl:vol=penuh ; fr:le vol=penerbangan
-fr:le chat=kucing ; en:chat=bercakap
+fr:le chat=kucing ; en:chat=bercakap ; es:el chat=obrolan
 fr:le but=tujuan ; en:but=tetapi
-fr:léger=ringan ; nl:het leger=tentara
+fr:léger=ringan ; nl:het leger=tentara ; de:legen=meletakkan ; nl:leggen=meletakkan
 eo:tuta=seluruh ; tl:tuta=anak anjing
-en:genial=ramah ; fr:génial=hebat
 pt:o som=suara ; nl:de som=soal hitungan
 eo:matura=matang ; de:die Matura=ujian akhir sekolah
-fr:le conducteur=pengemudi ; nl:de conducteur=kondektur
 nl:dus=jadi ; tr:duş=pancuran
 en:hair=rambut ; fr:haïr=membenci
 eo:tute=sepenuhnya ; de:die Tüte=kantong plastik
@@ -348,14 +319,13 @@ en:for=untuk ; eo:for=menjauh
 fr:pour=untuk ; en:pour=menuangkan
 tr:tat=rasa ; de:die Tat=perbuatan
 pt:olá=halo ; es:la ola=ombak
-de:küssen=mencium ; nl:het kussen=bantal
+de:küssen=mencium ; nl:het kussen=bantal ; de:das Kissen=bantal
 es:creer=percaya ; fr:créer=menciptakan
 eo:kredi=percaya ; tr:kredi=pinjaman
 de:der Direktor=kepala sekolah ; tl:direktor=sutradara
 tr:haber=berita ; es:haber=ada
 eo:jam=sudah ; en:jam=selai ; nl:de jam=selai
 de:wegen=karena ; nl:wegen=menimbang
-en:bank=bank ; tr:bank=bangku taman
 tr:fotoğraf=foto ; de:der Fotograf=fotografer
 tr:boş=kosong ; nl:het bos=hutan
 eo:lui=menyewa ; nl:lui=malas
@@ -364,40 +334,35 @@ nl:de rug=punggung ; en:rug=permadani
 es:la tela=kain ; tl:tela=kain ; pt:a tela=layar
 nl:het lid=anggota ; en:lid=tutup
 eo:krom=selain ; nl:krom=bengkok
-nl:leiden=memimpin ; de:leiden=menderita
 fr:commander=memesan ; en:commander=komandan
 pt:a sorte=keberuntungan ; de:die Sorte=jenis
 tr:şans=keberuntungan ; fr:sans=tanpa
 nl:ruim=luas ; pt:ruim=buruk
-de:der Motor=mesin ; nl:de motor=sepeda motor
+de:der Motor=mesin ; nl:de motor=sepeda motor ; fr:la moto=sepeda motor ; id:motor=sepeda motor
 en:once=sekali ; es:once=sebelas ; tr:önce=sebelum, dulu
 es:casi=hampir ; eo:ĉasi=memburu
 eo:freŝa=segar ; es:la fresa=stroberi
-nl:de agent=polisi ; en:agent=agen
+nl:de agent=polisi ; en:agent=agen ; fr:l’argent=uang
 tr:tam=tepat ; nl:tam=jinak
 nl:leeg=kosong ; tl:leeg=leher
-tr:klima=ac ; de:das Klima=iklim ; tl:klima=iklim
-de:die Hose=celana panjang ; en:hose=selang
-fr:le patron=bos ; es:el patrón=pola
+tr:klima=ac ; de:das Klima=iklim ; tl:klima=iklim ; es:el clima=cuaca, iklim ; fr:le climat=iklim ; pt:o clima=cuaca, iklim
 tl:amo=bos ; eo:amo=cinta
 fr:dans=di dalam ; nl:de dans=tarian
 fr:les médias=media ; es:las medias=stoking
 tr:medya=media ; tl:medya=setengah
 de:der Fan=penggemar ; en:fan=kipas
-fr:la campagne=pedesaan ; nl:de campagne=kampanye
 en:beer=bir ; nl:de beer=beruang
-de:wie=bagaimana ; nl:wie=siapa
-fr:comment=bagaimana ; en:comment=berkomentar
+de:wie=bagaimana ; nl:wie=siapa ; de:wer=siapa ; en:where=di mana ; de:wo=di mana ; en:who=siapa
 es:la arena=pasir ; en:arena=arena
 eo:socio=masyarakat ; es:el socio=mitra
 en:market=pasar ; tr:market=minimarket
 es:meter=memasukkan ; de:der Meter=meter
-en:stage=panggung ; nl:de stage=magang ; fr:le stage=magang
+en:stage=panggung ; nl:de stage=magang ; fr:le stage=magang ; fr:l’étage=lantai (tingkat)
 fr:le ciel=langit ; eo:ĉiel=dengan segala cara
 pt:doce=manis ; es:doce=dua belas
 eo:ekster=di luar ; nl:de ekster=burung magpie
 tr:kan=darah ; nl:de kan=teko
-nl:de envelop=amplop ; en:envelop=menyelimuti
+nl:de envelop=amplop ; en:envelop=menyelimuti ; fr:l’enveloppe=amplop ; pt:o envelope=amplop ; pt:envolver=melibatkan
 eo:fine=akhirnya ; en:fine=baik-baik saja
 es:la tía=bibi ; eo:tia=macam itu
 nl:dun=tipis ; tr:dün=kemarin
@@ -408,30 +373,25 @@ en:bone=tulang ; pt:o boné=topi
 nl:het bot=tulang ; en:bot=bot
 nl:dik=tebal ; tr:dik=curam
 nl:breed=lebar ; en:breed=ras
-nl:de trap=tangga ; en:trap=menjebak
+nl:de trap=tangga ; en:trap=menjebak ; de:die Treppe=tangga
 de:der Hut=topi ; en:hut=gubuk
 tr:sır=rahasia ; en:sir=pak
 fr:la fin=akhir ; es:el fin=akhir ; en:fin=sirip
 tl:alin=yang mana ; tr:alın=dahi
 nl:het bord=piring ; fr:le bord=tepi
-es:el plato=piring ; eo:plato=pelat
 en:petrol=bensin ; tr:petrol=minyak bumi
 fr:l’essence=bensin ; en:essence=inti
 nl:arm=miskin ; en:arm=lengan
 en:wet=basah ; nl:de wet=undang-undang
 eo:ŝargi=mengisi, memuat ; tr:sargı=perban
 eo:sala=asin ; es:la sala=ruang tamu
-fr:le sel=garam ; tr:sel=banjir
-eo:ombro=bayangan ; pt:o ombro=bahu
 nl:de maïs=jagung ; fr:mais=tetapi, jagung ; pt:mais=lebih banyak, paling
-nl:het principe=prinsip ; fr:le principe=prinsip ; es:el príncipe=pangeran
-de:der Kuchen=kue ; nl:kuchen=batuk kecil
+de:der Kuchen=kue ; nl:kuchen=batuk kecil ; de:die Küche=dapur ; nl:de keuken=dapur
 eo:kuko=kue ; tl:kuko=kuku
-en:taste=mencicipi ; de:die Taste=tombol
 tr:fil=gajah ; fr:le fil=benang
 de:die Batterie=baterai ; fr:la batterie=drum
-fr:la pile=baterai ; en:pile=tumpukan
-nl:merken=menyadari ; de:merken=mengingat
+fr:la pile=baterai ; en:pile=tumpukan ; tr:pil=baterai
+nl:merken=menyadari ; de:merken=mengingat ; nl:werken=bekerja
 en:match=korek api ; fr:le match=pertandingan
 pt:o robô=robot ; eo:robo=gaun
 nl:de peer=pir ; en:peer=menatap
@@ -439,20 +399,17 @@ tr:armut=pir ; de:die Armut=kemiskinan
 pt:o sino=lonceng ; tl:sino=siapa
 en:flat=datar ; nl:de flat=apartemen
 en:seize=merebut ; fr:seize=enam belas
-pt:mole=lunak ; en:mole=tikus tanah
 eo:mola=lunak ; tr:mola=istirahat
 fr:mince=kurus ; en:mince=daging cincang
 tr:fare=tikus ; en:fare=ongkos
 nl:tot=sampai ; de:tot=mati ; fr:tôt=lebih awal
 pt:até=sampai ; tl:ate=kakak perempuan
 en:pet=hewan peliharaan ; nl:de pet=topi kasket
-fr:pendant=selama ; en:pendant=liontin
-fr:la cave=ruang bawah tanah ; en:cave=gua
+fr:la cave=ruang bawah tanah ; en:cave=gua ; es:la cueva=gua
 nl:herstellen=pulih ; de:herstellen=memproduksi
-nl:de schade=kerusakan ; de:schade=sayang sekali
-en:bay=teluk ; tr:bay=tuan
+nl:de schade=kerusakan ; de:schade=sayang sekali ; de:der Schaden=kerusakan
+en:bay=teluk ; tr:bay=tuan ; en:boy=anak laki-laki
 tl:kota=kuota ; eo:kota=berlumpur ; id:kota=kota
-en:grave=kuburan ; fr:grave=parah ; es:grave=parah
 fr:le crayon=pensil ; en:crayon=krayon
 en:kin=kerabat ; nl:de kin=dagu
 en:pupil=murid ; nl:de pupil=pupil mata
@@ -470,21 +427,17 @@ fr:dire=berkata ; en:dire=mengerikan
 de:das Eis=es krim ; nl:de eis=tuntutan
 nl:de mug=nyamuk ; en:mug=cangkir besar
 tl:kampo=perkemahan ; eo:kampo=ladang
-nl:schenken=menuangkan ; de:schenken=memberi hadiah
-de:nun=sekarang ; en:nun=biarawati
+nl:schenken=menuangkan ; de:schenken=memberi hadiah ; de:der Schinken=ham
 es:el jugo=jus ; eo:jugo=kuk
 nl:de band=ban ; en:band=band
 pt:mas=tetapi ; es:más=lebih banyak, paling
 eo:sed=tetapi ; es:la sed=haus
-es:la presa=bendungan ; tl:presa=stroberi
-fr:la robe=gaun ; en:robe=jubah mandi
 en:ton=ton ; fr:ton=-mu
 es:algo=sesuatu ; pt:algo=sesuatu ; eo:algo=alga
-es:el collar=kalung ; en:collar=kerah
+es:el collar=kalung ; en:collar=kerah ; pt:o colar=kalung ; fr:coller=menempel
 nl:het kleinkind=cucu ; de:das Kleinkind=balita
 de:der Enkel=cucu ; nl:enkel=hanya, tunggal
 es:la sede=kantor pusat ; pt:a sede=haus
-es:el pico=paruh ; eo:pico=pizza
 en:addition=penambahan ; fr:l’addition=tagihan
 eo:dua=kedua ; tr:dua=doa ; id:dua=dua
 es:hoy=hari ini ; tl:hoy=hei
@@ -494,33 +447,27 @@ pt:março=maret ; es:el marco=bingkai
 en:May=mei ; tl:may=mempunyai
 es:mayo=mei ; tr:mayo=baju renang
 en:burger=burger ; nl:de burger=warga
-tr:tarif=resep ; fr:le tarif=tarif
+tr:tarif=resep ; fr:le tarif=tarif ; tr:taraf=sisi ; tr:tarih=tanggal, sejarah ; id:taraf=tingkat
 tr:gül=mawar ; nl:gul=murah hati
 en:away=pergi ; tl:away=pertengkaran
 es:listo=siap ; eo:listo=daftar
-nl:de boot=perahu ; de:das Boot=perahu ; en:boot=sepatu bot
+nl:de boot=perahu ; de:das Boot=perahu ; en:boot=sepatu bot ; nl:boos=marah
 pt:a sobremesa=makanan penutup ; es:la sobremesa=obrolan santai di meja setelah makan
 tl:una=pertama ; es:la uña=kuku jari
-nl:de gang=lorong ; de:der Gang=lorong ; en:gang=geng
 en:golf=golf ; nl:de golf=gelombang
 tl:kubo=gubuk ; eo:kubo=kubus
 fr:monter=memanjat ; nl:monter=riang
 fr:gauche=kiri ; en:gauche=canggung
 pt:a rede=jaringan ; de:die Rede=pidato
-en:file=berkas ; nl:de file=kemacetan
+en:file=berkas ; nl:de file=kemacetan ; fr:la fille=anak perempuan, gadis ; fr:le fils=anak laki-laki ; fr:le fil=benang
 tr:pire=kutu ; fr:pire=lebih buruk
 en:formation=pembentukan ; fr:la formation=pelatihan
 nl:het bericht=pesan ; de:der Bericht=laporan
-es:la pala=sekop ; eo:pala=pucat
-pt:a manga=mangga ; es:la manga=lengan baju
+pt:a manga=mangga ; es:la manga=lengan baju ; en:mango=mangga ; es:la mano=tangan ; eo:mano=tangan ; eo:manĝi=makan
 eo:kara=tersayang ; tr:kara=daratan
 eo:ŝelo=kulit ; pt:o selo=prangko
-eo:ĵuri=bersumpah ; tr:jüri=juri
 tl:gripo=keran ; eo:gripo=influenza
-es:el bufé=prasmanan ; tr:büfe=kios
 tl:atik=loteng ; tr:atık=limbah
-en:helm=kemudi ; nl:de helm=helm
-en:siege=pengepungan ; fr:le siège=tempat duduk
 nl:elf=sebelas ; en:elf=peri kecil
 pt:ter=mempunyai, punya ; tr:ter=keringat
 en:angel=malaikat ; de:die Angel=engsel
@@ -530,9 +477,8 @@ fr:mal=dengan buruk ; de:mal , Mal=kali
 tr:bazı=sebagian ; eo:bazi=mendasarkan
 nl:pas=baru saja ; fr:pas=bukan, langkah
 fr:l’émission=siaran ; de:die Emission=emisi
-de:liegen=terletak ; nl:liegen=berbohong
+de:liegen=terletak ; nl:liegen=berbohong ; de:fliegen=terbang ; nl:liggen=berbaring ; nl:vliegen=terbang ; en:lie=berbaring, berbohong
 nl:de kies=geraham ; eo:kies=milik siapa
-tl:paso=pot bunga ; es:el paso=langkah
 eo:rabo=perampokan ; pt:o rabo=ekor
 zh:等=menunggu ; ja:等=dan lain-lain, dsb
 zh:计算机=komputer ; ja:計算機=kalkulator
@@ -545,7 +491,6 @@ zh:话=kata ; ja:話=cerita
 zh:回=kembali ; ja:回=kali
 zh:会=bisa ; ja:会=pertemuan
 zh:能=bisa ; ja:能=teater Noh
-zh:试验=mencoba ; ja:試験=ujian
 zh:本=kata bilangan buku ; ja:本=buku
 zh:说=berbicara ; ja:説=teori, pendapat
 zh:他=dia ; ja:他=lainnya
@@ -558,58 +503,49 @@ zh:带=membawa ; ja:帯=ikatan kimono
 zh:足=cukup ; ja:足=kaki
 zh:场合=kesempatan ; ja:場合=kasus
 zh:亲=dekat ; ja:親=orang tua
-zh:文章=artikel ; ja:文章=kalimat
 zh:气=udara ; ja:気=perasaan
 zh:请求=meminta ; ja:請求=tagihan, klaim
 zh:体育=olahraga ; ja:体育=pendidikan jasmani
 zh:首（量）=kata bilangan lagu ; ja:首=leher
 zh:信号=sinyal ; ja:信号=lampu lalu lintas
 zh:只=hanya ; ja:只=gratis, cuma-cuma
-zh:主人=tuan rumah ; ja:主人=suami, tuan
-zh:作业=pekerjaan rumah ; ja:作業=pekerjaan, tugas
+zh:作业=pekerjaan rumah ; ja:作業=pekerjaan, tugas ; ko:작업=pekerjaan
 zh:部长=menteri ; ja:部長=kepala departemen
 zh:朝=menuju ; ja:朝=pagi
 zh:空=kosong ; ja:空=langit
 zh:结构=struktur ; ja:結構=bagus
-zh:阶段=tahap ; ja:階段=tangga
 zh:电车=trem ; ja:電車=kereta listrik
 zh:用意=maksud tersirat ; ja:用意=persiapan
 zh:所有=semua ; ja:所有=kepemilikan
 zh:开会=rapat ; ja:開会=pembukaan acara
 zh:变=berubah ; ja:変=aneh
-zh:单位=tempat kerja ; ja:単位=satuan, kredit
-zh:意思=arti ; ja:意思=niat
+zh:意思=arti ; ja:意思=niat ; ja:意味=arti ; ko:의사=dokter
 zh:次=kali ; ja:次=berikutnya
 zh:米=meter ; ja:米=beras
-zh:多少=berapa ; ja:多少=lebih kurang, sedikit
 zh:里=di dalam ; ja:裏=belakang
 zh:别=jangan ; ja:別=lain
 zh:大事=peristiwa besar ; ja:大事=penting
 zh:前年=tahun sebelum kemarin ; ja:前年=tahun sebelumnya
-# pilihan tangan dari pemeriksaan ulang dua level terendah
-de:der Mond=bulan ; fr:le monde=dunia
-fr:le collège=SMP ; de:der Kollege=rekan kerja
+fr:le collège=SMP ; de:der Kollege=rekan kerja ; en:college=perguruan tinggi ; nl:de collega=rekan kerja ; fr:le collègue=rekan kerja
 en:March=Maret ; de:die Marke=merek
-es:la carta=surat ; nl:de kaart=kartu, peta
-es:esperar=menunggu ; fr:espérer=berharap ; eo:espero=harapan | Di Spanyol, esperar juga berarti berharap.
+es:la carta=surat ; nl:de kaart=kartu, peta ; de:die Karte=kartu ; fr:la carte=kartu, peta ; pt:a carta=surat ; ru:карта=peta
+es:esperar=menunggu ; fr:espérer=berharap ; eo:espero=harapan ; es:el espejo=cermin ; pt:esperar=menunggu, berharap| Di Spanyol, esperar juga berarti berharap.
 es:la tarde=sore ; fr:tard=terlambat
 es:el maíz=jagung ; fr:mais=tetapi
-es:el metro=kereta bawah tanah ; pt:o metro=meter | Di Spanyol, metro juga berarti meter.
+es:el metro=kereta bawah tanah ; pt:o metro=meter ; fr:le mètre=meter ; nl:de metro=kereta bawah tanah ; fr:le métro=kereta bawah tanah ; pt:o metrô=kereta bawah tanah| Di Spanyol, metro juga berarti meter.
 en:desert=gurun ; fr:le dessert=makanan penutup
 en:concert=konser ; pt:o conserto=perbaikan
-fr:demander=bertanya, meminta ; en:demand=menuntut
 fr:habiter=tinggal ; en:habit=kebiasaan
 en:grass=rumput ; es:la grasa=lemak
 en:small=kecil ; nl:smal=sempit
 en:spring=musim semi ; nl:springen=melompat
-en:glad=gembira ; eo:gladi=menyetrika ; ru:гладить=menyetrika | Glad Belanda berarti licin, sekeluarga dengan kata Rusianya.
-es:la pluma=pulpen ; fr:la plume=bulu ; en:plum=prem
+en:glad=gembira ; eo:gladi=menyetrika ; ru:гладить=menyetrika| Glad Belanda berarti licin, sekeluarga dengan kata Rusianya.
+es:la pluma=pulpen ; fr:la plume=bulu ; en:plum=prem ; eo:plumo=bulu
 ru:форма=seragam, bentuk ; en:form=formulir
 tr:atlet=kaus singlet ; es:el atleta=atlet
 tr:komik=lucu ; en:comic=komik
-en:humor=humor ; eo:humoro=suasana hati
 en:import=impor ; es:importar=penting, peduli
-es:salado=asin ; en:salad=salad
+es:salado=asin ; en:salad=salad ; es:la salud=kesehatan ; es:la sala=ruang tamu ; es:la ensalada=salad ; pt:a salada=salad
 es:verde=hijau ; de:werden=menjadi
 es:el regalo=hadiah ; de:das Regal=rak
 fr:fermer=menutup ; ru:ферма=peternakan
@@ -619,23 +555,21 @@ fr:la porte=pintu ; pt:o porto=pelabuhan
 fr:la reine=ratu ; de:rein=murni ; fr:le rein=ginjal
 de:das Paket=paket ; ru:пакет=kantong plastik
 en:test=tes ; ru:тесто=adonan
-en:party=pesta ; nl:de partij=partai
-es:el campo=ladang ; en:camp=perkemahan
-en:part=bagian ; tr:parti=pesta, partai ; fr:partir=berangkat
+es:el campo=ladang ; en:camp=perkemahan ; fr:le champ=ladang
+en:part=bagian ; tr:parti=pesta, partai ; fr:partir=berangkat ; en:party=pesta ; es:la parte=bagian ; eo:parto=bagian
 eo:energia=bersemangat ; en:energy=energi
-en:star=bintang ; eo:stari=berdiri
+en:star=bintang ; eo:stari=berdiri ; en:start=mulai
 en:steep=curam ; nl:de steppe=stepa
-en:west=barat ; eo:vesto=pakaian ; fr:la veste=jaket
+en:west=barat ; eo:vesto=pakaian ; fr:la veste=jaket ; en:vest=rompi ; pt:vestir=memakai (baju)
 en:wind=angin ; nl:vinden=menemukan
 eo:amara=pahit ; es:amar=mencintai
 eo:korto=halaman ; es:cortar=memotong
-eo:libro=buku ; es:libre=bebas
 es:cinco=lima ; en:sink=wastafel ; en:zinc=seng
 es:contar=menghitung, bercerita ; fr:le conte=dongeng ; eo:konto=rekening
-es:la flor=bunga ; en:floor=lantai
+es:la flor=bunga ; en:floor=lantai ; pt:a flor=bunga ; en:flour=tepung ; fr:la fleur=bunga
 es:listo=siap ; en:list=daftar ; ru:лист=daun, lembar
 es:saltar=melompat ; en:salt=garam
-fr:entrer=masuk ; es:entre=di antara
+fr:entrer=masuk ; es:entre=di antara ; fr:entre=di antara ; es:entrar=masuk ; fr:le ventre=perut
 fr:sous=di bawah ; ru:соус=saus
 tr:tarif=resep ; ar:تَعْرِيف=definisi
 tr:taksi=taksi ; en:tax=pajak
@@ -643,7 +577,6 @@ tr:mayıs=Mei ; fr:mais=tetapi
 tr:hata=kesalahan ; ar:حَتَّى=sampai
 tr:hayır=tidak ; en:hair=rambut
 tr:okul=sekolah ; eo:okulo=mata
-tr:salon=aula ; de:der Salon=salon ; fr:le salon=ruang tamu
 tr:masa=meja ; ar:مَسَاء=petang ; nl:de massa=massa
 tr:yılan=ular ; tl:ilan=berapa banyak
 tr:kurt=serigala ; pt:curto=pendek
@@ -660,7 +593,6 @@ tl:anim=enam ; eo:animo=jiwa
 tl:apoy=api ; pt:o apoio=dukungan
 tl:mani=kacang tanah ; en:many=banyak
 tl:mukha=wajah ; ru:муха=lalat
-tl:pista=festival ; fr:la piste=landasan pacu
 tl:susi=kunci ; en:sushi=sushi ; es:sucio=kotor
 tl:tanda=tanda ; nl:de tand=gigi ; id:tanda=tanda
 tl:tanga=bodoh ; nl:de tang=tang
@@ -668,7 +600,6 @@ tl:timba=ember ; fr:le timbre=prangko ; id:timba=timba
 tl:torta=telur dadar ; de:die Torte=kue tart
 tl:balon=sumur ; en:balloon=balon ; id:balon=balon
 tl:medyas=kaus kaki ; fr:les médias=media
-tl:multo=hantu ; eo:multe=banyak
 tl:asin=garam ; id:asin=asin
 tl:asal=perilaku ; ar:عَسَل=madu ; id:asal=asal
 tl:karpet=karpet ; es:la carpeta=map
@@ -707,18 +638,18 @@ ja:まだ=masih ; ko:마다=setiap
 ja:この=ini ; ko:코너=sudut toko
 ja:ごみ=sampah ; ko:거미=laba-laba
 ja:パンツ=celana dalam ; en:pants=celana
-ja:コピー=salinan ; ja:コーヒー=kopi ; ko:코피=mimisan ; ko:커피=kopi | Panjang pendek bunyinya menentukan.
+ja:コピー=salinan ; ja:コーヒー=kopi ; ko:코피=mimisan ; ko:커피=kopi| Panjang pendek bunyinya menentukan.
 ko:바다=laut ; ar:بَعْدَ=setelah
 ko:방=kamar ; nl:bang=takut
-ko:사다=membeli ; ko:싸다=murah | Bedanya hanya ketegangan bunyi s.
+ko:사다=membeli ; ko:싸다=murah| Bedanya hanya ketegangan bunyi s.
 ko:소리=suara ; en:sorry=maaf
-ko:강=sungai ; en:gang=geng ; id:gang=gang
+ko:강=sungai ; en:gang=geng ; id:gang=gang ; de:der Gang=lorong ; nl:de gang=lorong
 ko:땅=tanah ; tl:tanga=bodoh
 ko:반지=cincin ; es:el baño=kamar mandi
-ko:하나=satu ; ja:花=bunga | 花 dibaca hana, sama bunyinya dengan «satu» di Korea.
-ko:이=dua, gigi ; zh:一=satu ; ja:胃=lambung | Yi Mandarin = satu, i Korea = dua.
+ko:하나=satu ; ja:花=bunga| 花 dibaca hana, sama bunyinya dengan «satu» di Korea.
+ko:이=dua, gigi ; zh:一=satu ; ja:胃=lambung| Yi Mandarin = satu, i Korea = dua.
 zh:颜色=warna ; ko:안색=raut muka ; ja:顔色=raut muka
-zh:学院=institut ; ko:학원=tempat kursus
+zh:学院=institut ; ko:학원=tempat kursus ; zh:学员=peserta kursus
 zh:事业=karier ; ko:사업=usaha dagang
 zh:事情=urusan ; ko:사정=keadaan pribadi ; ja:事情=keadaan
 zh:馒头=roti kukus ; ko:만두=pangsit isi ; tr:mantı=pangsit
@@ -728,18 +659,15 @@ de:das Gymnasium=SMA ; en:gymnasium=gedung olahraga
 pt:o escritório=kantor ; es:el escritorio=meja tulis
 pt:a cadeira=kursi ; es:la cadera=pinggul
 pt:assinar=menandatangani ; es:enseñar=mengajar
-fr:assister=menghadiri ; en:assist=membantu
-fr:la monnaie=uang receh ; en:money=uang
+fr:la monnaie=uang receh ; en:money=uang ; es:la moneda=koin
 en:alarm=mengkhawatirkan ; nl:het alarm=alarm
 tl:ani=panen ; tr:ani=mendadak
 eo:animo=jiwa ; pt:o ânimo=semangat
 de:die Ära=era ; tr:ara=jeda ; id:ara=buah ara
-en:arrest=menangkap ; nl:het arrest=putusan pengadilan
 en:art=seni ; fr:l’art=seni ; de:die Art=jenis, cara
-en:assurance=jaminan ; fr:l’assurance=asuransi
+en:assurance=jaminan ; fr:l’assurance=asuransi ; en:insurance=asuransi
 en:bachelor=bujangan ; de:der Bachelor=gelar sarjana
-en:bait=umpan ; id:bait=bagian puisi
-en:balance=keseimbangan ; fr:la balance=timbangan
+en:balance=keseimbangan ; fr:la balance=timbangan ; de:die Bilanz=neraca
 en:ban=larangan ; id:ban=ban
 fr:banal=biasa ; en:banal=klise
 en:bank=bank ; tr:bank=bangku taman ; nl:de bank=bank
@@ -749,30 +677,24 @@ nl:bedenken=memikirkan ; de:bedenken=mempertimbangkan
 nl:binnen=di dalam ; de:binnen=dalam jangka waktu
 tl:bisa=visa ; id:bisa=dapat
 fr:bondé=penuh sesak ; pt:o bonde=trem
-fr:la branche=cabang pohon ; de:die Branche=bidang industri ; nl:de branche=bidang industri
 es:el bufé=prasmanan ; pt:o bufê=prasmanan ; tr:büfe=kios
 en:bureau=biro ; fr:le bureau=kantor, meja ; nl:het bureau=meja kerja
 en:camper=orang yang berkemah ; fr:camper=berkemah
 en:canal=kanal ; es:el canal=saluran ; pt:o canal=saluran
-en:capital=ibu kota ; es:la capital=ibu kota ; fr:le capital=modal
-en:carbon=karbon ; es:el carbón=batu bara
-en:cargo=kargo ; es:el cargo=jabatan ; pt:o cargo=jabatan
+en:capital=ibu kota ; es:la capital=ibu kota ; fr:le capital=modal ; ru:капитал=modal ; fr:la capitale=ibu kota
 en:charge=menagih ; fr:la charge=beban
 en:chauffeur=sopir pribadi ; fr:le chauffeur=sopir
 en:chip=keripik ; de:der Chip=keping komputer
 pt:a cola=lem, contekan ; nl:de cola=minuman kola
 es:colar=menyaring ; pt:o colar=menempel
 fr:le collier=kalung ; de:das Collier=kalung mewah
-es:combinar=menggabungkan ; pt:combinar=cocok
 es:la concha=kerang ; pt:a concha=sendok sayur
-en:concurrent=bersamaan ; fr:le concurrent=pesaing ; nl:de concurrent=pesaing
 es:la conferencia=kuliah, ceramah ; pt:a conferência=konferensi
 fr:le contrôleur=kondektur ; nl:de controleur=pemeriksa
-es:contestar=menjawab ; pt:contestar=membantah
 es:convidar=menjamu ; pt:convidar=mengundang
 en:coral=terumbu karang ; pt:o coral=paduan suara
 en:corps=korps ; fr:le corps=tubuh
-es:criar=membesarkan ; pt:criar=menciptakan
+es:criar=membesarkan ; pt:criar=menciptakan ; fr:crier=berteriak ; en:cry=menangis
 en:cuisine=masakan ; fr:la cuisine=dapur
 en:curriculum=kurikulum ; es:el currículum=daftar riwayat hidup ; pt:o currículo=daftar riwayat hidup
 tr:dahi=jenius ; id:dahi=bagian wajah
@@ -780,22 +702,20 @@ nl:het dal=lembah ; tr:dal=cabang
 nl:de dam=bendungan ; id:dam=permainan dam
 nl:dan=maka, lalu ; id:dan=serta
 fr:danser=menari ; nl:de danser=penari
-en:date=tanggal ; fr:la date=tanggal ; tl:date=kencan
+en:date=tanggal ; fr:la date=tanggal ; tl:date=kencan ; de:die Datei=berkas ; nl:de datum=tanggal
 en:defect=cacat ; nl:defect=rusak
 es:defender=membela ; pt:defender=membela ; en:defender=pemain bertahan
 en:depart=berangkat ; fr:le départ=keberangkatan
-eo:deserto=hidangan penutup ; pt:o deserto=gurun
 de:das Design=desain ; en:design=merancang
 de:dicht=rapat ; nl:dicht=tutup
 tl:dilim=kegelapan ; tr:dilim=iris, potong
 en:director=sutradara ; es:el director=kepala sekolah
-es:dirigir=memimpin ; pt:dirigir=menyetir
 en:dispute=sengketa ; fr:la dispute=pertengkaran
 en:don=mengenakan ; fr:le don=sumbangan
 de:dösen=mengantuk-antuk ; id:dosen=pengajar di kampus
 en:download=mengunduh ; nl:de download=unduhan
 en:duster=kemoceng ; de:düster=suram
-en:eclair=kue eclair ; fr:l’éclair=kilat
+en:eclair=kue eclair ; fr:l’éclair=kilat ; en:clear=jelas
 es:economizar=berhemat ; pt:economizar=menabung
 de:das Eisen=besi ; nl:eisen=menuntut
 nl:de emir=emir ; tr:emir=perintah
@@ -804,11 +724,10 @@ de:das Ensemble=ansambel ; fr:ensemble=bersama
 es:envolver=membungkus ; pt:envolver=melibatkan
 de:erkennen=mengenali ; nl:erkennen=mengakui
 es:escalar=mendaki ; pt:escalar=memanjat
-es:la esquina=sudut luar, pojok jalan ; pt:a esquina=perempatan, sudut jalan
+es:la esquina=sudut luar, pojok jalan ; pt:a esquina=perempatan, sudut jalan ; es:esquiar=bermain ski
 es:el estómago=perut, lambung ; pt:o estômago=lambung
 es:la estufa=kompor ; pt:a estufa=rumah kaca
 nl:het etiket=label ; tr:etiket=label ; id:etiket=sopan santun
-es:experimentar=mengalami ; pt:experimentar=mencoba
 en:expose=membongkar ; fr:l’exposé=presentasi
 en:exterior=bagian luar ; pt:o exterior=luar negeri
 en:fade=memudar ; fr:fade=hambar ; de:fade=hambar
@@ -817,7 +736,6 @@ eo:fama=terkenal ; es:la fama=ketenaran ; pt:a fama=ketenaran
 en:far=jauh ; tr:far=lampu depan
 en:fatigue=kelelahan ; fr:fatigué=lelah
 eo:fiksi=menetapkan ; id:fiksi=cerita rekaan
-de:die Firma=perusahaan ; nl:de firma=perusahaan ; es:la firma=tanda tangan ; eo:firma=teguh
 en:fit=pas, cocok ; nl:fit=bugar
 es:el foco=bohlam ; pt:o foco=fokus
 en:force=memaksa ; fr:la force=kekuatan
@@ -828,32 +746,29 @@ en:fresco=lukisan dinding ; es:fresco=segar, sejuk ; pt:fresco=segar
 en:fur=bulu hewan ; de:für=untuk
 en:fuss=keributan ; de:der Fuß=kaki
 eo:galo=empedu ; pt:o galo=ayam jantan
-en:gang=geng ; de:der Gang=lorong ; nl:de gang=lorong ; id:gang=jalan sempit
 fr:gênant=mengganggu ; nl:gênant=memalukan
 en:genre=genre ; fr:le genre=jenis
 es:gentil=ramah ; fr:gentil=baik hati ; pt:gentil=lembut
 de:gering=sedikit ; nl:gering=kecil
 es:girar=berputar, belok ; pt:girar=memutar
-en:grand=megah ; fr:grand=besar
 nl:de grap=lelucon ; tl:grap=grafik
-en:grave=kuburan ; fr:grave=parah ; es:grave=parah ; pt:grave=parah
+en:grave=kuburan ; fr:grave=parah ; es:grave=parah ; pt:grave=parah ; eo:grava=penting ; nl:graven=menggali
 en:gross=menjijikkan, kotor ; de:groß=besar
 nl:de gym=pelajaran olahraga ; en:gym=pusat kebugaran
 es:habitual=lazim ; pt:habitual=biasa
-en:haven=tempat aman ; nl:de haven=pelabuhan
+en:haven=tempat aman ; nl:de haven=pelabuhan ; de:der Hafen=pelabuhan
 en:helm=kemudi kapal ; nl:de helm=helm ; id:helm=pelindung kepala
 en:homepage=halaman utama ; de:die Homepage=halaman web
 en:hose=selang ; de:die Hose=celana panjang ; tl:hose=selang
 tl:hukuman=pengadilan ; id:hukuman=sanksi
-en:hunger=kelaparan ; de:der Hunger=rasa lapar
+en:hunger=kelaparan ; de:der Hunger=rasa lapar ; en:hanger=gantungan baju
 eo:iel=entah bagaimana ; nl:iel=kurus rapuh
 fr:l’image=gambar ; de:das Image=citra
-es:importar=peduli, penting ; pt:importar=mengimpor
+es:importar=peduli, penting ; pt:importar=mengimpor ; pt:importar-se=peduli
 es:incómodo=tidak nyaman ; pt:o incômodo=gangguan
 en:installation=instalasi ; fr:l’installation=fasilitas
 en:instant=instan ; fr:l’instant=sekejap
 en:integer=bilangan bulat ; nl:integer=jujur
-es:el interior=bagian dalam ; pt:o interior=pedesaan
 eo:ĵuri=bersumpah ; pt:o júri=juri ; tr:jüri=juri
 de:der Kader=kader ; tr:kader=takdir
 tr:kaos=kekacauan ; id:kaos=baju tanpa kerah
@@ -871,7 +786,7 @@ nl:kuis=suci ; id:kuis=permainan tanya jawab
 pt:a lama=lumpur ; id:lama=tidak sebentar
 pt:lançar=meluncurkan, melempar ; id:lancar=tidak tersendat
 es:legal=sah ; en:legal=sah ; pt:legal=keren, juga sah
-en:lessen=mengurangi ; nl:lessen=menghilangkan haus
+en:lessen=mengurangi ; nl:lessen=menghilangkan haus ; en:lesson=pelajaran
 en:lift=mengangkat ; de:der Lift=lift ; nl:de lift=lift
 tl:lokal=setempat ; de:das Lokal=rumah makan
 de:los/los-=mulai, ayo ; nl:los=longgar, lepas
@@ -882,25 +797,21 @@ es:la masa=adonan ; tl:masa=adonan ; tr:masa=meja ; id:masa=waktu
 pt:a massa=adonan, pasta ; nl:de massa=massa ; id:massa=orang banyak
 pt:a média=rata-rata ; en:media=media
 eo:medicina=medis ; es:la medicina=obat
-es:medio=setengah ; pt:médio=sedang
 de:die Mensa=kantin kampus ; eo:mensa=mental
 tr:merak=rasa ingin tahu ; id:merak=burung berekor indah
 es:la meta=tujuan, garis akhir ; pt:a meta=target
 eo:meze=di tengah ; tr:meze=hidangan pembuka kecil
 pt:mimar=memanjakan ; tr:mimar=arsitek
-de:mobil=dapat bergerak ; id:mobil=kendaraan roda empat
 en:mole=tikus tanah ; es:el mole=saus cokelat cabai ; pt:mole=lunak
 fr:un moment=sebentar, saat ; nl:het moment=momen
-en:monitor=memantau ; de:der Monitor=layar
-eo:multa=banyak ; es:la multa=denda ; tl:multa=denda ; pt:a multa=denda
+en:monitor=memantau ; de:der Monitor=layar ; nl:monitoren=memantau
 en:nadir=titik terendah ; tr:nadir=langka
-de:der Nagel=paku, kuku ; nl:de nagel=kuku
 de:namens=bernama ; nl:namens=atas nama
 en:nature=alam ; eo:nature=tentu saja
-fr:nier=menyangkal ; nl:de nier=ginjal
+fr:nier=menyangkal ; nl:de nier=ginjal ; de:die Niere=ginjal
 es:la nota=catatan ; pt:a nota=nilai, uang kertas ; tl:nota=not musik ; tr:nota=not musik
 en:note=catatan, nada ; de:die Note=nilai sekolah ; fr:la note=nilai, catatan
-de:nun=sekarang ; en:nun=biarawati ; eo:nun=sekarang
+de:nun=sekarang ; en:nun=biarawati ; eo:nun=sekarang ; nl:nu=sekarang
 en:oppose=menentang ; fr:opposé=berlawanan
 de:der Orden=ordo, medali ; es:el orden=perintah, urutan
 en:order=memesan ; tl:order=pesanan
@@ -910,11 +821,10 @@ en:particular=tertentu ; es:particular=khusus, pribadi
 eo:paŝo=langkah ; es:el paso=langkah ; tl:paso=pot bunga
 nl:de pasta=pasta ; pt:a pasta=tas kerja, map
 en:pastel=warna pastel ; es:el pastel=kue
-eo:paŝti=menggembalakan ; id:pasti=tentu
-eo:pasto=adonan ; es:el pasto=rumput ; pt:o pasto=padang rumput
+eo:pasto=adonan ; es:el pasto=rumput ; pt:o pasto=padang rumput ; en:pasta=pasta ; pt:a pasta=tas kerja, map
 en:pâté=pasta hati ; fr:la pâte=adonan
 en:patio=teras ; es:el patio=halaman ; pt:o pátio=halaman
-es:el patrón=pola ; fr:le patron=bos ; tr:patron=bos
+es:el patrón=pola ; fr:le patron=bos ; tr:patron=bos ; nl:het patroon=pola ; en:pattern=pola
 pt:a pena=bulu burung, kasihan ; id:pena=alat tulis
 en:pendant=liontin ; fr:pendant=selama ; nl:het pendant=padanan
 de:per=per ; eo:per=dengan, memakai
@@ -924,7 +834,7 @@ nl:de pil=pil ; tr:pil=baterai ; id:pil=obat
 es:la pintura=cat, lukisan ; pt:a pintura=lukisan ; tl:pintura=cat
 pt:a pipa=layang-layang ; id:pipa=saluran air
 tl:pipi=bisu ; id:pipi=bagian wajah
-es:la pista=petunjuk, lintasan ; pt:a pista=petunjuk, lintasan ; tl:pista=pesta kampung
+es:la pista=petunjuk, lintasan ; pt:a pista=petunjuk, lintasan ; tl:pista=pesta kampung ; eo:pisti=menumbuk ; fr:la piste=landasan, jalur ; es:la fiesta=pesta
 en:pita=roti pita ; id:pita=kain panjang sempit
 en:plan=rencana ; fr:le plan=peta, rencana
 fr:plus=lebih ; en:plus=ditambah
@@ -933,13 +843,10 @@ en:podium=podium ; nl:het podium=panggung
 en:point=menunjuk, titik ; fr:le point=titik
 tl:politika=politik ; tr:politika=kebijakan, politik
 eo:politiko=politik ; tl:politiko=politikus
-en:porter=portir ; fr:porter=memakai, membawa
-eo:poste=kemudian ; es:el poste=tiang ; pt:o poste=tiang ; fr:la poste=kantor pos
+eo:poste=kemudian ; es:el poste=tiang ; pt:o poste=tiang ; fr:la poste=kantor pos ; es:el póster=poster
 fr:premier=pertama ; nl:de premier=perdana menteri
-en:prime=utama ; fr:la prime=bonus
-en:principal=kepala sekolah ; es:principal=utama ; pt:principal=utama
-es:el príncipe=pangeran ; pt:o príncipe=pangeran ; fr:le principe=prinsip ; nl:het principe=prinsip
-es:el principio=awal, prinsip ; pt:o princípio=prinsip
+en:principal=kepala sekolah ; es:principal=utama ; pt:principal=utama ; fr:principal=utama
+es:el príncipe=pangeran ; pt:o príncipe=pangeran ; fr:le principe=prinsip ; nl:het principe=prinsip ; en:principle=prinsip ; en:principal=kepala sekolah
 en:product=hasil kali, produk ; nl:het product=produk
 pt:o professor=guru ; en:professor=guru besar
 en:prudent=bijaksana ; fr:prudent=hati-hati
@@ -950,15 +857,14 @@ en:queue=antrean ; fr:la queue=ekor, antrean
 tl:raket=roket ; tr:raket=raket ; id:raket=alat bulu tangkis
 fr:le rang=barisan ; de:der Rang=peringkat
 tr:rapor=laporan, rapor ; id:rapor=buku nilai
-es:raro=aneh ; pt:raro=langka
+es:raro=aneh ; pt:raro=langka ; nl:raar=aneh ; en:rare=langka ; nl:zeldzaam=langka
 en:record=merekam ; fr:le record=rekor ; nl:het record=rekor
 en:register=mendaftar ; de:das Register=daftar
 eo:reklamo=iklan ; tl:reklamo=keluhan
 en:remote=terpencil ; id:remote=alat pengendali jauh
 pt:a renda=penghasilan, renda ; id:renda=kain berlubang
-de:die Rente=pensiun ; nl:de rente=bunga bank
-en:reserve=memesan ; de:die Reserve=cadangan
-es:revisar=memeriksa ; pt:revisar=mengulang pelajaran
+de:die Rente=pensiun ; nl:de rente=bunga bank ; en:rent=sewa
+en:reserve=memesan ; de:die Reserve=cadangan ; es:reservar=memesan tempat
 de:roh=mentah ; id:roh=jiwa
 de:der Roman=novel ; nl:de roman=novel ; id:roman=cerita cinta
 en:romance=kisah cinta ; pt:o romance=novel
@@ -968,18 +874,17 @@ es:la ruta=rute ; tl:ruta=jalan, rute
 de:die Säge=gergaji ; en:sage=tanaman sage ; fr:sage=bijaksana
 de:die (Schlag-)Sahne=krim ; tr:sahne=panggung
 tr:salep=minuman hangat ; id:salep=obat oles
-de:der Salon=salon ; es:el salón=aula, ruang kelas ; fr:le salon=ruang tamu ; tr:salon=ruang tamu, aula
+de:der Salon=salon ; es:el salón=aula, ruang kelas ; fr:le salon=ruang tamu ; tr:salon=ruang tamu, aula ; fr:selon=menurut
 en:salsa=saus atau tarian ; es:la salsa=saus
 eo:sana=sehat ; tl:sana=semoga ; id:sana=tempat jauh
 tl:sapi=saham ; id:sapi=hewan ternak
-en:scene=adegan ; fr:la scène=panggung, adegan
 de:schaden=kerusakan ; nl:schaden=merugikan
 de:der Schatten=bayangan ; nl:schatten=memperkirakan
 de:die Schrift=tulisan ; nl:het schrift=buku tulis
-de:die Schuld=kesalahan ; nl:de schuld=utang, kesalahan
+de:die Schuld=kesalahan ; nl:de schuld=utang, kesalahan ; de:die Schulden=utang
 fr:le sel=garam ; tr:sel=banjir ; id:sel=bagian tubuh terkecil
 eo:semaforo=lampu sinyal ; es:el semáforo=lampu lalu lintas ; pt:o semáforo=lampu lalu lintas
-en:senior=senior ; nl:de senior=lansia ; de:der Senior=lansia
+en:senior=senior ; nl:de senior=lansia ; de:der Senior=lansia ; de:der/die Senior/in=lansia
 en:sentiment=sentimen ; fr:le sentiment=perasaan
 tr:şerbet=minuman manis ; id:serbet=kain lap
 es:servir=menyajikan ; fr:servir=melayani ; pt:servir=melayani
@@ -996,11 +901,10 @@ tl:sosyal=mewah ; tr:sosyal=sosial
 de:der Spot=iklan singkat ; nl:de spot=ejekan
 de:die Spur=jejak ; en:spur=memacu
 en:stable=kandang kuda, stabil ; fr:stable=stabil
-de:der Stand=keadaan, kios ; en:stand=berdiri ; nl:de stand=posisi, skor
+de:der Stand=keadaan, kios ; en:stand=berdiri ; nl:de stand=posisi, skor ; eo:stando=stan
 de:der Start=awal ; en:start=mulai
 de:die Station=stasiun ; fr:la station=halte metro
 de:der Stern=bintang ; en:stern=tegas
-de:still=diam ; en:still=masih ; nl:stil=tenang, diam
 de:stinken=bau busuk ; nl:stinken=berbau busuk
 en:suave=luwes ; es:suave=lembut
 de:der Sud=rebusan ; fr:le sud=selatan
@@ -1013,12 +917,12 @@ eo:taksi=menilai ; tr:taksi=taksi ; tl:taksi=taksi
 es:el talón=tumit ; tl:talon=air terjun, melompat
 en:tampon=tampon ; fr:le tampon=stempel
 es:el tema=topik ; pt:o tema=tema ; tr:tema=tema
-de:das Tempo=kecepatan ; pt:o tempo=waktu, cuaca ; eo:tempo=waktu
+de:das Tempo=kecepatan ; pt:o tempo=waktu, cuaca ; eo:tempo=waktu ; es:el tiempo=waktu, cuaca ; en:tempo=tempo
 es:temporal=sementara ; pt:o temporal=hujan badai
 pt:o terno=setelan jas ; tl:terno=gaun lengan kupu-kupu
-es:la tesis=skripsi, tesis ; tr:tesis=fasilitas
-pt:a tinta=cat, tinta ; tl:tinta=tinta ; id:tinta=cairan untuk menulis
-es:tirar=membuang, menarik ; pt:tirar=melepas, mengambil
+es:la tesis=skripsi, tesis ; tr:tesis=fasilitas ; en:thesis=tesis, skripsi
+pt:a tinta=cat, tinta ; tl:tinta=tinta ; id:tinta=cairan untuk menulis ; eo:tinto=tinta ; pt:tonto=pusing
+es:tirar=membuang, menarik ; pt:tirar=melepas, mengambil ; es:girar=berputar ; fr:tirer=menarik
 nl:de toren=menara ; tr:tören=upacara
 eo:torto=kue tart ; pt:torto=bengkok
 de:total=sangat ; es:el total=jumlah total ; en:total=jumlah
@@ -1026,72 +930,1229 @@ en:tour=tur ; fr:la tour=menara, giliran
 en:transport=mengangkut ; fr:le transport=transportasi
 de:sich treffen=bertemu ; nl:treffen=mengenai, menemukan
 pt:o túmulo=kuburan ; tl:tumulo=menetes
-tr:tür=jenis ; id:tur=perjalanan
 tl:ulat=laporan ; id:ulat=hewan kecil
 es:el uso=penggunaan ; pt:o uso=penggunaan ; tl:uso=sedang mode
 en:vacuum=menyedot debu ; nl:het vacuüm=ruang hampa
 en:vague=samar ; fr:la vague=ombak, samar
 de:der Verband=asosiasi, perban ; nl:het verband=hubungan
-de:der Verdacht=kecurigaan ; nl:verdacht=mencurigakan
-de:verlangen=menuntut ; nl:verlangen=merindukan
+de:der Verdacht=kecurigaan ; nl:verdacht=mencurigakan ; en:verdict=putusan
 en:via=lewat ; es:la vía=rel, jalur ; nl:via=lewat
 eo:vivo=kehidupan ; es:vivo=hidup ; pt:vivo=hidup
-en:voyage=pelayaran ; fr:le voyage=perjalanan
-de:wiegen=menimbang ; nl:wiegen=mengayun
-en:assist=membantu ; fr:assister=menghadiri ; es:asistir=menghadiri ; pt:assistir=menonton
-en:success=kesuksesan ; es:el suceso=peristiwa ; pt:o sucesso=kesuksesan
+de:wiegen=menimbang ; nl:wiegen=mengayun ; nl:wegen=menimbang
+en:success=kesuksesan ; es:el suceso=peristiwa ; pt:o sucesso=kesuksesan ; en:succeed=berhasil
 en:receipt=struk ; es:la receta=resep ; fr:la recette=resep ; de:das Rezept=resep
 en:character=tokoh, watak ; es:el carácter=watak ; fr:le caractère=watak
 en:undertaker=pengurus jenazah ; de:der Unternehmer=pengusaha ; nl:de ondernemer=pengusaha
-de:die See=danau, laut ; nl:de zee=laut ; en:sea=laut
 de:aufheben=mengangkat, menyimpan ; nl:opheffen=membubarkan, mengangkat
 de:verstehen=mengerti ; nl:verstaan=mendengar jelas
 de:die Vorstellung=bayangan, pertunjukan ; nl:de voorstelling=pertunjukan
 es:el cuello=leher ; pt:o coelho=kelinci
-es:la taza=cangkir ; pt:a taça=gelas anggur, piala
+es:la taza=cangkir ; pt:a taça=gelas anggur, piala ; pt:a xícara=cangkir ; tl:tasa=cangkir
 es:crudo=mentah ; en:crude=kasar, mentah
 es:discutir=berdebat ; en:discuss=membahas
-es:la sopa=sup ; en:soap=sabun ; id:sofa=kursi empuk
 fr:blesser=melukai ; en:bless=memberkati
-fr:la veste=jaket ; en:vest=rompi
 fr:le bras=lengan ; en:bra=bra
 ru:газ=gas ; tr:kaz=angsa
-ru:стул=kursi ; en:stool=bangku kecil ; de:der Stuhl=kursi
-ru:проспект=jalan besar ; en:prospect=prospek
 ru:нет=tidak ; en:net=jaring
 ru:зал=aula ; de:der Saal=aula ; en:sale=penjualan, obral
 tr:bot=sepatu bot ; nl:het bot=tulang
-tr:on=sepuluh ; en:on=di atas
+tr:on=sepuluh ; en:on=di atas ; tr:o=dia, itu
 tr:yol=jalan ; tl:yelo=es
 tl:bato=batu ; id:bata=batu bangunan
 tl:dapat=seharusnya ; id:dapat=bisa, memperoleh
-tl:libre=gratis ; es:libre=bebas ; fr:libre=bebas
-tl:luma=lama ; id:lama=tidak sebentar
 tl:paa=kaki ; id:paha=bagian atas kaki
 tl:salamat=terima kasih ; id:selamat=ucapan gembira
 zh:快速=cepat ; ja:快速=kereta ekspres
-zh:分数=nilai ; ja:分数=pecahan
-zh:人间=dunia manusia ; ja:人間=manusia
-zh:输入=memasukkan data ; ja:輸入=impor
-zh:裁判=wasit ; ja:裁判=pengadilan
 zh:合同=kontrak ; ja:合同=gabungan, bersama
 zh:项目=proyek ; ja:項目=butir
 zh:会计=akuntan ; ja:会計=pembayaran di kasir, akuntansi
 zh:依赖=bergantung ; ja:依頼=permintaan
 zh:严重=serius, parah ; ja:厳重=sangat ketat
-zh:差别=perbedaan ; ja:差別=diskriminasi
-zh:监督=mengawasi ; ja:監督=sutradara, pelatih
 zh:刑事=pidana ; ja:刑事=detektif
 zh:下线=berhenti tayang ; ja:下線=garis bawah
 zh:觉悟=kesadaran ; ja:覚悟=tekad, siap menanggung
 zh:学会=belajar sampai bisa ; ja:学会=perkumpulan ilmiah
-zh:调理=memulihkan kesehatan ; ja:調理=memasak
+zh:调理=memulihkan kesehatan ; ja:調理=memasak ; ko:조리=memasak
 zh:传言=rumor ; ja:伝言=pesan
 zh:名人=orang terkenal ; ja:名人=ahli
 zh:模样=penampilan ; ja:模様=pola
-zh:审判=mengadili ; ja:審判=wasit
 zh:深刻=mendalam ; ja:深刻=parah, serius
 zh:需要=butuh ; ja:需要=permintaan pasar
 zh:登录=login ; ja:登録=pendaftaran
 zh:一番=sekali, satu putaran ; ja:一番=paling
 zh:出来=keluar kemari ; ja:出来る=bisa, jadi
+ar:حَكِيم=bijaksana ; tr:hâkim=hakim ; id:hakim=hakim
+ar:مُفْرَدَات=kosakata ; tr:müfredat=kurikulum
+ar:سَلَام=damai ; tr:selam=hai, salam
+de:allein=sendirian ; nl:allen=semuanya
+de:anstellen=menyalakan, mempekerjakan ; nl:aanstellen=mengangkat (pegawai) ; nl:instellen=mengatur
+de:aufdrücken=menekan sampai terbuka ; nl:afdrukken=mencetak
+de:bedenken=mempertimbangkan ; nl:bedanken=berterima kasih
+de:behandeln=memperlakukan, merawat ; nl:behandelen=merawat, mengurus
+de:bekennen=mengakui ; nl:bekennen=mengaku ; de:bekannt=terkenal
+de:beraten=menasihati ; en:berate=memarahi
+de:berichten=melaporkan ; nl:berechten=mengadili
+de:besorgen=mengurus, membelikan ; nl:bezorgen=mengantarkan
+de:besprechen=mendiskusikan ; nl:bespreken=membahas, memesan
+de:bestellen=memesan ; nl:bestelen=mencuri dari
+de:bewirken=menyebabkan ; nl:bewerken=mengolah
+de:blass=pucat ; en:bless=memberkati ; en:bliss=kebahagiaan
+de:blind=buta ; en:blend=mencampur ; en:bland=hambar ; en:blond=pirang ; nl:blind=buta
+de:bloß=hanya ; en:bless=memberkati
+de:das Couvert=amplop ; en:covert=tersembunyi
+de:das Dessert=makanan penutup ; en:desert=gurun ; fr:le désert=gurun
+de:das Fieber=demam ; en:fiber=serat
+de:das Formular=formulir ; en:formula=rumus
+de:das Gebäck=kue kering ; nl:het gebak=kue tart
+de:das Gericht=hidangan, pengadilan ; nl:het gerucht=desas-desus ; nl:het gerecht=hidangan ; de:gerecht=adil ; de:das Gerücht=desas-desus
+de:das Gitter=jeruji ; en:gutter=selokan
+de:das Inserat=iklan ; en:insert=memasukkan
+de:das Lager=gudang ; nl:het leger=tentara
+de:das Leder=kulit (bahan) ; en:leader=pemimpin
+de:das Lokal=tempat makan ; en:local=setempat ; fr:local=setempat
+de:das Magazin=majalah ; fr:le magasin=toko
+de:das Möbel=furnitur ; nl:de mobiel=ponsel
+de:das Original=aslinya ; en:originally=awalnya
+de:das Patent=paten ; en:patient=pasien
+de:das Regal=rak ; nl:de regel=aturan
+de:das Studium=kuliah ; en:stadium=stadion
+de:das Stück=potong ; en:stock=saham, persediaan
+de:das Wunder=keajaiban ; en:wonder=bertanya-tanya ; en:wander=berkeliaran
+de:das Zimmer=kamar ; en:simmer=mendidih pelan
+de:der Akteur=pelaku ; fr:l’acteur=aktor ; nl:de acteur=aktor
+de:der Anhänger=pengikut, liontin ; nl:de aanhanger=trailer, pengikut
+de:der Appell=seruan ; nl:de appel=apel ; en:appeal=menarik, banding
+de:der Arbeiter=pekerja ; en:arbiter=penengah ; nl:de arbiter=wasit
+de:der Arrest=tahanan ; en:arrest=menangkap ; nl:het arrest=putusan pengadilan
+de:der Beistand=bantuan ; nl:het bestand=berkas
+de:der Bericht=laporan ; nl:berucht=terkenal buruk
+de:der Coach=pelatih ; en:couch=sofa
+de:der Dienstag=Selasa ; nl:dienstig=berguna
+de:der Direktor=kepala sekolah, direktur ; en:director=sutradara, direktur
+de:der Donner=guntur ; en:dinner=makan malam
+de:der Dünger=pupuk ; en:danger=bahaya
+de:der Fleck=noda ; en:flock=kawanan
+de:der Fluss=sungai ; en:flush=menyiram
+de:der Frust=frustrasi ; en:frost=embun beku ; de:die Frist=batas waktu
+de:der Fürst=pangeran ; en:first=pertama
+de:der Groll=dendam ; en:grill=panggangan
+de:der Grund=alasan ; nl:de grond=tanah
+de:der Gruß=salam ; en:gross=kotor ; nl:het gruis=pecahan halus
+de:der Kasten=kotak ; nl:de kosten=biaya
+de:der Kniff=trik ; en:knife=pisau
+de:der Leiter=pemimpin ; de:die Leiter=tangga ; en:letter=surat
+de:der Nebel=kabut ; nl:nobel=mulia
+de:der Onkel=paman ; nl:enkel=hanya
+de:der Prospekt=brosur ; en:prospect=prospek ; ru:проспект=jalan besar
+de:der Rekord=rekor ; en:record=merekam, catatan ; es:el récord=rekor
+de:der Sender=stasiun TV ; nl:de zender=saluran
+de:der Server=server ; fr:le serveur=pelayan, server
+de:der Speck=lemak babi ; en:speak=berbicara
+de:der Stall=kandang ; en:still=masih ; de:still=diam ; nl:de stijl=gaya ; nl:stil=diam ; de:der Stil=gaya
+de:der Stecker=steker ; en:sticker=stiker
+de:der Stein=batu ; nl:de steun=dukungan
+de:der Stoff=kain, bahan ; en:stuff=barang, mengisi ; en:stiff=kaku
+de:der Streik=mogok kerja ; nl:de struik=semak ; en:strike=mogok, memukul
+de:der Streit=pertengkaran ; en:street=jalan ; en:strait=selat
+de:der Termin=janji temu ; nl:de termijn=jangka waktu ; ru:термин=istilah
+de:der Trainer=pelatih ; en:trainers=sepatu olahraga
+de:der Traum=mimpi ; en:trauma=trauma ; nl:het trauma=trauma
+de:der Vater=ayah ; en:voter=pemilih
+de:der Verdacht=kecurigaan ; nl:de verdachte=tersangka
+de:der Wandel=perubahan ; en:wander=berkeliaran ; nl:wandelen=berjalan kaki
+de:die Balance=keseimbangan ; fr:la balance=timbangan
+de:die Belastung=beban ; nl:de belasting=pajak
+de:die Beute=mangsa ; fr:la beauté=kecantikan
+de:die Borste=bulu kasar ; nl:de borst=dada ; en:burst=meledak
+de:die Branche=sektor usaha ; nl:de branche=sektor usaha ; en:branch=cabang ; fr:la branche=dahan
+de:die Brille=kacamata ; fr:briller=bersinar ; nl:de bril=kacamata
+de:die Börse=bursa ; fr:la bourse=beasiswa, bursa
+de:die Clique=geng teman ; fr:cliquer=mengeklik
+de:die Collage=kolase ; fr:le collège=SMP ; nl:het college=kuliah
+de:die Creme=krim ; fr:le crime=kejahatan ; en:crime=kejahatan
+de:die Droge=narkoba ; nl:drogen=mengeringkan
+de:die Einrichtung=lembaga, perabotan ; nl:de inrichting=penataan
+de:die Expedition=ekspedisi ; fr:l’exposition=pameran
+de:die Figur=bentuk tubuh, tokoh ; en:figure=angka, tokoh
+de:die Informatik=ilmu komputer ; nl:de informatie=informasi
+de:die Installation=instalasi ; fr:l’installation=fasilitas, pemasangan
+de:die Kampagne=kampanye ; fr:la campagne=pedesaan, kampanye ; nl:de campagne=kampanye ; en:champagne=sampanye
+de:die Kaution=uang jaminan ; en:caution=kehati-hatian
+de:die Kopie=salinan ; nl:het kopje=cangkir kecil ; id:kopi=kopi
+de:die Kraft=kekuatan ; en:craft=kerajinan
+de:die Kurve=tikungan ; en:curve=lengkung
+de:die Laune=suasana hati ; fr:la laine=wol
+de:die Länge=panjang ; fr:la langue=lidah, bahasa
+de:die Matura=ujian akhir sekolah ; en:mature=dewasa
+de:die Mutter=ibu ; en:matter=materi, persoalan
+de:die Nadel=jarum ; nl:het nadeel=kerugian
+de:die Nichte=keponakan perempuan ; nl:de nicht=keponakan atau sepupu perempuan
+de:die Partie=bagian ; fr:partir=berangkat ; nl:de partij=partai, pihak ; ru:партия=partai ; en:party=pesta
+de:die Presse=pers ; en:press=menekan, pers
+de:die Reduktion=pengurangan ; fr:la réduction=diskon
+de:die Reserve=cadangan ; fr:réserver=memesan tempat
+de:die Rezeption=resepsionis ; en:reception=resepsi, resepsionis ; nl:het recept=resep ; en:receipt=kuitansi
+de:die Serie=seri ; fr:serré=sempit
+de:die Sorte=jenis ; fr:la sortie=pintu keluar
+de:die Spende=sumbangan ; en:spend=membelanjakan, menghabiskan
+de:die Starre=kekakuan ; en:stare=menatap
+de:die Strafe=hukuman ; nl:de strofe=bait
+de:die Tante=bibi ; fr:la tente=tenda ; fr:la tante=bibi
+de:die Taste=tombol ; en:taste=rasa ; en:tasty=lezat
+de:die Türkei=Turki ; en:turkey=kalkun
+de:die Webseite=halaman web ; nl:de website=situs web
+de:die Wolke=awan ; nl:welke=yang mana
+de:die Zeile=baris ; nl:zeilen=berlayar
+de:die Zucht=peternakan ; nl:zacht=lembut
+de:diesmal=kali ini ; en:dismal=suram
+de:drucken=mencetak ; nl:drukken=menekan, mencetak ; de:drücken=menekan
+de:einrichten=menata ; nl:aanrichten=menimbulkan (kerusakan)
+de:familiär=bersifat kekeluargaan ; en:familiar=akrab, tidak asing
+de:fidel=riang ; fr:fidèle=setia
+de:gelten=berlaku ; nl:gelaten=pasrah
+de:gesellig=suka bergaul ; nl:gezellig=hangat dan menyenangkan
+de:gewinnen=menang ; nl:gewennen=membiasakan
+de:halten=berhenti, memegang ; nl:de halte=halte
+de:heiter=ceria ; en:heater=pemanas
+de:hinter=di belakang ; en:hunter=pemburu
+de:leiden=menderita ; nl:luiden=berbunyi ; nl:leiden=memimpin
+de:lustig=lucu ; nl:lastig=sulit, merepotkan ; nl:listig=licik
+de:mager=kurus ; en:meager=sedikit sekali
+de:mobil=lincah bergerak ; nl:de mobiel=ponsel
+de:mutig=berani ; nl:matig=sedang-sedang
+de:parken=parkir ; nl:perken=membatasi
+de:passieren=terjadi ; nl:passeren=melewati
+de:plagen=menyiksa ; fr:la plage=pantai
+de:platt=datar ; en:plate=piring
+de:posten=mengunggah ; fr:la poste=kantor pos ; nl:pesten=merundung
+de:prima=hebat ; fr:la prime=bonus ; en:prime=utama ; nl:prima=baik ; es:el primo=sepupu laki-laki ; pt:o primo=sepupu laki-laki
+de:siegen=menang ; en:siege=pengepungan ; fr:le siège=tempat duduk
+de:sorgen=mengurus, peduli ; nl:zorgen=merawat
+de:sparen=menabung ; en:spare=cadangan
+de:spitz=runcing ; nl:de spits=jam sibuk
+de:spülen=membilas ; nl:spelen=bermain
+de:spüren=merasakan ; nl:sparen=menabung
+de:stammen=berasal ; nl:stemmen=memilih (pemilu) ; de:stimmen=benar, cocok
+de:starten=mulai ; nl:storten=menyetor, menuang
+de:staunen=takjub ; nl:steunen=mendukung
+de:stecken=menancapkan ; nl:steken=menusuk
+de:steil=curam ; en:steal=mencuri ; nl:steil=curam
+de:trotz=meskipun ; nl:trots=bangga
+de:unter=di bawah ; en:enter=masuk
+de:verbieten=melarang ; nl:verbeten=gigih
+de:verbinden=menghubungkan ; nl:verblinden=menyilaukan
+de:verdrängen=menggeser ; nl:verdrinken=tenggelam ; nl:verdringen=menggeser
+de:vergessen=lupa ; nl:vergissen=keliru ; nl:vergeten=lupa ; de:vergießen=menumpahkan
+de:verlangen=menuntut ; nl:verlengen=memperpanjang ; nl:verlangen=merindukan
+de:vernünftig=masuk akal ; nl:vernuftig=cerdik
+de:verreisen=bepergian ; nl:vereisen=mensyaratkan
+de:versorgen=menyediakan kebutuhan ; nl:verzorgen=merawat
+de:verteilen=membagikan ; nl:vertellen=menceritakan
+de:verzehren=menyantap ; nl:verzekeren=mengasuransikan
+de:verzichten (auf + A.)=merelakan, tidak jadi memakai ; nl:verzachten=melunakkan ; nl:verzuchten=mendesah
+de:vorlegen=menyerahkan (berkas) ; nl:verlegen=malu
+de:vortragen=membawakan, menyampaikan ; nl:vertragen=memperlambat
+de:winken=melambaikan tangan ; nl:de winkel=toko
+de:niedrig=rendah ; nl:nederig=rendah hati
+de:verzichten (auf + A.)=merelakan ; nl:verzaken=mengabaikan (kewajiban)
+de:worum=tentang apa ; nl:waarom=mengapa ; de:warum=mengapa ; en:warm=hangat ; nl:warm=hangat
+de:eventuell=mungkin ; nl:eventjes=sebentar
+de:das Kreuz=salib ; en:cross=menyeberang
+en:accuse=menuduh ; fr:accuser=menyalahkan, menuduh
+en:administrator=pengurus administrasi ; ru:администратор=resepsionis, manajer
+en:agile=lincah ; tl:agila=elang
+en:aloud=dengan suara keras ; nl:aloud=kuno
+en:alumni=alumni ; es:el alumno=murid ; eo:alumno=murid ; id:alumni=alumni
+en:amend=mengubah ; fr:l’amende=denda
+en:ample=cukup banyak ; pt:amplo=luas ; fr:ample=longgar
+en:anniversary=hari jadi ; fr:l’anniversaire=ulang tahun
+en:apart=terpisah ; eo:aparta=khusus
+en:application=lamaran, aplikasi ; es:la aplicación=aplikasi
+en:assistance=bantuan ; fr:l’assistant=asisten
+en:atoll=atol ; es:el atole=minuman jagung hangat
+en:auction=lelang ; fr:l’action=tindakan
+en:audition=audisi ; fr:l’addition=tagihan
+en:avert=mencegah ; eo:averti=memperingatkan
+en:ballot=surat suara ; fr:le ballet=balet ; fr:le billet=tiket
+en:banjo=banjo ; tl:banyo=kamar mandi ; es:el baño=kamar mandi
+en:baton=tongkat estafet ; es:el botón=kancing, tombol ; nl:het beton=beton ; fr:le bâton=tongkat ; en:button=kancing, tombol ; de:betonen=menekankan
+en:batter=menghantam ; nl:de boter=mentega ; en:bother=mengganggu
+en:belong=milik, termasuk ; nl:het belang=kepentingan
+en:belonging=rasa memiliki ; nl:de beloning=imbalan
+en:beware=waspada ; nl:bewaren=menyimpan
+en:bingo=bingo ; tl:bingi=tuli
+en:blank=kosong ; nl:blank=putih, polos ; es:blanco=putih ; fr:blanc=putih ; en:black=hitam
+en:bleak=suram ; nl:bleek=pucat
+en:block=blok ; pt:o bloco=arak-arakan karnaval, blok
+en:board=papan, naik (kendaraan) ; nl:de baard=jenggot
+en:brake=mengerem ; nl:braken=muntah ; eo:brako=lengan
+en:brandy=brendi ; nl:de brand=kebakaran
+en:brass=kuningan ; tl:braso=lengan ; es:el brazo=lengan
+en:brave=berani ; pt:bravo=marah
+en:brilliant=cemerlang ; ru:бриллиант=berlian
+en:bruise=memar ; nl:bruisen=berbuih
+en:buffalo=kerbau ; eo:bufalo=banteng
+en:bullet=peluru ; fr:le billet=tiket
+en:candid=terus terang ; ru:кандидат=kandidat
+en:canvass=berkampanye dari rumah ke rumah ; nl:het canvas=kanvas
+en:carbon=karbon ; es:el carbón=arang ; tl:karbon=karbon, batu bara
+en:career=karier ; es:la carrera=karier, lomba lari ; es:creer=percaya ; fr:la carrière=karier
+en:cargo=muatan ; es:el cargo=jabatan ; pt:o cargo=jabatan ; es:la carga=beban ; id:kargo=muatan
+en:carton=karton ; nl:de cartoon=kartun ; ru:картон=karton
+en:casserole=hidangan panggang ; fr:la casserole=panci
+en:casual=santai ; pt:o casal=pasangan suami istri
+en:clash=bentrok ; es:la clase=kelas
+en:command=perintah ; fr:la commande=pesanan ; ru:команда=tim
+en:commend=memuji ; fr:comment=bagaimana ; en:comment=komentar
+en:commercial=iklan ; nl:commercieel=komersial
+en:company=perusahaan ; ru:компания=perusahaan, rombongan ; ru:кампания=kampanye ; es:la campaña=kampanye
+en:compartment=kompartemen ; fr:le comportement=perilaku
+en:competence=kemampuan ; es:la competencia=persaingan, kemampuan ; fr:la compétence=kemampuan
+en:competitor=pesaing ; es:el compositor=komponis
+en:complement=pelengkap ; fr:complètement=sepenuhnya
+en:composition=karangan ; fr:la compétition=kompetisi
+en:compromise=kompromi ; pt:o compromisso=janji temu, komitmen ; fr:le compromis=kompromi ; nl:het compromis=kompromi
+en:concrete=beton ; fr:concret=konkret ; es:el concreto=beton
+en:concurrent=bersamaan ; fr:le concurrent=pesaing ; nl:de concurrent=pesaing ; pt:o concorrente=pesaing ; ru:конкурент=pesaing ; nl:de concurrentie=persaingan
+en:conduct=melaksanakan ; es:la conducta=perilaku
+en:conductor=dirigen ; fr:le conducteur=pengemudi ; nl:de conducteur=kondektur ; ru:кондуктор=kondektur
+en:conference=konferensi ; es:la conferencia=ceramah, kuliah umum
+en:confession=pengakuan ; fr:la confusion=kebingungan
+en:conscience=hati nurani ; fr:la conscience=kesadaran, hati nurani ; pt:a consciência=kesadaran, hati nurani
+en:consolation=penghiburan ; fr:la consommation=konsumsi ; fr:la consultation=konsultasi
+en:construe=menafsirkan ; fr:construire=membangun ; es:construir=membangun ; en:construct=membangun
+en:contact=kontak ; en:contract=kontrak ; nl:het contract=kontrak ; nl:het contact=kontak ; fr:le contrat=kontrak ; fr:le contact=kontak
+en:contend=bersaing ; fr:content=senang ; en:content=isi ; es:el contenido=isi ; es:contento=senang ; pt:contente=senang
+en:contrast=kontras ; fr:le contrat=kontrak
+en:corpse=mayat ; fr:le corps=tubuh ; es:el cuerpo=tubuh
+en:correspondence=surat-menyurat ; fr:la correspondance=pindah kereta, surat-menyurat
+en:crane=derek, burung bangau ; es:el cráneo=tengkorak
+en:critic=kritikus ; es:la crítica=kritik ; pt:a crítica=kritik ; ru:критик=kritikus ; ru:критика=kritik
+en:croissant=croissant ; fr:la croissance=pertumbuhan
+en:curse=mengutuk ; es:el curso=kursus ; en:course=kursus
+en:decent=pantas ; nl:de docent=dosen ; es:decente=pantas
+en:deference=rasa hormat ; fr:la différence=perbedaan ; en:difference=perbedaan
+en:demand=menuntut ; fr:demander=bertanya, meminta ; eo:demandi=bertanya
+en:department=departemen ; es:el departamento=apartemen, departemen
+en:deport=mendeportasi ; es:el deporte=olahraga ; fr:le départ=keberangkatan
+en:deposit=uang muka ; pt:o depósito=gudang, setoran
+en:devolve=mendelegasikan ; es:devolver=mengembalikan ; pt:devolver=mengembalikan
+en:diffuse=menyebar ; fr:diffuser=menyiarkan
+en:diplomat=diplomat ; ru:дипломат=diplomat ; nl:het diploma=ijazah ; fr:le diplôme=ijazah
+en:direction=arah ; es:la dirección=alamat, arah ; fr:la direction=arah, pimpinan
+en:directory=direktori ; es:el director=kepala sekolah, direktur
+en:discourse=wacana ; fr:le discours=pidato ; es:el discurso=pidato ; de:der Diskurs=wacana ; pt:o discurso=pidato
+en:disparate=sangat berbeda ; fr:disparaître=menghilang
+en:dispute=memperselisihkan ; fr:se disputer=bertengkar
+en:distributor=distributor ; fr:le distributeur=ATM, mesin penjual
+en:divide=membagi ; pt:a dívida=utang ; es:dividir=membagi
+en:domain=ranah ; fr:demain=besok
+en:douse=menyiram ; fr:douze=dua belas
+en:dread=merasa ngeri ; nl:de draad=benang
+en:duster=kemoceng ; nl:duister=gelap
+en:editor=editor ; pt:a editora=penerbit
+en:enclose=melampirkan ; fr:l’enclos=kandang
+en:encourage=mendorong ; fr:encourager=menyemangati
+en:enter=masuk ; es:entero=seluruh ; fr:entier=seluruh ; es:entre=di antara
+en:equip=melengkapi ; es:el equipo=tim, peralatan ; fr:l’équipe=tim ; pt:a equipe=tim
+en:evolution=evolusi ; fr:l’évaluation=penilaian
+en:excuse=alasan ; fr:les excuses=permintaan maaf
+en:experiment=percobaan ; es:experimentar=mengalami, mencoba ; pt:experimentar=mencoba ; es:el experimento=percobaan
+en:expert=ahli ; en:export=ekspor ; fr:l’expert=ahli ; nl:de export=ekspor ; ru:эксперт=ahli ; ru:экспорт=ekspor
+en:express=mengungkapkan ; fr:exprès=dengan sengaja ; es:exprimir=memeras ; fr:exprimer=mengungkapkan
+en:factory=pabrik ; nl:de factor=faktor ; fr:le facteur=tukang pos, faktor ; nl:de factuur=faktur
+en:fanatic=fanatik ; es:el fanático=penggemar berat
+en:fastidious=rewel, teliti berlebihan ; es:fastidioso=menjengkelkan
+en:filial=berbakti (anak) ; nl:het filiaal=cabang toko
+en:fluid=cairan ; es:fluido=lancar
+en:forty=empat puluh ; pt:o forte=benteng
+en:fragment=pecahan ; nl:het fragment=cuplikan
+en:general=umum ; nl:de generaal=jenderal
+en:genre=genre ; pt:o genro=menantu laki-laki ; es:el género=genre, jenis ; es:el yerno=menantu laki-laki
+en:germane=relevan ; eo:germana=berkebangsaan Jerman
+en:glaze=glasir ; fr:la glace=es krim, es
+en:grand=megah ; es:grande=besar ; fr:grand=besar ; pt:grande=besar ; eo:granda=besar
+en:grant=mengabulkan ; fr:grand=besar
+en:grate=memarut ; pt:grato=bersyukur ; eo:grati=menggaruk ; fr:gratter=menggaruk
+en:novel=novel ; pt:o nível=tingkat ; es:el nivel=tingkat ; nl:de nevel=kabut tipis
+en:object=keberatan, benda ; ru:объект=objek ; de:das Objekt=objek
+en:occupy=menduduki ; fr:occupé=sibuk ; es:ocupado=sibuk
+en:ordnance=persenjataan ; fr:l’ordonnance=resep dokter ; nl:de ordonnantie=peraturan
+en:orient=mengarahkan ; eo:orienta=timur ; pt:orientar=mengarahkan
+en:overall=secara keseluruhan ; nl:overal=di mana-mana ; de:überall=di mana-mana
+en:overhead=biaya tetap ; nl:de overheid=pemerintah
+en:overt=terang-terangan ; fr:ouvert=terbuka
+en:packet=bungkus kecil ; nl:het pakket=paket ; ru:пакет=kantong plastik
+en:pagoda=pagoda ; tl:pagod=lelah
+en:parole=bebas bersyarat ; eo:paroli=berbicara ; tl:parol=lampion Natal
+en:petrol=bensin ; fr:le pétrole=minyak bumi
+en:place=tempat ; es:el placer=kesenangan ; fr:la place=alun-alun, tempat duduk ; es:la plaza=alun-alun ; de:der Platz=tempat duduk, alun-alun
+en:plane=pesawat ; pt:plano=datar ; es:el plano=denah
+en:porter=portir ; es:el portero=penjaga gawang, penjaga pintu ; nl:de portier=penjaga pintu ; fr:porter=membawa, memakai ; pt:a porta=pintu
+en:portfolio=portofolio ; es:el portafolio=tas kerja
+en:portion=porsi ; es:el portón=gerbang
+en:precaution=tindakan pencegahan ; es:la precaución=kehati-hatian
+en:precedent=preseden ; fr:précédent=sebelumnya ; ru:президент=presiden ; en:president=presiden
+en:preposition=kata depan ; fr:la proposition=usulan ; es:la preposición=kata depan
+en:presence=kehadiran ; pt:o presente=hadiah
+en:press=menekan ; es:la presa=bendungan ; tl:presa=stroberi ; eo:presi=mencetak
+en:price=harga ; fr:la prise=stopkontak ; en:prize=hadiah ; fr:le prix=harga, hadiah
+en:print=mencetak ; nl:de prins=pangeran
+en:product=hasil, produk ; es:el producto=produk ; de:das Produkt=produk
+en:proper=layak ; pt:propor=mengusulkan ; fr:propre=bersih
+en:prove=membuktikan ; pt:a prova=ujian, bukti ; eo:provi=mencoba
+en:provision=ketentuan ; fr:les provisions=bahan makanan
+en:publicity=publisitas ; fr:la publicité=iklan
+en:quart=kuart (±1 liter) ; fr:le quart=seperempat ; pt:o quarto=kamar ; es:el cuarto=kamar, seperempat
+en:racket=raket ; ru:ракета=roket ; tl:raket=pekerjaan sampingan, raket
+en:radius=jari-jari ; fr:le radis=lobak ; nl:de radijs=lobak
+en:raisin=kismis ; fr:la raison=alasan
+en:range=rentang ; fr:ranger=merapikan
+en:rayon=rayon (kain) ; ru:район=distrik
+en:reasonable=wajar ; es:razonable=masuk akal
+en:receipt=kuitansi ; nl:het recept=resep ; es:la receta=resep ; tl:resibo=kuitansi ; es:el recibo=kuitansi
+en:reparation=ganti rugi ; es:la reparación=perbaikan
+en:resume=melanjutkan ; fr:résumer=meringkas ; es:resumir=meringkas
+en:revise=merevisi ; fr:réviser=mengulang pelajaran ; es:revisar=memeriksa ; pt:revisar=mengulang, merevisi
+en:salty=asin ; eo:salto=lompatan
+en:sample=sampel ; tl:simple=sederhana
+en:sandal=sandal ; tl:sandali=sebentar ; id:sandal=sandal
+en:sauté=menumis ; fr:sauter=melompat ; es:saltar=melompat
+en:senior=senior ; es:el señor=tuan, bapak ; pt:o senhor=Bapak, Anda
+en:serene=tenteram ; eo:sereno=cuaca cerah
+en:server=peladen ; eo:servilo=server ; fr:le serveur=pelayan
+en:sever=memutuskan ; ru:север=utara ; en:severe=parah
+en:smack=menampar ; nl:de smaak=rasa
+en:smelly=bau ; ru:смелый=berani
+en:sneer=mencemooh ; nl:het snoer=kabel
+en:spirit=semangat, roh ; eo:spirita=rohani
+en:stare=menatap ; eo:stari=berdiri
+en:stove=kompor ; nl:stoven=merebus pelan
+en:strait=selat ; nl:de straat=jalan
+en:straw=sedotan, jerami ; nl:de straf=hukuman
+en:study=belajar ; ru:студия=studio ; de:die Studie=penelitian
+en:style=gaya ; fr:le stylo=pulpen ; fr:le style=gaya
+en:summer=musim panas ; nl:summier=ringkas
+en:supervisor=pembimbing ; tl:superbisor=atasan
+en:suppose=mengira ; fr:supposer=mengasumsikan
+en:table=meja ; es:la tabla=papan, tabel ; tl:tabla=papan ; fr:la table=meja ; fr:le tableau=papan tulis, lukisan
+en:tapioca=tapioka ; pt:a tapioca=dadar sagu singkong
+en:temper=watak ; pt:o tempero=bumbu
+en:tempt=menggoda ; fr:le temps=waktu, cuaca
+en:timid=penakut ; es:tímido=pemalu ; fr:timide=pemalu ; pt:tímido=pemalu
+en:tissue=tisu ; fr:le tissu=kain
+en:torment=siksaan ; es:la tormenta=badai
+en:transport=transportasi ; ru:транспорт=kendaraan, angkutan
+en:transmit=mengirimkan ; es:transmitir=menyiarkan
+en:unity=persatuan ; fr:l’unité=satuan, bab ; es:la unidad=satuan
+en:urgency=kemendesakan ; fr:l’urgence=keadaan darurat
+en:urgent=mendesak ; fr:l’argent=uang, perak ; fr:urgent=mendesak
+en:valley=lembah ; fr:le volley=bola voli ; fr:la vallée=lembah
+en:valuable=berharga ; fr:valable=berlaku, sah
+en:ventilator=ventilator, alat bantu napas ; es:el ventilador=kipas angin ; fr:le ventilateur=kipas angin ; pt:o ventilador=kipas angin ; ru:вентилятор=kipas angin
+en:verse=bait ; fr:verser=menuangkan ; eo:verŝi=menuangkan
+en:vessel=kapal ; ru:весело=dengan ceria
+en:voyage=pelayaran ; fr:voyager=bepergian ; fr:le voyage=perjalanan
+en:waste=membuang-buang ; fr:vaste=luas
+en:winger=pemain sayap ; nl:de vinger=jari
+en:travel=bepergian ; fr:le travail=pekerjaan ; es:el trabajo=pekerjaan ; pt:o trabalho=pekerjaan
+en:weak=lemah ; de:weich=lembut ; nl:de week=lembek ; en:week=minggu
+en:bone=tulang ; de:das Bein=kaki ; nl:het been=kaki, tulang
+en:deer=rusa ; de:das Tier=hewan ; nl:het dier=hewan
+en:town=kota kecil ; nl:de tuin=kebun
+en:mercy=belas kasihan ; fr:merci=terima kasih
+en:nail=paku, kuku ; nl:de nagel=kuku ; de:der Nagel=paku, kuku
+en:stool=bangku kecil ; de:der Stuhl=kursi ; nl:de stoel=kursi ; ru:стул=kursi
+en:jar=stoples ; pt:a jarra=teko
+en:arrest=menangkap ; fr:arrêter=berhenti
+en:chamber=ruang ; es:la cámara=kamera ; fr:la chambre=kamar tidur
+en:college=perguruan tinggi ; ar:كُلِّيَّة=fakultas, perguruan tinggi| Bunyinya mirip, tetapi kebetulan: kata Arab itu asal «kuliah».
+en:over=di atas ; nl:over=tentang, lewat ; de:über=di atas, tentang
+nl:de minister=menteri ; id:menteri=menteri| Artinya sama, tetapi kebetulan: «menteri» dari bahasa Sanskerta, minister dari Latin.
+nl:de mens=manusia ; id:manusia=manusia| Kebetulan mirip: «manusia» dari bahasa Sanskerta.
+nl:de reclame=iklan ; id:reklame=iklan besar di jalan
+eo:akordo=akor ; pt:o acordo=persetujuan ; es:el acuerdo=persetujuan
+eo:angilo=belut, sidat ; pt:o ângulo=sudut ; en:angle=sudut
+eo:aŭditorio=aula ; es:el auditorio=auditorium, hadirin
+eo:baterio=baterai ; pt:a bateria=drum, baterai ; fr:la batterie=drum, aki ; nl:de batterij=baterai
+eo:brovo=alis ; pt:bravo=marah
+eo:deserto=hidangan penutup ; es:el desierto=gurun ; pt:o deserto=gurun ; eo:dezerto=gurun ; en:dessert=hidangan penutup ; en:desert=gurun
+eo:fantazia=penuh khayalan ; pt:a fantasia=kostum, khayalan
+eo:fondi=mendirikan ; es:el fondo=dasar, dana ; es:la fonda=warung makan ; pt:o fundo=dasar, latar
+eo:gasti=bertamu ; es:el gasto=pengeluaran ; eo:gasto=tamu ; de:der Gast=tamu
+eo:genuo=lutut ; es:el genio=jenius ; pt:o gênio=jenius ; fr:le genou=lutut
+eo:gesto=gerak tangan ; es:el gasto=pengeluaran ; pt:a gestão=manajemen ; es:el gesto=gerak tangan
+eo:gimnazio=SMA ; es:el gimnasio=gym ; de:das Gymnasium=SMA
+eo:greno=biji-bijian ; es:el grano=biji, jerawat ; eo:grajno=butir
+eo:gurdo=acar ; es:gordo=gemuk ; pt:gordo=gemuk
+eo:gusto=rasa ; es:el gasto=pengeluaran ; tl:gusto=ingin
+eo:historio=cerita, sejarah ; en:history=sejarah ; es:la historia=sejarah, cerita
+eo:humoro=suasana hati ; es:el humor=humor, suasana hati ; en:humor=humor ; id:humor=humor
+eo:informo=informasi ; es:el informe=laporan
+eo:klavo=tuts, tombol ; es:el clavo=paku
+eo:livero=pengiriman ; pt:o livro=buku ; es:el libro=buku
+eo:lutro=berang-berang ; es:el litro=liter ; pt:o litro=liter
+eo:majstro=ahli, maestro ; es:el maestro=guru
+eo:mento=tanaman mint ; es:la mente=pikiran ; pt:a mente=pikiran
+eo:modera=moderat ; es:la madera=kayu ; pt:a madeira=kayu
+eo:ombro=bayangan ; pt:o ombro=bahu ; es:el hombro=bahu ; es:la sombra=bayangan
+eo:paŝado=irama langkah ; es:el pasado=masa lalu ; es:pesado=berat ; pt:pesado=berat ; es:el pescado=ikan ; pt:o peixe=ikan
+eo:paŝti=menggembalakan ; es:el pasto=rumput
+eo:pesto=pes ; es:el puesto=kios, jabatan
+eo:pinto=puncak ; es:el punto=titik
+eo:plato=pelat ; es:la plata=perak ; es:el plato=piring ; pt:a prata=perak ; pt:o prato=piring, hidangan ; fr:plat=datar
+eo:poŝto=pos ; es:el pasto=rumput ; es:el poste=tiang ; pt:o pôster=poster
+eo:pramo=feri ; es:el primo=sepupu
+eo:prava=benar ; pt:a prova=ujian ; ru:право=hak ; ru:правда=kebenaran
+eo:preta=siap ; pt:preto=hitam ; pt:a prata=perak ; fr:le prêt=siap
+eo:prezo=harga ; pt:o prazo=tenggat ; pt:o preço=harga ; eo:prozo=prosa
+eo:principo=prinsip ; es:el príncipe=pangeran ; es:el principio=awal, prinsip ; pt:o príncipe=pangeran ; pt:o princípio=prinsip, awal ; eo:princo=pangeran
+eo:pulvo=bubuk mesiu ; es:el polvo=debu ; eo:polvo=debu
+eo:resti=tinggal ; es:el resto=sisa ; es:la resta=pengurangan ; en:rest=istirahat, sisa ; pt:o resto=sisa ; tl:reseta=resep dokter
+eo:rusto=karat ; pt:o rosto=wajah ; en:rust=karat
+eo:solida=kokoh ; es:la salida=pintu keluar ; pt:a solidão=kesendirian ; es:sólido=padat
+eo:tablo=meja ; es:la tabla=papan
+eo:testo=tes ; pt:a testa=dahi ; pt:o teste=tes ; en:test=tes
+eo:tramo=trem ; es:la trama=alur cerita
+eo:truto=ikan trout ; pt:o trato=kesepakatan ; en:truth=kebenaran
+eo:turto=merpati ; pt:torto=bengkok
+eo:vasta=luas ; es:la vista=pemandangan ; pt:a vista=pemandangan
+eo:vento=angin ; es:la venta=penjualan ; fr:la vente=penjualan ; pt:o vento=angin ; pt:a venda=penjualan
+eo:vizio=visa ; pt:o vício=kecanduan ; es:vacío=kosong ; pt:vazio=kosong
+eo:volonte=dengan sukarela ; pt:o volante=setir
+eo:vosto=ekor ; pt:o visto=visa ; pt:o rosto=wajah
+eo:ŝuldo=utang ; es:el sueldo=gaji ; de:die Schuld=utang, kesalahan
+es:a propósito=ngomong-ngomong ; pt:de propósito=dengan sengaja ; pt:a proposta=usulan
+es:adoptar=mengadopsi ; pt:adaptar=menyesuaikan ; es:adaptar=menyesuaikan
+es:anterior=sebelumnya ; pt:o interior=pedesaan, pedalaman ; es:el interior=bagian dalam
+es:antes=sebelum ; tl:antas=tingkat
+es:antier=kemarin lusa ; fr:entier=seluruh
+es:calmar=menenangkan ; fr:se calmer=mereda
+es:cargar=memuat ; pt:a carga=beban
+es:la cerca=dekat ; pt:cercar=mengelilingi
+es:comparar=membandingkan ; pt:comprar=membeli ; es:comprar=membeli ; pt:comparar=membandingkan
+es:común=umum ; fr:commun=bersama ; pt:comum=umum
+es:contar=menghitung, bercerita ; pt:conter=mengandung ; pt:contar=menghitung, bercerita ; es:contener=mengandung ; es:cantar=menyanyi ; pt:o jantar=makan malam
+es:contestar=menjawab ; fr:contester=membantah ; en:contest=lomba ; pt:contestar=membantah
+es:depender=bergantung ; fr:dépenser=membelanjakan ; fr:dépendre=bergantung
+es:el caldo=kaldu ; pt:calado=pendiam
+es:el casco=helm ; pt:a casca=kulit buah ; pt:o casaco=mantel
+es:el celular=ponsel ; pt:a célula=sel ; es:la célula=sel ; pt:o celular=ponsel
+es:el cobre=tembaga ; pt:a cobra=ular
+es:el competidor=pesaing ; pt:o computador=komputer
+es:el entrenador=pelatih ; pt:o entregador=kurir
+es:el florista=penjual bunga ; pt:a floresta=hutan
+es:el investigador=peneliti ; pt:o investidor=investor
+es:el marco=bingkai ; pt:a marca=merek
+es:el montón=tumpukan ; fr:le menton=dagu
+es:el pegamento=lem ; pt:o pagamento=pembayaran ; pt:pegar=mengambil
+es:el planeta=planet ; pt:a planta=tanaman ; es:la planta=tanaman ; tl:planeta=planet ; en:plant=tanaman
+es:el político=politikus ; es:la política=kebijakan, politik ; pt:a política=politik ; eo:politiko=politik
+es:el pulgar=jempol ; pt:a pulga=kutu ; es:la pulga=kutu
+es:el retraso=keterlambatan ; pt:o retrato=potret ; tl:retrato=potret ; es:el retrato=potret
+es:el siglo=abad ; tl:sigla=semangat
+es:el vestíbulo=lobi ; pt:o vestibular=ujian masuk kuliah
+es:entregar=menyerahkan ; pt:a entrega=pengiriman ; es:la entrega=pengiriman
+es:enviar=mengirim ; fr:envier=iri ; pt:enviar=mengirim ; fr:envoyer=mengirim
+es:escalar=mendaki ; pt:a escala=skala ; pt:a escola=sekolah ; es:la escala=skala ; es:la escuela=sekolah
+es:firme=kokoh ; fr:ferme=tegas ; fr:fermé=tertutup ; fr:la ferme=peternakan
+es:frotar=menggosok ; pt:fritar=menggoreng ; es:freír=menggoreng
+es:fuerte=kuat ; fr:la fierté=kebanggaan ; pt:forte=kuat
+es:físico=fisik ; pt:a física=fisika ; es:la física=fisika
+es:gastar=membelanjakan ; pt:gostar=suka ; es:gustar=suka ; pt:gastar=membelanjakan
+es:grabar=merekam ; tl:graba=kerikil ; pt:gravar=merekam
+es:inquieto=gelisah ; fr:inquiet=khawatir
+es:invertir=berinvestasi ; pt:inverter=membalik ; pt:investir=berinvestasi
+es:la aguja=jarum ; pt:a águia=elang ; es:el águila=elang ; pt:a agulha=jarum ; tl:agila=elang
+es:la campaña=kampanye ; tl:kampana=lonceng ; es:la campana=lonceng
+es:la cancha=lapangan ; pt:a concha=sendok sayur, kerang
+es:la colina=bukit ; pt:a coluna=kolom, tiang ; es:la columna=kolom
+es:la fuente=sumber, air mancur ; fr:la fente=celah ; pt:a fonte=sumber
+es:la harina=tepung ; tl:harana=serenade
+es:la posada=prosesi sebelum Natal ; pt:a pousada=penginapan
+es:la reforma=reformasi ; pt:reformar=merenovasi ; pt:a reforma=renovasi ; ru:реформа=reformasi
+es:la serie=serial ; pt:sério=serius ; es:serio=serius ; fr:la série=serial
+es:la tarifa=tarif ; pt:a tarefa=tugas
+es:la tumba=kuburan ; tl:timba=ember
+es:las botas=sepatu bot ; tl:butas=lubang ; tl:bota=sepatu bot
+es:los labios=bibir ; tl:labis=berlebihan ; tl:labi=bibir
+es:medio=setengah ; pt:a média=rata-rata ; pt:médio=sedang ; tl:medyo=agak
+es:regalar=memberi hadiah ; pt:regular=teratur ; es:regular=biasa saja
+es:resultar=ternyata ; tl:resulta=hasil ; es:el resultado=hasil
+es:saltar=melompat ; pt:soltar=melepaskan ; es:soltar=melepaskan
+es:sofreír=menumis ; pt:sofrer=menderita ; es:sufrir=menderita
+es:sucio=kotor ; pt:o sócio=mitra, anggota ; es:el socio=mitra ; pt:sujo=kotor
+es:veinte=dua puluh ; fr:la vente=penjualan ; pt:vinte=dua puluh ; fr:vingt=dua puluh
+es:voltear=membalik ; pt:voltar=kembali
+fr:abandonner=menyerah ; pt:abandonar=meninggalkan
+fr:avancer=maju ; ru:аванс=uang muka
+fr:banal=biasa saja ; nl:banaal=dangkal
+fr:combiner=menggabungkan ; pt:combinar=cocok, janjian ; es:combinar=menggabungkan
+fr:commémorer=memperingati ; pt:comemorar=merayakan
+fr:diriger=memimpin ; pt:dirigir=mengemudi ; es:dirigir=memimpin
+fr:dominer=mendominasi ; ru:домино=domino
+fr:génial=hebat ; nl:geniaal=jenius ; en:genial=ramah
+fr:intelligent=cerdas ; ru:интеллигент=orang terpelajar
+fr:la boîte=kotak ; nl:de boete=denda ; en:boat=perahu
+fr:la crème=krim ; pt:o crime=kejahatan ; pt:o creme=krim ; fr:le crime=kejahatan ; es:el crimen=kejahatan
+fr:la moitié=setengah ; nl:de motie=mosi
+fr:la porte=pintu ; nl:de portie=porsi ; es:la puerta=pintu
+fr:la reine=ratu ; nl:de ruïne=reruntuhan ; es:la reina=ratu
+fr:la semence=benih ; pt:a semente=benih ; fr:la semaine=minggu
+fr:le commissariat=kantor polisi ; nl:de commissaris=komisaris ; de:der Kommissar=komisaris polisi
+fr:le conte=dongeng ; pt:a conta=tagihan, akun ; es:la cuenta=tagihan, akun
+fr:le correspondant=sahabat pena ; ru:корреспондент=reporter
+fr:le début=awal ; nl:het debat=debat
+fr:le moniteur=instruktur ; nl:de monteur=montir ; en:monitor=layar, memantau
+fr:le motif=pola, alasan ; nl:het motief=motif, alasan ; id:motif=pola, alasan
+fr:le passager=penumpang ; nl:de passage=bagian teks, lorong ; nl:de passagier=penumpang
+fr:le personnage=tokoh cerita ; nl:het personage=tokoh cerita ; fr:la personne=orang
+fr:le projet=rencana ; pt:o projeto=proyek ; en:project=proyek
+fr:le salarié=karyawan bergaji ; pt:o salário=gaji ; fr:le salaire=gaji
+fr:la croissance=pertumbuhan ; pt:o croissant=croissant ; es:crecer=tumbuh
+fr:monter=naik ; pt:manter=mempertahankan ; es:montar=menunggang ; fr:montrer=menunjukkan
+fr:montrer=menunjukkan ; nl:monter=riang ; es:mostrar=menunjukkan
+fr:penser=berpikir ; tr:pense=tang ; es:pensar=berpikir
+fr:personnel=pribadi ; nl:het personeel=karyawan
+fr:premier=pertama ; nl:de premie=premi ; ru:премия=bonus, hadiah ; id:premi=premi asuransi
+fr:se perdre=tersesat ; tr:perde=gorden ; fr:perdre=kehilangan
+fr:se terminer=berakhir ; ru:термин=istilah ; es:terminar=menyelesaikan
+fr:traîner=menyeret ; nl:trainen=berlatih ; en:train=kereta, melatih
+fr:économe=hemat ; nl:de economie=ekonomi ; fr:l’économie=ekonomi
+ko:외면=memalingkan muka ; zh:外面=di luar
+ko:연출=penyutradaraan ; zh:演出=pertunjukan
+ko:심판=wasit ; zh:审判=mengadili ; ja:審判=wasit
+ko:인간=manusia ; zh:人间=dunia manusia ; ja:人間=manusia
+ko:재판=persidangan ; zh:裁判=wasit ; ja:裁判=pengadilan
+ko:주인=pemilik ; ja:主人=suami, tuan rumah ; zh:主人=tuan rumah
+ko:대개=umumnya ; zh:大概=kira-kira
+ko:당장=sekarang juga ; zh:当场=di tempat kejadian
+ko:담임=wali kelas ; zh:担任=menjabat
+ko:다소=agak ; zh:多少=berapa ; ja:多少=sedikit banyak
+ko:단위=satuan ; zh:单位=tempat kerja, satuan ; ja:単位=satuan, SKS
+ko:시험=ujian ; zh:试验=uji coba ; ja:試験=ujian
+ko:수입=impor ; zh:输入=memasukkan data ; ja:輸入=impor
+ko:승인하다=menyetujui ; zh:承认=mengakui ; ja:承認=persetujuan
+ko:문장=kalimat ; zh:文章=artikel ; ja:文章=tulisan, kalimat
+ko:결국=pada akhirnya ; zh:结局=akhir cerita ; ja:結局=akhirnya
+ko:도저히=sama sekali tidak sanggup ; zh:到底=sebenarnya, sampai akhir
+ko:표현하다=mengungkapkan ; zh:表现=menunjukkan, penampilan ; ja:表現=ungkapan
+ko:파악하다=memahami keadaan ; zh:把握=keyakinan, menguasai
+ko:차별=diskriminasi ; zh:差别=perbedaan ; ja:差別=diskriminasi
+ko:감독=sutradara, pelatih ; zh:监督=mengawasi ; ja:監督=sutradara, pelatih
+ko:사건=kasus ; zh:事件=peristiwa ; ja:事件=kasus, insiden
+ko:안정=kestabilan ; zh:安静=tenang, sepi ; ko:안전=keamanan
+ko:과자=camilan ; zh:瓜子=kuaci ; ja:菓子=camilan, kue
+ko:공원=taman ; zh:公元=Masehi ; zh:公园=taman
+ko:모자=topi ; zh:帽子=topi ; zh:母子=ibu dan anak
+ko:계단=tangga ; zh:阶段=tahap ; ja:階段=tangga ; ja:段階=tahap ; ko:단계=tahap
+ko:분수=air mancur ; zh:分数=nilai ; ja:分数=pecahan
+de:das Café=kafe ; fr:le café=kopi, kafe ; nl:het café=kafe, bar ; es:el café=kopi ; nl:de koffie=kopi
+de:der Cent=sen ; fr:cent=seratus ; nl:de cent=sen
+de:der Pass=paspor ; en:pass=mengoper, lulus
+de:der Plan=rencana ; fr:le plan=denah, peta ; es:el plan=rencana ; es:el plano=denah ; en:plane=pesawat ; tr:plan=rencana
+de:die Band=grup musik ; nl:de band=ban, grup musik
+de:die Post=pos ; fr:la poste=kantor pos
+de:die Rose=mawar ; fr:rose=merah muda ; es:rosa=merah muda ; pt:a rosa=mawar
+es:como=seperti ; pt:como=bagaimana, seperti
+es:la sopa=sup ; tl:sopa=sofa
+es:rico=enak, kaya ; pt:rico=kaya ; fr:riche=kaya
+de:anders=berbeda ; nl:ander=lain
+de:bauen=membangun ; nl:baden=mandi berendam
+de:beide=keduanya ; en:bride=pengantin wanita ; nl:beide=keduanya
+de:besser=lebih baik ; nl:de bessen=buah beri
+de:bitte=tolong, silakan ; nl:bitter=pahit ; de:bitten=meminta
+de:bitten=meminta ; nl:bijten=menggigit ; nl:bidden=berdoa
+de:braten=menggoreng ; nl:praten=berbicara
+de:das Alter=usia ; en:after=setelah ; fr:aller=pergi
+de:das Essen=makanan ; nl:de bessen=buah beri
+de:das Feuer=api ; en:fever=demam
+de:das Gehalt=gaji ; nl:het gehakt=daging cincang
+de:das Gericht=hidangan, pengadilan ; nl:het bericht=pesan ; nl:het gedicht=puisi
+de:das Gesicht=wajah ; nl:het gewicht=berat ; nl:het gezicht=wajah ; nl:het gedicht=puisi ; de:das Gewicht=berat ; de:das Gedicht=puisi
+de:das Klavier=piano ; fr:le clavier=papan ketik
+de:das Kleid=gaun ; nl:de klei=tanah liat
+de:das Licht=cahaya ; nl:de lucht=udara ; nl:licht=ringan, terang ; en:light=ringan, cahaya ; de:leicht=ringan, mudah ; de:die Luft=udara
+de:das Passwort=kata sandi ; en:passport=paspor
+de:das Poster=poster ; fr:la poste=kantor pos ; fr:porter=membawa, memakai
+de:das Schild=papan tanda ; en:child=anak ; en:shield=perisai
+de:das Tablet=tablet ; en:table=meja
+de:das Theater=teater ; en:heater=pemanas
+de:das Wasser=air ; nl:wassen=mencuci
+de:denken=berpikir ; nl:de deken=selimut
+de:der Abend=malam ; nl:de arend=elang
+de:der Autor=penulis ; nl:de auto=mobil ; en:actor=aktor
+de:der Balkon=balkon ; fr:le ballon=bola, balon ; nl:de ballon=balon
+de:der Blick=pandangan ; nl:het blik=kaleng
+de:der Computer=komputer ; fr:compter=menghitung
+de:der Durst=haus ; en:dust=debu ; nl:de dorst=haus
+de:der Enkel=cucu laki-laki ; nl:enkele=beberapa
+de:der Junge=anak laki-laki ; nl:de jongen=anak laki-laki ; en:June=Juni
+de:der Koffer=koper ; en:offer=menawarkan ; en:coffee=kopi
+de:der Magen=perut, lambung ; nl:mager=kurus ; nl:de maag=lambung ; nl:mogen=boleh
+de:der Markt=pasar ; en:mark=nilai, tanda
+de:der Meter=meter ; fr:le métier=profesi ; nl:het meer=danau ; nl:meten=mengukur
+de:der Morgen=pagi ; nl:mogen=boleh ; nl:morgen=besok ; de:mögen=suka
+de:der Osten=timur ; en:often=sering
+de:der Platz=tempat duduk ; nl:plat=datar ; en:plate=piring
+de:der Preis=harga, hadiah ; nl:de reis=perjalanan ; fr:près=dekat
+de:der Regen=hujan ; nl:tegen=melawan ; nl:negen=sembilan ; de:gegen=melawan
+de:der Reifen=ban ; nl:reizen=bepergian ; de:reif=matang
+de:der Rentner=pensiunan ; fr:rentrer=pulang ; en:rent=menyewa
+de:der Rücken=punggung ; nl:ruiken=mencium bau ; nl:de rug=punggung
+de:der Salat=salad ; en:salt=garam ; fr:salut=hai
+de:der Stift=pensil, pulpen ; nl:de stift=spidol ; en:stiff=kaku
+de:der Strand=pantai ; en:stand=berdiri ; nl:het strand=pantai
+de:der Teller=piring ; nl:tellen=menghitung ; en:tell=memberi tahu
+de:der Vater=ayah ; en:water=air ; nl:later=nanti
+de:der Wagen=mobil ; nl:wegen=menimbang ; nl:het wapen=senjata
+de:der Zettel=kertas kecil ; nl:zetten=menaruh
+de:die Ampel=lampu lalu lintas ; nl:de appel=apel
+de:die Apotheke=apotek ; nl:de apotheker=apoteker ; nl:de apotheek=apotek
+de:die Blume=bunga ; en:blue=biru ; nl:de bloem=bunga
+de:die Bohne=kacang ; en:bone=tulang
+de:die Butter=mentega ; nl:bitter=pahit ; nl:de boter=mentega
+de:die Chemie=kimia ; fr:la chemise=kemeja ; fr:le chemin=jalan
+de:die Farbe=warna ; fr:la barbe=janggut ; en:farm=pertanian
+de:die Garage=garasi ; en:garbage=sampah
+de:die Gruppe=kelompok ; fr:la grippe=flu ; es:la gripa=flu ; es:el grupo=kelompok ; tl:gripo=keran ; fr:le groupe=kelompok
+de:die Halle=aula ; nl:hallo=halo ; de:hallo=halo
+de:die Kamera=kamera ; nl:de kamer=kamar ; es:la cámara=kamera ; en:camera=kamera
+de:die Kasse=kasir ; fr:cassé=pecah, rusak ; fr:la caisse=kasir ; fr:la classe=kelas
+de:die Kunst=seni ; nl:de kust=pantai ; nl:de kunst=seni ; de:die Küste=pantai
+de:die Leute=orang-orang ; nl:de lente=musim semi
+de:die Menge=jumlah ; nl:mengen=mencampur ; fr:le ménage=pekerjaan rumah
+de:die Messe=pameran ; en:messy=berantakan
+de:die Möbel=perabotan ; en:model=model ; pt:o móvel=perabot
+de:die Nummer=nomor ; fr:nommer=menamai ; en:number=nomor
+de:die Orange=jeruk ; fr:l’orage=badai petir ; fr:l’orange=jeruk ; nl:oranje=oranye
+de:die Papiere=dokumen ; nl:het papier=kertas ; fr:le papier=kertas
+de:die Person=orang ; nl:het perron=peron ; fr:la personne=tidak ada orang
+de:die Reihe=barisan ; fr:la reine=ratu ; de:die Reise=perjalanan
+de:die Sache=barang, hal ; fr:fâché=marah ; fr:la tâche=tugas
+de:die Schere=gunting ; nl:scheren=mencukur ; nl:de schaar=gunting
+de:die Seife=sabun ; fr:seize=enam belas
+de:die Stadt=kota ; en:start=mulai ; fr:le stade=stadion ; nl:de stad=kota
+de:die Tasche=tas ; fr:la tâche=tugas ; nl:de tas=tas ; fr:la tasse=cangkir ; de:die Tasse=cangkir ; en:taste=rasa ; id:tas=tas
+de:die Torte=kue tart ; fr:la tortue=kura-kura
+de:die Woche=minggu ; fr:la poche=saku
+de:drinnen=di dalam ; nl:drinken=minum
+de:durch=melalui ; en:Dutch=Belanda ; de:deutsch=Jerman
+de:eilig=terburu-buru ; nl:veilig=aman
+de:fertig=selesai ; nl:dertig=tiga puluh
+de:fragen=bertanya ; nl:dragen=membawa, memakai ; nl:vragen=bertanya
+de:geben=memberi ; nl:geen=tidak ada ; de:gehen=pergi ; nl:gaan=pergi
+de:gern(e)=dengan senang ; en:germ=kuman
+de:haben=mempunyai ; nl:de haven=pelabuhan ; nl:halen=mengambil ; nl:hebben=mempunyai
+de:holen=mengambil ; nl:hopen=berharap ; nl:halen=mengambil
+de:hören=mendengar ; nl:huren=menyewa ; nl:horen=mendengar
+de:der Husten=batuk ; nl:rusten=beristirahat
+de:immer=selalu ; nl:de emmer=ember
+de:kaufen=membeli ; nl:kauwen=mengunyah ; nl:kopen=membeli
+de:kennen=kenal ; nl:kunnen=bisa ; de:können=bisa ; nl:kennen=kenal
+de:klappen=berhasil ; nl:kloppen=mengetuk ; en:clap=bertepuk tangan
+de:kommen=datang ; nl:kammen=menyisir ; nl:komen=datang
+de:krank=sakit ; nl:de krant=koran ; nl:de kraan=keran
+de:lange=lama ; fr:large=lebar ; nl:lang=panjang, lama ; es:largo=panjang ; pt:largo=lebar ; eo:larĝa=lebar
+de:das Leben=hidup ; nl:leren=belajar ; nl:lezen=membaca ; nl:lenen=meminjam ; nl:het leven=hidup ; de:lernen=belajar
+de:leider=sayangnya ; en:leader=pemimpin ; nl:leiden=memimpin
+de:lieben=mencintai ; nl:liegen=berbohong ; de:das Leben=hidup
+de:machen=membuat ; nl:lachen=tertawa ; fr:mâcher=mengunyah ; nl:maken=membuat
+de:malen=melukis ; en:male=laki-laki ; nl:halen=mengambil ; es:malo=buruk
+de:mieten=menyewa ; nl:meten=mengukur ; nl:moeten=harus ; en:meet=bertemu
+de:müssen=harus ; nl:missen=merindukan, ketinggalan ; en:Miss=merindukan, ketinggalan ; nl:tussen=di antara
+de:neben=di sebelah ; nl:nemen=mengambil ; nl:negen=sembilan
+de:nennen=menyebut ; nl:rennen=berlari ; de:rennen=berlari ; nl:noemen=menyebut
+de:niemand=tidak ada orang ; nl:iemand=seseorang ; nl:niemand=tidak ada orang
+de:offen=terbuka ; en:often=sering ; en:offer=menawarkan
+de:packen=mengemas ; nl:pakken=mengambil ; en:pack=mengemas
+de:parken=parkir ; nl:het varken=babi ; nl:parkeren=parkir
+de:passen=cocok ; fr:se passer=terjadi ; es:pasar=lewat, terjadi ; pt:passar=lewat, lulus ; nl:passen=cocok, mencoba baju ; en:pass=lewat, lulus
+de:planen=merencanakan ; nl:planten=menanam ; en:planet=planet
+de:raten=menebak ; nl:praten=berbicara ; nl:raden=menebak
+de:reiten=naik kuda ; nl:reizen=bepergian ; nl:rijden=mengemudi ; en:write=menulis
+de:sagen=mengatakan ; nl:zagen=menggergaji ; nl:jagen=berburu ; nl:zeggen=mengatakan
+de:sauber=bersih ; en:saucer=alas cangkir ; fr:sauver=menyelamatkan
+de:sauer=asam ; fr:sauter=melompat ; nl:zuur=asam
+de:schade=sayang sekali ; en:shade=keteduhan
+de:scharf=tajam, pedas ; en:scarf=syal ; en:sharp=tajam
+de:schicken=mengirim ; en:chicken=ayam
+de:schneiden=memotong ; nl:scheiden=berpisah ; nl:snijden=memotong
+de:schon=sudah ; nl:schoon=bersih ; de:schön=indah ; nl:de schoen=sepatu
+de:sich vorstellen=memperkenalkan diri ; nl:voorstellen=mengusulkan, memperkenalkan
+de:sofort=segera ; nl:de soort=jenis
+de:sogar=bahkan ; en:sugar=gula
+de:spielen=bermain ; nl:spoelen=membilas ; nl:spelen=bermain
+de:stehen=berdiri ; nl:stelen=mencuri ; nl:staan=berdiri ; nl:de steen=batu
+de:stellen=menaruh ; nl:tellen=menghitung
+de:streng=tegas ; en:strong=kuat ; nl:streng=ketat
+de:stören=mengganggu ; en:store=toko ; nl:sturen=mengirim ; nl:storen=mengganggu
+de:teilen=membagi ; nl:tellen=menghitung ; nl:delen=membagi
+de:verdienen=memperoleh (uang) ; nl:verdwijnen=menghilang ; nl:verdienen=memperoleh (uang)
+de:verpassen=ketinggalan ; nl:verrassen=mengejutkan
+de:verschieben=menunda ; nl:verschillen=berbeda
+de:wecken=membangunkan ; nl:werken=bekerja ; nl:de week=minggu
+de:weich=lembut ; en:which=yang mana ; en:weigh=menimbang
+de:weinen=menangis ; nl:wennen=membiasakan diri ; nl:de wijn=anggur ; nl:huilen=menangis
+de:weiter=terus ; en:waiter=pelayan ; en:writer=penulis
+de:wenig=sedikit ; nl:enig=satu-satunya ; nl:weinig=sedikit
+de:werden=menjadi ; nl:werken=bekerja ; nl:worden=menjadi ; en:word=kata
+de:wissen=tahu ; nl:missen=merindukan ; nl:weten=tahu
+en:Monday=Senin ; eo:mondo=dunia
+en:arrive=tiba ; fr:l’arrivée=kedatangan ; es:arriba=di atas
+en:banana=pisang ; es:la mañana=besok
+en:barber=tukang cukur ; fr:la barbe=janggut ; es:la barba=janggut
+en:blood=darah ; nl:het brood=roti ; nl:het bloed=darah
+en:bored=bosan ; nl:het bord=piring, papan
+en:brain=otak ; nl:bruin=cokelat ; de:braun=cokelat
+en:bread=roti ; nl:breed=lebar ; de:breit=lebar ; de:das Brot=roti
+en:broom=sapu ; nl:de boom=pohon ; de:der Baum=pohon ; nl:de droom=mimpi
+en:carry=membawa ; es:el carro=mobil ; fr:carré=persegi
+en:carrot=wortel ; es:el carro=mobil ; pt:o carro=mobil ; pt:caro=mahal ; es:caro=mahal ; es:claro=tentu
+en:cashier=kasir ; fr:le cahier=buku tulis ; es:el cajero=kasir, ATM ; eo:kajero=buku tulis
+en:chair=kursi ; pt:cair=jatuh ; de:die Schere=gunting
+en:close=menutup ; es:la clase=kelas ; fr:la chose=benda
+en:corner=sudut ; es:correr=berlari
+en:course=kursus ; fr:les courses=belanja ; fr:le cours=pelajaran
+en:cover=menutupi ; es:comer=makan ; pt:comer=makan
+en:dinner=makan malam ; fr:donner=memberi ; es:el dinero=uang ; fr:le dîner=makan malam
+en:donkey=keledai ; nl:donker=gelap
+en:dragon=naga ; nl:dragen=membawa, memakai
+en:eleven=sebelas ; fr:l’élève=murid
+en:equal=sama ; pt:qual=yang mana ; es:igual=sama
+en:fairy=peri ; fr:faire=melakukan
+en:farmer=petani ; fr:fermer=menutup
+en:father=ayah ; fr:se fâcher=marah
+en:fever=demam ; fr:rêver=bermimpi ; fr:fêter=merayakan
+en:forget=lupa ; fr:la forêt=hutan ; en:forest=hutan
+en:fresh=segar ; es:la fresa=stroberi ; nl:fris=segar ; en:fries=kentang goreng
+en:garden=kebun ; fr:garder=menyimpan, menjaga ; fr:le gardien=penjaga
+en:gentle=lembut ; es:la gente=orang-orang ; es:gentil=ramah
+en:glass=kaca, gelas ; fr:la glace=es krim ; nl:het glas=gelas
+en:globe=bola dunia ; es:el globo=balon
+en:grade=nilai, tingkat ; es:el grado=derajat ; es:grande=besar
+en:grape=anggur ; nl:de grap=lelucon ; fr:grave=parah
+en:guitar=gitar ; es:gritar=berteriak
+en:heaven=surga ; nl:de haven=pelabuhan
+en:knife=pisau ; nl:de knie=lutut ; en:knee=lutut
+en:leave=pergi, meninggalkan ; es:la llave=kunci ; pt:leve=ringan
+en:lemon=lemon ; es:el león=singa ; tl:leon=singa ; fr:la leçon=pelajaran ; es:el limón=lemon ; fr:le lion=singa
+en:listen=mendengarkan ; fr:la liste=daftar ; en:list=daftar
+en:manager=manajer ; fr:manger=makan ; fr:le ménage=pekerjaan rumah
+en:month=bulan ; eo:monto=gunung ; en:mouth=mulut ; en:mountain=gunung
+en:movie=film ; eo:movi=menggerakkan ; en:move=bergerak, pindah
+en:music=musik ; es:el músico=musisi ; es:la música=musik
+en:never=tidak pernah ; es:nevar=turun salju ; pt:a neve=salju ; fr:le neveu=keponakan laki-laki
+en:niece=keponakan perempuan ; es:la nieve=salju ; fr:la pièce=ruangan, koin
+en:noise=kebisingan ; pt:a noite=malam ; fr:la noix=kenari
+en:palace=istana ; fr:la place=alun-alun ; es:el palacio=istana
+en:pants=celana ; fr:les gants=sarung tangan ; fr:le pantalon=celana
+en:paper=kertas ; nl:de peper=merica ; en:pepper=merica ; es:la papa=kentang ; fr:payer=membayar
+en:person=orang ; es:perdón=maaf ; fr:la personne=tidak ada orang
+en:player=pemain ; es:la playera=kaos ; es:la playa=pantai
+en:polite=sopan ; nl:de politie=polisi ; fr:poli=sopan
+en:public=publik ; es:el público=penonton ; fr:le public=penonton
+en:queen=ratu ; es:quién=siapa ; en:quiet=tenang
+en:razor=pisau cukur ; es:la razón=alasan
+en:recorder=perekam ; es:recordar=ingat
+en:river=sungai ; fr:l’hiver=musim dingin ; fr:rêver=bermimpi ; fr:la rivière=sungai
+en:sauce=saus ; pt:a saúde=kesehatan
+en:school=sekolah ; nl:schoon=bersih
+en:second=kedua, detik ; fr:la seconde=detik ; es:el segundo=detik ; es:seguido=sering
+en:silly=konyol ; es:la silla=kursi
+en:since=sejak ; fr:le singe=monyet ; fr:mince=kurus ; de:singen=menyanyi
+en:singing=bernyanyi ; tl:singsing=cincin ; tl:sining=seni
+en:story=cerita ; nl:de storm=badai ; en:store=toko
+en:stranger=orang asing ; fr:l’étranger=luar negeri ; en:strange=aneh
+en:sugar=gula ; es:jugar=bermain ; es:el lugar=tempat ; tl:sugat=luka ; tl:lugar=tempat
+en:taste=rasa ; fr:la tante=bibi ; fr:la tasse=cangkir
+en:tired=lelah ; fr:tirer=menarik
+en:tower=menara ; es:toser=batuk
+en:until=sampai ; es:útil=berguna ; pt:útil=berguna
+en:watch=jam tangan, menonton ; fr:le match=pertandingan
+en:woman=wanita ; fr:le roman=novel ; de:der Roman=novel
+en:voice=suara ; fr:la voie=jalur ; fr:voici=inilah
+eo:abelo=lebah ; es:el abuelo=kakek ; pt:o cabelo=rambut ; es:la abeja=lebah
+eo:avino=nenek ; es:el vino=anggur ; pt:o avião=pesawat
+eo:bonega=sangat baik ; pt:a boneca=boneka ; id:boneka=boneka
+eo:cerbo=otak ; es:el cerdo=babi ; eo:cervo=rusa ; pt:o cérebro=otak
+eo:certe=pasti ; pt:certo=benar
+eo:direkto=arah ; es:directo=langsung
+eo:eksperto=pakar ; pt:esperto=pintar ; en:expert=pakar
+eo:faldi=melipat ; es:la falda=rok
+eo:forko=garpu ; en:fork=garpu ; en:pork=daging babi
+eo:frago=stroberi ; pt:o frango=ayam ; pt:fraco=lemah
+eo:frato=saudara laki-laki ; pt:o prato=piring, hidangan
+eo:fundo=dasar ; es:el mundo=dunia ; pt:fundo=dalam ; eo:hundo=anjing
+eo:korto=halaman ; es:corto=pendek ; pt:curto=pendek
+eo:laŭta=keras (suara) ; es:la flauta=seruling
+eo:libro=buku ; es:libre=bebas ; fr:libre=bebas ; fr:le livre=buku ; pt:livre=bebas ; pt:o livro=buku ; es:el libro=buku ; tl:libre=gratis
+eo:litero=huruf ; es:el litro=liter ; es:ligero=ringan ; fr:le litre=liter
+eo:longa=panjang ; pt:longe=jauh
+eo:mantelo=mantel ; es:el mantel=taplak meja ; id:mantel=mantel
+eo:mielo=madu ; es:el miedo=ketakutan ; es:el hielo=es ; es:la miel=madu ; es:el cielo=langit
+eo:nombro=jumlah ; es:el nombre=nama ; pt:o nome=nama ; fr:le nom=nama
+eo:oferti=menawarkan ; es:la oferta=obral, tawaran
+eo:pordo=pintu ; pt:o porto=pelabuhan ; pt:a porta=pintu ; es:el puerto=pelabuhan ; es:la puerta=pintu
+eo:premio=hadiah ; es:el precio=harga ; pt:o prédio=gedung
+eo:regulo=aturan ; es:el regalo=hadiah ; es:la regla=aturan
+eo:sabato=Sabtu ; pt:o sapato=sepatu ; pt:o sábado=Sabtu
+eo:sango=darah ; es:sano=sehat ; es:la sangre=darah ; fr:le sang=darah
+eo:socio=masyarakat ; es:sucio=kotor ; pt:o suco=jus
+eo:stelo=bintang ; es:el suelo=tanah, lantai ; pt:o selo=prangko ; es:el cielo=langit
+eo:tempo=waktu ; es:el templo=kuil ; pt:o templo=kuil
+eo:trista=sedih ; es:el turista=turis ; pt:trinta=tiga puluh ; es:triste=sedih
+eo:violo=violet ; pt:o violão=gitar ; es:el violín=biola
+eo:vorto=kata ; pt:o porto=pelabuhan ; de:das Wort=kata
+es:Japón=Jepang ; fr:le jambon=ham ; es:el jabón=sabun ; es:el jamón=ham ; fr:le Japon=Jepang ; tl:hapon=sore
+es:a veces=kadang-kadang ; pt:vocês=kalian ; pt:às vezes=kadang-kadang
+es:abrir=membuka ; es:abril=April ; pt:abrir=membuka ; pt:abril=April
+es:angosto=sempit ; es:agosto=Agustus
+es:apagar=mematikan ; pt:pagar=membayar ; es:pagar=membayar ; pt:apagar=mematikan, menghapus
+es:bailar=menari ; pt:baixar=mengunduh, menurunkan ; es:bajar=turun
+es:beber=minum ; fr:le bébé=bayi ; pt:o bebê=bayi ; es:el bebé=bayi
+es:buscar=mencari ; pt:buscar=menjemput, mencari
+es:caliente=panas ; pt:o cliente=pelanggan ; pt:quente=panas
+es:casado=menikah ; pt:cansado=lelah ; es:cansado=lelah
+es:cerrado=tutup ; pt:errado=salah ; pt:fechado=tutup ; es:la fecha=tanggal ; pt:fechar=menutup
+es:cinco=lima ; pt:o cinto=ikat pinggang ; pt:cinco=lima ; es:el cinturón=ikat pinggang
+es:cortar=memotong ; es:contar=menghitung ; es:corto=pendek ; pt:morto=mati
+es:coser=menjahit ; es:comer=makan
+es:decir=berkata ; fr:le désir=keinginan ; fr:dire=berkata
+es:dejar=membiarkan, meninggalkan ; fr:déjà=sudah
+es:disculpe=permisi ; pt:desculpe=maaf
+es:dónde=di mana ; fr:le monde=dunia ; pt:onde=di mana
+es:el banco=bank ; pt:branco=putih ; es:blanco=putih ; es:el barco=kapal ; pt:o barco=perahu ; es:la banca=bangku
+es:el billete=uang kertas ; fr:le billet=tiket ; es:el boleto=tiket
+es:el campo=ladang, pedesaan ; tl:kampo=perkemahan ; es:el campamento=perkemahan ; pt:o casamento=pernikahan
+es:el cerdo=babi ; pt:cedo=pagi-pagi ; pt:certo=benar
+es:el chile=cabai ; en:child=anak
+es:el chofer=sopir ; pt:chover=turun hujan
+es:el color=warna ; pt:o calor=panas ; es:el calor=panas ; pt:a cor=warna
+es:el correo=surel, pos ; pt:correr=berlari ; pt:o correio=kantor pos
+es:el cuadro=lukisan ; pt:o quadro=papan tulis, lukisan ; es:cuatro=empat ; pt:quatro=empat
+es:el cuarto=kamar ; pt:curto=pendek
+es:el diente=gigi ; pt:doente=sakit ; pt:o dente=gigi
+es:el esposo=suami ; es:la esposa=istri ; pt:a esposa=istri
+es:el estudio=ruang kerja, studio ; pt:o estádio=stadion
+es:el evento=acara ; pt:o vento=angin
+es:el gallo=ayam jantan ; es:el gato=kucing ; es:la galleta=biskuit
+es:el hambre=lapar ; fr:la chambre=kamar ; es:el hombre=pria ; es:el hombro=bahu
+es:el lugar=tempat ; pt:alugar=menyewa ; pt:ligar=menelepon, menyalakan
+es:el lápiz=pensil ; fr:le lapin=kelinci ; fr:le tapis=karpet ; pt:o lápis=pensil
+es:el material=bahan ; pt:a matéria=mata pelajaran ; es:la materia=mata pelajaran ; fr:le matériau=bahan
+es:el norte=utara ; pt:a noite=malam ; pt:a sorte=keberuntungan ; pt:o norte=utara ; es:la noche=malam
+es:el novio=pacar laki-laki ; pt:novo=baru ; pt:o navio=kapal ; es:nuevo=baru
+es:el oeste=barat ; pt:este=ini ; pt:o leste=timur ; es:el este=timur ; pt:o oeste=barat
+es:el parque=taman ; pt:porque=karena ; es:porque=karena ; fr:la barque=perahu
+es:el pasto=rumput ; pt:o passo=langkah ; es:el pato=bebek ; es:el plato=piring ; es:el patio=halaman
+es:el perro=anjing ; tl:pero=tetapi ; es:pero=tetapi ; pt:perto=dekat
+es:el pintor=pelukis ; tl:pinto=pintu ; id:pintu=pintu
+es:el pollo=ayam ; tl:polo=kemeja ; es:el polvo=debu
+es:el puente=jembatan ; pt:o pente=sisir ; es:el peine=sisir
+es:el sabor=rasa ; pt:saber=tahu ; es:saber=tahu ; tl:sabon=sabun ; pt:o sabor=rasa
+es:el sobre=amplop ; es:sobre=tentang, di atas ; pt:pobre=miskin ; es:pobre=miskin ; tl:sobre=amplop, terlalu ; fr:sombre=gelap
+es:el texto=teks ; pt:o teto=langit-langit ; es:el techo=atap ; es:el té=teh
+es:el vuelo=penerbangan ; fr:le vélo=sepeda ; fr:le vol=penerbangan
+es:juntar=mengumpulkan ; pt:o jantar=makan malam
+es:la bolsa=tas ; pt:a bola=bola ; pt:o bolso=saku ; tl:bulsa=saku ; pt:a bolsa=tas
+es:la cabra=kambing ; pt:a cobra=ular ; es:la cebra=zebra
+es:la calle=jalan ; fr:calme=tenang
+es:la carne=daging ; fr:la carte=kartu ; pt:a carne=daging ; fr:le carnet=buku catatan
+es:la cocina=dapur ; pt:a cozinha=dapur ; pt:a colina=bukit ; fr:la cousine=sepupu perempuan ; en:cousin=sepupu
+es:la escoba=sapu ; pt:a escola=sekolah ; pt:a escova=sikat
+es:la frente=dahi ; fr:trente=tiga puluh
+es:la gente=orang-orang ; pt:o dente=gigi
+es:la información=informasi ; fr:les informations=berita ; es:la informática=ilmu komputer
+es:la lancha=perahu motor ; pt:o lanche=camilan ; en:lunch=makan siang
+es:la leche=susu ; fr:la pêche=persik
+es:la lista=daftar ; es:la vista=pemandangan ; pt:a visita=kunjungan, tamu ; es:la visita=kunjungan ; es:listo=siap
+es:la noche=malam ; fr:la poche=saku
+es:la pluma=pulpen ; tl:luma=lama (usang)
+es:la salida=pintu keluar ; pt:a salada=salad ; tl:salita=kata
+es:la silla=kursi ; tl:sila=mereka
+es:la talla=ukuran baju ; fr:la taille=ukuran baju, pinggang ; en:tall=tinggi
+es:la tarea=pekerjaan rumah ; pt:a tarefa=tugas
+es:las medias=stoking ; tl:medyas=kaus kaki
+es:lavar=mencuci ; pt:levar=membawa ; es:llevar=membawa ; fr:laver=mencuci ; fr:lever=mengangkat ; pt:lavar=mencuci
+es:lento=lambat ; pt:o lenço=saputangan ; es:los lentes=kacamata
+es:mandar=mengirim, menyuruh ; pt:o andar=berjalan
+es:mentir=berbohong ; es:sentir=merasa ; fr:mentir=berbohong ; fr:sentir=merasa, berbau ; pt:sentir=merasa
+es:mirar=melihat ; pt:morar=tinggal ; pt:virar=berbelok
+es:morado=ungu ; pt:o morador=penghuni ; es:mojado=basah
+es:nacer=lahir ; fr:nager=berenang ; es:nadar=berenang
+es:nueve=sembilan ; pt:a neve=salju ; es:nuevo=baru ; es:la nieve=salju
+es:particular=khusus, pribadi ; pt:participar=ikut serta
+es:pasear=berjalan-jalan ; es:pasar=lewat ; pt:passear=berjalan-jalan
+es:pedir=meminta, memesan ; pt:medir=mengukur ; es:perder=kehilangan ; pt:pedir=meminta, memesan
+es:pensar=berpikir ; pt:pesar=menimbang ; es:pesar=menimbang ; pt:pensar=berpikir
+es:presentar=memperkenalkan ; pt:presentear=memberi hadiah ; pt:apresentar=memperkenalkan
+es:rentar=menyewa ; pt:sentar=duduk ; fr:rentrer=pulang
+es:sacar=mengeluarkan ; pt:sarar=sembuh ; es:secar=mengeringkan
+es:siempre=selalu ; tl:siyempre=tentu saja ; pt:sempre=selalu
+es:soñar=bermimpi ; es:sonar=berbunyi ; pt:soar=terdengar
+es:tocar=menyentuh, memainkan (alat musik) ; pt:trocar=mengganti, menukar ; es:tomar=mengambil, minum
+es:un poco=sedikit ; pt:o porco=babi
+es:venir=datang ; fr:tenir=memegang ; fr:venir=datang ; es:tener=punya
+es:volar=terbang ; es:volver=kembali ; fr:voler=terbang, mencuri ; pt:voltar=kembali ; pt:voar=terbang
+es:único=satu-satunya ; pt:único=unik, satu-satunya ; en:unique=unik
+fr:acheter=membeli ; nl:achter=di belakang ; nl:achteruit=mundur
+fr:après=setelah ; nl:het adres=alamat ; tr:adres=alamat
+fr:chauve=botak ; fr:chaud=panas ; pt:a chave=kunci
+fr:demain=besok ; pt:demais=terlalu
+fr:depuis=sejak ; pt:depois=kemudian ; es:después=kemudian
+fr:décorer=menghias ; pt:decorar=menghafal, menghias
+fr:faire=melakukan ; tr:fare=tikus
+fr:frisé=keriting ; nl:fris=segar
+fr:la boîte=kotak ; fr:boire=minum
+fr:la fleur=bunga ; nl:de kleur=warna ; fr:la couleur=warna
+fr:la forme=bentuk ; pt:a fome=lapar ; fr:la femme=wanita, istri
+fr:la fraise=stroberi ; pt:a frase=kalimat ; fr:la phrase=kalimat
+fr:la porte=pintu ; pt:a ponte=jembatan ; fr:le pont=jembatan
+fr:la sortie=pintu keluar ; pt:a sorte=keberuntungan
+fr:la table=meja ; tr:tablo=lukisan, tabel
+fr:la tasse=cangkir ; pt:a tosse=batuk
+fr:la veste=jaket ; tl:bestida=gaun ; pt:o vestido=gaun ; en:vest=rompi
+fr:le balai=sapu ; pt:a bala=permen, peluru
+fr:le bruit=kebisingan ; nl:het fruit=buah ; fr:le fruit=buah
+fr:le chiffre=angka ; pt:o chifre=tanduk
+fr:le garçon=anak laki-laki ; pt:o garçom=pelayan ; tr:garson=pelayan
+fr:le matin=pagi ; tr:metin=teks
+fr:le passager=penumpang ; pt:a passagem=tiket ; es:el pasajero=penumpang
+fr:le souvenir=kenangan, oleh-oleh ; nl:het souvenir=suvenir ; fr:se souvenir=ingat ; id:suvenir=oleh-oleh
+fr:le verre=gelas, kaca ; fr:vert=hijau ; pt:verde=hijau ; fr:vers=menuju
+fr:l’année=tahun ; tr:anne=ibu
+fr:l’huile=minyak ; nl:huilen=menangis
+fr:malade=sakit ; nl:de salade=salad
+fr:minuit=tengah malam ; nl:de minuut=menit
+fr:ouvrir=membuka ; pt:ouvir=mendengar ; es:oír=mendengar
+fr:peser=menimbang ; nl:de peer=pir
+fr:sortir=keluar ; pt:sorrir=tersenyum ; es:sonreír=tersenyum
+fr:trois=tiga ; nl:trots=bangga
+fr:une fois=satu kali ; fr:froid=dingin
+fr:où=di mana ; fr:ou=atau ; en:or=atau ; fr:l’or=emas
+fr:le cheval=kuda ; fr:les cheveux=rambut
+fr:quitter=meninggalkan ; en:quit=berhenti
+fr:joli=cantik ; en:jolly=riang
+fr:la pièce=ruangan, koin ; en:piece=potongan
+es:el vaso=gelas ; en:vase=vas
+es:luego=nanti, kemudian ; pt:logo=segera
+tl:kaya=mampu, kaya kemampuan ; id:kaya=kaya ; tl:mayaman=kaya
+tl:tamad=malas ; id:tamat=selesai
+tl:buhay=hidup ; id:buaya=buaya ; tl:buwaya=buaya
+tl:kanin=nasi ; id:kain=kain
+tr:en=paling ; en:in=di dalam ; tr:ev=rumah
+tr:kalem=pena ; id:kalem=tenang ; en:calm=tenang
+tr:sakız=permen karet ; id:sakit=sakit ; tl:sakit=sakit
+tr:bal=madu ; en:ball=bola
+ru:время=waktu ; ru:погода=cuaca ; ru:год=tahun
+ru:час=jam ; ru:часы=jam tangan ; ru:часто=sering
+ru:понедельник=Senin ; ru:неделя=minggu ; ru:воскресенье=Minggu
+ru:красный=merah ; ru:красивый=indah
+ko:애인=kekasih ; zh:爱人=suami atau istri
+ko:대학=perguruan tinggi ; ja:大学=universitas ; zh:大学=universitas
+ko:편지=surat ; zh:信=surat ; zh:便=mudah
+ko:식당=rumah makan ; zh:食堂=kantin ; ja:食堂=kantin, rumah makan
+ko:동생=adik ; ja:弟=adik laki-laki ; zh:弟弟 / 弟=adik laki-laki
+ko:책상=meja belajar ; zh:桌子=meja ; ja:机=meja
+ja:娘=anak perempuan ; zh:姑娘=gadis
+zh:吃=makan ; zh:喝=minum ; zh:渴=haus
+zh:机会=kesempatan ; ja:機械=mesin ; ja:機会=kesempatan
+ko:공부하다=belajar ; zh:功夫=waktu luang, kungfu
+ko:수도=ibu kota ; ja:水道=saluran air
+ko:공사=proyek bangunan ; zh:公司=perusahaan
+ko:대회=lomba ; zh:大会=rapat umum
+ko:출장=perjalanan dinas ; ja:出場=tampil bertanding ; zh:出差=perjalanan dinas
+ko:식물=tanaman ; zh:食物=makanan ; zh:植物=tanaman
+ko:수입=impor ; zh:收入=penghasilan ; ja:収入=penghasilan
+ko:통화=percakapan telepon ; ja:通貨=mata uang
+ko:장소=tempat ; ja:長所=kelebihan ; ja:場所=tempat
+ko:사고=kecelakaan ; zh:思考=berpikir ; ja:事故=kecelakaan ; zh:事故=kecelakaan ; zh:故事=cerita
+ko:지도=peta ; zh:知道=tahu ; ja:指導=bimbingan ; zh:地图=peta
+ko:정원=taman rumah ; ja:定員=kapasitas ; ja:庭=taman rumah
+ko:의자=kursi ; ja:医者=dokter ; zh:椅子=kursi
+ko:사전=kamus ; ja:事前に=sebelumnya ; zh:词典=kamus
+ko:시장=pasar ; zh:市长=wali kota ; zh:市场=pasar
+ko:사장=bos ; ja:社長=direktur utama ; zh:市长=wali kota
+ko:유리=kaca ; ja:有利=menguntungkan
+ko:회장=ketua ; ja:会場=tempat acara
+ko:기타=gitar ; zh:其他=lainnya ; zh:吉他=gitar
+ko:배경=latar belakang ; zh:北京=Beijing ; zh:背景=latar belakang
+ko:무료=gratis ; zh:无聊=membosankan ; ja:無料=gratis
+ko:자주=sering ; zh:自主=mandiri
+en:alarming=mengkhawatirkan ; de:der Alarm=alarm ; en:alarm=alarm
+de:der Befall=serangan hama ; en:befall=menimpa
+en:cache=cache ; fr:caché=tersembunyi
+en:column=kolom ; nl:de column=kolom opini
+en:engagement=pertunangan ; de:das Engagement=komitmen
+en:fair=adil, cerah ; fr:faire=melakukan
+de:historisch=historis ; nl:historisch=bersejarah
+de:der Master=magister ; nl:de meester=guru laki-laki
+en:order=memesan ; es:la orden=perintah ; de:der Orden=ordo, medali
+en:policy=kebijakan ; de:die Polizei=polisi ; tr:politika=politik, kebijakan
+en:prairie=padang rumput luas ; fr:la prairie=padang rumput
+en:purpose=tujuan ; fr:proposer=mengusulkan ; en:propose=mengusulkan
+de:das Rezept=resep ; nl:de receptie=resepsi, resepsionis ; en:receipt=kuitansi ; en:recipe=resep masak ; nl:het recept=resep
+en:support=mendukung ; fr:supporter=menanggung, tahan
+es:el tipo=jenis ; en:tip=tip, ujung ; en:type=mengetik, jenis
+fr:traîner=menyeret ; de:der Trainer=pelatih
+en:vacancy=lowongan ; fr:les vacances=liburan ; es:las vacaciones=liburan ; es:la vacante=lowongan
+de:anlocken=memikat ; en:unlock=membuka kunci
+de:beharrlich=gigih ; nl:behoorlijk=layak, lumayan
+de:belegen=membuktikan ; nl:beleggen=berinvestasi ; nl:belagen=menyerang
+de:das Klosett=toilet ; es:el clóset=lemari ; en:closet=lemari
+de:das Konzept=konsep ; en:concept=konsep ; es:el concierto=konser
+de:das Kuvert=amplop ; en:covert=tersembunyi
+de:das Kapitel=bab ; en:capital=ibu kota, modal ; en:chapter=bab
+de:das Labor=laboratorium ; en:labor=kerja, tenaga kerja
+de:das Ressort=bidang, departemen ; en:resort=resor
+de:der Becher=gelas, cangkir ; nl:de beker=cangkir ; nl:de bakker=tukang roti
+de:der Cartoon=kartun ; nl:het karton=karton ; en:carton=kotak karton ; en:cartoon=kartun ; ru:картон=karton ; ru:картина=lukisan
+de:der Konzern=grup perusahaan ; en:concern=kekhawatiran ; en:concert=konser ; de:das Konzert=konser
+de:der Krimi=cerita detektif ; en:crime=kejahatan
+de:der Laster=truk ; nl:lasteren=memfitnah
+de:der Genuss=kenikmatan ; nl:genezen=sembuh ; de:genießen=menikmati ; nl:genieten=menikmati
+de:der Vorschlag=usulan ; nl:het verslag=laporan
+de:die Ansicht=pandangan ; nl:het inzicht=wawasan
+de:die Fracht=muatan ; nl:de fractie=fraksi
+de:die Freude=kegembiraan ; en:fraud=penipuan ; nl:de vreugde=kegembiraan
+de:die Kammer=bilik ; nl:de kamer=kamar ; nl:de kommer=kesusahan ; de:der Kummer=kesedihan
+de:die Kontrolle=pemeriksaan ; nl:de controle=pemeriksaan ; ru:контроль=pengawasan
+de:die Situation=situasi ; en:citation=kutipan ; fr:la citation=kutipan
+de:eigensinnig=keras kepala ; nl:eigenzinnig=punya kemauan sendiri
+de:geistig=mental, rohani ; nl:geestig=jenaka ; nl:geestelijk=rohani
+de:gemeinsam=bersama ; nl:gemeenzaam=akrab, santai ; nl:gemeenschappelijk=bersama
+de:das Gehör=pendengaran ; de:gehören=milik ; nl:het gehoor=pendengaran
+de:kurios=aneh ; en:curious=penasaran ; es:curioso=penasaran ; fr:curieux=penasaran
+de:sachlich=objektif ; nl:zakelijk=bisnis ; en:sacred=suci
+de:sich beschweren=mengeluh ; nl:bezweren=bersumpah, meyakinkan ; nl:bezwaren=membebani
+de:sonnig=cerah ; nl:zinnig=masuk akal ; nl:zonnig=cerah
+de:vergeblich=sia-sia ; nl:vergeeflijk=dapat dimaafkan
+de:verwenden=menggunakan ; nl:verwennen=memanjakan ; nl:verwonden=melukai
+de:verweilen=singgah ; nl:vervelen=membosankan
+de:verständigen (sich)=memberi tahu ; nl:verstandig=bijaksana ; de:verständlich=dapat dipahami
+de:würdigen=menghargai ; nl:vaardig=terampil
+de:das Mittel=alat, sarana ; nl:het middel=alat, pinggang ; en:middle=tengah
+en:abandon=meninggalkan ; fr:abandonner=menyerah, meninggalkan
+en:access=akses ; en:excess=kelebihan ; de:der Exzess=perbuatan berlebihan
+en:adapt=beradaptasi ; en:adopt=mengadopsi ; es:adaptar=menyesuaikan
+en:affect=memengaruhi ; en:effect=efek ; nl:het effect=efek
+en:advocate=menganjurkan ; nl:de advocaat=pengacara ; es:el abogado=pengacara ; nl:de avocado=alpukat
+en:apology=permintaan maaf ; nl:de apologie=pembelaan
+en:brand=merek ; nl:de brand=kebakaran
+fr:brusque=mendadak ; nl:bruusk=kasar
+en:cherish=menyayangi ; en:cherry=ceri
+en:cite=mengutip ; es:la cita=janji temu, kutipan
+en:collect=mengumpulkan ; nl:de collectie=koleksi
+en:commodity=komoditas ; es:cómodo=nyaman
+en:complement=melengkapi ; de:das Kompliment=pujian
+en:conform=menyesuaikan diri ; en:confirm=mengonfirmasi ; fr:confirmer=mengonfirmasi ; eo:konformi=sesuai
+en:consent=persetujuan ; es:consentir=memanjakan, mengizinkan ; de:der Konsens=konsensus
+en:council=dewan ; en:counsel=nasihat, penasihat hukum ; fr:le conseil=nasihat, dewan ; es:el consejo=nasihat ; en:conceal=menyembunyikan
+en:dependence=ketergantungan ; fr:la dépendance=kecanduan, ketergantungan
+en:divert=mengalihkan ; pt:divertir-se=bersenang-senang
+en:drug=obat, narkoba ; nl:droog=kering
+en:faculty=staf pengajar ; es:la facultad=fakultas
+en:firm=perusahaan, kokoh ; es:firmar=menandatangani ; fr:fermer=menutup
+en:ignore=mengabaikan ; fr:ignorer=tidak tahu, mengabaikan ; es:ignorar=mengabaikan, tidak tahu
+en:introduce=memperkenalkan ; fr:introduire=memasukkan
+en:novel=novel ; fr:la nouvelle=berita, cerita pendek
+en:notice=memperhatikan ; es:la noticia=berita ; pt:a notícia=berita
+en:parents=orang tua ; es:el pariente=kerabat ; fr:les parents=orang tua, kerabat ; pt:o parente=kerabat ; pt:os pais=orang tua
+en:pull=menarik ; pt:pular=melompat ; en:push=mendorong
+en:quiet=tenang ; fr:quitter=meninggalkan
+en:rapport=hubungan baik ; nl:het rapport=laporan, rapor
+en:record=merekam, rekor ; es:recordar=ingat
+en:resign=mengundurkan diri ; de:resignieren=pasrah ; en:resignation=pengunduran diri ; de:die Resignation=kepasrahan
+en:robe=jubah ; es:robar=mencuri ; fr:la robe=gaun ; en:rob=merampok
+en:salary=gaji ; es:salir=keluar ; fr:sale=kotor
+en:suggest=menyarankan ; de:suggerieren=memberi kesan, menyiratkan
+en:suit=setelan jas ; fr:suivre=mengikuti
+en:trait=sifat ; fr:le traité=perjanjian
+en:translate=menerjemahkan ; es:trasladar=memindahkan
+en:trolley=troli ; de:der Trolley=koper beroda
+en:ultimate=terakhir, paling akhir ; es:últimamente=akhir-akhir ini ; en:ultimately=pada akhirnya
+nl:bedingen=mensyaratkan ; de:bedingen=menyebabkan, mensyaratkan
+nl:betrachten=menjalankan ; de:betrachten=mengamati
+nl:brutaal=kurang ajar ; en:brutal=kejam
+nl:penibel=genting ; de:penibel=sangat teliti
+nl:verlaten=meninggalkan ; de:verlassen=meninggalkan ; de:verletzen=melukai
+nl:vies=kotor ; de:fies=jahat
+nl:de map=map ; en:map=peta ; de:die Mappe=map
+pt:a borracha=penghapus, karet ; es:borracho=mabuk
+pt:a mensalidade=uang kuliah bulanan ; es:la mensualidad=cicilan bulanan
+pt:o intervalo=waktu istirahat ; en:interval=selang waktu
+pt:as férias=liburan ; pt:a feira=pasar terbuka
+ru:интеллигент=orang terpelajar ; en:intelligent=cerdas ; de:intelligent=cerdas
+ru:металл=logam ; ru:метель=badai salju ; en:metal=logam
+ru:стрела=anak panah ; ru:стена=dinding
+ru:характер=watak ; en:character=tokoh, watak
+ru:штраф=denda ; de:die Strafe=hukuman ; nl:de straf=hukuman
+ru:базилик=kemangi ; en:basilica=basilika
+ru:анкета=formulir ; tr:anket=survei ; nl:de enquête=survei
+tr:hafıza=ingatan ; id:hafiz=penghafal Al-Qur'an
+tr:rahat=nyaman ; id:rehat=istirahat
+tr:ceza=hukuman ; id:jaza=balasan
+tr:müdür=direktur ; id:mudir=kepala pesantren ; ar:مُدِير=direktur
+tr:tamam=baik, oke ; id:tamam=selesai
+tr:tarih=tanggal, sejarah ; id:tarikh=penanggalan ; ar:تَارِيخ=tanggal, sejarah
+tr:sahip=pemilik ; id:sahib=sahabat
+tr:zarf=amplop, kata keterangan ; id:zarf=wadah ; ar:ظَرْف=amplop
+ar:صَحِيفَة=koran ; id:sahifah=lembaran ; tr:sayfa=halaman
+ar:عِلْم=ilmu ; ar:عَالَم=dunia ; id:alim=saleh ; id:alam=alam
+ar:مَدْرَسَة=sekolah ; id:madrasah=madrasah
+ar:مَكْتَبَة=perpustakaan, toko buku ; ar:مَكْتَب=kantor, meja
+ar:وَقْت=waktu ; ar:وَقَفَ=berhenti ; id:wakaf=wakaf
+ar:كَلِمَة=kata ; id:kalimat=kalimat ; ar:جُمْلَة=kalimat ; id:jumlah=jumlah
+ar:حَرَكَة=gerakan ; id:harkat=martabat ; tr:hareket=gerakan
+ar:سِيَاسَة=politik ; id:siasat=siasat ; tr:siyaset=politik
+ar:جَامِعَة=universitas ; id:jemaah=jemaah
+tl:balita=berita ; id:balita=balita ; id:berita=berita
+tl:binata=pemuda ; id:binatang=binatang
+tl:pangulo=presiden ; id:penghulu=penghulu
+tl:ulam=lauk ; id:ulam=lalapan
+tl:ulan=hujan ; id:bulan=bulan
+tl:utak=otak ; id:otak=otak ; tl:utang=utang
+zh:得意=bangga diri ; ja:得意=mahir
+ja:郵便=pos ; zh:方便=praktis
+zh:预订=memesan ; ja:予定=rencana ; ko:예정=rencana
+zh:过去=masa lalu ; ja:過去=masa lalu ; ko:과거=masa lalu ; zh:科举=ujian negara kekaisaran
+zh:颜色=warna ; zh:脸色=rona wajah
+zh:处分=menghukum (disiplin) ; ja:処分=membuang, membereskan
+zh:中毒=keracunan ; ko:중독=kecanduan, keracunan
+zh:引导=membimbing ; ko:인도=trotoar
+zh:寒流=gelombang dingin ; ko:한류=gelombang budaya Korea
+zh:游行=berparade ; ko:유행=mode yang sedang ramai ; ja:流行=mode yang sedang ramai ; zh:流行=sedang populer
+zh:大事=peristiwa besar ; ko:대사=dialog, duta besar ; zh:大使=duta besar ; ja:大使=duta besar
+zh:感想=kesan ; ko:감상=menikmati karya seni ; ja:感想=kesan
+zh:经费=dana ; ko:경비=biaya, penjagaan ; ja:警備=penjagaan ; ja:経費=biaya
+zh:驾驶=mengemudikan ; ko:가사=lirik lagu ; ja:家事=pekerjaan rumah
+zh:机构=lembaga ; ko:기구=peralatan, lembaga
+zh:器官=organ tubuh ; ko:기관=lembaga, organ tubuh
+zh:建造=membangun ; ko:건조=kering ; ja:乾燥=kering
+zh:夸张=berlebihan ; ko:과장=kepala seksi
+zh:国画=lukisan tradisional Tiongkok ; ko:국화=bunga krisan
+zh:凝视=menatap ; ko:응시=mengikuti ujian
+zh:自愿=sukarela ; ko:자원=sumber daya ; zh:资源=sumber daya ; ja:資源=sumber daya
+zh:正义=keadilan ; ko:정의=definisi, keadilan
+zh:专制=otoriter ; ko:전제=prasyarat ; zh:前提=prasyarat
+zh:延期=menunda ; ko:연기=asap, akting, penundaan
+zh:技能=keterampilan ; ko:기능=fungsi ; ja:機能=fungsi ; zh:功能=fungsi
+zh:鉴定=menilai ; ko:감정=emosi ; ja:感情=emosi ; zh:感情=perasaan
+zh:早期=tahap awal ; ko:조기=dini ; zh:早起=bangun pagi
+zh:壮观=megah ; ko:장관=menteri, pemandangan megah
+zh:现象=fenomena ; ko:현상=fenomena ; zh:现状=keadaan sekarang ; ja:現象=fenomena
+zh:注意=memperhatikan ; ko:주의=perhatian, paham ; ja:注意=perhatian
+zh:意志=kemauan ; zh:意识=kesadaran ; ko:의식=kesadaran, upacara ; ja:意識=kesadaran ; ja:儀式=upacara
+ko:배구=bola voli ; ja:俳句=puisi haiku ; zh:排球=bola voli
+ko:보도=pemberitaan ; ja:歩道=trotoar ; zh:报道=pemberitaan
+ko:신사=pria terhormat ; ja:神社=kuil Shinto
+ko:입장=posisi, pendirian ; ja:入場=masuk ; ja:立場=posisi, pendirian
+ko:주식=saham ; ja:昼食=makan siang
+ko:지급=pembayaran ; ja:至急=segera
+ko:회화=percakapan ; ja:会話=percakapan ; ja:絵画=lukisan
+ko:장식=hiasan ; ja:葬式=pemakaman
+ko:조각=potongan, patung ; ja:彫刻=patung
+ko:기도=doa ; zh:企图=berusaha (niat buruk) ; zh:祈祷=berdoa
+ko:동기=motivasi ; zh:同期=periode yang sama ; ja:動機=motivasi ; zh:动机=motivasi
+ko:시각=sudut pandang, waktu ; ja:時刻=waktu ; zh:时刻=saat

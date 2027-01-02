@@ -3,11 +3,11 @@
   python3 tools/poliglot_buat.py [--baca]      --baca = cetak ringkas untuk diperiksa
 Bahan: kata serumpun dihitung tools/poliglot_hitung.py (perlu: pip install hanja opencc), kecocokan kebetulan dibuang lewat tools/poliglot/buang.txt;
 kawan palsu tools/poliglot/palsu.txt dan kelompok grammar tools/poliglot/grammar.txt ditulis tangan.
-Jalankan ulang sesudah kosakata atau kode kartu berubah. Batas level: LEVEL (3 = A1-B1, HSK 1-3, N5-N3, TOPIK 1-3)."""
+Jalankan ulang sesudah kosakata atau kode kartu berubah. Batas level: LEVEL (7 = semua level)."""
 import json,re,os,sys
 sys.dont_write_bytecode=True
 R=os.path.dirname(os.path.abspath(__file__))+'/';sys.path.insert(0,R);import poliglot_hitung as H
-LEVEL=3;D=H.D;LG=H.LG+['id'];P=H.polos
+LEVEL=7;D=H.D;LG=H.LG+['id'];P=H.polos
 baca=lambda f:[x.rstrip('\n') for x in open(R+'poliglot/'+f,encoding='utf8') if x.strip() and not x.startswith('# ')]
 BU={};[BU.setdefault(x.split('|')[0],set()).update(x.split('|')[1].split()) for x in baca('buang.txt')]
 # ---- petunjuk: dibuat hanya bila terlihat pada anggotanya
@@ -46,6 +46,7 @@ def petunjuk(k,g):
     ps('es','tl',r'f',r'p','Serapan Spanyol di Tagalog: f menjadi p (fiesta, pista).')
     ps('es','tl',r'^v|v',r'b','Serapan Spanyol di Tagalog: v menjadi b (ventana, bintana).')
     ps('es','tl',r'j|^g[ei]',r'h','Serapan Spanyol di Tagalog: j menjadi h (jardinero, hardinero; juego, huwego).')
+    if set(W)&{'en','de','nl','fr','es','pt','ru','eo'}:return o[:1]   # kata internasional: arah serapannya tidak pasti
     if W.get('tr') and W.get('ar'):o.append('Kata Arab ini diserap Turki'+(' dan Indonesia' if 'id' in W else '')+', jadi sekali hafal dapat '+('tiga' if 'id' in W else 'dua')+' bahasa.')
     elif W.get('ar') and W.get('id') and len(W)==2:o.append('Serapan Arab dalam bahasa Indonesia.')
     return o[:1]

@@ -338,3 +338,17 @@ html[data-vr-an=off] :is(.gxo,.ggo,.ggr,.sesr div,.nyp){animation:none!important
 .pgt{font-size:var(--f14);color:var(--m);padding-top:8px;border-top:1px solid var(--b)}
 .pgp .pgs{color:#b45309}@media(prefers-color-scheme:dark){html:not([data-theme=light]) .pgp .pgs{color:#fbbf24}}html[data-theme=dark] .pgp .pgs{color:#fbbf24}
 .pgb{margin:0;min-height:36px;padding:4px 12px;font-size:var(--f13);border-radius:10px}
+/* 9.63.0: sisi belakang flashcard: keterangan tanpa kotak, lalu satu daftar lipatan */
+.gzpl:empty{display:none}
+.klu.klut{margin:8px 0 10px;padding:0;border:0;background:none;border-radius:0;font-size:max(var(--f15),15px);line-height:1.5}.klk span:first-child{color:var(--m)}.klk b{font-weight:650}.klk .klx{color:var(--t)}.kluc p{margin:0;font-size:max(var(--f15),15px);line-height:1.5}.kluc p+p{margin-top:8px}
+.flg{margin-top:16px;border:1px solid var(--b);border-radius:16px;overflow:hidden;text-align:left}
+.flg>details.gzd.fl{margin:0;border:0;border-radius:0;background:none;padding:0}.flg>details.fl+details.fl{border-top:1px solid var(--b)}
+.flg>details.fl>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 10px;min-height:52px;padding:8px 14px;margin:0;border:0;background:none;color:var(--t);font-size:max(var(--f15),15px);font-weight:600;list-style:none;cursor:pointer}
+.flg>details.fl>summary::after{grid-column:2;grid-row:1}.flg>details.fl:not([open])>summary:has(small)::after{grid-row:1/span 2}.flg>details.fl>summary small{grid-column:1;min-width:0;font-weight:400;font-size:max(var(--f14),14px);color:var(--m);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.flg>details.fl>summary small b{font-weight:500;color:var(--t)}.flg>details.fl[open]>summary small{display:none}.flj i{font-style:normal;font-weight:400;color:var(--m);margin-left:4px}
+.fli{padding:0 14px 14px}.fli>.gnt{border:0;background:none;padding:0;margin:0;font-size:max(var(--f15),15px);line-height:1.5;color:var(--t);border-radius:0}.fli>.gnt+.gnt{margin-top:10px}
+.fli .pg.pgf{margin:0;padding:0;border:0;background:none}.fli .pgf>.pgk:first-child{margin-top:0}
+.fli .gmx{margin-top:0}.fli .gex,.fli .gmr{margin:0;padding:10px 0;border:0;border-radius:0;background:none}.fli :is(.gex,.gmr)+:is(.gex,.gmr,.fls){border-top:1px solid var(--b)}.flx>:first-child{padding-top:0!important}.fli :is(.gex .g1,.gmr .eo){font-size:max(var(--f17),17px)}
+.fls>summary{display:flex;align-items:center;justify-content:center;min-height:48px;margin:0;padding:0;border:0;background:none;color:var(--a);font-size:max(var(--f15),15px);font-weight:600;cursor:pointer;list-style:none}.fls>summary::after{display:none!important}.fls[open]>summary{display:none}
+.fcard .gmx:not(.atur) .gmdel{display:none}.fcard .gmx:not(.atur) .gmr .eo{padding-right:0}
+.fcard .lg>.ex{margin-top:12px;font-size:max(var(--f18),18px)}.fcard .lg>.ex .exi{font-size:max(var(--f15),15px);margin-top:2px}.fcard .lg>.ex .kkf{font-size:inherit!important}
+.gkb .gzf+.gzf{margin-top:8px}.flg>.gzbk>:not(summary){margin-left:14px;margin-right:14px}.flg>.gzbk>:last-child:not(summary){margin-bottom:14px}

@@ -34,6 +34,8 @@ let KLU_I=null;function kluIndo(t){if(!KLU_I){KLU_I=new Set('yang dan atau juga 
 const KLU_L=/^(lawan(?:nya)?|lawan kata|kata (?:kerja|sifat|benda|keterangan)(?:nya)?|nomina(?:nya)?|verba(?:nya)?|jamak(?:nya)?|perfekt|santai|sopan|lisan|formal|sehari-hari|lebih (?:sopan|santai|sederhana|formal|umum)|sinonim|singkatan(?:nya)?|perempuan|laki-laki|betina|jantan|untuk (?:perempuan|laki-laki))$/i;
 function kluUrai(t,L,w){const r={n:[],c:[],b:[],l:[]};if(!t)return r;const SC=KLU_S[L],sama=x=>kluArt(x)==kluArt(w)||String(w).split('・').some(y=>y==x.trim()),kecil=a=>/^\p{Lu}\p{Ll}/u.test(a)?a[0].toLowerCase()+a.slice(1):a;
  const beda=(x,a)=>{x=x.replace(/^(?:beda(?: dari| dengan)?|bandingkan)\s+/i,'').trim();a=kecil(a.replace(/[«»]/g,'').trim());if(x&&a&&x.toLowerCase()==a.toLowerCase())return;if(x&&a&&!sama(x)){if(!r.b.some(y=>y.w==x&&y.a==a))r.b.push({w:x,a})}else if(a)r.n.push(a)};
+ /* «Menggantungkan, = 吊る: 服を吊るす» → keterangan, kata yang sama artinya, lalu contohnya */
+ if(SC)t=String(t).replace(/(^|[,;])\s*=\s*([^:;,]+)(?::\s*([^;]+))?/g,(m,a,x,c)=>SC.test(x)?(a?'; ':'')+'sama dengan '+x.trim().replace(/\.$/,'')+(c?'; contoh: '+c.trim().replace(/\.$/,''):''):m);
  const P=kluPotong(t),berpola=P.some(s=>(SC?sama(s.split(' ')[0]):s.split(' ')[0]===String(w).replace(/^(?:der|die|das|de|het|el|la|los|las|le|o|a)\s+/,''))&&/^\S+ [^=:]+$/.test(s)),kep=[],utuh=new Set();
  for(let s of P){let m;
   /* «A (B: X)» dengan X bahasa asing: keterangan A, lalu B = X; dulu terpotong di dalam kurung */
@@ -57,7 +59,7 @@ function kluUrai(t,L,w){const r={n:[],c:[],b:[],l:[]};if(!t)return r;const SC=KL
    if(/^(?:contoh|mis(?:alnya)?\.?)$/i.test(a)){r.c.push(b);continue}
    if(sama(a)){r.n.push(b);continue}
    const V=kluKata(L).has(b.toLowerCase())||kluKata(L).has(kluArt(b));
-   if(SC?SC.test(b)&&!b.includes(w)&&!kluAkar(w).some(x=>b.startsWith(x))&&(V||L=='ar'&&!/\s/.test(b)):V&&!kluMuat(b,w,L)){beda(b,a);continue}
+   if(SC?SC.test(b)&&!b.includes(w)&&!kluAkar(w).some(x=>b.startsWith(x))&&(V||(L=='ar'||L=='ru')&&!/\s/.test(b)):V&&!kluMuat(b,w,L)){beda(b,a);continue}
    if(SC?SC.test(b):kluMuat(b,w,L)&&kluIndo(b)<.7||kluIndo(b)<.34){if(r.n.length&&a.split(' ').length<=3){r.l.push({k:a,v:b});continue}if(!/\s|\//.test(a))kep.push([a,b]);r.n.push(a);utuh.add(a);r.c.push(b);continue}}
   /* «kata arti; kata lain arti» tanpa tanda sama dengan */
   if(/^\+ /.test(s)){r.l.push({k:'Pola',v:w+' '+s});continue}
@@ -90,6 +92,12 @@ function kluDepan(t,L,w,arti,bc,lain){const u=kluUrai(t,L,w),bocor=x=>kluBocor(x
 function kluBelakang(t,L,w,lain,arti){const u=kluUrai(t,L,w),sdh=new Set(u.b.map(x=>x.w)),sr=(lain||[]).filter(x=>!sdh.has(x)&&!u.l.some(y=>y.v.includes(x))).slice(0,4),brs=(k,h)=>`<div class=klur><span>${k}</span><div>${h}</div></div>`;
  const h=u.n.filter(x=>!arti||!kluUlang(x,arti)).map(x=>`<p>${esc(x)}</p>`).join('')+u.c.slice(0,2).map(x=>brs('Contoh',`<i lang=${L} dir=auto>${esc(x)}</i>`)).join('')+u.b.slice(0,4).map(x=>brs('Bedakan',`<b lang=${L}>${esc(x.w)}</b>: ${esc(x.a)}`)).join('')+u.l.slice(0,4).map(x=>x.t?brs('Catatan',`<b>${esc(x.k)}</b> = ${esc(x.v)}`):brs(esc(kluBesar(x.k)),esc(x.v))).join('')+(sr.length?brs('Arti mirip',sr.map(x=>`<b lang=${L}>${esc(x)}</b>`).join(', ')):'');
  return h?`<div class=klu>${h}</div>`:''}
+/* 9.63.0: sisi belakang flashcard. Yang terlihat hanya nuansa (paling banyak 2 baris), kata yang rawan tertukar, dan kata yang artinya mirip; sisanya ke lipatan «Catatan» (.kluc) */
+function kluKartu(t,L,w,lain,arti){const u=kluUrai(t,L,w),b=x=>`<b lang=${L} dir=auto>${esc(x)}</b>`,br=(k,h)=>`<p class=klk><span>${k}</span> ${h}</p>`,sdh=new Set(u.b.map(x=>x.w)),sm=u.l.filter(x=>x.k=='Mirip').map(x=>x.v),l=u.l.filter(x=>x.k!='Mirip');
+ const sr=[...new Set(sm.concat((lain||[]).filter(x=>!sdh.has(x)&&!u.l.some(y=>y.v.includes(x)))))].slice(0,3),n=u.n.filter(x=>!arti||!kluUlang(x,arti)).map(x=>`<p>${esc(x)}</p>`),bd=u.b.map(x=>br('Beda dari',`${b(x.w)}: ${esc(x.a)}`));
+ const ln=u.c.map(x=>br('Contoh',`<span lang=${L} dir=auto class=klx>${esc(x)}</span>`)).concat(l.map(x=>x.t?`<p class=klk>${/\p{Script=Latin}/u.test(x.k)&&!KLU_S[L]?b(x.k):esc(x.k)} = ${esc(x.v)}</p>`:br(esc(kluBesar(x.k)),esc(x.v))));
+ const at=n.slice(0,2).concat(bd.slice(0,2)),sisa=n.slice(2).concat(bd.slice(2),ln);if(sisa.length==1&&at.length<3)at.push(sisa.pop());if(sr.length)at.push(br('Arti mirip',sr.map(b).join(', ')));
+ return(at.length?`<div class="klu klut">${at.join('')}</div>`:'')+(sisa.length?`<div class=kluc data-n=${sisa.length}>${sisa.join('')}</div>`:'')}
 const kluRingkas=(t,L,w)=>{const u=kluUrai(t,L,w);return u.n[0]||(u.b[0]?'bukan '+u.b[0].w+' ('+u.b[0].a+')':String(t))};
 /* ---------- grammar ---------- */
 const kluPola=g=>(String(g[4])+' '+String(g[6]||'')).toLowerCase().split(/[^\p{L}\p{M}]+/u).filter(x=>x.length>=2);
@@ -110,31 +118,55 @@ let KLU_G=null;function kluGSama(g){const f=x=>x[1]+'|'+String(x[5]).toLowerCase
 function kluGBelakang(g){if(!g||g[1]=='ja'||(S.o.jb||'on')=='off')return'';const o=new Map();let me='';
  try{for(const i of KM[g[0]]||[]){for(const[s,n]of TX.K[i][1]){const k=txK(s);if(!k||!GK[k])continue;if(k==g[0]){me=me||kluKet(n);continue}if(!o.has(k))o.set(k,kluKet(n))}}}catch(e){return''}
  if(!o.size)return'';const A=[...o].sort((a,b)=>jbLearning(b[0])-jbLearning(a[0])),br=([k,n])=>`<div class=gzbr><b data-a=gopen data-k="${esc(k)}">${esc(GK[k][4])}</b> <small>${esc(GK[k][2])}</small><div class=gzbs>${kluBaris(n||GK[k][5])}</div></div>`;
- return`<details class="gzd gzbk"${A.some(x=>jbLearning(x[0]))?' open':''}><summary>Jangan tertukar (${A.length})</summary>${me?`<div class="gzbr me"><b>${esc(g[4])}</b> <small>kartu ini</small><div class=gzbs>${kluBaris(me)}</div></div>`:''}${A.slice(0,3).map(br).join('')}${A.length>3?`<details class=gzbo><summary>${A.length-3} pola lain</summary>${A.slice(3).map(br).join('')}</details>`:''}</details>`}
+ return`<details class="gzd gzbk"${A.some(x=>jbLearning(x[0]))?' open':''}><summary><span class=flj>Jangan tertukar <i>${A.length}</i></span></summary>${me?`<div class="gzbr me"><b>${esc(g[4])}</b> <small>kartu ini</small><div class=gzbs>${kluBaris(me)}</div></div>`:''}${A.slice(0,3).map(br).join('')}${A.length>3?`<details class=gzbo><summary>${A.length-3} pola lain</summary>${A.slice(3).map(br).join('')}</details>`:''}</details>`}
 /* petunjuk disisipkan tepat sebelum baris ajakan, yaitu sesudah soal dan artinya */
 const kluSisip=(h,x)=>{if(!x)return h;const i=h.lastIndexOf('<div class=fchint>');return i<0?h+x:h.slice(0,i)+x+h.slice(i)};
 const kluSisipB=(h,x)=>{if(!x)return h;const i=h.indexOf('<details class=gzd>');return i<0?h+x:h.slice(0,i)+x+h.slice(i)};
 
 /* ---------- 9.42.0: urutan sisi belakang kartu grammar, sama untuk semua bahasa ----------
-   soal → nama + rumus + kapan dipakai + yang perlu diingat (satu kotak) → 2 contoh → jangan tertukar → contoh lain (dilipat).
+   soal → nama + rumus + kapan dipakai + satu keterangan (satu kotak) → lipatan: contoh lain, catatan, jangan tertukar, polyglot (9.63.0).
    Dulu keterangannya terlipat di bawah contoh, dan belasan contoh mendorong semuanya ke bawah. */
 /* 9.43.0: penjelasan dari sudut pandang orang Indonesia, di kotak kartu dan di Materi */
-const gpovHtml=k=>typeof GPOV!='undefined'&&GPOV[k]?`<div class="gkr gkp"><span class=gkh>Dari sudut pandang orang Indonesia</span><div class=gkpt>${kluBaris(GPOV[k])}</div></div>`:'';
+const gpovHtml=k=>typeof GPOV!='undefined'&&GPOV[k]?`<div class="gkr gkp"><span class=gkh>Bagi orang Indonesia</span><div class=gkpt>${kluBaris(GPOV[k])}</div></div>`:'';
+/* 9.63.0: satu bentuk lipatan untuk semua bagian tambahan di sisi belakang. Yang dibuka tetap terbuka selama kartu itu masih tampil */
+let flB={k:'',s:new Set()};const flK=k=>{if(flB.k!=k)flB={k,s:new Set()};return flB.s};
+function flBuat(k,id,j,n,sub,isi){const d=document.createElement('details');d.className='gzd fl';d.dataset.fl=id;if(flK(k).has(id))d.setAttribute('open','');d.innerHTML=`<summary><span class=flj>${j}${n?` <i>${n}</i>`:''}</span>${sub?`<small>${sub}</small>`:''}</summary><div class=fli></div>`;const w=d.lastChild;isi.forEach(x=>w.append(x));return d}
+if(typeof document!='undefined'&&document.addEventListener){document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.fl)flB.s[d.open?'add':'delete'](d.dataset.fl)},true);
+ document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-gmatur]');if(b){const x=b.closest('.gmx').classList.toggle('atur');b.textContent=x?'Selesai':'Atur contoh'}})}
+const flKumpul=(k,D)=>{const w=document.createElement('div');w.className='flg';D.filter(Boolean).forEach(x=>w.append(x));return w.children.length?w:null};
+/* judul lipatan polyglot memberi cuplikan, supaya isinya terlihat tanpa dibuka */
+function flPg(k,S0){if(!S0.length)return null;const p=S0[0],q=[...p.querySelectorAll('.pgk:not(.pgp) .pgr')].slice(0,2).map(r=>{const b=r.querySelector('.pgi b');return b?`${esc(r.querySelector('.pgl').textContent)} <b lang="${esc(b.lang)}">${esc(b.textContent)}</b>`:''}).filter(Boolean),aw=p.querySelector('.pgp'),g=GK[k];
+ const sub=g?esc((p.querySelector('.pgs')||{textContent:''}).textContent):q.length?q.join(', ')+(aw?'. Ada yang menipu':''):'Awas, mirip tetapi beda arti';S0.forEach(x=>{const j=x.querySelector('.pgj');if(j)j.remove();x.classList.add('pgf')});return flBuat(k,'pg','Useful for polyglot',0,sub,S0)}
+/* kalimat yang sama dengan soal atau dengan contoh sebelumnya dibuang; 5 dulu, sisanya satu lipatan lagi */
+function flContoh(k,ex,gm,soal){const nr=e=>{const x=(e.querySelector('.g1')||e.querySelector('.eo')||e).cloneNode(true);x.querySelectorAll('rt,rp,.spk,button').forEach(y=>y.remove());return x.textContent.replace(/[^\p{L}\p{N}]/gu,'').toLowerCase()},ada=new Set(soal?[soal.toLowerCase()]:[]);
+ const A=ex.concat(gm?[...gm.querySelectorAll('.gmr')]:[]).filter(e=>{const x=nr(e);if(x&&ada.has(x)){e.remove();return false}ada.add(x);return true}),bt=gm&&gm.querySelector(':scope>.btns');if(!A.length)return null;
+ const w=document.createElement('div');w.className='gmx flx';const n=A.length>7?5:A.length;A.slice(0,n).forEach(x=>w.append(x));if(A.length>n){const d=document.createElement('details');d.className='fls';d.innerHTML=`<summary>${A.length-n} contoh lagi</summary>`;A.slice(n).forEach(x=>d.append(x));w.append(d)}if(bt)w.append(bt);return flBuat(k,'ex','Contoh lain',A.length,'',[w])}
+/* kosakata: kata → nuansa → kalimat contoh → lipatan (bentuk, catatan, contoh lain, polyglot) */
+function vkTata(h,k){if(typeof document=='undefined'||!document.createElement)return h;const R=document.createElement('div');R.innerHTML=h;const G=R.querySelector(':scope>.grid');if(!G)return h;const bt=[],ct=[];
+ for(const p of G.querySelectorAll('.r.fx'))if(p.querySelector('.vbw')){const w=p.querySelector('.vbw');w.classList.remove('cz');p.remove();bt.push(w)}
+ for(const p of G.querySelectorAll('.kluc')){p.remove();ct.push(p)}
+ const pg=[...G.querySelectorAll('section.pg')];pg.forEach(x=>x.remove());const gm=R.querySelector(':scope>.gmx'),ada=gm&&gm.querySelector('.gmr');
+ const w=flKumpul(k,[ada?flContoh(k,[],gm,(R.querySelector('.gzps .gzc:not(.gzans)')||{textContent:''}).textContent.replace(/[^\p{L}\p{N}]/gu,'')):null,ct.length?flBuat(k,'ct','Catatan',ct.reduce((a,x)=>a+ +x.dataset.n,0),'',ct):null,bt.length?flBuat(k,'bt','Bentuk kata',0,'',bt):null,flPg(k,pg)]);if(ada)gm.remove();if(w)G.after(w);return R.innerHTML}
 const GKLV=/^(?:Level|Alasan level|Sumber)\s*:/i;
 function gkTata(h,k){if(typeof document=='undefined'||!document.createElement)return h;const R=document.createElement('div');R.innerHTML=h;const t=R.querySelector('.gzt1');if(!t)return h;const P=t.parentElement,A=[...P.children],cr=s=>A.filter(e=>e.matches(s)),el=(c,x)=>{const e=document.createElement('div');e.className=c;if(x!=null)e.innerHTML=x;return e};
- const box=el('gkb'),gb=el('gkl'),hr=R.querySelector(':scope>hr');box.append(t);cr('.gzp').forEach(e=>{const w=el('gkr','<span class=gkh>'+(GK[k]&&GK[k][2]=='A0'?'Bunyi':'Rumus')+'</span>');w.append(e);box.append(w)});
- cr('.gzf').forEach(e=>{if(!e.textContent.trim())return e.remove();const w=el('gkr','<span class=gkh>'+(GK[k]&&GK[k][2]=='A0'?'Aturan':'Kapan dipakai')+'</span>');kluPecahEl(e);w.append(e);box.append(w)});cr('.gzk').forEach(e=>box.append(e));
- /* keterangan pendek langsung terlihat (paling banyak 2), sisanya dilipat */
+ const A00=GK[k]&&GK[k][2]=='A0',box=el('gkb'),gb=el('gkl'),hr=R.querySelector(':scope>hr');box.append(t);cr('.gzp').forEach(e=>{const w=el('gkr','<span class=gkh>'+(GK[k]&&GK[k][2]=='A0'?'Bunyi':'Rumus')+'</span>');w.append(e);box.append(w)});
+ /* satu judul «Kapan dipakai» untuk semua barisnya; baris yang hanya mengulang judul kartu dibuang */
+ {let w=null;const jd=t.textContent.toLowerCase(),F=cr('.gzf');F.forEach(e=>{const x=e.textContent.trim();if(!x||F.length>1&&/^=/.test(x)&&jd.includes(x.slice(1).trim().toLowerCase()))return e.remove();
+  if(!w){w=el('gkr','<span class=gkh>'+(A00?'Aturan':'Kapan dipakai')+'</span>');box.append(w)}kluPecahEl(e);w.append(e)})}cr('.gzk').forEach(e=>box.append(e));
  const kt=cr('details.gzd').filter(e=>!e.classList.contains('gzbk')),N=kt.flatMap(d=>[...d.querySelectorAll('.gnt')]).filter(n=>{const g=n.querySelector('.gl'),x=(g?n.textContent.slice(g.textContent.length):n.textContent).trim();return x&&!GKLV.test(x)});kt.forEach(d=>d.remove());
  /* keterangan kartu yang tidak ditampilkan oleh fungsi bahasanya (Jerman, Belanda) */
  {const g=GK[k],rp=x=>String(x).replace(/\s+/g,' ').trim(),ada=rp(R.textContent+' '+N.map(x=>x.textContent).join(' '));for(const c of g?(g[8]||[]).concat(g[9]||[]):[])if(!GKLV.test(c)&&!ada.includes(rp(c)))N.push(el('gnt',esc(c)))}
- if(N.length){let n=0;const pd=[],ln=[];N.forEach(x=>{const g=x.querySelector('.gl');if(g)g.remove();kluPecahEl(x);(pd.length<2&&(n+=x.textContent.length)<=260||!pd.length&&N.length==1?pd:ln).push(x)});const w=el('gkr gki','<span class=gkh>Ingat</span>');pd.forEach(x=>w.append(x));if(ln.length){const d=document.createElement('details');d.className='gzd';d.innerHTML=`<summary>${pd.length?'Keterangan lain':'Keterangan'} (${ln.length})</summary>`;ln.forEach(x=>d.append(x));w.append(d)}box.append(w)}
- {const x=gpovHtml(k);if(x){const w=document.createElement('div');w.innerHTML=x;box.append(w.firstChild)}}
- const ex=cr('.gex'),gm=cr('.gmx')[0],bk=cr('details.gzbk')[0],o=cr('.a0o')[0],u=el('gku'),soal=(R.querySelector('.gzps .gzc')||{textContent:''}).textContent.replace(/[^\p{L}\p{N}]/gu,''),A0=GK[k]&&GK[k][2]=='A0',mx=A0?9:2;
+ /* 9.63.0: terlihat hanya rumus, kapan dipakai, dan satu keterangan (sudut pandang orang Indonesia, atau catatan pertama); paling banyak 2 kalimat per bagian. Sisanya di lipatan «Catatan» */
+ const ct=[],pendek=e=>{const p=e?[...e.querySelectorAll('.poin')]:[];if(p.length>2){const d=el('gnt');p.slice(2).forEach((x,i)=>{if(!i&&!x.children.length)x.textContent=kluBesar(x.textContent);d.append(x)});ct.push(d)}};
+ N.forEach(x=>{const g=x.querySelector('.gl');if(g)g.remove();kluPecahEl(x)});
+ if(!A00)cr('.gzf').concat([...box.querySelectorAll('.gzf')]).forEach(pendek);
+ {const x=gpovHtml(k);if(x){const w=document.createElement('div');w.innerHTML=x;const q=w.firstChild;pendek(q);box.append(q)}else if(N.length){const w=el('gkr gki','<span class=gkh>Ingat</span>'),p=N.shift();pendek(p);w.append(p);box.append(w)}}ct.push(...N);
+ const ex=cr('.gex'),gm=cr('.gmx')[0],bk=R.querySelector('details.gzbk'),o=cr('.a0o')[0],u=el('gku'),soal=(R.querySelector('.gzps .gzc')||{textContent:''}).textContent.replace(/[^\p{L}\p{N}]/gu,''),A0=GK[k]&&GK[k][2]=='A0',mx=A0?9:0;
  ex.sort((a,b)=>{const s=e=>{const g=e.querySelector('.g1');return g&&soal&&g.textContent.replace(/[^\p{L}\p{N}]/gu,'')==soal?1:0};return s(a)-s(b)});
- const lihat=ex.slice(0,mx),sisa=ex.slice(mx),mr=gm?[...gm.querySelectorAll(':scope>.gmr')]:[];
- if(lihat.length||mr.length){u.append(el('gkh','Contoh'));lihat.forEach(x=>u.append(x));if(!lihat.length){const w=el('gmx');mr.splice(0,2).forEach(x=>w.append(x));u.append(w)}}
- if(sisa.length||mr.length){const d=document.createElement('details');d.className='gzd gkc';d.innerHTML=`<summary>Contoh lain (${sisa.length+mr.length})</summary>`;sisa.forEach(x=>d.append(x));if(gm)d.append(gm);gb.append(d)}else if(gm&&gm.textContent.trim()&&!gm.querySelector('.gmr')&&!/^\W*Contoh/.test(gm.textContent))gb.append(gm);
+ const lihat=ex.slice(0,mx),sisa=ex.slice(mx);if(lihat.length){u.append(el('gkh','Contoh'));lihat.forEach(x=>u.append(x))}
+ const ls=flContoh(k,sisa,gm,soal);if(!ls&&gm&&gm.textContent.trim()&&!gm.querySelector('.gmr')&&!/^\W*Contoh/.test(gm.textContent))gb.append(gm);
  /* «Jangan tertukar» terbuka sendiri hanya untuk kartu yang memang ditandai Tertukar */
  if(bk){const c=S.srs[k];if(c&&c.cf>0)bk.setAttribute('open','');else bk.removeAttribute('open')}
- P.textContent='';P.classList.add('gkx');P.append(box,u);{const x=typeof pgGram=='function'?pgGram(k):'';if(x){const w=document.createElement('div');w.innerHTML=x;P.append(w.firstChild)}}if(bk)P.append(bk);P.append(gb);if(o)P.append(o);if(hr)hr.remove();return R.innerHTML}
+ P.textContent='';P.classList.add('gkx');P.append(box);if(u.children.length)P.append(u);
+ if(bk){const d=bk.querySelector(':scope>details');if(d&&bk.children.length==2){const a=[...d.children].slice(1);d.replaceWith(...a)}bk.classList.add('fl');bk.dataset.fl='bk';if(flK(k).has('bk'))bk.setAttribute('open','')}
+ {const w=document.createElement('div');w.innerHTML=typeof pgGram=='function'?pgGram(k):'';const f=flKumpul(k,[ls,ct.length?flBuat(k,'ct','Catatan',ct.length,'',ct):null,bk,flPg(k,[...w.children])]);if(f)P.append(f)}if(gb.children.length)P.append(gb);if(o)P.append(o);if(hr)hr.remove();return R.innerHTML}
