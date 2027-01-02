@@ -738,9 +738,9 @@ const TTSW={zh:['cn','sg','tw'],ja:['jp'],ko:['kr'],de:['de','at','ch'],nl:['nl'
 function ttsKode(c){const a=String(c||'').toLowerCase().split(/[-_]/),b=TTSA[a[0]]||a[0],w=a.slice(1).find(x=>/^(?:[a-z]{2,3}|\d{3})$/.test(x))||'';return[b,TTSN[w]||w]}
 function ttsNilai(v,l){const w=ttsKode(v.lang)[1],U=TTSW[l]||[],i=U.indexOf(w),n=String(v.name||'');return(i<0?(w?60:5):i*10)+(TTSX.test(n)?200:0)-(/enhanced|premium|natural|neural/i.test(n)?4:0)-(v.default?2:0)+(v.localService===false&&typeof navigator!='undefined'&&navigator.onLine===false?100:0)}
 const ttsSemua=l=>(typeof VZ!='undefined'?VZ:[]).filter(v=>{const[b,w]=ttsKode(v.lang);return b==l&&!(l=='zh'&&(w=='hk'||w=='mo'))}).map((v,i)=>[ttsNilai(v,l),i,v]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>x[2]);
-function ttsVoices(l){const a=ttsSemua(l);return a.length||l!='eo'?a:ttsSemua('it')}
+function ttsVoices(l){const a=ttsSemua(l);const b=a.length||l!='eo'?a:ttsSemua('it');return typeof svGabung=='function'?svGabung(l,b):b}
 function ttsVoice(l){const code=TL[l];if(!code)return{v:null,lc:''};
- const pref=(S.o.lpV||{})[l],v=pref&&VZ.find(x=>x.voiceURI==pref)||ttsVoices(l)[0]||null;return{v,lc:l=='eo'&&!v?'it-IT':code}}
+ const pref=(S.o.lpV||{})[l],v=pref&&ttsVoices(l).find(x=>x.voiceURI==pref)||ttsVoices(l)[0]||null;return{v,lc:l=='eo'&&!v?'it-IT':code}}
 /* Esperanto tanpa suara Esperanto dibaca suara Italia: ejaannya disesuaikan supaya ĉ ĝ ŝ c k j berbunyi benar */
 function ttsEoIt(t){const M={'ĉ':['c','ci'],'ĝ':['g','gi'],'ĵ':['g','gi'],'ŝ':['sc','sci'],c:['z','z'],k:['ch','c'],g:['gh','g'],'ĥ':['ch','c'],j:['i','i'],'ŭ':['u','u']};
  return String(t).replace(/[ĉĝĵŝckgĥjŭĈĜĴŜCKGĤJŬ]/g,(h,i,s)=>{const r=M[h.toLowerCase()],e=/[eij]/i.test(s[i+1]||''),x=r[e?0:1],y=x.length>1&&x.slice(-1)=='i'&&!/[aou]/i.test(s[i+1]||'')?x.slice(0,-1):x;return h!=h.toLowerCase()?y[0].toUpperCase()+y.slice(1):y})}
@@ -760,9 +760,9 @@ function ttsTanda(t,L){let s=String(t).replace(/\u0301/g,'').replace(/[²³¹○
 const ttsUcap=(t,L,r)=>ttsIt(ttsTanda(ttsClean(t,L),L),L,r)||String(t);
 /* ---------- cek suara: semua bahasa sekaligus, di Lainnya → Pengaturan ---------- */
 const TTSC={zh:'你好，我在学中文。',ja:'こんにちは。日本語を勉強しています。',ko:'안녕하세요. 한국어를 공부해요.',de:'Guten Tag! Ich lerne Deutsch.',nl:'Goedendag! Ik leer Nederlands.',en:'Hello! I am learning English.',fr:'Bonjour ! J’apprends le français.',es:'¡Hola! Estoy aprendiendo español.',pt:'Olá! Estou aprendendo português.',ru:'Здравствуйте! Я учу русский язык.',tr:'Merhaba! Türkçe öğreniyorum.',tl:'Kumusta! Nag-aaral ako ng Tagalog.',ar:'مَرْحَبًا! أَنَا أَتَعَلَّمُ العَرَبِيَّةَ.',eo:'Saluton! Mi lernas Esperanton ĉiutage.'};
-const ttsKet=l=>{const r=ttsVoice(l);if(!r.v)return VZ.length?[0,'Belum terpasang']:[2,'Perangkat tidak memberi daftar suara; coba dengarkan'];const[b,w]=ttsKode(r.v.lang);return l=='eo'&&b=='it'?[2,'Dibantu suara Italia, hanya mendekati']:[1,r.v.name+(w?' ('+w.toUpperCase()+')':'')]};
+const ttsKet=l=>{const r=ttsVoice(l);if(!r.v)return VZ.length?[0,'Belum terpasang']:[2,'Suara HP; ketuk untuk mencoba'];if(r.v.vx)return[1,'Suara Vortaro'];const[b,w]=ttsKode(r.v.lang);return l=='eo'&&b=='it'?[2,'Dibantu suara Italia, hanya mendekati']:[1,r.v.name+(w?' ('+w.toUpperCase()+')':'')]};
 function ttsCekIsi(){const ak=typeof aktifLg=='function'?aktifLg():[],U=Object.keys(TTSC).sort((a,b)=>ak.includes(b)-ak.includes(a)),k=U.filter(l=>!ttsKet(l)[0]);
- return`<div class=nyh><h2 id=nyj>Cek suara</h2><button type=button data-ny=tutup aria-label=Tutup><svg viewBox="0 0 24 24" aria-hidden=true><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p class=nyc>Ketuk bahasa untuk mendengar contohnya. Suaranya milik HP, jadi tiap HP bisa berbeda.</p>${U.map(l=>{const[s,t]=ttsKet(l);return`<button type=button class="tck${s?'':' tk0'}" data-tck=${l}><span><b>${esc(libNm(l))}</b><small>${esc(t)}</small></span><i>${s==1?'✓':s?'~':'✕'}</i></button>`}).join('')}${k.length?`<p class=nyc><b>Memasang suara yang belum ada.</b> Android: Pengaturan, cari «text-to-speech», pilih mesin Google, lalu Instal data suara. iPhone: Pengaturan, Aksesibilitas, Konten Lisan, Suara. Sesudah itu tutup dan buka lagi Vortaro. Tidak semua HP punya suara untuk semua bahasa.</p>`:''}`}
+ return`<div class=nyh><h2 id=nyj>Cek suara</h2><button type=button data-ny=tutup aria-label=Tutup><svg viewBox="0 0 24 24" aria-hidden=true><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>${typeof svIsi=='function'?`<div id=svk class=svk>${svIsi()}</div>`:''}<p class=nyc>Ketuk bahasa untuk mendengar contohnya.</p>${U.map(l=>{const[s,t]=ttsKet(l);return`<button type=button class="tck${s?'':' tk0'}" data-tck=${l}><span><b>${esc(libNm(l))}</b><small>${esc(t)}</small></span><i>${s==1?'✓':s?'~':'✕'}</i></button>${typeof svGanti=='function'?`<button type=button class=tcg data-svg=${l}${svGanti(l)?'':' hidden'}>${svGanti(l)}</button>`:''}`}).join('')}${k.length?`<p class=nyc><b>Atau pakai suara HP.</b> Android: Pengaturan, cari «text-to-speech», pilih mesin Google, lalu Instal data suara. iPhone: Pengaturan, Aksesibilitas, Konten Lisan, Suara. Sesudah itu tutup dan buka lagi Vortaro. Tidak semua HP punya suara untuk semua bahasa.</p>`:''}`}
 if(typeof document!='undefined'&&document.addEventListener)document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-tck]');if(!b)return;const l=b.dataset.tck;if(l=='buka')nyBuka(ttsCekIsi());else say(TTSC[l],l)});
 const lpClean=(t,L)=>{let s=ttsClean(t,L).replace(/[~〜*_#`]/g,'').replace(/\s+/g,' ').trim();if(L=='ja'||L=='zh')s=s.replace(/\s+/g,'');return s};
 
@@ -1106,7 +1106,7 @@ function lpOverflow(quiet){if(!quiet&&typeof document!='undefined'&&!document.ge
 function lpClose(quiet){const P=LP,m=typeof document!='undefined'&&document.getElementById('stm');if(m)m.remove();
  if(P&&P.playing&&!quiet){P.open=0;P.sheet=0;lpMiniR();lpOverflow(0);return}
  lpStop(quiet)}
-function lpStop(quiet){const P=LP;rdClr();try{ltStop(P)}catch(e){}if(P){P.tok++;clearTimeout(P.timer);clearTimeout(P.sleepT);try{speechSynthesis.cancel()}catch(e){}lpWake(0);lpSaveNow()}
+function lpStop(quiet){const P=LP;rdClr();try{ltStop(P)}catch(e){}if(P){P.tok++;clearTimeout(P.timer);clearTimeout(P.sleepT);try{SV.cancel()}catch(e){}lpWake(0);lpSaveNow()}
  LP=null;if(typeof document=='undefined')return;const m=document.getElementById('stm');if(m)m.remove();const mi=document.getElementById('lpmini');if(mi)mi.remove();lpOverflow(quiet)}
 let lpSvT=0;
 function lpSaveNow(){clearTimeout(lpSvT);try{save()}catch(e){}}
@@ -1120,25 +1120,25 @@ async function lpWake(on){try{if(!LP&&on)return;if(on){if(LP&&!LP.wl&&navigator.
 function lpSplitLong(t,L){const max=(L=='ja'||L=='zh')?70:170;if(t.length<=max)return[t];
  const parts=t.match(/[^、，,;；:：]+[、，,;；:：]?\s*/g)||[t],out=[];let cur='';
  for(const q of parts){if(cur&&(cur+q).length>max){out.push(cur.trim());cur=q}else cur+=q}if(cur.trim())out.push(cur.trim());return out}
-function lpSpeak(){const P=LP;if(!P||!canSay())return;const tok=++P.tok;clearTimeout(P.timer);try{speechSynthesis.cancel()}catch(e){}
+function lpSpeak(){const P=LP;if(!P||!canSay())return;const tok=++P.tok;clearTimeout(P.timer);try{SV.cancel()}catch(e){}
  const u=P.units[P.idx];if(!u)return;P.t0=Date.now();P.playing=true;P.reveal=0;
  if(!P.it.temp){P.it.lp=u.from;clearTimeout(lpSvT);lpSvT=setTimeout(()=>{try{save()}catch(e){}},1500)}
  lpCtl();lpNow();lpBarR();lpChipsR();lpListCur();lpWake(1);
  const o=lpO(),ch=u.chunks.flatMap((c,ci)=>{const cl=lpClean(c,P.L);let pos=0;return lpSplitLong(cl,P.L).map(t=>{const off=Math.max(0,cl.indexOf(t,pos));pos=off+t.length;return{t,sp:(u.cs||[])[ci]||'',g:u.from+(u.chunks.length>1?ci:0),cl,off}})}).filter(x=>x.t),vv=ttsVoice(P.L),r0=ttsRate(),rate=(o.lpSN&&!P.pass)?Math.max(.4,+(r0*.7).toFixed(2)):r0;
  P.spm=P.spm||{};const pitchOf=sp=>{if(!sp)return 1;if(!(sp in P.spm))P.spm[sp]=[1,1.3,.8,1.15][Object.keys(P.spm).length%4];return P.spm[sp]};
- if(!vv.v&&VZ.length){P.playing=false;lpCtl();return toast('Suara '+libNm(P.L)+' belum terpasang di perangkat ini.')}
+ if(!vv.v&&VZ.length){P.playing=false;lpCtl();return typeof svTawar=='function'?svTawar(P.L):toast('Suara '+libNm(P.L)+' belum terpasang.')}
  if(!ch.length){lpDone();return}
  const next=j=>{if(P.tok!=tok)return;if(j+1<ch.length)run(j+1);else lpDone()};
  const run=j=>{if(P.tok!=tok)return;const text=ch[j]&&ch[j].t;if(!text){next(j);return}
-  rdSync(ch[j].g);const uc=ttsIt(text.replace(/\u0301/g,''),P.L,vv),ut=new SpeechSynthesisUtterance(uc);ut.onboundary=ev=>{if(P.tok!=tok||(ev&&ev.name&&ev.name!='word'))return;rdSync(ch[j].g,{cl:ch[j].cl,ix:ch[j].off+Math.round(((ev&&ev.charIndex)|0)*text.length/(uc.length||1))})};ut.lang=vv.v?vv.v.lang:vv.lc;if(vv.v)ut.voice=vv.v;ut.rate=rate;ut.pitch=pitchOf(ch[j].sp);
+  rdSync(ch[j].g);const uc=ttsIt(text.replace(/\u0301/g,''),P.L,vv),ut=svU(uc);ut.onboundary=ev=>{if(P.tok!=tok||(ev&&ev.name&&ev.name!='word'))return;rdSync(ch[j].g,{cl:ch[j].cl,ix:ch[j].off+Math.round(((ev&&ev.charIndex)|0)*text.length/(uc.length||1))})};ut.lang=vv.v?vv.v.lang:vv.lc;if(vv.v)ut.voice=vv.v;ut.rate=rate;ut.pitch=pitchOf(ch[j].sp);
   let done=0,wd=0,poll=0,idle=0;const t1=Date.now();
   const fin=()=>{if(done||P.tok!=tok)return;done=1;clearTimeout(wd);clearInterval(poll);next(j)};
-  const est=text.length*((P.L=='ja'||P.L=='zh'||P.L=='ko')?200:120)/rate+3000;wd=setTimeout(fin,est*1.8);
+  const est=text.length*((P.L=='ja'||P.L=='zh'||P.L=='ko')?200:120)/rate+3000;wd=setTimeout(fin,est*(vv.v&&vv.v.vx?8:1.8));if(ch[j+1]&&vv.v&&vv.v.vx)svHangat(ch[j+1].t,P.L);else if(vv.v&&vv.v.vx&&P.units[P.idx+1])svHangat(lpClean(P.units[P.idx+1].chunks[0]||'',P.L),P.L);
   ut.onend=fin;ut.onerror=e=>{if(P.tok!=tok)return;if(e&&(e.error=='canceled'||e.error=='interrupted'))return;fin()};
   /* Android kadang tidak mengirim onend: bila antrean suara sudah kosong, anggap ucapan selesai */
   poll=setInterval(()=>{if(P.tok!=tok){clearInterval(poll);return}
-   try{if(Date.now()-t1>900&&!speechSynthesis.speaking&&!speechSynthesis.pending){if(++idle>=3)fin()}else idle=0}catch(_){}},400);
-  setTimeout(()=>{if(P.tok==tok){try{speechSynthesis.speak(ut)}catch(e){fin()}}},40)};
+   try{if(Date.now()-t1>900&&!SV.speaking&&!SV.pending){if(++idle>=3)fin()}else idle=0}catch(_){}},400);
+  setTimeout(()=>{if(P.tok==tok){try{SV.speak(ut)}catch(e){fin()}}},40)};
  run(0)}
 function lpAfter(fn,el){const o=lpO(),tok=LP.tok;const ms=o.lpPause=='sd'?Math.min(12000,Math.max(1000,el)):Math.max(0,+o.lpPause)*1000;
  LP.timer=setTimeout(()=>{if(LP&&LP.tok==tok)fn()},ms)}
@@ -1154,7 +1154,7 @@ function lpDone(){const P=LP;if(!P)return;const o=lpO(),el=Date.now()-P.t0;
  else lpFinish()}
 function lpFinish(){const P=LP;if(!P)return;rdClr();P.playing=false;lpCtl();lpWake(0);const it=P.it;
  if(!it.temp){it.lp=0;if(!it.h){it.h=Date.now();it.n=(it.n|0)+1;toast('Selesai didengar ✓ Ditandai sudah didengar.')}else toast('Selesai.');save();if(typeof tab!='undefined'&&tab=='lib'&&!P.open)render();try{ltPlaylistNext(P)}catch(e){}}else toast('Selesai.')}
-function lpPause(){const P=LP;if(!P)return;rdClr();P.tok++;clearTimeout(P.timer);try{speechSynthesis.cancel()}catch(e){}P.playing=false;lpCtl();lpWake(0)}
+function lpPause(){const P=LP;if(!P)return;rdClr();P.tok++;clearTimeout(P.timer);try{SV.cancel()}catch(e){}P.playing=false;lpCtl();lpWake(0)}
 function lpGo(i){const P=LP;if(!P)return;P.idx=Math.max(0,Math.min(P.units.length-1,i));P.rep=0;P.peek=0;P.pass=0;P.reveal=0;lpSpeak()}
 function lpPar(d){const P=LP;if(!P)return;const cur=P.units[P.idx];if(!cur)return;let i=P.idx;
  if(d>0){while(i<P.units.length-1&&P.units[i].pi==cur.pi)i++}else{while(i>0&&P.units[i].pi==cur.pi)i--;while(i>0&&P.units[i-1].pi==P.units[i].pi)i--;if(P.units[P.idx].pi!=cur.pi||P.idx==0)i=Math.max(0,i)}
@@ -1388,9 +1388,9 @@ function ltPickBlanks(f,L){const t=String(f||''),cjk=L=='ja'||L=='zh';let segs=[
  return pick.sort((a,b)=>a.a-b.a).filter((x,i,a)=>!i||x.a>=a[i-1].b).map(x=>({a:x.a,b:x.b,w:t.slice(x.a,x.b)}))}
 function ltShuf(ws,seed){const a=ws.map((w,i)=>i);let s=seed*9301+49297;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=s%(i+1);[a[i],a[j]]=[a[j],a[i]]}
  if(a.length>1&&a.every((x,i)=>x==i))a.push(a.shift());return a}
-function ltSpeak(text,L,rate,cb){try{if(typeof canSay!='function'||!canSay())return false;const vv=ttsVoice(L);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(ttsIt(ttsClean(text,L).replace(/\u0301/g,''),L,vv));u.lang=vv.v?vv.v.lang:vv.lc;if(vv.v)u.voice=vv.v;u.rate=rate||ttsRate();
-  const t0=Date.now();let d=0;const fin=()=>{if(d)return;d=1;clearTimeout(wd);if(cb)cb(Date.now()-t0)},wd=setTimeout(fin,Math.max(3000,String(text).length*150/u.rate+3000));u.onend=fin;u.onerror=fin;speechSynthesis.speak(u);return true}catch(e){return false}}
-function ltStop(P){P=P||LP;const T=P&&P.lt;if(!T)return;T.tok=(T.tok|0)+1;clearTimeout(T.tm);try{speechSynthesis.cancel()}catch(e){}try{if(T.rec&&T.rec.state!='inactive')T.rec.stop()}catch(e){}}
+function ltSpeak(text,L,rate,cb){try{if(typeof canSay!='function'||!canSay())return false;const vv=ttsVoice(L);SV.cancel();const u=svU(ttsIt(ttsClean(text,L).replace(/\u0301/g,''),L,vv));u.lang=vv.v?vv.v.lang:vv.lc;if(vv.v)u.voice=vv.v;u.rate=rate||ttsRate();
+  const t0=Date.now();let d=0;const fin=()=>{if(d)return;d=1;clearTimeout(wd);if(cb)cb(Date.now()-t0)},wd=setTimeout(fin,Math.max(3000,String(text).length*150/u.rate+3000)*(u.voice&&u.voice.vx?8:1));u.onend=fin;u.onerror=fin;SV.speak(u);return true}catch(e){return false}}
+function ltStop(P){P=P||LP;const T=P&&P.lt;if(!T)return;T.tok=(T.tok|0)+1;clearTimeout(T.tm);try{SV.cancel()}catch(e){}try{if(T.rec&&T.rec.state!='inactive')T.rec.stop()}catch(e){}}
 function ltExit(P,quiet){P=P||LP;if(!P)return;ltStop(P);P.lt=null;if(!quiet)ltRender(P)}
 function ltRender(P){if(typeof document=='undefined'||!P||P.tab!='l')return;const bd=document.getElementById('stBd');if(bd){bd.innerHTML=lpLatHtml(P);const i=bd.querySelector('#ltIn');if(i&&P.lt&&!P.lt.res)try{i.focus({preventScroll:true})}catch(e){}}}
 function ltStart(P,m){if(!P)return;try{lpPause()}catch(e){}ltStop(P);const o=ltO(),i=Math.max(0,(P.units[P.idx]||{from:0}).from);P.lt={m,i,sub:(m=='dk'&&o.ltSub=='s'&&P.L!='ja'&&P.L!='zh')?'s':'k',res:null,picked:[],tok:0,run:0,dur:{},cnt:{},n:0};ltSet(P);ltRender(P)}

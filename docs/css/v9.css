@@ -332,8 +332,8 @@ html[data-vr-an=off] :is(.gxo,.ggo,.ggr,.sesr div,.nyp){animation:none!important
 .pgl{font-size:var(--f13);color:var(--m);line-height:1.6}.pgi{min-width:0;overflow-wrap:anywhere}.pgi b{font-weight:600}.pgi small{display:block;font-size:var(--f13);color:var(--m)}
 .pgr.me .pgl{color:var(--a);font-weight:600}
 .pg details,.pg details[open]{border:0;background:none;box-shadow:none;padding:0;margin:0;border-radius:0;overflow:visible}
-.pg details.pgi>summary{display:block;cursor:pointer;list-style:none;min-height:28px;padding:0;margin:0;border:0;background:none;font:inherit;color:var(--t)}.pg details.pgi>summary:is(::after,::before){display:none;content:none}.pg details.pgi>summary::after{display:none;content:none}.pg details.pgi>summary::-webkit-details-marker{display:none}.pg details.pgi>summary b{text-decoration:underline dotted var(--m) 1px;text-underline-offset:4px}
-.pgm{font-style:normal;color:var(--m)}.pge{margin-top:6px;padding-left:10px;border-left:2px solid var(--b);font-size:var(--f14)}
+.pgw{cursor:pointer;text-decoration:underline dotted var(--m) 1px;text-underline-offset:4px}.pg details.pgc{margin:0;padding:0;border:0;background:none}.pg details.pgc>summary{display:inline-flex;align-items:center;min-height:36px;padding:0 12px 0 0;margin:0;border:0;background:none;list-style:none;cursor:pointer;font-size:var(--f13);color:var(--a)}.pg details.pgc>summary:is(::after,::before){display:none;content:none}.pg details.pgc>summary::-webkit-details-marker{display:none}
+.pgm{font-style:normal;color:var(--m)}.pge{margin:0 0 6px;padding-left:10px;border-left:2px solid var(--b);font-size:var(--f14)}
 .pg details.pgx>summary{cursor:pointer;min-height:44px;padding:0;background:none;border-radius:0;border:0;display:flex;align-items:center;font-size:var(--f14);color:var(--m);border-top:1px solid var(--b)}
 .pgt{font-size:var(--f14);color:var(--m);padding-top:8px;border-top:1px solid var(--b)}
 .pgp .pgs{color:#b45309}@media(prefers-color-scheme:dark){html:not([data-theme=light]) .pgp .pgs{color:#fbbf24}}html[data-theme=dark] .pgp .pgs{color:#fbbf24}

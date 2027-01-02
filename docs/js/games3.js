@@ -19,7 +19,7 @@ function vgSubmit(alts,how){const q=gxQ;if(!q||gxRes)return;srStop();alts=(alts|
  let r={ok:false,got:null};if(alts.length){try{r=q.judge(alts,how)||r}catch(e){r={ok:false,got:null}}}
  vgFinish(!!r.ok);gxRes.heard=alts[0]||'';gxRes.all=alts;gxRes.got=r.got;gxRes.how=how||'';gxRes.skip=!alts.length;vgS={};vgRr()}
 function vgMic(){const q=gxQ;if(!q||gxRes)return;if(vgS.on){srStop();vgS={q};return}
- try{if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}
+ try{SV.cancel()}catch(e){}
  vgS={on:1,msg:'Mendengarkan… ucapkan sekarang.',q};
  const h=srStart({lang:q.L,alts:5,
   onResult:al=>{if(gxQ!==q||gxRes)return;vgS.on=0;if(S.o.srAuto===0){vgS.pend=al;vgS.msg='';vgRr()}else vgSubmit(al,'voice')},

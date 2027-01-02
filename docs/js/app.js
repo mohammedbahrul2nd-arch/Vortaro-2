@@ -892,16 +892,19 @@ const fcRoll=()=>{const d=fcDay(Date.now());if(S.sd.d!==d)S.sd={d,n:0,r:0,x:0,y:
 const fresh=()=>({t:0,s:0,e:S.o.se,i:0,d:0,l:0,r:0});
 const fcFz=v=>{if(v<3)return v;const d=v<7?1:v<30?Math.max(2,Math.round(v*.15)):Math.max(4,Math.round(v*.05));return Math.max(2,v-d+Math.floor((typeof fcSd=='number'?fcSd:Math.random())*(2*d+1)))};
 /* 9.17.0: jarak ulang dihitung per 24 jam. c.at = saat tepat (ms) kartu ulas boleh muncul; c.d (nomor hari) tetap diisi untuk statistik dan cadangan lama.
+   9.66.0: sebelumnya tepat 24 jam per hari, akibatnya sekitar setengah kartu mundur sehari padahal tidak ada antrean (kartu jam 20.10 belum boleh muncul saat belajar jam 20.00).
+   Kini boleh muncul sejak 85% jaraknya lewat, tetapi tidak pernah sebelum hari jadwalnya dimulai (04.00). 1 hari = paling cepat 20,4 jam; 7 hari ke atas = kapan saja pada harinya.
    c.at hanya dipercaya bila masih sehari dengan c.d; selain itu (kartu lama, jadwal diubah cara lain) berlaku aturan hari seperti dulu. */
 let fcSd=null;
-const fcSaat=c=>c&&c.t==2&&c.at>0&&fcDay(c.at)===c.d?c.at:0;
-function fcJam(n,now){if(n.t==2)n.at=now+Math.max(0,n.d-fcDay(now))*864e5;else delete n.at;return n}
+const fcSaat=c=>c&&c.t==2&&c.at>0&&fcDay(c.at)===c.d&&!(c.i>=7&&!(c.w||c.cf||c.ar))?c.at:0;/* 7 hari ke atas (juga kartu lama): cukup harinya */
+const fcAwal=d=>{const x=d*864e5+144e5;return x+new Date(x).getTimezoneOffset()*6e4};/* 04.00 pada hari ke-d */
+function fcJam(n,now){if(n.t==2)n.at=Math.max(now,fcAwal(n.d),now+Math.max(0,n.d-fcDay(now))*864e5*.85);else delete n.at;return n}
 /* hasil satu tombol nilai. Dipakai untuk TULISAN di tombol dan untuk jawaban sungguhan, jadi durasi yang terbaca pasti sama dengan jadwalnya */
 function fcHasil(c,k,r,now){const s=k+'|'+(c&&c.r|0)+'|'+(c&&c.d||0);let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);h=Math.imul(h^h>>>15,2246822507);fcSd=((h^h>>>13)>>>0)/4294967296;
  try{const n=typeof fcCalcX=='function'?fcCalcX(c,r,now,true):fcCalc(c,r,now,true);if(GK[k])gCap(k,n);return fcJam(n,now)}finally{fcSd=null}}
 const fcHr=['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
 /* «21.40», «besok 21.40», «Kam 21.40», «12 Jan» */
-function fcKapan(t,now){const a=new Date(t),b=new Date(now),j=String(a.getHours()).padStart(2,'0')+'.'+String(a.getMinutes()).padStart(2,'0'),h=Math.round((new Date(a.getFullYear(),a.getMonth(),a.getDate())-new Date(b.getFullYear(),b.getMonth(),b.getDate()))/864e5);return h<=0?j:h==1?'besok '+j:h<7?fcHr[a.getDay()]+' '+j:a.getDate()+' '+BL[a.getMonth()]+(a.getFullYear()!=b.getFullYear()?' '+a.getFullYear():'')}
+function fcKapan(t,now){const a=new Date(t),b=new Date(now),j=String(a.getHours()).padStart(2,'0')+'.'+String(a.getMinutes()).padStart(2,'0'),h=Math.round((new Date(a.getFullYear(),a.getMonth(),a.getDate())-new Date(b.getFullYear(),b.getMonth(),b.getDate()))/864e5);const w=j=='04.00'?'':' '+j;/* 04.00 = awal hari belajar: cukup harinya */return h<=0?j:h==1?'besok'+w:h<7?fcHr[a.getDay()]+w:a.getDate()+' '+BL[a.getMonth()]+(a.getFullYear()!=b.getFullYear()?' '+a.getFullYear():'')}
 function fcFmtD(d){const f=x=>String(x).replace('.',',');if(d<30)return Math.round(d)+' hari';if(d<365)return f(Math.round(d/30*10)/10)+' bulan';return f(Math.round(d/365*10)/10)+' tahun'}
 function fcFmt(ms){const m=ms/6e4;if(m<1)return'<1 menit';if(m<60)return Math.round(m)+' menit';const h=m/60;if(h<24)return String(Math.round(h*10)/10).replace('.',',')+' jam';return fcFmtD(h/24)}
 /* t: 0 baru, 1 belajar, 2 ulas, 3 belajar ulang | s: langkah | e: ease % | i: interval hari | d: jatuh tempo (ms utk t=1,3; nomor hari utk t=2) | l: lupa | r: jumlah ulasan */
@@ -1565,12 +1568,12 @@ try{matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{if(
 /* ---------- suara (text-to-speech) ---------- */
 const TL={zh:'zh-CN',ja:'ja-JP',de:'de-DE',nl:'nl-NL',en:'en-US',eo:'eo',fr:'fr-FR',es:'es-MX',ko:'ko-KR',ru:'ru-RU',tr:'tr-TR',tl:'fil-PH',pt:'pt-BR',ar:'ar-SA'};let VZ=[];
 try{const lv=()=>{VZ=speechSynthesis.getVoices()};lv();speechSynthesis.addEventListener('voiceschanged',lv)}catch(e){}
-const canSay=()=>!(typeof nyDiam=='function'&&nyDiam())&&'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+const canSay=()=>!(typeof nyDiam=='function'&&nyDiam())&&(typeof SV!='undefined'||'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window);
 function say(t,l){if(!canSay())return toast('Perangkat ini belum mendukung suara.');
  const code=TL[l];if(!code)return;const r=ttsVoice(l);
- if(!r.v&&VZ.length){return toast('Suara '+(LN[l]||l)+' belum terpasang di perangkat ini. Lihat Pengaturan, Cek suara.')}
- try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance((typeof ttsUcap=='function'?ttsUcap(t,l,r):String(t)));u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=ttsRate();speechSynthesis.speak(u)}catch(e){}}
-const spk=(t,l)=>S.o.tts&&canSay()&&TL[l]?`<button class=spk data-a=say data-k="${esc(t)}" data-v=${l} title="Dengarkan" aria-label="Dengarkan">🔊</button>`:'';
+ if(!r.v&&VZ.length){return typeof svTawar=='function'?svTawar(l):toast('Suara '+(LN[l]||l)+' belum terpasang.')}
+ try{SV.cancel();const u=svU((typeof ttsUcap=='function'?ttsUcap(t,l,r):String(t)));u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=ttsRate();SV.speak(u)}catch(e){}}
+const spk=(t,l)=>S.o.tts&&canSay()&&TL[l]?(typeof svCalon=='function'&&svCalon(t,l),'')+`<button class=spk data-a=say data-k="${esc(t)}" data-v=${l} title="Dengarkan" aria-label="Dengarkan">🔊</button>`:'';
 function fcAuto(){if(!S.o.ttsa||!fcCur||GK[fcCur])return;const L=lang(fcCur),c=K[base(fcCur)],v=c&&fcVisE(c,fcCur);if(v&&v[L]&&v[L][0])say(v[L][0][0],L)}
 
 /* ---------- rentetan & ringkasan ---------- */

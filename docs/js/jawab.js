@@ -129,7 +129,7 @@ function jwStop(){if(JW.on){JW.on=0;try{srStop()}catch(e){}}}
 function jwGbr(){const d=document.querySelector('.dock.jwd');if(!d||!jwAktif(fcCur)||fcRevd)return;const c=S.srs[fcCur];d.outerHTML=jwDock(fcCur,!(c&&c.t));if(typeof nyRapi=='function')try{nyRapi(document.getElementById('v'))}catch(e){}jwFokus()}
 function jwFokus(){const i=JW.m=='t'&&!fcRevd&&!(typeof sesAa!='undefined'&&sesAa)&&document.getElementById('jwIn');if(i&&document.activeElement!==i)try{i.focus({preventScroll:true});i.setSelectionRange(i.value.length,i.value.length)}catch(e){}}
 function jwPeriksa(alts,suara){if(!jwAktif(fcCur)||fcRevd)return;jwStop();JW.r=Object.assign(jwNilai(alts,JW.q,suara),{suara:!!suara});fcRevd=true;const s=JW.r.s;try{buzz(s=='ok'?10:[16,40,16])}catch(e){}fcAuto();save();render()}
-function jwMulai(){if(JW.on){jwStop();JW.msg='';jwGbr();return}const me=JW;try{if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}JW.on=1;JW.msg='';jwGbr();
+function jwMulai(){if(JW.on){jwStop();JW.msg='';jwGbr();return}const me=JW;try{SV.cancel()}catch(e){}JW.on=1;JW.msg='';jwGbr();
  const akhir=m=>{if(JW!==me||!me.on)return;me.on=0;if(m!=null)me.msg=m;jwGbr()};
  const h=srStart({lang:me.q.L,alts:5,onResult:a=>{if(JW!==me||!a.length)return;me.on=0;jwPeriksa(a,1)},
   onError:(c,m)=>{if(JW!==me)return;if(c=='eo-fallback'){me.msg=m;jwGbr();return}if(c=='aborted'){akhir('');return}akhir(String(m).replace(/⌨ Ketik jawaban/g,'Ketik saja'))},onEnd:()=>akhir(null)});

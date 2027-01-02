@@ -115,7 +115,7 @@ const kkEl=(t,k,d)=>{const e=document.createElement(t);if(k)e.className=k;for(co
 function kkBacaSeg(s,L){const cr=kkCara(L);if(cr=='0')return null;if(L=='ja'&&s.y&&s.b-s.a==s.s.length)return cr=='r'?[[s.s,kkRo(s.y,s.s)]]:kkRuby(s.s,s.y);
  if(L=='zh'){if(s.g){const r=vtEnt(s.g.refs[0].k).e,w=r&&String(r[1]||'').split(/\s*[\/~,(]/)[0].trim();if(w&&s.g.refs[0].w.split(/\s*\//)[0]==s.s)return[[s.s,w]]}if(KKZ[s.s])return[[s.s,KKZ[s.s]]]}return null}
 /* ruas dengan bacaan di atasnya; [teks,bacaan] diletakkan hanya bila potongan utuh ada di simpul ini */
-function kkIsi(e,s,L,x,y){const P=(L=='ja'||L=='zh')&&kkTampil(bcHafalRuas(s))?kkBacaSeg(s,L):null;
+function kkIsi(e,s,L,x,y){const P=!KKPL&&(L=='ja'||L=='zh')&&kkTampil(bcHafalRuas(s))?kkBacaSeg(s,L):null;
  if(!P){e.append(e.dataset.t);return}let p=s.a;for(const[w,k]of P){const q=p+w.length,u=Math.max(p,x),v=Math.min(q,y);if(u<v){const z=w.slice(u-p,v-p);if(k&&u==p&&v==q){const r=kkEl('ruby');r.append(z);const t=kkEl('rt');t.textContent=k;t.setAttribute('aria-hidden','true');r.append(t);e.append(r)}else e.append(z)}p=q}}
 /* baris bacaan lama milik kalimat f (romanisasi, pinyin, atau IPA) */
 function kkBaris(f){if(f.matches('.g1')){const p=f.parentElement;return p.querySelector(':scope>.g2.rom,:scope>.g2>.rom')}
@@ -180,9 +180,10 @@ function kkLengkap(Sg,L,t,tr){let q=null;try{q=kkTagKal(t)}catch(e){}const i0=tr
 function kkPasang(f,tr,L,jawab){const T=kkTeks(f);if(!/\p{L}/u.test(T.t)||T.t.length>400)return;const itr=tr?kkTeks(tr).t:'',Sg=kkSeg(L,T.t).filter(s=>!s.s.includes('□'));if(!Sg.length)return;kkLengkap(Sg,L,T.t,itr);const sid=++KKN,X={L,t:T.t,S:Sg,j:[],k:KKKR},CJ=L=='ja'||L=='zh'||L=='ko';
  if(jawab)for(const j of jawab)for(const s of kkSeg(L,j))X.j.push({...s,x:1});
  kkBungkus(T,Sg.map((s,i)=>({a:s.a,b:s.b,buat:(t,x,y)=>{const r=s.g&&s.g.refs[0],e=kkEl('span','kk'+(r?' t'+r.t:' kx')+(r?' s-'+vtStat(r.k):'')+(CJ&&s.s.length>1&&s.s.length<5?' kn':''),{'data-s':sid,'data-i':i,'data-t':t});if(x==s.a){e.tabIndex=0;e.setAttribute('role','button')}kkIsi(e,s,L,x,y);return e}})));
- f.classList.add('kkf');f.lang=L;if(kkOp(L).garis)f.classList.add('kkg');if(KKB0[L])try{kkBacaKalimat(f,L,Sg)}catch(e){console.error('baca',e)}if(f.querySelector('rt'))f.classList.add('kkr');
+ f.classList.add('kkf');f.lang=L;if(!KKPL&&kkOp(L).garis)f.classList.add('kkg');if(KKB0[L]&&!KKPL)try{kkBacaKalimat(f,L,Sg)}catch(e){console.error('baca',e)}if(f.querySelector('rt'))f.classList.add('kkr');
  if(tr){const U=kkTeks(tr);X.it=U.t;X.I=kkId(U.t);const B=[];X.I.forEach((q,j)=>{B.push({a:q.a,b:q.b,buat:t=>{const e=kkEl('span','ki',{'data-s':sid,'data-j':j});e.textContent=t;return e}});const n=X.I[j+1];if(n&&n.a>q.b)B.push({a:q.b,b:n.a,buat:t=>{const e=kkEl('span','ki',{'data-s':sid,'data-g':j});e.textContent=t;return e}})});kkBungkus(U,B)}
  KKM.set(sid,X)}
+let KKPL=0;/* 1 = pasang polos: tanpa cara baca dan garis level, supaya teks tidak bergeser saat dipencet */
 let KKKR='';/* kartu yang sedang digambar: dibaca mtTautan (materi.js) */
 /* HTML badan kartu -> HTML yang kata-katanya bisa diketuk. Gagal di satu kalimat tidak merusak kartu. */
 function kkHtml(h,k){if(typeof document=='undefined'||!document.createElement)return h;kkTutup();if(KKM.size>600)KKM.clear();const L=GK[k]?GK[k][1]:lang(k);if(!L||!VTLG.has(L))return h;KKKR=k;
@@ -217,7 +218,7 @@ function kkAksara(L,w){const h=[];for(const c of new Set([...w].filter(x=>KKJ.te
   h.push(`<div class=kkz><b lang=${L}>${c}</b><div>${sd?`<p><em>${esc(String(sd.m).split(' (')[0])}</em> <small>${esc(sd.k[1]||'')}</small></p>`:''}${A.slice(0,4).map(x=>`<p><span lang=${L}>${esc(x.w)}</span> <small>${esc(kkKana(L,x.k)||x.k[1]||'')}</small> ${esc(String(x.m).split(' (')[0])}</p>`).join('')||(sd?'':'<p class=kkc>Belum ada kata lain dengan aksara ini.</p>')}</div></div>`)}return h.join('')}
 function kkGambar(){const{s,i}=KKB,X=KKM.get(s);if(!X)return kkTutup();const L=X.L,q=X.S[i],E=kkEntri(q,L);KKB.c=Math.min(KKB.c||0,Math.max(0,E.length-1));const en=E[KKB.c],r=en&&en.A[0],isP=r&&String(r.k).slice(0,4)=='phv:',e=r&&!isP?vtEnt(r.k).e:null;
  const pas=kkSorot(),ind=pas.map((j,n)=>(n&&(X.I[j].a>X.I[pas[n-1]].b||pas[n-1]!=j-1)?(pas[n-1]==j-1?' ':' … '):'')+X.it.slice(X.I[j].a,X.I[j].b)).join('');
- const w=r?String(r.w):q.s,kana=L=='ja'?(kkKana(L,e)||q.y||''):'',rd=e&&e[1]?String(e[1]):'',fw=r?null:q.nm?{m:q.nm,c:'Nama orang atau tempat.'}:vtOMean(L,q.s);if(fw&&fw.m=='Belum ada di kamus'){const t=(kkTabel(L).get(q.key)||'').split(',').map(x=>x.split(':')).filter(x=>x[1]>=3&&x[0][0]!='-').slice(0,3).map(x=>x[0]);if(t.length){fw.m=t.join(', ');fw.c='Perkiraan dari kalimat lain di Vortaro. Kata ini belum punya kartu.'}}
+ const w=r?String(r.w):q.s,kana=L=='ja'?(kkKana(L,e)||q.y||''):'',rd=e&&e[1]?String(e[1]):'',fw=r?null:q.pm?{m:q.pm,c:''}:q.nm?{m:q.nm,c:'Nama orang atau tempat.'}:vtOMean(L,q.s);if(fw&&fw.m=='Belum ada di kamus'){const t=(kkTabel(L).get(q.key)||'').split(',').map(x=>x.split(':')).filter(x=>x[1]>=3&&x[0][0]!='-').slice(0,3).map(x=>x[0]);if(t.length){fw.m=t.join(', ');fw.c='Perkiraan dari kalimat lain di Vortaro. Kata ini belum punya kartu.'}}
  const dasar=r&&q.s.toLowerCase()!=w.toLowerCase()&&q.s.toLowerCase()!=gmArt(w.toLowerCase(),L)&&!w.split(/\s*\/\s*/).includes(q.s)&&!(q.g.surf&&q.g.surf.join(' ').toLowerCase()==w.toLowerCase());
  let bt='';if(r&&!isP)try{bt=vtForms(r)}catch(x){}const ct=kkContoh(L,q,isP?null:r),ak=(L=='ja'||L=='zh')&&KKJ.test(w)?w.split(/\s*\//)[0]:'';
  const TB=[['arti','Arti'],...(ct.length?[['contoh','Contoh']]:[]),...(ak?[['aksara',L=='ja'?'Kanji':'Hanzi']]:[]),...(bt?[['bentuk','Bentuk']]:[])],tt=mtTautan(X,i,X.k);if(KKB.tab!='gram'||!tt.g.length)if(!TB.some(t=>t[0]==KKB.tab))KKB.tab='arti';
@@ -246,7 +247,7 @@ function kkBuka(e){const s=+e.dataset.s,i=+e.dataset.i;if(!KKM.has(s))return;if(
 
 /* ---------- 6. Peristiwa ---------- */
 if(typeof document!='undefined'&&document.addEventListener){
-document.addEventListener('click',e=>{const T=e.target;if(!T.closest)return;const w=T.closest('.kk')||T.tagName=='RT'&&T.parentElement.querySelector('.kk');if(w&&w.dataset.s){e.preventDefault();e.stopPropagation();kkBuka(w);return}
+document.addEventListener('click',e=>{const T=e.target;if(!T.closest)return;const pw=T.closest('.pgw:not(.kkf)');if(pw&&pgKetuk(pw,e.clientX,e.clientY)){e.preventDefault();e.stopPropagation();return}const w=T.closest('.kk')||T.tagName=='RT'&&T.parentElement.querySelector('.kk');if(w&&w.dataset.s){e.preventDefault();e.stopPropagation();kkBuka(w);return}
  const b=T.closest('#kkp [data-kk]');if(b){e.stopPropagation();const a=b.dataset.kk,v=b.dataset.v;if(!KKB)return;const X=KKM.get(KKB.s),q=X.S[KKB.i];
   if(a=='tutup')kkTutup();else if(a=='tab'){KKB.tab=v;kkGambar()}else if(a=='lain'){KKB.c=+v;kkGambar()}else if(a=='geser'){KKB.i=Math.max(0,Math.min(X.S.length-1,KKB.i+ +v));KKB.c=0;kkGambar()}
   else if(a=='gram'||a=='gcari'||a=='pustaka')mtAksi(a,v,X,KKB.i);
@@ -258,7 +259,7 @@ document.addEventListener('click',e=>{const T=e.target;if(!T.closest)return;cons
  /* sisi depan: ketukan yang meleset di sela kata tidak membuka jawaban */
  if(T.closest('.fcard[data-a=fcshow] .kkf')&&!T.closest('.gzb,button')){e.stopPropagation()}},true);
 document.addEventListener('keydown',e=>{if(KKB&&e.key=='Escape'){e.stopPropagation();e.preventDefault();kkTutup();return}
- const t=e.target;if((e.key=='Enter'||e.key==' ')&&t.classList&&t.classList.contains('kk')){e.preventDefault();e.stopPropagation();kkBuka(t)}
+ const t=e.target;if((e.key=='Enter'||e.key==' ')&&t.matches&&t.matches('.pgw:not(.kkf)')){if(pgKetuk(t)){e.preventDefault();e.stopPropagation()}return}if((e.key=='Enter'||e.key==' ')&&t.classList&&t.classList.contains('kk')){e.preventDefault();e.stopPropagation();kkBuka(t)}
  else if(KKB&&(e.key=='ArrowLeft'||e.key=='ArrowRight')){const b=document.querySelector(`#kkp [data-kk=geser][data-v="${e.key=='ArrowLeft'?-1:1}"]`);if(b&&!b.disabled){e.preventDefault();e.stopPropagation();b.click()}}},true);
 addEventListener('resize',()=>{if(KKB)kkLetak()});
 let kkSy=0;addEventListener('scroll',()=>{if(!KKB||kkSy)return;kkSy=requestAnimationFrame(()=>{kkSy=0;const p=document.getElementById('kkp'),on=document.querySelector('.kk.on');if(!p||!on)return;const r=on.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)kkTutup();else{const f=on.closest('.kkf'),ki=document.querySelector(`.ki[data-s="${KKB.s}"]`),tr=ki&&ki.parentElement.closest('.gzm,.g2,.idn,.exi,.gzc')||f;p.style.top=(p.dataset.ke=='b'?Math.max(f.getBoundingClientRect().bottom,tr.getBoundingClientRect().bottom)+10:Math.min(f.getBoundingClientRect().top,tr.getBoundingClientRect().top)-p.offsetHeight-10)+'px'}})},{passive:true})}

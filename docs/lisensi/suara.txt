@@ -1,0 +1,21 @@
+SUARA VORTARO (sejak 9.64.0)
+
+Semua suara dibuat komputer (AI), bukan rekaman penutur asli.
+
+1. Mesin: ONNX Runtime Web 1.31.1, Copyright (c) Microsoft Corporation, lisensi MIT. Ada di suara/ort.bin.
+2. Suara semua bahasa kecuali Mandarin: Supertonic 3, Copyright (c) 2026 Supertone Inc., lisensi model BigScience Open RAIL-M; kode contoh MIT.
+   Model TIDAK dibagikan bersama Vortaro. Pengguna mengunduhnya sendiri dari paket npm @3sln/donki-lle-voice-multi 0.1.1 (bagian 1 sampai 3).
+   Pemakaian model terikat batasan pada Attachment A lisensi Open RAIL-M: antara lain tidak untuk melanggar hukum, merugikan orang,
+   menyebarkan kabar palsu, atau meniru suara seseorang tanpa izin; hasilnya harus dijelaskan sebagai buatan mesin.
+   Naskah lisensi: https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE
+3. Suara Mandarin: MeloTTS, Copyright (c) 2024 MyShell.ai, lisensi MIT. Diunduh pengguna dari paket npm @3sln/donki-lle-voice-zh 0.1.1.
+
+MIT License
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.

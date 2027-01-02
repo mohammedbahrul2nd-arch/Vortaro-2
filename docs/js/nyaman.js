@@ -63,9 +63,9 @@ document.addEventListener('click',jgIngat,true);document.addEventListener('chang
 for(const n of['touchstart','wheel','pointerdown','keydown'])document.addEventListener(n,jgBatal,{passive:true,capture:true});
 
 /* ---------- bacakan kartu (Indonesia + bahasa asing bergantian) ---------- */
-function nyBaca(){try{if(!('speechSynthesis'in window)||nyDiam())return;const c=document.querySelector('.fcard .fcf');if(!c||!fcCur)return;const L=GK[fcCur]?GK[fcCur][1]:lang(fcCur),Q=[],ad=(e,l)=>{if(!e)return;const x=e.cloneNode(true);x.querySelectorAll('[data-h]').forEach(y=>y.textContent=y.dataset.h);x.querySelectorAll('button,rt,.rom,.gl,small').forEach(y=>y.remove());x.querySelectorAll('.gzb').forEach(y=>y.replaceWith(' … '));const t=x.textContent.replace(/[🎯📘]/g,'').trim();if(t)Q.push([t,l])};
+function nyBaca(){try{if(!canSay())return;const c=document.querySelector('.fcard .fcf');if(!c||!fcCur)return;const L=GK[fcCur]?GK[fcCur][1]:lang(fcCur),Q=[],ad=(e,l)=>{if(!e)return;const x=e.cloneNode(true);x.querySelectorAll('[data-h]').forEach(y=>y.textContent=y.dataset.h);x.querySelectorAll('button,rt,.rom,.gl,small').forEach(y=>y.remove());x.querySelectorAll('.gzb').forEach(y=>y.replaceWith(' … '));const t=x.textContent.replace(/[🎯📘]/g,'').trim();if(t)Q.push([t,l])};
  const s=c.querySelector('.gzps')||c;ad(c.querySelector('.mean'),'id');if(!fcRevd)ad(c.querySelector('.gzq'),'id');const f=s.querySelector('.kkf.gzc');ad(f||c.querySelector('.fcp .w'),L);ad(s.querySelector('.gzm'),'id');if(fcRevd&&!f)ad(c.querySelector('.lg .w'),L);
- speechSynthesis.cancel();for(const[t,l]of Q){const r=l=='id'?null:ttsVoice(l);if(r&&!r.v&&VZ.length)continue;const u=new SpeechSynthesisUtterance(r?ttsUcap(t,l,r):t);if(l=='id'){u.lang='id-ID';const z=ttsSemua('id')[0];if(z)u.voice=z}else{u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v}u.rate=ttsRate();speechSynthesis.speak(u)}}catch(e){}}
+ SV.cancel();for(const[t,l]of Q){const r=l=='id'?null:ttsVoice(l);if(r&&!r.v&&VZ.length)continue;const u=svU(r?ttsUcap(t,l,r):t);if(l=='id'){u.lang='id-ID';const z=ttsSemua('id')[0];if(z)u.voice=z}else{u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v}u.rate=ttsRate();SV.speak(u)}}catch(e){}}
 let nyBk='';function nyOtomatis(){if(!NY.bc||tab!='fc'||!fcCur)return;const k=fcCur+'|'+fcRevd;if(k==nyBk)return;nyBk=k;setTimeout(nyBaca,250)}
 
 /* ---------- 9.53.0: konfirmasi milik aplikasi ----------

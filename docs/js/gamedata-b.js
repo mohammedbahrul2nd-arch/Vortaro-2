@@ -182,8 +182,8 @@ function shRate(o){const b=typeof ttsRate=='function'?ttsRate():.9;return o.spd=
 function shSay(t,l,rate,n){if(typeof canSay!='function'||!canSay()||typeof TL=='undefined'||!TL[l])return;
  const r=typeof ttsVoice=='function'?ttsVoice(l):{};
  if(!r.v&&typeof VZ!='undefined'&&VZ.length)return typeof toast=='function'&&toast('Suara '+(typeof LN!='undefined'&&LN[l]||l)+' belum terpasang di perangkat ini.');
- try{speechSynthesis.cancel();const x=(typeof ttsUcap=='function'?ttsUcap(t,l,r):String(t));
-  for(let i=0;i<(n||1);i++){const u=new SpeechSynthesisUtterance(x);u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=rate;speechSynthesis.speak(u)}}catch(e){}}
+ try{SV.cancel();const x=(typeof ttsUcap=='function'?ttsUcap(t,l,r):String(t));
+  for(let i=0;i<(n||1);i++){const u=svU(x);u.lang=r.v?r.v.lang:r.lc;if(r.v)u.voice=r.v;u.rate=rate;SV.speak(u)}}catch(e){}}
 function shMake(c){const l=c.l,g='shd_'+l,o=GXO(g),thr=+o.thr||80,rep=Math.max(1,Math.min(3,+o.rep||1));
  const self=o.self=='s'||(l=='eo'&&(!srSupported()||srEoMode()=='off'));
  const q={L:l,dir:'A',cell:'Shadowing'+(c.lv?' · '+c.lv:''),show:'',say:c.f,words:c.f,kind:'sh',hn:'kalimatnya',self,showTxt:o.hide=='0',

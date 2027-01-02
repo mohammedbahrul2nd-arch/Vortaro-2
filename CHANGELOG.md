@@ -1,3 +1,12 @@
+## 9.66.0
+- Kartu ulas muncul tepat di harinya (sebelumnya sekitar setengah kartu telat sehari tanpa antrean). Kata dan contoh asing di Useful for polyglot bisa dipencet untuk melihat artinya.
+
+## 9.65.0
+- Mesin suara di dalam aplikasi membaca teks apa pun di 14 bahasa, termasuk Pustaka; rekaman satu per satu dibuang. Bila suara HP diam, aplikasi pindah ke mesin suara sendiri, dan tiap bahasa bisa diganti di Cek suara.
+
+## 9.64.0
+- Suara di dalam aplikasi: rekaman 7.191 kata Arab dan Tagalog, dan mesin suara untuk 14 bahasa yang dipasang sekali lewat Pengaturan, Cek suara semua bahasa.
+
 ## 9.63.0
 - Sisi belakang flashcard diringkas: keterangan pendek, contoh grammar dan contoh dari bacaan masuk ke lipatan. Grammar A1 (HSK 1, N5, TOPIK 1) di 14 bahasa disusun dari yang paling dasar, dan selalu berurutan di flashcard bila hanya level itu yang dipilih.
 

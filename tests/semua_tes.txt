@@ -2493,9 +2493,11 @@ const S={o:{deck:'all',gff:[],ls:'1 10',rs:'10',gi:1,ei:4,se:250,eb:130,hi:120,n
 const ctx={S,GK:{'g|1':['g|1','ja','N3']},K:{a:['a','V']},D:{},Math,JSON,Object,String,Number,Set,Infinity,Array,parseFloat,Date:W,VRS:{},BL:['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'],LT:()=>({}),GCAP:20,lang:()=>'ja',base:k=>k.split('@')[0],fcQV:0,fcFr:'id',fcMixNew:x=>x,udUrut:x=>x,TX:{G:{'g|1':1}},fcPool:()=>Object.keys(S.srs),innerHeight:900,window:{},esc:s=>String(s)};
 vm.createContext(ctx);vm.runInContext(pot('const fcDay=','function fcAL(')+pot('const fcRoOn=','const fcMin=')+pot('function gCap(','function gSrs(')+R('js/srsx.js')+';this.X={fcQ,fcHasil,fcCalc,fcJam,fcSaat,fcKapan,fcFmtD,fcFmt,fcDay,sxBtns}',ctx);const X=ctx.X,H=36e5,q=()=>{ctx.fcQV++;return X.fcQ()};
 /* contoh pemilik: belajar tepat sebelum ganti hari (04.00), jadwal +1 hari -> 24 jam kemudian */
-for(const jam of [3.98,4.02,12,22.92,23.99]){const t0=new Date(2026,11,26,0,0).getTime()+jam*H;W.t=t0;S.srs={a:X.fcHasil({t:1,s:1,e:250,i:0,d:t0,l:0,r:1},'a',3,t0)};const c=S.srs.a;ok(c.t==2&&c.i==1&&c.at==t0+24*H,'at 24 jam '+jam);
- for(const [d,ada] of [[1,0],[6,0],[23.9,0],[24.01,1],[60,1]]){W.t=t0+d*H;ok(q().R.length==ada,`belajar jam ${jam}, +${d} jam -> ${ada}`)}
- /* antrean yang sudah tersimpan ikut terisi tepat waktu tanpa dibangun ulang */W.t=t0+23.99*H;const q1=q();ok(q1.nextR==c.at,'nextR');W.t=t0+24.01*H;ok(X.fcQ().R.length==1,'masuk tepat waktu');ok(X.fcQ().R.length==1,'tidak dobel')}
+for(const jam of [3.98,4.02,12,22.92,23.99]){const t0=new Date(2026,11,26,0,0).getTime()+jam*H;W.t=t0;S.srs={a:X.fcHasil({t:1,s:1,e:250,i:0,d:t0,l:0,r:1},'a',3,t0)};const c=S.srs.a;const Z=jam==4.02?23.98:20.4;/* tidak pernah sebelum 04.00 hari jadwalnya */ok(c.t==2&&c.i==1&&Math.abs(c.at-t0-Z*H)<2,'at 85% '+jam);
+ for(const [d,ada] of [[1,0],[6,0],[Z-.1,0],[Z+.1,1],[60,1]]){W.t=t0+d*H;ok(q().R.length==ada,`belajar jam ${jam}, +${d} jam -> ${ada}`)}
+ /* antrean yang sudah tersimpan ikut terisi tepat waktu tanpa dibangun ulang */W.t=t0+(Z-.1)*H;const q1=q();ok(q1.nextR==c.at,'nextR');W.t=t0+(Z+.1)*H;ok(X.fcQ().R.length==1,'masuk tepat waktu');ok(X.fcQ().R.length==1,'tidak dobel')}
+/* 9.66.0: kartu berjarak 7 hari ke atas boleh muncul kapan saja pada harinya, tidak pernah sehari sebelumnya, juga kartu lama yang menyimpan jam */
+for(const jam of [5,12,21,23.9]){const t0=new Date(2026,11,26,0,0).getTime()+jam*H;W.t=t0;const z=X.fcHasil({t:2,s:0,e:250,i:36,d:X.fcDay(t0),l:0,r:5},'a',3,t0);ok(z.i>60&&z.d-X.fcDay(t0)==z.i,'jarak 3 bulan');S.srs={a:z};const aw=new Date(2026,11,26+z.i,4,1).getTime();W.t=aw-2*6e4;ok(q().R.length==0,'belum harinya '+jam);W.t=aw;ok(q().R.length==1,'tepat di harinya '+jam);S.srs.a={...z,at:t0+z.i*24*H};ok(q().R.length==1,'kartu lama '+jam)}
 /* kartu lama tanpa c.at, atau c.at basi: aturan hari seperti dulu */
 W.t=new Date(2026,11,26,9,0).getTime();const td=X.fcDay(W.t);S.srs={a:{t:2,i:3,d:td,e:250,r:2}};ok(q().R.length==1,'kartu lama tetap muncul');S.srs.a.d=td+1;ok(q().R.length==0&&q().tm==1,'kartu lama besok');S.srs.a={t:2,i:3,d:td+1,at:W.t-H,e:250,r:2};ok(q().R.length==0&&X.fcSaat(S.srs.a)==0,'at basi diabaikan');S.srs.a={t:2,i:3,d:td,at:W.t+99*H,e:250,r:2};ok(q().R.length==1,'at basi tidak menahan kartu');
 ok(!('at' in X.fcHasil({t:2,i:5,d:td,at:W.t,e:200,r:3},'a',1,W.t)),'Lagi: at dihapus');
@@ -3407,14 +3409,14 @@ console.log('test_porsi OK');
 /* 9.55.0: «Useful for polyglot»: data utuh, terpasang di kartu dan Materi, urutan bahasa, kawan palsu, dan tahan tanpa data */
 const fs=require('fs'),path=require('path'),vm=require('vm'),R=path.join(__dirname,'..'),rd=f=>fs.readFileSync(path.join(R,f),'utf8'),db=require('../tools/db.js');let n=0,bad=0;const ok=(c,t)=>{n++;if(!c){bad++;console.log('GAGAL',t)}};
 const V=require('./load.js'),D=V.D,GK={},K={};for(const g of D.G)GK[g[0]]=g;for(const c of D.C)K[c[0]]=c;
-const c={D,GK,K,S:{o:{}},esc:s=>String(s),spk:()=>'',kluBaris:s=>s,aktifLg:()=>c.ak,ak:[],vtSplitEx:s=>{const m=/^(.*) \((.*)\)$/.exec(s);return m?{f:m[1],i:m[2]}:{f:s,i:''}}};vm.createContext(c);
+const c={D,GK,K,S:{o:{}},fcKunci:(c,L,e)=>c[0]+'@'+L,esc:s=>String(s),spk:()=>'',kluBaris:s=>s,aktifLg:()=>c.ak,ak:[],vtSplitEx:s=>{const m=/^(.*) \((.*)\)$/.exec(s);return m?{f:m[1],i:m[2]}:{f:s,i:''}}};vm.createContext(c);
 vm.runInContext(rd('docs/js/klu.js').match(/const kluArt=.*/)[0]+'\n'+rd('docs/js/gsb-load.js').match(/var PGD=.*/)[0]+'\n'+rd('docs/js/poliglot.js')+';this.X={pgKata,pgGram,dbPoliglot}',c);
 const kt=(k,l,i=0)=>c.X.pgKata(K[k],l,K[k][3][l][i]);
 ok(kt('N:bunga','es')===''&&c.X.pgGram(D.G[0][0])==='','tanpa data harus kosong, tidak galat');
 c.X.dbPoliglot(JSON.parse(rd('docs/database/poliglot.json')));
-let h=kt('N:sekolah','ja');ok(h.includes('Useful for polyglot')&&h.includes('学校')&&h.includes('학교')&&h.includes('Huruf Han'),'学校 zh ja ko');
+let h=kt('N:sekolah','ja');ok(h.includes('Useful for polyglot')&&h.includes('学校')&&h.includes('학교')&&h.includes('Huruf Han'),'学校 zh ja ko');ok(/class=pgw lang=zh[^>]*data-pgk="N:sekolah@zh"/.test(h)&&/<span class=pgw lang=zh[^>]*data-pgj=1/.test(h),'kata dan contoh bisa dipencet');ok(!/class=pgw lang=id/.test(h),'kata Indonesia biasa saja');
 c.ak=['es','pt'];h=kt('N:bunga','es');ok(h.indexOf('Portugis')>0&&h.indexOf('Portugis')<h.indexOf('Prancis'),'bahasa yang dipelajari didahulukan');ok(h.includes('Bahasa lain'),'bahasa lain dilipat');
-h=kt('N:sekolah','en');ok(!/<b lang=en[^>]*>school</.test(h.split('Awas, mirip')[0]),'kata kartu sendiri tidak diulang');
+h=kt('N:sekolah','en');ok(!/<b [^>]*lang=en[^>]*>school</.test(h.split('Awas, mirip')[0]),'kata kartu sendiri tidak diulang');
 const fl=D.C.find(x=>(x[3].de||[]).some(e=>e[0]=='das Gift'));ok(fl&&c.X.pgKata(fl,'de',fl[3].de.find(e=>e[0]=='das Gift')).includes('beda arti'),'kawan palsu Gift');
 c.ak=['ja','ko'];const gj=D.G.find(g=>g[1]=='ja'&&/^は（topik/.test(g[4]));h=c.X.pgGram(gj[0]);ok(h.includes('저는')&&h.includes('data-a=gopen'),'grammar は dan 는');
 c.S.o.pg='off';ok(kt('N:sekolah','ja')==='','bisa dimatikan');
@@ -4791,3 +4793,15 @@ o.ov={};
 for(const m of['b','l','a']){o.acc=m;for(let i=0;i<1000;i++){const it=all[i%all.length];q=zcMake(it);const b=q.blanks[0];T(b.ok.length>0,'ok kosong '+it.k);for(const c of q.A.all.map(a=>a.c))T(b.opts.includes(c),'opsi hilang');T(new Set(b.opts).size==b.opts.length,'opsi ganda');
  q.sel=[new Set(b.ok)];T(gxScore(q)==3,'skor sempurna');const h=zcRes(q);T(!/undefined|NaN/.test(h),'undefined di hasil '+it.k)}}
 console.log('test_zcl OK',n,'asersi');
+//#### test_suara_dalam.js
+/* 9.64.0: suara di dalam aplikasi: mesin ada, tidak ada rekaman, tidak ada pemanggilan suara HP langsung, suara Vortaro didahulukan untuk ar/tl, antrean benar */
+const fs=require('fs'),path=require('path'),vm=require('vm'),R=f=>path.join(__dirname,'..','docs',f);let n=0,bad=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('GAGAL',m)}};
+ok(fs.readdirSync(R('suara')).join()=='ort.bin','hanya mesin, tanpa rekaman');
+ok(fs.readFileSync(R('suara/ort.bin')).readUInt16BE(0)==0x1f8b,'mesin');
+for(const f of fs.readdirSync(R('js')).filter(f=>f.endsWith('.js')&&f!='suara.js')){const t=fs.readFileSync(R('js/'+f),'utf8');ok(!/speechSynthesis\.(speak|cancel)\(|new SpeechSynthesisUtterance/.test(t),'suara HP langsung: '+f)}
+const kata=[],ls={},x={console,setTimeout,clearTimeout,setInterval,clearInterval,document:{addEventListener(){},getElementById:()=>null},navigator:{},localStorage:{getItem:k=>ls[k]||null,setItem:(k,v)=>ls[k]=v,removeItem:k=>delete ls[k]},TL:{ar:'ar-SA',de:'de-DE',eo:'eo'},ttsKode:c=>[c.slice(0,2)],ttsSemua:()=>[],toast:m=>kata.push('toast'),speechSynthesis:{speaking:false,pending:false,cancel(){},speak(u){kata.push('HP '+u.text);setTimeout(()=>u.onend&&u.onend(),1)}},SpeechSynthesisUtterance:function(t){this.text=t}};
+vm.createContext(x);vm.runInContext(fs.readFileSync(R('js/suara.js'),'utf8')+';this.X={SV,svU,svGabung,SVP,svTeks,svLS}',x);const X=x.X,hp=[{lang:'ar-SA'}];
+ok(X.svGabung('ar',hp).length==1,'ar memakai HP sebelum mesin dipasang');ok(!X.svGabung('de',[{lang:'de-DE'}])[0].vx,'de memakai suara HP');ok(X.svGabung('de',[]).length==0,'de tanpa mesin');X.svLS('p_multi',1);ok(X.svGabung('ar',hp)[0].vx=='ar'&&X.svGabung('ar',hp).length==2,'ar didahulukan');ok(X.svGabung('de',[])[0].vx=='de','de lewat mesin');ok(!X.svGabung('de',[{lang:'de-DE'}])[0].vx,'de tetap HP');ok(X.svGabung('eo',[{lang:'it-IT'}])[0].vx=='eo','eo tidak lagi lewat Italia');X.svLS('pilih_de','v');ok(X.svGabung('de',[{lang:'de-DE'}])[0].vx=='de','suara HP diam: pindah ke mesin');X.svLS('pilih_de','h');X.svLS('semua','1');ok(!X.svGabung('de',[{lang:'de-DE'}])[0].vx,'pilihan per bahasa menang');X.svLS('pilih_de',null);ok(X.svGabung('de',[{lang:'de-DE'}])[0].vx=='de','pilih semua');ok(!X.svGabung('zh',[{lang:'zh-CN'}])[0].vx,'zh terpisah');
+ok(X.svTeks('Bumili ang mga bata ng gulay','tl')=='Bumili ang manga bata nang gulay','ejaan tl');ok(X.svTeks('Ĉu ĝi','eo')=='ču dži','ejaan eo');
+ok(Object.values(X.SVP).every(p=>Object.values(p).flat().every(c=>/^@3sln\/[\w-]+@\d+\.\d+\.\d+\/c\/\d+\.js$/.test(c[0])&&c[1]>0&&/^[0-9a-f]{64}$/.test(c[2]))),'daftar unduhan berversi tetap dan bersidik');
+(async()=>{let s=0;for(const t of['a','b']){const u=X.svU(t);u.onend=()=>s++;X.SV.speak(u)}await new Promise(r=>setTimeout(r,30));ok(kata.join()=='HP a,HP b'&&s==2,'suara HP diteruskan: '+kata);console.log(n+' cek suara dalam, '+bad+' gagal');process.exit(bad?1:0)})();

@@ -33,6 +33,7 @@ for f in order:
     if f=='gsb-load.js':  # HTML tunggal tetap lengkap: semua bahasa disisipkan, pemuat dimatikan
         tanam('vrkal',KAL);h.append("<script>{const e=document.getElementById('vrkal'),k=JSON.parse(e.textContent);for(const f in k)f.startsWith('bacaan/')?dbBacaan(f.slice(7),k[f]):f.startsWith('grammar_pov/')?dbPov(k[f]):f=='poliglot'?dbPoliglot(k[f]):(f.startsWith('kalimat_')?dbKalimatKata:dbKalimat)(k[f]);e.remove()}window.GSB_INLINE=1</script>\n")
 for f in tunda:h.append('<script>'+esc(rd('js/'+f))+'\n</script>\n')  # 7.116: sebelumnya back.js tidak ikut HTML tunggal
+for f in('ort',):h.append('<script type="text/plain" id="vxb-%s">'%f+b64('suara/'+f+'.bin')+'</script>\n')  # mesin suara
 h.append('<script type="text/plain" id="vr-app">'+esc(rd('js/app.js'))+'\n</script>\n')
 h.append("<script>/* 7.29.2: vr-app kini SEBELUM skrip ini + tunggu DOM selesai (sebelumnya balapan: boot selesai sebelum #vr-app terurai -> null.textContent) */\nconst vrGo=()=>(window.DATA_OK?VRS.boot(typeof SK!='undefined'?SK:undefined):Promise.reject(new Error('data kosakata tidak lengkap'))).then(()=>{const e=document.getElementById('vr-app');if(!e)throw new Error('vr-app tidak ada (HTML terpotong?)');const s=document.createElement('script');s.textContent=e.textContent;document.body.appendChild(s)}).catch(vrFatal);\nif(document.readyState==='loading')document.addEventListener('DOMContentLoaded',vrGo);else vrGo()</script></body></html>\n")
 open(out,'w',encoding='utf8').write(''.join(h));print(out,sum(map(len,h))//1024,'KB; skrip:',order)
